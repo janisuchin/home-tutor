@@ -75,11 +75,11 @@ describe('country-native learning', () => {
   it('the native item wins over a neutral item for the same milestone, then the heritage one', () => {
     const home = nativeMilestonesFor(kid, family({ country: 'IN' }), cat, NOW, true);
     expect(home.has(inItem.milestone!)).toBe(true);
-    const recs = recommend(kid, family({ country: 'IN' }), cat, [], NOW, { strict: true } as any);
+    const recs = recommend(kid, family({ country: 'IN' }), cat, [], { now: NOW, strict: true });
     const native = recs.find((r) => r.item.id === inItem.id);
     const neutral = recs.find((r) => r.item.milestone === inItem.milestone && !r.item.countries?.length);
     if (native && neutral) expect(native.score).toBeGreaterThan(neutral.score);
-    const heritageRecs = recommend(kid, family({ country: 'GB', heritageCountry: 'IN' }), cat, [], NOW, { strict: true } as any);
+    const heritageRecs = recommend(kid, family({ country: 'GB', heritageCountry: 'IN' }), cat, [], { now: NOW, strict: true });
     const h = heritageRecs.find((r) => r.item.id === inItem.id);
     if (h) expect(h.reasons.some((r) => r.key === 'reason.heritage')).toBe(true);
   });
