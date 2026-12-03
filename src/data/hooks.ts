@@ -40,7 +40,7 @@ export function usePack(area: string | undefined): AreaPack | undefined {
 export function useItem(itemId: string | undefined): { item?: ContentItem; loading: boolean } {
   const catalog = useCatalog();
   const meta = catalog?.items.find((i) => i.id === itemId);
-  const pack = usePack(meta?.area);
+  const pack = usePack(meta ? (meta.part ?? meta.area) : undefined);
   const item = pack?.items.find((i) => i.id === itemId);
   return { item, loading: !catalog || (!!meta && !pack) };
 }

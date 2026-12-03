@@ -49,7 +49,7 @@ function Present() {
   }, [assigned, compat, catalog]);
   const [itemId, setItemId] = useState<string | undefined>();
   const meta = catalog?.items.find((i) => i.id === (itemId ?? choices[0]?.id));
-  const pack = usePack(meta?.area);
+  const pack = usePack(meta ? (meta.part ?? meta.area) : undefined);
   const item = pack?.items.find((i) => i.id === meta?.id);
   const [step, setStep] = useState(0);
   const [panel, setPanel] = useState<Panel>('lesson');

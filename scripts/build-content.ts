@@ -9,6 +9,7 @@ import { readFileSync, writeFileSync, mkdirSync, readdirSync, rmSync } from 'nod
 import { join } from 'node:path';
 import { createHash } from 'node:crypto';
 import { AREA_IDS, type AreaPack } from '../src/core/content-types';
+import { readSources } from './content-source';
 import { buildCatalog } from '../src/core/catalog';
 
 const root = join(__dirname, '..');
@@ -19,18 +20,37 @@ mkdirSync(join(out, 'areas'), { recursive: true });
 mkdirSync(join(out, 'languages'), { recursive: true });
 mkdirSync(gen, { recursive: true });
 
-const packs: AreaPack[] = AREA_IDS.map((a) => JSON.parse(readFileSync(join(root, 'content', 'areas', `${a}.json`), 'utf8')));
+const src = readSources(root);
+if (src.errors.length) throw new Error(src.errors.join('\n'));
+const packs: AreaPack[] = src.packs;
+// Round 4 (D-060): curriculum items ship as one web chunk per subject, so opening one lesson does
+// not download every core lesson. The catalogue records which part holds each item.
+const partOf = new Map<string, string>();
+for (const [name, items] of src.curriculumItems) for (const i of items) partOf.set(i.id, `core-academics--${name}`);
 const hash = createHash('sha256');
 for (const p of packs) hash.update(JSON.stringify(p));
+if (src.spine) hash.update(JSON.stringify(src.spine));
 const extras = ['emergency-numbers', 'careers', 'books', 'photos'];
 for (const e of extras) hash.update(readFileSync(join(root, 'content', `${e}.json`), 'utf8'));
 const langFiles = readdirSync(join(root, 'content', 'languages')).filter((f) => f.endsWith('.json'));
 for (const f of langFiles) hash.update(readFileSync(join(root, 'content', 'languages', f), 'utf8'));
 const version = hash.digest('hex').slice(0, 12);
 
-const catalog = buildCatalog(packs, version);
+const catalog = buildCatalog(packs, version, partOf);
 writeFileSync(join(out, 'catalog.json'), JSON.stringify(catalog));
-for (const p of packs) writeFileSync(join(out, 'areas', `${p.area}.json`), JSON.stringify(p));
+const parts = new Map<string, AreaPack>();
+for (const p of packs) {
+  const own = p.items.filter((i) => !partOf.has(i.id));
+  writeFileSync(join(out, 'areas', `${p.area}.json`), JSON.stringify({ ...p, items: own }));
+  for (const i of p.items) {
+    const part = partOf.get(i.id);
+    if (!part) continue;
+    if (!parts.has(part)) parts.set(part, { ...p, skillTrees: [], competencies: [], pathways: [], items: [] });
+    parts.get(part)!.items.push(i);
+  }
+}
+for (const [name, p] of parts) writeFileSync(join(out, 'areas', `${name}.json`), JSON.stringify(p));
+if (src.spine) writeFileSync(join(out, 'spine.json'), JSON.stringify(src.spine));
 for (const e of extras) writeFileSync(join(out, `${e}.json`), JSON.stringify(JSON.parse(readFileSync(join(root, 'content', `${e}.json`), 'utf8'))));
 for (const f of langFiles)
   writeFileSync(join(out, 'languages', f), JSON.stringify(JSON.parse(readFileSync(join(root, 'content', 'languages', f), 'utf8'))));
@@ -42,7 +62,9 @@ const lines = [
   `export const catalog = require('../../public/content/catalog.json');`,
   'export const packs: Record<string, any> = {',
   ...AREA_IDS.map((a) => `  ${JSON.stringify(a)}: require('../../public/content/areas/${a}.json'),`),
+  ...[...parts.keys()].map((a) => `  ${JSON.stringify(a)}: require('../../public/content/areas/${a}.json'),`),
   '};',
+  `export const spine = require('../../public/content/spine.json');`,
   `export const emergencyNumbers = require('../../public/content/emergency-numbers.json');`,
   `export const careers = require('../../public/content/careers.json');`,
   `export const books = require('../../public/content/books.json');`,

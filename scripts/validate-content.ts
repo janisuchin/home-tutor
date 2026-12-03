@@ -21,6 +21,8 @@ import {
 } from '../src/core/content-types';
 import { ALLOWED_LICENCE, PHOTO_MAX_BYTES, PHOTO_MAX_WIDTH, THUMB_MAX_BYTES } from '../src/core/photos';
 import { statSync } from 'node:fs';
+import { readSources } from './content-source';
+import { validateCurriculum } from './validate-curriculum';
 
 export interface ValidationResult {
   errors: string[];
@@ -131,22 +133,9 @@ export function validateAll(root: string): ValidationResult {
   const errors: string[] = [];
   const warnings: string[] = [];
   const stats: Record<string, number> = {};
-  const areasDir = join(root, 'content', 'areas');
-  const packs: AreaPack[] = [];
-  for (const area of AREA_IDS) {
-    const f = join(areasDir, `${area}.json`);
-    if (!existsSync(f)) {
-      errors.push(`missing content pack content/areas/${area}.json`);
-      continue;
-    }
-    try {
-      packs.push(JSON.parse(readFileSync(f, 'utf8')));
-    } catch (e) {
-      errors.push(`content/areas/${area}.json is not valid JSON: ${(e as Error).message}`);
-    }
-  }
-  for (const f of readdirSync(areasDir))
-    if (!AREA_IDS.includes(f.replace(/\.json$/, '') as any)) errors.push(`unexpected file content/areas/${f}`);
+  const src = readSources(root);
+  const packs: AreaPack[] = src.packs;
+  errors.push(...src.errors);
 
   const itemIds = new Set<string>();
   const compIds = new Set<string>();
@@ -188,6 +177,7 @@ export function validateAll(root: string): ValidationResult {
       else if (!t.has(s.node)) errors.push(`item ${item.id}: unknown node ${s.node} in tree ${s.tree}`);
     }
   }
+  errors.push(...validateCurriculum(allItems, trees, src.spine, stats));
   for (const pack of packs)
     for (const pw of pack.pathways ?? []) {
       if (!Array.isArray(pw.steps) || pw.steps.length < 3) errors.push(`pathway ${pw.id}: needs 3+ steps`);
@@ -250,9 +240,10 @@ export function validateAll(root: string): ValidationResult {
   for (const b of books) {
     errors.push(...validateBook(b));
     if (bookIds.has(b.id)) errors.push(`book ${b.id}: duplicate id`);
-    if (b.verify?.workKey && workKeys.has(b.verify.workKey + b.band)) errors.push(`book ${b.id}: duplicate work in band`);
+    const wk = b.verify?.source === 'openlibrary' ? b.verify.workKey : b.verify?.url;
+    if (wk && workKeys.has(wk + b.band)) errors.push(`book ${b.id}: duplicate work in band`);
     bookIds.add(b.id);
-    if (b.verify?.workKey) workKeys.add(b.verify.workKey + b.band);
+    if (wk) workKeys.add(wk + b.band);
   }
   stats.books = books.length;
 
@@ -307,11 +298,17 @@ export function validateBook(b: Book): string[] {
   if (!Number.isInteger(b.year) || b.year < 1 || b.year > 2026) e.push(`${w}: year invalid`);
   if (!(AGE_BANDS as readonly string[]).includes(b.band)) e.push(`${w}: age band required`);
   if (b.type !== 'fiction' && b.type !== 'non-fiction') e.push(`${w}: type must be fiction or non-fiction`);
-  if (b.verify?.source !== 'openlibrary' || !/^\/works\/OL\d+W$/.test(b.verify?.workKey ?? '')) e.push(`${w}: verification key (Open Library work key) required`);
+  const v = b.verify;
+  if (v?.source === 'openlibrary') {
+    if (!/^\/works\/OL\d+W$/.test(v.workKey ?? '')) e.push(`${w}: verification key (Open Library work key) required`);
+  } else if (v?.source === 'library' || v?.source === 'publisher') {
+    if (!/^https:\/\//.test(v.url ?? '')) e.push(`${w}: library or publisher verification needs an https url`);
+  } else e.push(`${w}: verification required (Open Library work key, or a national library or publisher page)`);
+  if (b.countries !== undefined && (!Array.isArray(b.countries) || b.countries.some((c) => !/^[A-Z]{2}$/.test(c)))) e.push(`${w}: countries must be ISO alpha-2 codes`);
   if (!Array.isArray(b.areas) || !b.areas.length || b.areas.some((a) => !(AREA_IDS as readonly string[]).includes(a))) e.push(`${w}: areas invalid`);
   if (!Array.isArray(b.interests)) e.push(`${w}: interests required`);
   if (b.freeRead) {
-    if (!/^https:\/\/(www\.gutenberg\.org|standardebooks\.org|storyweaver\.org\.in)\//.test(b.freeRead.url)) e.push(`${w}: freeRead must be Project Gutenberg, Standard Ebooks or StoryWeaver`);
+    if (!/^https:\/\/(www\.gutenberg\.org|standardebooks\.org|storyweaver\.org\.in|www\.africanstorybook\.org)\//.test(b.freeRead.url)) e.push(`${w}: freeRead must be Project Gutenberg, Standard Ebooks, StoryWeaver or African Storybook`);
     if (!isNonEmptyString(b.freeRead.licence)) e.push(`${w}: freeRead licence required`);
   }
   return e;

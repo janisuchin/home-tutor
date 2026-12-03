@@ -134,6 +134,64 @@ export interface ContentItem {
   certificationNote?: string;
   /** Short note for the supervising adult. */
   adultNote?: string;
+  /** Curriculum milestone id from content/curriculum/spine.json (round 4, D-060). Required for core subjects. */
+  milestone?: string;
+  /** How the item opens (D-061): a game, a story, a puzzle, a challenge or a real object at home. */
+  hook?: { kind: HookKind; text: string };
+  /** Everyday things found at home that the item uses. */
+  homeObjects?: string[];
+  /** Real-world context for older bands, e.g. shopping, cooking, sport, money, building, coding. */
+  realWorld?: string;
+  /** A small in-app game or simulation (src/games), lazy-loaded (D-062). */
+  game?: { id: GameId; params?: Record<string, string | number | boolean> };
+  /** ISO 3166-1 alpha-2 codes this item is native to (D-063); absent means it suits every country. */
+  countries?: string[];
+}
+
+export type HookKind = 'game' | 'story' | 'puzzle' | 'challenge' | 'object';
+export const HOOK_KINDS: HookKind[] = ['game', 'story', 'puzzle', 'challenge', 'object'];
+
+/** The in-app games and simulations (round 4). Every id has a lazy component in src/games. */
+export const GAME_IDS = [
+  'number-line',
+  'times-race',
+  'fraction-pizza',
+  'balance-scale',
+  'circuit-builder',
+  'states-slider',
+  'light-shadows',
+  'food-chain',
+  'graph-plotter',
+  'place-value',
+  'clock',
+  'shop-change',
+  'shape-sorter',
+  'spinner',
+  'word-builder',
+  'timeline-sort',
+  'compass-map',
+  'plant-grow',
+  'sentence-fix',
+  'robot-path',
+] as const;
+export type GameId = (typeof GAME_IDS)[number];
+
+/** The six core subjects shown as first-class tiles (round 4). */
+export const CORE_SUBJECTS = ['mathematics', 'science', 'reading', 'writing', 'history', 'geography'] as const;
+export type CoreSubject = (typeof CORE_SUBJECTS)[number];
+
+export interface Milestone {
+  id: string;
+  subject: CoreSubject;
+  band: AgeBand;
+  title: string;
+  node: { tree: string; node: string };
+  frameworks: string[];
+}
+export interface CurriculumSpine {
+  note: string;
+  subjects: { id: CoreSubject; title: string; emoji: string }[];
+  milestones: Milestone[];
 }
 
 export interface SkillTreeNode {
@@ -258,7 +316,12 @@ export interface Book {
   classic?: boolean;
   /** UI/reading languages with a known edition, e.g. en, hi, gu. */
   languages?: string[];
-  verify: { source: 'openlibrary'; workKey: string; isbn?: string };
+  /** ISO alpha-2 codes the book is native to: the author's country and where it is set (D-064). */
+  countries?: string[];
+  /** Open Library first; a national library or publisher page only when Open Library lacks it. */
+  verify:
+    | { source: 'openlibrary'; workKey: string; isbn?: string }
+    | { source: 'library' | 'publisher'; url: string; isbn?: string };
   /** Free and legal to read online (public domain or openly licensed). */
   freeRead?: { url: string; source: string; licence: string };
 }

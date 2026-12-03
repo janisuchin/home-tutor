@@ -30,6 +30,11 @@ export interface ItemMeta {
   connects?: string[];
   languageHooks?: string[];
   healthModule?: ContentItem['healthModule'];
+  /** Round 4: curriculum milestone, native countries and the web chunk holding the full item. */
+  milestone?: string;
+  countries?: string[];
+  part?: string;
+  game?: string;
 }
 
 export interface AreaMeta {
@@ -69,10 +74,13 @@ export function toMeta(i: ContentItem): ItemMeta {
   if (i.connects?.length) m.connects = i.connects;
   if (i.languageHooks?.length) m.languageHooks = i.languageHooks;
   if (i.healthModule) m.healthModule = i.healthModule;
+  if (i.milestone) m.milestone = i.milestone;
+  if (i.countries?.length) m.countries = i.countries;
+  if (i.game) m.game = i.game.id;
   return m;
 }
 
-export function buildCatalog(packs: AreaPack[], version: string): Catalog {
+export function buildCatalog(packs: AreaPack[], version: string, partOf?: Map<string, string>): Catalog {
   return {
     version,
     areas: packs.map((p) => ({
@@ -82,7 +90,13 @@ export function buildCatalog(packs: AreaPack[], version: string): Catalog {
       description: p.description,
       count: p.items.length,
     })),
-    items: packs.flatMap((p) => p.items.map(toMeta)),
+    items: packs.flatMap((p) =>
+      p.items.map((i) => {
+        const m = toMeta(i);
+        const part = partOf?.get(i.id);
+        return part ? { ...m, part } : m;
+      }),
+    ),
     skillTrees: packs.flatMap((p) => p.skillTrees),
     competencies: packs.flatMap((p) => p.competencies),
     pathways: packs.flatMap((p) => p.pathways ?? []),
