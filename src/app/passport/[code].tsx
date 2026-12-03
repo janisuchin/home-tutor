@@ -3,7 +3,7 @@ import React, { useEffect, useState } from 'react';
 import { useLocalSearchParams, router } from 'expo-router';
 import { Button, Notice, Screen, Txt } from '../../ui/kit';
 import { Mascot } from '../../ui/Mascot';
-import { PassportView } from '../../ui/PassportView';
+import { PassportView } from '../../ui/LazyPassportView';
 import { useT } from '../../i18n';
 import { api, ApiError } from '../../data/api';
 import type { PassportSnapshot } from '../../core/engine/passport';

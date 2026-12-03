@@ -1,7 +1,7 @@
 import React, { useMemo } from 'react';
 import { useLocalSearchParams } from 'expo-router';
 import { Screen, Txt } from '../../../ui/kit';
-import { PassportView } from '../../../ui/PassportView';
+import { PassportView } from '../../../ui/LazyPassportView';
 import { useT } from '../../../i18n';
 import { useCatalog, useChild, useChildEvents } from '../../../data/hooks';
 import { buildPassport } from '../../../core/engine/passport';

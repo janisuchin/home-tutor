@@ -7,7 +7,7 @@ import { Platform, View } from 'react-native';
 import { useLocalSearchParams } from 'expo-router';
 import { Button, Screen, Txt } from '../../ui/kit';
 import { ParentGate } from '../../ui/ParentGate';
-import { PassportView } from '../../ui/PassportView';
+import { PassportView } from '../../ui/LazyPassportView';
 import { useT } from '../../i18n';
 import { useCatalog, useChild, useChildEvents } from '../../data/hooks';
 import { buildPassport } from '../../core/engine/passport';
