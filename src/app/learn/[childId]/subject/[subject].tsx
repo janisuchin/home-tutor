@@ -16,7 +16,7 @@ import { CORE_SUBJECTS, type CoreSubject, type CurriculumSpine } from '../../../
 import { coreSubjectOf, SUBJECT_EMOJI } from '../../../../core/subjects';
 import { ageBandFor, ageFromBirth } from '../../../../core/model';
 import { loadSpine } from '../../../../content/loader';
-import { SUBJECT_TINT } from '../../../../ui/Subjects';
+import { subjectTint } from '../../../../ui/Subjects';
 
 export default function SubjectScreen() {
   const t = useT();
@@ -53,7 +53,7 @@ export default function SubjectScreen() {
         onChange={(s) => router.replace(`/learn/${childId}/subject/${s}`)}
         options={CORE_SUBJECTS.map((s) => ({ value: s, label: t(`subject.${s}`), icon: SUBJECT_EMOJI[s] }))}
       />
-      <Card tint={SUBJECT_TINT[subject]}>
+      <Card tint={subjectTint(subject)}>
         <Txt variant="h3">{t('subject.progress', { a: done, b: inBand.length })}</Txt>
         <ProgressBar value={inBand.length ? done / inBand.length : 0} label={title} />
       </Card>
@@ -91,7 +91,7 @@ export default function SubjectScreen() {
               emoji={r.item.emoji}
               title={r.item.title}
               subtitle={th.look === 'picture' ? undefined : reasonText(t, r, 1)}
-              tint={progress?.completed.has(r.item.id) ? colors.greenSoft : SUBJECT_TINT[subject]}
+              tint={progress?.completed.has(r.item.id) ? colors.greenSoft : subjectTint(subject)}
               onPress={() => router.push(`/learn/${childId}/item/${r.item.id}`)}
               badge={
                 <Row wrap style={{ justifyContent: 'center' }}>

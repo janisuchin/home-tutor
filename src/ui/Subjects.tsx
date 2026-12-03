@@ -14,14 +14,12 @@ import { ageBandFor, ageFromBirth } from '../core/model';
 import { isVisible } from '../core/engine/gating';
 import { SUBJECT_EMOJI, subjectProgress } from '../core/subjects';
 
-export const SUBJECT_TINT: Record<string, string> = {
-  mathematics: colors.skySoft,
-  science: colors.greenSoft,
-  reading: colors.purpleSoft,
-  writing: colors.pinkSoft,
-  history: colors.amberSoft,
-  geography: colors.tealSoft,
-};
+const TINT_KEY = { mathematics: 'skySoft', science: 'greenSoft', reading: 'purpleSoft', writing: 'pinkSoft', history: 'amberSoft', geography: 'tealSoft' } as const;
+/** Read at render time, so the tint follows the live look (chalkboard, high contrast...). */
+export function subjectTint(subject: string): string | undefined {
+  const k = TINT_KEY[subject as keyof typeof TINT_KEY];
+  return k ? colors[k] : undefined;
+}
 
 export function useSubjectProgress(child: Child | undefined, family: Family | undefined, catalog: Catalog | undefined, completed: { has(id: string): boolean } | undefined) {
   return useMemo(() => {
@@ -46,7 +44,7 @@ export function SubjectTiles({ child, family, catalog, completed }: { child: Chi
           emoji={SUBJECT_EMOJI[r.subject]}
           title={t(`subject.${r.subject}`)}
           subtitle={picture ? undefined : t('explore.done', { a: r.doneInBand, b: r.inBand })}
-          tint={SUBJECT_TINT[r.subject]}
+          tint={subjectTint(r.subject)}
           onPress={() => router.push(`/learn/${child.id}/subject/${r.subject}`)}
         />
       ))}

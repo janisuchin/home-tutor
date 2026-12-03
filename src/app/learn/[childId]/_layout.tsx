@@ -4,7 +4,7 @@
  */
 import React, { useEffect, useMemo, useState } from 'react';
 import { AppState as RNAppState } from 'react-native';
-import { Slot, router, useLocalSearchParams } from 'expo-router';
+import { Slot, router, useLocalSearchParams, usePathname } from 'expo-router';
 import { AgeLookContext, ChildLookContext } from '../../../ui/theme';
 import { reachedStage, themeForChild } from '../../../ui/looks';
 import { LOOK_STAGES } from '../../../core/model';
@@ -34,15 +34,17 @@ export default function ChildLayout() {
       if (['mathematics', 'science', 'reading', 'writing', 'history', 'geography', 'biology', 'physics', 'chemistry'].includes(s)) m = Math.max(m, l);
     return m;
   }, [progress]);
+  // Checked on the child's home screen only, so a level-up never swaps the look in the middle of a lesson.
+  const onHome = usePathname() === `/learn/${childId}`;
   useEffect(() => {
-    if (!child || childId?.startsWith('viewas-')) return;
+    if (!child || childId?.startsWith('viewas-') || !onHome) return;
     const stage = reachedStage(child.lookReached, ageFromBirth(child.birth), maxCore);
     if (child.lookReached === undefined) saveChild({ ...child, lookReached: stage });
     else if (stage > child.lookReached) {
       saveChild({ ...child, lookReached: stage });
       setGrew(stage);
     }
-  }, [child?.lookReached, child?.birth, maxCore]);
+  }, [child?.lookReached, child?.birth, maxCore, onHome]);
 
   useEffect(() => {
     if (!childId) return;

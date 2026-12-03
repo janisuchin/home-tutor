@@ -22,10 +22,12 @@ test('@desktop teach together: two screens, pairing, live answers, hint and conf
     expect(code).toMatch(/^[A-Z2-9]{6}$/);
     await expect(tid(page, 'teach-qr')).toBeVisible();
 
-    // The child's device joins with the code, without any account.
-    await kid.goto(`/join?code=${code}`);
+    // The child's device joins by typing the code (no account); a QR link would join straight away.
+    await kid.goto('/join');
+    await tid(kid, 'join-code').fill(code);
     await tid(kid, 'join-submit').click();
     await expect(tid(kid, 'lesson-waiting')).toBeVisible();
+    await expect(kid).toHaveURL(new RegExp(`/join\\?code=${code}$`));
 
     await tid(page, 'teach-pair-0-child-0').click();
     await expect(tid(kid, 'lesson-step')).toBeVisible({ timeout: 10_000 });

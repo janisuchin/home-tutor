@@ -27,7 +27,9 @@ export default function RootLayout() {
   const path = usePathname() ?? '/';
   const childId = path.startsWith('/learn/') ? path.split('/')[2] : undefined;
   const child = useAppState((s) => (childId ? s.children[childId] : undefined));
-  const override = useLookOverride();
+  const lookOverride = useLookOverride();
+  // Only the child's side of Teach together (/join) uses a look without a child record.
+  const override = path.startsWith('/join') ? lookOverride : undefined;
   const lookId = override ?? (child && !child.deleted ? themeForChild(child).id : 'playful');
   applyLook(lookId, !!settings?.highContrast);
   useEffect(() => {
