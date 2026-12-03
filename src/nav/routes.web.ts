@@ -45,6 +45,7 @@ export const ROUTES: WebRoute[] = [
   { path: '/privacy', load: () => import('../app/privacy') },
   { path: '/review', load: () => import('../app/review') },
   { path: '/setup', load: () => import('../app/setup') },
+  { path: '/teach', load: () => import('../app/teach') },
   { path: '/tutor', load: () => import('../app/tutor') },
   { path: '/tutoring', load: () => import('../app/tutoring') },
 ];

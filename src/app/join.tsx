@@ -6,6 +6,8 @@ import { Mascot } from '../ui/Mascot';
 import { useT } from '../i18n';
 import { every, live, LiveError, type StudentView } from '../data/live-class';
 import { CODE_RE } from '../core/classroom-room';
+import { LessonChild } from '../ui/LessonChild';
+import type { DeviceLessonView } from '../data/lesson';
 
 export default function Join() {
   const t = useT();
@@ -17,8 +19,9 @@ export default function Join() {
   const [q, setQ] = useState('');
   const [sent, setSent] = useState(false);
 
+  const isLesson = (view as any)?.kind === 'lesson';
   useEffect(() => {
-    if (!code) return;
+    if (!code || isLesson) return;
     return every(2000, () => {
       live
         .view(code)
@@ -34,7 +37,7 @@ export default function Join() {
           }
         });
     });
-  }, [code]);
+  }, [code, isLesson]);
 
   const join = async () => {
     const c = input.replace(/[^a-z0-9]/gi, '').toUpperCase();
@@ -61,6 +64,18 @@ export default function Join() {
       </Screen>
     );
   }
+  if (isLesson)
+    return (
+      <LessonChild
+        code={code}
+        first={view as unknown as DeviceLessonView}
+        onEnded={() => {
+          setCode(undefined);
+          setView(undefined);
+          setError(t('join.ended'));
+        }}
+      />
+    );
   const p = view.poll;
   const total = p?.counts?.reduce((a, b) => a + b, 0) ?? 0;
   return (

@@ -174,3 +174,22 @@ describe('Teach together API', () => {
     expect(ws.last().data.poll.question).toBe('Tea or milk?');
   });
 });
+
+describe('lesson plan from an item', () => {
+  it('walks hook, steps, game, then questions; the child view carries no answer', async () => {
+    const { lessonSteps, childView, checkScore } = await import('../src/core/lesson-plan');
+    const item: any = {
+      id: 'x', title: 'Halves', emoji: '🍕', kind: 'activity', steps: ['Cut', 'Share'], hook: { kind: 'object', text: 'Bring a chapati' },
+      game: { id: 'fraction-pizza', params: { max: 4 } }, adultNote: 'secret note', safety: { rating: 'amber', notes: 'knife', hazards: [] },
+      check: [{ question: 'Half of 8?', options: ['2', '4'], answer: 1, explain: 'Four and four' }],
+    };
+    const steps = lessonSteps(item);
+    expect(steps.map((s) => s.kind)).toEqual(['hook', 'step', 'step', 'game', 'question']);
+    const v = childView(item, steps, 4);
+    expect(v.question).toEqual({ q: 0, text: 'Half of 8?', options: ['2', '4'] });
+    expect(JSON.stringify(v)).not.toMatch(/Four and four|secret|knife|"answer"/);
+    expect(childView(item, steps, 3).game).toEqual({ id: 'fraction-pizza', params: { max: 4 } });
+    expect(checkScore(steps, new Map([[0, 1]]))).toBe(1);
+    expect(checkScore(steps, new Map())).toBe(0);
+  });
+});

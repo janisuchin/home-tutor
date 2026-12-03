@@ -267,6 +267,14 @@ function Player({ item, childId }: { item: ContentItem; childId: string }) {
         />
       ) : null}
 
+      <Button
+        variant="ghost"
+        icon="📲"
+        testID="teach-together"
+        label={t('teach.open')}
+        onPress={() => router.push(`/teach?child=${childId}&item=${item.id}`)}
+      />
+
       {item.adultNote ? (
         <Card tint={colors.surfaceAlt}>
           <Txt variant="label">👪 {t('item.forAdults')}</Txt>
