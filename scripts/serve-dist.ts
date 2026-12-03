@@ -8,6 +8,7 @@ import { readFileSync, existsSync, statSync } from 'node:fs';
 import { join, extname, normalize } from 'node:path';
 import { handleApi } from '../api/src/index';
 import { createClassroomNamespace } from '../api/test/do-memory';
+import { WebSocketServer } from 'ws';
 import { createTestDb } from '../api/test/d1-sqlite';
 
 const root = join(__dirname, '..', process.env.HT_DIST ?? 'dist');
@@ -28,7 +29,7 @@ const types: Record<string, string> = {
 const db = createTestDb();
 const env = { DB: db, CLASSROOM: createClassroomNamespace(), PASSWORD_ITERATIONS: '20000', EDITION: process.env.HT_DIST === 'dist-unlocked' ? 'unlocked' : 'standard' } as any;
 
-createServer(async (req, res) => {
+const server = createServer(async (req, res) => {
   const url = new URL(req.url ?? '/', `http://localhost:${port}`);
   if (url.pathname.startsWith('/api/')) {
     const chunks: Buffer[] = [];
@@ -45,4 +46,24 @@ createServer(async (req, res) => {
   if (!existsSync(file) || statSync(file).isDirectory()) file = join(root, 'index.html');
   res.writeHead(200, { 'content-type': types[extname(file)] ?? 'application/octet-stream' });
   res.end(readFileSync(file));
-}).listen(port, () => console.log(`Home Tutor on http://localhost:${port}`));
+})
+// Live rooms push over WebSockets (D-067). Here the in-memory Durable Object takes ws sockets
+// through the same socketTag/attachSocket path the Cloudflare upgrade uses.
+const wss = new WebSocketServer({ noServer: true, handleProtocols: (protocols) => (protocols.has('ht') ? 'ht' : false) });
+server.on('upgrade', async (req, socket, head) => {
+  const url = new URL(req.url ?? '/', `http://localhost:${port}`);
+  const m = url.pathname.match(/^\/api\/class\/rooms\/([A-Za-z0-9]{6})\/ws$/);
+  if (!m) return socket.destroy();
+  const r = env.CLASSROOM.room(m[1].toUpperCase());
+  const who = await r.run(() => r.obj.socketTag(url, (req.headers['sec-websocket-protocol'] as string) ?? null));
+  if ('error' in who) {
+    socket.write(`HTTP/1.1 ${who.status} ${who.error}\r\n\r\n`);
+    return socket.destroy();
+  }
+  wss.handleUpgrade(req, socket, head, (ws) => {
+    r.obj.attachSocket(ws as any, who.tag, who.room);
+    ws.on('message', (d) => r.obj.webSocketMessage(ws as any, d.toString()));
+    ws.on('close', () => r.state.drop(ws as any));
+  });
+});
+server.listen(port, () => console.log(`Home Tutor on http://localhost:${port}`));
