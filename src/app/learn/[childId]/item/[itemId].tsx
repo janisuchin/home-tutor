@@ -35,6 +35,11 @@ import { usePhotoData } from '../../../../data/photos';
 import { photosFor } from '../../../../core/photos';
 import { Photo } from '../../../../ui/Photo';
 
+function pickPhoto<P extends { style?: string }>(list: P[], pictures: 'emoji' | 'photo' | 'photo-chart'): P | undefined {
+  const want = pictures === 'photo-chart' ? ['diagram', 'chart', 'map'] : pictures === 'photo' ? ['diagram', 'photo'] : ['illustration', 'photo'];
+  return list.find((p) => want.includes(p.style ?? 'photo')) ?? list[0];
+}
+
 const HOOK_ICON: Record<string, string> = { game: '🎮', story: '📖', puzzle: '🧩', challenge: '🏆', object: '🔍' };
 
 export default function ItemScreen() {
@@ -70,7 +75,10 @@ function Player({ item, childId }: { item: ContentItem; childId: string }) {
   const guidance = item.healthModule ? child.health.guidance : undefined;
   const photoData = usePhotoData();
   // Health lessons use simple diagrams, never photos (owner rule).
-  const photo = photoData && !item.healthModule ? photosFor(photoData.index, [item.id, ...item.skills.map((s) => s.tree)])[0] : undefined;
+  // Pictures mature with the look (goal 2d): emoji and illustrations first for 3-8, photos and
+  // simple diagrams for 9-11, real photos, diagrams, charts and maps for 12-17.
+  const photo = photoData && !item.healthModule ? pickPhoto(photosFor(photoData.index, [item.id, ...item.skills.map((s) => s.tree)], 4), th.pictures) : undefined;
+  const photoFirst = th.pictures !== 'emoji';
 
   const complete = () => {
     const minutes = Math.max(1, Math.round((Date.now() - startedAt) / 60000));
@@ -82,11 +90,14 @@ function Player({ item, childId }: { item: ContentItem; childId: string }) {
 
   return (
     <Screen title={picture ? undefined : item.title} back={`/learn/${childId}`} testID="item">
+      {photo && photoFirst ? <Photo photo={photo} maxHeight={th.pictures === 'photo-chart' ? 360 : 320} /> : null}
       <Card tint={ac?.bg}>
         <Row>
-          <Txt variant="display" style={{ fontSize: th.fs(picture ? 72 : 48), lineHeight: th.fs(picture ? 84 : 58) }}>
-            {item.emoji}
-          </Txt>
+          {th.pictures !== 'photo-chart' || !photo ? (
+            <Txt variant="display" style={{ fontSize: th.fs(picture ? 72 : th.pictures === 'emoji' ? 56 : 36), lineHeight: th.fs(picture ? 84 : th.pictures === 'emoji' ? 66 : 44) }}>
+              {item.emoji}
+            </Txt>
+          ) : null}
           <View style={{ flex: 1, gap: 6 }}>
             {picture ? <Txt variant="title">{item.title}</Txt> : null}
             <Txt>{item.summary}</Txt>
@@ -101,7 +112,7 @@ function Player({ item, childId }: { item: ContentItem; childId: string }) {
         </Row>
       </Card>
 
-      {photo ? <Photo photo={photo} maxHeight={picture ? 360 : 300} /> : null}
+      {photo && !photoFirst ? <Photo photo={photo} maxHeight={picture ? 300 : 240} /> : null}
 
       {item.reviewStatus === 'awaiting-medical-review' ? <Notice tone="warn" icon="🩺" text={t('item.awaitingReview')} /> : null}
       {guidance === 'parent' ? <Notice text={t('item.guidance.parent')} icon="👪" /> : null}

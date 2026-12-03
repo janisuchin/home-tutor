@@ -46,6 +46,14 @@ function Settings() {
               <Chip key={c.code} testID={`country-${c.code}`} label={`${c.flag} ${c.name}`} selected={family.country === c.code} onPress={() => saveFamily({ ...family, country: c.code })} />
             ))}
           </Row>
+          <Txt variant="label">{t('setup.heritage')}</Txt>
+          <Txt variant="small">{t('setup.heritageHint')}</Txt>
+          <Row wrap>
+            <Chip testID="heritage-none" label={t('setup.heritageNone')} selected={!family.heritageCountry} onPress={() => saveFamily({ ...family, heritageCountry: undefined })} />
+            {COUNTRIES.filter((c) => c.code !== 'OTHER' && c.code !== family.country).map((c) => (
+              <Chip key={c.code} testID={`heritage-${c.code}`} label={`${c.flag} ${c.name}`} selected={family.heritageCountry === c.code} onPress={() => saveFamily({ ...family, heritageCountry: c.code })} />
+            ))}
+          </Row>
         </Card>
       </Section>
 

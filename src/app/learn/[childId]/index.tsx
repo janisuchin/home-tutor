@@ -8,13 +8,14 @@ import { router, useLocalSearchParams } from 'expo-router';
 import { Button, Card, Field, Grid, Pill, ProgressBar, Row, SafetyBadge, Screen, Section, SpeakButton, Tile, Txt, say, duration } from '../../../ui/kit';
 import { Mascot } from '../../../ui/Mascot';
 import { SubjectTiles } from '../../../ui/Subjects';
+import { LookPicker } from '../../../ui/LookPicker';
 import { areaColors, colors, mascotColors, space, useTheme } from '../../../ui/theme';
 import { useT } from '../../../i18n';
 import { useCatalog, useChild, useChildEvents, useProgress } from '../../../data/hooks';
 import { loadBooks } from '../../../content/loader';
 import { suggestBooks } from '../../../core/engine/books';
 import type { Book } from '../../../core/content-types';
-import { addEvent, setPlan, useAppState } from '../../../data/store';
+import { addEvent, saveChild, setPlan, useAppState } from '../../../data/store';
 import { currentMission, recommend, todayPlan } from '../../../core/engine/recommend';
 import { reasonText } from '../../../ui/reasons';
 import { achievements } from '../../../core/engine/insights';
@@ -240,6 +241,10 @@ export default function ChildHome() {
           </Card>
         </Section>
       </Grid>
+
+      <Section title={`🎨 ${t('look.title')}`} testID="my-look">
+        <LookPicker child={child} mode="child" onChange={saveChild} />
+      </Section>
 
       <Grid columns={th.layout === 'phone' ? 1 : 2}>
         <Section title={`💛 ${t('home.interests')}`}>

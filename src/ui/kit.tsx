@@ -128,8 +128,16 @@ export function Screen({
       {children}
     </View>
   );
+  const frame = th.lookId === 'chalkboard' ? { borderWidth: th.layout === 'phone' ? 6 : 12, borderColor: '#7B4A22' } : null;
+  const paper =
+    th.lookId === 'notebook' && Platform.OS === 'web' && bg === colors.bg
+      ? ({ backgroundImage: 'linear-gradient(#D9E4F2 1px, transparent 1px), linear-gradient(90deg, #D9E4F2 1px, transparent 1px)', backgroundSize: '22px 22px' } as any)
+      : null;
   return (
-    <SafeAreaView style={{ flex: 1, backgroundColor: bg }} testID={testID}>
+    <SafeAreaView style={[{ flex: 1, backgroundColor: bg }, frame, paper]} testID={testID}>
+      {th.lookId === 'notebook' ? (
+        <View pointerEvents="none" accessibilityElementsHidden importantForAccessibility="no-hide-descendants" style={{ position: 'absolute', top: 0, bottom: 0, left: th.layout === 'phone' ? 8 : 28, width: 2, backgroundColor: '#E8A3A3' }} />
+      ) : null}
       {header}
       {scroll ? (
         <ScrollView contentContainerStyle={{ paddingTop: space.sm }} keyboardShouldPersistTaps="handled">
@@ -234,7 +242,7 @@ export function Card({
   const th = useTheme();
   const base = [
     styles.card,
-    { backgroundColor: tint ?? colors.surface, borderColor: th.highContrast ? colors.text : colors.border },
+    { backgroundColor: tint ?? colors.surface, borderColor: th.highContrast ? colors.text : colors.border, borderRadius: Math.round(radius.lg * th.round) },
     style,
   ];
   if (!onPress)
@@ -284,7 +292,7 @@ export function Tile({
       accessibilityLabel={subtitle ? `${title}. ${subtitle}` : title}
       style={({ pressed }) => [
         styles.tile,
-        { backgroundColor: tint ?? colors.surface, borderColor: th.highContrast ? colors.text : colors.border, minHeight: th.look === 'picture' ? 150 : 120 },
+        { backgroundColor: tint ?? colors.surface, borderColor: th.highContrast ? colors.text : colors.border, minHeight: th.look === 'picture' ? 150 : 120, borderRadius: Math.round(radius.lg * th.round) },
         pressed && styles.pressed,
       ]}
     >

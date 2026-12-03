@@ -10,6 +10,7 @@ import { ParentGate } from '../../ui/ParentGate';
 import { mascotColors, space } from '../../ui/theme';
 import { useT } from '../../i18n';
 import { saveChild, useAppState } from '../../data/store';
+import { LookPicker } from '../../ui/LookPicker';
 import { useCatalog } from '../../data/hooks';
 import {
   EQUIPMENT,
@@ -234,6 +235,12 @@ function ChildEdit() {
           <Field label={t('child.edit.physicalNotes')} value={c.physicalNotes ?? ''} onChangeText={(physicalNotes) => set({ physicalNotes })} hint={t('child.edit.physicalNotesHint')} />
         </Card>
       </Section>
+
+      {c.birth ? (
+        <Section title={`🎨 ${t('look.parentTitle')}`} testID="child-look">
+          <LookPicker child={c} mode="parent" onChange={setC} />
+        </Section>
+      ) : null}
 
       <Section title={t('child.edit.curriculum')}>
         <Card>

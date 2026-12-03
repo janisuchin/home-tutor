@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { I18nManager, Platform, View } from 'react-native';
-import { Stack } from 'expo-router';
+import { Stack, usePathname } from 'expo-router';
 import { StatusBar } from 'expo-status-bar';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
 import * as Font from 'expo-font';
@@ -8,7 +8,10 @@ import { loadState, useAppState } from '../data/store';
 import { startAutoSync } from '../data/sync';
 import { availableLanguages, isRtl, setLanguage } from '../i18n';
 import { defaultsFromLocale, deviceLocaleTag } from '../core/locale';
-import { colors } from '../ui/theme';
+import { applyLook, colors } from '../ui/theme';
+import { LOOKS, themeForChild } from '../ui/looks';
+import { loadHandwritingFont } from '../ui/fonts';
+import { useLookOverride } from '../ui/look-override';
 import { Mascot } from '../ui/Mascot';
 import { isUnlocked } from '../core/edition';
 import { ReviewBanner } from '../ui/ReviewBanner';
@@ -19,6 +22,17 @@ let started = false;
 export default function RootLayout() {
   const [ready, setReady] = useState(false);
   const settings = useAppState((s) => s.family?.settings);
+  // Round 4 (D-065): child screens use the child's look; adult screens keep the warm look. The
+  // palette is applied here, before any screen renders, and a new look remounts the screens.
+  const path = usePathname() ?? '/';
+  const childId = path.startsWith('/learn/') ? path.split('/')[2] : undefined;
+  const child = useAppState((s) => (childId ? s.children[childId] : undefined));
+  const override = useLookOverride();
+  const lookId = override ?? (child && !child.deleted ? themeForChild(child).id : 'playful');
+  applyLook(lookId, !!settings?.highContrast);
+  useEffect(() => {
+    if (LOOKS[lookId]?.handwriting) loadHandwritingFont();
+  }, [lookId]);
 
   useEffect(() => {
     loadState().then(() => {
@@ -57,10 +71,12 @@ export default function RootLayout() {
 
   return (
     <SafeAreaProvider>
-      <StatusBar style="dark" />
+      <StatusBar style={LOOKS[lookId]?.dark ? 'light' : 'dark'} />
       {isUnlocked() ? <ReviewBanner /> : null}
       {ready ? (
-        <Stack screenOptions={{ headerShown: false, contentStyle: { backgroundColor: colors.bg }, animation: 'fade' }} />
+        <View key={`${lookId}:${settings?.highContrast ? 'hc' : ''}`} style={{ flex: 1, backgroundColor: colors.bg }}>
+          <Stack screenOptions={{ headerShown: false, contentStyle: { backgroundColor: colors.bg }, animation: 'fade' }} />
+        </View>
       ) : (
         <View style={{ flex: 1, alignItems: 'center', justifyContent: 'center', backgroundColor: colors.bg }}>
           <Mascot size={120} mood="sleep" />

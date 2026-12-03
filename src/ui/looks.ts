@@ -10,7 +10,7 @@
  *
  * Pure data and functions (unit tested, including WCAG AA contrast for every palette).
  */
-import { LOOK_STAGES, type LookStage, type ThemeId } from '../core/model';
+import { LOOK_STAGES, ageFromBirth, type LookStage, type ThemeId } from '../core/model';
 
 export type Palette = {
   bg: string;
@@ -227,7 +227,8 @@ export function stageForLevel(maxCoreLevel: number): number {
 
 /** The stage the child has reached: the highest of what was stored, their age and their level. Never lower. */
 export function reachedStage(stored: number | undefined, age: number, maxCoreLevel: number): number {
-  return Math.max(stored ?? 0, stageForAge(age), stageForLevel(maxCoreLevel));
+  // A level-up can move the look at most one stage ahead of the child's age.
+  return Math.max(stored ?? 0, stageForAge(age), Math.min(stageForLevel(maxCoreLevel), stageForAge(age) + 1));
 }
 
 /** The chalkboard and notebook themes open from age 8, or once the child reaches the 9-11 stage. */
@@ -286,4 +287,15 @@ export function contrastPairs(p: Palette): [string, string, string][] {
   pairs.push(['text/primarySoft', p.text, p.primarySoft]);
   pairs.push(['muted/surfaceAlt', p.muted, p.surfaceAlt]);
   return pairs;
+}
+
+/** The look a child's screens use right now, from the stored stage, age, pick and parent lock (no catalogue needed). */
+export function themeForChild(
+  child: { birth: string; lookReached?: number; theme?: ThemeId; themeLocked?: boolean; sprout?: boolean },
+  now = new Date(),
+): { id: ThemeId; stage: number; sprout: boolean } {
+  const age = ageFromBirth(child.birth, now);
+  const stage = reachedStage(child.lookReached, age, 0);
+  const id = activeTheme(stage, age, child.theme, child.themeLocked);
+  return { id, stage, sprout: child.sprout ?? stage < 4 };
 }

@@ -6,9 +6,22 @@ import { AGE_BANDS, type Book } from '../content-types';
 import type { Child, Family, ProgressEvent } from '../model';
 import { ageBandFor, ageFromBirth } from '../model';
 import type { Reason } from './recommend';
+import { learnerCountries, sameRegion } from '../places';
+
+export type BookPlace = 'country' | 'heritage' | 'region' | 'world';
+
+/** Where a book sits for this family (D-064): native to their country, their heritage country, their region, or the wider world. */
+export function bookPlace(book: Pick<Book, 'countries'>, home: string | undefined, heritage: string | undefined): BookPlace {
+  const cs = book.countries ?? [];
+  if (home && cs.includes(home)) return 'country';
+  if (heritage && cs.includes(heritage)) return 'heritage';
+  if (cs.some((c) => sameRegion(c, home) || sameRegion(c, heritage))) return 'region';
+  return 'world';
+}
 
 export interface BookSuggestion {
   book: Book;
+  place: BookPlace;
   score: number;
   reasons: Reason[];
   approved: boolean;
@@ -37,10 +50,21 @@ export function suggestBooks(books: Book[], child: Child, family: Family | undef
   const fiction = readTypes.filter((t) => t === 'fiction').length;
   const nonFiction = readTypes.filter((t) => t === 'non-fiction').length;
   const out: BookSuggestion[] = [];
+  const { home, heritage } = learnerCountries(child.country, family?.country, family?.heritageCountry);
   for (const book of booksFor(books, child, family, date)) {
     if (read.has(book.id)) continue;
     const reasons: Reason[] = [];
     let score = book.band === band ? 3 : 1;
+    // PLACE (D-064): native authors and books set in the family's country first, then the heritage
+    // country, then the region, then the world.
+    const place = bookPlace(book, home, heritage);
+    if (place === 'country') {
+      score += 5;
+      reasons.push({ key: 'reason.native' });
+    } else if (place === 'heritage') {
+      score += 3;
+      reasons.push({ key: 'reason.heritage' });
+    } else if (place === 'region') score += 1.5;
     const interest = book.interests.find((x) => interests.has(x.toLowerCase()));
     if (interest) {
       score += 4;
@@ -60,7 +84,7 @@ export function suggestBooks(books: Book[], child: Child, family: Family | undef
     // A book in a language the child speaks (Hindi, Gujarati...) besides English.
     const lang = (book.languages ?? []).find((l) => l !== 'en' && (child.languagesSpoken.some((x) => x.startsWith(l)) || child.primaryLanguage.startsWith(l)));
     if (lang) {
-      score += 2;
+      score += 3;
       reasons.push({ key: 'books.reason.language' });
     }
     const approved = prefs[book.id] === 'approved';
@@ -73,7 +97,7 @@ export function suggestBooks(books: Book[], child: Child, family: Family | undef
       reasons.push({ key: 'books.reason.free' });
     }
     score += (hash(book.id + child.id) % 100) / 1000;
-    out.push({ book, score, reasons, approved });
+    out.push({ book, place, score, reasons, approved });
   }
   return out.sort((a, b) => b.score - a.score).slice(0, limit);
 }

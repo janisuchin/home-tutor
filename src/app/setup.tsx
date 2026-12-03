@@ -26,6 +26,7 @@ export default function Setup() {
   const [deviceDefaults] = useState(() => defaultsFromLocale(deviceLocaleTag(), availableLanguages()));
   const [country, setCountry] = useState(existing?.country ?? deviceDefaults.country);
   const [uiLanguage, setUiLanguage] = useState(existing?.settings.uiLanguage ?? deviceDefaults.uiLanguage);
+  const [heritage, setHeritage] = useState<string | undefined>(existing?.heritageCountry);
   const [mode, setMode] = useState<ModeId>(existing?.mode ?? 'A');
   const [pin, setPin] = useState('');
   const [pin2, setPin2] = useState('');
@@ -42,6 +43,7 @@ export default function Setup() {
       id: existing?.id ?? randomId(),
       name: name.trim() || t('setup.defaultName'),
       country,
+      ...(heritage && heritage !== country ? { heritageCountry: heritage } : {}),
       mode,
       pinSalt: salt,
       pinHash: hashPin(pin, salt),
@@ -80,6 +82,14 @@ export default function Setup() {
           <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: space.sm }}>
             {COUNTRIES.map((c) => (
               <Chip key={c.code} label={`${c.flag} ${c.name}`} selected={country === c.code} onPress={() => setCountry(c.code)} />
+            ))}
+          </View>
+          <Txt variant="label">{t('setup.heritage')}</Txt>
+          <Txt variant="small">{t('setup.heritageHint')}</Txt>
+          <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: space.sm }}>
+            <Chip testID="setup-heritage-none" label={t('setup.heritageNone')} selected={!heritage} onPress={() => setHeritage(undefined)} />
+            {COUNTRIES.filter((c) => c.code !== 'OTHER' && c.code !== country).map((c) => (
+              <Chip key={c.code} testID={`setup-heritage-${c.code}`} label={`${c.flag} ${c.name}`} selected={heritage === c.code} onPress={() => setHeritage(c.code)} />
             ))}
           </View>
           <Button testID="next" label={t('common.next')} onPress={() => setStep(1)} />

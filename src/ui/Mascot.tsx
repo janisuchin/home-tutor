@@ -4,7 +4,7 @@
  */
 import React from 'react';
 import Svg, { Circle, Ellipse, Path, G } from 'react-native-svg';
-import { mascotColors } from './theme';
+import { mascotColors, useTheme } from './theme';
 
 export type MascotMood = 'happy' | 'wave' | 'think' | 'cheer' | 'sleep';
 
@@ -19,6 +19,9 @@ export function Mascot({
   mood?: MascotMood;
   label?: string;
 }) {
+  const th = useTheme();
+  // From 15 Sprout is off by default (D-065); a child can switch it back on.
+  if (!th.sprout) return null;
   const body = mascotColors[color] ?? color;
   const eyesClosed = mood === 'sleep';
   return (

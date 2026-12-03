@@ -89,8 +89,8 @@ export function localise<T>(value: T, country: string | undefined): T {
   return walk(value) as T;
 }
 
-/** The countries a learner is native to, strongest first: their own, then the family's heritage country. */
+/** The countries a learner is native to: the family's chosen country (else the child's), then the heritage country. */
 export function learnerCountries(childCountry: string | undefined, familyCountry: string | undefined, heritage: string | undefined) {
-  const home = childCountry && childCountry !== 'OTHER' ? childCountry : familyCountry;
+  const home = familyCountry && familyCountry !== 'OTHER' ? familyCountry : childCountry;
   return { home: home && home !== 'OTHER' ? home : undefined, heritage: heritage && heritage !== 'OTHER' && heritage !== home ? heritage : undefined };
 }
