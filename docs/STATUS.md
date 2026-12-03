@@ -1,20 +1,68 @@
 # Status
 
-**Round 3** (unattended cloud run, 2026-11-25). Branch: `claude/home-tutor-round-3-4xkg72`,
-fast-forwarded to `main`. Rounds 1 and 2 are summarised below.
+**Round 4** (unattended cloud run, 2026-12-03). Branch: `claude/home-tutor-round-4-8nt02q`,
+fast-forwarded to `main`. Rounds 1 to 3 are summarised below.
 
 ## Live links
 
 - **App and API (normal edition):** https://home-tutor.german-journey.workers.dev
-  (Worker `home-tutor`, D1 `home-tutor`). Round 2 is live there; the live e2e run passed 50 of 50.
+  (Worker `home-tutor`, D1 `home-tutor`).
 - **Review edition (owner only, everything unlocked, not indexed):** https://home-tutor-unlocked.german-journey.workers.dev
-  (Worker `home-tutor-unlocked`, its own D1 `home-tutor-unlocked`). Created by the first
-  `bash scripts/deploy.sh unlocked` from the owner's PC.
-- Round 3 is **not deployed yet**: this cloud environment has no Cloudflare keys. From the PC run
-  `bash scripts/deploy.sh` (normal) and `bash scripts/deploy.sh unlocked` (review). There is no new D1
-  migration this round; the deploy creates the live-classroom Durable Object (wrangler migration tag v1).
-  Then: `E2E_BASE_URL=https://home-tutor.german-journey.workers.dev npx playwright test` and
+  (Worker `home-tutor-unlocked`, its own D1 `home-tutor-unlocked`).
+- Round 4 is **not deployed yet**: this cloud environment has no Cloudflare keys. From the PC run
+  `bash scripts/deploy.sh` (normal) and `bash scripts/deploy.sh unlocked` (review). There is **no new
+  D1 migration** and **no new Durable Object migration tag**: Teach together reuses the `ClassroomRoom`
+  class (same class, new methods and room kind; D-067). Then:
+  `E2E_BASE_URL=https://home-tutor.german-journey.workers.dev npx playwright test` and
   `E2E_UNLOCKED_URL=https://home-tutor-unlocked.german-journey.workers.dev npx playwright test --project=unlocked`.
+  On Windows the review build and server now work without bash: `npm run build:web:unlocked` and
+  `npm run serve:unlocked` (D-070).
+
+## Done in round 4
+
+1. **Core curriculum (goal 1, D-060 to D-062).**
+   - Six first-class subjects: tiles on the child home, the parent child page, the tutor and tutoring
+     views, a subject page per child (milestones for the child's band, All or Games filter), subject
+     buttons in the core area, and a Subject filter in Browse everything.
+   - `docs/CURRICULUM.md` (generated): 206 milestones across the six subjects and five bands, each
+     linked to a skill-tree node and tagged with the frameworks (NCERT/CBSE, NC England, Common Core,
+     UAE MoE, NGSS, C3). New skill trees: Writing and History; Maths 16 nodes, Science 13, Reading 11,
+     Geography more nodes.
+   - **316 new core items** (345 core in all): maths 72, science 72 (with biology, physics, chemistry),
+     reading 32, writing 32, history 73, geography 64. Every core item has a milestone, a hook, things
+     found at home, a check with kind explanations, and real-world problems for 12-17 maths and science.
+   - **20 small games** (number line, times-table race with calm mode, fraction pizza, balance scale,
+     circuit builder, states of matter, light and shadows, food chain, graph plotter, place value,
+     clock, shop change, shape sorter, spinner, word builder, timeline sort, compass map, plant grow,
+     sentence fix, robot path): offline, lazy chunks, kit buttons, own strings in en, hi and gu, your
+     own best only, no streaks. 105 items open a game.
+2. **A look that matures (goal 2, D-065, D-066).** Playful, bright, classroom, study, young adult
+   (Sprout off by default), plus Chalkboard and Checked notebook from age 8 or the 9-11 stage; Kalam
+   handwriting font (OFL, self-hosted, lazy, headings only). The stage reached is stored and only rises
+   (birthday or level-up, with a celebration on the child home); a parent can pick an earlier look by
+   hand or lock one; the child picks from the allowed looks. Pictures mature with the look. All 7
+   palettes pass WCAG AA (unit test) and axe passes for every look at 4 screen sizes (e2e).
+3. **Country-native learning (goal 3, D-063, D-064).** Heritage country (set-up and Family settings);
+   India and UAE history and geography packs (IN 39, AE 38 items, at least 6 per band each) plus a
+   country-neutral track for every milestone; the engine prefers native, then heritage items per
+   milestone; money items use the family's currency. Books: 96 new (389 in all), every book has
+   countries; sections From your country, From your heritage, From your region, From around the
+   world, home languages first. India and the Arab world have at least 5 per band, GB, US, PK, PH, NG,
+   KE, ZA and BR at least 3 (unit test). All verified in Open Library.
+4. **Teach together (goal 4, D-067).** The adult starts from a lesson (Teach together on two screens),
+   signs in, shows a QR code or a 6-character code; the child opens /join (scanning joins straight
+   away), with no account, and the adult pairs the device with a child (siblings: one device each).
+   Adult screen: steps, adult notes, safety notes, answer key, hints, live help and done taps and
+   answers, next, back, pause, praise, confirm skill (saves events to each paired child, synced as
+   usual), end. Child screen: the child's own look, the activity and answer buttons only. WebSocket
+   push with hibernation, 2-second polling fallback, same-device mode kept. Unit tests (10) and a
+   two-browser e2e that deletes its account.
+5. **Leftovers (goal 5).** Photos: 112 new (379 in all): PE 23, technology 23, money 24, core 139,
+   with India and UAE places, styles recorded (photo, chart, map, diagram, illustration). Level model
+   per skill-tree node (level, mastery, state, review flag) shown on the skills screen (D-069, 6 tests).
+   Android bundle builds (`npm run check:android`). Cross-platform review-edition scripts (D-070).
+6. **Goal 6 done:** Hindi and Gujarati titles and summaries for the 100 most recommended items, lazy
+   per language, validated and tested (D-071).
 
 ## Done in round 3
 
@@ -160,39 +208,60 @@ fast-forwarded to `main`. Rounds 1 and 2 are summarised below.
 
 | Check | Result |
 |---|---|
-| Content validator | **passed**: 425 items, 267 photos, 293 books, 0 errors |
+| Content validator | **passed**: 743 items, 206 milestones, 379 photos, 389 books, 0 errors |
 | TypeScript (`tsc --noEmit`, strict) | **passed**: 0 errors |
-| Unit tests (Vitest) | **114 / 114 passed**: API 24, engine 23, sync/crypto/content/i18n 19, tutors 10, books and photos 8, live classroom 6, review edition 4, spaced review 4, equipment 4, passkeys 4, locale 4, web router 3, tutor activity 1 |
-| E2E (Playwright, Chromium) | **61 / 61 passed**: phone 30, tablet 8, desktop 8, projector 10, review edition 3, run set-up 1, no-leftovers check 1 |
-| Accessibility (axe, WCAG 2 A/AA, serious and critical) | **0 violations** on the key screens at 4 sizes, plus Review, Join, Books and a lesson with a photo |
-| Web bundle (`npm run check:bundle`) | entry **190 KB gzip** (budget 200 KB), both editions; 38 lazy chunks, the largest is Hindi at 21 KB |
-| Worker bundle (`wrangler deploy --dry-run`) | builds, 140 KB gzip, bindings DB, CLASSROOM (Durable Object), ASSETS |
+| Unit tests (Vitest) | **178 / 178 passed**: API 24, games 24, engine 23, sync/crypto/content/i18n 19, round 4 (subjects, spine, native, books by place, looks) 18, tutors 10, Teach together 10, books and photos 8, live classroom 6, node levels 6, item translations 6, review edition 4, spaced review 4, equipment 4, passkeys 4, locale 4, web router 3, tutor activity 1 |
+| E2E (Playwright, Chromium) | **93 / 93 passed**: phone 40, projector 17, desktop 16, tablet 15, review edition 3, run set-up 1, no-leftovers check 1 |
+| Accessibility (axe, WCAG 2 A/AA, serious and critical) | **0 violations**: key screens at 4 sizes, every look (7) on the child home and a lesson at 4 sizes, the child's Teach together screen |
+| Web bundle (`npm run check:bundle`) | entry **198.8 KB gzip** (budget 200 KB), both editions; 65 lazy chunks, the largest is Hindi at 23 KB |
+| Android bundle (`expo export -p android`) | **builds** |
+| Worker bundle (`wrangler deploy --dry-run`) | builds, 143 KB gzip, bindings DB, CLASSROOM (Durable Object), ASSETS |
 
 E2E clean-up: every test that signs up deletes its account, and the run fails if any is left.
 
 ## Content now
 
-- 425 items. Per band: 3-5 has 103, 6-8 has 160, 9-11 has 162, 12-14 has 179, 15-17 has 136.
-- Safety ratings: 128 green, 59 amber, 10 red. 23 simulations, 42 projects and world projects.
-- 267 photos, 293 books, 55 careers, emergency numbers for 66 countries (64 verified).
+- **743 items.** Per band: 3-5 has 158, 6-8 has 225, 9-11 has 230, 12-14 has 247, 15-17 has 201.
+  Safety ratings: 178 green, 64 amber, 10 red. 23 simulations, 42 projects, 46 skill trees.
+- **Core subjects, items per band** (3-5 / 6-8 / 9-11 / 12-14 / 15-17):
+  maths 14 / 14 / 15 / 16 / 14; science 13 / 13 / 15 / 16 / 18; reading 7 / 7 / 6 / 6 / 6;
+  writing 6 / 6 / 7 / 6 / 7; history 10 / 18 / 17 / 16 / 14; geography 10 / 13 / 15 / 14 / 12.
+- Country-native: India 39 and UAE 38 history and geography items (6 or more per band each).
+- 379 photos, 389 books, 20 games, 55 careers, emergency numbers for 66 countries (64 verified),
+  Hindi and Gujarati titles for 100 items.
+
+## What to open in the review edition (after deploying)
+
+1. **Child home** of the 9-year-old: the Subjects tiles; tap History (Indian history is first for an
+   Indian family) and look at the milestones; open a lesson and its hook card, things at home and game.
+2. **My look** at the bottom of the child home: switch to Chalkboard and Checked notebook; then open
+   the 4-year-old (playful, emoji first) and the 15-year-old (young adult, no Sprout).
+3. **Family settings:** set a heritage country, then open Books for a child: the From your country,
+   heritage, region and world sections.
+4. **Teach together:** on a lesson tap Teach together on two screens (sign in first), then open the
+   join link or scan the QR on a phone; pair it, move steps, send a hint and praise, answer on the
+   phone, confirm the skill. (The review edition needs an account for this, like the normal one.)
+5. **Skills screen:** node states (learning, secure, mastered) after a few lessons and checks.
+6. **Settings, Hindi or Gujarati:** the most recommended lessons now show translated titles.
+7. **Browse everything:** the Subject filter, and India or UAE pills on native items.
 
 ## Not done or partly done (honest list)
 
-- **Not deployed from here** (no Cloudflare keys); see Live links for the PC commands.
-- **Gujarati and Hindi need a native speaker's review.** Gujarati notes from the helper: verbs kept
-  gender-neutral, લિંગ for sex, ઍડવાન્સ for Advanced, પીળો for Amber.
-- **Photos:** Wikimedia's servers rate-limited this sandbox, so most photos came through Openverse
-  (Flickr) and NASA. Two photos are smaller than 800 px (small originals). Six CC0 photos have no
-  named author ("Unknown"). Physical education, technology and money have the fewest photos (10-14).
-- **Books:** Middle Eastern authors are thin for ages 3-8. Fifteen first-publish years were corrected
-  where Open Library is plainly wrong (catalogue year kept in `verify`). A few one-line summaries for
-  lesser-known picture books are deliberately general. Some book interests are broad (stories).
-- **Live classroom** uses 2-second polling, not WebSockets; fine for a class, heavier for very large rooms.
-- **Review-edition screens** are English only (D-051).
-- **Passkeys are web-only**; native apps need the owner's Apple and Google developer accounts.
-- **Native apps** are not built or tested on devices this round (the Android bundle built in round 2).
-- **Professional review** (medical, first aid, languages) is still open; see the questions below.
-- **Emergency numbers:** Sri Lanka and Indonesia still unverified.
+- **Not deployed from here** (no Cloudflare keys); see Live links.
+- **Entry bundle margin is small** (198.8 of 200 KB). The next feature on start-up screens should move
+  something out first (candidates: the lesson client shared by two routes, recommend and insights).
+- **Translations need a native speaker:** all UI strings and the 100 item titles. Notes from the
+  helper: wr-sentence-doctor is about English punctuation; a few stiff terms (story mountain,
+  ethogram, keystone species, Hope probe).
+- **Heritage books** match the exact country only (a UAE heritage family sees the Arab world under
+  region); some country and band cells sit exactly at the minimum.
+- **Photos:** Openverse and the Wikimedia APIs rate-limited the helper, so photos came from Commons web
+  pages and NASA; four public-domain credits have hand-written authors. Many core items still have no
+  photo of their own and show a skill-tree photo.
+- **Teach together** is tested locally (in-memory Durable Object and ws bridge), not yet on Cloudflare;
+  check the WebSocket on the live URL after deploying. Children's devices need the adult signed in.
+- **Native apps** were bundle-checked, not run on a device. Passkeys still web-only.
+- **Professional review** (medical, first aid, languages) is still open.
 
 ## Open questions for the owner
 
@@ -207,4 +276,4 @@ E2E clean-up: every test that signs up deletes its account, and the run fails if
 
 ## Next session prompt
 
-HOME TUTOR - BUILD ROUND 4 (unattended cloud run). Nobody is watching: never ask questions, decide yourself and record each decision with its reason in docs/DECISIONS.md, and push your branch after every finished step (a save point at least every 15-20 minutes). Read docs/STATUS.md, docs/PLAN.md, docs/ARCHITECTURE.md and docs/DECISIONS.md first, then the brief docs/brief/MASTER_PROMPT_V2.md where needed. Work on a new claude/ branch from main. Up to 5 parallel helper agents are fine for research and content; you integrate and verify their work. The normal edition is live at https://home-tutor.german-journey.workers.dev and the review edition at https://home-tutor-unlocked.german-journey.workers.dev; both are deployed from the owner's PC with bash scripts/deploy.sh and bash scripts/deploy.sh unlocked. This cloud environment has no Cloudflare keys: do not deploy, keep everything deployable from the PC, keep D1 migrations additive (0001 to 0003 exist) and add a new Durable Object migration tag for any class change. Goals in order: (1) Live classroom over WebSockets with Durable Object hibernation, keeping the 2-second polling as a fallback, with tests. (2) Photos: raise physical education, technology and money to at least 20 photos each and add photos to more skill trees and careers, same licence, size, credit and child-safety rules, validator passing. (3) Books: add Middle Eastern, African and Latin American authors for ages 3-8 and more free StoryWeaver reads in Hindi and Gujarati, every book verified in Open Library. (4) Translate the most-used lesson content (titles and summaries of the 100 most recommended items) into Hindi and Gujarati, loaded lazily, with tests. (5) Richer level models per skill-tree node in the what-next engine, with unit tests. (6) Native Android build check (expo export -p android) and fix anything that breaks. (7) Content: at least 15 more items for ages 3-5 and 15-17 in the weakest areas. Keep the web entry bundle under 200 KB gzip (CI check), keep the rule that every e2e test that signs up deletes its account (the no-leftovers check must pass), keep all existing tests green, add tests for new work, keep CI passing, update docs/STATUS.md with test numbers and a new Next session prompt section (no double quotes in it), then fast-forward main to your branch and push both. Never commit secrets, account IDs, database ids, personal data or the owner name or email; do not add a licence; do not call any paid AI API; the AI tutor stays off and hidden.
+HOME TUTOR - BUILD ROUND 5 (unattended cloud run). Nobody is watching: never ask questions, decide yourself and record each decision with its reason in docs/DECISIONS.md, and push your branch after every finished step (a save point at least every 15-20 minutes). Read docs/STATUS.md, docs/PLAN.md, docs/ARCHITECTURE.md, docs/DECISIONS.md and docs/CURRICULUM.md first, then the brief docs/brief/MASTER_PROMPT_V2.md where needed. Work on a new claude/ branch from main. Up to 5 parallel helper agents are fine for research and content; you integrate and verify their work. Both editions are deployed from the owner's PC with bash scripts/deploy.sh and bash scripts/deploy.sh unlocked; this cloud environment has no Cloudflare keys, so do not deploy, keep everything deployable from the PC, keep D1 migrations additive (0001 to 0003 exist) and add a new Durable Object migration tag for any class change. Goals in order: (1) Bundle headroom: bring the web entry (index plus the common chunk) to 185 KB gzip or less by moving route-only modules into lazy chunks, measured with source maps, with the CI check still at 200 KB. (2) Country-native packs for more countries: full history and geography tracks for GB, US and PK (at least 6 items per band each, sources on every item), and heritage books that also count the heritage country region. (3) Photos of their own for the 100 most recommended core items, same licence, size, credit and child-safety rules, in the style of each band. (4) Teach together: a class mode for a teacher with up to 30 devices (no pairing to family children, anonymous devices, a live answer chart), and a step timer the adult can show or hide, with unit tests and a two-browser e2e. (5) Hindi and Gujarati steps and checks for the 30 most recommended items, lazy-loaded, with tests. (6) Content: at least 10 more items for each core subject in the band with the fewest items, and spaced review driven by the node level model. Keep the rule that every e2e test that signs up deletes its account (the no-leftovers check must pass), keep all tests green, add tests for new work, keep CI passing, update docs/STATUS.md with test numbers, content counts per subject and band, what the owner should open in the review edition and a new Next session prompt with no double quotes in it (put anything left over at the top of it), then fast-forward main to your branch and push both. Never commit secrets, account IDs, database ids, personal data or the owner name or email; the repo is public. Do not add a licence. Do not call any paid AI API; the AI tutor stays off and hidden.
