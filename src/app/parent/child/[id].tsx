@@ -8,6 +8,7 @@ import { ParentGate } from '../../../ui/ParentGate';
 import { areaColors, colors, space, useTheme } from '../../../ui/theme';
 import { useT } from '../../../i18n';
 import { deleteChild, grantExtraMinutes, saveChild, useAppState } from '../../../data/store';
+import { SubjectBars } from '../../../ui/Subjects';
 import { useCatalog, useChild, useChildEvents, useProgress } from '../../../data/hooks';
 import { recommend, todayPlan } from '../../../core/engine/recommend';
 import { tutorInsights } from '../../../core/engine/insights';
@@ -93,6 +94,10 @@ function ParentChild() {
           ))}
         </Section>
       </Grid>
+
+      <Section title={`📚 ${t('subject.title')}`} testID="parent-subjects">
+        <SubjectBars child={child} family={family} catalog={catalog} completed={progress.completed} />
+      </Section>
 
       <Section title={`📈 ${t('parent.progress')}`}>
         <Row wrap>

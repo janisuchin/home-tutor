@@ -7,6 +7,7 @@ import { View } from 'react-native';
 import { router, useLocalSearchParams } from 'expo-router';
 import { Button, Card, Field, Grid, Pill, ProgressBar, Row, SafetyBadge, Screen, Section, SpeakButton, Tile, Txt, say, duration } from '../../../ui/kit';
 import { Mascot } from '../../../ui/Mascot';
+import { SubjectTiles } from '../../../ui/Subjects';
 import { areaColors, colors, mascotColors, space, useTheme } from '../../../ui/theme';
 import { useT } from '../../../i18n';
 import { useCatalog, useChild, useChildEvents, useProgress } from '../../../data/hooks';
@@ -130,7 +131,7 @@ export default function ChildHome() {
                 onPress={() => router.push(`/learn/${child.id}/item/${r.item.id}`)}
                 badge={
                   <Row wrap style={{ justifyContent: 'center' }}>
-                    {done ? <Pill text={`✓ ${t('home.done')}`} fg={colors.green} bg={colors.white} /> : null}
+                    {done ? <Pill text={`✓ ${t('home.done')}`} fg={colors.green} bg={colors.surface} /> : null}
                     {r.item.rating && r.item.rating !== 'green' ? <SafetyBadge rating={r.item.rating} /> : null}
                   </Row>
                 }
@@ -138,6 +139,10 @@ export default function ChildHome() {
             );
           })}
         </Grid>
+      </Section>
+
+      <Section title={`📚 ${t('home.subjects')}`} testID="subjects">
+        <SubjectTiles child={child} family={family} catalog={catalog} completed={progress.completed} />
       </Section>
 
       <Grid columns={th.layout === 'phone' ? 2 : 4}>

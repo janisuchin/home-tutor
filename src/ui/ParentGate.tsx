@@ -86,7 +86,7 @@ function PinPad({ title }: { title?: string }) {
                 opacity: pressed ? 0.7 : 1,
               })}
             >
-              <Text style={{ fontSize: 26, fontWeight: '700', color: k === '✓' ? colors.white : colors.text }}>{k}</Text>
+              <Text style={{ fontSize: 26, fontWeight: '700', color: k === '✓' ? colors.onPrimary : colors.text }}>{k}</Text>
             </Pressable>
           ))}
         </View>

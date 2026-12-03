@@ -339,6 +339,8 @@ export interface Photo {
   height: number;
   bytes: number;
   thumbBytes: number;
+  /** Round 4 (goal 2d): the picture style, used to match the look of each age band. Default photo. */
+  style?: 'photo' | 'illustration' | 'diagram' | 'chart' | 'map';
   credit: {
     title: string;
     author: string;

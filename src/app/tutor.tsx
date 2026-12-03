@@ -10,6 +10,7 @@ import { useAppState } from '../data/store';
 import { useCatalog, useChildren } from '../data/hooks';
 import { tutorInsights, groupCompatibility } from '../core/engine/insights';
 import { recommend } from '../core/engine/recommend';
+import { SubjectBars } from '../ui/Subjects';
 import { deriveProgress } from '../core/engine/progress';
 import { ageFromBirth } from '../core/model';
 import { reasonText } from '../ui/reasons';
@@ -63,6 +64,7 @@ function Tutor() {
           {insights.map((i, k) => (
             <Notice key={k} text={t(i.reason.key, i.reason.vars)} icon={i.kind === 'safety' ? '⚠️' : i.kind === 'gap' ? '🧩' : '💡'} />
           ))}
+          <SubjectBars child={c} family={family} catalog={catalog} completed={p.completed} />
           <Grid columns={th.layout === 'phone' ? 1 : 3}>
             <Card>
               <Txt variant="label">📌 {t('tutor.suggested')}</Txt>

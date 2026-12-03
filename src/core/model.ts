@@ -101,9 +101,22 @@ export interface Child {
   levelOverrides: Record<string, number>;
   dailyMinutes: number; // screen-time limit, 0 = no limit
   readAloud: boolean;
+  /** Round 4 (D-065): the highest look stage reached (0 playful .. 4 young adult); it never goes down by itself. */
+  lookReached?: number;
+  /** The theme the child (or the parent) picked from the themes allowed for their stage. */
+  theme?: ThemeId;
+  /** Parent lock: the child cannot change the theme. */
+  themeLocked?: boolean;
+  /** Sprout the mascot: on by default up to 14, off by default from 15. */
+  sprout?: boolean;
   updatedAt: number;
   deleted?: boolean;
 }
+
+/** Look ladder by age band (D-065) plus the two school themes from age 8 (owner request). */
+export const LOOK_STAGES = ['playful', 'bright', 'classroom', 'study', 'young-adult'] as const;
+export type LookStage = (typeof LOOK_STAGES)[number];
+export type ThemeId = LookStage | 'chalkboard' | 'notebook';
 
 export interface FamilySettings {
   intensity: Intensity;
@@ -130,6 +143,8 @@ export interface Family {
   pinSalt?: string;
   /** Parent gave consent for the child profiles at set-up (COPPA/GDPR-K). */
   consentAt?: number;
+  /** Optional second, heritage country (round 4, D-063); its native content comes after the home country's. */
+  heritageCountry?: string;
   /** What the family has at home (D-057), shared by every child; used by the engine and set-up. */
   equipment?: Equipment[];
   settings: FamilySettings;
@@ -147,7 +162,8 @@ export type ProgressEventType =
   | 'minutes' // active learning minutes
   | 'attendance' // classroom attendance
   | 'goal'
-  | 'interest';
+  | 'interest'
+  | 'game'; // round 4: a finished in-app game (text = game id, score 0..1, value = the game's own measure)
 
 /** Competency stages, brief section 27. */
 export const STAGES = ['knows', 'understands', 'can-demonstrate', 'can-apply', 'can-teach'] as const;
@@ -174,6 +190,8 @@ export interface ProgressEvent {
   groupId?: string;
   /** A book from the reading list (type 'book'); text keeps the title for the passport. */
   bookId?: string;
+  /** Games (round 4): the game's own measure, e.g. correct answers in a times-table race (personal best). */
+  value?: number;
   /** Set by the server on events a tutor wrote: the tutor link (so the parent sees which tutor). */
   tutorLinkId?: string;
 }

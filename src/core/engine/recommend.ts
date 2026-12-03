@@ -12,6 +12,7 @@ import { deriveProgress, type ChildProgress } from './progress';
 import { visibilityFor } from './gating';
 import { isReviewDue } from './spaced';
 import { equipmentFit } from './equipment';
+import { learnerCountries } from '../places';
 
 export interface Reason {
   key: string; // i18n key
@@ -67,6 +68,7 @@ export function scoreItem(
   catalog: Catalog,
   now: number,
   strict = false,
+  nativeMilestones?: Set<string>,
 ): Recommendation | null {
   const vis = visibilityFor(item, child, family, new Date(now), { strict });
   if (!vis.visible) return null;
@@ -155,6 +157,19 @@ export function scoreItem(
     reasons.push({ key: 'reason.language' });
   }
 
+  // PLACE (D-063): when two items teach the same milestone, the one native to the family's country
+  // wins, then the heritage country's; the country-neutral version steps back.
+  if (item.countries?.length) {
+    const { home, heritage } = learnerCountries(child.country, family?.country, family?.heritageCountry);
+    if (home && item.countries.includes(home)) {
+      score += 3;
+      reasons.push({ key: 'reason.native' });
+    } else if (heritage && item.countries.includes(heritage)) {
+      score += 1.5;
+      reasons.push({ key: 'reason.heritage' });
+    }
+  } else if (item.milestone && nativeMilestones?.has(item.milestone)) score -= 2;
+
   // CULTURE: world projects for curiosity about other countries.
   if (item.kind === 'world-project') score += 1;
 
@@ -187,6 +202,17 @@ export function scoreItem(
   return { item, score, reasons, needsAdult: vis.needsAdult, needsProfessional: vis.needsProfessional, ...(review ? { review: true } : {}) };
 }
 
+/** Milestones that have a visible item native to the learner's home or heritage country. */
+export function nativeMilestonesFor(child: Child, family: Family | undefined, catalog: Catalog, now: number, strict = false): Set<string> {
+  const out = new Set<string>();
+  const { home, heritage } = learnerCountries(child.country, family?.country, family?.heritageCountry);
+  if (!home && !heritage) return out;
+  for (const i of catalog.items)
+    if (i.milestone && i.countries?.some((c) => c === home || c === heritage) && visibilityFor(i, child, family, new Date(now), { strict }).visible)
+      out.add(i.milestone);
+  return out;
+}
+
 function hash(s: string): number {
   let h = 0;
   for (let i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) | 0;
@@ -203,9 +229,10 @@ export function recommend(
   const now = ctx.now ?? Date.now();
   const progress = ctx.progress ?? deriveProgress(child, events, catalog, now);
   const out: Recommendation[] = [];
+  const native = nativeMilestonesFor(child, family, catalog, now, ctx.strict);
   for (const item of catalog.items) {
     if (ctx.areas && !ctx.areas.includes(item.area)) continue;
-    const r = scoreItem(item, child, family, progress, catalog, now, ctx.strict);
+    const r = scoreItem(item, child, family, progress, catalog, now, ctx.strict, native);
     if (r) out.push(r);
   }
   return out.sort((a, b) => b.score - a.score);

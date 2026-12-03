@@ -27,17 +27,24 @@ import { Mascot } from '../../../../ui/Mascot';
 import { areaColors, colors, space, useTheme } from '../../../../ui/theme';
 import { useT } from '../../../../i18n';
 import { useChild, useItem, useProgress, useVocab } from '../../../../data/hooks';
-import { addEvent } from '../../../../data/store';
+import { addEvent, useAppState } from '../../../../data/store';
+import { learnerCountries, localise } from '../../../../core/places';
+import { GameHost } from '../../../../games/GameHost';
 import type { ContentItem } from '../../../../core/content-types';
 import { usePhotoData } from '../../../../data/photos';
 import { photosFor } from '../../../../core/photos';
 import { Photo } from '../../../../ui/Photo';
 
+const HOOK_ICON: Record<string, string> = { game: '🎮', story: '📖', puzzle: '🧩', challenge: '🏆', object: '🔍' };
+
 export default function ItemScreen() {
   const t = useT();
   const { childId, itemId } = useLocalSearchParams<{ childId: string; itemId: string }>();
   const child = useChild(childId)!;
-  const { item, loading } = useItem(itemId);
+  const { item: raw, loading } = useItem(itemId);
+  const family = useAppState((s) => s.family);
+  // {cur}, {curName} and {country} become the family's own currency and country (D-063).
+  const item = useMemo(() => (raw ? localise(raw, learnerCountries(child.country, family?.country, family?.heritageCountry).home) : undefined), [raw, child.country, family?.country, family?.heritageCountry]);
   if (!item)
     return (
       <Screen title={loading ? t('common.loading') : t('item.notFound')}>
@@ -110,6 +117,29 @@ function Player({ item, childId }: { item: ContentItem; childId: string }) {
       ) : null}
       {item.certificationNote ? <Notice tone="info" icon="🎓" text={item.certificationNote} /> : null}
 
+      {item.hook ? (
+        <Card tint={colors.primarySoft} testID="hook">
+          <Row>
+            <Txt variant="h2">{HOOK_ICON[item.hook.kind]}</Txt>
+            <Txt variant={picture ? 'h2' : 'h3'} style={{ flex: 1 }}>
+              {item.hook.text}
+            </Txt>
+            <SpeakButton text={item.hook.text} />
+          </Row>
+        </Card>
+      ) : null}
+      {item.homeObjects?.length ? (
+        <Card testID="home-objects">
+          <Txt variant="label">🏠 {t('item.homeObjects')}</Txt>
+          <Row wrap>
+            {item.homeObjects.map((o) => (
+              <Pill key={o} text={o} />
+            ))}
+          </Row>
+        </Card>
+      ) : null}
+      {item.game ? <GameHost game={item.game} childId={childId} itemId={item.id} /> : null}
+
       {item.kind === 'simulation' && item.simulation ? (
         <Simulation item={item} childId={childId} onDone={complete} />
       ) : (
@@ -142,8 +172,8 @@ function Player({ item, childId }: { item: ContentItem; childId: string }) {
             <Card>
               {item.steps.map((s, i) => (
                 <Row key={i} style={{ alignItems: 'flex-start' }}>
-                  <View style={{ width: 32, height: 32, borderRadius: 16, backgroundColor: ac?.fg ?? colors.primary, alignItems: 'center', justifyContent: 'center' }}>
-                    <Txt color={colors.white} bold>
+                  <View style={{ width: 32, height: 32, borderRadius: 16, backgroundColor: colors.primary, alignItems: 'center', justifyContent: 'center' }}>
+                    <Txt color={colors.onPrimary} bold>
                       {i + 1}
                     </Txt>
                   </View>

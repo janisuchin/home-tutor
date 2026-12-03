@@ -1,13 +1,14 @@
 import React, { useMemo } from 'react';
 import { router, useLocalSearchParams } from 'expo-router';
-import { Grid, Row, SafetyBadge, Pill, Screen, Tile, Txt } from '../../../../ui/kit';
+import { Button, Grid, Row, SafetyBadge, Pill, Screen, Tile, Txt } from '../../../../ui/kit';
 import { areaColors, colors, useTheme } from '../../../../ui/theme';
 import { useT } from '../../../../i18n';
 import { useCatalog, useChild, useChildEvents } from '../../../../data/hooks';
 import { useAppState } from '../../../../data/store';
 import { recommend } from '../../../../core/engine/recommend';
 import { reasonText } from '../../../../ui/reasons';
-import type { AreaId } from '../../../../core/content-types';
+import { CORE_SUBJECTS, type AreaId } from '../../../../core/content-types';
+import { SUBJECT_EMOJI } from '../../../../core/subjects';
 
 export default function AreaScreen() {
   const t = useT();
@@ -23,6 +24,13 @@ export default function AreaScreen() {
   return (
     <Screen title={meta ? `${meta.emoji} ${meta.title}` : ''} testID="area-screen">
       {meta ? <Txt>{meta.description}</Txt> : null}
+      {area === 'core-academics' ? (
+        <Row wrap>
+          {CORE_SUBJECTS.map((s) => (
+            <Button key={s} small variant="secondary" icon={SUBJECT_EMOJI[s]} testID={`area-subject-${s}`} label={t(`subject.${s}`)} onPress={() => router.push(`/learn/${childId}/subject/${s}`)} />
+          ))}
+        </Row>
+      ) : null}
       <Grid columns={th.layout === 'phone' ? (th.look === 'picture' ? 2 : 1) : th.layout === 'tablet' ? 2 : 3}>
         {recs.map((r) => (
           <Tile

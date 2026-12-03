@@ -7,10 +7,11 @@ import type { ItemMeta } from '../catalog';
 import type { Child, Family } from '../model';
 import { ageBandFor, ageFromBirth } from '../model';
 import { isUnlocked } from '../edition';
+import { learnerCountries } from '../places';
 
 export type Visibility =
   | { visible: true; needsAdult: boolean; needsProfessional: boolean }
-  | { visible: false; reason: 'health-off' | 'area-off' | 'age' | 'worldview' };
+  | { visible: false; reason: 'health-off' | 'area-off' | 'age' | 'worldview' | 'country' };
 
 const WORLDVIEW_SUBJECTS = ['worldviews', 'religions', 'religion', 'beliefs', 'beliefs and practices', 'festivals'];
 
@@ -39,6 +40,12 @@ export function visibilityFor(item: ItemMeta, child: Child, family: Family | und
   const band = ageBandFor(ageFromBirth(child.birth, now));
   if (item.healthModule && !item.ageBands.includes(band)) return { visible: false, reason: 'age' };
   if (!item.ageBands.some((b) => allowedBands(child, now).includes(b))) return { visible: false, reason: 'age' };
+  // Country-native items (D-063) show for the home or heritage country; other children get the
+  // country-neutral items that teach the same milestones.
+  if (item.countries?.length) {
+    const { home, heritage } = learnerCountries(child.country, family?.country, family?.heritageCountry);
+    if (!item.countries.some((c) => c === home || c === heritage)) return { visible: false, reason: 'country' };
+  }
   if (
     family?.settings.worldview === 'not-now' &&
     item.area === 'philosophy-worldviews' &&

@@ -12,6 +12,8 @@ import { useAppState, saveChild, getState } from '../data/store';
 import { loadBooks, loadCareers } from '../content/loader';
 import { isUnlocked } from '../core/edition';
 import { AGE_BANDS, AREA_IDS, type AgeBand, type AreaId, type Career, type SafetyRating } from '../core/content-types';
+import { CORE_SUBJECTS, type CoreSubject } from '../core/content-types';
+import { SUBJECT_EMOJI } from '../core/subjects';
 import { allEntries, ENTRY_TYPES, filterEntries, viewAs, viewAsChildren, type BookLike, type EntryType, type ViewAsGroup } from '../core/engine/review';
 
 const PAGE = 60;
@@ -39,14 +41,15 @@ export default function Review() {
   const [band, setBand] = useState<AgeBand | 'all'>('all');
   const [rating, setRating] = useState<SafetyRating | 'none' | 'all'>('all');
   const [type, setType] = useState<EntryType | 'all'>('all');
+  const [subject, setSubject] = useState<CoreSubject | 'all'>('all');
   const [text, setText] = useState('');
   const [shown, setShown] = useState(PAGE);
   const entries = useMemo(() => (catalog ? allEntries(catalog, careers, books) : []), [catalog, careers, books]);
   const filtered = useMemo(
-    () => filterEntries(entries, { area: area === 'all' ? undefined : area, band: band === 'all' ? undefined : band, rating: rating === 'all' ? undefined : rating, type: type === 'all' ? undefined : type, text }),
-    [entries, area, band, rating, type, text],
+    () => filterEntries(entries, { area: area === 'all' ? undefined : area, band: band === 'all' ? undefined : band, rating: rating === 'all' ? undefined : rating, type: type === 'all' ? undefined : type, subject: subject === 'all' ? undefined : subject, text }),
+    [entries, area, band, rating, type, subject, text],
   );
-  useEffect(() => setShown(PAGE), [area, band, rating, type, text]);
+  useEffect(() => setShown(PAGE), [area, band, rating, type, subject, text]);
 
   if (!isUnlocked()) {
     return (
@@ -100,6 +103,8 @@ export default function Review() {
 
       <Section title="Browse everything" testID="browse">
         <Field label="Search" value={text} onChangeText={setText} testID="browse-search" />
+        <Txt variant="small">Subject</Txt>
+        <Choice testID="browse-subject" value={subject} onChange={setSubject} options={[opt('all' as const, 'All'), ...CORE_SUBJECTS.map((x) => opt(x, `${SUBJECT_EMOJI[x]} ${x[0].toUpperCase()}${x.slice(1)}`))]} />
         <Txt variant="small">Area</Txt>
         <Choice testID="browse-area" value={area} onChange={setArea} options={[opt('all' as const, 'All'), ...AREA_IDS.map((a) => opt(a))]} />
         <Txt variant="small">Age band</Txt>
@@ -119,6 +124,8 @@ export default function Review() {
               </Txt>
               <Pill text={e.type} />
               <Pill text={e.area} bg={colors.surfaceAlt} />
+              {e.subject ? <Pill text={`${SUBJECT_EMOJI[e.subject]} ${e.subject}`} /> : null}
+              {e.countries ? <Pill text={`📍 ${e.countries.join(', ')}`} /> : null}
               {e.ageBands.length ? <Pill text={e.ageBands.join(', ')} /> : null}
               {e.rating ? <SafetyBadge rating={e.rating} /> : null}
               {e.healthModule ? <Pill text={`health: ${e.healthModule}`} /> : null}

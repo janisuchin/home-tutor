@@ -52,7 +52,7 @@ export function PassportView({ snap, print }: { snap: PassportSnapshot; print?: 
                       </Txt>
                       <Row wrap>
                         {STAGES.map((s, i) => (
-                          <Pill key={s} text={`${i <= idx ? '●' : '○'} ${t(`stage.${s}`)}`} fg={i <= idx ? colors.white : colors.muted} bg={i <= idx ? colors.teal : colors.surfaceAlt} />
+                          <Pill key={s} text={`${i <= idx ? '●' : '○'} ${t(`stage.${s}`)}`} fg={i <= idx ? colors.onTeal : colors.muted} bg={i <= idx ? colors.teal : colors.surfaceAlt} />
                         ))}
                       </Row>
                       {c.target > 1 ? <ProgressBar value={c.evidence / c.target} label={`${c.evidence}/${c.target}`} /> : null}

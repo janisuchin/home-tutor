@@ -2,7 +2,8 @@
  * Review edition helpers (DECISIONS D-051): the Browse everything catalogue and the View as panel.
  * Pure functions, so they are unit tested and work offline.
  */
-import { AGE_BANDS, type AgeBand, type AreaId, type Career, type HealthModule, type SafetyRating } from '../content-types';
+import { AGE_BANDS, type AgeBand, type AreaId, type Career, type CoreSubject, type HealthModule, type SafetyRating } from '../content-types';
+import { coreSubjectOf } from '../subjects';
 import type { Catalog } from '../catalog';
 import { newChild, type Child, type Family } from '../model';
 import { isVisible } from './gating';
@@ -31,6 +32,10 @@ export interface CatalogueEntry {
   ageBands: AgeBand[];
   rating?: SafetyRating;
   healthModule?: HealthModule;
+  /** Core subject (round 4): mathematics, science, reading, writing, history or geography. */
+  subject?: CoreSubject;
+  /** Country-native entries (D-063). */
+  countries?: string[];
   /** Where the entry opens (relative to a learner, e.g. item/<id>), when it has a screen. */
   open?: string;
 }
@@ -52,7 +57,19 @@ export function allEntries(catalog: Catalog, careers: Career[] = [], books: Book
     return AGE_BANDS.filter((b) => s.has(b));
   };
   for (const i of catalog.items)
-    out.push({ type: i.kind, id: i.id, title: i.title, emoji: i.emoji, area: i.area, ageBands: i.ageBands, rating: i.rating, healthModule: i.healthModule, open: `item/${i.id}` });
+    out.push({
+      type: i.kind,
+      id: i.id,
+      title: i.title,
+      emoji: i.emoji,
+      area: i.area,
+      ageBands: i.ageBands,
+      rating: i.rating,
+      healthModule: i.healthModule,
+      subject: coreSubjectOf(i),
+      countries: i.countries,
+      open: `item/${i.id}`,
+    });
   for (const t of catalog.skillTrees)
     out.push({ type: 'skill-tree', id: t.id, title: t.title, emoji: t.emoji, area: t.area, ageBands: bandsOf((i) => i.skills.some((s) => s.tree === t.id)), open: 'skills' });
   for (const c of catalog.competencies)
@@ -70,6 +87,7 @@ export interface CatalogueFilter {
   /** 'none' = entries without a safety rating. */
   rating?: SafetyRating | 'none';
   type?: EntryType;
+  subject?: CoreSubject;
   text?: string;
 }
 
@@ -81,6 +99,7 @@ export function filterEntries(entries: CatalogueEntry[], f: CatalogueFilter): Ca
       (!f.band || e.ageBands.includes(f.band)) &&
       (!f.rating || (f.rating === 'none' ? !e.rating : e.rating === f.rating)) &&
       (!f.type || e.type === f.type) &&
+      (!f.subject || e.subject === f.subject) &&
       (!q || e.title.toLowerCase().includes(q) || e.id.includes(q)),
   );
 }

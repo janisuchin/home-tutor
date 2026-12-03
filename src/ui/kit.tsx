@@ -35,8 +35,10 @@ export function Txt({
   numberOfLines,
   role,
   testID,
+  accessibilityLiveRegion,
 }: {
   testID?: string;
+  accessibilityLiveRegion?: 'polite' | 'assertive' | 'none';
   children: ReactNode;
   variant?: TxtVariant;
   color?: string;
@@ -52,6 +54,8 @@ export function Txt({
   return (
     <Text
       testID={testID}
+      accessibilityLiveRegion={accessibilityLiveRegion}
+      aria-live={accessibilityLiveRegion === 'none' ? undefined : accessibilityLiveRegion}
       accessibilityRole={role ?? (variant === 'title' || variant === 'display' || variant === 'h2' ? 'header' : undefined)}
       numberOfLines={numberOfLines}
       style={[
@@ -60,7 +64,7 @@ export function Txt({
           lineHeight: Math.round(size * th.lineHeight),
           color: color ?? (variant === 'small' ? colors.muted : colors.text),
           fontWeight: heavy ? (variant === 'label' ? '600' : '800') : '400',
-          fontFamily: heavy ? th.fontBold : th.fontFamily,
+          fontFamily: heavy ? (th.headingFont && (variant === 'title' || variant === 'display' || variant === 'h2' || variant === 'h3') ? th.headingFont : th.fontBold) : th.fontFamily,
           letterSpacing: th.letterSpacing,
           textAlign: center ? 'center' : undefined,
         },
@@ -104,7 +108,7 @@ export function Screen({
             onPress={goBack}
             accessibilityRole="button"
             accessibilityLabel={t('common.back')}
-            style={({ pressed }) => [styles.backBtn, { minWidth: th.touch, minHeight: th.touch }, pressed && styles.pressed]}
+            style={({ pressed }) => [styles.backBtn, { minWidth: th.touch, minHeight: th.touch, backgroundColor: colors.surface, borderColor: colors.border }, pressed && styles.pressed]}
           >
             <Text style={{ fontSize: th.fs(24), color: colors.text }}>←</Text>
           </Pressable>
@@ -165,10 +169,10 @@ export function Button({
 }) {
   const th = useTheme();
   const v = {
-    primary: { bg: colors.primary, fg: colors.white, border: colors.primary },
-    secondary: { bg: colors.teal, fg: colors.white, border: colors.teal },
+    primary: { bg: colors.primary, fg: colors.onPrimary, border: colors.primary },
+    secondary: { bg: colors.teal, fg: colors.onTeal, border: colors.teal },
     ghost: { bg: 'transparent', fg: colors.text, border: colors.border },
-    danger: { bg: colors.red, fg: colors.white, border: colors.red },
+    danger: { bg: colors.red, fg: colors.onRed, border: colors.red },
     soft: { bg: colors.primarySoft, fg: colors.primaryDark, border: colors.primarySoft },
   }[variant];
   return (
@@ -358,7 +362,7 @@ export function Chip({
         pressed && styles.pressed,
       ]}
     >
-      <Text style={{ color: selected ? colors.white : colors.text, fontSize: th.fs(15), fontWeight: '600', fontFamily: th.fontBold }}>
+      <Text style={{ color: selected ? colors.onTeal : colors.text, fontSize: th.fs(15), fontWeight: '600', fontFamily: th.fontBold }}>
         {selected ? '✓ ' : ''}
         {icon ? `${icon} ` : ''}
         {label}
@@ -403,7 +407,7 @@ function RadioChip({ label, selected, onPress, icon, testID }: { label: string; 
         pressed && styles.pressed,
       ]}
     >
-      <Text style={{ color: selected ? colors.white : colors.text, fontSize: th.fs(15), fontWeight: '600', fontFamily: th.fontBold }}>
+      <Text style={{ color: selected ? colors.onPrimary : colors.text, fontSize: th.fs(15), fontWeight: '600', fontFamily: th.fontBold }}>
         {icon ? `${icon} ` : ''}
         {label}
       </Text>
@@ -587,13 +591,13 @@ export const isWeb = Platform.OS === 'web';
 
 const styles = StyleSheet.create({
   header: { flexDirection: 'row', alignItems: 'center', gap: space.sm, paddingTop: space.md, paddingBottom: space.sm },
-  backBtn: { alignItems: 'center', justifyContent: 'center', borderRadius: radius.pill, backgroundColor: colors.surface, borderWidth: 1, borderColor: colors.border },
+  backBtn: { alignItems: 'center', justifyContent: 'center', borderRadius: radius.pill, borderWidth: 1 },
   btn: { flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: space.sm, borderRadius: radius.pill, borderWidth: 2 },
   pressed: { opacity: 0.8, transform: [{ scale: 0.98 }] },
   card: { borderRadius: radius.lg, borderWidth: 1, padding: space.lg, gap: space.sm },
   tile: { borderRadius: radius.lg, borderWidth: 2, padding: space.md, gap: space.xs, alignItems: 'center', justifyContent: 'center' },
   chip: { borderRadius: radius.pill, borderWidth: 2, paddingHorizontal: space.md, paddingVertical: space.sm, justifyContent: 'center' },
-  speak: { alignItems: 'center', justifyContent: 'center', borderRadius: radius.pill, backgroundColor: colors.skySoft },
+  speak: { alignItems: 'center', justifyContent: 'center', borderRadius: radius.pill },
 });
 
 /** Friendly duration: minutes for short activities, hours or sessions for projects. */

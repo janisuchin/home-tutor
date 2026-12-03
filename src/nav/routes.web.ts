@@ -30,6 +30,7 @@ export const ROUTES: WebRoute[] = [
   { path: '/learn/[childId]/passport', layout: 'learn', load: () => import('../app/learn/[childId]/passport') },
   { path: '/learn/[childId]/pathway/[id]', layout: 'learn', load: () => import('../app/learn/[childId]/pathway/[id]') },
   { path: '/learn/[childId]/skills', layout: 'learn', load: () => import('../app/learn/[childId]/skills') },
+  { path: '/learn/[childId]/subject/[subject]', layout: 'learn', load: () => import('../app/learn/[childId]/subject/[subject]') },
   { path: '/parent/books', load: () => import('../app/parent/books') },
   { path: '/parent/child-edit', load: () => import('../app/parent/child-edit') },
   { path: '/parent/child/[id]', load: () => import('../app/parent/child/[id]') },

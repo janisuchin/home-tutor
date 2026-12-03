@@ -32,8 +32,8 @@ export default function PathwayScreen() {
         return (
           <View key={i} style={{ flexDirection: 'row', gap: space.md }}>
             <View style={{ alignItems: 'center' }}>
-              <View style={{ width: 36, height: 36, borderRadius: 18, backgroundColor: done ? colors.green : areaColors[s.area]?.fg ?? colors.primary, alignItems: 'center', justifyContent: 'center' }}>
-                <Txt color={colors.white} bold>
+              <View style={{ width: 36, height: 36, borderRadius: 18, backgroundColor: done ? colors.teal : colors.primary, alignItems: 'center', justifyContent: 'center' }}>
+                <Txt color={done ? colors.onTeal : colors.onPrimary} bold>
                   {done ? '✓' : i + 1}
                 </Txt>
               </View>

@@ -14,6 +14,7 @@ import { useAppState } from '../data/store';
 import { useCatalog } from '../data/hooks';
 import { ApiError } from '../data/api';
 import { acceptTutorInvite, addTutorEvent, loadTutoring, syncTutoring, useTutoring, type TutoredFamily } from '../data/tutoring';
+import { SubjectBars } from '../ui/Subjects';
 import { deriveProgress } from '../core/engine/progress';
 import { recommend } from '../core/engine/recommend';
 import { tutorInsights } from '../core/engine/insights';
@@ -112,9 +113,9 @@ function ChildBlock({ linkId, c, events }: { linkId: string; c: Child; events: T
     const p = deriveProgress(c, mine, catalog);
     return { p, recs: recommend(c, undefined, catalog, mine, { progress: p }).slice(0, 3), insights: tutorInsights(c, undefined, catalog, mine) };
   }, [c, mine, catalog]);
-  if (!data) return <Txt variant="small">{t('common.loading')}</Txt>;
-  const sessions = mine.filter((e) => e.by === 'tutor' && e.type === 'minutes').length;
   const [note, setNote] = useState('');
+  if (!data || !catalog) return <Txt variant="small">{t('common.loading')}</Txt>;
+  const sessions = mine.filter((e) => e.by === 'tutor' && e.type === 'minutes').length;
   return (
     <Card testID={`tutored-${c.name}`}>
       <Row>
@@ -131,6 +132,7 @@ function ChildBlock({ linkId, c, events }: { linkId: string; c: Child; events: T
           <Pill key={i} text={t(`interest.${i}`)} />
         ))}
       </Row>
+      <SubjectBars child={c} catalog={catalog} completed={data.p.completed} />
       {data.insights.slice(0, 2).map((i, k) => (
         <Notice key={k} text={t(i.reason.key, i.reason.vars)} icon={i.kind === 'safety' ? '⚠️' : '💡'} />
       ))}

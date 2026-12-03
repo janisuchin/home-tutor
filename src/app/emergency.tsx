@@ -34,7 +34,7 @@ export default function Emergency() {
               {e.verified ? <Pill text={`✓ ${t('emergency.verified')}`} fg={colors.green} bg={colors.greenSoft} /> : <Pill text={`⚠ ${t('emergency.unverified')}`} fg={colors.amber} bg={colors.amberSoft} />}
             </Row>
             <Row wrap>
-              {e.general ? <Pill text={`🆘 ${e.general}`} fg={colors.white} bg={colors.red} /> : null}
+              {e.general ? <Pill text={`🆘 ${e.general}`} fg={colors.onRed} bg={colors.red} /> : null}
               {e.ambulance ? <Pill text={`🚑 ${e.ambulance}`} /> : null}
               {e.fire ? <Pill text={`🚒 ${e.fire}`} /> : null}
               {e.police ? <Pill text={`🚓 ${e.police}`} /> : null}
