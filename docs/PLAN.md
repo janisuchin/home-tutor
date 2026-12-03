@@ -106,11 +106,20 @@ Legend: ✅ done (round 1 unless marked R2) · 🟡 partly done · ⬜ not start
 - ✅ Tutor session notes and a parent view of tutor activity.
 - ✅ E2E clean-up check: no account left behind by a run.
 
+## Round 4 additions
+- ✅ Six core subjects with a curriculum spine (206 milestones, docs/CURRICULUM.md), 300+ new core items with hooks and things at home.
+- ✅ 20 small lazy games, no streaks.
+- ✅ A look that matures with age and level and never goes back (5 stages, Chalkboard, Checked notebook, Kalam font).
+- ✅ Country-native learning: heritage country, India and UAE history and geography packs, a neutral track, books by place (389 books).
+- ✅ Teach together: adult and child screens synced over WebSockets (hibernation) with polling fallback.
+- ✅ Level model per skill-tree node; cross-platform review-edition scripts; Android bundle check.
+- ✅ Hindi and Gujarati titles and summaries for the 100 most recommended items (lazy).
+
 ## Later rounds
 1. ✅ Deploy, then run the e2e suite against the live URL (done from the owner's PC).
 2. ✅ Hindi UI (R2); Gujarati UI next, plus translated content for the most-used items.
 3. Professional reviews of content (medical, first aid, languages) and a translation workflow.
 4. ✅ Passkeys and tutor invite accounts (R2); next: tutor session notes the parent sees.
-5. Realtime classroom (student devices vote in polls); ✅ attendance sync and class reports (R2).
+5. ✅ Realtime classroom (R3 polls, R4 WebSocket push and Teach together); ✅ attendance sync and class reports (R2).
 6. Native builds (Android first) with EAS; ✅ share sheet for exports (R2); native print.
 7. AI tutor, only if the owner chooses a provider and budget (the seam is ready).

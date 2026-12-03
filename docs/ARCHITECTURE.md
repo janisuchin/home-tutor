@@ -133,6 +133,39 @@ Room rules are pure functions (`src/core/classroom-room.ts`) used by the Durable
 (`api/src/classroom.ts`), the local test server and unit tests (`api/test/do-memory.ts`). The host key
 is stored only as a hash; students have a random device id and no name.
 
+### Teach together and WebSocket push (round 4)
+
+```
+ adult (signed in) --POST /api/class/rooms {kind:'lesson'}--> Worker --> ClassroomRoom (kind lesson)
+ adult  --POST lesson/view|pair|hint|praise (x-host-key)-------------->   child view, devices, answers
+ child  --POST lesson/join|answer|signal (device id)------------------>
+ both   <==== WebSocket /rooms/:code/ws (hibernation, one view per socket tag) ====
+        (fallback: GET every 2 s, socket retried after 20 s)
+```
+
+The adult's device keeps the whole item (steps, adult notes, safety notes, answer key) and publishes
+only a sanitised *child view* (`src/core/lesson-plan.ts` builds it; `src/core/lesson-room.ts`
+`sanitizeView` strips anything else again on the server). Sockets are push-only; every saved change
+sends each socket its own view (`viewForTag`): the host sees all devices and answers, a device sees
+only its own pairing, the view, the hint and its praise. The host key travels in the WebSocket
+subprotocols (`ht, hk.<key>`). Progress is written on the adult's device as normal events for each
+paired child and synced as usual. The local server (`scripts/serve-dist.ts`) bridges `ws` sockets into
+the in-memory room. The live classroom uses the same push.
+
+### Curriculum, looks and countries (round 4)
+
+- `content/curriculum/spine.json` (milestones) and `content/curriculum/<subject>.json` (items) are
+  merged into the core-academics pack by `scripts/content-source.ts`; the web build writes one lazy
+  file per subject (`core-academics--<subject>.json`, `ItemMeta.part`). `scripts/validate-curriculum.ts`
+  enforces milestones, nodes, hooks, home objects, checks and coverage.
+- Looks (`src/ui/looks.ts`): palettes and look flags; `src/ui/theme.ts` holds one live `colors`
+  object that `applyLook()` switches in the root layout before screens render (the screen tree is
+  keyed by look id). The stage reached is stored on the child (`lookReached`) and only rises.
+- Countries (`src/core/places.ts`): currency tokens, regions, home and heritage country. Gating hides
+  other countries' native items; the engine prefers native, then heritage, items per milestone.
+- Item translations: `content/i18n/<lang>.json` (title and summary), a lazy chunk per language
+  (`src/i18n/items.ts`).
+
 ### Photos and books (round 3)
 
 - `content/photos.json`: every photo's credit (source page, author, licence and URL, changes),
