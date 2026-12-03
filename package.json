@@ -16,8 +16,10 @@
     "e2e": "playwright test",
     "serve": "tsx scripts/serve-dist.ts",
     "check:bundle": "tsx scripts/check-bundle.ts",
-    "build:web:unlocked": "npm run validate && npm run content && EXPO_PUBLIC_EDITION=unlocked expo export -p web --output-dir dist-unlocked && EXPO_PUBLIC_EDITION=unlocked HT_DIST=dist-unlocked tsx scripts/postbuild-pwa.ts",
-    "serve:unlocked": "HT_DIST=dist-unlocked tsx scripts/serve-dist.ts 8788"
+    "build:web:unlocked": "npm run validate && npm run content && tsx scripts/run-env.ts EXPO_PUBLIC_EDITION=unlocked -- npx expo export -p web --output-dir dist-unlocked && tsx scripts/run-env.ts EXPO_PUBLIC_EDITION=unlocked HT_DIST=dist-unlocked -- npx tsx scripts/postbuild-pwa.ts",
+    "serve:unlocked": "tsx scripts/run-env.ts HT_DIST=dist-unlocked -- npx tsx scripts/serve-dist.ts 8788",
+    "curriculum:doc": "tsx scripts/curriculum-doc.ts",
+    "check:android": "expo export -p android --output-dir dist-android"
   },
   "dependencies": {
     "@expo-google-fonts/atkinson-hyperlegible": "^0.4.1",
