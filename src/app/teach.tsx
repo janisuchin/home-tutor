@@ -11,6 +11,7 @@ import QRCode from 'react-native-qrcode-svg';
 import { router, useLocalSearchParams } from 'expo-router';
 import { Button, Card, Field, Notice, Pill, Row, SafetyBadge, Screen, Section, Txt } from '../ui/kit';
 import { colors } from '../ui/theme';
+import { ParentGate } from '../ui/ParentGate';
 import { themeForChild } from '../ui/looks';
 import { useT } from '../i18n';
 import { useChildren, useItem } from '../data/hooks';
@@ -23,7 +24,16 @@ import { localise, learnerCountries } from '../core/places';
 
 const SESSION_KEY = 'home-tutor:teach';
 
-export default function Teach() {
+export default function TeachScreen() {
+  const t = useT();
+  return (
+    <ParentGate title={t('teach.title')} optional>
+      <Teach />
+    </ParentGate>
+  );
+}
+
+function Teach() {
   const t = useT();
   const params = useLocalSearchParams<{ item?: string; child?: string }>();
   const account = useAppState((s) => s.account);

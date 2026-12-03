@@ -134,6 +134,7 @@ describe('i18n', () => {
     const missing: string[] = [];
     for (const f of walk(join(root, 'src'))) {
       const src = readFileSync(f, 'utf8');
+      if (src.includes('useGameText(')) continue; // games carry their own en/hi/gu strings (D-062)
       for (const m of src.matchAll(/\bt\(['"]([a-zA-Z0-9_.-]+)['"]/g)) if (!(m[1] in en)) missing.push(`${m[1]} (${f.split('/src/')[1]})`);
       for (const m of src.matchAll(/key: '([a-z]+\.[a-zA-Z]+)'/g)) if (!(m[1] in en)) missing.push(m[1]);
     }
