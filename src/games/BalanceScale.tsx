@@ -1,10 +1,10 @@
 /** Balance scale: solve x + a = b (or 2x + a = b) by taking the same weight off both pans. */
-import React, { useMemo, useState } from 'react';
+import React, { useMemo, useRef, useState } from 'react';
 import { View } from 'react-native';
 import Svg, { Line, Polygon, Rect, Text as SvgText } from 'react-native-svg';
 import { Button, Row, Txt } from '../ui/kit';
 import { colors } from '../ui/theme';
-import { num, type GameProps } from './types';
+import { num, type GameProps, type GameResult } from './types';
 import { useGameText } from './text';
 
 const TEXT = {
@@ -37,6 +37,12 @@ export const equationText = (k: number, u: number, r: number) => `${k === 2 ? '2
 
 export default function BalanceScale({ params, onFinish }: GameProps) {
   const s = useGameText(TEXT);
+  const ended = useRef(false);
+  const end = (r: GameResult) => {
+    if (ended.current) return;
+    ended.current = true;
+    onFinish(r);
+  };
   const max = Math.max(2, Math.min(20, num(params.max, 10)));
   const twoStep = params.twoStep === true || params.twoStep === 'true' || params.twoStep === 1;
   const eqs = useMemo(() => Array.from({ length: ROUNDS }, (_, i) => makeEquation(i, max, twoStep)), [max, twoStep]);
@@ -68,7 +74,7 @@ export default function BalanceScale({ params, onFinish }: GameProps) {
     } else setMsg(s('no', { x: eq.x, check }));
   };
   const next = () => {
-    if (round + 1 >= ROUNDS) return onFinish({ score: first / ROUNDS, value: first });
+    if (round + 1 >= ROUNDS) return end({ score: first / ROUNDS, value: first });
     const e = eqs[round + 1];
     setRound(round + 1);
     setPan({ k: e.k, u: e.a, r: e.b });

@@ -1,10 +1,10 @@
 /** Circuit builder: put a cell, switch and something in the gap into a loop. Does the bulb light? */
-import React, { useState } from 'react';
+import React, { useRef, useState } from 'react';
 import { View } from 'react-native';
 import Svg, { Circle, Line, Rect, Text as SvgText } from 'react-native-svg';
 import { Button, Choice, Row, Txt } from '../ui/kit';
 import { colors } from '../ui/theme';
-import type { GameProps } from './types';
+import type { GameProps, GameResult } from './types';
 import { useGameText } from './text';
 
 export type Gap = 'empty' | 'wire' | 'spoon' | 'coin' | 'rubber' | 'ruler';
@@ -43,6 +43,12 @@ const ICON: Record<Gap, string> = { empty: '·', wire: '〰️', spoon: '🥄', 
 
 export default function CircuitBuilder({ onFinish }: GameProps) {
   const s = useGameText(TEXT);
+  const ended = useRef(false);
+  const end = (r: GameResult) => {
+    if (ended.current) return;
+    ended.current = true;
+    onFinish(r);
+  };
   const [round, setRound] = useState(0);
   const [c, setC] = useState<Circuit>(CHALLENGES[0].start);
   const [msg, setMsg] = useState('');
@@ -69,7 +75,7 @@ export default function CircuitBuilder({ onFinish }: GameProps) {
     setMsg(`${explain(res.reason)} ${ok ? s('yes') : s('notYet')}`);
   };
   const next = () => {
-    if (round + 1 >= CHALLENGES.length) return onFinish({ score: first / CHALLENGES.length, value: first });
+    if (round + 1 >= CHALLENGES.length) return end({ score: first / CHALLENGES.length, value: first });
     setRound(round + 1);
     setC(CHALLENGES[round + 1].start);
     setTested(false);
