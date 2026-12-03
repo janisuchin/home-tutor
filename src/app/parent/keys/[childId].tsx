@@ -6,7 +6,7 @@
 import React, { useState } from 'react';
 import { View, Platform } from 'react-native';
 import { router, useLocalSearchParams } from 'expo-router';
-import QRCode from 'react-native-qrcode-svg';
+import { QR } from '../../../ui/QR';
 import { Button, Card, Choice, Notice, Row, Screen, Section, Txt } from '../../../ui/kit';
 import { ParentGate } from '../../../ui/ParentGate';
 import { colors, space } from '../../../ui/theme';
@@ -92,7 +92,7 @@ function Keys() {
               {active ? (
                 <Row wrap style={{ alignItems: 'flex-start', gap: space.lg }}>
                   <View style={{ backgroundColor: colors.white, padding: space.sm, borderRadius: 12 }} accessible accessibilityLabel={t('keys.qr')}>
-                    <QRCode value={link} size={160} />
+                    <QR value={link} size={160} />
                   </View>
                   <View style={{ flex: 1, minWidth: 200, gap: space.sm }}>
                     <Txt variant="label">{t('keys.code')}</Txt>

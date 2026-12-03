@@ -1,11 +1,12 @@
 /** Skill trees with visible progression (brief section 26). */
-import React from 'react';
+import React, { useMemo } from 'react';
 import { View } from 'react-native';
 import { useLocalSearchParams } from 'expo-router';
 import { Card, Grid, ProgressBar, Row, Screen, Txt } from '../../../ui/kit';
 import { areaColors, colors, space, useTheme } from '../../../ui/theme';
 import { useT } from '../../../i18n';
-import { useCatalog, useChild, useProgress } from '../../../data/hooks';
+import { useCatalog, useChild, useChildEvents, useProgress } from '../../../data/hooks';
+import { nodeKey, nodeLevels } from '../../../core/engine/node-levels';
 import { usePhotoData } from '../../../data/photos';
 import { photosFor } from '../../../core/photos';
 import { Photo } from '../../../ui/Photo';
@@ -18,6 +19,8 @@ export default function Skills() {
   const catalog = useCatalog();
   const progress = useProgress(child);
   const photoData = usePhotoData();
+  const events = useChildEvents(childId);
+  const levels = useMemo(() => (catalog && progress ? nodeLevels(events, catalog, childId, Date.now(), progress.subjectLevels) : undefined), [events, catalog, progress, childId]);
   if (!catalog || !progress) return <Screen title={t('common.loading')}>{null}</Screen>;
   const trees = catalog.skillTrees
     .filter((tr) => !child.areasOff.includes(tr.area))
@@ -42,14 +45,21 @@ export default function Skills() {
             <View style={{ gap: 2, marginTop: space.xs }}>
               {tr.nodes.map((n, i) => {
                 const reached = done.has(n.id);
+                const nl = levels?.get(nodeKey(tr.id, n.id));
                 return (
                   <View key={n.id}>
                     <Row>
-                      <Txt>{reached ? '✅' : '⚪'}</Txt>
+                      <Txt>{nl?.state === 'mastered' ? '🌟' : reached ? '✅' : '⚪'}</Txt>
                       <Txt bold={reached} style={{ flex: 1 }} color={reached ? colors.text : colors.muted}>
                         {n.title}
                       </Txt>
+                      {nl && nl.state !== 'new' ? (
+                        <Txt variant="small" testID={`node-${tr.id}-${n.id}`}>
+                          {t(`skills.state.${nl.state}`)} · {t('skills.nodeLevel', { n: nl.level })}
+                        </Txt>
+                      ) : null}
                     </Row>
+                    {nl?.review ? <Txt variant="small" color={colors.muted}>🔁 {t('skills.review')}</Txt> : null}
                     {i < tr.nodes.length - 1 ? (
                       <Txt variant="small" style={{ marginLeft: 6 }}>
                         ↓
