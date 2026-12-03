@@ -320,7 +320,7 @@ export interface Book {
   countries?: string[];
   /** Open Library first; a national library or publisher page only when Open Library lacks it. */
   verify:
-    | { source: 'openlibrary'; workKey: string; isbn?: string }
+    | { source: 'openlibrary'; workKey: string; isbn?: string; olTitle?: string; olAuthors?: string[]; olYear?: number }
     | { source: 'library' | 'publisher'; url: string; isbn?: string };
   /** Free and legal to read online (public domain or openly licensed). */
   freeRead?: { url: string; source: string; licence: string };

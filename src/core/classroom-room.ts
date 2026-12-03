@@ -27,6 +27,9 @@ export interface RoomQuestion {
 }
 export interface Room {
   code: string;
+  /** Round 4 (D-067): 'lesson' rooms are Teach together sessions; old rooms are 'class'. */
+  kind?: 'class' | 'lesson';
+  lesson?: import('./lesson-room').LessonState;
   hostHash: string;
   createdAt: number;
   expiresAt: number;
@@ -48,8 +51,10 @@ export function cleanText(s: unknown, max: number): string {
     .slice(0, max);
 }
 
-export function createRoom(code: string, hostHash: string, now: number): Room {
-  return { code, hostHash, createdAt: now, expiresAt: now + ROOM_TTL_MS, questions: [], voters: [] };
+export function createRoom(code: string, hostHash: string, now: number, kind: 'class' | 'lesson' = 'class'): Room {
+  const room: Room = { code, hostHash, createdAt: now, expiresAt: now + ROOM_TTL_MS, questions: [], voters: [] };
+  if (kind === 'lesson') return { ...room, kind, lesson: { version: 0, devices: [], answers: [], praise: [] } };
+  return room;
 }
 
 export function isExpired(room: Room, now: number) {
