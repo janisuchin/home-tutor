@@ -9,9 +9,11 @@ import { recommend } from '../../../../core/engine/recommend';
 import { reasonText } from '../../../../ui/reasons';
 import { CORE_SUBJECTS, type AreaId } from '../../../../core/content-types';
 import { SUBJECT_EMOJI } from '../../../../core/subjects';
+import { useItemText } from '../../../../i18n/items';
 
 export default function AreaScreen() {
   const t = useT();
+  const tx = useItemText();
   const th = useTheme();
   const { childId, area } = useLocalSearchParams<{ childId: string; area: AreaId }>();
   const child = useChild(childId)!;
@@ -37,7 +39,7 @@ export default function AreaScreen() {
             key={r.item.id}
             testID={`item-${r.item.id}`}
             emoji={r.item.emoji}
-            title={r.item.title}
+            title={tx(r.item).title}
             subtitle={reasonText(t, r, 1)}
             tint={doneIds.has(r.item.id) ? colors.greenSoft : areaColors[r.item.area]?.bg}
             onPress={() => router.push(`/learn/${childId}/item/${r.item.id}`)}

@@ -232,6 +232,32 @@ export function validateAll(root: string): ValidationResult {
   }
   stats.photos = photos.length;
 
+  // Item titles and summaries in other languages (D-071): known ids, tokens kept, really translated.
+  const allById = new Map(allItems.map((i) => [i.id, i]));
+  for (const lang of ['hi', 'gu']) {
+    const f = join(root, 'content', 'i18n', `${lang}.json`);
+    if (!existsSync(f)) {
+      errors.push(`content/i18n/${lang}.json missing`);
+      continue;
+    }
+    const data = JSON.parse(readFileSync(f, 'utf8')) as { language: string; items: Record<string, { title: string; summary: string }> };
+    if (data.language !== lang) errors.push(`content/i18n/${lang}.json: language must be ${lang}`);
+    for (const [id, tr] of Object.entries(data.items ?? {})) {
+      const it = allById.get(id);
+      if (!it) {
+        errors.push(`content/i18n/${lang}.json: unknown item ${id}`);
+        continue;
+      }
+      for (const k of ['title', 'summary'] as const) {
+        if (!isNonEmptyString(tr[k])) errors.push(`content/i18n/${lang}.json ${id}: ${k} required`);
+        else if (tr[k] === it[k]) errors.push(`content/i18n/${lang}.json ${id}: ${k} is not translated`);
+        const tokens = (s: string) => (s.match(/\{\w+\}/g) ?? []).sort().join(',');
+        if (isNonEmptyString(tr[k]) && tokens(tr[k]) !== tokens(it[k])) errors.push(`content/i18n/${lang}.json ${id}: ${k} must keep the tokens of the English`);
+      }
+    }
+    stats[`translated:${lang}`] = Object.keys(data.items ?? {}).length;
+  }
+
   // Books (D-053): real books only, each with a library verification key, an age band and a type.
   const booksFile = join(root, 'content', 'books.json');
   const books: Book[] = existsSync(booksFile) ? JSON.parse(readFileSync(booksFile, 'utf8')) : [];

@@ -17,9 +17,11 @@ import { coreSubjectOf, SUBJECT_EMOJI } from '../../../../core/subjects';
 import { ageBandFor, ageFromBirth } from '../../../../core/model';
 import { loadSpine } from '../../../../content/loader';
 import { subjectTint } from '../../../../ui/Subjects';
+import { useItemText } from '../../../../i18n/items';
 
 export default function SubjectScreen() {
   const t = useT();
+  const tx = useItemText();
   const th = useTheme();
   const { childId, subject: raw } = useLocalSearchParams<{ childId: string; subject: string }>();
   const subject = (CORE_SUBJECTS as readonly string[]).includes(raw) ? (raw as CoreSubject) : 'mathematics';
@@ -89,7 +91,7 @@ export default function SubjectScreen() {
               key={r.item.id}
               testID={`item-${r.item.id}`}
               emoji={r.item.emoji}
-              title={r.item.title}
+              title={tx(r.item).title}
               subtitle={th.look === 'picture' ? undefined : reasonText(t, r, 1)}
               tint={progress?.completed.has(r.item.id) ? colors.greenSoft : subjectTint(subject)}
               onPress={() => router.push(`/learn/${childId}/item/${r.item.id}`)}

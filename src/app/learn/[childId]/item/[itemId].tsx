@@ -34,6 +34,7 @@ import type { ContentItem } from '../../../../core/content-types';
 import { usePhotoData } from '../../../../data/photos';
 import { photosFor } from '../../../../core/photos';
 import { Photo } from '../../../../ui/Photo';
+import { useItemText } from '../../../../i18n/items';
 
 function pickPhoto<P extends { style?: string }>(list: P[], pictures: 'emoji' | 'photo' | 'photo-chart'): P | undefined {
   const want = pictures === 'photo-chart' ? ['diagram', 'chart', 'map'] : pictures === 'photo' ? ['diagram', 'photo'] : ['illustration', 'photo'];
@@ -49,7 +50,8 @@ export default function ItemScreen() {
   const { item: raw, loading } = useItem(itemId);
   const family = useAppState((s) => s.family);
   // {cur}, {curName} and {country} become the family's own currency and country (D-063).
-  const item = useMemo(() => (raw ? localise(raw, learnerCountries(child.country, family?.country, family?.heritageCountry).home) : undefined), [raw, child.country, family?.country, family?.heritageCountry]);
+  const tx = useItemText(); // Hindi and Gujarati titles and summaries where they exist (D-071)
+  const item = useMemo(() => (raw ? localise(tx(raw), learnerCountries(child.country, family?.country, family?.heritageCountry).home) : undefined), [raw, tx, child.country, family?.country, family?.heritageCountry]);
   if (!item)
     return (
       <Screen title={loading ? t('common.loading') : t('item.notFound')}>

@@ -21,10 +21,12 @@ import { reasonText } from '../../../ui/reasons';
 import { achievements } from '../../../core/engine/insights';
 import { dayKey, minutesLeft } from '../../../core/screen-time';
 import { INTERESTS } from '../../../core/countries';
+import { useItemText } from '../../../i18n/items';
 
 
 export default function ChildHome() {
   const t = useT();
+  const tx = useItemText();
   const th = useTheme();
   const { childId } = useLocalSearchParams<{ childId: string }>();
   const child = useChild(childId)!;
@@ -99,12 +101,12 @@ export default function ChildHome() {
             testID="mission"
             tint={colors.primarySoft}
             onPress={() => router.push(`/learn/${child.id}/item/${mission.item.id}`)}
-            accessibilityLabel={`${t('home.mission')}: ${mission.item.title}`}
+            accessibilityLabel={`${t('home.mission')}: ${tx(mission.item).title}`}
           >
             <Row>
               <Txt variant="display">{mission.item.emoji}</Txt>
               <View style={{ flex: 1, gap: 4 }}>
-                <Txt variant="h2">{mission.item.title}</Txt>
+                <Txt variant="h2">{tx(mission.item).title}</Txt>
                 {!picture && <Txt variant="small">{reasonText(t, mission)}</Txt>}
                 <Row wrap>
                   {mission.item.rating ? <SafetyBadge rating={mission.item.rating} /> : null}
@@ -126,7 +128,7 @@ export default function ChildHome() {
                 key={r.item.id}
                 testID={`today-${r.item.id}`}
                 emoji={r.item.emoji}
-                title={r.item.title}
+                title={tx(r.item).title}
                 subtitle={picture ? undefined : reasonText(t, r)}
                 tint={done ? colors.greenSoft : ac?.bg}
                 onPress={() => router.push(`/learn/${child.id}/item/${r.item.id}`)}
