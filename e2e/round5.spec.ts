@@ -4,7 +4,7 @@
  * sees how to teach each step; a young child gets the playful framing of the same lesson.
  */
 import { expect, test } from '@playwright/test';
-import { enterPin, seed, tid } from './helpers';
+import { enterPin, expectNoSeriousA11y, seed, tid } from './helpers';
 
 test('starting check: a teenager who missed the basics starts at the first step, in grown-up words', async ({ page }) => {
   await seed(page, { children: [{ name: 'Ravi', birth: '2012-05' }] });
@@ -12,6 +12,7 @@ test('starting check: a teenager who missed the basics starts at the first step,
   await expect(tid(page, 'ladder-card')).toBeVisible();
   await tid(page, 'start-check').click();
   await expect(tid(page, 'start-screen')).toBeVisible();
+  await expectNoSeriousA11y(page);
   await tid(page, 'start-go').click();
   for (let i = 0; i < 12; i++) {
     if (await tid(page, 'start-result').isVisible().catch(() => false)) break;
@@ -32,6 +33,7 @@ test('starting check: a teenager who missed the basics starts at the first step,
   await expect(tid(page, 'ladder-now')).toContainText('What a number is');
   await expect(tid(page, 'step-mf-what-is-a-number')).toBeVisible();
   await expect(tid(page, 'step-mf-count-to-5')).toBeVisible();
+  await expectNoSeriousA11y(page);
 });
 
 test('ladder view for the parent: how to teach, what to say, common mistakes', async ({ page }) => {
@@ -40,6 +42,7 @@ test('ladder view for the parent: how to teach, what to say, common mistakes', a
   await enterPin(page);
   await expect(tid(page, 'adult-ladder')).toBeVisible();
   await expect(tid(page, 'teach-mf-what-is-a-number')).toContainText('How to teach this step');
+  await expectNoSeriousA11y(page);
   await tid(page, 'adult-ladder-pick').getByText('Reading').click();
   await expect(page.locator('[data-testid^="teach-rf-"]').locator('visible=true').first()).toBeVisible();
 });
@@ -49,6 +52,7 @@ test('a young child gets the playful framing of the same LEARN IT lesson', async
   await page.goto('/learn/child-0/item/mf-l-what-is-a-number');
   await expect(tid(page, 'learn-it')).toBeVisible();
   await expect(page.getByText('What is a number?').first()).toBeVisible();
+  await expectNoSeriousA11y(page);
   await tid(page, 'practice-together-0').click();
   await expect(page.getByText('both are three', { exact: false }).first()).toBeVisible();
 });
