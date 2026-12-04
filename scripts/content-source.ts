@@ -3,9 +3,9 @@
  * curriculum files content/curriculum/<subject>.json ({ items }) merged into core-academics (D-060).
  * Used by the validator and the content build so both see exactly the same packs.
  */
-import { existsSync, readFileSync, readdirSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
-import { AREA_IDS, type AreaPack, type ContentItem, type CurriculumSpine } from '../src/core/content-types';
+import { AREA_IDS, type AreaPack, type ContentItem, type CurriculumSpine, type FoundationLesson, type Ladder } from '../src/core/content-types';
 
 export const CURRICULUM_FILES = ['mathematics', 'science', 'reading', 'writing', 'history', 'geography'];
 
@@ -14,7 +14,45 @@ export interface Sources {
   /** Which file each curriculum item came from (for messages and per-subject web chunks). */
   curriculumItems: Map<string, ContentItem[]>;
   spine?: CurriculumSpine;
+  /** Round 5 (D-072): one ladder per core subject, content/curriculum/ladders/<subject>.json. */
+  ladders: Ladder[];
+  /** LEARN IT lessons as written (before expansion), per subject. */
+  foundations: Map<string, FoundationLesson[]>;
   errors: string[];
+}
+
+/**
+ * A LEARN IT lesson becomes an ordinary core item: the young framing gives the title, summary,
+ * steps, hook and mastery check, so every existing screen, check and engine rule works with it.
+ */
+export function expandLesson(l: FoundationLesson, ladder: Ladder): ContentItem {
+  const step = ladder.steps.find((s) => s.id === l.step);
+  const y = l.young;
+  const item: ContentItem = {
+    id: l.id,
+    kind: 'lesson',
+    area: 'core-academics',
+    subject: ladder.subject,
+    title: y?.title,
+    emoji: l.emoji,
+    ageBands: step ? [step.band] : [],
+    level: l.level,
+    minutes: l.minutes,
+    summary: y?.summary,
+    steps: y ? [y.see, y.draw, y.write] : [],
+    practical: false,
+    competencies: [],
+    skills: step ? [step.node] : [],
+    interests: l.interests ?? [],
+    check: y?.check,
+    adultNote: l.adultNote,
+    milestone: step?.milestone,
+    hook: { kind: l.hookKind, text: y?.why },
+    homeObjects: l.homeObjects,
+    learn: { step: l.step, young: l.young, older: l.older, another: l.another },
+  };
+  if (l.game) item.game = l.game;
+  return item;
 }
 
 export function readSources(root: string): Sources {
@@ -42,7 +80,7 @@ export function readSources(root: string): Sources {
   if (existsSync(curDir)) {
     for (const f of readdirSync(curDir)) {
       const name = f.replace(/\.json$/, '');
-      if (name === 'spine') continue;
+      if (name === 'spine' || ((name === 'ladders' || name === 'foundations') && statSync(join(curDir, f)).isDirectory())) continue;
       if (!CURRICULUM_FILES.includes(name)) errors.push(`unexpected file content/curriculum/${f}`);
     }
     const sp = join(curDir, 'spine.json');
@@ -59,7 +97,38 @@ export function readSources(root: string): Sources {
       }
     }
   }
+  const ladders: Ladder[] = [];
+  const foundations = new Map<string, FoundationLesson[]>();
+  const subjectFiles = (dir: string, name: string) =>
+    existsSync(dir) ? readdirSync(dir).filter((f) => f === `${name}.json` || (f.startsWith(`${name}-`) && f.endsWith('.json'))).sort() : [];
+  for (const name of CURRICULUM_FILES) {
+    // A subject may be split over several files (mathematics.json, mathematics-2.json): steps keep file order.
+    const lfs = subjectFiles(join(curDir, 'ladders'), name);
+    if (!lfs.length) continue;
+    const ladder: Ladder = { subject: name as Ladder['subject'], steps: [] };
+    for (const f of lfs) {
+      try {
+        const part = JSON.parse(readFileSync(join(curDir, 'ladders', f), 'utf8')) as Ladder;
+        if (part.subject !== name) errors.push(`content/curriculum/ladders/${f}: subject must be ${name}`);
+        if (part.note && !ladder.note) ladder.note = part.note;
+        ladder.steps.push(...(part.steps ?? []));
+      } catch (e) {
+        errors.push(`content/curriculum/ladders/${f} is not valid JSON: ${(e as Error).message}`);
+      }
+    }
+    ladders.push(ladder);
+    const lessons: FoundationLesson[] = [];
+    for (const f of subjectFiles(join(curDir, 'foundations'), name)) {
+      try {
+        lessons.push(...((JSON.parse(readFileSync(join(curDir, 'foundations', f), 'utf8')) as { lessons: FoundationLesson[] }).lessons ?? []));
+      } catch (e) {
+        errors.push(`content/curriculum/foundations/${f} is not valid JSON: ${(e as Error).message}`);
+      }
+    }
+    foundations.set(name, lessons);
+    if (lessons.length) curriculumItems.set(`${name}-foundations`, lessons.map((l) => expandLesson(l, ladder)));
+  }
   const core = packs.find((p) => p.area === 'core-academics');
   if (core) for (const items of curriculumItems.values()) core.items = [...core.items, ...items];
-  return { packs, curriculumItems, spine, errors };
+  return { packs, curriculumItems, spine, ladders, foundations, errors };
 }

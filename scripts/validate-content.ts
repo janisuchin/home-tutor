@@ -23,6 +23,7 @@ import { ALLOWED_LICENCE, PHOTO_MAX_BYTES, PHOTO_MAX_WIDTH, THUMB_MAX_BYTES } fr
 import { statSync } from 'node:fs';
 import { readSources } from './content-source';
 import { validateCurriculum } from './validate-curriculum';
+import { validateLadders } from './validate-ladders';
 
 export interface ValidationResult {
   errors: string[];
@@ -178,6 +179,9 @@ export function validateAll(root: string): ValidationResult {
     }
   }
   errors.push(...validateCurriculum(allItems, trees, src.spine, stats));
+  errors.push(...validateLadders({ ladders: src.ladders, foundations: src.foundations, itemIds, trees, spine: src.spine }, stats));
+  for (const s of ['mathematics', 'science', 'reading', 'writing', 'history', 'geography'])
+    if (!src.ladders.some((l) => l.subject === s)) errors.push(`missing ladder content/curriculum/ladders/${s}.json`);
   for (const pack of packs)
     for (const pw of pack.pathways ?? []) {
       if (!Array.isArray(pw.steps) || pw.steps.length < 3) errors.push(`pathway ${pw.id}: needs 3+ steps`);

@@ -39,7 +39,8 @@ export function visibilityFor(item: ItemMeta, child: Child, family: Family | und
   // Health modules are never offered outside their own age bands, whatever the level.
   const band = ageBandFor(ageFromBirth(child.birth, now));
   if (item.healthModule && !item.ageBands.includes(band)) return { visible: false, reason: 'age' };
-  if (!item.ageBands.some((b) => allowedBands(child, now).includes(b))) return { visible: false, reason: 'age' };
+  // LEARN IT lessons (D-072) are open at any age: the ladder, not the age, decides the step.
+  if (!item.step && !item.ageBands.some((b) => allowedBands(child, now).includes(b))) return { visible: false, reason: 'age' };
   // Country-native items (D-063) show for the home or heritage country; other children get the
   // country-neutral items that teach the same milestones.
   if (item.countries?.length) {

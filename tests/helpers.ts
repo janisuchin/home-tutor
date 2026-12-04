@@ -13,7 +13,7 @@ export function loadPacks(): AreaPack[] {
 }
 let cached: Catalog | undefined;
 export function catalog(): Catalog {
-  cached ??= buildCatalog(loadPacks(), 'test');
+  cached ??= buildCatalog(loadPacks(), 'test', undefined, readSources(root).ladders);
   return cached;
 }
 export const NOW = new Date('2026-11-25T10:00:00Z').getTime();

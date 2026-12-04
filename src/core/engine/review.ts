@@ -19,9 +19,10 @@ export type EntryType =
   | 'competency'
   | 'pathway'
   | 'career'
-  | 'book';
+  | 'book'
+  | 'ladder-step';
 
-export const ENTRY_TYPES: EntryType[] = ['lesson', 'activity', 'simulation', 'project', 'world-project', 'skill-tree', 'competency', 'pathway', 'career', 'book'];
+export const ENTRY_TYPES: EntryType[] = ['lesson', 'activity', 'simulation', 'project', 'world-project', 'skill-tree', 'competency', 'pathway', 'career', 'book', 'ladder-step'];
 
 export interface CatalogueEntry {
   type: EntryType;
@@ -77,6 +78,9 @@ export function allEntries(catalog: Catalog, careers: Career[] = [], books: Book
   for (const p of catalog.pathways)
     out.push({ type: 'pathway', id: p.id, title: p.title, emoji: p.emoji, area: p.steps[0]?.area ?? 'special-interests', ageBands: p.ageBands, open: `pathway/${p.id}` });
   for (const c of careers) out.push({ type: 'career', id: c.id, title: c.title, emoji: c.emoji, area: 'careers', ageBands: c.ageBands, open: 'careers' });
+  // Round 5 (D-072): every ladder step, opening the ladder of its subject.
+  for (const l of catalog.ladders ?? [])
+    for (const s of l.steps) out.push({ type: 'ladder-step', id: s.id, title: s.title, emoji: '🪜', area: 'core-academics', ageBands: [s.band], subject: l.subject, open: `ladder/${l.subject}` });
   for (const b of books) out.push({ type: 'book', id: b.id, title: b.title, emoji: '📚', area: b.areas[0] ?? 'languages', ageBands: [b.band], open: 'books' });
   return out;
 }

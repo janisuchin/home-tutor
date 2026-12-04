@@ -30,6 +30,11 @@ import { useChild, useItem, useProgress, useVocab } from '../../../../data/hooks
 import { addEvent, useAppState } from '../../../../data/store';
 import { learnerCountries, localise } from '../../../../core/places';
 const GameHost = React.lazy(() => import('../../../../games/GameHost').then((m) => ({ default: m.GameHost })));
+const LearnIt = React.lazy(() => import('../../../../ui/LearnIt').then((m) => ({ default: m.LearnIt })));
+import { framingFor, SECURE_SCORE } from '../../../../core/engine/ladder';
+import { useLadderStatus } from '../../../../data/ladder-hooks';
+import { coreSubjectOf } from '../../../../core/subjects';
+import { ageFromBirth } from '../../../../core/model';
 import type { ContentItem } from '../../../../core/content-types';
 import { usePhotoData } from '../../../../data/photos';
 import { photosFor } from '../../../../core/photos';
@@ -51,7 +56,13 @@ export default function ItemScreen() {
   const family = useAppState((s) => s.family);
   // {cur}, {curName} and {country} become the family's own currency and country (D-063).
   const tx = useItemText(); // Hindi and Gujarati titles and summaries where they exist (D-071)
-  const item = useMemo(() => (raw ? localise(tx(raw), learnerCountries(child.country, family?.country, family?.heritageCountry).home) : undefined), [raw, tx, child.country, family?.country, family?.heritageCountry]);
+  // LEARN IT lessons (D-072): age picks the young or the older framing; the step stays the same.
+  const framed = useMemo(() => {
+    if (!raw?.learn) return raw;
+    const f = raw.learn[framingFor(ageFromBirth(child.birth))];
+    return { ...raw, title: f.title, summary: f.summary, check: f.check, steps: [f.see, f.draw, f.write], hook: raw.hook ? { ...raw.hook, text: f.why } : undefined };
+  }, [raw, child.birth]);
+  const item = useMemo(() => (framed ? localise(raw?.learn ? framed : tx(framed), learnerCountries(child.country, family?.country, family?.heritageCountry).home) : undefined), [framed, raw, tx, child.country, family?.country, family?.heritageCountry]);
   if (!item)
     return (
       <Screen title={loading ? t('common.loading') : t('item.notFound')}>
@@ -81,6 +92,10 @@ function Player({ item, childId }: { item: ContentItem; childId: string }) {
   // simple diagrams for 9-11, real photos, diagrams, charts and maps for 12-17.
   const photo = photoData && !item.healthModule ? pickPhoto(photosFor(photoData.index, [item.id, ...item.skills.map((s) => s.tree)], 4), th.pictures) : undefined;
   const photoFirst = th.pictures !== 'emoji';
+  const learn = item.learn;
+  const ladder = useLadderStatus(child, learn ? (coreSubjectOf(item) as any) : undefined);
+  const retry = !!learn && (ladder.status?.backFrom?.id === learn.step || (ladder.status?.next?.id === learn.step && ladder.status.retry));
+  const framing = learn ? learn[framingFor(ageFromBirth(child.birth))] : undefined;
 
   const complete = () => {
     const minutes = Math.max(1, Math.round((Date.now() - startedAt) / 60000));
@@ -153,7 +168,11 @@ function Player({ item, childId }: { item: ContentItem; childId: string }) {
       ) : null}
       {item.game ? <React.Suspense fallback={null}><GameHost game={item.game} childId={childId} itemId={item.id} /></React.Suspense> : null}
 
-      {item.kind === 'simulation' && item.simulation ? (
+      {learn && framing ? (
+        <React.Suspense fallback={null}>
+          <LearnIt framing={framing} another={learn.another} retry={retry} />
+        </React.Suspense>
+      ) : item.kind === 'simulation' && item.simulation ? (
         <Simulation item={item} childId={childId} onDone={complete} />
       ) : (
         <Section title={t('item.steps')}>
@@ -241,7 +260,16 @@ function Player({ item, childId }: { item: ContentItem; childId: string }) {
         <LanguageCorner hooks={item.languageHooks} languages={child.studyLanguages} />
       ) : null}
 
-      {item.check?.length && item.kind !== 'simulation' ? <Check item={item} childId={childId} /> : null}
+      {item.check?.length && item.kind !== 'simulation' ? <Check item={item} childId={childId} pass={learn ? SECURE_SCORE : 0.67} /> : null}
+      {learn ? (
+        <Button
+          variant="soft"
+          icon="🪜"
+          testID="open-ladder"
+          label={t('ladder.open')}
+          onPress={() => router.push(`/learn/${childId}/ladder/${coreSubjectOf(item)}`)}
+        />
+      ) : null}
 
       {item.kind !== 'simulation' ? (
         finished ? (
@@ -331,7 +359,7 @@ function LanguageCorner({ hooks, languages }: { hooks: string[]; languages: stri
   );
 }
 
-function Check({ item, childId }: { item: ContentItem; childId: string }) {
+function Check({ item, childId, pass }: { item: ContentItem; childId: string; pass: number }) {
   const t = useT();
   // Options are shuffled each time so children cannot learn that the first answer is right.
   const qs = useMemo(
@@ -348,7 +376,7 @@ function Check({ item, childId }: { item: ContentItem; childId: string }) {
   const allAnswered = answers.every((a) => a !== undefined);
   const score = answers.filter((a, i) => a === qs[i].answer).length / qs.length;
   return (
-    <Section title={`🧠 ${t('item.check')}`} testID="check">
+    <Section title={`🧠 ${item.learn ? t('learn.check') : t('item.check')}`} testID="check">
       {qs.map((q, qi) => (
         <Card key={qi}>
           <Row>
@@ -387,12 +415,12 @@ function Check({ item, childId }: { item: ContentItem; childId: string }) {
           onPress={() => {
             setSubmitted(true);
             addEvent({ childId, type: 'check', itemId: item.id, score, by: 'child', retry: missed || undefined });
-            say(score >= 0.67 ? t('item.checkGreat') : t('item.checkTry'));
+            say(score >= pass ? t('item.checkGreat') : t('item.checkTry'));
           }}
         />
       ) : (
-        <Card tint={score >= 0.67 ? colors.greenSoft : colors.amberSoft}>
-          <Txt variant="h3">{score >= 0.67 ? t('item.checkGreat') : t('item.checkTry')}</Txt>
+        <Card tint={score >= pass ? colors.greenSoft : colors.amberSoft}>
+          <Txt variant="h3">{score >= pass ? t('item.checkGreat') : t('item.checkTry')}</Txt>
           <Txt>{t('item.score', { a: Math.round(score * qs.length), b: qs.length })}</Txt>
           {score < 1 ? (
             <Button

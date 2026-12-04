@@ -5,7 +5,7 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import { View } from 'react-native';
 import { router, useLocalSearchParams } from 'expo-router';
-import { Card, Choice, Grid, Pill, ProgressBar, Row, SafetyBadge, Screen, Section, Tile, Txt } from '../../../../ui/kit';
+import { Button, Card, Choice, Grid, Pill, ProgressBar, Row, SafetyBadge, Screen, Section, Tile, Txt } from '../../../../ui/kit';
 import { colors, useTheme } from '../../../../ui/theme';
 import { useT } from '../../../../i18n';
 import { useCatalog, useChild, useChildEvents, useProgress } from '../../../../data/hooks';
@@ -18,6 +18,10 @@ import { ageBandFor, ageFromBirth } from '../../../../core/model';
 import { loadSpine } from '../../../../content/loader';
 import { subjectTint } from '../../../../ui/Subjects';
 import { useItemText } from '../../../../i18n/items';
+import { useLadderStatus } from '../../../../data/ladder-hooks';
+import { LadderActions } from '../../../../ui/LadderView';
+import { startFromBeginning } from '../../../../data/ladder-actions';
+import { loadLadders } from '../../../../content/loader';
 
 export default function SubjectScreen() {
   const t = useT();
@@ -46,6 +50,8 @@ export default function SubjectScreen() {
   const inBand = recs.filter((r) => r.item.ageBands.includes(band));
   const done = inBand.filter((r) => progress?.completed.has(r.item.id)).length;
   const title = `${SUBJECT_EMOJI[subject]} ${t(`subject.${subject}`)}`;
+  const { status } = useLadderStatus(child, subject);
+  const nextStep = status?.next;
 
   return (
     <Screen title={title} back={`/learn/${childId}`} testID="subject-screen">
@@ -55,6 +61,25 @@ export default function SubjectScreen() {
         onChange={(s) => router.replace(`/learn/${childId}/subject/${s}`)}
         options={CORE_SUBJECTS.map((s) => ({ value: s, label: t(`subject.${s}`), icon: SUBJECT_EMOJI[s] }))}
       />
+      <Card tint={colors.primarySoft} testID="ladder-card">
+        <Txt variant="label">🪜 {t('ladder.now')}</Txt>
+        {nextStep ? (
+          <Txt variant="h3" testID="ladder-next">
+            {nextStep.title}
+          </Txt>
+        ) : (
+          <Txt>{status ? t('ladder.allDone') : t('common.loading')}</Txt>
+        )}
+        {status && !status.placed && status.assumed.size ? <Txt variant="small">{t('start.suggest')}</Txt> : null}
+        <Row wrap>
+          {nextStep ? <Button small icon="💡" testID="ladder-learn" label={t('start.openLesson')} onPress={() => router.push(`/learn/${childId}/item/${nextStep.lessons[0]}`)} /> : null}
+        </Row>
+        <LadderActions
+          onLadder={() => router.push(`/learn/${childId}/ladder/${subject}`)}
+          onStart={() => router.push(`/learn/${childId}/start/${subject}`)}
+          onBeginning={() => void loadLadders().then((ls) => { const l = ls.find((x) => x.subject === subject); if (l) void startFromBeginning(t, childId, l); })}
+        />
+      </Card>
       <Card tint={subjectTint(subject)}>
         <Txt variant="h3">{t('subject.progress', { a: done, b: inBand.length })}</Txt>
         <ProgressBar value={inBand.length ? done / inBand.length : 0} label={title} />

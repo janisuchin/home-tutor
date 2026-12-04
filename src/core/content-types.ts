@@ -146,6 +146,8 @@ export interface ContentItem {
   game?: { id: GameId; params?: Record<string, string | number | boolean> };
   /** ISO 3166-1 alpha-2 codes this item is native to (D-063); absent means it suits every country. */
   countries?: string[];
+  /** Round 5 (D-072): a LEARN IT lesson for a ladder step, with a young and an older framing. */
+  learn?: LearnIt;
 }
 
 export type HookKind = 'game' | 'story' | 'puzzle' | 'challenge' | 'object';
@@ -351,4 +353,87 @@ export interface Photo {
     provider: string;
     changes: string;
   };
+}
+
+/**
+ * Foundations first (round 5, D-072): a ladder of small steps per core subject, from the very first
+ * idea. Every step names the steps it needs first, the milestone and skill-tree node it serves, and
+ * the LEARN IT lessons that teach it from zero.
+ */
+export interface LadderProbe extends CheckQuestion {
+  /** The adult watches the learner do something and taps what happened (e.g. "Write the letter a"). */
+  observe?: boolean;
+}
+export interface LadderStep {
+  /** Kebab-case, subject prefix: mf- maths, rf- reading, wf- writing, sf- science, hf- history, gf- geography. */
+  id: string;
+  title: string;
+  /** The idea in plain words, for the adult and the older learner. */
+  idea: string;
+  /** The band where most children meet this step; age never decides the step (D-072). */
+  band: AgeBand;
+  /** Steps that must be secure first. */
+  needs: string[];
+  words: string[];
+  mistakes: string[];
+  milestone: string;
+  node: { tree: string; node: string };
+  /** For the parent and the tutor: how to teach this step and what to say. */
+  teach: string;
+  say: string[];
+  /** One starting-check question for this step (done with the adult). */
+  probe: LadderProbe;
+  /** LEARN IT lesson ids (at least one). */
+  lessons: string[];
+  /** Practice items or games (at least one): existing item ids or LEARN IT lessons that open a game. */
+  practice: string[];
+}
+export interface Ladder {
+  subject: CoreSubject;
+  note?: string;
+  steps: LadderStep[];
+}
+
+/** One framing of a LEARN IT lesson: concrete, pictorial, abstract, then a worked example and checks. */
+export interface LearnFraming {
+  title: string;
+  summary: string;
+  /** Hook: why it matters. */
+  why: string;
+  /** See it with real things at home. */
+  see: string;
+  /** Draw it. */
+  draw: string;
+  /** Write it with numbers, letters or symbols. */
+  write: string;
+  example: { problem: string; steps: string[]; answer: string };
+  together: CheckQuestion;
+  alone: CheckQuestion[];
+  /** Short mastery check (4 questions; 3 right is secure). */
+  check: CheckQuestion[];
+}
+export interface LearnIt {
+  step: string;
+  /** Ages 3-8: playful. */
+  young: LearnFraming;
+  /** Ages 9-17 and adults: grown-up examples (money, sport, cooking, phone battery, travel). */
+  older: LearnFraming;
+  /** A different way to explain it, shown after the learner went one step back (D-072). */
+  another: string;
+}
+/** A LEARN IT lesson as written in content/curriculum/foundations/<subject>.json; expanded into a ContentItem at build time. */
+export interface FoundationLesson {
+  id: string;
+  step: string;
+  emoji: string;
+  level: number;
+  minutes: number;
+  hookKind: HookKind;
+  homeObjects: string[];
+  interests: string[];
+  adultNote: string;
+  game?: { id: GameId; params?: Record<string, string | number | boolean> };
+  young: LearnFraming;
+  older: LearnFraming;
+  another: string;
 }

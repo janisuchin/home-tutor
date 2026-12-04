@@ -7,10 +7,12 @@ import type {
   AreaPack,
   Competency,
   ContentItem,
+  Ladder,
   Pathway,
   SafetyRating,
   SkillTree,
 } from './content-types';
+import type { LadderMeta } from './engine/ladder';
 
 export interface ItemMeta {
   id: string;
@@ -35,6 +37,8 @@ export interface ItemMeta {
   countries?: string[];
   part?: string;
   game?: string;
+  /** Round 5 (D-072): this item is a LEARN IT lesson for a ladder step; visible at any age. */
+  step?: string;
 }
 
 export interface AreaMeta {
@@ -52,6 +56,15 @@ export interface Catalog {
   skillTrees: SkillTree[];
   competencies: Competency[];
   pathways: Pathway[];
+  /** Round 5 (D-072): the light ladder of every core subject (the full ladders load on demand). */
+  ladders?: LadderMeta[];
+}
+
+export function toLadderMeta(l: Ladder): LadderMeta {
+  return {
+    subject: l.subject,
+    steps: l.steps.map((s) => ({ id: s.id, title: s.title, band: s.band, needs: s.needs, milestone: s.milestone, node: s.node, lessons: s.lessons, practice: s.practice })),
+  };
 }
 
 export function toMeta(i: ContentItem): ItemMeta {
@@ -77,11 +90,13 @@ export function toMeta(i: ContentItem): ItemMeta {
   if (i.milestone) m.milestone = i.milestone;
   if (i.countries?.length) m.countries = i.countries;
   if (i.game) m.game = i.game.id;
+  if (i.learn) m.step = i.learn.step;
   return m;
 }
 
-export function buildCatalog(packs: AreaPack[], version: string, partOf?: Map<string, string>): Catalog {
+export function buildCatalog(packs: AreaPack[], version: string, partOf?: Map<string, string>, ladders?: Ladder[]): Catalog {
   return {
+    ...(ladders?.length ? { ladders: ladders.map(toLadderMeta) } : {}),
     version,
     areas: packs.map((p) => ({
       area: p.area,

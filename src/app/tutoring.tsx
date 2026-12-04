@@ -133,6 +133,7 @@ function ChildBlock({ linkId, c, events }: { linkId: string; c: Child; events: T
         ))}
       </Row>
       <SubjectBars child={c} catalog={catalog} completed={data.p.completed} />
+      <Button small variant="soft" icon="🪜" testID={`tutor-ladder-${c.name}`} label={t('ladder.adultTitle')} onPress={() => router.push(`/parent/ladder?child=${c.id}&link=${linkId}`)} />
       {data.insights.slice(0, 2).map((i, k) => (
         <Notice key={k} text={t(i.reason.key, i.reason.vars)} icon={i.kind === 'safety' ? '⚠️' : '💡'} />
       ))}

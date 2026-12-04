@@ -30,13 +30,14 @@ for (const [name, items] of src.curriculumItems) for (const i of items) partOf.s
 const hash = createHash('sha256');
 for (const p of packs) hash.update(JSON.stringify(p));
 if (src.spine) hash.update(JSON.stringify(src.spine));
+hash.update(JSON.stringify(src.ladders));
 const extras = ['emergency-numbers', 'careers', 'books', 'photos'];
 for (const e of extras) hash.update(readFileSync(join(root, 'content', `${e}.json`), 'utf8'));
 const langFiles = readdirSync(join(root, 'content', 'languages')).filter((f) => f.endsWith('.json'));
 for (const f of langFiles) hash.update(readFileSync(join(root, 'content', 'languages', f), 'utf8'));
 const version = hash.digest('hex').slice(0, 12);
 
-const catalog = buildCatalog(packs, version, partOf);
+const catalog = buildCatalog(packs, version, partOf, src.ladders);
 writeFileSync(join(out, 'catalog.json'), JSON.stringify(catalog));
 const parts = new Map<string, AreaPack>();
 for (const p of packs) {
@@ -51,6 +52,7 @@ for (const p of packs) {
 }
 for (const [name, p] of parts) writeFileSync(join(out, 'areas', `${name}.json`), JSON.stringify(p));
 if (src.spine) writeFileSync(join(out, 'spine.json'), JSON.stringify(src.spine));
+writeFileSync(join(out, 'ladders.json'), JSON.stringify(src.ladders));
 for (const e of extras) writeFileSync(join(out, `${e}.json`), JSON.stringify(JSON.parse(readFileSync(join(root, 'content', `${e}.json`), 'utf8'))));
 for (const f of langFiles)
   writeFileSync(join(out, 'languages', f), JSON.stringify(JSON.parse(readFileSync(join(root, 'content', 'languages', f), 'utf8'))));
@@ -65,6 +67,7 @@ const lines = [
   ...[...parts.keys()].map((a) => `  ${JSON.stringify(a)}: require('../../public/content/areas/${a}.json'),`),
   '};',
   `export const spine = require('../../public/content/spine.json');`,
+  `export const ladders = require('../../public/content/ladders.json');`,
   `export const emergencyNumbers = require('../../public/content/emergency-numbers.json');`,
   `export const careers = require('../../public/content/careers.json');`,
   `export const books = require('../../public/content/books.json');`,

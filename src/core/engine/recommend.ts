@@ -13,6 +13,18 @@ import { visibilityFor } from './gating';
 import { isReviewDue } from './spaced';
 import { equipmentFit } from './equipment';
 import { learnerCountries } from '../places';
+import { coreSubjectOf } from '../subjects';
+import { ladderStatus, milestoneOpen, type LadderMeta, type LadderStatus } from './ladder';
+import type { AgeBand } from '../content-types';
+
+export type LadderMap = Map<string, { meta: LadderMeta; status: LadderStatus }>;
+
+/** Where the learner is on every core subject's ladder (D-072). */
+export function ladderStatuses(catalog: Catalog, events: ProgressEvent[], band: AgeBand): LadderMap {
+  const out: LadderMap = new Map();
+  for (const meta of catalog.ladders ?? []) out.set(meta.subject, { meta, status: ladderStatus(meta, events, band) });
+  return out;
+}
 
 export interface Reason {
   key: string; // i18n key
@@ -69,6 +81,7 @@ export function scoreItem(
   now: number,
   strict = false,
   nativeMilestones?: Set<string>,
+  ladders?: LadderMap,
 ): Recommendation | null {
   const vis = visibilityFor(item, child, family, new Date(now), { strict });
   if (!vis.visible) return null;
@@ -109,6 +122,28 @@ export function scoreItem(
   if (best !== undefined && best < 0.67) {
     score += 5; // try again: persistence is rewarded
     reasons.push({ key: 'reason.retry' });
+  }
+
+  // FOUNDATIONS FIRST (D-072): the ladder decides the step; age only sets the look and framing.
+  const subj = coreSubjectOf(item);
+  const lad = subj ? ladders?.get(subj) : undefined;
+  if (lad) {
+    const st = lad.status;
+    if (item.step) {
+      const state = st.states.get(item.step);
+      if (st.next?.id === item.step) {
+        score += 12;
+        reasons.unshift(st.backFrom ? { key: 'reason.ladderBack', vars: { step: st.backFrom.title } } : { key: 'reason.ladderNext', vars: { step: st.next.title } });
+      } else if (state === 'done') {
+        if (!review) score -= 8;
+      } else if (state === 'ready') score -= 1;
+      else score -= 12;
+    } else if (item.milestone) {
+      if (st.next?.practice.includes(item.id)) {
+        score += 6;
+        reasons.unshift({ key: 'reason.ladderPractice', vars: { step: st.next.title } });
+      } else if (!milestoneOpen(lad.meta, st, item.milestone, item.skills[0])) score -= 8;
+    }
   }
 
   // INTEREST.
@@ -230,9 +265,10 @@ export function recommend(
   const progress = ctx.progress ?? deriveProgress(child, events, catalog, now);
   const out: Recommendation[] = [];
   const native = nativeMilestonesFor(child, family, catalog, now, ctx.strict);
+  const ladders = ladderStatuses(catalog, events, ageBandFor(ageFromBirth(child.birth, new Date(now))));
   for (const item of catalog.items) {
     if (ctx.areas && !ctx.areas.includes(item.area)) continue;
-    const r = scoreItem(item, child, family, progress, catalog, now, ctx.strict, native);
+    const r = scoreItem(item, child, family, progress, catalog, now, ctx.strict, native, ladders);
     if (r) out.push(r);
   }
   return out.sort((a, b) => b.score - a.score);

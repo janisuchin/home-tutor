@@ -101,6 +101,20 @@ export default function Review() {
         ) : null}
       </Section>
 
+      <Section title="Ladders: foundations first" testID="review-ladders">
+        <Txt variant="small">Every core subject starts from the very first idea. Open the child ladder (done, learning now, next) or the adult ladder (how to teach each step, common mistakes, what to say), or try the starting check.</Txt>
+        {CORE_SUBJECTS.map((s) => (
+          <Row key={s} wrap>
+            <Txt bold>
+              {SUBJECT_EMOJI[s]} {s}
+            </Txt>
+            <Button small variant="soft" testID={`review-ladder-${s}`} label="Child ladder" onPress={() => open(`ladder/${s}`)} />
+            <Button small variant="ghost" label="Adult ladder" onPress={() => reviewer && router.push(`/parent/ladder?child=${reviewer.id}&subject=${s}`)} />
+            <Button small variant="ghost" label="Starting check" onPress={() => open(`start/${s}`)} />
+          </Row>
+        ))}
+      </Section>
+
       <Section title="Browse everything" testID="browse">
         <Field label="Search" value={text} onChangeText={setText} testID="browse-search" />
         <Txt variant="small">Subject</Txt>

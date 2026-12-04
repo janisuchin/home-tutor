@@ -163,6 +163,7 @@ export type ProgressEventType =
   | 'attendance' // classroom attendance
   | 'goal'
   | 'interest'
+  | 'step' // round 5: a starting-check result or Start from the beginning (text start:<subject>:<stepId>)
   | 'game'; // round 4: a finished in-app game (text = game id, score 0..1, value = the game's own measure)
 
 /** Competency stages, brief section 27. */

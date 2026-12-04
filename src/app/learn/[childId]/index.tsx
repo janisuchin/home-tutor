@@ -146,6 +146,9 @@ export default function ChildHome() {
 
       <Section title={`📚 ${t('home.subjects')}`} testID="subjects">
         <SubjectTiles child={child} family={family} catalog={catalog} completed={progress.completed} />
+        {!events.some((e) => e.type === 'step') ? (
+          <Button variant="soft" icon="🧭" testID="home-start-check" label={t('start.title')} onPress={() => router.push(`/learn/${child.id}/start/mathematics`)} />
+        ) : null}
       </Section>
 
       <Grid columns={th.layout === 'phone' ? 2 : 4}>

@@ -19,6 +19,7 @@
     "build:web:unlocked": "npm run validate && npm run content && tsx scripts/run-env.ts EXPO_PUBLIC_EDITION=unlocked -- npx expo export -p web --output-dir dist-unlocked && tsx scripts/run-env.ts EXPO_PUBLIC_EDITION=unlocked HT_DIST=dist-unlocked -- npx tsx scripts/postbuild-pwa.ts",
     "serve:unlocked": "tsx scripts/run-env.ts HT_DIST=dist-unlocked -- npx tsx scripts/serve-dist.ts 8788",
     "curriculum:doc": "tsx scripts/curriculum-doc.ts",
+    "ladders:doc": "tsx scripts/ladders-doc.ts",
     "check:android": "expo export -p android --output-dir dist-android"
   },
   "dependencies": {

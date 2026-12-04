@@ -3,7 +3,7 @@
  * and cached by the service worker, so the JavaScript bundle stays small for slow connections.
  */
 import type { Catalog } from '../core/catalog';
-import type { AreaPack, Book, Career, CurriculumSpine, EmergencyNumber, Photo, VocabPack } from '../core/content-types';
+import type { AreaPack, Book, Career, CurriculumSpine, EmergencyNumber, Ladder, Photo, VocabPack } from '../core/content-types';
 
 let catalog: Catalog | undefined;
 const packCache = new Map<string, AreaPack>();
@@ -33,6 +33,7 @@ export async function loadPack(area: string): Promise<AreaPack> {
 }
 
 export const loadSpine = () => getJson<CurriculumSpine>('/content/spine.json');
+export const loadLadders = () => getJson<Ladder[]>('/content/ladders.json');
 export const loadEmergencyNumbers = () => getJson<EmergencyNumber[]>('/content/emergency-numbers.json');
 export const loadCareers = () => getJson<Career[]>('/content/careers.json');
 export const loadBooks = () => getJson<Book[]>('/content/books.json');
@@ -47,6 +48,7 @@ export async function downloadAllForOffline(onProgress?: (done: number, total: n
     ...c.areas.map((a) => `/content/areas/${a.area}.json`),
     ...[...new Set(c.items.map((i) => i.part).filter((p): p is string => !!p))].map((p) => `/content/areas/${p}.json`),
     '/content/spine.json',
+    '/content/ladders.json',
     '/content/emergency-numbers.json',
     '/content/careers.json',
     '/content/books.json',

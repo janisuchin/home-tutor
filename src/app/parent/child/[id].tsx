@@ -97,6 +97,10 @@ function ParentChild() {
 
       <Section title={`📚 ${t('subject.title')}`} testID="parent-subjects">
         <SubjectBars child={child} family={family} catalog={catalog} completed={progress.completed} />
+        <Row wrap>
+          <Button small variant="soft" icon="🪜" testID="parent-ladders" label={t('ladder.adultTitle')} onPress={() => router.push(`/parent/ladder?child=${child.id}`)} />
+          <Button small variant="secondary" icon="🧭" testID="parent-start-check" label={t('start.title')} onPress={() => router.push(`/learn/${child.id}/start/mathematics`)} />
+        </Row>
       </Section>
 
       <Section title={`📈 ${t('parent.progress')}`}>
