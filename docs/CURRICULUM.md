@@ -12,12 +12,12 @@ Country-native items (India, UAE) teach the same milestones with local examples;
 
 | Subject | 3-5 | 6-8 | 9-11 | 12-14 | 15-17 | Milestones |
 |---|---|---|---|---|---|---|
-| Mathematics | 14 | 14 | 14 | 16 | 14 | 46 |
-| Science | 13 | 12 | 15 | 14 | 18 | 46 |
-| Reading | 7 | 7 | 6 | 6 | 6 | 30 |
-| Writing | 6 | 6 | 7 | 6 | 7 | 28 |
-| History | 10 | 18 | 16 | 16 | 13 | 28 |
-| Geography | 10 | 13 | 15 | 14 | 12 | 28 |
+| Mathematics | 34 | 40 | 28 | 16 | 14 | 46 |
+| Science | 22 | 23 | 15 | 14 | 18 | 46 |
+| Reading | 23 | 18 | 7 | 6 | 6 | 30 |
+| Writing | 16 | 20 | 8 | 6 | 7 | 28 |
+| History | 23 | 33 | 28 | 27 | 24 | 28 |
+| Geography | 23 | 29 | 26 | 25 | 23 | 28 |
 
 Numbers are items per band (an item can serve two bands).
 
@@ -27,38 +27,38 @@ Numbers are items per band (an item can serve two bands).
 
 | Milestone | Skill-tree node | Frameworks | Items |
 |---|---|---|---|
-| Counts up to 20 objects and says how many `ma-35-count-20` | Mathematics: Counting | NCERT/CBSE, NC England, Common Core, UAE MoE | 3 |
-| Compares groups: more, fewer, the same `ma-35-more-less` | Mathematics: Counting | NCERT/CBSE, NC England, Common Core, UAE MoE | 1 |
-| Names and sorts circles, squares, triangles and rectangles `ma-35-shapes` | Mathematics: Shapes and patterns | NCERT/CBSE, NC England, Common Core, UAE MoE | 2 |
-| Copies and continues simple patterns `ma-35-patterns` | Mathematics: Shapes and patterns | NCERT/CBSE, NC England, Common Core, UAE MoE | 1 |
-| Adds and takes away with objects within 10 `ma-35-add-within-10` | Mathematics: Adding and taking away | NCERT/CBSE, NC England, Common Core, UAE MoE | 2 |
-| Compares longer, heavier and holds more `ma-35-compare-measures` | Mathematics: Measuring and estimating | NCERT/CBSE, NC England, Common Core, UAE MoE | 2 |
-| Orders the day: morning, afternoon, night; before and after `ma-35-day-routines` | Mathematics: Time and clocks | NCERT/CBSE, NC England, Common Core, UAE MoE | 1 |
-| Recognises coins and notes and plays shop `ma-35-coins` | Mathematics: Money | NCERT/CBSE, NC England, Common Core, UAE MoE | 1 |
-| Sorts objects and counts groups `ma-35-sort-tally` | Mathematics: Data and graphs | NCERT/CBSE, NC England, Common Core, UAE MoE | 1 |
+| Counts up to 20 objects and says how many `ma-35-count-20` | Mathematics: Counting | NCERT/CBSE, NC England, Common Core, UAE MoE | 11 |
+| Compares groups: more, fewer, the same `ma-35-more-less` | Mathematics: Counting | NCERT/CBSE, NC England, Common Core, UAE MoE | 3 |
+| Names and sorts circles, squares, triangles and rectangles `ma-35-shapes` | Mathematics: Shapes and patterns | NCERT/CBSE, NC England, Common Core, UAE MoE | 3 |
+| Copies and continues simple patterns `ma-35-patterns` | Mathematics: Shapes and patterns | NCERT/CBSE, NC England, Common Core, UAE MoE | 2 |
+| Adds and takes away with objects within 10 `ma-35-add-within-10` | Mathematics: Adding and taking away | NCERT/CBSE, NC England, Common Core, UAE MoE | 6 |
+| Compares longer, heavier and holds more `ma-35-compare-measures` | Mathematics: Measuring and estimating | NCERT/CBSE, NC England, Common Core, UAE MoE | 3 |
+| Orders the day: morning, afternoon, night; before and after `ma-35-day-routines` | Mathematics: Time and clocks | NCERT/CBSE, NC England, Common Core, UAE MoE | 2 |
+| Recognises coins and notes and plays shop `ma-35-coins` | Mathematics: Money | NCERT/CBSE, NC England, Common Core, UAE MoE | 2 |
+| Sorts objects and counts groups `ma-35-sort-tally` | Mathematics: Data and graphs | NCERT/CBSE, NC England, Common Core, UAE MoE | 2 |
 
 ### Ages 6-8
 
 | Milestone | Skill-tree node | Frameworks | Items |
 |---|---|---|---|
-| Reads, writes and orders numbers to 100 and then 1000 using tens and ones `ma-68-place-value-100` | Mathematics: Place value | NCERT/CBSE, NC England, Common Core, UAE MoE | 1 |
-| Adds and subtracts two-digit numbers in the head and on paper `ma-68-add-sub-100` | Mathematics: Adding and taking away | NCERT/CBSE, NC England, Common Core, UAE MoE | 3 |
-| Knows the 2, 5 and 10 times tables and grouping `ma-68-times-2-5-10` | Mathematics: Times tables | NCERT/CBSE, NC England, Common Core, UAE MoE | 2 |
-| Finds halves, thirds and quarters of shapes and amounts `ma-68-halves-quarters` | Mathematics: Fractions and ratios | NCERT/CBSE, NC England, Common Core, UAE MoE | 2 |
-| Tells the time to the quarter hour and five minutes `ma-68-tell-time` | Mathematics: Time and clocks | NCERT/CBSE, NC England, Common Core, UAE MoE | 1 |
-| Adds prices and works out change `ma-68-money-change` | Mathematics: Money | NCERT/CBSE, NC England, Common Core, UAE MoE | 1 |
-| Measures with centimetres, metres, grams, kilograms and litres `ma-68-measure-units` | Mathematics: Measuring and estimating | NCERT/CBSE, NC England, Common Core, UAE MoE | 2 |
-| Names 3D shapes and their faces, edges and corners `ma-68-shapes-3d` | Mathematics: Geometry | NCERT/CBSE, NC England, Common Core, UAE MoE | 1 |
-| Makes and reads tally charts, pictograms and block graphs `ma-68-pictograms` | Mathematics: Data and graphs | NCERT/CBSE, NC England, Common Core, UAE MoE | 1 |
+| Reads, writes and orders numbers to 100 and then 1000 using tens and ones `ma-68-place-value-100` | Mathematics: Place value | NCERT/CBSE, NC England, Common Core, UAE MoE | 4 |
+| Adds and subtracts two-digit numbers in the head and on paper `ma-68-add-sub-100` | Mathematics: Adding and taking away | NCERT/CBSE, NC England, Common Core, UAE MoE | 9 |
+| Knows the 2, 5 and 10 times tables and grouping `ma-68-times-2-5-10` | Mathematics: Times tables | NCERT/CBSE, NC England, Common Core, UAE MoE | 11 |
+| Finds halves, thirds and quarters of shapes and amounts `ma-68-halves-quarters` | Mathematics: Fractions and ratios | NCERT/CBSE, NC England, Common Core, UAE MoE | 4 |
+| Tells the time to the quarter hour and five minutes `ma-68-tell-time` | Mathematics: Time and clocks | NCERT/CBSE, NC England, Common Core, UAE MoE | 3 |
+| Adds prices and works out change `ma-68-money-change` | Mathematics: Money | NCERT/CBSE, NC England, Common Core, UAE MoE | 2 |
+| Measures with centimetres, metres, grams, kilograms and litres `ma-68-measure-units` | Mathematics: Measuring and estimating | NCERT/CBSE, NC England, Common Core, UAE MoE | 3 |
+| Names 3D shapes and their faces, edges and corners `ma-68-shapes-3d` | Mathematics: Geometry | NCERT/CBSE, NC England, Common Core, UAE MoE | 2 |
+| Makes and reads tally charts, pictograms and block graphs `ma-68-pictograms` | Mathematics: Data and graphs | NCERT/CBSE, NC England, Common Core, UAE MoE | 2 |
 
 ### Ages 9-11
 
 | Milestone | Skill-tree node | Frameworks | Items |
 |---|---|---|---|
-| Reads and rounds numbers to a million and works with decimals `ma-911-place-value-big` | Mathematics: Place value | NCERT/CBSE, NC England, Common Core, UAE MoE | 2 |
-| Recalls all times tables to 12 x 12 `ma-911-tables-12` | Mathematics: Times tables | NCERT/CBSE, NC England, Common Core, UAE MoE | 2 |
-| Multiplies and divides multi-digit numbers `ma-911-multiply-divide` | Mathematics: Adding and taking away | NCERT/CBSE, NC England, Common Core, UAE MoE | 1 |
-| Compares, simplifies and adds fractions `ma-911-equivalent-fractions` | Mathematics: Fractions and ratios | NCERT/CBSE, NC England, Common Core, UAE MoE | 2 |
+| Reads and rounds numbers to a million and works with decimals `ma-911-place-value-big` | Mathematics: Place value | NCERT/CBSE, NC England, Common Core, UAE MoE | 3 |
+| Recalls all times tables to 12 x 12 `ma-911-tables-12` | Mathematics: Times tables | NCERT/CBSE, NC England, Common Core, UAE MoE | 10 |
+| Multiplies and divides multi-digit numbers `ma-911-multiply-divide` | Mathematics: Adding and taking away | NCERT/CBSE, NC England, Common Core, UAE MoE | 4 |
+| Compares, simplifies and adds fractions `ma-911-equivalent-fractions` | Mathematics: Fractions and ratios | NCERT/CBSE, NC England, Common Core, UAE MoE | 4 |
 | Links fractions, decimals and percentages `ma-911-decimals-percent` | Mathematics: Fractions and ratios | NCERT/CBSE, NC England, Common Core, UAE MoE | 1 |
 | Finds perimeter and area of rectangles and shapes `ma-911-area-perimeter` | Mathematics: Geometry | NCERT/CBSE, NC England, Common Core, UAE MoE | 1 |
 | Measures and draws angles; knows right, acute and obtuse `ma-911-angles` | Mathematics: Geometry | NCERT/CBSE, NC England, Common Core, UAE MoE | 1 |
@@ -100,28 +100,28 @@ Numbers are items per band (an item can serve two bands).
 
 | Milestone | Skill-tree node | Frameworks | Items |
 |---|---|---|---|
-| Uses the five senses to observe and describe `sc-35-senses` | Science: Observing | NCERT/CBSE, NC England, NGSS, UAE MoE | 3 |
-| Sorts things by material: wood, metal, plastic, cloth `sc-35-materials` | Science: Materials | NCERT/CBSE, NC England, NGSS, UAE MoE | 2 |
-| Grows a seed and says what plants need `sc-35-plants` | Science: Plants | NCERT/CBSE, NC England, NGSS, UAE MoE | 1 |
-| Names animals and where they live `sc-35-animals` | Science: Ecosystems | NCERT/CBSE, NC England, NGSS, UAE MoE | 1 |
-| Notices weather and the four seasons or wet and dry seasons `sc-35-weather` | Science: Earth and space | NCERT/CBSE, NC England, NGSS, UAE MoE | 1 |
-| Pushes and pulls to make things move `sc-35-push-pull` | Science: Forces and motion | NCERT/CBSE, NC England, NGSS, UAE MoE | 2 |
-| Notices light, dark and shadows `sc-35-light-dark` | Science: Light and sound | NCERT/CBSE, NC England, NGSS, UAE MoE | 1 |
-| Names body parts and what they do `sc-35-my-body` | Body and human biology: Body parts | NCERT/CBSE, NC England, NGSS, UAE MoE | 2 |
+| Uses the five senses to observe and describe `sc-35-senses` | Science: Observing | NCERT/CBSE, NC England, NGSS, UAE MoE | 5 |
+| Sorts things by material: wood, metal, plastic, cloth `sc-35-materials` | Science: Materials | NCERT/CBSE, NC England, NGSS, UAE MoE | 3 |
+| Grows a seed and says what plants need `sc-35-plants` | Science: Plants | NCERT/CBSE, NC England, NGSS, UAE MoE | 2 |
+| Names animals and where they live `sc-35-animals` | Science: Ecosystems | NCERT/CBSE, NC England, NGSS, UAE MoE | 2 |
+| Notices weather and the four seasons or wet and dry seasons `sc-35-weather` | Science: Earth and space | NCERT/CBSE, NC England, NGSS, UAE MoE | 2 |
+| Pushes and pulls to make things move `sc-35-push-pull` | Science: Forces and motion | NCERT/CBSE, NC England, NGSS, UAE MoE | 3 |
+| Notices light, dark and shadows `sc-35-light-dark` | Science: Light and sound | NCERT/CBSE, NC England, NGSS, UAE MoE | 2 |
+| Names body parts and what they do `sc-35-my-body` | Body and human biology: Body parts | NCERT/CBSE, NC England, NGSS, UAE MoE | 3 |
 
 ### Ages 6-8
 
 | Milestone | Skill-tree node | Frameworks | Items |
 |---|---|---|---|
-| Tests materials: hard, soft, bendy, waterproof `sc-68-properties` | Science: Materials | NCERT/CBSE, NC England, NGSS, UAE MoE | 2 |
-| Ice, water and steam: melting and freezing `sc-68-water-states` | Science: States of matter | NCERT/CBSE, NC England, NGSS, UAE MoE | 1 |
-| Roots, stem, leaves, flowers and what each does `sc-68-plant-parts` | Science: Plants | NCERT/CBSE, NC England, NGSS, UAE MoE | 1 |
-| Habitats and simple food chains `sc-68-food-chains` | Science: Ecosystems | NCERT/CBSE, NC England, NGSS, UAE MoE | 1 |
-| Magnets attract some metals and push or pull `sc-68-magnets` | Science: Forces and motion | NCERT/CBSE, NC England, NGSS, UAE MoE | 2 |
-| Sound is made by vibrations `sc-68-sound` | Science: Light and sound | NCERT/CBSE, NC England, NGSS, UAE MoE | 1 |
-| Sun, Moon, day and night `sc-68-day-night` | Science: Earth and space | NCERT/CBSE, NC England, NGSS, UAE MoE | 1 |
-| Skeleton, muscles, teeth and keeping healthy `sc-68-healthy-body` | Body and human biology: Skeleton and muscles | NCERT/CBSE, NC England, NGSS, UAE MoE | 2 |
-| Asks a question and does a simple fair test `sc-68-fair-test` | Science: Fair tests | NCERT/CBSE, NC England, NGSS, UAE MoE | 1 |
+| Tests materials: hard, soft, bendy, waterproof `sc-68-properties` | Science: Materials | NCERT/CBSE, NC England, NGSS, UAE MoE | 3 |
+| Ice, water and steam: melting and freezing `sc-68-water-states` | Science: States of matter | NCERT/CBSE, NC England, NGSS, UAE MoE | 2 |
+| Roots, stem, leaves, flowers and what each does `sc-68-plant-parts` | Science: Plants | NCERT/CBSE, NC England, NGSS, UAE MoE | 2 |
+| Habitats and simple food chains `sc-68-food-chains` | Science: Ecosystems | NCERT/CBSE, NC England, NGSS, UAE MoE | 2 |
+| Magnets attract some metals and push or pull `sc-68-magnets` | Science: Forces and motion | NCERT/CBSE, NC England, NGSS, UAE MoE | 3 |
+| Sound is made by vibrations `sc-68-sound` | Science: Light and sound | NCERT/CBSE, NC England, NGSS, UAE MoE | 2 |
+| Sun, Moon, day and night `sc-68-day-night` | Science: Earth and space | NCERT/CBSE, NC England, NGSS, UAE MoE | 2 |
+| Skeleton, muscles, teeth and keeping healthy `sc-68-healthy-body` | Body and human biology: Skeleton and muscles | NCERT/CBSE, NC England, NGSS, UAE MoE | 3 |
+| Asks a question and does a simple fair test `sc-68-fair-test` | Science: Fair tests | NCERT/CBSE, NC England, NGSS, UAE MoE | 4 |
 
 ### Ages 9-11
 
@@ -173,29 +173,29 @@ Numbers are items per band (an item can serve two bands).
 
 | Milestone | Skill-tree node | Frameworks | Items |
 |---|---|---|---|
-| Hears rhymes and first sounds in words `re-35-rhymes` | Reading: Letter sounds | NCERT/CBSE, NC England, Common Core, UAE MoE | 1 |
-| Knows letter shapes and sounds `re-35-letters` | Reading: Letter sounds | NCERT/CBSE, NC England, Common Core, UAE MoE | 2 |
-| Reads pictures and tells what happens `re-35-picture-read` | Reading: Reading stories | NCERT/CBSE, NC England, Common Core, UAE MoE | 1 |
-| Retells a familiar story in order `re-35-retell` | Reading: Reading stories | NCERT/CBSE, NC England, Common Core, UAE MoE | 1 |
-| Joins in with songs, rhymes and poems `re-35-poems` | Reading: Poetry and language | NCERT/CBSE, NC England, Common Core, UAE MoE | 1 |
-| Reads first simple words `re-35-first-words` | Reading: Reading words | NCERT/CBSE, NC England, Common Core, UAE MoE | 1 |
+| Hears rhymes and first sounds in words `re-35-rhymes` | Reading: Letter sounds | NCERT/CBSE, NC England, Common Core, UAE MoE | 3 |
+| Knows letter shapes and sounds `re-35-letters` | Reading: Letter sounds | NCERT/CBSE, NC England, Common Core, UAE MoE | 9 |
+| Reads pictures and tells what happens `re-35-picture-read` | Reading: Reading stories | NCERT/CBSE, NC England, Common Core, UAE MoE | 2 |
+| Retells a familiar story in order `re-35-retell` | Reading: Reading stories | NCERT/CBSE, NC England, Common Core, UAE MoE | 2 |
+| Joins in with songs, rhymes and poems `re-35-poems` | Reading: Poetry and language | NCERT/CBSE, NC England, Common Core, UAE MoE | 2 |
+| Reads first simple words `re-35-first-words` | Reading: Reading words | NCERT/CBSE, NC England, Common Core, UAE MoE | 5 |
 
 ### Ages 6-8
 
 | Milestone | Skill-tree node | Frameworks | Items |
 |---|---|---|---|
-| Blends sounds to read new words `re-68-blend` | Reading: Reading words | NCERT/CBSE, NC England, Common Core, UAE MoE | 1 |
-| Reads aloud smoothly with expression `re-68-fluency` | Reading: Fluency | NCERT/CBSE, NC England, Common Core, UAE MoE | 1 |
-| Retells beginning, middle and end `re-68-sequence` | Reading: Reading stories | NCERT/CBSE, NC England, Common Core, UAE MoE | 2 |
-| Finds facts in a simple non-fiction text `re-68-find-facts` | Reading: Non-fiction | NCERT/CBSE, NC England, Common Core, UAE MoE | 1 |
-| Enjoys and performs poems `re-68-poetry` | Reading: Poetry and language | NCERT/CBSE, NC England, Common Core, UAE MoE | 1 |
-| Predicts what happens next and why `re-68-predict` | Reading: Understanding texts | NCERT/CBSE, NC England, Common Core, UAE MoE | 1 |
+| Blends sounds to read new words `re-68-blend` | Reading: Reading words | NCERT/CBSE, NC England, Common Core, UAE MoE | 6 |
+| Reads aloud smoothly with expression `re-68-fluency` | Reading: Fluency | NCERT/CBSE, NC England, Common Core, UAE MoE | 3 |
+| Retells beginning, middle and end `re-68-sequence` | Reading: Reading stories | NCERT/CBSE, NC England, Common Core, UAE MoE | 3 |
+| Finds facts in a simple non-fiction text `re-68-find-facts` | Reading: Non-fiction | NCERT/CBSE, NC England, Common Core, UAE MoE | 2 |
+| Enjoys and performs poems `re-68-poetry` | Reading: Poetry and language | NCERT/CBSE, NC England, Common Core, UAE MoE | 2 |
+| Predicts what happens next and why `re-68-predict` | Reading: Understanding texts | NCERT/CBSE, NC England, Common Core, UAE MoE | 2 |
 
 ### Ages 9-11
 
 | Milestone | Skill-tree node | Frameworks | Items |
 |---|---|---|---|
-| Reads between the lines: infers feelings and reasons `re-911-inference` | Reading: Understanding texts | NCERT/CBSE, NC England, Common Core, UAE MoE | 1 |
+| Reads between the lines: infers feelings and reasons `re-911-inference` | Reading: Understanding texts | NCERT/CBSE, NC England, Common Core, UAE MoE | 2 |
 | Uses headings, contents and glossaries `re-911-non-fiction` | Reading: Non-fiction | NCERT/CBSE, NC England, Common Core, UAE MoE | 1 |
 | Compares characters and themes `re-911-themes` | Reading: Reading stories | NCERT/CBSE, NC England, Common Core, UAE MoE | 1 |
 | Spots similes, metaphors and imagery `re-911-imagery` | Reading: Poetry and language | NCERT/CBSE, NC England, Common Core, UAE MoE | 1 |
@@ -230,27 +230,27 @@ Numbers are items per band (an item can serve two bands).
 
 | Milestone | Skill-tree node | Frameworks | Items |
 |---|---|---|---|
-| Makes marks, lines and circles with a good grip `wr-35-marks` | Writing: Mark making | NCERT/CBSE, NC England, Common Core, UAE MoE | 1 |
-| Writes own name `wr-35-name` | Writing: Letters and names | NCERT/CBSE, NC England, Common Core, UAE MoE | 2 |
-| Draws and tells a story `wr-35-draw-tell` | Writing: Story writing | NCERT/CBSE, NC England, Common Core, UAE MoE | 1 |
-| Labels a drawing with sounds `wr-35-labels` | Writing: Letters and names | NCERT/CBSE, NC England, Common Core, UAE MoE | 2 |
+| Makes marks, lines and circles with a good grip `wr-35-marks` | Writing: Mark making | NCERT/CBSE, NC England, Common Core, UAE MoE | 4 |
+| Writes own name `wr-35-name` | Writing: Letters and names | NCERT/CBSE, NC England, Common Core, UAE MoE | 7 |
+| Draws and tells a story `wr-35-draw-tell` | Writing: Story writing | NCERT/CBSE, NC England, Common Core, UAE MoE | 2 |
+| Labels a drawing with sounds `wr-35-labels` | Writing: Letters and names | NCERT/CBSE, NC England, Common Core, UAE MoE | 3 |
 
 ### Ages 6-8
 
 | Milestone | Skill-tree node | Frameworks | Items |
 |---|---|---|---|
-| Writes sentences with capital letters and full stops `wr-68-sentences` | Writing: Sentences | NCERT/CBSE, NC England, Common Core, UAE MoE | 1 |
-| Forms letters neatly and evenly `wr-68-handwriting` | Writing: Letters and names | NCERT/CBSE, NC England, Common Core, UAE MoE | 1 |
-| Writes a short story with a beginning, middle and end `wr-68-short-story` | Writing: Story writing | NCERT/CBSE, NC England, Common Core, UAE MoE | 1 |
-| Writes instructions and a recount `wr-68-instructions` | Writing: Informational writing | NCERT/CBSE, NC England, Common Core, UAE MoE | 1 |
-| Spells common words and checks work `wr-68-spelling` | Writing: Sentences | NCERT/CBSE, NC England, Common Core, UAE MoE | 1 |
-| Writes lists, cards and messages `wr-68-lists-cards` | Writing: Informational writing | NCERT/CBSE, NC England, Common Core, UAE MoE | 1 |
+| Writes sentences with capital letters and full stops `wr-68-sentences` | Writing: Sentences | NCERT/CBSE, NC England, Common Core, UAE MoE | 5 |
+| Forms letters neatly and evenly `wr-68-handwriting` | Writing: Letters and names | NCERT/CBSE, NC England, Common Core, UAE MoE | 5 |
+| Writes a short story with a beginning, middle and end `wr-68-short-story` | Writing: Story writing | NCERT/CBSE, NC England, Common Core, UAE MoE | 2 |
+| Writes instructions and a recount `wr-68-instructions` | Writing: Informational writing | NCERT/CBSE, NC England, Common Core, UAE MoE | 2 |
+| Spells common words and checks work `wr-68-spelling` | Writing: Sentences | NCERT/CBSE, NC England, Common Core, UAE MoE | 3 |
+| Writes lists, cards and messages `wr-68-lists-cards` | Writing: Informational writing | NCERT/CBSE, NC England, Common Core, UAE MoE | 3 |
 
 ### Ages 9-11
 
 | Milestone | Skill-tree node | Frameworks | Items |
 |---|---|---|---|
-| Groups ideas in paragraphs `wr-911-paragraphs` | Writing: Sentences | NCERT/CBSE, NC England, Common Core, UAE MoE | 2 |
+| Groups ideas in paragraphs `wr-911-paragraphs` | Writing: Sentences | NCERT/CBSE, NC England, Common Core, UAE MoE | 3 |
 | Plans and writes a story with dialogue `wr-911-story-plan` | Writing: Story writing | NCERT/CBSE, NC England, Common Core, UAE MoE | 1 |
 | Writes a non-chronological report `wr-911-report` | Writing: Informational writing | NCERT/CBSE, NC England, Common Core, UAE MoE | 1 |
 | Writes a persuasive letter `wr-911-persuade` | Writing: Persuasive writing | NCERT/CBSE, NC England, Common Core, UAE MoE | 1 |
@@ -285,54 +285,54 @@ Numbers are items per band (an item can serve two bands).
 
 | Milestone | Skill-tree node | Frameworks | Items |
 |---|---|---|---|
-| Tells their own story: baby, now, growing up `hi-35-my-story` | History: My story | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 1 |
-| Spots old and new things and ways of life `hi-35-then-now` | History: Long ago | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 3 (native: AE, IN) |
-| Knows stories of local people and places `hi-35-local-stories` | History: Local stories and heroes | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 3 (native: AE, IN) |
-| Talks about family and community celebrations `hi-35-celebrations` | History: Local stories and heroes | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 3 (native: AE, IN) |
+| Tells their own story: baby, now, growing up `hi-35-my-story` | History: My story | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 5 (native: GB, US) |
+| Spots old and new things and ways of life `hi-35-then-now` | History: Long ago | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 6 (native: AE, GB, IN, US) |
+| Knows stories of local people and places `hi-35-local-stories` | History: Local stories and heroes | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 6 (native: AE, GB, IN, US) |
+| Talks about family and community celebrations `hi-35-celebrations` | History: Local stories and heroes | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 6 (native: AE, GB, IN, US) |
 
 ### Ages 6-8
 
 | Milestone | Skill-tree node | Frameworks | Items |
 |---|---|---|---|
-| Orders events in their family's past `hi-68-family-timeline` | History: Timelines | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 2 |
-| Compares life long ago with today `hi-68-long-ago` | History: Long ago | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 3 (native: AE, IN) |
-| Tells the story of people who made a difference `hi-68-heroes` | History: Local stories and heroes | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 5 (native: AE, IN) |
-| Visits or explores an old place nearby `hi-68-old-places` | History: Long ago | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 3 (native: AE, IN) |
-| Knows how traditions began and changed `hi-68-traditions` | History: Local stories and heroes | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 3 (native: AE, IN) |
-| Learns about the past from old objects `hi-68-objects` | History: Sources and evidence | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 2 (native: AE) |
+| Orders events in their family's past `hi-68-family-timeline` | History: Timelines | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 6 (native: GB, US) |
+| Compares life long ago with today `hi-68-long-ago` | History: Long ago | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 6 (native: AE, GB, IN, US) |
+| Tells the story of people who made a difference `hi-68-heroes` | History: Local stories and heroes | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 8 (native: AE, GB, IN, US) |
+| Visits or explores an old place nearby `hi-68-old-places` | History: Long ago | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 6 (native: AE, GB, IN, US) |
+| Knows how traditions began and changed `hi-68-traditions` | History: Local stories and heroes | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 4 (native: AE, IN) |
+| Learns about the past from old objects `hi-68-objects` | History: Sources and evidence | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 3 (native: AE) |
 
 ### Ages 9-11
 
 | Milestone | Skill-tree node | Frameworks | Items |
 |---|---|---|---|
-| Builds a timeline of their country's history `hi-911-country-timeline` | History: Timelines | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 3 (native: AE, IN) |
-| Knows the flag, emblem and national symbols and what they mean `hi-911-symbols` | History: National symbols | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 3 (native: AE, IN) |
-| Explores early civilisations and how they lived `hi-911-ancient` | History: Long ago | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 3 (native: AE, IN) |
-| Uses maps to see how places changed `hi-911-history-maps` | History: Timelines | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 1 |
-| Researches a figure from their country's history `hi-911-biography` | History: Local stories and heroes | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 3 (native: AE, IN) |
-| Asks questions about an artefact or photo `hi-911-artefacts` | History: Sources and evidence | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 3 (native: AE, IN) |
+| Builds a timeline of their country's history `hi-911-country-timeline` | History: Timelines | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 6 (native: AE, GB, IN, US) |
+| Knows the flag, emblem and national symbols and what they mean `hi-911-symbols` | History: National symbols | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 5 (native: AE, GB, IN, US) |
+| Explores early civilisations and how they lived `hi-911-ancient` | History: Long ago | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 5 (native: AE, GB, IN, US) |
+| Uses maps to see how places changed `hi-911-history-maps` | History: Timelines | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 3 (native: GB, US) |
+| Researches a figure from their country's history `hi-911-biography` | History: Local stories and heroes | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 4 (native: AE, IN, US) |
+| Asks questions about an artefact or photo `hi-911-artefacts` | History: Sources and evidence | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 5 (native: AE, GB, IN, US) |
 
 ### Ages 12-14
 
 | Milestone | Skill-tree node | Frameworks | Items |
 |---|---|---|---|
-| Uses primary and secondary sources as evidence `hi-1214-sources` | History: Sources and evidence | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 4 (native: AE, IN) |
-| Explains change and continuity over time `hi-1214-change` | History: Change over time | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 3 (native: AE, IN) |
-| Explains causes and consequences `hi-1214-causes` | History: Change over time | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 2 (native: IN) |
-| Compares different people's experiences of the same event `hi-1214-perspectives` | History: Interpretations | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 3 (native: AE, IN) |
-| Researches local history `hi-1214-local-history` | History: Sources and evidence | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 2 (native: AE) |
-| Explores trade and exchange between regions `hi-1214-trade-exchange` | History: Change over time | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 2 (native: AE) |
+| Uses primary and secondary sources as evidence `hi-1214-sources` | History: Sources and evidence | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 6 (native: AE, GB, IN, US) |
+| Explains change and continuity over time `hi-1214-change` | History: Change over time | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 5 (native: AE, GB, IN, US) |
+| Explains causes and consequences `hi-1214-causes` | History: Change over time | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 4 (native: GB, IN, US) |
+| Compares different people's experiences of the same event `hi-1214-perspectives` | History: Interpretations | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 5 (native: AE, GB, IN, US) |
+| Researches local history `hi-1214-local-history` | History: Sources and evidence | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 4 (native: AE, GB, US) |
+| Explores trade and exchange between regions `hi-1214-trade-exchange` | History: Change over time | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 3 (native: AE, US) |
 
 ### Ages 15-17
 
 | Milestone | Skill-tree node | Frameworks | Items |
 |---|---|---|---|
-| Compares historians' interpretations `hi-1517-interpretations` | History: Interpretations | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 2 (native: IN) |
-| Explains how the modern nation formed `hi-1517-modern` | History: Change over time | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 3 (native: AE, IN) |
-| Carries out an evidence-based history project `hi-1517-project` | History: Sources and evidence | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 1 |
-| Judges historical significance `hi-1517-significance` | History: Interpretations | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 3 (native: AE, IN) |
-| Judges reliability and bias of sources `hi-1517-reliability` | History: Sources and evidence | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 1 |
-| Connects national and world history `hi-1517-global-links` | History: Change over time | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 3 (native: AE, IN) |
+| Compares historians' interpretations `hi-1517-interpretations` | History: Interpretations | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 4 (native: GB, IN, US) |
+| Explains how the modern nation formed `hi-1517-modern` | History: Change over time | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 5 (native: AE, GB, IN, US) |
+| Carries out an evidence-based history project `hi-1517-project` | History: Sources and evidence | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 2 (native: US) |
+| Judges historical significance `hi-1517-significance` | History: Interpretations | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 5 (native: AE, GB, IN, US) |
+| Judges reliability and bias of sources `hi-1517-reliability` | History: Sources and evidence | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 3 (native: GB, US) |
+| Connects national and world history `hi-1517-global-links` | History: Change over time | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 5 (native: AE, GB, IN, US) |
 
 ## 🌍 Geography
 
@@ -340,51 +340,51 @@ Numbers are items per band (an item can serve two bands).
 
 | Milestone | Skill-tree node | Frameworks | Items |
 |---|---|---|---|
-| Talks about home, street and neighbourhood `ge-35-my-home` | Maps and geography: My place | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 1 |
-| Describes weather and what to wear `ge-35-weather` | Maps and geography: Weather and seasons | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 3 (native: AE, IN) |
-| Uses near, far, left, right, up and down `ge-35-directions` | Maps and geography: Simple maps | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 3 (native: AE, IN) |
-| Knows land and water, hills and rivers `ge-35-land-water` | Maps and geography: Land and water | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 3 (native: AE, IN) |
+| Talks about home, street and neighbourhood `ge-35-my-home` | Maps and geography: My place | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 5 (native: GB, US) |
+| Describes weather and what to wear `ge-35-weather` | Maps and geography: Weather and seasons | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 6 (native: AE, GB, IN, US) |
+| Uses near, far, left, right, up and down `ge-35-directions` | Maps and geography: Simple maps | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 6 (native: AE, GB, IN, US) |
+| Knows land and water, hills and rivers `ge-35-land-water` | Maps and geography: Land and water | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 6 (native: AE, GB, IN, US) |
 
 ### Ages 6-8
 
 | Milestone | Skill-tree node | Frameworks | Items |
 |---|---|---|---|
-| Draws and reads simple maps with symbols `ge-68-map-symbols` | Maps and geography: Simple maps | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 2 |
-| Finds their country, its capital and their home on a map `ge-68-my-country` | Maps and geography: My country | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 3 (native: AE, IN) |
-| Names landforms and bodies of water `ge-68-landforms` | Maps and geography: Land and water | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 3 (native: AE, IN) |
-| Names continents and oceans `ge-68-continents` | Maps and geography: World map | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 1 |
-| Explains seasons and weather patterns `ge-68-seasons` | Maps and geography: Weather and seasons | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 3 (native: AE, IN) |
-| Studies their local area and what people do there `ge-68-local-area` | Maps and geography: My place | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 1 |
+| Draws and reads simple maps with symbols `ge-68-map-symbols` | Maps and geography: Simple maps | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 6 (native: GB, US) |
+| Finds their country, its capital and their home on a map `ge-68-my-country` | Maps and geography: My country | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 6 (native: AE, GB, IN, US) |
+| Names landforms and bodies of water `ge-68-landforms` | Maps and geography: Land and water | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 5 (native: AE, IN, US) |
+| Names continents and oceans `ge-68-continents` | Maps and geography: World map | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 4 (native: GB, US) |
+| Explains seasons and weather patterns `ge-68-seasons` | Maps and geography: Weather and seasons | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 6 (native: AE, GB, IN, US) |
+| Studies their local area and what people do there `ge-68-local-area` | Maps and geography: My place | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 2 |
 
 ### Ages 9-11
 
 | Milestone | Skill-tree node | Frameworks | Items |
 |---|---|---|---|
-| Uses compass points and grid references `ge-911-compass-grid` | Maps and geography: Grid references and scale | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 2 |
-| Knows their country's regions, states or emirates `ge-911-regions` | Maps and geography: My country | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 3 (native: AE, IN) |
-| Compares climate zones `ge-911-climate` | Maps and geography: Climate and biomes | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 3 (native: AE, IN) |
-| Explains rivers, mountains and coasts `ge-911-rivers` | Maps and geography: Land and water | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 3 (native: AE, IN) |
-| Explains natural resources and how we use them `ge-911-resources` | Maps and geography: People and places | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 3 (native: AE, IN) |
+| Uses compass points and grid references `ge-911-compass-grid` | Maps and geography: Grid references and scale | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 5 (native: GB, US) |
+| Knows their country's regions, states or emirates `ge-911-regions` | Maps and geography: My country | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 5 (native: AE, GB, IN, US) |
+| Compares climate zones `ge-911-climate` | Maps and geography: Climate and biomes | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 5 (native: AE, GB, IN, US) |
+| Explains rivers, mountains and coasts `ge-911-rivers` | Maps and geography: Land and water | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 5 (native: AE, GB, IN, US) |
+| Explains natural resources and how we use them `ge-911-resources` | Maps and geography: People and places | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 5 (native: AE, GB, IN, US) |
 | Locates major countries and cities `ge-911-world-places` | Maps and geography: World map | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 1 |
 
 ### Ages 12-14
 
 | Milestone | Skill-tree node | Frameworks | Items |
 |---|---|---|---|
-| Uses latitude, longitude and scale `ge-1214-lat-long` | Maps and geography: Grid references and scale | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 3 (native: AE, IN) |
-| Explains population and settlement `ge-1214-population` | Maps and geography: People and places | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 3 (native: AE, IN) |
-| Explains biomes and ecosystems `ge-1214-biomes` | Maps and geography: Climate and biomes | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 1 |
-| Explains natural hazards and staying safe `ge-1214-hazards` | Maps and geography: Land and water | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 3 (native: AE, IN) |
-| Explains farming, industry and services `ge-1214-economy` | Maps and geography: People and places | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 1 |
-| Explains water supply and scarcity `ge-1214-water` | Maps and geography: Sustainability | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 3 (native: AE, IN) |
+| Uses latitude, longitude and scale `ge-1214-lat-long` | Maps and geography: Grid references and scale | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 5 (native: AE, GB, IN, US) |
+| Explains population and settlement `ge-1214-population` | Maps and geography: People and places | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 5 (native: AE, GB, IN, US) |
+| Explains biomes and ecosystems `ge-1214-biomes` | Maps and geography: Climate and biomes | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 2 (native: US) |
+| Explains natural hazards and staying safe `ge-1214-hazards` | Maps and geography: Land and water | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 5 (native: AE, GB, IN, US) |
+| Explains farming, industry and services `ge-1214-economy` | Maps and geography: People and places | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 3 (native: GB, US) |
+| Explains water supply and scarcity `ge-1214-water` | Maps and geography: Sustainability | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 5 (native: AE, GB, IN, US) |
 
 ### Ages 15-17
 
 | Milestone | Skill-tree node | Frameworks | Items |
 |---|---|---|---|
-| Explains globalisation and trade `ge-1517-globalisation` | Maps and geography: People and places | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 1 |
-| Evaluates sustainable development `ge-1517-sustainability` | Maps and geography: Sustainability | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 3 (native: AE, IN) |
-| Uses digital maps and geographic data `ge-1517-gis` | Maps and geography: Grid references and scale | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 2 (native: AE) |
-| Explains climate change causes and responses `ge-1517-climate-change` | Maps and geography: Climate and biomes | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 2 (native: IN) |
-| Explains urban change and planning `ge-1517-urban` | Maps and geography: People and places | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 3 (native: AE, IN) |
-| Carries out geographic fieldwork `ge-1517-fieldwork` | Maps and geography: Grid references and scale | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 1 |
+| Explains globalisation and trade `ge-1517-globalisation` | Maps and geography: People and places | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 3 (native: GB, US) |
+| Evaluates sustainable development `ge-1517-sustainability` | Maps and geography: Sustainability | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 5 (native: AE, GB, IN, US) |
+| Uses digital maps and geographic data `ge-1517-gis` | Maps and geography: Grid references and scale | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 3 (native: AE, US) |
+| Explains climate change causes and responses `ge-1517-climate-change` | Maps and geography: Climate and biomes | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 4 (native: GB, IN, US) |
+| Explains urban change and planning `ge-1517-urban` | Maps and geography: People and places | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 5 (native: AE, GB, IN, US) |
+| Carries out geographic fieldwork `ge-1517-fieldwork` | Maps and geography: Grid references and scale | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 3 (native: GB, US) |

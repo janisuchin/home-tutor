@@ -15,7 +15,7 @@ import { CORE_SUBJECTS, type CoreSubject, type Ladder } from '../../../../core/c
 import { SUBJECT_EMOJI } from '../../../../core/subjects';
 import { ageBandFor, ageFromBirth } from '../../../../core/model';
 import { ALL_SECURE } from '../../../../core/engine/ladder';
-import { answerProbe, nextProbe, placementResult, startPlacement, MAX_QUESTIONS, type PlacementState } from '../../../../core/engine/placement';
+import { answerProbe, nextProbe, placementResult, startPlacement, maxQuestions, type PlacementState } from '../../../../core/engine/placement';
 import { learnerCountries, localise } from '../../../../core/places';
 
 export default function StartScreen() {
@@ -79,7 +79,7 @@ function Check({ ladder, childId, band, name }: { ladder: Ladder; childId: strin
     return (
       <Card testID="start-intro">
         <Txt variant="h3">{t('start.intro', { name, subject: t(`subject.${ladder.subject}`) })}</Txt>
-        <Txt variant="small">{t('start.howItWorks', { n: MAX_QUESTIONS })}</Txt>
+        <Txt variant="small">{t('start.howItWorks', { n: maxQuestions(ladder.steps.length) })}</Txt>
         <Row wrap>
           <Button testID="start-go" icon="▶️" label={t('start.go')} onPress={() => setBegun(true)} />
           <Button variant="ghost" icon="⏮️" testID="start-skip" label={t('start.skip')} onPress={() => finish(ladder.steps[0].id)} />

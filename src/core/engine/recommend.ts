@@ -11,6 +11,7 @@ import { ageBandFor, ageFromBirth } from '../model';
 import { deriveProgress, type ChildProgress } from './progress';
 import { visibilityFor } from './gating';
 import { isReviewDue } from './spaced';
+import { reviewTargets, type ReviewTarget } from './review-plan';
 import { equipmentFit } from './equipment';
 import { learnerCountries } from '../places';
 import { coreSubjectOf } from '../subjects';
@@ -82,6 +83,7 @@ export function scoreItem(
   strict = false,
   nativeMilestones?: Set<string>,
   ladders?: LadderMap,
+  reviews?: Map<string, ReviewTarget>,
 ): Recommendation | null {
   const vis = visibilityFor(item, child, family, new Date(now), { strict });
   if (!vis.visible) return null;
@@ -106,8 +108,13 @@ export function scoreItem(
   // PERFORMANCE: done already? Recently struggled in this subject -> prefer easier items.
   const times = progress.completed.get(item.id) ?? 0;
   // SPACED REVIEW: a mastered item that is due again comes back (one per day in todayPlan).
-  const review = times > 0 && isReviewDue(progress, item, now);
-  if (review) {
+  // Round 5 (D-078): ladder steps and skill-tree nodes due again bring their refresher back too.
+  const planned = times > 0 ? reviews?.get(item.id) : undefined;
+  const review = times > 0 && (!!planned || isReviewDue(progress, item, now));
+  if (planned) {
+    score += 6;
+    reasons.push(planned.reason);
+  } else if (review) {
     score += 3;
     reasons.push({ key: 'reason.review' });
   } else if (times > 0) score -= 6 + times;
@@ -266,9 +273,10 @@ export function recommend(
   const out: Recommendation[] = [];
   const native = nativeMilestonesFor(child, family, catalog, now, ctx.strict);
   const ladders = ladderStatuses(catalog, events, ageBandFor(ageFromBirth(child.birth, new Date(now))));
+  const reviews = reviewTargets(catalog, events, progress, ladders, child.id, now);
   for (const item of catalog.items) {
     if (ctx.areas && !ctx.areas.includes(item.area)) continue;
-    const r = scoreItem(item, child, family, progress, catalog, now, ctx.strict, native, ladders);
+    const r = scoreItem(item, child, family, progress, catalog, now, ctx.strict, native, ladders, reviews);
     if (r) out.push(r);
   }
   return out.sort((a, b) => b.score - a.score);

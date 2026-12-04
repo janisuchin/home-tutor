@@ -53,6 +53,8 @@ export interface LadderStatus {
   /** The next step was failed before: show the different explanation first. */
   retry: boolean;
   states: Map<string, StepState>;
+  /** Times of passed mastery checks per step since the latest start (for spaced review, D-078). */
+  passes: Map<string, number[]>;
 }
 
 /** Event text of a starting-check result or Start from the beginning: start:<subject>:<stepId>. */
@@ -99,11 +101,15 @@ export function ladderStatus(ladder: LadderMeta, events: ProgressEvent[], band: 
   for (const s of steps)
     for (const id of [...s.lessons, ...s.practice]) itemSteps.set(id, [...(itemSteps.get(id) ?? []), s.id]);
   const lastPass = new Map<string, number>();
+  const passes = new Map<string, number[]>();
   const fails = new Map<string, number[]>();
   for (const e of events) {
     if (e.type !== 'check' || !e.itemId || e.at < since || e.score === undefined) continue;
     for (const sid of itemSteps.get(e.itemId) ?? []) {
-      if (e.score >= SECURE_SCORE) lastPass.set(sid, Math.max(lastPass.get(sid) ?? -Infinity, e.at));
+      if (e.score >= SECURE_SCORE) {
+        lastPass.set(sid, Math.max(lastPass.get(sid) ?? -Infinity, e.at));
+        passes.set(sid, [...(passes.get(sid) ?? []), e.at]);
+      }
       else if (byId.get(sid)!.lessons.includes(e.itemId)) fails.set(sid, [...(fails.get(sid) ?? []), e.at]);
     }
   }
@@ -136,7 +142,7 @@ export function ladderStatus(ladder: LadderMeta, events: ProgressEvent[], band: 
   const states = new Map<string, StepState>();
   for (const s of steps)
     states.set(s.id, s.id === next?.id ? 'now' : s.id === backFrom?.id ? 'ready' : secure.has(s.id) ? 'done' : ready(s) ? 'ready' : 'later');
-  return { subject: ladder.subject, secure, assumed, placed: !!start, next, backFrom, retry, states };
+  return { subject: ladder.subject, secure, assumed, placed: !!start, next, backFrom, retry, states, passes };
 }
 
 /**

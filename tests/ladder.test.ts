@@ -12,7 +12,7 @@ import { validateLadders, FOUNDATION_BANDS } from '../scripts/validate-ladders';
 import { CORE_SUBJECTS, type AgeBand } from '../src/core/content-types';
 import { toLadderMeta } from '../src/core/catalog';
 import { ALL_SECURE, framingFor, gateFor, ladderStatus, startText, type LadderMeta } from '../src/core/engine/ladder';
-import { answerProbe, MAX_QUESTIONS, nextProbe, placementResult, startPlacement } from '../src/core/engine/placement';
+import { answerProbe, maxQuestions, nextProbe, placementResult, startPlacement } from '../src/core/engine/placement';
 import { recommend } from '../src/core/engine/recommend';
 import { visibilityFor } from '../src/core/engine/gating';
 import type { ProgressEvent } from '../src/core/model';
@@ -169,7 +169,8 @@ describe('starting check (Where shall we start?)', () => {
       for (const k of [0, 1, 5, 12, 20, 30, steps.length - 1]) {
         const { start, asked } = simulate(band, k);
         expect(start, `${band} knows ${k}`).toBe(steps[k].id);
-        expect(asked).toBeLessThanOrEqual(MAX_QUESTIONS);
+        expect(asked).toBeLessThanOrEqual(maxQuestions(steps.length));
+        if (steps.length <= 31) expect(asked).toBeLessThanOrEqual(10);
       }
   });
 

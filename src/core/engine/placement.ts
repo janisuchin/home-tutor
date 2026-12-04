@@ -5,12 +5,18 @@
  *  2. if that is secure it climbs (1, 2, 4, 8 ... steps ahead) until a step is not secure, and if it
  *     is not secure it searches below; then it narrows down by halving;
  *  3. a 'not yet' below a 'yes' wins (the learner starts at the lowest gap found).
- * At most MAX_QUESTIONS questions. The result is the start step, or ALL_SECURE.
+ * At most maxQuestions(steps) questions: 10 for a ladder of up to 31 steps, 12 for the 60-step maths
+ * ladder (a climb and a halving each need about log2 of the length). The result is the start step,
+ * or ALL_SECURE.
  */
 import { AGE_BANDS, type AgeBand } from '../content-types';
 import { ALL_SECURE } from './ladder';
 
 export const MAX_QUESTIONS = 10;
+/** The question limit for a ladder of n steps (never below MAX_QUESTIONS). */
+export function maxQuestions(n: number): number {
+  return Math.max(MAX_QUESTIONS, Math.ceil(2 * Math.log2(n + 1)));
+}
 
 export interface PlacementState {
   /** Step ids in teaching order. */
@@ -40,7 +46,7 @@ function bounds(st: PlacementState): { lo: number; hi: number } {
 /** The next step to ask about, or undefined when the check is finished. */
 export function nextProbe(st: PlacementState): string | undefined {
   const n = st.order.length;
-  if (!n || st.answers.length >= MAX_QUESTIONS) return undefined;
+  if (!n || st.answers.length >= maxQuestions(n)) return undefined;
   if (!st.answers.length) return st.order[st.first];
   const { lo, hi } = bounds(st);
   if (lo >= hi) return undefined;

@@ -11,11 +11,11 @@ import { recommend } from '../src/core/engine/recommend';
 import { join } from 'node:path';
 
 export function topItems(root: string, count = 100, now = Date.UTC(2026, 11, 1)): string[] {
-  const { packs } = readSources(root);
-  const catalog = buildCatalog(packs, 'top');
+  const { packs, ladders } = readSources(root);
+  const catalog = buildCatalog(packs, 'top', undefined, ladders);
   const tally = new Map<string, number>();
   const interestSets = [[], ['animals', 'space'], ['cooking', 'art'], ['sport', 'technology']];
-  for (const country of ['IN', 'AE', 'GB', 'US']) {
+  for (const country of ['IN', 'AE', 'GB', 'US', 'PK']) {
     const family: Family = { id: 'f', name: 'F', mode: 'A', country, settings: { ...DEFAULT_FAMILY_SETTINGS }, updatedAt: now };
     for (let age = 3; age <= 17; age++)
       for (const [k, interests] of interestSets.entries()) {
