@@ -29,7 +29,7 @@ export const MIN_PER_BAND: Record<CoreSubject, number> = {
   geography: 6,
 };
 /** Countries with a full history and geography pack this round (goal 3c): items per band. */
-export const NATIVE_PACKS: Record<string, number> = { IN: 6, AE: 6 };
+export const NATIVE_PACKS: Record<string, number> = { IN: 6, AE: 6, GB: 6, US: 6, PK: 6 };
 const OLDER: AgeBand[] = ['12-14', '15-17'];
 
 export function validateCurriculum(
@@ -76,6 +76,9 @@ export function validateCurriculum(
         e.push(`${w}: skills must include the milestone node ${m.node.tree}/${m.node.node}`);
       covered.add(m.id);
       if (!it.countries) neutral.add(m.id);
+      // Round 5 (goal 3): every country-native history and geography item names its sources.
+      else if ((subject === 'history' || subject === 'geography') && !(it.sources ?? []).some((u) => /^https:\/\//.test(typeof u === 'string' ? u : (u as { url?: string }).url ?? '')))
+        e.push(`${w}: country history and geography items need at least one https source`);
     }
     if (!it.skills.length) e.push(`${w}: needs a skill-tree node`);
     if (!it.hook) e.push(`${w}: needs a hook (game, story, puzzle, challenge or object)`);

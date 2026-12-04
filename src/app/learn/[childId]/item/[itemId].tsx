@@ -29,6 +29,7 @@ import { useT } from '../../../../i18n';
 import { useChild, useItem, useProgress, useVocab } from '../../../../data/hooks';
 import { addEvent, useAppState } from '../../../../data/store';
 import { learnerCountries, localise } from '../../../../core/places';
+import { useLessonText } from '../../../../i18n/lessons';
 const GameHost = React.lazy(() => import('../../../../games/GameHost').then((m) => ({ default: m.GameHost })));
 const LearnIt = React.lazy(() => import('../../../../ui/LearnIt').then((m) => ({ default: m.LearnIt })));
 import { framingFor, SECURE_SCORE } from '../../../../core/engine/ladder';
@@ -52,7 +53,8 @@ export default function ItemScreen() {
   const t = useT();
   const { childId, itemId } = useLocalSearchParams<{ childId: string; itemId: string }>();
   const child = useChild(childId)!;
-  const { item: raw, loading } = useItem(itemId);
+  const { item: english, loading } = useItem(itemId);
+  const raw = useLessonText(english); // Hindi and Gujarati steps and checks where they exist (D-080)
   const family = useAppState((s) => s.family);
   // {cur}, {curName} and {country} become the family's own currency and country (D-063).
   const tx = useItemText(); // Hindi and Gujarati titles and summaries where they exist (D-071)

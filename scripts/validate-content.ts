@@ -19,6 +19,7 @@ import {
   type Book,
   type Photo,
 } from '../src/core/content-types';
+import { checkLessonTranslation, lessonSkeleton } from './lesson-i18n';
 import { ALLOWED_LICENCE, PHOTO_MAX_BYTES, PHOTO_MAX_WIDTH, THUMB_MAX_BYTES } from '../src/core/photos';
 import { statSync } from 'node:fs';
 import { readSources } from './content-source';
@@ -260,6 +261,29 @@ export function validateAll(root: string): ValidationResult {
       }
     }
     stats[`translated:${lang}`] = Object.keys(data.items ?? {}).length;
+  }
+
+  // Lesson steps and checks in other languages (round 5, D-080): same shape as the English, translated, tokens kept.
+  for (const lang of ['hi', 'gu']) {
+    const name = `content/i18n/${lang}-lessons.json`;
+    const f = join(root, name);
+    if (!existsSync(f)) {
+      errors.push(`${name} missing`);
+      continue;
+    }
+    const data = JSON.parse(readFileSync(f, 'utf8')) as { language: string; items: Record<string, unknown> };
+    if (data.language !== lang) errors.push(`${name}: language must be ${lang}`);
+    const script = lang === 'hi' ? /[\u0900-\u097F]/ : /[\u0A80-\u0AFF]/;
+    for (const [id, tr] of Object.entries(data.items ?? {})) {
+      const it = allById.get(id);
+      if (!it) errors.push(`${name}: unknown item ${id}`);
+      else {
+        const errs: string[] = [];
+        checkLessonTranslation(lessonSkeleton(it), tr, id, script, errs);
+        errors.push(...errs.map((x) => `${name} ${x}`));
+      }
+    }
+    stats[`lessons:${lang}`] = Object.keys(data.items ?? {}).length;
   }
 
   // Books (D-053): real books only, each with a library verification key, an age band and a type.

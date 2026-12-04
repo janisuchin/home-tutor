@@ -6,10 +6,15 @@ import type { CoreSubject, Ladder } from '../core/content-types';
 import { ladderStatus, type LadderMeta, type LadderStatus } from '../core/engine/ladder';
 import { loadLadders } from '../content/loader';
 import { useCatalog, useChildEvents } from './hooks';
+import { useAppState } from './store';
+import { learnerCountries, localise } from '../core/places';
 
 let cache: Ladder[] | undefined;
 
-export function useLadders(): Ladder[] | undefined {
+/** The full ladders, with {cur}, {curName} and {country} made the learner's own (D-063). */
+export function useLadders(child?: Pick<Child, 'country'>): Ladder[] | undefined {
+  const family = useAppState((s) => s.family);
+  const country = learnerCountries(child?.country, family?.country, family?.heritageCountry).home;
   const [l, setL] = useState<Ladder[] | undefined>(cache);
   useEffect(() => {
     if (cache) return;
@@ -20,7 +25,7 @@ export function useLadders(): Ladder[] | undefined {
       })
       .catch(() => {});
   }, []);
-  return l;
+  return useMemo(() => (l ? localise(l, country) : l), [l, country]);
 }
 
 export function useLadderStatus(child: Child | undefined, subject: CoreSubject | undefined): { meta?: LadderMeta; status?: LadderStatus } {

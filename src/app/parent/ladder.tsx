@@ -41,7 +41,7 @@ function AdultLadder() {
   const child = link ? tutored?.children[childId] : own;
   const events = useMemo(() => (link ? (tutored?.events ?? []).filter((e) => e.childId === childId) : ownEvents), [link, tutored, ownEvents, childId]);
   const catalog = useCatalog();
-  const ladders = useLadders();
+  const ladders = useLadders(child);
   const ladder = ladders?.find((l) => l.subject === subject);
   const meta = catalog?.ladders?.find((l) => l.subject === subject);
   const status = useMemo(() => (child && meta ? ladderStatus(meta, events, ageBandFor(ageFromBirth(child.birth))) : undefined), [child, meta, events]);

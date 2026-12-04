@@ -15,7 +15,7 @@ export default function LadderScreen() {
   const { childId, subject: raw } = useLocalSearchParams<{ childId: string; subject: string }>();
   const subject = (CORE_SUBJECTS as readonly string[]).includes(raw) ? (raw as CoreSubject) : 'mathematics';
   const child = useChild(childId)!;
-  const ladders = useLadders();
+  const ladders = useLadders(child);
   const { status } = useLadderStatus(child, subject);
   const ladder = ladders?.find((l) => l.subject === subject);
   return (

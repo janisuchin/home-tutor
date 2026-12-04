@@ -23,7 +23,7 @@ export default function StartScreen() {
   const { childId, subject: raw } = useLocalSearchParams<{ childId: string; subject: string }>();
   const subject = (CORE_SUBJECTS as readonly string[]).includes(raw) ? (raw as CoreSubject) : 'mathematics';
   const child = useChild(childId)!;
-  const ladders = useLadders();
+  const ladders = useLadders(child);
   const ladder = ladders?.find((l) => l.subject === subject);
   return (
     <Screen title={`🧭 ${t('start.title')}`} back={`/learn/${childId}/subject/${subject}`} testID="start-screen">
