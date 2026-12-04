@@ -81,19 +81,21 @@ export function readSources(root: string): Sources {
     for (const f of readdirSync(curDir)) {
       const name = f.replace(/\.json$/, '');
       if (name === 'spine' || ((name === 'ladders' || name === 'foundations') && statSync(join(curDir, f)).isDirectory())) continue;
-      if (!CURRICULUM_FILES.includes(name)) errors.push(`unexpected file content/curriculum/${f}`);
+      if (!CURRICULUM_FILES.some((n) => name === n || name.startsWith(`${n}-`))) errors.push(`unexpected file content/curriculum/${f}`);
     }
     const sp = join(curDir, 'spine.json');
     if (existsSync(sp)) spine = JSON.parse(readFileSync(sp, 'utf8'));
     else errors.push('missing content/curriculum/spine.json');
-    for (const name of CURRICULUM_FILES) {
-      const f = join(curDir, `${name}.json`);
-      if (!existsSync(f)) continue;
+    // A subject may be split over several files: history.json plus country packs such as history-gb.json (round 5).
+    for (const f of readdirSync(curDir)) {
+      if (!f.endsWith('.json') || f === 'spine.json') continue;
+      const name = CURRICULUM_FILES.find((n) => f === `${n}.json` || f.startsWith(`${n}-`));
+      if (!name) continue;
       try {
-        const items = (JSON.parse(readFileSync(f, 'utf8')) as { items: ContentItem[] }).items ?? [];
-        curriculumItems.set(name, items);
+        const items = (JSON.parse(readFileSync(join(curDir, f), 'utf8')) as { items: ContentItem[] }).items ?? [];
+        curriculumItems.set(name, [...(curriculumItems.get(name) ?? []), ...items]);
       } catch (e) {
-        errors.push(`content/curriculum/${name}.json is not valid JSON: ${(e as Error).message}`);
+        errors.push(`content/curriculum/${f} is not valid JSON: ${(e as Error).message}`);
       }
     }
   }
