@@ -166,6 +166,35 @@ the in-memory room. The live classroom uses the same push.
 - Item translations: `content/i18n/<lang>.json` (title and summary), a lazy chunk per language
   (`src/i18n/items.ts`).
 
+### Ladders: foundations first (round 5)
+
+- `content/curriculum/ladders/<subject>[-n].json`: ordered steps per core subject from the very first
+  idea (needs, words, mistakes, how to teach, what to say, starting-check probe, milestone and node,
+  lessons, practice). `content/curriculum/foundations/<subject>[-n].json`: LEARN IT lessons with a
+  young (3-8) and an older (9-17 and adults) framing, expanded by `scripts/content-source.ts` into
+  ordinary core items (`item.learn`), shipped as `core-academics--<subject>-foundations` parts.
+  `scripts/validate-ladders.ts` checks them; `docs/LADDERS.md` is generated (`npm run ladders:doc`).
+- The catalogue carries a light ladder index (`Catalog.ladders`); the full ladders are the lazy
+  `ladders.json` (`useLadders`, localised for the learner's currency).
+- Engine: `src/core/engine/ladder.ts` (status: secure, assumed, placed, next, one step back after two
+  failed mastery checks), `placement.ts` (the adaptive starting check), and the ladder terms in
+  `recommend.ts`. Placement and Start from the beginning are `step` progress events
+  (`start:<subject>:<stepId>`), so they sync with no server change.
+- Screens: child ladder (`/learn/<child>/ladder/<subject>`), starting check
+  (`/learn/<child>/start/<subject>`), adult ladder with teaching notes (`/parent/ladder`), LEARN IT
+  in the item player (`src/ui/LearnIt.tsx`), ladder steps in Browse everything.
+- Spaced review (`review-plan.ts`): passed ladder steps on growing gaps and skill-tree nodes not
+  practised for 45 days bring a refresher back (at most one review a day in Today).
+- Lesson translations: `content/i18n/<lang>-lessons.json` mirrors the English shape of the steps
+  and checks and is laid over the item (`src/i18n/lessons.ts`), one lazy chunk per language.
+
+### Class mode and step timer (round 5)
+
+A lesson room has `mode` family (D-067) or class (`POST /lesson/mode`, adult only). In class mode up
+to 30 devices join with the code and are paired at once as anonymous numbers; nothing is written to
+any child's record. The host view adds `chart` (devices per option for the current question). The
+step timer is part of the published view (`timer.endsAt`) only while the adult shows it.
+
 ### Photos and books (round 3)
 
 - `content/photos.json`: every photo's credit (source page, author, licence and URL, changes),
@@ -245,7 +274,10 @@ the in-memory room. The live classroom uses the same push.
   supports what the app uses (push, replace, back, canGoBack, useLocalSearchParams, Stack, Slot,
   Link) on top of the History API, with an explicit lazy route table (`src/nav/routes.web.ts`, kept
   in step with `src/app` by a unit test). Android and iOS use the real Expo Router (`index.js`). The
-  entry is 164 KB gzip; CI fails above 200 KB (`npm run check:bundle`).
+  entry is about 158 KB gzip; CI fails above 200 KB (`npm run check:bundle`).
+- **Granular chunking (round 5).** `app.json` sets `experiments.chunking.mode` to `granular`, so code
+  shared by several lazy screens goes into shared lazy chunks instead of the eagerly loaded common
+  chunk; Sprout's drawing (react-native-svg) loads lazily behind a same-size placeholder.
 
 ## Security and privacy
 
