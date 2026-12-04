@@ -16,7 +16,7 @@
  */
 import { cleanText, VOTER_RE, type Room, type RoomResult } from './classroom-room';
 
-export const LESSON_LIMITS = { devices: 12, title: 120, text: 600, option: 120, options: 6, hint: 300, praise: 120, label: 40, praises: 10 };
+export const LESSON_LIMITS = { devices: 12, classDevices: 30, title: 120, text: 600, option: 120, options: 6, hint: 300, praise: 120, label: 40, praises: 10 };
 const THEME_RE = /^[a-z-]{3,20}$/;
 const GAME_RE = /^[a-z-]{3,30}$/;
 
@@ -30,6 +30,8 @@ export interface LessonView {
   game?: { id: string; params: Record<string, string | number | boolean> };
   paused: boolean;
   done: boolean;
+  /** Round 5 (D-077): a step timer the adult chose to show on the devices (end time, ms). */
+  timer?: { endsAt: number };
 }
 export interface LessonDevice {
   id: string;
@@ -52,6 +54,8 @@ export interface LessonAnswer {
 }
 export interface LessonState {
   version: number;
+  /** Round 5 (D-077): 'class' = a teacher with up to 30 anonymous devices, no pairing to family children. */
+  mode?: 'family' | 'class';
   view?: LessonView;
   devices: LessonDevice[];
   answers: LessonAnswer[];
@@ -79,14 +83,37 @@ export function joinLesson(room: Room, device: unknown, now: number): RoomResult
   if (!VOTER_RE.test(id)) return fail(400, 'invalid_voter');
   return withLesson(room, (l) => {
     if (l.devices.some((d) => d.id === id)) return l;
-    if (l.devices.length >= LESSON_LIMITS.devices) return { status: 429, error: 'room_full' };
-    return { ...l, devices: [...l.devices, { id, joinedAt: now, paired: false }] };
+    const cls = l.mode === 'class';
+    if (l.devices.length >= (cls ? LESSON_LIMITS.classDevices : LESSON_LIMITS.devices)) return { status: 429, error: 'room_full' };
+    // Class mode: every device is paired at once, anonymously, by its join number.
+    const n = (l.devices.reduce((m, d) => Math.max(m, Number(d.label?.slice(1)) || 0), 0) || 0) + 1;
+    return { ...l, devices: [...l.devices, cls ? { id, joinedAt: now, paired: true, label: `#${n}` } : { id, joinedAt: now, paired: false }] };
   });
+}
+
+/** The adult turns a lesson into a class lesson (D-077): devices already there are paired anonymously. */
+export function setLessonMode(room: Room, mode: unknown): RoomResult {
+  if (mode !== 'class' && mode !== 'family') return fail(400, 'invalid_mode');
+  return withLesson(room, (l) => {
+    if (mode === 'family') return l.mode === 'class' ? { status: 409, error: 'class_mode' } : l;
+    if (l.devices.some((d) => d.childRef)) return { status: 409, error: 'has_children' };
+    return { ...l, mode: 'class', devices: l.devices.slice(0, LESSON_LIMITS.classDevices).map((d, i) => ({ ...d, paired: true, label: `#${i + 1}`, avatar: undefined, theme: undefined })) };
+  });
+}
+
+/** Live answer chart for the current question: how many devices chose each option. */
+export function answerChart(l: LessonState): number[] | undefined {
+  const q = l.view?.question;
+  if (!q) return undefined;
+  const counts = q.options.map(() => 0);
+  for (const a of l.answers) if (a.step === l.view!.step && a.q === q.q && a.option < counts.length) counts[a.option]++;
+  return counts;
 }
 
 export function pairDevice(room: Room, device: unknown, info: { label?: unknown; avatar?: unknown; theme?: unknown; childRef?: unknown }): RoomResult {
   return withLesson(room, (l) => {
     if (!l.devices.some((d) => d.id === device)) return { status: 404, error: 'no_device' };
+    if (l.mode === 'class') return { status: 409, error: 'class_mode' };
     const label = cleanText(info.label, LESSON_LIMITS.label);
     const avatar = cleanText(info.avatar, 8);
     const theme = typeof info.theme === 'string' && THEME_RE.test(info.theme) ? info.theme : undefined;
@@ -129,6 +156,7 @@ export function sanitizeView(v: any): LessonView | undefined {
     if (qt && options.length >= 2) view.question = { q: Number.isInteger(v.question.q) ? Math.max(0, Math.min(20, v.question.q)) : 0, text: qt, options };
   }
   if (v.game && typeof v.game === 'object' && typeof v.game.id === 'string' && GAME_RE.test(v.game.id)) view.game = { id: v.game.id, params: cleanParams(v.game.params) };
+  if (v.timer && typeof v.timer === 'object' && Number.isFinite(v.timer.endsAt) && v.timer.endsAt > 0 && v.timer.endsAt < 1e13) view.timer = { endsAt: Math.round(v.timer.endsAt) };
   return view;
 }
 
@@ -208,6 +236,7 @@ export function lessonDeviceView(room: Room, device?: string) {
     myAnswer: l.view?.question ? l.answers.find((a) => a.device === d.id && a.step === l.view!.step && a.q === l.view!.question!.q)?.option : undefined,
     help: !!d.help,
     doneStep: d.doneStep,
+    ...(l.mode === 'class' ? { mode: 'class' as const } : {}),
   };
 }
 
@@ -221,6 +250,8 @@ export function lessonHostView(room: Room) {
     version: l.version,
     view: l.view,
     hint: l.hint?.text,
+    mode: l.mode ?? 'family',
+    chart: answerChart(l),
     devices: l.devices.map((d) => ({ id: d.id, paired: d.paired, label: d.label, avatar: d.avatar, childRef: d.childRef, help: !!d.help, doneStep: d.doneStep, joinedAt: d.joinedAt })),
     answers: l.answers.map((a) => ({ device: a.device, step: a.step, q: a.q, option: a.option, at: a.at })),
   };

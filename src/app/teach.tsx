@@ -10,6 +10,7 @@ import { View } from 'react-native';
 import { QR } from '../ui/QR';
 import { router, useLocalSearchParams } from 'expo-router';
 import { Button, Card, Field, Notice, Pill, Row, SafetyBadge, Screen, Section, Txt } from '../ui/kit';
+import { StepTimer } from '../ui/StepTimer';
 import { colors } from '../ui/theme';
 import { ParentGate } from '../ui/ParentGate';
 import { themeForChild } from '../ui/looks';
@@ -35,7 +36,7 @@ export default function TeachScreen() {
 
 function Teach() {
   const t = useT();
-  const params = useLocalSearchParams<{ item?: string; child?: string }>();
+  const params = useLocalSearchParams<{ item?: string; child?: string; mode?: string }>();
   const account = useAppState((s) => s.account);
   const family = useAppState((s) => s.family);
   const kids = useChildren();
@@ -52,6 +53,10 @@ function Teach() {
   const [hint, setHint] = useState('');
   const [error, setError] = useState('');
   const [saved, setSaved] = useState<string[]>([]);
+  // Round 5 (D-077): class mode (up to 30 anonymous devices) and the step timer.
+  const [cls, setCls] = useState(params.mode === 'class');
+  const [timer, setTimer] = useState<number>();
+  const [showTimer, setShowTimer] = useState(true);
   const answersSeen = useRef(new Map<string, Map<number, number>>()); // device -> q -> option
 
   // Keep a started lesson across a reload of this screen (same tab only).
@@ -61,6 +66,7 @@ function Teach() {
       if (s?.item === params.item && s.code && s.hostKey) {
         setRoom({ code: s.code, hostKey: s.hostKey });
         setI(s.i ?? 0);
+        setCls(!!s.cls);
       }
     } catch {
       /* none */
@@ -69,11 +75,11 @@ function Teach() {
   useEffect(() => {
     if (!room) return;
     try {
-      globalThis.sessionStorage?.setItem(SESSION_KEY, JSON.stringify({ ...room, item: params.item, i }));
+      globalThis.sessionStorage?.setItem(SESSION_KEY, JSON.stringify({ ...room, item: params.item, i, cls }));
     } catch {
       /* private mode */
     }
-  }, [room, i, params.item]);
+  }, [room, i, params.item, cls]);
 
   useEffect(() => {
     if (!room) return;
@@ -103,20 +109,24 @@ function Teach() {
   // Publish the child view whenever the step or pause changes.
   useEffect(() => {
     if (!room || !item || !steps.length) return;
-    lesson.setView(room.code, room.hostKey, childView(item, steps, i, { paused })).catch(() => setError(t('teach.offline')));
-  }, [room, item, steps, i, paused]);
+    const v = childView(item, steps, i, { paused });
+    lesson.setView(room.code, room.hostKey, timer && showTimer ? { ...v, timer: { endsAt: timer } } : v).catch(() => setError(t('teach.offline')));
+  }, [room, item, steps, i, paused, timer, showTimer]);
 
   if (loading || !item) return <Screen back="/parent" title={t('teach.title')}>{loading ? <Txt>{t('common.loading')}</Txt> : <Notice tone="warn" text={t('teach.noItem')} />}</Screen>;
 
   const sameDevice = params.child ? () => router.push(`/learn/${params.child}/item/${item.id}`) : undefined;
-  const start = async () => {
+  const start = async (asClass = false) => {
     if (!account) return;
     setError('');
     try {
       const r = await lesson.create(account.token);
+      if (asClass) await lesson.mode(r.code, r.hostKey, 'class');
       answersSeen.current.clear();
       setI(0);
       setPaused(false);
+      setTimer(undefined);
+      setCls(asClass);
       setRoom(r);
     } catch (e) {
       setError(e instanceof LiveError && e.status === 401 ? t('teach.signIn') : t('teach.offline'));
@@ -134,7 +144,14 @@ function Teach() {
         </Card>
         {error ? <Notice tone="warn" text={error} /> : null}
         {account ? (
-          <Button testID="teach-begin" icon="📲" label={t('teach.begin')} onPress={start} />
+          <>
+            <Button testID="teach-begin" icon="📲" label={t('teach.begin')} onPress={() => start(cls)} />
+            <Card>
+              <Txt variant="h3">🏫 {t('teach.classTitle')}</Txt>
+              <Txt variant="small">{t('teach.classIntro')}</Txt>
+              <Button testID="teach-begin-class" variant="secondary" icon="🏫" label={t('teach.beginClass')} onPress={() => start(true)} />
+            </Card>
+          </>
         ) : (
           <>
             <Notice text={t('teach.needAccount')} />
@@ -203,6 +220,35 @@ function Teach() {
       </Card>
       {error ? <Notice tone="warn" text={error} /> : null}
 
+      {cls ? (
+        <Section title={`🏫 ${t('teach.classDevices', { n: devices.length })}`} testID="teach-class">
+          {!devices.length ? <Txt testID="teach-no-devices">{t('teach.waiting')}</Txt> : null}
+          <Row wrap>
+            {devices.map((d) => (
+              <Pill key={d.id} text={`${d.label ?? ''}${d.help ? ' ✋' : ''}${d.doneStep === i ? ' ✓' : ''}`} bg={d.help ? colors.amberSoft : d.doneStep === i ? colors.greenSoft : undefined} />
+            ))}
+          </Row>
+          {devices.some((d) => d.help) ? <Txt variant="small">✋ {t('teach.classHelp', { n: devices.filter((d) => d.help).length })}</Txt> : null}
+          {s?.kind === 'question' && s.options && host?.chart ? (
+            <Card testID="teach-chart" accessibilityLabel={s.options.map((o, oi) => `${o}: ${host.chart![oi] ?? 0}`).join(', ')}>
+              <Txt variant="h3">📊 {t('teach.chart', { n: host.chart.reduce((a, b) => a + b, 0), m: devices.length })}</Txt>
+              {s.options.map((o, oi) => {
+                const n = host.chart![oi] ?? 0;
+                const max = Math.max(1, ...host.chart!);
+                return (
+                  <View key={oi} testID={`teach-chart-${oi}`} style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
+                    <Txt style={{ width: 110 }}>{oi === s.answer ? '✅ ' : ''}{o}</Txt>
+                    <View style={{ flex: 1, height: 18, backgroundColor: colors.surfaceAlt, borderRadius: 6 }}>
+                      <View style={{ width: `${(n / max) * 100}%`, height: 18, backgroundColor: oi === s.answer ? colors.green : colors.primary, borderRadius: 6 }} />
+                    </View>
+                    <Txt style={{ width: 32, textAlign: 'right' }}>{n}</Txt>
+                  </View>
+                );
+              })}
+            </Card>
+          ) : null}
+        </Section>
+      ) : (
       <Section title={`📱 ${t('teach.devices')}`} testID="teach-devices">
         {!devices.length ? <Txt testID="teach-no-devices">{t('teach.waiting')}</Txt> : null}
         {devices.map((d, di) => {
@@ -237,6 +283,7 @@ function Teach() {
           );
         })}
       </Section>
+      )}
 
       <Section title={t('teach.stepOf', { a: i + 1, b: steps.length })} testID="teach-step">
         <Card>
@@ -273,6 +320,18 @@ function Teach() {
           <Button small variant="secondary" label={paused ? `▶ ${t('teach.resume')}` : `⏸ ${t('teach.pause')}`} onPress={() => setPaused(!paused)} testID="teach-pause" />
           <Button small variant="secondary" label={`👏 ${t('teach.praiseAll')}`} onPress={() => lesson.praise(room.code, room.hostKey, t('teach.praiseText')).catch(() => {})} testID="teach-praise-all" />
         </Row>
+        <Card testID="teach-timer">
+          <Txt variant="h3">⏱ {t('timer.title')}</Txt>
+          {timer ? <StepTimer endsAt={timer} testID="teach-timer-left" /> : null}
+          <Row wrap>
+            {[1, 2, 5].map((m) => (
+              <Button key={m} small variant="secondary" testID={`teach-timer-${m}`} label={t('timer.minutes', { n: m })} onPress={() => setTimer(Date.now() + m * 60_000)} />
+            ))}
+            {timer ? <Button small variant="ghost" testID="teach-timer-stop" label={t('timer.stop')} onPress={() => setTimer(undefined)} /> : null}
+            <Button small variant="ghost" testID="teach-timer-show" label={showTimer ? t('timer.hide') : t('timer.show')} onPress={() => setShowTimer(!showTimer)} />
+          </Row>
+          <Txt variant="small">{showTimer ? t('timer.shown') : t('timer.hidden')}</Txt>
+        </Card>
         <Field testID="teach-hint-text" label={t('teach.hintLabel')} value={hint} onChangeText={(v) => setHint(v.slice(0, 300))} />
         <Button
           small
@@ -291,8 +350,14 @@ function Teach() {
       </Section>
 
       <Section title={`✅ ${t('teach.finish')}`}>
-        <Txt variant="small">{t('teach.confirmHint')}</Txt>
-        <Button testID="teach-confirm" icon="🌟" label={t('teach.confirm')} disabled={!paired.length} onPress={confirm} />
+        {cls ? (
+          <Txt variant="small">{t('teach.classNoRecords')}</Txt>
+        ) : (
+          <>
+            <Txt variant="small">{t('teach.confirmHint')}</Txt>
+            <Button testID="teach-confirm" icon="🌟" label={t('teach.confirm')} disabled={!paired.length} onPress={confirm} />
+          </>
+        )}
         {saved.length ? <Notice tone="ok" text={t('teach.saved', { names: saved.join(', ') })} /> : null}
         <Button testID="teach-end" variant="ghost" label={t('teach.end')} onPress={end} />
       </Section>

@@ -7,6 +7,7 @@ import React, { useEffect, useState } from 'react';
 import { View } from 'react-native';
 import { Button, Card, Notice, Pill, Row, Screen, SpeakButton, Txt } from './kit';
 import { Mascot } from './Mascot';
+import { StepTimer } from './StepTimer';
 import { colors } from './theme';
 import { setLookOverride } from './look-override';
 import { useT } from '../i18n';
@@ -76,6 +77,7 @@ export function LessonChild({ code, first, onEnded }: { code: string; first: Dev
             </Row>
           </Card>
           {view.paused ? <Notice text={t('lessonChild.paused')} icon="⏸" /> : null}
+          {view.timer ? <StepTimer endsAt={view.timer.endsAt} /> : null}
           {v.praise && Date.now() - v.praise.at < 60_000 ? (
             <Card tint={colors.greenSoft} testID="lesson-praise">
               <Txt variant="h3" accessibilityLiveRegion="polite">

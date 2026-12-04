@@ -1,0 +1,66 @@
+import { expect, test } from '@playwright/test';
+import { accountToken, deleteAccountByToken, enterPin, seed, signUp, testEmail, tid } from './helpers';
+
+// Teach together, class mode and step timer (round 5, D-077): a teacher's signed-in session starts a
+// class lesson; two anonymous devices join by code with no pairing, answers fill a live chart, and the
+// step timer reaches the devices only while shown. The account is deleted at the end.
+test('@desktop class mode: anonymous devices, live answer chart, step timer', async ({ page, browser }) => {
+  let token: string | null = null;
+  const ctx = await browser.newContext({ viewport: { width: 390, height: 844 } });
+  const ctx2 = await browser.newContext({ viewport: { width: 390, height: 844 } });
+  const a = await ctx.newPage();
+  const b = await ctx2.newPage();
+  try {
+    await seed(page, { children: [{ name: 'Asha', birth: '2018-03' }] });
+    await page.goto('/account');
+    await enterPin(page);
+    await signUp(page, testEmail('class'));
+    await expect(tid(page, 'recovery-key')).toBeVisible();
+    token = await accountToken(page);
+
+    await page.goto('/teach?item=ma-paper-ball-scores');
+    await enterPin(page).catch(() => {});
+    await tid(page, 'teach-begin-class').click();
+    const code = ((await tid(page, 'teach-code').textContent()) ?? '').trim();
+    expect(code).toMatch(/^[A-Z2-9]{6}$/);
+    await expect(tid(page, 'teach-class')).toBeVisible();
+
+    for (const kid of [a, b]) {
+      await kid.goto(`/join?code=${code}`);
+      await expect(tid(kid, 'lesson-step')).toBeVisible({ timeout: 15_000 });
+    }
+    await expect(tid(page, 'teach-class')).toContainText('2 devices', { timeout: 10_000 });
+    await expect(tid(page, 'teach-confirm')).toHaveCount(0);
+    await expect(page.locator('[data-testid^="teach-pair-"]')).toHaveCount(0);
+
+    // Step timer: shown on the devices by default, hidden on request.
+    await tid(page, 'teach-timer-2').click();
+    await expect(tid(page, 'teach-timer-left')).toContainText(/[12]:\d\d/);
+    await expect(tid(a, 'step-timer')).toContainText(/[12]:\d\d/, { timeout: 10_000 });
+    await tid(page, 'teach-timer-show').click();
+    await expect(tid(a, 'step-timer')).toHaveCount(0, { timeout: 10_000 });
+    await tid(page, 'teach-timer-show').click();
+    await expect(tid(b, 'step-timer')).toBeVisible({ timeout: 10_000 });
+    await tid(page, 'teach-timer-stop').click();
+    await expect(tid(b, 'step-timer')).toHaveCount(0, { timeout: 10_000 });
+
+    // The first question: both devices answer, the chart counts them.
+    for (let i = 0; i < 12 && !(await tid(page, 'teach-answer-key').isVisible()); i++) await tid(page, 'teach-next').click();
+    await expect(tid(a, 'lesson-question')).toBeVisible({ timeout: 10_000 });
+    await expect(tid(b, 'lesson-question')).toBeVisible({ timeout: 10_000 });
+    await tid(a, 'lesson-opt-0').click();
+    await tid(b, 'lesson-opt-0').click();
+    await expect(tid(page, 'teach-chart')).toContainText('2 of 2', { timeout: 10_000 });
+    await expect(tid(page, 'teach-chart-0')).toContainText('2');
+    await tid(b, 'lesson-opt-1').click();
+    await expect(tid(page, 'teach-chart-1')).toContainText('1', { timeout: 10_000 });
+    await expect(a.getByText('Answer (only on your screen)')).toHaveCount(0);
+
+    await tid(page, 'teach-end').click();
+    await expect(tid(a, 'join-screen')).toBeVisible({ timeout: 15_000 });
+  } finally {
+    await ctx.close();
+    await ctx2.close();
+    await deleteAccountByToken(page, token);
+  }
+});

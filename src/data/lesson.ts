@@ -24,6 +24,7 @@ export interface DeviceLessonView {
   myAnswer?: number;
   help?: boolean;
   doneStep?: number;
+  mode?: 'class';
 }
 export interface HostLessonView {
   kind: 'lesson';
@@ -31,6 +32,8 @@ export interface HostLessonView {
   version: number;
   view?: LessonView;
   hint?: string;
+  mode?: 'family' | 'class';
+  chart?: number[];
   devices: { id: string; paired: boolean; label?: string; avatar?: string; childRef?: string; help: boolean; doneStep?: number; joinedAt: number }[];
   answers: { device: string; step: number; q: number; option: number; at: number }[];
 }
@@ -66,6 +69,7 @@ export const lesson = {
   unpair: (code: string, hostKey: string, device: string) => post(`/rooms/${code}/lesson/unpair`, { device }, hostKey),
   hint: (code: string, hostKey: string, text: string) => post(`/rooms/${code}/lesson/hint`, { text }, hostKey),
   praise: (code: string, hostKey: string, text: string, device?: string) => post(`/rooms/${code}/lesson/praise`, { text, device }, hostKey),
+  mode: (code: string, hostKey: string, mode: 'class') => post(`/rooms/${code}/lesson/mode`, { mode }, hostKey),
   end: (code: string, hostKey: string) => call<{ ok: true }>(`/rooms/${code}`, { method: 'DELETE', hostKey }),
 };
 

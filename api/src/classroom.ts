@@ -18,7 +18,7 @@
  *   POST /rooms { kind: 'lesson' }       (Authorization: Bearer)  -> { code, hostKey }
  *   GET  /rooms/:code?voter=             the child's device view (only once paired)
  *   POST /rooms/:code/lesson/join|answer|signal                   child's device
- *   POST /rooms/:code/lesson/view|pair|unpair|hint|praise         adult (x-host-key)
+ *   POST /rooms/:code/lesson/view|pair|unpair|hint|praise|mode    adult (x-host-key); mode class: 30 anonymous devices (D-077)
  * WebSocket push (both kinds): GET /rooms/:code/ws?voter=  or, for the host, the subprotocols
  * "ht, hk.<hostKey>" (the server answers "ht"). It uses the hibernation API, so an idle room costs
  * nothing; every saved change pushes each socket its own view. Actions stay plain POSTs, and the
@@ -41,7 +41,7 @@ import {
   type Room,
   type RoomResult,
 } from '../../src/core/classroom-room';
-import { answer, joinLesson, lessonDeviceView, lessonHostView, pairDevice, sendHint, sendPraise, setView, signal, unpairDevice } from '../../src/core/lesson-room';
+import { answer, joinLesson, lessonDeviceView, lessonHostView, pairDevice, sendHint, sendPraise, setLessonMode, setView, signal, unpairDevice } from '../../src/core/lesson-room';
 import { clientIp, err, HttpError, json, rateLimit, readJson, type Env } from './http';
 import { safeEqual } from './auth';
 
@@ -218,6 +218,7 @@ export class ClassroomRoom {
       if (path === '/lesson/unpair') return (await save(unpairDevice(room, b.device))) ?? json({ ok: true });
       if (path === '/lesson/hint') return (await save(sendHint(room, b.text, now))) ?? json({ ok: true });
       if (path === '/lesson/praise') return (await save(sendPraise(room, b.device, b.text, now))) ?? json({ ok: true });
+      if (path === '/lesson/mode') return (await save(setLessonMode(room, b.mode))) ?? json({ ok: true });
       return err(404, 'not_found');
     }
     if (path === '/vote' && m === 'POST') {
