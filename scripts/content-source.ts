@@ -100,7 +100,11 @@ export function readSources(root: string): Sources {
   const ladders: Ladder[] = [];
   const foundations = new Map<string, FoundationLesson[]>();
   const subjectFiles = (dir: string, name: string) =>
-    existsSync(dir) ? readdirSync(dir).filter((f) => f === `${name}.json` || (f.startsWith(`${name}-`) && f.endsWith('.json'))).sort() : [];
+    existsSync(dir)
+      ? readdirSync(dir)
+          .filter((f) => f === `${name}.json` || (f.startsWith(`${name}-`) && f.endsWith('.json')))
+          .sort((a, b) => (a === `${name}.json` ? -1 : b === `${name}.json` ? 1 : a.localeCompare(b)))
+      : [];
   for (const name of CURRICULUM_FILES) {
     // A subject may be split over several files (mathematics.json, mathematics-2.json): steps keep file order.
     const lfs = subjectFiles(join(curDir, 'ladders'), name);
