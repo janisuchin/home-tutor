@@ -56,3 +56,14 @@ test('a young child gets the playful framing of the same LEARN IT lesson', async
   await tid(page, 'practice-together-0').click();
   await expect(page.getByText('both are three', { exact: false }).first()).toBeVisible();
 });
+
+test('a LEARN IT lesson opens with its Gujarati steps and check when the UI is Gujarati (D-080)', async ({ page }) => {
+  await seed(page, { children: [{ name: 'Mira', birth: '2021-02' }] });
+  await page.goto('/parent/settings');
+  await enterPin(page);
+  await tid(page, 'ui-language-gu').click();
+  await page.goto('/learn/child-0/item/mf-l-what-is-a-number');
+  await expect(tid(page, 'learn-it')).toBeVisible();
+  await expect(page.getByText('સંખ્યા એટલે શું?').first()).toBeVisible();
+  await expect(tid(page, 'learn-see')).not.toContainText('Put');
+});
