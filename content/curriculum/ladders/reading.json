@@ -1047,6 +1047,356 @@
         "rf-l-longer-words",
         "re-robot-blending"
       ]
+    },
+    {
+      "id": "rf-read-a-sentence",
+      "title": "Reading a sentence",
+      "idea": "A sentence is a group of words that makes sense on its own. It starts with a capital letter and ends with a full stop (or ? or !). Readers track the words left to right with a finger and pause at the full stop.",
+      "band": "6-8",
+      "needs": [
+        "rf-tricky-words",
+        "rf-long-vowels"
+      ],
+      "words": [
+        "sentence",
+        "capital letter",
+        "full stop",
+        "question mark",
+        "space",
+        "track"
+      ],
+      "mistakes": [
+        "Losing the place and skipping or repeating a line",
+        "Reading word by word without hearing the meaning",
+        "Ignoring the full stop and running sentences together"
+      ],
+      "milestone": "re-68-fluency",
+      "node": {
+        "tree": "ac-reading",
+        "node": "fluency"
+      },
+      "teach": "Write a short sentence using known sounds and tricky words: The cat is on the mat. Show the capital letter, the spaces between words and the full stop. The learner points under each word as they read. After reading, ask them to say the whole sentence again smoothly and tell you what it means.",
+      "say": [
+        "Where does the sentence start? Find the capital letter.",
+        "Point under each word as you read.",
+        "Stop at the full stop. Now say it again smoothly."
+      ],
+      "probe": {
+        "question": "Write: The dog ran to the park. Ask the learner to read it, pointing under each word. Did they read it all and pause at the full stop?",
+        "options": [
+          "Did it easily",
+          "Not yet"
+        ],
+        "answer": 0,
+        "explain": "Reading a whole sentence with tracking and the full stop is the step from reading words to reading text.",
+        "observe": true
+      },
+      "lessons": [
+        "rf-l-read-a-sentence"
+      ],
+      "practice": [
+        "rf-l-read-a-sentence",
+        "re-radio-reader"
+      ]
+    },
+    {
+      "id": "rf-read-with-expression",
+      "title": "Reading with expression and fluency",
+      "idea": "Fluent reading is smooth, at a natural speed, with expression: voices rise for questions, get excited at exclamation marks and pause at full stops and commas. It sounds like talking.",
+      "band": "6-8",
+      "needs": [
+        "rf-read-a-sentence"
+      ],
+      "words": [
+        "fluent",
+        "smooth",
+        "expression",
+        "comma",
+        "exclamation mark",
+        "speed"
+      ],
+      "mistakes": [
+        "Reading in a flat robot voice",
+        "Reading too fast and skipping punctuation",
+        "Rereading the same easy book forever without stretching"
+      ],
+      "milestone": "re-68-fluency",
+      "node": {
+        "tree": "ac-reading",
+        "node": "fluency"
+      },
+      "teach": "Read a short passage aloud first while the learner follows. Then they read the same passage, copying your phrasing (echo reading). Reread it two or three times on different days; each time it gets smoother. Point out how ? and ! change the voice.",
+      "say": [
+        "Listen to how I read it, then you try.",
+        "Make it sound like talking.",
+        "What does your voice do at a question mark?"
+      ],
+      "probe": {
+        "question": "Give the learner a short passage they can decode (3-4 sentences). Ask them to read it aloud twice. Was the second reading smooth, with pauses at full stops and some expression?",
+        "options": [
+          "Did it easily",
+          "Not yet"
+        ],
+        "answer": 0,
+        "explain": "Fluency frees attention for understanding; expression shows the reader is following the meaning.",
+        "observe": true
+      },
+      "lessons": [
+        "rf-l-read-with-expression"
+      ],
+      "practice": [
+        "re-radio-reader"
+      ]
+    },
+    {
+      "id": "rf-perform-a-poem",
+      "title": "Reading and performing a poem",
+      "idea": "Poems use rhythm, rhyme and repetition. Reading a poem aloud, feeling its beat and performing it with voice and face helps a reader enjoy and understand it.",
+      "band": "6-8",
+      "needs": [
+        "rf-read-with-expression",
+        "rf-rhythm-and-rhyme"
+      ],
+      "words": [
+        "poem",
+        "line",
+        "verse",
+        "rhythm",
+        "rhyme",
+        "perform",
+        "repeat"
+      ],
+      "mistakes": [
+        "Reading a poem in a flat voice",
+        "Stopping at the end of every line even when the sentence continues",
+        "Rushing so the rhythm is lost"
+      ],
+      "milestone": "re-68-poetry",
+      "node": {
+        "tree": "ac-reading",
+        "node": "poetry"
+      },
+      "teach": "Choose a short, funny or rhythmic poem. Read it aloud first and clap the beat together. Find the rhyming words. Let the learner choose a line to perform with actions and a voice, then build up to the whole poem. Perform to family members.",
+      "say": [
+        "Clap the beat with me.",
+        "Which words rhyme?",
+        "How could your voice show this line?"
+      ],
+      "probe": {
+        "question": "Give the learner a short poem (4-8 lines) they can read. After one practice, can they read it aloud keeping the rhythm and point to two words that rhyme?",
+        "options": [
+          "Did it easily",
+          "Not yet"
+        ],
+        "answer": 0,
+        "explain": "Performing a poem combines fluency, rhythm and rhyme, and builds a love of language.",
+        "observe": true
+      },
+      "lessons": [
+        "rf-l-perform-a-poem"
+      ],
+      "practice": [
+        "re-shoe-poem-show",
+        "re-pot-drum-poem"
+      ]
+    },
+    {
+      "id": "rf-read-for-meaning",
+      "title": "Reading for meaning: who, what, where, retell",
+      "idea": "Reading is for understanding. After reading, a reader can say who was in it, what happened and where, and retell it with a beginning, middle and end.",
+      "band": "6-8",
+      "needs": [
+        "rf-read-a-sentence",
+        "rf-retell-a-story"
+      ],
+      "words": [
+        "who",
+        "what",
+        "where",
+        "beginning",
+        "middle",
+        "end",
+        "retell"
+      ],
+      "mistakes": [
+        "Reading the words accurately but not knowing what happened",
+        "Retelling only the end",
+        "Answering from memory of the pictures instead of the text"
+      ],
+      "milestone": "re-68-sequence",
+      "node": {
+        "tree": "ac-reading",
+        "node": "stories"
+      },
+      "teach": "After each page or short story, ask: who was in it, what happened, where was it? Then ask for a retell using beginning, middle and end. If the learner cannot answer, reread the key sentence together and find the answer in the words.",
+      "say": [
+        "Who was in the story?",
+        "Where did it happen?",
+        "Tell me the beginning, the middle and the end."
+      ],
+      "probe": {
+        "question": "Ask the learner to read a short story (a page or two) they can decode. Then ask who, what and where, and ask for a retell. Did they answer and retell beginning, middle and end?",
+        "options": [
+          "Did it easily",
+          "Not yet"
+        ],
+        "answer": 0,
+        "explain": "Understanding and retelling in order shows the learner is reading for meaning, not just decoding.",
+        "observe": true
+      },
+      "lessons": [
+        "rf-l-read-for-meaning"
+      ],
+      "practice": [
+        "re-story-in-three"
+      ]
+    },
+    {
+      "id": "rf-predict",
+      "title": "Predicting what happens next",
+      "idea": "Good readers guess what might happen next, using clues from the title, the pictures and what has happened so far, then read on to check. A prediction needs a reason: I think... because...",
+      "band": "6-8",
+      "needs": [
+        "rf-read-for-meaning"
+      ],
+      "words": [
+        "predict",
+        "clue",
+        "because",
+        "title",
+        "check",
+        "next"
+      ],
+      "mistakes": [
+        "Making wild guesses with no clue from the text",
+        "Thinking a prediction is wrong if it does not happen",
+        "Not reading on to check"
+      ],
+      "milestone": "re-68-predict",
+      "node": {
+        "tree": "ac-reading",
+        "node": "comprehension"
+      },
+      "teach": "Before reading, look at the title and cover and ask: what might this be about? Stop at an exciting moment and ask: what do you think will happen next, and why? Then read on and check. Praise good reasons, not just right guesses.",
+      "say": [
+        "What do you think will happen next?",
+        "What clue made you think that?",
+        "Let us read on and check."
+      ],
+      "probe": {
+        "question": "A story so far: dark clouds roll in and a child has left their bike outside. What is the best prediction?",
+        "options": [
+          "It will rain and the bike will get wet",
+          "The child will fly to the moon"
+        ],
+        "answer": 0,
+        "explain": "A good prediction uses clues from the text: dark clouds suggest rain."
+      },
+      "lessons": [
+        "rf-l-predict"
+      ],
+      "practice": [
+        "re-tiny-dragon-predict"
+      ]
+    },
+    {
+      "id": "rf-find-facts",
+      "title": "Finding facts in non-fiction",
+      "idea": "Non-fiction gives true information. To find a fact, decide what you are looking for, scan for a key word, then read that part carefully. Headings, labels and captions help.",
+      "band": "6-8",
+      "needs": [
+        "rf-read-for-meaning",
+        "rf-longer-words"
+      ],
+      "words": [
+        "non-fiction",
+        "fact",
+        "heading",
+        "label",
+        "caption",
+        "key word",
+        "scan"
+      ],
+      "mistakes": [
+        "Reading every word from the start instead of scanning for the key word",
+        "Answering from what you already know, not from the text",
+        "Copying a whole paragraph instead of the fact asked for"
+      ],
+      "milestone": "re-68-find-facts",
+      "node": {
+        "tree": "ac-reading",
+        "node": "non-fiction"
+      },
+      "teach": "Use a simple information book, a leaflet or a food label. Ask a question first (how many legs does a spider have?), then help the learner spot the key word (legs), scan for it, and read the sentence around it. Point out headings and captions.",
+      "say": [
+        "What are we looking for? Which key word?",
+        "Let your eyes skim to find the key word.",
+        "Now read that sentence carefully."
+      ],
+      "probe": {
+        "question": "Text: Spiders have eight legs. Insects have six legs. Many spiders spin webs. How many legs does an insect have?",
+        "options": [
+          "8",
+          "6"
+        ],
+        "answer": 1,
+        "explain": "Find the key word insects, then read that sentence: insects have six legs."
+      },
+      "lessons": [
+        "rf-l-find-facts"
+      ],
+      "practice": [
+        "re-snail-fact-hunter"
+      ]
+    },
+    {
+      "id": "rf-reading-between-lines",
+      "title": "Reading between the lines",
+      "idea": "Writers do not say everything. Inference means using clues in the text plus what you know to work out what is not said, such as how someone feels or why they did something.",
+      "band": "9-11",
+      "needs": [
+        "rf-predict",
+        "rf-find-facts"
+      ],
+      "words": [
+        "infer",
+        "inference",
+        "clue",
+        "evidence",
+        "feeling",
+        "motive"
+      ],
+      "mistakes": [
+        "Only answering with facts that are stated",
+        "Making a guess with no clue from the text",
+        "Ignoring clues in actions and speech"
+      ],
+      "milestone": "re-911-inference",
+      "node": {
+        "tree": "ac-reading",
+        "node": "comprehension"
+      },
+      "teach": "Read a short passage where feelings are shown, not told: She slammed the door and threw her bag down. Ask: how does she feel? How do you know? Always ask for the clue. Use films and real life too: what do people show without saying it?",
+      "say": [
+        "How do you think they feel?",
+        "What clue tells you that?",
+        "The writer did not say it. How did you work it out?"
+      ],
+      "probe": {
+        "question": "Text: Leo stared at his shoes and did not say a word when his name was called. How does Leo most likely feel?",
+        "options": [
+          "Nervous or embarrassed",
+          "Excited and proud"
+        ],
+        "answer": 0,
+        "explain": "The writer does not say how he feels, but staring at his shoes and staying silent are clues."
+      },
+      "lessons": [
+        "rf-l-reading-between-lines"
+      ],
+      "practice": [
+        "re-feelings-detective"
+      ]
     }
   ]
 }

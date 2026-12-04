@@ -15,7 +15,9 @@ export function bookPlace(book: Pick<Book, 'countries'>, home: string | undefine
   const cs = book.countries ?? [];
   if (home && cs.includes(home)) return 'country';
   if (heritage && cs.includes(heritage)) return 'heritage';
-  if (cs.some((c) => sameRegion(c, home) || sameRegion(c, heritage))) return 'region';
+  if (cs.some((c) => sameRegion(c, home))) return 'region';
+  // Round 5 (D-076): books from the heritage country's region count as heritage books.
+  if (cs.some((c) => sameRegion(c, heritage))) return 'heritage';
   return 'world';
 }
 
@@ -62,7 +64,7 @@ export function suggestBooks(books: Book[], child: Child, family: Family | undef
       score += 5;
       reasons.push({ key: 'reason.native' });
     } else if (place === 'heritage') {
-      score += 3;
+      score += heritage && book.countries?.includes(heritage) ? 3 : 2;
       reasons.push({ key: 'reason.heritage' });
     } else if (place === 'region') score += 1.5;
     const interest = book.interests.find((x) => interests.has(x.toLowerCase()));

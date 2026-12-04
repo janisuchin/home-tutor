@@ -102,6 +102,9 @@ describe('country-native learning', () => {
     expect(bookPlace({ countries: ['PK'] }, 'IN', undefined)).toBe('region');
     expect(bookPlace({ countries: ['US'] }, 'IN', undefined)).toBe('world');
     expect(bookPlace({}, 'IN', undefined)).toBe('world');
+    // D-076: a family in the UK with Pakistani heritage sees South Asian books as heritage books.
+    expect(bookPlace({ countries: ['IN'] }, 'GB', 'PK')).toBe('heritage');
+    expect(bookPlace({ countries: ['FR'] }, 'GB', 'PK')).toBe('region');
   });
   it('India and the Arab world have at least 5 books per band, the other countries 3', () => {
     const books = JSON.parse(readFileSync(join(root, 'content', 'books.json'), 'utf8')) as { band: string; countries?: string[] }[];
