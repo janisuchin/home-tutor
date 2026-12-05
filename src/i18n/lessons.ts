@@ -20,6 +20,7 @@ const loaded: Record<string, Record<string, unknown>> = {};
  * Round 6: every LEARN IT lesson of the 3-5 and 6-8 bands, one lazy chunk per language and
  * foundations file (content/i18n/lessons/<lang>-<file>.json), loaded only when a LEARN IT lesson of
  * that subject opens in that language. Static imports so the bundler makes one chunk each.
+ * Round 7 (D-093): the 9-11 lessons are a second chunk per subject (<file>-911), loaded alongside.
  */
 const chunkLoaders: Record<string, Record<string, () => Promise<File>>> = {
   hi: {
@@ -30,6 +31,12 @@ const chunkLoaders: Record<string, Record<string, () => Promise<File>>> = {
     writing: () => import('../../content/i18n/lessons/hi-writing.json').then(file),
     history: () => import('../../content/i18n/lessons/hi-history.json').then(file),
     geography: () => import('../../content/i18n/lessons/hi-geography.json').then(file),
+    'mathematics-2-911': () => import('../../content/i18n/lessons/hi-mathematics-2-911.json').then(file),
+    'science-911': () => import('../../content/i18n/lessons/hi-science-911.json').then(file),
+    'reading-911': () => import('../../content/i18n/lessons/hi-reading-911.json').then(file),
+    'writing-911': () => import('../../content/i18n/lessons/hi-writing-911.json').then(file),
+    'history-911': () => import('../../content/i18n/lessons/hi-history-911.json').then(file),
+    'geography-911': () => import('../../content/i18n/lessons/hi-geography-911.json').then(file),
   },
   gu: {
     mathematics: () => import('../../content/i18n/lessons/gu-mathematics.json').then(file),
@@ -39,16 +46,22 @@ const chunkLoaders: Record<string, Record<string, () => Promise<File>>> = {
     writing: () => import('../../content/i18n/lessons/gu-writing.json').then(file),
     history: () => import('../../content/i18n/lessons/gu-history.json').then(file),
     geography: () => import('../../content/i18n/lessons/gu-geography.json').then(file),
+    'mathematics-2-911': () => import('../../content/i18n/lessons/gu-mathematics-2-911.json').then(file),
+    'science-911': () => import('../../content/i18n/lessons/gu-science-911.json').then(file),
+    'reading-911': () => import('../../content/i18n/lessons/gu-reading-911.json').then(file),
+    'writing-911': () => import('../../content/i18n/lessons/gu-writing-911.json').then(file),
+    'history-911': () => import('../../content/i18n/lessons/gu-history-911.json').then(file),
+    'geography-911': () => import('../../content/i18n/lessons/gu-geography-911.json').then(file),
   },
 };
 /** LEARN IT lesson id prefix -> the foundations files that may hold it. */
 const CHUNKS_BY_PREFIX: Record<string, string[]> = {
-  'mf-l-': ['mathematics', 'mathematics-2'],
-  'sf-l-': ['science'],
-  'rf-l-': ['reading'],
-  'wf-l-': ['writing'],
-  'hf-l-': ['history'],
-  'gf-l-': ['geography'],
+  'mf-l-': ['mathematics', 'mathematics-2', 'mathematics-2-911'],
+  'sf-l-': ['science', 'science-911'],
+  'rf-l-': ['reading', 'reading-911'],
+  'wf-l-': ['writing', 'writing-911'],
+  'hf-l-': ['history', 'history-911'],
+  'gf-l-': ['geography', 'geography-911'],
 };
 const chunkLoaded: Record<string, Record<string, unknown>> = {};
 

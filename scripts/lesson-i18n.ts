@@ -60,6 +60,13 @@ export function checkLessonTranslation(en: unknown, tr: unknown, path: string, s
 export const LESSON_SCRIPTS: Record<string, RegExp> = { hi: /[\u0900-\u097F]/, gu: /[\u0A80-\u0AFF]/ };
 /** Round 6: the foundations files a lesson chunk may be named after (content/i18n/lessons/<lang>-<file>.json). */
 export const LESSON_CHUNKS = ['mathematics', 'mathematics-2', 'science', 'reading', 'writing', 'history', 'geography'];
+/**
+ * Round 7 (D-093): the 9-11 LEARN IT lessons live in their own chunk per subject,
+ * content/i18n/lessons/<lang>-<file>-911.json, so no chunk grows past the 60 KB budget.
+ */
+export const LESSON_CHUNKS_911 = ['mathematics-2', 'science', 'reading', 'writing', 'history', 'geography'].map((f) => `${f}-911`);
+/** The foundations file a chunk name belongs to. */
+export const chunkFile = (chunk: string) => chunk.replace(/-911$/, '');
 
 /** LEARN IT lesson ids per foundations file, read straight from content/curriculum/foundations. */
 export function foundationFileIds(root: string): Map<string, string[]> {
@@ -84,7 +91,7 @@ export function foundationIdsYoung(src: ReturnType<typeof readSources>): string[
 export function checkLessonChunks(root: string, lang: string, allById: Map<string, ContentItem>, done: Set<string>, onlyFile?: string): string[] {
   const errors: string[] = [];
   const byFile = foundationFileIds(root);
-  for (const chunk of LESSON_CHUNKS) {
+  for (const chunk of [...LESSON_CHUNKS, ...LESSON_CHUNKS_911]) {
     const name = `content/i18n/lessons/${lang}-${chunk}.json`;
     if (onlyFile && !name.endsWith(onlyFile)) continue;
     const f = join(root, name);
@@ -100,11 +107,11 @@ export function checkLessonChunks(root: string, lang: string, allById: Map<strin
       continue;
     }
     if (data.language !== lang) errors.push(`${name}: language must be ${lang}`);
-    const allowed = new Set(byFile.get(chunk) ?? []);
+    const allowed = new Set(byFile.get(chunkFile(chunk)) ?? []);
     for (const [id, tr] of Object.entries(data.items ?? {})) {
       const it = allById.get(id);
       if (!allowed.has(id) || !it?.learn) {
-        errors.push(`${name}: ${id} is not a LEARN IT lesson of foundations/${chunk}.json`);
+        errors.push(`${name}: ${id} is not a LEARN IT lesson of foundations/${chunkFile(chunk)}.json`);
         continue;
       }
       const errs: string[] = [];
@@ -157,4 +164,31 @@ if (process.argv[1]?.endsWith('lesson-i18n.ts') && process.argv[2] === 'skeleton
   const items = new Map(readSources(root).packs.flatMap((p) => p.items).map((i) => [i.id, i]));
   const ids = topItems(root, Number(process.argv[3] ?? 30));
   console.log(JSON.stringify(Object.fromEntries(ids.map((id) => [id, lessonSkeleton(items.get(id)!)])), null, 2));
+}
+
+/** LEARN IT lesson ids whose step is in one of the given bands. */
+export function foundationIdsInBands(src: ReturnType<typeof readSources>, bands: string[]): string[] {
+  const out: string[] = [];
+  for (const ladder of src.ladders) {
+    const band = new Map(ladder.steps.map((s) => [s.id, s.band]));
+    for (const l of src.foundations.get(ladder.subject) ?? []) if (bands.includes(band.get(l.step) ?? '')) out.push(l.id);
+  }
+  return out;
+}
+
+if (process.argv[1]?.endsWith('lesson-i18n.ts') && process.argv[2] === 'band') {
+  // npx tsx scripts/lesson-i18n.ts band <band> <outDir>   writes the English skeletons of one band's LEARN IT lessons, per foundations file
+  const root = join(__dirname, '..');
+  const src = readSources(root);
+  const items = new Map(src.packs.flatMap((p) => p.items).map((i) => [i.id, i]));
+  const want = new Set(foundationIdsInBands(src, [process.argv[3]]));
+  const { writeFileSync, mkdirSync } = require('node:fs') as typeof import('node:fs');
+  const out = process.argv[4];
+  mkdirSync(out, { recursive: true });
+  for (const [file, ids] of foundationFileIds(root)) {
+    const todo = ids.filter((id) => want.has(id));
+    if (!todo.length) continue;
+    writeFileSync(join(out, `${file}.en.json`), JSON.stringify(Object.fromEntries(todo.map((id) => [id, lessonSkeleton(items.get(id)!)])), null, 2) + '\n');
+    console.log(file, todo.length);
+  }
 }
