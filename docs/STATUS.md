@@ -1,8 +1,8 @@
 # Status
 
-**Round 6** (unattended cloud run, 2026-12-05). Branch: `claude/home-tutor-round-6-5z5lx5`,
-fast-forwarded to `main`. Round 5 was deployed on both editions from the PC (main 389a4ed, live e2e
-99 of 99). Rounds 1 to 5 are summarised below.
+**Round 7** (unattended cloud run, 2026-12-05). Branch: `claude/home-tutor-round-7-wa1rla`,
+fast-forwarded to `main`. Round 6 was deployed on both editions from the PC (main 8d1ac31, live e2e
+103 of 103). Rounds 1 to 6 are summarised below.
 
 ## Live links
 
@@ -10,13 +10,45 @@ fast-forwarded to `main`. Round 5 was deployed on both editions from the PC (mai
   (Worker `home-tutor`, D1 `home-tutor`).
 - **Review edition (owner only, everything unlocked, not indexed):** https://home-tutor-unlocked.german-journey.workers.dev
   (Worker `home-tutor-unlocked`, its own D1 `home-tutor-unlocked`).
-- Round 6 is **not deployed yet**: this cloud environment has no Cloudflare keys. From the PC run
+- Round 7 is **not deployed yet**: this cloud environment has no Cloudflare keys. From the PC run
   `bash scripts/deploy.sh` (normal) and `bash scripts/deploy.sh unlocked` (review). There is **no new
-  D1 migration** (0001 to 0003 still) and **no new Durable Object migration tag**: the class summary
-  is a new field kept in the lesson state of the same `ClassroomRoom` class (D-090); the ladder report
-  reads ordinary progress events on the device (D-089). Then:
+  D1 migration** (0001 to 0003 still) and **no new Durable Object migration tag**: class notes are a
+  new record kind (`classNote`) in the existing generic records table (D-094), and the class ladder
+  overview and the report summary are computed on the device. Then:
   `E2E_BASE_URL=https://home-tutor.german-journey.workers.dev npx playwright test` and
   `E2E_UNLOCKED_URL=https://home-tutor-unlocked.german-journey.workers.dev npx playwright test --project=unlocked`.
+
+## Done in round 7
+
+0. **Round 6 leftovers.**
+   - **Pictures (D-098):** every LEARN IT lesson (268 of 268, was 59) and every core curriculum item
+     now has a picture. 209 original CC0 step cards drawn from the ladder data (big idea, key words,
+     one common mistake, something to say), linked to the step's practice items too; core items
+     borrow the picture of the step that teaches their milestone; 40 teen maths and other items with no
+     step get an activity card (challenge, things from home, a quick check). 692 pictures in all.
+   - **Hindi and Gujarati for the 9-11 LEARN IT lessons:** see goal 4.
+1. **Ladder depth (goal 1, D-097).** Every ladder step of the 9-11, 12-14 and 15-17 bands in
+   science, history, geography, reading and writing now has a LEARN IT lesson and at least two practice
+   items: 68 new country-neutral items (science 20, history 22, geography 24, reading 1, writing 1).
+   Practical science items carry safety ratings, Basic/Better/Advanced versions and substitutions. The
+   ladder graphs are unchanged and stay acyclic (tested).
+2. **Teacher tools (goal 2, D-094, D-096).**
+   - **Class notes:** at the end of a class lesson, Save as a class note keeps the dated summary
+     (question, options, how many chose each, the right answer), optionally for a classroom group.
+     Counts only: no names, no join numbers, no device ids. Synced like other records; listed, opened,
+     printed and deleted under Classroom, Class notes.
+   - **Class ladder overview:** Classroom, a group, Class ladder overview: for one subject, how many
+     learners are secure on each step (and how many assumed from age or working on it next), with the
+     step most of the group needs next. No names, safe for the projector, printable.
+3. **Ladder report (goal 3, D-095).** An In short summary at the top: what is going well, a short
+   review due, what to practise next (or a pointer to the starting check). A One page layout (counts
+   and the steps around the next one per subject, two columns) that prints on one A4 sheet; an e2e test
+   prints it with print emulation to a PDF and checks it has exactly one page.
+4. **Hindi and Gujarati (goal 4, D-093).** All 51 LEARN IT lessons of the 9-11 band in each language,
+   one extra lazy chunk per subject (`<lang>-<subject>-911.json`), each 15 to 23 KB gzip. The validator
+   now requires every 9-11 lesson and keeps 9-11 chunks to 9-11 lessons.
+5. **Bundle (goal 5).** Web entry **ENTRY_KB KB gzip** on both editions (budget 185 KB);
+   CHUNKS lazy chunks, the largest (Hindi reading, round 6) 46.6 KB.
 
 ## Done in round 6
 

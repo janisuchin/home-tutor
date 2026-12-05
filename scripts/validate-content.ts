@@ -19,7 +19,7 @@ import {
   type Book,
   type Photo,
 } from '../src/core/content-types';
-import { checkLessonChunks, checkLessonTranslation, foundationIdsYoung, lessonSkeleton } from './lesson-i18n';
+import { checkLessonChunks, checkLessonTranslation, foundationIdsInBands, foundationIdsYoung, LESSON_CHUNKS_911, lessonSkeleton } from './lesson-i18n';
 
 /** Round 6 goal 3: every LEARN IT lesson of the 3-5 and 6-8 bands has a Hindi and a Gujarati translation. */
 const REQUIRE_ALL_YOUNG_LESSONS = true;
@@ -295,6 +295,17 @@ export function validateAll(root: string): ValidationResult {
     const missing = foundationIdsYoung(src).filter((id) => !top.has(id) && !done.has(id));
     stats[`learnitMissing:${lang}`] = missing.length;
     if (REQUIRE_ALL_YOUNG_LESSONS && missing.length) errors.push(`${lang}: ${missing.length} LEARN IT lessons of the 3-5 and 6-8 bands have no translation (${missing.slice(0, 5).join(', ')}...)`);
+    // Round 7 (D-093): every 9-11 LEARN IT lesson too, in the 9-11 chunk of its subject.
+    const band911 = new Set(foundationIdsInBands(src, ['9-11']));
+    const missing911 = [...band911].filter((id) => !top.has(id) && !done.has(id));
+    stats[`learnit911Missing:${lang}`] = missing911.length;
+    if (missing911.length) errors.push(`${lang}: ${missing911.length} LEARN IT lessons of the 9-11 band have no translation (${missing911.slice(0, 5).join(', ')}...)`);
+    for (const chunk of LESSON_CHUNKS_911) {
+      const f = join(root, 'content', 'i18n', 'lessons', `${lang}-${chunk}.json`);
+      if (!existsSync(f)) continue;
+      for (const id of Object.keys(JSON.parse(readFileSync(f, 'utf8')).items ?? {}))
+        if (!band911.has(id)) errors.push(`content/i18n/lessons/${lang}-${chunk}.json: ${id} is not a 9-11 LEARN IT lesson`);
+    }
   }
 
   // Books (D-053): real books only, each with a library verification key, an age band and a type.

@@ -159,3 +159,32 @@ describe('content depth (round 7)', async () => {
     expect(core.filter((i) => !linked.has(i.id)).map((i) => i.id)).toEqual([]);
   });
 });
+
+describe('Hindi and Gujarati LEARN IT lessons of the 9-11 band (D-093)', async () => {
+  const { root } = await import('./helpers');
+  const { readSources } = await import('../scripts/content-source');
+  const { checkLessonChunks, foundationIdsInBands } = await import('../scripts/lesson-i18n');
+  const { lessonText, loadLessonChunk } = await import('../src/i18n/lessons');
+  const { readFileSync } = await import('node:fs');
+  const { join } = await import('node:path');
+  const { gzipSync } = await import('node:zlib');
+  const src = readSources(root);
+  const allById = new Map(src.packs.flatMap((p) => p.items).map((i) => [i.id, i]));
+  for (const lang of ['hi', 'gu'])
+    it(`${lang}: every 9-11 lesson translated in its subject's 9-11 chunk, each chunk under 60 KB gzip, answers unchanged`, async () => {
+      const done = new Set<string>();
+      expect(checkLessonChunks(root, lang, allById, done)).toEqual([]);
+      const ids = foundationIdsInBands(src, ['9-11']);
+      expect(ids.length).toBe(51);
+      expect(ids.filter((id) => !done.has(id))).toEqual([]);
+      for (const f of ['mathematics-2', 'science', 'reading', 'writing', 'history', 'geography']) {
+        const raw = readFileSync(join(root, 'content', 'i18n', 'lessons', `${lang}-${f}-911.json`));
+        expect(gzipSync(raw, { level: 9 }).length).toBeLessThan(60_000);
+      }
+      const en = allById.get('sf-l-water-cycle')!;
+      await loadLessonChunk(lang, 'science-911');
+      const out = lessonText(en, lang);
+      expect(out.learn!.older.title).not.toBe(en.learn!.older.title);
+      expect(out.learn!.older.check.map((q) => q.answer)).toEqual(en.learn!.older.check.map((q) => q.answer));
+    });
+});
