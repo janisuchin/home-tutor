@@ -131,3 +131,31 @@ describe('ladder report summary', () => {
     ]);
   });
 });
+
+describe('content depth (round 7)', async () => {
+  const { root } = await import('./helpers');
+  const { readSources } = await import('../scripts/content-source');
+  const { readFileSync } = await import('node:fs');
+  const { join } = await import('node:path');
+  const src = readSources(root);
+  const items = new Map(src.packs.flatMap((p) => p.items).map((i) => [i.id, i]));
+
+  it('every 9-17 ladder step of science, history, geography, reading and writing has a LEARN IT lesson and at least two practice items', () => {
+    const thin: string[] = [];
+    for (const l of src.ladders.filter((x) => ['science', 'history', 'geography', 'reading', 'writing'].includes(x.subject)))
+      for (const s of l.steps.filter((x) => ['9-11', '12-14', '15-17'].includes(x.band))) {
+        const practice = s.practice.filter((id) => items.has(id) && !s.lessons.includes(id));
+        if (!s.lessons.length || new Set(practice).size < 2) thin.push(s.id);
+      }
+    expect(thin).toEqual([]);
+  });
+
+  it('every LEARN IT lesson and every core curriculum item has a picture', () => {
+    const photos = JSON.parse(readFileSync(join(root, 'content', 'photos.json'), 'utf8')) as { links: string[] }[];
+    const linked = new Set(photos.flatMap((p) => p.links));
+    const lessons = [...src.foundations.values()].flat().map((l) => l.id);
+    expect(lessons.filter((id) => !linked.has(id))).toEqual([]);
+    const core = src.packs.flatMap((p) => p.items).filter((i) => i.milestone && !i.learn);
+    expect(core.filter((i) => !linked.has(i.id)).map((i) => i.id)).toEqual([]);
+  });
+});

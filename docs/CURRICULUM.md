@@ -15,9 +15,9 @@ Country-native items (India, UAE) teach the same milestones with local examples;
 | Mathematics | 34 | 40 | 28 | 26 | 24 | 46 |
 | Science | 22 | 23 | 32 | 32 | 32 | 46 |
 | Reading | 23 | 18 | 23 | 22 | 22 | 30 |
-| Writing | 16 | 20 | 23 | 22 | 23 | 28 |
+| Writing | 16 | 20 | 24 | 22 | 23 | 28 |
 | History | 27 | 38 | 46 | 48 | 45 | 28 |
-| Geography | 27 | 34 | 38 | 39 | 35 | 28 |
+| Geography | 27 | 34 | 46 | 48 | 42 | 28 |
 
 Numbers are items per band (an item can serve two bands).
 
@@ -250,7 +250,7 @@ Numbers are items per band (an item can serve two bands).
 
 | Milestone | Skill-tree node | Frameworks | Items |
 |---|---|---|---|
-| Groups ideas in paragraphs `wr-911-paragraphs` | Writing: Sentences | NCERT/CBSE, NC England, Common Core, UAE MoE | 4 |
+| Groups ideas in paragraphs `wr-911-paragraphs` | Writing: Sentences | NCERT/CBSE, NC England, Common Core, UAE MoE | 5 |
 | Plans and writes a story with dialogue `wr-911-story-plan` | Writing: Story writing | NCERT/CBSE, NC England, Common Core, UAE MoE | 4 |
 | Writes a non-chronological report `wr-911-report` | Writing: Informational writing | NCERT/CBSE, NC England, Common Core, UAE MoE | 4 |
 | Writes a persuasive letter `wr-911-persuade` | Writing: Persuasive writing | NCERT/CBSE, NC England, Common Core, UAE MoE | 4 |
@@ -360,31 +360,31 @@ Numbers are items per band (an item can serve two bands).
 
 | Milestone | Skill-tree node | Frameworks | Items |
 |---|---|---|---|
-| Uses compass points and grid references `ge-911-compass-grid` | Maps and geography: Grid references and scale | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 6 (native: GB, PK, US) |
-| Knows their country's regions, states or emirates `ge-911-regions` | Maps and geography: My country | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 7 (native: AE, GB, IN, PK, US) |
-| Compares climate zones `ge-911-climate` | Maps and geography: Climate and biomes | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 8 (native: AE, GB, IN, PK, US) |
-| Explains rivers, mountains and coasts `ge-911-rivers` | Maps and geography: Land and water | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 8 (native: AE, GB, IN, PK, US) |
-| Explains natural resources and how we use them `ge-911-resources` | Maps and geography: People and places | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 6 (native: AE, GB, IN, US) |
-| Locates major countries and cities `ge-911-world-places` | Maps and geography: World map | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 3 (native: PK) |
+| Uses compass points and grid references `ge-911-compass-grid` | Maps and geography: Grid references and scale | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 7 (native: GB, PK, US) |
+| Knows their country's regions, states or emirates `ge-911-regions` | Maps and geography: My country | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 8 (native: AE, GB, IN, PK, US) |
+| Compares climate zones `ge-911-climate` | Maps and geography: Climate and biomes | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 10 (native: AE, GB, IN, PK, US) |
+| Explains rivers, mountains and coasts `ge-911-rivers` | Maps and geography: Land and water | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 10 (native: AE, GB, IN, PK, US) |
+| Explains natural resources and how we use them `ge-911-resources` | Maps and geography: People and places | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 7 (native: AE, GB, IN, US) |
+| Locates major countries and cities `ge-911-world-places` | Maps and geography: World map | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 4 (native: PK) |
 
 ### Ages 12-14
 
 | Milestone | Skill-tree node | Frameworks | Items |
 |---|---|---|---|
-| Uses latitude, longitude and scale `ge-1214-lat-long` | Maps and geography: Grid references and scale | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 8 (native: AE, GB, IN, PK, US) |
-| Explains population and settlement `ge-1214-population` | Maps and geography: People and places | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 8 (native: AE, GB, IN, PK, US) |
-| Explains biomes and ecosystems `ge-1214-biomes` | Maps and geography: Climate and biomes | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 4 (native: PK, US) |
-| Explains natural hazards and staying safe `ge-1214-hazards` | Maps and geography: Land and water | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 8 (native: AE, GB, IN, PK, US) |
-| Explains farming, industry and services `ge-1214-economy` | Maps and geography: People and places | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 5 (native: GB, PK, US) |
-| Explains water supply and scarcity `ge-1214-water` | Maps and geography: Sustainability | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 6 (native: AE, GB, IN, US) |
+| Uses latitude, longitude and scale `ge-1214-lat-long` | Maps and geography: Grid references and scale | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 10 (native: AE, GB, IN, PK, US) |
+| Explains population and settlement `ge-1214-population` | Maps and geography: People and places | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 10 (native: AE, GB, IN, PK, US) |
+| Explains biomes and ecosystems `ge-1214-biomes` | Maps and geography: Climate and biomes | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 5 (native: PK, US) |
+| Explains natural hazards and staying safe `ge-1214-hazards` | Maps and geography: Land and water | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 10 (native: AE, GB, IN, PK, US) |
+| Explains farming, industry and services `ge-1214-economy` | Maps and geography: People and places | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 6 (native: GB, PK, US) |
+| Explains water supply and scarcity `ge-1214-water` | Maps and geography: Sustainability | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 7 (native: AE, GB, IN, US) |
 
 ### Ages 15-17
 
 | Milestone | Skill-tree node | Frameworks | Items |
 |---|---|---|---|
-| Explains globalisation and trade `ge-1517-globalisation` | Maps and geography: People and places | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 5 (native: GB, PK, US) |
-| Evaluates sustainable development `ge-1517-sustainability` | Maps and geography: Sustainability | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 7 (native: AE, GB, IN, PK, US) |
-| Uses digital maps and geographic data `ge-1517-gis` | Maps and geography: Grid references and scale | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 5 (native: AE, PK, US) |
-| Explains climate change causes and responses `ge-1517-climate-change` | Maps and geography: Climate and biomes | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 6 (native: GB, IN, PK, US) |
-| Explains urban change and planning `ge-1517-urban` | Maps and geography: People and places | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 7 (native: AE, GB, IN, PK, US) |
-| Carries out geographic fieldwork `ge-1517-fieldwork` | Maps and geography: Grid references and scale | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 5 (native: GB, US) |
+| Explains globalisation and trade `ge-1517-globalisation` | Maps and geography: People and places | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 6 (native: GB, PK, US) |
+| Evaluates sustainable development `ge-1517-sustainability` | Maps and geography: Sustainability | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 8 (native: AE, GB, IN, PK, US) |
+| Uses digital maps and geographic data `ge-1517-gis` | Maps and geography: Grid references and scale | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 6 (native: AE, PK, US) |
+| Explains climate change causes and responses `ge-1517-climate-change` | Maps and geography: Climate and biomes | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 7 (native: GB, IN, PK, US) |
+| Explains urban change and planning `ge-1517-urban` | Maps and geography: People and places | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 8 (native: AE, GB, IN, PK, US) |
+| Carries out geographic fieldwork `ge-1517-fieldwork` | Maps and geography: Grid references and scale | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 7 (native: GB, US) |
