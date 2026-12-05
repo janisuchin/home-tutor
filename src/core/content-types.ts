@@ -432,6 +432,8 @@ export interface FoundationLesson {
   homeObjects: string[];
   interests: string[];
   adultNote: string;
+  /** Round 6: real-world context (required for 12-17 maths and science lessons, like items). */
+  realWorld?: string;
   game?: { id: GameId; params?: Record<string, string | number | boolean> };
   young: LearnFraming;
   older: LearnFraming;

@@ -13,11 +13,11 @@ Country-native items (India, UAE) teach the same milestones with local examples;
 | Subject | 3-5 | 6-8 | 9-11 | 12-14 | 15-17 | Milestones |
 |---|---|---|---|---|---|---|
 | Mathematics | 34 | 40 | 28 | 16 | 14 | 46 |
-| Science | 22 | 23 | 15 | 14 | 18 | 46 |
-| Reading | 23 | 18 | 7 | 6 | 6 | 30 |
-| Writing | 16 | 20 | 8 | 6 | 7 | 28 |
-| History | 27 | 38 | 33 | 32 | 29 | 28 |
-| Geography | 27 | 34 | 31 | 30 | 28 | 28 |
+| Science | 22 | 23 | 25 | 24 | 27 | 46 |
+| Reading | 23 | 18 | 22 | 22 | 22 | 30 |
+| Writing | 16 | 20 | 23 | 22 | 23 | 28 |
+| History | 27 | 38 | 39 | 41 | 37 | 28 |
+| Geography | 27 | 34 | 38 | 39 | 35 | 28 |
 
 Numbers are items per band (an item can serve two bands).
 
@@ -127,45 +127,45 @@ Numbers are items per band (an item can serve two bands).
 
 | Milestone | Skill-tree node | Frameworks | Items |
 |---|---|---|---|
-| Evaporation, condensation and the water cycle `sc-911-evaporation` | Science: States of matter | NCERT/CBSE, NC England, NGSS, UAE MoE | 1 |
-| Builds simple circuits with a cell, wires and a bulb `sc-911-circuits` | Science: Electricity | NCERT/CBSE, NC England, NGSS, UAE MoE | 2 |
-| Light travels in straight lines; shadows and reflections `sc-911-shadows` | Science: Light and sound | NCERT/CBSE, NC England, NGSS, UAE MoE | 2 |
-| Gravity, friction and air resistance `sc-911-gravity-friction` | Science: Forces and motion | NCERT/CBSE, NC England, NGSS, UAE MoE | 2 |
-| Life cycles and how plants make food `sc-911-life-cycles` | Science: Plants | NCERT/CBSE, NC England, NGSS, UAE MoE | 1 |
-| Food webs and how living things adapt `sc-911-adaptation` | Science: Ecosystems | NCERT/CBSE, NC England, NGSS, UAE MoE | 1 |
-| The Sun, planets and Moon phases `sc-911-solar-system` | Science: Earth and space | NCERT/CBSE, NC England, NGSS, UAE MoE | 1 |
-| Reversible and irreversible changes; dissolving and mixtures `sc-911-changes` | Science: Reactions | NCERT/CBSE, NC England, NGSS, UAE MoE | 1 |
-| Heart, lungs, digestion and how they work together `sc-911-body-systems` | Body and human biology: Heart and lungs | NCERT/CBSE, NC England, NGSS, UAE MoE | 3 |
-| Plans a fair test and controls variables `sc-911-variables` | Science: Fair tests | NCERT/CBSE, NC England, NGSS, UAE MoE | 1 |
+| Evaporation, condensation and the water cycle `sc-911-evaporation` | Science: States of matter | NCERT/CBSE, NC England, NGSS, UAE MoE | 2 |
+| Builds simple circuits with a cell, wires and a bulb `sc-911-circuits` | Science: Electricity | NCERT/CBSE, NC England, NGSS, UAE MoE | 3 |
+| Light travels in straight lines; shadows and reflections `sc-911-shadows` | Science: Light and sound | NCERT/CBSE, NC England, NGSS, UAE MoE | 3 |
+| Gravity, friction and air resistance `sc-911-gravity-friction` | Science: Forces and motion | NCERT/CBSE, NC England, NGSS, UAE MoE | 3 |
+| Life cycles and how plants make food `sc-911-life-cycles` | Science: Plants | NCERT/CBSE, NC England, NGSS, UAE MoE | 2 |
+| Food webs and how living things adapt `sc-911-adaptation` | Science: Ecosystems | NCERT/CBSE, NC England, NGSS, UAE MoE | 2 |
+| The Sun, planets and Moon phases `sc-911-solar-system` | Science: Earth and space | NCERT/CBSE, NC England, NGSS, UAE MoE | 2 |
+| Reversible and irreversible changes; dissolving and mixtures `sc-911-changes` | Science: Reactions | NCERT/CBSE, NC England, NGSS, UAE MoE | 2 |
+| Heart, lungs, digestion and how they work together `sc-911-body-systems` | Body and human biology: Heart and lungs | NCERT/CBSE, NC England, NGSS, UAE MoE | 4 |
+| Plans a fair test and controls variables `sc-911-variables` | Science: Fair tests | NCERT/CBSE, NC England, NGSS, UAE MoE | 2 |
 
 ### Ages 12-14
 
 | Milestone | Skill-tree node | Frameworks | Items |
 |---|---|---|---|
-| Particle model of solids, liquids and gases `sc-1214-particles` | Science: States of matter | NCERT/CBSE, NC England, NGSS, UAE MoE | 1 |
-| Acids, bases and chemical reactions `sc-1214-reactions` | Science: Reactions | NCERT/CBSE, NC England, NGSS, UAE MoE | 2 |
-| Energy stores and transfers `sc-1214-energy` | Science: Energy and electricity | NCERT/CBSE, NC England, NGSS, UAE MoE | 1 |
-| Series and parallel circuits, current and voltage `sc-1214-series-parallel` | Science: Electricity | NCERT/CBSE, NC England, NGSS, UAE MoE | 2 |
-| Light and sound as waves `sc-1214-waves` | Science: Light and sound | NCERT/CBSE, NC England, NGSS, UAE MoE | 1 |
-| Cells, tissues and organs `sc-1214-cells` | Body and human biology: Cells, tissues and organs | NCERT/CBSE, NC England, NGSS, UAE MoE | 2 |
-| Carbon and nitrogen cycles in ecosystems `sc-1214-cycles` | Science: Ecosystems | NCERT/CBSE, NC England, NGSS, UAE MoE | 2 |
-| Earth structure, rocks and the rock cycle `sc-1214-rocks` | Science: Earth and space | NCERT/CBSE, NC England, NGSS, UAE MoE | 1 |
-| Speed, forces and motion `sc-1214-speed` | Science: Forces and motion | NCERT/CBSE, NC England, NGSS, UAE MoE | 1 |
-| Hypothesis, method, results and conclusion `sc-1214-method` | Science: Scientific method | NCERT/CBSE, NC England, NGSS, UAE MoE | 1 |
+| Particle model of solids, liquids and gases `sc-1214-particles` | Science: States of matter | NCERT/CBSE, NC England, NGSS, UAE MoE | 2 |
+| Acids, bases and chemical reactions `sc-1214-reactions` | Science: Reactions | NCERT/CBSE, NC England, NGSS, UAE MoE | 3 |
+| Energy stores and transfers `sc-1214-energy` | Science: Energy and electricity | NCERT/CBSE, NC England, NGSS, UAE MoE | 2 |
+| Series and parallel circuits, current and voltage `sc-1214-series-parallel` | Science: Electricity | NCERT/CBSE, NC England, NGSS, UAE MoE | 3 |
+| Light and sound as waves `sc-1214-waves` | Science: Light and sound | NCERT/CBSE, NC England, NGSS, UAE MoE | 2 |
+| Cells, tissues and organs `sc-1214-cells` | Body and human biology: Cells, tissues and organs | NCERT/CBSE, NC England, NGSS, UAE MoE | 3 |
+| Carbon and nitrogen cycles in ecosystems `sc-1214-cycles` | Science: Ecosystems | NCERT/CBSE, NC England, NGSS, UAE MoE | 3 |
+| Earth structure, rocks and the rock cycle `sc-1214-rocks` | Science: Earth and space | NCERT/CBSE, NC England, NGSS, UAE MoE | 2 |
+| Speed, forces and motion `sc-1214-speed` | Science: Forces and motion | NCERT/CBSE, NC England, NGSS, UAE MoE | 2 |
+| Hypothesis, method, results and conclusion `sc-1214-method` | Science: Scientific method | NCERT/CBSE, NC England, NGSS, UAE MoE | 2 |
 
 ### Ages 15-17
 
 | Milestone | Skill-tree node | Frameworks | Items |
 |---|---|---|---|
-| Chemical equations and conservation of mass `sc-1517-equations` | Science: Reactions | NCERT/CBSE, NC England, NGSS, UAE MoE | 2 |
-| Newton's laws of motion `sc-1517-newton` | Science: Forces and motion | NCERT/CBSE, NC England, NGSS, UAE MoE | 1 |
-| Electrical power, energy use and cost `sc-1517-power` | Science: Electricity | NCERT/CBSE, NC England, NGSS, UAE MoE | 3 |
-| Genetics, variation and evolution `sc-1517-genetics` | Body and human biology: Genetics | NCERT/CBSE, NC England, NGSS, UAE MoE | 2 |
-| Climate, the carbon cycle and human impact `sc-1517-climate` | Science: Ecosystems | NCERT/CBSE, NC England, NGSS, UAE MoE | 2 |
-| Stars, galaxies and the life of the universe `sc-1517-universe` | Science: Earth and space | NCERT/CBSE, NC England, NGSS, UAE MoE | 1 |
-| Designs an investigation, handles error and uses statistics `sc-1517-research` | Science: Scientific method | NCERT/CBSE, NC England, NGSS, UAE MoE | 3 |
-| The electromagnetic spectrum and its uses `sc-1517-spectrum` | Science: Light and sound | NCERT/CBSE, NC England, NGSS, UAE MoE | 1 |
-| Explains how body systems keep balance (homeostasis) and how food fuels the body `sc-1517-physiology` | Body and human biology: Physiology | NCERT/CBSE, NC England, NGSS, UAE MoE | 3 |
+| Chemical equations and conservation of mass `sc-1517-equations` | Science: Reactions | NCERT/CBSE, NC England, NGSS, UAE MoE | 3 |
+| Newton's laws of motion `sc-1517-newton` | Science: Forces and motion | NCERT/CBSE, NC England, NGSS, UAE MoE | 2 |
+| Electrical power, energy use and cost `sc-1517-power` | Science: Electricity | NCERT/CBSE, NC England, NGSS, UAE MoE | 4 |
+| Genetics, variation and evolution `sc-1517-genetics` | Body and human biology: Genetics | NCERT/CBSE, NC England, NGSS, UAE MoE | 3 |
+| Climate, the carbon cycle and human impact `sc-1517-climate` | Science: Ecosystems | NCERT/CBSE, NC England, NGSS, UAE MoE | 3 |
+| Stars, galaxies and the life of the universe `sc-1517-universe` | Science: Earth and space | NCERT/CBSE, NC England, NGSS, UAE MoE | 2 |
+| Designs an investigation, handles error and uses statistics `sc-1517-research` | Science: Scientific method | NCERT/CBSE, NC England, NGSS, UAE MoE | 4 |
+| The electromagnetic spectrum and its uses `sc-1517-spectrum` | Science: Light and sound | NCERT/CBSE, NC England, NGSS, UAE MoE | 2 |
+| Explains how body systems keep balance (homeostasis) and how food fuels the body `sc-1517-physiology` | Body and human biology: Physiology | NCERT/CBSE, NC England, NGSS, UAE MoE | 4 |
 
 ## 📖 Reading
 
@@ -195,34 +195,34 @@ Numbers are items per band (an item can serve two bands).
 
 | Milestone | Skill-tree node | Frameworks | Items |
 |---|---|---|---|
-| Reads between the lines: infers feelings and reasons `re-911-inference` | Reading: Understanding texts | NCERT/CBSE, NC England, Common Core, UAE MoE | 2 |
-| Uses headings, contents and glossaries `re-911-non-fiction` | Reading: Non-fiction | NCERT/CBSE, NC England, Common Core, UAE MoE | 1 |
-| Compares characters and themes `re-911-themes` | Reading: Reading stories | NCERT/CBSE, NC England, Common Core, UAE MoE | 1 |
-| Spots similes, metaphors and imagery `re-911-imagery` | Reading: Poetry and language | NCERT/CBSE, NC England, Common Core, UAE MoE | 1 |
-| Summarises the main idea `re-911-summarise` | Reading: Understanding texts | NCERT/CBSE, NC England, Common Core, UAE MoE | 1 |
-| Reads longer books independently `re-911-fluency` | Reading: Fluency | NCERT/CBSE, NC England, Common Core, UAE MoE | 1 |
+| Reads between the lines: infers feelings and reasons `re-911-inference` | Reading: Understanding texts | NCERT/CBSE, NC England, Common Core, UAE MoE | 4 |
+| Uses headings, contents and glossaries `re-911-non-fiction` | Reading: Non-fiction | NCERT/CBSE, NC England, Common Core, UAE MoE | 4 |
+| Compares characters and themes `re-911-themes` | Reading: Reading stories | NCERT/CBSE, NC England, Common Core, UAE MoE | 4 |
+| Spots similes, metaphors and imagery `re-911-imagery` | Reading: Poetry and language | NCERT/CBSE, NC England, Common Core, UAE MoE | 4 |
+| Summarises the main idea `re-911-summarise` | Reading: Understanding texts | NCERT/CBSE, NC England, Common Core, UAE MoE | 3 |
+| Reads longer books independently `re-911-fluency` | Reading: Fluency | NCERT/CBSE, NC England, Common Core, UAE MoE | 3 |
 
 ### Ages 12-14
 
 | Milestone | Skill-tree node | Frameworks | Items |
 |---|---|---|---|
-| Spots the author's purpose, viewpoint and bias `re-1214-purpose` | Reading: Writing to persuade | NCERT/CBSE, NC England, Common Core, UAE MoE | 1 |
-| Analyses language and literary devices `re-1214-devices` | Reading: Poetry and language | NCERT/CBSE, NC England, Common Core, UAE MoE | 1 |
-| Finds and checks information from several sources `re-1214-research` | Reading: Non-fiction | NCERT/CBSE, NC England, Common Core, UAE MoE | 1 |
-| Follows character and plot across a whole novel `re-1214-novel` | Reading: Reading stories | NCERT/CBSE, NC England, Common Core, UAE MoE | 1 |
-| Checks online information and adverts `re-1214-media` | Reading: Media literacy | NCERT/CBSE, NC England, Common Core, UAE MoE | 1 |
-| Backs up a point with a quotation `re-1214-evidence` | Reading: Understanding texts | NCERT/CBSE, NC England, Common Core, UAE MoE | 1 |
+| Spots the author's purpose, viewpoint and bias `re-1214-purpose` | Reading: Writing to persuade | NCERT/CBSE, NC England, Common Core, UAE MoE | 4 |
+| Analyses language and literary devices `re-1214-devices` | Reading: Poetry and language | NCERT/CBSE, NC England, Common Core, UAE MoE | 4 |
+| Finds and checks information from several sources `re-1214-research` | Reading: Non-fiction | NCERT/CBSE, NC England, Common Core, UAE MoE | 3 |
+| Follows character and plot across a whole novel `re-1214-novel` | Reading: Reading stories | NCERT/CBSE, NC England, Common Core, UAE MoE | 4 |
+| Checks online information and adverts `re-1214-media` | Reading: Media literacy | NCERT/CBSE, NC England, Common Core, UAE MoE | 4 |
+| Backs up a point with a quotation `re-1214-evidence` | Reading: Understanding texts | NCERT/CBSE, NC England, Common Core, UAE MoE | 3 |
 
 ### Ages 15-17
 
 | Milestone | Skill-tree node | Frameworks | Items |
 |---|---|---|---|
-| Writes a critical response to literature `re-1517-critical` | Reading: Essays and reports | NCERT/CBSE, NC England, Common Core, UAE MoE | 1 |
-| Spots misinformation and checks claims `re-1517-misinformation` | Reading: Media literacy | NCERT/CBSE, NC England, Common Core, UAE MoE | 1 |
-| Analyses rhetoric in speeches and articles `re-1517-rhetoric` | Reading: Writing to persuade | NCERT/CBSE, NC England, Common Core, UAE MoE | 1 |
-| Reads widely across genres and cultures `re-1517-wide-reading` | Reading: Reading stories | NCERT/CBSE, NC England, Common Core, UAE MoE | 1 |
-| Compares texts from different times and places `re-1517-compare` | Reading: Understanding texts | NCERT/CBSE, NC England, Common Core, UAE MoE | 1 |
-| Links a text to its historical context `re-1517-context` | Reading: Essays and reports | NCERT/CBSE, NC England, Common Core, UAE MoE | 1 |
+| Writes a critical response to literature `re-1517-critical` | Reading: Essays and reports | NCERT/CBSE, NC England, Common Core, UAE MoE | 4 |
+| Spots misinformation and checks claims `re-1517-misinformation` | Reading: Media literacy | NCERT/CBSE, NC England, Common Core, UAE MoE | 4 |
+| Analyses rhetoric in speeches and articles `re-1517-rhetoric` | Reading: Writing to persuade | NCERT/CBSE, NC England, Common Core, UAE MoE | 4 |
+| Reads widely across genres and cultures `re-1517-wide-reading` | Reading: Reading stories | NCERT/CBSE, NC England, Common Core, UAE MoE | 3 |
+| Compares texts from different times and places `re-1517-compare` | Reading: Understanding texts | NCERT/CBSE, NC England, Common Core, UAE MoE | 4 |
+| Links a text to its historical context `re-1517-context` | Reading: Essays and reports | NCERT/CBSE, NC England, Common Core, UAE MoE | 3 |
 
 ## ✏️ Writing
 
@@ -250,34 +250,34 @@ Numbers are items per band (an item can serve two bands).
 
 | Milestone | Skill-tree node | Frameworks | Items |
 |---|---|---|---|
-| Groups ideas in paragraphs `wr-911-paragraphs` | Writing: Sentences | NCERT/CBSE, NC England, Common Core, UAE MoE | 3 |
-| Plans and writes a story with dialogue `wr-911-story-plan` | Writing: Story writing | NCERT/CBSE, NC England, Common Core, UAE MoE | 1 |
-| Writes a non-chronological report `wr-911-report` | Writing: Informational writing | NCERT/CBSE, NC England, Common Core, UAE MoE | 1 |
-| Writes a persuasive letter `wr-911-persuade` | Writing: Persuasive writing | NCERT/CBSE, NC England, Common Core, UAE MoE | 1 |
-| Edits and improves writing `wr-911-edit` | Writing: Sentences | NCERT/CBSE, NC England, Common Core, UAE MoE | 1 |
-| Writes a poem using imagery `wr-911-poem` | Writing: Story writing | NCERT/CBSE, NC England, Common Core, UAE MoE | 1 |
+| Groups ideas in paragraphs `wr-911-paragraphs` | Writing: Sentences | NCERT/CBSE, NC England, Common Core, UAE MoE | 4 |
+| Plans and writes a story with dialogue `wr-911-story-plan` | Writing: Story writing | NCERT/CBSE, NC England, Common Core, UAE MoE | 4 |
+| Writes a non-chronological report `wr-911-report` | Writing: Informational writing | NCERT/CBSE, NC England, Common Core, UAE MoE | 4 |
+| Writes a persuasive letter `wr-911-persuade` | Writing: Persuasive writing | NCERT/CBSE, NC England, Common Core, UAE MoE | 4 |
+| Edits and improves writing `wr-911-edit` | Writing: Sentences | NCERT/CBSE, NC England, Common Core, UAE MoE | 3 |
+| Writes a poem using imagery `wr-911-poem` | Writing: Story writing | NCERT/CBSE, NC England, Common Core, UAE MoE | 4 |
 
 ### Ages 12-14
 
 | Milestone | Skill-tree node | Frameworks | Items |
 |---|---|---|---|
-| Writes a clear argument with evidence `wr-1214-argument` | Writing: Persuasive writing | NCERT/CBSE, NC England, Common Core, UAE MoE | 1 |
-| Uses narrative craft: viewpoint, tension, description `wr-1214-narrative` | Writing: Story writing | NCERT/CBSE, NC England, Common Core, UAE MoE | 1 |
-| Writes a research report with sources `wr-1214-research-report` | Writing: Research writing | NCERT/CBSE, NC England, Common Core, UAE MoE | 1 |
-| Uses grammar and punctuation for effect `wr-1214-grammar` | Writing: Sentences | NCERT/CBSE, NC England, Common Core, UAE MoE | 1 |
-| Writes and gives a speech `wr-1214-speech` | Writing: Persuasive writing | NCERT/CBSE, NC England, Common Core, UAE MoE | 1 |
-| Writes concise summaries and notes `wr-1214-summary` | Writing: Informational writing | NCERT/CBSE, NC England, Common Core, UAE MoE | 1 |
+| Writes a clear argument with evidence `wr-1214-argument` | Writing: Persuasive writing | NCERT/CBSE, NC England, Common Core, UAE MoE | 4 |
+| Uses narrative craft: viewpoint, tension, description `wr-1214-narrative` | Writing: Story writing | NCERT/CBSE, NC England, Common Core, UAE MoE | 4 |
+| Writes a research report with sources `wr-1214-research-report` | Writing: Research writing | NCERT/CBSE, NC England, Common Core, UAE MoE | 3 |
+| Uses grammar and punctuation for effect `wr-1214-grammar` | Writing: Sentences | NCERT/CBSE, NC England, Common Core, UAE MoE | 3 |
+| Writes and gives a speech `wr-1214-speech` | Writing: Persuasive writing | NCERT/CBSE, NC England, Common Core, UAE MoE | 4 |
+| Writes concise summaries and notes `wr-1214-summary` | Writing: Informational writing | NCERT/CBSE, NC England, Common Core, UAE MoE | 4 |
 
 ### Ages 15-17
 
 | Milestone | Skill-tree node | Frameworks | Items |
 |---|---|---|---|
-| Writes a structured analytical essay `wr-1517-essay` | Writing: Persuasive writing | NCERT/CBSE, NC England, Common Core, UAE MoE | 2 |
-| Writes a referenced research paper `wr-1517-research-paper` | Writing: Research writing | NCERT/CBSE, NC England, Common Core, UAE MoE | 1 |
-| Writes creatively in different forms `wr-1517-creative` | Writing: Story writing | NCERT/CBSE, NC England, Common Core, UAE MoE | 1 |
-| Writes a CV, cover letter and formal email `wr-1517-functional` | Writing: Informational writing | NCERT/CBSE, NC England, Common Core, UAE MoE | 1 |
-| Writes a balanced news article `wr-1517-journalism` | Writing: Informational writing | NCERT/CBSE, NC England, Common Core, UAE MoE | 1 |
-| Revises using feedback `wr-1517-revise` | Writing: Sentences | NCERT/CBSE, NC England, Common Core, UAE MoE | 1 |
+| Writes a structured analytical essay `wr-1517-essay` | Writing: Persuasive writing | NCERT/CBSE, NC England, Common Core, UAE MoE | 5 |
+| Writes a referenced research paper `wr-1517-research-paper` | Writing: Research writing | NCERT/CBSE, NC England, Common Core, UAE MoE | 3 |
+| Writes creatively in different forms `wr-1517-creative` | Writing: Story writing | NCERT/CBSE, NC England, Common Core, UAE MoE | 4 |
+| Writes a CV, cover letter and formal email `wr-1517-functional` | Writing: Informational writing | NCERT/CBSE, NC England, Common Core, UAE MoE | 4 |
+| Writes a balanced news article `wr-1517-journalism` | Writing: Informational writing | NCERT/CBSE, NC England, Common Core, UAE MoE | 4 |
+| Revises using feedback `wr-1517-revise` | Writing: Sentences | NCERT/CBSE, NC England, Common Core, UAE MoE | 3 |
 
 ## 🏛️ History
 
@@ -306,33 +306,33 @@ Numbers are items per band (an item can serve two bands).
 | Milestone | Skill-tree node | Frameworks | Items |
 |---|---|---|---|
 | Builds a timeline of their country's history `hi-911-country-timeline` | History: Timelines | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 7 (native: AE, GB, IN, PK, US) |
-| Knows the flag, emblem and national symbols and what they mean `hi-911-symbols` | History: National symbols | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 6 (native: AE, GB, IN, PK, US) |
-| Explores early civilisations and how they lived `hi-911-ancient` | History: Long ago | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 6 (native: AE, GB, IN, PK, US) |
-| Uses maps to see how places changed `hi-911-history-maps` | History: Timelines | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 3 (native: GB, US) |
-| Researches a figure from their country's history `hi-911-biography` | History: Local stories and heroes | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 5 (native: AE, IN, PK, US) |
-| Asks questions about an artefact or photo `hi-911-artefacts` | History: Sources and evidence | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 6 (native: AE, GB, IN, PK, US) |
+| Knows the flag, emblem and national symbols and what they mean `hi-911-symbols` | History: National symbols | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 7 (native: AE, GB, IN, PK, US) |
+| Explores early civilisations and how they lived `hi-911-ancient` | History: Long ago | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 8 (native: AE, GB, IN, PK, US) |
+| Uses maps to see how places changed `hi-911-history-maps` | History: Timelines | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 4 (native: GB, US) |
+| Researches a figure from their country's history `hi-911-biography` | History: Local stories and heroes | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 6 (native: AE, IN, PK, US) |
+| Asks questions about an artefact or photo `hi-911-artefacts` | History: Sources and evidence | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 7 (native: AE, GB, IN, PK, US) |
 
 ### Ages 12-14
 
 | Milestone | Skill-tree node | Frameworks | Items |
 |---|---|---|---|
-| Uses primary and secondary sources as evidence `hi-1214-sources` | History: Sources and evidence | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 6 (native: AE, GB, IN, US) |
-| Explains change and continuity over time `hi-1214-change` | History: Change over time | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 6 (native: AE, GB, IN, PK, US) |
-| Explains causes and consequences `hi-1214-causes` | History: Change over time | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 5 (native: GB, IN, PK, US) |
-| Compares different people's experiences of the same event `hi-1214-perspectives` | History: Interpretations | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 6 (native: AE, GB, IN, PK, US) |
-| Researches local history `hi-1214-local-history` | History: Sources and evidence | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 5 (native: AE, GB, PK, US) |
-| Explores trade and exchange between regions `hi-1214-trade-exchange` | History: Change over time | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 4 (native: AE, PK, US) |
+| Uses primary and secondary sources as evidence `hi-1214-sources` | History: Sources and evidence | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 8 (native: AE, GB, IN, US) |
+| Explains change and continuity over time `hi-1214-change` | History: Change over time | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 8 (native: AE, GB, IN, PK, US) |
+| Explains causes and consequences `hi-1214-causes` | History: Change over time | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 7 (native: GB, IN, PK, US) |
+| Compares different people's experiences of the same event `hi-1214-perspectives` | History: Interpretations | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 7 (native: AE, GB, IN, PK, US) |
+| Researches local history `hi-1214-local-history` | History: Sources and evidence | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 6 (native: AE, GB, PK, US) |
+| Explores trade and exchange between regions `hi-1214-trade-exchange` | History: Change over time | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 5 (native: AE, PK, US) |
 
 ### Ages 15-17
 
 | Milestone | Skill-tree node | Frameworks | Items |
 |---|---|---|---|
-| Compares historians' interpretations `hi-1517-interpretations` | History: Interpretations | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 5 (native: GB, IN, PK, US) |
-| Explains how the modern nation formed `hi-1517-modern` | History: Change over time | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 6 (native: AE, GB, IN, PK, US) |
-| Carries out an evidence-based history project `hi-1517-project` | History: Sources and evidence | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 2 (native: US) |
-| Judges historical significance `hi-1517-significance` | History: Interpretations | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 6 (native: AE, GB, IN, PK, US) |
-| Judges reliability and bias of sources `hi-1517-reliability` | History: Sources and evidence | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 4 (native: GB, PK, US) |
-| Connects national and world history `hi-1517-global-links` | History: Change over time | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 6 (native: AE, GB, IN, PK, US) |
+| Compares historians' interpretations `hi-1517-interpretations` | History: Interpretations | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 7 (native: GB, IN, PK, US) |
+| Explains how the modern nation formed `hi-1517-modern` | History: Change over time | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 7 (native: AE, GB, IN, PK, US) |
+| Carries out an evidence-based history project `hi-1517-project` | History: Sources and evidence | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 3 (native: US) |
+| Judges historical significance `hi-1517-significance` | History: Interpretations | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 7 (native: AE, GB, IN, PK, US) |
+| Judges reliability and bias of sources `hi-1517-reliability` | History: Sources and evidence | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 6 (native: GB, PK, US) |
+| Connects national and world history `hi-1517-global-links` | History: Change over time | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 7 (native: AE, GB, IN, PK, US) |
 
 ## 🌍 Geography
 
@@ -361,30 +361,30 @@ Numbers are items per band (an item can serve two bands).
 | Milestone | Skill-tree node | Frameworks | Items |
 |---|---|---|---|
 | Uses compass points and grid references `ge-911-compass-grid` | Maps and geography: Grid references and scale | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 6 (native: GB, PK, US) |
-| Knows their country's regions, states or emirates `ge-911-regions` | Maps and geography: My country | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 6 (native: AE, GB, IN, PK, US) |
-| Compares climate zones `ge-911-climate` | Maps and geography: Climate and biomes | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 6 (native: AE, GB, IN, PK, US) |
-| Explains rivers, mountains and coasts `ge-911-rivers` | Maps and geography: Land and water | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 6 (native: AE, GB, IN, PK, US) |
-| Explains natural resources and how we use them `ge-911-resources` | Maps and geography: People and places | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 5 (native: AE, GB, IN, US) |
-| Locates major countries and cities `ge-911-world-places` | Maps and geography: World map | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 2 (native: PK) |
+| Knows their country's regions, states or emirates `ge-911-regions` | Maps and geography: My country | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 7 (native: AE, GB, IN, PK, US) |
+| Compares climate zones `ge-911-climate` | Maps and geography: Climate and biomes | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 8 (native: AE, GB, IN, PK, US) |
+| Explains rivers, mountains and coasts `ge-911-rivers` | Maps and geography: Land and water | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 8 (native: AE, GB, IN, PK, US) |
+| Explains natural resources and how we use them `ge-911-resources` | Maps and geography: People and places | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 6 (native: AE, GB, IN, US) |
+| Locates major countries and cities `ge-911-world-places` | Maps and geography: World map | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 3 (native: PK) |
 
 ### Ages 12-14
 
 | Milestone | Skill-tree node | Frameworks | Items |
 |---|---|---|---|
-| Uses latitude, longitude and scale `ge-1214-lat-long` | Maps and geography: Grid references and scale | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 6 (native: AE, GB, IN, PK, US) |
-| Explains population and settlement `ge-1214-population` | Maps and geography: People and places | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 6 (native: AE, GB, IN, PK, US) |
-| Explains biomes and ecosystems `ge-1214-biomes` | Maps and geography: Climate and biomes | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 3 (native: PK, US) |
-| Explains natural hazards and staying safe `ge-1214-hazards` | Maps and geography: Land and water | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 6 (native: AE, GB, IN, PK, US) |
-| Explains farming, industry and services `ge-1214-economy` | Maps and geography: People and places | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 4 (native: GB, PK, US) |
-| Explains water supply and scarcity `ge-1214-water` | Maps and geography: Sustainability | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 5 (native: AE, GB, IN, US) |
+| Uses latitude, longitude and scale `ge-1214-lat-long` | Maps and geography: Grid references and scale | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 8 (native: AE, GB, IN, PK, US) |
+| Explains population and settlement `ge-1214-population` | Maps and geography: People and places | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 8 (native: AE, GB, IN, PK, US) |
+| Explains biomes and ecosystems `ge-1214-biomes` | Maps and geography: Climate and biomes | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 4 (native: PK, US) |
+| Explains natural hazards and staying safe `ge-1214-hazards` | Maps and geography: Land and water | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 8 (native: AE, GB, IN, PK, US) |
+| Explains farming, industry and services `ge-1214-economy` | Maps and geography: People and places | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 5 (native: GB, PK, US) |
+| Explains water supply and scarcity `ge-1214-water` | Maps and geography: Sustainability | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 6 (native: AE, GB, IN, US) |
 
 ### Ages 15-17
 
 | Milestone | Skill-tree node | Frameworks | Items |
 |---|---|---|---|
-| Explains globalisation and trade `ge-1517-globalisation` | Maps and geography: People and places | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 4 (native: GB, PK, US) |
-| Evaluates sustainable development `ge-1517-sustainability` | Maps and geography: Sustainability | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 6 (native: AE, GB, IN, PK, US) |
-| Uses digital maps and geographic data `ge-1517-gis` | Maps and geography: Grid references and scale | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 4 (native: AE, PK, US) |
-| Explains climate change causes and responses `ge-1517-climate-change` | Maps and geography: Climate and biomes | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 5 (native: GB, IN, PK, US) |
-| Explains urban change and planning `ge-1517-urban` | Maps and geography: People and places | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 6 (native: AE, GB, IN, PK, US) |
-| Carries out geographic fieldwork `ge-1517-fieldwork` | Maps and geography: Grid references and scale | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 3 (native: GB, US) |
+| Explains globalisation and trade `ge-1517-globalisation` | Maps and geography: People and places | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 5 (native: GB, PK, US) |
+| Evaluates sustainable development `ge-1517-sustainability` | Maps and geography: Sustainability | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 7 (native: AE, GB, IN, PK, US) |
+| Uses digital maps and geographic data `ge-1517-gis` | Maps and geography: Grid references and scale | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 5 (native: AE, PK, US) |
+| Explains climate change causes and responses `ge-1517-climate-change` | Maps and geography: Climate and biomes | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 6 (native: GB, IN, PK, US) |
+| Explains urban change and planning `ge-1517-urban` | Maps and geography: People and places | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 7 (native: AE, GB, IN, PK, US) |
+| Carries out geographic fieldwork `ge-1517-fieldwork` | Maps and geography: Grid references and scale | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 5 (native: GB, US) |

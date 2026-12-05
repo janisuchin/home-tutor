@@ -52,6 +52,7 @@ export function expandLesson(l: FoundationLesson, ladder: Ladder): ContentItem {
     learn: { step: l.step, young: l.young, older: l.older, another: l.another },
   };
   if (l.game) item.game = l.game;
+  if (l.realWorld) item.realWorld = l.realWorld;
   return item;
 }
 

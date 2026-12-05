@@ -48,7 +48,8 @@ describe('review edition (unlocked)', () => {
     const cat = catalog();
     const e = allEntries(cat, [{ id: 'vet', family: 'animals', title: 'Vet', emoji: '🐾', description: '', ageBands: ['6-8'], tryAtHome: [], subjects: [], interests: [] }], [{ id: 'b1', title: 'A book', band: '3-5', areas: ['languages'] }]);
     expect(e.length).toBe(cat.items.length + cat.skillTrees.length + cat.competencies.length + cat.pathways.length + (cat.ladders ?? []).reduce((n, l) => n + l.steps.length, 0) + 2);
-    expect(filterEntries(e, { type: 'ladder-step' }).length).toBe(159);
+    expect(filterEntries(e, { type: 'ladder-step' }).length).toBe((cat.ladders ?? []).reduce((n, l) => n + l.steps.length, 0));
+    expect(filterEntries(e, { type: 'ladder-step' }).length).toBeGreaterThanOrEqual(268);
     expect(filterEntries(e, { type: 'skill-tree' }).length).toBe(cat.skillTrees.length);
     expect(filterEntries(e, { type: 'book', band: '3-5' }).length).toBe(1);
     expect(filterEntries(e, { rating: 'red' }).every((x) => x.rating === 'red')).toBe(true);
