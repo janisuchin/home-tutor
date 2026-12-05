@@ -34,7 +34,8 @@ export function lessonSkeleton(item: ContentItem): Record<string, unknown> {
   return { steps: item.steps, ...(item.hook ? { hook: { text: item.hook.text } } : {}), ...(item.check?.length ? { check: item.check.map(q) } : {}) };
 }
 
-const hasWords = (s: string) => /\p{L}{2,}/u.test(s.replace(/\{\w+\}/g, ''));
+// Round 8: algebraic terms such as 9xy or 4p are maths, not words to translate.
+const hasWords = (s: string) => /\p{L}{2,}/u.test(s.replace(/\{\w+\}/g, '').replace(/\b\d+[a-z]{1,3}\b/g, ''));
 const tokens = (s: string) => (s.match(/\{\w+\}/g) ?? []).sort().join(',');
 
 /** Errors of a translation laid over the English skeleton: same shape, every text translated, tokens kept. */
