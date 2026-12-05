@@ -56,8 +56,16 @@ test('@desktop class mode: anonymous devices, live answer chart, step timer', as
     await expect(tid(page, 'teach-chart-1')).toContainText('1', { timeout: 10_000 });
     await expect(a.getByText('Answer (only on your screen)')).toHaveCount(0);
 
+    // Round 6: ending a class lesson shows the class summary: one chart per question, no names.
     await tid(page, 'teach-end').click();
+    await expect(tid(page, 'class-summary')).toBeVisible({ timeout: 15_000 });
+    await expect(tid(page, 'class-summary-q-0')).toBeVisible();
+    await expect(tid(page, 'class-summary-q-0-0')).toHaveText('1');
+    await expect(tid(page, 'class-summary-q-0-1')).toHaveText('1');
+    await expect(tid(page, 'class-summary')).not.toContainText('#1');
     await expect(tid(a, 'join-screen')).toBeVisible({ timeout: 15_000 });
+    await tid(page, 'class-summary-close').click();
+    await expect(tid(page, 'teach-start')).toBeVisible();
   } finally {
     await ctx.close();
     await ctx2.close();
