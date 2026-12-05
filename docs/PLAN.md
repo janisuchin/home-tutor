@@ -115,6 +115,13 @@ Legend: ✅ done (round 1 unless marked R2) · 🟡 partly done · ⬜ not start
 - ✅ Level model per skill-tree node; cross-platform review-edition scripts; Android bundle check.
 - ✅ Hindi and Gujarati titles and summaries for the 100 most recommended items (lazy).
 
+## Round 6 additions
+- ✅ Longer ladders for the older bands: science 49, history 36, geography 36, reading 45, writing 42 steps (maths 60), every later milestone served, each step with a LEARN IT lesson in two framings.
+- ✅ 30 new reading and 30 new writing items for 9-17, 20 new maths items for 12-17.
+- ✅ Hindi and Gujarati for every LEARN IT lesson of the 3-5 and 6-8 bands, lazy per language and subject.
+- ✅ Printable ladder report per child and subject; class summary at the end of a class lesson.
+- ✅ Diagrams for the last 14 items without a picture; GB, US and PK source links checked.
+
 ## Later rounds
 1. ✅ Deploy, then run the e2e suite against the live URL (done from the owner's PC).
 2. ✅ Hindi UI (R2); Gujarati UI next, plus translated content for the most-used items.
