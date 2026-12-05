@@ -17,6 +17,7 @@ import type { RecordKind, SyncRecord } from '../core/sync/merge';
 import { pickWinner, recordKey } from '../core/sync/merge';
 import { randomId } from '../core/crypto';
 import { addUsage, type UsageDay } from '../core/screen-time';
+import { isClassNote, type ClassNote } from '../core/class-notes';
 
 export interface Poll {
   id: string;
@@ -50,6 +51,8 @@ export interface AppState {
   attendance: Record<string, Record<string, string[]>>;
   /** When each attendance day was last changed, by record id "groupId:day" (synced as records). */
   attendanceAt?: Record<string, number>;
+  /** Round 7 (D-094): class summaries saved as dated notes (counts only, no names). Synced. */
+  classNotes?: Record<string, ClassNote>;
   polls: Poll[];
   questions: ClassQuestion[];
   /** Today's plan is fixed for the day once made, so finished items stay ticked. */
@@ -282,6 +285,11 @@ export function setAttendance(groupId: string, day: string, childIds: string[]) 
   );
 }
 
+export function saveClassNote(n: ClassNote) {
+  const nn = { ...n, updatedAt: Math.max(Date.now(), (n.updatedAt ?? 0) + 1) };
+  update((s) => ({ ...s, classNotes: { ...(s.classNotes ?? {}), [n.id]: nn } }), [recordKey({ kind: 'classNote', id: n.id })]);
+}
+
 export function setPolls(polls: Poll[]) {
   update((s) => ({ ...s, polls }));
 }
@@ -330,6 +338,7 @@ export function allRecordKeys(s: AppState): string[] {
   for (const id of Object.keys(s.groups)) keys.push(recordKey({ kind: 'group', id }));
   for (const id of Object.keys(s.assignments)) keys.push(recordKey({ kind: 'assignment', id }));
   for (const [g, days] of Object.entries(s.attendance)) for (const day of Object.keys(days)) keys.push(recordKey({ kind: 'attendance', id: attendanceId(g, day) }));
+  for (const id of Object.keys(s.classNotes ?? {})) keys.push(recordKey({ kind: 'classNote', id }));
   return keys;
 }
 
@@ -361,6 +370,10 @@ export function recordFor(s: AppState, key: string): SyncRecord | undefined {
       const childIds = s.attendance[groupId]?.[day];
       return childIds ? { kind, id, updatedAt: s.attendanceAt?.[id] ?? 1, data: { groupId, day, childIds } } : undefined;
     }
+    case 'classNote': {
+      const n = s.classNotes?.[id];
+      return n ? { kind, id, updatedAt: n.updatedAt, deleted: n.deleted, data: n } : undefined;
+    }
   }
   return undefined;
 }
@@ -368,7 +381,7 @@ export function recordFor(s: AppState, key: string): SyncRecord | undefined {
 /** Apply records that came from the server, last-writer-wins, without marking them dirty. */
 export function applyRemote(records: SyncRecord[]) {
   if (!records.length) return;
-  const s = { ...state, children: { ...state.children }, groups: { ...state.groups }, assignments: { ...state.assignments }, attendance: { ...state.attendance }, attendanceAt: { ...(state.attendanceAt ?? {}) } };
+  const s = { ...state, children: { ...state.children }, groups: { ...state.groups }, assignments: { ...state.assignments }, attendance: { ...state.attendance }, attendanceAt: { ...(state.attendanceAt ?? {}) }, classNotes: { ...(state.classNotes ?? {}) } };
   const eventIds = new Set(s.events.map((e) => e.id));
   const newEvents: ProgressEvent[] = [];
   for (const r of records) {
@@ -401,6 +414,9 @@ export function applyRemote(records: SyncRecord[]) {
         s.attendanceAt[r.id] = r.updatedAt;
         break;
       }
+      case 'classNote':
+        if (isClassNote(r.data)) s.classNotes[r.id] = { ...r.data, id: r.id, updatedAt: r.updatedAt, deleted: r.deleted };
+        break;
     }
   }
   const deleted = new Set(Object.values(s.children).filter((c) => c.deleted).map((c) => c.id));

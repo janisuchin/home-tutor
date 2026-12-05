@@ -5,7 +5,7 @@
  * - Progress events are immutable: they merge by union and never conflict.
  * The same functions run on the device and in the Worker.
  */
-export type RecordKind = 'family' | 'child' | 'event' | 'group' | 'assignment' | 'attendance' | 'key';
+export type RecordKind = 'family' | 'child' | 'event' | 'group' | 'assignment' | 'attendance' | 'classNote' | 'key';
 
 export interface SyncRecord<T = unknown> {
   kind: RecordKind;

@@ -15,7 +15,8 @@ import { clientIp, err, HttpError, json, rateLimit, readJson, type D1Stmt, type 
 export type { D1Like, D1Stmt, Env } from './http';
 export { rateLimit } from './http';
 
-const SYNC_KINDS: RecordKind[] = ['family', 'child', 'event', 'group', 'assignment', 'attendance'];
+// Round 7 (D-094): classNote, a saved class summary (counts only), is an ordinary record: no migration.
+const SYNC_KINDS: RecordKind[] = ['family', 'child', 'event', 'group', 'assignment', 'attendance', 'classNote'];
 const SESSION_DAYS = 90;
 const MAX_RECORD = 64_000;
 const MAX_CHANGES = 500;

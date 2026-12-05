@@ -9,19 +9,22 @@ import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { Platform, View } from 'react-native';
 import { QR } from '../ui/QR';
 import { router, useLocalSearchParams } from 'expo-router';
-import { Button, Card, Field, Notice, Pill, Row, SafetyBadge, Screen, Section, Txt } from '../ui/kit';
+import { Button, Card, Chip, Field, Notice, Pill, Row, SafetyBadge, Screen, Section, Txt } from '../ui/kit';
 import { StepTimer } from '../ui/StepTimer';
 import { colors } from '../ui/theme';
 import { ParentGate } from '../ui/ParentGate';
 import { themeForChild } from '../ui/looks';
 import { useT } from '../i18n';
 import { useChildren, useItem } from '../data/hooks';
-import { addEvent, useAppState } from '../data/store';
+import { addEvent, saveClassNote, useAppState } from '../data/store';
 import { publicBase } from '../data/api';
 import { LiveError } from '../data/live-class';
 import { follow, lesson, type HostLessonView, type LinkMode, type QuestionTally } from '../data/lesson';
 import { ClassSummary } from '../ui/ClassSummary';
-import { checkScore, childView, lessonSteps } from '../core/lesson-plan';
+import { checkScore, childView, lessonSteps, summaryRows } from '../core/lesson-plan';
+import { makeClassNote } from '../core/class-notes';
+import { randomId } from '../core/crypto';
+import { dayKey } from '../core/screen-time';
 import { localise, learnerCountries } from '../core/places';
 
 const SESSION_KEY = 'home-tutor:teach';
@@ -60,6 +63,11 @@ function Teach() {
   const [showTimer, setShowTimer] = useState(true);
   // Round 6: the class summary shown after a class lesson ends (answer charts, no names).
   const [summary, setSummary] = useState<QuestionTally[]>();
+  // Round 7 (D-094): the summary can be saved once as a dated class note (counts only).
+  const [noteId, setNoteId] = useState<string>();
+  const [noteGroup, setNoteGroup] = useState<string>();
+  const groupsMap = useAppState((s) => s.groups);
+  const classGroups = useMemo(() => Object.values(groupsMap).filter((g) => !g.deleted), [groupsMap]);
   const answersSeen = useRef(new Map<string, Map<number, number>>()); // device -> q -> option
 
   // Keep a started lesson across a reload of this screen (same tab only).
@@ -131,6 +139,7 @@ function Teach() {
       setTimer(undefined);
       setCls(asClass);
       setSummary(undefined);
+      setNoteId(undefined);
       setRoom(r);
     } catch (e) {
       setError(e instanceof LiveError && e.status === 401 ? t('teach.signIn') : t('teach.offline'));
@@ -142,6 +151,35 @@ function Teach() {
       <Screen back={params.child ? `/learn/${params.child}/item/${item.id}` : '/parent'} title={t('classSummary.title')} bg={colors.white} testID="class-summary">
         <ClassSummary title={`${item.emoji} ${item.title}`} tallies={summary} steps={steps} />
         <View style={{ gap: 8 }} {...({ dataSet: { noprint: '1' } } as object)}>
+          {noteId ? (
+            <View testID="class-note-saved">
+              <Notice tone="ok" text={t('classSummary.saved', { date: dayKey() })} />
+            </View>
+          ) : summary.length ? (
+            <Card>
+              {classGroups.length ? (
+                <>
+                  <Txt variant="label">{t('classSummary.forGroup')}</Txt>
+                  <Row wrap>
+                    <Chip label={t('classSummary.noGroup')} selected={!noteGroup} onPress={() => setNoteGroup(undefined)} />
+                    {classGroups.map((g) => (
+                      <Chip key={g.id} testID={`class-note-group-${g.name}`} label={g.name} selected={noteGroup === g.id} onPress={() => setNoteGroup(g.id)} />
+                    ))}
+                  </Row>
+                </>
+              ) : null}
+              <Button
+                icon="📝"
+                testID="class-note-save"
+                label={t('classSummary.save')}
+                onPress={() => {
+                  const id = randomId();
+                  saveClassNote(makeClassNote(summaryRows(summary, steps), { id, itemId: item.id, title: `${item.emoji} ${item.title}`, day: dayKey(), groupId: noteGroup, now: Date.now() }));
+                  setNoteId(id);
+                }}
+              />
+            </Card>
+          ) : null}
           {Platform.OS === 'web' ? <Button icon="🖨️" label={t('print.button')} testID="class-summary-print" onPress={() => window.print()} /> : null}
           <Button variant="ghost" label={t('classSummary.close')} testID="class-summary-close" onPress={() => setSummary(undefined)} />
         </View>

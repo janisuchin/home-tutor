@@ -138,6 +138,7 @@ const head = `
     <meta name="color-scheme" content="light" />
     <style>
       body { background: #FFF9F0; }
+      @page { size: A4; margin: 10mm; }
       @media print {
         html, body { height: auto !important; overflow: visible !important; background: #fff !important; }
         #root, #root * { overflow: visible !important; }
