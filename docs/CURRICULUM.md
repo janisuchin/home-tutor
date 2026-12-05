@@ -12,7 +12,7 @@ Country-native items (India, UAE) teach the same milestones with local examples;
 
 | Subject | 3-5 | 6-8 | 9-11 | 12-14 | 15-17 | Milestones |
 |---|---|---|---|---|---|---|
-| Mathematics | 34 | 40 | 28 | 16 | 14 | 46 |
+| Mathematics | 34 | 40 | 28 | 26 | 24 | 46 |
 | Science | 22 | 23 | 25 | 24 | 27 | 46 |
 | Reading | 23 | 18 | 22 | 22 | 22 | 30 |
 | Writing | 16 | 20 | 23 | 22 | 23 | 28 |
@@ -71,28 +71,28 @@ Numbers are items per band (an item can serve two bands).
 
 | Milestone | Skill-tree node | Frameworks | Items |
 |---|---|---|---|
-| Uses ratio and proportion in recipes, maps and mixes `ma-1214-ratio` | Mathematics: Ratio and percentages | NCERT/CBSE, NC England, Common Core, UAE MoE | 2 |
-| Finds percentage increase, decrease and discounts `ma-1214-percent-change` | Mathematics: Ratio and percentages | NCERT/CBSE, NC England, Common Core, UAE MoE | 1 |
-| Works with negative numbers, powers and order of operations `ma-1214-negatives` | Mathematics: Adding and taking away | NCERT/CBSE, NC England, Common Core, UAE MoE | 2 |
-| Writes and solves linear equations `ma-1214-equations` | Mathematics: Algebra | NCERT/CBSE, NC England, Common Core, UAE MoE | 3 |
-| Plots and reads straight-line graphs `ma-1214-linear-graphs` | Mathematics: Functions and graphs | NCERT/CBSE, NC England, Common Core, UAE MoE | 1 |
-| Finds area of circles, volume and uses Pythagoras `ma-1214-area-volume` | Mathematics: Geometry | NCERT/CBSE, NC England, Common Core, UAE MoE | 2 |
-| Calculates simple probabilities and runs experiments `ma-1214-probability` | Mathematics: Probability | NCERT/CBSE, NC England, Common Core, UAE MoE | 1 |
-| Finds mean, median, mode and range and spots misleading graphs `ma-1214-averages` | Mathematics: Data and graphs | NCERT/CBSE, NC England, Common Core, UAE MoE | 2 |
-| Understands simple interest, savings and unit prices `ma-1214-interest` | Mathematics: Applied mathematics | NCERT/CBSE, NC England, Common Core, UAE MoE | 2 |
+| Uses ratio and proportion in recipes, maps and mixes `ma-1214-ratio` | Mathematics: Ratio and percentages | NCERT/CBSE, NC England, Common Core, UAE MoE | 3 |
+| Finds percentage increase, decrease and discounts `ma-1214-percent-change` | Mathematics: Ratio and percentages | NCERT/CBSE, NC England, Common Core, UAE MoE | 2 |
+| Works with negative numbers, powers and order of operations `ma-1214-negatives` | Mathematics: Adding and taking away | NCERT/CBSE, NC England, Common Core, UAE MoE | 3 |
+| Writes and solves linear equations `ma-1214-equations` | Mathematics: Algebra | NCERT/CBSE, NC England, Common Core, UAE MoE | 4 |
+| Plots and reads straight-line graphs `ma-1214-linear-graphs` | Mathematics: Functions and graphs | NCERT/CBSE, NC England, Common Core, UAE MoE | 2 |
+| Finds area of circles, volume and uses Pythagoras `ma-1214-area-volume` | Mathematics: Geometry | NCERT/CBSE, NC England, Common Core, UAE MoE | 3 |
+| Calculates simple probabilities and runs experiments `ma-1214-probability` | Mathematics: Probability | NCERT/CBSE, NC England, Common Core, UAE MoE | 3 |
+| Finds mean, median, mode and range and spots misleading graphs `ma-1214-averages` | Mathematics: Data and graphs | NCERT/CBSE, NC England, Common Core, UAE MoE | 3 |
+| Understands simple interest, savings and unit prices `ma-1214-interest` | Mathematics: Applied mathematics | NCERT/CBSE, NC England, Common Core, UAE MoE | 3 |
 
 ### Ages 15-17
 
 | Milestone | Skill-tree node | Frameworks | Items |
 |---|---|---|---|
-| Factorises and solves quadratic equations `ma-1517-quadratics` | Mathematics: Algebra | NCERT/CBSE, NC England, Common Core, UAE MoE | 2 |
-| Uses functions and graphs to model real situations `ma-1517-functions` | Mathematics: Functions and graphs | NCERT/CBSE, NC England, Common Core, UAE MoE | 2 |
-| Uses trigonometry to find heights and distances `ma-1517-trigonometry` | Mathematics: Geometry | NCERT/CBSE, NC England, Common Core, UAE MoE | 1 |
-| Samples, spreads, correlation and judging claims from data `ma-1517-statistics` | Mathematics: Data and graphs | NCERT/CBSE, NC England, Common Core, UAE MoE | 2 |
-| Combined events, tree diagrams and expected value `ma-1517-combined-probability` | Mathematics: Probability | NCERT/CBSE, NC England, Common Core, UAE MoE | 2 |
-| Compound interest, loans and inflation `ma-1517-compound-interest` | Mathematics: Applied mathematics | NCERT/CBSE, NC England, Common Core, UAE MoE | 2 |
-| Writes step-by-step algorithms and simple code for maths `ma-1517-algorithms` | Mathematics: Applied mathematics | NCERT/CBSE, NC England, Common Core, UAE MoE | 2 |
-| Recognises arithmetic and geometric sequences and growth `ma-1517-sequences` | Mathematics: Algebra | NCERT/CBSE, NC England, Common Core, UAE MoE | 1 |
+| Factorises and solves quadratic equations `ma-1517-quadratics` | Mathematics: Algebra | NCERT/CBSE, NC England, Common Core, UAE MoE | 4 |
+| Uses functions and graphs to model real situations `ma-1517-functions` | Mathematics: Functions and graphs | NCERT/CBSE, NC England, Common Core, UAE MoE | 3 |
+| Uses trigonometry to find heights and distances `ma-1517-trigonometry` | Mathematics: Geometry | NCERT/CBSE, NC England, Common Core, UAE MoE | 3 |
+| Samples, spreads, correlation and judging claims from data `ma-1517-statistics` | Mathematics: Data and graphs | NCERT/CBSE, NC England, Common Core, UAE MoE | 3 |
+| Combined events, tree diagrams and expected value `ma-1517-combined-probability` | Mathematics: Probability | NCERT/CBSE, NC England, Common Core, UAE MoE | 3 |
+| Compound interest, loans and inflation `ma-1517-compound-interest` | Mathematics: Applied mathematics | NCERT/CBSE, NC England, Common Core, UAE MoE | 3 |
+| Writes step-by-step algorithms and simple code for maths `ma-1517-algorithms` | Mathematics: Applied mathematics | NCERT/CBSE, NC England, Common Core, UAE MoE | 3 |
+| Recognises arithmetic and geometric sequences and growth `ma-1517-sequences` | Mathematics: Algebra | NCERT/CBSE, NC England, Common Core, UAE MoE | 2 |
 
 ## 🔬 Science
 
