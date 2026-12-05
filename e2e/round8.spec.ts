@@ -117,12 +117,13 @@ for (const [lang, text] of [
       ['sf-l-scientific-method', 'science-1214'],
       ['mf-l-negative-numbers', 'mathematics-3-1214'],
     ]) {
-      // The lesson's own translated title (either framing) must appear, not only translated screen chrome.
+      // The lesson's own translated text (either framing) must appear, not only translated screen chrome.
       const tr = JSON.parse(readFileSync(join(__dirname, '..', 'content', 'i18n', 'lessons', `${lang}-${chunk}.json`), 'utf8')).items[id].learn;
       await page.goto(`/learn/child-0/item/${id}`);
       await expect(tid(page, 'learn-it')).toBeVisible();
       await expect(tid(page, 'learn-it').locator('h1, h2, [role="heading"]').first()).toHaveText(text, { timeout: 15_000 });
-      const titles = [tr.young.title, tr.older.title].map((x: string) => x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'));
-      await expect(tid(page, 'learn-it')).toContainText(new RegExp(titles.join('|')), { timeout: 15_000 });
+      const piece = (x: string) => x.split(/\{\w+\}/).sort((a, b) => b.length - a.length)[0].trim().slice(0, 30);
+      const sees = [tr.young.see, tr.older.see].map((x: string) => piece(x).replace(/[.*+?^${}()|[\]\\]/g, '\\$&'));
+      await expect(tid(page, 'learn-it')).toContainText(new RegExp(sees.join('|')), { timeout: 15_000 });
     }
   });

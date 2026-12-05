@@ -330,3 +330,20 @@ and no key exists.
 - **Content scripts:** `scripts/merge-practice.py` merges new practice items and links them to their
   ladder step (D-097); `scripts/make-step-cards.py` draws step and activity cards and links them
   (D-098); `npx tsx scripts/lesson-i18n.ts band <band> <dir>` writes English skeletons to translate.
+
+## Round 8 additions
+
+- **Teen maths ladder** (D-099): `content/curriculum/ladders/mathematics-3.json` and
+  `foundations/mathematics-3.json` continue the maths ladder after `mathematics-2` (the loader joins
+  `<subject>-N` files in name order). No engine change.
+- **12-14 lesson chunks** (D-100): `content/i18n/lessons/<lang>-<file>-1214.json` (maths:
+  `mathematics-3-1214`). `chunksFor(id, bands)` in `src/i18n/lessons.ts` now picks the chunk by the
+  lesson's band (base chunk for 3-5 and 6-8, `-911`, `-1214`; none for 15-17); without a band every
+  chunk of the subject loads. The validator requires every 12-14 lesson in Hindi and Gujarati.
+- **Class notes trend** (`noteTrend()` in `src/core/class-notes.ts`, D-101) drawn by
+  `src/ui/TrendLine.tsx` (react-native-svg) on `/classroom/notes`.
+- **Teach a step** from `/classroom/ladder` (D-102): `/teach?item=<lesson>&mode=class&group=<id>`;
+  `group` pre-selects the class note's group and sets Back.
+- **Progress letter** (`src/core/engine/progress-letter.ts`, D-103): `progressLetter()` combines
+  `reportSummary()` with the last seven days of events; screen `/parent/letter?child=`, a print-only
+  zoom keeps it to one A4 sheet.
