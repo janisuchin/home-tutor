@@ -5,9 +5,9 @@
  */
 import { apiBase } from './api';
 import { LiveError, voterId } from './live-class';
-import type { LessonView } from '../core/lesson-room';
+import type { LessonView, QuestionTally } from '../core/lesson-room';
 
-export type { LessonView };
+export type { LessonView, QuestionTally };
 
 export interface DeviceLessonView {
   kind: 'lesson';
@@ -34,6 +34,8 @@ export interface HostLessonView {
   hint?: string;
   mode?: 'family' | 'class';
   chart?: number[];
+  /** Round 6: class lessons only, one answer chart per question asked (no names). */
+  summary?: QuestionTally[];
   devices: { id: string; paired: boolean; label?: string; avatar?: string; childRef?: string; help: boolean; doneStep?: number; joinedAt: number }[];
   answers: { device: string; step: number; q: number; option: number; at: number }[];
 }

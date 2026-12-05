@@ -5,7 +5,7 @@
  */
 import React, { useEffect, useMemo } from 'react';
 import { router, useLocalSearchParams } from 'expo-router';
-import { Choice, Screen, Txt } from '../../ui/kit';
+import { Button, Choice, Screen, Txt } from '../../ui/kit';
 import { ParentGate } from '../../ui/ParentGate';
 import { useT } from '../../i18n';
 import { useCatalog, useChild, useChildEvents } from '../../data/hooks';
@@ -53,6 +53,7 @@ function AdultLadder() {
       {!link && child && ladder ? (
         <LadderActions onStart={() => router.push(`/learn/${child.id}/start/${subject}`)} onBeginning={() => void startFromBeginning(t, child.id, ladder)} />
       ) : null}
+      <Button small variant="soft" icon="🖨️" testID="ladder-report-open" label={t('ladderReport.open')} onPress={() => router.push(`/parent/ladder-report?child=${childId}&subject=${subject}${link ? `&link=${link}` : ''}`)} />
       {ladder && status ? <LadderView ladder={ladder} status={status} adult /> : <Txt>{t('common.loading')}</Txt>}
     </Screen>
   );

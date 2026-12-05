@@ -6,7 +6,7 @@
  * Without an account (or offline) the same-device mode stays: open the lesson on this screen.
  */
 import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { View } from 'react-native';
+import { Platform, View } from 'react-native';
 import { QR } from '../ui/QR';
 import { router, useLocalSearchParams } from 'expo-router';
 import { Button, Card, Field, Notice, Pill, Row, SafetyBadge, Screen, Section, Txt } from '../ui/kit';
@@ -19,7 +19,8 @@ import { useChildren, useItem } from '../data/hooks';
 import { addEvent, useAppState } from '../data/store';
 import { publicBase } from '../data/api';
 import { LiveError } from '../data/live-class';
-import { follow, lesson, type HostLessonView, type LinkMode } from '../data/lesson';
+import { follow, lesson, type HostLessonView, type LinkMode, type QuestionTally } from '../data/lesson';
+import { ClassSummary } from '../ui/ClassSummary';
 import { checkScore, childView, lessonSteps } from '../core/lesson-plan';
 import { localise, learnerCountries } from '../core/places';
 
@@ -57,6 +58,8 @@ function Teach() {
   const [cls, setCls] = useState(params.mode === 'class');
   const [timer, setTimer] = useState<number>();
   const [showTimer, setShowTimer] = useState(true);
+  // Round 6: the class summary shown after a class lesson ends (answer charts, no names).
+  const [summary, setSummary] = useState<QuestionTally[]>();
   const answersSeen = useRef(new Map<string, Map<number, number>>()); // device -> q -> option
 
   // Keep a started lesson across a reload of this screen (same tab only).
@@ -127,11 +130,24 @@ function Teach() {
       setPaused(false);
       setTimer(undefined);
       setCls(asClass);
+      setSummary(undefined);
       setRoom(r);
     } catch (e) {
       setError(e instanceof LiveError && e.status === 401 ? t('teach.signIn') : t('teach.offline'));
     }
   };
+
+  if (!room && summary) {
+    return (
+      <Screen back={params.child ? `/learn/${params.child}/item/${item.id}` : '/parent'} title={t('classSummary.title')} bg={colors.white} testID="class-summary">
+        <ClassSummary title={`${item.emoji} ${item.title}`} tallies={summary} steps={steps} />
+        <View style={{ gap: 8 }} {...({ dataSet: { noprint: '1' } } as object)}>
+          {Platform.OS === 'web' ? <Button icon="🖨️" label={t('print.button')} testID="class-summary-print" onPress={() => window.print()} /> : null}
+          <Button variant="ghost" label={t('classSummary.close')} testID="class-summary-close" onPress={() => setSummary(undefined)} />
+        </View>
+      </Screen>
+    );
+  }
 
   if (!room) {
     return (
@@ -189,7 +205,12 @@ function Teach() {
     }
     setSaved(done);
   };
-  const end = () => {
+  const end = async () => {
+    // A class lesson ends with its summary: fetch the latest charts before the room is deleted.
+    if (cls) {
+      const last = await lesson.host(room.code, room.hostKey).catch(() => host);
+      setSummary(last?.summary ?? host?.summary ?? []);
+    }
     lesson.end(room.code, room.hostKey).catch(() => {});
     try {
       globalThis.sessionStorage?.removeItem(SESSION_KEY);
@@ -359,7 +380,7 @@ function Teach() {
           </>
         )}
         {saved.length ? <Notice tone="ok" text={t('teach.saved', { names: saved.join(', ') })} /> : null}
-        <Button testID="teach-end" variant="ghost" label={t('teach.end')} onPress={end} />
+        <Button testID="teach-end" variant="ghost" label={t(cls ? 'classSummary.endClass' : 'teach.end')} onPress={() => void end()} />
       </Section>
     </Screen>
   );

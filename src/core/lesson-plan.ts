@@ -3,6 +3,7 @@
  * sees everything (notes, safety, the answer key); childView() picks out only what the child's
  * device may show, and the server strips anything else again (lesson-room.ts sanitizeView).
  */
+import type { QuestionTally } from './lesson-room';
 import type { ContentItem } from './content-types';
 import type { LessonView } from './lesson-room';
 
@@ -42,3 +43,22 @@ export function checkScore(steps: LessonStep[], answers: Map<number, number>): n
   const right = qs.filter((s) => answers.get(s.q!) === s.answer).length;
   return right / qs.length;
 }
+
+/** Round 6: a class-summary row (see src/ui/ClassSummary.tsx). */
+export interface SummaryRow extends QuestionTally {
+  answered: number;
+  right?: number;
+  /** Share who chose the right answer, 0..100 (when the plan knows the answer). */
+  rightPct?: number;
+}
+
+/** Pure: add totals and the right answer (from the adult's plan) to each tally. */
+export function summaryRows(tallies: QuestionTally[], steps: LessonStep[]): SummaryRow[] {
+  return tallies.map((x) => {
+    const s = steps[x.step];
+    const answered = x.counts.reduce((a, b) => a + b, 0);
+    const right = s?.kind === 'question' && s.q === x.q && s.answer !== undefined && s.answer < x.options.length ? s.answer : undefined;
+    return { ...x, answered, right, rightPct: right !== undefined && answered ? Math.round((x.counts[right] / answered) * 100) : undefined };
+  });
+}
+

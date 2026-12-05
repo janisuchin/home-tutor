@@ -16,7 +16,7 @@
  */
 import { cleanText, VOTER_RE, type Room, type RoomResult } from './classroom-room';
 
-export const LESSON_LIMITS = { devices: 12, classDevices: 30, title: 120, text: 600, option: 120, options: 6, hint: 300, praise: 120, label: 40, praises: 10 };
+export const LESSON_LIMITS = { history: 60, devices: 12, classDevices: 30, title: 120, text: 600, option: 120, options: 6, hint: 300, praise: 120, label: 40, praises: 10 };
 const THEME_RE = /^[a-z-]{3,20}$/;
 const GAME_RE = /^[a-z-]{3,30}$/;
 
@@ -61,6 +61,17 @@ export interface LessonState {
   answers: LessonAnswer[];
   hint?: { text: string; at: number };
   praise: { device?: string; text: string; at: number }[];
+  /** Round 6: answer counts of earlier questions in a class lesson, for the class summary (no device ids). */
+  history?: QuestionTally[];
+}
+/** Round 6: how many devices chose each option of one question (class summary, no names or device ids). */
+export interface QuestionTally {
+  step: number;
+  q: number;
+  title: string;
+  question: string;
+  options: string[];
+  counts: number[];
 }
 
 const fail = (status: number, error: string) => ({ ok: false as const, status, error });
@@ -108,6 +119,29 @@ export function answerChart(l: LessonState): number[] | undefined {
   const counts = q.options.map(() => 0);
   for (const a of l.answers) if (a.step === l.view!.step && a.q === q.q && a.option < counts.length) counts[a.option]++;
   return counts;
+}
+
+/** The tally of the current question (undefined without a question). */
+function currentTally(l: LessonState): QuestionTally | undefined {
+  const v = l.view;
+  const counts = answerChart(l);
+  if (!v?.question || !counts) return undefined;
+  return { step: v.step, q: v.question.q, title: v.title, question: v.question.text, options: v.question.options, counts };
+}
+
+/**
+ * Round 6: the class summary at the end of a class lesson: one answer chart per question asked,
+ * in the order asked (a question asked again replaces its earlier tally). Counts only, no names.
+ */
+export function classSummary(l: LessonState): QuestionTally[] {
+  const out = [...(l.history ?? [])];
+  const cur = currentTally(l);
+  if (cur) {
+    const i = out.findIndex((x) => x.step === cur.step && x.q === cur.q);
+    if (i >= 0) out.splice(i, 1);
+    out.push(cur);
+  }
+  return out;
 }
 
 export function pairDevice(room: Room, device: unknown, info: { label?: unknown; avatar?: unknown; theme?: unknown; childRef?: unknown }): RoomResult {
@@ -165,8 +199,13 @@ export function setView(room: Room, view: unknown): RoomResult {
   if (!v) return fail(400, 'invalid_view');
   return withLesson(room, (l) => {
     const stepChanged = !l.view || l.view.step !== v.step || l.view.title !== v.title;
+    const questionChanged = stepChanged || l.view?.question?.q !== v.question?.q || l.view?.question?.text !== v.question?.text;
+    // Class lessons keep the chart of a question that is left, for the class summary (round 6).
+    const old = l.mode === 'class' && questionChanged ? currentTally(l) : undefined;
+    const history = old && old.counts.some((n) => n > 0) ? [...(l.history ?? []).filter((x) => !(x.step === old.step && x.q === old.q)), old].slice(-LESSON_LIMITS.history) : l.history;
     return {
       ...l,
+      history,
       view: v,
       // A new step starts clean: no old hint, help flags or answers for other steps.
       hint: stepChanged ? undefined : l.hint,
@@ -252,6 +291,7 @@ export function lessonHostView(room: Room) {
     hint: l.hint?.text,
     mode: l.mode ?? 'family',
     chart: answerChart(l),
+    ...(l.mode === 'class' ? { summary: classSummary(l) } : {}),
     devices: l.devices.map((d) => ({ id: d.id, paired: d.paired, label: d.label, avatar: d.avatar, childRef: d.childRef, help: !!d.help, doneStep: d.doneStep, joinedAt: d.joinedAt })),
     answers: l.answers.map((a) => ({ device: a.device, step: a.step, q: a.q, option: a.option, at: a.at })),
   };
