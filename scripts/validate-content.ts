@@ -22,7 +22,7 @@ import {
 import { checkLessonChunks, checkLessonTranslation, foundationIdsYoung, lessonSkeleton } from './lesson-i18n';
 
 /** Round 6 goal 3: every LEARN IT lesson of the 3-5 and 6-8 bands has a Hindi and a Gujarati translation. */
-const REQUIRE_ALL_YOUNG_LESSONS = false;
+const REQUIRE_ALL_YOUNG_LESSONS = true;
 import { ALLOWED_LICENCE, PHOTO_MAX_BYTES, PHOTO_MAX_WIDTH, THUMB_MAX_BYTES } from '../src/core/photos';
 import { statSync } from 'node:fs';
 import { readSources } from './content-source';
