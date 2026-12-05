@@ -47,8 +47,8 @@ fast-forwarded to `main`. Round 6 was deployed on both editions from the PC (mai
 4. **Hindi and Gujarati (goal 4, D-093).** All 51 LEARN IT lessons of the 9-11 band in each language,
    one extra lazy chunk per subject (`<lang>-<subject>-911.json`), each 15 to 23 KB gzip. The validator
    now requires every 9-11 lesson and keeps 9-11 chunks to 9-11 lessons.
-5. **Bundle (goal 5).** Web entry **ENTRY_KB KB gzip** on both editions (budget 185 KB);
-   CHUNKS lazy chunks, the largest (Hindi reading, round 6) 46.6 KB.
+5. **Bundle (goal 5).** Web entry **160.3 KB gzip** on both editions (budget 185 KB);
+   137 lazy chunks, the largest (Hindi reading, round 6) 46.6 KB.
 
 ## Done in round 6
 
@@ -310,66 +310,78 @@ fast-forwarded to `main`. Round 6 was deployed on both editions from the PC (mai
 
 | Check | Result |
 |---|---|
-| Content validator | **passed**: 1237 items, 839 core, 206 milestones, 268 ladder steps and LEARN IT lessons, 443 photos, 389 books, 0 errors |
+| Content validator | **passed**: 1305 items, 907 core, 206 milestones, 268 ladder steps and LEARN IT lessons, 692 pictures, 389 books, 0 errors |
 | TypeScript (`tsc --noEmit`, strict) | **passed**: 0 errors |
-| Unit tests (Vitest) | **236 / 236 passed** in 24 files: ladders 24, games 24, API 24, engine 23, sync/crypto/content/i18n 19, round 4 18, tutors 10, Teach together 10, round 6 (ladder report, class summary, young-band translations) 10, books and photos 8, class mode and timer 7, node levels 6, lesson translations 6, item translations 6, country packs 6, live classroom 6, review plan 5, spaced review 4, review edition 4, passkeys 4, locale 4, equipment 4, web router 3, tutor activity 1 |
-| E2E (Playwright, Chromium) | **103 / 103 passed**: phone 49, desktop 17, projector 17, tablet 15, review edition 3, run set-up 1, no-leftovers check 1 |
-| Accessibility (axe, WCAG 2 A/AA, serious and critical) | **0 violations**: key screens at 4 sizes, every look at 4 sizes, ladders, a LEARN IT lesson and the ladder report |
-| Web bundle (`npm run check:bundle`) | entry **159.1 KB gzip** (budget 185 KB), both editions; 123 lazy chunks, the largest 46.6 KB |
+| Unit tests (Vitest) | **248 / 248 passed** in 25 files: ladders 24, games 24, API 24, engine 23, sync/crypto/content/i18n 19, round 4 18, round 7 (class notes, class ladder, report summary, ladder depth, pictures, 9-11 translations) 12, tutors 10, Teach together 10, round 6 10, books and photos 8, class mode and timer 7, node levels 6, lesson translations 6, item translations 6, country packs 6, live classroom 6, review plan 5, spaced review 4, review edition 4, passkeys 4, locale 4, equipment 4, web router 3, tutor activity 1 |
+| E2E (Playwright, Chromium) | **109 / 109 passed**: phone 54, projector 18, desktop 17, tablet 15, review edition 3, run set-up 1, no-leftovers check 1 |
+| Accessibility (axe, WCAG 2 A/AA, serious and critical) | **0 violations**: key screens at 4 sizes, every look at 4 sizes, ladders, a LEARN IT lesson, the ladder report (both layouts) and the class ladder overview |
+| Print | the one-page ladder report printed with print emulation to an A4 PDF: exactly 1 page |
+| Web bundle (`npm run check:bundle`) | entry **160.3 KB gzip** (budget 185 KB), both editions; 137 lazy chunks, the largest 46.6 KB; the twelve 9-11 lesson chunks are 14 to 23 KB each |
 
-E2E clean-up: every test that signs up deletes its account, and the run fails if any is left. The
-no-leftovers check only ever looks at example.org test addresses.
+E2E clean-up: every test that signs up deletes its account (the class-mode test now also saves and
+deletes a class note), and the run fails if any is left. The no-leftovers check only counts, and only
+ever looks at example.org test addresses; no test or script touches any other account.
 
 ## Content now
 
-- **1237 items**, 839 of them core. 23 simulations, 42 projects, 46 skill trees, 389 books, 443
-  photos, 20 games, 55 careers, emergency numbers for 66 countries.
+- **1305 items**, 907 of them core. 23 simulations, 42 projects, 46 skill trees, 389 books, 692
+  pictures (443 photos and diagrams plus 249 step and activity cards), 20 games, 55 careers,
+  emergency numbers for 66 countries.
 - **Core subjects, items per band** (LEARN IT lessons included):
 
 | Subject | 3-5 | 6-8 | 9-11 | 12-14 | 15-17 | Ladder steps |
 |---|---|---|---|---|---|---|
 | Maths | 34 | 40 | 29 | 26 | 24 | 60 |
-| Science | 22 | 24 | 25 | 26 | 27 | 49 |
-| Reading | 23 | 18 | 22 | 22 | 22 | 45 |
-| Writing | 16 | 20 | 23 | 22 | 23 | 42 |
-| History | 27 | 38 | 40 | 41 | 38 | 36 |
-| Geography | 27 | 34 | 38 | 39 | 35 | 36 |
+| Science | 22 | 24 | 32 | 34 | 32 | 49 |
+| Reading | 23 | 18 | 23 | 22 | 22 | 45 |
+| Writing | 16 | 20 | 24 | 22 | 23 | 42 |
+| History | 27 | 38 | 47 | 48 | 46 | 36 |
+| Geography | 27 | 34 | 46 | 48 | 42 | 36 |
 
+- **Ladder steps per band:** maths 20 / 26 / 14 / 0 / 0 (3-5 / 6-8 / 9-11 / 12-14 / 15-17), science
+  9 / 11 / 10 / 10 / 9, reading 16 / 11 / 6 / 6 / 6, writing 10 / 14 / 6 / 6 / 6, history
+  5 / 7 / 7 / 9 / 8, geography 5 / 7 / 8 / 9 / 7. Every 9-17 step of science, reading, writing,
+  history and geography has a LEARN IT lesson and at least two practice items.
 - **Country-native history and geography items per band** (3-5 / 6-8 / 9-11 / 12-14 / 15-17):
   India 6 / 9 / 9 / 8 / 8, UAE 6 / 8 / 9 / 9 / 6, UK 8 / 8 / 10 / 10 / 10, US 8 / 9 / 11 / 12 / 12,
   Pakistan 8 / 10 / 10 / 10 / 10.
 - **Translations:** Hindi and Gujarati titles for 180 items each, full lesson text for 34 top items
-  each, and all 140 LEARN IT lessons of the 3-5 and 6-8 bands in each language.
+  each, and all 191 LEARN IT lessons of the 3-5, 6-8 and 9-11 bands in each language.
 
 ## What to open in the review edition (after deploying)
 
-1. **Ladder report:** parent area, a child, Ladder report. See every subject with secure, assumed and
-   next steps and the last-reviewed dates; pick one subject; press Print (or print preview).
-2. **Class summary:** on a lesson, Teach together, Start a class lesson, join from two other browsers
-   or phones, ask two questions, then End the class: the summary shows one chart per question with
-   the right answer marked and no names. Press Print.
-3. **Longer ladders:** parent area, a child, Ladders, then Science, History or Reading: the steps now
-   reach the 15-17 band (for example Designing investigations, Genetics, Primary and secondary
-   sources, Spotting misinformation). Open a few teen LEARN IT lessons with the 16-year-old.
-4. **Hindi or Gujarati:** switch the language in Family settings and open What is a number?, a
-   reading lesson (Listening to the sounds around us) and a science lesson for the 4-year-old: all young-band LEARN IT
-   lessons are translated now.
-5. **New items:** reading and writing for the 10, 13 and 16-year-olds, and maths for 13 and 16.
-6. **Diagrams:** open the room map, family tree, story mountain and feely bag lessons to see the new
-   original diagrams, and tap one for its credit.
+1. **Class notes:** on a lesson, Teach together, Start a class lesson, join from two other browsers or
+   phones, answer a question, End the class, then Save as a class note (pick a group if you have one).
+   Open Classroom, Class notes: the dated note shows the charts with the right answer and no names;
+   Print it, then Delete it.
+2. **Class ladder overview:** Classroom, pick a group (make one with two or three children if
+   needed), Class ladder overview. Switch subjects: each step shows how many are secure, assumed or
+   working on it next, and the step most of the group needs. Try it on a TV or projector.
+3. **Ladder report:** parent area, a child, Ladder report. Read In short at the top, then switch to
+   One page and press Print (or print preview): it should fit one A4 sheet.
+4. **Second practice items:** with the 10, 13 and 16-year-olds open Science, History or Geography
+   ladders: each teen step now offers two practice activities (for example Graph your journey,
+   Measure light speed with chocolate, Two historians, one question, Paper GIS layers).
+5. **Hindi or Gujarati:** switch the language in Family settings and open a 9-11 LEARN IT lesson with
+   the 10-year-old, for example The water cycle: evaporation and condensation, Inference: working out what is not said, or Paragraphs: one main idea at a time.
+6. **Step cards:** open any LEARN IT lesson that had no picture (for example a teen science or
+   history lesson) to see its step card, and a 15-17 maths item (The arc of a basketball shot) for an
+   activity card; tap a card for its credit.
 
 ## Not done or partly done (honest list)
 
 - **Not deployed from here** (no Cloudflare keys); see Live links.
-- **Translations need a native speaker:** UI strings, 180 titles, 34 item lessons and 140 LEARN IT
-  lessons per language were drafted by helper agents with gender-neutral wording. Gujarati past
-  tense sometimes needs a slash form (ગયો/ગઈ). The new 9-17 LEARN IT lessons are English only.
-- **Photos:** only 59 of the 268 LEARN IT lessons have a photo or diagram; the new teen lessons and
-  items have none. The 13 diagrams are simple and original, not photographs.
-- **Class mode, the class summary and Teach together** are tested locally (in-memory Durable
-  Object), not yet on Cloudflare; class mode needs the teacher signed in and saves no records.
-- **Ladder report** is built on the device from synced progress; a tutor sees it only for shared
-  children through the parent area of their own device.
+- **Translations need a native speaker:** UI strings, 180 titles, 34 item lessons and 191 LEARN IT
+  lessons per language were drafted by helper agents with gender-neutral wording; some subject terms
+  (for example tectonic plate, meander, condensation) and units written in the script (किमी, કિમી)
+  should be checked. The 12-14 and 15-17 LEARN IT lessons and all practice items are English only.
+- **Pictures:** the 249 new cards are original diagrams drawn from the lesson text (English only),
+  not photographs; free photo sites still throttle the sandbox.
+- **Maths ladder** stops at the 9-11 band; teen maths is covered by items, not ladder steps.
+- **Class mode, class notes and Teach together** are tested locally (in-memory Durable Object and
+  SQLite), not yet on Cloudflare; class mode needs the teacher signed in.
+- **Class ladder overview** counts only children of the family's own groups on this device; a class
+  of anonymous class-mode devices has no ladder records.
 - **Native apps** were bundle-checked in round 4, not run on a device. Passkeys still web-only.
 - **Professional review** (medical, first aid, languages) is still open.
 
@@ -387,4 +399,4 @@ no-leftovers check only ever looks at example.org test addresses.
 
 ## Next session prompt
 
-HOME TUTOR - BUILD ROUND 7 (unattended cloud run). Leftovers from round 6 first: photos or original diagrams for the LEARN IT lessons and core items that still have none (only 59 of 268 LEARN IT lessons have one; free photo sites throttled the sandbox, so original CC0 diagrams via scripts/make-diagrams.py are fine), and Hindi and Gujarati for the LEARN IT lessons of the 9-11 band. Nobody is watching: never ask questions, decide yourself and record each decision with its reason in docs/DECISIONS.md, and push your branch after every finished step (a save point at least every 15-20 minutes). Read docs/STATUS.md, docs/PLAN.md, docs/ARCHITECTURE.md, docs/DECISIONS.md, docs/LADDERS.md and docs/CURRICULUM.md first, then the brief docs/brief/MASTER_PROMPT_V2.md where needed. Work on a new claude/ branch from main. Up to 5 parallel helper agents are fine for research and content; you integrate and verify their work. Both editions are deployed from the owner's PC with bash scripts/deploy.sh and bash scripts/deploy.sh unlocked; this cloud environment has no Cloudflare keys, so do not deploy, keep everything deployable from the PC, keep D1 migrations additive (0001 to 0003 exist) and add a new Durable Object migration tag for any class change. The review edition database holds the owner's own real account: no test, script or clean-up may touch accounts that are not example.org test accounts. Goals in order: (1) Ladder depth: add a second practice item for every ladder step of the 9-11, 12-14 and 15-17 bands in science, history, geography, reading and writing, so each step has a LEARN IT lesson plus at least one practice item, and keep every graph acyclic. (2) Teacher tools: let a class-mode teacher save a class summary as a dated note in the parent or classroom area (counts only, no names), and add a class ladder overview for a classroom group (how many learners are secure on each step, no names on the projector). (3) Ladder report: add a short plain-language summary at the top (what is going well, what to practise next) and a one-page print layout tested with print emulation. (4) Translations: Hindi and Gujarati for the LEARN IT lessons of the 9-11 band, lazy per subject chunk as in D-088, each chunk under 60 KB gzip. (5) Keep the web entry at 185 KB gzip or less. Keep the rule that every e2e test that signs up deletes its account (the no-leftovers check must pass and must only ever delete example.org test accounts), keep all tests green, add tests for new work, keep CI passing, update docs/STATUS.md with test numbers, content counts per subject and band, ladder steps per subject, what the owner should open in the review edition and a new Next session prompt with no double quotes in it (put anything left over at the top of it), then fast-forward main to your branch and push both. Never commit secrets, account IDs, database ids, personal data or the owner name or email; the repo is public. Do not add a licence. Do not call any paid AI API; the AI tutor stays off and hidden.
+HOME TUTOR - BUILD ROUND 8 (unattended cloud run). Leftovers from round 7 first: the maths ladder stops at the 9-11 band (teen maths has items but no ladder steps), and the 12-14 and 15-17 LEARN IT lessons are English only. Nobody is watching: never ask questions, decide yourself and record each decision with its reason in docs/DECISIONS.md, and push your branch after every finished step (a save point at least every 15-20 minutes). Read docs/STATUS.md, docs/PLAN.md, docs/ARCHITECTURE.md, docs/DECISIONS.md, docs/LADDERS.md and docs/CURRICULUM.md first, then the brief docs/brief/MASTER_PROMPT_V2.md where needed. Work on a new claude/ branch from main. Up to 5 parallel helper agents are fine for research and content; you integrate and verify their work. Both editions are deployed from the owner's PC with bash scripts/deploy.sh and bash scripts/deploy.sh unlocked; this cloud environment has no Cloudflare keys, so do not deploy, keep everything deployable from the PC, keep D1 migrations additive (0001 to 0003 exist) and add a new Durable Object migration tag for any class change. The review edition database holds the owner's own real account (with a passkey and progress records): no test, script or clean-up may touch accounts that are not example.org test accounts, and the no-leftovers route must only count or delete example.org test accounts. Goals in order: (1) Maths ladder for the teen bands: add 12-14 and 15-17 maths steps (about 12 each: algebra, ratio and proportion, geometry and measures, statistics and probability, number) to the maths ladder, each with a LEARN IT lesson in both framings, a probe, key words, common mistakes and at least two practice items (reuse the existing teen maths items where they fit), a step card each, and keep every graph acyclic. (2) Translations: Hindi and Gujarati for the LEARN IT lessons of the 12-14 band, lazy per subject chunk as in D-093, each chunk under 60 KB gzip, validated and required. (3) Teacher tools: on the class ladder overview, let the teacher pick a step and start Teach together or a class lesson from its LEARN IT lesson; show a trend line of saved class notes per group (share right over time, counts only). (4) Parent tools: a printable one-page progress letter per child that combines the ladder report summary with the week's minutes and lessons, plain language, tested with print emulation. (5) Keep the web entry at 185 KB gzip or less. Keep the rule that every e2e test that signs up deletes its account (the no-leftovers check must pass and must only ever count or delete example.org test accounts), keep all tests green, add tests for new work, keep CI passing, update docs/STATUS.md with test numbers, content counts per subject and band, ladder steps per subject, what the owner should open in the review edition and a new Next session prompt with no double quotes in it (put anything left over at the top of it), then fast-forward main to your branch and push both. When you have finished and pushed main, stop; the owner's PC deploys and runs the live e2e. Never commit secrets, account IDs, database ids, personal data or the owner name or email; the repo is public. Do not add a licence. Do not call any paid AI API; the AI tutor stays off and hidden.

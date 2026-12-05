@@ -314,3 +314,19 @@ and no key exists.
 - **API address:** `src/data/api.ts` uses `app.json` `extra.apiBase` or the default Workers URL.
 - **Store builds:** these need the owner's Apple and Google accounts and an EAS project. Bundle
   ids are already set (`app.hometutor`).
+
+## Round 7 additions
+
+- **Class notes** (`src/core/class-notes.ts`, D-094): `makeClassNote()` turns the class summary rows
+  into a dated note with texts and counts only. Stored in `AppState.classNotes` and synced as record
+  kind `classNote` (accepted by `/api/sync`; the records table is generic, so no migration). Screens:
+  Save as a class note on the class summary (`src/app/teach.tsx`), `/classroom/notes`.
+- **Class ladder overview** (`src/core/engine/class-ladder.ts`, D-096): `classLadder()` runs
+  `ladderStatus()` for each learner of a group and returns counts per step. Screen `/classroom/ladder`.
+- **Ladder report summary** (`reportSummary()` in `src/core/engine/ladder-report.ts`, D-095) and the
+  `&layout=page` one-page layout; when printing it adds a print-only zoom so it fits one A4 sheet.
+- **9-11 lesson chunks** (D-093): `content/i18n/lessons/<lang>-<file>-911.json`, loaded with the
+  subject's round-6 chunk by `src/i18n/lessons.ts`; checked by `scripts/lesson-i18n.ts`.
+- **Content scripts:** `scripts/merge-practice.py` merges new practice items and links them to their
+  ladder step (D-097); `scripts/make-step-cards.py` draws step and activity cards and links them
+  (D-098); `npx tsx scripts/lesson-i18n.ts band <band> <dir>` writes English skeletons to translate.
