@@ -85,3 +85,47 @@ export function noteTotals(n: ClassNote): { questions: number; answers: number; 
   }
   return { questions: n.rows.length, answers, rightPct: known ? Math.round((right / known) * 100) : undefined };
 }
+
+/** One point of a group's trend: the share right on one day (round 8, D-101). */
+export interface TrendPoint {
+  day: string;
+  /** Share of answers right that day, 0-100, over questions whose right answer is known. */
+  pct: number;
+  /** Answers counted for the share. */
+  answers: number;
+  /** Class notes saved that day. */
+  notes: number;
+}
+
+/** At most this many days are drawn in a trend line (the latest ones). */
+export const MAX_TREND_POINTS = 30;
+
+/**
+ * Round 8 (D-101): the share right over time for one classroom group (or every note when groupId is
+ * undefined). Notes of the same day are pooled (answers weighted, not averaged per note); notes with no
+ * known right answer are left out. Counts only, oldest first, the latest MAX_TREND_POINTS days.
+ */
+export function noteTrend(notes: ClassNote[], groupId?: string): TrendPoint[] {
+  const byDay = new Map<string, { right: number; known: number; notes: number }>();
+  for (const n of notes) {
+    if (n.deleted || (groupId !== undefined && n.groupId !== groupId)) continue;
+    let right = 0;
+    let known = 0;
+    for (const r of n.rows) {
+      const a = r.counts.reduce((x, y) => x + y, 0);
+      if (r.right === undefined || !a) continue;
+      right += r.counts[r.right] ?? 0;
+      known += a;
+    }
+    if (!known) continue;
+    const d = byDay.get(n.day) ?? { right: 0, known: 0, notes: 0 };
+    d.right += right;
+    d.known += known;
+    d.notes++;
+    byDay.set(n.day, d);
+  }
+  return [...byDay.entries()]
+    .sort((a, b) => a[0].localeCompare(b[0]))
+    .slice(-MAX_TREND_POINTS)
+    .map(([day, d]) => ({ day, pct: Math.round((d.right / d.known) * 100), answers: d.known, notes: d.notes }));
+}

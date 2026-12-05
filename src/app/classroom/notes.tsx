@@ -11,7 +11,8 @@ import { ParentGate } from '../../ui/ParentGate';
 import { colors } from '../../ui/theme';
 import { useT } from '../../i18n';
 import { saveClassNote, useAppState } from '../../data/store';
-import { noteTotals, type ClassNote } from '../../core/class-notes';
+import { noteTotals, noteTrend, type ClassNote } from '../../core/class-notes';
+import { TrendLine } from '../../ui/TrendLine';
 
 export default function ClassNotesScreen() {
   const t = useT();
@@ -49,6 +50,17 @@ function Notes() {
         </Row>
       ) : null}
       {notes.length === 0 ? <Txt testID="class-notes-empty">{t('classNotes.empty')}</Txt> : null}
+      {/* Round 8 (D-101): share right over time, one line per group (or the chosen group). */}
+      {(group ? groups.filter((g) => g.id === group) : groups).map((g) => {
+        const pts = noteTrend(Object.values(notesMap ?? {}), g.id);
+        return pts.length ? (
+          <Card key={`trend-${g.id}`} testID={`class-notes-trend-${g.id}`}>
+            <Txt variant="h3">📈 {t('classNotes.trend', { group: g.name })}</Txt>
+            <TrendLine points={pts} label={t('classNotes.trend', { group: g.name })} testID={`class-notes-trend-line-${g.id}`} />
+            <Txt variant="small">{t('classNotes.trendKey', { days: pts.length })}</Txt>
+          </Card>
+        ) : null;
+      })}
       {notes.map((n) => {
         const tot = noteTotals(n);
         return (

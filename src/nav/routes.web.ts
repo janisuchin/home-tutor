@@ -42,6 +42,7 @@ export const ROUTES: WebRoute[] = [
   { path: '/parent', load: () => import('../app/parent/index') },
   { path: '/parent/ladder', load: () => import('../app/parent/ladder') },
   { path: '/parent/ladder-report', load: () => import('../app/parent/ladder-report') },
+  { path: '/parent/letter', load: () => import('../app/parent/letter') },
   { path: '/parent/keys/[childId]', load: () => import('../app/parent/keys/[childId]') },
   { path: '/parent/settings', load: () => import('../app/parent/settings') },
   { path: '/parent/tutors', load: () => import('../app/parent/tutors') },

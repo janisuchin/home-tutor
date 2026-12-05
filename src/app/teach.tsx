@@ -40,7 +40,7 @@ export default function TeachScreen() {
 
 function Teach() {
   const t = useT();
-  const params = useLocalSearchParams<{ item?: string; child?: string; mode?: string }>();
+  const params = useLocalSearchParams<{ item?: string; child?: string; mode?: string; group?: string }>();
   const account = useAppState((s) => s.account);
   const family = useAppState((s) => s.family);
   const kids = useChildren();
@@ -65,7 +65,8 @@ function Teach() {
   const [summary, setSummary] = useState<QuestionTally[]>();
   // Round 7 (D-094): the summary can be saved once as a dated class note (counts only).
   const [noteId, setNoteId] = useState<string>();
-  const [noteGroup, setNoteGroup] = useState<string>();
+  // Round 8 (D-102): opened from the class ladder overview, the group is chosen for the class note already.
+  const [noteGroup, setNoteGroup] = useState<string | undefined>(params.group);
   const groupsMap = useAppState((s) => s.groups);
   const classGroups = useMemo(() => Object.values(groupsMap).filter((g) => !g.deleted), [groupsMap]);
   const answersSeen = useRef(new Map<string, Map<number, number>>()); // device -> q -> option
@@ -148,7 +149,7 @@ function Teach() {
 
   if (!room && summary) {
     return (
-      <Screen back={params.child ? `/learn/${params.child}/item/${item.id}` : '/parent'} title={t('classSummary.title')} bg={colors.white} testID="class-summary">
+      <Screen back={params.child ? `/learn/${params.child}/item/${item.id}` : params.group ? `/classroom/ladder?group=${params.group}` : '/parent'} title={t('classSummary.title')} bg={colors.white} testID="class-summary">
         <ClassSummary title={`${item.emoji} ${item.title}`} tallies={summary} steps={steps} />
         <View style={{ gap: 8 }} {...({ dataSet: { noprint: '1' } } as object)}>
           {noteId ? (
@@ -189,7 +190,7 @@ function Teach() {
 
   if (!room) {
     return (
-      <Screen back={params.child ? `/learn/${params.child}/item/${item.id}` : '/parent'} title={t('teach.title')} testID="teach-start">
+      <Screen back={params.child ? `/learn/${params.child}/item/${item.id}` : params.group ? `/classroom/ladder?group=${params.group}` : '/parent'} title={t('teach.title')} testID="teach-start">
         <Card>
           <Txt variant="h2">
             {item.emoji} {item.title}
@@ -260,7 +261,7 @@ function Teach() {
   };
 
   return (
-    <Screen back={params.child ? `/learn/${params.child}/item/${item.id}` : '/parent'} title={t('teach.title')} testID="teach-room">
+    <Screen back={params.child ? `/learn/${params.child}/item/${item.id}` : params.group ? `/classroom/ladder?group=${params.group}` : '/parent'} title={t('teach.title')} testID="teach-room">
       <Card tint={colors.primarySoft}>
         <Row wrap>
           <View style={{ flex: 1, minWidth: 200, gap: 6 }}>

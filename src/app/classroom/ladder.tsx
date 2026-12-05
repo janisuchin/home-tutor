@@ -3,8 +3,8 @@
  * with how many learners of the group are secure on it, assumed from age, or have it as their next
  * step. Counts only: no names, so it can be shown on a projector. ?group=&subject=
  */
-import React, { useMemo } from 'react';
-import { Platform, View } from 'react-native';
+import React, { useMemo, useState } from 'react';
+import { Platform, Pressable, View } from 'react-native';
 import { router, useLocalSearchParams } from 'expo-router';
 import { Button, Card, Choice, Screen, Txt } from '../../ui/kit';
 import { ParentGate } from '../../ui/ParentGate';
@@ -34,6 +34,7 @@ function Overview() {
   const events = useAppState((s) => s.events);
   const children = useChildren();
   const catalog = useCatalog();
+  const [picked, setPicked] = useState<string>();
   const data = useMemo(() => {
     const meta = catalog?.ladders?.find((l) => l.subject === subject);
     if (!group || !meta) return undefined;
@@ -44,6 +45,12 @@ function Overview() {
   }, [catalog, group, children, events, subject]);
   if (!group) return <Screen title={t('classLadder.title')} back="/classroom">{<Txt>{t('report.noGroup')}</Txt>}</Screen>;
   const n = data?.learners ?? 0;
+  // Round 8 (D-102): the teacher picks a step (the class focus by default) and teaches its LEARN IT
+  // lesson together or as a class lesson; the group goes along so a class note can be filed under it.
+  const meta = catalog?.ladders?.find((l) => l.subject === subject);
+  const pickedId = picked && meta?.steps.some((s) => s.id === picked) ? picked : data?.focus?.id ?? meta?.steps[0]?.id;
+  const pickedStep = meta?.steps.find((s) => s.id === pickedId);
+  const lessonId = pickedStep?.lessons[0];
   return (
     <Screen title={t('classLadder.title')} bg={colors.white} testID="class-ladder" back="/classroom">
       <View style={{ gap: 8 }} {...({ dataSet: { noprint: '1' } } as object)}>
@@ -72,6 +79,26 @@ function Overview() {
         )}
         <Txt variant="small">{t('classLadder.key')}</Txt>
       </Card>
+      {pickedStep && lessonId ? (
+        <Card testID="class-ladder-picked">
+          <Txt variant="h3">🎯 {t('classLadder.teachTitle')}</Txt>
+          <Txt bold testID="class-ladder-picked-step">
+            {pickedStep.title} ({pickedStep.band})
+          </Txt>
+          <Txt variant="small">{t('classLadder.teachIntro')}</Txt>
+          <View style={{ gap: 8 }} {...({ dataSet: { noprint: '1' } } as object)}>
+            <Button testID="class-ladder-teach" icon="📲" label={t('classLadder.teachTogether')} onPress={() => router.push(`/teach?item=${lessonId}&group=${group.id}`)} />
+            <Button
+              testID="class-ladder-class"
+              variant="secondary"
+              icon="🏫"
+              label={t('classLadder.teachClass')}
+              onPress={() => router.push(`/teach?item=${lessonId}&mode=class&group=${group.id}`)}
+            />
+            <Button testID="class-ladder-notes" variant="ghost" icon="📈" label={t('classLadder.notes')} onPress={() => router.push(`/classroom/notes?group=${group.id}`)} />
+          </View>
+        </Card>
+      ) : null}
       {data && n ? (
         <Card>
           <View style={{ flexDirection: 'row', borderBottomWidth: 1, borderColor: colors.border, paddingVertical: 4 }}>
@@ -89,11 +116,22 @@ function Overview() {
             </Txt>
           </View>
           {data.rows.map((r, i) => (
-            <View
+            <Pressable
               key={r.id}
               testID={`class-ladder-row-${r.id}`}
+              accessibilityRole="button"
+              accessibilityState={{ selected: r.id === pickedId }}
               accessibilityLabel={t('classLadder.row', { step: r.title, secure: r.secure, assumed: r.assumed, next: r.next })}
-              style={{ borderBottomWidth: 1, borderColor: colors.border, paddingVertical: 3, backgroundColor: r.next ? colors.primarySoft : undefined }}
+              onPress={() => setPicked(r.id)}
+              style={{
+                borderBottomWidth: 1,
+                borderColor: colors.border,
+                paddingVertical: 3,
+                backgroundColor: r.next ? colors.primarySoft : undefined,
+                borderLeftWidth: r.id === pickedId ? 4 : 0,
+                borderLeftColor: colors.primary,
+                paddingLeft: r.id === pickedId ? 4 : 0,
+              }}
             >
               <View style={{ flexDirection: 'row', alignItems: 'center' }}>
                 <Txt variant="small" style={{ flex: 1 }}>
@@ -113,7 +151,7 @@ function Overview() {
                 <View style={{ width: `${(r.secure / n) * 100}%`, backgroundColor: colors.green }} />
                 <View style={{ width: `${(r.assumed / n) * 100}%`, backgroundColor: colors.greenSoft }} />
               </View>
-            </View>
+            </Pressable>
           ))}
         </Card>
       ) : null}
