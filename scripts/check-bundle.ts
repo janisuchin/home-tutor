@@ -7,7 +7,7 @@ import { join } from 'node:path';
 import { gzipSync } from 'node:zlib';
 
 const dist = join(__dirname, '..', process.env.HT_DIST ?? 'dist');
-export const BUDGET_ENTRY_KB = 200; // owner goal: entry bundle below 200 KB gzip
+export const BUDGET_ENTRY_KB = 185; // owner goal (round 6): entry bundle at most 185 KB gzip
 const BUDGET_CHUNK_KB = 60; // any single lazy chunk (screens, locales)
 
 const gz = (file: string) => gzipSync(readFileSync(file), { level: 9 }).length / 1024;
