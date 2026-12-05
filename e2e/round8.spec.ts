@@ -4,6 +4,8 @@
  * only); the parent's one-page progress letter (printed with print emulation to one A4 page); the teen
  * maths ladder; and 12-14 LEARN IT lessons in Hindi and Gujarati. No test here signs up.
  */
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
 import { expect, test } from '@playwright/test';
 import { enterPin, expectNoSeriousA11y, seed, tid } from './helpers';
 
@@ -111,9 +113,16 @@ for (const [lang, text] of [
     await page.goto('/parent/settings');
     await enterPin(page);
     await tid(page, `ui-language-${lang}`).click();
-    for (const id of ['sf-l-scientific-method', 'mf-l-negative-numbers']) {
+    for (const [id, chunk] of [
+      ['sf-l-scientific-method', 'science-1214'],
+      ['mf-l-negative-numbers', 'mathematics-3-1214'],
+    ]) {
+      // The lesson's own translated title (either framing) must appear, not only translated screen chrome.
+      const tr = JSON.parse(readFileSync(join(__dirname, '..', 'content', 'i18n', 'lessons', `${lang}-${chunk}.json`), 'utf8')).items[id].learn;
       await page.goto(`/learn/child-0/item/${id}`);
       await expect(tid(page, 'learn-it')).toBeVisible();
       await expect(tid(page, 'learn-it').locator('h1, h2, [role="heading"]').first()).toHaveText(text, { timeout: 15_000 });
+      const titles = [tr.young.title, tr.older.title].map((x: string) => x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'));
+      await expect(tid(page, 'learn-it')).toContainText(new RegExp(titles.join('|')), { timeout: 15_000 });
     }
   });
