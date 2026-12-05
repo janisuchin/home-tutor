@@ -37,6 +37,12 @@ const chunkLoaders: Record<string, Record<string, () => Promise<File>>> = {
     'writing-911': () => import('../../content/i18n/lessons/hi-writing-911.json').then(file),
     'history-911': () => import('../../content/i18n/lessons/hi-history-911.json').then(file),
     'geography-911': () => import('../../content/i18n/lessons/hi-geography-911.json').then(file),
+    'mathematics-3-1214': () => import('../../content/i18n/lessons/hi-mathematics-3-1214.json').then(file),
+    'science-1214': () => import('../../content/i18n/lessons/hi-science-1214.json').then(file),
+    'reading-1214': () => import('../../content/i18n/lessons/hi-reading-1214.json').then(file),
+    'writing-1214': () => import('../../content/i18n/lessons/hi-writing-1214.json').then(file),
+    'history-1214': () => import('../../content/i18n/lessons/hi-history-1214.json').then(file),
+    'geography-1214': () => import('../../content/i18n/lessons/hi-geography-1214.json').then(file),
   },
   gu: {
     mathematics: () => import('../../content/i18n/lessons/gu-mathematics.json').then(file),
@@ -52,23 +58,38 @@ const chunkLoaders: Record<string, Record<string, () => Promise<File>>> = {
     'writing-911': () => import('../../content/i18n/lessons/gu-writing-911.json').then(file),
     'history-911': () => import('../../content/i18n/lessons/gu-history-911.json').then(file),
     'geography-911': () => import('../../content/i18n/lessons/gu-geography-911.json').then(file),
+    'mathematics-3-1214': () => import('../../content/i18n/lessons/gu-mathematics-3-1214.json').then(file),
+    'science-1214': () => import('../../content/i18n/lessons/gu-science-1214.json').then(file),
+    'reading-1214': () => import('../../content/i18n/lessons/gu-reading-1214.json').then(file),
+    'writing-1214': () => import('../../content/i18n/lessons/gu-writing-1214.json').then(file),
+    'history-1214': () => import('../../content/i18n/lessons/gu-history-1214.json').then(file),
+    'geography-1214': () => import('../../content/i18n/lessons/gu-geography-1214.json').then(file),
   },
 };
-/** LEARN IT lesson id prefix -> the foundations files that may hold it. */
-const CHUNKS_BY_PREFIX: Record<string, string[]> = {
-  'mf-l-': ['mathematics', 'mathematics-2', 'mathematics-2-911'],
-  'sf-l-': ['science', 'science-911'],
-  'rf-l-': ['reading', 'reading-911'],
-  'wf-l-': ['writing', 'writing-911'],
-  'hf-l-': ['history', 'history-911'],
-  'gf-l-': ['geography', 'geography-911'],
+/** LEARN IT lesson id prefix -> the chunks that may hold it, per band of the lesson's step. */
+const CHUNKS_BY_PREFIX: Record<string, { young: string[]; '9-11': string[]; '12-14': string[] }> = {
+  'mf-l-': { young: ['mathematics', 'mathematics-2'], '9-11': ['mathematics-2-911'], '12-14': ['mathematics-3-1214'] },
+  'sf-l-': { young: ['science'], '9-11': ['science-911'], '12-14': ['science-1214'] },
+  'rf-l-': { young: ['reading'], '9-11': ['reading-911'], '12-14': ['reading-1214'] },
+  'wf-l-': { young: ['writing'], '9-11': ['writing-911'], '12-14': ['writing-1214'] },
+  'hf-l-': { young: ['history'], '9-11': ['history-911'], '12-14': ['history-1214'] },
+  'gf-l-': { young: ['geography'], '9-11': ['geography-911'], '12-14': ['geography-1214'] },
 };
 const chunkLoaded: Record<string, Record<string, unknown>> = {};
 
-/** The lesson chunks an item id needs (none for ordinary items). */
-export function chunksFor(id: string): string[] {
+/**
+ * The lesson chunks an item needs (none for ordinary items). Round 8 (D-100): a LEARN IT lesson's
+ * band (its step's band, in ageBands) picks the one chunk that can hold it, so opening a 3-5 lesson
+ * no longer downloads the 9-11 and 12-14 chunks too; without a band every chunk of the subject loads.
+ */
+export function chunksFor(id: string, bands?: readonly string[]): string[] {
   const p = Object.keys(CHUNKS_BY_PREFIX).find((x) => id.startsWith(x));
-  return p ? CHUNKS_BY_PREFIX[p] : [];
+  if (!p) return [];
+  const c = CHUNKS_BY_PREFIX[p];
+  if (!bands?.length) return [...c.young, ...c['9-11'], ...c['12-14']];
+  const out = new Set<string>();
+  for (const b of bands) for (const x of b === '9-11' || b === '12-14' ? c[b] : b === '15-17' ? [] : c.young) out.add(x);
+  return [...out];
 }
 
 export async function loadLessonChunk(lang: string, chunk: string): Promise<void> {
@@ -78,9 +99,9 @@ export async function loadLessonChunk(lang: string, chunk: string): Promise<void
   chunkLoaded[key] = (await l()).items;
 }
 
-const pending = (lang: string, id: string) => [
+const pending = (lang: string, id: string, bands?: readonly string[]) => [
   ...(loaders[lang] && !loaded[lang] ? ['top'] : []),
-  ...chunksFor(id).filter((c) => chunkLoaders[lang]?.[c] && !chunkLoaded[`${lang}:${c}`]),
+  ...chunksFor(id, bands).filter((c) => chunkLoaders[lang]?.[c] && !chunkLoaded[`${lang}:${c}`]),
 ];
 
 /** Lay a translation over a value of the same shape: strings replace strings, arrays need the same length. */
@@ -109,16 +130,17 @@ export async function loadLessonTexts(lang: string): Promise<Record<string, unkn
 }
 
 /** Hook: the item with its steps and check in the UI language when a translation exists. */
-export function useLessonText<T extends { id: string }>(item: T | undefined): T | undefined {
+export function useLessonText<T extends { id: string; ageBands?: readonly string[] }>(item: T | undefined): T | undefined {
   useT();
   const lang = getLanguage();
   const [, setV] = useState(0);
   const id = item?.id ?? '';
-  const need = pending(lang, id);
+  const bands = item?.ageBands;
+  const need = pending(lang, id, bands);
   useEffect(() => {
     if (!need.length) return;
     let live = true;
-    Promise.all([loadLessonTexts(lang), ...chunksFor(id).map((c) => loadLessonChunk(lang, c))])
+    Promise.all([loadLessonTexts(lang), ...chunksFor(id, bands).map((c) => loadLessonChunk(lang, c))])
       .then(() => live && setV((v) => v + 1))
       .catch(() => {
         /* offline before it was cached: English meanwhile */

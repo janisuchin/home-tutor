@@ -65,8 +65,15 @@ export const LESSON_CHUNKS = ['mathematics', 'mathematics-2', 'science', 'readin
  * content/i18n/lessons/<lang>-<file>-911.json, so no chunk grows past the 60 KB budget.
  */
 export const LESSON_CHUNKS_911 = ['mathematics-2', 'science', 'reading', 'writing', 'history', 'geography'].map((f) => `${f}-911`);
+/**
+ * Round 8 (D-100): the 12-14 LEARN IT lessons in their own chunk per subject,
+ * content/i18n/lessons/<lang>-<file>-1214.json (the teen maths steps live in foundations/mathematics-3.json).
+ */
+export const LESSON_CHUNKS_1214 = ['mathematics-3', 'science', 'reading', 'writing', 'history', 'geography'].map((f) => `${f}-1214`);
+/** The band a chunk may hold, by its suffix (undefined: the 3-5 and 6-8 base chunks). */
+export const chunkBand = (chunk: string) => (chunk.endsWith('-911') ? '9-11' : chunk.endsWith('-1214') ? '12-14' : undefined);
 /** The foundations file a chunk name belongs to. */
-export const chunkFile = (chunk: string) => chunk.replace(/-911$/, '');
+export const chunkFile = (chunk: string) => chunk.replace(/-(911|1214)$/, '');
 
 /** LEARN IT lesson ids per foundations file, read straight from content/curriculum/foundations. */
 export function foundationFileIds(root: string): Map<string, string[]> {
@@ -91,7 +98,7 @@ export function foundationIdsYoung(src: ReturnType<typeof readSources>): string[
 export function checkLessonChunks(root: string, lang: string, allById: Map<string, ContentItem>, done: Set<string>, onlyFile?: string): string[] {
   const errors: string[] = [];
   const byFile = foundationFileIds(root);
-  for (const chunk of [...LESSON_CHUNKS, ...LESSON_CHUNKS_911]) {
+  for (const chunk of [...LESSON_CHUNKS, ...LESSON_CHUNKS_911, ...LESSON_CHUNKS_1214]) {
     const name = `content/i18n/lessons/${lang}-${chunk}.json`;
     if (onlyFile && !name.endsWith(onlyFile)) continue;
     const f = join(root, name);

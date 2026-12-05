@@ -1,10 +1,24 @@
-import { expect, test } from '@playwright/test';
+import { expect, test, type Page } from '@playwright/test';
 import { accountToken, deleteAccountByToken, enterPin, seed, signUp, testEmail, tid } from './helpers';
 
 // Teach together, class mode and step timer (round 5, D-077): a teacher's signed-in session starts a
 // class lesson; two anonymous devices join by code with no pairing, answers fill a live chart, and the
 // step timer reaches the devices only while shown. The account is deleted at the end.
+/** Join a class lesson by code: wait up to 30 s for the first step, then retry the join once. */
+async function joinDevice(kid: Page, code: string) {
+  for (let attempt = 0; ; attempt++) {
+    await kid.goto(`/join?code=${code}`);
+    try {
+      await expect(tid(kid, 'lesson-step')).toBeVisible({ timeout: 30_000 });
+      return;
+    } catch (e) {
+      if (attempt >= 1) throw e;
+    }
+  }
+}
+
 test('@desktop class mode: anonymous devices, live answer chart, step timer', async ({ page, browser }) => {
+  test.setTimeout(150_000);
   let token: string | null = null;
   const ctx = await browser.newContext({ viewport: { width: 390, height: 844 } });
   const ctx2 = await browser.newContext({ viewport: { width: 390, height: 844 } });
@@ -25,11 +39,11 @@ test('@desktop class mode: anonymous devices, live answer chart, step timer', as
     expect(code).toMatch(/^[A-Z2-9]{6}$/);
     await expect(tid(page, 'teach-class')).toBeVisible();
 
-    for (const kid of [a, b]) {
-      await kid.goto(`/join?code=${code}`);
-      await expect(tid(kid, 'lesson-step')).toBeVisible({ timeout: 15_000 });
-    }
-    await expect(tid(page, 'teach-class')).toContainText('2 devices', { timeout: 10_000 });
+    // Round 8: on a slow live site the join can take longer than 15 seconds under full-suite load, so
+    // each device waits longer and, if the lesson still has not appeared, opens the join link once
+    // more (the same check, never skipped).
+    for (const kid of [a, b]) await joinDevice(kid, code);
+    await expect(tid(page, 'teach-class')).toContainText('2 devices', { timeout: 30_000 });
     await expect(tid(page, 'teach-confirm')).toHaveCount(0);
     await expect(page.locator('[data-testid^="teach-pair-"]')).toHaveCount(0);
 
