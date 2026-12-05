@@ -89,6 +89,37 @@ def card(step, subject):
         text_block(d, x0 + 16, top + 40, bl, fb, INK, 5)
     return im
 
+def item_card(it):
+    subject = it['subject']; dark, soft, label = SUBJ[subject]
+    im = Image.new('RGB', (800, 600), BG); d = ImageDraw.Draw(im)
+    d.rectangle([0, 0, 800, 118], fill=dark)
+    d.text((32, 18), f"{label}  ·  AGES {', '.join(it['ageBands'])}  ·  ACTIVITY CARD", font=font(17, True), fill=WHITE)
+    ft, tl = fit(d, clean(it['title']), 736, 1, [34, 30], True)
+    if tl[-1].endswith('…'): ft, tl = fit(d, clean(it['title']), 736, 2, [27, 24], True)
+    text_block(d, 32, 48 if len(tl) == 2 else 58, tl, ft, WHITE, 3)
+    d.rounded_rectangle([24, 136, 776, 300], 16, fill=WHITE, outline=dark, width=3)
+    d.text((44, 148), 'The challenge', font=font(18, True), fill=dark)
+    fi, il = fit(d, clean(it['hook']['text'] + ' ' + it['summary']), 700, 4, [24, 22, 20, 18])
+    text_block(d, 44, 178, il, fi)
+    d.text((28, 312), 'You need', font=font(18, True), fill=dark)
+    x, y = 28, 340; fk = font(18, True)
+    for w in it.get('homeObjects', [])[:8]:
+        w = clean(w); tw = min(d.textlength(w, font=fk) + 28, 748)
+        if x + tw > 776:
+            x, y = 28, y + 40
+            if y > 380: break
+        d.rounded_rectangle([x, y, x + tw, y + 32], 16, fill=soft, outline=dark, width=2)
+        d.text((x + 14, y + 6), w, font=fk, fill=INK); x += tw + 10
+    q = (it.get('check') or [None])[0]
+    d.rounded_rectangle([24, 430, 776, 584], 14, fill=BLUE_SOFT, outline=BLUE, width=3)
+    d.text((40, 440), 'Quick check', font=font(18, True), fill=BLUE)
+    if q:
+        fq, ql = fit(d, clean(q['question']), 712, 2, [21, 19], True)
+        yy = text_block(d, 40, 470, ql, fq, INK, 5)
+        fo, ol = fit(d, '   ·   '.join(clean(o) for o in q['options']), 712, 2, [19, 17])
+        text_block(d, 40, yy + 6, ol, fo, INK, 5)
+    return im
+
 def save(im, path, maxb, q0=82, lossless=False):
     if lossless:
         im.save(path, 'WEBP', lossless=True, method=6)
@@ -137,6 +168,34 @@ def main():
                            'changes': 'Drawn for Home Tutor with scripts/make-step-cards.py from the ladder step; no changes'},
             })
             made += 1
+    # Core items still without a picture: link the picture of the ladder step that teaches the same milestone.
+    by_milestone = {}
+    for lf in sorted(glob.glob(os.path.join(ROOT, 'content', 'curriculum', 'ladders', '*.json'))):
+        for st in json.load(open(lf, encoding='utf-8'))['steps']:
+            ph = next((p for p in photos if any(l in p['links'] for l in st['lessons'])), None)
+            if ph: by_milestone.setdefault(st['milestone'], ph)
+    for iid, it in core_items.items():
+        if iid in linked or it.get('milestone') not in by_milestone: continue
+        by_milestone[it['milestone']]['links'].append(iid); linked.add(iid); extra += 1
+    # Core items with no ladder step to borrow from (mostly 12-17 maths): an activity card of their own.
+    for iid, it in sorted(core_items.items()):
+        if iid in linked or not it.get('hook'): continue
+        pid = 'card-' + iid
+        im = item_card(it)
+        save(im, os.path.join(out, pid + '.webp'), 61_440, lossless=True)
+        save(im.resize((320, 240), Image.LANCZOS), os.path.join(out, pid + '-thumb.webp'), 16_384, q0=72)
+        title = f"Activity card: {clean(it['title'])}"
+        photos.append({
+            'id': pid, 'title': title,
+            'alt': f"Activity card for {clean(it['title'])}: the challenge, the things you need from home and a quick check question with its options.",
+            'areas': ['core-academics'], 'links': [iid], 'tags': [it['subject']], 'width': 800, 'height': 600,
+            'bytes': os.path.getsize(os.path.join(out, pid + '.webp')), 'thumbBytes': os.path.getsize(os.path.join(out, pid + '-thumb.webp')),
+            'style': 'diagram',
+            'credit': {'title': title, 'author': 'Home Tutor project', 'sourceUrl': f'https://home-tutor.german-journey.workers.dev/photos/{pid}.webp',
+                       'licence': 'CC0 1.0', 'licenceUrl': 'https://creativecommons.org/publicdomain/zero/1.0/', 'provider': 'Home Tutor (original diagram)',
+                       'changes': 'Drawn for Home Tutor with scripts/make-step-cards.py from the activity; no changes'},
+        })
+        linked.add(iid); made += 1
     open(photos_p, 'w', encoding='utf-8').write(json.dumps(photos, ensure_ascii=False, indent=2) + '\n')
     print(f'{made} step cards, {extra} practice items linked too')
 
