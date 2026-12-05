@@ -1,0 +1,380 @@
+{
+ "subject": "mathematics",
+ "steps": [
+  {
+   "id": "mf-spread-sampling",
+   "title": "Samples, spread and comparing data sets",
+   "idea": "An average gives a typical value, but the spread shows how consistent the data is. To compare two data sets, give one average (median or mean) and one measure of spread (range or interquartile range). A sample only tells you about a whole population if it is big enough and fairly chosen.",
+   "band": "15-17",
+   "needs": [
+    "mf-averages-range"
+   ],
+   "words": [
+    "sample",
+    "population",
+    "bias",
+    "range",
+    "quartile",
+    "interquartile range",
+    "median",
+    "box plot"
+   ],
+   "mistakes": [
+    "Comparing only the averages and ignoring the spread",
+    "Finding the median or quartiles before putting the data in order",
+    "Trusting a small or biased sample, such as asking only friends"
+   ],
+   "milestone": "ma-1517-statistics",
+   "node": {
+    "tree": "ac-maths",
+    "node": "data-graphs"
+   },
+   "teach": "Collect two small data sets the learner cares about: ten reaction times each for two people, or goals per game for two players. Put each set in order, find the median, then the lower quartile (middle of the lower half) and the upper quartile (middle of the upper half). Work out the range and the IQR and draw both box plots on one scale. Ask for a comparison sentence that mentions an average AND a spread in context. Then talk about where data comes from: who was asked, how many, and could the choice be biased?",
+   "say": [
+    "Same average does not mean same player.",
+    "Always compare an average and a spread.",
+    "Who was in the sample, and how were they chosen?"
+   ],
+   "probe": {
+    "question": "Two players both average 20 points a game. Player A scores between 18 and 22, player B between 5 and 35. Who is more consistent?",
+    "options": [
+     "They are equally consistent",
+     "Player B",
+     "Player A"
+    ],
+    "answer": 2,
+    "explain": "Same average, but A has a range of 4 and B a range of 30, so A is far more consistent."
+   },
+   "lessons": [
+    "mf-l-spread-sampling"
+   ],
+   "practice": [
+    "mf-l-spread-sampling",
+    "ma-player-consistency-stats",
+    "ma-judge-sport-headline"
+   ]
+  },
+  {
+   "id": "mf-scatter-correlation",
+   "title": "Scatter graphs and correlation",
+   "idea": "A scatter graph plots pairs of values as points to show whether two variables are linked. Points rising from left to right show positive correlation, falling points show negative correlation, and a shapeless cloud shows none. A line of best fit lets you estimate values, but correlation alone does not prove that one thing causes the other.",
+   "band": "15-17",
+   "needs": [
+    "mf-spread-sampling",
+    "mf-straight-line-graphs"
+   ],
+   "words": [
+    "scatter graph",
+    "variable",
+    "positive correlation",
+    "negative correlation",
+    "no correlation",
+    "line of best fit",
+    "outlier",
+    "causation"
+   ],
+   "mistakes": [
+    "Joining the points dot to dot instead of drawing one straight line of best fit",
+    "Thinking a correlation proves that one thing causes the other",
+    "Using the line of best fit to predict far outside the range of the data"
+   ],
+   "milestone": "ma-1517-statistics",
+   "node": {
+    "tree": "ac-maths",
+    "node": "data-graphs"
+   },
+   "teach": "Measure height and arm span (or hand span and foot length) for as many willing people as possible, without names. Plot each pair as one point, with axes labelled and scaled. Ask what the pattern does, then draw one straight line of best fit through the middle of the cloud, with roughly as many points above as below. Use it to estimate a missing value and find its gradient in context. Finish with a causation debate: ice-cream sales and sunburn rise together, but neither causes the other; hot weather drives both.",
+   "say": [
+    "One person, one pair, one point.",
+    "The line of best fit goes through the middle of the points, not dot to dot.",
+    "Linked is not the same as caused."
+   ],
+   "probe": {
+    "question": "As the temperature rises, a cafe sells more cold drinks. What kind of correlation is this?",
+    "options": [
+     "Negative",
+     "Positive",
+     "No correlation"
+    ],
+    "answer": 1,
+    "explain": "Both values go up together, so the correlation is positive."
+   },
+   "lessons": [
+    "mf-l-scatter-correlation"
+   ],
+   "practice": [
+    "mf-l-scatter-correlation",
+    "ma-arm-span-correlation",
+    "ma-judge-sport-headline"
+   ]
+  },
+  {
+   "id": "mf-tree-diagrams",
+   "title": "Combined events and tree diagrams",
+   "idea": "A tree diagram shows two or more events in order, with a probability on every branch. Multiply along the branches to find the probability of one path (this AND that), and add the paths you want (this OR that). If an item is not replaced, the probabilities on the second set of branches change.",
+   "band": "15-17",
+   "needs": [
+    "mf-probability"
+   ],
+   "words": [
+    "combined event",
+    "tree diagram",
+    "branch",
+    "outcome",
+    "independent",
+    "with replacement",
+    "without replacement",
+    "at least one"
+   ],
+   "mistakes": [
+    "Adding along the branches instead of multiplying",
+    "Forgetting to change the second probabilities when an item is not put back",
+    "Working out P(at least one) the long way and missing a path, instead of using 1 - P(none)"
+   ],
+   "milestone": "ma-1517-combined-probability",
+   "node": {
+    "tree": "ac-maths",
+    "node": "probability"
+   },
+   "teach": "Start with something physical: two penalty shots, or two sweets taken from a bag. Draw the first pair of branches with their probabilities, then a pair from each end. Check each pair adds to 1. Multiply along each path and write the result at its end; the end results must add to 1. Then ask questions that need adding paths, like 'exactly one goal'. Repeat with a bag of counters taken without replacement, and let the learner see the second-branch fractions change. Test the tree by actually doing the experiment 20 times.",
+   "say": [
+    "Along the branches, multiply.",
+    "Different paths you want, add.",
+    "At least one = 1 - none."
+   ],
+   "probe": {
+    "question": "A fair coin is flipped twice. What is the probability of two heads?",
+    "options": [
+     "1/2",
+     "1/4",
+     "1/3"
+    ],
+    "answer": 1,
+    "explain": "1/2 x 1/2 = 1/4. The four outcomes HH, HT, TH, TT are equally likely."
+   },
+   "lessons": [
+    "mf-l-tree-diagrams"
+   ],
+   "practice": [
+    "mf-l-tree-diagrams",
+    "ma-penalty-tree-diagram",
+    "ma-two-card-tree-diagram"
+   ]
+  },
+  {
+   "id": "mf-expected-value",
+   "title": "Expected value: is the game fair?",
+   "idea": "Expected value is the average result per go in the long run: multiply each outcome's value by its probability and add the results. A game is fair when the expected payout equals the cost to play, so neither side gains on average.",
+   "band": "15-17",
+   "needs": [
+    "mf-tree-diagrams"
+   ],
+   "words": [
+    "expected value",
+    "outcome",
+    "probability",
+    "payout",
+    "profit",
+    "fair game",
+    "long run",
+    "average"
+   ],
+   "mistakes": [
+    "Averaging the prizes without weighting each by its probability",
+    "Forgetting to subtract the cost of playing",
+    "Expecting the expected value to happen on every single go"
+   ],
+   "milestone": "ma-1517-combined-probability",
+   "node": {
+    "tree": "ac-maths",
+    "node": "probability"
+   },
+   "teach": "Make a simple game: a spinner or four cards, one of which wins a prize, with a cost per go paid in counters. Before playing, ask whether it is fair. Play 20 to 50 rounds and record the total payout, then divide by the number of rounds. Now calculate: list each outcome, its probability and its value, multiply and add. Compare the result with the cost. Finish by redesigning the prizes so the organiser makes a small profit, and discuss why lotteries and casino games are built this way.",
+   "say": [
+    "Value times probability, then add.",
+    "Compare the expected payout with the cost.",
+    "Expected means on average over many goes, not every time."
+   ],
+   "probe": {
+    "question": "A game costs {cur}1. You win {cur}2 with probability 1/2, otherwise nothing. Is the game fair?",
+    "options": [
+     "Yes, on average you get back {cur}1 a go",
+     "No, the player loses on average",
+     "No, the player wins on average"
+    ],
+    "answer": 0,
+    "explain": "Expected payout = 2 x 1/2 = {cur}1, which equals the cost, so it is fair."
+   },
+   "lessons": [
+    "mf-l-expected-value"
+   ],
+   "practice": [
+    "mf-l-expected-value",
+    "ma-fundraiser-expected-value",
+    "ma-penalty-tree-diagram"
+   ]
+  },
+  {
+   "id": "mf-compound-interest",
+   "title": "Compound interest and growth",
+   "idea": "Simple interest is paid only on the starting amount. Compound interest is also paid on interest already earned, so the amount is multiplied by the same factor each year: A = P(1 + r)ⁿ. Growth and decay, such as a population rising or a car losing value, work the same way with a multiplier.",
+   "band": "15-17",
+   "needs": [
+    "mf-unit-price-interest",
+    "mf-powers-order-operations"
+   ],
+   "words": [
+    "principal",
+    "interest rate",
+    "simple interest",
+    "compound interest",
+    "multiplier",
+    "per annum",
+    "depreciation",
+    "exponential growth"
+   ],
+   "mistakes": [
+    "Adding the same amount of interest each year when the interest compounds",
+    "Using 1.5 instead of 1.05 as the multiplier for a 5% increase",
+    "Multiplying by the number of years (P x 1.05 x 3) instead of using a power (P x 1.05³)"
+   ],
+   "milestone": "ma-1517-compound-interest",
+   "node": {
+    "tree": "ac-maths",
+    "node": "applied"
+   },
+   "teach": "Start with {cur}1000 at 10% and build a year-by-year table with a calculator or spreadsheet: each row is the previous one x 1.1. Next to it, build a simple-interest column that adds {cur}100 each year, and compare the two after 5, 10 and 20 years. Link the repeated multiplying to the power: 1000 x 1.1ⁿ. Practise finding multipliers (4% up is 1.04, 15% down is 0.85), then try depreciation of a phone or car. Use the rule of 72 as a quick estimate of doubling time and check it with the formula.",
+   "say": [
+    "Interest on interest makes compound grow faster.",
+    "A rise of r% means multiply by 1 + r/100.",
+    "n years means the multiplier to the power n."
+   ],
+   "probe": {
+    "question": "{cur}1000 earns 10% compound interest a year. How much is there after 2 years?",
+    "options": [
+     "{cur}1210",
+     "{cur}1200",
+     "{cur}1020"
+    ],
+    "answer": 0,
+    "explain": "1000 x 1.1 = 1100, then 1100 x 1.1 = 1210. The second year earns interest on the first year's interest."
+   },
+   "lessons": [
+    "mf-l-compound-interest"
+   ],
+   "practice": [
+    "mf-l-compound-interest",
+    "ma-compound-interest-savings",
+    "ma-savings-growth-compound"
+   ]
+  },
+  {
+   "id": "mf-loans-inflation",
+   "title": "Loans, credit and inflation",
+   "idea": "Borrowing costs money: the total cost of credit is everything you repay minus what you borrowed, and the APR states that cost as a yearly rate. Unpaid debt compounds, so it grows quickly. Inflation is the rise in prices over time, so money buys less; savings only really grow if their interest rate beats inflation.",
+   "band": "15-17",
+   "needs": [
+    "mf-compound-interest"
+   ],
+   "words": [
+    "loan",
+    "credit",
+    "APR",
+    "repayment",
+    "total cost of credit",
+    "debt",
+    "inflation",
+    "real value"
+   ],
+   "mistakes": [
+    "Looking only at the monthly payment and not at the total repaid",
+    "Thinking 2% a month is the same as 24% a year, when compounding makes it about 26.8%",
+    "Forgetting that savings earning less than inflation lose buying power"
+   ],
+   "milestone": "ma-1517-compound-interest",
+   "node": {
+    "tree": "ac-maths",
+    "node": "applied"
+   },
+   "teach": "Take two real-looking offers for the same item, one paid at once and one paid monthly, and ask which is cheaper. Calculate total repaid = payment x number of payments, then the cost of credit and that cost as a percentage of the amount borrowed. Show unpaid card debt growing month by month with a multiplier such as 1.03. Then switch to inflation: find old prices in family memories or receipts, and project a shopping basket forward with 1.04ⁿ. End by comparing a savings rate with inflation and writing three rules for borrowing wisely.",
+   "say": [
+    "Look at the total repaid, not just the monthly payment.",
+    "Unpaid debt grows like compound interest.",
+    "If prices rise faster than your savings, you are getting poorer."
+   ],
+   "probe": {
+    "question": "A {cur}600 phone can be paid as 24 monthly payments of {cur}30. How much extra does that cost?",
+    "options": [
+     "{cur}720",
+     "{cur}30",
+     "{cur}120"
+    ],
+    "answer": 2,
+    "explain": "24 x 30 = {cur}720 repaid, and 720 - 600 = {cur}120 extra."
+   },
+   "lessons": [
+    "mf-l-loans-inflation"
+   ],
+   "practice": [
+    "mf-l-loans-inflation",
+    "ma-loan-inflation-true-cost",
+    "ma-compound-interest-savings"
+   ]
+  },
+  {
+   "id": "mf-algorithms",
+   "title": "Algorithms: step-by-step rules and simple code",
+   "idea": "An algorithm is a precise, finite list of steps that solves a problem every time, built from sequence, choices (if) and repetition (loops). We test an algorithm by tracing it with a table, and compare algorithms by how many steps they need.",
+   "band": "15-17",
+   "needs": [
+    "mf-sequences",
+    "mf-written-division"
+   ],
+   "words": [
+    "algorithm",
+    "input",
+    "output",
+    "loop",
+    "condition",
+    "pseudocode",
+    "trace table",
+    "efficiency"
+   ],
+   "mistakes": [
+    "Writing steps that are vague or miss a case",
+    "Making a loop whose condition never becomes false, so it never ends",
+    "Not testing with edge cases such as 0, 1 or the largest value"
+   ],
+   "milestone": "ma-1517-algorithms",
+   "node": {
+    "tree": "ac-maths",
+    "node": "applied"
+   },
+   "teach": "Play guess-my-number from 1 to 100 and look for the strategy that always works: guess the middle and halve the range. Write it as numbered steps with a loop, then as pseudocode. Trace it with a table for a chosen secret number. Next, trace Euclid's algorithm for the highest common factor using remainders, and the greedy coin-change algorithm. Ask the learner to break each algorithm with awkward inputs, and if a computer or phone code app is available, code one and test it; if not, tracing by hand is just as valuable.",
+   "say": [
+    "Every step must be exact enough for a machine.",
+    "Trace it with a table before you trust it.",
+    "Test the edge cases."
+   ],
+   "probe": {
+    "question": "If you always guess the middle and halve the range, how many guesses are always enough to find a number from 1 to 100?",
+    "options": [
+     "50",
+     "10",
+     "7"
+    ],
+    "answer": 2,
+    "explain": "Each wrong guess leaves at most half of the numbers. 7 guesses can always find one of up to 127 numbers (2⁷ - 1), but 6 guesses only up to 63 (2⁶ - 1), so 7 is enough for 100."
+   },
+   "lessons": [
+    "mf-l-algorithms"
+   ],
+   "practice": [
+    "mf-l-algorithms",
+    "ma-guess-my-number-algorithm",
+    "ma-coin-change-algorithm",
+    "ma-prime-sieve-program"
+   ]
+  }
+ ]
+}

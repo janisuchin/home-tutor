@@ -1,0 +1,1384 @@
+{
+ "lessons": [
+  {
+   "id": "mf-l-linear-equations",
+   "step": "mf-linear-equations",
+   "emoji": "⚖️",
+   "level": 7,
+   "minutes": 20,
+   "hookKind": "puzzle",
+   "homeObjects": [
+    "kitchen scales or a coat-hanger balance",
+    "identical small envelopes or bags",
+    "coins or dried beans",
+    "paper and pencil"
+   ],
+   "interests": [
+    "money",
+    "games",
+    "sport"
+   ],
+   "adultNote": "Ask for one step per line, with the operation done to both sides written beside it. A common misconception is moving a term across the equals sign and keeping its sign, so 3x - 5 = 10 becomes 3x = 5. Ask for a substitution check every time; it builds independence.",
+   "realWorld": "money",
+   "young": {
+    "title": "Balance puzzles: find the mystery number",
+    "summary": "An equation is like a balance: both sides weigh the same. To find the mystery number, take the same amount off both sides, or share both sides equally, until the mystery number is alone.",
+    "why": "Working out how many tickets you can afford, or how many weeks it takes to save up, is a balance puzzle. Solving it in steps means you never have to guess.",
+    "see": "Put 3 closed envelopes, each holding the same number of coins, plus 2 loose coins on one side of a scale. Put 14 loose coins on the other side. It balances. Take 2 loose coins off each side: now 3 envelopes balance 12 coins. Share the 12 into 3 equal groups: each envelope holds 4.",
+    "draw": "Draw a seesaw. On the left draw 2 boxes and 5 dots; on the right draw 17 dots. Cross out 5 dots on each side, then circle the 12 dots left into 2 equal groups of 6.",
+    "write": "box + box + 5 = 17. Take 5 from both sides: box + box = 12. Halve both sides: box = 6. Check: 6 + 6 + 5 = 17. Using a letter: 2n + 5 = 17, so n = 6.",
+    "example": {
+     "problem": "A mystery number is multiplied by 3, then 4 is added. The result is 19. Find the number.",
+     "steps": [
+      "Write it as an equation: 3n + 4 = 19.",
+      "Take 4 from both sides: 3n = 15.",
+      "Divide both sides by 3: n = 5.",
+      "Check: 3 x 5 + 4 = 15 + 4 = 19."
+     ],
+     "answer": "n = 5"
+    },
+    "together": {
+     "question": "n + 7 = 12. What is n?",
+     "options": [
+      "19",
+      "5",
+      "7"
+     ],
+     "answer": 1,
+     "explain": "Take 7 from both sides: n = 12 - 7 = 5. Check: 5 + 7 = 12."
+    },
+    "alone": [
+     {
+      "question": "2n = 18. What is n?",
+      "options": [
+       "9",
+       "16",
+       "36"
+      ],
+      "answer": 0,
+      "explain": "2n means 2 lots of n. Halve both sides: n = 18 ÷ 2 = 9."
+     },
+     {
+      "question": "2n + 1 = 11. What is n?",
+      "options": [
+       "6",
+       "5",
+       "10"
+      ],
+      "answer": 1,
+      "explain": "Take 1 from both sides: 2n = 10. Halve both sides: n = 5. Check: 2 x 5 + 1 = 11."
+     }
+    ],
+    "check": [
+     {
+      "question": "n - 4 = 10. What is n?",
+      "options": [
+       "6",
+       "14",
+       "40"
+      ],
+      "answer": 1,
+      "explain": "Add 4 to both sides to undo the subtraction: n = 10 + 4 = 14. Check: 14 - 4 = 10."
+     },
+     {
+      "question": "5n = 35. What is n?",
+      "options": [
+       "30",
+       "40",
+       "7"
+      ],
+      "answer": 2,
+      "explain": "5n means 5 lots of n. Divide both sides by 5: n = 35 ÷ 5 = 7."
+     },
+     {
+      "question": "3 bags of the same weight plus a 2 kg weight balance 11 kg. How much does one bag weigh?",
+      "options": [
+       "3 kg",
+       "9 kg",
+       "4 kg"
+      ],
+      "answer": 0,
+      "explain": "3b + 2 = 11. Take 2 from both sides: 3b = 9. Divide by 3: b = 3 kg."
+     },
+     {
+      "question": "To solve 4n + 2 = 22, what is a good first step?",
+      "options": [
+       "Divide only the 4n by 4",
+       "Take 2 from both sides",
+       "Add 2 to both sides"
+      ],
+      "answer": 1,
+      "explain": "Undo the + 2 first by taking 2 from both sides: 4n = 20. Then divide both sides by 4: n = 5."
+     }
+    ]
+   },
+   "older": {
+    "title": "Solving linear equations",
+    "summary": "A linear equation, such as 3x - 7 = 11, has an unknown that is not squared or cubed. Solve it by applying inverse operations to both sides, undoing the last operation first, then check the answer by substituting it into the original equation.",
+    "why": "Phone plans, taxi fares, hire charges and party budgets all follow the pattern fixed charge + rate x quantity. An equation tells you exactly how many hours, guests or gigabytes fit a budget, instead of trial and error.",
+    "see": "A hall costs {cur}50 to book plus {cur}8 per guest, and the budget is {cur}210. The cost is 50 + 8g, so 50 + 8g = 210. Remove the fixed {cur}50 first, leaving {cur}160, then share it at {cur}8 per guest: 160 ÷ 8 = 20 guests. Check: 50 + 8 x 20 = 210.",
+    "draw": "Draw a bar model: one long bar labelled 210, split into a short part labelled 50 and a long part labelled 8g. Under the 8g part, draw it split into 8 equal pieces, each labelled g, and write 8g = 160, so g = 20.",
+    "write": "ax + b = c, so ax = c - b, so x = (c - b) ÷ a. Brackets: 2(x + 4) = 18, so x + 4 = 9, so x = 5. Unknown on both sides: 5x + 3 = 2x + 15; subtract 2x: 3x + 3 = 15; subtract 3: 3x = 12; divide by 3: x = 4.",
+    "example": {
+     "problem": "Solve 7x - 4 = 3x + 20.",
+     "steps": [
+      "Subtract 3x from both sides: 4x - 4 = 20.",
+      "Add 4 to both sides: 4x = 24.",
+      "Divide both sides by 4: x = 6.",
+      "Check: 7 x 6 - 4 = 38 and 3 x 6 + 20 = 38. Both sides match."
+     ],
+     "answer": "x = 6"
+    },
+    "together": {
+     "question": "Solve 5x - 3 = 22.",
+     "options": [
+      "x = 3.8",
+      "x = 5",
+      "x = 125"
+     ],
+     "answer": 1,
+     "explain": "Add 3 to both sides: 5x = 25. Divide by 5: x = 5. Check: 5 x 5 - 3 = 22."
+    },
+    "alone": [
+     {
+      "question": "Solve 2(x + 3) = 20.",
+      "options": [
+       "x = 7",
+       "x = 8.5",
+       "x = 17"
+      ],
+      "answer": 0,
+      "explain": "Divide both sides by 2: x + 3 = 10. Subtract 3: x = 7. Check: 2 x (7 + 3) = 20."
+     },
+     {
+      "question": "Bike hire costs {cur}5 plus {cur}3 per hour. Kofi pays {cur}23. For how many hours did Kofi hire the bike?",
+      "options": [
+       "9 hours",
+       "6 hours",
+       "7 hours"
+      ],
+      "answer": 1,
+      "explain": "5 + 3h = 23. Subtract 5: 3h = 18. Divide by 3: h = 6. Check: 5 + 3 x 6 = 23."
+     }
+    ],
+    "check": [
+     {
+      "question": "Solve x ÷ 4 + 2 = 5.",
+      "options": [
+       "x = 12",
+       "x = 28",
+       "x = 0.75"
+      ],
+      "answer": 0,
+      "explain": "Subtract 2: x ÷ 4 = 3. Multiply both sides by 4: x = 12. Check: 12 ÷ 4 + 2 = 5."
+     },
+     {
+      "question": "Solve 6x + 1 = 2x + 13.",
+      "options": [
+       "x = 3.5",
+       "x = 14",
+       "x = 3"
+      ],
+      "answer": 2,
+      "explain": "Subtract 2x: 4x + 1 = 13. Subtract 1: 4x = 12. Divide by 4: x = 3. Check: 19 = 19."
+     },
+     {
+      "question": "Solve 3(2x - 1) = 21.",
+      "options": [
+       "x = 11",
+       "x = 4",
+       "x = 3.67"
+      ],
+      "answer": 1,
+      "explain": "Divide by 3: 2x - 1 = 7. Add 1: 2x = 8. Divide by 2: x = 4. Check: 3 x (8 - 1) = 21."
+     },
+     {
+      "question": "A phone plan costs {cur}12 a month plus {cur}0.50 per GB of data. One month's bill is {cur}19. How much data was used?",
+      "options": [
+       "3.5 GB",
+       "62 GB",
+       "7 GB",
+       "14 GB"
+      ],
+      "answer": 3,
+      "explain": "12 + 0.5g = 19. Subtract 12: 0.5g = 7. Divide by 0.5: g = 14 GB. Check: 12 + 0.5 x 14 = 19."
+     }
+    ]
+   },
+   "another": "Think of x as a parcel that went through a machine: it was multiplied by 3, then 4 was added, and 19 came out. To find what went in, run the machine backwards: take 4 away, then divide by 3. Undo the operations in reverse order, just as you take off your shoes before your socks."
+  },
+  {
+   "id": "mf-l-straight-line-graphs",
+   "step": "mf-straight-line-graphs",
+   "emoji": "📈",
+   "level": 7,
+   "minutes": 20,
+   "hookKind": "game",
+   "homeObjects": [
+    "squared or graph paper",
+    "a ruler",
+    "a sharp pencil",
+    "a phone charging up (optional)"
+   ],
+   "interests": [
+    "games",
+    "travel",
+    "technology"
+   ],
+   "adultNote": "Check that the learner plots x first and labels both axes with evenly spaced scales. A common misconception is mixing up gradient and intercept; draw two lines with the same c but different m to separate the ideas. A ruler and a sharp pencil make the straight-line pattern easy to see.",
+   "realWorld": "travel",
+   "young": {
+    "title": "Map grids and straight lines",
+    "summary": "A point on a grid has two numbers: across first, then up. When you plot points that follow a steady pattern and join them, you get a straight line.",
+    "why": "Maps, game boards and screen pixels all use grids. Spotting a straight-line pattern lets you predict the next value without counting every single one.",
+    "see": "On squared paper, mark a corner as (0, 0). Count 3 squares across and 2 up and put a dot: that is (3, 2). Now imagine saving {cur}2 a week, starting with {cur}1. After 0, 1, 2 and 3 weeks you have 1, 3, 5 and 7. Plot (0, 1), (1, 3), (2, 5) and (3, 7): the dots line up.",
+    "draw": "Draw a grid from 0 to 6 across and 0 to 10 up. Plot the four savings points and join them with a ruler. Extend the line to week 4 and read off how much is saved: 9.",
+    "write": "A point (x, y): x across, y up. Savings: y = 2x + 1. Each week y goes up by 2: that is the slope. It starts at 1: that is where the line crosses the up axis.",
+    "example": {
+     "problem": "Use the rule y = 2x + 1. What is y when x = 4?",
+     "steps": [
+      "Multiply: 2 x 4 = 8.",
+      "Add 1: 8 + 1 = 9.",
+      "So the point (4, 9) is on the line."
+     ],
+     "answer": "y = 9"
+    },
+    "together": {
+     "question": "Which point is 5 across and 1 up?",
+     "options": [
+      "(1, 5)",
+      "(5, 1)",
+      "(5, 5)"
+     ],
+     "answer": 1,
+     "explain": "Across comes first, then up: (5, 1)."
+    },
+    "alone": [
+     {
+      "question": "A line goes through (0, 2), (1, 4) and (2, 6). How much does y go up for each step across?",
+      "options": [
+       "2",
+       "4",
+       "1"
+      ],
+      "answer": 0,
+      "explain": "y goes 2, 4, 6: it goes up by 2 each time x goes up by 1."
+     }
+    ],
+    "check": [
+     {
+      "question": "In the point (4, 7), which number tells you how far across?",
+      "options": [
+       "7",
+       "4"
+      ],
+      "answer": 1,
+      "explain": "The first number is across: 4. The second number, 7, is up."
+     },
+     {
+      "question": "Points (0, 3), (1, 4), (2, 5) follow a pattern. Which point comes next?",
+      "options": [
+       "(3, 6)",
+       "(3, 5)",
+       "(4, 6)"
+      ],
+      "answer": 0,
+      "explain": "Across goes up by 1 and up goes up by 1 each time: (3, 6)."
+     },
+     {
+      "question": "Where does the line y = x + 5 cross the up (y) axis?",
+      "options": [
+       "at 1",
+       "at 5",
+       "at 0"
+      ],
+      "answer": 1,
+      "explain": "On the up axis x = 0, so y = 0 + 5 = 5."
+     },
+     {
+      "question": "Which point is to the left of the up axis?",
+      "options": [
+       "(3, 2)",
+       "(0, 4)",
+       "(-2, 1)"
+      ],
+      "answer": 2,
+      "explain": "A negative across number means left of the up axis: (-2, 1)."
+     }
+    ]
+   },
+   "older": {
+    "title": "Coordinates, gradient and y = mx + c",
+    "summary": "Coordinates (x, y) locate points in all four quadrants. A linear rule y = mx + c gives a straight line: the gradient m is the change in y for each 1 added to x, and the y-intercept c is the value of y when x = 0.",
+    "why": "Any steady rate makes a straight line: a taxi fare per km, a phone charging at a fixed percentage per minute, a monthly subscription. Reading m and c tells you the rate and the starting value at a glance, and the point where two lines cross shows when two deals cost the same.",
+    "see": "A phone at 20% charges at 1.5% per minute, so B = 1.5t + 20. At t = 0, 10, 20 and 30 minutes it reads 20, 35, 50 and 65%: plotted, the points lie on a straight line. Taxi A charges {cur}3 plus {cur}2 per km; taxi B charges {cur}7 plus {cur}1 per km. Their lines cross at 4 km, where both cost {cur}11.",
+    "draw": "Draw axes with x from -4 to 4 and y from -6 to 10. Make a table for y = 2x + 1 at x = -3, 0 and 3 (y = -5, 1 and 7), plot the points and join them with a ruler. Under the line, draw a right-angled triangle showing a rise of 6 over a run of 3.",
+    "write": "Gradient m = (y2 - y1) ÷ (x2 - x1) = change in y ÷ change in x. In y = mx + c, m is the gradient and c is the y-intercept. A negative m slopes down from left to right. Parallel lines have the same gradient.",
+    "example": {
+     "problem": "Find the equation of the straight line through (1, 5) and (4, 11).",
+     "steps": [
+      "Gradient: (11 - 5) ÷ (4 - 1) = 6 ÷ 3 = 2.",
+      "So y = 2x + c. Substitute (1, 5): 5 = 2 x 1 + c, so c = 3.",
+      "Check with the other point (4, 11): 2 x 4 + 3 = 11."
+     ],
+     "answer": "y = 2x + 3"
+    },
+    "together": {
+     "question": "What is the gradient of y = 4x - 7?",
+     "options": [
+      "-7",
+      "4",
+      "4x"
+     ],
+     "answer": 1,
+     "explain": "In y = mx + c the gradient is m, the number multiplying x: 4. The -7 is the y-intercept."
+    },
+    "alone": [
+     {
+      "question": "What is the gradient of the line through (2, 1) and (6, 9)?",
+      "options": [
+       "2",
+       "0.5",
+       "8"
+      ],
+      "answer": 0,
+      "explain": "Change in y ÷ change in x = (9 - 1) ÷ (6 - 2) = 8 ÷ 4 = 2."
+     },
+     {
+      "question": "Which point lies on the line y = 3x - 4?",
+      "options": [
+       "(2, 10)",
+       "(3, 5)",
+       "(0, 4)"
+      ],
+      "answer": 1,
+      "explain": "When x = 3, y = 3 x 3 - 4 = 5. For x = 2, y = 2, and for x = 0, y = -4."
+     }
+    ],
+    "check": [
+     {
+      "question": "Which line is the steepest?",
+      "options": [
+       "y = 2x + 9",
+       "y = 5x - 1",
+       "y = x + 20"
+      ],
+      "answer": 1,
+      "explain": "Steepness is the gradient m. 5 is the biggest gradient; the 9 and 20 only move the line up."
+     },
+     {
+      "question": "Which line is parallel to y = 3x + 1?",
+      "options": [
+       "y = 3x - 4",
+       "y = x + 3",
+       "y = -3x + 1"
+      ],
+      "answer": 0,
+      "explain": "Parallel lines have the same gradient, 3. Only y = 3x - 4 has gradient 3."
+     },
+     {
+      "question": "A line goes through (0, 6) and (3, 0). What is its gradient?",
+      "options": [
+       "2",
+       "-0.5",
+       "0.5",
+       "-2"
+      ],
+      "answer": 3,
+      "explain": "(0 - 6) ÷ (3 - 0) = -6 ÷ 3 = -2. The line goes down from left to right, so the gradient is negative."
+     },
+     {
+      "question": "A taxi fare is C = 2d + 3, in {curName}, for d km. What does the 3 mean?",
+      "options": [
+       "The price per km",
+       "The number of km",
+       "A fixed charge of 3 before any km are driven"
+      ],
+      "answer": 2,
+      "explain": "When d = 0, C = 3: that is the y-intercept, the fixed starting charge. The price per km is the gradient, 2."
+     }
+    ]
+   },
+   "another": "Think of a straight line as instructions for walking on a hillside. c tells you the height where you start when x = 0, and m tells you how far you climb for each step forward. A bigger m means a steeper hill, and a negative m means you are walking downhill."
+  },
+  {
+   "id": "mf-l-circles",
+   "step": "mf-circles",
+   "emoji": "🍕",
+   "level": 7,
+   "minutes": 20,
+   "hookKind": "object",
+   "homeObjects": [
+    "round things: plates, mugs, lids",
+    "string",
+    "a ruler",
+    "paper and scissors",
+    "a calculator"
+   ],
+   "interests": [
+    "cooking",
+    "food",
+    "sport"
+   ],
+   "adultNote": "Watch for learners putting the diameter into A = πr²; ask 'radius or diameter?' every time. Circumference is a length in cm, area is in cm², so check the units. Take care with scissors when cutting up the paper circle.",
+   "realWorld": "cooking",
+   "young": {
+    "title": "Round things and the number π",
+    "summary": "The distance round any circle is always a bit more than 3 times the distance across it. That number is called π (pi), about 3.14.",
+    "why": "Pizzas, wheels, clocks and running tracks are circles. With π you can work out how far a wheel rolls in one turn or how much pizza you really get.",
+    "see": "Wrap string round a mug and mark where it meets. Lay the string along a ruler. Then measure straight across the top of the mug through the middle. The string is a bit more than 3 times as long as the distance across.",
+    "draw": "Draw round a lid to make a circle. Draw a line across it through the middle: the diameter. Draw a line from the middle to the edge: the radius. Label the edge all the way round: circumference.",
+    "write": "Diameter = 2 x radius. Circumference ≈ 3.14 x diameter. Area ≈ 3.14 x radius x radius.",
+    "example": {
+     "problem": "A wheel is 10 cm across. How far does it roll in one full turn?",
+     "steps": [
+      "Across the middle is the diameter: d = 10 cm.",
+      "Distance round = 3.14 x diameter.",
+      "3.14 x 10 = 31.4."
+     ],
+     "answer": "about 31.4 cm"
+    },
+    "together": {
+     "question": "A circle has a radius of 4 cm. What is its diameter?",
+     "options": [
+      "2 cm",
+      "8 cm",
+      "16 cm"
+     ],
+     "answer": 1,
+     "explain": "The diameter is 2 radiuses: 2 x 4 = 8 cm."
+    },
+    "alone": [
+     {
+      "question": "A plate is 20 cm across. About how far is it round the edge?",
+      "options": [
+       "about 63 cm",
+       "about 23 cm",
+       "about 400 cm"
+      ],
+      "answer": 0,
+      "explain": "3.14 x 20 = 62.8, which is about 63 cm."
+     }
+    ],
+    "check": [
+     {
+      "question": "The radius of a circle goes from...",
+      "options": [
+       "one edge to the other through the middle",
+       "the middle to the edge",
+       "all the way round the outside"
+      ],
+      "answer": 1,
+      "explain": "The radius is from the centre to the edge. Edge to edge through the middle is the diameter."
+     },
+     {
+      "question": "A circle has a diameter of 6 cm. What is its radius?",
+      "options": [
+       "3 cm",
+       "12 cm",
+       "18 cm"
+      ],
+      "answer": 0,
+      "explain": "The radius is half the diameter: 6 ÷ 2 = 3 cm."
+     },
+     {
+      "question": "A circle has a radius of 10 cm. Its area is about 3.14 x 10 x 10. What is that?",
+      "options": [
+       "31.4 cm²",
+       "62.8 cm²",
+       "314 cm²"
+      ],
+      "answer": 2,
+      "explain": "10 x 10 = 100, and 3.14 x 100 = 314 cm²."
+     },
+     {
+      "question": "The distance round a circle is about how many times the distance across?",
+      "options": [
+       "2 times",
+       "about 3.14 times",
+       "10 times"
+      ],
+      "answer": 1,
+      "explain": "That is π: the circumference is about 3.14 times the diameter for every circle."
+     }
+    ]
+   },
+   "older": {
+    "title": "Circumference and area of a circle",
+    "summary": "For any circle, circumference ÷ diameter = π ≈ 3.14159. So the circumference is C = πd = 2πr, and the area is A = πr². Area uses the radius squared and is measured in square units.",
+    "why": "Comparing pizza deals, working out how far a bike wheel travels per turn, how much edging goes round a round flower bed, or how much varnish covers a round table all need these two formulas.",
+    "see": "A 30 cm pizza has r = 15 cm, so A = π x 15² ≈ 707 cm². Two 20 cm pizzas have 2 x π x 10² ≈ 628 cm² altogether, so the single big pizza gives more. A bike wheel with diameter 70 cm moves π x 70 ≈ 220 cm in one turn.",
+    "draw": "Cut a paper circle into 16 equal slices and lay them in a row, alternately point-up and point-down. Sketch the result: nearly a rectangle with length half the circumference (πr) and height r, so the area is πr x r = πr².",
+    "write": "d = 2r. C = πd = 2πr. A = πr². To find r from an area: r = √(A ÷ π). Use the π key or π ≈ 3.14, and round only the final answer.",
+    "example": {
+     "problem": "A round table has a diameter of 1.2 m. Find its area to 2 decimal places.",
+     "steps": [
+      "Radius = 1.2 ÷ 2 = 0.6 m.",
+      "r² = 0.6 x 0.6 = 0.36.",
+      "A = π x 0.36 ≈ 1.131 m², which rounds to 1.13 m²."
+     ],
+     "answer": "about 1.13 m²"
+    },
+    "together": {
+     "question": "What is the circumference of a circle with radius 7 cm (π ≈ 3.14)?",
+     "options": [
+      "21.98 cm",
+      "43.96 cm",
+      "153.86 cm"
+     ],
+     "answer": 1,
+     "explain": "C = 2πr = 2 x 3.14 x 7 = 43.96 cm. 21.98 forgets the 2, and 153.86 is the area."
+    },
+    "alone": [
+     {
+      "question": "What is the area of a circle with diameter 10 cm (π ≈ 3.14)?",
+      "options": [
+       "314 cm²",
+       "31.4 cm²",
+       "78.5 cm²"
+      ],
+      "answer": 2,
+      "explain": "r = 10 ÷ 2 = 5. A = 3.14 x 5² = 3.14 x 25 = 78.5 cm²."
+     },
+     {
+      "question": "A circular pond has a circumference of 31.4 m. What is its diameter (π ≈ 3.14)?",
+      "options": [
+       "10 m",
+       "5 m",
+       "98.6 m"
+      ],
+      "answer": 0,
+      "explain": "C = πd, so d = C ÷ π = 31.4 ÷ 3.14 = 10 m."
+     }
+    ],
+    "check": [
+     {
+      "question": "What is the exact area of a circle with radius 3 cm?",
+      "options": [
+       "6π cm²",
+       "9π cm²",
+       "3π cm²"
+      ],
+      "answer": 1,
+      "explain": "A = πr² = π x 3² = 9π cm². 6π cm is the circumference."
+     },
+     {
+      "question": "A wheel has a diameter of 50 cm. How far does it roll in 10 full turns (π ≈ 3.14)?",
+      "options": [
+       "15.7 m",
+       "1.57 m",
+       "157 m",
+       "78.5 m"
+      ],
+      "answer": 0,
+      "explain": "One turn: 3.14 x 50 = 157 cm. Ten turns: 1570 cm = 15.7 m."
+     },
+     {
+      "question": "A circle has a diameter of 20 cm. What is its area (π ≈ 3.14)?",
+      "options": [
+       "1256 cm²",
+       "62.8 cm²",
+       "314 cm²"
+      ],
+      "answer": 2,
+      "explain": "r = 10, so A = 3.14 x 10² = 314 cm². 1256 comes from wrongly squaring the diameter, and 62.8 cm is the circumference."
+     },
+     {
+      "question": "A round rug has an area of 12.56 m². What is its radius (π ≈ 3.14)?",
+      "options": [
+       "4 m",
+       "2 m",
+       "3.14 m",
+       "6.28 m"
+      ],
+      "answer": 1,
+      "explain": "r² = 12.56 ÷ 3.14 = 4, so r = √4 = 2 m."
+     }
+    ]
+   },
+   "another": "Imagine walking all the way round a circular path, then straight across it through the centre. Whatever the size of the circle, the walk round is always about 3.14 times the walk across: that fixed ratio is π. For the area, picture the circle cut into thin slices and unrolled into a rectangle πr long and r wide."
+  },
+  {
+   "id": "mf-l-volume-prisms",
+   "step": "mf-volume-prisms",
+   "emoji": "📦",
+   "level": 7,
+   "minutes": 25,
+   "hookKind": "challenge",
+   "homeObjects": [
+    "a cereal box or shoe box",
+    "a tin or straight-sided cup",
+    "dice or sugar cubes",
+    "a ruler",
+    "a measuring jug and dry rice or water"
+   ],
+   "interests": [
+    "cooking",
+    "building",
+    "design"
+   ],
+   "adultNote": "Learners often add the three measurements; build a small cuboid from cubes to show why we multiply. Insist on cubic units and on 1000 cm³ = 1 litre. If using a tin, check the rim is smooth, and pour water over a sink.",
+   "realWorld": "shopping",
+   "young": {
+    "title": "How many cubes fit inside?",
+    "summary": "Volume is how much space is inside a box. Count the cubes in one layer, then multiply by the number of layers.",
+    "why": "Will the shopping fit in the bag? How much juice is in the carton? How much soil fills the planter? Volume answers questions like these.",
+    "see": "Make one layer of dice or sugar cubes, 4 long and 3 wide: that is 12 cubes. Stack a second layer on top: 24 cubes. A box that holds them exactly has a volume of 24 cubes.",
+    "draw": "Draw a box made of small cubes, 3 along, 2 deep and 2 high. Shade the top layer. Write: 3 x 2 = 6 cubes in a layer, 6 x 2 layers = 12 cubes.",
+    "write": "Volume of a box = length x width x height. Answer in cm³ (cubic centimetres). 1 cm³ of water is 1 ml, so 1000 cm³ is 1 litre.",
+    "example": {
+     "problem": "A box is 5 cm long, 2 cm wide and 3 cm high. How many 1 cm cubes fit inside?",
+     "steps": [
+      "One layer: 5 x 2 = 10 cubes.",
+      "3 layers: 10 x 3 = 30 cubes."
+     ],
+     "answer": "30 cubes, so the volume is 30 cm³"
+    },
+    "together": {
+     "question": "A layer has 6 cubes. There are 4 layers. How many cubes altogether?",
+     "options": [
+      "10",
+      "24",
+      "64"
+     ],
+     "answer": 1,
+     "explain": "6 cubes in each of 4 layers: 6 x 4 = 24."
+    },
+    "alone": [
+     {
+      "question": "A box is 4 cm by 4 cm by 2 cm. What is its volume?",
+      "options": [
+       "32 cm³",
+       "10 cm³",
+       "16 cm³"
+      ],
+      "answer": 0,
+      "explain": "4 x 4 = 16 cubes in a layer, and 2 layers: 16 x 2 = 32 cm³."
+     }
+    ],
+    "check": [
+     {
+      "question": "Volume is measured in...",
+      "options": [
+       "cm",
+       "cm²",
+       "cm³"
+      ],
+      "answer": 2,
+      "explain": "Volume counts cubes, so it is in cubic units: cm³."
+     },
+     {
+      "question": "A box is 3 cm by 2 cm by 5 cm. What is its volume?",
+      "options": [
+       "10 cm³",
+       "30 cm³",
+       "11 cm³"
+      ],
+      "answer": 1,
+      "explain": "3 x 2 = 6 in a layer, and 5 layers: 6 x 5 = 30 cm³. Adding gives 10, which is wrong."
+     },
+     {
+      "question": "A carton holds 1000 cm³. How much is that?",
+      "options": [
+       "1 litre",
+       "10 ml",
+       "100 litres"
+      ],
+      "answer": 0,
+      "explain": "1 cm³ is 1 ml, so 1000 cm³ is 1000 ml, which is 1 litre."
+     },
+     {
+      "question": "To find the volume of a box you...",
+      "options": [
+       "add the length, width and height",
+       "multiply the length, width and height"
+      ],
+      "answer": 1,
+      "explain": "Length x width gives the cubes in one layer; times the height gives all the layers."
+     }
+    ]
+   },
+   "older": {
+    "title": "Volume of prisms and cylinders",
+    "summary": "A prism has the same cross-section all the way along its length. Its volume is V = area of cross-section x length. Cuboid: V = l x w x h. Triangular prism: V = (1/2 x base x height of triangle) x length. Cylinder: V = πr²h. Volume is in cubic units; 1 cm³ = 1 ml and 1000 cm³ = 1 litre.",
+    "why": "Packaging designers, builders pouring concrete, cooks choosing a cake tin and anyone filling a fish tank or a paddling pool use volume. It turns measurements into litres, amounts of material and cost.",
+    "see": "A juice carton 6 cm x 4 cm x 10 cm holds 240 cm³, which is 240 ml. A tin with radius 4 cm and height 10 cm holds π x 4² x 10 ≈ 503 cm³, about half a litre. A tent shaped like a triangular prism, 2 m wide, 1.5 m high and 3 m long, encloses 1/2 x 2 x 1.5 x 3 = 4.5 m³ of air.",
+    "draw": "Sketch a cylinder and shade its circular end, then draw an arrow along its height. Do the same for a triangular prism, shading the triangle. Label both: volume = shaded area x length of the arrow.",
+    "write": "V = A x l, where A is the cross-section area. Cuboid: V = lwh. Cylinder: V = πr²h. Triangular prism: V = (1/2 x b x h) x l. Units: 1 cm³ = 1 ml, 1000 cm³ = 1 litre, 1 m³ = 1 000 000 cm³ = 1000 litres.",
+    "example": {
+     "problem": "A cylindrical water tank has a diameter of 1.2 m and a height of 1.5 m. About how many litres does it hold?",
+     "steps": [
+      "Radius = 1.2 ÷ 2 = 0.6 m.",
+      "Cross-section area = π x 0.6² = π x 0.36 ≈ 1.131 m².",
+      "Volume = 1.131 x 1.5 ≈ 1.696 m³.",
+      "1 m³ = 1000 litres, so the tank holds about 1696 litres."
+     ],
+     "answer": "about 1700 litres"
+    },
+    "together": {
+     "question": "A cuboid is 8 cm x 5 cm x 2 cm. What is its volume?",
+     "options": [
+      "15 cm³",
+      "80 cm³",
+      "40 cm³"
+     ],
+     "answer": 1,
+     "explain": "8 x 5 x 2 = 80 cm³. 15 comes from adding, and 40 forgets the height."
+    },
+    "alone": [
+     {
+      "question": "A triangular prism has a triangular end with base 6 cm and height 4 cm, and the prism is 10 cm long. What is its volume?",
+      "options": [
+       "240 cm³",
+       "120 cm³",
+       "20 cm³"
+      ],
+      "answer": 1,
+      "explain": "Triangle area = 1/2 x 6 x 4 = 12 cm². Volume = 12 x 10 = 120 cm³. 240 forgets the half."
+     },
+     {
+      "question": "A cylinder has radius 5 cm and height 8 cm. What is its volume (π ≈ 3.14)?",
+      "options": [
+       "628 cm³",
+       "125.6 cm³",
+       "1004.8 cm³"
+      ],
+      "answer": 0,
+      "explain": "V = πr²h = 3.14 x 25 x 8 = 3.14 x 200 = 628 cm³. 125.6 forgets to square the radius."
+     }
+    ],
+    "check": [
+     {
+      "question": "A fish tank is 50 cm x 30 cm x 40 cm. How many litres does it hold when full?",
+      "options": [
+       "6 litres",
+       "60 litres",
+       "600 litres"
+      ],
+      "answer": 1,
+      "explain": "50 x 30 x 40 = 60 000 cm³. Divide by 1000: 60 litres."
+     },
+     {
+      "question": "A cylinder has radius 2 cm and height 10 cm. What is its exact volume?",
+      "options": [
+       "40π cm³",
+       "20π cm³",
+       "400π cm³"
+      ],
+      "answer": 0,
+      "explain": "V = πr²h = π x 2² x 10 = π x 4 x 10 = 40π cm³ (about 126 cm³)."
+     },
+     {
+      "question": "A prism has a cross-section area of 15 cm² and a length of 12 cm. What is its volume?",
+      "options": [
+       "27 cm³",
+       "90 cm³",
+       "180 cm³"
+      ],
+      "answer": 2,
+      "explain": "Volume = cross-section area x length = 15 x 12 = 180 cm³."
+     },
+     {
+      "question": "A box 20 cm x 10 cm x 5 cm is packed with 1 cm cubes. How many cubes fit?",
+      "options": [
+       "35",
+       "200",
+       "100",
+       "1000"
+      ],
+      "answer": 3,
+      "explain": "20 x 10 = 200 cubes in a layer, and 5 layers: 200 x 5 = 1000 cubes."
+     }
+    ]
+   },
+   "another": "Picture a loaf of sliced bread. Every slice is the same shape: that is the cross-section. The volume of the whole loaf is the area of one slice times the length of the loaf. A cylinder is just a loaf with round slices, so its volume is πr² times its height."
+  },
+  {
+   "id": "mf-l-pythagoras",
+   "step": "mf-pythagoras",
+   "emoji": "📐",
+   "level": 8,
+   "minutes": 25,
+   "hookKind": "challenge",
+   "homeObjects": [
+    "a tape measure or ruler",
+    "books to stack",
+    "a long flat board or a large book",
+    "squared paper",
+    "a calculator"
+   ],
+   "interests": [
+    "building",
+    "sport",
+    "games"
+   ],
+   "adultNote": "Make sure the learner finds the right angle and the hypotenuse before calculating. A common error is adding the squares when a shorter side is missing. If building a book ramp, keep it low and on the floor.",
+   "realWorld": "building",
+   "young": {
+    "title": "The secret of square corners",
+    "summary": "In a triangle with a square corner, the three sides follow a pattern. A triangle with sides 3, 4 and 5 always has a square corner.",
+    "why": "Builders use the 3-4-5 rule to check that walls and tiles meet at perfect square corners. You can check a room, a table or a picture frame the same way.",
+    "see": "On the floor, mark a point 30 cm along one wall from a corner and another point 40 cm along the other wall. Measure straight between the two marks: if the gap is 50 cm, the corner is square.",
+    "draw": "On squared paper draw a triangle 3 squares across and 4 squares up, with a square corner. Draw a square on each short side and count the small squares: 9 and 16. A square on the long side would hold 9 + 16 = 25, so the long side is 5.",
+    "write": "3 x 3 = 9, 4 x 4 = 16, 9 + 16 = 25, and 5 x 5 = 25. So the long side is 5. Short side squared + short side squared = long side squared.",
+    "example": {
+     "problem": "A triangle with a square corner has short sides 6 and 8. How long is the long side?",
+     "steps": [
+      "6 x 6 = 36 and 8 x 8 = 64.",
+      "36 + 64 = 100.",
+      "Which number times itself makes 100? 10 x 10 = 100."
+     ],
+     "answer": "10"
+    },
+    "together": {
+     "question": "In a triangle with a square corner, which side is the longest?",
+     "options": [
+      "the side opposite the square corner",
+      "a side touching the square corner"
+     ],
+     "answer": 0,
+     "explain": "The side facing the square corner is always the longest. It is called the hypotenuse."
+    },
+    "alone": [
+     {
+      "question": "A triangle with a square corner has short sides 3 and 4. How long is the long side?",
+      "options": [
+       "7",
+       "5",
+       "12"
+      ],
+      "answer": 1,
+      "explain": "9 + 16 = 25, and 5 x 5 = 25, so the long side is 5 (not 3 + 4 = 7)."
+     }
+    ],
+    "check": [
+     {
+      "question": "Which number times itself makes 49?",
+      "options": [
+       "7",
+       "24.5",
+       "9"
+      ],
+      "answer": 0,
+      "explain": "7 x 7 = 49, so the square root of 49 is 7."
+     },
+     {
+      "question": "Short sides 5 and 12. Square them and add: 25 + 144 = ?",
+      "options": [
+       "17",
+       "60",
+       "169"
+      ],
+      "answer": 2,
+      "explain": "25 + 144 = 169. Then 13 x 13 = 169, so the long side is 13."
+     },
+     {
+      "question": "A triangle with a square corner has short sides 9 and 12. How long is the long side?",
+      "options": [
+       "21",
+       "15",
+       "108"
+      ],
+      "answer": 1,
+      "explain": "81 + 144 = 225, and 15 x 15 = 225, so the long side is 15."
+     },
+     {
+      "question": "Does this pattern work for a triangle with no square corner?",
+      "options": [
+       "Yes, always",
+       "No, it needs a square corner"
+      ],
+      "answer": 1,
+      "explain": "The pattern only works when the triangle has a right angle (a square corner)."
+     }
+    ]
+   },
+   "older": {
+    "title": "Pythagoras' theorem: a² + b² = c²",
+    "summary": "In a right-angled triangle with shorter sides a and b and hypotenuse c (the side opposite the right angle), a² + b² = c². To find c: square, add, square root. To find a shorter side: a² = c² - b², then square root. If a² + b² = c² holds for three sides, the triangle has a right angle.",
+    "why": "Ladders against walls, the diagonal size of a screen, the shortest route across a park, ramps and roof slopes all need Pythagoras. Builders still use 3-4-5 to set out square corners for walls and patios.",
+    "see": "A square pizza box 32 cm wide has a diagonal of √(32² + 32²) = √2048 ≈ 45.3 cm. A 5 m ladder with its foot 1.4 m from a wall reaches √(5² - 1.4²) = √(25 - 1.96) = √23.04 = 4.8 m up the wall.",
+    "draw": "Draw a right-angled triangle, mark the right angle with a small square and label the hypotenuse c. Draw squares outward on all three sides and label their areas a², b² and c².",
+    "write": "c² = a² + b², so c = √(a² + b²). a² = c² - b², so a = √(c² - b²). Pythagorean triples: 3-4-5, 5-12-13, 8-15-17, and multiples such as 6-8-10.",
+    "example": {
+     "problem": "A 2.6 m ladder leans against a wall with its foot 1 m from the wall. How high up the wall does it reach?",
+     "steps": [
+      "The ladder is the hypotenuse: c = 2.6 m. The ground distance is a = 1 m.",
+      "b² = c² - a² = 2.6² - 1² = 6.76 - 1 = 5.76.",
+      "b = √5.76 = 2.4 m.",
+      "Check: 1² + 2.4² = 1 + 5.76 = 6.76 = 2.6²."
+     ],
+     "answer": "2.4 m"
+    },
+    "together": {
+     "question": "A right-angled triangle has shorter sides 9 cm and 40 cm. Find the hypotenuse.",
+     "options": [
+      "49 cm",
+      "41 cm",
+      "1681 cm"
+     ],
+     "answer": 1,
+     "explain": "9² + 40² = 81 + 1600 = 1681, and √1681 = 41 cm. 1681 forgets the square root."
+    },
+    "alone": [
+     {
+      "question": "A screen is 80 cm wide and 60 cm tall. How long is its diagonal?",
+      "options": [
+       "100 cm",
+       "140 cm",
+       "70 cm"
+      ],
+      "answer": 0,
+      "explain": "80² + 60² = 6400 + 3600 = 10 000, and √10 000 = 100 cm."
+     },
+     {
+      "question": "A right-angled triangle has hypotenuse 13 m and one shorter side 5 m. How long is the other side?",
+      "options": [
+       "8 m",
+       "12 m",
+       "13.9 m"
+      ],
+      "answer": 1,
+      "explain": "Subtract for a shorter side: 13² - 5² = 169 - 25 = 144, and √144 = 12 m."
+     }
+    ],
+    "check": [
+     {
+      "question": "Is a triangle with sides 7 cm, 24 cm and 25 cm right-angled?",
+      "options": [
+       "Yes: 7² + 24² = 25²",
+       "No: 7 + 24 is not 25"
+      ],
+      "answer": 0,
+      "explain": "49 + 576 = 625 = 25², so the triangle has a right angle. Compare squares, not lengths."
+     },
+     {
+      "question": "A park is a 120 m by 50 m rectangle. How much shorter is it to walk the diagonal than along two edges?",
+      "options": [
+       "130 m",
+       "70 m",
+       "40 m",
+       "50 m"
+      ],
+      "answer": 2,
+      "explain": "Diagonal = √(120² + 50²) = √(14 400 + 2500) = √16 900 = 130 m. Two edges = 170 m. 170 - 130 = 40 m shorter."
+     },
+     {
+      "question": "A right-angled triangle has hypotenuse 10 cm and one shorter side 6 cm. How long is the other side?",
+      "options": [
+       "11.7 cm",
+       "8 cm",
+       "4 cm"
+      ],
+      "answer": 1,
+      "explain": "10² - 6² = 100 - 36 = 64, and √64 = 8 cm. 11.7 cm comes from wrongly adding the squares."
+     },
+     {
+      "question": "Find the hypotenuse when the shorter sides are 5 cm and 7 cm, to 1 decimal place.",
+      "options": [
+       "12.0 cm",
+       "74.0 cm",
+       "6.0 cm",
+       "8.6 cm"
+      ],
+      "answer": 3,
+      "explain": "5² + 7² = 25 + 49 = 74, and √74 ≈ 8.60, so 8.6 cm."
+     }
+    ]
+   },
+   "another": "Think of the theorem as areas, not lengths. Build a square on each side of a right-angled triangle: the two smaller squares together cover exactly the same area as the big square on the hypotenuse. So to find the long side, add the two small areas, then find the side of that big square with a square root."
+  },
+  {
+   "id": "mf-l-averages-range",
+   "step": "mf-averages-range",
+   "emoji": "📊",
+   "level": 7,
+   "minutes": 25,
+   "hookKind": "challenge",
+   "homeObjects": [
+    "a paper ball and a bin",
+    "paper and pencil",
+    "a calculator",
+    "a chart from a newspaper, leaflet or textbook"
+   ],
+   "interests": [
+    "sport",
+    "games",
+    "money"
+   ],
+   "adultNote": "Check that the data is put in order before finding the median, and that zeros are counted in the mean. A common misconception is that the mean is always the best average; show how one extreme value pulls it. When looking at real charts, praise sceptical questions about axes and sample sizes.",
+   "realWorld": "sport",
+   "young": {
+    "title": "What is typical? Finding averages",
+    "summary": "An average is one number that describes a group. The mean shares everything out equally, the median is the middle one in order, and the mode is the most common. The range shows how spread out the numbers are.",
+    "why": "Sports scores, test marks and journey times are easier to compare with one typical number. Averages also show who is steady and who has big ups and downs.",
+    "see": "Throw a paper ball at a bin 10 times a day for 5 days. Say you score 2, 6, 4, 6 and 7. Build a tower of cubes for each day, then move cubes between towers until they are all the same height: each tower has 5. That level height is the mean.",
+    "draw": "Draw 5 bars for 2, 6, 4, 6 and 7. Draw a line across at 5, the mean. Then redraw the bars in order, 2, 4, 6, 6, 7, and circle the middle bar, 6: the median.",
+    "write": "Mean = total ÷ how many = 25 ÷ 5 = 5. Median: in order 2, 4, 6, 6, 7, the middle is 6. Mode = 6, the most common. Range = 7 - 2 = 5.",
+    "example": {
+     "problem": "Goals in 5 games: 1, 3, 0, 3, 3. Find the mean and the range.",
+     "steps": [
+      "Total: 1 + 3 + 0 + 3 + 3 = 10.",
+      "Mean: 10 ÷ 5 = 2 goals. The 0 still counts as a game.",
+      "Range: biggest - smallest = 3 - 0 = 3."
+     ],
+     "answer": "Mean 2 goals, range 3"
+    },
+    "together": {
+     "question": "Find the mode: 4, 2, 4, 5, 1.",
+     "options": [
+      "2",
+      "4",
+      "5"
+     ],
+     "answer": 1,
+     "explain": "4 appears twice; every other number appears once. The mode is 4."
+    },
+    "alone": [
+     {
+      "question": "Find the range: 3, 10, 6, 8.",
+      "options": [
+       "7",
+       "10",
+       "13"
+      ],
+      "answer": 0,
+      "explain": "Biggest - smallest = 10 - 3 = 7."
+     }
+    ],
+    "check": [
+     {
+      "question": "What is the mean of 2, 4 and 9?",
+      "options": [
+       "5",
+       "15",
+       "4"
+      ],
+      "answer": 0,
+      "explain": "Total 2 + 4 + 9 = 15. Share between 3: 15 ÷ 3 = 5."
+     },
+     {
+      "question": "What is the median of 8, 1, 5?",
+      "options": [
+       "1",
+       "8",
+       "5"
+      ],
+      "answer": 2,
+      "explain": "Put them in order first: 1, 5, 8. The middle one is 5."
+     },
+     {
+      "question": "Which number is the mode of 3, 7, 7, 2?",
+      "options": [
+       "3",
+       "7",
+       "2"
+      ],
+      "answer": 1,
+      "explain": "7 appears twice, more than any other number."
+     },
+     {
+      "question": "A bar chart's up axis starts at 48, not 0. Two bars show 50 and 52. What can happen?",
+      "options": [
+       "The difference looks much bigger than it really is",
+       "Nothing, a chart is always fair"
+      ],
+      "answer": 0,
+      "explain": "The bars look 2 and 4 units tall, so one seems twice the other, but 52 is only a little more than 50."
+     }
+    ]
+   },
+   "older": {
+    "title": "Averages, spread and misleading graphs",
+    "summary": "Mean = sum of the values ÷ number of values. Median = middle value of the ordered data (for an even count, halfway between the two middle values). Mode = most frequent value. Range = largest - smallest. The mean is pulled by outliers; the median is not. Graphs can mislead with a cut axis, uneven scales, missing labels or a tiny sample.",
+    "why": "Sports statistics, average pay, house prices, delivery times and adverts all quote averages. Choosing the right one, and spotting a misleading chart, stops you being fooled by headlines and sales pitches.",
+    "see": "Player A scores 12, 45, 3, 50, 0: mean 22, median 12, range 50. Player B scores 22, 25, 18, 30, 20: mean 23, median 22, range 12. Their means are close, but B is far more consistent: a small range means steady performance.",
+    "draw": "Draw two bar charts of the same two values, 50 and 52: one with the axis from 0 and one with the axis starting at 49. Next to them, draw dot plots of Player A and Player B on the same scale to compare the spread.",
+    "write": "Mean = Σx ÷ n (add all values, divide by how many). Median: the value in position (n + 1) ÷ 2 of the ordered list. Range = max - min. Outlier: a value far from the rest; when there are outliers, the median usually describes the typical value better.",
+    "example": {
+     "problem": "Delivery times in days: 2, 3, 3, 4, 5, 21. Which average best describes a typical delivery?",
+     "steps": [
+      "Mean = (2 + 3 + 3 + 4 + 5 + 21) ÷ 6 = 38 ÷ 6 ≈ 6.3 days.",
+      "Median: there are 6 values, so take halfway between the 3rd and 4th: (3 + 4) ÷ 2 = 3.5 days.",
+      "Mode = 3 days. The 21 is an outlier that pulls the mean up above 5 of the 6 values."
+     ],
+     "answer": "The median, 3.5 days; the mean of about 6.3 days is distorted by one late delivery"
+    },
+    "together": {
+     "question": "Find the median of 7, 2, 10, 4.",
+     "options": [
+      "5.75",
+      "5.5",
+      "7",
+      "4"
+     ],
+     "answer": 1,
+     "explain": "In order: 2, 4, 7, 10. Halfway between the two middle values: (4 + 7) ÷ 2 = 5.5. 5.75 is the mean."
+    },
+    "alone": [
+     {
+      "question": "Five test scores have a mean of 14. Four of them are 12, 15, 10 and 18. What is the fifth score?",
+      "options": [
+       "15",
+       "14",
+       "13.75"
+      ],
+      "answer": 0,
+      "explain": "Total = 5 x 14 = 70. The four known scores add to 55. 70 - 55 = 15."
+     },
+     {
+      "question": "In a data set, the largest value 43 is changed to 90. Which of these stays the same?",
+      "options": [
+       "The mean",
+       "The median",
+       "The range"
+      ],
+      "answer": 1,
+      "explain": "The largest value is still last in order, so the middle value does not move. The total and the range both increase."
+     }
+    ],
+    "check": [
+     {
+      "question": "What is the mean of 0, 5, 8, 7?",
+      "options": [
+       "6.67",
+       "5",
+       "20"
+      ],
+      "answer": 1,
+      "explain": "Total 20, and there are 4 values including the 0: 20 ÷ 4 = 5. Dividing by 3 (6.67) leaves out the zero."
+     },
+     {
+      "question": "Data: 3, 8, 8, 1, 10. What is the range?",
+      "options": [
+       "8",
+       "10",
+       "9"
+      ],
+      "answer": 2,
+      "explain": "Largest - smallest = 10 - 1 = 9."
+     },
+     {
+      "question": "What is the median of 15, 11, 20, 13, 18, 12?",
+      "options": [
+       "13",
+       "15",
+       "14.83",
+       "14"
+      ],
+      "answer": 3,
+      "explain": "In order: 11, 12, 13, 15, 18, 20. The middle two are 13 and 15, so the median is (13 + 15) ÷ 2 = 14. 14.83 is the mean."
+     },
+     {
+      "question": "A chart compares two phone plans' satisfaction scores, 50 and 52, but its axis starts at 49, so one bar looks 3 times taller. What is wrong?",
+      "options": [
+       "The cut axis exaggerates a small difference",
+       "Nothing: 52 really is 3 times 50",
+       "The two scores should have been added"
+      ],
+      "answer": 0,
+      "explain": "From 49 the bars are 1 and 3 units tall, but 52 is only 4% more than 50. Starting the axis at 0 shows the true picture."
+     }
+    ]
+   },
+   "another": "Think of the mean as levelling: pour all the values into one pot and share them out equally. The median is the person standing in the middle of a line sorted by height, so one very tall person at the end does not move them. The range is simply the gap between the shortest and the tallest."
+  },
+  {
+   "id": "mf-l-probability",
+   "step": "mf-probability",
+   "emoji": "🎲",
+   "level": 7,
+   "minutes": 20,
+   "hookKind": "game",
+   "homeObjects": [
+    "a coin",
+    "one or two dice",
+    "a pack of playing cards",
+    "coloured counters or socks in a bag",
+    "paper and pencil"
+   ],
+   "interests": [
+    "games",
+    "sport",
+    "nature"
+   ],
+   "adultNote": "Listen for the gambler's fallacy: past coin flips do not change the next one. Make sure probabilities are correct before they are simplified, and that P(not A) = 1 - P(A) makes sense. Keep games about chance, not about betting money.",
+   "realWorld": "games",
+   "young": {
+    "title": "How likely is it?",
+    "summary": "Some things are impossible, some are certain, and most are somewhere in between. We can give a chance a number from 0 (impossible) to 1 (certain).",
+    "why": "Weather forecasts, board games and sports all use chance. Knowing the chances helps you make smarter choices in games.",
+    "see": "Put 2 red socks and 2 blue socks in a bag. Without looking, the chance of pulling out red is 2 out of 4, which is a half. Flip a coin 20 times and tally heads and tails: about half should be heads, but you will rarely get exactly 10.",
+    "draw": "Draw a line from 0 to 1. Write impossible at 0, even chance at 1/2 and certain at 1. Place on it: rolling a 7 on one dice (0), a coin landing heads (1/2), and the next day coming (1).",
+    "write": "Chance = number of ways it can happen ÷ number of all possible outcomes. Rolling a 4 on one dice: 1 way out of 6, so the chance is 1/6.",
+    "example": {
+     "problem": "Roll one dice. What is the chance of an even number?",
+     "steps": [
+      "Even numbers: 2, 4, 6. That is 3 ways.",
+      "All possible numbers: 1 to 6. That is 6 outcomes.",
+      "3 out of 6 = 3/6 = 1/2."
+     ],
+     "answer": "1/2"
+    },
+    "together": {
+     "question": "A bag has 1 red and 3 blue counters. What is the chance of picking red?",
+     "options": [
+      "1/3",
+      "1/4",
+      "3/4"
+     ],
+     "answer": 1,
+     "explain": "1 red out of 4 counters altogether: 1/4."
+    },
+    "alone": [
+     {
+      "question": "Rolling a 7 on one normal dice is...",
+      "options": [
+       "impossible",
+       "certain",
+       "an even chance"
+      ],
+      "answer": 0,
+      "explain": "A normal dice only has 1 to 6, so a 7 cannot happen."
+     }
+    ],
+    "check": [
+     {
+      "question": "A coin is flipped. What is the chance of tails?",
+      "options": [
+       "1/2",
+       "1/4",
+       "1"
+      ],
+      "answer": 0,
+      "explain": "2 equally likely outcomes, heads or tails, and 1 of them is tails: 1/2."
+     },
+     {
+      "question": "What is the chance of rolling a 5 on one dice?",
+      "options": [
+       "5/6",
+       "1/5",
+       "1/6"
+      ],
+      "answer": 2,
+      "explain": "Only 1 face shows 5, out of 6 faces: 1/6."
+     },
+     {
+      "question": "A coin lands heads 3 times in a row. On the next flip, the chance of tails is...",
+      "options": [
+       "more than 1/2",
+       "still 1/2",
+       "0"
+      ],
+      "answer": 1,
+      "explain": "The coin has no memory. Each flip is still 1/2 heads, 1/2 tails."
+     },
+     {
+      "question": "Which number means certain?",
+      "options": [
+       "0",
+       "1/2",
+       "1"
+      ],
+      "answer": 2,
+      "explain": "1 means it will definitely happen; 0 means it cannot happen."
+     }
+    ]
+   },
+   "older": {
+    "title": "Probability: theory and experiment",
+    "summary": "For equally likely outcomes, P(A) = number of favourable outcomes ÷ total number of outcomes. Probabilities run from 0 to 1 and can be written as fractions, decimals or percentages. P(not A) = 1 - P(A). Relative frequency = number of times it happened ÷ number of trials, and it gets closer to the theoretical probability as the number of trials increases.",
+    "why": "Weather forecasts (a 30% chance of rain), medical test results, insurance, sports tactics and game design all rest on probability. It also shows why betting games are designed so that the house wins in the long run.",
+    "see": "A standard pack has 52 cards: P(heart) = 13/52 = 1/4 and P(king) = 4/52 = 1/13. Roll two dice: of the 36 equally likely pairs, 6 give a total of 7, so P(7) = 6/36 = 1/6, while only 1 pair gives 12, so P(12) = 1/36.",
+    "draw": "Draw a 6 by 6 grid, first dice across and second dice down, and fill in each total. Shade the six 7s along the diagonal. Then draw a probability scale from 0 to 1 and mark 1/36, 1/6, 1/4 and 1/2 on it.",
+    "write": "P(A) = favourable outcomes ÷ total outcomes. 0 ≤ P(A) ≤ 1. P(not A) = 1 - P(A). Expected number of times = P(A) x number of trials. Relative frequency = frequency ÷ number of trials.",
+    "example": {
+     "problem": "A spinner has 8 equal sections: 3 blue and 5 yellow. It is spun 40 times and lands on blue 18 times. Compare theory and experiment.",
+     "steps": [
+      "Theory: P(blue) = 3/8 = 0.375 = 37.5%.",
+      "Expected number of blues in 40 spins: 40 x 3/8 = 15.",
+      "Relative frequency: 18 ÷ 40 = 0.45.",
+      "0.45 is higher than 0.375, but 40 spins is a small sample; many more spins should bring it closer."
+     ],
+     "answer": "Theory 0.375 (15 blues expected); experiment 0.45"
+    },
+    "together": {
+     "question": "The probability of rain tomorrow is 0.3. What is the probability of no rain?",
+     "options": [
+      "0.3",
+      "0.7",
+      "1.3"
+     ],
+     "answer": 1,
+     "explain": "P(not rain) = 1 - 0.3 = 0.7."
+    },
+    "alone": [
+     {
+      "question": "One card is drawn from a standard 52-card pack. What is P(red king)?",
+      "options": [
+       "1/13",
+       "1/26",
+       "1/52"
+      ],
+      "answer": 1,
+      "explain": "There are 2 red kings (hearts and diamonds): 2/52 = 1/26."
+     },
+     {
+      "question": "A fair dice is rolled 120 times. How many 6s would you expect?",
+      "options": [
+       "20",
+       "6",
+       "12"
+      ],
+      "answer": 0,
+      "explain": "Expected number = 120 x 1/6 = 20."
+     }
+    ],
+    "check": [
+     {
+      "question": "A bag holds 4 green, 5 red and 1 white sweet. What is P(not red)?",
+      "options": [
+       "5/9",
+       "4/10",
+       "1/2"
+      ],
+      "answer": 2,
+      "explain": "10 sweets, 5 of them red. P(not red) = 1 - 5/10 = 5/10 = 1/2 (the 4 green and 1 white)."
+     },
+     {
+      "question": "Two fair dice are rolled. What is the probability of a total of 2?",
+      "options": [
+       "1/36",
+       "1/18",
+       "1/12"
+      ],
+      "answer": 0,
+      "explain": "Only 1 of the 36 equally likely pairs, 1 and 1, gives a total of 2: 1/36."
+     },
+     {
+      "question": "Which value cannot be a probability?",
+      "options": [
+       "0.95",
+       "1.2",
+       "0",
+       "3/4"
+      ],
+      "answer": 1,
+      "explain": "Probabilities are between 0 and 1. 1.2 is bigger than 1, so it is impossible."
+     },
+     {
+      "question": "Arjun flips a coin 10 times and gets 7 heads. What is the best conclusion?",
+      "options": [
+       "The coin must be biased",
+       "The next flip will be tails",
+       "10 flips is too few to tell; flip it many more times"
+      ],
+      "answer": 2,
+      "explain": "Small samples vary a lot: a fair coin gives 7 or more heads in 10 flips about 1 time in 6. Many more trials are needed to judge."
+     }
+    ]
+   },
+   "another": "Imagine every possible outcome as a ticket in a hat, each ticket equally likely to be drawn. The probability of an event is the fraction of tickets that win. An experiment is actually drawing tickets and putting them back: with few draws the results wobble, but with thousands they settle near that true fraction."
+  }
+ ]
+}
