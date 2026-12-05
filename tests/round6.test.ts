@@ -121,3 +121,36 @@ describe('class summary', () => {
     expect(x).toMatchObject({ answered: 0, right: undefined, rightPct: undefined });
   });
 });
+
+describe('Hindi and Gujarati LEARN IT lessons of the young bands (lazy per subject)', async () => {
+  const { root } = await import('./helpers');
+  const { readSources } = await import('../scripts/content-source');
+  const { checkLessonChunks, foundationIdsYoung } = await import('../scripts/lesson-i18n');
+  const { chunksFor, lessonText, loadLessonChunk } = await import('../src/i18n/lessons');
+  const { readFileSync } = await import('node:fs');
+  const { join } = await import('node:path');
+  const src = readSources(root);
+  const allById = new Map(src.packs.flatMap((p) => p.items).map((i) => [i.id, i]));
+
+  it('maps each LEARN IT lesson to its subject chunks and nothing else', () => {
+    expect(chunksFor('mf-l-count-to-10')).toEqual(['mathematics', 'mathematics-2']);
+    expect(chunksFor('rf-l-listen-to-sounds')).toEqual(['reading']);
+    expect(chunksFor('ma-paper-ball-scores')).toEqual([]);
+  });
+
+  for (const lang of ['hi', 'gu'])
+    it(`${lang}: every 3-5 and 6-8 LEARN IT lesson is translated, valid, and laid over the English without changing answers`, async () => {
+      const done = new Set<string>();
+      expect(checkLessonChunks(root, lang, allById, done)).toEqual([]);
+      const top = Object.keys(JSON.parse(readFileSync(join(root, 'content', 'i18n', `${lang}-lessons.json`), 'utf8')).items);
+      const missing = foundationIdsYoung(src).filter((id) => !done.has(id) && !top.includes(id));
+      expect(missing).toEqual([]);
+      const en = allById.get('mf-l-count-to-10')!;
+      expect(lessonText(en, lang)).toBe(en); // not loaded yet: English
+      await loadLessonChunk(lang, 'mathematics');
+      const out = lessonText(en, lang);
+      expect(out.learn!.young.title).not.toBe(en.learn!.young.title);
+      expect(out.learn!.young.check.map((q) => q.answer)).toEqual(en.learn!.young.check.map((q) => q.answer));
+      expect(out.learn!.older.check.map((q) => q.answer)).toEqual(en.learn!.older.check.map((q) => q.answer));
+    });
+});

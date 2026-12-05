@@ -39,3 +39,23 @@ test('printable ladder report: secure, assumed, next and last reviewed for every
   await tid(page, 'ladder-report-open').click();
   await expect(tid(page, 'ladder-report-writing')).toBeVisible();
 });
+
+test('a LEARN IT lesson of the young bands opens in Hindi from its own lazy subject chunk', async ({ page }) => {
+  await seed(page, { children: [{ name: 'Mira', birth: '2021-02' }] });
+  await page.goto('/parent/settings');
+  await enterPin(page);
+  await tid(page, 'ui-language-hi').click();
+  await page.goto('/learn/child-0/item/mf-l-count-to-10');
+  await expect(tid(page, 'learn-it')).toBeVisible();
+  await expect(page.getByText('10 तक पूरी गिनती').first()).toBeVisible();
+});
+
+test('the same lesson opens in Gujarati when the UI is Gujarati', async ({ page }) => {
+  await seed(page, { children: [{ name: 'Mira', birth: '2021-02' }] });
+  await page.goto('/parent/settings');
+  await enterPin(page);
+  await tid(page, 'ui-language-gu').click();
+  await page.goto('/learn/child-0/item/mf-l-count-to-10');
+  await expect(tid(page, 'learn-it')).toBeVisible();
+  await expect(page.getByText('છેક 10 સુધી ગણો').first()).toBeVisible();
+});

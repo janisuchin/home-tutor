@@ -1,5 +1,5 @@
 /** Hindi and Gujarati lesson steps and checks for the most recommended items (round 5, goal 6; D-080). */
-import { readFileSync } from 'node:fs';
+import { readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { root } from './helpers';
@@ -36,7 +36,12 @@ describe.each(['hi', 'gu'])('%s lessons', (lang) => {
   it('cover the steps and checks of the 30 most recommended items', () => {
     const top = topItems(root, 30);
     expect(file.language).toBe(lang);
-    expect(top.filter((id) => id in file.items).length).toBeGreaterThanOrEqual(26); // content changes can shift the list a little
+    // Round 6: LEARN IT lessons may sit in their subject chunk instead of the top-items file.
+    const chunks = readdirSync(join(root, 'content', 'i18n', 'lessons'))
+      .filter((f) => f.startsWith(`${lang}-`))
+      .flatMap((f) => Object.keys(JSON.parse(readFileSync(join(root, 'content', 'i18n', 'lessons', f), 'utf8')).items));
+    const have = new Set([...Object.keys(file.items), ...chunks]);
+    expect(top.filter((id) => have.has(id)).length).toBeGreaterThanOrEqual(26); // content changes can shift the list a little
   });
   it('lay over the English without changing any answer', async () => {
     await loadLessonTexts(lang);
