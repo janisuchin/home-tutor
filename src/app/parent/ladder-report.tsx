@@ -55,6 +55,15 @@ function Report() {
   const summary = useMemo(() => (reports ? reportSummary(reports) : undefined), [reports]);
   const q = (s: string, l: string = layout) => `/parent/ladder-report?child=${childId}&subject=${s}${link ? `&link=${link}` : ''}${l === 'page' ? '&layout=page' : ''}`;
   const page = layout === 'page';
+  // One-page layout: when printing, shrink the whole page so it fits one A4 sheet (web only).
+  useEffect(() => {
+    if (!page || Platform.OS !== 'web' || typeof document === 'undefined') return;
+    const el = document.createElement('style');
+    el.setAttribute('data-ladder-onepage', '1');
+    el.textContent = '@media print { #root { zoom: 0.72; } }';
+    document.head.appendChild(el);
+    return () => el.remove();
+  }, [page]);
   return (
     <Screen title={t('ladderReport.title')} bg={colors.white} testID="ladder-report" back={`/parent/ladder?child=${childId}${link ? `&link=${link}` : ''}`}>
       <View style={{ gap: 8 }} {...({ dataSet: { noprint: '1' } } as object)}>
@@ -82,6 +91,7 @@ function Report() {
         <Txt testID="ladder-report-date">{t('ladderReport.made', { date: day(Date.now()) })}</Txt>
         {summary ? <Summary s={summary} /> : null}
         <Txt variant="small">{t('ladderReport.key')}</Txt>
+        {page ? <Txt variant="small">{t('ladderReport.footer')}</Txt> : null}
       </Card>
       {!reports ? (
         <Txt>{t('common.loading')}</Txt>
@@ -94,7 +104,7 @@ function Report() {
       ) : (
         reports.map((r) => <SubjectReport key={r.subject} r={r} />)
       )}
-      <Txt variant="small">{t('ladderReport.footer')}</Txt>
+      {page ? null : <Txt variant="small">{t('ladderReport.footer')}</Txt>}
     </Screen>
   );
 }
