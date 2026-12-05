@@ -14,6 +14,8 @@ export function tid(page: Page, id: string): Locator {
 export interface Seed {
   mode?: ModeId;
   children?: Partial<Child>[];
+  /** Round 7: extra state (groups, events, class notes) merged into the seeded device state. */
+  extra?: Record<string, unknown>;
 }
 
 /** Seed a family straight into device storage (what the set-up wizard would save). */
@@ -49,6 +51,7 @@ export async function seed(page: Page, s: Seed = {}) {
     polls: [],
     questions: [],
     plans: {},
+    ...(s.extra ?? {}),
   };
   await page.addInitScript((json) => {
     if (!localStorage.getItem('home-tutor:v1')) localStorage.setItem('home-tutor:v1', json);

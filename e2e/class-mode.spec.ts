@@ -64,8 +64,24 @@ test('@desktop class mode: anonymous devices, live answer chart, step timer', as
     await expect(tid(page, 'class-summary-q-0-1')).toHaveText('1');
     await expect(tid(page, 'class-summary')).not.toContainText('#1');
     await expect(tid(a, 'join-screen')).toBeVisible({ timeout: 15_000 });
+    // Round 7: save the summary as a dated class note (counts only), find it in the classroom area.
+    await tid(page, 'class-note-save').click();
+    await expect(tid(page, 'class-note-saved')).toBeVisible();
+    await expect(tid(page, 'class-note-save')).toHaveCount(0);
     await tid(page, 'class-summary-close').click();
     await expect(tid(page, 'teach-start')).toBeVisible();
+    await page.goto('/classroom/notes');
+    await enterPin(page).catch(() => {});
+    await expect(tid(page, 'class-note')).toHaveCount(1);
+    await tid(page, 'class-note').click();
+    await expect(tid(page, 'class-note-view')).toBeVisible();
+    await expect(tid(page, 'class-note-day')).toContainText(/^\d{4}-\d{2}-\d{2}/);
+    await expect(tid(page, 'class-note-q-0-0')).toHaveText('1');
+    await expect(tid(page, 'class-note-q-0-1')).toHaveText('1');
+    await expect(tid(page, 'class-note-view')).not.toContainText('#1');
+    await expect(tid(page, 'class-note-print')).toBeVisible();
+    await tid(page, 'class-note-delete').click();
+    await expect(tid(page, 'class-notes-empty')).toBeVisible();
   } finally {
     await ctx.close();
     await ctx2.close();
