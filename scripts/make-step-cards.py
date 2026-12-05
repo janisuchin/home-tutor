@@ -137,6 +137,9 @@ def main():
     for f in glob.glob(os.path.join(ROOT, 'content', 'curriculum', '*.json')):
         if f.endswith('spine.json'): continue
         for it in json.load(open(f, encoding='utf-8')).get('items', []): core_items[it['id']] = it
+    # Core-academics area items tied to a curriculum milestone count as core items too.
+    for it in json.load(open(os.path.join(ROOT, 'content', 'areas', 'core-academics.json'), encoding='utf-8')).get('items', []):
+        if it.get('milestone') and not it.get('learn'): core_items[it['id']] = it
     out = os.path.join(ROOT, 'public', 'photos'); made = 0; extra = 0
     for lf in sorted(glob.glob(os.path.join(ROOT, 'content', 'curriculum', 'ladders', '*.json'))):
         ladder = json.load(open(lf, encoding='utf-8')); subject = ladder['subject']
