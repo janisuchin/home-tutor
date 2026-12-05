@@ -1,0 +1,1528 @@
+{
+  "subject": "mathematics",
+  "note": "Round 8 (D-099): maths for the 12-14 and 15-17 bands.",
+  "steps": [
+    {
+      "id": "mf-negative-numbers",
+      "title": "Negative numbers: below zero",
+      "idea": "Numbers below zero are negative: -3 is 3 below zero. On a number line values get smaller to the left (or down a thermometer), so -8 is less than -2. Adding a negative number is like subtracting, and subtracting a negative number is like adding.",
+      "band": "12-14",
+      "needs": [
+        "mf-place-value-1000",
+        "mf-subtraction-difference"
+      ],
+      "words": [
+        "negative",
+        "positive",
+        "integer",
+        "zero",
+        "number line",
+        "below zero",
+        "difference"
+      ],
+      "mistakes": [
+        "Thinking -8 is bigger than -2 because 8 is bigger than 2",
+        "Working out -4 - 6 as -2 or 2 instead of -10",
+        "Thinking that subtracting a negative number makes the answer smaller"
+      ],
+      "milestone": "ma-1214-negatives",
+      "node": {
+        "tree": "ac-maths",
+        "node": "operations"
+      },
+      "teach": "Draw a vertical number line from -10 to 10 like a thermometer and keep it on the table. Use real contexts: freezer and winter temperatures, lift buttons for underground floors, a bank balance that goes overdrawn, golf scores against par. Adding a positive moves up, subtracting a positive moves down. Show that 5 - (-3) is the gap from -3 up to 5, which is 8, so subtracting a negative adds. For multiplying, use a pattern: 3 x (-2) = -6, 2 x (-2) = -4, 1 x (-2) = -2, 0 x (-2) = 0, so (-1) x (-2) = 2. Same signs give a positive answer, different signs a negative one.",
+      "say": [
+        "Further left on the line means smaller.",
+        "Subtracting a negative is the same as adding.",
+        "Same signs multiply to a positive, different signs to a negative."
+      ],
+      "probe": {
+        "question": "It is -3 °C at night and 5 °C by noon. How many degrees did the temperature rise?",
+        "options": [
+          "2",
+          "-8",
+          "8",
+          "3"
+        ],
+        "answer": 2,
+        "explain": "From -3 up to 0 is 3 degrees, then 0 up to 5 is 5 more: 5 - (-3) = 8 degrees."
+      },
+      "lessons": [
+        "mf-l-negative-numbers"
+      ],
+      "practice": [
+        "mf-l-negative-numbers",
+        "ma-temperature-number-line",
+        "ma-golf-scores-negatives"
+      ]
+    },
+    {
+      "id": "mf-powers-order-operations",
+      "title": "Powers, roots and the order of operations",
+      "idea": "A power is repeated multiplication: 5² = 5 x 5 = 25 and 2³ = 2 x 2 x 2 = 8. A square root undoes squaring: √49 = 7. In a calculation with several operations, do brackets first, then powers and roots, then x and ÷ from left to right, then + and - from left to right.",
+      "band": "12-14",
+      "needs": [
+        "mf-negative-numbers",
+        "mf-table-12"
+      ],
+      "words": [
+        "power",
+        "index",
+        "squared",
+        "cubed",
+        "square root",
+        "brackets",
+        "order of operations",
+        "BIDMAS"
+      ],
+      "mistakes": [
+        "Reading 3² as 3 x 2 = 6 instead of 3 x 3 = 9",
+        "Working strictly left to right, so 3 + 4 x 2 becomes 14 instead of 11",
+        "Doing every x before every ÷, so 12 ÷ 3 x 2 becomes 2 instead of 8"
+      ],
+      "milestone": "ma-1214-negatives",
+      "node": {
+        "tree": "ac-maths",
+        "node": "operations"
+      },
+      "teach": "Build squares from tiles, sticky notes or squared paper: 1 x 1, 2 x 2, up to 10 x 10, and list the square numbers. Stack 8 dice or sugar cubes into a 2 x 2 x 2 cube to show 2³. Square roots go backwards: which side length makes a square of 36 tiles? For the order of operations, write 3 + 4 x 2 and ask two people to work it out; check on a scientific calculator, which gives 11. Teach whichever memory word is used locally (BIDMAS, BODMAS or PEMDAS all give the same order) and stress that x and ÷ have equal rank, as do + and -, so those are done left to right.",
+      "say": [
+        "Squared means times itself.",
+        "Brackets, then powers, then x and ÷, then + and -.",
+        "Operations of equal rank go left to right."
+      ],
+      "probe": {
+        "question": "What is 2 + 3 x 4²?",
+        "options": [
+          "400",
+          "50",
+          "196",
+          "80"
+        ],
+        "answer": 1,
+        "explain": "Power first: 4² = 16. Then 3 x 16 = 48. Then 2 + 48 = 50."
+      },
+      "lessons": [
+        "mf-l-powers-order-operations"
+      ],
+      "practice": [
+        "mf-l-powers-order-operations",
+        "ma-make-24-order-ops",
+        "ma-square-numbers-tiles"
+      ]
+    },
+    {
+      "id": "mf-ratio-sharing",
+      "title": "Ratio: comparing and sharing in a ratio",
+      "idea": "A ratio compares amounts: 1 : 4 means for every 1 part of one thing there are 4 parts of the other. Simplify a ratio like a fraction by dividing both parts by the same number. To share in a ratio, add the parts, find one part, then multiply.",
+      "band": "12-14",
+      "needs": [
+        "mf-table-12",
+        "mf-equivalent-fractions"
+      ],
+      "words": [
+        "ratio",
+        "part",
+        "simplify",
+        "share",
+        "total",
+        "equivalent",
+        "bar model"
+      ],
+      "mistakes": [
+        "Dividing by one number of the ratio instead of the total number of parts when sharing",
+        "Swapping the order: 2 : 3 is not the same as 3 : 2",
+        "Thinking that in 1 : 4 the first amount is 1/4 of the total, when it is 1/5"
+      ],
+      "milestone": "ma-1214-ratio",
+      "node": {
+        "tree": "ac-maths",
+        "node": "ratio"
+      },
+      "teach": "Mix a drink with cups: 1 cup of squash to 4 cups of water, then 2 cups to 8 cups, and taste that the mix is the same. Draw bar models with one equal box per part. Practise simplifying by dividing both parts by a common factor: 6 : 9 = 2 : 3. To share, use coins or beans: add the parts, deal out one part at a time, then check the shares add back to the total. Keep the order of the ratio matched to the order of the words.",
+      "say": [
+        "Add the parts to find how many parts there are in total.",
+        "Find one part, then multiply.",
+        "Keep the ratio in the same order as the words."
+      ],
+      "probe": {
+        "question": "Share {cur}30 between Amara and Leo in the ratio 2 : 3. How much does Leo get?",
+        "options": [
+          "{cur}12",
+          "{cur}10",
+          "{cur}20",
+          "{cur}18"
+        ],
+        "answer": 3,
+        "explain": "2 + 3 = 5 parts. One part is 30 ÷ 5 = {cur}6. Leo gets 3 parts: 3 x 6 = {cur}18."
+      },
+      "lessons": [
+        "mf-l-ratio-sharing"
+      ],
+      "practice": [
+        "mf-l-ratio-sharing",
+        "ma-cordial-mix-ratio",
+        "ma-recipe-for-seven"
+      ]
+    },
+    {
+      "id": "mf-proportion-scale",
+      "title": "Direct proportion, recipes and map scales",
+      "idea": "Two quantities are in direct proportion when they change by the same multiplier: double one and the other doubles. Find the value for one (the unitary method) or use a scale factor. A map scale of 1 : 50 000 means 1 cm on the map is 50 000 cm, or 0.5 km, in real life.",
+      "band": "12-14",
+      "needs": [
+        "mf-ratio-sharing",
+        "mf-decimals-tenths"
+      ],
+      "words": [
+        "direct proportion",
+        "unitary method",
+        "scale factor",
+        "map scale",
+        "multiplier",
+        "per",
+        "convert"
+      ],
+      "mistakes": [
+        "Adding instead of multiplying, such as adding the same amount to every ingredient to go from 4 to 6 servings",
+        "Forgetting to convert units with a map scale, leaving the answer in cm",
+        "Assuming everything is proportional, such as cooking time for a bigger cake or a taxi fare with a fixed charge"
+      ],
+      "milestone": "ma-1214-ratio",
+      "node": {
+        "tree": "ac-maths",
+        "node": "ratio"
+      },
+      "teach": "Take a real recipe and rescale it: find the amount for one person, then multiply by the new number of people. Show the scale-factor shortcut too (from 4 to 6 people is x 1.5). With a paper or printed map, lay string along a route, measure it in cm, multiply by the scale and convert: 100 cm = 1 m and 1000 m = 1 km, so 100 000 cm = 1 km. Ask each time what is being multiplied, and discuss things that are not in proportion.",
+      "say": [
+        "Find one, then scale up.",
+        "Multiply, do not add.",
+        "Convert the units before you finish."
+      ],
+      "probe": {
+        "question": "3 notebooks cost {cur}4.50. How much do 7 cost?",
+        "options": [
+          "{cur}31.50",
+          "{cur}8.50",
+          "{cur}10.50",
+          "{cur}9.00"
+        ],
+        "answer": 2,
+        "explain": "One notebook costs 4.50 ÷ 3 = {cur}1.50. Seven cost 7 x 1.50 = {cur}10.50."
+      },
+      "lessons": [
+        "mf-l-proportion-scale"
+      ],
+      "practice": [
+        "mf-l-proportion-scale",
+        "ma-map-scale-journey",
+        "ma-recipe-for-seven"
+      ]
+    },
+    {
+      "id": "mf-percent-change",
+      "title": "Percentages: increase, decrease and discounts",
+      "idea": "Percent means out of 100. To increase by a percentage, multiply by 1 plus the rate (a 10% rise is x 1.1); to decrease, multiply by 1 minus the rate (25% off is x 0.75). Percentage change = change ÷ original x 100.",
+      "band": "12-14",
+      "needs": [
+        "mf-proportion-scale"
+      ],
+      "words": [
+        "percent",
+        "increase",
+        "decrease",
+        "discount",
+        "multiplier",
+        "original",
+        "percentage change"
+      ],
+      "mistakes": [
+        "Expecting a 20% rise followed by a 20% fall to give back the original amount",
+        "Dividing by the new amount instead of the original when finding a percentage change",
+        "Thinking 20% off then 10% off is the same as 30% off"
+      ],
+      "milestone": "ma-1214-percent-change",
+      "node": {
+        "tree": "ac-maths",
+        "node": "ratio"
+      },
+      "teach": "Use real flyers, receipts or online price tags. Start with easy percentages: 10% (divide by 10), 50%, 25% and 1%, and build others from them (15% = 10% + 5%). Then move to multipliers so one calculation does the whole job: 30% off is x 0.7, an 8% rise is x 1.08. Try stacked changes on a calculator and compare them with a single change. For percentage change, always divide the change by the original amount.",
+      "say": [
+        "Percent means out of 100.",
+        "Increase: multiply by more than 1. Decrease: multiply by less than 1.",
+        "Compare the change with the original amount."
+      ],
+      "probe": {
+        "question": "A {cur}60 jacket is reduced by 25%. What is the sale price?",
+        "options": [
+          "{cur}35",
+          "{cur}15",
+          "{cur}45",
+          "{cur}50"
+        ],
+        "answer": 2,
+        "explain": "25% of 60 is 15, and 60 - 15 = {cur}45. Or 60 x 0.75 = {cur}45."
+      },
+      "lessons": [
+        "mf-l-percent-change"
+      ],
+      "practice": [
+        "mf-l-percent-change",
+        "ma-sale-detective",
+        "ma-phone-bill-percent"
+      ]
+    },
+    {
+      "id": "mf-unit-price-interest",
+      "title": "Unit prices and simple interest",
+      "idea": "A unit price is the cost of one unit (one item, 100 g or 1 litre), found by dividing the price by the quantity; the lower unit price is better value. Simple interest is the same amount every year: I = P x R x T ÷ 100, where P is the amount saved or borrowed, R the rate in % per year and T the number of years.",
+      "band": "12-14",
+      "needs": [
+        "mf-percent-change",
+        "mf-written-division"
+      ],
+      "words": [
+        "unit price",
+        "per",
+        "best value",
+        "interest",
+        "principal",
+        "rate",
+        "simple interest"
+      ],
+      "mistakes": [
+        "Dividing quantity by price and then choosing the bigger number as the cheaper one",
+        "Comparing unit prices in different units, such as per 100 g against per kg",
+        "Forgetting to multiply the yearly interest by the number of years, or forgetting to add it to the amount saved"
+      ],
+      "milestone": "ma-1214-interest",
+      "node": {
+        "tree": "ac-maths",
+        "node": "applied"
+      },
+      "teach": "Take two sizes of the same product from the cupboard or a shop website and work out the price per 100 g or per item. Keep the price on top: price ÷ quantity. Talk about when the bigger pack is not the best choice (it may go off, there may be no room, or the money is needed now). For simple interest, make a year-by-year savings table that grows by the same amount each year, then check the last row with I = P x R x T ÷ 100. If the learner is curious, mention that compound interest also pays interest on the interest.",
+      "say": [
+        "Divide the price by the amount to get the unit price.",
+        "Compare in the same units.",
+        "Simple interest is the same every year: P x R x T ÷ 100."
+      ],
+      "probe": {
+        "question": "Which is better value: 500 g for {cur}3.00 or 750 g for {cur}4.20?",
+        "options": [
+          "500 g for {cur}3.00",
+          "750 g for {cur}4.20",
+          "They are the same value"
+        ],
+        "answer": 1,
+        "explain": "Per 100 g: 3.00 ÷ 5 = {cur}0.60 and 4.20 ÷ 7.5 = {cur}0.56. The 750 g pack is cheaper per gram."
+      },
+      "lessons": [
+        "mf-l-unit-price-interest"
+      ],
+      "practice": [
+        "mf-l-unit-price-interest",
+        "ma-best-value-pack",
+        "ma-simple-interest-savings",
+        "ma-supermarket-unit-price"
+      ]
+    },
+    {
+      "id": "mf-expressions",
+      "title": "Algebra: letters for numbers and expressions",
+      "idea": "In algebra a letter stands for a number that is unknown or can change. An expression like 3n + 2 is a rule: multiply n by 3, then add 2. You can substitute a number for the letter, and simplify by collecting like terms: 2a + 5a = 7a.",
+      "band": "12-14",
+      "needs": [
+        "mf-powers-order-operations"
+      ],
+      "words": [
+        "variable",
+        "term",
+        "expression",
+        "coefficient",
+        "like terms",
+        "substitute",
+        "simplify",
+        "expand"
+      ],
+      "mistakes": [
+        "Reading 3n as 3 + n, or as 34 when n = 4, instead of 3 x 4 = 12",
+        "Adding unlike terms, such as 2a + 3b = 5ab",
+        "Writing n x n as 2n instead of n²"
+      ],
+      "milestone": "ma-1214-equations",
+      "node": {
+        "tree": "ac-maths",
+        "node": "algebra"
+      },
+      "teach": "Put the same hidden number of counters in a few envelopes: each envelope is n. Three envelopes and 2 loose counters is 3n + 2; open them to substitute a value. Sort a pile of envelopes and cups (a and b) to show that only like terms combine: 2a + 3b + 4a = 6a + 3b, where a is the number in each envelope and b the number in each cup. Expand brackets with an area rectangle: a rectangle 3 wide and x + 2 long has area 3x + 6. Link to formulas the learner already uses, such as a taxi fare or a spreadsheet column.",
+      "say": [
+        "A letter stands for a number.",
+        "3n means 3 x n.",
+        "Only like terms can be added together."
+      ],
+      "probe": {
+        "question": "If n = 5, what is 4n - 3?",
+        "options": [
+          "42",
+          "6",
+          "12",
+          "17"
+        ],
+        "answer": 3,
+        "explain": "4n means 4 x 5 = 20. Then 20 - 3 = 17."
+      },
+      "lessons": [
+        "mf-l-expressions"
+      ],
+      "practice": [
+        "mf-l-expressions",
+        "ma-coat-hanger-equations",
+        "ac-solve-equations"
+      ]
+    },
+    {
+      "id": "mf-linear-equations",
+      "title": "Solving linear equations",
+      "idea": "An equation says two things are equal, like a balance. To solve it, do the same inverse operation to both sides, undoing the last operation first, until the unknown is on its own. Then substitute the answer back in to check.",
+      "band": "12-14",
+      "needs": [
+        "mf-expressions"
+      ],
+      "words": [
+        "equation",
+        "unknown",
+        "variable",
+        "inverse operation",
+        "solve",
+        "balance",
+        "substitute",
+        "solution"
+      ],
+      "mistakes": [
+        "Doing an operation to only one side of the equation",
+        "Moving a term across the equals sign without changing its sign, e.g. from 3x - 5 = 10 writing 3x = 5",
+        "Dividing only part of a side, e.g. turning 2x + 6 = 10 into x + 6 = 5"
+      ],
+      "milestone": "ma-1214-equations",
+      "node": {
+        "tree": "ac-maths",
+        "node": "algebra"
+      },
+      "teach": "Start with a real balance: kitchen scales or a drawn seesaw with 3 equal envelopes of coins plus 2 loose coins on one side and 14 coins on the other. Take 2 coins off both sides, then share the rest into 3: each envelope holds 4. Write the same thing as 3x + 2 = 14, 3x = 12, x = 4, one step per line, noting the operation done to both sides. Move on to negatives, brackets and unknowns on both sides, and use real prices (hire charges, phone plans, party budgets). Always finish by substituting the answer back into the original equation.",
+      "say": [
+        "Whatever you do to one side, do to the other.",
+        "Undo the last thing that was done to x first.",
+        "Put your answer back in to check it."
+      ],
+      "probe": {
+        "question": "Solve 4x + 3 = 23.",
+        "options": [
+          "x = 5",
+          "x = 6.5",
+          "x = 20",
+          "x = 80"
+        ],
+        "answer": 0,
+        "explain": "Subtract 3 from both sides: 4x = 20. Divide both sides by 4: x = 5. Check: 4 x 5 + 3 = 23."
+      },
+      "lessons": [
+        "mf-l-linear-equations"
+      ],
+      "practice": [
+        "mf-l-linear-equations",
+        "ac-solve-equations",
+        "ma-party-hall-equation",
+        "ma-bike-hire-equation"
+      ]
+    },
+    {
+      "id": "mf-straight-line-graphs",
+      "title": "Coordinates and straight-line graphs",
+      "idea": "Coordinates (x, y) give the position of a point: x across, then y up, and both can be negative. Points that follow a rule like y = mx + c lie on a straight line, where m is the gradient (steepness) and c is the y-intercept (where the line crosses the y-axis).",
+      "band": "12-14",
+      "needs": [
+        "mf-linear-equations",
+        "mf-negative-numbers"
+      ],
+      "words": [
+        "coordinates",
+        "x-axis",
+        "y-axis",
+        "origin",
+        "quadrant",
+        "gradient",
+        "y-intercept",
+        "linear"
+      ],
+      "mistakes": [
+        "Reading or plotting coordinates the wrong way round, (y, x) instead of (x, y)",
+        "Thinking the number on its own, c, is the gradient instead of the number multiplying x",
+        "Working out the gradient as change in x ÷ change in y, or using uneven scales on the axes"
+      ],
+      "milestone": "ma-1214-linear-graphs",
+      "node": {
+        "tree": "ac-maths",
+        "node": "functions"
+      },
+      "teach": "Draw axes on squared paper from -5 to 5 both ways and play a quick coordinates game: one person names a point, the other plots it, including negative ones. Then make a table of values for a rule such as y = 2x + 1 for x = -2 to 3, plot the points and join them with a ruler. Ask: how much does y go up each time x goes up by 1? That is the gradient. Where does the line cut the y-axis? That is c. Finish with a real rate, such as a taxi fare of a fixed charge plus a price per km, and find where two fare lines cross.",
+      "say": [
+        "Along the corridor, then up the stairs: x first, then y.",
+        "Gradient = change in y ÷ change in x.",
+        "In y = mx + c, m is the slope and c is where the line starts on the y-axis."
+      ],
+      "probe": {
+        "question": "Where does the line y = 3x - 2 cross the y-axis?",
+        "options": [
+          "(0, 3)",
+          "(0, -2)",
+          "(-2, 0)",
+          "(3, 0)"
+        ],
+        "answer": 1,
+        "explain": "On the y-axis x = 0, so y = 3 x 0 - 2 = -2. The point is (0, -2)."
+      },
+      "lessons": [
+        "mf-l-straight-line-graphs"
+      ],
+      "practice": [
+        "mf-l-straight-line-graphs",
+        "ma-taxi-fare-graph",
+        "ma-phone-battery-graph"
+      ]
+    },
+    {
+      "id": "mf-circles",
+      "title": "Circles: circumference and area",
+      "idea": "For every circle, the circumference divided by the diameter is the same number, π, about 3.14. So the circumference is C = πd = 2πr, and the area is A = πr².",
+      "band": "12-14",
+      "needs": [
+        "mf-powers-order-operations",
+        "mf-decimals-tenths",
+        "mf-measure-units"
+      ],
+      "words": [
+        "radius",
+        "diameter",
+        "circumference",
+        "pi (π)",
+        "area",
+        "r² (r squared)"
+      ],
+      "mistakes": [
+        "Putting the diameter into A = πr² instead of halving it to get the radius",
+        "Confusing circumference (a length in cm) with area (in cm²)",
+        "Working out πr² as (π x r)² instead of π x (r x r)"
+      ],
+      "milestone": "ma-1214-area-volume",
+      "node": {
+        "tree": "ac-maths",
+        "node": "geometry"
+      },
+      "teach": "Collect three round things such as a plate, a mug and a lid. Measure each diameter with a ruler and each circumference with string wrapped round, then divide circumference by diameter: it is always just over 3. That number is π. For area, cut a paper circle into 16 equal slices and arrange them point-up, point-down: they make a rough rectangle πr long and r high, so the area is πr². Practise with the π key on a calculator (or 3.14), always asking 'radius or diameter?' first, and round only at the end.",
+      "say": [
+        "The radius is half the diameter.",
+        "Circumference = π x diameter.",
+        "Area = π x radius x radius, in square units."
+      ],
+      "probe": {
+        "question": "A circle has radius 5 cm. What is its area (π ≈ 3.14)?",
+        "options": [
+          "31.4 cm²",
+          "78.5 cm²",
+          "15.7 cm²",
+          "314 cm²"
+        ],
+        "answer": 1,
+        "explain": "A = πr² = 3.14 x 5 x 5 = 3.14 x 25 = 78.5 cm²."
+      },
+      "lessons": [
+        "mf-l-circles"
+      ],
+      "practice": [
+        "mf-l-circles",
+        "ma-pizza-size-value",
+        "ma-tin-volume"
+      ]
+    },
+    {
+      "id": "mf-volume-prisms",
+      "title": "Volume of cuboids, prisms and cylinders",
+      "idea": "Volume is the amount of space inside a 3D shape, measured in cubic units. For any prism, including a cuboid and a cylinder, volume = area of the cross-section x length.",
+      "band": "12-14",
+      "needs": [
+        "mf-circles",
+        "mf-shapes-3d"
+      ],
+      "words": [
+        "volume",
+        "cuboid",
+        "prism",
+        "cylinder",
+        "cross-section",
+        "cubic centimetre (cm³)",
+        "capacity",
+        "litre"
+      ],
+      "mistakes": [
+        "Adding the length, width and height instead of multiplying them",
+        "Multiplying by a slanted edge instead of the length at right angles to the cross-section",
+        "Mixing units (cm with m) or forgetting that 1000 cm³ = 1 litre"
+      ],
+      "milestone": "ma-1214-area-volume",
+      "node": {
+        "tree": "ac-maths",
+        "node": "geometry"
+      },
+      "teach": "Build a small cuboid from dice or sugar cubes: count the cubes in one layer, then multiply by the number of layers. Measure a cereal box and multiply length x width x height. Show that 1 cm³ holds 1 ml, so 1000 cm³ is 1 litre. Then think of a prism as copies of the same slice stacked up: a triangular chocolate box, a tent, a tin. Find the area of the end face and multiply by the length; for a cylinder the end face is a circle, πr². Check a prediction by filling a box or tin with dry rice or water and pouring it into a measuring jug.",
+      "say": [
+        "Volume = cross-section area x length.",
+        "Volume is in cubic units: cm³ or m³.",
+        "1000 cm³ = 1 litre."
+      ],
+      "probe": {
+        "question": "A box is 10 cm long, 4 cm wide and 3 cm high. What is its volume?",
+        "options": [
+          "17 cm³",
+          "120 cm³",
+          "12 cm³",
+          "1200 cm³"
+        ],
+        "answer": 1,
+        "explain": "Multiply the three lengths: 10 x 4 x 3 = 120 cm³. Adding them (17) is a common mistake."
+      },
+      "lessons": [
+        "mf-l-volume-prisms"
+      ],
+      "practice": [
+        "mf-l-volume-prisms",
+        "ma-tin-volume",
+        "ma-box-volume-design"
+      ]
+    },
+    {
+      "id": "mf-pythagoras",
+      "title": "Pythagoras' theorem",
+      "idea": "In a right-angled triangle, the square of the longest side (the hypotenuse) equals the sum of the squares of the other two sides: a² + b² = c². It lets you find a missing side and check whether a corner is a right angle.",
+      "band": "12-14",
+      "needs": [
+        "mf-powers-order-operations",
+        "mf-shapes-2d"
+      ],
+      "words": [
+        "right angle",
+        "hypotenuse",
+        "square",
+        "square root",
+        "a² + b² = c²",
+        "Pythagorean triple",
+        "diagonal"
+      ],
+      "mistakes": [
+        "Using the theorem on a triangle that has no right angle",
+        "Adding the squares when a shorter side is missing, instead of subtracting: a² = c² - b²",
+        "Forgetting the square root at the end and giving c² as the answer"
+      ],
+      "milestone": "ma-1214-area-volume",
+      "node": {
+        "tree": "ac-maths",
+        "node": "geometry"
+      },
+      "teach": "On squared paper draw a right-angled triangle with sides 3 cm and 4 cm and measure the slanted side: 5 cm. Draw a square on each side and count the small squares: 9 + 16 = 25. Then test a room corner: mark 30 cm along one wall and 40 cm along the other; if the corner is square the gap between the marks is 50 cm. Practise finding the hypotenuse (square, add, square root), then a shorter side (square, subtract, square root), and always check that the hypotenuse came out as the longest side.",
+      "say": [
+        "The hypotenuse is opposite the right angle and is always the longest side.",
+        "Long side: square, add, square root.",
+        "Short side: square, subtract, square root."
+      ],
+      "probe": {
+        "question": "A right-angled triangle has shorter sides 6 cm and 8 cm. How long is the longest side?",
+        "options": [
+          "14 cm",
+          "10 cm",
+          "48 cm",
+          "100 cm"
+        ],
+        "answer": 1,
+        "explain": "6² + 8² = 36 + 64 = 100, and √100 = 10 cm."
+      },
+      "lessons": [
+        "mf-l-pythagoras"
+      ],
+      "practice": [
+        "mf-l-pythagoras",
+        "ma-toy-car-ramp",
+        "ma-pizza-size-value"
+      ]
+    },
+    {
+      "id": "mf-averages-range",
+      "title": "Mean, median, mode, range and misleading graphs",
+      "idea": "An average sums up a set of data with one value: the mean (total ÷ number of values), the median (the middle value in order) and the mode (the most common value). The range (largest - smallest) shows how spread out the data is. Graphs can mislead through cut axes, uneven scales or tiny samples.",
+      "band": "12-14",
+      "needs": [
+        "mf-written-division",
+        "mf-pictograms"
+      ],
+      "words": [
+        "mean",
+        "median",
+        "mode",
+        "range",
+        "outlier",
+        "data set",
+        "axis",
+        "scale"
+      ],
+      "mistakes": [
+        "Finding the median without putting the values in order first",
+        "Leaving zeros out when finding the mean, or dividing by the wrong count",
+        "Trusting a bar chart whose vertical axis does not start at 0"
+      ],
+      "milestone": "ma-1214-averages",
+      "node": {
+        "tree": "ac-maths",
+        "node": "data-graphs"
+      },
+      "teach": "Collect real data: throw a paper ball at a bin 10 times a day for 5 days, or time five journeys. Find the mean by adding and dividing, then order the data to find the median, and pick out the mode and the range. Change one value to something extreme and see the mean jump while the median stays put: that is why house prices and salaries are often reported as medians. Finish by redrawing a bar chart with its axis starting at a high number instead of 0 and discuss how it exaggerates differences; look for the same trick in a leaflet or news chart.",
+      "say": [
+        "Mean: add them all up, divide by how many there are.",
+        "Median: put them in order, then find the middle.",
+        "Range: biggest minus smallest. Then check the axis."
+      ],
+      "probe": {
+        "question": "Data: 4, 9, 2, 9, 1. What is the median?",
+        "options": [
+          "2",
+          "4",
+          "5",
+          "9"
+        ],
+        "answer": 1,
+        "explain": "In order: 1, 2, 4, 9, 9. The middle value is 4. (The mean is 5 and the mode is 9.)"
+      },
+      "lessons": [
+        "mf-l-averages-range"
+      ],
+      "practice": [
+        "mf-l-averages-range",
+        "ma-sports-averages",
+        "ma-class-survey-averages",
+        "ma-misleading-graphs"
+      ]
+    },
+    {
+      "id": "mf-probability",
+      "title": "Probability: from 0 to 1 and experiments",
+      "idea": "Probability measures how likely an event is, from 0 (impossible) to 1 (certain). When outcomes are equally likely, P(event) = favourable outcomes ÷ total outcomes. In experiments, the relative frequency gets closer to the theoretical probability as the number of trials grows.",
+      "band": "12-14",
+      "needs": [
+        "mf-equivalent-fractions",
+        "mf-decimals-tenths"
+      ],
+      "words": [
+        "probability",
+        "outcome",
+        "event",
+        "equally likely",
+        "certain",
+        "impossible",
+        "relative frequency",
+        "sample space"
+      ],
+      "mistakes": [
+        "Thinking a result is due after a run, e.g. that tails is more likely after five heads",
+        "Giving probabilities bigger than 1, or writing 1:6 when the probability is 1/6",
+        "Assuming outcomes are equally likely when they are not, e.g. the totals of two dice"
+      ],
+      "milestone": "ma-1214-probability",
+      "node": {
+        "tree": "ac-maths",
+        "node": "probability"
+      },
+      "teach": "Draw a probability scale from 0 to 1 on a strip of paper and place everyday events on it: rolling a 7 on one dice, a coin landing heads, the next day arriving. List outcomes to calculate: a dice has 6, so P(even) = 3/6 = 1/2. Then experiment: flip a coin 20 times, pool results to 100 or more, and compare the relative frequency with 0.5. Use a 6 by 6 grid to show why 7 is the most likely total of two dice. Write answers as fractions, decimals or percentages, and use P(not A) = 1 - P(A).",
+      "say": [
+        "0 means impossible, 1 means certain.",
+        "Probability = favourable outcomes ÷ all outcomes.",
+        "More trials bring the experiment closer to the theory."
+      ],
+      "probe": {
+        "question": "A bag has 3 red and 7 blue counters. What is the probability of picking red?",
+        "options": [
+          "3/7",
+          "0.3",
+          "3",
+          "7/10"
+        ],
+        "answer": 1,
+        "explain": "3 red out of 10 counters altogether: 3/10 = 0.3. 3/7 compares red with blue, not with the total."
+      },
+      "lessons": [
+        "mf-l-probability"
+      ],
+      "practice": [
+        "mf-l-probability",
+        "ma-two-dice-totals",
+        "ma-card-draw-probability",
+        "ma-weather-chance-experiment"
+      ]
+    },
+    {
+      "id": "mf-sequences",
+      "title": "Sequences: arithmetic, geometric and the nth term",
+      "idea": "A sequence is a list of numbers made by a rule. An arithmetic sequence adds the same common difference d each time, so its nth term is a + (n - 1)d; a geometric sequence multiplies by the same common ratio r, so its nth term is a x rⁿ⁻¹.",
+      "band": "15-17",
+      "needs": [
+        "mf-expressions",
+        "mf-powers-order-operations"
+      ],
+      "words": [
+        "sequence",
+        "term",
+        "nth term",
+        "arithmetic",
+        "geometric",
+        "common difference",
+        "common ratio",
+        "position"
+      ],
+      "mistakes": [
+        "Writing the nth term of 5, 8, 11 as n + 3 (using the difference as the number added on) instead of 3n + 2",
+        "Mixing up the term-to-term rule (add 3) with the position-to-term rule (3n + 2)",
+        "Treating a geometric sequence as arithmetic, for example expecting 2, 6, 18 to go up by the same amount each time"
+      ],
+      "milestone": "ma-1517-sequences",
+      "node": {
+        "tree": "ac-maths",
+        "node": "algebra"
+      },
+      "teach": "Build a growing pattern with matches, buttons or paper squares and record the counts in a table with columns n and term. Find the difference between terms: if it is constant, the nth term starts with that difference times n, then compare with the first term to find the number to add or subtract. Always test the rule on two terms. Then fold a sheet of paper and count layers (1, 2, 4, 8...) to meet a geometric sequence, where you multiply each time. Ask which grows faster after 10 or 20 steps and why.",
+      "say": [
+        "What do you add or multiply by each time?",
+        "The difference tells you the times table: 3 more each time means 3n.",
+        "Test your rule on the first two terms."
+      ],
+      "probe": {
+        "question": "What is the nth term of 7, 11, 15, 19, ...?",
+        "options": [
+          "n + 4",
+          "4n + 3",
+          "4n + 7",
+          "7n + 4"
+        ],
+        "answer": 1,
+        "explain": "The terms go up by 4, so start with 4n. When n = 1, 4n = 4, and the first term is 7, so add 3: 4n + 3. Check n = 2: 8 + 3 = 11."
+      },
+      "lessons": [
+        "mf-l-sequences"
+      ],
+      "practice": [
+        "mf-l-sequences",
+        "ma-tiling-pattern-sequences",
+        "ma-paper-folding-sequences"
+      ]
+    },
+    {
+      "id": "mf-expand-factorise",
+      "title": "Expanding brackets and factorising",
+      "idea": "Expanding multiplies out brackets: 3(x + 4) = 3x + 12 and (x + 2)(x + 5) = x² + 7x + 10. Factorising is the reverse: take out the highest common factor, or write x² + bx + c as (x + p)(x + q) where p x q = c and p + q = b.",
+      "band": "15-17",
+      "needs": [
+        "mf-linear-equations"
+      ],
+      "words": [
+        "expand",
+        "factorise",
+        "bracket",
+        "common factor",
+        "coefficient",
+        "quadratic expression",
+        "difference of two squares",
+        "term"
+      ],
+      "mistakes": [
+        "Multiplying only the first term inside the bracket: writing 3(x + 4) as 3x + 4",
+        "Forgetting the middle term: writing (x + 3)² as x² + 9 instead of x² + 6x + 9",
+        "Sign errors with negatives, or not factorising fully, for example leaving 6x + 12 as 2(3x + 6) instead of 6(x + 2)"
+      ],
+      "milestone": "ma-1517-quadratics",
+      "node": {
+        "tree": "ac-maths",
+        "node": "algebra"
+      },
+      "teach": "Use the area model. Draw a rectangle with sides x + 2 and x + 5, split it into four pieces (x², 5x, 2x and 10) and add them. Paper algebra tiles (big squares for x², strips for x, small squares for 1) make this concrete. Then reverse it: give the pieces and ask the learner to rebuild the rectangle. For x² + bx + c, list factor pairs of c and look for the pair that adds to b, paying attention to signs. Always check a factorisation by expanding it again.",
+      "say": [
+        "Every term in one bracket multiplies every term in the other.",
+        "Factorising is expanding backwards.",
+        "Check by expanding your answer."
+      ],
+      "probe": {
+        "question": "Factorise x² + 7x + 12.",
+        "options": [
+          "(x + 3)(x + 4)",
+          "(x + 2)(x + 6)",
+          "(x + 12)(x + 1)",
+          "x(x + 19)"
+        ],
+        "answer": 0,
+        "explain": "3 x 4 = 12 and 3 + 4 = 7, so x² + 7x + 12 = (x + 3)(x + 4). The pair 2 and 6 multiplies to 12 but adds to 8."
+      },
+      "lessons": [
+        "mf-l-expand-factorise"
+      ],
+      "practice": [
+        "mf-l-expand-factorise",
+        "ma-fence-pen-quadratic",
+        "ma-garden-path-quadratic"
+      ]
+    },
+    {
+      "id": "mf-quadratic-equations",
+      "title": "Solving quadratic equations",
+      "idea": "A quadratic equation contains an x² term. Rearrange it to ax² + bx + c = 0, then solve by factorising, completing the square or the formula x = (-b ± √(b² - 4ac)) ÷ 2a. It usually has two solutions: where the parabola crosses the x-axis.",
+      "band": "15-17",
+      "needs": [
+        "mf-expand-factorise",
+        "mf-straight-line-graphs"
+      ],
+      "words": [
+        "quadratic",
+        "root",
+        "solution",
+        "factorise",
+        "completing the square",
+        "quadratic formula",
+        "discriminant",
+        "parabola"
+      ],
+      "mistakes": [
+        "Factorising before the equation equals zero: from x(x - 3) = 10 concluding x = 10 or x - 3 = 10",
+        "Dividing both sides by x and losing the solution x = 0",
+        "Formula errors: dropping the ±, getting the sign of -b wrong, or dividing only the square root by 2a"
+      ],
+      "milestone": "ma-1517-quadratics",
+      "node": {
+        "tree": "ac-maths",
+        "node": "algebra"
+      },
+      "teach": "Start with the key fact: if two numbers multiply to make 0, one of them must be 0. Practise solving (x - 4)(x + 1) = 0 before factorising anything. Then always rearrange to = 0 first, factorise, and set each bracket to zero. Show the graph of y = x² - 2x - 3 to see the two roots, -1 and 3, where it crosses the axis. When it does not factorise, use the formula with brackets round every substituted number, and check the answers by substituting back. In real problems, ask which roots make sense (a length or a time after a throw cannot be negative).",
+      "say": [
+        "Make it equal zero first.",
+        "If two things multiply to zero, one of them is zero.",
+        "Put your answers back in to check."
+      ],
+      "probe": {
+        "question": "Solve x² - 5x + 6 = 0.",
+        "options": [
+          "x = -2 or x = -3",
+          "x = 2 or x = 3",
+          "x = 6 or x = 1",
+          "x = 5 or x = 6"
+        ],
+        "answer": 1,
+        "explain": "x² - 5x + 6 = (x - 2)(x - 3), so x = 2 or x = 3. Check x = 2: 4 - 10 + 6 = 0."
+      },
+      "lessons": [
+        "mf-l-quadratic-equations"
+      ],
+      "practice": [
+        "mf-l-quadratic-equations",
+        "ma-ball-flight-quadratic",
+        "ma-basketball-arc-quadratic",
+        "ma-garden-path-quadratic"
+      ]
+    },
+    {
+      "id": "mf-functions",
+      "title": "Functions: input, rule, output",
+      "idea": "A function is a rule that turns each input into exactly one output, written like f(x) = 3x - 2, so f(4) = 10. You can work backwards to find an input, undo a function with its inverse f⁻¹, and chain functions into a composite such as fg(x) = f(g(x)).",
+      "band": "15-17",
+      "needs": [
+        "mf-straight-line-graphs",
+        "mf-expressions"
+      ],
+      "words": [
+        "function",
+        "input",
+        "output",
+        "f(x)",
+        "domain",
+        "range",
+        "inverse",
+        "composite"
+      ],
+      "mistakes": [
+        "Reading f(3) as f times 3 instead of the output when the input is 3",
+        "Doing a composite in the wrong order: fg(x) means apply g first, then f",
+        "Thinking f⁻¹(x) means 1 ÷ f(x), or getting f(-3) = -9 for f(x) = x² instead of 9"
+      ],
+      "milestone": "ma-1517-functions",
+      "node": {
+        "tree": "ac-maths",
+        "node": "functions"
+      },
+      "teach": "Start with a number machine drawn on paper: an IN box, one or two operation boxes and an OUT box. Feed in numbers, then ask for the input that gives a certain output, which means running the machine backwards. Introduce f(x) notation as a short name for the machine, and use brackets when substituting negatives. Use real rules: a taxi fare, a temperature conversion, a phone plan. For composites, chain two machines and swap the order to show the answers differ. For an inverse, reverse the steps and undo each one.",
+      "say": [
+        "Same input, same output, every time.",
+        "f(3) means put 3 into the rule.",
+        "fg(x) means do g first."
+      ],
+      "probe": {
+        "question": "If f(x) = 2x + 5, what is f(3)?",
+        "options": [
+          "10",
+          "16",
+          "25",
+          "11"
+        ],
+        "answer": 3,
+        "explain": "Replace x with 3: 2 x 3 + 5 = 6 + 5 = 11."
+      },
+      "lessons": [
+        "mf-l-functions"
+      ],
+      "practice": [
+        "mf-l-functions",
+        "ac-functions-and-graphs",
+        "ma-phone-plan-functions"
+      ]
+    },
+    {
+      "id": "mf-modelling-graphs",
+      "title": "Modelling real situations with graphs",
+      "idea": "Modelling turns a real situation into an equation and a graph. A constant rate gives a straight line y = mx + c (m is the rate, c the starting value), a rise-and-fall gives a quadratic curve, and a journey in stages gives a piecewise graph. Intersections show break-even points, and every model has limits where it stops making sense.",
+      "band": "15-17",
+      "needs": [
+        "mf-functions",
+        "mf-quadratic-equations"
+      ],
+      "words": [
+        "model",
+        "variable",
+        "gradient",
+        "intercept",
+        "rate of change",
+        "break-even",
+        "distance-time graph",
+        "piecewise"
+      ],
+      "mistakes": [
+        "Reading a distance-time graph as a picture of the route, so a rising line is seen as a hill",
+        "Confusing the gradient (the rate of change) with the value on the y-axis",
+        "Using a model outside its sensible range, for example a negative height after a ball has landed, or mixing minutes and hours"
+      ],
+      "milestone": "ma-1517-functions",
+      "node": {
+        "tree": "ac-maths",
+        "node": "functions"
+      },
+      "teach": "Start from a story: a walk to the shop, a phone plan, a draining tank, a thrown ball. Decide the two variables and their units, then ask what stays constant. A steady rate means a straight line: the starting amount is the intercept and the rate is the gradient. Make a small table, plot it, and read values back off the graph. Put two plans on the same axes and find where they cross. Finally, ask where the model breaks down and what assumptions it makes.",
+      "say": [
+        "What changes, and what does it depend on?",
+        "The gradient is the rate; the intercept is the start.",
+        "Where does the model stop making sense?"
+      ],
+      "probe": {
+        "question": "A taxi charges {cur}4 plus {cur}1.50 per km. Which equation gives the cost C for d km?",
+        "options": [
+          "C = 4d + 1.5",
+          "C = 1.5d + 4",
+          "C = 5.5d"
+        ],
+        "answer": 1,
+        "explain": "The rate {cur}1.50 per km multiplies d, and the fixed {cur}4 is the starting value: C = 1.5d + 4."
+      },
+      "lessons": [
+        "mf-l-modelling-graphs"
+      ],
+      "practice": [
+        "mf-l-modelling-graphs",
+        "ma-train-trip-functions",
+        "ma-phone-plan-functions",
+        "ac-functions-and-graphs"
+      ]
+    },
+    {
+      "id": "mf-trig-ratios",
+      "title": "Trigonometry: sine, cosine and tangent",
+      "idea": "In a right-angled triangle, the ratios of the sides depend only on the angle. For an angle θ: sin θ = opposite ÷ hypotenuse, cos θ = adjacent ÷ hypotenuse and tan θ = opposite ÷ adjacent (SOH CAH TOA). They find missing sides, and the inverse functions find missing angles.",
+      "band": "15-17",
+      "needs": [
+        "mf-pythagoras",
+        "mf-proportion-scale"
+      ],
+      "words": [
+        "hypotenuse",
+        "opposite",
+        "adjacent",
+        "sine",
+        "cosine",
+        "tangent",
+        "SOH CAH TOA",
+        "inverse"
+      ],
+      "mistakes": [
+        "Labelling opposite and adjacent from the wrong angle",
+        "Using a calculator set to radians instead of degrees",
+        "Rearranging the wrong way, for example writing hypotenuse = opposite x sin θ instead of opposite ÷ sin θ"
+      ],
+      "milestone": "ma-1517-trigonometry",
+      "node": {
+        "tree": "ac-maths",
+        "node": "geometry"
+      },
+      "teach": "Draw several right-angled triangles with the same angle but different sizes (or lean a ruler on books at a fixed angle) and measure the sides: the ratio opposite ÷ adjacent stays the same. That fixed ratio is tan of the angle. Label the hypotenuse first (opposite the right angle), then the opposite side (across from the angle you are using), then the adjacent side. Choose the ratio that links the side you know with the side you want, using SOH CAH TOA. Check the calculator is in degree mode by testing sin 30 = 0.5.",
+      "say": [
+        "Label the hypotenuse first.",
+        "Opposite means across from the angle.",
+        "Check: sin 30 should give 0.5."
+      ],
+      "probe": {
+        "question": "In a right-angled triangle, the side opposite angle θ is 3 and the hypotenuse is 5. What is sin θ?",
+        "options": [
+          "4/5",
+          "3/4",
+          "3/5",
+          "5/3"
+        ],
+        "answer": 2,
+        "explain": "sin θ = opposite ÷ hypotenuse = 3/5. (4/5 is cos θ, using the adjacent side, 4.)"
+      },
+      "lessons": [
+        "mf-l-trig-ratios"
+      ],
+      "practice": [
+        "mf-l-trig-ratios",
+        "ma-roof-pitch-trig",
+        "ma-tree-height-clinometer"
+      ]
+    },
+    {
+      "id": "mf-trig-heights-angles",
+      "title": "Heights, distances and angles with trigonometry",
+      "idea": "Trigonometry finds heights and distances you cannot measure directly. Draw the situation, find the right-angled triangle, measure an angle of elevation or depression from the horizontal, choose the ratio, then add any eye height. Inverse trig finds an angle from two lengths, such as the slope of a ramp.",
+      "band": "15-17",
+      "needs": [
+        "mf-trig-ratios"
+      ],
+      "words": [
+        "angle of elevation",
+        "angle of depression",
+        "clinometer",
+        "horizontal",
+        "line of sight",
+        "eye height",
+        "tan⁻¹",
+        "bearing"
+      ],
+      "mistakes": [
+        "Forgetting to add eye height (or the height of the instrument) to the calculated height",
+        "Measuring an angle of depression from the vertical instead of from the horizontal",
+        "Rounding too early, or picking the wrong triangle or ratio for the lengths given"
+      ],
+      "milestone": "ma-1517-trigonometry",
+      "node": {
+        "tree": "ac-maths",
+        "node": "geometry"
+      },
+      "teach": "Go outside with a home-made clinometer: a protractor with a straw taped along its straight edge and a string with a small weight hanging from the centre. Sight the top of a tree or building, read the angle, measure your distance from its base and your eye height. Draw a labelled diagram before calculating: horizontal line from the eye, line of sight, the vertical object. Height = distance x tan(angle) + eye height. For angles of depression, show the alternate angle so the same triangle can be used. Compare with a second method such as shadows.",
+      "say": [
+        "Draw the diagram first.",
+        "Angles are measured from the horizontal.",
+        "Add your eye height at the end."
+      ],
+      "probe": {
+        "question": "From 20 m away, the top of a tree is at an angle of elevation of 45°. Your eyes are 1.5 m above the ground. How tall is the tree?",
+        "options": [
+          "20 m",
+          "18.5 m",
+          "28.3 m",
+          "21.5 m"
+        ],
+        "answer": 3,
+        "explain": "tan 45° = 1, so the height above eye level is 20 x 1 = 20 m. Add the eye height: 20 + 1.5 = 21.5 m."
+      },
+      "lessons": [
+        "mf-l-trig-heights-angles"
+      ],
+      "practice": [
+        "mf-l-trig-heights-angles",
+        "ma-tree-height-clinometer",
+        "ma-wheelchair-ramp-trig"
+      ]
+    },
+    {
+      "id": "mf-spread-sampling",
+      "title": "Samples, spread and comparing data sets",
+      "idea": "An average gives a typical value, but the spread shows how consistent the data is. To compare two data sets, give one average (median or mean) and one measure of spread (range or interquartile range). A sample only tells you about a whole population if it is big enough and fairly chosen.",
+      "band": "15-17",
+      "needs": [
+        "mf-averages-range"
+      ],
+      "words": [
+        "sample",
+        "population",
+        "bias",
+        "range",
+        "quartile",
+        "interquartile range",
+        "median",
+        "box plot"
+      ],
+      "mistakes": [
+        "Comparing only the averages and ignoring the spread",
+        "Finding the median or quartiles before putting the data in order",
+        "Trusting a small or biased sample, such as asking only friends"
+      ],
+      "milestone": "ma-1517-statistics",
+      "node": {
+        "tree": "ac-maths",
+        "node": "data-graphs"
+      },
+      "teach": "Collect two small data sets the learner cares about: ten reaction times each for two people, or goals per game for two players. Put each set in order, find the median, then the lower quartile (middle of the lower half) and the upper quartile (middle of the upper half). Work out the range and the IQR and draw both box plots on one scale. Ask for a comparison sentence that mentions an average AND a spread in context. Then talk about where data comes from: who was asked, how many, and could the choice be biased?",
+      "say": [
+        "Same average does not mean same player.",
+        "Always compare an average and a spread.",
+        "Who was in the sample, and how were they chosen?"
+      ],
+      "probe": {
+        "question": "Two players both average 20 points a game. Player A scores between 18 and 22, player B between 5 and 35. Who is more consistent?",
+        "options": [
+          "They are equally consistent",
+          "Player B",
+          "Player A"
+        ],
+        "answer": 2,
+        "explain": "Same average, but A has a range of 4 and B a range of 30, so A is far more consistent."
+      },
+      "lessons": [
+        "mf-l-spread-sampling"
+      ],
+      "practice": [
+        "mf-l-spread-sampling",
+        "ma-player-consistency-stats",
+        "ma-judge-sport-headline"
+      ]
+    },
+    {
+      "id": "mf-scatter-correlation",
+      "title": "Scatter graphs and correlation",
+      "idea": "A scatter graph plots pairs of values as points to show whether two variables are linked. Points rising from left to right show positive correlation, falling points show negative correlation, and a shapeless cloud shows none. A line of best fit lets you estimate values, but correlation alone does not prove that one thing causes the other.",
+      "band": "15-17",
+      "needs": [
+        "mf-spread-sampling",
+        "mf-straight-line-graphs"
+      ],
+      "words": [
+        "scatter graph",
+        "variable",
+        "positive correlation",
+        "negative correlation",
+        "no correlation",
+        "line of best fit",
+        "outlier",
+        "causation"
+      ],
+      "mistakes": [
+        "Joining the points dot to dot instead of drawing one straight line of best fit",
+        "Thinking a correlation proves that one thing causes the other",
+        "Using the line of best fit to predict far outside the range of the data"
+      ],
+      "milestone": "ma-1517-statistics",
+      "node": {
+        "tree": "ac-maths",
+        "node": "data-graphs"
+      },
+      "teach": "Measure height and arm span (or hand span and foot length) for as many willing people as possible, without names. Plot each pair as one point, with axes labelled and scaled. Ask what the pattern does, then draw one straight line of best fit through the middle of the cloud, with roughly as many points above as below. Use it to estimate a missing value and find its gradient in context. Finish with a causation debate: ice-cream sales and sunburn rise together, but neither causes the other; hot weather drives both.",
+      "say": [
+        "One person, one pair, one point.",
+        "The line of best fit goes through the middle of the points, not dot to dot.",
+        "Linked is not the same as caused."
+      ],
+      "probe": {
+        "question": "As the temperature rises, a cafe sells more cold drinks. What kind of correlation is this?",
+        "options": [
+          "Negative",
+          "Positive",
+          "No correlation"
+        ],
+        "answer": 1,
+        "explain": "Both values go up together, so the correlation is positive."
+      },
+      "lessons": [
+        "mf-l-scatter-correlation"
+      ],
+      "practice": [
+        "mf-l-scatter-correlation",
+        "ma-arm-span-correlation",
+        "ma-judge-sport-headline"
+      ]
+    },
+    {
+      "id": "mf-tree-diagrams",
+      "title": "Combined events and tree diagrams",
+      "idea": "A tree diagram shows two or more events in order, with a probability on every branch. Multiply along the branches to find the probability of one path (this AND that), and add the paths you want (this OR that). If an item is not replaced, the probabilities on the second set of branches change.",
+      "band": "15-17",
+      "needs": [
+        "mf-probability"
+      ],
+      "words": [
+        "combined event",
+        "tree diagram",
+        "branch",
+        "outcome",
+        "independent",
+        "with replacement",
+        "without replacement",
+        "at least one"
+      ],
+      "mistakes": [
+        "Adding along the branches instead of multiplying",
+        "Forgetting to change the second probabilities when an item is not put back",
+        "Working out P(at least one) the long way and missing a path, instead of using 1 - P(none)"
+      ],
+      "milestone": "ma-1517-combined-probability",
+      "node": {
+        "tree": "ac-maths",
+        "node": "probability"
+      },
+      "teach": "Start with something physical: two penalty shots, or two sweets taken from a bag. Draw the first pair of branches with their probabilities, then a pair from each end. Check each pair adds to 1. Multiply along each path and write the result at its end; the end results must add to 1. Then ask questions that need adding paths, like 'exactly one goal'. Repeat with a bag of counters taken without replacement, and let the learner see the second-branch fractions change. Test the tree by actually doing the experiment 20 times.",
+      "say": [
+        "Along the branches, multiply.",
+        "Different paths you want, add.",
+        "At least one = 1 - none."
+      ],
+      "probe": {
+        "question": "A fair coin is flipped twice. What is the probability of two heads?",
+        "options": [
+          "1/2",
+          "1/4",
+          "1/3"
+        ],
+        "answer": 1,
+        "explain": "1/2 x 1/2 = 1/4. The four outcomes HH, HT, TH, TT are equally likely."
+      },
+      "lessons": [
+        "mf-l-tree-diagrams"
+      ],
+      "practice": [
+        "mf-l-tree-diagrams",
+        "ma-penalty-tree-diagram",
+        "ma-two-card-tree-diagram"
+      ]
+    },
+    {
+      "id": "mf-expected-value",
+      "title": "Expected value: is the game fair?",
+      "idea": "Expected value is the average result per go in the long run: multiply each outcome's value by its probability and add the results. A game is fair when the expected payout equals the cost to play, so neither side gains on average.",
+      "band": "15-17",
+      "needs": [
+        "mf-tree-diagrams"
+      ],
+      "words": [
+        "expected value",
+        "outcome",
+        "probability",
+        "payout",
+        "profit",
+        "fair game",
+        "long run",
+        "average"
+      ],
+      "mistakes": [
+        "Averaging the prizes without weighting each by its probability",
+        "Forgetting to subtract the cost of playing",
+        "Expecting the expected value to happen on every single go"
+      ],
+      "milestone": "ma-1517-combined-probability",
+      "node": {
+        "tree": "ac-maths",
+        "node": "probability"
+      },
+      "teach": "Make a simple game: a spinner or four cards, one of which wins a prize, with a cost per go paid in counters. Before playing, ask whether it is fair. Play 20 to 50 rounds and record the total payout, then divide by the number of rounds. Now calculate: list each outcome, its probability and its value, multiply and add. Compare the result with the cost. Finish by redesigning the prizes so the organiser makes a small profit, and discuss why lotteries and casino games are built this way.",
+      "say": [
+        "Value times probability, then add.",
+        "Compare the expected payout with the cost.",
+        "Expected means on average over many goes, not every time."
+      ],
+      "probe": {
+        "question": "A game costs {cur}1. You win {cur}2 with probability 1/2, otherwise nothing. Is the game fair?",
+        "options": [
+          "Yes, on average you get back {cur}1 a go",
+          "No, the player loses on average",
+          "No, the player wins on average"
+        ],
+        "answer": 0,
+        "explain": "Expected payout = 2 x 1/2 = {cur}1, which equals the cost, so it is fair."
+      },
+      "lessons": [
+        "mf-l-expected-value"
+      ],
+      "practice": [
+        "mf-l-expected-value",
+        "ma-fundraiser-expected-value",
+        "ma-penalty-tree-diagram"
+      ]
+    },
+    {
+      "id": "mf-compound-interest",
+      "title": "Compound interest and growth",
+      "idea": "Simple interest is paid only on the starting amount. Compound interest is also paid on interest already earned, so the amount is multiplied by the same factor each year: A = P(1 + r)ⁿ. Growth and decay, such as a population rising or a car losing value, work the same way with a multiplier.",
+      "band": "15-17",
+      "needs": [
+        "mf-unit-price-interest",
+        "mf-powers-order-operations"
+      ],
+      "words": [
+        "principal",
+        "interest rate",
+        "simple interest",
+        "compound interest",
+        "multiplier",
+        "per annum",
+        "depreciation",
+        "exponential growth"
+      ],
+      "mistakes": [
+        "Adding the same amount of interest each year when the interest compounds",
+        "Using 1.5 instead of 1.05 as the multiplier for a 5% increase",
+        "Multiplying by the number of years (P x 1.05 x 3) instead of using a power (P x 1.05³)"
+      ],
+      "milestone": "ma-1517-compound-interest",
+      "node": {
+        "tree": "ac-maths",
+        "node": "applied"
+      },
+      "teach": "Start with {cur}1000 at 10% and build a year-by-year table with a calculator or spreadsheet: each row is the previous one x 1.1. Next to it, build a simple-interest column that adds {cur}100 each year, and compare the two after 5, 10 and 20 years. Link the repeated multiplying to the power: 1000 x 1.1ⁿ. Practise finding multipliers (4% up is 1.04, 15% down is 0.85), then try depreciation of a phone or car. Use the rule of 72 as a quick estimate of doubling time and check it with the formula.",
+      "say": [
+        "Interest on interest makes compound grow faster.",
+        "A rise of r% means multiply by 1 + r/100.",
+        "n years means the multiplier to the power n."
+      ],
+      "probe": {
+        "question": "{cur}1000 earns 10% compound interest a year. How much is there after 2 years?",
+        "options": [
+          "{cur}1210",
+          "{cur}1200",
+          "{cur}1020"
+        ],
+        "answer": 0,
+        "explain": "1000 x 1.1 = 1100, then 1100 x 1.1 = 1210. The second year earns interest on the first year's interest."
+      },
+      "lessons": [
+        "mf-l-compound-interest"
+      ],
+      "practice": [
+        "mf-l-compound-interest",
+        "ma-compound-interest-savings",
+        "ma-savings-growth-compound"
+      ]
+    },
+    {
+      "id": "mf-loans-inflation",
+      "title": "Loans, credit and inflation",
+      "idea": "Borrowing costs money: the total cost of credit is everything you repay minus what you borrowed, and the APR states that cost as a yearly rate. Unpaid debt compounds, so it grows quickly. Inflation is the rise in prices over time, so money buys less; savings only really grow if their interest rate beats inflation.",
+      "band": "15-17",
+      "needs": [
+        "mf-compound-interest"
+      ],
+      "words": [
+        "loan",
+        "credit",
+        "APR",
+        "repayment",
+        "total cost of credit",
+        "debt",
+        "inflation",
+        "real value"
+      ],
+      "mistakes": [
+        "Looking only at the monthly payment and not at the total repaid",
+        "Thinking 2% a month is the same as 24% a year, when compounding makes it about 26.8%",
+        "Forgetting that savings earning less than inflation lose buying power"
+      ],
+      "milestone": "ma-1517-compound-interest",
+      "node": {
+        "tree": "ac-maths",
+        "node": "applied"
+      },
+      "teach": "Take two real-looking offers for the same item, one paid at once and one paid monthly, and ask which is cheaper. Calculate total repaid = payment x number of payments, then the cost of credit and that cost as a percentage of the amount borrowed. Show unpaid card debt growing month by month with a multiplier such as 1.03. Then switch to inflation: find old prices in family memories or receipts, and project a shopping basket forward with 1.04ⁿ. End by comparing a savings rate with inflation and writing three rules for borrowing wisely.",
+      "say": [
+        "Look at the total repaid, not just the monthly payment.",
+        "Unpaid debt grows like compound interest.",
+        "If prices rise faster than your savings, you are getting poorer."
+      ],
+      "probe": {
+        "question": "A {cur}600 phone can be paid as 24 monthly payments of {cur}30. How much extra does that cost?",
+        "options": [
+          "{cur}720",
+          "{cur}30",
+          "{cur}120"
+        ],
+        "answer": 2,
+        "explain": "24 x 30 = {cur}720 repaid, and 720 - 600 = {cur}120 extra."
+      },
+      "lessons": [
+        "mf-l-loans-inflation"
+      ],
+      "practice": [
+        "mf-l-loans-inflation",
+        "ma-loan-inflation-true-cost",
+        "ma-compound-interest-savings"
+      ]
+    },
+    {
+      "id": "mf-algorithms",
+      "title": "Algorithms: step-by-step rules and simple code",
+      "idea": "An algorithm is a precise, finite list of steps that solves a problem every time, built from sequence, choices (if) and repetition (loops). We test an algorithm by tracing it with a table, and compare algorithms by how many steps they need.",
+      "band": "15-17",
+      "needs": [
+        "mf-sequences",
+        "mf-written-division"
+      ],
+      "words": [
+        "algorithm",
+        "input",
+        "output",
+        "loop",
+        "condition",
+        "pseudocode",
+        "trace table",
+        "efficiency"
+      ],
+      "mistakes": [
+        "Writing steps that are vague or miss a case",
+        "Making a loop whose condition never becomes false, so it never ends",
+        "Not testing with edge cases such as 0, 1 or the largest value"
+      ],
+      "milestone": "ma-1517-algorithms",
+      "node": {
+        "tree": "ac-maths",
+        "node": "applied"
+      },
+      "teach": "Play guess-my-number from 1 to 100 and look for the strategy that always works: guess the middle and halve the range. Write it as numbered steps with a loop, then as pseudocode. Trace it with a table for a chosen secret number. Next, trace Euclid's algorithm for the highest common factor using remainders, and the greedy coin-change algorithm. Ask the learner to break each algorithm with awkward inputs, and if a computer or phone code app is available, code one and test it; if not, tracing by hand is just as valuable.",
+      "say": [
+        "Every step must be exact enough for a machine.",
+        "Trace it with a table before you trust it.",
+        "Test the edge cases."
+      ],
+      "probe": {
+        "question": "If you always guess the middle and halve the range, how many guesses are always enough to find a number from 1 to 100?",
+        "options": [
+          "50",
+          "10",
+          "7"
+        ],
+        "answer": 2,
+        "explain": "Each wrong guess leaves at most half of the numbers. 7 guesses can always find one of up to 127 numbers (2⁷ - 1), but 6 guesses only up to 63 (2⁶ - 1), so 7 is enough for 100."
+      },
+      "lessons": [
+        "mf-l-algorithms"
+      ],
+      "practice": [
+        "mf-l-algorithms",
+        "ma-guess-my-number-algorithm",
+        "ma-coin-change-algorithm",
+        "ma-prime-sieve-program"
+      ]
+    }
+  ]
+}
