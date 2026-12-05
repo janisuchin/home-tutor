@@ -19,7 +19,10 @@ import {
   type Book,
   type Photo,
 } from '../src/core/content-types';
-import { checkLessonTranslation, lessonSkeleton } from './lesson-i18n';
+import { checkLessonChunks, checkLessonTranslation, foundationIdsYoung, lessonSkeleton } from './lesson-i18n';
+
+/** Round 6 goal 3: every LEARN IT lesson of the 3-5 and 6-8 bands has a Hindi and a Gujarati translation. */
+const REQUIRE_ALL_YOUNG_LESSONS = false;
 import { ALLOWED_LICENCE, PHOTO_MAX_BYTES, PHOTO_MAX_WIDTH, THUMB_MAX_BYTES } from '../src/core/photos';
 import { statSync } from 'node:fs';
 import { readSources } from './content-source';
@@ -284,6 +287,14 @@ export function validateAll(root: string): ValidationResult {
       }
     }
     stats[`lessons:${lang}`] = Object.keys(data.items ?? {}).length;
+    // Round 6: LEARN IT lessons of the 3-5 and 6-8 bands, one file per foundations file.
+    const top = new Set(Object.keys(data.items ?? {}));
+    const done = new Set<string>();
+    for (const err of checkLessonChunks(root, lang, allById, done)) errors.push(err);
+    stats[`learnit:${lang}`] = done.size;
+    const missing = foundationIdsYoung(src).filter((id) => !top.has(id) && !done.has(id));
+    stats[`learnitMissing:${lang}`] = missing.length;
+    if (REQUIRE_ALL_YOUNG_LESSONS && missing.length) errors.push(`${lang}: ${missing.length} LEARN IT lessons of the 3-5 and 6-8 bands have no translation (${missing.slice(0, 5).join(', ')}...)`);
   }
 
   // Books (D-053): real books only, each with a library verification key, an age band and a type.

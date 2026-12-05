@@ -6,6 +6,7 @@
  *
  * Run: npx tsx scripts/lesson-i18n.ts skeleton <count>   prints the English skeleton of the top items
  */
+import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import type { ContentItem } from '../src/core/content-types';
 import { readSources } from './content-source';
@@ -53,6 +54,101 @@ export function checkLessonTranslation(en: unknown, tr: unknown, path: string, s
     if (!tr || typeof tr !== 'object' || Array.isArray(tr)) return void errors.push(`${path}: object required`);
     for (const k of Object.keys(tr)) if (!(k in en)) errors.push(`${path}.${k}: not a translatable field`);
     for (const [k, v] of Object.entries(en)) if (k in (tr as object)) checkLessonTranslation(v, (tr as any)[k], `${path}.${k}`, script, errors);
+  }
+}
+
+export const LESSON_SCRIPTS: Record<string, RegExp> = { hi: /[\u0900-\u097F]/, gu: /[\u0A80-\u0AFF]/ };
+/** Round 6: the foundations files a lesson chunk may be named after (content/i18n/lessons/<lang>-<file>.json). */
+export const LESSON_CHUNKS = ['mathematics', 'mathematics-2', 'science', 'reading', 'writing', 'history', 'geography'];
+
+/** LEARN IT lesson ids per foundations file, read straight from content/curriculum/foundations. */
+export function foundationFileIds(root: string): Map<string, string[]> {
+  const dir = join(root, 'content', 'curriculum', 'foundations');
+  const out = new Map<string, string[]>();
+  for (const f of readdirSync(dir).filter((x) => x.endsWith('.json')))
+    out.set(f.replace(/\.json$/, ''), (JSON.parse(readFileSync(join(dir, f), 'utf8')).lessons ?? []).map((l: { id: string }) => l.id));
+  return out;
+}
+
+/** LEARN IT lesson ids whose step is in the 3-5 or 6-8 band (round 6 goal 3: all of these translated). */
+export function foundationIdsYoung(src: ReturnType<typeof readSources>): string[] {
+  const out: string[] = [];
+  for (const ladder of src.ladders) {
+    const band = new Map(ladder.steps.map((s) => [s.id, s.band]));
+    for (const l of src.foundations.get(ladder.subject) ?? []) if (['3-5', '6-8'].includes(band.get(l.step) ?? '')) out.push(l.id);
+  }
+  return out;
+}
+
+/** Errors in the lesson chunks of one language; fills `done` with the lesson ids they translate. */
+export function checkLessonChunks(root: string, lang: string, allById: Map<string, ContentItem>, done: Set<string>, onlyFile?: string): string[] {
+  const errors: string[] = [];
+  const byFile = foundationFileIds(root);
+  for (const chunk of LESSON_CHUNKS) {
+    const name = `content/i18n/lessons/${lang}-${chunk}.json`;
+    if (onlyFile && !name.endsWith(onlyFile)) continue;
+    const f = join(root, name);
+    if (!existsSync(f)) {
+      errors.push(`${name} missing (src/i18n/lessons.ts imports it)`);
+      continue;
+    }
+    let data: { language: string; items: Record<string, unknown> };
+    try {
+      data = JSON.parse(readFileSync(f, 'utf8'));
+    } catch (e) {
+      errors.push(`${name} is not valid JSON: ${(e as Error).message}`);
+      continue;
+    }
+    if (data.language !== lang) errors.push(`${name}: language must be ${lang}`);
+    const allowed = new Set(byFile.get(chunk) ?? []);
+    for (const [id, tr] of Object.entries(data.items ?? {})) {
+      const it = allById.get(id);
+      if (!allowed.has(id) || !it?.learn) {
+        errors.push(`${name}: ${id} is not a LEARN IT lesson of foundations/${chunk}.json`);
+        continue;
+      }
+      const errs: string[] = [];
+      checkLessonTranslation(lessonSkeleton(it), tr, id, LESSON_SCRIPTS[lang], errs);
+      // A chunk translates the whole lesson: both framings and the other explanation.
+      for (const k of ['young', 'older', 'another']) if (!(tr as any)?.learn || !(k in (tr as any).learn)) errs.push(`${id}: learn.${k} missing`);
+      errors.push(...errs.map((x) => `${name} ${x}`));
+      done.add(id);
+    }
+  }
+  return errors;
+}
+
+if (process.argv[1]?.endsWith('lesson-i18n.ts') && process.argv[2] === 'check') {
+  // npx tsx scripts/lesson-i18n.ts check <lang> [file]   checks the round-6 lesson chunks
+  const root = join(__dirname, '..');
+  const allById = new Map(readSources(root).packs.flatMap((p) => p.items).map((i) => [i.id, i]));
+  const done = new Set<string>();
+  const errs = checkLessonChunks(root, process.argv[3] ?? 'hi', allById, done, process.argv[4]);
+  console.log(`${done.size} lessons translated`);
+  if (errs.length) {
+    console.error(errs.slice(0, 80).join('\n'));
+    console.error(`${errs.length} error(s)`);
+    process.exit(1);
+  }
+  console.log('ok');
+}
+
+if (process.argv[1]?.endsWith('lesson-i18n.ts') && process.argv[2] === 'young') {
+  // npx tsx scripts/lesson-i18n.ts young <outDir>   writes the English skeletons still to translate, per foundations file
+  const root = join(__dirname, '..');
+  const src = readSources(root);
+  const items = new Map(src.packs.flatMap((p) => p.items).map((i) => [i.id, i]));
+  const young = new Set(foundationIdsYoung(src));
+  const { writeFileSync, mkdirSync } = require('node:fs') as typeof import('node:fs');
+  const out = process.argv[3];
+  mkdirSync(out, { recursive: true });
+  for (const [file, ids] of foundationFileIds(root)) {
+    for (const lang of ['hi', 'gu']) {
+      const top = JSON.parse(readFileSync(join(root, 'content', 'i18n', `${lang}-lessons.json`), 'utf8')).items ?? {};
+      const todo = ids.filter((id) => young.has(id) && !(id in top));
+      writeFileSync(join(out, `${lang}-${file}.en.json`), JSON.stringify(Object.fromEntries(todo.map((id) => [id, lessonSkeleton(items.get(id)!)])), null, 2) + '\n');
+      console.log(lang, file, todo.length);
+    }
   }
 }
 

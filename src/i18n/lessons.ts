@@ -9,11 +9,66 @@ import { useEffect, useMemo, useState } from 'react';
 import { getLanguage, useT } from './index';
 
 type File = { language: string; items: Record<string, unknown> };
+const file = (m: any) => (m.default ?? m) as File;
 const loaders: Record<string, () => Promise<File>> = {
-  hi: () => import('../../content/i18n/hi-lessons.json').then((m: any) => (m.default ?? m) as File),
-  gu: () => import('../../content/i18n/gu-lessons.json').then((m: any) => (m.default ?? m) as File),
+  hi: () => import('../../content/i18n/hi-lessons.json').then(file),
+  gu: () => import('../../content/i18n/gu-lessons.json').then(file),
 };
 const loaded: Record<string, Record<string, unknown>> = {};
+
+/**
+ * Round 6: every LEARN IT lesson of the 3-5 and 6-8 bands, one lazy chunk per language and
+ * foundations file (content/i18n/lessons/<lang>-<file>.json), loaded only when a LEARN IT lesson of
+ * that subject opens in that language. Static imports so the bundler makes one chunk each.
+ */
+const chunkLoaders: Record<string, Record<string, () => Promise<File>>> = {
+  hi: {
+    mathematics: () => import('../../content/i18n/lessons/hi-mathematics.json').then(file),
+    'mathematics-2': () => import('../../content/i18n/lessons/hi-mathematics-2.json').then(file),
+    science: () => import('../../content/i18n/lessons/hi-science.json').then(file),
+    reading: () => import('../../content/i18n/lessons/hi-reading.json').then(file),
+    writing: () => import('../../content/i18n/lessons/hi-writing.json').then(file),
+    history: () => import('../../content/i18n/lessons/hi-history.json').then(file),
+    geography: () => import('../../content/i18n/lessons/hi-geography.json').then(file),
+  },
+  gu: {
+    mathematics: () => import('../../content/i18n/lessons/gu-mathematics.json').then(file),
+    'mathematics-2': () => import('../../content/i18n/lessons/gu-mathematics-2.json').then(file),
+    science: () => import('../../content/i18n/lessons/gu-science.json').then(file),
+    reading: () => import('../../content/i18n/lessons/gu-reading.json').then(file),
+    writing: () => import('../../content/i18n/lessons/gu-writing.json').then(file),
+    history: () => import('../../content/i18n/lessons/gu-history.json').then(file),
+    geography: () => import('../../content/i18n/lessons/gu-geography.json').then(file),
+  },
+};
+/** LEARN IT lesson id prefix -> the foundations files that may hold it. */
+const CHUNKS_BY_PREFIX: Record<string, string[]> = {
+  'mf-l-': ['mathematics', 'mathematics-2'],
+  'sf-l-': ['science'],
+  'rf-l-': ['reading'],
+  'wf-l-': ['writing'],
+  'hf-l-': ['history'],
+  'gf-l-': ['geography'],
+};
+const chunkLoaded: Record<string, Record<string, unknown>> = {};
+
+/** The lesson chunks an item id needs (none for ordinary items). */
+export function chunksFor(id: string): string[] {
+  const p = Object.keys(CHUNKS_BY_PREFIX).find((x) => id.startsWith(x));
+  return p ? CHUNKS_BY_PREFIX[p] : [];
+}
+
+export async function loadLessonChunk(lang: string, chunk: string): Promise<void> {
+  const l = chunkLoaders[lang]?.[chunk];
+  const key = `${lang}:${chunk}`;
+  if (!l || chunkLoaded[key]) return;
+  chunkLoaded[key] = (await l()).items;
+}
+
+const pending = (lang: string, id: string) => [
+  ...(loaders[lang] && !loaded[lang] ? ['top'] : []),
+  ...chunksFor(id).filter((c) => chunkLoaders[lang]?.[c] && !chunkLoaded[`${lang}:${c}`]),
+];
 
 /** Lay a translation over a value of the same shape: strings replace strings, arrays need the same length. */
 export function overlay<T>(base: T, tr: unknown): T {
@@ -30,7 +85,7 @@ export function overlay<T>(base: T, tr: unknown): T {
 }
 
 export function lessonText<T extends { id: string }>(item: T, lang = getLanguage()): T {
-  const tr = loaded[lang]?.[item.id];
+  const tr = loaded[lang]?.[item.id] ?? chunksFor(item.id).map((c) => chunkLoaded[`${lang}:${c}`]?.[item.id]).find(Boolean);
   return tr ? overlay(item, tr) : item;
 }
 
@@ -45,10 +100,12 @@ export function useLessonText<T extends { id: string }>(item: T | undefined): T 
   useT();
   const lang = getLanguage();
   const [, setV] = useState(0);
+  const id = item?.id ?? '';
+  const need = pending(lang, id);
   useEffect(() => {
-    if (!loaders[lang] || loaded[lang]) return;
+    if (!need.length) return;
     let live = true;
-    loadLessonTexts(lang)
+    Promise.all([loadLessonTexts(lang), ...chunksFor(id).map((c) => loadLessonChunk(lang, c))])
       .then(() => live && setV((v) => v + 1))
       .catch(() => {
         /* offline before it was cached: English meanwhile */
@@ -56,6 +113,6 @@ export function useLessonText<T extends { id: string }>(item: T | undefined): T 
     return () => {
       live = false;
     };
-  }, [lang]);
-  return useMemo(() => (item ? lessonText(item, lang) : item), [item, lang, loaded[lang]]);
+  }, [lang, id, need.length]);
+  return useMemo(() => (item ? lessonText(item, lang) : item), [item, lang, loaded[lang], need.length]);
 }
