@@ -32,7 +32,7 @@ describe('science, reading and writing ladders (D-113)', () => {
         expect(s.probe?.options?.[s.probe.answer], s.id).toBeTruthy();
         const practice = s.practice.filter((p) => allById.has(p) && !allById.get(p)!.learn);
         expect(practice.length, s.id).toBeGreaterThanOrEqual(2);
-        for (const p of practice) expect(allById.get(p)!.subject ?? subject, `${s.id} ${p}`).toBe(subject);
+        for (const p of practice) expect(allById.get(p)!.area, `${s.id} ${p}`).toBe('core-academics');
       }
     });
     it(`${subject}: the graph is acyclic and teaches in band order`, () => {
