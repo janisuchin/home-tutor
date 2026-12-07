@@ -2,6 +2,9 @@ import { expect, test } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
 import { noHorizontalScroll, seed, tid } from './helpers';
 
+/** D-109: how long a lazy screen may take to appear under full-suite load (default expect: 5 s). */
+const LAZY_SCREEN_TIMEOUT = 20_000;
+
 const PAGES = [
   { path: '/', id: 'picker' },
   { path: '/learn/child-0', id: 'child-home' },
@@ -16,7 +19,11 @@ test.describe('@layout responsive layout and accessibility', () => {
     test(`${p.path} fits the screen and has no serious accessibility violations`, async ({ page }, info) => {
       await seed(page, { children: [{ name: 'Asha', birth: '2016-03', interests: ['horses', 'bicycles'] }] });
       await page.goto(p.path);
-      await expect(tid(page, p.id)).toBeVisible();
+      // D-109: every screen is a lazy chunk, and under full-suite load on the live site it can take
+      // longer than the default 5 s to arrive. Wait for the document to load, then give this one
+      // check a longer timeout; the assertion itself is unchanged and never skipped.
+      await page.waitForLoadState('load');
+      await expect(tid(page, p.id)).toBeVisible({ timeout: LAZY_SCREEN_TIMEOUT });
       await page.waitForTimeout(400);
       expect(await noHorizontalScroll(page)).toBe(true);
       const results = await new AxeBuilder({ page })
