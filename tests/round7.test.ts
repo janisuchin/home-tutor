@@ -175,7 +175,7 @@ describe('Hindi and Gujarati LEARN IT lessons of the 9-11 band (D-093)', async (
       const done = new Set<string>();
       expect(checkLessonChunks(root, lang, allById, done)).toEqual([]);
       const ids = foundationIdsInBands(src, ['9-11']);
-      expect(ids.length).toBe(51);
+      expect(ids.length).toBe(60); // round 9: 9 maths gap lessons (D-105)
       expect(ids.filter((id) => !done.has(id))).toEqual([]);
       for (const f of ['mathematics-2', 'science', 'reading', 'writing', 'history', 'geography']) {
         const raw = readFileSync(join(root, 'content', 'i18n', 'lessons', `${lang}-${f}-911.json`));
