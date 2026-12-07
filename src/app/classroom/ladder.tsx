@@ -61,6 +61,7 @@ function Overview() {
           options={CORE_SUBJECTS.map((s) => ({ value: s, label: t(`subject.${s}`), icon: SUBJECT_EMOJI[s] }))}
         />
         {Platform.OS === 'web' ? <Button icon="🖨️" label={t('print.button')} onPress={() => window.print()} testID="class-ladder-print" /> : null}
+        <Button icon="✉️" variant="ghost" label={t('classLetter.open')} onPress={() => router.push(`/classroom/letter?group=${group.id}`)} testID="class-ladder-letter" />
       </View>
       <Card>
         <Txt variant="h2">

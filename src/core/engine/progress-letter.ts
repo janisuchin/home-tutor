@@ -3,6 +3,9 @@
  * summary (D-095) with the last seven days: learning minutes, days with learning, lessons finished
  * (titles), checks passed and books read, plus per core subject how many lessons were finished.
  * Structured, so the screen words it in plain language in the UI language. Pure and offline.
+ * Round 9 (D-108): the parent chooses this week or last week (weeksAgo 0 or 1), and the letter
+ * carries the minutes of each of its seven days for a small bar chart. The ladder summary always
+ * describes the ladders as they stand now.
  */
 import { CORE_SUBJECTS, type CoreSubject } from '../content-types';
 import type { ProgressEvent } from '../model';
@@ -32,6 +35,10 @@ export interface ProgressLetter {
   summary: ReportSummary;
   /** Nothing at all happened this week. */
   quietWeek: boolean;
+  /** 0: the last seven days; 1: the seven days before those. */
+  weeksAgo: number;
+  /** Learning minutes on each of the seven days, oldest first. */
+  perDay: { day: string; minutes: number }[];
 }
 
 const LEARNING = new Set(['completed', 'check', 'minutes', 'game', 'book', 'simulation', 'step']);
@@ -41,9 +48,19 @@ export function progressLetter(
   events: ProgressEvent[],
   items: Map<string, { title: string; subject?: string }>,
   now = Date.now(),
+  weeksAgo = 0,
 ): ProgressLetter {
-  const start = now - LETTER_DAYS * DAY;
-  const week = events.filter((e) => e.at > start && e.at <= now).sort((a, b) => b.at - a.at);
+  const ago = weeksAgo === 1 ? 1 : 0;
+  const end = now - ago * LETTER_DAYS * DAY;
+  const start = end - LETTER_DAYS * DAY;
+  const week = events.filter((e) => e.at > start && e.at <= end).sort((a, b) => b.at - a.at);
+  const perDay = Array.from({ length: LETTER_DAYS }, (_, i) => ({ day: dayKey(end - (LETTER_DAYS - 1 - i) * DAY), minutes: 0 }));
+  const slot = new Map(perDay.map((d) => [d.day, d]));
+  for (const e of week) if (e.type === 'minutes') {
+    const d = slot.get(dayKey(e.at));
+    if (d) d.minutes += e.minutes ?? 0;
+  }
+  for (const d of perDay) d.minutes = Math.round(d.minutes);
   const minutes = Math.round(week.filter((e) => e.type === 'minutes').reduce((n, e) => n + (e.minutes ?? 0), 0));
   const activeDays = new Set(week.filter((e) => LEARNING.has(e.type)).map((e) => dayKey(e.at))).size;
   const seen = new Set<string>();
@@ -59,8 +76,8 @@ export function progressLetter(
   const checksPassed = week.filter((e) => e.type === 'check' && (e.score ?? 0) >= 0.75).length;
   const books = week.filter((e) => e.type === 'book').length;
   return {
-    from: dayKey(start + DAY),
-    to: dayKey(now),
+    from: perDay[0].day,
+    to: dayKey(end),
     minutes,
     activeDays,
     lessons: done.slice(0, LETTER_MAX_LESSONS),
@@ -70,5 +87,7 @@ export function progressLetter(
     bySubject: CORE_SUBJECTS.filter((s) => per.has(s)).map((s) => ({ subject: s, lessons: per.get(s)! })),
     summary: reportSummary(reports, now),
     quietWeek: !week.some((e) => LEARNING.has(e.type)),
+    weeksAgo: ago,
+    perDay,
   };
 }

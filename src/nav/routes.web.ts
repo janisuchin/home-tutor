@@ -19,6 +19,7 @@ export const ROUTES: WebRoute[] = [
   { path: '/classroom/report', load: () => import('../app/classroom/report') },
   { path: '/classroom/notes', load: () => import('../app/classroom/notes') },
   { path: '/classroom/ladder', load: () => import('../app/classroom/ladder') },
+  { path: '/classroom/letter', load: () => import('../app/classroom/letter') },
   { path: '/credits', load: () => import('../app/credits') },
   { path: '/emergency', load: () => import('../app/emergency') },
   { path: '/', load: () => import('../app/index') },
