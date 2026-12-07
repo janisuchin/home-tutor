@@ -12,7 +12,7 @@ Country-native items (India, UAE) teach the same milestones with local examples;
 
 | Subject | 3-5 | 6-8 | 9-11 | 12-14 | 15-17 | Milestones |
 |---|---|---|---|---|---|---|
-| Mathematics | 34 | 40 | 28 | 42 | 38 | 46 |
+| Mathematics | 34 | 40 | 46 | 42 | 38 | 46 |
 | Science | 22 | 23 | 32 | 32 | 32 | 46 |
 | Reading | 23 | 18 | 23 | 22 | 22 | 30 |
 | Writing | 16 | 20 | 24 | 22 | 23 | 28 |
@@ -59,13 +59,13 @@ Numbers are items per band (an item can serve two bands).
 | Recalls all times tables to 12 x 12 `ma-911-tables-12` | Mathematics: Times tables | NCERT/CBSE, NC England, Common Core, UAE MoE | 10 |
 | Multiplies and divides multi-digit numbers `ma-911-multiply-divide` | Mathematics: Adding and taking away | NCERT/CBSE, NC England, Common Core, UAE MoE | 4 |
 | Compares, simplifies and adds fractions `ma-911-equivalent-fractions` | Mathematics: Fractions and ratios | NCERT/CBSE, NC England, Common Core, UAE MoE | 4 |
-| Links fractions, decimals and percentages `ma-911-decimals-percent` | Mathematics: Fractions and ratios | NCERT/CBSE, NC England, Common Core, UAE MoE | 1 |
-| Finds perimeter and area of rectangles and shapes `ma-911-area-perimeter` | Mathematics: Geometry | NCERT/CBSE, NC England, Common Core, UAE MoE | 1 |
-| Measures and draws angles; knows right, acute and obtuse `ma-911-angles` | Mathematics: Geometry | NCERT/CBSE, NC England, Common Core, UAE MoE | 1 |
-| Reads and draws bar and line graphs and tables `ma-911-graphs` | Mathematics: Data and graphs | NCERT/CBSE, NC England, Common Core, UAE MoE | 1 |
-| Plans a small budget and compares prices `ma-911-budget` | Mathematics: Money | NCERT/CBSE, NC England, Common Core, UAE MoE | 1 |
-| Uses 24-hour time, timetables and durations `ma-911-timetables` | Mathematics: Time and clocks | NCERT/CBSE, NC England, Common Core, UAE MoE | 1 |
-| Describes chance: impossible, unlikely, even, likely, certain `ma-911-chance` | Mathematics: Probability | NCERT/CBSE, NC England, Common Core, UAE MoE | 1 |
+| Links fractions, decimals and percentages `ma-911-decimals-percent` | Mathematics: Fractions and ratios | NCERT/CBSE, NC England, Common Core, UAE MoE | 5 |
+| Finds perimeter and area of rectangles and shapes `ma-911-area-perimeter` | Mathematics: Geometry | NCERT/CBSE, NC England, Common Core, UAE MoE | 5 |
+| Measures and draws angles; knows right, acute and obtuse `ma-911-angles` | Mathematics: Geometry | NCERT/CBSE, NC England, Common Core, UAE MoE | 3 |
+| Reads and draws bar and line graphs and tables `ma-911-graphs` | Mathematics: Data and graphs | NCERT/CBSE, NC England, Common Core, UAE MoE | 3 |
+| Plans a small budget and compares prices `ma-911-budget` | Mathematics: Money | NCERT/CBSE, NC England, Common Core, UAE MoE | 3 |
+| Uses 24-hour time, timetables and durations `ma-911-timetables` | Mathematics: Time and clocks | NCERT/CBSE, NC England, Common Core, UAE MoE | 3 |
+| Describes chance: impossible, unlikely, even, likely, certain `ma-911-chance` | Mathematics: Probability | NCERT/CBSE, NC England, Common Core, UAE MoE | 3 |
 
 ### Ages 12-14
 
