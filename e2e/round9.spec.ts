@@ -77,9 +77,8 @@ test('@desktop class progress letter: per group, counts only, on one A4 page', a
       events: [check('c1', 'child-0', 'mf-l-count-to-10'), check('c2', 'child-1', 'mf-l-count-to-10')],
     },
   });
-  await page.goto('/classroom');
-  await enterPin(page);
   await page.goto('/classroom/ladder?group=g1&subject=mathematics');
+  await enterPin(page);
   await tid(page, 'class-ladder-letter').click();
   await expect(page).toHaveURL(/\/classroom\/letter\?group=g1/);
   await expect(tid(page, 'class-letter')).toBeVisible();

@@ -368,17 +368,17 @@ fast-forwarded to `main`. Round 8 was deployed on both editions from the PC (mai
 
 | Check | Result |
 |---|---|
-| Content validator | **passed**: 1335 items, 937 core, 206 milestones, 296 ladder steps and LEARN IT lessons, 720 pictures, 389 books, every LEARN IT lesson of the 3-5 to 12-14 bands in Hindi and Gujarati, 0 errors |
+| Content validator | **passed**: 1353 items, 955 core, 206 milestones, 305 ladder steps and LEARN IT lessons, 729 pictures, 389 books, every LEARN IT lesson of every band in Hindi and Gujarati, 0 errors |
 | TypeScript (`tsc --noEmit`, strict) | **passed**: 0 errors |
-| Unit tests (Vitest) | **260 / 260 passed** in 27 files; round 8 adds 12 (class notes trend 2, progress letter 2, lesson chunks by band 1, teen maths ladder 4, 12-14 translations 2, and the round 6 chunk test updated) |
-| E2E (Playwright, Chromium) | **117 / 117 passed**: phone 60, projector 19, desktop 18, tablet 15, review edition 3, run set-up 1, no-leftovers check 1 |
-| Accessibility (axe, WCAG 2 A/AA, serious and critical) | **0 violations**, now also on the class ladder step picker, the class notes trend and the progress letter |
-| Print | the one-page ladder report and the progress letter each printed with print emulation to an A4 PDF: exactly 1 page |
-| Web bundle (`npm run check:bundle`) | entry **161.3 KB gzip** (budget 185 KB), both editions; 151 lazy chunks, the largest 46.6 KB; the twelve 12-14 lesson chunks are 14 to 32 KB each |
+| Unit tests (Vitest) | **272 / 272 passed** in 29 files; round 9 adds 12 (progress letter week and minutes per day 3, class progress letter 2, 9-11 maths gap steps 5, 15-17 translations 2) and updates the chunk expectations of rounds 6 to 8 |
+| E2E (Playwright, Chromium) | **123 / 123 passed**: phone 65, projector 19, desktop 19, tablet 15, review edition 3, run set-up 1, no-leftovers check 1 |
+| Accessibility (axe, WCAG 2 A/AA, serious and critical) | **0 violations**, now also on the class progress letter and the progress letter with its week chips and chart |
+| Print | the one-page ladder report, the progress letter (this week and last week, with the chart) and the class progress letter each printed with print emulation to an A4 PDF: exactly 1 page |
+| Web bundle (`npm run check:bundle`) | entry **161.8 KB gzip** (budget 185 KB), both editions; 165 lazy chunks, the largest 46.6 KB; the twelve 15-17 lesson chunks are 15 to 35 KB each |
 
 E2E clean-up: every test that signs up deletes its account, and the run fails if any is left. The
 no-leftovers check only counts, and only ever looks at example.org test addresses; no test or script
-touches any other account. Round 8 adds no sign-ups.
+touches any other account. Round 9 adds no sign-ups.
 
 ## Content now
 
