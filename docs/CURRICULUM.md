@@ -13,9 +13,9 @@ Country-native items (India, UAE) teach the same milestones with local examples;
 | Subject | 3-5 | 6-8 | 9-11 | 12-14 | 15-17 | Milestones |
 |---|---|---|---|---|---|---|
 | Mathematics | 34 | 40 | 46 | 42 | 38 | 46 |
-| Science | 22 | 23 | 32 | 32 | 32 | 46 |
-| Reading | 23 | 18 | 23 | 22 | 22 | 30 |
-| Writing | 16 | 20 | 24 | 22 | 23 | 28 |
+| Science | 26 | 27 | 32 | 32 | 32 | 46 |
+| Reading | 27 | 21 | 23 | 22 | 22 | 30 |
+| Writing | 19 | 23 | 24 | 22 | 23 | 28 |
 | History | 27 | 38 | 46 | 48 | 45 | 28 |
 | Geography | 27 | 34 | 46 | 48 | 42 | 28 |
 
@@ -102,11 +102,11 @@ Numbers are items per band (an item can serve two bands).
 |---|---|---|---|
 | Uses the five senses to observe and describe `sc-35-senses` | Science: Observing | NCERT/CBSE, NC England, NGSS, UAE MoE | 5 |
 | Sorts things by material: wood, metal, plastic, cloth `sc-35-materials` | Science: Materials | NCERT/CBSE, NC England, NGSS, UAE MoE | 3 |
-| Grows a seed and says what plants need `sc-35-plants` | Science: Plants | NCERT/CBSE, NC England, NGSS, UAE MoE | 2 |
-| Names animals and where they live `sc-35-animals` | Science: Ecosystems | NCERT/CBSE, NC England, NGSS, UAE MoE | 2 |
-| Notices weather and the four seasons or wet and dry seasons `sc-35-weather` | Science: Earth and space | NCERT/CBSE, NC England, NGSS, UAE MoE | 2 |
+| Grows a seed and says what plants need `sc-35-plants` | Science: Plants | NCERT/CBSE, NC England, NGSS, UAE MoE | 3 |
+| Names animals and where they live `sc-35-animals` | Science: Ecosystems | NCERT/CBSE, NC England, NGSS, UAE MoE | 3 |
+| Notices weather and the four seasons or wet and dry seasons `sc-35-weather` | Science: Earth and space | NCERT/CBSE, NC England, NGSS, UAE MoE | 3 |
 | Pushes and pulls to make things move `sc-35-push-pull` | Science: Forces and motion | NCERT/CBSE, NC England, NGSS, UAE MoE | 3 |
-| Notices light, dark and shadows `sc-35-light-dark` | Science: Light and sound | NCERT/CBSE, NC England, NGSS, UAE MoE | 2 |
+| Notices light, dark and shadows `sc-35-light-dark` | Science: Light and sound | NCERT/CBSE, NC England, NGSS, UAE MoE | 3 |
 | Names body parts and what they do `sc-35-my-body` | Body and human biology: Body parts | NCERT/CBSE, NC England, NGSS, UAE MoE | 3 |
 
 ### Ages 6-8
@@ -115,13 +115,13 @@ Numbers are items per band (an item can serve two bands).
 |---|---|---|---|
 | Tests materials: hard, soft, bendy, waterproof `sc-68-properties` | Science: Materials | NCERT/CBSE, NC England, NGSS, UAE MoE | 3 |
 | Ice, water and steam: melting and freezing `sc-68-water-states` | Science: States of matter | NCERT/CBSE, NC England, NGSS, UAE MoE | 2 |
-| Roots, stem, leaves, flowers and what each does `sc-68-plant-parts` | Science: Plants | NCERT/CBSE, NC England, NGSS, UAE MoE | 2 |
-| Habitats and simple food chains `sc-68-food-chains` | Science: Ecosystems | NCERT/CBSE, NC England, NGSS, UAE MoE | 2 |
+| Roots, stem, leaves, flowers and what each does `sc-68-plant-parts` | Science: Plants | NCERT/CBSE, NC England, NGSS, UAE MoE | 3 |
+| Habitats and simple food chains `sc-68-food-chains` | Science: Ecosystems | NCERT/CBSE, NC England, NGSS, UAE MoE | 3 |
 | Magnets attract some metals and push or pull `sc-68-magnets` | Science: Forces and motion | NCERT/CBSE, NC England, NGSS, UAE MoE | 3 |
 | Sound is made by vibrations `sc-68-sound` | Science: Light and sound | NCERT/CBSE, NC England, NGSS, UAE MoE | 2 |
-| Sun, Moon, day and night `sc-68-day-night` | Science: Earth and space | NCERT/CBSE, NC England, NGSS, UAE MoE | 2 |
+| Sun, Moon, day and night `sc-68-day-night` | Science: Earth and space | NCERT/CBSE, NC England, NGSS, UAE MoE | 3 |
 | Skeleton, muscles, teeth and keeping healthy `sc-68-healthy-body` | Body and human biology: Skeleton and muscles | NCERT/CBSE, NC England, NGSS, UAE MoE | 3 |
-| Asks a question and does a simple fair test `sc-68-fair-test` | Science: Fair tests | NCERT/CBSE, NC England, NGSS, UAE MoE | 4 |
+| Asks a question and does a simple fair test `sc-68-fair-test` | Science: Fair tests | NCERT/CBSE, NC England, NGSS, UAE MoE | 5 |
 
 ### Ages 9-11
 
@@ -173,23 +173,23 @@ Numbers are items per band (an item can serve two bands).
 
 | Milestone | Skill-tree node | Frameworks | Items |
 |---|---|---|---|
-| Hears rhymes and first sounds in words `re-35-rhymes` | Reading: Letter sounds | NCERT/CBSE, NC England, Common Core, UAE MoE | 3 |
+| Hears rhymes and first sounds in words `re-35-rhymes` | Reading: Letter sounds | NCERT/CBSE, NC England, Common Core, UAE MoE | 4 |
 | Knows letter shapes and sounds `re-35-letters` | Reading: Letter sounds | NCERT/CBSE, NC England, Common Core, UAE MoE | 9 |
-| Reads pictures and tells what happens `re-35-picture-read` | Reading: Reading stories | NCERT/CBSE, NC England, Common Core, UAE MoE | 2 |
-| Retells a familiar story in order `re-35-retell` | Reading: Reading stories | NCERT/CBSE, NC England, Common Core, UAE MoE | 2 |
+| Reads pictures and tells what happens `re-35-picture-read` | Reading: Reading stories | NCERT/CBSE, NC England, Common Core, UAE MoE | 3 |
+| Retells a familiar story in order `re-35-retell` | Reading: Reading stories | NCERT/CBSE, NC England, Common Core, UAE MoE | 3 |
 | Joins in with songs, rhymes and poems `re-35-poems` | Reading: Poetry and language | NCERT/CBSE, NC England, Common Core, UAE MoE | 2 |
-| Reads first simple words `re-35-first-words` | Reading: Reading words | NCERT/CBSE, NC England, Common Core, UAE MoE | 5 |
+| Reads first simple words `re-35-first-words` | Reading: Reading words | NCERT/CBSE, NC England, Common Core, UAE MoE | 6 |
 
 ### Ages 6-8
 
 | Milestone | Skill-tree node | Frameworks | Items |
 |---|---|---|---|
 | Blends sounds to read new words `re-68-blend` | Reading: Reading words | NCERT/CBSE, NC England, Common Core, UAE MoE | 6 |
-| Reads aloud smoothly with expression `re-68-fluency` | Reading: Fluency | NCERT/CBSE, NC England, Common Core, UAE MoE | 3 |
+| Reads aloud smoothly with expression `re-68-fluency` | Reading: Fluency | NCERT/CBSE, NC England, Common Core, UAE MoE | 4 |
 | Retells beginning, middle and end `re-68-sequence` | Reading: Reading stories | NCERT/CBSE, NC England, Common Core, UAE MoE | 3 |
-| Finds facts in a simple non-fiction text `re-68-find-facts` | Reading: Non-fiction | NCERT/CBSE, NC England, Common Core, UAE MoE | 2 |
+| Finds facts in a simple non-fiction text `re-68-find-facts` | Reading: Non-fiction | NCERT/CBSE, NC England, Common Core, UAE MoE | 3 |
 | Enjoys and performs poems `re-68-poetry` | Reading: Poetry and language | NCERT/CBSE, NC England, Common Core, UAE MoE | 2 |
-| Predicts what happens next and why `re-68-predict` | Reading: Understanding texts | NCERT/CBSE, NC England, Common Core, UAE MoE | 2 |
+| Predicts what happens next and why `re-68-predict` | Reading: Understanding texts | NCERT/CBSE, NC England, Common Core, UAE MoE | 3 |
 
 ### Ages 9-11
 
@@ -230,20 +230,20 @@ Numbers are items per band (an item can serve two bands).
 
 | Milestone | Skill-tree node | Frameworks | Items |
 |---|---|---|---|
-| Makes marks, lines and circles with a good grip `wr-35-marks` | Writing: Mark making | NCERT/CBSE, NC England, Common Core, UAE MoE | 4 |
+| Makes marks, lines and circles with a good grip `wr-35-marks` | Writing: Mark making | NCERT/CBSE, NC England, Common Core, UAE MoE | 6 |
 | Writes own name `wr-35-name` | Writing: Letters and names | NCERT/CBSE, NC England, Common Core, UAE MoE | 7 |
-| Draws and tells a story `wr-35-draw-tell` | Writing: Story writing | NCERT/CBSE, NC England, Common Core, UAE MoE | 2 |
+| Draws and tells a story `wr-35-draw-tell` | Writing: Story writing | NCERT/CBSE, NC England, Common Core, UAE MoE | 3 |
 | Labels a drawing with sounds `wr-35-labels` | Writing: Letters and names | NCERT/CBSE, NC England, Common Core, UAE MoE | 3 |
 
 ### Ages 6-8
 
 | Milestone | Skill-tree node | Frameworks | Items |
 |---|---|---|---|
-| Writes sentences with capital letters and full stops `wr-68-sentences` | Writing: Sentences | NCERT/CBSE, NC England, Common Core, UAE MoE | 5 |
+| Writes sentences with capital letters and full stops `wr-68-sentences` | Writing: Sentences | NCERT/CBSE, NC England, Common Core, UAE MoE | 7 |
 | Forms letters neatly and evenly `wr-68-handwriting` | Writing: Letters and names | NCERT/CBSE, NC England, Common Core, UAE MoE | 5 |
 | Writes a short story with a beginning, middle and end `wr-68-short-story` | Writing: Story writing | NCERT/CBSE, NC England, Common Core, UAE MoE | 2 |
 | Writes instructions and a recount `wr-68-instructions` | Writing: Informational writing | NCERT/CBSE, NC England, Common Core, UAE MoE | 2 |
-| Spells common words and checks work `wr-68-spelling` | Writing: Sentences | NCERT/CBSE, NC England, Common Core, UAE MoE | 3 |
+| Spells common words and checks work `wr-68-spelling` | Writing: Sentences | NCERT/CBSE, NC England, Common Core, UAE MoE | 4 |
 | Writes lists, cards and messages `wr-68-lists-cards` | Writing: Informational writing | NCERT/CBSE, NC England, Common Core, UAE MoE | 3 |
 
 ### Ages 9-11

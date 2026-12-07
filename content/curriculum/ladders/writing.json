@@ -46,7 +46,8 @@
         "wf-l-big-marks"
       ],
       "practice": [
-        "wr-rice-tray-marks"
+        "wr-rice-tray-marks",
+        "wr-35-tear-and-squeeze"
       ]
     },
     {
@@ -96,7 +97,9 @@
         "wf-l-pencil-grip"
       ],
       "practice": [
-        "wf-l-pencil-grip"
+        "wf-l-pencil-grip",
+        "wr-35-crocodile-pinch",
+        "wr-rice-tray-marks"
       ]
     },
     {
@@ -147,7 +150,8 @@
       ],
       "practice": [
         "wr-rice-tray-marks",
-        "wf-l-pre-writing-patterns"
+        "wf-l-pre-writing-patterns",
+        "wr-35-tear-and-squeeze"
       ]
     },
     {
@@ -196,7 +200,8 @@
         "wf-l-draw-and-tell"
       ],
       "practice": [
-        "wr-draw-and-tell"
+        "wr-draw-and-tell",
+        "wr-35-three-box-day"
       ]
     },
     {
@@ -247,7 +252,8 @@
       ],
       "practice": [
         "wf-l-curly-caterpillar",
-        "wr-letters-on-a-wire"
+        "wr-letters-on-a-wire",
+        "wr-name-door-sign"
       ]
     },
     {
@@ -297,7 +303,8 @@
       ],
       "practice": [
         "wf-l-long-ladder",
-        "wr-letters-on-a-wire"
+        "wr-letters-on-a-wire",
+        "wr-string-name"
       ]
     },
     {
@@ -347,7 +354,8 @@
       ],
       "practice": [
         "wf-l-one-armed-robot",
-        "wr-letters-on-a-wire"
+        "wr-letters-on-a-wire",
+        "wr-name-door-sign"
       ]
     },
     {
@@ -396,7 +404,108 @@
       ],
       "practice": [
         "wf-l-zig-zag-letters",
-        "wr-letters-on-a-wire"
+        "wr-letters-on-a-wire",
+        "wr-string-name"
+      ]
+    },
+    {
+      "id": "wf-my-name",
+      "title": "Writing my own name",
+      "idea": "Your name starts with a capital letter and the rest are lowercase letters. Writing it correctly is the first piece of writing most of us need every day.",
+      "band": "3-5",
+      "needs": [
+        "wf-zig-zag-letters"
+      ],
+      "words": [
+        "name",
+        "capital letter",
+        "lowercase",
+        "first letter",
+        "sign"
+      ],
+      "mistakes": [
+        "Writing the whole name in capitals or mixing capitals into the middle",
+        "Missing or swapping letters",
+        "Starting letters at the bottom"
+      ],
+      "milestone": "wr-35-name",
+      "node": {
+        "tree": "ac-writing",
+        "node": "letter-formation"
+      },
+      "teach": "Write the learner's name clearly with a capital first letter and say each letter's name and sound. Let them trace it, then copy it underneath, then write it from memory. If the capital first letter has not been learned yet, teach just that one capital now.",
+      "say": [
+        "Your name starts with a capital letter.",
+        "The rest are small letters.",
+        "Check it: is every letter there?"
+      ],
+      "probe": {
+        "question": "Ask the learner to write their first name without copying. Did it start with a capital letter followed by lowercase letters, with every letter correct?",
+        "options": [
+          "Did it easily",
+          "Not yet"
+        ],
+        "answer": 0,
+        "explain": "A correctly written name, capital first, shows letters can be formed from memory.",
+        "observe": true
+      },
+      "lessons": [
+        "wf-l-my-name"
+      ],
+      "practice": [
+        "wr-name-door-sign",
+        "wr-string-name"
+      ]
+    },
+    {
+      "id": "wf-labels",
+      "title": "Labels and captions",
+      "idea": "A label is one or two words that name something; a caption is a short line that tells what a picture shows. Writing labels uses the sounds we hear in a word.",
+      "band": "3-5",
+      "needs": [
+        "wf-my-name",
+        "wf-draw-and-tell"
+      ],
+      "words": [
+        "label",
+        "caption",
+        "sound",
+        "name",
+        "picture",
+        "arrow"
+      ],
+      "mistakes": [
+        "Copying a word without listening to its sounds",
+        "Writing a label far from the thing it names",
+        "Worrying about perfect spelling instead of writing the sounds heard"
+      ],
+      "milestone": "wr-35-labels",
+      "node": {
+        "tree": "ac-writing",
+        "node": "letter-formation"
+      },
+      "teach": "Draw a simple picture together (a meal, a face, a bike) and add labels with arrows. Say each word slowly and write the sounds you hear: c-u-p. Accept sensible sound spellings at this stage. Then add a caption like 'My lunch'.",
+      "say": [
+        "Say the word slowly. What sounds can you hear?",
+        "Draw an arrow from the label to the thing.",
+        "A caption tells us what the picture shows."
+      ],
+      "probe": {
+        "question": "Ask the learner to draw a cup and a hat and label each one. Did they write the sounds they heard (for example c-u-p, h-a-t)?",
+        "options": [
+          "Did it easily",
+          "Not yet"
+        ],
+        "answer": 0,
+        "explain": "Writing the sounds heard in a word is the start of independent spelling.",
+        "observe": true
+      },
+      "lessons": [
+        "wf-l-labels"
+      ],
+      "practice": [
+        "wr-label-my-plate",
+        "wr-pretend-shopping-list"
       ]
     },
     {
@@ -548,55 +657,6 @@
       ]
     },
     {
-      "id": "wf-my-name",
-      "title": "Writing my own name",
-      "idea": "Your name starts with a capital letter and the rest are lowercase letters. Writing it correctly is the first piece of writing most of us need every day.",
-      "band": "3-5",
-      "needs": [
-        "wf-zig-zag-letters"
-      ],
-      "words": [
-        "name",
-        "capital letter",
-        "lowercase",
-        "first letter",
-        "sign"
-      ],
-      "mistakes": [
-        "Writing the whole name in capitals or mixing capitals into the middle",
-        "Missing or swapping letters",
-        "Starting letters at the bottom"
-      ],
-      "milestone": "wr-35-name",
-      "node": {
-        "tree": "ac-writing",
-        "node": "letter-formation"
-      },
-      "teach": "Write the learner's name clearly with a capital first letter and say each letter's name and sound. Let them trace it, then copy it underneath, then write it from memory. If the capital first letter has not been learned yet, teach just that one capital now.",
-      "say": [
-        "Your name starts with a capital letter.",
-        "The rest are small letters.",
-        "Check it: is every letter there?"
-      ],
-      "probe": {
-        "question": "Ask the learner to write their first name without copying. Did it start with a capital letter followed by lowercase letters, with every letter correct?",
-        "options": [
-          "Did it easily",
-          "Not yet"
-        ],
-        "answer": 0,
-        "explain": "A correctly written name, capital first, shows letters can be formed from memory.",
-        "observe": true
-      },
-      "lessons": [
-        "wf-l-my-name"
-      ],
-      "practice": [
-        "wr-name-door-sign",
-        "wr-string-name"
-      ]
-    },
-    {
       "id": "wf-copy-words-spaces",
       "title": "Copying words with finger spaces",
       "idea": "Words need a gap between them so a reader can tell where one word stops and the next begins. A finger space is a gap about the width of a finger.",
@@ -647,57 +707,6 @@
       ]
     },
     {
-      "id": "wf-labels",
-      "title": "Labels and captions",
-      "idea": "A label is one or two words that name something; a caption is a short line that tells what a picture shows. Writing labels uses the sounds we hear in a word.",
-      "band": "3-5",
-      "needs": [
-        "wf-my-name",
-        "wf-draw-and-tell"
-      ],
-      "words": [
-        "label",
-        "caption",
-        "sound",
-        "name",
-        "picture",
-        "arrow"
-      ],
-      "mistakes": [
-        "Copying a word without listening to its sounds",
-        "Writing a label far from the thing it names",
-        "Worrying about perfect spelling instead of writing the sounds heard"
-      ],
-      "milestone": "wr-35-labels",
-      "node": {
-        "tree": "ac-writing",
-        "node": "letter-formation"
-      },
-      "teach": "Draw a simple picture together (a meal, a face, a bike) and add labels with arrows. Say each word slowly and write the sounds you hear: c-u-p. Accept sensible sound spellings at this stage. Then add a caption like 'My lunch'.",
-      "say": [
-        "Say the word slowly. What sounds can you hear?",
-        "Draw an arrow from the label to the thing.",
-        "A caption tells us what the picture shows."
-      ],
-      "probe": {
-        "question": "Ask the learner to draw a cup and a hat and label each one. Did they write the sounds they heard (for example c-u-p, h-a-t)?",
-        "options": [
-          "Did it easily",
-          "Not yet"
-        ],
-        "answer": 0,
-        "explain": "Writing the sounds heard in a word is the start of independent spelling.",
-        "observe": true
-      },
-      "lessons": [
-        "wf-l-labels"
-      ],
-      "practice": [
-        "wr-label-my-plate",
-        "wr-pretend-shopping-list"
-      ]
-    },
-    {
       "id": "wf-segment-spell",
       "title": "Spelling by sounds: stretch, say, write",
       "idea": "To spell a word, say it slowly and split it into its sounds, then write a letter or letters for each sound in order. Some sounds need two letters, like sh, ch and ee.",
@@ -744,7 +753,8 @@
         "wf-l-segment-spell"
       ],
       "practice": [
-        "wr-spelling-detective"
+        "wr-spelling-detective",
+        "wr-68-robot-spelling"
       ]
     },
     {
@@ -794,7 +804,8 @@
         "wf-l-first-sentence"
       ],
       "practice": [
-        "wr-sentence-doctor"
+        "wr-sentence-doctor",
+        "wr-68-say-it-write-it"
       ]
     },
     {
@@ -844,7 +855,8 @@
       ],
       "practice": [
         "wf-l-joining-words",
-        "wr-sentence-doctor"
+        "wr-sentence-doctor",
+        "wr-68-say-it-write-it"
       ]
     },
     {
@@ -942,7 +954,9 @@
         "wf-l-commas-lists"
       ],
       "practice": [
-        "wf-l-commas-lists"
+        "wf-l-commas-lists",
+        "wr-68-pack-a-list",
+        "wr-sentence-doctor"
       ]
     },
     {
@@ -1096,7 +1110,8 @@
       ],
       "practice": [
         "wr-pretend-shopping-list",
-        "wf-l-lists-notes"
+        "wf-l-lists-notes",
+        "wr-surprise-card"
       ]
     },
     {
