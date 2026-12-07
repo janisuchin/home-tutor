@@ -105,7 +105,7 @@ export const MAX_TREND_POINTS = 30;
  * undefined). Notes of the same day are pooled (answers weighted, not averaged per note); notes with no
  * known right answer are left out. Counts only, oldest first, the latest MAX_TREND_POINTS days.
  */
-export function noteTrend(notes: ClassNote[], groupId?: string): TrendPoint[] {
+export function noteTrend(notes: ClassNote[], groupId?: string, max = MAX_TREND_POINTS): TrendPoint[] {
   const byDay = new Map<string, { right: number; known: number; notes: number }>();
   for (const n of notes) {
     if (n.deleted || (groupId !== undefined && n.groupId !== groupId)) continue;
@@ -126,6 +126,6 @@ export function noteTrend(notes: ClassNote[], groupId?: string): TrendPoint[] {
   }
   return [...byDay.entries()]
     .sort((a, b) => a[0].localeCompare(b[0]))
-    .slice(-MAX_TREND_POINTS)
+    .slice(-max)
     .map(([day, d]) => ({ day, pct: Math.round((d.right / d.known) * 100), answers: d.known, notes: d.notes }));
 }

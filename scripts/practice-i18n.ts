@@ -67,6 +67,8 @@ export function checkPracticeChunks(root: string, lang: string, allById: Map<str
         errors.push(`${name}: ${id} is not a practice item of a 9-11 ${subject} step still to translate`);
         continue;
       }
+      // The app loads a practice chunk only for items of these bands (src/i18n/lessons.ts).
+      if (!it.ageBands.some((b) => ['6-8', '9-11'].includes(b))) errors.push(`${name}: ${id} must be a 6-8 or 9-11 item to be loaded`);
       const sk = practiceSkeleton(it);
       const errs: string[] = [];
       checkLessonTranslation(sk, tr, id, LESSON_SCRIPTS[lang], errs);

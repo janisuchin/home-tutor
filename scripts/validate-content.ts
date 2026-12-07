@@ -19,6 +19,7 @@ import {
   type Book,
   type Photo,
 } from '../src/core/content-types';
+import { checkPracticeChunks } from './practice-i18n';
 import { checkLessonChunks, checkLessonTranslation, foundationIdsInBands, foundationIdsYoung, LESSON_CHUNKS_911, LESSON_CHUNKS_1214, LESSON_CHUNKS_1517, lessonSkeleton } from './lesson-i18n';
 
 /** Round 6 goal 3: every LEARN IT lesson of the 3-5 and 6-8 bands has a Hindi and a Gujarati translation. */
@@ -328,6 +329,10 @@ export function validateAll(root: string): ValidationResult {
       for (const id of Object.keys(JSON.parse(readFileSync(f, 'utf8')).items ?? {}))
         if (!band1517.has(id)) errors.push(`content/i18n/lessons/${lang}-${chunk}.json: ${id} is not a 15-17 LEARN IT lesson`);
     }
+    // Round 10 (D-110): every practice item of a 9-11 ladder step, in the practice chunk of its subject.
+    const practiceDone = new Set<string>();
+    for (const err of checkPracticeChunks(root, lang, allById, practiceDone, src)) errors.push(err);
+    stats[`practice911:${lang}`] = practiceDone.size;
   }
 
   // Books (D-053): real books only, each with a library verification key, an age band and a type.

@@ -91,6 +91,34 @@ const CHUNKS_BY_PREFIX: Record<string, Bands> = {
 const chunkLoaded: Record<string, Record<string, unknown>> = {};
 
 /**
+ * Round 10 (D-110): the practice items of the 9-11 ladder steps (title, summary, steps, hook,
+ * check), one lazy chunk per language and subject (content/i18n/practice/<lang>-<subject>-911.json).
+ * Registered as chunk names `practice-<subject>` beside the lesson chunks.
+ */
+const PRACTICE_SUBJECTS = ['mathematics', 'science', 'reading', 'writing', 'history', 'geography'] as const;
+/** The bands whose items a practice chunk may hold (9-11 steps link 9-11 items and, rarely, 6-8 ones). */
+export const PRACTICE_BANDS = ['6-8', '9-11'];
+chunkLoaders.hi['practice-mathematics'] = () => import('../../content/i18n/practice/hi-mathematics-911.json').then(file);
+chunkLoaders.hi['practice-science'] = () => import('../../content/i18n/practice/hi-science-911.json').then(file);
+chunkLoaders.hi['practice-reading'] = () => import('../../content/i18n/practice/hi-reading-911.json').then(file);
+chunkLoaders.hi['practice-writing'] = () => import('../../content/i18n/practice/hi-writing-911.json').then(file);
+chunkLoaders.hi['practice-history'] = () => import('../../content/i18n/practice/hi-history-911.json').then(file);
+chunkLoaders.hi['practice-geography'] = () => import('../../content/i18n/practice/hi-geography-911.json').then(file);
+chunkLoaders.gu['practice-mathematics'] = () => import('../../content/i18n/practice/gu-mathematics-911.json').then(file);
+chunkLoaders.gu['practice-science'] = () => import('../../content/i18n/practice/gu-science-911.json').then(file);
+chunkLoaders.gu['practice-reading'] = () => import('../../content/i18n/practice/gu-reading-911.json').then(file);
+chunkLoaders.gu['practice-writing'] = () => import('../../content/i18n/practice/gu-writing-911.json').then(file);
+chunkLoaders.gu['practice-history'] = () => import('../../content/i18n/practice/gu-history-911.json').then(file);
+chunkLoaders.gu['practice-geography'] = () => import('../../content/i18n/practice/gu-geography-911.json').then(file);
+
+/** The practice chunk an ordinary core item may be in (D-110), or none. */
+export function practiceChunkFor(item: { id: string; subject?: string; ageBands?: readonly string[]; learn?: unknown }): string[] {
+  if (item.learn || Object.keys(CHUNKS_BY_PREFIX).some((x) => item.id.startsWith(x))) return [];
+  if (!item.subject || !(PRACTICE_SUBJECTS as readonly string[]).includes(item.subject)) return [];
+  return (item.ageBands ?? []).some((b) => PRACTICE_BANDS.includes(b)) ? [`practice-${item.subject}`] : [];
+}
+
+/**
  * The lesson chunks an item needs (none for ordinary items). Round 8 (D-100): a LEARN IT lesson's
  * band (its step's band, in ageBands) picks the one chunk that can hold it, so opening a 3-5 lesson
  * no longer downloads the 9-11 and 12-14 chunks too; without a band every chunk of the subject loads.
@@ -113,9 +141,13 @@ export async function loadLessonChunk(lang: string, chunk: string): Promise<void
   chunkLoaded[key] = (await l()).items;
 }
 
-const pending = (lang: string, id: string, bands?: readonly string[]) => [
+type Lessonish = { id: string; subject?: string; ageBands?: readonly string[]; learn?: unknown };
+/** Every chunk an item needs: its LEARN IT lesson chunk by band, or its subject's practice chunk. */
+const allChunksFor = (item: Lessonish, bands = item.ageBands) => [...chunksFor(item.id, bands), ...practiceChunkFor(item)];
+
+const pending = (lang: string, item: Lessonish) => [
   ...(loaders[lang] && !loaded[lang] ? ['top'] : []),
-  ...chunksFor(id, bands).filter((c) => chunkLoaders[lang]?.[c] && !chunkLoaded[`${lang}:${c}`]),
+  ...allChunksFor(item).filter((c) => chunkLoaders[lang]?.[c] && !chunkLoaded[`${lang}:${c}`]),
 ];
 
 /** Lay a translation over a value of the same shape: strings replace strings, arrays need the same length. */
@@ -133,7 +165,11 @@ export function overlay<T>(base: T, tr: unknown): T {
 }
 
 export function lessonText<T extends { id: string }>(item: T, lang = getLanguage()): T {
-  const tr = loaded[lang]?.[item.id] ?? chunksFor(item.id).map((c) => chunkLoaded[`${lang}:${c}`]?.[item.id]).find(Boolean);
+  const tr =
+    loaded[lang]?.[item.id] ??
+    [...chunksFor(item.id), ...practiceChunkFor({ ...(item as Lessonish), ageBands: PRACTICE_BANDS })]
+      .map((c) => chunkLoaded[`${lang}:${c}`]?.[item.id])
+      .find(Boolean);
   return tr ? overlay(item, tr) : item;
 }
 
@@ -144,17 +180,16 @@ export async function loadLessonTexts(lang: string): Promise<Record<string, unkn
 }
 
 /** Hook: the item with its steps and check in the UI language when a translation exists. */
-export function useLessonText<T extends { id: string; ageBands?: readonly string[] }>(item: T | undefined): T | undefined {
+export function useLessonText<T extends { id: string; ageBands?: readonly string[]; subject?: string }>(item: T | undefined): T | undefined {
   useT();
   const lang = getLanguage();
   const [, setV] = useState(0);
   const id = item?.id ?? '';
-  const bands = item?.ageBands;
-  const need = pending(lang, id, bands);
+  const need = item ? pending(lang, item) : [];
   useEffect(() => {
-    if (!need.length) return;
+    if (!need.length || !item) return;
     let live = true;
-    Promise.all([loadLessonTexts(lang), ...chunksFor(id, bands).map((c) => loadLessonChunk(lang, c))])
+    Promise.all([loadLessonTexts(lang), ...allChunksFor(item).map((c) => loadLessonChunk(lang, c))])
       .then(() => live && setV((v) => v + 1))
       .catch(() => {
         /* offline before it was cached: English meanwhile */

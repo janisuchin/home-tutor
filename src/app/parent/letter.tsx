@@ -5,6 +5,7 @@
  * few ways to help at home. ?child= . Made on this device; on the web Print uses the browser dialog
  * and the page is scaled to fit one A4 sheet.
  * Round 9 (D-108): This week or Last week (?week=last), and a small bar chart of minutes per day.
+ * Round 10 (D-112): a month view (?week=month): four weeks of minutes per day and lessons per subject.
  */
 import React, { useEffect, useMemo, useState } from 'react';
 import { Platform, View } from 'react-native';
@@ -19,7 +20,8 @@ import { useAppState } from '../../data/store';
 import { SUBJECT_EMOJI } from '../../core/subjects';
 import { ageBandFor, ageFromBirth } from '../../core/model';
 import { ladderReport } from '../../core/engine/ladder-report';
-import { progressLetter } from '../../core/engine/progress-letter';
+import { progressLetter, progressMonth, type ProgressMonth } from '../../core/engine/progress-letter';
+import { CORE_SUBJECTS } from '../../core/content-types';
 import type { CoreSubject } from '../../core/content-types';
 
 export default function LetterScreen() {
@@ -35,7 +37,8 @@ function Letter() {
   const t = useT();
   const tr = useItemText();
   const { child: childId, week } = useLocalSearchParams<{ child: string; week?: string }>();
-  const [weeksAgo, setWeeksAgo] = useState(week === 'last' ? 1 : 0);
+  // 0 this week, 1 last week, 4 the month view (D-112).
+  const [weeksAgo, setWeeksAgo] = useState(week === 'last' ? 1 : week === 'month' ? 4 : 0);
   const child = useChild(childId);
   const events = useChildEvents(childId);
   const catalog = useCatalog();
@@ -45,8 +48,12 @@ function Letter() {
     const band = ageBandFor(ageFromBirth(child.birth));
     const reports = catalog.ladders.map((l) => ladderReport(l, events, band));
     const items = new Map(catalog.items.map((i) => [i.id, { title: tr(i).title, subject: i.subject }]));
-    return progressLetter(reports, events, items, Date.now(), weeksAgo);
+    return progressLetter(reports, events, items, Date.now(), weeksAgo === 1 ? 1 : 0);
   }, [child, catalog, events, tr, weeksAgo]);
+  const month = useMemo(() => {
+    if (weeksAgo !== 4 || !catalog) return undefined;
+    return progressMonth(events, new Map(catalog.items.map((i) => [i.id, { title: i.title, subject: i.subject }])), Date.now());
+  }, [catalog, events, weeksAgo]);
   // Printing: scale the page so the letter fits one A4 sheet (web only).
   useEffect(() => {
     if (Platform.OS !== 'web' || typeof document === 'undefined') return;
@@ -65,13 +72,25 @@ function Letter() {
       <View style={{ gap: 8 }} {...({ dataSet: { noprint: '1' } } as object)}>
         <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8, alignItems: 'center' }}>
           <Txt bold>{t('letter.chooseWeek')}</Txt>
-          {[0, 1].map((w) => (
-            <Chip key={w} label={t(w ? 'letter.lastWeek' : 'letter.thisWeekButton')} selected={weeksAgo === w} onPress={() => setWeeksAgo(w)} testID={`letter-week-${w ? 'last' : 'this'}`} />
+          {[0, 1, 4].map((w) => (
+            <Chip
+              key={w}
+              label={t(w === 4 ? 'letter.monthButton' : w ? 'letter.lastWeek' : 'letter.thisWeekButton')}
+              selected={weeksAgo === w}
+              onPress={() => setWeeksAgo(w)}
+              testID={`letter-week-${w === 4 ? 'month' : w ? 'last' : 'this'}`}
+            />
           ))}
         </View>
         {Platform.OS === 'web' ? <Button icon="🖨️" label={t('print.button')} onPress={() => window.print()} testID="letter-print" /> : null}
       </View>
-      {!letter || !s ? (
+      {weeksAgo === 4 ? (
+        month ? (
+          <MonthView month={month} name={name} family={family?.name} />
+        ) : (
+          <Txt>{t('common.loading')}</Txt>
+        )
+      ) : !letter || !s ? (
         <Txt>{t('common.loading')}</Txt>
       ) : (
         <Card>
@@ -169,5 +188,122 @@ function MinutesChart({ days }: { days: { day: string; minutes: number }[] }) {
         ))}
       </View>
     </View>
+  );
+}
+
+/**
+ * Round 10 (D-112): the month view: four rows of seven day cells (minutes, shaded by the most on any
+ * day) and a table of lessons per subject per week. Plain views, so it prints anywhere; every number
+ * is printed as text and each row is read out in its accessible label.
+ */
+function MonthView({ month, name, family }: { month: ProgressMonth; name: string; family?: string }) {
+  const t = useT();
+  const lang = getLanguage();
+  const weekday = (day: string) => {
+    try {
+      return new Date(`${day}T12:00:00`).toLocaleDateString(lang, { weekday: 'short' });
+    } catch {
+      return day.slice(5);
+    }
+  };
+  const shade = (m: number) => (m <= 0 || !month.maxDay ? colors.white : m >= month.maxDay * 0.66 ? '#9fd8a8' : m >= month.maxDay * 0.33 ? '#c6ebcc' : '#e6f6e8');
+  const cell = { flex: 1, minWidth: 0, borderWidth: 1, borderColor: colors.border, paddingVertical: 4, alignItems: 'center' as const };
+  return (
+    <Card>
+      <View testID="letter-month">
+        <Txt variant="h2" testID="letter-heading">
+          ✉️ {t('letter.monthHeading', { name })}
+        </Txt>
+        <Txt testID="letter-month-period">{t('letter.monthPeriod', { from: month.from, to: month.to })}</Txt>
+        <Txt>{family ? t('letter.dearFamily', { family }) : t('letter.dear')}</Txt>
+        <Txt testID="letter-month-numbers">
+          {month.quiet ? t('letter.monthQuiet', { name }) : t('letter.monthNumbers', { name, minutes: month.minutes, days: month.activeDays, lessons: month.lessons })}
+        </Txt>
+
+        <Txt variant="h3">{t('letter.monthMinutes')}</Txt>
+        <View style={{ gap: 2 }}>
+          <View style={{ flexDirection: 'row', gap: 2 }}>
+            <View style={{ width: 92 }} />
+            {month.weeks[0].days.map((d) => (
+              <Txt key={d.day} variant="small" style={{ flex: 1, textAlign: 'center' }}>
+                {weekday(d.day)}
+              </Txt>
+            ))}
+            <Txt variant="small" bold style={{ width: 56, textAlign: 'center' }}>
+              {t('letter.monthTotal')}
+            </Txt>
+          </View>
+          {month.weeks.map((w, i) => (
+            <View
+              key={w.from}
+              testID={`letter-month-week-${i + 1}`}
+              accessible
+              accessibilityLabel={`${t('letter.monthWeek', { n: i + 1, from: w.from, to: w.to })}: ${w.days.map((d) => `${d.day} ${t('letter.chartMinutes', { n: d.minutes })}`).join(', ')}`}
+              style={{ flexDirection: 'row', gap: 2, alignItems: 'stretch' }}
+            >
+              <View style={{ width: 92, justifyContent: 'center' }}>
+                <Txt variant="small" bold>
+                  {t('letter.monthWeekShort', { n: i + 1 })}
+                </Txt>
+                <Txt variant="small">{`${w.from.slice(5)}–${w.to.slice(5)}`}</Txt>
+              </View>
+              {w.days.map((d) => (
+                <View key={d.day} testID={`letter-month-day-${d.day}`} style={[cell, { backgroundColor: shade(d.minutes) }]}>
+                  <Txt variant="small">{d.day.slice(8)}</Txt>
+                  <Txt variant="small" bold>
+                    {d.minutes}
+                  </Txt>
+                </View>
+              ))}
+              <View style={[cell, { width: 56, flex: 0 }]}>
+                <Txt variant="small" bold>
+                  {w.minutes}
+                </Txt>
+              </View>
+            </View>
+          ))}
+          <Txt variant="small">{t('letter.monthMinutesNote')}</Txt>
+        </View>
+
+        <Txt variant="h3">{t('letter.monthLessons')}</Txt>
+        <View testID="letter-month-subjects" style={{ gap: 2 }}>
+          <View style={{ flexDirection: 'row', gap: 2 }}>
+            <View style={{ flex: 2 }} />
+            {month.weeks.map((w, i) => (
+              <Txt key={w.from} variant="small" bold style={{ flex: 1, textAlign: 'center' }}>
+                {t('letter.monthWeekShort', { n: i + 1 })}
+              </Txt>
+            ))}
+            <Txt variant="small" bold style={{ flex: 1, textAlign: 'center' }}>
+              {t('letter.monthTotal')}
+            </Txt>
+          </View>
+          {CORE_SUBJECTS.map((sub) => (
+            <View
+              key={sub}
+              testID={`letter-month-subject-${sub}`}
+              accessible
+              accessibilityLabel={`${t(`subject.${sub}`)}: ${month.weeks.map((w, i) => `${t('letter.monthWeekShort', { n: i + 1 })} ${w.bySubject[sub]}`).join(', ')}; ${t('letter.monthTotal')} ${month.bySubject[sub]}`}
+              style={{ flexDirection: 'row', gap: 2 }}
+            >
+              <Txt variant="small" style={{ flex: 2 }}>
+                {SUBJECT_EMOJI[sub]} {t(`subject.${sub}`)}
+              </Txt>
+              {month.weeks.map((w) => (
+                <View key={w.from} style={[cell, { paddingVertical: 2 }]}>
+                  <Txt variant="small">{w.bySubject[sub]}</Txt>
+                </View>
+              ))}
+              <View style={[cell, { paddingVertical: 2 }]}>
+                <Txt variant="small" bold>
+                  {month.bySubject[sub]}
+                </Txt>
+              </View>
+            </View>
+          ))}
+        </View>
+        <Txt variant="small">{t('letter.footer')}</Txt>
+      </View>
+    </Card>
   );
 }
