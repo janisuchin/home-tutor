@@ -130,3 +130,9 @@ Legend: ✅ done (round 1 unless marked R2) · 🟡 partly done · ⬜ not start
 5. ✅ Realtime classroom (R3 polls, R4 WebSocket push and Teach together); ✅ attendance sync and class reports (R2).
 6. Native builds (Android first) with EAS; ✅ share sheet for exports (R2); native print.
 7. AI tutor, only if the owner chooses a provider and budget (the seam is ready).
+
+## Round 10 additions
+- ✅ Hindi and Gujarati for the 98 practice items of the 9-11 ladder steps (lazy per subject).
+- ✅ Science, reading and writing: every milestone served, two practice items on every step, band order (34 new young items).
+- ✅ Class progress letter: last 30 days or this term, with the share-right chart; progress letter month view.
+- ⬜ Practice items of the other bands in Hindi and Gujarati; a school calendar setting for terms.
