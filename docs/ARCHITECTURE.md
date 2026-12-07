@@ -347,3 +347,16 @@ and no key exists.
 - **Progress letter** (`src/core/engine/progress-letter.ts`, D-103): `progressLetter()` combines
   `reportSummary()` with the last seven days of events; screen `/parent/letter?child=`, a print-only
   zoom keeps it to one A4 sheet.
+
+## Round 10
+
+- **Practice chunks** (D-110): `content/i18n/practice/<lang>-<subject>-911.json` hold the title,
+  summary, steps, hook and check of the practice items of the 9-11 ladder steps. `src/i18n/lessons.ts`
+  registers them as `practice-<subject>` beside the lesson chunks; `practiceChunkFor(item)` picks the
+  subject's chunk for an ordinary core item of the 6-8 or 9-11 band (never for a LEARN IT lesson), and
+  `useLessonText()` lays it over the English with `overlay()`. Checked by `scripts/practice-i18n.ts`
+  (run by the validator); `npx tsx scripts/practice-i18n.ts skeleton <dir>` writes what is left to translate.
+- **Class progress letter period** (D-111): `classLetter(..., period)` with `days30` or `term`;
+  `termStart()` gives 1 January, 1 May or 1 September; the screen draws the trend with `ui/TrendLine`.
+- **Month view** (D-112): `progressMonth()` in `src/core/engine/progress-letter.ts`; the progress
+  letter screen shows it for `?week=month` (Four weeks chip).
