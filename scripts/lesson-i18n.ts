@@ -65,7 +65,7 @@ export const LESSON_CHUNKS = ['mathematics', 'mathematics-2', 'science', 'readin
  * Round 7 (D-093): the 9-11 LEARN IT lessons live in their own chunk per subject,
  * content/i18n/lessons/<lang>-<file>-911.json, so no chunk grows past the 60 KB budget.
  */
-export const LESSON_CHUNKS_911 = ['mathematics-2', 'mathematics-4', 'science', 'reading', 'writing', 'history', 'geography'].map((f) => `${f}-911`);
+export const LESSON_CHUNKS_911 = ['mathematics-2', 'science', 'reading', 'writing', 'history', 'geography'].map((f) => `${f}-911`);
 /**
  * Round 8 (D-100): the 12-14 LEARN IT lessons in their own chunk per subject,
  * content/i18n/lessons/<lang>-<file>-1214.json (the teen maths steps live in foundations/mathematics-3.json).

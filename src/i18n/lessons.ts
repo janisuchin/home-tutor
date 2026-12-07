@@ -43,7 +43,6 @@ const chunkLoaders: Record<string, Record<string, () => Promise<File>>> = {
     'writing-1214': () => import('../../content/i18n/lessons/hi-writing-1214.json').then(file),
     'history-1214': () => import('../../content/i18n/lessons/hi-history-1214.json').then(file),
     'geography-1214': () => import('../../content/i18n/lessons/hi-geography-1214.json').then(file),
-    'mathematics-4-911': () => import('../../content/i18n/lessons/hi-mathematics-4-911.json').then(file),
     'mathematics-3-1517': () => import('../../content/i18n/lessons/hi-mathematics-3-1517.json').then(file),
     'science-1517': () => import('../../content/i18n/lessons/hi-science-1517.json').then(file),
     'reading-1517': () => import('../../content/i18n/lessons/hi-reading-1517.json').then(file),
@@ -71,7 +70,6 @@ const chunkLoaders: Record<string, Record<string, () => Promise<File>>> = {
     'writing-1214': () => import('../../content/i18n/lessons/gu-writing-1214.json').then(file),
     'history-1214': () => import('../../content/i18n/lessons/gu-history-1214.json').then(file),
     'geography-1214': () => import('../../content/i18n/lessons/gu-geography-1214.json').then(file),
-    'mathematics-4-911': () => import('../../content/i18n/lessons/gu-mathematics-4-911.json').then(file),
     'mathematics-3-1517': () => import('../../content/i18n/lessons/gu-mathematics-3-1517.json').then(file),
     'science-1517': () => import('../../content/i18n/lessons/gu-science-1517.json').then(file),
     'reading-1517': () => import('../../content/i18n/lessons/gu-reading-1517.json').then(file),
@@ -83,7 +81,7 @@ const chunkLoaders: Record<string, Record<string, () => Promise<File>>> = {
 /** LEARN IT lesson id prefix -> the chunks that may hold it, per band of the lesson's step. */
 type Bands = { young: string[]; '9-11': string[]; '12-14': string[]; '15-17': string[] };
 const CHUNKS_BY_PREFIX: Record<string, Bands> = {
-  'mf-l-': { young: ['mathematics', 'mathematics-2'], '9-11': ['mathematics-2-911', 'mathematics-4-911'], '12-14': ['mathematics-3-1214'], '15-17': ['mathematics-3-1517'] },
+  'mf-l-': { young: ['mathematics', 'mathematics-2'], '9-11': ['mathematics-2-911'], '12-14': ['mathematics-3-1214'], '15-17': ['mathematics-3-1517'] },
   'sf-l-': { young: ['science'], '9-11': ['science-911'], '12-14': ['science-1214'], '15-17': ['science-1517'] },
   'rf-l-': { young: ['reading'], '9-11': ['reading-911'], '12-14': ['reading-1214'], '15-17': ['reading-1517'] },
   'wf-l-': { young: ['writing'], '9-11': ['writing-911'], '12-14': ['writing-1214'], '15-17': ['writing-1517'] },
@@ -96,8 +94,7 @@ const chunkLoaded: Record<string, Record<string, unknown>> = {};
  * The lesson chunks an item needs (none for ordinary items). Round 8 (D-100): a LEARN IT lesson's
  * band (its step's band, in ageBands) picks the one chunk that can hold it, so opening a 3-5 lesson
  * no longer downloads the 9-11 and 12-14 chunks too; without a band every chunk of the subject loads.
- * Round 9 (D-106): the 15-17 lessons have their own chunk per subject too; the 9-11 maths gap steps
- * (foundations/mathematics-4.json, D-105) a second 9-11 maths chunk.
+ * Round 9 (D-106): the 15-17 lessons have their own chunk per subject too.
  */
 export function chunksFor(id: string, bands?: readonly string[]): string[] {
   const p = Object.keys(CHUNKS_BY_PREFIX).find((x) => id.startsWith(x));

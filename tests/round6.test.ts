@@ -134,8 +134,8 @@ describe('Hindi and Gujarati LEARN IT lessons of the young bands (lazy per subje
 
   it('maps each LEARN IT lesson to its subject chunks and nothing else', () => {
     // Round 7 (D-093): the subject's 9-11 chunk loads alongside.
-    // Round 9: the 9-11 maths gap chunk and the 15-17 chunks too.
-    expect(chunksFor('mf-l-count-to-10')).toEqual(['mathematics', 'mathematics-2', 'mathematics-2-911', 'mathematics-4-911', 'mathematics-3-1214', 'mathematics-3-1517']);
+    // Round 9: the 15-17 chunks too.
+    expect(chunksFor('mf-l-count-to-10')).toEqual(['mathematics', 'mathematics-2', 'mathematics-2-911', 'mathematics-3-1214', 'mathematics-3-1517']);
     expect(chunksFor('mf-l-count-to-10', ['3-5'])).toEqual(['mathematics', 'mathematics-2']);
     expect(chunksFor('rf-l-listen-to-sounds')).toEqual(['reading', 'reading-911', 'reading-1214', 'reading-1517']);
     expect(chunksFor('ma-paper-ball-scores')).toEqual([]);

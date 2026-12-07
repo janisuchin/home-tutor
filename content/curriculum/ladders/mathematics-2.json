@@ -1775,6 +1775,506 @@
       "practice": [
         "ma-decimal-price-tags"
       ]
+    },
+    {
+      "id": "mf-percentages",
+      "title": "Fractions, decimals and percentages",
+      "idea": "Per cent means out of 100. 25% is 25 out of 100, the same as 25/100, 1/4 and 0.25. Fractions, decimals and percentages are three ways to write the same amount, and we can change any one into the others.",
+      "band": "9-11",
+      "needs": [
+        "mf-decimals-tenths",
+        "mf-equivalent-fractions"
+      ],
+      "words": [
+        "per cent",
+        "percentage",
+        "%",
+        "out of 100",
+        "hundredth",
+        "decimal",
+        "fraction",
+        "equivalent"
+      ],
+      "mistakes": [
+        "Thinking 0.5 is 5% instead of 50%",
+        "Thinking 1/4 is 14% or 40% because of the digits in it",
+        "Forgetting that 100% is the whole amount"
+      ],
+      "milestone": "ma-911-decimals-percent",
+      "node": {
+        "tree": "ac-maths",
+        "node": "fractions"
+      },
+      "teach": "Draw a 10 by 10 square: 100 small squares. Colour 25 and write it three ways: 25/100, 0.25, 25%. Do the same for a half (50), a tenth (10) and three quarters (75). To turn a fraction into a percentage, make the bottom number 100 with equivalent fractions (3/5 = 60/100 = 60%). To turn a decimal into a percentage, multiply by 100 (0.4 = 40%). Hunt for percentages at home: battery icons, food labels, sale signs, test scores.",
+      "say": [
+        "Per cent means out of 100.",
+        "A half is 50%, a quarter is 25%, a tenth is 10%.",
+        "100% is the whole thing."
+      ],
+      "probe": {
+        "question": "Which is the same as 3/4?",
+        "options": [
+          "34%",
+          "0.34",
+          "75%",
+          "3.4"
+        ],
+        "answer": 2,
+        "explain": "3/4 = 75/100, which is 75% and 0.75. The digits 3 and 4 do not make 34%."
+      },
+      "lessons": [
+        "mf-l-percentages"
+      ],
+      "practice": [
+        "mf-l-percentages",
+        "ma-percent-hunt",
+        "ma-hundred-square-percent"
+      ]
+    },
+    {
+      "id": "mf-percent-of-amount",
+      "title": "Finding a percentage of an amount",
+      "idea": "To find a percentage of an amount, use easy pieces: 50% is half, 25% is a quarter, 10% is divide by 10, 5% is half of 10%, and 1% is divide by 100. Build other percentages from these: 35% = 25% + 10%, and 15% = 10% + 5%.",
+      "band": "9-11",
+      "needs": [
+        "mf-percentages",
+        "mf-written-division"
+      ],
+      "words": [
+        "percentage of",
+        "half",
+        "quarter",
+        "tenth",
+        "hundredth",
+        "discount",
+        "sale price",
+        "combine"
+      ],
+      "mistakes": [
+        "Finding 10% by taking away 10 instead of dividing by 10",
+        "Thinking 5% means divide by 5",
+        "Giving the discount as the answer when the question asks for the new price"
+      ],
+      "milestone": "ma-911-decimals-percent",
+      "node": {
+        "tree": "ac-maths",
+        "node": "fractions"
+      },
+      "teach": "Start with 50% (halve) and 25% (halve again). Then 10%: divide by 10, so the digits move one place to the right. 5% is half of 10%, 1% is divide by 100. Write a ladder for one amount, such as 240: 100% = 240, 50% = 120, 25% = 60, 10% = 24, 5% = 12, 1% = 2.4. Then build: 35% = 25% + 10% = 84, 90% = 100% - 10% = 216. Use real sale signs and ask for both the saving and the new price.",
+      "say": [
+        "Find 10% first: divide by 10.",
+        "5% is half of 10%. 1% is divide by 100.",
+        "Build hard percentages from easy pieces."
+      ],
+      "probe": {
+        "question": "What is 15% of {cur}80?",
+        "options": [
+          "{cur}8",
+          "{cur}12",
+          "{cur}15",
+          "{cur}68"
+        ],
+        "answer": 1,
+        "explain": "10% of 80 is 8 and 5% is half of that, 4. So 15% = 8 + 4 = {cur}12."
+      },
+      "lessons": [
+        "mf-l-percent-of-amount"
+      ],
+      "practice": [
+        "mf-l-percent-of-amount",
+        "ma-sale-price-maker",
+        "ma-hundred-square-percent"
+      ]
+    },
+    {
+      "id": "mf-perimeter",
+      "title": "Perimeter: the distance around a shape",
+      "idea": "Perimeter is the total distance all the way round the edge of a flat shape. Add the lengths of all the sides. A rectangle has two lengths and two widths: a 5 m by 3 m rectangle has a perimeter of 5 + 3 + 5 + 3 = 16 m.",
+      "band": "9-11",
+      "needs": [
+        "mf-measure-units",
+        "mf-written-addition"
+      ],
+      "words": [
+        "perimeter",
+        "side",
+        "edge",
+        "length",
+        "width",
+        "rectangle",
+        "centimetre",
+        "metre"
+      ],
+      "mistakes": [
+        "Counting the squares inside a shape instead of the length of its edge",
+        "Adding only the two sides that are labelled and forgetting the sides opposite them",
+        "Adding lengths in different units, such as 1 m + 40 cm = 41"
+      ],
+      "milestone": "ma-911-area-perimeter",
+      "node": {
+        "tree": "ac-maths",
+        "node": "geometry"
+      },
+      "teach": "Walk round the edge of a rug or a table, touching it, and say perimeter. Lay string round a shape, then straighten it against a ruler to see the perimeter as one length. On squared paper count the edges, not the squares. For rectangles notice that opposite sides are equal, so two measurements are enough: P = 2 x (length + width). For an L-shape, find each missing side from the opposite sides before adding. Change everything to the same unit first.",
+      "say": [
+        "Perimeter is the distance all the way round.",
+        "Add every side, including the ones not written down.",
+        "Same units before you add."
+      ],
+      "probe": {
+        "question": "A rectangle is 7 cm long and 4 cm wide. What is its perimeter?",
+        "options": [
+          "11 cm",
+          "28 cm",
+          "22 cm",
+          "18 cm"
+        ],
+        "answer": 2,
+        "explain": "7 + 4 + 7 + 4 = 22 cm. 11 cm is only two of the four sides, and 28 is the area."
+      },
+      "lessons": [
+        "mf-l-perimeter"
+      ],
+      "practice": [
+        "mf-l-perimeter",
+        "ma-fence-the-garden",
+        "ma-rug-designer"
+      ]
+    },
+    {
+      "id": "mf-area-rectangles",
+      "title": "Area of rectangles and shapes made of rectangles",
+      "idea": "Area is how much flat space a shape covers, counted in squares: square centimetres (cm²) or square metres (m²). A rectangle 5 cm by 3 cm has 3 rows of 5 squares, so its area is 5 x 3 = 15 cm². Split an L-shape into rectangles and add their areas.",
+      "band": "9-11",
+      "needs": [
+        "mf-perimeter",
+        "mf-table-12"
+      ],
+      "words": [
+        "area",
+        "square centimetre",
+        "square metre",
+        "cm²",
+        "m²",
+        "length",
+        "width",
+        "row",
+        "compound shape"
+      ],
+      "mistakes": [
+        "Adding the length and width instead of multiplying them",
+        "Writing area in cm or m instead of square units, cm² or m²",
+        "Mixing up area and perimeter",
+        "Counting the same part twice when splitting a shape into rectangles"
+      ],
+      "milestone": "ma-911-area-perimeter",
+      "node": {
+        "tree": "ac-maths",
+        "node": "geometry"
+      },
+      "teach": "Cover a book or a tile with sticky notes or paper squares, edge to edge with no gaps, and count them. Then notice the rows: 3 rows of 5 is 5 x 3, so length x width is a quick way to count. Use the times tables. Compare two rectangles with the same perimeter but different areas (6 by 6 and 9 by 3). For an L-shape, split it into two rectangles in two different ways and check both give the same total; or find the big rectangle and take away the missing corner.",
+      "say": [
+        "Area is the space inside, counted in squares.",
+        "Length times width for a rectangle.",
+        "Area is in square units: cm² or m²."
+      ],
+      "probe": {
+        "question": "A rug is 4 m long and 3 m wide. What is its area?",
+        "options": [
+          "7 m²",
+          "14 m²",
+          "12 m²",
+          "12 m"
+        ],
+        "answer": 2,
+        "explain": "4 x 3 = 12, and area is in square metres: 12 m². 14 m is the perimeter."
+      },
+      "lessons": [
+        "mf-l-area-rectangles"
+      ],
+      "practice": [
+        "mf-l-area-rectangles",
+        "ma-room-floor-plan",
+        "ma-rug-designer"
+      ]
+    },
+    {
+      "id": "mf-angles",
+      "title": "Angles: right, acute, obtuse and measuring with a protractor",
+      "idea": "An angle is the amount of turn between two lines that meet. We measure it in degrees (°). A right angle is 90°, an acute angle is less than 90°, an obtuse angle is between 90° and 180°, and a straight line is 180°. Angles on a straight line add up to 180° and angles round a point add up to 360°.",
+      "band": "9-11",
+      "needs": [
+        "mf-shapes-2d"
+      ],
+      "words": [
+        "angle",
+        "degree",
+        "right angle",
+        "acute",
+        "obtuse",
+        "straight angle",
+        "protractor",
+        "vertex",
+        "turn"
+      ],
+      "mistakes": [
+        "Reading the wrong scale on a protractor, so a 60° angle is read as 120°",
+        "Thinking an angle is bigger because its lines are drawn longer",
+        "Not putting the centre of the protractor exactly on the corner (vertex) of the angle"
+      ],
+      "milestone": "ma-911-angles",
+      "node": {
+        "tree": "ac-maths",
+        "node": "geometry"
+      },
+      "teach": "Fold a scrap of paper in half and in half again to make a right-angle checker, then hunt for right angles at home. Open a door or a pair of compasses slowly to show that an angle is a turn, not the length of the lines. Quarter turn = 90°, half turn = 180°, full turn = 360°. With a protractor: centre on the vertex, zero line along one arm, count up from 0 on the scale that starts at 0 on that arm. Always estimate first (acute or obtuse?) so a reading of 120° for a sharp angle is caught. Then use the facts: on a line 180°, round a point 360°.",
+      "say": [
+        "An angle is a turn, measured in degrees.",
+        "Less than 90° is acute; between 90° and 180° is obtuse.",
+        "On a straight line 180°, round a point 360°."
+      ],
+      "probe": {
+        "question": "Two angles sit together on a straight line. One is 130°. What is the other?",
+        "options": [
+          "50°",
+          "230°",
+          "130°",
+          "40°"
+        ],
+        "answer": 0,
+        "explain": "Angles on a straight line add up to 180°: 180 - 130 = 50°."
+      },
+      "lessons": [
+        "mf-l-angles"
+      ],
+      "practice": [
+        "mf-l-angles",
+        "ma-angle-hunt",
+        "ma-robot-angles"
+      ]
+    },
+    {
+      "id": "mf-bar-line-graphs",
+      "title": "Bar charts, line graphs and tables",
+      "idea": "Tables, bar charts and line graphs show data so we can compare it. Bar charts compare separate groups; line graphs show how something changes over time. Always read the title, the labels and the scale first: each grid line may stand for 2, 5, 10 or more.",
+      "band": "9-11",
+      "needs": [
+        "mf-pictograms",
+        "mf-place-value-1000"
+      ],
+      "words": [
+        "data",
+        "table",
+        "bar chart",
+        "line graph",
+        "axis",
+        "scale",
+        "title",
+        "label",
+        "tally"
+      ],
+      "mistakes": [
+        "Assuming every grid line is worth 1 when the scale goes up in 2s, 5s or 10s",
+        "Reading the top of a bar against the wrong grid line, or reading across from the wrong bar",
+        "Using a line graph for separate groups (such as favourite fruits) where nothing changes over time"
+      ],
+      "milestone": "ma-911-graphs",
+      "node": {
+        "tree": "ac-maths",
+        "node": "data-graphs"
+      },
+      "teach": "Collect real data: colours of cars passing, the family's favourite fruit, the temperature every hour. Put it in a tally table, then draw a bar chart with a scale that fits the biggest number. For change over time (temperature each hour, a plant's height each week) plot points and join them with straight lines. Before reading any graph, ask: what is the title, what do the axes show, and what is one small division worth? Then ask questions: biggest, smallest, how many more, when did it rise fastest? Practise reading halfway between grid lines.",
+      "say": [
+        "Title, labels, scale: read them first.",
+        "Bars compare groups; lines show change over time.",
+        "Work out what one grid line is worth."
+      ],
+      "probe": {
+        "question": "A bar chart of minutes spent reading has a scale of 0, 10, 20, 30, 40. A bar ends halfway between 20 and 30. How many minutes does it show?",
+        "options": [
+          "21",
+          "22",
+          "30",
+          "25"
+        ],
+        "answer": 3,
+        "explain": "Halfway between 20 and 30 is 25 minutes."
+      },
+      "lessons": [
+        "mf-l-bar-line-graphs"
+      ],
+      "practice": [
+        "mf-l-bar-line-graphs",
+        "ma-weather-line-graph",
+        "ma-paper-plane-bar-chart"
+      ]
+    },
+    {
+      "id": "mf-budget",
+      "title": "Budgets and best buys",
+      "idea": "A budget is a plan for money: how much you have, what you will spend it on and what will be left. Add costs with the decimal points lined up, take the total away from the money you have, and compare offers by finding the price of the same amount (one item, 100 g or 1 litre) to find the best buy.",
+      "band": "9-11",
+      "needs": [
+        "mf-money-add-change",
+        "mf-decimals-tenths",
+        "mf-written-subtraction"
+      ],
+      "words": [
+        "budget",
+        "total",
+        "cost",
+        "change",
+        "left over",
+        "saving",
+        "best buy",
+        "price per",
+        "decimal point"
+      ],
+      "mistakes": [
+        "Not lining up the decimal points when adding prices such as {cur}2.50 + {cur}1.75",
+        "Thinking the bigger pack is always the better buy without checking the price per item or per 100 g",
+        "Forgetting one of the costs, so the plan spends more than the budget"
+      ],
+      "milestone": "ma-911-budget",
+      "node": {
+        "tree": "ac-maths",
+        "node": "money"
+      },
+      "teach": "Plan something real with a fixed amount: a picnic, a snack shop, a birthday. Use real receipts, flyers or an online shop. Write a table: item, how many, price each, cost, then the total and the money left. Round to estimate first (about {cur}10?), then calculate exactly with the decimal points lined up. For a best buy, find the price of one item or of 100 g in each offer and compare. Talk about needs and wants and keeping some money back for surprises.",
+      "say": [
+        "Line up the decimal points.",
+        "Total the costs, then take them from the budget.",
+        "For a best buy, ask: how much for the same amount?"
+      ],
+      "probe": {
+        "question": "You have {cur}10. You buy a sandwich for {cur}3.50 and a drink for {cur}1.75. How much is left?",
+        "options": [
+          "{cur}4.75",
+          "{cur}5.25",
+          "{cur}5.75",
+          "{cur}4.25"
+        ],
+        "answer": 0,
+        "explain": "The costs are 3.50 + 1.75 = 5.25. Then 10.00 - 5.25 = {cur}4.75."
+      },
+      "lessons": [
+        "mf-l-budget"
+      ],
+      "practice": [
+        "mf-l-budget",
+        "ma-best-buy-detective",
+        "ma-picnic-budget"
+      ]
+    },
+    {
+      "id": "mf-24-hour-timetables",
+      "title": "24-hour time, timetables and durations",
+      "idea": "The 24-hour clock counts the hours of a day from 00:00 at midnight to 23:59. After midday add 12 to the hour: 3:15 pm is 15:15. Timetables use 24-hour times. To find how long something takes, count on to the next o'clock, then whole hours, then the minutes left.",
+      "band": "9-11",
+      "needs": [
+        "mf-time-quarters-five-minutes"
+      ],
+      "words": [
+        "24-hour clock",
+        "am",
+        "pm",
+        "midnight",
+        "midday",
+        "timetable",
+        "depart",
+        "arrive",
+        "duration"
+      ],
+      "mistakes": [
+        "Writing 3:15 pm as 13:15 or 3:15 instead of 15:15",
+        "Subtracting times like ordinary numbers, so 10:50 to 11:10 looks like 60 minutes instead of 20",
+        "Reading along the wrong row or down the wrong column of a timetable"
+      ],
+      "milestone": "ma-911-timetables",
+      "node": {
+        "tree": "ac-maths",
+        "node": "time-clocks"
+      },
+      "teach": "Set a phone, oven or microwave clock to the 24-hour clock and read it through the day. Draw a time line of one day from 00:00 to 24:00 and mark meals and bedtime with both am/pm and 24-hour times. To convert, add or take away 12 for times after midday. Use a real bus or train timetable, or make one: read down a column to follow one bus, along a row to see one stop. For durations draw a time line and jump: to the next o'clock, then whole hours, then the minutes left. Remind often: an hour has 60 minutes, not 100.",
+      "say": [
+        "After midday, add 12 to the hour.",
+        "Jump to the next o'clock first.",
+        "An hour is 60 minutes, not 100."
+      ],
+      "probe": {
+        "question": "A train leaves at 14:45 and arrives at 16:10. How long is the journey?",
+        "options": [
+          "1 h 65 min",
+          "1 h 25 min",
+          "2 h 35 min",
+          "1 h 35 min"
+        ],
+        "answer": 1,
+        "explain": "14:45 to 15:00 is 15 min, 15:00 to 16:00 is 1 hour, 16:00 to 16:10 is 10 min: 1 h 25 min."
+      },
+      "lessons": [
+        "mf-l-24-hour-timetables"
+      ],
+      "practice": [
+        "mf-l-24-hour-timetables",
+        "ma-family-day-timetable",
+        "ma-journey-timetable"
+      ]
+    },
+    {
+      "id": "mf-chance",
+      "title": "Chance: from impossible to certain",
+      "idea": "Chance tells us how likely something is to happen. We use words (impossible, unlikely, even chance, likely, certain) and a scale from 0 to 1: impossible is 0, even chance is 1/2 and certain is 1. When all the outcomes are equally likely, the chance is the number of ways it can happen out of all the outcomes, such as 1/6 for rolling a 6.",
+      "band": "9-11",
+      "needs": [
+        "mf-unit-fractions-compare"
+      ],
+      "words": [
+        "chance",
+        "impossible",
+        "unlikely",
+        "even chance",
+        "likely",
+        "certain",
+        "outcome",
+        "probability",
+        "fair"
+      ],
+      "mistakes": [
+        "Thinking a 6 is harder to roll than the other numbers on a fair dice",
+        "Thinking that after several heads, tails is now more likely (a coin has no memory)",
+        "Putting even chance somewhere other than exactly halfway, 1/2, on the scale"
+      ],
+      "milestone": "ma-911-chance",
+      "node": {
+        "tree": "ac-maths",
+        "node": "probability"
+      },
+      "teach": "Peg everyday events on a string line from impossible to certain: the sun rising tomorrow, a coin landing heads, a cat talking. Then use things with equally likely outcomes: a coin, a dice, coloured counters or socks in a bag, a home-made spinner. Count the outcomes and write the chance as a fraction on a 0 to 1 line. Test predictions with 20 or 30 tries and compare what happened with what you expected: close, but rarely exact. Talk about whether a game is fair.",
+      "say": [
+        "Impossible is 0, certain is 1, even chance is 1/2.",
+        "Chance = ways it can happen out of all the outcomes.",
+        "A coin has no memory."
+      ],
+      "probe": {
+        "question": "A bag has 3 red counters and 1 blue counter. You take one without looking. What is the chance it is red?",
+        "options": [
+          "1/4",
+          "1/3",
+          "1/2",
+          "3/4"
+        ],
+        "answer": 3,
+        "explain": "There are 4 counters and 3 of them are red, so the chance is 3 out of 4: 3/4."
+      },
+      "lessons": [
+        "mf-l-chance"
+      ],
+      "practice": [
+        "mf-l-chance",
+        "ma-counter-bag-chance",
+        "ma-spinner-chance"
+      ]
     }
   ]
 }
