@@ -14,8 +14,8 @@ Country-native items (India, UAE) teach the same milestones with local examples;
 |---|---|---|---|---|---|---|
 | Mathematics | 34 | 40 | 46 | 42 | 38 | 46 |
 | Science | 26 | 27 | 32 | 32 | 32 | 46 |
-| Reading | 27 | 21 | 23 | 22 | 22 | 30 |
-| Writing | 19 | 23 | 24 | 22 | 23 | 28 |
+| Reading | 27 | 26 | 23 | 22 | 22 | 30 |
+| Writing | 19 | 31 | 24 | 22 | 23 | 28 |
 | History | 27 | 38 | 46 | 48 | 45 | 28 |
 | Geography | 27 | 34 | 46 | 48 | 42 | 28 |
 
@@ -184,7 +184,7 @@ Numbers are items per band (an item can serve two bands).
 
 | Milestone | Skill-tree node | Frameworks | Items |
 |---|---|---|---|
-| Blends sounds to read new words `re-68-blend` | Reading: Reading words | NCERT/CBSE, NC England, Common Core, UAE MoE | 6 |
+| Blends sounds to read new words `re-68-blend` | Reading: Reading words | NCERT/CBSE, NC England, Common Core, UAE MoE | 11 |
 | Reads aloud smoothly with expression `re-68-fluency` | Reading: Fluency | NCERT/CBSE, NC England, Common Core, UAE MoE | 4 |
 | Retells beginning, middle and end `re-68-sequence` | Reading: Reading stories | NCERT/CBSE, NC England, Common Core, UAE MoE | 3 |
 | Finds facts in a simple non-fiction text `re-68-find-facts` | Reading: Non-fiction | NCERT/CBSE, NC England, Common Core, UAE MoE | 3 |
@@ -239,12 +239,12 @@ Numbers are items per band (an item can serve two bands).
 
 | Milestone | Skill-tree node | Frameworks | Items |
 |---|---|---|---|
-| Writes sentences with capital letters and full stops `wr-68-sentences` | Writing: Sentences | NCERT/CBSE, NC England, Common Core, UAE MoE | 7 |
-| Forms letters neatly and evenly `wr-68-handwriting` | Writing: Letters and names | NCERT/CBSE, NC England, Common Core, UAE MoE | 5 |
-| Writes a short story with a beginning, middle and end `wr-68-short-story` | Writing: Story writing | NCERT/CBSE, NC England, Common Core, UAE MoE | 2 |
-| Writes instructions and a recount `wr-68-instructions` | Writing: Informational writing | NCERT/CBSE, NC England, Common Core, UAE MoE | 2 |
+| Writes sentences with capital letters and full stops `wr-68-sentences` | Writing: Sentences | NCERT/CBSE, NC England, Common Core, UAE MoE | 8 |
+| Forms letters neatly and evenly `wr-68-handwriting` | Writing: Letters and names | NCERT/CBSE, NC England, Common Core, UAE MoE | 9 |
+| Writes a short story with a beginning, middle and end `wr-68-short-story` | Writing: Story writing | NCERT/CBSE, NC England, Common Core, UAE MoE | 3 |
+| Writes instructions and a recount `wr-68-instructions` | Writing: Informational writing | NCERT/CBSE, NC England, Common Core, UAE MoE | 3 |
 | Spells common words and checks work `wr-68-spelling` | Writing: Sentences | NCERT/CBSE, NC England, Common Core, UAE MoE | 4 |
-| Writes lists, cards and messages `wr-68-lists-cards` | Writing: Informational writing | NCERT/CBSE, NC England, Common Core, UAE MoE | 3 |
+| Writes lists, cards and messages `wr-68-lists-cards` | Writing: Informational writing | NCERT/CBSE, NC England, Common Core, UAE MoE | 4 |
 
 ### Ages 9-11
 
