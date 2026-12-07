@@ -104,7 +104,8 @@ describe('lesson chunks by band', () => {
     expect(chunksFor('sf-l-x', ['12-14'])).toEqual(['science-1214']);
     expect(chunksFor('mf-l-x', ['12-14'])).toEqual(['mathematics-3-1214']);
     expect(chunksFor('mf-l-x', ['6-8'])).toEqual(['mathematics', 'mathematics-2']);
-    expect(chunksFor('mf-l-x', ['15-17'])).toEqual([]);
+    // Round 9 (D-106): 15-17 lessons have their own chunk now.
+    expect(chunksFor('mf-l-x', ['15-17'])).toEqual(['mathematics-3-1517']);
     expect(chunksFor('ma-x', ['12-14'])).toEqual([]);
   });
 });

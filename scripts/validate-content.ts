@@ -19,7 +19,7 @@ import {
   type Book,
   type Photo,
 } from '../src/core/content-types';
-import { checkLessonChunks, checkLessonTranslation, foundationIdsInBands, foundationIdsYoung, LESSON_CHUNKS_911, LESSON_CHUNKS_1214, lessonSkeleton } from './lesson-i18n';
+import { checkLessonChunks, checkLessonTranslation, foundationIdsInBands, foundationIdsYoung, LESSON_CHUNKS_911, LESSON_CHUNKS_1214, LESSON_CHUNKS_1517, lessonSkeleton } from './lesson-i18n';
 
 /** Round 6 goal 3: every LEARN IT lesson of the 3-5 and 6-8 bands has a Hindi and a Gujarati translation. */
 const REQUIRE_ALL_YOUNG_LESSONS = true;
@@ -316,6 +316,17 @@ export function validateAll(root: string): ValidationResult {
       if (!existsSync(f)) continue;
       for (const id of Object.keys(JSON.parse(readFileSync(f, 'utf8')).items ?? {}))
         if (!band1214.has(id)) errors.push(`content/i18n/lessons/${lang}-${chunk}.json: ${id} is not a 12-14 LEARN IT lesson`);
+    }
+    // Round 9 (D-106): every 15-17 LEARN IT lesson too, in the 15-17 chunk of its subject.
+    const band1517 = new Set(foundationIdsInBands(src, ['15-17']));
+    const missing1517 = [...band1517].filter((id) => !top.has(id) && !done.has(id));
+    stats[`learnit1517Missing:${lang}`] = missing1517.length;
+    if (missing1517.length) errors.push(`${lang}: ${missing1517.length} LEARN IT lessons of the 15-17 band have no translation (${missing1517.slice(0, 5).join(', ')}...)`);
+    for (const chunk of LESSON_CHUNKS_1517) {
+      const f = join(root, 'content', 'i18n', 'lessons', `${lang}-${chunk}.json`);
+      if (!existsSync(f)) continue;
+      for (const id of Object.keys(JSON.parse(readFileSync(f, 'utf8')).items ?? {}))
+        if (!band1517.has(id)) errors.push(`content/i18n/lessons/${lang}-${chunk}.json: ${id} is not a 15-17 LEARN IT lesson`);
     }
   }
 
