@@ -14,7 +14,7 @@ import {
   verifyRegistrationResponse,
 } from '@simplewebauthn/server';
 import { randomId } from '../../src/core/crypto';
-import { clientIp, HttpError, json, rateLimit, readJson, type Env } from './http';
+import { ACCOUNT_LIVE, clientIp, HttpError, json, rateLimit, readJson, type Env } from './http';
 
 const CHALLENGE_MS = 5 * 60_000;
 const MAX_PASSKEYS = 10;
@@ -53,7 +53,10 @@ async function saveChallenge(env: Env, kind: 'register' | 'login', challenge: st
   const now = Date.now();
   await env.DB.batch([
     env.DB.prepare('DELETE FROM webauthn_challenges WHERE expires_at < ?').bind(now),
-    env.DB.prepare('INSERT INTO webauthn_challenges (id, account_id, kind, challenge, expires_at) VALUES (?, ?, ?, ?, ?)').bind(id, accountId, kind, challenge, now + CHALLENGE_MS),
+    // D-114: a challenge tied to an account is kept only while that account exists.
+    accountId === null
+      ? env.DB.prepare('INSERT INTO webauthn_challenges (id, account_id, kind, challenge, expires_at) VALUES (?, ?, ?, ?, ?)').bind(id, accountId, kind, challenge, now + CHALLENGE_MS)
+      : env.DB.prepare(`INSERT INTO webauthn_challenges (id, account_id, kind, challenge, expires_at) SELECT ?, ?, ?, ?, ? WHERE ${ACCOUNT_LIVE}`).bind(id, accountId, kind, challenge, now + CHALLENGE_MS, accountId),
   ]);
   return id;
 }
@@ -101,9 +104,11 @@ export async function registerVerify(req: Request, env: Env, accountId: string) 
   const label = typeof body.label === 'string' ? body.label.replace(/[\u0000-\u001f]/g, '').trim().slice(0, 40) : '';
   const taken = await env.DB.prepare('SELECT 1 AS x FROM passkeys WHERE id = ?').bind(cred.id).first();
   if (taken) throw new HttpError(409, 'passkey_exists');
-  await env.DB.prepare('INSERT INTO passkeys (id, account_id, public_key, counter, transports, label, created_at) VALUES (?, ?, ?, ?, ?, ?, ?)')
-    .bind(cred.id, accountId, b64u.encode(cred.publicKey), cred.counter, JSON.stringify(cred.transports ?? []), label, Date.now())
-    .run();
+  // D-114: no passkey for an account deleted while this request was in flight.
+  const saved = await env.DB.prepare(`INSERT INTO passkeys (id, account_id, public_key, counter, transports, label, created_at) SELECT ?, ?, ?, ?, ?, ?, ? WHERE ${ACCOUNT_LIVE} RETURNING id`)
+    .bind(cred.id, accountId, b64u.encode(cred.publicKey), cred.counter, JSON.stringify(cred.transports ?? []), label, Date.now(), accountId)
+    .first();
+  if (!saved) throw new HttpError(401, 'unauthorized');
   return json({ id: cred.id }, 201);
 }
 

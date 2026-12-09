@@ -38,6 +38,14 @@ export const json = (data: unknown, status = 200) =>
   });
 export const err = (status: number, error: string) => json({ error }, status);
 
+/**
+ * D-114: every row keyed by an account id is written only while that account still exists, checked
+ * in the same statement as the write (INSERT ... SELECT ... WHERE ACCOUNT_LIVE, bind the account id
+ * once more at the end). A request already past requireAccount when the account is deleted then
+ * writes nothing, so it can never leave an orphan row behind.
+ */
+export const ACCOUNT_LIVE = 'EXISTS (SELECT 1 FROM accounts WHERE id = ?)';
+
 export function clientIp(req: Request): string {
   return req.headers.get('cf-connecting-ip') ?? req.headers.get('x-forwarded-for')?.split(',')[0]?.trim() ?? 'local';
 }
@@ -76,3 +84,7 @@ export class HttpError extends Error {
   }
 }
 
+
+export async function accountLive(env: Env, accountId: string): Promise<boolean> {
+  return !!(await env.DB.prepare('SELECT 1 AS x FROM accounts WHERE id = ?').bind(accountId).first());
+}

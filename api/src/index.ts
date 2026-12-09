@@ -10,7 +10,7 @@ import { handleClass } from './classroom';
 export { ClassroomRoom } from './classroom';
 import { acceptInvite, createInvite, deleteTutorLinks, exportTutorLinks, listTutors, removeTutor, tutorLinks, tutorSync, updateTutor } from './tutors';
 import { deletePasskey, deletePasskeyStmts, listPasskeys, loginOptions, loginVerify, registerOptions, registerVerify } from './passkeys';
-import { clientIp, err, HttpError, json, rateLimit, readJson, type D1Stmt, type Env } from './http';
+import { ACCOUNT_LIVE, accountLive, clientIp, err, HttpError, json, rateLimit, readJson, type D1Stmt, type Env } from './http';
 
 export type { D1Like, D1Stmt, Env } from './http';
 export { rateLimit } from './http';
@@ -34,9 +34,11 @@ async function requireAccount(req: Request, env: Env): Promise<string> {
 async function createSession(env: Env, accountId: string) {
   const token = newToken();
   const now = Date.now();
-  await env.DB.prepare('INSERT INTO sessions (token_hash, account_id, created_at, expires_at) VALUES (?, ?, ?, ?)')
-    .bind(tokenHash(token), accountId, now, now + SESSION_DAYS * 86400_000)
-    .run();
+  // D-114: no session for an account deleted meanwhile (a sign-in racing an account delete).
+  const row = await env.DB.prepare(`INSERT INTO sessions (token_hash, account_id, created_at, expires_at) SELECT ?, ?, ?, ? WHERE ${ACCOUNT_LIVE} RETURNING account_id`)
+    .bind(tokenHash(token), accountId, now, now + SESSION_DAYS * 86400_000, accountId)
+    .first();
+  if (!row) throw new HttpError(401, 'unauthorized');
   return token;
 }
 
@@ -163,15 +165,16 @@ export async function sync(req: Request, env: Env, accountId: string) {
     if (pickWinner(cur, incoming) === incoming) winners.push(incoming);
   }
   if (winners.length) {
-    const seqRow = await env.DB.prepare('UPDATE accounts SET seq = seq + ? WHERE id = ? RETURNING seq').bind(winners.length, accountId).first<{ seq: number }>();
-    let seq = (seqRow?.seq ?? winners.length) - winners.length;
-    const stmts: D1Stmt[] = [];
-    for (const w of winners) {
-      seq++;
+    // D-114: one batch (one transaction). The seq update and every record write read the account
+    // row inside the batch, so an account deleted while this sync was in flight gets no writes at all:
+    // the UPDATE touches nothing and each INSERT ... SELECT ... FROM accounts selects no row.
+    const n = winners.length;
+    const stmts: D1Stmt[] = [env.DB.prepare('UPDATE accounts SET seq = seq + ? WHERE id = ?').bind(n, accountId)];
+    winners.forEach((w, i) => {
       stmts.push(
         env.DB.prepare(
-          'INSERT OR REPLACE INTO records (account_id, kind, id, child_id, updated_at, deleted, data, seq) VALUES (?, ?, ?, ?, ?, ?, ?, ?)',
-        ).bind(accountId, w.kind, w.id, childIdOf(w), w.updatedAt, w.deleted ? 1 : 0, JSON.stringify(w.data), seq),
+          'INSERT OR REPLACE INTO records (account_id, kind, id, child_id, updated_at, deleted, data, seq) SELECT ?, ?, ?, ?, ?, ?, ?, seq - ? FROM accounts WHERE id = ?',
+        ).bind(accountId, w.kind, w.id, childIdOf(w), w.updatedAt, w.deleted ? 1 : 0, JSON.stringify(w.data), n - 1 - i, accountId),
       );
       if (w.kind === 'child' && w.deleted) {
         // Deleting a child deletes their progress, Progress Keys and passport snapshot.
@@ -179,8 +182,9 @@ export async function sync(req: Request, env: Env, accountId: string) {
         stmts.push(env.DB.prepare('DELETE FROM passport_snapshots WHERE account_id = ? AND child_id = ?').bind(accountId, w.id));
         stmts.push(env.DB.prepare('UPDATE progress_keys SET revoked_at = ? WHERE account_id = ? AND child_id = ? AND revoked_at IS NULL').bind(Date.now(), accountId, w.id));
       }
-    }
+    });
     await env.DB.batch(stmts);
+    if (!(await accountLive(env, accountId))) throw new HttpError(401, 'unauthorized');
   }
   const rows = await env.DB.prepare('SELECT kind, id, updated_at, deleted, data, seq FROM records WHERE account_id = ? AND seq > ? ORDER BY seq LIMIT ?')
     .bind(accountId, cursor, PAGE)
@@ -191,6 +195,9 @@ export async function sync(req: Request, env: Env, accountId: string) {
 }
 
 // ---------------- progress keys ----------------
+/** D-114: SQL that is true while the account exists and the child is synced and not deleted (binds account, account, child). */
+const CHILD_LIVE = `${ACCOUNT_LIVE} AND EXISTS (SELECT 1 FROM records WHERE account_id = ? AND kind = 'child' AND id = ? AND deleted = 0)`;
+
 async function childExists(env: Env, accountId: string, childId: string) {
   const row = await env.DB.prepare("SELECT deleted FROM records WHERE account_id = ? AND kind = 'child' AND id = ?").bind(accountId, childId).first<{ deleted: number }>();
   return !!row && !row.deleted;
@@ -202,9 +209,10 @@ async function createKey(req: Request, env: Env, accountId: string) {
   if (expiresAt !== undefined && (typeof expiresAt !== 'number' || expiresAt < Date.now())) throw new HttpError(400, 'invalid_expiry');
   if (!(await childExists(env, accountId, childId))) throw new HttpError(404, 'child_not_synced');
   const id = randomId();
-  await env.DB.prepare('INSERT INTO progress_keys (id, account_id, child_id, code_hash, created_at, expires_at) VALUES (?, ?, ?, ?, ?, ?)')
-    .bind(id, accountId, childId, secretHash('progress-key', code), Date.now(), expiresAt ?? null)
-    .run();
+  const row = await env.DB.prepare(`INSERT INTO progress_keys (id, account_id, child_id, code_hash, created_at, expires_at) SELECT ?, ?, ?, ?, ?, ? WHERE ${CHILD_LIVE} RETURNING id`)
+    .bind(id, accountId, childId, secretHash('progress-key', code), Date.now(), expiresAt ?? null, accountId, accountId, childId)
+    .first();
+  if (!row) throw new HttpError(404, 'child_not_synced');
   return json({ id }, 201);
 }
 
@@ -218,9 +226,10 @@ async function putSnapshot(req: Request, env: Env, accountId: string, childId: s
   const text = JSON.stringify(snap);
   if (text.length > 200_000 || snap?.version !== 1) throw new HttpError(400, 'invalid_snapshot');
   if (!(await childExists(env, accountId, childId))) throw new HttpError(404, 'child_not_synced');
-  await env.DB.prepare('INSERT OR REPLACE INTO passport_snapshots (account_id, child_id, data, updated_at) VALUES (?, ?, ?, ?)')
-    .bind(accountId, childId, text, Date.now())
-    .run();
+  const row = await env.DB.prepare(`INSERT OR REPLACE INTO passport_snapshots (account_id, child_id, data, updated_at) SELECT ?, ?, ?, ? WHERE ${CHILD_LIVE} RETURNING child_id`)
+    .bind(accountId, childId, text, Date.now(), accountId, accountId, childId)
+    .first();
+  if (!row) throw new HttpError(404, 'child_not_synced');
   return json({ ok: true });
 }
 
@@ -261,6 +270,8 @@ async function deleteAccount(env: Env, accountId: string) {
     env.DB.prepare('DELETE FROM sessions WHERE account_id = ?').bind(accountId),
     ...deleteTutorLinks(env, accountId),
     ...deletePasskeyStmts(env, accountId),
+    // The only rate-limit counter keyed by an account id (D-114).
+    env.DB.prepare('DELETE FROM rate_limits WHERE key = ?').bind(`tutor-accept:${accountId}`),
     env.DB.prepare('DELETE FROM accounts WHERE id = ?').bind(accountId),
   ]);
   return json({ ok: true });

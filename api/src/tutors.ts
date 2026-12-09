@@ -11,7 +11,7 @@
 import { pickWinner, type SyncRecord } from '../../src/core/sync/merge';
 import { randomCode, randomId } from '../../src/core/crypto';
 import { secretHash } from './auth';
-import { clientIp, HttpError, json, rateLimit, readJson, type D1Stmt, type Env } from './http';
+import { ACCOUNT_LIVE, accountLive, clientIp, HttpError, json, rateLimit, readJson, type D1Stmt, type Env } from './http';
 
 export const INVITE_DAYS = 7;
 const MAX_LINKS = 20;
@@ -78,11 +78,13 @@ export async function createInvite(req: Request, env: Env, accountId: string) {
   const id = randomId();
   const now = Date.now();
   const expiresAt = now + INVITE_DAYS * 86400_000;
-  await env.DB.prepare(
-    'INSERT INTO tutor_links (id, parent_account_id, code_hash, label, family_label, child_ids, created_at, expires_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?)',
+  // D-114: no link for a parent account deleted while this request was in flight.
+  const row = await env.DB.prepare(
+    `INSERT INTO tutor_links (id, parent_account_id, code_hash, label, family_label, child_ids, created_at, expires_at) SELECT ?, ?, ?, ?, ?, ?, ?, ? WHERE ${ACCOUNT_LIVE} RETURNING id`,
   )
-    .bind(id, accountId, secretHash('tutor-invite', code), cleanText(body.label), cleanText(body.familyLabel), JSON.stringify(childIds), now, expiresAt)
-    .run();
+    .bind(id, accountId, secretHash('tutor-invite', code), cleanText(body.label), cleanText(body.familyLabel), JSON.stringify(childIds), now, expiresAt, accountId)
+    .first();
+  if (!row) throw new HttpError(401, 'unauthorized');
   return json({ id, code, expiresAt }, 201);
 }
 
@@ -126,9 +128,11 @@ export async function acceptInvite(req: Request, env: Env, accountId: string) {
   if (!row || row.expires_at < Date.now()) throw new HttpError(404, 'invalid_invite');
   if (row.parent_account_id === accountId) throw new HttpError(400, 'own_invite');
   // One-time code: the hash is replaced so the same code can never be accepted again.
-  await env.DB.prepare('UPDATE tutor_links SET tutor_account_id = ?, accepted_at = ?, code_hash = ? WHERE id = ? AND accepted_at IS NULL')
-    .bind(accountId, Date.now(), `used:${randomId()}`, row.id)
-    .run();
+  // D-114: both accounts must still exist when the link is accepted.
+  const done = await env.DB.prepare(`UPDATE tutor_links SET tutor_account_id = ?, accepted_at = ?, code_hash = ? WHERE id = ? AND accepted_at IS NULL AND removed_at IS NULL AND ${ACCOUNT_LIVE} AND ${ACCOUNT_LIVE} RETURNING id`)
+    .bind(accountId, Date.now(), `used:${randomId()}`, row.id, accountId, row.parent_account_id)
+    .first();
+  if (!done) throw new HttpError(404, 'invalid_invite');
   return json({ link: linkOut({ ...row, tutor_account_id: accountId, accepted_at: Date.now() }) });
 }
 
@@ -210,20 +214,23 @@ export async function tutorSync(req: Request, env: Env, tutorAccountId: string, 
   }
 
   if (writes.length) {
-    const seqRow = await env.DB.prepare('UPDATE accounts SET seq = seq + ? WHERE id = ? RETURNING seq').bind(writes.length, parent).first<{ seq: number }>();
-    let seq = (seqRow?.seq ?? writes.length) - writes.length;
-    const stmts: D1Stmt[] = writes.map((w) =>
-      env.DB.prepare('INSERT OR REPLACE INTO records (account_id, kind, id, child_id, updated_at, deleted, data, seq) VALUES (?, ?, ?, ?, ?, 0, ?, ?)').bind(
-        parent,
-        w.kind,
-        w.id,
-        w.kind === 'child' ? w.id : (w.data as any).childId,
-        w.updatedAt,
-        JSON.stringify(w.data),
-        ++seq,
+    // D-114: one batch (one transaction), every write conditional on the parent account, the tutor
+    // account and this accepted link all still existing, read inside the batch. A tutor sync in flight
+    // when either account is deleted or the link removed writes nothing and leaves no row.
+    const n = writes.length;
+    const live = `${ACCOUNT_LIVE} AND EXISTS (SELECT 1 FROM tutor_links WHERE id = ? AND parent_account_id = ? AND tutor_account_id = ? AND removed_at IS NULL)`;
+    const liveArgs = [tutorAccountId, linkId, parent, tutorAccountId];
+    const stmts: D1Stmt[] = [env.DB.prepare(`UPDATE accounts SET seq = seq + ? WHERE id = ? AND ${live}`).bind(n, parent, ...liveArgs)];
+    writes.forEach((w, i) =>
+      stmts.push(
+        env.DB.prepare(
+          `INSERT OR REPLACE INTO records (account_id, kind, id, child_id, updated_at, deleted, data, seq) SELECT ?, ?, ?, ?, ?, 0, ?, seq - ? FROM accounts WHERE id = ? AND ${live}`,
+        ).bind(parent, w.kind, w.id, w.kind === 'child' ? w.id : (w.data as any).childId, w.updatedAt, JSON.stringify(w.data), n - 1 - i, parent, ...liveArgs),
       ),
     );
     await env.DB.batch(stmts);
+    await tutorLink(env, tutorAccountId, linkId); // 403 when the link went away meanwhile
+    if (!(await accountLive(env, parent)) || !(await accountLive(env, tutorAccountId))) throw new HttpError(401, 'unauthorized');
   }
 
   let out: { kind: 'child' | 'event'; id: string; updatedAt: number; data: unknown }[] = [];
