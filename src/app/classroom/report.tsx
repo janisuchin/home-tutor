@@ -1,6 +1,8 @@
 /**
  * Printable class report: attendance and progress for one group over 7, 30 or 90 days.
  * On the web "Print / Save as PDF" uses the browser's print dialog. Works offline.
+ * Round 12 (D-121): or over this term so far, and the term's dates (start and end) from the group's
+ * school calendar (D-116), or the default terms when none is set, are always shown.
  */
 import React, { useMemo, useState } from 'react';
 import { Platform, View } from 'react-native';
@@ -12,6 +14,7 @@ import { useT } from '../../i18n';
 import { useAppState } from '../../data/store';
 import { useCatalog, useChildren } from '../../data/hooks';
 import { buildClassReport } from '../../core/engine/class-report';
+import { termBounds, validCalendar } from '../../core/engine/class-letter';
 
 export default function ClassReportScreen() {
   const t = useT();
@@ -34,22 +37,31 @@ function Cell({ children, w = 90, bold }: { children: React.ReactNode; w?: numbe
 
 function Report() {
   const t = useT();
-  const { group: groupId } = useLocalSearchParams<{ group: string }>();
+  const { group: groupId, period } = useLocalSearchParams<{ group: string; period?: string }>();
   const group = useAppState((s) => (groupId ? s.groups[groupId] : undefined));
   const attendance = useAppState((s) => (groupId ? s.attendance[groupId] : undefined));
   const events = useAppState((s) => s.events);
   const family = useAppState((s) => s.family);
   const children = useChildren();
   const catalog = useCatalog();
-  const [days, setDays] = useState('30');
-  const report = useMemo(() => (group ? buildClassReport(group, children, attendance, events, catalog, { days: Number(days) }) : undefined), [group, children, attendance, events, catalog, days]);
+  const [days, setDays] = useState(period === 'term' ? 'term' : '30');
+  const term = useMemo(() => termBounds(Date.now(), validCalendar(group?.calendar)), [group?.calendar]);
+  const report = useMemo(
+    () => (group ? buildClassReport(group, children, attendance, events, catalog, days === 'term' ? { days: 1, from: term.start } : { days: Number(days) }) : undefined),
+    [group, children, attendance, events, catalog, days, term.start],
+  );
   if (!group || !report) return <Screen title={t('report.title')}>{<Txt>{t('report.noGroup')}</Txt>}</Screen>;
   const pct = (n?: number) => (n === undefined ? '—' : `${n}%`);
   return (
     <Screen title={t('report.title')} bg={colors.white} testID="class-report" back="/classroom">
       {Platform.OS === 'web' ? (
         <View style={{ gap: 8 }} {...({ dataSet: { noprint: '1' } } as object)}>
-          <Choice testID="report-days" value={days} onChange={setDays} options={['7', '30', '90'].map((d) => ({ value: d, label: t('report.lastDays', { n: d }) }))} />
+          <Choice
+            testID="report-days"
+            value={days}
+            onChange={setDays}
+            options={[...['7', '30', '90'].map((d) => ({ value: d, label: t('report.lastDays', { n: d }) })), { value: 'term', label: t('report.thisTerm') }]}
+          />
           <Button icon="🖨️" label={t('print.button')} onPress={() => window.print()} testID="print-report" />
         </View>
       ) : null}
@@ -59,6 +71,7 @@ function Report() {
           {family?.name ? ` · ${family.name}` : ''}
         </Txt>
         <Txt testID="report-period">{t('report.period', { from: report.from, to: report.to })}</Txt>
+        <Txt testID="report-term">{t(term.custom ? 'report.termDates' : 'report.termDatesDefault', { start: term.start, end: term.end })}</Txt>
         <Row wrap>
           <Txt bold testID="report-sessions">{t('report.sessions', { n: report.sessions })}</Txt>
           <Txt bold>{t('report.avgAttendance', { pct: pct(report.averageAttendancePct) })}</Txt>

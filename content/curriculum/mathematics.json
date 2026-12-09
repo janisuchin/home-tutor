@@ -5316,7 +5316,7 @@
           "question": "An algorithm must be...",
           "options": [
             "Short and vague",
-            "Exact and finish"
+            "Exact, and it must finish"
           ],
           "answer": 1,
           "explain": "Each step must be precise and the process must end with an answer."
@@ -5372,7 +5372,7 @@
       "steps": [
         "🔢 Write 2 to 100 in a grid.",
         "🧹 Circle 2, cross out its multiples. Circle 3, cross out its multiples. Repeat.",
-        "🤔 Why can you stop after 7? (8 x 8 is more than 100.)",
+        "🤔 Why can you stop after 7? (The next prime is 11, and 11 x 11 = 121 is more than 100.)",
         "📝 Write the program in pseudocode: loop, if, mod.",
         "💻 Example: for n in 2..100: if no d in 2..√n divides n, print n.",
         "🔁 Trace your code for n = 15 and n = 17 by hand."
@@ -5453,7 +5453,7 @@
       "summary": "I can recognise arithmetic and geometric sequences and their growth.",
       "steps": [
         "📄 Fold a sheet in half as many times as you can. Count the layers each time.",
-        "📝 Layers: 1, 2, 4, 8... Geometric: ×2 each time. nth term = 2ⁿ.",
+        "📝 Layers: 1, 2, 4, 8... Geometric: ×2 each time. Layers after n folds = 2ⁿ.",
         "📏 Thickness after n folds = 0.1 x 2ⁿ mm. Work out 42 folds in km.",
         "🪙 Arithmetic sequence: stack coins, adding 3 each day: 3, 6, 9... nth term = 3n.",
         "📊 Compare the two sequences after 10 and 20 steps.",
@@ -8229,6 +8229,3215 @@
         "art"
       ],
       "realWorld": "games"
+    },
+    {
+      "id": "ma-35-number-twins",
+      "kind": "activity",
+      "area": "core-academics",
+      "subject": "mathematics",
+      "title": "Number twins",
+      "emoji": "👯",
+      "ageBands": [
+        "3-5"
+      ],
+      "level": 1,
+      "minutes": 10,
+      "milestone": "ma-35-count-20",
+      "hook": {
+        "kind": "game",
+        "text": "I make a group, you make its twin! Same number, different things."
+      },
+      "homeObjects": [
+        "shoes",
+        "pegs",
+        "cushions",
+        "spoons"
+      ],
+      "summary": "I can see that groups of different things can have the same number.",
+      "steps": [
+        "👟 A grown-up puts out 2 shoes. How many shoes?",
+        "🔢 Make a twin group with pegs: one peg for each shoe. Count them: one, two.",
+        "👏 Now make 2 claps and 2 jumps. The same number again!",
+        "🛋️ Put out 3 big cushions and 3 small spoons. Count each group.",
+        "🤔 Big or small, both groups are 3. Swap: you make a group, the grown-up makes its twin."
+      ],
+      "practical": false,
+      "check": [
+        {
+          "question": "3 big cushions and 3 small spoons. Which group has more?",
+          "options": [
+            "The cushions",
+            "They are the same",
+            "The spoons"
+          ],
+          "answer": 1,
+          "explain": "Both groups have 3. Big or small, three is three."
+        },
+        {
+          "question": "You see 4 cups. How many claps make a twin?",
+          "options": [
+            "4 claps",
+            "2 claps"
+          ],
+          "answer": 0,
+          "explain": "A twin has the same number: 4 cups, 4 claps."
+        }
+      ],
+      "adultNote": "A number tells how many, whatever the things are: 3 cushions, 3 spoons and 3 claps all show three. Use the words how many and the same number, and point out that size does not change the count.",
+      "competencies": [
+        "ac-count-to-20"
+      ],
+      "skills": [
+        {
+          "tree": "ac-maths",
+          "node": "counting"
+        }
+      ],
+      "interests": [
+        "games"
+      ]
+    },
+    {
+      "id": "ma-35-peg-number-cards",
+      "kind": "activity",
+      "area": "core-academics",
+      "subject": "mathematics",
+      "title": "Pegs on the number cards",
+      "emoji": "🃏",
+      "ageBands": [
+        "3-5"
+      ],
+      "level": 1,
+      "minutes": 10,
+      "milestone": "ma-35-count-20",
+      "hook": {
+        "kind": "object",
+        "text": "Each card shows a number. Can you clip on the right number of pegs?"
+      },
+      "homeObjects": [
+        "paper",
+        "crayons",
+        "pegs"
+      ],
+      "summary": "I can read the numerals 1 to 5 and match each one to that many things.",
+      "steps": [
+        "✂️ A grown-up cuts 5 cards from paper and writes 1, 2, 3, 4 and 5, one on each card.",
+        "👀 Read each card. Trace the numeral with your finger, starting at the top.",
+        "🔢 Pick a card. Clip that many pegs round its edge: 3 says three pegs.",
+        "✅ Count the pegs to check: one, two, three.",
+        "🔀 Take the pegs off, mix the cards up and pick a new one."
+      ],
+      "practical": false,
+      "check": [
+        {
+          "question": "Which card needs 4 pegs?",
+          "options": [
+            "3",
+            "5",
+            "4"
+          ],
+          "answer": 2,
+          "explain": "The numeral 4 tells us to clip on four pegs."
+        },
+        {
+          "question": "A card has 2 pegs on it. Which numeral is on the card?",
+          "options": [
+            "2",
+            "5"
+          ],
+          "answer": 0,
+          "explain": "Two pegs match the numeral 2."
+        }
+      ],
+      "adultNote": "Each numeral is a symbol for an amount: say 'this says 3, and here are 3 pegs'. Watch for 2, 3 and 5 read or written back to front, and trace them from the top together.",
+      "competencies": [
+        "ac-count-to-20"
+      ],
+      "skills": [
+        {
+          "tree": "ac-maths",
+          "node": "counting"
+        }
+      ],
+      "interests": [
+        "games",
+        "drawing"
+      ]
+    },
+    {
+      "id": "ma-35-secret-back-numbers",
+      "kind": "activity",
+      "area": "core-academics",
+      "subject": "mathematics",
+      "title": "Secret numbers on your back",
+      "emoji": "✍️",
+      "ageBands": [
+        "3-5"
+      ],
+      "level": 1,
+      "minutes": 10,
+      "milestone": "ma-35-count-20",
+      "hook": {
+        "kind": "game",
+        "text": "Shh! A grown-up draws a secret number on your back with one finger. Can you feel which one it is?"
+      },
+      "homeObjects": [
+        "paper",
+        "crayons"
+      ],
+      "summary": "I can feel, read and write the numerals 1 to 5, starting at the top.",
+      "steps": [
+        "📝 A grown-up writes 1, 2, 3, 4 and 5 big on paper. Read them together.",
+        "🤫 Turn round. The grown-up draws one numeral slowly on your back, starting at the top.",
+        "👉 Point to the numeral you felt on the paper and say its name.",
+        "🔄 Swap! Draw a numeral on the grown-up's back. Start at the top.",
+        "🖍️ Write the secret numeral with a crayon, starting at the top.",
+        "⚪ Draw that many little circles next to it."
+      ],
+      "practical": false,
+      "check": [
+        {
+          "question": "Where do you start writing a numeral?",
+          "options": [
+            "At the top",
+            "At the bottom"
+          ],
+          "answer": 0,
+          "explain": "Numerals start at the top. That keeps them neat and the right way round."
+        },
+        {
+          "question": "You feel one straight line down your back. Which numeral is it?",
+          "options": [
+            "5",
+            "1",
+            "2"
+          ],
+          "answer": 1,
+          "explain": "1 is a single straight line from the top down."
+        },
+        {
+          "question": "Which numeral has a flat hat on top and a round tummy?",
+          "options": [
+            "4",
+            "5"
+          ],
+          "answer": 1,
+          "explain": "5 goes down, round its tummy, and then gets a flat hat on top."
+        }
+      ],
+      "adultNote": "Draw each numeral slowly and say the moves, such as 'down, across, long line down' for 4. Always start at the top, and gently correct 2, 3 and 5 if they come out back to front.",
+      "competencies": [
+        "ac-count-to-20"
+      ],
+      "skills": [
+        {
+          "tree": "ac-maths",
+          "node": "counting"
+        }
+      ],
+      "interests": [
+        "games",
+        "drawing"
+      ]
+    },
+    {
+      "id": "ma-35-numeral-hunt-6-10",
+      "kind": "activity",
+      "area": "core-academics",
+      "subject": "mathematics",
+      "title": "Number hunt: 6 to 10",
+      "emoji": "🔍",
+      "ageBands": [
+        "3-5"
+      ],
+      "level": 1,
+      "minutes": 10,
+      "milestone": "ma-35-count-20",
+      "hook": {
+        "kind": "challenge",
+        "text": "The numbers 6, 7, 8, 9 and 10 are hiding on clocks, phones and books. How many can you find?"
+      },
+      "homeObjects": [
+        "a clock or a phone",
+        "a book with page numbers",
+        "paper",
+        "crayons"
+      ],
+      "summary": "I can find and read the numerals 6, 7, 8, 9 and 10.",
+      "steps": [
+        "📝 A grown-up writes 6, 7, 8, 9 and 10 on paper. Say each one.",
+        "🔍 Hunt for them on a clock, a phone or the pages of a book.",
+        "✔️ Each time you find one, tick it on your paper.",
+        "🙃 Turn your paper upside down. The 6 now looks like a 9! A 6 has its loop at the bottom; a 9 has its loop at the top.",
+        "🔟 Find 10: a 1 and a 0 side by side.",
+        "🏆 Did you tick all five?"
+      ],
+      "practical": false,
+      "check": [
+        {
+          "question": "Which numeral has its loop at the bottom?",
+          "options": [
+            "9",
+            "6"
+          ],
+          "answer": 1,
+          "explain": "6 has its loop at the bottom. 9 has its loop at the top."
+        },
+        {
+          "question": "How do we write ten?",
+          "options": [
+            "01",
+            "1",
+            "10"
+          ],
+          "answer": 2,
+          "explain": "Ten has two digits: a 1 first, then a 0."
+        },
+        {
+          "question": "Which numeral is seven?",
+          "options": [
+            "7",
+            "1",
+            "4"
+          ],
+          "answer": 0,
+          "explain": "7 has a line across the top and a long line slanting down."
+        }
+      ],
+      "adultNote": "Name the numerals you see in daily life, such as on a clock or a lift. For 6 and 9 say: 6 has its loop at the bottom, 9 has its loop at the top; and 10 is two digits, a 1 then a 0.",
+      "competencies": [
+        "ac-count-to-20"
+      ],
+      "skills": [
+        {
+          "tree": "ac-maths",
+          "node": "counting"
+        }
+      ],
+      "interests": [
+        "games"
+      ]
+    },
+    {
+      "id": "ma-35-number-monsters",
+      "kind": "activity",
+      "area": "core-academics",
+      "subject": "mathematics",
+      "title": "Number monsters 6 to 10",
+      "emoji": "👾",
+      "ageBands": [
+        "3-5"
+      ],
+      "level": 1,
+      "minutes": 15,
+      "milestone": "ma-35-count-20",
+      "hook": {
+        "kind": "story",
+        "text": "The number monsters need their spots! Each monster has as many spots as its number."
+      },
+      "homeObjects": [
+        "paper",
+        "crayons",
+        "a pencil"
+      ],
+      "summary": "I can write the numerals 6 to 10 and draw that many spots.",
+      "steps": [
+        "✏️ A grown-up writes a big 8 with a dot at the top. Trace it in one go: start at the top, curve down like an S, then go back up to the start.",
+        "👾 Turn the 8 into a monster: add eyes and a big smile.",
+        "🔴 Give the monster 8 spots. Count as you draw them.",
+        "🔢 Now make monsters 6, 7, 9 and 10. Remember: 10 is a 1 and then a 0.",
+        "🧐 Check each monster. Does it have the right number of spots?"
+      ],
+      "practical": false,
+      "check": [
+        {
+          "question": "Which monster needs 6 spots?",
+          "options": [
+            "Monster 9",
+            "Monster 6"
+          ],
+          "answer": 1,
+          "explain": "Monster 6 gets 6 spots. Its loop is at the bottom."
+        },
+        {
+          "question": "How do you write an 8?",
+          "options": [
+            "In one go, like an S that goes back up",
+            "As two circles, one on top of the other"
+          ],
+          "answer": 0,
+          "explain": "8 is one smooth line: down like an S, then back up to the start."
+        },
+        {
+          "question": "Ten is written with...",
+          "options": [
+            "one digit",
+            "two digits: a 1 then a 0"
+          ],
+          "answer": 1,
+          "explain": "10 has two digits side by side: 1 and then 0."
+        }
+      ],
+      "adultNote": "Put a start dot at the top of each numeral so the child begins in the right place. Show 8 as one smooth line, not two circles, and say 'ten is a 1 and a 0' when writing 10.",
+      "competencies": [
+        "ac-count-to-20"
+      ],
+      "skills": [
+        {
+          "tree": "ac-maths",
+          "node": "counting"
+        }
+      ],
+      "interests": [
+        "drawing",
+        "stories"
+      ]
+    },
+    {
+      "id": "ma-35-knock-down-to-zero",
+      "kind": "activity",
+      "area": "core-academics",
+      "subject": "mathematics",
+      "title": "Knock them down to zero",
+      "emoji": "🎳",
+      "ageBands": [
+        "3-5"
+      ],
+      "level": 1,
+      "minutes": 10,
+      "milestone": "ma-35-count-20",
+      "hook": {
+        "kind": "game",
+        "text": "Stand up the cups and roll a sock ball. How many cups are still standing? Keep going until there are none!"
+      },
+      "homeObjects": [
+        "plastic cups",
+        "a rolled-up sock",
+        "paper",
+        "crayons"
+      ],
+      "summary": "I can say zero when there are none left and write 0.",
+      "steps": [
+        "🥤 Stand 5 plastic cups in a row.",
+        "🧦 Roll a sock ball at them.",
+        "🔢 Count the cups that are still standing. Say the number.",
+        "🎳 Keep rolling until no cups are standing. How many now? Zero!",
+        "✏️ Write 0: start at the top, go round like an egg and close it at the top.",
+        "🔁 Stand the cups up and play again."
+      ],
+      "practical": false,
+      "check": [
+        {
+          "question": "All 5 cups fell down. How many are standing?",
+          "options": [
+            "5",
+            "1",
+            "0"
+          ],
+          "answer": 2,
+          "explain": "No cups are standing. None at all is zero."
+        },
+        {
+          "question": "Where do you start writing 0?",
+          "options": [
+            "At the top",
+            "At the bottom"
+          ],
+          "answer": 0,
+          "explain": "Start at the top, go round and close it where you started."
+        },
+        {
+          "question": "Is zero a number?",
+          "options": [
+            "No",
+            "Yes, it means none"
+          ],
+          "answer": 1,
+          "explain": "Zero is a real number. It tells us there are none."
+        }
+      ],
+      "adultNote": "Zero is the answer to how many when there are none, so say 'zero cups are standing'. Check that 0 is one closed oval started at the top.",
+      "competencies": [
+        "ac-count-to-20"
+      ],
+      "skills": [
+        {
+          "tree": "ac-maths",
+          "node": "counting"
+        }
+      ],
+      "interests": [
+        "games",
+        "sport"
+      ]
+    },
+    {
+      "id": "ma-35-peek-under-bowls",
+      "kind": "activity",
+      "area": "core-academics",
+      "subject": "mathematics",
+      "title": "Peek under the bowls",
+      "emoji": "🥣",
+      "ageBands": [
+        "3-5"
+      ],
+      "level": 1,
+      "minutes": 10,
+      "milestone": "ma-35-count-20",
+      "hook": {
+        "kind": "puzzle",
+        "text": "Some bowls hide toys and one hides nothing at all. Lift each bowl: how many are under it?"
+      },
+      "homeObjects": [
+        "3 bowls",
+        "small toys",
+        "paper",
+        "a crayon"
+      ],
+      "summary": "I can say and show zero when something is empty.",
+      "steps": [
+        "📝 A grown-up writes 0, 1 and 2 on three paper cards.",
+        "🙈 Close your eyes. The grown-up hides 2 toys under one bowl, 1 toy under another and nothing under the last.",
+        "🥣 Lift a bowl. How many toys are there?",
+        "⭕ When the bowl is empty, say: zero toys!",
+        "🃏 Put the right card next to each bowl: 0, 1 or 2.",
+        "🔄 Swap: you hide, the grown-up guesses."
+      ],
+      "practical": false,
+      "check": [
+        {
+          "question": "You lift a bowl and it is empty. How many toys?",
+          "options": [
+            "1",
+            "0"
+          ],
+          "answer": 1,
+          "explain": "An empty bowl has no toys. The number for none is zero."
+        },
+        {
+          "question": "Which bowl has zero toys?",
+          "options": [
+            "The bowl with 2 toys",
+            "The bowl with 1 toy",
+            "The empty bowl"
+          ],
+          "answer": 2,
+          "explain": "The empty bowl has nothing under it, so it has zero toys."
+        },
+        {
+          "question": "Zero means...",
+          "options": [
+            "none at all",
+            "one"
+          ],
+          "answer": 0,
+          "explain": "Zero means none. One means a single thing."
+        }
+      ],
+      "adultNote": "Learners often say 'one' or 'nothing' for an empty bowl, so model 'zero toys' and show the 0 card. Treat zero as a real number that answers how many.",
+      "competencies": [
+        "ac-count-to-20"
+      ],
+      "skills": [
+        {
+          "tree": "ac-maths",
+          "node": "counting"
+        }
+      ],
+      "interests": [
+        "games"
+      ]
+    },
+    {
+      "id": "ma-35-number-train",
+      "kind": "activity",
+      "area": "core-academics",
+      "subject": "mathematics",
+      "title": "The number train",
+      "emoji": "🚂",
+      "ageBands": [
+        "3-5"
+      ],
+      "level": 1,
+      "minutes": 10,
+      "milestone": "ma-35-count-20",
+      "hook": {
+        "kind": "game",
+        "text": "All aboard the number train! Its carriages go 1, 2, 3 ... but one has gone missing."
+      },
+      "homeObjects": [
+        "paper",
+        "crayons",
+        "small toys"
+      ],
+      "summary": "I can say which number comes before, after or between.",
+      "steps": [
+        "🚂 A grown-up writes 1 to 10 on 10 paper cards. These are the train carriages.",
+        "🛤️ Lay the carriages in order on the floor: 1, 2, 3 ... up to 10.",
+        "🙈 Close your eyes. The grown-up takes one carriage away. Which number is missing from the gap?",
+        "🧸 Put a toy on carriage 4. Which number is just before it? Which is just after it?",
+        "🔀 Mix up 3 carriages, such as 6, 7 and 8. Put them back in order."
+      ],
+      "practical": false,
+      "check": [
+        {
+          "question": "Which number comes just before 5?",
+          "options": [
+            "4",
+            "6",
+            "3"
+          ],
+          "answer": 0,
+          "explain": "Counting goes 3, 4, 5, so 4 comes just before 5."
+        },
+        {
+          "question": "6, ?, 8. Which carriage goes in the gap?",
+          "options": [
+            "9",
+            "5",
+            "7"
+          ],
+          "answer": 2,
+          "explain": "We say 6, 7, 8, so 7 is between 6 and 8."
+        },
+        {
+          "question": "Which number comes just after 9?",
+          "options": [
+            "8",
+            "10"
+          ],
+          "answer": 1,
+          "explain": "One step on from 9 is 10."
+        }
+      ],
+      "adultNote": "Use the words before, after and between every time. If the child counts from 1 to find the next number, encourage them to start at the number and take just one step on or back.",
+      "competencies": [
+        "ac-count-to-20"
+      ],
+      "skills": [
+        {
+          "tree": "ac-maths",
+          "node": "counting"
+        }
+      ],
+      "interests": [
+        "games"
+      ]
+    },
+    {
+      "id": "ma-35-up-down-tower",
+      "kind": "activity",
+      "area": "core-academics",
+      "subject": "mathematics",
+      "title": "One up, one down tower",
+      "emoji": "🧱",
+      "ageBands": [
+        "3-5"
+      ],
+      "level": 1,
+      "minutes": 10,
+      "milestone": "ma-35-more-less",
+      "hook": {
+        "kind": "challenge",
+        "text": "Can you guess how tall the tower will be before you add a block?"
+      },
+      "homeObjects": [
+        "plastic cups or toy blocks",
+        "a soft toy"
+      ],
+      "summary": "I can say one more and one less without counting again from 1.",
+      "steps": [
+        "🧱 Build a tower of 4 cups or blocks. Count them.",
+        "⬆️ The grown-up says 'one more!' Guess first: how many will there be? Add one and check: 5!",
+        "⬇️ Now 'one less!' Take one off the top. Back to 4.",
+        "🧸 Let your toy call out 'one more' or 'one less'. Say the new number before you touch the tower.",
+        "⭕ Take the blocks off one at a time. One less than 1 is ... 0!"
+      ],
+      "practical": false,
+      "check": [
+        {
+          "question": "The tower has 6 cups. Add one more. How many now?",
+          "options": [
+            "5",
+            "7",
+            "8"
+          ],
+          "answer": 1,
+          "explain": "One more than 6 is the next number: 7."
+        },
+        {
+          "question": "The tower has 3 blocks. Take one away. How many now?",
+          "options": [
+            "2",
+            "4"
+          ],
+          "answer": 0,
+          "explain": "One less than 3 is the number before it: 2."
+        },
+        {
+          "question": "One less than 1 is...",
+          "options": [
+            "1",
+            "2",
+            "0"
+          ],
+          "answer": 2,
+          "explain": "Take away the last block and none are left: zero."
+        }
+      ],
+      "adultNote": "Ask the child to say the new number before checking: one more is the next counting number and one less is the number before. Avoid counting the whole tower again from 1 each time.",
+      "competencies": [
+        "ac-count-to-20"
+      ],
+      "skills": [
+        {
+          "tree": "ac-maths",
+          "node": "counting"
+        },
+        {
+          "tree": "ac-maths",
+          "node": "operations"
+        }
+      ],
+      "interests": [
+        "building",
+        "games"
+      ]
+    },
+    {
+      "id": "ma-35-bed-for-every-toy",
+      "kind": "activity",
+      "area": "core-academics",
+      "subject": "mathematics",
+      "title": "A bed for every toy",
+      "emoji": "🛏️",
+      "ageBands": [
+        "3-5"
+      ],
+      "level": 1,
+      "minutes": 10,
+      "milestone": "ma-35-more-less",
+      "hook": {
+        "kind": "story",
+        "text": "Bedtime! Every toy needs a bed. Are there more toys, more beds, or the same?"
+      },
+      "homeObjects": [
+        "soft toys",
+        "napkins or small cloths"
+      ],
+      "summary": "I can match two groups one to one to see which has more, fewer or the same.",
+      "steps": [
+        "🧸 Line up 5 toys.",
+        "🛏️ Lay out 4 napkins as beds.",
+        "🤝 Put one toy on each bed. Is a toy left over? Then there are more toys and fewer beds.",
+        "➕ Add one more bed. Now every toy has a bed: the same!",
+        "↔️ Spread the beds far apart. Are there more beds now? Match again to check."
+      ],
+      "practical": false,
+      "check": [
+        {
+          "question": "6 toys and 4 beds. Are there more toys or more beds?",
+          "options": [
+            "More beds",
+            "More toys",
+            "The same"
+          ],
+          "answer": 1,
+          "explain": "Put one toy on each bed and 2 toys are left over, so there are more toys."
+        },
+        {
+          "question": "5 beds in a long line and 5 toys close together. Which group has more?",
+          "options": [
+            "They are the same",
+            "The beds",
+            "The toys"
+          ],
+          "answer": 0,
+          "explain": "Match them one to one and none is left over. A longer line does not mean more."
+        },
+        {
+          "question": "3 toys and 5 beds. Are there more toys or fewer toys than beds?",
+          "options": [
+            "More toys",
+            "Fewer toys"
+          ],
+          "answer": 1,
+          "explain": "Two beds stay empty, so there are fewer toys than beds."
+        }
+      ],
+      "adultNote": "Matching one to one is the surest way to compare: the group with some left over has more. Spread one group out to show that a longer line does not mean more.",
+      "competencies": [
+        "ac-count-to-20"
+      ],
+      "skills": [
+        {
+          "tree": "ac-maths",
+          "node": "counting"
+        }
+      ],
+      "interests": [
+        "stories",
+        "games"
+      ]
+    },
+    {
+      "id": "ma-35-toy-tidy-sort",
+      "kind": "activity",
+      "area": "core-academics",
+      "subject": "mathematics",
+      "title": "Tidy-up toy sort",
+      "emoji": "🧸",
+      "ageBands": [
+        "3-5"
+      ],
+      "level": 1,
+      "minutes": 10,
+      "milestone": "ma-35-sort-tally",
+      "hook": {
+        "kind": "challenge",
+        "text": "Toys everywhere! Sort them into groups, then count to find the biggest group."
+      },
+      "homeObjects": [
+        "small toys",
+        "3 bowls or boxes",
+        "paper",
+        "crayons"
+      ],
+      "summary": "I can sort toys by one rule and count each group.",
+      "steps": [
+        "🧸 Tip out a pile of up to 10 toys.",
+        "🗂️ Choose a rule, such as animals, cars and other toys. Each toy goes in one bowl only.",
+        "🔢 Count each bowl. Say: 4 animals, 3 cars, 2 other toys.",
+        "✏️ Draw one dot for each toy under a picture of its group.",
+        "🏆 Which group has the most? Which has the fewest?",
+        "🔄 Tip them out and sort a new way, such as big and small."
+      ],
+      "practical": false,
+      "check": [
+        {
+          "question": "Animals: 5. Cars: 3. Which group has the most?",
+          "options": [
+            "Cars",
+            "Animals"
+          ],
+          "answer": 1,
+          "explain": "5 is more than 3, so the animals group is the biggest."
+        },
+        {
+          "question": "A toy car is in the animals bowl. What should you do?",
+          "options": [
+            "Move it to the cars bowl",
+            "Leave it there"
+          ],
+          "answer": 0,
+          "explain": "Each toy goes in the group that matches the rule. A car belongs with the cars."
+        },
+        {
+          "question": "4 animals, 3 cars and 2 balls. Which group has the fewest?",
+          "options": [
+            "Animals",
+            "Balls",
+            "Cars"
+          ],
+          "answer": 1,
+          "explain": "2 is the smallest number, so the balls group has the fewest."
+        }
+      ],
+      "adultNote": "Keep one rule for the whole sort and say it out loud. Counting each group and naming the most and the fewest is the first step towards charts.",
+      "competencies": [],
+      "skills": [
+        {
+          "tree": "ac-maths",
+          "node": "data-graphs"
+        },
+        {
+          "tree": "ac-maths",
+          "node": "counting"
+        }
+      ],
+      "interests": [
+        "helping",
+        "games"
+      ]
+    },
+    {
+      "id": "ma-35-pattern-caterpillar",
+      "kind": "activity",
+      "area": "core-academics",
+      "subject": "mathematics",
+      "title": "Colour a pattern caterpillar",
+      "emoji": "🐛",
+      "ageBands": [
+        "3-5"
+      ],
+      "level": 1,
+      "minutes": 10,
+      "milestone": "ma-35-patterns",
+      "hook": {
+        "kind": "puzzle",
+        "text": "Caterpillar's body goes red, yellow, red, yellow... Help him grow by colouring what comes next!"
+      },
+      "homeObjects": [
+        "paper",
+        "crayons",
+        "a cup or lid to draw round"
+      ],
+      "summary": "I can find the part that repeats and colour what comes next.",
+      "steps": [
+        "⭕ A grown-up draws round a lid to make a row of 8 circles, with a head at one end.",
+        "🖍️ The grown-up colours the first 4: red, yellow, red, yellow.",
+        "🗣️ Say the colours out loud. Which part repeats?",
+        "🐛 Colour the rest of the circles. What comes next each time?",
+        "🌈 Make a new caterpillar with a 3-colour part: red, yellow, blue, red, yellow, blue.",
+        "🔍 The grown-up colours one circle wrong on purpose. Can you spot it?"
+      ],
+      "practical": false,
+      "check": [
+        {
+          "question": "🔴🟡🔴🟡🔴 ... what comes next?",
+          "options": [
+            "🔴",
+            "🟡",
+            "🔵"
+          ],
+          "answer": 1,
+          "explain": "The part red, yellow repeats. After red comes yellow."
+        },
+        {
+          "question": "🔴🟡🔵🔴🟡🔵🔴 ... what comes next?",
+          "options": [
+            "🔵",
+            "🔴",
+            "🟡"
+          ],
+          "answer": 2,
+          "explain": "The part red, yellow, blue repeats. After red comes yellow."
+        },
+        {
+          "question": "Which line is a repeating pattern?",
+          "options": [
+            "🔴🟡🔴🟡🔴🟡",
+            "🔴🔴🟡🔵🟡🔴"
+          ],
+          "answer": 0,
+          "explain": "Red, yellow repeats again and again. The other line has no part that repeats."
+        }
+      ],
+      "adultNote": "Ask the child to say the repeating part out loud, such as 'red, yellow', before colouring the next circle. Start with two-part patterns, then try three.",
+      "competencies": [],
+      "skills": [
+        {
+          "tree": "ac-maths",
+          "node": "shapes"
+        }
+      ],
+      "interests": [
+        "drawing",
+        "animals"
+      ]
+    },
+    {
+      "id": "ma-35-crayon-shapes",
+      "kind": "activity",
+      "area": "core-academics",
+      "subject": "mathematics",
+      "title": "Build shapes with crayons",
+      "emoji": "📐",
+      "ageBands": [
+        "3-5"
+      ],
+      "level": 1,
+      "minutes": 10,
+      "milestone": "ma-35-shapes",
+      "hook": {
+        "kind": "challenge",
+        "text": "Can you build a triangle with just 3 crayons? What other shapes can you make?"
+      },
+      "homeObjects": [
+        "crayons or pencils of the same length",
+        "2 spoons",
+        "a shoelace or string"
+      ],
+      "summary": "I can build a triangle, square, rectangle and circle and count their sides and corners.",
+      "steps": [
+        "🖍️ Lay 3 crayons end to end to close a shape. That is a triangle: 3 sides, 3 corners.",
+        "🔄 Turn your triangle round or upside down. Is it still a triangle? Yes!",
+        "🟥 Use 4 crayons the same length to make a square. Count its 4 corners.",
+        "🥄 Swap 2 opposite crayons for 2 longer spoons. Now it is a rectangle: 2 long sides and 2 short sides.",
+        "⭕ Make a circle with a shoelace. Does it have any corners?"
+      ],
+      "practical": false,
+      "check": [
+        {
+          "question": "You turn a triangle upside down. What is it now?",
+          "options": [
+            "Still a triangle",
+            "A square"
+          ],
+          "answer": 0,
+          "explain": "It still has 3 sides and 3 corners, so it is still a triangle."
+        },
+        {
+          "question": "A shape has 2 long sides and 2 short sides. It is a...",
+          "options": [
+            "Square",
+            "Rectangle",
+            "Triangle"
+          ],
+          "answer": 1,
+          "explain": "A rectangle has 2 long sides and 2 short sides. A square has 4 sides the same length."
+        },
+        {
+          "question": "Which shape has no corners?",
+          "options": [
+            "Square",
+            "Rectangle",
+            "Circle"
+          ],
+          "answer": 2,
+          "explain": "A circle has one curved edge and no corners at all."
+        }
+      ],
+      "adultNote": "Run a finger along each side and count the sides and corners together. Turn the shapes round to show the name does not change, and point out that a rectangle has 2 long and 2 short sides.",
+      "competencies": [],
+      "skills": [
+        {
+          "tree": "ac-maths",
+          "node": "shapes"
+        }
+      ],
+      "interests": [
+        "building"
+      ]
+    },
+    {
+      "id": "ma-35-time-of-day-things",
+      "kind": "activity",
+      "area": "core-academics",
+      "subject": "mathematics",
+      "title": "When do we use it?",
+      "emoji": "🪥",
+      "ageBands": [
+        "3-5"
+      ],
+      "level": 1,
+      "minutes": 10,
+      "milestone": "ma-35-day-routines",
+      "hook": {
+        "kind": "object",
+        "text": "A bowl, a toothbrush, some pyjamas and a book. When in the day do we use each one?"
+      },
+      "homeObjects": [
+        "a bowl",
+        "a toothbrush",
+        "pyjamas",
+        "a book",
+        "paper"
+      ],
+      "summary": "I can say what happens in the morning, afternoon, evening and night.",
+      "steps": [
+        "📄 A grown-up draws 4 boxes on a long paper: a rising sun, a high sun, a setting sun and a moon.",
+        "🗣️ Name the boxes: morning, afternoon, evening, night.",
+        "🥣 Put each thing next to the time you use it. Some things, like a toothbrush, fit in two places!",
+        "📖 Tell your day in order: first..., next..., then..., last....",
+        "❓ The grown-up asks: what do you do before bed? What do you do after breakfast?"
+      ],
+      "practical": false,
+      "check": [
+        {
+          "question": "Which comes first in the day?",
+          "options": [
+            "Afternoon",
+            "Morning"
+          ],
+          "answer": 1,
+          "explain": "The day starts in the morning. Afternoon comes after it."
+        },
+        {
+          "question": "We put on pyjamas...",
+          "options": [
+            "before we go to bed",
+            "after we wake up"
+          ],
+          "answer": 0,
+          "explain": "Pyjamas go on at night, just before bed."
+        },
+        {
+          "question": "Which comes just after evening?",
+          "options": [
+            "Afternoon",
+            "Night"
+          ],
+          "answer": 1,
+          "explain": "Morning, afternoon, evening, then night."
+        }
+      ],
+      "adultNote": "Use the child's own routine and the words morning, afternoon, evening, night, before and after. Let them explain their choice when a thing fits more than one time.",
+      "competencies": [],
+      "skills": [
+        {
+          "tree": "ac-maths",
+          "node": "time-clocks"
+        }
+      ],
+      "interests": [
+        "helping",
+        "stories"
+      ]
+    },
+    {
+      "id": "ma-35-feed-the-coin-lion",
+      "kind": "activity",
+      "area": "core-academics",
+      "subject": "mathematics",
+      "title": "Feed the coin lion",
+      "emoji": "🦁",
+      "ageBands": [
+        "3-5"
+      ],
+      "level": 2,
+      "minutes": 15,
+      "milestone": "ma-35-coins",
+      "hook": {
+        "kind": "game",
+        "text": "Leo the lion is hungry for coins! Today Leo wants {cur}3. Which coins can you feed him?"
+      },
+      "homeObjects": [
+        "coins",
+        "a cup or small box",
+        "paper",
+        "crayons"
+      ],
+      "summary": "I can read the number on a coin and pay an amount with different coins.",
+      "steps": [
+        "🦁 Draw a lion face on paper and stick it on a cup. That is Leo, the coin lion.",
+        "🪙 Use real {curName} coins, or draw paper coins with 1, 2 and 5 on them.",
+        "🔍 Find the number on each coin. Is the biggest coin worth the most? Check the numbers.",
+        "🗣️ The grown-up says: Leo wants {cur}2. Feed him two {cur}1 coins, or one {cur}2 coin (a paper one if your money has no 2 coin).",
+        "🔢 Now try {cur}3, {cur}4 and {cur}5. Add up the value as each coin goes in."
+      ],
+      "practical": false,
+      "check": [
+        {
+          "question": "Leo wants {cur}2. Which is right?",
+          "options": [
+            "Two {cur}1 coins",
+            "One {cur}1 coin"
+          ],
+          "answer": 0,
+          "explain": "One and one make two, so two {cur}1 coins make {cur}2."
+        },
+        {
+          "question": "A big coin shows 1. A small coin shows 2. Which is worth more?",
+          "options": [
+            "The big coin",
+            "The small coin"
+          ],
+          "answer": 1,
+          "explain": "The number tells the value, not the size. 2 is worth more than 1."
+        },
+        {
+          "question": "You feed Leo a {cur}2 coin and a {cur}1 coin. How much is that?",
+          "options": [
+            "{cur}2",
+            "{cur}3",
+            "{cur}4"
+          ],
+          "answer": 1,
+          "explain": "2 and 1 more make 3. Two coins, but {cur}3 in all."
+        }
+      ],
+      "adultNote": "The number on a coin, not its size, tells what it is worth, so add the values rather than counting the coins. Stay beside young children, as coins are a choking hazard.",
+      "competencies": [],
+      "skills": [
+        {
+          "tree": "ac-maths",
+          "node": "money"
+        },
+        {
+          "tree": "ac-maths",
+          "node": "counting"
+        }
+      ],
+      "interests": [
+        "money",
+        "animals",
+        "games"
+      ]
+    },
+    {
+      "id": "ma-35-hide-and-seek-five",
+      "kind": "activity",
+      "area": "core-academics",
+      "subject": "mathematics",
+      "title": "Hide-and-seek with 5 toys",
+      "emoji": "🙈",
+      "ageBands": [
+        "3-5"
+      ],
+      "level": 2,
+      "minutes": 10,
+      "milestone": "ma-35-add-within-10",
+      "hook": {
+        "kind": "game",
+        "text": "Five toys are playing hide-and-seek. Some hide under a cloth. How many are hiding?"
+      },
+      "homeObjects": [
+        "5 small toys",
+        "a tea towel or cloth"
+      ],
+      "summary": "I can find the hidden part when 5 is split into two parts.",
+      "steps": [
+        "🧸 Count 5 toys together. 5 is the whole.",
+        "🙈 Close your eyes. A grown-up hides some toys under a tea towel.",
+        "👀 Open your eyes. Count the toys you can see.",
+        "🤔 How many are hiding? Say the pair: 3 I can see and 2 hiding make 5.",
+        "🎉 Lift the tea towel to check!",
+        "🔄 Swap jobs. Try a turn with 0 hiding and a turn with all 5 hiding."
+      ],
+      "practical": false,
+      "check": [
+        {
+          "question": "5 toys. You can see 4. How many are hiding?",
+          "options": [
+            "2",
+            "1",
+            "0"
+          ],
+          "answer": 1,
+          "explain": "4 and 1 make 5, so 1 toy is hiding."
+        },
+        {
+          "question": "5 toys. You can see 2. How many are hiding?",
+          "options": [
+            "3",
+            "2",
+            "4"
+          ],
+          "answer": 0,
+          "explain": "2 and 3 make 5, so 3 toys are hiding."
+        },
+        {
+          "question": "You can see all 5 toys. How many are hiding?",
+          "options": [
+            "1",
+            "5",
+            "0"
+          ],
+          "answer": 2,
+          "explain": "5 and 0 make 5. No toys are hiding."
+        }
+      ],
+      "adultNote": "The hidden part is the other half of the number bond: 3 seen and 2 hiding make 5. Include turns with 0 hiding and all 5 hiding, and let the child lift the cloth to check.",
+      "competencies": [],
+      "skills": [
+        {
+          "tree": "ac-maths",
+          "node": "operations"
+        },
+        {
+          "tree": "ac-maths",
+          "node": "counting"
+        }
+      ],
+      "interests": [
+        "games"
+      ]
+    },
+    {
+      "id": "ma-35-ladybird-spots-five",
+      "kind": "activity",
+      "area": "core-academics",
+      "subject": "mathematics",
+      "title": "Ladybird spots make 5",
+      "emoji": "🐞",
+      "ageBands": [
+        "3-5"
+      ],
+      "level": 2,
+      "minutes": 15,
+      "milestone": "ma-35-add-within-10",
+      "hook": {
+        "kind": "story",
+        "text": "Every ladybird in this family has 5 spots, but the spots sit on its two wings in different ways!"
+      },
+      "homeObjects": [
+        "paper",
+        "crayons",
+        "a cup to draw round"
+      ],
+      "summary": "I can find different ways to split 5 into two parts.",
+      "steps": [
+        "⭕ Draw round a cup to make a ladybird. Draw a line down the middle for its two wings.",
+        "🔴 Draw 5 spots: some on one wing and the rest on the other.",
+        "🔢 Count the spots on each wing. A grown-up writes the pair under it, such as 3 and 2.",
+        "🐞 Draw more ladybirds. Find a new way each time.",
+        "🏆 Can you find all six ways, from 5 and 0 to 0 and 5?"
+      ],
+      "practical": false,
+      "check": [
+        {
+          "question": "A ladybird has 5 spots. One wing has 4. How many are on the other wing?",
+          "options": [
+            "2",
+            "1",
+            "3"
+          ],
+          "answer": 1,
+          "explain": "4 and 1 make 5, so the other wing has 1 spot."
+        },
+        {
+          "question": "Which pair makes 5?",
+          "options": [
+            "2 and 2",
+            "3 and 3",
+            "3 and 2"
+          ],
+          "answer": 2,
+          "explain": "3 and 2 make 5. 2 and 2 make 4, and 3 and 3 make 6."
+        },
+        {
+          "question": "Do 1 and 4 make the same as 4 and 1?",
+          "options": [
+            "Yes, both make 5",
+            "No"
+          ],
+          "answer": 0,
+          "explain": "Swapping the wings round does not change the total. Both make 5."
+        }
+      ],
+      "adultNote": "Help the child find the pairs in order (5 and 0, 4 and 1, 3 and 2 ...) so they see one wing goes down as the other goes up. Swapped pairs such as 1 and 4 and 4 and 1 make the same total.",
+      "competencies": [],
+      "skills": [
+        {
+          "tree": "ac-maths",
+          "node": "operations"
+        }
+      ],
+      "interests": [
+        "animals",
+        "drawing"
+      ]
+    },
+    {
+      "id": "ma-35-two-basket-throw",
+      "kind": "activity",
+      "area": "core-academics",
+      "subject": "mathematics",
+      "title": "Two-bowl sock throw",
+      "emoji": "🧺",
+      "ageBands": [
+        "3-5"
+      ],
+      "level": 2,
+      "minutes": 15,
+      "milestone": "ma-35-add-within-10",
+      "hook": {
+        "kind": "game",
+        "text": "Throw sock balls into two bowls. How many land in each, and how many altogether?"
+      },
+      "homeObjects": [
+        "socks",
+        "2 bowls or baskets",
+        "paper",
+        "a crayon"
+      ],
+      "summary": "I can put two groups together, count on and write a sum with + and =.",
+      "steps": [
+        "🧦 Roll 6 pairs of socks into 6 sock balls.",
+        "🧺 Set two bowls on the floor and throw the sock balls in.",
+        "🔢 Count the balls in each bowl. Say: 3 in this bowl, 2 in that bowl.",
+        "➕ Put them together. Start at 3 and count on: 4, 5. 5 altogether!",
+        "✏️ A grown-up writes 3 + 2 = 5. Read it: 3 plus 2 equals 5.",
+        "🔁 Throw again and make a new sum."
+      ],
+      "practical": false,
+      "check": [
+        {
+          "question": "2 balls in one bowl and 4 in the other. How many altogether?",
+          "options": [
+            "6",
+            "5",
+            "7"
+          ],
+          "answer": 0,
+          "explain": "Start at 4 and count on 2: 5, 6. So 6 altogether."
+        },
+        {
+          "question": "In 3 + 2 = 5, the + sign means...",
+          "options": [
+            "take away",
+            "put together"
+          ],
+          "answer": 1,
+          "explain": "Plus means put the groups together."
+        },
+        {
+          "question": "What is 4 + 1?",
+          "options": [
+            "3",
+            "6",
+            "5"
+          ],
+          "answer": 2,
+          "explain": "One more than 4 is 5, so 4 + 1 = 5."
+        }
+      ],
+      "adultNote": "Encourage counting on from the first group instead of counting everything again from 1. Read = as 'makes' or 'is the same as', so 3 + 2 = 5 means 3 and 2 together make 5.",
+      "competencies": [],
+      "skills": [
+        {
+          "tree": "ac-maths",
+          "node": "operations"
+        },
+        {
+          "tree": "ac-maths",
+          "node": "counting"
+        }
+      ],
+      "interests": [
+        "sport",
+        "games"
+      ]
+    },
+    {
+      "id": "ma-35-blow-out-candles",
+      "kind": "activity",
+      "area": "core-academics",
+      "subject": "mathematics",
+      "title": "Blow out the candles",
+      "emoji": "🎂",
+      "ageBands": [
+        "3-5"
+      ],
+      "level": 2,
+      "minutes": 10,
+      "milestone": "ma-35-add-within-10",
+      "hook": {
+        "kind": "story",
+        "text": "It is Teddy's birthday! His cake has 6 candles. Blow some out: how many are left?"
+      },
+      "homeObjects": [
+        "paper",
+        "crayons",
+        "a soft toy"
+      ],
+      "summary": "I can take some away, count how many are left and write it with -.",
+      "steps": [
+        "🎂 Draw a big cake on paper. Lay 6 crayons on top as candles.",
+        "🧸 Sing a birthday song to Teddy.",
+        "💨 Blow! Then take 2 candles away.",
+        "🔢 How many candles are left? Count them: 4.",
+        "✏️ A grown-up writes 6 - 2 = 4. Say: 6 take away 2 leaves 4. The number you start with comes first.",
+        "🔁 Put all 6 candles back and blow out a different number."
+      ],
+      "practical": false,
+      "check": [
+        {
+          "question": "5 candles. You blow out 1. How many are left?",
+          "options": [
+            "6",
+            "4",
+            "3"
+          ],
+          "answer": 1,
+          "explain": "One less than 5 is 4, so 4 candles are left."
+        },
+        {
+          "question": "Which way do we write 6 take away 2?",
+          "options": [
+            "6 - 2",
+            "2 - 6"
+          ],
+          "answer": 0,
+          "explain": "Start with the 6 candles you had, then take away 2: 6 - 2."
+        },
+        {
+          "question": "What is 7 - 3?",
+          "options": [
+            "10",
+            "3",
+            "4"
+          ],
+          "answer": 2,
+          "explain": "Start at 7 and take away 3: 6, 5, 4. So 4 are left."
+        }
+      ],
+      "adultNote": "Count the candles that are left, not the ones taken away. When writing, start with how many there were: 6 - 2 = 4 is read '6 take away 2 leaves 4'.",
+      "competencies": [],
+      "skills": [
+        {
+          "tree": "ac-maths",
+          "node": "operations"
+        }
+      ],
+      "interests": [
+        "stories",
+        "games"
+      ]
+    },
+    {
+      "id": "ma-35-ten-finger-bonds",
+      "kind": "activity",
+      "area": "core-academics",
+      "subject": "mathematics",
+      "title": "Ten fingers, two parts",
+      "emoji": "🙌",
+      "ageBands": [
+        "3-5"
+      ],
+      "level": 2,
+      "minutes": 10,
+      "milestone": "ma-35-add-within-10",
+      "hook": {
+        "kind": "game",
+        "text": "You carry a ten frame everywhere: your two hands! Fold some fingers down. How many are still up?"
+      },
+      "homeObjects": [
+        "your two hands",
+        "paper",
+        "crayons"
+      ],
+      "summary": "I can use my fingers and a ten frame to find pairs that make 10.",
+      "steps": [
+        "🙌 Hold up both hands. Each hand is a row of 5, like a ten frame. That is 10 fingers.",
+        "✊ Fold down 3 fingers. How many are still up? 7 up and 3 down make 10.",
+        "🔢 Try more: fold down 1, then 4, then 5. Say the pair each time.",
+        "📝 Draw a ten frame: 2 rows of 5 boxes. Colour 7 boxes for 7 fingers up; 3 boxes stay white.",
+        "⚡ Quick game: the grown-up shows some fingers. How many more make 10?"
+      ],
+      "practical": false,
+      "check": [
+        {
+          "question": "7 fingers are up. How many are folded down?",
+          "options": [
+            "3",
+            "2",
+            "4"
+          ],
+          "answer": 0,
+          "explain": "7 and 3 make 10, so 3 fingers are folded down."
+        },
+        {
+          "question": "One whole hand is up and the other hand is folded down. That shows...",
+          "options": [
+            "4 and 6",
+            "5 and 5",
+            "6 and 4"
+          ],
+          "answer": 1,
+          "explain": "A whole hand is 5, so it shows 5 up and 5 down: 5 and 5 make 10."
+        },
+        {
+          "question": "All 10 fingers are up. How many are folded down?",
+          "options": [
+            "1",
+            "10",
+            "0"
+          ],
+          "answer": 2,
+          "explain": "10 and 0 make 10. No fingers are folded down."
+        }
+      ],
+      "adultNote": "Each hand is a row of 5, just like a ten frame, so 7 is a full hand and 2 more. Practise until the pairs come quickly, including 10 and 0.",
+      "competencies": [],
+      "skills": [
+        {
+          "tree": "ac-maths",
+          "node": "operations"
+        },
+        {
+          "tree": "ac-maths",
+          "node": "counting"
+        }
+      ],
+      "interests": [
+        "games"
+      ]
+    },
+    {
+      "id": "ma-35-shake-and-spill-ten",
+      "kind": "activity",
+      "area": "core-academics",
+      "subject": "mathematics",
+      "title": "Shake and spill 10 coins",
+      "emoji": "🪙",
+      "ageBands": [
+        "3-5"
+      ],
+      "level": 2,
+      "minutes": 15,
+      "milestone": "ma-35-add-within-10",
+      "hook": {
+        "kind": "challenge",
+        "text": "Shake 10 coins in a cup and spill them. The two kinds of side always make 10. Can you find every pair?"
+      },
+      "homeObjects": [
+        "10 coins",
+        "a cup",
+        "paper",
+        "a crayon"
+      ],
+      "summary": "I can show pairs that make 10 on a ten frame.",
+      "steps": [
+        "📝 A grown-up draws a ten frame on paper: 2 rows of 5 boxes.",
+        "🥤 Put 10 coins in a cup. Shake them and spill them on the table.",
+        "🪙 Put the coins with the number side up in the boxes. Fill the top row first.",
+        "🔢 How many boxes are empty? Count the picture-side coins too: the same number!",
+        "✏️ Write the pair, such as 6 and 4. They make 10.",
+        "🔁 Shake again. Can you ever get 10 and 0?"
+      ],
+      "practical": false,
+      "check": [
+        {
+          "question": "8 coins show the number side. How many show the picture side?",
+          "options": [
+            "3",
+            "1",
+            "2"
+          ],
+          "answer": 2,
+          "explain": "8 and 2 make 10, so 2 coins show the picture side."
+        },
+        {
+          "question": "Which pair makes 10?",
+          "options": [
+            "6 and 5",
+            "7 and 3",
+            "4 and 4"
+          ],
+          "answer": 1,
+          "explain": "7 and 3 make 10. 6 and 5 make 11, and 4 and 4 make 8."
+        },
+        {
+          "question": "The top row is full and the bottom row has 4. How many coins are in the frame?",
+          "options": [
+            "9",
+            "8",
+            "10"
+          ],
+          "answer": 0,
+          "explain": "A full row is 5. 5 and 4 more make 9."
+        }
+      ],
+      "adultNote": "Fill the top row first so the child sees 5 at once and then counts on. Coins are a choking hazard, so stay close, or use paper circles coloured on one side.",
+      "competencies": [],
+      "skills": [
+        {
+          "tree": "ac-maths",
+          "node": "operations"
+        },
+        {
+          "tree": "ac-maths",
+          "node": "counting"
+        }
+      ],
+      "interests": [
+        "games",
+        "money"
+      ]
+    },
+    {
+      "id": "ma-35-cup-of-ten",
+      "kind": "activity",
+      "area": "core-academics",
+      "subject": "mathematics",
+      "title": "A cup of ten and some more",
+      "emoji": "🍝",
+      "ageBands": [
+        "3-5"
+      ],
+      "level": 2,
+      "minutes": 15,
+      "milestone": "ma-35-count-20",
+      "hook": {
+        "kind": "puzzle",
+        "text": "Here is a big pile of pasta. Is it more than 10? Put 10 in a cup and find out!"
+      },
+      "homeObjects": [
+        "dry pasta or pegs",
+        "2 cups",
+        "paper",
+        "a crayon"
+      ],
+      "summary": "I can count to 20 and write teen numbers as a ten and some more.",
+      "steps": [
+        "🍝 A grown-up tips out a pile of 11 to 20 pieces of dry pasta.",
+        "🥤 Count 10 pieces into a cup. That cup is one ten.",
+        "🔢 Point at the cup and say ten. Count on with the pieces left: 11, 12, 13 ...",
+        "✏️ Write the number: a 1 for the cup of ten, then the ones left over. Ten and 3 is 13, not 31.",
+        "🔁 Try a new pile. Can you fill two cups? Two tens make 20!"
+      ],
+      "practical": false,
+      "check": [
+        {
+          "question": "One cup of 10 and 4 more. How many?",
+          "options": [
+            "41",
+            "14",
+            "10"
+          ],
+          "answer": 1,
+          "explain": "Ten and four is fourteen. We write a 1 for the ten, then 4: 14."
+        },
+        {
+          "question": "How do we write fifteen?",
+          "options": [
+            "50",
+            "51",
+            "15"
+          ],
+          "answer": 2,
+          "explain": "Fifteen is ten and five: a 1 for the ten, then a 5. Fifty is a different number."
+        },
+        {
+          "question": "Two cups of 10 make...",
+          "options": [
+            "20",
+            "12"
+          ],
+          "answer": 0,
+          "explain": "Two tens make twenty, written 20."
+        }
+      ],
+      "adultNote": "Teen numbers are a ten and some more: 13 is ten and three, written 1 then 3. Say 'ten and three' alongside 'thirteen', and watch for 31 or for skipping 15.",
+      "competencies": [
+        "ac-count-to-20"
+      ],
+      "skills": [
+        {
+          "tree": "ac-maths",
+          "node": "counting"
+        },
+        {
+          "tree": "ac-maths",
+          "node": "place-value"
+        }
+      ],
+      "interests": [
+        "cooking",
+        "games"
+      ]
+    },
+    {
+      "id": "ma-68-tower-difference",
+      "kind": "activity",
+      "area": "core-academics",
+      "subject": "mathematics",
+      "title": "Tower twins: how many more?",
+      "emoji": "🧱",
+      "ageBands": [
+        "6-8"
+      ],
+      "level": 2,
+      "minutes": 15,
+      "milestone": "ma-68-add-sub-100",
+      "hook": {
+        "kind": "challenge",
+        "text": "Build two towers side by side. Can you find how many more cups the tall one has without knocking it down?"
+      },
+      "homeObjects": [
+        "plastic cups, blocks or small boxes",
+        "dry pasta or buttons",
+        "paper",
+        "pencil"
+      ],
+      "summary": "I can find the difference between two numbers by comparing and counting on.",
+      "steps": [
+        "🧱 Build a tower of 9 cups and a tower of 6 cups next to it.",
+        "👀 Look across from the top of the short tower. The cups sticking up above it are the difference.",
+        "🔢 Count on from 6 to 9: 7, 8, 9. That is 3 steps, so 9 is 3 more than 6. Write 9 - 6 = 3.",
+        "🍝 Lay 15 pasta in one line and 11 in a line under it. Match them in pairs. 4 have no partner: 15 - 11 = 4.",
+        "🎂 Bigger numbers: pretend a grown-up is 42 and you are 7. Count on 7 to 10 (3), 10 to 40 (30), 40 to 42 (2). 3 + 30 + 2 = 35 years older.",
+        "✏️ Make up two towers of your own and write the difference as a take-away sentence."
+      ],
+      "practical": false,
+      "check": [
+        {
+          "question": "Tower A has 12 cups and tower B has 8. How many more cups does tower A have?",
+          "options": [
+            "20",
+            "4",
+            "3"
+          ],
+          "answer": 1,
+          "explain": "Count on from 8: 9, 10, 11, 12 is 4 steps. 12 - 8 = 4."
+        },
+        {
+          "question": "Mia has 15 pasta pieces and Leo has 11. How many fewer does Leo have?",
+          "options": [
+            "4",
+            "26",
+            "5"
+          ],
+          "answer": 0,
+          "explain": "15 - 11 = 4. Matching them in pairs leaves 4 of Mia's with no partner, so Leo has 4 fewer."
+        },
+        {
+          "question": "A grown-up is 35 and a child is 8. What is the difference in their ages?",
+          "options": [
+            "43",
+            "37",
+            "27"
+          ],
+          "answer": 2,
+          "explain": "Count on from 8: 8 to 10 is 2, 10 to 30 is 20, 30 to 35 is 5. 2 + 20 + 5 = 27, so 35 - 8 = 27."
+        }
+      ],
+      "adultNote": "Difference means 'how many more' or 'how many fewer', so put the two amounts side by side and look at the gap. Watch for adding the two numbers (12 and 8 make 20) and for counting the starting number when counting on, which gives one too many.",
+      "competencies": [],
+      "skills": [
+        {
+          "tree": "ac-maths",
+          "node": "operations"
+        }
+      ],
+      "interests": [
+        "building",
+        "games"
+      ]
+    },
+    {
+      "id": "ma-68-mystery-shape-bag",
+      "kind": "activity",
+      "area": "core-academics",
+      "subject": "mathematics",
+      "title": "Mystery shape in a bag",
+      "emoji": "👜",
+      "ageBands": [
+        "6-8"
+      ],
+      "level": 3,
+      "minutes": 15,
+      "milestone": "ma-68-shapes-3d",
+      "hook": {
+        "kind": "game",
+        "text": "Feel a hidden shape without peeking. Can you name it just from its faces, edges and corners?"
+      },
+      "homeObjects": [
+        "a pillowcase or cloth bag",
+        "a dice or small box",
+        "a tin or round jar",
+        "a ball or an orange",
+        "paper and pencil"
+      ],
+      "summary": "I can name solid shapes by counting their faces, edges and corners.",
+      "steps": [
+        "👜 A grown-up hides one shape in the bag: a dice or box, a tin or jar, or a ball or orange.",
+        "✋ Feel it without looking. Are its faces flat, curved or both?",
+        "📐 Slide a finger along each edge, where two faces meet. Count the sharp corners (vertices) too.",
+        "🔄 Turn it slowly so you also count the faces at the back and underneath.",
+        "🗣️ Say your clues, then guess: '2 flat round faces, 1 curved face, no corners. It is a cylinder!'",
+        "✏️ Swap roles. Then draw a table: shape, faces, edges, corners. A cube has 6 faces, 12 edges and 8 corners."
+      ],
+      "practical": false,
+      "check": [
+        {
+          "question": "A shape has 2 flat round faces, 1 curved face and no corners. It is a...",
+          "options": [
+            "Cylinder",
+            "Cube",
+            "Sphere"
+          ],
+          "answer": 0,
+          "explain": "A cylinder, like a tin, has a flat circle at each end and one curved face round the side. It has no corners."
+        },
+        {
+          "question": "How many edges does a dice (a cube) have?",
+          "options": [
+            "6",
+            "8",
+            "12"
+          ],
+          "answer": 2,
+          "explain": "4 edges round the top, 4 round the bottom and 4 going up the sides: 4 + 4 + 4 = 12."
+        },
+        {
+          "question": "Which shape has no flat faces, no edges and no corners?",
+          "options": [
+            "Cone",
+            "Sphere",
+            "Cuboid"
+          ],
+          "answer": 1,
+          "explain": "A sphere, like a ball, has one curved surface all the way round, so it has no edges and no corners."
+        }
+      ],
+      "adultNote": "Use the words face, edge and vertex (corner), and call a solid a cube or a sphere, not a square or a circle. Watch for counting only the faces the child can see; turning the shape slowly helps them find the back and bottom ones.",
+      "competencies": [],
+      "skills": [
+        {
+          "tree": "ac-maths",
+          "node": "geometry"
+        },
+        {
+          "tree": "ac-maths",
+          "node": "shapes"
+        }
+      ],
+      "interests": [
+        "games",
+        "building"
+      ]
+    },
+    {
+      "id": "ma-68-laundry-tally",
+      "kind": "activity",
+      "area": "core-academics",
+      "subject": "mathematics",
+      "title": "Laundry basket tally",
+      "emoji": "🧺",
+      "ageBands": [
+        "6-8"
+      ],
+      "level": 3,
+      "minutes": 20,
+      "milestone": "ma-68-pictograms",
+      "hook": {
+        "kind": "object",
+        "text": "A basket of clean washing is full of data! Sort it, tally it and turn it into a graph."
+      },
+      "homeObjects": [
+        "a basket of clean washing",
+        "paper",
+        "pencil",
+        "coloured pencils"
+      ],
+      "summary": "I can tally, make a pictogram with a key and draw a block graph.",
+      "steps": [
+        "🧺 Sort a basket of clean washing into piles: tops, trousers, towels and pairs of socks.",
+        "✏️ Make a tally chart. Draw one line for each item. The fifth line goes across the first four to make a gate.",
+        "🔢 Count each tally in fives, then the ones: a gate and 3 lines is 5, 6, 7, 8.",
+        "🖼️ Draw a pictogram with a key: one circle = 2 items, and half a circle = 1. Keep every circle the same size.",
+        "🟦 Draw a block graph too: one square for each item, with every column starting on the same line.",
+        "🤔 Which pile has the most? The least? How many items are there in total?"
+      ],
+      "practical": false,
+      "check": [
+        {
+          "question": "Your tally for towels shows two gates and 1 more line. How many towels?",
+          "options": [
+            "3",
+            "11",
+            "7"
+          ],
+          "answer": 1,
+          "explain": "Each gate is 5: 5, 10, then 1 more is 11."
+        },
+        {
+          "question": "Key: one circle = 2 shirts. The shirt row has 4 circles. How many shirts?",
+          "options": [
+            "8",
+            "4",
+            "6"
+          ],
+          "answer": 0,
+          "explain": "Each circle stands for 2 shirts: 2, 4, 6, 8. So 4 circles show 8 shirts."
+        },
+        {
+          "question": "Key: one circle = 2. How do you show 5 tops?",
+          "options": [
+            "5 circles",
+            "2 circles",
+            "2 and a half circles"
+          ],
+          "answer": 2,
+          "explain": "2 circles show 4 tops and half a circle shows 1 more. 4 + 1 = 5."
+        }
+      ],
+      "adultNote": "Check each gate: four upright lines with the fifth drawn across them, so tallies can be counted in fives. Before reading a pictogram ask 'what does the key say?', and keep pictures and blocks the same size so rows can be compared fairly.",
+      "competencies": [],
+      "skills": [
+        {
+          "tree": "ac-maths",
+          "node": "data-graphs"
+        },
+        {
+          "tree": "ac-maths",
+          "node": "counting"
+        }
+      ],
+      "interests": [
+        "helping",
+        "drawing"
+      ]
+    },
+    {
+      "id": "ma-68-ten-fingers-and-more",
+      "kind": "activity",
+      "area": "core-academics",
+      "subject": "mathematics",
+      "title": "Ten fingers and some more",
+      "emoji": "🙌",
+      "ageBands": [
+        "6-8"
+      ],
+      "level": 2,
+      "minutes": 15,
+      "milestone": "ma-68-place-value-100",
+      "hook": {
+        "kind": "game",
+        "text": "A grown-up shows all 10 fingers and you show 4. Together you make a teen number. Which one?"
+      },
+      "homeObjects": [
+        "paper or card",
+        "scissors",
+        "pencil",
+        "dry pasta or buttons"
+      ],
+      "summary": "I can show every teen number as one ten and some ones.",
+      "steps": [
+        "🙌 A grown-up holds up all 10 fingers: that is one ten. You hold up 4 fingers: 4 ones. Ten and 4 is fourteen, 14.",
+        "🔁 Change how many fingers you show and say each number: ten and 7 is seventeen, ten and 2 is twelve.",
+        "✂️ Make cards: write 10 on a long card and the digits 1 to 9 on short cards.",
+        "🃏 Lay the 4 card over the 0 of the 10 card. It shows 14: the 1 means one ten and the 4 means 4 ones.",
+        "🍝 Lay out a row of 10 pasta and 4 more below it. Count on from ten: eleven, twelve, thirteen, fourteen.",
+        "👂 Fourteen says the 4 first, but we write the ten first: 14, not 41."
+      ],
+      "practical": false,
+      "check": [
+        {
+          "question": "One ten and 8 ones make...",
+          "options": [
+            "18",
+            "81",
+            "9"
+          ],
+          "answer": 0,
+          "explain": "One ten is 10 and 8 ones is 8: 10 + 8 = 18, eighteen. The ten is written first."
+        },
+        {
+          "question": "A grown-up shows 10 fingers and you show 3. Which number is it?",
+          "options": [
+            "30",
+            "13",
+            "31"
+          ],
+          "answer": 1,
+          "explain": "10 fingers is one ten and your 3 fingers are 3 ones: 10 + 3 = 13, thirteen. Thirty, 30, would be 3 tens."
+        },
+        {
+          "question": "In 15, what does the 1 stand for?",
+          "options": [
+            "1 thing",
+            "5 things",
+            "One ten"
+          ],
+          "answer": 2,
+          "explain": "The 1 is in the tens place, so it means one ten. 15 is 10 and 5 more."
+        }
+      ],
+      "adultNote": "Say teen numbers as 'ten and ___' as well as their names, because 'fourteen' says the 4 first while we write the 1 (one ten) first. Watch for 41 written for fourteen, and for mixing up thirteen (13) and thirty (30).",
+      "competencies": [],
+      "skills": [
+        {
+          "tree": "ac-maths",
+          "node": "place-value"
+        }
+      ],
+      "interests": [
+        "games"
+      ]
+    },
+    {
+      "id": "ma-68-hundred-square-drive",
+      "kind": "activity",
+      "area": "core-academics",
+      "subject": "mathematics",
+      "title": "Drive round the hundred square",
+      "emoji": "🚗",
+      "ageBands": [
+        "6-8"
+      ],
+      "level": 3,
+      "minutes": 20,
+      "milestone": "ma-68-add-sub-100",
+      "hook": {
+        "kind": "game",
+        "text": "Your toy car lives on a hundred square. One row down is 10 more. Where will it park?"
+      },
+      "homeObjects": [
+        "paper",
+        "pencil",
+        "a ruler",
+        "a small toy or a button"
+      ],
+      "summary": "I can add and take away tens and see that only the tens digit changes.",
+      "steps": [
+        "📏 Draw a grid of 10 rows with 10 squares in each. Write 1 to 100, ten numbers in each row. A grown-up can help.",
+        "🚗 Park the car on 34. Drive one row down to 44. That is 10 more, and only the tens digit changed.",
+        "⬆️ Drive one row up from 34 to 24. That is 10 less.",
+        "⬇️ Drive two rows down from 34: 44, then 54. So 34 + 20 = 54.",
+        "🧠 Use a fact you know: 3 + 4 = 7, so 3 tens and 4 tens make 7 tens: 30 + 40 = 70. Check by driving 4 rows down from 30.",
+        "🎲 Take turns: one calls 'add 10', 'take away 20' or 'add 30', and the other drives and reads the new number."
+      ],
+      "practical": false,
+      "check": [
+        {
+          "question": "What is 46 + 10?",
+          "options": [
+            "47",
+            "56",
+            "146"
+          ],
+          "answer": 1,
+          "explain": "Adding 10 adds one ten: 4 tens become 5 tens. The 6 ones stay the same, so 56."
+        },
+        {
+          "question": "What is 83 - 20?",
+          "options": [
+            "63",
+            "81",
+            "61"
+          ],
+          "answer": 0,
+          "explain": "Take away 2 tens: 8 tens become 6 tens. The 3 ones stay the same, so 63."
+        },
+        {
+          "question": "5 + 3 = 8. So 50 + 30 is...",
+          "options": [
+            "8",
+            "53",
+            "80"
+          ],
+          "answer": 2,
+          "explain": "5 tens and 3 tens make 8 tens, which is 80."
+        }
+      ],
+      "adultNote": "On the grid, one row down is 10 more and one row up is 10 less, and only the tens digit changes. Say 'tens' out loud (5 tens and 3 tens make 8 tens, which is 80), and watch for counting on in ones or for answers like 30 + 40 = 7.",
+      "competencies": [],
+      "skills": [
+        {
+          "tree": "ac-maths",
+          "node": "operations"
+        },
+        {
+          "tree": "ac-maths",
+          "node": "place-value"
+        }
+      ],
+      "interests": [
+        "games",
+        "drawing"
+      ]
+    },
+    {
+      "id": "ma-68-toy-picnic-groups",
+      "kind": "activity",
+      "area": "core-academics",
+      "subject": "mathematics",
+      "title": "The toys' fair picnic",
+      "emoji": "🧸",
+      "ageBands": [
+        "6-8"
+      ],
+      "level": 2,
+      "minutes": 15,
+      "milestone": "ma-68-times-2-5-10",
+      "hook": {
+        "kind": "story",
+        "text": "The toys are having a picnic. Every toy must get the same, or there will be a big fuss!"
+      },
+      "homeObjects": [
+        "toys, or paper people you draw",
+        "small plates or paper squares",
+        "buttons, pasta or grapes"
+      ],
+      "summary": "I can make equal groups and say how many groups, how many in each and how many altogether.",
+      "steps": [
+        "🧸 Sit 4 toys in a circle and give each one a plate.",
+        "🍇 Put 3 grapes on each plate. Check every plate: is it the same number? Then the groups are equal.",
+        "🗣️ Say it: 4 groups of 3. Count them all: 3, 6, 9, 12. 12 grapes altogether.",
+        "😲 Sneak one more grape onto one plate. Are the groups still equal? Fix it!",
+        "🔄 Now set 5 plates with 2 on each (10 altogether), then 2 plates with 5 on each (10 altogether).",
+        "✏️ Draw circles for plates and dots for the food. Write '___ groups of ___ is ___'."
+      ],
+      "practical": false,
+      "check": [
+        {
+          "question": "Which plates show equal groups?",
+          "options": [
+            "3, 3 and 3",
+            "3, 2 and 4",
+            "1, 3 and 5"
+          ],
+          "answer": 0,
+          "explain": "Equal groups have the same number in each. 3, 3 and 3 are equal, and 3 groups of 3 make 9."
+        },
+        {
+          "question": "5 plates have 2 grapes on each. How many grapes altogether?",
+          "options": [
+            "7",
+            "10",
+            "5"
+          ],
+          "answer": 1,
+          "explain": "5 groups of 2: 2, 4, 6, 8, 10. That is 10 altogether, not 5 + 2."
+        },
+        {
+          "question": "3 plates have 5 grapes on each. How many groups are there?",
+          "options": [
+            "5",
+            "15",
+            "3"
+          ],
+          "answer": 2,
+          "explain": "Each plate is a group, so there are 3 groups. There are 5 in each group and 15 altogether."
+        }
+      ],
+      "adultNote": "Use the words 'groups of', 'each' and 'altogether': 4 groups of 3 is 4 plates with 3 on each, 12 altogether. Watch for counting the plates instead of all the things, and for calling groups equal when one has more.",
+      "competencies": [],
+      "skills": [
+        {
+          "tree": "ac-maths",
+          "node": "times-tables"
+        }
+      ],
+      "interests": [
+        "stories",
+        "games"
+      ]
+    },
+    {
+      "id": "ma-68-animal-legs-adding",
+      "kind": "activity",
+      "area": "core-academics",
+      "subject": "mathematics",
+      "title": "Count the legs",
+      "emoji": "🦆",
+      "ageBands": [
+        "6-8"
+      ],
+      "level": 3,
+      "minutes": 15,
+      "milestone": "ma-68-times-2-5-10",
+      "hook": {
+        "kind": "puzzle",
+        "text": "4 dogs trot into the kitchen. How many legs is that? Add the same number again and again to find out."
+      },
+      "homeObjects": [
+        "toy animals, or paper to draw them",
+        "pencil",
+        "dry pasta or buttons"
+      ],
+      "summary": "I can write adding the same number again as a multiplication with the x sign.",
+      "steps": [
+        "🐾 Gather toy animals, or draw them: ducks, dogs and starfish.",
+        "🦆 3 ducks with 2 legs each: 2 + 2 + 2 = 6. Write it as 3 x 2 = 6.",
+        "🐕 4 dogs with 4 legs each: 4 + 4 + 4 + 4 = 16. Write it as 4 x 4 = 16.",
+        "⭐ 2 starfish with 5 arms each: 5 + 5 = 10, so 2 x 5 = 10.",
+        "🍝 Put a pasta piece by each leg, and tick off each animal as you add, so you add the right number of times.",
+        "✖️ Point to the x and say 'groups of': 4 x 4 is 4 groups of 4, not 4 + 4. Then make a leg puzzle for a grown-up."
+      ],
+      "practical": false,
+      "check": [
+        {
+          "question": "Which addition shows 5 ducks with 2 legs each?",
+          "options": [
+            "5 + 2",
+            "2 + 2 + 2 + 2 + 2",
+            "2 + 2"
+          ],
+          "answer": 1,
+          "explain": "Each duck adds 2 legs, so add 2 five times: 2 + 2 + 2 + 2 + 2 = 10. That is 5 x 2 = 10."
+        },
+        {
+          "question": "3 x 4 means...",
+          "options": [
+            "3 + 4",
+            "3 + 3",
+            "4 + 4 + 4"
+          ],
+          "answer": 2,
+          "explain": "3 x 4 is 3 groups of 4: 4 + 4 + 4 = 12. 3 + 4 is only 7."
+        },
+        {
+          "question": "4 dogs have 4 legs each. How many legs?",
+          "options": [
+            "16",
+            "8",
+            "44"
+          ],
+          "answer": 0,
+          "explain": "4 + 4 + 4 + 4 = 16, so 4 x 4 = 16."
+        }
+      ],
+      "adultNote": "Read the x sign as 'groups of' or 'lots of', so 4 x 3 is 4 groups of 3: 3 + 3 + 3 + 3 = 12. Watch for reading 4 x 3 as 4 + 3, and for adding the number too many or too few times.",
+      "competencies": [],
+      "skills": [
+        {
+          "tree": "ac-maths",
+          "node": "times-tables"
+        },
+        {
+          "tree": "ac-maths",
+          "node": "operations"
+        }
+      ],
+      "interests": [
+        "animals",
+        "drawing"
+      ]
+    },
+    {
+      "id": "ma-68-packing-factory",
+      "kind": "activity",
+      "area": "core-academics",
+      "subject": "mathematics",
+      "title": "The packing factory",
+      "emoji": "📦",
+      "ageBands": [
+        "6-8"
+      ],
+      "level": 3,
+      "minutes": 15,
+      "milestone": "ma-68-times-2-5-10",
+      "hook": {
+        "kind": "story",
+        "text": "You are the boss of a packing factory. Every box must hold exactly 5. How many boxes can you fill?"
+      },
+      "homeObjects": [
+        "30 dry pasta pieces, beans or buttons",
+        "cups, bowls or an egg box",
+        "paper",
+        "pencil"
+      ],
+      "summary": "I can divide by making groups of the same size and counting the groups.",
+      "steps": [
+        "🏭 Count out 15 pasta pieces. The factory rule: 5 in each cup.",
+        "📦 Fill one cup with 5, then the next, until no pasta is left.",
+        "🔢 Count the cups, not the pasta: 3 cups. So 15 ÷ 5 = 3. There are 3 groups of 5 in 15.",
+        "🧮 Check by adding back: 5 + 5 + 5 = 15, so 3 groups of 5 is right.",
+        "🔄 New rule: 2 in each cup. 10 pasta fill how many cups? 10 ÷ 2 = 5.",
+        "✏️ Pack 20 pasta three ways and write each one: 20 ÷ 10 = 2, 20 ÷ 5 = 4, 20 ÷ 2 = 10."
+      ],
+      "practical": false,
+      "check": [
+        {
+          "question": "20 pencils go into packs of 5. How many packs?",
+          "options": [
+            "5",
+            "4",
+            "15"
+          ],
+          "answer": 1,
+          "explain": "Make groups of 5: 5, 10, 15, 20 is 4 groups. 20 ÷ 5 = 4 packs."
+        },
+        {
+          "question": "12 ÷ 2 asks...",
+          "options": [
+            "How many 2s fit into 12?",
+            "What is 12 + 2?",
+            "What is 12 - 2?"
+          ],
+          "answer": 0,
+          "explain": "12 ÷ 2 asks how many groups of 2 you can make from 12: 2, 4, 6, 8, 10, 12 is 6 groups."
+        },
+        {
+          "question": "30 eggs go into boxes of 10. How many boxes?",
+          "options": [
+            "10",
+            "20",
+            "3"
+          ],
+          "answer": 2,
+          "explain": "Count in tens: 10, 20, 30 is 3 boxes. 30 ÷ 10 = 3. The 10 is the size of each group, not the answer."
+        }
+      ],
+      "adultNote": "Ask 'how many groups of 5 can we make?' and count the groups, not the things in each group. Watch for answering with the group size instead of the number of groups, and show that grouping, like sharing, is written with the ÷ sign.",
+      "competencies": [],
+      "skills": [
+        {
+          "tree": "ac-maths",
+          "node": "times-tables"
+        },
+        {
+          "tree": "ac-maths",
+          "node": "operations"
+        }
+      ],
+      "interests": [
+        "helping",
+        "games"
+      ]
+    },
+    {
+      "id": "ma-68-mirror-doubles",
+      "kind": "activity",
+      "area": "core-academics",
+      "subject": "mathematics",
+      "title": "Magic mirror doubles",
+      "emoji": "🪞",
+      "ageBands": [
+        "6-8"
+      ],
+      "level": 2,
+      "minutes": 15,
+      "milestone": "ma-68-times-2-5-10",
+      "hook": {
+        "kind": "object",
+        "text": "Put 3 buttons in front of a mirror and you see 6. The mirror knows the 2 times table!"
+      },
+      "homeObjects": [
+        "a small mirror",
+        "buttons, coins or dry pasta",
+        "paper",
+        "pencil"
+      ],
+      "summary": "I can count in twos and use doubling to know the 2 times table.",
+      "steps": [
+        "🪞 Stand a small mirror up on the table. Put 3 buttons in front of it. You see 6: double 3 is 6, so 3 x 2 = 6.",
+        "🔢 Try 1 button, then 2, then 3, up to 12. Write the table: 1 x 2 = 2, 2 x 2 = 4 ... 12 x 2 = 24.",
+        "✨ Look at the answers: they all end in 0, 2, 4, 6 or 8. They are even numbers.",
+        "👫 Pair test: put 7 buttons into pairs. One is left over, so 7 is odd and is not an answer in the 2 times table.",
+        "👏 Clap and chant the twos: 2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24.",
+        "🙈 Cover the mirror. Put out 7 buttons and guess how many you will see altogether. Uncover to check: 14."
+      ],
+      "practical": false,
+      "check": [
+        {
+          "question": "What is 8 x 2?",
+          "options": [
+            "10",
+            "16",
+            "18"
+          ],
+          "answer": 1,
+          "explain": "8 x 2 is double 8: 8 + 8 = 16."
+        },
+        {
+          "question": "Which number is an answer in the 2 times table?",
+          "options": [
+            "15",
+            "9",
+            "18"
+          ],
+          "answer": 2,
+          "explain": "18 is even, and 9 x 2 = 18. 15 and 9 are odd, so they are not in the 2 times table."
+        },
+        {
+          "question": "7 buttons stand in front of a mirror. How many do you see altogether?",
+          "options": [
+            "14",
+            "12",
+            "9"
+          ],
+          "answer": 0,
+          "explain": "You see the 7 buttons and 7 more in the mirror: 7 + 7 = 14, so 7 x 2 = 14."
+        }
+      ],
+      "adultNote": "Link 'times 2' to 'double': 6 x 2 is double 6, which is 12. Every answer in the 2 times table is even, so if the child gives an odd answer or says 2 x 7 = 12, use the mirror to check.",
+      "competencies": [],
+      "skills": [
+        {
+          "tree": "ac-maths",
+          "node": "times-tables"
+        }
+      ],
+      "interests": [
+        "games"
+      ]
+    },
+    {
+      "id": "ma-68-ten-times-machine",
+      "kind": "activity",
+      "area": "core-academics",
+      "subject": "mathematics",
+      "title": "The ten-times machine",
+      "emoji": "⚙️",
+      "ageBands": [
+        "6-8"
+      ],
+      "level": 3,
+      "minutes": 20,
+      "milestone": "ma-68-times-2-5-10",
+      "hook": {
+        "kind": "puzzle",
+        "text": "Feed a number into the machine and out it comes ten times bigger. How does the machine do it?"
+      },
+      "homeObjects": [
+        "paper",
+        "pencil",
+        "scissors",
+        "a ruler"
+      ],
+      "summary": "I can count in tens and see that times 10 moves each digit one place to the left.",
+      "steps": [
+        "📏 Draw three tall columns and label them H (hundreds), T (tens) and O (ones). This is the machine.",
+        "✂️ Cut out small digit cards from 0 to 9, plus two extra 0 cards.",
+        "🔢 Put a 6 in the ones column. Times it by 10: slide the 6 one place left into the tens and put a 0 in the ones. 6 x 10 = 60.",
+        "🔁 Feed in 1 to 9 and say each answer: 10, 20, 30 ... 90.",
+        "💯 Feed in 10: the 1 and the 0 slide left to make 100. Feed in 12: it comes out as 120, 1 hundred and 2 tens.",
+        "🗣️ Count in tens past 100: 90, 100, 110, 120. Is 10 x 6 = 16? No! 60 is 6 tens."
+      ],
+      "practical": false,
+      "check": [
+        {
+          "question": "What is 9 x 10?",
+          "options": [
+            "19",
+            "90",
+            "900"
+          ],
+          "answer": 1,
+          "explain": "9 groups of ten is 9 tens, which is 90. The 9 moves to the tens place and a 0 holds the ones."
+        },
+        {
+          "question": "11 goes into the ten-times machine. What comes out?",
+          "options": [
+            "110",
+            "111",
+            "21"
+          ],
+          "answer": 0,
+          "explain": "Both digits move one place left: 1 hundred, 1 ten and 0 ones. 11 x 10 = 110."
+        },
+        {
+          "question": "Which is 6 x 10?",
+          "options": [
+            "16",
+            "66",
+            "60"
+          ],
+          "answer": 2,
+          "explain": "6 groups of ten is 6 tens, which is 60. 16 is only one ten and 6 ones."
+        }
+      ],
+      "adultNote": "Say 'each digit moves one place to the left and a 0 holds the ones place' rather than 'just add a zero', which goes wrong later with decimals. Watch for 10 x 6 = 16, and count slowly past 100: 100, 110, 120.",
+      "competencies": [],
+      "skills": [
+        {
+          "tree": "ac-maths",
+          "node": "times-tables"
+        },
+        {
+          "tree": "ac-maths",
+          "node": "place-value"
+        }
+      ],
+      "interests": [
+        "games",
+        "building"
+      ]
+    },
+    {
+      "id": "ma-68-clock-fives",
+      "kind": "activity",
+      "area": "core-academics",
+      "subject": "mathematics",
+      "title": "Fives round the clock",
+      "emoji": "🕔",
+      "ageBands": [
+        "6-8"
+      ],
+      "level": 3,
+      "minutes": 15,
+      "milestone": "ma-68-times-2-5-10",
+      "hook": {
+        "kind": "puzzle",
+        "text": "A clock face hides the whole 5 times table. Can you find it?"
+      },
+      "homeObjects": [
+        "a clock with hands, or a paper circle",
+        "paper",
+        "pencil"
+      ],
+      "summary": "I can count in fives and know the 5 times table up to 12 x 5 = 60.",
+      "steps": [
+        "🕐 Find a clock with hands, or draw a big clock face with the numbers 1 to 12.",
+        "👉 Point to each number and count in fives: 1 is 5, 2 is 10, 3 is 15 ... 12 is 60.",
+        "✏️ Write the fives outside the circle next to each number. Do not skip 20 after 15!",
+        "🔢 Read the table off the clock: 4 x 5 is the number next to the 4, which is 20.",
+        "👀 Look at your answers: every one ends in 5 or 0.",
+        "✂️ Half trick: 8 x 10 = 80 and half of 80 is 40, so 8 x 5 = 40. Then a grown-up calls a number and you say its fives fact."
+      ],
+      "practical": false,
+      "check": [
+        {
+          "question": "The long hand points to 9. How many minutes past the hour is that?",
+          "options": [
+            "9",
+            "45",
+            "40"
+          ],
+          "answer": 1,
+          "explain": "Count in fives to the 9: 5, 10, 15, 20, 25, 30, 35, 40, 45. 9 x 5 = 45."
+        },
+        {
+          "question": "Which number is an answer in the 5 times table?",
+          "options": [
+            "32",
+            "53",
+            "50"
+          ],
+          "answer": 2,
+          "explain": "Answers in the 5 times table end in 5 or 0, and 10 x 5 = 50. 32 and 53 end in other digits."
+        },
+        {
+          "question": "7 x 10 = 70. So 7 x 5 is...",
+          "options": [
+            "35",
+            "75",
+            "14"
+          ],
+          "answer": 0,
+          "explain": "7 x 5 is half of 7 x 10. Half of 70 is 35."
+        }
+      ],
+      "adultNote": "Count in fives round the clock so each number links to 5 minutes, and point out that every answer ends in 5 or 0. 5 times a number is half of 10 times it; watch for skipping 20 (5, 10, 15, 25).",
+      "competencies": [],
+      "skills": [
+        {
+          "tree": "ac-maths",
+          "node": "times-tables"
+        },
+        {
+          "tree": "ac-maths",
+          "node": "time-clocks"
+        }
+      ],
+      "interests": [
+        "games",
+        "drawing"
+      ]
+    },
+    {
+      "id": "ma-68-swap-ten-ones",
+      "kind": "activity",
+      "area": "core-academics",
+      "subject": "mathematics",
+      "title": "Swap ten ones for a ten",
+      "emoji": "🔄",
+      "ageBands": [
+        "6-8"
+      ],
+      "level": 3,
+      "minutes": 20,
+      "milestone": "ma-68-add-sub-100",
+      "hook": {
+        "kind": "challenge",
+        "text": "The rule: never keep 10 or more loose ones in the ones column. Can you swap them for a ten every time?"
+      },
+      "homeObjects": [
+        "paper",
+        "pencil",
+        "scissors",
+        "dry pasta, beans or buttons"
+      ],
+      "summary": "I can add two-digit numbers in columns and carry a ten.",
+      "steps": [
+        "📄 Fold a sheet of paper in half to make two columns. Write Tens on the left and Ones on the right.",
+        "✂️ Cut 10 thin paper strips to stand for tens. Each pasta piece is a one.",
+        "➕ Make 27 at the top (2 strips, 7 pasta) and 35 below it (3 strips, 5 pasta).",
+        "🔄 Add the ones first: 7 + 5 = 12 pasta. That is 10 or more, so swap 10 pasta for 1 strip and move it to the tens. 2 ones stay.",
+        "🔢 Now add the tens: 2 + 3 + the 1 carried ten = 6 strips. So 27 + 35 = 62.",
+        "✏️ Write it in columns, ones under ones and tens under tens. Write 2 in the ones and a small 1 in the tens column for the carried ten."
+      ],
+      "practical": false,
+      "check": [
+        {
+          "question": "What is 46 + 37?",
+          "options": [
+            "73",
+            "83",
+            "713"
+          ],
+          "answer": 1,
+          "explain": "6 + 7 = 13: write 3 and carry 1 ten. 4 + 3 + 1 = 8 tens. The answer is 83."
+        },
+        {
+          "question": "You add the ones and get 15. What do you do?",
+          "options": [
+            "Write 5 and carry 1 ten",
+            "Write 15 in the ones column",
+            "Write 1 and carry 5"
+          ],
+          "answer": 0,
+          "explain": "15 ones is 1 ten and 5 ones. Write 5 in the ones and carry the 1 ten to the tens column."
+        },
+        {
+          "question": "What is 29 + 48?",
+          "options": [
+            "67",
+            "617",
+            "77"
+          ],
+          "answer": 2,
+          "explain": "9 + 8 = 17: write 7 and carry 1 ten. 2 + 4 + 1 = 7 tens. The answer is 77."
+        }
+      ],
+      "adultNote": "Always start with the ones, and when they make 10 or more say 'exchange 10 ones for 1 ten' as the child swaps the pasta. Watch for digits that are not lined up, for 13 written in the ones column, and for forgetting to add the carried ten.",
+      "competencies": [],
+      "skills": [
+        {
+          "tree": "ac-maths",
+          "node": "operations"
+        },
+        {
+          "tree": "ac-maths",
+          "node": "place-value"
+        }
+      ],
+      "interests": [
+        "games",
+        "building"
+      ]
+    },
+    {
+      "id": "ma-68-parrot-treasure",
+      "kind": "activity",
+      "area": "core-academics",
+      "subject": "mathematics",
+      "title": "The parrot and the treasure",
+      "emoji": "🦜",
+      "ageBands": [
+        "6-8"
+      ],
+      "level": 4,
+      "minutes": 20,
+      "milestone": "ma-68-add-sub-100",
+      "hook": {
+        "kind": "story",
+        "text": "A pirate keeps 43 buttons in cups of ten. A cheeky parrot wants 18, but only 3 are loose! What now?"
+      },
+      "homeObjects": [
+        "small cups or envelopes",
+        "buttons, beans or dry pasta",
+        "paper",
+        "pencil"
+      ],
+      "summary": "I can subtract in columns and exchange a ten for 10 ones.",
+      "steps": [
+        "💎 Make the treasure: 4 cups with 10 buttons in each and 3 loose buttons. That is 43.",
+        "🦜 The parrot wants 18: 1 ten and 8 ones. Always start with the ones.",
+        "🤔 You only have 3 loose buttons, so you cannot take away 8 yet.",
+        "📦 Exchange: tip out one cup. Now you have 3 cups and 13 loose buttons. It is still 43.",
+        "➖ Take 8 loose buttons: 13 - 8 = 5 ones. Take 1 cup: 3 - 1 = 2 tens. 25 buttons are left.",
+        "✏️ Write 43 - 18 in columns, bigger number on top. Cross out the 4 and write 3, and put a small 1 by the 3 to make 13. Check: 25 + 18 = 43."
+      ],
+      "practical": false,
+      "check": [
+        {
+          "question": "What is 64 - 28?",
+          "options": [
+            "44",
+            "36",
+            "46"
+          ],
+          "answer": 1,
+          "explain": "4 ones is too few to take 8, so exchange a ten: 14 - 8 = 6 ones and 5 - 2 = 3 tens. 36. Check: 36 + 28 = 64."
+        },
+        {
+          "question": "In 71 - 35, after you exchange a ten, the top number is...",
+          "options": [
+            "6 tens and 11 ones",
+            "7 tens and 11 ones",
+            "6 tens and 1 one"
+          ],
+          "answer": 0,
+          "explain": "One of the 7 tens becomes 10 ones, so there are 6 tens and 1 + 10 = 11 ones. It is still 71."
+        },
+        {
+          "question": "How can you check that 50 - 23 = 27?",
+          "options": [
+            "27 - 23",
+            "50 + 23",
+            "27 + 23"
+          ],
+          "answer": 2,
+          "explain": "Add the answer to the number you took away: 27 + 23 = 50. That matches, so 27 is right."
+        }
+      ],
+      "adultNote": "Put the bigger number on top and start with the ones; if the top digit is too small, exchange 1 ten for 10 ones and remember the tens go down by 1. Watch for taking the smaller digit from the bigger one in each column (52 - 17 = 45), and check by adding back.",
+      "competencies": [],
+      "skills": [
+        {
+          "tree": "ac-maths",
+          "node": "operations"
+        },
+        {
+          "tree": "ac-maths",
+          "node": "place-value"
+        }
+      ],
+      "interests": [
+        "stories",
+        "games"
+      ]
+    },
+    {
+      "id": "ma-68-fairness-judge",
+      "kind": "activity",
+      "area": "core-academics",
+      "subject": "mathematics",
+      "title": "The fairness judge",
+      "emoji": "⚖️",
+      "ageBands": [
+        "6-8"
+      ],
+      "level": 2,
+      "minutes": 15,
+      "milestone": "ma-68-halves-quarters",
+      "hook": {
+        "kind": "game",
+        "text": "You are the judge! Are these pieces fair halves and quarters, or is someone getting more?"
+      },
+      "homeObjects": [
+        "paper",
+        "pencil",
+        "scissors",
+        "coloured pencils"
+      ],
+      "summary": "I can tell if parts are equal and name halves, thirds and quarters.",
+      "steps": [
+        "⚖️ Make two cards: FAIR and NOT FAIR.",
+        "✏️ A grown-up draws shapes cut into parts: some with equal parts, some with a big part and a small part.",
+        "🔍 For each shape, hold up a card. Only equal parts are fair!",
+        "🏷️ If it is fair, name one part: 2 equal parts are halves, 3 equal parts are thirds, 4 equal parts are quarters.",
+        "✂️ Not sure? Cut the parts out and lay them on top of each other. If they match exactly, they are equal.",
+        "🎨 Your turn: draw 3 squares and colour one quarter of each in a different way."
+      ],
+      "practical": false,
+      "check": [
+        {
+          "question": "A cake is cut into 4 pieces: 2 big and 2 small. Is each piece a quarter?",
+          "options": [
+            "Yes, there are 4 pieces",
+            "No, the pieces are not equal",
+            "Only the big pieces are"
+          ],
+          "answer": 1,
+          "explain": "Quarters are 4 EQUAL parts. Big and small pieces are not quarters."
+        },
+        {
+          "question": "A pizza is cut into 3 equal slices. Each slice is...",
+          "options": [
+            "A third",
+            "A half",
+            "A quarter"
+          ],
+          "answer": 0,
+          "explain": "3 equal parts are thirds, so each slice is one third of the pizza."
+        },
+        {
+          "question": "Which is bigger: a half or a quarter of the same cake?",
+          "options": [
+            "A quarter, because 4 is bigger",
+            "They are the same",
+            "A half"
+          ],
+          "answer": 2,
+          "explain": "Halves cut the cake into 2 equal parts and quarters into 4. More parts means smaller parts, so a half is bigger."
+        }
+      ],
+      "adultNote": "Ask 'are the parts equal?' before naming any fraction: two pieces are only halves if they are the same size. Watch for the idea that a quarter is bigger than a half because 4 is bigger than 2; cutting and stacking the pieces shows it is not.",
+      "competencies": [],
+      "skills": [
+        {
+          "tree": "ac-maths",
+          "node": "fractions"
+        },
+        {
+          "tree": "ac-maths",
+          "node": "shapes"
+        }
+      ],
+      "interests": [
+        "drawing",
+        "games"
+      ]
+    },
+    {
+      "id": "ma-68-shrink-the-recipe",
+      "kind": "activity",
+      "area": "core-academics",
+      "subject": "mathematics",
+      "title": "Shrink the recipe",
+      "emoji": "🥣",
+      "ageBands": [
+        "6-8"
+      ],
+      "level": 3,
+      "minutes": 20,
+      "milestone": "ma-68-halves-quarters",
+      "hook": {
+        "kind": "story",
+        "text": "Big Chef's fruit bowl recipe feeds 4 people, but today only 2 are hungry. Tomorrow only 1! Can you shrink the recipe?"
+      },
+      "homeObjects": [
+        "paper",
+        "pencil",
+        "a bowl",
+        "grapes, raisins or other small fruit"
+      ],
+      "summary": "I can find half and a quarter of an amount by sharing it into equal groups.",
+      "steps": [
+        "📜 Copy Big Chef's recipe for 4 people: 12 grapes, 8 apple slices, 4 spoons of yogurt and 20 raisins.",
+        "✌️ For 2 people make half: share each amount into 2 equal groups. Half of 12 is 6 and half of 8 is 4.",
+        "☝️ For 1 person make a quarter: share each amount into 4 equal groups. A quarter of 12 is 3 and a quarter of 20 is 5.",
+        "🔁 Shortcut: a quarter is half of a half. Half of 20 is 10, and half of 10 is 5.",
+        "📊 Make a table with three columns, 4 people, 2 people and 1 person, and fill in every amount.",
+        "🥣 If you have the food, wash your hands and make the bowl for 1 person, then count to check. A grown-up does any cutting."
+      ],
+      "practical": false,
+      "check": [
+        {
+          "question": "A recipe for 4 people uses 24 strawberries. How many for 1 person, a quarter?",
+          "options": [
+            "6",
+            "12",
+            "4"
+          ],
+          "answer": 0,
+          "explain": "Share 24 into 4 equal groups: 6 in each. Or half of 24 is 12, and half of 12 is 6."
+        },
+        {
+          "question": "Half of 14 apple slices is...",
+          "options": [
+            "8",
+            "7",
+            "12"
+          ],
+          "answer": 1,
+          "explain": "Share 14 into 2 equal groups: 7 in each, because 7 + 7 = 14."
+        },
+        {
+          "question": "What is a quarter of 12 grapes?",
+          "options": [
+            "4",
+            "6",
+            "3"
+          ],
+          "answer": 2,
+          "explain": "Share 12 into 4 equal groups: 3 in each. The 4 tells you how many groups, not how many are in each."
+        }
+      ],
+      "adultNote": "A quarter means sharing into 4 equal groups and counting ONE group; halving twice gives the same answer (half of 12 is 6, half of 6 is 3). Watch for answering 4 for a quarter of anything, and check the groups are equal.",
+      "competencies": [
+        "ac-fractions-in-recipes"
+      ],
+      "skills": [
+        {
+          "tree": "ac-maths",
+          "node": "fractions"
+        }
+      ],
+      "interests": [
+        "cooking"
+      ]
+    },
+    {
+      "id": "ma-68-mr-wolf-time",
+      "kind": "activity",
+      "area": "core-academics",
+      "subject": "mathematics",
+      "title": "What's the time, Mr Wolf?",
+      "emoji": "🐺",
+      "ageBands": [
+        "6-8"
+      ],
+      "level": 2,
+      "minutes": 20,
+      "milestone": "ma-68-tell-time",
+      "hook": {
+        "kind": "game",
+        "text": "Creep up on the wolf! But first you must read the time on the wolf's clock card."
+      },
+      "homeObjects": [
+        "paper or card",
+        "scissors",
+        "pencil"
+      ],
+      "summary": "I can read and show o'clock and half past times.",
+      "steps": [
+        "✂️ Cut 8 cards. On each, draw a clock showing an o'clock or half past time. For half past, draw the short hand halfway between two numbers.",
+        "🐺 One player is the wolf and stands at the far end of the room with their back to the others.",
+        "🗣️ The others call 'What's the time, Mr Wolf?' The wolf turns round and shows a card.",
+        "👀 Read it aloud: long hand on 12 is o'clock, long hand on 6 is half past. The short hand shows the hour it has just passed.",
+        "👣 Take steps: 4 o'clock is 4 steps, and half past 4 is 4 steps and a little hop.",
+        "🏃 When the wolf calls 'Dinner time!', hurry back to the start before you are tagged. Play where there is room to move safely, then swap."
+      ],
+      "practical": false,
+      "check": [
+        {
+          "question": "The long hand points to 12 and the short hand points to 8. What time is it?",
+          "options": [
+            "12 o'clock",
+            "8 o'clock",
+            "Half past 8"
+          ],
+          "answer": 1,
+          "explain": "The long hand on 12 means o'clock, and the short hand shows the hour: 8 o'clock."
+        },
+        {
+          "question": "At half past 2, where does the short hand point?",
+          "options": [
+            "Exactly at 2",
+            "Exactly at 3",
+            "Halfway between 2 and 3"
+          ],
+          "answer": 2,
+          "explain": "In half an hour the short hand moves half the way from 2 to 3. It has passed 2, so it is still half past 2."
+        },
+        {
+          "question": "Half past means how many minutes after the hour?",
+          "options": [
+            "30",
+            "50",
+            "15"
+          ],
+          "answer": 0,
+          "explain": "An hour is 60 minutes, and half of 60 is 30. Half past is 30 minutes past."
+        }
+      ],
+      "adultNote": "Check each card: the long minute hand on 12 for o'clock and on 6 for half past, with the short hour hand halfway between numbers at half past. Watch for mixing up the two hands, and for reading half past 3 as half past 4 because the short hand is near the 4.",
+      "competencies": [],
+      "skills": [
+        {
+          "tree": "ac-maths",
+          "node": "time-clocks"
+        }
+      ],
+      "interests": [
+        "games",
+        "sport"
+      ]
+    },
+    {
+      "id": "ma-68-clock-match-pairs",
+      "kind": "activity",
+      "area": "core-academics",
+      "subject": "mathematics",
+      "title": "Clock pairs memory game",
+      "emoji": "🃏",
+      "ageBands": [
+        "6-8"
+      ],
+      "level": 3,
+      "minutes": 20,
+      "milestone": "ma-68-tell-time",
+      "hook": {
+        "kind": "game",
+        "text": "Flip two cards. If the clock face and the digital time match, you win the pair!"
+      },
+      "homeObjects": [
+        "paper or card",
+        "scissors",
+        "pencil"
+      ],
+      "summary": "I can read quarter past, quarter to and five-minute times and match them to digital times.",
+      "steps": [
+        "✂️ Cut 12 cards the same size.",
+        "🕒 On 6 cards draw clocks: quarter past 2, quarter to 5, 20 past 8, 25 to 4, 10 past 11 and 5 to 6. For 'to' times, draw the short hand more than halfway to the next hour.",
+        "🔢 On the other 6 cards write the digital times: 2:15, 4:45, 8:20, 3:35, 11:10 and 5:55.",
+        "🖐️ To read a clock, count in fives from 12 round to the long hand: the 3 is 15 minutes and the 9 is 45 minutes.",
+        "🃏 Mix the cards face down. Take turns to flip two. If they match, say the time both ways ('quarter to 5 is 4:45') and keep the pair.",
+        "🏆 The player with the most pairs wins. Then make 6 new pairs of your own."
+      ],
+      "practical": false,
+      "check": [
+        {
+          "question": "The long hand points to 4. How many minutes past the hour?",
+          "options": [
+            "4",
+            "20",
+            "40"
+          ],
+          "answer": 1,
+          "explain": "Count in fives: 5, 10, 15, 20. The long hand on 4 means 20 minutes past."
+        },
+        {
+          "question": "Which digital time is quarter to 9?",
+          "options": [
+            "8:45",
+            "9:45",
+            "9:15"
+          ],
+          "answer": 0,
+          "explain": "Quarter to 9 is 15 minutes before 9 o'clock, which is 45 minutes past 8: 8:45."
+        },
+        {
+          "question": "The long hand points to 7 and the short hand is between 3 and 4. What time is it?",
+          "options": [
+            "35 past 4",
+            "25 to 3",
+            "25 to 4"
+          ],
+          "answer": 2,
+          "explain": "The long hand on 7 is 35 minutes past (count in fives), which leaves 25 minutes to the next hour, 4. So it is 25 to 4 (3:35)."
+        }
+      ],
+      "adultNote": "Each number is 5 minutes for the long hand, so count in fives from the 12. For 'to' times name the hour that is coming next (quarter to 5 is 4:45), and watch for the 3 read as 3 minutes instead of 15.",
+      "competencies": [],
+      "skills": [
+        {
+          "tree": "ac-maths",
+          "node": "time-clocks"
+        }
+      ],
+      "interests": [
+        "games",
+        "drawing"
+      ]
+    },
+    {
+      "id": "ma-68-receipt-detective",
+      "kind": "activity",
+      "area": "core-academics",
+      "subject": "mathematics",
+      "title": "Receipt detective",
+      "emoji": "🔎",
+      "ageBands": [
+        "6-8"
+      ],
+      "level": 3,
+      "minutes": 20,
+      "milestone": "ma-68-money-change",
+      "hook": {
+        "kind": "puzzle",
+        "text": "The shop's till has gone wrong and some receipts have mistakes. Can you find them all?"
+      },
+      "homeObjects": [
+        "paper",
+        "pencil",
+        "a coloured pencil",
+        "an old shop receipt, if you have one"
+      ],
+      "summary": "I can add prices and check the change by counting up.",
+      "steps": [
+        "🧾 Look at a real shop receipt if you have one: the prices, the total, the money paid and the change.",
+        "✏️ A grown-up writes 3 pretend receipts. A: {cur}24 + {cur}15, total {cur}39, paid {cur}50, change {cur}11. B: {cur}27 + {cur}16, total {cur}33, paid {cur}50, change {cur}17. C: {cur}35 + {cur}12, total {cur}47, paid {cur}60, change {cur}23.",
+        "➕ Check each total. Add the tens, then the ones: for A, 20 + 10 = 30 and 4 + 5 = 9, so {cur}39. Correct!",
+        "🪜 Check each change by counting up from the total to the money paid: for A, 39 to 40 is 1 and 40 to 50 is 10, so {cur}11. Correct!",
+        "🖍️ Now check B and C the same way. Circle every mistake and write the right amount next to it.",
+        "🕵️ Your turn: write a receipt with one sneaky mistake for a grown-up to find."
+      ],
+      "practical": false,
+      "check": [
+        {
+          "question": "Receipt B: {cur}27 + {cur}16. What is the right total?",
+          "options": [
+            "{cur}33",
+            "{cur}43",
+            "{cur}11"
+          ],
+          "answer": 1,
+          "explain": "20 + 10 = 30 and 7 + 6 = 13. 30 + 13 = {cur}43, so the till forgot the extra ten."
+        },
+        {
+          "question": "The total is {cur}43 and you pay {cur}50. What is the change?",
+          "options": [
+            "{cur}7",
+            "{cur}17",
+            "{cur}93"
+          ],
+          "answer": 0,
+          "explain": "Count up from 43 to 50: that is 7, so the change is {cur}7. Adding 43 and 50 to make 93 is the wrong way."
+        },
+        {
+          "question": "Receipt C: the total is {cur}47 and you pay {cur}60. What is the right change?",
+          "options": [
+            "{cur}23",
+            "{cur}107",
+            "{cur}13"
+          ],
+          "answer": 2,
+          "explain": "Count up: 47 to 50 is 3, and 50 to 60 is 10. 3 + 10 = {cur}13."
+        }
+      ],
+      "adultNote": "Change is the money paid take away the total, and counting up from the total to the next ten and then to the money paid is the easiest way. Watch for adding the money paid to the total instead, and for forgetting an item or the carried ten when adding.",
+      "competencies": [],
+      "skills": [
+        {
+          "tree": "ac-maths",
+          "node": "money"
+        },
+        {
+          "tree": "ac-maths",
+          "node": "operations"
+        }
+      ],
+      "interests": [
+        "money",
+        "games"
+      ]
+    },
+    {
+      "id": "ma-68-crack-the-safe-code",
+      "kind": "activity",
+      "area": "core-academics",
+      "subject": "mathematics",
+      "title": "Crack the safe code",
+      "emoji": "🔐",
+      "ageBands": [
+        "6-8"
+      ],
+      "level": 3,
+      "minutes": 15,
+      "milestone": "ma-68-place-value-100",
+      "hook": {
+        "kind": "puzzle",
+        "text": "The treasure safe has a 3-digit code. Listen to the place-value clues and crack it!"
+      },
+      "homeObjects": [
+        "paper",
+        "pencil",
+        "a box or tin to be the safe",
+        "a small toy or treat to hide"
+      ],
+      "summary": "I can read and write numbers up to 1000 as hundreds, tens and ones.",
+      "steps": [
+        "🔐 A grown-up hides a small prize in a box, the safe, and secretly writes a 3-digit code.",
+        "🗣️ They give clues: 'three hundreds, five tens and two ones'. Draw a grid with H, T and O at the top and fill in 3, 5 and 2. The code is 352.",
+        "🕳️ Tricky clue: 'four hundreds, no tens and six ones'. Put a 0 in the tens to hold the place: 406, not 46.",
+        "🔀 Mixed-up clue: '7 ones, 2 hundreds and 9 tens' is still 2 hundreds, 9 tens and 7 ones: 297.",
+        "➕ Open the safe by saying the code as a sum: 352 = 300 + 50 + 2.",
+        "🔁 Swap: you set a code and give the clues. The biggest code is 999, and one more makes 1000, which is ten hundreds."
+      ],
+      "practical": false,
+      "check": [
+        {
+          "question": "The clue says 6 hundreds, 0 tens and 3 ones. What is the code?",
+          "options": [
+            "63",
+            "603",
+            "6003"
+          ],
+          "answer": 1,
+          "explain": "6 hundreds, 0 tens and 3 ones is 603. The 0 shows there are no tens."
+        },
+        {
+          "question": "In 482, what is the 8 worth?",
+          "options": [
+            "8",
+            "800",
+            "80"
+          ],
+          "answer": 2,
+          "explain": "The 8 is in the tens place, so it is worth 8 tens, which is 80. 482 = 400 + 80 + 2."
+        },
+        {
+          "question": "Which number is 700 + 40 + 5?",
+          "options": [
+            "745",
+            "7405",
+            "754"
+          ],
+          "answer": 0,
+          "explain": "7 hundreds, 4 tens and 5 ones is 745."
+        }
+      ],
+      "adultNote": "Name each place as hundreds, tens and ones, and use 0 as a place holder when a place is empty: three hundred and five is 305, not 35 or 3005. Ask what each digit is worth; in 352 the 5 is worth 50, not 5.",
+      "competencies": [],
+      "skills": [
+        {
+          "tree": "ac-maths",
+          "node": "place-value"
+        }
+      ],
+      "interests": [
+        "games"
+      ]
     }
   ]
 }

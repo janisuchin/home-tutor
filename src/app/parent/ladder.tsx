@@ -8,8 +8,8 @@ import { router, useLocalSearchParams } from 'expo-router';
 import { Button, Choice, Screen, Txt } from '../../ui/kit';
 import { ParentGate } from '../../ui/ParentGate';
 import { useT } from '../../i18n';
-import { useCatalog, useChild, useChildEvents } from '../../data/hooks';
-import { useLadders } from '../../data/ladder-hooks';
+import { useChild, useChildEvents } from '../../data/hooks';
+import { useCatalogLadders, useLadders } from '../../data/ladder-hooks';
 import { loadTutoring, useTutoring } from '../../data/tutoring';
 import { CORE_SUBJECTS, type CoreSubject } from '../../core/content-types';
 import { SUBJECT_EMOJI } from '../../core/subjects';
@@ -40,10 +40,11 @@ function AdultLadder() {
   const tutored = useTutoring((s) => (link ? s.families[link] : undefined));
   const child = link ? tutored?.children[childId] : own;
   const events = useMemo(() => (link ? (tutored?.events ?? []).filter((e) => e.childId === childId) : ownEvents), [link, tutored, ownEvents, childId]);
-  const catalog = useCatalog();
+  // Round 12 (D-122): step titles in the UI language.
+  const catalogLadders = useCatalogLadders();
   const ladders = useLadders(child);
   const ladder = ladders?.find((l) => l.subject === subject);
-  const meta = catalog?.ladders?.find((l) => l.subject === subject);
+  const meta = catalogLadders?.find((l) => l.subject === subject);
   const status = useMemo(() => (child && meta ? ladderStatus(meta, events, ageBandFor(ageFromBirth(child.birth))) : undefined), [child, meta, events]);
   const q = (s: string) => `/parent/ladder?child=${childId}&subject=${s}${link ? `&link=${link}` : ''}`;
   return (

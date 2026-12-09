@@ -4,7 +4,7 @@ Run: python3 scripts/merge-practice.py <new.json> [...]"""
 import json, sys, glob, os
 
 ROOT = os.path.join(os.path.dirname(__file__), '..')
-SUBJECT_FILE = {'science': 'science', 'history': 'history', 'geography': 'geography', 'reading': 'reading', 'writing': 'writing'}
+SUBJECT_FILE = {'science': 'science', 'history': 'history', 'geography': 'geography', 'reading': 'reading', 'writing': 'writing', 'mathematics': 'mathematics'}
 
 def load(p):
     with open(p, encoding='utf-8') as f:
@@ -30,10 +30,11 @@ for path in sys.argv[1:]:
     for it in new:
         by_subject.setdefault(it['subject'], []).append(it)
     for subject, items in by_subject.items():
-        ladder_p = os.path.join(ROOT, 'content', 'curriculum', 'ladders', f'{subject}.json')
+        # Round 12: a subject's ladder may be split over <subject>.json, <subject>-2.json and so on (maths).
+        ladder_ps = sorted(glob.glob(os.path.join(ROOT, 'content', 'curriculum', 'ladders', f'{subject}.json')) + glob.glob(os.path.join(ROOT, 'content', 'curriculum', 'ladders', f'{subject}-*.json')))
         items_p = os.path.join(ROOT, 'content', 'curriculum', f'{SUBJECT_FILE[subject]}.json')
-        ladder, data = load(ladder_p), load(items_p)
-        steps = {s['id']: s for s in ladder['steps']}
+        ladders, data = {p: load(p) for p in ladder_ps}, load(items_p)
+        steps = {s['id']: s for l in ladders.values() for s in l['steps']}
         for it in items:
             sid = it.pop('_step')
             s = steps[sid]
@@ -46,5 +47,6 @@ for path in sys.argv[1:]:
             s['practice'].append(it['id'])
             existing.add(it['id'])
         save(items_p, data)
-        save(ladder_p, ladder)
+        for p, l in ladders.items():
+            save(p, l)
         print(subject, len(items))

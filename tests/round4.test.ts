@@ -50,7 +50,8 @@ describe('core subjects and the spine', () => {
     expect(errs.some((e) => e.includes('hook'))).toBe(true);
   });
   it('docs/CURRICULUM.md is up to date (run npx tsx scripts/curriculum-doc.ts)', () => {
-    expect(readFileSync(join(root, 'docs', 'CURRICULUM.md'), 'utf8')).toBe(curriculumDoc(root));
+    // Round 12: a Windows checkout may turn the line endings into CRLF.
+    expect(readFileSync(join(root, 'docs', 'CURRICULUM.md'), 'utf8').replace(/\r\n/g, '\n')).toBe(curriculumDoc(root));
   });
   it('every core item opens with a hook, uses things at home and has a kind check', () => {
     const core = loadPacks().find((p) => p.area === 'core-academics')!.items.filter((i) => i.milestone);

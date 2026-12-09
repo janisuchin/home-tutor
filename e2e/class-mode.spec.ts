@@ -17,8 +17,26 @@ async function joinDevice(kid: Page, code: string) {
   }
 }
 
+/**
+ * Round 12 (D-119): after the teacher's teach-next a device must show the question. On a slow live
+ * site under full-suite load the step can reach a device later than 10 s, so wait up to 30 s and, if
+ * it still has not appeared, open the join link once more (the same device id, so it rejoins as the
+ * same device and reads the room's current step afresh). The same check, never skipped.
+ */
+async function seeQuestion(kid: Page, code: string) {
+  for (let attempt = 0; ; attempt++) {
+    try {
+      await expect(tid(kid, 'lesson-question')).toBeVisible({ timeout: 30_000 });
+      return;
+    } catch (e) {
+      if (attempt >= 1) throw e;
+      await kid.goto(`/join?code=${code}`);
+    }
+  }
+}
+
 test('@desktop class mode: anonymous devices, live answer chart, step timer', async ({ page, browser }) => {
-  test.setTimeout(150_000);
+  test.setTimeout(240_000);
   let token: string | null = null;
   const ctx = await browser.newContext({ viewport: { width: 390, height: 844 } });
   const ctx2 = await browser.newContext({ viewport: { width: 390, height: 844 } });
@@ -60,8 +78,8 @@ test('@desktop class mode: anonymous devices, live answer chart, step timer', as
 
     // The first question: both devices answer, the chart counts them.
     for (let i = 0; i < 12 && !(await tid(page, 'teach-answer-key').isVisible()); i++) await tid(page, 'teach-next').click();
-    await expect(tid(a, 'lesson-question')).toBeVisible({ timeout: 10_000 });
-    await expect(tid(b, 'lesson-question')).toBeVisible({ timeout: 10_000 });
+    await expect(tid(page, 'teach-answer-key')).toBeVisible();
+    for (const kid of [a, b]) await seeQuestion(kid, code);
     await tid(a, 'lesson-opt-0').click();
     await tid(b, 'lesson-opt-0').click();
     await expect(tid(page, 'teach-chart')).toContainText('2 of 2', { timeout: 10_000 });

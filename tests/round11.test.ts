@@ -129,9 +129,10 @@ describe('steps passed in the month view (D-117)', () => {
 });
 
 describe('practice chunk tiers (D-115)', () => {
-  it('12-14 and 15-17 items load the 12-14 chunk of their subject; younger items keep the 9-11 chunk', () => {
+  // Round 12 (D-120): 15-17 items now load their own 15-17 tier instead of the 12-14 one.
+  it('12-14 items load the 12-14 chunk of their subject (15-17 items their own tier); younger items keep the 9-11 chunk', () => {
     expect(practiceChunkFor({ id: 'ma-1214-x', subject: 'mathematics', ageBands: ['12-14'] })).toEqual(['practice-mathematics-1214']);
-    expect(practiceChunkFor({ id: 'hi-1517-x', subject: 'history', ageBands: ['15-17'] })).toEqual(['practice-history-1214']);
+    expect(practiceChunkFor({ id: 'hi-1517-x', subject: 'history', ageBands: ['15-17'] })).toEqual(['practice-history-1517']);
     expect(practiceChunkFor({ id: 'sc-911-x', subject: 'science', ageBands: ['9-11'] })).toEqual(['practice-science']);
     expect(practiceChunkFor({ id: 'x', subject: 'science', ageBands: ['9-11', '12-14'] })).toEqual(['practice-science', 'practice-science-1214']);
     expect(practiceChunkFor({ id: 'x', subject: 'science', ageBands: ['12-14'], learn: {} })).toEqual([]);
@@ -139,6 +140,6 @@ describe('practice chunk tiers (D-115)', () => {
   });
   it('the app and the checker agree on the bands of each tier', () => {
     expect(PRACTICE_TIERS['911'].items).toEqual(['6-8', '9-11']);
-    expect(PRACTICE_TIERS['1214'].items).toEqual(['12-14', '15-17']);
+    expect(PRACTICE_TIERS['1214'].items).toEqual(['12-14']);
   });
 });

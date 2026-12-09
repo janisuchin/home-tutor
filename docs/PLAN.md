@@ -135,4 +135,10 @@ Legend: ✅ done (round 1 unless marked R2) · 🟡 partly done · ⬜ not start
 - ✅ Hindi and Gujarati for the 98 practice items of the 9-11 ladder steps (lazy per subject).
 - ✅ Science, reading and writing: every milestone served, two practice items on every step, band order (34 new young items).
 - ✅ Class progress letter: last 30 days or this term, with the share-right chart; progress letter month view.
-- ⬜ Practice items of the other bands in Hindi and Gujarati; a school calendar setting for terms.
+- ✅ A school calendar setting for terms (R11); practice items of the 9-17 steps in Hindi and Gujarati (R10 to R12).
+
+## Round 12 additions (run on the owner's PC)
+- ✅ Hindi and Gujarati for the 95 practice items of the 15-17 steps and all 305 ladder step titles (lazy).
+- ✅ Maths ladder 3-8: a lesson, a probe and two practice items on every step (41 new young items), band order.
+- ✅ Term dates on the class report and the class letter; a This term period on the class report.
+- ⬜ Practice items of the 3-8 steps in Hindi and Gujarati; a translation review workflow for a native speaker.

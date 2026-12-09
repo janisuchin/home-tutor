@@ -5,7 +5,7 @@
  * chunks (src/i18n/lessons.ts), so answers and numbers never change. LEARN IT lessons and the round-5
  * top items are translated elsewhere and are not repeated here.
  *
- * Run: npx tsx scripts/practice-i18n.ts skeleton <outDir> [911|1214]   English skeletons still to translate
+ * Run: npx tsx scripts/practice-i18n.ts skeleton <outDir> [911|1214|1517]   English skeletons still to translate
  *      npx tsx scripts/practice-i18n.ts check [lang]          checks the chunks
  */
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
@@ -20,10 +20,14 @@ export const PRACTICE_SUBJECTS = ['mathematics', 'science', 'reading', 'writing'
  * content/i18n/practice/<lang>-<subject>-1214.json. `steps` is the ladder band whose practice
  * items the tier holds; `items` are the item bands the app loads that tier's chunk for
  * (src/i18n/lessons.ts PRACTICE_TIERS must match).
+ * Round 12 (D-120): a third tier for the practice items of the 15-17 steps (<lang>-<subject>-1517.json);
+ * every practice item of a 12-14 or 15-17 step is an item of its step's band, so the 12-14 tier now
+ * loads for 12-14 items only and a 15-17 learner downloads only the 15-17 chunk.
  */
 export const PRACTICE_TIERS = {
   '911': { steps: '9-11', items: ['6-8', '9-11'] },
-  '1214': { steps: '12-14', items: ['12-14', '15-17'] },
+  '1214': { steps: '12-14', items: ['12-14'] },
+  '1517': { steps: '15-17', items: ['15-17'] },
 } as const;
 export type PracticeTier = keyof typeof PRACTICE_TIERS;
 export const TIER_IDS = Object.keys(PRACTICE_TIERS) as PracticeTier[];

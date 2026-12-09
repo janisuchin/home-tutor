@@ -16,12 +16,13 @@ import { ParentGate } from '../../ui/ParentGate';
 import { colors } from '../../ui/theme';
 import { useT } from '../../i18n';
 import { saveGroup, useAppState } from '../../data/store';
-import { useCatalog, useChildren } from '../../data/hooks';
+import { useChildren } from '../../data/hooks';
+import { useCatalogLadders } from '../../data/ladder-hooks';
 import { CORE_SUBJECTS } from '../../core/content-types';
 import { SUBJECT_EMOJI } from '../../core/subjects';
 import { ageBandFor, ageFromBirth } from '../../core/model';
 import { classLadder } from '../../core/engine/class-ladder';
-import { classLetter, DEFAULT_SCHOOL_CALENDAR, TERM_MONTH_CHOICES, validCalendar, type ClassLetterPeriod, type SchoolCalendar } from '../../core/engine/class-letter';
+import { classLetter, DEFAULT_SCHOOL_CALENDAR, TERM_MONTH_CHOICES, termBounds, validCalendar, type ClassLetterPeriod, type SchoolCalendar } from '../../core/engine/class-letter';
 import type { Group } from '../../core/model';
 
 export default function ClassLetterScreen() {
@@ -42,17 +43,20 @@ function Letter() {
   const events = useAppState((s) => s.events);
   const notes = useAppState((s) => s.classNotes);
   const children = useChildren();
-  const catalog = useCatalog();
+  // Round 12 (D-122): step titles in the UI language.
+  const catalogLadders = useCatalogLadders();
   const letter = useMemo(() => {
-    if (!group || !catalog?.ladders) return undefined;
+    if (!group || !catalogLadders) return undefined;
     const learners = children
       .filter((c) => group.childIds.includes(c.id))
       .map((c) => ({ band: ageBandFor(ageFromBirth(c.birth)), events: events.filter((e) => e.childId === c.id) }));
-    const ladders = CORE_SUBJECTS.map((s) => catalog.ladders!.find((l) => l.subject === s))
+    const ladders = CORE_SUBJECTS.map((s) => catalogLadders.find((l) => l.subject === s))
       .filter((m): m is NonNullable<typeof m> => !!m)
       .map((m) => classLadder(m, learners));
     return classLetter(ladders, Object.values(notes ?? {}), group.id, Date.now(), period, validCalendar(group.calendar));
-  }, [group, catalog, children, events, notes, period]);
+  }, [group, catalogLadders, children, events, notes, period]);
+  // Round 12 (D-121): the term's first and last day, shown with This term.
+  const term = useMemo(() => termBounds(Date.now(), validCalendar(group?.calendar)), [group?.calendar]);
   useEffect(() => {
     if (Platform.OS !== 'web' || typeof document === 'undefined') return;
     const el = document.createElement('style');
@@ -85,6 +89,7 @@ function Letter() {
             ✉️ {t('classLetter.heading', { group: group.name })}
           </Txt>
           <Txt testID="class-letter-period">{t(letter.period === 'term' ? 'classLetter.periodTerm' : 'classLetter.period', { from: letter.from, to: letter.to, n })}</Txt>
+          {letter.period === 'term' ? <Txt testID="class-letter-term-dates">{t('classLetter.termDates', { start: term.start, end: term.end })}</Txt> : null}
           <Txt>{t('classLetter.dear')}</Txt>
 
           <Txt variant="h3">{t('classLetter.lessonsHeading')}</Txt>

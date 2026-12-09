@@ -16,6 +16,7 @@ import { colors } from '../../ui/theme';
 import { getLanguage, useT } from '../../i18n';
 import { useItemText } from '../../i18n/items';
 import { useCatalog, useChild, useChildEvents } from '../../data/hooks';
+import { useCatalogLadders } from '../../data/ladder-hooks';
 import { useAppState } from '../../data/store';
 import { SUBJECT_EMOJI } from '../../core/subjects';
 import { ageBandFor, ageFromBirth } from '../../core/model';
@@ -42,20 +43,22 @@ function Letter() {
   const child = useChild(childId);
   const events = useChildEvents(childId);
   const catalog = useCatalog();
+  // Round 12 (D-122): step titles in the UI language.
+  const ladders = useCatalogLadders();
   const family = useAppState((s) => s.family);
   const letter = useMemo(() => {
-    if (!child || !catalog?.ladders) return undefined;
+    if (!child || !catalog || !ladders) return undefined;
     const band = ageBandFor(ageFromBirth(child.birth));
-    const reports = catalog.ladders.map((l) => ladderReport(l, events, band));
+    const reports = ladders.map((l) => ladderReport(l, events, band));
     const items = new Map(catalog.items.map((i) => [i.id, { title: tr(i).title, subject: i.subject }]));
     return progressLetter(reports, events, items, Date.now(), weeksAgo === 1 ? 1 : 0);
-  }, [child, catalog, events, tr, weeksAgo]);
+  }, [child, catalog, ladders, events, tr, weeksAgo]);
   const month = useMemo(() => {
     if (weeksAgo !== 4 || !catalog || !child) return undefined;
     const items = new Map(catalog.items.map((i) => [i.id, { title: i.title, subject: i.subject }]));
     // Round 11 (D-117): with the ladders, the steps passed in the four weeks per subject.
-    return progressMonth(events, items, Date.now(), catalog.ladders ?? [], ageBandFor(ageFromBirth(child.birth)));
-  }, [catalog, events, weeksAgo, child]);
+    return progressMonth(events, items, Date.now(), ladders ?? [], ageBandFor(ageFromBirth(child.birth)));
+  }, [catalog, ladders, events, weeksAgo, child]);
   // Printing: scale the page so the letter fits one A4 sheet (web only).
   useEffect(() => {
     if (Platform.OS !== 'web' || typeof document === 'undefined') return;

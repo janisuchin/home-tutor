@@ -13,7 +13,8 @@ import { Button, Card, Choice, Screen, Txt } from '../../ui/kit';
 import { ParentGate } from '../../ui/ParentGate';
 import { colors } from '../../ui/theme';
 import { useT } from '../../i18n';
-import { useCatalog, useChild, useChildEvents } from '../../data/hooks';
+import { useChild, useChildEvents } from '../../data/hooks';
+import { useCatalogLadders } from '../../data/ladder-hooks';
 import { loadTutoring, useTutoring } from '../../data/tutoring';
 import { CORE_SUBJECTS, type CoreSubject } from '../../core/content-types';
 import { SUBJECT_EMOJI } from '../../core/subjects';
@@ -46,12 +47,13 @@ function Report() {
   const tutored = useTutoring((s) => (link ? s.families[link] : undefined));
   const child = link ? tutored?.children[childId] : own;
   const events = useMemo(() => (link ? (tutored?.events ?? []).filter((e) => e.childId === childId) : ownEvents), [link, tutored, ownEvents, childId]);
-  const catalog = useCatalog();
+  // Round 12 (D-122): step titles in the UI language.
+  const ladders = useCatalogLadders();
   const reports = useMemo(() => {
-    if (!child || !catalog?.ladders) return undefined;
+    if (!child || !ladders) return undefined;
     const band = ageBandFor(ageFromBirth(child.birth));
-    return catalog.ladders.filter((l) => subject === 'all' || l.subject === subject).map((l) => ladderReport(l, events, band));
-  }, [child, catalog, events, subject]);
+    return ladders.filter((l) => subject === 'all' || l.subject === subject).map((l) => ladderReport(l, events, band));
+  }, [child, ladders, events, subject]);
   const summary = useMemo(() => (reports ? reportSummary(reports) : undefined), [reports]);
   const q = (s: string, l: string = layout) => `/parent/ladder-report?child=${childId}&subject=${s}${link ? `&link=${link}` : ''}${l === 'page' ? '&layout=page' : ''}`;
   const page = layout === 'page';

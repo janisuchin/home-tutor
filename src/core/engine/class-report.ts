@@ -45,11 +45,12 @@ export function buildClassReport(
   attendance: Record<string, string[]> | undefined,
   events: ProgressEvent[],
   catalog: Catalog | undefined,
-  opts: { days: number; now?: number },
+  opts: { days: number; now?: number; from?: string },
 ): ClassReport {
   const now = opts.now ?? Date.now();
   const fromT = now - (opts.days - 1) * 86400_000;
-  const from = dayOf(fromT);
+  // Round 12 (D-121): a report may start on a given day (YYYY-MM-DD), the first day of this term.
+  const from = opts.from && /^\d{4}-\d{2}-\d{2}$/.test(opts.from) && opts.from <= dayOf(now) ? opts.from : dayOf(fromT);
   const to = dayOf(now);
   const members = children.filter((c) => !c.deleted && group.childIds.includes(c.id)).sort((a, b) => a.name.localeCompare(b.name));
   const days = Object.entries(attendance ?? {})

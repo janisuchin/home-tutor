@@ -75,7 +75,8 @@ describe('real ladders: the prerequisite graph', () => {
   });
 
   it('docs/LADDERS.md is up to date (npm run ladders:doc)', () => {
-    expect(readFileSync(join(root, 'docs', 'LADDERS.md'), 'utf8')).toBe(laddersDoc(root));
+    // Round 12: a Windows checkout may turn the line endings into CRLF.
+    expect(readFileSync(join(root, 'docs', 'LADDERS.md'), 'utf8').replace(/\r\n/g, '\n')).toBe(laddersDoc(root));
   });
 
   it('the catalogue carries the light ladders and marks LEARN IT lessons with their step', () => {

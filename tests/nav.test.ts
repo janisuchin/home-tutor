@@ -22,13 +22,15 @@ describe('web router shim', () => {
   });
   it('the route table lists every screen in src/app exactly once', () => {
     const app = join(root, 'src', 'app');
-    const walk = (d: string): string[] => readdirSync(d).flatMap((f) => (statSync(join(d, f)).isDirectory() ? walk(join(d, f)) : [join(d, f)]));
+    // Round 12: forward slashes on every system (the test now also runs on the owner's Windows PC).
+    const walk = (d: string): string[] =>
+      readdirSync(d).flatMap((f) => (statSync(join(d, f)).isDirectory() ? walk(join(d, f)) : [join(d, f).replace(/\\/g, '/')]));
     const screens = walk(app)
       .filter((f) => f.endsWith('.tsx') && !f.split('/').pop()!.startsWith('_'))
       .map((f) => f.slice(app.length, -4));
     const table = readFileSync(join(root, 'src', 'nav', 'routes.web.ts'), 'utf8');
     const listed = [...table.matchAll(/import\('\.\.\/app([^']+)'\)/g)].map((m) => m[1]).filter((p) => !p.endsWith('/_layout'));
     expect(listed.sort()).toEqual(screens.sort());
-    for (const f of walk(app).filter((x) => x.endsWith('_layout.tsx') && !x.endsWith(join('app', '_layout.tsx')))) expect(table).toContain(f.slice(app.length, -4));
+    for (const f of walk(app).filter((x) => x.endsWith('_layout.tsx') && !x.endsWith('app/_layout.tsx'))) expect(table).toContain(f.slice(app.length, -4));
   });
 });

@@ -20,6 +20,7 @@ import {
   type Photo,
 } from '../src/core/content-types';
 import { checkPracticeChunks } from './practice-i18n';
+import { checkStepTitles } from './step-i18n';
 import { checkLessonChunks, checkLessonTranslation, foundationIdsInBands, foundationIdsYoung, LESSON_CHUNKS_911, LESSON_CHUNKS_1214, LESSON_CHUNKS_1517, lessonSkeleton } from './lesson-i18n';
 
 /** Round 6 goal 3: every LEARN IT lesson of the 3-5 and 6-8 bands has a Hindi and a Gujarati translation. */
@@ -337,6 +338,14 @@ export function validateAll(root: string): ValidationResult {
     const practice1214 = new Set<string>();
     for (const err of checkPracticeChunks(root, lang, allById, practice1214, src, '1214')) errors.push(err);
     stats[`practice1214:${lang}`] = practice1214.size;
+    // Round 12 (D-120): every practice item of a 15-17 ladder step, in the 15-17 practice chunk of its subject.
+    const practice1517 = new Set<string>();
+    for (const err of checkPracticeChunks(root, lang, allById, practice1517, src, '1517')) errors.push(err);
+    stats[`practice1517:${lang}`] = practice1517.size;
+    // Round 12 (D-122): a title for every ladder step, in the step-title chunk of the language.
+    const stepTitles = new Set<string>();
+    for (const err of checkStepTitles(root, lang, stepTitles, src)) errors.push(err);
+    stats[`stepTitles:${lang}`] = stepTitles.size;
   }
 
   // Books (D-053): real books only, each with a library verification key, an age band and a type.

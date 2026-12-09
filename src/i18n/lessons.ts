@@ -100,10 +100,13 @@ const PRACTICE_SUBJECTS = ['mathematics', 'science', 'reading', 'writing', 'hist
  * Round 11 (D-115): a second tier, the practice items of the 12-14 steps, in
  * content/i18n/practice/<lang>-<subject>-1214.json (chunk name `practice-<subject>-1214`).
  * Each tier lists the item bands that load it (scripts/practice-i18n.ts PRACTICE_TIERS must match).
+ * Round 12 (D-120): a third tier, the practice items of the 15-17 steps (`practice-<subject>-1517`);
+ * the 12-14 tier now loads for 12-14 items only, so a 15-17 item downloads one chunk.
  */
 export const PRACTICE_TIERS: { suffix: string; bands: readonly string[] }[] = [
   { suffix: '', bands: ['6-8', '9-11'] },
-  { suffix: '-1214', bands: ['12-14', '15-17'] },
+  { suffix: '-1214', bands: ['12-14'] },
+  { suffix: '-1517', bands: ['15-17'] },
 ];
 /** Every band that loads some practice chunk. */
 export const PRACTICE_BANDS = [...new Set(PRACTICE_TIERS.flatMap((t) => t.bands))];
@@ -131,6 +134,18 @@ chunkLoaders.gu['practice-reading-1214'] = () => import('../../content/i18n/prac
 chunkLoaders.gu['practice-writing-1214'] = () => import('../../content/i18n/practice/gu-writing-1214.json').then(file);
 chunkLoaders.gu['practice-history-1214'] = () => import('../../content/i18n/practice/gu-history-1214.json').then(file);
 chunkLoaders.gu['practice-geography-1214'] = () => import('../../content/i18n/practice/gu-geography-1214.json').then(file);
+chunkLoaders.hi['practice-mathematics-1517'] = () => import('../../content/i18n/practice/hi-mathematics-1517.json').then(file);
+chunkLoaders.hi['practice-science-1517'] = () => import('../../content/i18n/practice/hi-science-1517.json').then(file);
+chunkLoaders.hi['practice-reading-1517'] = () => import('../../content/i18n/practice/hi-reading-1517.json').then(file);
+chunkLoaders.hi['practice-writing-1517'] = () => import('../../content/i18n/practice/hi-writing-1517.json').then(file);
+chunkLoaders.hi['practice-history-1517'] = () => import('../../content/i18n/practice/hi-history-1517.json').then(file);
+chunkLoaders.hi['practice-geography-1517'] = () => import('../../content/i18n/practice/hi-geography-1517.json').then(file);
+chunkLoaders.gu['practice-mathematics-1517'] = () => import('../../content/i18n/practice/gu-mathematics-1517.json').then(file);
+chunkLoaders.gu['practice-science-1517'] = () => import('../../content/i18n/practice/gu-science-1517.json').then(file);
+chunkLoaders.gu['practice-reading-1517'] = () => import('../../content/i18n/practice/gu-reading-1517.json').then(file);
+chunkLoaders.gu['practice-writing-1517'] = () => import('../../content/i18n/practice/gu-writing-1517.json').then(file);
+chunkLoaders.gu['practice-history-1517'] = () => import('../../content/i18n/practice/gu-history-1517.json').then(file);
+chunkLoaders.gu['practice-geography-1517'] = () => import('../../content/i18n/practice/gu-geography-1517.json').then(file);
 
 /** The practice chunks an ordinary core item may be in (D-110, D-115), or none. */
 export function practiceChunkFor(item: { id: string; subject?: string; ageBands?: readonly string[]; learn?: unknown }): string[] {

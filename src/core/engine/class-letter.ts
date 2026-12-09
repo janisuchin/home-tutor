@@ -66,6 +66,28 @@ export function termStart(now = Date.now(), calendar?: SchoolCalendar): string {
   }
   return start;
 }
+/**
+ * Round 12 (D-121): the first and last day (local, YYYY-MM-DD) of the term that holds `now`. A term
+ * ends the day before the next term starts, or the day before the next school year starts, whichever
+ * comes first (a 4-month term in a year starting on 1 September runs 1 Sep to 31 Dec, then 1 Jan to
+ * 30 Apr, then 1 May to 31 Aug).
+ */
+export function termBounds(now = Date.now(), calendar?: SchoolCalendar): { start: string; end: string; custom: boolean } {
+  const ok = validCalendar(calendar);
+  const cal = ok ?? DEFAULT_SCHOOL_CALENDAR;
+  const start = termStart(now, cal);
+  const [mm, dd] = cal.yearStart.split('-').map(Number);
+  const [y, m] = start.split('-').map(Number);
+  // The school year that holds the term: it starts in the term's year or the year before.
+  const year = dayKey(dayOf(y, mm - 1, dd)) <= start ? y : y - 1;
+  const nextYear = dayOf(year + 1, mm - 1, dd);
+  // The term starts on the year start plus k term lengths: find k, then the next start.
+  const k = Math.round(((y - year) * 12 + (m - mm)) / cal.termMonths);
+  const nextTerm = dayOf(year, mm - 1 + (k + 1) * cal.termMonths, dd);
+  const endT = Math.min(nextTerm, nextYear) - DAY;
+  return { start, end: dayKey(endT), custom: !!ok };
+}
+
 /** At most this many class lesson titles are listed (the rest are counted). */
 export const CLASS_LETTER_MAX_LESSONS = 6;
 const DAY = 86_400_000;

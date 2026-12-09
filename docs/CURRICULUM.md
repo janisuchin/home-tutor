@@ -12,7 +12,7 @@ Country-native items (India, UAE) teach the same milestones with local examples;
 
 | Subject | 3-5 | 6-8 | 9-11 | 12-14 | 15-17 | Milestones |
 |---|---|---|---|---|---|---|
-| Mathematics | 34 | 40 | 46 | 42 | 38 | 46 |
+| Mathematics | 56 | 59 | 46 | 42 | 38 | 46 |
 | Science | 26 | 27 | 32 | 32 | 32 | 46 |
 | Reading | 27 | 26 | 23 | 22 | 22 | 30 |
 | Writing | 19 | 31 | 24 | 22 | 23 | 28 |
@@ -27,29 +27,29 @@ Numbers are items per band (an item can serve two bands).
 
 | Milestone | Skill-tree node | Frameworks | Items |
 |---|---|---|---|
-| Counts up to 20 objects and says how many `ma-35-count-20` | Mathematics: Counting | NCERT/CBSE, NC England, Common Core, UAE MoE | 11 |
-| Compares groups: more, fewer, the same `ma-35-more-less` | Mathematics: Counting | NCERT/CBSE, NC England, Common Core, UAE MoE | 3 |
-| Names and sorts circles, squares, triangles and rectangles `ma-35-shapes` | Mathematics: Shapes and patterns | NCERT/CBSE, NC England, Common Core, UAE MoE | 3 |
-| Copies and continues simple patterns `ma-35-patterns` | Mathematics: Shapes and patterns | NCERT/CBSE, NC England, Common Core, UAE MoE | 2 |
-| Adds and takes away with objects within 10 `ma-35-add-within-10` | Mathematics: Adding and taking away | NCERT/CBSE, NC England, Common Core, UAE MoE | 6 |
+| Counts up to 20 objects and says how many `ma-35-count-20` | Mathematics: Counting | NCERT/CBSE, NC England, Common Core, UAE MoE | 20 |
+| Compares groups: more, fewer, the same `ma-35-more-less` | Mathematics: Counting | NCERT/CBSE, NC England, Common Core, UAE MoE | 5 |
+| Names and sorts circles, squares, triangles and rectangles `ma-35-shapes` | Mathematics: Shapes and patterns | NCERT/CBSE, NC England, Common Core, UAE MoE | 4 |
+| Copies and continues simple patterns `ma-35-patterns` | Mathematics: Shapes and patterns | NCERT/CBSE, NC England, Common Core, UAE MoE | 3 |
+| Adds and takes away with objects within 10 `ma-35-add-within-10` | Mathematics: Adding and taking away | NCERT/CBSE, NC England, Common Core, UAE MoE | 12 |
 | Compares longer, heavier and holds more `ma-35-compare-measures` | Mathematics: Measuring and estimating | NCERT/CBSE, NC England, Common Core, UAE MoE | 3 |
-| Orders the day: morning, afternoon, night; before and after `ma-35-day-routines` | Mathematics: Time and clocks | NCERT/CBSE, NC England, Common Core, UAE MoE | 2 |
-| Recognises coins and notes and plays shop `ma-35-coins` | Mathematics: Money | NCERT/CBSE, NC England, Common Core, UAE MoE | 2 |
-| Sorts objects and counts groups `ma-35-sort-tally` | Mathematics: Data and graphs | NCERT/CBSE, NC England, Common Core, UAE MoE | 2 |
+| Orders the day: morning, afternoon, night; before and after `ma-35-day-routines` | Mathematics: Time and clocks | NCERT/CBSE, NC England, Common Core, UAE MoE | 3 |
+| Recognises coins and notes and plays shop `ma-35-coins` | Mathematics: Money | NCERT/CBSE, NC England, Common Core, UAE MoE | 3 |
+| Sorts objects and counts groups `ma-35-sort-tally` | Mathematics: Data and graphs | NCERT/CBSE, NC England, Common Core, UAE MoE | 3 |
 
 ### Ages 6-8
 
 | Milestone | Skill-tree node | Frameworks | Items |
 |---|---|---|---|
-| Reads, writes and orders numbers to 100 and then 1000 using tens and ones `ma-68-place-value-100` | Mathematics: Place value | NCERT/CBSE, NC England, Common Core, UAE MoE | 4 |
-| Adds and subtracts two-digit numbers in the head and on paper `ma-68-add-sub-100` | Mathematics: Adding and taking away | NCERT/CBSE, NC England, Common Core, UAE MoE | 9 |
-| Knows the 2, 5 and 10 times tables and grouping `ma-68-times-2-5-10` | Mathematics: Times tables | NCERT/CBSE, NC England, Common Core, UAE MoE | 11 |
-| Finds halves, thirds and quarters of shapes and amounts `ma-68-halves-quarters` | Mathematics: Fractions and ratios | NCERT/CBSE, NC England, Common Core, UAE MoE | 4 |
-| Tells the time to the quarter hour and five minutes `ma-68-tell-time` | Mathematics: Time and clocks | NCERT/CBSE, NC England, Common Core, UAE MoE | 3 |
-| Adds prices and works out change `ma-68-money-change` | Mathematics: Money | NCERT/CBSE, NC England, Common Core, UAE MoE | 2 |
+| Reads, writes and orders numbers to 100 and then 1000 using tens and ones `ma-68-place-value-100` | Mathematics: Place value | NCERT/CBSE, NC England, Common Core, UAE MoE | 6 |
+| Adds and subtracts two-digit numbers in the head and on paper `ma-68-add-sub-100` | Mathematics: Adding and taking away | NCERT/CBSE, NC England, Common Core, UAE MoE | 13 |
+| Knows the 2, 5 and 10 times tables and grouping `ma-68-times-2-5-10` | Mathematics: Times tables | NCERT/CBSE, NC England, Common Core, UAE MoE | 17 |
+| Finds halves, thirds and quarters of shapes and amounts `ma-68-halves-quarters` | Mathematics: Fractions and ratios | NCERT/CBSE, NC England, Common Core, UAE MoE | 6 |
+| Tells the time to the quarter hour and five minutes `ma-68-tell-time` | Mathematics: Time and clocks | NCERT/CBSE, NC England, Common Core, UAE MoE | 5 |
+| Adds prices and works out change `ma-68-money-change` | Mathematics: Money | NCERT/CBSE, NC England, Common Core, UAE MoE | 3 |
 | Measures with centimetres, metres, grams, kilograms and litres `ma-68-measure-units` | Mathematics: Measuring and estimating | NCERT/CBSE, NC England, Common Core, UAE MoE | 3 |
-| Names 3D shapes and their faces, edges and corners `ma-68-shapes-3d` | Mathematics: Geometry | NCERT/CBSE, NC England, Common Core, UAE MoE | 2 |
-| Makes and reads tally charts, pictograms and block graphs `ma-68-pictograms` | Mathematics: Data and graphs | NCERT/CBSE, NC England, Common Core, UAE MoE | 2 |
+| Names 3D shapes and their faces, edges and corners `ma-68-shapes-3d` | Mathematics: Geometry | NCERT/CBSE, NC England, Common Core, UAE MoE | 3 |
+| Makes and reads tally charts, pictograms and block graphs `ma-68-pictograms` | Mathematics: Data and graphs | NCERT/CBSE, NC England, Common Core, UAE MoE | 3 |
 
 ### Ages 9-11
 

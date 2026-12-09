@@ -8,6 +8,7 @@ import { loadLadders } from '../content/loader';
 import { useCatalog, useChildEvents } from './hooks';
 import { useAppState } from './store';
 import { learnerCountries, localise } from '../core/places';
+import { useTitledLadders } from '../i18n/steps';
 
 let cache: Ladder[] | undefined;
 
@@ -25,15 +26,23 @@ export function useLadders(child?: Pick<Child, 'country'>): Ladder[] | undefined
       })
       .catch(() => {});
   }, []);
-  return useMemo(() => (l ? localise(l, country) : l), [l, country]);
+  const local = useMemo(() => (l ? localise(l, country) : l), [l, country]);
+  // Round 12 (D-122): step titles in the UI language.
+  return useTitledLadders(local);
+}
+
+/** Round 12 (D-122): the catalogue's ladders (status data) with step titles in the UI language. */
+export function useCatalogLadders(): LadderMeta[] | undefined {
+  const catalog = useCatalog();
+  return useTitledLadders(catalog?.ladders);
 }
 
 export function useLadderStatus(child: Child | undefined, subject: CoreSubject | undefined): { meta?: LadderMeta; status?: LadderStatus } {
-  const catalog = useCatalog();
+  const ladders = useCatalogLadders();
   const events = useChildEvents(child?.id);
   return useMemo(() => {
-    const meta = catalog?.ladders?.find((l) => l.subject === subject);
+    const meta = ladders?.find((l) => l.subject === subject);
     if (!child || !meta) return { meta };
     return { meta, status: ladderStatus(meta, events, ageBandFor(ageFromBirth(child.birth))) };
-  }, [catalog, events, child, subject]);
+  }, [ladders, events, child, subject]);
 }

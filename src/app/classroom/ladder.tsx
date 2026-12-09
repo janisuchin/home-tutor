@@ -11,7 +11,8 @@ import { ParentGate } from '../../ui/ParentGate';
 import { colors } from '../../ui/theme';
 import { useT } from '../../i18n';
 import { useAppState } from '../../data/store';
-import { useCatalog, useChildren } from '../../data/hooks';
+import { useChildren } from '../../data/hooks';
+import { useCatalogLadders } from '../../data/ladder-hooks';
 import { CORE_SUBJECTS, type CoreSubject } from '../../core/content-types';
 import { SUBJECT_EMOJI } from '../../core/subjects';
 import { ageBandFor, ageFromBirth } from '../../core/model';
@@ -33,21 +34,22 @@ function Overview() {
   const group = useAppState((s) => (groupId ? s.groups[groupId] : undefined));
   const events = useAppState((s) => s.events);
   const children = useChildren();
-  const catalog = useCatalog();
+  // Round 12 (D-122): step titles in the UI language.
+  const ladders = useCatalogLadders();
   const [picked, setPicked] = useState<string>();
   const data = useMemo(() => {
-    const meta = catalog?.ladders?.find((l) => l.subject === subject);
+    const meta = ladders?.find((l) => l.subject === subject);
     if (!group || !meta) return undefined;
     const learners = children
       .filter((c) => group.childIds.includes(c.id))
       .map((c) => ({ band: ageBandFor(ageFromBirth(c.birth)), events: events.filter((e) => e.childId === c.id) }));
     return classLadder(meta, learners);
-  }, [catalog, group, children, events, subject]);
+  }, [ladders, group, children, events, subject]);
   if (!group) return <Screen title={t('classLadder.title')} back="/classroom">{<Txt>{t('report.noGroup')}</Txt>}</Screen>;
   const n = data?.learners ?? 0;
   // Round 8 (D-102): the teacher picks a step (the class focus by default) and teaches its LEARN IT
   // lesson together or as a class lesson; the group goes along so a class note can be filed under it.
-  const meta = catalog?.ladders?.find((l) => l.subject === subject);
+  const meta = ladders?.find((l) => l.subject === subject);
   const pickedId = picked && meta?.steps.some((s) => s.id === picked) ? picked : data?.focus?.id ?? meta?.steps[0]?.id;
   const pickedStep = meta?.steps.find((s) => s.id === pickedId);
   const lessonId = pickedStep?.lessons[0];
