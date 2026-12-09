@@ -360,3 +360,18 @@ and no key exists.
   `termStart()` gives 1 January, 1 May or 1 September; the screen draws the trend with `ui/TrendLine`.
 - **Month view** (D-112): `progressMonth()` in `src/core/engine/progress-letter.ts`; the progress
   letter screen shows it for `?week=month` (Four weeks chip).
+
+## Round 11
+
+- **Writes keyed by an account (D-114).** Every insert of a row keyed by an account id checks, in the
+  same statement, that the account still exists (`ACCOUNT_LIVE` in `api/src/http.ts`:
+  `INSERT ... SELECT ... WHERE EXISTS (SELECT 1 FROM accounts WHERE id = ?)`). The parent and tutor
+  syncs run the seq update and the record writes in one batch whose inserts select from the account
+  row (`seq - k FROM accounts WHERE id = ?`), so a sync in flight when the account is deleted writes
+  nothing. `tests/sync-race.test.ts` deletes the account right before the writes and checks every table.
+- **Practice chunk tiers (D-115).** `PRACTICE_TIERS` (app and checker): `practice-<subject>` for 6-8
+  and 9-11 items, `practice-<subject>-1214` for 12-14 and 15-17 items.
+- **School calendar (D-116).** `Group.calendar` (optional, synced with the group record);
+  `termStart(now, calendar)` in `src/core/engine/class-letter.ts`.
+- **Steps in the month view (D-117).** `stepsPassed()` in `src/core/engine/progress-letter.ts`, from
+  `ladderStatus().passes` (first passed mastery check in the four weeks).
