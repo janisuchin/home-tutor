@@ -10,6 +10,11 @@ const runUnlocked = !!unlockedLive || !live;
 export default defineConfig({
   testDir: 'e2e',
   timeout: 60_000,
+  // D-124: against the live Workers every lazy screen is a few network round trips away, and under a
+  // full parallel run (each fresh browser also fills its service-worker cache) a screen can take more
+  // than 5 s to appear. Live runs wait up to 15 s for an assertion; the assertions themselves are the
+  // same, and local runs keep the 5 s default.
+  expect: { timeout: live ? 15_000 : 5_000 },
   retries: process.env.CI ? 1 : 0,
   workers: process.env.CI ? 2 : 3,
   reporter: [['list']],
