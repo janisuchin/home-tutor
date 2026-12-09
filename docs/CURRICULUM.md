@@ -16,8 +16,8 @@ Country-native items (India, UAE) teach the same milestones with local examples;
 | Science | 26 | 27 | 32 | 32 | 32 | 46 |
 | Reading | 27 | 26 | 23 | 22 | 22 | 30 |
 | Writing | 19 | 31 | 24 | 22 | 23 | 28 |
-| History | 27 | 38 | 46 | 48 | 45 | 28 |
-| Geography | 27 | 34 | 46 | 48 | 42 | 28 |
+| History | 31 | 42 | 46 | 48 | 45 | 28 |
+| Geography | 32 | 39 | 46 | 48 | 42 | 28 |
 
 Numbers are items per band (an item can serve two bands).
 
@@ -285,21 +285,21 @@ Numbers are items per band (an item can serve two bands).
 
 | Milestone | Skill-tree node | Frameworks | Items |
 |---|---|---|---|
-| Tells their own story: baby, now, growing up `hi-35-my-story` | History: My story | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 6 (native: GB, PK, US) |
-| Spots old and new things and ways of life `hi-35-then-now` | History: Long ago | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 7 (native: AE, GB, IN, PK, US) |
-| Knows stories of local people and places `hi-35-local-stories` | History: Local stories and heroes | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 7 (native: AE, GB, IN, PK, US) |
-| Talks about family and community celebrations `hi-35-celebrations` | History: Local stories and heroes | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 7 (native: AE, GB, IN, PK, US) |
+| Tells their own story: baby, now, growing up `hi-35-my-story` | History: My story | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 7 (native: GB, PK, US) |
+| Spots old and new things and ways of life `hi-35-then-now` | History: Long ago | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 8 (native: AE, GB, IN, PK, US) |
+| Knows stories of local people and places `hi-35-local-stories` | History: Local stories and heroes | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 8 (native: AE, GB, IN, PK, US) |
+| Talks about family and community celebrations `hi-35-celebrations` | History: Local stories and heroes | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 8 (native: AE, GB, IN, PK, US) |
 
 ### Ages 6-8
 
 | Milestone | Skill-tree node | Frameworks | Items |
 |---|---|---|---|
 | Orders events in their family's past `hi-68-family-timeline` | History: Timelines | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 7 (native: GB, PK, US) |
-| Compares life long ago with today `hi-68-long-ago` | History: Long ago | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 6 (native: AE, GB, IN, US) |
-| Tells the story of people who made a difference `hi-68-heroes` | History: Local stories and heroes | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 9 (native: AE, GB, IN, PK, US) |
-| Visits or explores an old place nearby `hi-68-old-places` | History: Long ago | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 7 (native: AE, GB, IN, PK, US) |
+| Compares life long ago with today `hi-68-long-ago` | History: Long ago | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 7 (native: AE, GB, IN, US) |
+| Tells the story of people who made a difference `hi-68-heroes` | History: Local stories and heroes | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 10 (native: AE, GB, IN, PK, US) |
+| Visits or explores an old place nearby `hi-68-old-places` | History: Long ago | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 8 (native: AE, GB, IN, PK, US) |
 | Knows how traditions began and changed `hi-68-traditions` | History: Local stories and heroes | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 5 (native: AE, IN, PK) |
-| Learns about the past from old objects `hi-68-objects` | History: Sources and evidence | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 4 (native: AE, PK) |
+| Learns about the past from old objects `hi-68-objects` | History: Sources and evidence | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 5 (native: AE, PK) |
 
 ### Ages 9-11
 
@@ -340,21 +340,21 @@ Numbers are items per band (an item can serve two bands).
 
 | Milestone | Skill-tree node | Frameworks | Items |
 |---|---|---|---|
-| Talks about home, street and neighbourhood `ge-35-my-home` | Maps and geography: My place | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 6 (native: GB, PK, US) |
-| Describes weather and what to wear `ge-35-weather` | Maps and geography: Weather and seasons | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 7 (native: AE, GB, IN, PK, US) |
-| Uses near, far, left, right, up and down `ge-35-directions` | Maps and geography: Simple maps | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 7 (native: AE, GB, IN, PK, US) |
-| Knows land and water, hills and rivers `ge-35-land-water` | Maps and geography: Land and water | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 7 (native: AE, GB, IN, PK, US) |
+| Talks about home, street and neighbourhood `ge-35-my-home` | Maps and geography: My place | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 8 (native: GB, PK, US) |
+| Describes weather and what to wear `ge-35-weather` | Maps and geography: Weather and seasons | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 8 (native: AE, GB, IN, PK, US) |
+| Uses near, far, left, right, up and down `ge-35-directions` | Maps and geography: Simple maps | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 8 (native: AE, GB, IN, PK, US) |
+| Knows land and water, hills and rivers `ge-35-land-water` | Maps and geography: Land and water | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 8 (native: AE, GB, IN, PK, US) |
 
 ### Ages 6-8
 
 | Milestone | Skill-tree node | Frameworks | Items |
 |---|---|---|---|
 | Draws and reads simple maps with symbols `ge-68-map-symbols` | Maps and geography: Simple maps | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 7 (native: GB, PK, US) |
-| Finds their country, its capital and their home on a map `ge-68-my-country` | Maps and geography: My country | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 7 (native: AE, GB, IN, PK, US) |
-| Names landforms and bodies of water `ge-68-landforms` | Maps and geography: Land and water | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 6 (native: AE, IN, PK, US) |
-| Names continents and oceans `ge-68-continents` | Maps and geography: World map | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 4 (native: GB, US) |
-| Explains seasons and weather patterns `ge-68-seasons` | Maps and geography: Weather and seasons | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 7 (native: AE, GB, IN, PK, US) |
-| Studies their local area and what people do there `ge-68-local-area` | Maps and geography: My place | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 3 (native: PK) |
+| Finds their country, its capital and their home on a map `ge-68-my-country` | Maps and geography: My country | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 8 (native: AE, GB, IN, PK, US) |
+| Names landforms and bodies of water `ge-68-landforms` | Maps and geography: Land and water | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 7 (native: AE, IN, PK, US) |
+| Names continents and oceans `ge-68-continents` | Maps and geography: World map | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 5 (native: GB, US) |
+| Explains seasons and weather patterns `ge-68-seasons` | Maps and geography: Weather and seasons | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 8 (native: AE, GB, IN, PK, US) |
+| Studies their local area and what people do there `ge-68-local-area` | Maps and geography: My place | NCERT/CBSE, NC England, C3 Framework, UAE MoE | 4 (native: PK) |
 
 ### Ages 9-11
 
