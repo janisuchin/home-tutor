@@ -1,8 +1,8 @@
 # Status
 
-**Round 10** (unattended cloud run, 2026-12-07). Branch: `claude/home-tutor-round-10-gfnm8b`,
-fast-forwarded to `main`. Round 9 was deployed on both editions from the PC (main 2e565b3, live e2e
-122 of 123; the one timeout is fixed below). Rounds 1 to 9 are summarised below.
+**Round 11** (unattended cloud run, 2026-12-09). Branch: `claude/sync-race-orphan-fix-krea6t`,
+fast-forwarded to `main`. Round 10 was deployed on both editions from the PC (main fe589c6, live e2e
+128 of 128). Rounds 1 to 10 are summarised below.
 
 ## Live links
 
@@ -10,13 +10,47 @@ fast-forwarded to `main`. Round 9 was deployed on both editions from the PC (mai
   (Worker `home-tutor`, D1 `home-tutor`).
 - **Review edition (owner only, everything unlocked, not indexed):** https://home-tutor-unlocked.german-journey.workers.dev
   (Worker `home-tutor-unlocked`, its own D1 `home-tutor-unlocked`).
-- Round 10 is **not deployed yet**: this cloud environment has no Cloudflare keys. From the PC run
+- Round 11 is **not deployed yet**: this cloud environment has no Cloudflare keys. From the PC run
   `bash scripts/deploy.sh` (normal) and `bash scripts/deploy.sh unlocked` (review). There is **no new
-  D1 migration** (0001 to 0003 still) and **no new Durable Object migration tag**: no server or
-  Durable Object code changed; the letters are computed on the device and the translations are
-  static lazy chunks. Then:
+  D1 migration** (0001 to 0003 still) and **no new Durable Object migration tag**: the Worker's SQL
+  changed (D-114) but no table and no Durable Object class changed. Then:
   `E2E_BASE_URL=https://home-tutor.german-journey.workers.dev npx playwright test` and
   `E2E_UNLOCKED_URL=https://home-tutor-unlocked.german-journey.workers.dev npx playwright test --project=unlocked`.
+
+## Done in round 11
+
+0. **Round 10 leftover: the sync race that left an orphan record (D-114).** Every write of a row keyed
+   by an account id is now conditional on the account still existing, in the same statement or batch.
+   The parent and tutor syncs run the seq update and all record writes in one batch whose inserts
+   select from the account row, so a sync in flight when the account is deleted writes nothing and
+   answers 401 (parent) or 403 (tutor); the tutor sync also needs the tutor account and the accepted
+   link. Sessions, Progress Keys, passport snapshots, tutor invites, accepting an invite, passkeys and
+   passkey challenges use `INSERT ... SELECT ... WHERE EXISTS`. Account delete also removes the one
+   rate-limit counter keyed by an account id. `tests/sync-race.test.ts` (12 tests) deletes the account
+   through the real route right before the writes and checks that no table holds a row for it; the ten
+   race cases fail on the round 10 code. **The one orphan classNote record already in the normal
+   database is not removed by any script** (see Not done).
+1. **Hindi and Gujarati practice items of the 12-14 steps (goal 1, D-115).** All 108 practice items
+   linked from the 12-14 ladder steps (maths 28, science 20, reading 15, writing 16, history 14,
+   geography 15), one lazy chunk per language and subject next to the 9-11 ones
+   (`content/i18n/practice/<lang>-<subject>-1214.json`, 8.7 to 15.8 KB gzip each). The practice chunks
+   are now two tiers: 6-8 and 9-11 items load the 9-11 chunk, 12-14 and 15-17 items the 12-14 chunk.
+   Checked by `scripts/practice-i18n.ts` (in the validator); an independent helper rechecked every maths
+   answer and option of the translations (all right) and found two English slips, now fixed in all three
+   languages (an unsolvable balance hook, and 1 : 50 000 wrongly given as 1 cm = 5 km).
+2. **History and geography ladders (goal 2, D-118).** Every milestone of every band was served, every
+   step had a LEARN IT lesson and a probe, the graph was acyclic and in band order (all now tested), but
+   20 young steps had only one practice item. Two existing items linked, 18 new country-neutral 3-5 and
+   6-8 items written (every answer reviewed), each linked to its step card. Six of them got Hindi and
+   Gujarati titles because the engine now recommends them often.
+3. **School calendar per classroom group (goal 3, D-116).** On the class letter with This term chosen,
+   the teacher picks the month and day the school year starts and the term length (2, 3, 4, 6 or 12
+   months). It is kept on the group record (synced, optional, no migration); This term starts on the
+   year start and every term length after it. Without a calendar the round 10 blocks still apply.
+4. **Steps passed in the month view (goal 4, D-117).** The four-week progress letter lists, per core
+   subject, the ladder steps first passed by a check in those weeks (per week and in total, up to three
+   titles), or one line when none were. Still one A4 page.
+5. **Web entry** 162.3 KB gzip (budget 185 KB).
 
 ## Done in round 10
 
@@ -410,7 +444,7 @@ touches any other account. Round 10 adds no sign-ups.
 
 ## Content now
 
-- **1387 items**, 989 of them core. 23 simulations, 42 projects, 46 skill trees, 389 books, 729
+- **1405 items**, 1007 of them core. 23 simulations, 42 projects, 46 skill trees, 389 books, 729
   pictures (443 photos and diagrams plus 286 step and activity cards), 20 games, 55 careers,
   emergency numbers for 66 countries.
 - **Core subjects, items per band** (LEARN IT lessons included):
@@ -421,53 +455,60 @@ touches any other account. Round 10 adds no sign-ups.
 | Science | 26 | 28 | 32 | 34 | 32 | 49 |
 | Reading | 27 | 26 | 23 | 22 | 22 | 45 |
 | Writing | 19 | 31 | 24 | 22 | 23 | 42 |
-| History | 27 | 38 | 47 | 48 | 46 | 36 |
-| Geography | 27 | 34 | 46 | 48 | 42 | 36 |
+| History | 31 | 42 | 47 | 48 | 46 | 36 |
+| Geography | 32 | 39 | 46 | 48 | 42 | 36 |
 
 - **Ladder steps per band** (3-5 / 6-8 / 9-11 / 12-14 / 15-17): maths 20 / 26 / 23 / 14 / 14, science
   9 / 11 / 10 / 10 / 9, reading 16 / 11 / 6 / 6 / 6, writing 10 / 14 / 6 / 6 / 6, history
-  5 / 7 / 7 / 9 / 8, geography 5 / 7 / 8 / 9 / 7: **305 steps**. Every maths milestone of every band
-  is served; every milestone of every band is served in science, reading and writing too; every step of
-  science, reading and writing, and every 9-17 step of every subject, has a LEARN IT lesson and at
-  least two practice items of its own.
+  5 / 7 / 7 / 9 / 8, geography 5 / 7 / 8 / 9 / 7: **305 steps**. Every milestone of every band is
+  served by a step of its band in all six subjects; every step of science, reading, writing, history and
+  geography, and every 9-17 maths step, has a LEARN IT lesson, a probe and at least two practice items
+  of its own (tested).
 - **Country-native history and geography items per band** (3-5 / 6-8 / 9-11 / 12-14 / 15-17):
   India 6 / 9 / 9 / 8 / 8, UAE 6 / 8 / 9 / 9 / 6, UK 8 / 8 / 10 / 10 / 10, US 8 / 9 / 11 / 12 / 12,
   Pakistan 8 / 10 / 10 / 10 / 10.
-- **Translations:** Hindi and Gujarati titles for 180 items each, full lesson text for 34 top items
-  each, and **all 305 LEARN IT lessons of every band** in each language (293 in the lazy band chunks,
-  the rest among the top items), and **all 98 practice items of the 9-11 steps** (lazy per subject).
-  Other practice items stay English.
+- **Translations:** Hindi and Gujarati titles for 186 items each, full lesson text for 34 top items
+  each, **all 305 LEARN IT lessons of every band**, **all 98 practice items of the 9-11 steps** and
+  **all 108 practice items of the 12-14 steps** (lazy per subject and tier). Other practice items stay
+  English.
 
 ## What to open in the review edition (after deploying)
 
-1. **Hindi or Gujarati 9-11 practice:** switch the language in Family settings, then with the
-   10-year-old (or View as 10) open a 9-11 ladder step and one of its practice activities, for example
-   Water cycle in a bag (science), a timetable or chance activity (maths) or a map activity
-   (geography): title, steps, hook and check are in the language.
-2. **Class progress letter period:** Classroom, a group, Class letter for families: switch between
-   Last 30 days and This term and look at the share-right chart; print preview: one A4 sheet, no names.
-3. **Progress letter month view:** parent area, a child, Progress letter, Four weeks: four rows of
-   days with minutes and a table of lessons per subject; print preview: one A4 sheet.
-4. **Young ladder practice:** with a 4-year-old or 7-year-old (or View as), open Science, Reading or
-   Writing ladders and a step such as Weather, Long vowels or Capital letters: each now has two
-   practice activities. In Writing, My name and Labels now come before the capital-letter steps.
+1. **Hindi or Gujarati 12-14 practice:** switch the language in Family settings, then with the
+   13-year-old (or View as 13) open a 12-14 ladder step and one of its practice activities, for
+   example a map-scale or equation activity (maths), a latitude and longitude activity (geography) or a
+   source activity (history): title, steps, hook and check are in the language.
+2. **School calendar:** Classroom, a group, Class letter for families, This term: pick the month and day
+   your school year starts and the term length; the period line changes; reopen the letter on another
+   device after a sync and it is the same. Print preview: one A4 sheet, the calendar picker hidden.
+3. **Steps in the month view:** parent area, a child, Progress letter, Four weeks: under the lessons
+   table, the ladder steps passed in those weeks per subject. Print preview: one A4 sheet.
+4. **Young history and geography practice:** with a 4-year-old or 7-year-old (or View as), open the
+   History or Geography ladder and a step such as Then and now, Position words or Seasons: each now has
+   two practice activities.
+5. **Account delete during a sync:** nothing to see; the live e2e plus the D1 command under Not done
+   confirm no orphan rows.
 
 ## Not done or partly done (honest list)
 
 - **Not deployed from here** (no Cloudflare keys); see Live links.
-- **Translations need a native speaker:** UI strings, 180 titles, 34 item lessons and all 305 LEARN IT
-  lessons per language were drafted by helper agents with gender-neutral wording. Terms to check this
-  round include the reading and writing glosses of the 9-11 practice items, the chance words (likely,
-  unlikely, even chance), and from earlier rounds sequence and common difference, discriminant, domain and range, gradient and
-  intercept, quartiles and outliers, correlation and line of best fit, provenance and corroboration,
-  historiography, mitigation and adaptation, remote sensing, tricolon and anaphora, the letter
-  sign-offs, the angle names (acute, obtuse, reflex) and protractor. Units in answer options are written
-  in the script; millions are given as lakh in brackets; English example sentences stay in Latin letters
-  with a short gloss.
-- **Practice items** of the 3-8 and 12-17 steps (other than the 34 top items) are still English only;
-  the 9-11 ones are translated.
-- **Terms** are fixed four-month blocks (from 1 January, 1 May, 1 September); there is no school
-  calendar setting yet.
+- **The orphan classNote record from the round 10 live e2e is still in the normal database.** No
+  script removes it, because nothing may touch accounts that are not example.org test accounts and an
+  orphan has no address to check. If the owner wants it gone, from the PC (normal edition only):
+  `npx wrangler d1 execute home-tutor --remote --command "DELETE FROM records WHERE account_id NOT IN (SELECT id FROM accounts)"`
+  (it removes only rows whose account no longer exists). Running the same with `SELECT COUNT(*) FROM
+  records WHERE account_id NOT IN (SELECT id FROM accounts)` first shows how many there are.
+- **Translations need a native speaker:** UI strings, 186 titles, 34 item lessons, all 305 LEARN IT
+  lessons and the 206 practice items per language were drafted by helper agents with gender-neutral
+  wording. Terms to check this round: mean and average (maadhya and ausat; madhyak and sarasari), the
+  card suits, 100 million years kept as million, the English passages and quoted options in the 12-14
+  reading and writing items (kept in Latin letters with a gloss), Hindi first-person glosses written as
+  both forms (karta or karti), and the earlier lists (chance words, sequence and common difference,
+  discriminant, gradient and intercept, provenance and corroboration, tricolon and anaphora and so on).
+- **Practice items** of the 3-8 and 15-17 steps (other than the 34 top items) are still English only;
+  the 9-11 and 12-14 ones are translated.
+- **Step titles** on the letters (the month view's steps passed, the ladder summary) are in English
+  even when the UI is Hindi or Gujarati.
 - **Pictures:** the 286 cards are original diagrams drawn from the lesson text (English only), not
   photographs; free photo sites still throttle the sandbox.
 - **Class mode, class notes, Teach together and the class letter** are tested locally (in-memory
@@ -491,4 +532,4 @@ touches any other account. Round 10 adds no sign-ups.
 
 ## Next session prompt
 
-HOME TUTOR - BUILD ROUND 11 (unattended cloud run). Left over from round 10: the native-speaker review of the Hindi and Gujarati text; practice items of the 3-8 and 12-17 ladder steps are still English only; the class letter term is a fixed four-month block (1 January, 1 May, 1 September) with no school calendar setting. Nobody is watching: never ask questions, decide yourself and record each decision with its reason in docs/DECISIONS.md, and push your branch after every finished step (a save point at least every 15-20 minutes). Read docs/STATUS.md, docs/PLAN.md, docs/ARCHITECTURE.md, docs/DECISIONS.md, docs/LADDERS.md and docs/CURRICULUM.md first, then the brief docs/brief/MASTER_PROMPT_V2.md where needed. Work on a new claude/ branch from main. Up to 5 parallel helper agents are fine for research and content; you integrate and verify their work, and have an independent helper recheck every maths answer. Both editions are deployed from the owner's PC with bash scripts/deploy.sh and bash scripts/deploy.sh unlocked; this cloud environment has no Cloudflare keys, so do not deploy, keep everything deployable from the PC, keep D1 migrations additive (0001 to 0003 exist) and add a new Durable Object migration tag for any class change. Sign-up is rate-limited to 10 per hour per IP, so keep the number of e2e sign-ups per run where it is or lower. The review edition database holds the owner's own real account (with a passkey and progress records): no test, script or clean-up may touch accounts that are not example.org test accounts, and the no-leftovers route must only count or delete example.org test accounts. Goals in order: (1) Translations: Hindi and Gujarati titles, summaries, steps, hooks and checks for the practice items linked from the ladder steps of the 12-14 band (lazy per subject chunk next to the 9-11 practice chunks, each under 60 KB gzip, validated by scripts/practice-i18n.ts, laid over the English so answers never change; widen the bands that load a practice chunk). (2) History and geography ladders: check every milestone of every band is served by a step of its band, every step has a LEARN IT lesson, a probe and two practice items of its own, the graph is acyclic and the teaching order is by band, as round 10 tested for science, reading and writing; add what is missing. (3) Teacher tools: let the teacher set the start of the school year and term length per classroom group (a synced optional field, no migration) and use it for This term on the class progress letter. (4) Parent tools: on the month view of the progress letter, add the steps passed on the ladders in those four weeks per subject, still one A4 page. (5) Keep the web entry at 185 KB gzip or less. Keep the rule that every e2e test that signs up deletes its account (the no-leftovers check must pass and must only ever count or delete example.org test accounts), keep all tests green, add tests for new work, keep CI passing, update docs/STATUS.md with test numbers, content counts per subject and band, ladder steps per subject, what the owner should open in the review edition and a new Next session prompt with no double quotes in it (put anything left over at the top of it), then fast-forward main to your branch and push both. When you have finished and pushed main, stop; the owner's PC deploys and runs the live e2e. Never commit secrets, account IDs, database ids, personal data or the owner name or email; the repo is public. Do not add a licence. Do not call any paid AI API; the AI tutor stays off and hidden.
+HOME TUTOR - BUILD ROUND 12 (unattended cloud run). Left over from round 11: the native-speaker review of the Hindi and Gujarati text; practice items of the 3-8 and 15-17 ladder steps are still English only; ladder step titles on the letters stay English in Hindi and Gujarati; the orphan classNote record of the round 10 live e2e may still be in the normal database (the owner can remove it with the D1 command in docs/STATUS.md, no script may). Nobody is watching: never ask questions, decide yourself and record each decision with its reason in docs/DECISIONS.md, and push your branch after every finished step (a save point at least every 15-20 minutes). Read docs/STATUS.md, docs/PLAN.md, docs/ARCHITECTURE.md, docs/DECISIONS.md, docs/LADDERS.md and docs/CURRICULUM.md first, then the brief docs/brief/MASTER_PROMPT_V2.md where needed. Work on a new claude/ branch from main. Up to 5 parallel helper agents are fine for research and content; you integrate and verify their work, and have an independent helper recheck every maths answer. Both editions are deployed from the owner's PC with bash scripts/deploy.sh and bash scripts/deploy.sh unlocked; this cloud environment has no Cloudflare keys, so do not deploy, keep everything deployable from the PC, keep D1 migrations additive (0001 to 0003 exist) and add a new Durable Object migration tag for any class change. Every new write of a row keyed by an account id must stay conditional on the account existing in the same statement (D-114). Sign-up is rate-limited to 10 per hour per IP, so keep the number of e2e sign-ups per run where it is or lower. The review edition database holds the owner's own real account (with a passkey and progress records): no test, script or clean-up may touch accounts that are not example.org test accounts, and the no-leftovers route must only count or delete example.org test accounts. Goals in order: (1) Translations: Hindi and Gujarati titles, summaries, steps, hooks and checks for the practice items linked from the ladder steps of the 15-17 band (a third tier of lazy per subject chunks next to the 9-11 and 12-14 ones, each under 60 KB gzip, validated by scripts/practice-i18n.ts, laid over the English so answers never change). (2) Hindi and Gujarati ladder step titles where the letters and the ladder screens show them (a small lazy chunk per language, not in the entry). (3) Maths ladder: check every 3-8 maths step has a LEARN IT lesson, a probe and two practice items of its own, as rounds 10 and 11 tested for the other subjects; add what is missing. (4) Teacher tools: show the school calendar term dates (start and end) on the class report as well as the class letter. (5) Keep the web entry at 185 KB gzip or less. Keep the rule that every e2e test that signs up deletes its account (the no-leftovers check must pass and must only ever count or delete example.org test accounts), keep all tests green, add tests for new work, keep CI passing, update docs/STATUS.md with test numbers, content counts per subject and band, ladder steps per subject, what the owner should open in the review edition and a new Next session prompt with no double quotes in it (put anything left over at the top of it), then fast-forward main to your branch and push both. When you have finished and pushed main, stop; the owner's PC deploys and runs the live e2e. Never commit secrets, account IDs, database ids, personal data or the owner name or email; the repo is public. Do not add a licence. Do not call any paid AI API; the AI tutor stays off and hidden.
