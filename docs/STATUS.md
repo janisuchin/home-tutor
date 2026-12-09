@@ -430,17 +430,17 @@ fast-forwarded to `main`. Round 10 was deployed on both editions from the PC (ma
 
 | Check | Result |
 |---|---|
-| Content validator | **passed**: 1387 items, 989 core, 206 milestones, 305 ladder steps and LEARN IT lessons, 729 pictures, 389 books, every LEARN IT lesson of every band and every 9-11 step practice item in Hindi and Gujarati, 0 errors |
+| Content validator | **passed**: 1405 items, 1007 core, 206 milestones, 305 ladder steps and LEARN IT lessons, 729 pictures, 389 books, every LEARN IT lesson of every band and every 9-11 and 12-14 step practice item in Hindi and Gujarati, 0 errors |
 | TypeScript (`tsc --noEmit`, strict) | **passed**: 0 errors |
-| Unit tests (Vitest) | **291 / 291 passed** in 31 files; round 10 adds 19 (class letter period and term 3, month view 2, practice chunk choice 1, science, reading and writing ladders 9, practice translations 4) |
-| E2E (Playwright, Chromium) | **128 / 128 passed**: phone 69, projector 19, desktop 20, tablet 15, review edition 3, run set-up 1, no-leftovers check 1 |
-| Accessibility (axe, WCAG 2 A/AA, serious and critical) | **0 violations**, now also on the month view and on the class letter with its period chips and chart |
-| Print | the one-page ladder report, the progress letter (this week, last week and the four-week month view) and the class progress letter (last 30 days and this term, with the chart) each printed with print emulation to an A4 PDF: exactly 1 page |
-| Web bundle (`npm run check:bundle`) | entry **162.1 KB gzip** (budget 185 KB), both editions; 178 lazy chunks, the largest 46.6 KB; the twelve practice chunks are 7.7 to 14.0 KB each |
+| Unit tests (Vitest) | **327 / 327 passed** in 34 files; round 11 adds 36 (sync race 12, school calendar 7, month-view steps 4, practice tiers 2, history and geography ladders 7, 12-14 practice translations 4) |
+| E2E (Playwright, Chromium) | **134 / 134 passed**: phone 74, projector 19, desktop 21, tablet 15, review edition 3, run set-up 1, no-leftovers check 1 |
+| Accessibility (axe, WCAG 2 A/AA, serious and critical) | **0 violations**, now also on the month view with steps passed and on the class letter with the calendar picker |
+| Print | the ladder report, the progress letter (this week, last week, the month view with steps passed) and the class letter (last 30 days, this term with a school calendar) each print to exactly 1 A4 page |
+| Web bundle (`npm run check:bundle`) | entry **162.3 KB gzip** (budget 185 KB), both editions; 190 lazy chunks, the largest 46.6 KB; the twelve 12-14 practice chunks are 8.7 to 15.8 KB each |
 
 E2E clean-up: every test that signs up deletes its account, and the run fails if any is left. The
 no-leftovers check only counts, and only ever looks at example.org test addresses; no test or script
-touches any other account. Round 10 adds no sign-ups.
+touches any other account. Round 11 adds no sign-ups.
 
 ## Content now
 
