@@ -12,19 +12,59 @@ import type { ClassLadder } from './class-ladder';
 
 export const CLASS_LETTER_DAYS = 30;
 /**
- * Round 10 (D-111): the letter covers the last 30 days or this term. A term is a four-month block
- * starting on 1 January, 1 May or 1 September (no school calendar is stored).
+ * Round 10 (D-111): the letter covers the last 30 days or this term. Without a school calendar a
+ * term is a four-month block starting on 1 January, 1 May or 1 September.
+ * Round 11 (D-116): a classroom group may carry its own school calendar (the first day of the
+ * school year and the term length in months); terms then start on that day and every term length
+ * after it, until the next school year starts.
  */
 export type ClassLetterPeriod = 'days30' | 'term';
 export const TERM_START_MONTHS = [0, 4, 8];
 /** At most this many days with class notes are drawn in a term's trend. */
 export const CLASS_LETTER_TERM_POINTS = 120;
 
+export interface SchoolCalendar {
+  /** First day of the school year, MM-DD (local). */
+  yearStart: string;
+  /** Term length in months. */
+  termMonths: number;
+}
+export const DEFAULT_SCHOOL_CALENDAR: SchoolCalendar = { yearStart: '01-01', termMonths: 4 };
+/** The term lengths a teacher can pick. */
+export const TERM_MONTH_CHOICES = [2, 3, 4, 6, 12];
+
+/** A valid calendar or undefined (a synced record may hold anything). */
+export function validCalendar(c: unknown): SchoolCalendar | undefined {
+  if (!c || typeof c !== 'object') return undefined;
+  const { yearStart, termMonths } = c as Record<string, unknown>;
+  if (typeof yearStart !== 'string' || !/^\d{2}-\d{2}$/.test(yearStart)) return undefined;
+  const [m, d] = yearStart.split('-').map(Number);
+  if (m < 1 || m > 12 || d < 1 || d > 31) return undefined;
+  if (typeof termMonths !== 'number' || !TERM_MONTH_CHOICES.includes(termMonths)) return undefined;
+  return { yearStart, termMonths };
+}
+
+/** Local noon of day `d` of month `m` (0-based, may overflow into later years), the day clamped to the month. */
+function dayOf(y: number, m: number, d: number): number {
+  const last = new Date(y, m + 1, 0).getDate();
+  return new Date(y, m, Math.min(d, last), 12).getTime();
+}
+
 /** The first day (local) of the term that holds `now`. */
-export function termStart(now = Date.now()): string {
-  const d = new Date(now);
-  const m = [...TERM_START_MONTHS].reverse().find((x) => x <= d.getMonth()) ?? 0;
-  return dayKey(new Date(d.getFullYear(), m, 1, 12).getTime());
+export function termStart(now = Date.now(), calendar?: SchoolCalendar): string {
+  const cal = validCalendar(calendar) ?? DEFAULT_SCHOOL_CALENDAR;
+  const [mm, dd] = cal.yearStart.split('-').map(Number);
+  const today = dayKey(now);
+  const y0 = new Date(now).getFullYear();
+  const year = dayKey(dayOf(y0, mm - 1, dd)) <= today ? y0 : y0 - 1;
+  const nextYear = dayKey(dayOf(year + 1, mm - 1, dd));
+  let start = dayKey(dayOf(year, mm - 1, dd));
+  for (let k = 1; k * cal.termMonths < 12; k++) {
+    const s = dayKey(dayOf(year, mm - 1 + k * cal.termMonths, dd));
+    if (s >= nextYear || s > today) break;
+    start = s;
+  }
+  return start;
 }
 /** At most this many class lesson titles are listed (the rest are counted). */
 export const CLASS_LETTER_MAX_LESSONS = 6;
@@ -57,7 +97,7 @@ export interface ClassLetter {
   lastPct?: number;
 }
 
-export function classLetter(ladders: ClassLadder[], notes: ClassNote[], groupId: string, now = Date.now(), period: ClassLetterPeriod = 'days30'): ClassLetter {
+export function classLetter(ladders: ClassLadder[], notes: ClassNote[], groupId: string, now = Date.now(), period: ClassLetterPeriod = 'days30', calendar?: SchoolCalendar): ClassLetter {
   const learners = ladders[0]?.learners ?? 0;
   const half = Math.max(1, Math.ceil(learners / 2));
   const subjects: ClassLetterSubject[] = ladders.map((l) => {
@@ -70,7 +110,7 @@ export function classLetter(ladders: ClassLadder[], notes: ClassNote[], groupId:
       checked: l.rows.reduce((n, r) => n + r.secure, 0),
     };
   });
-  const from = period === 'term' ? termStart(now) : dayKey(now - (CLASS_LETTER_DAYS - 1) * DAY);
+  const from = period === 'term' ? termStart(now, calendar) : dayKey(now - (CLASS_LETTER_DAYS - 1) * DAY);
   const to = dayKey(now);
   const recent = notes.filter((n) => !n.deleted && n.groupId === groupId && n.day >= from && n.day <= to).sort((a, b) => b.day.localeCompare(a.day) || b.createdAt - a.createdAt);
   const titles: string[] = [];

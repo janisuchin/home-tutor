@@ -5,7 +5,7 @@
  * chunks (src/i18n/lessons.ts), so answers and numbers never change. LEARN IT lessons and the round-5
  * top items are translated elsewhere and are not repeated here.
  *
- * Run: npx tsx scripts/practice-i18n.ts skeleton <outDir>   English skeletons still to translate
+ * Run: npx tsx scripts/practice-i18n.ts skeleton <outDir> [911|1214]   English skeletons still to translate
  *      npx tsx scripts/practice-i18n.ts check [lang]          checks the chunks
  */
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
@@ -15,7 +15,19 @@ import { readSources } from './content-source';
 import { checkLessonTranslation, LESSON_SCRIPTS, lessonSkeleton } from './lesson-i18n';
 
 export const PRACTICE_SUBJECTS = ['mathematics', 'science', 'reading', 'writing', 'history', 'geography'];
-export const practiceChunkName = (lang: string, subject: string) => `content/i18n/practice/${lang}-${subject}-911.json`;
+/**
+ * Round 11 (D-115): a second tier of chunks for the practice items of the 12-14 steps,
+ * content/i18n/practice/<lang>-<subject>-1214.json. `steps` is the ladder band whose practice
+ * items the tier holds; `items` are the item bands the app loads that tier's chunk for
+ * (src/i18n/lessons.ts PRACTICE_TIERS must match).
+ */
+export const PRACTICE_TIERS = {
+  '911': { steps: '9-11', items: ['6-8', '9-11'] },
+  '1214': { steps: '12-14', items: ['12-14', '15-17'] },
+} as const;
+export type PracticeTier = keyof typeof PRACTICE_TIERS;
+export const TIER_IDS = Object.keys(PRACTICE_TIERS) as PracticeTier[];
+export const practiceChunkName = (lang: string, subject: string, tier: PracticeTier = '911') => `content/i18n/practice/${lang}-${subject}-${tier}.json`;
 
 /** The English translatable parts of a practice item: title, summary, steps, hook text and check. */
 export function practiceSkeleton(item: ContentItem): Record<string, unknown> {
@@ -27,26 +39,34 @@ export function practiceSkeleton(item: ContentItem): Record<string, unknown> {
  * ladder step, except LEARN IT lessons (their own chunks) and items in the round-5 top file.
  */
 export function practiceIds911(root: string, src = readSources(root)): Map<string, string[]> {
+  return practiceIds(root, '911', src);
+}
+
+/** Practice item ids per subject that a tier's chunks must translate (earlier tiers come first). */
+export function practiceIds(root: string, tier: PracticeTier, src = readSources(root)): Map<string, string[]> {
   const items = new Map(src.packs.flatMap((p) => p.items).map((i) => [i.id, i]));
   const top = JSON.parse(readFileSync(join(root, 'content', 'i18n', 'hi-lessons.json'), 'utf8')).items ?? {};
+  const earlier = new Set<string>();
+  for (const t of TIER_IDS.slice(0, TIER_IDS.indexOf(tier))) for (const ids of practiceIds(root, t, src).values()) for (const i of ids) earlier.add(i);
   const out = new Map<string, string[]>();
   for (const l of src.ladders) {
     const ids = new Set<string>();
-    for (const s of l.steps) if (s.band === '9-11') for (const p of s.practice ?? []) ids.add(p);
+    for (const s of l.steps) if (s.band === PRACTICE_TIERS[tier].steps) for (const p of s.practice ?? []) ids.add(p);
     out.set(
       l.subject,
-      [...ids].filter((i) => items.get(i) && !items.get(i)!.learn && !(i in top)),
+      [...ids].filter((i) => items.get(i) && !items.get(i)!.learn && !(i in top) && !earlier.has(i)),
     );
   }
   return out;
 }
 
 /** Errors in the practice chunks of one language; fills `done` with the ids translated. */
-export function checkPracticeChunks(root: string, lang: string, allById: Map<string, ContentItem>, done: Set<string>, src = readSources(root)): string[] {
+export function checkPracticeChunks(root: string, lang: string, allById: Map<string, ContentItem>, done: Set<string>, src = readSources(root), tier: PracticeTier = '911'): string[] {
   const errors: string[] = [];
-  const want = practiceIds911(root, src);
+  const want = practiceIds(root, tier, src);
+  const bands: readonly string[] = PRACTICE_TIERS[tier].items;
   for (const subject of PRACTICE_SUBJECTS) {
-    const name = practiceChunkName(lang, subject);
+    const name = practiceChunkName(lang, subject, tier);
     const f = join(root, name);
     if (!existsSync(f)) {
       errors.push(`${name} missing (src/i18n/lessons.ts imports it)`);
@@ -64,11 +84,11 @@ export function checkPracticeChunks(root: string, lang: string, allById: Map<str
     for (const [id, tr] of Object.entries(data.items ?? {})) {
       const it = allById.get(id);
       if (!allowed.has(id) || !it) {
-        errors.push(`${name}: ${id} is not a practice item of a 9-11 ${subject} step still to translate`);
+        errors.push(`${name}: ${id} is not a practice item of a ${PRACTICE_TIERS[tier].steps} ${subject} step still to translate`);
         continue;
       }
       // The app loads a practice chunk only for items of these bands (src/i18n/lessons.ts).
-      if (!it.ageBands.some((b) => ['6-8', '9-11'].includes(b))) errors.push(`${name}: ${id} must be a 6-8 or 9-11 item to be loaded`);
+      if (!it.ageBands.some((b) => bands.includes(b))) errors.push(`${name}: ${id} must be a ${bands.join(' or ')} item to be loaded`);
       const sk = practiceSkeleton(it);
       const errs: string[] = [];
       checkLessonTranslation(sk, tr, id, LESSON_SCRIPTS[lang], errs);
@@ -88,9 +108,18 @@ if (process.argv[1]?.endsWith('practice-i18n.ts') && process.argv[2] === 'skelet
   const items = new Map(src.packs.flatMap((p) => p.items).map((i) => [i.id, i]));
   const out = process.argv[3];
   mkdirSync(out, { recursive: true });
-  for (const [subject, ids] of practiceIds911(root, src)) {
-    writeFileSync(join(out, `${subject}-911.en.json`), JSON.stringify(Object.fromEntries(ids.map((id) => [id, practiceSkeleton(items.get(id)!)])), null, 2) + '\n');
-    console.log(subject, ids.length);
+  const tier = (process.argv[4] ?? '911') as PracticeTier;
+  const have = (subject: string) => {
+    for (const lang of ['hi', 'gu']) {
+      const f = join(root, practiceChunkName(lang, subject, tier));
+      if (existsSync(f)) return new Set(Object.keys(JSON.parse(readFileSync(f, 'utf8')).items ?? {}));
+    }
+    return new Set<string>();
+  };
+  for (const [subject, ids] of practiceIds(root, tier, src)) {
+    const todo = ids.filter((id) => !have(subject).has(id));
+    writeFileSync(join(out, `${subject}-${tier}.en.json`), JSON.stringify(Object.fromEntries(todo.map((id) => [id, practiceSkeleton(items.get(id)!)])), null, 2) + '\n');
+    console.log(subject, tier, todo.length);
   }
 }
 
@@ -101,7 +130,7 @@ if (process.argv[1]?.endsWith('practice-i18n.ts') && process.argv[2] === 'check'
   let bad = 0;
   for (const lang of process.argv[3] ? [process.argv[3]] : ['hi', 'gu']) {
     const done = new Set<string>();
-    const errs = checkPracticeChunks(root, lang, allById, done, src);
+    const errs = TIER_IDS.flatMap((t) => checkPracticeChunks(root, lang, allById, done, src, t));
     console.log(`${lang}: ${done.size} practice items translated`);
     if (errs.length) {
       bad += errs.length;

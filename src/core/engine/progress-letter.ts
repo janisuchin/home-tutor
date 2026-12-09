@@ -7,10 +7,11 @@
  * carries the minutes of each of its seven days for a small bar chart. The ladder summary always
  * describes the ladders as they stand now.
  */
-import { CORE_SUBJECTS, type CoreSubject } from '../content-types';
+import { CORE_SUBJECTS, type AgeBand, type CoreSubject } from '../content-types';
 import type { ProgressEvent } from '../model';
 import { dayKey } from '../screen-time';
 import { reportSummary, type LadderReport, type ReportSummary } from './ladder-report';
+import { ladderStatus, type LadderMeta } from './ladder';
 
 export const LETTER_DAYS = 7;
 /** At most this many lesson titles are listed (the rest are counted). */
@@ -123,11 +124,62 @@ export interface ProgressMonth {
   /** The most minutes on any one day (for the shading scale). */
   maxDay: number;
   quiet: boolean;
+  /** Round 11 (D-117): ladder steps passed in the four weeks, per core subject (every subject). */
+  steps: MonthSteps[];
+  /** All steps passed in the four weeks. */
+  stepCount: number;
+}
+
+export interface MonthSteps {
+  subject: CoreSubject;
+  /** Steps first passed in each week, oldest week first. */
+  perWeek: number[];
+  total: number;
+  /** Titles of the steps passed, oldest first, at most MONTH_STEP_TITLES. */
+  titles: string[];
+}
+/** At most this many step titles per subject are printed (the rest are counted), to stay one page. */
+export const MONTH_STEP_TITLES = 3;
+
+/**
+ * Round 11 (D-117): a step counts as passed in the four weeks when its first passed mastery check
+ * (3 of 4 or better on one of its lessons or practice items, since the latest starting check) falls
+ * in them. Steps only placed by a starting check, assumed from age or implied by a later step are
+ * not counted: the letter reports what the learner showed in these weeks.
+ */
+export function stepsPassed(ladders: LadderMeta[], events: ProgressEvent[], band: AgeBand, weekEnds: number[]): MonthSteps[] {
+  const start = weekEnds[0] - LETTER_DAYS * DAY;
+  const end = weekEnds[weekEnds.length - 1];
+  return CORE_SUBJECTS.map((subject) => {
+    const ladder = ladders.find((l) => l.subject === subject);
+    const perWeek = weekEnds.map(() => 0);
+    const passed: { at: number; title: string }[] = [];
+    if (ladder) {
+      const status = ladderStatus(ladder, events, band);
+      for (const st of ladder.steps) {
+        const times = status.passes.get(st.id);
+        if (!times?.length) continue;
+        const first = Math.min(...times);
+        if (first <= start || first > end) continue;
+        const w = weekEnds.findIndex((e) => first <= e);
+        perWeek[w]++;
+        passed.push({ at: first, title: st.title });
+      }
+    }
+    passed.sort((a, b) => a.at - b.at);
+    return { subject, perWeek, total: passed.length, titles: passed.slice(0, MONTH_STEP_TITLES).map((p) => p.title) };
+  });
 }
 
 const zeroSubjects = () => Object.fromEntries(CORE_SUBJECTS.map((s) => [s, 0])) as Record<CoreSubject, number>;
 
-export function progressMonth(events: ProgressEvent[], items: Map<string, { title: string; subject?: string }>, now = Date.now()): ProgressMonth {
+export function progressMonth(
+  events: ProgressEvent[],
+  items: Map<string, { title: string; subject?: string }>,
+  now = Date.now(),
+  ladders: LadderMeta[] = [],
+  band: AgeBand = '9-11',
+): ProgressMonth {
   const weeks: MonthWeek[] = [];
   const total = zeroSubjects();
   let lessons = 0;
@@ -158,6 +210,8 @@ export function progressMonth(events: ProgressEvent[], items: Map<string, { titl
   const start = now - MONTH_WEEKS * LETTER_DAYS * DAY;
   const month = events.filter((e) => e.at > start && e.at <= now && LEARNING.has(e.type));
   const allDays = weeks.flatMap((w) => w.days);
+  const weekEnds = Array.from({ length: MONTH_WEEKS }, (_, i) => now - (MONTH_WEEKS - 1 - i) * LETTER_DAYS * DAY);
+  const steps = stepsPassed(ladders, events, band, weekEnds);
   return {
     from: weeks[0].from,
     to: weeks[weeks.length - 1].to,
@@ -168,5 +222,7 @@ export function progressMonth(events: ProgressEvent[], items: Map<string, { titl
     bySubject: total,
     maxDay: Math.max(0, ...allDays.map((d) => d.minutes)),
     quiet: !month.length,
+    steps,
+    stepCount: steps.reduce((n, x) => n + x.total, 0),
   };
 }

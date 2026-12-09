@@ -202,6 +202,8 @@ export interface Group {
   name: string;
   kind: 'siblings' | 'small-group' | 'classroom';
   childIds: string[];
+  /** Round 11 (D-116): the group's school calendar for This term on the class letter (synced, optional). */
+  calendar?: { yearStart: string; termMonths: number };
   updatedAt: number;
   deleted?: boolean;
 }

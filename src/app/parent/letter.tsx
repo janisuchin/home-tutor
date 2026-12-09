@@ -51,9 +51,11 @@ function Letter() {
     return progressLetter(reports, events, items, Date.now(), weeksAgo === 1 ? 1 : 0);
   }, [child, catalog, events, tr, weeksAgo]);
   const month = useMemo(() => {
-    if (weeksAgo !== 4 || !catalog) return undefined;
-    return progressMonth(events, new Map(catalog.items.map((i) => [i.id, { title: i.title, subject: i.subject }])), Date.now());
-  }, [catalog, events, weeksAgo]);
+    if (weeksAgo !== 4 || !catalog || !child) return undefined;
+    const items = new Map(catalog.items.map((i) => [i.id, { title: i.title, subject: i.subject }]));
+    // Round 11 (D-117): with the ladders, the steps passed in the four weeks per subject.
+    return progressMonth(events, items, Date.now(), catalog.ladders ?? [], ageBandFor(ageFromBirth(child.birth)));
+  }, [catalog, events, weeksAgo, child]);
   // Printing: scale the page so the letter fits one A4 sheet (web only).
   useEffect(() => {
     if (Platform.OS !== 'web' || typeof document === 'undefined') return;
@@ -302,6 +304,32 @@ function MonthView({ month, name, family }: { month: ProgressMonth; name: string
             </View>
           ))}
         </View>
+
+        <Txt variant="h3">{t('letter.monthSteps')}</Txt>
+        {month.stepCount ? (
+          <View testID="letter-month-steps" style={{ gap: 2 }}>
+            {month.steps
+              .filter((x) => x.total)
+              .map((x) => (
+                <View
+                  key={x.subject}
+                  testID={`letter-month-steps-${x.subject}`}
+                  accessible
+                  accessibilityLabel={`${t(`subject.${x.subject}`)}: ${x.perWeek.map((n, i) => `${t('letter.monthWeekShort', { n: i + 1 })} ${n}`).join(', ')}; ${t('letter.monthTotal')} ${x.total}. ${x.titles.join('; ')}`}
+                >
+                  <Txt variant="small">
+                    {SUBJECT_EMOJI[x.subject]} <Txt variant="small" bold>{`${t(`subject.${x.subject}`)} ${x.total}`}</Txt>
+                    {` (${x.perWeek.map((n, i) => `${t('letter.monthWeekShort', { n: i + 1 })}: ${n}`).join(' · ')}): ${x.titles.join('; ')}`}
+                    {x.total > x.titles.length ? ` ${t('letter.more', { n: x.total - x.titles.length })}` : ''}
+                  </Txt>
+                </View>
+              ))}
+          </View>
+        ) : (
+          <Txt variant="small" testID="letter-month-no-steps">
+            {t('letter.monthNoSteps', { name })}
+          </Txt>
+        )}
         <Txt variant="small">{t('letter.footer')}</Txt>
       </View>
     </Card>

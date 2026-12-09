@@ -5,22 +5,24 @@
  * answers right). Counts only: no names, so the same letter can go home to every family. ?group=
  * On the web Print uses the browser dialog and the page is scaled to fit one A4 sheet.
  * Round 10 (D-111): the last 30 days or this term (?period=term), and the share right as a small chart.
+ * Round 11 (D-116): the teacher sets the group's school year start and term length (synced on the group).
  */
 import React, { useEffect, useMemo, useState } from 'react';
 import { Platform, View } from 'react-native';
 import { useLocalSearchParams } from 'expo-router';
-import { Button, Card, Chip, Screen, Txt } from '../../ui/kit';
+import { Button, Card, Chip, Field, Screen, Txt } from '../../ui/kit';
 import { TrendLine } from '../../ui/TrendLine';
 import { ParentGate } from '../../ui/ParentGate';
 import { colors } from '../../ui/theme';
 import { useT } from '../../i18n';
-import { useAppState } from '../../data/store';
+import { saveGroup, useAppState } from '../../data/store';
 import { useCatalog, useChildren } from '../../data/hooks';
 import { CORE_SUBJECTS } from '../../core/content-types';
 import { SUBJECT_EMOJI } from '../../core/subjects';
 import { ageBandFor, ageFromBirth } from '../../core/model';
 import { classLadder } from '../../core/engine/class-ladder';
-import { classLetter, type ClassLetterPeriod } from '../../core/engine/class-letter';
+import { classLetter, DEFAULT_SCHOOL_CALENDAR, TERM_MONTH_CHOICES, validCalendar, type ClassLetterPeriod, type SchoolCalendar } from '../../core/engine/class-letter';
+import type { Group } from '../../core/model';
 
 export default function ClassLetterScreen() {
   const t = useT();
@@ -49,7 +51,7 @@ function Letter() {
     const ladders = CORE_SUBJECTS.map((s) => catalog.ladders!.find((l) => l.subject === s))
       .filter((m): m is NonNullable<typeof m> => !!m)
       .map((m) => classLadder(m, learners));
-    return classLetter(ladders, Object.values(notes ?? {}), group.id, Date.now(), period);
+    return classLetter(ladders, Object.values(notes ?? {}), group.id, Date.now(), period, validCalendar(group.calendar));
   }, [group, catalog, children, events, notes, period]);
   useEffect(() => {
     if (Platform.OS !== 'web' || typeof document === 'undefined') return;
@@ -72,6 +74,7 @@ function Letter() {
             <Chip key={p} label={t(p === 'term' ? 'classLetter.termButton' : 'classLetter.days30Button')} selected={period === p} onPress={() => setPeriod(p)} testID={`class-letter-period-${p}`} />
           ))}
         </View>
+        {period === 'term' ? <SchoolCalendarPicker group={group} /> : null}
         {Platform.OS === 'web' ? <Button icon="🖨️" label={t('print.button')} onPress={() => window.print()} testID="class-letter-print" /> : null}
       </View>
       {!letter ? (
@@ -137,5 +140,50 @@ function Letter() {
         </Card>
       )}
     </Screen>
+  );
+}
+
+/** Round 11 (D-116): school year start (month and day) and term length for one classroom group. */
+function SchoolCalendarPicker({ group }: { group: Group }) {
+  const t = useT();
+  const cal = validCalendar(group.calendar) ?? DEFAULT_SCHOOL_CALENDAR;
+  const [month, day] = cal.yearStart.split('-').map(Number);
+  const [dayText, setDayText] = useState(String(day));
+  const save = (next: SchoolCalendar) => {
+    const ok = validCalendar(next);
+    if (ok) saveGroup({ ...group, calendar: ok });
+  };
+  const ymd = (m: number, d: number) => `${String(m).padStart(2, '0')}-${String(d).padStart(2, '0')}`;
+  return (
+    <View testID="class-calendar" style={{ gap: 6 }}>
+      <Txt bold>{t('classLetter.calendarHeading')}</Txt>
+      <Txt variant="small">{t('classLetter.calendarIntro')}</Txt>
+      <Txt variant="label">{t('classLetter.yearStartMonth')}</Txt>
+      <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 6 }}>
+        {Array.from({ length: 12 }, (_, i) => i + 1).map((m) => (
+          <Chip key={m} label={t(`month.${m}`)} selected={m === month} onPress={() => save({ ...cal, yearStart: ymd(m, day) })} testID={`class-calendar-month-${m}`} />
+        ))}
+      </View>
+      <View style={{ maxWidth: 160 }}>
+        <Field
+          label={t('classLetter.yearStartDay')}
+          value={dayText}
+          keyboardType="number-pad"
+          testID="class-calendar-day"
+          onChangeText={(x) => {
+            const clean = x.replace(/[^0-9]/g, '').slice(0, 2);
+            setDayText(clean);
+            const d = Number(clean);
+            if (d >= 1 && d <= 31) save({ ...cal, yearStart: ymd(month, d) });
+          }}
+        />
+      </View>
+      <Txt variant="label">{t('classLetter.termLength')}</Txt>
+      <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 6 }}>
+        {TERM_MONTH_CHOICES.map((n) => (
+          <Chip key={n} label={t('classLetter.termMonths', { n })} selected={n === cal.termMonths} onPress={() => save({ ...cal, termMonths: n })} testID={`class-calendar-term-${n}`} />
+        ))}
+      </View>
+    </View>
   );
 }

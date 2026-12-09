@@ -333,6 +333,10 @@ export function validateAll(root: string): ValidationResult {
     const practiceDone = new Set<string>();
     for (const err of checkPracticeChunks(root, lang, allById, practiceDone, src)) errors.push(err);
     stats[`practice911:${lang}`] = practiceDone.size;
+    // Round 11 (D-115): every practice item of a 12-14 ladder step, in the 12-14 practice chunk of its subject.
+    const practice1214 = new Set<string>();
+    for (const err of checkPracticeChunks(root, lang, allById, practice1214, src, '1214')) errors.push(err);
+    stats[`practice1214:${lang}`] = practice1214.size;
   }
 
   // Books (D-053): real books only, each with a library verification key, an age band and a type.
