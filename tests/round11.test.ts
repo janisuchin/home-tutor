@@ -136,7 +136,7 @@ describe('practice chunk tiers (D-115)', () => {
     expect(practiceChunkFor({ id: 'sc-911-x', subject: 'science', ageBands: ['9-11'] })).toEqual(['practice-science']);
     expect(practiceChunkFor({ id: 'x', subject: 'science', ageBands: ['9-11', '12-14'] })).toEqual(['practice-science', 'practice-science-1214']);
     expect(practiceChunkFor({ id: 'x', subject: 'science', ageBands: ['12-14'], learn: {} })).toEqual([]);
-    expect(PRACTICE_BANDS).toEqual(['6-8', '9-11', '12-14', '15-17']);
+    expect(PRACTICE_BANDS).toEqual(['6-8', '9-11', '12-14', '15-17', '3-5']); // round 13 adds the young tiers
   });
   it('the app and the checker agree on the bands of each tier', () => {
     expect(PRACTICE_TIERS['911'].items).toEqual(['6-8', '9-11']);

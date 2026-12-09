@@ -265,7 +265,8 @@ step timer is part of the published view (`timer.endsAt`) only while the adult s
 - **Offline support.** `scripts/postbuild-pwa.ts` adds:
   - a manifest and icons;
   - a service worker that precaches the app shell and catalogue, serves content packs
-    stale-while-revalidate, caches hashed bundles cache-first and never caches `/api`;
+    stale-while-revalidate, caches hashed bundles cache-first and never caches `/api`; since round 13
+    the Hindi and Gujarati translation chunks are left out of the precache (see Round 13 below);
   - print styles.
 - **Small downloads.** The dyslexia-friendly font downloads only when a family switches it on.
   Non-English UI languages are lazy chunks.
@@ -375,3 +376,33 @@ and no key exists.
   `termStart(now, calendar)` in `src/core/engine/class-letter.ts`.
 - **Steps in the month view (D-117).** `stepsPassed()` in `src/core/engine/progress-letter.ts`, from
   `ladderStatus().passes` (first passed mastery check in the four weeks).
+
+## Round 13
+
+- **Precache without translations (D-125).** `scripts/pwa-precache.ts` names every Hindi and
+  Gujarati translation chunk from its JSON file (`content/i18n/**/<lang>-*.json` and
+  `src/i18n/locales/<lang>.json` become `/_expo/static/js/web/<base>-<hash>.js`). `planPrecache()`
+  keeps them out of `PRECACHE` and lists them per language in `LANGS` inside `sw.js`. The worker
+  serves a translation chunk cache-first from its own cache `ht-lang-v1` (filled on first use, pruned
+  of older builds' chunks on activate). When the UI language is Hindi or Gujarati, `setLanguage()`
+  posts `{ type: 'cache-language', lang }` to the worker, which fetches the rest of that one language
+  in the background, one file at a time, so the whole course still works offline in it. Offline
+  before a chunk was cached, the `import()` fails, every loader catches it, and the English text stays.
+  `npm run check:bundle` fails if the precache passes 800 KB gzip or holds a translation chunk; the
+  first visit of an English family is about 0.56 MB gzip (it was about 2.5 MB).
+- **Young practice tiers (D-126).** `practice-<subject>-35` and `practice-<subject>-68`
+  (`content/i18n/practice/<lang>-<subject>-35.json` and `-68.json`) hold the practice items of the
+  3-5 and 6-8 steps, appended after the older tiers in `PRACTICE_TIERS` (app and checker), so a 3-5
+  item loads only its 3-5 chunk.
+- **Translation review (D-127).** `scripts/i18n-review.ts`: `export <lang>` writes one CSV per area
+  (ui, titles, lessons, practice, steps; UTF-8 with a byte-order mark) with the English source, the
+  translation, a note column and the file and JSON pointer of each text; `import <csv> [--dry-run]`
+  replaces existing texts only, checks each change in memory (file is a translation file, pointer is a
+  text, English unchanged since export, tokens, numbers, script, and for lessons and practice the
+  validator's `checkLessonTranslation()`; for the screens the locale rules), then writes, runs
+  `validateAll()` and puts the old files back on any error. The reviewer's guide and the checklist of
+  open terms are in `docs/TRANSLATION_REVIEW.md`. All translation JSON files use one format
+  (`JSON.stringify(x, null, 2)` and a newline), so an import changes only the corrected lines.
+- **Class report on one A4 page (D-128).** While the report is open, a print-only style scales the
+  page (zoom 0.72, like the class letter), tightens the table rows and sets the learning areas in three
+  columns; an e2e test prints a class of 30 to a PDF and counts one page.

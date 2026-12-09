@@ -111,8 +111,9 @@ describe('progress letter: the month view', () => {
 describe('practice chunks (D-110)', () => {
   it('ordinary core items of 6-8 and 9-11 load their subject chunk; LEARN IT lessons and others do not', () => {
     expect(practiceChunkFor({ id: 'sc-911-water-cycle-bag', subject: 'science', ageBands: ['9-11'] })).toEqual(['practice-science']);
-    expect(practiceChunkFor({ id: 'ma-roti-fraction-pizza', subject: 'mathematics', ageBands: ['6-8'] })).toEqual(['practice-mathematics']);
-    expect(practiceChunkFor({ id: 'sc-35-x', subject: 'science', ageBands: ['3-5'] })).toEqual([]);
+    // Round 13 (D-126): 6-8 items also load their 6-8 young chunk, and 3-5 items their 3-5 chunk.
+    expect(practiceChunkFor({ id: 'ma-roti-fraction-pizza', subject: 'mathematics', ageBands: ['6-8'] })).toEqual(['practice-mathematics', 'practice-mathematics-68']);
+    expect(practiceChunkFor({ id: 'sc-35-x', subject: 'science', ageBands: ['3-5'] })).toEqual(['practice-science-35']);
     expect(practiceChunkFor({ id: 'sf-l-weather', subject: 'science', ageBands: ['9-11'] })).toEqual([]);
     expect(practiceChunkFor({ id: 'x', subject: 'science', ageBands: ['9-11'], learn: {} })).toEqual([]);
     expect(practiceChunkFor({ id: 'life-x', ageBands: ['9-11'] })).toEqual([]);

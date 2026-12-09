@@ -1,0 +1,338 @@
+/**
+ * Round 13 (D-127): the translation review workflow for a native speaker.
+ *
+ *   npx tsx scripts/i18n-review.ts export <hi|gu> [outDir]      one CSV per area (default outDir: i18n-review)
+ *   npx tsx scripts/i18n-review.ts import <file.csv> [--dry-run] reads a corrected CSV back into the JSON files
+ *
+ * Areas: ui (the app's screens), titles (item titles and summaries), lessons (the top items' lessons and
+ * every LEARN IT lesson), practice (the practice items of the ladder steps) and steps (ladder step
+ * titles). Each row holds one text: area, item, field, the English, the translation, an empty note
+ * column for the reviewer, and the file and JSON pointer it came from. The reviewer changes only the
+ * translation column (and may write in the note column), in Excel, LibreOffice or Google Sheets, and
+ * saves the file as CSV (UTF-8).
+ *
+ * The import only ever replaces an existing text: it cannot add, remove or move anything, so the
+ * shape of a file never changes. Each changed text is checked in memory first with the checks the
+ * validator uses (the same function for lessons and practice items: script, tokens, translated), plus
+ * numbers kept and, for the screens, the locale rules; a row whose English changed since the export is
+ * skipped and listed. Only then are the files written, the whole content validator runs, and if it
+ * finds anything the old files are put back. Nothing is written with --dry-run.
+ */
+import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { join } from 'node:path';
+import type { ContentItem } from '../src/core/content-types';
+import { readSources } from './content-source';
+import { checkLessonTranslation, LESSON_SCRIPTS, lessonSkeleton } from './lesson-i18n';
+import { practiceSkeleton } from './practice-i18n';
+import { validateAll } from './validate-content';
+
+export const REVIEW_LANGS = ['hi', 'gu'] as const;
+export const AREAS = ['ui', 'titles', 'lessons', 'practice', 'steps'] as const;
+export type Area = (typeof AREAS)[number];
+export const CSV_HEADER = ['area', 'item', 'field', 'english', 'translation', 'note', 'file', 'path'];
+
+const FILE_AREAS: [RegExp, Area][] = [
+  [/^src\/i18n\/locales\/(hi|gu)\.json$/, 'ui'],
+  [/^content\/i18n\/(hi|gu)\.json$/, 'titles'],
+  [/^content\/i18n\/(hi|gu)-lessons\.json$/, 'lessons'],
+  [/^content\/i18n\/lessons\/(hi|gu)-[a-z0-9-]+\.json$/, 'lessons'],
+  [/^content\/i18n\/practice\/(hi|gu)-[a-z0-9-]+\.json$/, 'practice'],
+  [/^content\/i18n\/steps\/(hi|gu)-steps\.json$/, 'steps'],
+];
+
+/** The area and language of a translation file (repo-relative path), or undefined for any other file. */
+export function fileArea(file: string): { area: Area; lang: string } | undefined {
+  const f = file.replace(/\\/g, '/');
+  for (const [re, area] of FILE_AREAS) {
+    const m = f.match(re);
+    if (m) return { area, lang: m[1] };
+  }
+  return undefined;
+}
+
+/** Every translation file of a language, repo-relative with forward slashes, in a fixed order. */
+export function translationFiles(root: string, lang: string): string[] {
+  const list = (dir: string) =>
+    existsSync(join(root, dir))
+      ? readdirSync(join(root, dir))
+          .filter((f) => f.startsWith(`${lang}-`) && f.endsWith('.json'))
+          .sort()
+          .map((f) => `${dir}/${f}`)
+      : [];
+  return [
+    `src/i18n/locales/${lang}.json`,
+    `content/i18n/${lang}.json`,
+    `content/i18n/${lang}-lessons.json`,
+    ...list('content/i18n/lessons'),
+    ...list('content/i18n/practice'),
+    ...list('content/i18n/steps'),
+  ].filter((f) => existsSync(join(root, f)) && fileArea(f)?.lang === lang);
+}
+
+// ---- JSON pointers (RFC 6901) ----
+const esc = (k: string) => k.replace(/~/g, '~0').replace(/\//g, '~1');
+const unesc = (k: string) => k.replace(/~1/g, '/').replace(/~0/g, '~');
+export const pointerParts = (ptr: string) => (ptr === '' ? [] : ptr.split('/').slice(1).map(unesc));
+export const toPointer = (parts: (string | number)[]) => parts.map((p) => '/' + esc(String(p))).join('');
+
+/** Every string leaf of a JSON value with its pointer. */
+export function leaves(v: unknown, parts: (string | number)[] = [], out: [string, string][] = []): [string, string][] {
+  if (typeof v === 'string') out.push([toPointer(parts), v]);
+  else if (Array.isArray(v)) v.forEach((x, i) => leaves(x, [...parts, i], out));
+  else if (v && typeof v === 'object') for (const [k, x] of Object.entries(v)) leaves(x, [...parts, k], out);
+  return out;
+}
+
+export function getAt(doc: unknown, parts: string[]): unknown {
+  let cur: any = doc;
+  for (const p of parts) {
+    if (cur === null || typeof cur !== 'object' || !Object.prototype.hasOwnProperty.call(cur, p)) return undefined;
+    cur = cur[p];
+  }
+  return cur;
+}
+
+function setAt(doc: unknown, parts: string[], value: string) {
+  const parent: any = getAt(doc, parts.slice(0, -1));
+  parent[parts[parts.length - 1]] = value;
+}
+
+// ---- English sources ----
+export interface Sources {
+  en: Record<string, string>;
+  items: Map<string, ContentItem>;
+  stepTitles: Map<string, string>;
+}
+
+export function loadSources(root: string): Sources {
+  const src = readSources(root);
+  return {
+    en: JSON.parse(readFileSync(join(root, 'src', 'i18n', 'locales', 'en.json'), 'utf8')),
+    items: new Map(src.packs.flatMap((p) => p.items).map((i) => [i.id, i])),
+    stepTitles: new Map(src.ladders.flatMap((l) => l.steps.map((s) => [s.id, s.title] as [string, string]))),
+  };
+}
+
+/** The English text a translated text at `ptr` of a file of `area` stands for, or undefined. */
+export function englishFor(s: Sources, area: Area, ptr: string): string | undefined {
+  const parts = pointerParts(ptr);
+  if (area === 'ui') return parts.length === 1 ? s.en[parts[0]] : undefined;
+  if (area === 'steps') return parts.length === 2 && parts[0] === 'steps' ? s.stepTitles.get(parts[1]) : undefined;
+  if (parts[0] !== 'items' || parts.length < 3) return undefined;
+  const item = s.items.get(parts[1]);
+  if (!item) return undefined;
+  const rest = parts.slice(2);
+  if (area === 'titles') return rest.length === 1 && (rest[0] === 'title' || rest[0] === 'summary') ? (item[rest[0]] as string | undefined) : undefined;
+  const sk = area === 'practice' ? practiceSkeleton(item) : lessonSkeleton(item);
+  const v = getAt(sk, rest);
+  return typeof v === 'string' ? v : undefined;
+}
+
+/** Item and a readable field name for a row (array positions counted from 1). */
+function itemField(area: Area, ptr: string): [string, string] {
+  const parts = pointerParts(ptr);
+  if (area === 'ui') return [parts[0], ''];
+  const rest = parts.slice(2).map((p) => (/^\d+$/.test(p) ? String(Number(p) + 1) : p));
+  return [parts[1], rest.join(' ')];
+}
+
+// ---- CSV (RFC 4180; UTF-8 with a byte-order mark and CRLF so spreadsheets read the script right) ----
+export function toCsv(rows: string[][]): string {
+  const cell = (s: string) => '"' + s.replace(/"/g, '""') + '"';
+  return '﻿' + rows.map((r) => r.map(cell).join(',')).join('\r\n') + '\r\n';
+}
+
+export function parseCsv(text: string): string[][] {
+  const t = text.replace(/^﻿/, '');
+  const rows: string[][] = [];
+  let row: string[] = [];
+  let cell = '';
+  let quoted = false;
+  for (let i = 0; i < t.length; i++) {
+    const c = t[i];
+    if (quoted) {
+      if (c === '"') {
+        if (t[i + 1] === '"') {
+          cell += '"';
+          i++;
+        } else quoted = false;
+      } else cell += c;
+      continue;
+    }
+    if (c === '"' && cell === '') quoted = true;
+    else if (c === ',') {
+      row.push(cell);
+      cell = '';
+    } else if (c === '\n' || c === '\r') {
+      if (c === '\r' && t[i + 1] === '\n') i++;
+      row.push(cell);
+      rows.push(row);
+      row = [];
+      cell = '';
+    } else cell += c;
+  }
+  if (cell !== '' || row.length) {
+    row.push(cell);
+    rows.push(row);
+  }
+  return rows.filter((r) => r.some((c) => c !== ''));
+}
+
+// ---- Export ----
+export function exportRows(root: string, lang: string, s = loadSources(root)): Record<Area, string[][]> {
+  const out = Object.fromEntries(AREAS.map((a) => [a, [] as string[][]])) as Record<Area, string[][]>;
+  for (const file of translationFiles(root, lang)) {
+    const area = fileArea(file)!.area;
+    const doc = JSON.parse(readFileSync(join(root, file), 'utf8'));
+    for (const [ptr, text] of leaves(doc)) {
+      // Only the translated texts: every screen string, the step titles, and the items (never `language` or a file `note`).
+      if (area !== 'ui' && !ptr.startsWith(area === 'steps' ? '/steps/' : '/items/')) continue;
+      const english = englishFor(s, area, ptr);
+      if (english === undefined) throw new Error(`${file} ${ptr}: no English text for it (run npm run validate)`);
+      const [item, field] = itemField(area, ptr);
+      out[area].push([area, item, field, english, text, '', file, ptr]);
+    }
+  }
+  return out;
+}
+
+export function exportCsv(root: string, lang: string, outDir: string): Record<Area, number> {
+  mkdirSync(outDir, { recursive: true });
+  const rows = exportRows(root, lang);
+  const counts = {} as Record<Area, number>;
+  for (const area of AREAS) {
+    writeFileSync(join(outDir, `${lang}-${area}.csv`), toCsv([CSV_HEADER, ...rows[area]]));
+    counts[area] = rows[area].length;
+  }
+  return counts;
+}
+
+// ---- Import ----
+const tokens = (s: string) => (s.match(/\{\w+\}/g) ?? []).sort().join(',');
+const nums = (s: string) => (s.match(/\d+(?:[.,]\d+)?/g) ?? []).sort().join(' ');
+const hasWords = (s: string) => /\p{L}{2,}/u.test(s.replace(/\{\w+\}/g, '').replace(/\b\d+[a-z]{1,3}\b/g, ''));
+
+/** The screen-string rules of the locale test: every key, no extra keys, the same placeholders, mostly translated. */
+export function checkUiLocale(en: Record<string, string>, loc: Record<string, string>, file = 'ui'): string[] {
+  const errors: string[] = [];
+  const vars = (s: string) => [...s.matchAll(/\{(\w+)\}/g)].map((m) => m[1]).sort().join(',');
+  for (const k of Object.keys(en)) {
+    if (typeof loc[k] !== 'string' || !loc[k].trim()) errors.push(`${file} ${k}: text required`);
+    else if (vars(en[k]) !== vars(loc[k])) errors.push(`${file} ${k}: must keep the placeholders of the English`);
+  }
+  for (const k of Object.keys(loc)) if (!(k in en)) errors.push(`${file} ${k}: not a key of en.json`);
+  const same = Object.keys(en).filter((k) => loc[k] === en[k] && /[a-z]{3}/i.test(en[k]));
+  if (same.length / Object.keys(en).length >= 0.05) errors.push(`${file}: too many texts left in English (${same.length})`);
+  return errors;
+}
+
+export interface ImportResult {
+  changed: Map<string, unknown>;
+  applied: number;
+  unchanged: number;
+  skipped: string[];
+  errors: string[];
+}
+
+/** Applies corrected rows in memory and checks every changed text; writes nothing. */
+export function importRows(root: string, table: string[][], s = loadSources(root)): ImportResult {
+  const res: ImportResult = { changed: new Map(), applied: 0, unchanged: 0, skipped: [], errors: [] };
+  const [header, ...rows] = table;
+  const col = (name: string) => (header ?? []).indexOf(name);
+  const [cFile, cPath, cEn, cTr] = ['file', 'path', 'english', 'translation'].map(col);
+  if ([cFile, cPath, cEn, cTr].some((c) => c < 0)) {
+    res.errors.push(`the CSV needs the columns ${CSV_HEADER.join(', ')} (export it again with scripts/i18n-review.ts)`);
+    return res;
+  }
+  const docs = new Map<string, unknown>();
+  const seen = new Map<string, string>();
+  const touchedItems = new Map<string, Set<string>>();
+  rows.forEach((r, n) => {
+    const line = `row ${n + 2}`;
+    const file = (r[cFile] ?? '').trim().replace(/\\/g, '/');
+    const ptr = (r[cPath] ?? '').trim();
+    const english = (r[cEn] ?? '').replace(/\r\n/g, '\n');
+    const text = (r[cTr] ?? '').replace(/\r\n/g, '\n').trim();
+    const fa = fileArea(file);
+    if (!fa || !existsSync(join(root, file))) return void res.errors.push(`${line}: ${file || '(no file)'} is not a translation file`);
+    if (!docs.has(file)) docs.set(file, JSON.parse(readFileSync(join(root, file), 'utf8')));
+    const doc = docs.get(file);
+    const parts = pointerParts(ptr);
+    const old = ptr === '/language' ? undefined : getAt(doc, parts);
+    if (typeof old !== 'string') return void res.errors.push(`${line}: ${file} ${ptr} is not a text of that file`);
+    const key = `${file}#${ptr}`;
+    if (seen.has(key) && seen.get(key) !== text) return void res.errors.push(`${line}: ${file} ${ptr} appears twice with different translations`);
+    seen.set(key, text);
+    const current = englishFor(s, fa.area, ptr);
+    if (current === undefined) return void res.errors.push(`${line}: ${file} ${ptr} has no English text`);
+    if (current !== english) return void res.skipped.push(`${line}: ${file} ${ptr}: the English changed since the export (export again for this text)`);
+    if (!text || text === old) return void res.unchanged++;
+    // Checks on the one text (all areas): tokens kept, numbers kept, translated into the script.
+    const where = `${line}: ${file} ${ptr}`;
+    if (tokens(text) !== tokens(current)) return void res.errors.push(`${where}: must keep the tokens of the English (${tokens(current) || 'none'})`);
+    if (nums(old) === nums(current) && nums(text) !== nums(current)) return void res.errors.push(`${where}: must keep the numbers of the English (${nums(current) || 'none'})`);
+    if (fa.area !== 'ui' && hasWords(current) && (text === current || !LESSON_SCRIPTS[fa.lang].test(text))) return void res.errors.push(`${where}: must be written in the ${fa.lang === 'hi' ? 'Devanagari' : 'Gujarati'} script`);
+    setAt(doc, parts, text);
+    res.changed.set(file, doc);
+    res.applied++;
+    if (fa.area === 'lessons' || fa.area === 'practice') {
+      if (!touchedItems.has(file)) touchedItems.set(file, new Set());
+      touchedItems.get(file)!.add(parts[1]);
+    }
+  });
+  // Whole-text checks with the validator's own functions on everything a correction touched.
+  for (const [file, doc] of res.changed) {
+    const fa = fileArea(file)!;
+    if (fa.area === 'ui') res.errors.push(...checkUiLocale(s.en, doc as Record<string, string>, file));
+    for (const id of touchedItems.get(file) ?? []) {
+      const item = s.items.get(id)!;
+      const sk = fa.area === 'practice' ? practiceSkeleton(item) : lessonSkeleton(item);
+      const errs: string[] = [];
+      checkLessonTranslation(sk, (doc as any).items[id], id, LESSON_SCRIPTS[fa.lang], errs);
+      res.errors.push(...errs.map((e) => `${file} ${e}`));
+    }
+  }
+  return res;
+}
+
+const fmt = (doc: unknown) => JSON.stringify(doc, null, 2) + '\n';
+
+if (process.argv[1]?.endsWith('i18n-review.ts')) {
+  const root = join(__dirname, '..');
+  const [cmd, arg] = process.argv.slice(2);
+  if (cmd === 'export' && (REVIEW_LANGS as readonly string[]).includes(arg)) {
+    const outDir = process.argv[4] ?? join(root, 'i18n-review');
+    const counts = exportCsv(root, arg, outDir);
+    for (const a of AREAS) console.log(`${join(outDir, `${arg}-${a}.csv`)}: ${counts[a]} texts`);
+  } else if (cmd === 'import' && arg) {
+    const dry = process.argv.includes('--dry-run');
+    const res = importRows(root, parseCsv(readFileSync(arg, 'utf8')));
+    for (const x of res.skipped) console.log('skipped', x);
+    if (res.errors.length) {
+      console.error(res.errors.slice(0, 100).join('\n'));
+      console.error(`${res.errors.length} error(s): nothing was written. Fix the rows above and import again.`);
+      process.exit(1);
+    }
+    console.log(`${res.applied} text(s) to change in ${res.changed.size} file(s), ${res.unchanged} unchanged, ${res.skipped.length} skipped`);
+    if (dry || !res.changed.size) {
+      console.log(dry ? 'dry run: nothing written' : 'nothing to write');
+      process.exit(0);
+    }
+    const before = new Map([...res.changed.keys()].map((f) => [f, readFileSync(join(root, f))]));
+    for (const [f, doc] of res.changed) writeFileSync(join(root, f), fmt(doc));
+    // The whole content validator, and the screen-string rules, on the files as written.
+    const errors = validateAll(root).errors;
+    const s = loadSources(root);
+    for (const f of res.changed.keys()) if (fileArea(f)!.area === 'ui') errors.push(...checkUiLocale(s.en, JSON.parse(readFileSync(join(root, f), 'utf8')), f));
+    if (errors.length) {
+      for (const [f, raw] of before) writeFileSync(join(root, f), raw);
+      console.error(errors.slice(0, 100).join('\n'));
+      console.error(`${errors.length} error(s) from the validator: the old files were put back.`);
+      process.exit(1);
+    }
+    console.log('written and validated:', [...res.changed.keys()].join(', '));
+  } else {
+    console.error('usage: npx tsx scripts/i18n-review.ts export <hi|gu> [outDir]\n       npx tsx scripts/i18n-review.ts import <file.csv> [--dry-run]');
+    process.exit(2);
+  }
+}

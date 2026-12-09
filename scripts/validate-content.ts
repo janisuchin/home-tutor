@@ -342,6 +342,12 @@ export function validateAll(root: string): ValidationResult {
     const practice1517 = new Set<string>();
     for (const err of checkPracticeChunks(root, lang, allById, practice1517, src, '1517')) errors.push(err);
     stats[`practice1517:${lang}`] = practice1517.size;
+    // Round 13 (D-126): every practice item of a 3-5 or 6-8 ladder step, in the young chunks of its subject.
+    for (const tier of ['35', '68'] as const) {
+      const done = new Set<string>();
+      for (const err of checkPracticeChunks(root, lang, allById, done, src, tier)) errors.push(err);
+      stats[`practice${tier}:${lang}`] = done.size;
+    }
     // Round 12 (D-122): a title for every ladder step, in the step-title chunk of the language.
     const stepTitles = new Set<string>();
     for (const err of checkStepTitles(root, lang, stepTitles, src)) errors.push(err);

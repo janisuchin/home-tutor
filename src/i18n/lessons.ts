@@ -107,6 +107,10 @@ export const PRACTICE_TIERS: { suffix: string; bands: readonly string[] }[] = [
   { suffix: '', bands: ['6-8', '9-11'] },
   { suffix: '-1214', bands: ['12-14'] },
   { suffix: '-1517', bands: ['15-17'] },
+  // Round 13 (D-126): the young tiers, the practice items of the 3-5 and 6-8 steps (`practice-<subject>-35`
+  // and `-68`); a 3-5 item loads only the 3-5 chunk.
+  { suffix: '-35', bands: ['3-5'] },
+  { suffix: '-68', bands: ['6-8'] },
 ];
 /** Every band that loads some practice chunk. */
 export const PRACTICE_BANDS = [...new Set(PRACTICE_TIERS.flatMap((t) => t.bands))];
@@ -146,6 +150,30 @@ chunkLoaders.gu['practice-reading-1517'] = () => import('../../content/i18n/prac
 chunkLoaders.gu['practice-writing-1517'] = () => import('../../content/i18n/practice/gu-writing-1517.json').then(file);
 chunkLoaders.gu['practice-history-1517'] = () => import('../../content/i18n/practice/gu-history-1517.json').then(file);
 chunkLoaders.gu['practice-geography-1517'] = () => import('../../content/i18n/practice/gu-geography-1517.json').then(file);
+chunkLoaders.hi['practice-mathematics-35'] = () => import('../../content/i18n/practice/hi-mathematics-35.json').then(file);
+chunkLoaders.hi['practice-science-35'] = () => import('../../content/i18n/practice/hi-science-35.json').then(file);
+chunkLoaders.hi['practice-reading-35'] = () => import('../../content/i18n/practice/hi-reading-35.json').then(file);
+chunkLoaders.hi['practice-writing-35'] = () => import('../../content/i18n/practice/hi-writing-35.json').then(file);
+chunkLoaders.hi['practice-history-35'] = () => import('../../content/i18n/practice/hi-history-35.json').then(file);
+chunkLoaders.hi['practice-geography-35'] = () => import('../../content/i18n/practice/hi-geography-35.json').then(file);
+chunkLoaders.gu['practice-mathematics-35'] = () => import('../../content/i18n/practice/gu-mathematics-35.json').then(file);
+chunkLoaders.gu['practice-science-35'] = () => import('../../content/i18n/practice/gu-science-35.json').then(file);
+chunkLoaders.gu['practice-reading-35'] = () => import('../../content/i18n/practice/gu-reading-35.json').then(file);
+chunkLoaders.gu['practice-writing-35'] = () => import('../../content/i18n/practice/gu-writing-35.json').then(file);
+chunkLoaders.gu['practice-history-35'] = () => import('../../content/i18n/practice/gu-history-35.json').then(file);
+chunkLoaders.gu['practice-geography-35'] = () => import('../../content/i18n/practice/gu-geography-35.json').then(file);
+chunkLoaders.hi['practice-mathematics-68'] = () => import('../../content/i18n/practice/hi-mathematics-68.json').then(file);
+chunkLoaders.hi['practice-science-68'] = () => import('../../content/i18n/practice/hi-science-68.json').then(file);
+chunkLoaders.hi['practice-reading-68'] = () => import('../../content/i18n/practice/hi-reading-68.json').then(file);
+chunkLoaders.hi['practice-writing-68'] = () => import('../../content/i18n/practice/hi-writing-68.json').then(file);
+chunkLoaders.hi['practice-history-68'] = () => import('../../content/i18n/practice/hi-history-68.json').then(file);
+chunkLoaders.hi['practice-geography-68'] = () => import('../../content/i18n/practice/hi-geography-68.json').then(file);
+chunkLoaders.gu['practice-mathematics-68'] = () => import('../../content/i18n/practice/gu-mathematics-68.json').then(file);
+chunkLoaders.gu['practice-science-68'] = () => import('../../content/i18n/practice/gu-science-68.json').then(file);
+chunkLoaders.gu['practice-reading-68'] = () => import('../../content/i18n/practice/gu-reading-68.json').then(file);
+chunkLoaders.gu['practice-writing-68'] = () => import('../../content/i18n/practice/gu-writing-68.json').then(file);
+chunkLoaders.gu['practice-history-68'] = () => import('../../content/i18n/practice/gu-history-68.json').then(file);
+chunkLoaders.gu['practice-geography-68'] = () => import('../../content/i18n/practice/gu-geography-68.json').then(file);
 
 /** The practice chunks an ordinary core item may be in (D-110, D-115), or none. */
 export function practiceChunkFor(item: { id: string; subject?: string; ageBands?: readonly string[]; learn?: unknown }): string[] {

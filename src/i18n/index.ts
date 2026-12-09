@@ -23,9 +23,21 @@ function emit() {
   for (const l of listeners) l();
 }
 
+/**
+ * Round 13 (D-125): the service worker does not precache translation chunks. Once the family uses
+ * Hindi or Gujarati, ask it to fetch that one language's chunks in the background so every lesson
+ * works offline in it (web only; elsewhere, or with no worker, nothing happens).
+ */
+function keepLanguageOffline(lang: string) {
+  const sw = typeof navigator !== 'undefined' ? (navigator as any).serviceWorker : undefined;
+  if (!sw?.ready) return;
+  sw.ready.then((r: any) => r?.active?.postMessage({ type: 'cache-language', lang })).catch(() => {});
+}
+
 /** Switches the UI language; a language that is not loaded yet is fetched first (English meanwhile). */
 export function setLanguage(lang: string): Promise<void> {
   wanted = lang;
+  if (loaders[lang]) keepLanguageOffline(lang);
   if (locales[lang]) {
     current = lang;
     emit();

@@ -49,7 +49,7 @@ describe('Hindi and Gujarati practice items of the 9-11 steps (D-110)', () => {
   it('covers the practice items of every subject', () => {
     expect(PRACTICE_SUBJECTS.every((s) => (want.get(s) ?? []).length > 0)).toBe(true);
     // Each of them loads its subject chunk in the app.
-    for (const [subject, ids] of want) for (const id of ids) expect(practiceChunkFor(allById.get(id)!), id).toEqual([`practice-${subject}`]);
+    for (const [subject, ids] of want) for (const id of ids) expect(practiceChunkFor(allById.get(id)!), id).toContain(`practice-${subject}`);
   });
   for (const lang of ['hi', 'gu']) {
     it(`${lang}: every one is translated, shaped like the English, and each chunk is under 60 KB gzip`, () => {

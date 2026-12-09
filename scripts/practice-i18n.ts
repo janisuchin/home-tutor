@@ -28,9 +28,18 @@ export const PRACTICE_TIERS = {
   '911': { steps: '9-11', items: ['6-8', '9-11'] },
   '1214': { steps: '12-14', items: ['12-14'] },
   '1517': { steps: '15-17', items: ['15-17'] },
+  // Round 13 (D-126): the young tiers, the practice items of the 3-5 and 6-8 steps, one tier per band
+  // so a 4-year-old downloads only the 3-5 chunk. They come last, so items an older tier already
+  // holds stay where they are.
+  '35': { steps: '3-5', items: ['3-5'] },
+  '68': { steps: '6-8', items: ['6-8'] },
 } as const;
 export type PracticeTier = keyof typeof PRACTICE_TIERS;
-export const TIER_IDS = Object.keys(PRACTICE_TIERS) as PracticeTier[];
+/**
+ * The tiers in order (earlier tiers keep their items). An explicit list, not Object.keys: JavaScript
+ * puts number-like keys such as '35' before '911', which would move the young tiers to the front.
+ */
+export const TIER_IDS: PracticeTier[] = ['911', '1214', '1517', '35', '68'];
 export const practiceChunkName = (lang: string, subject: string, tier: PracticeTier = '911') => `content/i18n/practice/${lang}-${subject}-${tier}.json`;
 
 /** The English translatable parts of a practice item: title, summary, steps, hook text and check. */

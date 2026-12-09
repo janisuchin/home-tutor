@@ -3,8 +3,10 @@
  * On the web "Print / Save as PDF" uses the browser's print dialog. Works offline.
  * Round 12 (D-121): or over this term so far, and the term's dates (start and end) from the group's
  * school calendar (D-116), or the default terms when none is set, are always shown.
+ * Round 13 (D-128): it prints on one A4 page, like the class letter: scaled in print, with tighter
+ * table rows and the learning areas in columns, so a class of 30 still fits (e2e print check).
  */
-import React, { useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import { Platform, View } from 'react-native';
 import { useLocalSearchParams } from 'expo-router';
 import { Button, Card, Choice, Row, Screen, Txt } from '../../ui/kit';
@@ -25,9 +27,14 @@ export default function ClassReportScreen() {
   );
 }
 
+/** Print-only rules for the one-page layout (web), added while the report is open. */
+const ONE_PAGE_CSS =
+  '@media print { #root { zoom: 0.72; } [data-rcell] { padding-top: 1px !important; padding-bottom: 1px !important; } ' +
+  '[data-rareas] { display: block !important; column-count: 3; column-gap: 16px; } [data-rareas] > * { break-inside: avoid; } }';
+
 function Cell({ children, w = 90, bold }: { children: React.ReactNode; w?: number; bold?: boolean }) {
   return (
-    <View style={{ width: w, paddingVertical: 6, paddingHorizontal: 4 }}>
+    <View style={{ width: w, paddingVertical: 6, paddingHorizontal: 4 }} {...({ dataSet: { rcell: '1' } } as object)}>
       <Txt variant="small" bold={bold}>
         {children}
       </Txt>
@@ -50,6 +57,14 @@ function Report() {
     () => (group ? buildClassReport(group, children, attendance, events, catalog, days === 'term' ? { days: 1, from: term.start } : { days: Number(days) }) : undefined),
     [group, children, attendance, events, catalog, days, term.start],
   );
+  useEffect(() => {
+    if (Platform.OS !== 'web' || typeof document === 'undefined') return;
+    const el = document.createElement('style');
+    el.setAttribute('data-class-report-onepage', '1');
+    el.textContent = ONE_PAGE_CSS;
+    document.head.appendChild(el);
+    return () => el.remove();
+  }, []);
   if (!group || !report) return <Screen title={t('report.title')}>{<Txt>{t('report.noGroup')}</Txt>}</Screen>;
   const pct = (n?: number) => (n === undefined ? '—' : `${n}%`);
   return (
@@ -117,11 +132,13 @@ function Report() {
       </Card>
       <Card>
         <Txt variant="h3">📚 {t('report.areasTitle')}</Txt>
-        {report.rows.map((r) => (
-          <Txt key={r.childId} variant="small">
-            {r.name}: {r.areas.length ? r.areas.map((a) => t(`area.${a}`)).join(', ') : '—'}
-          </Txt>
-        ))}
+        <View testID="report-areas" {...({ dataSet: { rareas: '1' } } as object)}>
+          {report.rows.map((r) => (
+            <Txt key={r.childId} variant="small">
+              {r.name}: {r.areas.length ? r.areas.map((a) => t(`area.${a}`)).join(', ') : '—'}
+            </Txt>
+          ))}
+        </View>
       </Card>
       <Txt variant="small">{t('report.footer')}</Txt>
     </Screen>

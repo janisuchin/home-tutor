@@ -93,12 +93,14 @@ describe('practice chunk tiers (D-120)', () => {
     expect(practiceChunkFor({ id: 'ma-1214-x', subject: 'mathematics', ageBands: ['12-14'] })).toEqual(['practice-mathematics-1214']);
     expect(practiceChunkFor({ id: 'x', subject: 'history', ageBands: ['15-17'] })).toEqual(['practice-history-1517']);
     expect(practiceChunkFor({ id: 'x', subject: 'science', ageBands: ['12-14', '15-17'] })).toEqual(['practice-science-1214', 'practice-science-1517']);
-    expect(practiceChunkFor({ id: 'x', subject: 'reading', ageBands: ['6-8'] })).toEqual(['practice-reading']);
-    expect(PRACTICE_BANDS).toEqual(['6-8', '9-11', '12-14', '15-17']);
+    expect(practiceChunkFor({ id: 'x', subject: 'reading', ageBands: ['6-8'] })).toEqual(['practice-reading', 'practice-reading-68']);
+    // Round 13 (D-126) adds the young tiers, so 3-5 items load a practice chunk too.
+    expect(PRACTICE_BANDS).toEqual(['6-8', '9-11', '12-14', '15-17', '3-5']);
   });
   it('the app and the checker agree on every tier', () => {
-    expect(TIER_IDS).toEqual(['911', '1214', '1517']);
+    // Round 13 (D-126) appends the young tiers after the older ones; the first three are unchanged.
+    expect(TIER_IDS).toEqual(['911', '1214', '1517', '35', '68']);
     expect(APP_TIERS.map((t) => t.bands)).toEqual(TIER_IDS.map((id) => [...PRACTICE_TIERS[id].items]));
-    expect(APP_TIERS.map((t) => t.suffix)).toEqual(['', '-1214', '-1517']);
+    expect(APP_TIERS.map((t) => t.suffix)).toEqual(['', '-1214', '-1517', '-35', '-68']);
   });
 });
