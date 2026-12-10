@@ -10,7 +10,8 @@ import { useAppState } from '../../../../data/store';
 import { isVisible } from '../../../../core/engine/gating';
 import { usePhotoData } from '../../../../data/photos';
 import { photosFor } from '../../../../core/photos';
-import { Photo } from '../../../../ui/Photo';
+import { PictureOrCard } from '../../../../ui/CardText';
+import { learnerCountries } from '../../../../core/places';
 
 export default function PathwayScreen() {
   const t = useT();
@@ -24,7 +25,9 @@ export default function PathwayScreen() {
   if (!p || !catalog) return <Screen title={t('common.loading')}>{null}</Screen>;
   return (
     <Screen title={`${p.emoji} ${p.title}`} testID="pathway">
-      {photoData ? photosFor(photoData.index, [p.id, ...p.steps.flatMap((s) => s.itemIds ?? [])]).map((ph) => <Photo key={ph.id} photo={ph} maxHeight={300} />) : null}
+      {photoData ? photosFor(photoData.index, [p.id, ...p.steps.flatMap((s) => s.itemIds ?? [])]).map((ph) => (
+            <PictureOrCard key={ph.id} photo={ph} maxHeight={300} country={learnerCountries(child.country, family?.country, family?.heritageCountry).home} />
+          )) : null}
       <Txt>{t('pathway.intro')}</Txt>
       {p.steps.map((s, i) => {
         const items = (s.itemIds ?? []).map((iid) => catalog.items.find((x) => x.id === iid)).filter((x): x is NonNullable<typeof x> => !!x && isVisible(x, child, family));

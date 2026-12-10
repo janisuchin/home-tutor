@@ -38,6 +38,15 @@ export function stepTitle(step: { id: string; title: string }, lang = getLanguag
   return typeof t === 'string' && t.trim() ? t : step.title;
 }
 
+/** Round 15 (D-134): the step's title in `lang` only when the chunk is loaded and has one. */
+export function translatedStepTitle(id: string, lang = getLanguage()): string | undefined {
+  const t = loaded[lang]?.[id];
+  return typeof t === 'string' && t.trim() ? t : undefined;
+}
+
+/** True when `lang` has step titles and they are loaded. */
+export const stepTitlesLoaded = (lang = getLanguage()) => !loaders[lang] || !!loaded[lang];
+
 type Titled = { id: string; title: string };
 /** Ladders with their step titles in `lang`; the same array when there is nothing to change. */
 export function titledLadders<L extends { steps: readonly Titled[] }>(ladders: L[] | undefined, lang = getLanguage()): L[] | undefined {

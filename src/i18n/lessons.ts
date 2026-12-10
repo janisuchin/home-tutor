@@ -263,6 +263,16 @@ export async function loadItemTitleChunks(item: Lessonish, lang = getLanguage())
   return need.some((c) => !!chunkLoaded[`${lang}:${c}`]);
 }
 
+/** Round 15 (D-134): the raw translation of an item in the named chunks (loaded ones only), or undefined. */
+export function loadedTranslation(id: string, chunks: readonly string[], lang = getLanguage()): unknown {
+  return chunks.map((c) => chunkLoaded[`${lang}:${c}`]?.[id]).find(Boolean);
+}
+
+/** Round 15 (D-134): the named chunks of `lang` that exist and are not loaded yet. */
+export function unloadedChunks(chunks: readonly string[], lang = getLanguage()): string[] {
+  return chunks.filter((c) => chunkLoaders[lang]?.[c] && !chunkLoaded[`${lang}:${c}`]);
+}
+
 export async function loadLessonTexts(lang: string): Promise<Record<string, unknown> | undefined> {
   if (!loaders[lang]) return undefined;
   loaded[lang] ??= (await loaders[lang]()).items;

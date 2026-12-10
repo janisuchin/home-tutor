@@ -22,6 +22,7 @@ import {
 import { checkPracticeChunks } from './practice-i18n';
 import { checkStepTitles } from './step-i18n';
 import { checkCatalogChunks } from './catalog-i18n';
+import { checkCardTexts } from './card-i18n';
 import { checkLessonChunks, checkLessonTranslation, foundationIdsInBands, foundationIdsYoung, LESSON_CHUNKS_911, LESSON_CHUNKS_1214, LESSON_CHUNKS_1517, lessonSkeleton } from './lesson-i18n';
 
 /** Round 6 goal 3: every LEARN IT lesson of the 3-5 and 6-8 bands has a Hindi and a Gujarati translation. */
@@ -357,6 +358,10 @@ export function validateAll(root: string): ValidationResult {
     const catalogTitles = new Set<string>();
     for (const err of checkCatalogChunks(root, lang, catalogTitles, src)) errors.push(err);
     stats[`catalogTitles:${lang}`] = catalogTitles.size;
+    // Round 15 (D-134): every step and activity card can be drawn in the language from existing translations.
+    const cardTexts = new Set<string>();
+    for (const err of checkCardTexts(root, lang, cardTexts, src)) errors.push(err);
+    stats[`cardTexts:${lang}`] = cardTexts.size;
   }
 
   // Books (D-053): real books only, each with a library verification key, an age band and a type.

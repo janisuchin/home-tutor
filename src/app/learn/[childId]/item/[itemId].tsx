@@ -39,7 +39,7 @@ import { ageFromBirth } from '../../../../core/model';
 import type { ContentItem } from '../../../../core/content-types';
 import { usePhotoData } from '../../../../data/photos';
 import { photosFor } from '../../../../core/photos';
-import { Photo } from '../../../../ui/Photo';
+import { PictureOrCard } from '../../../../ui/CardText';
 import { useItemText } from '../../../../i18n/items';
 
 function pickPhoto<P extends { style?: string }>(list: P[], pictures: 'emoji' | 'photo' | 'photo-chart'): P | undefined {
@@ -98,6 +98,10 @@ function Player({ item, childId }: { item: ContentItem; childId: string }) {
   const ladder = useLadderStatus(child, learn ? (coreSubjectOf(item) as any) : undefined);
   const retry = !!learn && (ladder.status?.backFrom?.id === learn.step || (ladder.status?.next?.id === learn.step && ladder.status.retry));
   const framing = learn ? learn[framingFor(ageFromBirth(child.birth))] : undefined;
+  // Round 15 (D-134): a step or activity card is drawn in Hindi or Gujarati with the learner's framing.
+  const family = useAppState((s) => s.family);
+  const cardFraming = framingFor(ageFromBirth(child.birth));
+  const cardCountry = learnerCountries(child.country, family?.country, family?.heritageCountry).home;
 
   const complete = () => {
     const minutes = Math.max(1, Math.round((Date.now() - startedAt) / 60000));
@@ -109,7 +113,7 @@ function Player({ item, childId }: { item: ContentItem; childId: string }) {
 
   return (
     <Screen title={picture ? undefined : item.title} back={`/learn/${childId}`} testID="item">
-      {photo && photoFirst ? <Photo photo={photo} maxHeight={th.pictures === 'photo-chart' ? 360 : 320} /> : null}
+      {photo && photoFirst ? <PictureOrCard photo={photo} maxHeight={th.pictures === 'photo-chart' ? 360 : 320} framing={cardFraming} country={cardCountry} /> : null}
       <Card tint={ac?.bg}>
         <Row>
           {th.pictures !== 'photo-chart' || !photo ? (
@@ -131,7 +135,7 @@ function Player({ item, childId }: { item: ContentItem; childId: string }) {
         </Row>
       </Card>
 
-      {photo && !photoFirst ? <Photo photo={photo} maxHeight={picture ? 300 : 240} /> : null}
+      {photo && !photoFirst ? <PictureOrCard photo={photo} maxHeight={picture ? 300 : 240} framing={cardFraming} country={cardCountry} /> : null}
 
       {item.reviewStatus === 'awaiting-medical-review' ? <Notice tone="warn" icon="🩺" text={t('item.awaitingReview')} /> : null}
       {guidance === 'parent' ? <Notice text={t('item.guidance.parent')} icon="👪" /> : null}
