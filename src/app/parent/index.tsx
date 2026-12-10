@@ -11,6 +11,7 @@ import { useCatalog, useChildren } from '../../data/hooks';
 import { deriveProgress } from '../../core/engine/progress';
 import { ageFromBirth } from '../../core/model';
 import { minutesLeft } from '../../core/screen-time';
+import { useNewTutorNotes } from '../../data/tutor-notes';
 
 export default function ParentScreen() {
   const t = useT();
@@ -31,6 +32,8 @@ function ParentDashboard() {
   const usage = useAppState((s) => s.usage);
   const children = useChildren();
   const catalog = useCatalog();
+  // Round 16 (D-137): notes from tutors the parent has not seen yet, per child (signed-in families).
+  const newNotes = useNewTutorNotes(useMemo(() => children.map((c) => c.id), [children]));
   const rows = useMemo(
     () =>
       catalog
@@ -79,6 +82,11 @@ function ParentDashboard() {
                   <Pill text={t('parent.minutesToday', { n: p.minutesToday })} />
                   {Number.isFinite(left) ? <Pill text={t('home.minutesLeft', { n: Math.round(left) })} /> : null}
                   {questions ? <Pill text={t('parent.questions', { n: questions })} bg={colors.skySoft} fg={colors.sky} /> : null}
+                  {newNotes.counts.get(c.id) ? (
+                    <View testID={`new-notes-${c.name}`}>
+                      <Pill text={`🆕 ${t('tutorNotes.newCount', { n: newNotes.counts.get(c.id) ?? 0 })}`} bg={colors.amberSoft} fg={colors.text} />
+                    </View>
+                  ) : null}
                 </Row>
                 <Txt variant="small">
                   {t('parent.health')}: {modules.length ? modules.map((m) => t(`health.${m}`)).join(', ') : t('parent.healthOff')}
@@ -97,7 +105,13 @@ function ParentDashboard() {
       <Grid columns={th.layout === 'phone' ? 1 : 3}>
         <Button variant="ghost" icon="🧑‍🏫" label={t('nav.tutor')} onPress={() => router.push('/tutor')} />
         <Button variant="ghost" icon="📚" label={t('books.parentTitle')} testID="open-parent-books" onPress={() => router.push('/parent/books')} />
-        <Button variant="ghost" icon="✉️" label={t('tutors.title')} testID="open-tutors" onPress={() => router.push('/parent/tutors')} />
+        <Button
+          variant="ghost"
+          icon="✉️"
+          label={newNotes.total ? `${t('tutors.title')} · ${t('tutorNotes.newCount', { n: newNotes.total })}` : t('tutors.title')}
+          testID="open-tutors"
+          onPress={() => router.push('/parent/tutors')}
+        />
         <Button variant="ghost" icon="🚑" label={t('nav.emergency')} onPress={() => router.push('/emergency')} />
       </Grid>
       <Card tint={colors.surfaceAlt}>

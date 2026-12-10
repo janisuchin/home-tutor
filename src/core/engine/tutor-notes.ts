@@ -145,3 +145,33 @@ export function noteStepChoices(ladders: LadderMeta[], events: ProgressEvent[], 
   for (const r of recent) if (!out.some((x) => x.id === r.step.id)) out.push(r.step);
   return out.slice(0, max);
 }
+
+/**
+ * Round 16 (D-137): which notes the parent has not seen yet, kept on the device per account (no push,
+ * no email, no new server data). A note's stamp is the server time it was written or last changed;
+ * the seen mark of a child is the newest stamp among that child's notes when the parent last had the
+ * child's page open. Only server times are compared, so a device clock that is wrong cannot hide a
+ * note or keep one new for ever. A note the tutor changes after the parent saw it is new again.
+ */
+export type SeenMarks = Record<string, number>;
+
+/** The server time a note was written or last changed. */
+export const noteStamp = (n: Pick<TutorNote, 'createdAt' | 'editedAt'>) => Math.max(n.createdAt, n.editedAt ?? 0);
+
+/** True when the parent has not seen this note (or its latest change) on the child's page. */
+export const isNewNote = (n: Pick<TutorNote, 'childId' | 'createdAt' | 'editedAt'>, seen: SeenMarks) => noteStamp(n) > (seen[n.childId] ?? 0);
+
+/** New notes per child; with `childIds`, only those children (a deleted child's notes do not count). */
+export function newNoteCounts(notes: TutorNote[], seen: SeenMarks, childIds?: readonly string[]): Map<string, number> {
+  const only = childIds ? new Set(childIds) : undefined;
+  const out = new Map<string, number>();
+  for (const n of notes) if ((!only || only.has(n.childId)) && isNewNote(n, seen)) out.set(n.childId, (out.get(n.childId) ?? 0) + 1);
+  return out;
+}
+
+/** The seen marks after the parent had a child's page open with these notes; the same object when nothing changes. */
+export function markChildSeen(seen: SeenMarks, childId: string, notes: TutorNote[]): SeenMarks {
+  let top = seen[childId] ?? 0;
+  for (const n of notes) if (n.childId === childId) top = Math.max(top, noteStamp(n));
+  return top > (seen[childId] ?? 0) ? { ...seen, [childId]: top } : seen;
+}

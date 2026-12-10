@@ -173,7 +173,7 @@ function Account() {
               try {
                 await api.deleteAccount(account.token);
                 await clearTutoring();
-                await clearTutorNotes();
+                await clearTutorNotes({ forgetSeen: true });
                 await wipeDevice();
                 router.replace('/');
               } catch (e) {

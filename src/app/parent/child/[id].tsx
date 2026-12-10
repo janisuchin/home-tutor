@@ -15,7 +15,7 @@ import { tutorInsights } from '../../../core/engine/insights';
 import { ageFromBirth } from '../../../core/model';
 import { minutesLeft } from '../../../core/screen-time';
 import { reasonText } from '../../../ui/reasons';
-import { deleteTutorNote, useTutorNotes } from '../../../data/tutor-notes';
+import { deleteTutorNote, useChildNotesSeen, useTutorNotes } from '../../../data/tutor-notes';
 import { useCatalogLadders } from '../../../data/ladder-hooks';
 import { notesForChild } from '../../../core/engine/tutor-notes';
 import { NoteLines } from '../../../ui/TutorNoteLines';
@@ -47,6 +47,8 @@ function ParentChild() {
   const insights = useMemo(() => (child && catalog ? tutorInsights(child, family, catalog, events) : []), [child, catalog, family, events]);
   // Round 14 (D-129): the tutors' session notes about this child.
   const tutorNotes = useTutorNotes();
+  // Round 16 (D-137): notes new when the page opened keep their mark this visit; all count as seen now.
+  const wasNew = useChildNotesSeen(child?.id, tutorNotes.notes);
   const ladders = useCatalogLadders();
   const stepTitle = useMemo(() => {
     const m = new Map((ladders ?? []).flatMap((l) => l.steps.map((s) => [s.id, s.title] as const)));
@@ -124,7 +126,7 @@ function ParentChild() {
             return mine.map((n) => (
               <Row key={n.id} wrap>
                 <View style={{ flex: 1, minWidth: 220 }}>
-                  <NoteLines n={n} stepTitle={stepTitle} who={n.tutorLabel} />
+                  <NoteLines n={n} stepTitle={stepTitle} who={n.tutorLabel} isNew={wasNew(n)} />
                 </View>
                 <Button
                   small

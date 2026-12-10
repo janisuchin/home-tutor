@@ -2,10 +2,10 @@
  * Parent: invite a tutor with a one-time code, choose which children they see, remove them any time.
  * The tutor signs in with their own account on their own device (see /tutoring).
  */
-import React, { useCallback, useEffect, useState } from 'react';
+import React, { useCallback, useEffect, useMemo, useState } from 'react';
 import { router } from 'expo-router';
 import { View } from 'react-native';
-import { Button, Card, Chip, Field, Notice, Row, Screen, Section, Txt } from '../../ui/kit';
+import { Button, Card, Chip, Field, Notice, Pill, Row, Screen, Section, Txt } from '../../ui/kit';
 import { ParentGate } from '../../ui/ParentGate';
 import { confirmAsync } from '../../ui/confirm';
 import { useT } from '../../i18n';
@@ -16,7 +16,7 @@ import { api, ApiError, type TutorInfo } from '../../data/api';
 import { syncNow } from '../../data/sync';
 import { formatCode } from '../../core/crypto';
 import { colors } from '../../ui/theme';
-import { useTutorNotes } from '../../data/tutor-notes';
+import { useNewTutorNotes, useTutorNotes } from '../../data/tutor-notes';
 import { useCatalogLadders } from '../../data/ladder-hooks';
 import { byNewest } from '../../core/engine/tutor-notes';
 import { NoteLines } from '../../ui/TutorNoteLines';
@@ -46,6 +46,8 @@ function Tutors() {
   const name = (id: string) => children.find((c) => c.id === id)?.name ?? '?';
   // Round 14 (D-129): each tutor's latest session notes.
   const tutorNotes = useTutorNotes();
+  // Round 16 (D-137): new notes are marked here and counted; opening the child's page clears them.
+  const newNotes = useNewTutorNotes(useMemo(() => children.map((c) => c.id), [children]));
   const ladders = useCatalogLadders();
   const stepTitles = new Map((ladders ?? []).flatMap((l) => l.steps.map((s) => [s.id, s.title] as const)));
 
@@ -121,6 +123,11 @@ function Tutors() {
       </Section>
 
       <Section title={t('tutors.list')}>
+        {newNotes.total ? (
+          <View testID="tutors-new-total">
+            <Notice icon="🆕" text={t('tutors.newTotal', { n: newNotes.total })} />
+          </View>
+        ) : null}
         {tutors === undefined ? <Txt variant="small">{t('common.loading')}</Txt> : null}
         {tutors?.length === 0 ? <Txt variant="small">{t('tutors.none')}</Txt> : null}
         {tutors?.map((tu) => (
@@ -146,12 +153,20 @@ function Tutors() {
                       {e.note ? ` · 📝 ${e.note}` : ''}
                     </Txt>
                   ))}
+                  {(() => {
+                    const fresh = tutorNotes.notes.filter((n) => n.tutorLinkId === tu.id && newNotes.isNew(n)).length;
+                    return fresh ? (
+                      <View testID={`tutor-new-${tu.label}`}>
+                        <Pill text={`🆕 ${t('tutorNotes.newCount', { n: fresh })}`} bg={colors.amberSoft} fg={colors.text} />
+                      </View>
+                    ) : null;
+                  })()}
                   {tutorNotes.notes
                     .filter((n) => n.tutorLinkId === tu.id)
                     .sort(byNewest)
                     .slice(0, 3)
                     .map((n) => (
-                      <NoteLines key={n.id} n={n} stepTitle={(id) => stepTitles.get(id)} who={name(n.childId)} />
+                      <NoteLines key={n.id} n={n} stepTitle={(id) => stepTitles.get(id)} who={name(n.childId)} isNew={newNotes.isNew(n)} />
                     ))}
                 </View>
               );

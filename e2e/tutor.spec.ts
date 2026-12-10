@@ -106,10 +106,22 @@ test('a parent invites a tutor, who sees only the shared child, logs a session, 
     // The parent reads the tutor's session note and activity (after the device syncs).
     await expect(tid(page, 'tutor-activity-Maths tutor')).toContainText('Fractions with a recipe', { timeout: 20_000 });
     await expect(tid(page, 'tutor-activity-Maths tutor')).toContainText('1 sessions, 30 minutes');
+    // Round 16 (D-137): the note the parent has not seen yet is marked New and counted on the Tutors page.
+    await expect(tid(page, 'tutors-new-total')).toContainText('New notes from tutors: 1');
+    await expect(tid(page, 'tutor-new-Maths tutor')).toContainText('New notes from tutors: 1');
+    await expect(page.locator('[data-testid^="tutor-note-new-"]').locator('visible=true')).toHaveCount(1);
+    // ... and on the parent home, on the shared child's card only.
+    await page.goto('/parent');
+    await enterPin(page).catch(() => {});
+    await expect(tid(page, 'new-notes-Asha')).toContainText('New notes from tutors: 1');
+    await expect(page.getByTestId('new-notes-Kabir')).toHaveCount(0);
+    await expect(tid(page, 'open-tutors')).toContainText('New notes from tutors: 1');
 
     // The parent reads the note on the child's page (with the step's title) and in the progress letter.
     await page.goto('/parent/child/child-0');
     await enterPin(page).catch(() => {});
+    // Round 16 (D-137): the note keeps its New mark during this visit; opening the page clears it.
+    await expect(tid(page, 'parent-tutor-notes').locator('[data-testid^="tutor-note-new-"]')).toHaveCount(1);
     await expect(tid(page, 'parent-tutor-notes')).toContainText('Practised: Fractions with a recipe');
     await expect(tid(page, 'parent-tutor-notes')).toContainText('Went well: Named every quarter without help');
     await expect(tid(page, 'parent-tutor-notes')).toContainText('Maths tutor');
@@ -119,6 +131,15 @@ test('a parent invites a tutor, who sees only the shared child, logs a session, 
     await expect(tid(page, 'parent-tutor-notes')).toContainText('changed later');
     await expect(tid(page, 'parent-tutor-notes')).not.toContainText('A note written by mistake');
     await expectNoSeriousA11y(page);
+    // Back on the parent home the count is gone, kept on this device (a new page load does not bring it
+    // back). The home reads the notes from this device first, then from the server: wait for that read.
+    const notesRead = page.waitForResponse((r) => r.url().includes('/api/tutor-notes') && r.request().method() === 'GET', { timeout: 30_000 });
+    await page.goto('/parent');
+    await enterPin(page).catch(() => {});
+    await notesRead;
+    await expect(tid(page, 'parent-dashboard')).toBeVisible();
+    await expect(page.getByTestId('new-notes-Asha')).toHaveCount(0);
+    await expect(tid(page, 'open-tutors')).not.toContainText('New notes');
     await page.goto('/parent/letter?child=child-0');
     await enterPin(page).catch(() => {});
     await expect(tid(page, 'letter-tutor-notes')).toContainText('Next: Practise thirds next');
@@ -134,6 +155,10 @@ test('a parent invites a tutor, who sees only the shared child, logs a session, 
 
     await page.goto('/parent/tutors');
     await enterPin(page).catch(() => {});
+    // Round 16 (D-137): seen on the child's page, so no longer new on the Tutors page either.
+    await expect(tid(page, 'tutor-activity-Maths tutor')).toContainText('Fractions with a recipe', { timeout: 20_000 });
+    await expect(page.getByTestId('tutors-new-total')).toHaveCount(0);
+    await expect(page.locator('[data-testid^="tutor-note-new-"]')).toHaveCount(0);
     page.once('dialog', (d) => d.accept());
     await tid(page, 'remove-tutor-Maths tutor').click();
     await expect(page.getByTestId('tutor-link-Maths tutor')).toHaveCount(0);
@@ -146,6 +171,7 @@ test('a parent invites a tutor, who sees only the shared child, logs a session, 
     await page.goto('/parent/child/child-0');
     await enterPin(page).catch(() => {});
     await expect(tid(page, 'parent-tutor-notes')).toContainText('Fractions with a recipe');
+    await expect(tid(page, 'parent-tutor-notes').locator('[data-testid^="tutor-note-new-"]')).toHaveCount(0);
     page.once('dialog', (d) => d.accept());
     await page.locator('[data-testid^="delete-tutor-note-"]').locator('visible=true').first().click();
     await expect(tid(page, 'parent-tutor-notes')).toContainText('No notes from a tutor yet');

@@ -160,7 +160,7 @@ function Settings() {
               const ok = await confirmAsync(t('settings.wipeConfirm'));
               if (!ok) return;
               await clearTutoring();
-              await clearTutorNotes();
+              await clearTutorNotes({ forgetSeen: true });
               await wipeDevice();
               router.replace('/');
             }}
