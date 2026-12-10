@@ -22,6 +22,8 @@ export interface TutorNote {
   next: string;
   stepIds: string[];
   createdAt: number;
+  /** Round 15 (D-136): when the tutor last changed the note, if they did. */
+  editedAt?: number;
 }
 
 /** Longest text per field, in characters (a short note, not a report). */
@@ -33,6 +35,57 @@ export const NOTE_MAX_PER_LINK = 2000;
 /** A note may be dated this far back (a note written a few weeks after the session). */
 export const NOTE_MAX_AGE_DAYS = 90;
 export const NOTE_FIELDS = ['practised', 'wentWell', 'next'] as const;
+/** Round 15 (D-136): a tutor may change or delete their own note for this long after the server stored it. */
+export const NOTE_EDIT_HOURS = 24;
+export const NOTE_EDIT_MS = NOTE_EDIT_HOURS * 3600_000;
+
+/** True while the tutor may still change or delete a note (the server decides; this hides the buttons). */
+export const noteEditable = (n: Pick<TutorNote, 'createdAt'>, now = Date.now()) => now - n.createdAt < NOTE_EDIT_MS;
+
+/**
+ * Round 15 (D-136): a change the tutor made to a note on their device, waiting to be sent. Changes are
+ * sent in order after the device's new notes, so a change to a note that was not sent yet reaches the
+ * server after the note itself.
+ */
+export type NoteOp =
+  | { op: string; noteId: string; kind: 'edit'; practised: string; wentWell: string; next: string; stepIds: string[] }
+  | { op: string; noteId: string; kind: 'delete' };
+
+/** The notes as the tutor sees them: the waiting changes laid over them, deleted ones left out. */
+export function applyNoteOps(notes: TutorNote[], ops: NoteOp[]): TutorNote[] {
+  if (!ops.length) return notes;
+  const gone = new Set<string>();
+  const edits = new Map<string, Extract<NoteOp, { kind: 'edit' }>>();
+  for (const o of ops) {
+    if (o.kind === 'delete') gone.add(o.noteId);
+    else edits.set(o.noteId, o);
+  }
+  return notes
+    .filter((n) => !gone.has(n.id))
+    .map((n) => {
+      const e = edits.get(n.id);
+      return e ? { ...n, practised: e.practised, wentWell: e.wentWell, next: e.next, stepIds: e.stepIds } : n;
+    });
+}
+
+/**
+ * Round 15 (D-136): the ladder steps tutors linked in their notes about one child, for the ladder
+ * report: how many notes named each step, the latest session that did, and which tutors.
+ */
+export function notedSteps(notes: TutorNote[], childId: string): Map<string, { notes: number; last: number; tutors: string[] }> {
+  const out = new Map<string, { notes: number; last: number; tutors: string[] }>();
+  for (const n of notes) {
+    if (n.childId !== childId) continue;
+    for (const id of n.stepIds) {
+      const cur = out.get(id) ?? { notes: 0, last: 0, tutors: [] };
+      cur.notes++;
+      cur.last = Math.max(cur.last, n.at);
+      if (n.tutorLabel && !cur.tutors.includes(n.tutorLabel)) cur.tutors.push(n.tutorLabel);
+      out.set(id, cur);
+    }
+  }
+  return out;
+}
 
 /** Strips control characters (newlines become spaces), trims and cuts to the field limit. */
 export function cleanNoteText(v: unknown, max = NOTE_FIELD_MAX): string {

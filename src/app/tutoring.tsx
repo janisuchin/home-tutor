@@ -1,7 +1,8 @@
 /**
  * Tutor side of tutor accounts: a tutor signed in with their own account enters a parent's invite
  * code and then sees only the children that parent shared. They can log a session and mark lessons
- * done together; they cannot delete anything. The parent can remove them at any time.
+ * done together; they cannot delete anything except their own session notes, for 24 hours after
+ * writing them (round 15, D-136). The parent can remove them at any time.
  */
 import React, { useEffect, useMemo, useState } from 'react';
 import { View } from 'react-native';
@@ -13,9 +14,10 @@ import { useT } from '../i18n';
 import { useAppState } from '../data/store';
 import { useCatalog } from '../data/hooks';
 import { ApiError } from '../data/api';
-import { acceptTutorInvite, addTutorEvent, addTutorNote, loadTutoring, syncTutoring, useTutoring, type TutoredFamily } from '../data/tutoring';
+import { acceptTutorInvite, addTutorEvent, addTutorNote, clearNoteRefused, deleteOwnNote, editOwnNote, loadTutoring, syncTutoring, useTutoring, type TutoredFamily } from '../data/tutoring';
 import { useCatalogLadders } from '../data/ladder-hooks';
-import { noteStepChoices, notesForChild, NOTE_FIELD_MAX, type TutorNote } from '../core/engine/tutor-notes';
+import { applyNoteOps, noteEditable, noteStepChoices, notesForChild, NOTE_FIELD_MAX, NOTE_MAX_STEPS, type TutorNote } from '../core/engine/tutor-notes';
+import { confirmAsync } from '../ui/confirm';
 import { SUBJECT_EMOJI } from '../core/subjects';
 import { NoteLines } from '../ui/TutorNoteLines';
 import { SubjectBars } from '../ui/Subjects';
@@ -100,14 +102,30 @@ function FamilyBlock({ f }: { f: TutoredFamily }) {
   return (
     <Section title={`👪 ${f.familyLabel || t('tutoring.aFamily')}`} testID={`tutored-family-${f.familyLabel}`}>
       {kids.length === 0 ? <Txt variant="small">{t('common.loading')}</Txt> : null}
+      {f.noteRefusedAt ? (
+        <Row wrap>
+          <View style={{ flex: 1, minWidth: 220 }}>
+            <Notice tone="warn" text={t('tutorNotes.tooLate')} />
+          </View>
+          <Button small variant="ghost" testID={`note-refused-ok-${f.familyLabel}`} label={t('common.done')} onPress={() => clearNoteRefused(f.id)} />
+        </Row>
+      ) : null}
       {kids.map((c) => (
-        <ChildBlock key={c.id} linkId={f.id} c={c} events={f.events} notes={[...(f.pendingNotes ?? []), ...(f.notes ?? [])]} pending={new Set((f.pendingNotes ?? []).map((n) => n.id))} />
+        <ChildBlock
+          key={c.id}
+          linkId={f.id}
+          c={c}
+          events={f.events}
+          notes={applyNoteOps([...(f.pendingNotes ?? []), ...(f.notes ?? [])], f.noteOps ?? [])}
+          pending={new Set((f.pendingNotes ?? []).map((n) => n.id))}
+          changing={new Set((f.noteOps ?? []).map((o) => o.noteId))}
+        />
       ))}
     </Section>
   );
 }
 
-function ChildBlock({ linkId, c, events, notes, pending }: { linkId: string; c: Child; events: TutoredFamily['events']; notes: TutorNote[]; pending: Set<string> }) {
+function ChildBlock({ linkId, c, events, notes, pending, changing }: { linkId: string; c: Child; events: TutoredFamily['events']; notes: TutorNote[]; pending: Set<string>; changing: Set<string> }) {
   const t = useT();
   const th = useTheme();
   const catalog = useCatalog();
@@ -120,17 +138,47 @@ function ChildBlock({ linkId, c, events, notes, pending }: { linkId: string; c: 
   const [wentWell, setWentWell] = useState('');
   const [next, setNext] = useState('');
   const [steps, setSteps] = useState<string[]>([]);
-  const [saved, setSaved] = useState(false);
+  const [saved, setSaved] = useState<'' | 'note' | 'change'>('');
+  // Round 15 (D-136): the note being changed, if any (its texts and steps fill the form).
+  const [editing, setEditing] = useState<TutorNote | undefined>();
   const hasText = !!(practised.trim() || wentWell.trim() || next.trim());
+  const clear = () => {
+    setPractised('');
+    setWentWell('');
+    setNext('');
+    setSteps([]);
+    setEditing(undefined);
+  };
+  const startEdit = (n: TutorNote) => {
+    setPractised(n.practised);
+    setWentWell(n.wentWell);
+    setNext(n.next);
+    setSteps(n.stepIds);
+    setEditing(n);
+    setSaved('');
+  };
+  const saveChange = () => {
+    if (!editing || !hasText) return;
+    editOwnNote(linkId, editing.id, { practised: practised.trim(), wentWell: wentWell.trim(), next: next.trim(), stepIds: steps });
+    clear();
+    setSaved('change');
+  };
+  const remove = async (n: TutorNote) => {
+    if (!(await confirmAsync(t('tutorNotes.deleteOwnConfirm')))) return;
+    if (editing?.id === n.id) clear();
+    deleteOwnNote(linkId, n.id);
+  };
+  // A step the note names stays on offer while it is changed, even if it is no longer a usual choice.
+  const chips = useMemo(
+    () => [...choices.map((s) => ({ id: s.id, title: s.title })), ...steps.filter((id) => !choices.some((s) => s.id === id)).map((id) => ({ id, title: stepInfo.get(id)?.title ?? id }))],
+    [choices, steps, stepInfo],
+  );
   const save = (minutes?: number) => {
     if (minutes) addTutorEvent(linkId, { childId: c.id, type: 'minutes', minutes });
     if (hasText) {
       addTutorNote(linkId, { childId: c.id, at: Date.now(), ...(minutes ? { minutes } : {}), practised: practised.trim(), wentWell: wentWell.trim(), next: next.trim(), stepIds: steps });
-      setPractised('');
-      setWentWell('');
-      setNext('');
-      setSteps([]);
-      setSaved(true);
+      clear();
+      setSaved('note');
     }
   };
   const recentNotes = notesForChild(notes, c.id, 3);
@@ -184,14 +232,19 @@ function ChildBlock({ linkId, c, events, notes, pending }: { linkId: string; c: 
       <View testID={`note-form-${c.name}`} style={{ gap: 6 }}>
         <Txt variant="label">📝 {t('tutorNotes.title')}</Txt>
         <Txt variant="small">{t('tutorNotes.hint')}</Txt>
-        <Field testID={`note-practised-${c.name}`} label={t('tutorNotes.practised')} value={practised} onChangeText={(v) => (setPractised(v.slice(0, NOTE_FIELD_MAX)), setSaved(false))} multiline />
-        <Field testID={`note-well-${c.name}`} label={t('tutorNotes.wentWell')} value={wentWell} onChangeText={(v) => (setWentWell(v.slice(0, NOTE_FIELD_MAX)), setSaved(false))} multiline />
-        <Field testID={`note-next-${c.name}`} label={t('tutorNotes.next')} value={next} onChangeText={(v) => (setNext(v.slice(0, NOTE_FIELD_MAX)), setSaved(false))} multiline />
-        {choices.length ? (
+        {editing ? (
+          <View testID={`note-changing-${c.name}`}>
+            <Notice icon="✏️" text={t('tutorNotes.changing', { date: new Date(editing.at).toLocaleDateString() })} />
+          </View>
+        ) : null}
+        <Field testID={`note-practised-${c.name}`} label={t('tutorNotes.practised')} value={practised} onChangeText={(v) => (setPractised(v.slice(0, NOTE_FIELD_MAX)), setSaved(''))} multiline />
+        <Field testID={`note-well-${c.name}`} label={t('tutorNotes.wentWell')} value={wentWell} onChangeText={(v) => (setWentWell(v.slice(0, NOTE_FIELD_MAX)), setSaved(''))} multiline />
+        <Field testID={`note-next-${c.name}`} label={t('tutorNotes.next')} value={next} onChangeText={(v) => (setNext(v.slice(0, NOTE_FIELD_MAX)), setSaved(''))} multiline />
+        {chips.length ? (
           <>
             <Txt variant="small">{t('tutorNotes.steps')}</Txt>
             <Row wrap>
-              {choices.map((s) => {
+              {chips.map((s) => {
                 const on = steps.includes(s.id);
                 const subject = stepInfo.get(s.id)?.subject;
                 return (
@@ -200,26 +253,44 @@ function ChildBlock({ linkId, c, events, notes, pending }: { linkId: string; c: 
                     testID={`note-step-${s.id}`}
                     label={`${subject ? SUBJECT_EMOJI[subject] : '🪜'} ${stepInfo.get(s.id)?.title ?? s.title}`}
                     selected={on}
-                    onPress={() => setSteps(on ? steps.filter((x) => x !== s.id) : [...steps, s.id].slice(0, 6))}
+                    onPress={() => setSteps(on ? steps.filter((x) => x !== s.id) : [...steps, s.id].slice(0, NOTE_MAX_STEPS))}
                   />
                 );
               })}
             </Row>
           </>
         ) : null}
-        <Row wrap>
-          {[30, 45, 60].map((m) => (
-            <Button key={m} small variant="secondary" icon="⏱️" testID={`log-${c.name}-${m}`} label={t('tutoring.logSession', { n: m })} onPress={() => save(m)} />
-          ))}
-          <Button small variant="ghost" icon="📝" testID={`save-note-${c.name}`} label={t('tutorNotes.save')} disabled={!hasText} onPress={() => save()} />
-        </Row>
-        {saved ? <Notice tone="ok" text={t('tutorNotes.saved')} /> : null}
+        {editing ? (
+          <Row wrap>
+            <Button small variant="secondary" icon="💾" testID={`save-note-change-${c.name}`} label={t('tutorNotes.saveChange')} disabled={!hasText} onPress={saveChange} />
+            <Button small variant="ghost" testID={`cancel-note-change-${c.name}`} label={t('common.cancel')} onPress={clear} />
+          </Row>
+        ) : (
+          <Row wrap>
+            {[30, 45, 60].map((m) => (
+              <Button key={m} small variant="secondary" icon="⏱️" testID={`log-${c.name}-${m}`} label={t('tutoring.logSession', { n: m })} onPress={() => save(m)} />
+            ))}
+            <Button small variant="ghost" icon="📝" testID={`save-note-${c.name}`} label={t('tutorNotes.save')} disabled={!hasText} onPress={() => save()} />
+          </Row>
+        )}
+        {saved ? <Notice tone="ok" text={t(saved === 'change' ? 'tutorNotes.changeSaved' : 'tutorNotes.saved')} /> : null}
       </View>
       {recentNotes.length ? (
         <View testID={`tutor-notes-${c.name}`} style={{ gap: 2 }}>
           <Txt variant="label">{t('tutorNotes.yours', { name: c.name })}</Txt>
+          <Txt variant="small">{t('tutorNotes.window')}</Txt>
           {recentNotes.map((n) => (
-            <NoteLines key={n.id} n={n} stepTitle={(id) => stepInfo.get(id)?.title} pending={pending.has(n.id)} />
+            <Row key={n.id} wrap>
+              <View style={{ flex: 1, minWidth: 220 }}>
+                <NoteLines n={n} stepTitle={(id) => stepInfo.get(id)?.title} pending={pending.has(n.id)} changePending={changing.has(n.id)} />
+              </View>
+              {pending.has(n.id) || noteEditable(n) ? (
+                <>
+                  <Button small variant="ghost" icon="✏️" testID={`edit-note-${n.id}`} label={t('tutorNotes.change')} onPress={() => startEdit(n)} />
+                  <Button small variant="ghost" icon="🗑️" testID={`delete-note-${n.id}`} label={t('tutorNotes.deleteOwn')} onPress={() => void remove(n)} />
+                </>
+              ) : null}
+            </Row>
           ))}
         </View>
       ) : null}

@@ -115,6 +115,11 @@ export const api = {
   tutorLinkNotes: (token: string, linkId: string) => call<{ notes: TutorNote[] }>(`/tutor/links/${linkId}/notes`, { token }),
   parentTutorNotes: (token: string) => call<{ notes: TutorNote[] }>('/tutor-notes', { token }),
   deleteTutorNote: (token: string, id: string) => call<{ ok: true }>(`/tutor-notes/${encodeURIComponent(id)}`, { method: 'DELETE', token }),
+  // Round 15 (D-136): the tutor changes or deletes their own note within 24 hours.
+  editOwnTutorNote: (token: string, linkId: string, noteId: string, n: Pick<TutorNote, 'practised' | 'wentWell' | 'next' | 'stepIds'>) =>
+    call<{ id: string; editedAt: number }>(`/tutor/links/${linkId}/notes/${encodeURIComponent(noteId)}`, { method: 'PUT', token, body: JSON.stringify(n) }),
+  deleteOwnTutorNote: (token: string, linkId: string, noteId: string) =>
+    call<{ ok: true }>(`/tutor/links/${linkId}/notes/${encodeURIComponent(noteId)}`, { method: 'DELETE', token }),
   aiTutor: (token: string, question: string) =>
     call<{ enabled: false }>('/ai-tutor', { method: 'POST', token, body: JSON.stringify({ question }) }),
 };

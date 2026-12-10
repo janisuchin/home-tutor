@@ -9,7 +9,7 @@ import { aiTutorStub } from './ai-tutor';
 import { handleClass } from './classroom';
 export { ClassroomRoom } from './classroom';
 import { acceptInvite, createInvite, deleteTutorLinks, exportTutorLinks, listTutors, removeTutor, tutorLinks, tutorSync, updateTutor } from './tutors';
-import { deleteChildNotesStmt, deleteTutorNote, deleteTutorNoteStmts, exportTutorNotes, NOTE_ID, parentTutorNotes, tutorLinkNotes, writeTutorNote } from './tutor-notes';
+import { deleteChildNotesStmt, deleteTutorNote, deleteTutorNoteStmts, editTutorNote, exportTutorNotes, NOTE_ID, parentTutorNotes, tutorDeleteNote, tutorLinkNotes, writeTutorNote } from './tutor-notes';
 import { deletePasskey, deletePasskeyStmts, listPasskeys, loginOptions, loginVerify, registerOptions, registerVerify } from './passkeys';
 import { ACCOUNT_LIVE, accountLive, clientIp, err, HttpError, json, rateLimit, readJson, type D1Stmt, type Env } from './http';
 
@@ -358,6 +358,10 @@ export async function handleApi(req: Request, env: Env): Promise<Response> {
     const tn = path.match(/^\/tutor\/links\/([0-9a-f-]{36})\/notes$/);
     if (tn && m === 'POST') return await writeTutorNote(req, env, accountId, tn[1]);
     if (tn && m === 'GET') return await tutorLinkNotes(env, accountId, tn[1]);
+    // Round 15 (D-136): the tutor changes or deletes their own note within 24 hours.
+    const tne = path.match(/^\/tutor\/links\/([0-9a-f-]{36})\/notes\/([^/]+)$/);
+    if (tne && m === 'PUT' && NOTE_ID.test(tne[2])) return await editTutorNote(req, env, accountId, tne[1], tne[2]);
+    if (tne && m === 'DELETE' && NOTE_ID.test(tne[2])) return await tutorDeleteNote(env, accountId, tne[1], tne[2]);
     if (path === '/tutor-notes' && m === 'GET') return await parentTutorNotes(env, accountId);
     const pn = path.match(/^\/tutor-notes\/([^/]+)$/);
     if (pn && m === 'DELETE' && NOTE_ID.test(pn[1])) return await deleteTutorNote(env, accountId, pn[1]);

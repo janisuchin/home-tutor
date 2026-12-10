@@ -5,6 +5,8 @@
  * On the web "Print / Save as PDF" uses the browser's print dialog. Works offline.
  * Round 7 (D-095): a plain-language summary at the top, and &layout=page, a one-page layout (each
  * subject's counts, next step and the steps around it, in two columns) that prints on one A4 sheet.
+ * Round 15 (D-136): the steps tutors linked in their session notes are listed under the summary and
+ * marked in the table (the parent's copy of the notes, or the tutor's own notes with &link=).
  */
 import React, { useEffect, useMemo } from 'react';
 import { Platform, View } from 'react-native';
@@ -20,6 +22,10 @@ import { CORE_SUBJECTS, type CoreSubject } from '../../core/content-types';
 import { SUBJECT_EMOJI } from '../../core/subjects';
 import { ageBandFor, ageFromBirth } from '../../core/model';
 import { ladderReport, reportSummary, type LadderReport, type ReportState } from '../../core/engine/ladder-report';
+import { applyNoteOps, notedSteps } from '../../core/engine/tutor-notes';
+import { useTutorNotes } from '../../data/tutor-notes';
+
+type Noted = ReturnType<typeof notedSteps>;
 
 const STATE_ICON: Record<ReportState, string> = { secure: '✅', assumed: '☑️', next: '👉', learning: '🌱', later: '·' };
 const day = (t?: number) => (t ? new Date(t).toISOString().slice(0, 10) : '—');
@@ -55,6 +61,12 @@ function Report() {
     return ladders.filter((l) => subject === 'all' || l.subject === subject).map((l) => ladderReport(l, events, band));
   }, [child, ladders, events, subject]);
   const summary = useMemo(() => (reports ? reportSummary(reports) : undefined), [reports]);
+  // Round 15 (D-136): the steps tutors linked in their notes about this child.
+  const familyNotes = useTutorNotes(!link).notes;
+  const noted = useMemo(
+    () => notedSteps(link ? applyNoteOps([...(tutored?.pendingNotes ?? []), ...(tutored?.notes ?? [])], tutored?.noteOps ?? []) : familyNotes, childId),
+    [link, tutored, familyNotes, childId],
+  );
   const q = (s: string, l: string = layout) => `/parent/ladder-report?child=${childId}&subject=${s}${link ? `&link=${link}` : ''}${l === 'page' ? '&layout=page' : ''}`;
   const page = layout === 'page';
   // One-page layout: when printing, shrink the whole page so it fits one A4 sheet (web only).
@@ -92,6 +104,7 @@ function Report() {
         </Txt>
         <Txt testID="ladder-report-date">{t('ladderReport.made', { date: day(Date.now()) })}</Txt>
         {summary ? <Summary s={summary} /> : null}
+        {reports ? <TutorSteps reports={reports} noted={noted} /> : null}
         <Txt variant="small">{t('ladderReport.key')}</Txt>
         {page ? <Txt variant="small">{t('ladderReport.footer')}</Txt> : null}
       </Card>
@@ -100,18 +113,35 @@ function Report() {
       ) : page ? (
         <View testID="ladder-report-page" style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>
           {reports.map((r) => (
-            <SubjectBrief key={r.subject} r={r} />
+            <SubjectBrief key={r.subject} r={r} noted={noted} />
           ))}
         </View>
       ) : (
-        reports.map((r) => <SubjectReport key={r.subject} r={r} />)
+        reports.map((r) => <SubjectReport key={r.subject} r={r} noted={noted} />)
       )}
       {page ? null : <Txt variant="small">{t('ladderReport.footer')}</Txt>}
     </Screen>
   );
 }
 
-function SubjectReport({ r }: { r: LadderReport }) {
+/** Round 15 (D-136): the steps of the shown subjects that tutors linked in their notes. */
+function TutorSteps({ reports, noted }: { reports: LadderReport[]; noted: Noted }) {
+  const t = useT();
+  const lines = reports.flatMap((r) => r.rows.filter((row) => noted.has(row.id)).map((row) => ({ r, row, n: noted.get(row.id)! })));
+  if (!lines.length) return null;
+  return (
+    <View testID="ladder-report-tutor-steps" style={{ gap: 2, borderLeftWidth: 4, borderColor: colors.teal, paddingLeft: 8, marginVertical: 4 }}>
+      <Txt bold>📝 {t('ladderReport.tutorSteps.title')}</Txt>
+      {lines.map(({ r, row, n }) => (
+        <Txt key={row.id} variant="small">
+          {t('ladderReport.tutorSteps.line', { step: row.title, subject: t(`subject.${r.subject}`), n: n.notes, date: day(n.last), tutors: n.tutors.join(', ') })}
+        </Txt>
+      ))}
+    </View>
+  );
+}
+
+function SubjectReport({ r, noted }: { r: LadderReport; noted: Noted }) {
   const t = useT();
   return (
     <Card testID={`ladder-report-${r.subject}`}>
@@ -141,6 +171,12 @@ function SubjectReport({ r }: { r: LadderReport }) {
         <View key={row.id} testID={`ladder-report-row-${row.id}`} style={{ flexDirection: 'row', borderBottomWidth: 1, borderColor: colors.border, paddingVertical: 3, backgroundColor: row.state === 'next' ? colors.primarySoft : undefined }}>
           <Txt variant="small" style={{ flex: 1 }}>
             {i + 1}. {row.title} <Txt variant="small">({row.band})</Txt>
+            {noted.has(row.id) ? (
+              <Txt variant="small" testID={`ladder-report-noted-${row.id}`}>
+                {' '}
+                · 📝 {t('ladderReport.tutorSteps.mark')}
+              </Txt>
+            ) : null}
           </Txt>
           <Txt variant="small" style={{ width: 110 }}>
             {STATE_ICON[row.state]} {t(`ladderReport.state.${row.state}`)}
@@ -177,7 +213,7 @@ function Summary({ s }: { s: ReturnType<typeof reportSummary> }) {
 }
 
 /** One subject in the one-page layout: counts, next step and the two steps either side of it. */
-function SubjectBrief({ r }: { r: LadderReport }) {
+function SubjectBrief({ r, noted }: { r: LadderReport; noted: Noted }) {
   const t = useT();
   const at = r.next ? r.rows.findIndex((x) => x.id === r.next!.id) : r.rows.length - 1;
   const from = Math.max(0, Math.min(at - 2, r.rows.length - 5));
@@ -193,6 +229,7 @@ function SubjectBrief({ r }: { r: LadderReport }) {
           {STATE_ICON[row.state]} {r.rows.indexOf(row) + 1}. {row.title}
           {row.lastReviewed ? ` · ${day(row.lastReviewed)}` : ''}
           {row.reviewDue && row.reviewDue <= Date.now() ? ' 🔁' : ''}
+          {noted.has(row.id) ? ' · 📝' : ''}
         </Txt>
       ))}
     </View>

@@ -7,7 +7,7 @@
 import { useSyncExternalStore } from 'react';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import type { Child, ProgressEvent } from '../core/model';
-import type { TutorNote } from '../core/engine/tutor-notes';
+import type { NoteOp, TutorNote } from '../core/engine/tutor-notes';
 import type { SyncRecord } from '../core/sync/merge';
 export type { TutoredFamily } from '../core/sync/tutor-merge';
 import { mergeTutorSync, type TutoredFamily } from '../core/sync/tutor-merge';
@@ -84,6 +84,8 @@ function recordFor(f: TutoredFamily, key: string): SyncRecord | undefined {
 let running = false;
 /** Set when a sync was asked for while one was running: run once more at the end (D-129). */
 let again = false;
+/** Round 15 (D-136): the unsent notes the running sync took to send (empty between syncs). */
+let inFlight = new Set<string>();
 /** Accepts the code, then syncs every tutored family. */
 export async function acceptTutorInvite(code: string) {
   const account = getState().account;
@@ -115,10 +117,13 @@ export async function syncTutoring(): Promise<'ok' | 'signed-out' | 'offline' | 
     const families: Record<string, TutoredFamily> = {};
     const sentKeys = new Set<string>();
     const sentNotes = new Set<string>();
+    const sentOps = new Set<string>();
     for (const l of links) families[l.id] = state.families[l.id] ?? { id: l.id, familyLabel: l.familyLabel, childIds: [], cursor: 0, children: {}, events: [], dirty: [] };
+    inFlight = new Set(Object.values(families).flatMap((f) => (f.pendingNotes ?? []).map((n) => n.id)));
     for (const id of Object.keys(families)) {
       let f = families[id];
       for (const n of f.pendingNotes ?? []) sentNotes.add(n.id);
+      for (const o of f.noteOps ?? []) sentOps.add(o.op);
       for (let round = 0; round < 20; round++) {
         const sent = [...f.dirty];
         for (const k of sent) sentKeys.add(k);
@@ -147,8 +152,16 @@ export async function syncTutoring(): Promise<'ok' | 'signed-out' | 'offline' | 
       const newEvents = cur.events.filter((e) => !have.has(e.id) && f.childIds.includes(e.childId));
       const known = new Set([...(f.pendingNotes ?? []), ...(f.notes ?? [])].map((n) => n.id));
       const newNotes = (cur.pendingNotes ?? []).filter((n) => !known.has(n.id) && !sentNotes.has(n.id));
-      if (newEvents.length || newNotes.length || cur.dirty.some((k) => !f.dirty.includes(k)))
-        families[id] = { ...f, events: [...f.events, ...newEvents], dirty: [...new Set([...f.dirty, ...cur.dirty.filter((k) => !sentKeys.has(k))])], pendingNotes: [...(f.pendingNotes ?? []), ...newNotes] };
+      // Round 15 (D-136): changes to notes made while this sync ran.
+      const newOps = (cur.noteOps ?? []).filter((o) => !sentOps.has(o.op));
+      if (newEvents.length || newNotes.length || newOps.length || cur.dirty.some((k) => !f.dirty.includes(k)))
+        families[id] = {
+          ...f,
+          events: [...f.events, ...newEvents],
+          dirty: [...new Set([...f.dirty, ...cur.dirty.filter((k) => !sentKeys.has(k))])],
+          pendingNotes: [...(f.pendingNotes ?? []), ...newNotes],
+          noteOps: [...(f.noteOps ?? []), ...newOps],
+        };
     }
     set({ accountId: account.accountId, families });
     return 'ok';
@@ -158,6 +171,7 @@ export async function syncTutoring(): Promise<'ok' | 'signed-out' | 'offline' | 
     return 'error';
   } finally {
     running = false;
+    inFlight = new Set();
     if (again) {
       again = false;
       void syncTutoring();
@@ -169,21 +183,43 @@ export async function syncTutoring(): Promise<'ok' | 'signed-out' | 'offline' | 
  * Round 14 (D-129): sends this device's unsent session notes for one family, then reads the link's
  * notes. A note the server refuses for good (the child is no longer shared, or it is invalid) is
  * dropped; when offline it stays queued for the next sync. A removed link answers 403 earlier.
+ * Round 15 (D-136): then the tutor's changes to their notes, in order. A change the server refuses
+ * for good is dropped (the note is gone or no longer shared); one refused because the note is over
+ * 24 hours old is dropped and remembered, so the screen can say so. When one cannot be sent, it and
+ * every later change stay queued, so they still arrive in order.
  */
+const retryLater = (e: unknown) => e instanceof ApiError && (e.code === 'offline' || e.status >= 500 || e.status === 401);
+
 async function syncNotes(token: string, f: TutoredFamily): Promise<TutoredFamily> {
   const left: TutorNote[] = [];
   for (const n of f.pendingNotes ?? []) {
     try {
       await api.writeTutorNote(token, f.id, { id: n.id, childId: n.childId, at: n.at, minutes: n.minutes, practised: n.practised, wentWell: n.wentWell, next: n.next, stepIds: n.stepIds });
     } catch (e) {
-      if (e instanceof ApiError && (e.code === 'offline' || e.status >= 500 || e.status === 401)) left.push(n);
+      if (retryLater(e)) left.push(n);
     }
   }
+  const leftOps: NoteOp[] = [];
+  let refusedAt = f.noteRefusedAt;
+  for (const o of f.noteOps ?? []) {
+    if (leftOps.length || left.some((n) => n.id === o.noteId)) {
+      leftOps.push(o);
+      continue;
+    }
+    try {
+      if (o.kind === 'edit') await api.editOwnTutorNote(token, f.id, o.noteId, { practised: o.practised, wentWell: o.wentWell, next: o.next, stepIds: o.stepIds });
+      else await api.deleteOwnTutorNote(token, f.id, o.noteId);
+    } catch (e) {
+      if (retryLater(e)) leftOps.push(o);
+      else if (e instanceof ApiError && e.code === 'note_too_old') refusedAt = Date.now();
+    }
+  }
+  const out = { ...f, pendingNotes: left, noteOps: leftOps, ...(refusedAt ? { noteRefusedAt: refusedAt } : {}) };
   try {
     const { notes } = await api.tutorLinkNotes(token, f.id);
-    return { ...f, notes, pendingNotes: left };
+    return { ...out, notes };
   } catch {
-    return { ...f, pendingNotes: left };
+    return out;
   }
 }
 
@@ -193,6 +229,43 @@ export function addTutorNote(linkId: string, n: Omit<TutorNote, 'id' | 'tutorLin
   updateFamily(linkId, (f) => ({ ...f, pendingNotes: [...(f.pendingNotes ?? []), note] }));
   void syncTutoring();
   return note;
+}
+
+type NoteText = Pick<TutorNote, 'practised' | 'wentWell' | 'next' | 'stepIds'>;
+
+/**
+ * Round 15 (D-136): the tutor changes one of their notes. A note not sent yet is changed in place
+ * (unless the running sync already took it to send); a sent one gets a change queued for the next
+ * sync, which the server accepts within 24 hours of the note being written. A change in place
+ * replaces any older queued change of that note.
+ */
+export function editOwnNote(linkId: string, noteId: string, n: NoteText) {
+  const text: NoteText = { practised: n.practised, wentWell: n.wentWell, next: n.next, stepIds: n.stepIds };
+  updateFamily(linkId, (f) => {
+    const i = (f.pendingNotes ?? []).findIndex((x) => x.id === noteId);
+    if (i >= 0 && !inFlight.has(noteId)) {
+      const pendingNotes = [...(f.pendingNotes ?? [])];
+      pendingNotes[i] = { ...pendingNotes[i], ...text };
+      return { ...f, pendingNotes, noteOps: (f.noteOps ?? []).filter((o) => o.noteId !== noteId) };
+    }
+    return { ...f, noteOps: [...(f.noteOps ?? []), { op: randomId(), noteId, kind: 'edit', ...text }] };
+  });
+  void syncTutoring();
+}
+
+/** Round 15 (D-136): the tutor deletes one of their notes (a note not sent yet never leaves the device). */
+export function deleteOwnNote(linkId: string, noteId: string) {
+  updateFamily(linkId, (f) => {
+    if ((f.pendingNotes ?? []).some((x) => x.id === noteId) && !inFlight.has(noteId))
+      return { ...f, pendingNotes: (f.pendingNotes ?? []).filter((x) => x.id !== noteId), noteOps: (f.noteOps ?? []).filter((o) => o.noteId !== noteId) };
+    return { ...f, noteOps: [...(f.noteOps ?? []), { op: randomId(), noteId, kind: 'delete' }] };
+  });
+  void syncTutoring();
+}
+
+/** Round 15 (D-136): the tutor has read the notice that a change came too late. */
+export function clearNoteRefused(linkId: string) {
+  updateFamily(linkId, ({ noteRefusedAt: _gone, ...f }) => f);
 }
 
 function updateFamily(linkId: string, fn: (f: TutoredFamily) => TutoredFamily) {

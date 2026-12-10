@@ -214,6 +214,60 @@ describe('tutor sync racing an account delete (D-114)', () => {
     expect(r.status).toBe(404);
     expect((await rowsFor(parent.id)).tutorNotes).toBe(0);
   });
+
+  // Round 15 (D-136): a tutor's change or delete of their own note is one statement that checks both
+  // accounts, the link, the shared child and the 24 hours.
+  const TUTOR_UPDATE = /^UPDATE tutor_notes SET practised/;
+  const TUTOR_DELETE = /^DELETE FROM tutor_notes\s+WHERE parent_account_id = \? AND id = \? AND tutor_link_id/;
+  const change = { practised: 'Changed text', wentWell: '', next: '', stepIds: [] };
+  const textOf = async (id: string) => (await race.raw.prepare('SELECT practised FROM tutor_notes WHERE id = ?').bind(id).first<{ practised: string }>())?.practised;
+
+  it("a tutor's change racing the tutor account delete changes nothing", async () => {
+    const { parent, tutor, linkId } = await linked();
+    expect((await call('POST', `/tutor/links/${linkId}/notes`, note('note-race-4'), tutor.token)).status).toBe(201);
+    race.on(TUTOR_UPDATE, deleteNow(tutor.token));
+    const r = await call('PUT', `/tutor/links/${linkId}/notes/note-race-4`, change, tutor.token);
+    expect(race.armed()).toBe(false);
+    expect(r.status).toBe(403);
+    expect(await textOf('note-race-4')).toBe('Halves with a pizza');
+    expect(await rowsFor(tutor.id)).toEqual(NONE);
+    expect((await rowsFor(parent.id)).tutorNotes).toBe(1); // the family keeps the note
+  });
+
+  it("a tutor's delete racing the parent account delete leaves no row", async () => {
+    const { parent, tutor, linkId } = await linked();
+    await call('POST', `/tutor/links/${linkId}/notes`, note('note-race-5'), tutor.token);
+    race.on(TUTOR_DELETE, deleteNow(parent.token));
+    const r = await call('DELETE', `/tutor/links/${linkId}/notes/note-race-5`, undefined, tutor.token);
+    expect(race.armed()).toBe(false);
+    expect(r.status).toBe(403);
+    expect(await rowsFor(parent.id)).toEqual(NONE);
+  });
+
+  it("a tutor's change racing the parent deleting the note does not bring it back", async () => {
+    const { parent, tutor, linkId } = await linked();
+    await call('POST', `/tutor/links/${linkId}/notes`, note('note-race-6'), tutor.token);
+    race.on(TUTOR_UPDATE, async () => {
+      expect((await call('DELETE', '/tutor-notes/note-race-6', undefined, parent.token)).status).toBe(200);
+    });
+    const r = await call('PUT', `/tutor/links/${linkId}/notes/note-race-6`, change, tutor.token);
+    expect(race.armed()).toBe(false);
+    expect([r.status, r.body.error]).toEqual([404, 'note_not_found']);
+    expect((await rowsFor(parent.id)).tutorNotes).toBe(0);
+  });
+
+  it("a tutor's change racing the parent unsharing the child changes nothing", async () => {
+    const { parent, tutor, linkId } = await linked();
+    expect((await call('POST', '/sync', { cursor: 0, changes: [childRec('kabir')] }, parent.token)).status).toBe(200);
+    await call('POST', `/tutor/links/${linkId}/notes`, note('note-race-7'), tutor.token);
+    race.on(TUTOR_UPDATE, async () => {
+      expect((await call('PUT', `/tutors/${linkId}`, { childIds: ['kabir'] }, parent.token)).status).toBe(200);
+    });
+    const r = await call('PUT', `/tutor/links/${linkId}/notes/note-race-7`, change, tutor.token);
+    expect(race.armed()).toBe(false);
+    expect([r.status, r.body.error]).toEqual([404, 'child_not_shared']);
+    expect(await textOf('note-race-7')).toBe('Halves with a pizza');
+  });
 });
 
 describe('other per-account writes racing an account delete (D-114)', () => {

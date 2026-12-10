@@ -2,6 +2,7 @@ import { expect, test } from '@playwright/test';
 import { accountToken, deleteAccountByToken, enterPin, expectNoSeriousA11y, seed, signUp, testEmail, tid } from './helpers';
 
 test('a parent invites a tutor, who sees only the shared child, logs a session, and is removed', async ({ page, browser }) => {
+  test.setTimeout(180_000);
   let parentToken: string | null = null;
   let tutorToken: string | null = null;
   const ctx = await browser.newContext();
@@ -67,6 +68,38 @@ test('a parent invites a tutor, who sees only the shared child, logs a session, 
     // The note is no longer waiting on the tutor's device.
     await expect(tid(tutor, 'tutor-notes-Asha')).not.toContainText('not sent yet');
 
+    // Round 15 (D-136): within 24 hours the tutor changes the note; the family's copy follows.
+    const parentNotes = async () => (await (await page.request.get('/api/tutor-notes', { headers: { authorization: `Bearer ${parentToken}` } })).json()).notes as any[];
+    const noteId = (await tutor.locator('[data-testid^="edit-note-"]').locator('visible=true').first().getAttribute('data-testid'))!.replace('edit-note-', '');
+    await tid(tutor, `edit-note-${noteId}`).click();
+    await expect(tid(tutor, 'note-changing-Asha')).toBeVisible();
+    await expect(tid(tutor, 'note-practised-Asha')).toHaveValue('Fractions with a recipe');
+    await tid(tutor, 'note-next-Asha').fill('Practise thirds next');
+    await expectNoSeriousA11y(tutor);
+    await tid(tutor, 'save-note-change-Asha').click();
+    await expect(tid(tutor, 'tutor-notes-Asha')).toContainText('Practise thirds next');
+    await expect
+      .poll(parentNotes)
+      .toEqual([expect.objectContaining({ id: noteId, practised: 'Fractions with a recipe', next: 'Practise thirds next', minutes: 30, stepIds: [stepId], editedAt: expect.any(Number) })]);
+    // A second note, sent and then deleted by the tutor, does not stay with the family.
+    await tid(tutor, 'note-practised-Asha').fill('A note written by mistake');
+    await tid(tutor, 'save-note-Asha').click();
+    await expect.poll(async () => (await parentNotes()).length).toBe(2);
+    const slip = (await parentNotes()).find((n) => n.practised === 'A note written by mistake').id as string;
+    await expect(tid(tutor, `delete-note-${slip}`)).toBeVisible();
+    tutor.once('dialog', (d) => d.accept());
+    await tid(tutor, `delete-note-${slip}`).click();
+    await expect(tid(tutor, 'tutor-notes-Asha')).not.toContainText('A note written by mistake');
+    await expect.poll(async () => (await parentNotes()).map((n) => n.id)).toEqual([noteId]);
+
+    // The tutor's ladder report shows the step they linked in the note.
+    await tid(tutor, 'tutor-ladder-Asha').click();
+    await tid(tutor, 'ladder-report-open').click();
+    await expect(tid(tutor, 'ladder-report-tutor-steps')).toContainText(stepTitle);
+    await expect(tid(tutor, `ladder-report-noted-${stepId}`)).toBeVisible();
+    await tutor.goto('/tutoring');
+    await expect(tid(tutor, 'tutored-Asha')).toBeVisible();
+
     await page.reload();
     await enterPin(page).catch(() => {});
     await expect(tid(page, 'tutor-status-Maths tutor')).toContainText('Joined');
@@ -81,12 +114,23 @@ test('a parent invites a tutor, who sees only the shared child, logs a session, 
     await expect(tid(page, 'parent-tutor-notes')).toContainText('Went well: Named every quarter without help');
     await expect(tid(page, 'parent-tutor-notes')).toContainText('Maths tutor');
     await expect(tid(page, 'parent-tutor-notes')).toContainText(stepTitle);
+    // Round 15 (D-136): the tutor's change shows, marked as changed; the deleted note does not.
+    await expect(tid(page, 'parent-tutor-notes')).toContainText('Next: Practise thirds next');
+    await expect(tid(page, 'parent-tutor-notes')).toContainText('changed later');
+    await expect(tid(page, 'parent-tutor-notes')).not.toContainText('A note written by mistake');
     await expectNoSeriousA11y(page);
     await page.goto('/parent/letter?child=child-0');
     await enterPin(page).catch(() => {});
-    await expect(tid(page, 'letter-tutor-notes')).toContainText('Next: Practise halves next');
+    await expect(tid(page, 'letter-tutor-notes')).toContainText('Next: Practise thirds next');
     await tid(page, 'letter-week-month').click();
     await expect(tid(page, 'letter-tutor-notes')).toContainText('Fractions with a recipe');
+    // Round 15 (D-136): the parent's ladder report lists the steps tutors linked in their notes.
+    await page.goto('/parent/ladder-report?child=child-0&subject=all');
+    await enterPin(page).catch(() => {});
+    await expect(tid(page, 'ladder-report-tutor-steps')).toContainText(stepTitle);
+    await expect(tid(page, 'ladder-report-tutor-steps')).toContainText('Maths tutor');
+    await expect(tid(page, `ladder-report-noted-${stepId}`)).toBeVisible();
+    await expectNoSeriousA11y(page);
 
     await page.goto('/parent/tutors');
     await enterPin(page).catch(() => {});

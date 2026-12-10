@@ -83,12 +83,15 @@ export async function clearTutorNotes() {
   emit();
 }
 
-/** Hook: the family's notes (refreshed once when the screen opens), and whether they may be out of date. */
-export function useTutorNotes(): { notes: TutorNote[]; stale: boolean; signedIn: boolean } {
+/**
+ * Hook: the family's notes (refreshed once when the screen opens), and whether they may be out of
+ * date. `enabled` false skips the refresh (a screen showing a tutored family's notes instead).
+ */
+export function useTutorNotes(enabled = true): { notes: TutorNote[]; stale: boolean; signedIn: boolean } {
   const account = useAppState((s) => s.account);
   useEffect(() => {
-    void refreshTutorNotes();
-  }, [account?.accountId]);
+    if (enabled) void refreshTutorNotes();
+  }, [account?.accountId, enabled]);
   const snap = useSyncExternalStore(
     (l) => {
       listeners.add(l);

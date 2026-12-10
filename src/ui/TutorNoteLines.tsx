@@ -6,7 +6,7 @@ import { colors } from './theme';
 import { useT } from '../i18n';
 import type { TutorNote } from '../core/engine/tutor-notes';
 
-export function NoteLines({ n, stepTitle, pending, who }: { n: TutorNote; stepTitle: (id: string) => string | undefined; pending?: boolean; who?: string }) {
+export function NoteLines({ n, stepTitle, pending, changePending, who }: { n: TutorNote; stepTitle: (id: string) => string | undefined; pending?: boolean; changePending?: boolean; who?: string }) {
   const t = useT();
   const steps = n.stepIds.map((id) => stepTitle(id)).filter((x): x is string => !!x);
   return (
@@ -16,6 +16,8 @@ export function NoteLines({ n, stepTitle, pending, who }: { n: TutorNote; stepTi
         {who ? ` · ${who}` : ''}
         {n.minutes ? ` · ${t('tutorNotes.minutes', { n: n.minutes })}` : ''}
         {pending ? ` · ${t('tutorNotes.notSent')}` : ''}
+        {!pending && changePending ? ` · ${t('tutorNotes.changeNotSent')}` : ''}
+        {n.editedAt ? ` · ${t('tutorNotes.edited')}` : ''}
       </Txt>
       {n.practised ? <Txt variant="small">{t('tutorNotes.practisedShort', { text: n.practised })}</Txt> : null}
       {n.wentWell ? <Txt variant="small">{t('tutorNotes.wentWellShort', { text: n.wentWell })}</Txt> : null}
