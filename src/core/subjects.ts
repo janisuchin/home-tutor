@@ -27,6 +27,11 @@ export const SUBJECT_EMOJI: Record<CoreSubject, string> = {
   geography: '🌍',
 };
 
+/** The core subject a content subject belongs to (biology, physics and chemistry are science), or undefined. */
+export function coreSubjectName(subject: string): CoreSubject | undefined {
+  return SUBJECT_MAP[subject.toLowerCase()];
+}
+
 export function coreSubjectOf(item: Pick<ItemMeta, 'area' | 'subject'>): CoreSubject | undefined {
   if (item.area !== 'core-academics') return undefined;
   return SUBJECT_MAP[item.subject.toLowerCase()];

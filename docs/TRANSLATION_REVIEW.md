@@ -20,7 +20,7 @@ This writes five CSV files per language into `i18n-review/` (the folder is not c
 | `<lang>-ui.csv` | every word on the app's screens and buttons | about 1,140 |
 | `<lang>-titles.csv` | titles and one-line summaries of the most used activities | about 370 |
 | `<lang>-lessons.csv` | the LEARN IT lessons of every ladder step and the top activities | about 25,000 |
-| `<lang>-practice.csv` | the practice activities of the ladder steps | about 7,500 |
+| `<lang>-practice.csv` | the practice activities of the ladder steps | about 10,000 |
 | `<lang>-steps.csv` | the names of the 305 ladder steps | 305 |
 
 Start with `ui`, `steps` and `titles` (small and seen most), then `practice`, then `lessons`. The
@@ -110,4 +110,49 @@ Collected from rounds 4 to 13, where the AI helpers were unsure.
 
 **Round 13 (the practice activities of the 3-5 and 6-8 steps)**
 
-- [ ] See the list at the end of D-126 in `docs/DECISIONS.md`.
+Maths
+- [ ] Shapes and objects: गोला for circle (वृत्त is the strict word); चिमटी / ચીપિયો clothes peg; सी-सॉ, हैंगर;
+      दस का फ़्रेम / દસ-ખાનાં ten frame; सौ खानों वाला चौकोर / સો ખાનાંનો ચોરસ hundred square.
+- [ ] Faces, edges, corners: फलक, किनारे, नुकीले कोने (शीर्ष) / સપાટી, ધાર, અણીદાર ખૂણા (શિરોબિંદુ).
+- [ ] Carry and exchange: हासिल / વદ્દી; एक दहाई बदलो / એક દશક તોડો. Column labels सै, द, इ / સો, દ, એ.
+- [ ] Charts: फाटक / ઝાંપો tally gate; कुंजी / ચાવી pictogram key; चित्रालेख, ब्लॉक ग्राफ़ / ચિત્રઆલેખ, બ્લોક ગ્રાફ
+      (the Gujarati lessons write ચિત્ર-આલેખ).
+- [ ] Clock: 25 to 4 as 4 बजने में 25 मिनट / 4 વાગવામાં 25 મિનિટ; half past 1 and 2 as डेढ़, ढाई / દોઢ, અઢી
+      (the clock activity now says so).
+- [ ] Tenths and hundredths: दसवें, सौवें / દશાંશ, શતાંશ (દશાંશ also means decimal); rounding गोल करना / રાઉન્ડ કરવું;
+      Gujarati quarter ચોથો ભાગ in the practice items but પા in the young lessons.
+- [ ] Big numbers: Read big numbers like a newsreader splits into thousands as the English does; a Hindi or
+      Gujarati reader says 3 लाख 47 हज़ार / 3 લાખ 47 હજાર. Add the lakh reading?
+- [ ] Names in play: मॉन्स्टर / મૉન્સ્ટર number monsters; लेडीबर्ड / લેડીબર્ડ; इल्ली / ઇયળ caterpillar;
+      उनींदा भालू / ઊંઘણશી રીંછ sleepy bear; पैर पटकना / પગ પછાડવો stamp. Pile and cup labels A and B stay in Latin letters.
+
+Science
+- [ ] Static electricity स्थिर बिजली (स्टैटिक) / સ્થિર વીજળી; charges आवेश / વીજભાર.
+- [ ] Tadpole बेंगची / દેડકાનું બચ્ચું (ટૅડપોલ); Gujarati ઝાલર for gills and બૂચ for cork.
+- [ ] Waterproof: Hindi पानी-रोक; Gujarati વૉટરપ્રૂફ, while the Gujarati step title says પાણીરોધક: pick one.
+- [ ] Fair test सही जाँच (बराबरी की दौड़ for the race) / ન્યાયી ચકાસણી; higher pitch ऊँचे सुर वाली आवाज़ /
+      ઊંચા સૂરવાળો અવાજ (chosen so it is not read as loud); is eaten by के द्वारा खाया जाता है / વડે ખવાય છે.
+
+Reading and writing
+- [ ] Rhyme तुक मिलना / પ્રાસ મળવો; letter and vowel teams अक्षर-टीम, स्वरों की टीम / અક્ષર-ટીમ, સ્વર-ટીમ.
+- [ ] Bossy verb: हुक्म वाला शब्द and हुक्म वाली क्रिया are both used in Hindi / હુકમનો શબ્દ.
+- [ ] Finger space उँगली वाली जगह / આંગળી જેટલી જગ્યા; exclamation mark विस्मयादिबोधक चिह्न / ઉદ્ગારચિહ્ન
+      (heavy words for ages 6-8?).
+- [ ] Letter endings सादर / આદરપૂર્વક for Yours sincerely, શુભેચ્છાઓ સાથે for Best wishes; compound word
+      संयुक्त शब्द / સંયુક્ત શબ્દ (Gujarati સમાસ?); silly sentences उल्टे-पुल्टे वाक्य / ગાંડાંઘેલાં વાક્યો.
+- [ ] Drawn boxes डिब्बे / ખાનાં (three-box day, comic strip); ગુસપુસ whisper; પગલૂછણિયું mat.
+- [ ] Sound spellings of the: the (द) / the (ધ). Options that are versions of one English word get the same
+      gloss, so the gloss never gives the answer away: does that read well?
+- [ ] The Hindi sentence-doctor summary keeps the catalogue wording कैपिटल लेटर; everywhere else says कैपिटल अक्षर.
+
+History and geography
+- [ ] Yesterday and tomorrow बीता कल / आने वाला कल; living memory जीवित याद / જીવંત સ્મૃતિ; plaque पट्टिका / તકતી.
+- [ ] Map key कुंजी / સૂચિ (કી): the opens-doors wrong answer relies on key meaning both things.
+- [ ] Tally टैली / ટૅલી; myth busters ग़लतफ़हमियाँ पकड़ो / ગેરસમજ પકડો; Orchard Lane as अमराई गली / આંબાવાડી;
+      lake झील / તળાવ or સરોવર.
+- [ ] Gujarati: the young practice items use the તમે forms, the older gu-writing-911 items use તું.
+
+English wording the helpers noticed (the English, not the translations; the owner decides): the catch-the-globe
+hook says ball; the dissolve hook compares sugar with sand while the cups hold sugar, salt and rice; the laundry
+tally steps say tops and check 2 says shirts; the parrot treasure step 6 says the 3 where either 3 could be meant;
+the dough capitals summary says like a big c and the steps say like small c (and never make Q).

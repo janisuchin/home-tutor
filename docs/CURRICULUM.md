@@ -12,7 +12,7 @@ Country-native items (India, UAE) teach the same milestones with local examples;
 
 | Subject | 3-5 | 6-8 | 9-11 | 12-14 | 15-17 | Milestones |
 |---|---|---|---|---|---|---|
-| Mathematics | 56 | 59 | 46 | 42 | 38 | 46 |
+| Mathematics | 56 | 60 | 46 | 42 | 38 | 46 |
 | Science | 26 | 27 | 32 | 32 | 32 | 46 |
 | Reading | 27 | 26 | 23 | 22 | 22 | 30 |
 | Writing | 19 | 31 | 24 | 22 | 23 | 28 |
@@ -41,7 +41,7 @@ Numbers are items per band (an item can serve two bands).
 
 | Milestone | Skill-tree node | Frameworks | Items |
 |---|---|---|---|
-| Reads, writes and orders numbers to 100 and then 1000 using tens and ones `ma-68-place-value-100` | Mathematics: Place value | NCERT/CBSE, NC England, Common Core, UAE MoE | 6 |
+| Reads, writes and orders numbers to 100 and then 1000 using tens and ones `ma-68-place-value-100` | Mathematics: Place value | NCERT/CBSE, NC England, Common Core, UAE MoE | 7 |
 | Adds and subtracts two-digit numbers in the head and on paper `ma-68-add-sub-100` | Mathematics: Adding and taking away | NCERT/CBSE, NC England, Common Core, UAE MoE | 13 |
 | Knows the 2, 5 and 10 times tables and grouping `ma-68-times-2-5-10` | Mathematics: Times tables | NCERT/CBSE, NC England, Common Core, UAE MoE | 17 |
 | Finds halves, thirds and quarters of shapes and amounts `ma-68-halves-quarters` | Mathematics: Fractions and ratios | NCERT/CBSE, NC England, Common Core, UAE MoE | 6 |

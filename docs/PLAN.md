@@ -145,7 +145,7 @@ Legend: ✅ done (round 1 unless marked R2) · 🟡 partly done · ⬜ not start
 
 ## Round 13 additions (run on the owner's PC)
 - ✅ Service worker: Hindi and Gujarati chunks are no longer precached (first visit about 0.56 MB, was 2.5 MB); cached on first use, and the family's own language in the background; precache budget in CI.
-- ✅ Hindi and Gujarati for the 185 practice items of the 3-5 and 6-8 steps (two young tiers per subject): every practice item of every step is now translated.
+- ✅ Hindi and Gujarati for the 185 practice items of the 3-5 and 6-8 steps (two young tiers per subject): every practice item of every step is now translated and loads in the app; a 9-11 item moved off a 6-8 step and a new 6-8 place-value item took its place.
 - ✅ Translation review: CSV export per language and area, a checked import, the reviewer's guide and the open-terms checklist.
 - ✅ The class report prints on one A4 page with the term dates (a class of 30, e2e print check).
 - ⬜ A native speaker to review with the new workflow; the medical and first-aid review.

@@ -55,19 +55,35 @@ export function practiceIds911(root: string, src = readSources(root)): Map<strin
   return practiceIds(root, '911', src);
 }
 
-/** Practice item ids per subject that a tier's chunks must translate (earlier tiers come first). */
+/**
+ * Practice item ids per subject that a tier's chunks must translate. An item goes to the first tier
+ * (in TIER_IDS order) whose steps list it and whose chunk the app loads for the item's band. Round 13
+ * (D-126): a 6-8 item that is practice of a 3-5 step and of a 6-8 step goes to the 6-8 tier, where
+ * a 6-8 learner downloads it; an item no tier can load stays in the first tier whose steps list it,
+ * and the checker reports it there.
+ */
 export function practiceIds(root: string, tier: PracticeTier, src = readSources(root)): Map<string, string[]> {
   const items = new Map(src.packs.flatMap((p) => p.items).map((i) => [i.id, i]));
   const top = JSON.parse(readFileSync(join(root, 'content', 'i18n', 'hi-lessons.json'), 'utf8')).items ?? {};
-  const earlier = new Set<string>();
-  for (const t of TIER_IDS.slice(0, TIER_IDS.indexOf(tier))) for (const ids of practiceIds(root, t, src).values()) for (const i of ids) earlier.add(i);
+  const wanted = (i: string) => !!items.get(i) && !items.get(i)!.learn && !(i in top);
+  const listed = (t: PracticeTier) => {
+    const ids = new Set<string>();
+    for (const l of src.ladders) for (const s of l.steps) if (s.band === PRACTICE_TIERS[t].steps) for (const p of s.practice ?? []) if (wanted(p)) ids.add(p);
+    return ids;
+  };
+  const byTier = new Map(TIER_IDS.map((t) => [t, listed(t)]));
+  const fits = (t: PracticeTier, i: string) => items.get(i)!.ageBands.some((b) => (PRACTICE_TIERS[t].items as readonly string[]).includes(b));
+  const home = (i: string) => {
+    const tiers = TIER_IDS.filter((t) => byTier.get(t)!.has(i));
+    return tiers.find((t) => fits(t, i)) ?? tiers[0];
+  };
   const out = new Map<string, string[]>();
   for (const l of src.ladders) {
     const ids = new Set<string>();
     for (const s of l.steps) if (s.band === PRACTICE_TIERS[tier].steps) for (const p of s.practice ?? []) ids.add(p);
     out.set(
       l.subject,
-      [...ids].filter((i) => items.get(i) && !items.get(i)!.learn && !(i in top) && !earlier.has(i)),
+      [...ids].filter((i) => wanted(i) && home(i) === tier),
     );
   }
   return out;

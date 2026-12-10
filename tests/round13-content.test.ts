@@ -2,7 +2,7 @@
  * Round 13 content: Hindi and Gujarati for the practice items of the 3-5 and 6-8 ladder steps, the
  * young tiers of lazy chunks (D-126). With them every practice item of every ladder step is translated.
  */
-import { readFileSync } from 'node:fs';
+import { readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { gzipSync } from 'node:zlib';
 import { describe, expect, it } from 'vitest';
@@ -14,10 +14,39 @@ const root = join(__dirname, '..');
 const src = readSources(root);
 const allById = new Map(src.packs.flatMap((p) => p.items).map((i) => [i.id, i]));
 
+describe('every translated practice item is loaded by the app (D-126)', () => {
+  it('each item of every practice chunk asks for that chunk, biology items on the science ladder too', () => {
+    const files = readdirSync(join(root, 'content', 'i18n', 'practice')).filter((f) => f.startsWith('hi-'));
+    expect(files.length).toBe(PRACTICE_SUBJECTS.length * TIER_IDS.length);
+    let n = 0;
+    for (const f of files) {
+      const chunk = `practice-${f.slice(3, -5)}`.replace(/-911$/, '');
+      const data = JSON.parse(readFileSync(join(root, 'content', 'i18n', 'practice', f), 'utf8'));
+      for (const id of Object.keys(data.items)) {
+        n++;
+        expect(practiceChunkFor(allById.get(id)!), `${f} ${id}`).toContain(chunk);
+      }
+    }
+    expect(n).toBeGreaterThan(480);
+    expect(practiceChunkFor({ id: 'x', subject: 'biology', ageBands: ['3-5'] })).toEqual(['practice-science-35']);
+  });
+  it('an item on steps of two tiers goes to the tier that loads it for its own band', () => {
+    const ids = (t: (typeof TIER_IDS)[number], s: string) => practiceIds(root, t, src).get(s) ?? [];
+    expect(allById.get('re-robot-blending')!.ageBands).toEqual(['6-8']);
+    expect(ids('35', 'reading')).not.toContain('re-robot-blending');
+    expect(ids('68', 'reading')).toContain('re-robot-blending');
+    expect(ids('68', 'writing')).toContain('wr-letters-on-a-wire');
+    // A 9-11 item sits on a 9-11 step, not on the 6-8 place-value step.
+    expect(ids('911', 'mathematics')).toContain('ma-big-number-newsreader');
+    expect(ids('68', 'mathematics')).toContain('ma-68-paper-hundreds');
+  });
+});
+
 describe('Hindi and Gujarati practice items of the 3-5 and 6-8 steps (D-126)', () => {
   const tiers = [
-    ['35', 85],
-    ['68', 100],
+    // 83 and 102: two 6-8 items listed on 3-5 and 6-8 steps load with the 6-8 tier (D-126).
+    ['35', 83],
+    ['68', 102],
   ] as const;
   for (const [tier, count] of tiers) {
     const want = practiceIds(root, tier, src);

@@ -393,7 +393,10 @@ and no key exists.
 - **Young practice tiers (D-126).** `practice-<subject>-35` and `practice-<subject>-68`
   (`content/i18n/practice/<lang>-<subject>-35.json` and `-68.json`) hold the practice items of the
   3-5 and 6-8 steps, appended after the older tiers in `PRACTICE_TIERS` (app and checker), so a 3-5
-  item loads only its 3-5 chunk.
+  item loads only its 3-5 chunk. `practiceIds()` puts an item in the first tier whose steps list it
+  and whose chunk the app loads for the item's band, and `practiceChunkFor()` names the chunk after
+  the core subject (a biology item on the science ladder loads `practice-science-35`); a test checks
+  that every item of every practice chunk asks for that chunk.
 - **Translation review (D-127).** `scripts/i18n-review.ts`: `export <lang>` writes one CSV per area
   (ui, titles, lessons, practice, steps; UTF-8 with a byte-order mark) with the English source, the
   translation, a note column and the file and JSON pointer of each text; `import <csv> [--dry-run]`

@@ -7,6 +7,7 @@
  */
 import { useEffect, useMemo, useState } from 'react';
 import { getLanguage, useT } from './index';
+import { coreSubjectName } from '../core/subjects';
 
 type File = { language: string; items: Record<string, unknown> };
 const file = (m: any) => (m.default ?? m) as File;
@@ -178,9 +179,12 @@ chunkLoaders.gu['practice-geography-68'] = () => import('../../content/i18n/prac
 /** The practice chunks an ordinary core item may be in (D-110, D-115), or none. */
 export function practiceChunkFor(item: { id: string; subject?: string; ageBands?: readonly string[]; learn?: unknown }): string[] {
   if (item.learn || Object.keys(CHUNKS_BY_PREFIX).some((x) => item.id.startsWith(x))) return [];
-  if (!item.subject || !(PRACTICE_SUBJECTS as readonly string[]).includes(item.subject)) return [];
+  // Round 13 (D-126): a ladder holds items of related subjects too (biology on the science ladder),
+  // so the chunk is named after the core subject, not the item's own subject.
+  const subject = item.subject ? coreSubjectName(item.subject) : undefined;
+  if (!subject || !(PRACTICE_SUBJECTS as readonly string[]).includes(subject)) return [];
   const bands = item.ageBands ?? [];
-  return PRACTICE_TIERS.filter((t) => bands.some((b) => t.bands.includes(b))).map((t) => `practice-${item.subject}${t.suffix}`);
+  return PRACTICE_TIERS.filter((t) => bands.some((b) => t.bands.includes(b))).map((t) => `practice-${subject}${t.suffix}`);
 }
 
 /**

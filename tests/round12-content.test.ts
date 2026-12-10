@@ -63,7 +63,8 @@ describe('maths ladder for 3-8 (D-123)', () => {
         // Money without a currency name: amounts carry the {cur} token only.
         expect(JSON.stringify(it).match(/\{(?!cur\}|curName\})\w+\}/), p).toBeNull();
       }
-    expect(n).toBe(41);
+    // 42 since round 13: Paper hundreds, tens and ones replaced a 9-11 item on the place-value-to-1000 step (D-126).
+    expect(n).toBe(42);
   });
 });
 
