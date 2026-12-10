@@ -4,6 +4,7 @@ import { View } from 'react-native';
 import { Card, Grid, Notice, Pill, ProgressBar, Row, Section, Txt } from './kit';
 import { colors, space, useTheme } from './theme';
 import { useT } from '../i18n';
+import { useTreeNames } from '../i18n/trees';
 import type { PassportSnapshot } from '../core/engine/passport';
 import { STAGES } from '../core/model';
 
@@ -21,6 +22,8 @@ const GROUP_ICON: Record<string, string> = {
 
 export function PassportView({ snap, print }: { snap: PassportSnapshot; print?: boolean }) {
   const t = useT();
+  // Round 16 (D-138): skill tree names in the UI language.
+  const names = useTreeNames();
   const th = useTheme();
   const groups = [...new Set(snap.competencies.map((c) => c.group))];
   const cols = print ? 2 : th.layout === 'phone' ? 1 : 2;
@@ -83,9 +86,9 @@ export function PassportView({ snap, print }: { snap: PassportSnapshot; print?: 
             {snap.skillTrees.map((s) => (
               <Card key={s.id}>
                 <Txt bold>
-                  {s.emoji} {s.title}
+                  {s.emoji} {names.tree(s)}
                 </Txt>
-                <ProgressBar value={s.reached / s.total} label={s.title} />
+                <ProgressBar value={s.reached / s.total} label={names.tree(s)} />
                 <Txt variant="small">{t('home.steps', { a: s.reached, b: s.total })}</Txt>
               </Card>
             ))}

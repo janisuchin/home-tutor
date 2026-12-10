@@ -18,10 +18,10 @@ This writes five CSV files per language into `i18n-review/` (the folder is not c
 | File | What it holds | Texts per language |
 |---|---|---|
 | `<lang>-ui.csv` | every word on the app's screens and buttons | about 1,175 |
-| `<lang>-titles.csv` | titles and one-line summaries of the most used activities (186) and, since round 14, of every other core activity not on a ladder (199, mostly country history and geography) | about 770 |
+| `<lang>-titles.csv` | titles and one-line summaries of the most used activities (186), since round 14 of every other core activity not on a ladder (199, mostly country history and geography), and since round 16 of the 375 activities outside the core subjects (life skills, health, first aid, projects, simulations and the other areas) and the names of the 46 skill trees and their 326 nodes | about 1,890 |
 | `<lang>-lessons.csv` | the LEARN IT lessons of every ladder step and the top activities | about 25,000 |
 | `<lang>-practice.csv` | the practice activities of the ladder steps | about 10,000 |
-| `<lang>-steps.csv` | the names of the 305 ladder steps | 305 |
+| `<lang>-steps.csv` | the names of the 305 ladder steps and, since round 16, their key words, common mistakes and things to say (the `field` part of the pointer says which: `/steps/<id>/words/0`) | about 4,500 |
 
 Start with `ui`, `steps` and `titles` (small and seen most), then `practice`, then `lessons`. The
 `lessons` and `practice` files can be filtered by the `item` column; item ids start with the subject

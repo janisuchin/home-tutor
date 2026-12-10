@@ -9,6 +9,7 @@ import type { LadderStatus, StepState } from '../core/engine/ladder';
 import { Button, Card, Notice, Pill, Row, Section, Txt } from './kit';
 import { colors } from './theme';
 import { useT } from '../i18n';
+import { useStepFields } from '../i18n/steps';
 
 const ICON: Record<StepState, string> = { done: '✅', now: '👉', ready: '🔓', later: '🔒' };
 
@@ -24,6 +25,8 @@ export function LadderView({
   onOpen?: (step: LadderStep) => void;
 }) {
   const t = useT();
+  // Round 16 (D-139): the key words, mistakes and things to say in the UI language (adults only).
+  const fields = useStepFields(adult ? ladder.subject : undefined);
   const done = ladder.steps.filter((s) => status.states.get(s.id) === 'done').length;
   return (
     <View style={{ gap: 12 }} testID="ladder">
@@ -61,7 +64,7 @@ export function LadderView({
                 </View>
               </Row>
               {adult || st === 'now' ? <Txt variant="small">{s.idea}</Txt> : null}
-              {adult ? <AdultNotes step={s} /> : null}
+              {adult ? <AdultNotes step={s} fields={fields(s)} /> : null}
             </Card>
           );
         })}
@@ -70,28 +73,28 @@ export function LadderView({
   );
 }
 
-function AdultNotes({ step }: { step: LadderStep }) {
+function AdultNotes({ step, fields }: { step: LadderStep; fields: Pick<LadderStep, 'words' | 'mistakes' | 'say'> }) {
   const t = useT();
   return (
     <View style={{ gap: 4 }} testID={`teach-${step.id}`}>
       <Txt variant="label">🧑‍🏫 {t('ladder.howToTeach')}</Txt>
       <Txt variant="small">{step.teach}</Txt>
       <Txt variant="label">💬 {t('ladder.whatToSay')}</Txt>
-      {step.say.map((x, i) => (
+      {fields.say.map((x, i) => (
         <Txt key={i} variant="small">
           • {x}
         </Txt>
       ))}
       <Txt variant="label">⚠️ {t('ladder.mistakes')}</Txt>
-      {step.mistakes.map((x, i) => (
+      {fields.mistakes.map((x, i) => (
         <Txt key={i} variant="small">
           • {x}
         </Txt>
       ))}
       <Txt variant="label">🔤 {t('ladder.words')}</Txt>
       <Row wrap>
-        {step.words.map((w) => (
-          <Pill key={w} text={w} />
+        {fields.words.map((w, i) => (
+          <Pill key={i} text={w} />
         ))}
       </Row>
       {step.needs.length ? <Txt variant="small">{t('ladder.needs', { n: step.needs.length })}</Txt> : null}

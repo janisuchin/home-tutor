@@ -11,7 +11,7 @@
  *
  * Built only from texts that already exist: the English packs (a LEARN IT lesson with both
  * framings), and for Hindi and Gujarati the top titles, the catalogue chunks, the LEARN IT lesson
- * chunks (both framings) and the practice chunks. An entry is [title, summary] or [title, summary,
+ * chunks (both framings), the practice chunks and (round 16, D-138) the area chunks. An entry is [title, summary] or [title, summary,
  * more], where more is the other framing's title and summary (searched, not shown).
  *
  * Run: npx tsx scripts/search-index.ts (prints the sizes)
@@ -60,6 +60,8 @@ function translated(root: string, lang: string): Map<string, SearchEntry> {
   for (const [id, tr] of Object.entries(readItems(join(i18n, `${lang}.json`)))) put(id, tr);
   for (const f of dirFiles('catalog')) for (const [id, tr] of Object.entries(readItems(join(i18n, 'catalog', f)))) put(id, tr);
   for (const f of dirFiles('practice')) for (const [id, tr] of Object.entries(readItems(join(i18n, 'practice', f)))) put(id, tr);
+  // Round 16 (D-138): the items outside the core subjects (the area chunks; the tree file has no items).
+  for (const f of dirFiles('areas')) for (const [id, tr] of Object.entries(readItems(join(i18n, 'areas', f)))) put(id, tr);
   return out;
 }
 

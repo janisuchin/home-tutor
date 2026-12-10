@@ -5,6 +5,7 @@ import { useLocalSearchParams } from 'expo-router';
 import { Card, Grid, ProgressBar, Row, Screen, Txt } from '../../../ui/kit';
 import { areaColors, colors, space, useTheme } from '../../../ui/theme';
 import { useT } from '../../../i18n';
+import { useTreeNames } from '../../../i18n/trees';
 import { useCatalog, useChild, useChildEvents, useProgress } from '../../../data/hooks';
 import { nodeKey, nodeLevels } from '../../../core/engine/node-levels';
 import { usePhotoData } from '../../../data/photos';
@@ -20,6 +21,8 @@ export default function Skills() {
   const progress = useProgress(child);
   const photoData = usePhotoData();
   const events = useChildEvents(childId);
+  // Round 16 (D-138): tree and node names in the UI language.
+  const names = useTreeNames();
   const levels = useMemo(() => (catalog && progress ? nodeLevels(events, catalog, childId, Date.now(), progress.subjectLevels) : undefined), [events, catalog, progress, childId]);
   if (!catalog || !progress) return <Screen title={t('common.loading')}>{null}</Screen>;
   const trees = catalog.skillTrees
@@ -34,14 +37,14 @@ export default function Skills() {
           <Card key={tr.id} tint={done.size ? areaColors[tr.area]?.bg : undefined} testID={`tree-${tr.id}`}>
             <Row style={{ justifyContent: 'space-between' }}>
               <Txt variant="h3">
-                {tr.emoji} {tr.title}
+                {tr.emoji} {names.tree(tr)}
               </Txt>
               <Txt variant="small">
                 {done.size}/{tr.nodes.length}
               </Txt>
             </Row>
             {photoData ? photosFor(photoData.index, [tr.id]).map((p) => <Photo key={p.id} photo={p} thumb maxHeight={180} />) : null}
-            <ProgressBar value={done.size / tr.nodes.length} label={tr.title} color={areaColors[tr.area]?.fg} />
+            <ProgressBar value={done.size / tr.nodes.length} label={names.tree(tr)} color={areaColors[tr.area]?.fg} />
             <View style={{ gap: 2, marginTop: space.xs }}>
               {tr.nodes.map((n, i) => {
                 const reached = done.has(n.id);
@@ -51,7 +54,7 @@ export default function Skills() {
                     <Row>
                       <Txt>{nl?.state === 'mastered' ? '🌟' : reached ? '✅' : '⚪'}</Txt>
                       <Txt bold={reached} style={{ flex: 1 }} color={reached ? colors.text : colors.muted}>
-                        {n.title}
+                        {names.node(tr.id, n)}
                       </Txt>
                       {nl && nl.state !== 'new' ? (
                         <Txt variant="small" testID={`node-${tr.id}-${n.id}`}>

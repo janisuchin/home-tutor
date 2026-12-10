@@ -163,3 +163,10 @@ Legend: ✅ done (round 1 unless marked R2) · 🟡 partly done · ⬜ not start
 - ✅ Search in Explore, in English and the family's Hindi or Gujarati, from a small generated index; works offline for what is cached.
 - ✅ A tutor may change or delete their own note for 24 hours (migration 0005); the ladder report shows the steps tutors linked.
 - ⬜ A native speaker to review with the workflow; the medical and first-aid review.
+
+## Round 16 additions (run on the owner's PC)
+- ✅ The parent sees new tutor notes: a New mark on each unseen note, a count on the parent home and the Tutors page, kept on the device per account, cleared when the child's page opens.
+- ✅ Hindi and Gujarati titles and summaries for the 375 items outside the core subjects and names for the 46 skill trees and their 326 nodes (lazy per area, checked, exported for review, searchable).
+- ✅ Key words, common mistakes and things to say for all 305 ladder steps in Hindi and Gujarati, on the drawn step card and in the adult ladder view (checked, exported for review).
+- ✅ Five English slips fixed (one was a wrong common mistake in unit prices; its card was drawn again).
+- ⬜ A native speaker to review with the workflow; the medical and first-aid review; the step's idea and how to teach it in Hindi and Gujarati.

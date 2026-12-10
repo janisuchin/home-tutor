@@ -11,7 +11,7 @@ import { readSources } from '../scripts/content-source';
 import { checkCardTexts } from '../scripts/card-i18n';
 import { CARD_LANGS, cardSource, cardTextFor, firstSentences, framingForBand } from '../src/i18n/cards';
 import { loadLessonChunk } from '../src/i18n/lessons';
-import { loadStepTitles, setStepTitles } from '../src/i18n/steps';
+import { loadStepFields, loadStepTitles, setStepTitles, STEP_FIELD_CHUNKS } from '../src/i18n/steps';
 import { buildSearchIndex, searchBase, SEARCH_GROUPS, SEARCH_LANGS } from '../scripts/search-index';
 import { onFirstUseChunk, planPrecache, translationBases } from '../scripts/pwa-precache';
 import { serviceWorkerSource } from '../scripts/sw-source';
@@ -27,6 +27,8 @@ describe('cards in Hindi and Gujarati (D-134)', () => {
     const cat = catalog();
     for (const lang of CARD_LANGS) {
       await loadStepTitles(lang);
+      // Round 16 (D-139): a step card also shows the step's key words, mistake and thing to say.
+      for (const subject of STEP_FIELD_CHUNKS[lang]) await loadStepFields(lang, subject);
       const chunks = new Set(cards.flatMap((c) => cardSource(c.id, cat)?.chunks ?? []));
       for (const c of chunks) await loadLessonChunk(lang, c);
     }
@@ -133,9 +135,10 @@ describe('search in the explore list (D-135)', () => {
       // Every source of a translated title is in the index: top titles, the catalogue chunks, every
       // LEARN IT lesson (both framings) and every practice item.
       const want = new Set<string>(Object.keys(JSON.parse(readFileSync(join(root, `content/i18n/${lang}.json`), 'utf8')).items));
-      for (const dir of ['catalog', 'lessons', 'practice'])
+      // Round 16 (D-138): and the area chunks (the tree file has no items).
+      for (const dir of ['catalog', 'lessons', 'practice', 'areas'])
         for (const f of readdirSync(join(root, 'content/i18n', dir)).filter((x) => x.startsWith(`${lang}-`)))
-          for (const id of Object.keys(JSON.parse(readFileSync(join(root, 'content/i18n', dir, f), 'utf8')).items)) want.add(id);
+          for (const id of Object.keys(JSON.parse(readFileSync(join(root, 'content/i18n', dir, f), 'utf8')).items ?? {})) want.add(id);
       for (const id of want) expect(tr[id], `${lang} ${id}`).toBeDefined();
       expect(Object.keys(tr).length).toBe(want.size);
       for (const [id, e] of Object.entries(tr)) expect(SCRIPT[lang].test(e[0]) || !/[A-Za-z]{3,}/.test(e[0]), `${lang} ${id}: ${e[0]}`).toBe(true);

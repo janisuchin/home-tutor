@@ -4,7 +4,8 @@
  *
  * - a step card needs the step's title (steps chunk) and, in both framings of the step's LEARN IT
  *   lesson, the summary (big idea), see (See it with real things) and the together question with
- *   its options;
+ *   its options; round 16 (D-139): and the step's key words, the mistake and the thing to say the
+ *   card shows (the step-fields chunk of its subject);
  * - an activity card needs the item's title, summary, hook and first check question with options.
  *
  * Every text must be in the language's script (a bare sum with no English word is fine). The runtime builder is tested on every card in
@@ -18,6 +19,7 @@ import { join } from 'node:path';
 import { readSources, type Sources } from './content-source';
 import { LESSON_SCRIPTS } from './lesson-i18n';
 import { stepChunkName } from './step-i18n';
+import { stepFieldsChunkName } from './step-fields-i18n';
 
 export const CARD_LANGS = ['hi', 'gu'];
 
@@ -44,6 +46,15 @@ export function checkCardTexts(root: string, lang: string, done: Set<string>, sr
   const photos = JSON.parse(readFileSync(join(root, 'content', 'photos.json'), 'utf8')) as { id: string; links: string[] }[];
   const cards = photos.filter((p) => p.id.startsWith('card-'));
   const steps = new Map(src.ladders.flatMap((l) => l.steps.map((s) => [s.id, s] as const)));
+  const subjectOf = new Map(src.ladders.flatMap((l) => l.steps.map((s) => [s.id, l.subject] as const)));
+  const fieldChunks = new Map<string, Record<string, Tr>>();
+  const fieldsOf = (subject: string) => {
+    if (!fieldChunks.has(subject)) {
+      const f = join(root, stepFieldsChunkName(lang, subject));
+      fieldChunks.set(subject, existsSync(f) ? ((JSON.parse(readFileSync(f, 'utf8')).steps ?? {}) as Record<string, Tr>) : {});
+    }
+    return fieldChunks.get(subject)!;
+  };
   const stepFile = join(root, stepChunkName(lang));
   const stepTitles = existsSync(stepFile) ? ((JSON.parse(readFileSync(stepFile, 'utf8')).steps ?? {}) as Record<string, unknown>) : {};
   const trs = translations(root, lang);
@@ -83,6 +94,18 @@ export function checkCardTexts(root: string, lang: string, done: Set<string>, sr
       }
       if (card.links[0] !== lesson) errors.push(`${where}: links[0] must be the step's lesson ${lesson}`);
       text(`${where} step title`, stepTitles[id]);
+      // Round 16 (D-139): what the card shows of the step's fields (as src/i18n/cards.ts cardFields picks).
+      const fields = fieldsOf(subjectOf.get(id)!)[id];
+      const plain = (l: unknown) => (Array.isArray(l) ? (l.find((x) => typeof x === 'string' && !x.includes('{')) ?? l[0]) : undefined);
+      if (!fields) errors.push(`${where}: no ${lang} key words, mistakes and things to say for the step`);
+      else {
+        const words = Array.isArray(fields.words) ? (fields.words as unknown[]).slice(0, 10) : [];
+        if (!words.length) errors.push(`${where} step words: missing`);
+        // A key word may be a bare symbol or number (0, +, 1/2), the same in every script.
+        words.forEach((w, i) => (typeof w === 'string' && w.trim() ? undefined : errors.push(`${where} step words[${i}]: missing`)));
+        text(`${where} step mistake`, plain(fields.mistakes));
+        text(`${where} step say`, plain(fields.say));
+      }
       const tr = trs.get(lesson);
       if (!tr) {
         errors.push(`${where}: no translation of ${lesson}`);

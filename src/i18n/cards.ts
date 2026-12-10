@@ -16,7 +16,7 @@
  */
 import type { Catalog } from '../core/catalog';
 import { chunksFor, loadedTranslation, practiceChunkFor } from './lessons';
-import { translatedStepTitle } from './steps';
+import { translatedStepFields, translatedStepTitle } from './steps';
 import { coreSubjectName } from '../core/subjects';
 
 /** Languages that get the drawn card. English keeps the image. */
@@ -37,6 +37,10 @@ export interface CardText {
   see?: string;
   /** Step: Try it together. Activity: the quick check. */
   ask?: { question: string; options: string[] };
+  /** Round 16 (D-139), step only: up to 10 key words, one mistake to watch out for, one thing to say (as the English card). */
+  words?: string[];
+  mistake?: string;
+  say?: string;
 }
 
 export interface CardSource {
@@ -95,6 +99,16 @@ function question(v: unknown): CardText['ask'] {
 }
 
 /**
+ * Round 16 (D-139): the step fields the English card shows (scripts/make-step-cards.py): the first 10
+ * key words, the first mistake and the first thing to say that hold no {token}. Tokens are kept
+ * exactly by every translation, so the same entries are picked in every language.
+ */
+export function cardFields(f: { words: string[]; mistakes: string[]; say: string[] }): { words: string[]; mistake: string; say: string } {
+  const plain = (l: string[]) => l.find((x) => !x.includes('{')) ?? l[0];
+  return { words: f.words.slice(0, 10), mistake: plain(f.mistakes), say: plain(f.say) };
+}
+
+/**
  * The card in `lang`, from the chunks already loaded, or undefined when any part is missing (then
  * the English image is shown). `framing` is the learner's (by age); without one, the band's.
  */
@@ -110,8 +124,9 @@ export function cardTextFor(cardId: string, catalog: Pick<Catalog, 'items' | 'la
     const idea = str(f?.summary);
     const see = str(f?.see);
     const ask = question(f?.together);
-    if (!title || !idea || !see || !ask) return undefined;
-    return { id: cardId, kind: 'step', subject: src.subject, band: src.band, title, idea, see: firstSentences(see), ask };
+    const fields = translatedStepFields(src.stepId!, src.subject, lang);
+    if (!title || !idea || !see || !ask || !fields) return undefined;
+    return { id: cardId, kind: 'step', subject: src.subject, band: src.band, title, idea, see: firstSentences(see), ask, ...cardFields(fields) };
   }
   const title = str(tr.title);
   const summary = str(tr.summary);

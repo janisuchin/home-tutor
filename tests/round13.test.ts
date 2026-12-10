@@ -99,7 +99,7 @@ describe('translation review CSV (D-127)', () => {
       const out = exportRows(root, lang, s);
       for (const a of AREAS) expect(out[a].length, a).toBeGreaterThan(0);
       expect(out.ui.length).toBe(Object.keys(s.en).length);
-      expect(out.steps.length).toBe(s.stepTitles.size);
+      expect(out.steps.filter((r) => r[6].endsWith('-steps.json')).length).toBe(s.stepTitles.size);
       const files = new Set(Object.values(out).flatMap((rows) => rows.map((r) => r[6])));
       expect([...files].sort()).toEqual([...translationFiles(root, lang)].sort());
       for (const r of out.practice.slice(0, 200)) expect(englishFor(s, 'practice', r[7])).toBe(r[3]);

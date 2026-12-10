@@ -460,3 +460,27 @@ and no key exists.
   lists the steps tutors linked (`notedSteps` in `src/core/engine/tutor-notes.ts`) from the parent's
   copy of the notes, or the tutor's own with `&link=`.
 
+
+## Round 16
+
+- **New tutor notes for the parent (D-137).** Pure helpers in `src/core/engine/tutor-notes.ts`
+  (`noteStamp` = the server's createdAt or editedAt, whichever is later; `isNewNote`, `newNoteCounts`,
+  `markChildSeen`) compare each note with a per-child watermark. `src/data/tutor-notes.ts` keeps the
+  watermarks on the device under `home-tutor:tutor-notes-seen:v1` as `{ accountId: { childId: stamp } }`
+  (only server stamps, so a wrong device clock cannot hide a note); `useNewTutorNotes(childIds)` gives
+  the counts for the parent home and the Tutors page, and `useChildNotesSeen(childId, notes)` marks
+  the child's notes seen when the child's page opens, keeping the marks of that visit. Sign-out keeps
+  the marks; deleting the account or wiping the device forgets them. No server data, no push.
+- **Titles outside the core subjects and tree names (D-138).** `content/i18n/areas/<lang>-area-<area>.json`
+  (17 per language) and `<lang>-trees.json`; `src/i18n/items.ts` loads an item's area chunk through
+  `loadAreaTexts()` (keys `<lang>:area:<area>`) from the same `request()` path as the catalogue chunks;
+  `src/i18n/trees.ts` (`useTreeNames()`) lays the tree and node names over the learner's home, the
+  skills screen and the passport. `scripts/area-i18n.ts` checks both (run by the validator); the
+  search index reads the area chunks too.
+- **Step fields (D-139).** `content/i18n/steps/<lang>-step-fields-<subject>.json` (6 per language);
+  `src/i18n/steps.ts` adds `loadStepFields()`, `stepFields()` (per-list fallback to English) and
+  `useStepFields(subject)`, used by `LadderView` for adults; `cardFields()` in `src/i18n/cards.ts`
+  picks the card's key words (first 10), first mistake and first say line without a token, the same
+  rule as `scripts/make-step-cards.py`, and `CardText` draws them. `scripts/step-fields-i18n.ts`
+  checks all 305 steps per language (run by the validator); `scripts/card-i18n.ts` checks the card's
+  picks. The review export puts them in the steps file at `/steps/<id>/<field>/<n>`.

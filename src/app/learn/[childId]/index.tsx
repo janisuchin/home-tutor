@@ -11,6 +11,7 @@ import { SubjectTiles } from '../../../ui/Subjects';
 import { LookPicker } from '../../../ui/LookPicker';
 import { areaColors, colors, mascotColors, space, useTheme } from '../../../ui/theme';
 import { useT } from '../../../i18n';
+import { useTreeNames } from '../../../i18n/trees';
 import { useCatalog, useChild, useChildEvents, useProgress } from '../../../data/hooks';
 import { loadBooks } from '../../../content/loader';
 import { suggestBooks } from '../../../core/engine/books';
@@ -26,6 +27,8 @@ import { useItemText } from '../../../i18n/items';
 
 export default function ChildHome() {
   const t = useT();
+  // Round 16 (D-138): skill tree names in the UI language.
+  const names = useTreeNames();
   const tx = useItemText();
   const th = useTheme();
   const { childId } = useLocalSearchParams<{ childId: string }>();
@@ -162,11 +165,11 @@ export default function ChildHome() {
         <Section title={`🌳 ${t('home.skillProgress')}`}>
           <Grid columns={th.layout === 'phone' ? 1 : 2}>
             {trees.map(({ tr, reached }) => (
-              <Card key={tr.id} onPress={() => router.push(`/learn/${child.id}/skills`)} accessibilityLabel={`${tr.title} ${reached}/${tr.nodes.length}`}>
+              <Card key={tr.id} onPress={() => router.push(`/learn/${child.id}/skills`)} accessibilityLabel={`${names.tree(tr)} ${reached}/${tr.nodes.length}`}>
                 <Txt variant="h3">
-                  {tr.emoji} {tr.title}
+                  {tr.emoji} {names.tree(tr)}
                 </Txt>
-                <ProgressBar value={reached / tr.nodes.length} label={tr.title} />
+                <ProgressBar value={reached / tr.nodes.length} label={names.tree(tr)} />
                 <Txt variant="small">{t('home.steps', { a: reached, b: tr.nodes.length })}</Txt>
               </Card>
             ))}

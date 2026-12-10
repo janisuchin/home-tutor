@@ -74,3 +74,98 @@ export function useTitledLadders<L extends { steps: readonly Titled[] }>(ladders
   }, [lang, need]);
   return useMemo(() => titledLadders(ladders, lang), [ladders, lang, ready, need]);
 }
+
+/**
+ * Round 16 (D-139): the key words, common mistakes and things to say of every ladder step in Hindi
+ * and Gujarati, one lazy chunk per language and core subject
+ * (content/i18n/steps/<lang>-step-fields-<subject>.json, checked by scripts/step-fields-i18n.ts).
+ * Shown in the adult's ladder view and on the drawn step card (src/i18n/cards.ts). Each list has as
+ * many entries as the English, in the same order; offline before the chunk was cached, English.
+ */
+export interface StepFields {
+  words: string[];
+  mistakes: string[];
+  say: string[];
+}
+type FieldsFile = { language: string; steps: Record<string, StepFields> };
+const fieldsFile = (m: any) => (m.default ?? m) as FieldsFile;
+const fieldLoaders: Record<string, Record<string, () => Promise<FieldsFile>>> = {
+  hi: {
+    mathematics: () => import('../../content/i18n/steps/hi-step-fields-mathematics.json').then(fieldsFile),
+    science: () => import('../../content/i18n/steps/hi-step-fields-science.json').then(fieldsFile),
+    reading: () => import('../../content/i18n/steps/hi-step-fields-reading.json').then(fieldsFile),
+    writing: () => import('../../content/i18n/steps/hi-step-fields-writing.json').then(fieldsFile),
+    history: () => import('../../content/i18n/steps/hi-step-fields-history.json').then(fieldsFile),
+    geography: () => import('../../content/i18n/steps/hi-step-fields-geography.json').then(fieldsFile),
+  },
+  gu: {
+    mathematics: () => import('../../content/i18n/steps/gu-step-fields-mathematics.json').then(fieldsFile),
+    science: () => import('../../content/i18n/steps/gu-step-fields-science.json').then(fieldsFile),
+    reading: () => import('../../content/i18n/steps/gu-step-fields-reading.json').then(fieldsFile),
+    writing: () => import('../../content/i18n/steps/gu-step-fields-writing.json').then(fieldsFile),
+    history: () => import('../../content/i18n/steps/gu-step-fields-history.json').then(fieldsFile),
+    geography: () => import('../../content/i18n/steps/gu-step-fields-geography.json').then(fieldsFile),
+  },
+};
+const fieldsLoaded: Record<string, Record<string, StepFields>> = {};
+
+/** The step-field chunks the app loads, per language (a test checks they match the files). */
+export const STEP_FIELD_CHUNKS = Object.fromEntries(Object.entries(fieldLoaders).map(([l, m]) => [l, Object.keys(m)]));
+
+export async function loadStepFields(lang: string, subject: string): Promise<Record<string, StepFields> | undefined> {
+  const l = fieldLoaders[lang]?.[subject];
+  if (!l) return undefined;
+  fieldsLoaded[`${lang}:${subject}`] ??= (await l()).steps ?? {};
+  return fieldsLoaded[`${lang}:${subject}`];
+}
+
+/** True when `lang` has no step fields for `subject` or they are loaded. */
+export const stepFieldsLoaded = (subject: string, lang = getLanguage()) => !fieldLoaders[lang]?.[subject] || !!fieldsLoaded[`${lang}:${subject}`];
+
+/** For tests: put a language's fields of a subject in place without the chunk. */
+export function setStepFields(lang: string, subject: string, steps: Record<string, StepFields> | undefined) {
+  if (steps) fieldsLoaded[`${lang}:${subject}`] = steps;
+  else delete fieldsLoaded[`${lang}:${subject}`];
+}
+
+const list = (v: unknown, n?: number) => (Array.isArray(v) && v.length && v.every((x) => typeof x === 'string' && x.trim()) && (n === undefined || v.length === n) ? (v as string[]) : undefined);
+
+/** The step's translated fields when the chunk is loaded and has all three lists, else undefined. */
+export function translatedStepFields(id: string, subject: string, lang = getLanguage()): StepFields | undefined {
+  const f = fieldsLoaded[`${lang}:${subject}`]?.[id];
+  const words = list(f?.words);
+  const mistakes = list(f?.mistakes);
+  const say = list(f?.say);
+  return words && mistakes && say ? { words, mistakes, say } : undefined;
+}
+
+/** The step's fields in `lang` where loaded (each list only when it has as many entries as the English), else the English. */
+export function stepFields<S extends StepFields & { id: string }>(step: S, subject: string, lang = getLanguage()): StepFields {
+  const f = fieldsLoaded[`${lang}:${subject}`]?.[step.id];
+  return {
+    words: list(f?.words, step.words.length) ?? step.words,
+    mistakes: list(f?.mistakes, step.mistakes.length) ?? step.mistakes,
+    say: list(f?.say, step.say.length) ?? step.say,
+  };
+}
+
+/** Hook: the fields of a subject's steps in the UI language once its chunk has loaded (English meanwhile). */
+export function useStepFields(subject: string | undefined): <S extends StepFields & { id: string }>(step: S) => StepFields {
+  useT();
+  const lang = getLanguage();
+  const [ready, setReady] = useState(0);
+  const need = !!subject && !stepFieldsLoaded(subject, lang);
+  useEffect(() => {
+    if (!need || !subject) return;
+    let live = true;
+    loadStepFields(lang, subject)
+      .then(() => live && setReady((v) => v + 1))
+      .catch(() => {
+        /* offline before it was cached: English meanwhile */
+      });
+    return () => {
+      live = false;
+    };
+  }, [lang, subject, need]);
+  return useMemo(() => <S extends StepFields & { id: string }>(step: S) => (subject ? stepFields(step, subject, lang) : step), [subject, lang, ready, need]);
+}

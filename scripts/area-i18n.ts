@@ -57,7 +57,6 @@ function checkText(en: string, tr: unknown, where: string, script: RegExp, error
 export function checkAreaChunks(root: string, lang: string, done: Set<string>, src: Sources = readSources(root)): string[] {
   const errors: string[] = [];
   const items = new Map<string, ContentItem>(src.packs.flatMap((p) => p.items).map((i) => [i.id, i]));
-  const script = LESSON_SCRIPTS[lang];
   const ids = areaIds(root, src);
   const dir = join(root, 'content', 'i18n', 'areas');
   if (existsSync(dir))
@@ -72,35 +71,45 @@ export function checkAreaChunks(root: string, lang: string, done: Set<string>, s
       errors.push(`${name} missing (${list.length} ${area} items need titles)`);
       continue;
     }
-    let data: { language?: string; items?: Record<string, { title?: unknown; summary?: unknown }> };
+    let data: AreaFile;
     try {
       data = JSON.parse(readFileSync(f, 'utf8'));
     } catch (e) {
       errors.push(`${name} is not valid JSON: ${(e as Error).message}`);
       continue;
     }
-    if (data.language !== lang) errors.push(`${name}: language must be ${lang}`);
-    const want = new Set(list);
-    for (const [id, tr] of Object.entries(data.items ?? {})) {
-      if (!want.has(id)) {
-        errors.push(`${name}: ${id} does not belong here (not a ${area} item left to translate)`);
+    errors.push(...checkAreaData(name, lang, area, list, data, items, done));
+  }
+  return errors;
+}
+
+type AreaFile = { language?: string; items?: Record<string, { title?: unknown; summary?: unknown }> };
+
+/** Errors of one area chunk's data (pure: the tests run it on an in-memory copy); fills `done`. */
+export function checkAreaData(name: string, lang: string, area: string, list: string[], data: AreaFile, items: Map<string, ContentItem>, done = new Set<string>()): string[] {
+  const errors: string[] = [];
+  const script = LESSON_SCRIPTS[lang];
+  if (data.language !== lang) errors.push(`${name}: language must be ${lang}`);
+  const want = new Set(list);
+  for (const [id, tr] of Object.entries(data.items ?? {})) {
+    if (!want.has(id)) {
+      errors.push(`${name}: ${id} does not belong here (not a ${area} item left to translate)`);
+      continue;
+    }
+    const en = items.get(id)!;
+    const bad = errors.length;
+    for (const field of ['title', 'summary'] as const) {
+      const e = en[field];
+      if (e === undefined) {
+        if (tr?.[field] !== undefined) errors.push(`${name}: ${id}.${field} is not in the English`);
         continue;
       }
-      const en = items.get(id)!;
-      const bad = errors.length;
-      for (const field of ['title', 'summary'] as const) {
-        const e = en[field];
-        if (e === undefined) {
-          if (tr?.[field] !== undefined) errors.push(`${name}: ${id}.${field} is not in the English`);
-          continue;
-        }
-        checkText(e, tr?.[field], `${name}: ${id}.${field}`, script, errors);
-      }
-      for (const k of Object.keys(tr ?? {})) if (k !== 'title' && k !== 'summary') errors.push(`${name}: ${id}.${k} is not a translatable field`);
-      if (errors.length === bad) done.add(id);
+      checkText(e, tr?.[field], `${name}: ${id}.${field}`, script, errors);
     }
-    for (const id of list) if (!(id in (data.items ?? {}))) errors.push(`${name}: ${id} has no translation`);
+    for (const k of Object.keys(tr ?? {})) if (k !== 'title' && k !== 'summary') errors.push(`${name}: ${id}.${k} is not a translatable field`);
+    if (errors.length === bad) done.add(id);
   }
+  for (const id of list) if (!(id in (data.items ?? {}))) errors.push(`${name}: ${id} has no translation`);
   return errors;
 }
 

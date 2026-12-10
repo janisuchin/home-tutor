@@ -25,6 +25,7 @@ import { readSources } from './content-source';
 import { checkLessonTranslation, LESSON_SCRIPTS, lessonSkeleton } from './lesson-i18n';
 import { practiceSkeleton } from './practice-i18n';
 import { validateAll } from './validate-content';
+import { treeTexts } from './area-i18n';
 
 export const REVIEW_LANGS = ['hi', 'gu'] as const;
 export const AREAS = ['ui', 'titles', 'lessons', 'practice', 'steps'] as const;
@@ -40,6 +41,12 @@ const FILE_AREAS: [RegExp, Area][] = [
   [/^content\/i18n\/lessons\/(hi|gu)-[a-z0-9-]+\.json$/, 'lessons'],
   [/^content\/i18n\/practice\/(hi|gu)-[a-z0-9-]+\.json$/, 'practice'],
   [/^content\/i18n\/steps\/(hi|gu)-steps\.json$/, 'steps'],
+  // Round 16 (D-138): the items outside the core subjects (same shape as the catalogue chunks) and the
+  // skill tree names (/trees/<tree>/title and /trees/<tree>/nodes/<node>) are titles too.
+  [/^content\/i18n\/areas\/(hi|gu)-area-[a-z-]+\.json$/, 'titles'],
+  [/^content\/i18n\/areas\/(hi|gu)-trees\.json$/, 'titles'],
+  // Round 16 (D-139): the key words, mistakes and things to say of the steps (/steps/<id>/<field>/<n>).
+  [/^content\/i18n\/steps\/(hi|gu)-step-fields-[a-z]+\.json$/, 'steps'],
 ];
 
 /** The area and language of a translation file (repo-relative path), or undefined for any other file. */
@@ -65,6 +72,7 @@ export function translationFiles(root: string, lang: string): string[] {
     `src/i18n/locales/${lang}.json`,
     `content/i18n/${lang}.json`,
     ...list('content/i18n/catalog'),
+    ...list('content/i18n/areas'),
     `content/i18n/${lang}-lessons.json`,
     ...list('content/i18n/lessons'),
     ...list('content/i18n/practice'),
@@ -105,6 +113,10 @@ export interface Sources {
   en: Record<string, string>;
   items: Map<string, ContentItem>;
   stepTitles: Map<string, string>;
+  /** Round 16: the English key words, mistakes and things to say of every step. */
+  stepFields: Map<string, Record<string, string[]>>;
+  /** Round 16: the English skill tree names, tree id -> { title, nodes }. */
+  trees: Map<string, { title: string; nodes: Map<string, string> }>;
 }
 
 export function loadSources(root: string): Sources {
@@ -113,6 +125,8 @@ export function loadSources(root: string): Sources {
     en: JSON.parse(readFileSync(join(root, 'src', 'i18n', 'locales', 'en.json'), 'utf8')),
     items: new Map(src.packs.flatMap((p) => p.items).map((i) => [i.id, i])),
     stepTitles: new Map(src.ladders.flatMap((l) => l.steps.map((s) => [s.id, s.title] as [string, string]))),
+    stepFields: new Map(src.ladders.flatMap((l) => l.steps.map((s) => [s.id, { words: s.words, mistakes: s.mistakes, say: s.say }] as [string, Record<string, string[]>]))),
+    trees: treeTexts(src),
   };
 }
 
@@ -120,7 +134,20 @@ export function loadSources(root: string): Sources {
 export function englishFor(s: Sources, area: Area, ptr: string): string | undefined {
   const parts = pointerParts(ptr);
   if (area === 'ui') return parts.length === 1 ? s.en[parts[0]] : undefined;
-  if (area === 'steps') return parts.length === 2 && parts[0] === 'steps' ? s.stepTitles.get(parts[1]) : undefined;
+  if (area === 'steps') {
+    if (parts[0] !== 'steps') return undefined;
+    if (parts.length === 2) return s.stepTitles.get(parts[1]);
+    // Round 16 (D-139): /steps/<id>/<words|mistakes|say>/<n>.
+    if (parts.length === 4 && /^\d+$/.test(parts[3])) return s.stepFields.get(parts[1])?.[parts[2]]?.[Number(parts[3])];
+    return undefined;
+  }
+  if (area === 'titles' && parts[0] === 'trees') {
+    // Round 16 (D-138): /trees/<tree>/title and /trees/<tree>/nodes/<node>.
+    const tree = s.trees.get(parts[1]);
+    if (parts.length === 3 && parts[2] === 'title') return tree?.title;
+    if (parts.length === 4 && parts[2] === 'nodes') return tree?.nodes.get(parts[3]);
+    return undefined;
+  }
   if (parts[0] !== 'items' || parts.length < 3) return undefined;
   const item = s.items.get(parts[1]);
   if (!item) return undefined;
@@ -189,7 +216,7 @@ export function exportRows(root: string, lang: string, s = loadSources(root)): R
     const doc = JSON.parse(readFileSync(join(root, file), 'utf8'));
     for (const [ptr, text] of leaves(doc)) {
       // Only the translated texts: every screen string, the step titles, and the items (never `language` or a file `note`).
-      if (area !== 'ui' && !ptr.startsWith(area === 'steps' ? '/steps/' : '/items/')) continue;
+      if (area !== 'ui' && !ptr.startsWith(area === 'steps' ? '/steps/' : '/items/') && !(area === 'titles' && ptr.startsWith('/trees/'))) continue;
       const english = englishFor(s, area, ptr);
       if (english === undefined) throw new Error(`${file} ${ptr}: no English text for it (run npm run validate)`);
       const [item, field] = itemField(area, ptr);
