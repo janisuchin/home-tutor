@@ -55,3 +55,60 @@ test('a Gujarati family sees an activity card drawn in Gujarati', async ({ page 
   await expect(page.getByTestId('photo-card-ma-best-value-pack')).toHaveCount(0);
   await expectNoSeriousA11y(page);
 });
+
+/** Waits until the service worker controls the page (its precache filled). */
+async function swControls(page: Page) {
+  await page.evaluate(async () => {
+    await navigator.serviceWorker.ready;
+  });
+  if (!(await page.evaluate(() => !!navigator.serviceWorker.controller))) await page.reload();
+  await page.waitForFunction(() => !!navigator.serviceWorker.controller, undefined, { timeout: 15_000 });
+}
+
+test('search in the explore list finds activities by English title and summary, and offline once cached', async ({ page, context, browserName }) => {
+  test.skip(browserName !== 'chromium');
+  test.setTimeout(120_000);
+  await seed(page, { children: [{ name: 'Ira', birth: '2016-05' }] });
+  await page.goto('/learn/child-0/explore');
+  await swControls(page);
+  await expect(tid(page, 'explore-screen')).toBeVisible({ timeout: 20_000 });
+  await tid(page, 'explore-search').fill('volcano');
+  await expect(tid(page, 'explore-search-results')).toBeVisible();
+  await expect(tid(page, 'search-result-gf-l-quakes-volcanoes')).toBeVisible({ timeout: 20_000 });
+  await expect(tid(page, 'explore-search-count')).toContainText('found');
+  // The learning areas are hidden while searching and come back when the search is cleared.
+  await expect(page.getByTestId('area-core-academics')).toHaveCount(0);
+  await expectNoSeriousA11y(page);
+  // A word in no title or summary says that nothing was found.
+  await tid(page, 'explore-search').fill('qzxv');
+  await expect(tid(page, 'explore-search-count')).toContainText('Nothing found');
+  await tid(page, 'explore-search-clear').click();
+  await expect(tid(page, 'area-core-academics')).toBeVisible();
+
+  // Offline after a first search: the cached search texts still answer.
+  await context.setOffline(true);
+  await page.reload();
+  await expect(tid(page, 'explore-screen')).toBeVisible({ timeout: 20_000 });
+  await tid(page, 'explore-search').fill('volcano');
+  await expect(tid(page, 'search-result-gf-l-quakes-volcanoes')).toBeVisible({ timeout: 20_000 });
+  await expect(page.getByTestId('explore-search-results').getByText(/not saved on this device/)).toHaveCount(0);
+  await context.setOffline(false);
+  await tid(page, 'search-result-gf-l-quakes-volcanoes').click();
+  await expect(tid(page, 'item')).toBeVisible({ timeout: 20_000 });
+});
+
+test('a Hindi family finds an activity by a Hindi word and sees the Hindi title', async ({ page }) => {
+  const hi = read('content/i18n/lessons/hi-geography-1214.json').items['gf-l-quakes-volcanoes'].learn.young.title as string;
+  const word = hi.split(/\s+/).find((w) => w.length >= 3)!;
+  await seed(page, { children: [{ name: 'Ira', birth: '2016-05' }] });
+  await chooseLanguage(page, 'hi');
+  await page.goto('/learn/child-0/explore');
+  await tid(page, 'explore-search').fill(word);
+  const hit = tid(page, 'search-result-gf-l-quakes-volcanoes');
+  await expect(hit).toBeVisible({ timeout: 20_000 });
+  await expect(hit).toContainText(hi);
+  // An English word works too, and still shows the Hindi title.
+  await tid(page, 'explore-search').fill('volcano');
+  await expect(tid(page, 'search-result-gf-l-quakes-volcanoes')).toContainText(hi);
+  await expectNoSeriousA11y(page);
+});

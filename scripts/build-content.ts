@@ -4,6 +4,7 @@
  *  - public/content/areas/<area>.json full packs, fetched on demand and cached by the service worker
  *  - public/content/{emergency-numbers,careers}.json and languages/<code>.json
  *  - src/content-generated/index.ts   the same data bundled for native builds (works with no network)
+ *  - src/content-generated/search/    the explore search index per language and group (D-135)
  */
 import { readFileSync, writeFileSync, mkdirSync, readdirSync, rmSync } from 'node:fs';
 import { join } from 'node:path';
@@ -11,6 +12,7 @@ import { createHash } from 'node:crypto';
 import { AREA_IDS, type AreaPack } from '../src/core/content-types';
 import { readSources } from './content-source';
 import { buildCatalog } from '../src/core/catalog';
+import { writeSearchIndex } from './search-index';
 
 const root = join(__dirname, '..');
 const out = join(root, 'public', 'content');
@@ -78,5 +80,7 @@ const lines = [
   '',
 ];
 writeFileSync(join(gen, 'index.ts'), lines.join('\n'));
+// Round 15 (D-135): the explore list's search index, one lazy chunk per language and group.
+const searchFiles = writeSearchIndex(root, src);
 const size = JSON.stringify(catalog).length;
-console.log(`content ${version}: ${catalog.items.length} items, catalog ${Math.round(size / 1024)} KB, ${langCodes.length} languages`);
+console.log(`content ${version}: ${catalog.items.length} items, catalog ${Math.round(size / 1024)} KB, ${langCodes.length} languages, ${searchFiles.length} search files`);

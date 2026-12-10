@@ -23,7 +23,8 @@ function walk(dir: string): string[] {
 describe('precache plan (D-125)', () => {
   const bases = translationBases(root);
   it('knows every Hindi and Gujarati translation file by its chunk name, and nothing in English', () => {
-    const files = [...walk(join(root, 'content', 'i18n')), ...walk(join(root, 'src', 'i18n', 'locales'))].filter((f) => f.endsWith('.json'));
+    // Round 15 (D-135): the Hindi and Gujarati search files (written by npm run content) are translation chunks too.
+    const files = [...walk(join(root, 'content', 'i18n')), ...walk(join(root, 'src', 'i18n', 'locales')), ...walk(join(root, 'src', 'content-generated', 'search'))].filter((f) => f.endsWith('.json'));
     for (const lang of LAZY_LANGUAGES) {
       const own = files.filter((f) => /^(hi|gu)(-|\.json)/.test(f.split(/[\\/]/).pop()!) && f.split(/[\\/]/).pop()!.startsWith(lang));
       // hi.json exists twice (screens and item titles): both become a chunk named hi-<hash>.js.

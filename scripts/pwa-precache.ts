@@ -23,10 +23,14 @@ function walk(dir: string): string[] {
   });
 }
 
-/** The base names (file name without .json) of every translation file, per lazy language. */
+/**
+ * The base names (file name without .json) of every translation file, per lazy language. Round 15
+ * (D-135): the Hindi and Gujarati search files that `npm run content` writes into
+ * src/content-generated/search are translation chunks too.
+ */
 export function translationBases(root: string): Record<string, Set<string>> {
   const out: Record<string, Set<string>> = Object.fromEntries(LAZY_LANGUAGES.map((l) => [l, new Set<string>()]));
-  for (const f of [...walk(join(root, 'content', 'i18n')), ...walk(join(root, 'src', 'i18n', 'locales'))]) {
+  for (const f of [...walk(join(root, 'content', 'i18n')), ...walk(join(root, 'src', 'i18n', 'locales')), ...walk(join(root, 'src', 'content-generated', 'search'))]) {
     if (!f.endsWith('.json')) continue;
     const base = basename(f, '.json');
     const lang = base.split('-')[0];
@@ -44,18 +48,30 @@ export function chunkLanguage(path: string, bases: Record<string, Set<string>>):
 }
 
 /**
+ * Round 15 (D-135): the English search files (en-search-<group>) are cached on first use only, like
+ * any lazy chunk the precache leaves out (the worker keeps every fetched /_expo/ file). Until then,
+ * and offline before a first search, English search matches the titles of the catalogue.
+ */
+export function onFirstUseChunk(path: string): boolean {
+  return /\/_expo\/static\/js\/web\/en-search-[a-z]+-[0-9a-f]{32}\.js$/.test(path);
+}
+
+/**
  * Splits the built files into the precached shell (html, icons, manifest, catalogue, entry and the
  * shared lazy screens) and, per lazy language, the translation chunks cached only for that language.
+ * The English search chunks are in neither list (`onFirstUse`).
  */
 export function planPrecache(files: string[], entryScripts: string[], bases: Record<string, Set<string>>) {
   const lazy = files.filter((f) => f.startsWith('/_expo/static/') && !entryScripts.includes(f) && (f.endsWith('.js') || f.endsWith('.css')));
   const languages: Record<string, string[]> = Object.fromEntries(Object.keys(bases).map((l) => [l, [] as string[]]));
   const shared: string[] = [];
+  const onFirstUse: string[] = [];
   for (const f of lazy) {
     const lang = chunkLanguage(f, bases);
     if (lang) languages[lang].push(f);
+    else if (onFirstUseChunk(f)) onFirstUse.push(f);
     else shared.push(f);
   }
   const shell = ['/', '/manifest.webmanifest', '/icon-192.png', '/icon-512.png', '/icon.svg', '/favicon.ico', '/content/catalog.json', ...entryScripts, ...shared];
-  return { shell, languages };
+  return { shell, languages, onFirstUse };
 }
