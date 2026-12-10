@@ -312,7 +312,7 @@ function Player({ item, childId }: { item: ContentItem; childId: string }) {
       />
 
       {item.adultNote ? (
-        <Card tint={colors.surfaceAlt}>
+        <Card tint={colors.surfaceAlt} testID="adult-note">
           <Txt variant="label">👪 {t('item.forAdults')}</Txt>
           <Txt variant="small">{item.adultNote}</Txt>
         </Card>

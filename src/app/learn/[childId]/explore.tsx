@@ -2,6 +2,7 @@
  * Dynamic learning map: all 17 areas with the child's level, plus interest pathways and careers.
  * Round 15 (D-135): a search box finds activities by title and summary, in English and in the
  * family's Hindi or Gujarati (src/core/search.ts, texts from src/i18n/search.ts).
+ * Round 17 (D-143): it also finds the child's books and the careers of the child's age.
  */
 import React, { useEffect, useMemo, useState } from 'react';
 import { View } from 'react-native';
@@ -12,12 +13,20 @@ import { getLanguage, useT } from '../../../i18n';
 import { useCatalog, useChild, useProgress } from '../../../data/hooks';
 import { useAppState } from '../../../data/store';
 import { isVisible } from '../../../core/engine/gating';
-import { MIN_QUERY, normalise, searchActivities } from '../../../core/search';
+import { bookSearchTexts, careerSearchTexts, MIN_QUERY, normalise, searchActivities } from '../../../core/search';
+import { loadBooks, loadCareers } from '../../../content/loader';
+import { booksFor } from '../../../core/engine/books';
+import { ageBandFor, ageFromBirth } from '../../../core/model';
+import { isUnlocked } from '../../../core/edition';
+import { BookCard } from '../../../ui/BookCard';
+import type { Book, Career } from '../../../core/content-types';
 import { loadSearchTexts, searchState, searchTexts, useSearchVersion } from '../../../i18n/search';
 import { learnerCountries, localise } from '../../../core/places';
 
 /** At most this many results are listed; more words narrow them down. */
 const SHOW = 30;
+/** Round 17 (D-143): at most this many books and careers each; the full lists are one tap away. */
+const SHOW_MORE = 5;
 
 export default function Explore() {
   const t = useT();
@@ -77,6 +86,25 @@ export default function Explore() {
     return { pending: langs.some((x) => x.pending > 0 && x.loaded === 0), partial: langs.some((x) => x.failed > 0) };
   }, [lang, searchVersion]);
   const meta = useMemo(() => new Map(visible.map((i) => [i.id, i])), [visible]);
+  // Round 17 (D-143): books and careers load on the first search, like the activity texts; a list
+  // that cannot load (offline before it was cached) is simply not searched.
+  const [books, setBooks] = useState<Book[]>();
+  const [careers, setCareers] = useState<Career[]>();
+  useEffect(() => {
+    if (!searching) return;
+    if (!books) loadBooks().then(setBooks).catch(() => {});
+    if (!careers) loadCareers().then(setCareers).catch(() => {});
+  }, [searching, books, careers]);
+  const myBooks = useMemo(() => (books ? booksFor(books, child, family) : []), [books, child, family]);
+  const band = ageBandFor(ageFromBirth(child.birth));
+  const myCareers = useMemo(() => (careers ?? []).filter((c) => isUnlocked() || c.ageBands.includes(band)), [careers, band]);
+  const bookTexts = useMemo(() => bookSearchTexts(myBooks), [myBooks]);
+  const careerTexts = useMemo(() => careerSearchTexts(myCareers), [myCareers]);
+  const bookHits = useMemo(() => (searching ? searchActivities(myBooks, query, { en: bookTexts }) : []), [searching, myBooks, query, bookTexts]);
+  const careerHits = useMemo(() => (searching ? searchActivities(myCareers, query, { en: careerTexts }) : []), [searching, myCareers, query, careerTexts]);
+  const bookById = useMemo(() => new Map(myBooks.map((b) => [b.id, b])), [myBooks]);
+  const careerById = useMemo(() => new Map(myCareers.map((c) => [c.id, c])), [myCareers]);
+  const found = hits.length + bookHits.length + careerHits.length;
 
   return (
     <Screen title={t('explore.title')} back={`/learn/${childId}`} testID="explore-screen">
@@ -87,7 +115,7 @@ export default function Explore() {
       {searching ? (
         <Section title={`🔎 ${t('explore.search')}`} testID="explore-search-results">
           <Txt variant="small" accessibilityLiveRegion="polite" testID="explore-search-count">
-            {hits.length ? t('explore.searchCount', { n: hits.length }) : state.pending ? t('explore.searchLoading') : t('explore.searchNone', { q: query.trim() })}
+            {hits.length || (found && !state.pending) ? t('explore.searchCount', { n: hits.length }) : state.pending ? t('explore.searchLoading') : t('explore.searchNone', { q: query.trim() })}
           </Txt>
           {state.partial ? <Notice tone="warn" text={t('explore.searchPartial')} /> : null}
           {hits.slice(0, SHOW).map((h) => {
@@ -112,6 +140,33 @@ export default function Explore() {
             );
           })}
           {hits.length > SHOW ? <Txt variant="small">{t('explore.searchMore', { n: SHOW })}</Txt> : null}
+        </Section>
+      ) : null}
+      {searching && bookHits.length ? (
+        <Section title={`📚 ${t('explore.searchBooks', { n: bookHits.length })}`} testID="explore-search-books">
+          {bookHits.slice(0, SHOW_MORE).map((h) => {
+            const b = bookById.get(h.id);
+            return b ? <BookCard key={h.id} book={b} testID={`search-book-${h.id}`} /> : null;
+          })}
+          <Button small variant="soft" icon="📚" testID="explore-search-see-books" label={t('explore.searchSeeBooks')} onPress={() => router.push(`/learn/${childId}/books`)} />
+        </Section>
+      ) : null}
+      {searching && careerHits.length ? (
+        <Section title={`🧭 ${t('explore.searchCareers', { n: careerHits.length })}`} testID="explore-search-careers">
+          {careerHits.slice(0, SHOW_MORE).map((h) => {
+            const c = careerById.get(h.id);
+            return c ? (
+              <Card key={h.id} testID={`search-career-${h.id}`} onPress={() => router.push(`/learn/${childId}/careers`)} accessibilityLabel={c.title}>
+                <Txt variant="h3">
+                  {c.emoji} {c.title}
+                </Txt>
+                <Txt variant="small" numberOfLines={2}>
+                  {c.description}
+                </Txt>
+              </Card>
+            ) : null;
+          })}
+          <Button small variant="soft" icon="🧭" testID="explore-search-see-careers" label={t('explore.searchSeeCareers')} onPress={() => router.push(`/learn/${childId}/careers`)} />
         </Section>
       ) : null}
       {searching ? null : (

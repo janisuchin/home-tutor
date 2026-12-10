@@ -80,3 +80,19 @@ export function searchActivities(
   }
   return hits.sort((a, b) => b.score - a.score || a.title.localeCompare(b.title));
 }
+
+/**
+ * Round 17 (D-143): books and careers in the same search box. Their texts are English only (the book
+ * list and the career list have no translations): a book is found by its title (or author), and by
+ * why it is suggested, its genre, type and interests; a career by its title, and by its description,
+ * family, subjects, interests and things to try at home.
+ */
+export function bookSearchTexts(books: readonly { id: string; title: string; author: string; why: string; genre: string; type: string; interests: readonly string[] }[]): SearchTexts {
+  return Object.fromEntries(books.map((b) => [b.id, [`${b.title} · ${b.author}`, b.why, [b.genre, b.type, ...b.interests].join(' · ')]]));
+}
+
+export function careerSearchTexts(
+  careers: readonly { id: string; title: string; description: string; family: string; subjects: readonly string[]; interests: readonly string[]; tryAtHome: readonly string[] }[],
+): SearchTexts {
+  return Object.fromEntries(careers.map((c) => [c.id, [c.title, c.description, [c.family, ...c.subjects, ...c.interests, ...c.tryAtHome].join(' · ')]]));
+}
