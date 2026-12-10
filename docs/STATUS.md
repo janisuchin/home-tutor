@@ -1,9 +1,9 @@
 # Status
 
-**Round 12** (2026-12-09, **run on the owner's PC**, not in the cloud: the owner asked for it). Branch:
-`claude/home-tutor-round-12-pc`, fast-forwarded to `main`. Round 11 was deployed on both editions from
-the PC (main 97eed86, live e2e 133 of 134, the class-mode flake passed 4 of 4 on rerun). Rounds 1 to 11
-are summarised below.
+**Round 13** (2026-12-10, **run on the owner's PC**, like round 12). Branch:
+`claude/home-tutor-round-13-pc`, fast-forwarded to `main`. Round 12 was deployed on both editions from
+the PC (main e50789a; every live e2e test passed in at least one run, D-124). Rounds 1 to 12 are
+summarised below.
 
 ## Live links
 
@@ -12,20 +12,52 @@ are summarised below.
 - **Review edition (owner only, everything unlocked, not indexed):** https://home-tutor-unlocked.german-journey.workers.dev
   (Worker `home-tutor-unlocked`, its own D1 `home-tutor-unlocked`).
 - Deploy from the PC: `bash scripts/deploy.sh` (normal) and `bash scripts/deploy.sh unlocked` (review),
-  in Git Bash with `NODE_OPTIONS=--dns-result-order=ipv4first`. Round 12 has **no new D1 migration**
-  (0001 to 0003 still), **no new Durable Object migration tag** and no Worker change. Then:
+  in Git Bash with `NODE_OPTIONS=--dns-result-order=ipv4first`. Round 13 has **no new D1 migration**
+  (0001 to 0003 still), **no new Durable Object migration tag** and no Worker change (the service
+  worker is a static file of the web build). Then:
   `E2E_BASE_URL=https://home-tutor.german-journey.workers.dev E2E_UNLOCKED_URL=https://home-tutor-unlocked.german-journey.workers.dev npx playwright test`.
-  **Round 12 is live on both editions** (deployed from the PC on 2026-12-09, 16:05 UTC, main e50789a;
-  health and the classroom WebSocket checked on both; the live entry file is the one built here). Live
-  e2e from the PC: run 1 133 of 142, run 2 (after D-124, in the next sign-up hour) 126 of 142, and
-  reruns: **every one of the 142 tests passed in at least one live run**, class mode included (it passed
-  on both devices in run 1, the round 11 flake). The failures were the PC's link, not the app: that
-  evening every request from the PC to any workers.dev app (Home Tutor, German and Hindi Journey) stalled
-  1 to 30 s about one time in three, even for a small icon, while other Cloudflare hosts answered in
-  0.1 s; failing tests changed from run to run and showed Loading or net::ERR_TIMED_OUT. A clean live
-  run on a better link is still worth doing. Databases after: normal edition 0 accounts and 0 records
-  (34 harmless test rate-limit rows); review edition unchanged (the owner's account: 1 session, 31
-  records, 1 passkey).
+  **Round 13 deploy:** see the line below, written at the close.
+- Round 13 is built and tested; the PC deploys it right after this commit (the result is recorded here at the close).
+
+## Done in round 13
+
+0. **Round 12 leftovers.** The practice items of the 3-8 steps are translated (goal 2) and the
+   native-speaker review now has a workflow (goal 3); the review itself still needs a person.
+1. **Service worker install size (goal 1, D-125).** The Hindi and Gujarati translation chunks are no
+   longer precached: the first visit precaches **120 files, 560.9 KB gzip** (was 214 files, about
+   2.5 MB). The 59 Hindi chunks (1032 KB) and 59 Gujarati chunks (996 KB) are cached when first used,
+   and when a family's language is Hindi or Gujarati the app asks the service worker to save the rest
+   of that one language in the background, so the whole course still works offline in it. Offline
+   before a chunk was ever cached, the text stays English, never an error. `npm run check:bundle`
+   fails if the precache passes 800 KB gzip or holds a translation chunk. New e2e: an English first
+   visit precaches no Hindi or Gujarati chunk; a Hindi family opens a lesson, goes offline and it still
+   opens in Hindi; a Gujarati switch while offline keeps the English text.
+2. **Hindi and Gujarati for the practice items of the 3-5 and 6-8 steps (goal 2, D-126).** All 185
+   per language, in two young tiers of lazy chunks per subject (`content/i18n/practice/<lang>-<subject>-35.json`
+   and `-68.json`, 3.3 to 16.7 KB gzip each): 83 for 3-5 (maths 34, science 15, reading 11, writing 8,
+   history 7, geography 8) and 102 for 6-8 (maths 32, science 15, reading 15, writing 17, history 11,
+   geography 12). **Every practice item of every ladder step of every band is now in Hindi and
+   Gujarati, and a new test proves each one is loaded by the app.** That test found two gaps, fixed:
+   biology items on the science ladder asked for a chunk that does not exist (the chunk is now named
+   after the core subject), and Read big numbers like a newsreader, a 9-11 activity with 6-digit
+   numbers, sat on the 6-8 step Hundreds, tens and ones up to 1000; it moved to the 9-11 step of its
+   own milestone (Tenths and the decimal point) and the 6-8 step got a new country-neutral item, Paper
+   hundreds, tens and ones. An independent helper rechecked all 66 maths items in both languages (183
+   questions, every number by script): no wrong answer, five small wording fixes applied, one of them
+   in the English (the sock-ball throw counted 5 of 6 balls without saying that misses do not count).
+3. **Translation review workflow (goal 3, D-127).** `npm run i18n:export hi` (or gu) writes five CSV
+   files into `i18n-review/` (not committed): ui 1142, titles 372, lessons about 25,000, practice
+   10,017 and steps 305 texts per language, each row with the English, the translation, a note column
+   and where it lives. `npm run i18n:import -- i18n-review/hi-practice.csv --dry-run`, then without
+   `--dry-run`, reads a corrected file back: it changes existing texts only, refuses a row whose English
+   changed since the export, and checks tokens, numbers, script and shape with the validator's own rules
+   before writing; on any error it puts the old files back. The reviewer's guide, house style and the
+   checklist of open terms are in `docs/TRANSLATION_REVIEW.md`; all translation files now share one
+   JSON format, so an import changes only the corrected lines.
+4. **Class report on one A4 page (goal 4, D-128).** A print-only style scales the report, tightens the
+   rows and sets the learning areas in three columns; an e2e test prints a class of 30 with the term
+   dates to a PDF and counts one page (phone and desktop).
+5. **Web entry** 164.8 KB gzip in all (index 161.0 KB plus the 3.8 KB runtime), budget 185 KB.
 
 ## Done in round 12
 
@@ -476,28 +508,28 @@ are summarised below.
 
 | Check | Result |
 |---|---|
-| Content validator | **passed**: 1446 items, 1048 core, 206 milestones, 305 ladder steps and LEARN IT lessons, 729 pictures, 389 books, every LEARN IT lesson, every step title and every 9-17 step practice item in Hindi and Gujarati, 0 errors |
+| Content validator | **passed**: 1447 items, 1049 core, 206 milestones, 305 ladder steps and LEARN IT lessons, 729 pictures, 389 books, every LEARN IT lesson, every step title and every practice item of every ladder step in Hindi and Gujarati, 0 errors |
 | TypeScript (`tsc --noEmit`, strict) | **passed**: 0 errors |
-| Unit tests (Vitest) | **347 / 347 passed** in 36 files; round 12 adds 20 (term dates and the class report from a day, step titles, practice tiers, the young maths ladder, the new items, the 15-17 translations, the step-title chunks) |
-| E2E (Playwright, Chromium) | locally **142 / 142 passed** (live: see Live links): phone 80, desktop 23, projector 19, tablet 15, review edition 3, run set-up 1, no-leftovers check 1; round 12 adds 8 (term dates on the class report and the class letter, step titles and 15-17 practice in Hindi and Gujarati) |
+| Unit tests (Vitest) | **371 / 371 passed** in 38 files; round 13 adds 24 (the precache plan, the language message to the service worker, the CSV round trip and every import refusal, the young tiers, every translated practice item loading its chunk, the tier rule) |
+| E2E (Playwright, Chromium) | locally **149 / 149 passed**: phone 86, desktop 24, projector 19, tablet 15, review edition 3, run set-up 1, no-leftovers check 1; round 13 adds 7 (English first visit, Hindi offline, Gujarati offline fallback, the class report on one page on two devices, young practice in Hindi and Gujarati) |
 | Accessibility (axe, WCAG 2 A/AA, serious and critical) | **0 violations** |
-| Print | the ladder report, the progress letter (this week, last week, the month view) and the class letter (last 30 days, this term) each print to exactly 1 A4 page |
-| Web bundle (`npm run check:bundle`) | entry **164.7 KB gzip** in all (index 160.9 plus runtime 3.8; budget 185 KB), both editions; 205 lazy chunks, the largest 46.6 KB; the twelve 15-17 practice chunks are 8.0 to 17.2 KB each, the two step-title chunks about 8.7 KB each |
+| Print | the class report (a class of 30, with the term dates), the ladder report, the progress letter (this week, last week, the month view) and the class letter each print to exactly 1 A4 page |
+| Web bundle (`npm run check:bundle`) | entry **164.8 KB gzip** in all (budget 185 KB), both editions; precache **120 files, 560.9 KB gzip** (budget 800 KB), no translation chunk in it; 229 lazy chunks, the largest 46.6 KB (budget 60 KB) |
 
 E2E clean-up: every test that signs up deletes its account, and the run fails if any is left. The
 no-leftovers check only counts, and only ever looks at example.org test addresses; no test or script
-touches any other account. Round 12 adds no sign-ups.
+touches any other account. Round 13 adds no sign-ups.
 
 ## Content now
 
-- **1446 items**, 1048 of them core. 23 simulations, 42 projects, 46 skill trees, 389 books, 729
+- **1447 items**, 1049 of them core. 23 simulations, 42 projects, 46 skill trees, 389 books, 729
   pictures (443 photos and diagrams plus 286 step and activity cards), 20 games, 55 careers,
   emergency numbers for 66 countries.
 - **Core subjects, items per band** (LEARN IT lessons included):
 
 | Subject | 3-5 | 6-8 | 9-11 | 12-14 | 15-17 | Ladder steps |
 |---|---|---|---|---|---|---|
-| Maths | 56 | 59 | 47 | 42 | 38 | 97 |
+| Maths | 56 | 60 | 47 | 42 | 38 | 97 |
 | Science | 26 | 28 | 32 | 34 | 32 | 49 |
 | Reading | 27 | 26 | 23 | 22 | 22 | 45 |
 | Writing | 19 | 31 | 24 | 22 | 23 | 42 |
@@ -515,53 +547,52 @@ touches any other account. Round 12 adds no sign-ups.
   Pakistan 8 / 10 / 10 / 10 / 10.
 - **Translations:** Hindi and Gujarati titles for 186 items each, full lesson text for 34 top items
   each, **all 305 LEARN IT lessons of every band**, **all 305 ladder step titles**, and **every practice
-  item of the 9-11, 12-14 and 15-17 steps** (98, 108 and 95; lazy per subject and tier). The practice
-  items of the 3-8 steps stay English (85 for 3-5 and 109 for 6-8 that are not among the 34 top items).
+  item of every ladder step**: 83 (3-5), 102 (6-8), 99 (9-11), 108 (12-14) and 95 (15-17) per
+  language, lazy per subject and tier. Other catalogue items (the explore lists) show their English
+  title unless they are among the 186.
 
 ## What to open in the review edition (after deploying)
 
-1. **Hindi or Gujarati 15-17 practice:** switch the language in Family settings, then with the
-   16-year-old (or View as 16) open a 15-17 ladder step and one of its practice activities, for
-   example compound interest (maths), a source activity (history) or a climate activity (geography):
-   title, steps, hook and check are in the language.
-2. **Step titles in Hindi or Gujarati:** with the language switched, open a child's ladder (parent area,
-   a child, Ladder), the ladder report and the progress letter's Four weeks view: the step names are in
-   the language. Classroom, Class ladder and the class letter show them too.
-3. **Term dates on the class report:** Classroom, a group, Class report: under the title the term's
-   first and last day (with a hint when no school calendar is set); the This term chip shows the term
-   so far. Set the calendar on the class letter (This term) and the report follows it.
-4. **Young maths practice:** with a 4-year-old or 7-year-old (or View as), open the Maths ladder and a
-   step such as Counting up to 5 things, Flat shapes, Column addition with exchanging or Halves and
-   quarters of an amount: each now has two practice activities of its own. The ladder order now finishes the 6-8 steps (written methods,
-   fractions, time, money, place value to 1000) before the first 9-11 step.
-5. **Class mode** (the round 11 flake): nothing new to see; the live e2e checks it.
+1. **Young practice in Hindi or Gujarati:** switch the language in Family settings, then with the
+   4-year-old or 7-year-old (or View as) open the Maths, Reading or Science ladder and a practice
+   activity of a step, for example Counting up to 5 things, Robot blending or Hundreds, tens and ones up
+   to 1000 (its new activity Paper hundreds, tens and ones): title, steps, hook and check are in the
+   language, and the answers are the same as in English.
+2. **Hindi offline on a phone:** with Hindi chosen, open a lesson, wait a minute, switch the phone to
+   flight mode and open it again: it is still in Hindi. (In English the first visit is now about
+   0.56 MB instead of 2.5 MB; nothing to see, it is just faster.)
+3. **Class report on one page:** Classroom, a group, Class report, then print (Ctrl+P on the PC): one A4
+   page with the term dates under the title.
+4. **Translation review files (on the PC, not in the app):** in the repo folder run
+   `npm run i18n:export hi`, then open `i18n-review/hi-steps.csv` in Excel: English, Hindi, a note
+   column. `docs/TRANSLATION_REVIEW.md` explains the rest for a reviewer.
+5. **Class mode and the rest:** nothing new to see; the live e2e checks them.
 
 ## Not done or partly done (honest list)
 
 - **Translations need a native speaker:** UI strings, 186 titles, 34 item lessons, all 305 LEARN IT
-  lessons, the 305 step titles and the 301 practice items per language were drafted by helper agents
-  with gender-neutral wording. Terms to check this round: Hindi satra used for both a school term and
-  sessions; mean and average; natural selection and variation (prakritik chayan, vividhata); the
-  letter closings in the 15-17 writing items; Year 12 left in English; Four score glossed as kodi; the
-  Gitanjali lines are the helpers' own rendering; Gujarati history items use tu while the 15-17
-  history lessons use tame; and the earlier lists (chance words, discriminant, gradient and intercept,
-  provenance and corroboration, tricolon and anaphora and so on).
-- **Practice items of the 3-8 steps** (85 for 3-5 and 109 for 6-8, other than the 34 top items) are
-  still English only; every 9-17 practice item is translated.
+  lessons, the 305 step titles and the 487 practice items per language were drafted by helper agents
+  with gender-neutral wording. The workflow is ready (`docs/TRANSLATION_REVIEW.md`, with a checklist of
+  the terms the helpers were unsure of, round 13's included: big numbers in lakh, faces and edges,
+  waterproof, bossy verb, finger space, the Gujarati tu and tame forms and so on); the person is not.
+- **English wording the helpers noticed** and left alone (listed at the end of the checklist): the
+  catch-the-globe hook says ball, the dissolve hook compares sugar with sand, the laundry tally says
+  tops and shirts, the parrot treasure step 6, the dough capitals summary. None changes an answer.
+- **Catalogue titles:** items that are not on a ladder and not among the 186 show English titles in
+  the explore lists, also in Hindi and Gujarati.
+- **Offline in Hindi or Gujarati** needs the background save of that language (about 1 MB) to have
+  finished once while online; before that, a lesson never opened shows English offline. The app does
+  not yet tell the family whether the language is fully saved.
 - **Pictures:** the 286 cards are original diagrams drawn from the lesson text (English only), not
-  photographs; the 41 new young maths items reuse the cards of their steps.
+  photographs; the new place-value item reuses its step's card.
 - **Class ladder overview and class letter** count only children of the family's own groups on this
   device; the school calendar syncs, the class report's period choice does not (it is per visit).
-- **Service worker install size:** the first visit precaches every lazy chunk (214 files, about 2.5 MB
-  gzip), and about 1.9 MB of it is Hindi and Gujarati translation chunks an English family never uses.
-  It works, but it is heavy on a slow phone link and made the round 12 live e2e slower (D-124); round
-  13 goal 1.
 - **Native apps** were bundle-checked in round 4, not run on a device. Passkeys still web-only.
 - **Professional review** (medical, first aid, languages) is still open.
 
 ## Open questions for the owner
 
-1. **Language review.** Who can review `hi.json`, `gu.json` and the `content/i18n/*-lessons.json` files?
+1. **Language review.** Who can review the Hindi and Gujarati text? `npm run i18n:export hi` (or gu) makes the files to send them; `docs/TRANSLATION_REVIEW.md` is the guide.
 2. **Medical and first-aid review.** Still open. Every health lesson is labelled *Awaiting review by a medical professional*.
 3. **Expert checks** flagged in round 1 (abdominal thrusts for 12-17, raise their legs, low blood
    sugar timings, seizure wording, puberty age ranges, water safety, the be-a-tree dog advice, food
@@ -573,4 +604,4 @@ touches any other account. Round 12 adds no sign-ups.
 
 ## Next session prompt
 
-HOME TUTOR - BUILD ROUND 13 (one session; round 12 ran on the owner's PC, this one may run on the PC or once in the cloud). Left over from round 12: the native-speaker review of the Hindi and Gujarati text (the terms listed under Not done in docs/STATUS.md); the practice items of the 3-8 ladder steps (85 for 3-5 and 109 for 6-8, other than the 34 top items) are still English only. Never ask questions, decide yourself and record each decision with its reason in docs/DECISIONS.md, and push your branch after every finished step (a save point at least every 15-20 minutes). Read docs/STATUS.md, docs/PLAN.md, docs/ARCHITECTURE.md, docs/DECISIONS.md, docs/LADDERS.md and docs/CURRICULUM.md first, then the brief docs/brief/MASTER_PROMPT_V2.md where needed. Work on a new claude/ branch from main. Up to 5 parallel helper agents are fine for research and content; you integrate and verify their work, and have an independent helper recheck every maths answer and every translated number. Both editions are deployed from the owner's PC with bash scripts/deploy.sh and bash scripts/deploy.sh unlocked; do not deploy inside the build round, keep everything deployable from the PC, keep D1 migrations additive (0001 to 0003 exist) and add a new Durable Object migration tag for any class change. Every new write of a row keyed by an account id must stay conditional on the account existing in the same statement (D-114). Sign-up is rate-limited to 10 per hour per IP, so keep the number of e2e sign-ups per run where it is or lower. The review edition database holds the owner's own real account (with a passkey and progress records): no test, script or clean-up may touch accounts that are not example.org test accounts, and the no-leftovers route must only count or delete example.org test accounts. Unit tests must keep passing on Windows too (forward slashes, CRLF ignored). Goals in order: (1) Service worker install size (found at the round 12 close): the service worker precaches every lazy chunk, 214 files and about 2.5 MB gzip, and 90 of them (about 1.9 MB gzip) are Hindi and Gujarati translation chunks that an English family never uses. Keep the hi- and gu- chunks out of the precache list in scripts/postbuild-pwa.ts and cache them on first use instead (or precache only the chosen language once a family picks Hindi or Gujarati), so the first visit of an English family downloads about 0.65 MB; a lesson already opened in Hindi or Gujarati must still work offline, and a translation chunk that cannot load offline must fall back to the English text, never to an error. Keep the offline e2e test green and add one for a Hindi family offline after opening a lesson, and add a budget check for the precache size. (2) Translations: Hindi and Gujarati titles, summaries, steps, hooks and checks for the practice items linked from the ladder steps of the 3-5 and 6-8 bands that are not among the 34 top items (a young tier of lazy per subject chunks next to the 9-11, 12-14 and 15-17 ones, each under 60 KB gzip, validated by scripts/practice-i18n.ts, laid over the English so answers never change; simple words a parent can read aloud). (3) A translation review workflow for a native speaker (PLAN later rounds item 3): a script that exports every Hindi or Gujarati string with its English source and id to one CSV file per language and area, and a script that reads a corrected CSV back into the JSON files, checked by the same validators so a correction can never break shape, script or tokens; document it in docs/ARCHITECTURE.md and add the open terms from docs/STATUS.md as a short checklist for the reviewer. (4) Teacher tools: the class report prints to exactly one A4 page with the term dates, as the class letter does (an e2e print check). (5) Keep the web entry at 185 KB gzip or less. Keep the rule that every e2e test that signs up deletes its account (the no-leftovers check must pass and must only ever count or delete example.org test accounts), keep all tests green, add tests for new work, keep CI passing, update docs/STATUS.md with test numbers, content counts per subject and band, ladder steps per subject, what the owner should open in the review edition and a new Next session prompt with no double quotes in it (put anything left over at the top of it), then fast-forward main to your branch and push both. When you have finished and pushed main, stop; the owner's PC deploys and runs the live e2e. Never commit secrets, account IDs, database ids, personal data or the owner name or email; the repo is public. Do not add a licence. Do not call any paid AI API; the AI tutor stays off and hidden.
+HOME TUTOR - BUILD ROUND 14 (one session; rounds 12 and 13 ran on the owner's PC, this one may run on the PC or once in the cloud). Left over from round 13: the native-speaker review of the Hindi and Gujarati text (the workflow and the terms checklist are in docs/TRANSLATION_REVIEW.md; it needs a person, not code); five English wording slips the helpers noticed (end of that checklist: decide each, fix it in English, Hindi and Gujarati or leave it with a reason). Never ask questions, decide yourself and record each decision with its reason in docs/DECISIONS.md, and push your branch after every finished step (a save point at least every 15-20 minutes). Read docs/STATUS.md, docs/PLAN.md, docs/ARCHITECTURE.md, docs/DECISIONS.md, docs/LADDERS.md, docs/CURRICULUM.md and docs/TRANSLATION_REVIEW.md first, then the brief docs/brief/MASTER_PROMPT_V2.md where needed. Work on a new claude/ branch from main. Up to 5 parallel helper agents are fine for research and content; you integrate and verify their work, and have an independent helper recheck every maths answer and every translated number. Both editions are deployed from the owner's PC with bash scripts/deploy.sh and bash scripts/deploy.sh unlocked; do not deploy inside the build round, keep everything deployable from the PC, keep D1 migrations additive (0001 to 0003 exist) and add a new Durable Object migration tag for any class change. Every new write of a row keyed by an account id must stay conditional on the account existing in the same statement (D-114). Sign-up is rate-limited to 10 per hour per IP, so keep the number of e2e sign-ups per run where it is or lower. The review edition database holds the owner's own real account (with a passkey and progress records): no test, script or clean-up may touch accounts that are not example.org test accounts, and the no-leftovers route must only count or delete example.org test accounts. Unit tests must keep passing on Windows too (forward slashes, CRLF ignored). Goals in order: (1) Tutor session notes the parent sees (PLAN later rounds item 4): a tutor with an invite account writes a short note after a session (what was practised, what went well, what to do next, linked to ladder steps where it fits); the parent sees the notes on the child's page and in the progress letter; stored server-side with an additive D1 migration 0004 and the D-114 rule, synced and private to the family; the e2e reuses the existing tutor invite flow without new sign-ups. (2) Offline language status: in Family settings show whether the chosen Hindi or Gujarati is fully saved for offline use (from the service worker language cache) with a Save now button, so a family knows before going offline; e2e for it. (3) Hindi and Gujarati titles and one-line summaries for the remaining core items that are not on a ladder and not among the 186 (the explore and search lists), lazy per subject chunks under 60 KB gzip, checked by the validator and exported by the review workflow. (4) Keep the web entry at 185 KB gzip or less and the precache at 800 KB gzip or less. Keep the rule that every e2e test that signs up deletes its account (the no-leftovers check must pass and must only ever count or delete example.org test accounts), keep all tests green, add tests for new work, keep CI passing, update docs/STATUS.md with test numbers, content counts per subject and band, ladder steps per subject, what the owner should open in the review edition and a new Next session prompt with no double quotes in it (put anything left over at the top of it), then fast-forward main to your branch and push both. When you have finished and pushed main, stop; the owner's PC deploys and runs the live e2e. Never commit secrets, account IDs, database ids, personal data or the owner name or email; the repo is public. Do not add a licence. Do not call any paid AI API; the AI tutor stays off and hidden.
