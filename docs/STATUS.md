@@ -15,6 +15,21 @@ the PC (main c61aa1b; every live test passed in at least one run). Rounds 1 to 1
   (0001 to 0005 exist) and **no Durable Object change**: only app code, content and translation chunks. Then:
   `E2E_BASE_URL=https://home-tutor.german-journey.workers.dev E2E_UNLOCKED_URL=https://home-tutor-unlocked.german-journey.workers.dev npx playwright test`.
   **Round 17 deploy:** see the line below, written at the close.
+- **Round 17 is live on both editions** (deployed from the PC on 2026-12-10, 19:10-19:12 UTC, main
+  2d54d63; no migration). Health, the classroom WebSocket, the live service worker versions and the new
+  Hindi and Gujarati teach and activity chunks were checked on both; CI green on main. Live e2e from the
+  PC: **141 of 165 in the first full run** (17.4 min): the failures were tests that ran out of time
+  waiting for pages (60 s test timeouts, one ECONNRESET), as in rounds 12, 15 and 16, while the same
+  tests passed locally in one run. **All four round 17 tests passed in that run.** One example.org test
+  account (the second device test's) was left and was deleted through the normal delete-account route.
+  Reruns: the 21 tests without a sign-up 20 of 21 with two workers, the one left (the Bright look on a
+  phone) 3 of 3 alone; after 20:00 UTC (a new sign-up hour) the cloud sign-up and second device tests
+  2 of 2, and the tutor test passed on its second try (the first ran out of time in its own clean-up
+  request; its parent account was deleted the same way). **Every live test passed in at least one
+  run**, and no test account is left (0 of every run's addresses). Databases after: normal edition 0
+  accounts, 0 records, 0 tutor notes (this run's 13 rate-limit rows deleted, 30 older harmless test
+  rows remain); review edition unchanged (the owner's account: 1 session, 31 records, 1 passkey; 0
+  tutor notes).
 - **Round 16 was live on both editions** (deployed from the PC on 2026-12-10, 16:25-16:27 UTC, main
   03cb9ad; no migration). Health, the tutor note route (401 without sign-in) and the live service worker
   versions were checked on both; CI green on main. Live e2e from the PC: **121 of 161 in the first full
