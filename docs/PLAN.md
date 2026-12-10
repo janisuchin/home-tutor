@@ -125,7 +125,7 @@ Legend: ✅ done (round 1 unless marked R2) · 🟡 partly done · ⬜ not start
 ## Later rounds
 1. ✅ Deploy, then run the e2e suite against the live URL (done from the owner's PC).
 2. ✅ Hindi UI (R2); Gujarati UI next, plus translated content for the most-used items.
-3. Professional reviews of content (medical, first aid, languages) and a translation workflow.
+3. Professional reviews of content (medical, first aid, languages); ✅ a translation review workflow (R13: CSV export and checked import, docs/TRANSLATION_REVIEW.md).
 4. ✅ Passkeys and tutor invite accounts (R2); next: tutor session notes the parent sees.
 5. ✅ Realtime classroom (R3 polls, R4 WebSocket push and Teach together); ✅ attendance sync and class reports (R2).
 6. Native builds (Android first) with EAS; ✅ share sheet for exports (R2); native print.
@@ -141,4 +141,11 @@ Legend: ✅ done (round 1 unless marked R2) · 🟡 partly done · ⬜ not start
 - ✅ Hindi and Gujarati for the 95 practice items of the 15-17 steps and all 305 ladder step titles (lazy).
 - ✅ Maths ladder 3-8: a lesson, a probe and two practice items on every step (41 new young items), band order.
 - ✅ Term dates on the class report and the class letter; a This term period on the class report.
-- ⬜ Practice items of the 3-8 steps in Hindi and Gujarati; a translation review workflow for a native speaker.
+- ✅ Practice items of the 3-8 steps in Hindi and Gujarati; a translation review workflow for a native speaker (R13).
+
+## Round 13 additions (run on the owner's PC)
+- ✅ Service worker: Hindi and Gujarati chunks are no longer precached (first visit about 0.56 MB, was 2.5 MB); cached on first use, and the family's own language in the background; precache budget in CI.
+- ✅ Hindi and Gujarati for the 185 practice items of the 3-5 and 6-8 steps (two young tiers per subject): every practice item of every step is now translated.
+- ✅ Translation review: CSV export per language and area, a checked import, the reviewer's guide and the open-terms checklist.
+- ✅ The class report prints on one A4 page with the term dates (a class of 30, e2e print check).
+- ⬜ A native speaker to review with the new workflow; the medical and first-aid review.

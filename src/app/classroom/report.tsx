@@ -29,8 +29,11 @@ export default function ClassReportScreen() {
 
 /** Print-only rules for the one-page layout (web), added while the report is open. */
 const ONE_PAGE_CSS =
-  '@media print { #root { zoom: 0.72; } [data-rcell] { padding-top: 1px !important; padding-bottom: 1px !important; } ' +
-  '[data-rareas] { display: block !important; column-count: 3; column-gap: 16px; } [data-rareas] > * { break-inside: avoid; } }';
+  '@media print { #root { zoom: 0.72; } ' +
+  '[data-rcell] { padding-top: 1px !important; padding-bottom: 1px !important; } ' +
+  '[data-rcell], [data-rcell] * { font-size: 12px !important; line-height: 16px !important; } ' +
+  '[data-rareas] { display: block !important; column-count: 3; column-gap: 16px; } ' +
+  '[data-rareas] > * { display: block !important; break-inside: avoid; font-size: 11px !important; line-height: 14px !important; } }';
 
 function Cell({ children, w = 90, bold }: { children: React.ReactNode; w?: number; bold?: boolean }) {
   return (
