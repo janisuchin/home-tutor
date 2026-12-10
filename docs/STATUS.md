@@ -18,7 +18,21 @@ summarised below.
   migration tag** (the classroom class is unchanged). Then:
   `E2E_BASE_URL=https://home-tutor.german-journey.workers.dev E2E_UNLOCKED_URL=https://home-tutor-unlocked.german-journey.workers.dev npx playwright test`.
   **Round 15 deploy:** see the line below, written at the close.
-- **Round 14 is live on both editions** (deployed from the PC on 2026-12-10, about 04:00 UTC, main
+- **Round 15 is live on both editions** (deployed from the PC on 2026-12-10, about 09:27 UTC, main
+  1639cd3; migration 0005 applied to both databases). Health, the new tutor note route (401 without
+  sign-in), the classroom WebSocket route and the live service worker versions were checked on both.
+  Live e2e from the PC: **132 of 157 in the first full run**, which took 16.9 min (round 14's took 5.8):
+  the 25 failures were page loads that timed out (net::ERR_TIMED_OUT, page.goto over 60 s); a probe
+  saw the page's HTML itself pending for 45 s and then load in under a second, so the PC's link to
+  workers.dev was stalling again, as in round 12 (D-124). Every round 15 test passed in that run (the
+  tutor changing and deleting notes and the ladder report, teach together on phone and desktop, the
+  cards and search), and so did the no-leftovers check. Reruns of the failed tests: 21 of 25, then 3
+  of 4, then the last two 2 of 2 each with one worker; class mode on desktop, which needs a sign-up,
+  was rerun after 10:00 UTC (a new sign-up hour): **passed** (16.1 s, no account left). **Every live test passed in at least
+  one run.** Databases after: normal edition 0 accounts, 0 records, 0 tutor notes (40 harmless test
+  rate-limit rows); review edition unchanged (the owner's account: 1 session, 31 records, 1 passkey;
+  0 tutor notes).
+- **Round 14 was live on both editions** (deployed from the PC on 2026-12-10, about 04:00 UTC, main
   c7095ca; migration 0004 applied to both databases). Health, the new notes route (401 without
   sign-in), the classroom WebSocket route and the live service worker versions were checked on both.
   Live e2e from the PC: **151 of 153 in the full run** (5.8 min, no retries). Teach together timed out
