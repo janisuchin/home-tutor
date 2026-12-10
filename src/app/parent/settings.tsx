@@ -206,7 +206,7 @@ function WebLanguageOffline({ lang, language }: { lang: string; language: string
   return (
     <View testID="language-offline" style={{ gap: 6 }}>
       <Txt variant="label">{t('langOffline.title', { language })}</Txt>
-      <Txt testID="language-offline-status" accessibilityLiveRegion="polite">
+      <Txt testID={`language-offline-${!checked ? 'loading' : !status || !status.total ? 'unknown' : busy ? 'saving' : full ? 'saved' : 'partial'}`} accessibilityLiveRegion="polite">
         {full ? '✅' : busy ? '⏳' : '⚠️'} {text}
       </Txt>
       {status && status.total && !full ? <ProgressBar value={status.saved / status.total} label={t('langOffline.title', { language })} /> : null}
