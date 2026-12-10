@@ -5,8 +5,9 @@
  *   npx tsx scripts/i18n-review.ts import <file.csv> [--dry-run] reads a corrected CSV back into the JSON files
  *
  * Areas: ui (the app's screens), titles (item titles and summaries), lessons (the top items' lessons and
- * every LEARN IT lesson), practice (the practice items of the ladder steps) and steps (ladder step
- * titles). Each row holds one text: area, item, field, the English, the translation, an empty note
+ * every LEARN IT lesson), practice (the practice items of the ladder steps), steps (ladder step
+ * titles, and since rounds 16 and 17 their key words, mistakes, things to say, idea and how to teach
+ * it) and, since round 17, activities (the activity text of the life-skills and projects items). Each row holds one text: area, item, field, the English, the translation, an empty note
  * column for the reviewer, and the file and JSON pointer it came from. The reviewer changes only the
  * translation column (and may write in the note column), in Excel, LibreOffice or Google Sheets, and
  * saves the file as CSV (UTF-8).
@@ -26,9 +27,10 @@ import { checkLessonTranslation, LESSON_SCRIPTS, lessonSkeleton } from './lesson
 import { practiceSkeleton } from './practice-i18n';
 import { validateAll } from './validate-content';
 import { treeTexts } from './area-i18n';
+import { activitySkeleton, checkActivityTranslation } from './activity-i18n';
 
 export const REVIEW_LANGS = ['hi', 'gu'] as const;
-export const AREAS = ['ui', 'titles', 'lessons', 'practice', 'steps'] as const;
+export const AREAS = ['ui', 'titles', 'lessons', 'practice', 'steps', 'activities'] as const;
 export type Area = (typeof AREAS)[number];
 export const CSV_HEADER = ['area', 'item', 'field', 'english', 'translation', 'note', 'file', 'path'];
 
@@ -47,6 +49,10 @@ const FILE_AREAS: [RegExp, Area][] = [
   [/^content\/i18n\/areas\/(hi|gu)-trees\.json$/, 'titles'],
   // Round 16 (D-139): the key words, mistakes and things to say of the steps (/steps/<id>/<field>/<n>).
   [/^content\/i18n\/steps\/(hi|gu)-step-fields-[a-z]+\.json$/, 'steps'],
+  // Round 17 (D-141): the idea and how to teach it of the steps (/steps/<id>/idea, /steps/<id>/teach).
+  [/^content\/i18n\/steps\/(hi|gu)-step-teach-[a-z]+\.json$/, 'steps'],
+  // Round 17 (D-142): the activity text of the life-skills and projects items (/items/<id>/...).
+  [/^content\/i18n\/activities\/(hi|gu)-activity-[a-z-]+\.json$/, 'activities'],
 ];
 
 /** The area and language of a translation file (repo-relative path), or undefined for any other file. */
@@ -77,6 +83,7 @@ export function translationFiles(root: string, lang: string): string[] {
     ...list('content/i18n/lessons'),
     ...list('content/i18n/practice'),
     ...list('content/i18n/steps'),
+    ...list('content/i18n/activities'),
   ].filter((f) => existsSync(join(root, f)) && fileArea(f)?.lang === lang);
 }
 
@@ -117,6 +124,8 @@ export interface Sources {
   stepFields: Map<string, Record<string, string[]>>;
   /** Round 16: the English skill tree names, tree id -> { title, nodes }. */
   trees: Map<string, { title: string; nodes: Map<string, string> }>;
+  /** Round 17: the English idea and how to teach it of every step. */
+  stepTeach: Map<string, Record<string, string>>;
 }
 
 export function loadSources(root: string): Sources {
@@ -127,6 +136,7 @@ export function loadSources(root: string): Sources {
     stepTitles: new Map(src.ladders.flatMap((l) => l.steps.map((s) => [s.id, s.title] as [string, string]))),
     stepFields: new Map(src.ladders.flatMap((l) => l.steps.map((s) => [s.id, { words: s.words, mistakes: s.mistakes, say: s.say }] as [string, Record<string, string[]>]))),
     trees: treeTexts(src),
+    stepTeach: new Map(src.ladders.flatMap((l) => l.steps.map((s) => [s.id, { idea: s.idea, teach: s.teach }] as [string, Record<string, string>]))),
   };
 }
 
@@ -139,6 +149,8 @@ export function englishFor(s: Sources, area: Area, ptr: string): string | undefi
     if (parts.length === 2) return s.stepTitles.get(parts[1]);
     // Round 16 (D-139): /steps/<id>/<words|mistakes|say>/<n>.
     if (parts.length === 4 && /^\d+$/.test(parts[3])) return s.stepFields.get(parts[1])?.[parts[2]]?.[Number(parts[3])];
+    // Round 17 (D-141): /steps/<id>/idea and /steps/<id>/teach.
+    if (parts.length === 3 && (parts[2] === 'idea' || parts[2] === 'teach')) return s.stepTeach.get(parts[1])?.[parts[2]];
     return undefined;
   }
   if (area === 'titles' && parts[0] === 'trees') {
@@ -153,7 +165,7 @@ export function englishFor(s: Sources, area: Area, ptr: string): string | undefi
   if (!item) return undefined;
   const rest = parts.slice(2);
   if (area === 'titles') return rest.length === 1 && (rest[0] === 'title' || rest[0] === 'summary') ? (item[rest[0]] as string | undefined) : undefined;
-  const sk = area === 'practice' ? practiceSkeleton(item) : lessonSkeleton(item);
+  const sk = area === 'practice' ? practiceSkeleton(item) : area === 'activities' ? activitySkeleton(item) : lessonSkeleton(item);
   const v = getAt(sk, rest);
   return typeof v === 'string' ? v : undefined;
 }
@@ -305,7 +317,7 @@ export function importRows(root: string, table: string[][], s = loadSources(root
     setAt(doc, parts, text);
     res.changed.set(file, doc);
     res.applied++;
-    if (fa.area === 'lessons' || fa.area === 'practice') {
+    if (fa.area === 'lessons' || fa.area === 'practice' || fa.area === 'activities') {
       if (!touchedItems.has(file)) touchedItems.set(file, new Set());
       touchedItems.get(file)!.add(parts[1]);
     }
@@ -316,9 +328,9 @@ export function importRows(root: string, table: string[][], s = loadSources(root
     if (fa.area === 'ui') res.errors.push(...checkUiLocale(s.en, doc as Record<string, string>, file));
     for (const id of touchedItems.get(file) ?? []) {
       const item = s.items.get(id)!;
-      const sk = fa.area === 'practice' ? practiceSkeleton(item) : lessonSkeleton(item);
       const errs: string[] = [];
-      checkLessonTranslation(sk, (doc as any).items[id], id, LESSON_SCRIPTS[fa.lang], errs);
+      if (fa.area === 'activities') checkActivityTranslation(activitySkeleton(item), (doc as any).items[id], id, LESSON_SCRIPTS[fa.lang], errs);
+      else checkLessonTranslation(fa.area === 'practice' ? practiceSkeleton(item) : lessonSkeleton(item), (doc as any).items[id], id, LESSON_SCRIPTS[fa.lang], errs);
       res.errors.push(...errs.map((e) => `${file} ${e}`));
     }
   }

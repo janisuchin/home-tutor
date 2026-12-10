@@ -170,3 +170,10 @@ Legend: ✅ done (round 1 unless marked R2) · 🟡 partly done · ⬜ not start
 - ✅ Key words, common mistakes and things to say for all 305 ladder steps in Hindi and Gujarati, on the drawn step card and in the adult ladder view (checked, exported for review).
 - ✅ Five English slips fixed (one was a wrong common mistake in unit prices; its card was drawn again).
 - ⬜ A native speaker to review with the workflow; the medical and first-aid review; the step's idea and how to teach it in Hindi and Gujarati.
+
+## Round 17 additions (run on the owner's PC)
+- ✅ The idea and how to teach it of all 305 ladder steps in Hindi and Gujarati, in the ladder view (parent, tutor, and the child's current step) and the starting check (checked, exported for review).
+- ✅ The activity text of the 34 life-skills and 17 projects items in Hindi and Gujarati: steps, safety lines, versions, substitutions, notes, checks and the simulation (checked, exported for review as a sixth file).
+- ✅ Polish: the explore search also finds the child's books and careers.
+- ✅ Nine English slips the translators found were fixed in three languages.
+- ⬜ A native speaker to review with the workflow; the medical and first-aid review; New marks across devices (open question 6).

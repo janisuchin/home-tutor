@@ -484,3 +484,25 @@ and no key exists.
   rule as `scripts/make-step-cards.py`, and `CardText` draws them. `scripts/step-fields-i18n.ts`
   checks all 305 steps per language (run by the validator); `scripts/card-i18n.ts` checks the card's
   picks. The review export puts them in the steps file at `/steps/<id>/<field>/<n>`.
+
+## Round 17
+
+- **Idea and how to teach it (D-141).** `content/i18n/steps/<lang>-step-teach-<subject>.json` (6 per
+  language), apart from the step fields so the drawn card does not load them; `src/i18n/steps.ts` adds
+  `loadStepTeach()`, `stepTeach()` (each text falls back to English on its own) and
+  `useStepTeach(subject)`, used by `LadderView` (the idea for the adult and for the child's current
+  step, the How to teach it notes for the adult) and the starting check's result.
+  `scripts/step-teach-i18n.ts` checks all 305 steps per language (run by the validator; `check-file`
+  checks a draft outside the repo). The review export puts them in the steps file at
+  `/steps/<id>/idea` and `/steps/<id>/teach`.
+- **Activity text (D-142).** `content/i18n/activities/<lang>-activity-<area>.json` for life-skills and
+  projects, registered in `src/i18n/lessons.ts` as chunks `activity-<area>` and found by
+  `activityChunkFor(item)`; `useLessonText()` loads it on the item page only (`pageChunksFor`), and
+  `lessonText()` lays it over the item with `overlay()`, which replaces strings and keeps every
+  non-string (rating, answers, correct flags) and every list length. `scripts/activity-i18n.ts`
+  (`activitySkeleton()`, `checkActivityChunks()`) checks the full shape; the review workflow has a
+  sixth area, `activities`, with the same skeleton for its English and its import check.
+- **Books and careers in search (D-143).** `bookSearchTexts()` and `careerSearchTexts()` in
+  `src/core/search.ts` build English search texts for the existing `searchActivities()`; the explore
+  screen loads `/content/books.json` and `/content/careers.json` on the first search and filters them
+  as the books and careers pages do (`booksFor`, the child's band).

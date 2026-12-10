@@ -176,6 +176,25 @@ chunkLoaders.gu['practice-writing-68'] = () => import('../../content/i18n/practi
 chunkLoaders.gu['practice-history-68'] = () => import('../../content/i18n/practice/gu-history-68.json').then(file);
 chunkLoaders.gu['practice-geography-68'] = () => import('../../content/i18n/practice/gu-geography-68.json').then(file);
 
+/**
+ * Round 17 (D-142): the activity text (steps, safety lines, versions, substitutions, adult and
+ * certification notes, checks and the simulation) of every life-skills and projects item, one lazy
+ * chunk per language and area (content/i18n/activities/<lang>-activity-<area>.json, checked by
+ * scripts/activity-i18n.ts), registered as chunk names `activity-<area>`. Only the item page loads
+ * them (lists take titles from the area chunks, D-138). Health and first aid stay English until the
+ * medical review.
+ */
+export const ACTIVITY_AREAS = ['life-skills', 'projects'] as const;
+chunkLoaders.hi['activity-life-skills'] = () => import('../../content/i18n/activities/hi-activity-life-skills.json').then(file);
+chunkLoaders.hi['activity-projects'] = () => import('../../content/i18n/activities/hi-activity-projects.json').then(file);
+chunkLoaders.gu['activity-life-skills'] = () => import('../../content/i18n/activities/gu-activity-life-skills.json').then(file);
+chunkLoaders.gu['activity-projects'] = () => import('../../content/i18n/activities/gu-activity-projects.json').then(file);
+
+/** The activity chunk an item's page needs (D-142), or none. */
+export function activityChunkFor(item: { area?: string }): string[] {
+  return item.area && (ACTIVITY_AREAS as readonly string[]).includes(item.area) ? [`activity-${item.area}`] : [];
+}
+
 /** The practice chunks an ordinary core item may be in (D-110, D-115), or none. */
 export function practiceChunkFor(item: { id: string; subject?: string; ageBands?: readonly string[]; learn?: unknown }): string[] {
   if (item.learn || Object.keys(CHUNKS_BY_PREFIX).some((x) => item.id.startsWith(x))) return [];
@@ -210,13 +229,15 @@ export async function loadLessonChunk(lang: string, chunk: string): Promise<void
   chunkLoaded[key] = (await l()).items;
 }
 
-type Lessonish = { id: string; subject?: string; ageBands?: readonly string[]; learn?: unknown };
+type Lessonish = { id: string; subject?: string; area?: string; ageBands?: readonly string[]; learn?: unknown };
 /** Every chunk an item needs: its LEARN IT lesson chunk by band, or its subject's practice chunk. */
 const allChunksFor = (item: Lessonish, bands = item.ageBands) => [...chunksFor(item.id, bands), ...practiceChunkFor(item)];
+/** Round 17: what the item page loads, the chunks above and the item's activity chunk (D-142). */
+const pageChunksFor = (item: Lessonish) => [...allChunksFor(item), ...activityChunkFor(item)];
 
 const pending = (lang: string, item: Lessonish) => [
   ...(loaders[lang] && !loaded[lang] ? ['top'] : []),
-  ...allChunksFor(item).filter((c) => chunkLoaders[lang]?.[c] && !chunkLoaded[`${lang}:${c}`]),
+  ...pageChunksFor(item).filter((c) => chunkLoaders[lang]?.[c] && !chunkLoaded[`${lang}:${c}`]),
 ];
 
 /** Lay a translation over a value of the same shape: strings replace strings, arrays need the same length. */
@@ -236,7 +257,7 @@ export function overlay<T>(base: T, tr: unknown): T {
 export function lessonText<T extends { id: string }>(item: T, lang = getLanguage()): T {
   const tr =
     loaded[lang]?.[item.id] ??
-    [...chunksFor(item.id), ...practiceChunkFor({ ...(item as Lessonish), ageBands: PRACTICE_BANDS })]
+    [...chunksFor(item.id), ...practiceChunkFor({ ...(item as Lessonish), ageBands: PRACTICE_BANDS }), ...activityChunkFor(item as Lessonish)]
       .map((c) => chunkLoaded[`${lang}:${c}`]?.[item.id])
       .find(Boolean);
   return tr ? overlay(item, tr) : item;
@@ -280,7 +301,7 @@ export async function loadLessonTexts(lang: string): Promise<Record<string, unkn
 }
 
 /** Hook: the item with its steps and check in the UI language when a translation exists. */
-export function useLessonText<T extends { id: string; ageBands?: readonly string[]; subject?: string }>(item: T | undefined): T | undefined {
+export function useLessonText<T extends { id: string; ageBands?: readonly string[]; subject?: string; area?: string }>(item: T | undefined): T | undefined {
   useT();
   const lang = getLanguage();
   const [, setV] = useState(0);
@@ -289,7 +310,7 @@ export function useLessonText<T extends { id: string; ageBands?: readonly string
   useEffect(() => {
     if (!need.length || !item) return;
     let live = true;
-    Promise.all([loadLessonTexts(lang), ...allChunksFor(item).map((c) => loadLessonChunk(lang, c))])
+    Promise.all([loadLessonTexts(lang), ...pageChunksFor(item).map((c) => loadLessonChunk(lang, c))])
       .then(() => live && setV((v) => v + 1))
       .catch(() => {
         /* offline before it was cached: English meanwhile */

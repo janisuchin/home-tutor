@@ -13,7 +13,7 @@ In the project folder:
 npm run i18n:export hi        (or: npm run i18n:export gu)
 ```
 
-This writes five CSV files per language into `i18n-review/` (the folder is not committed):
+This writes six CSV files per language into `i18n-review/` (the folder is not committed):
 
 | File | What it holds | Texts per language |
 |---|---|---|
@@ -21,9 +21,10 @@ This writes five CSV files per language into `i18n-review/` (the folder is not c
 | `<lang>-titles.csv` | titles and one-line summaries of the most used activities (186), since round 14 of every other core activity not on a ladder (199, mostly country history and geography), and since round 16 of the 375 activities outside the core subjects (life skills, health, first aid, projects, simulations and the other areas) and the names of the 46 skill trees and their 326 nodes | about 1,890 |
 | `<lang>-lessons.csv` | the LEARN IT lessons of every ladder step and the top activities | about 25,000 |
 | `<lang>-practice.csv` | the practice activities of the ladder steps | about 10,000 |
-| `<lang>-steps.csv` | the names of the 305 ladder steps and, since round 16, their key words, common mistakes and things to say (the `field` part of the pointer says which: `/steps/<id>/words/0`) | about 4,500 |
+| `<lang>-steps.csv` | the names of the 305 ladder steps and, since round 16, their key words, common mistakes and things to say (the `field` part of the pointer says which: `/steps/<id>/words/0`), and since round 17 each step's idea and how to teach it (`/steps/<id>/idea`, `/steps/<id>/teach`) | about 5,100 |
+| `<lang>-activities.csv` | since round 17, the activity text of the 34 life-skills and 17 projects items: steps, safety lines, the Basic, Better and Advanced versions, substitutions, the adult and certification notes, the checks and the leaking-sink simulation | about 1,280 |
 
-Start with `ui`, `steps` and `titles` (small and seen most), then `practice`, then `lessons`. The
+Start with `ui`, `steps` and `titles` (small and seen most), then `activities` (its safety lines first), `practice`, then `lessons`. The
 `lessons` and `practice` files can be filtered by the `item` column; item ids start with the subject
 (`ma-`/`mf-` maths, `sc-`/`sf-` science, `re-`/`rf-` reading, `wr-`/`wf-` writing, `hi-`/`hf-`
 history, `ge-`/`gf-` geography) and LEARN IT lessons have `-l-` in them.
@@ -243,3 +244,50 @@ items only; near-duplicate titles (saving jar, water a plant); the circuits step
 day and night question; the listen-to-sounds mistakes that describe the adult; capital letters for
 emphasis (HERE, IS); the compass mistake whose bracket gives the rule; the capitals step that leaves
 out I; per cent and percent; gradient and slope; numerals 0-5 titled 1 to 5.
+
+**Round 17: the idea and how to teach it of the 305 steps, and the activity text of the life-skills and projects items**
+
+Drafted by helper agents and rechecked by independent helpers (every maths text, every number, every
+safety line and every answer). The rechecks fixed: since the 1800s written as the decade 1800-1809
+(Hindi), millions of years as lakhs (Hindi), an only added to the small business safety note (Hindi),
+and the leaking-sink choices worded as if the child tightens the pipe (Hindi). Where the natural word
+order would change the order of the numbers, the texts were rephrased (3 समूह, हर एक में 4; लगभग 1/4 बार /
+આશરે 1/4 વખત for about 1 in 4): please check they still read well.
+
+Both languages
+- [ ] One term each: fact family (Gujarati સંખ્યા-કુટુંબ for adding, હકીકત-કુટુંબ for multiplying);
+      gradient (Hindi ढाल / प्रवणता, as each step's own key words); highest common factor (Hindi महत्तम
+      सार्व गुणनखंड / महत्तम समापवर्तक); chance (Gujarati શક્યતા while the title says સંભાવના).
+- [ ] Century and decade: since the 1800s is written as the century (Hindi 1800 से शुरू हुई सदी, Gujarati
+      1800ના સૈકા); the 1930s and similar are decades.
+- [ ] Home words with an English gloss: consumer unit (Hindi मेन स्विच बोर्ड, in India often MCB box or DB),
+      RCD (RCCB or ELCB in India?), water heater गीज़र, spanner, thimble, cress, watering can हज़ारा,
+      herbs (हरी पत्तियाँ / સુગંધી પાન) with basil तुलसी (sweet basil is not holy basil), kWh answers
+      written 0.75 kWh (यूनिट / યુનિટ).
+- [ ] A baby's cot: Hindi पालना can mean a swinging cradle; Gujarati now says બેબી-કૉટ (બાળકના નાના
+      પલંગ). Safe-sleep advice means a flat, clear cot.
+- [ ] Phonics in the teaching notes: echo reading, mouth tip, no uh on the end, Let's eat, Grandma!
+      (kept in English with a short gloss).
+
+Hindi
+- [ ] Number track संख्या पट्टी, counters गोटियाँ, hand span बित्ता, carry हासिल, exchanging (1 दहाई के
+      बदले 10 इकाइयाँ), quarter past and to सवा / पौने, H T O as सैकड़ा, दहाई, इकाई.
+- [ ] Elastic energy store प्रत्यास्थ, white dwarf श्वेत वामन, Milky Way मंदाकिनी, chrysalis प्यूपा, Punnett
+      square, scatter graph प्रकीर्ण ग्राफ़, lateral reading पार्श्व पठन (formal), hamlets पुरवे.
+- [ ] India project: नमस्ते and धन्यवाद without an English gloss.
+
+Gujarati
+- [ ] Counters ગણવાના ટુકડા, carry and exchange વદ્દી / અદલાબદલી, alternate angle યુગ્મકોણ, mass દળ (વજન),
+      heads and tails છાપ / કાંટો, broad bean વાલ, new and full moon અમાસ / પૂનમ, crocodile clips.
+- [ ] Spokes આરા, isolating valve, payback time, root hairs મૂળરોમ, adult મોટી વ્યક્તિ.
+
+English wording the helpers noticed in round 17 (D-144): nine slips were fixed in all three
+languages (the 7 times table and the 8 table, the fact family of four, compound interest with r as a
+decimal, the lemon battery and the LED, the CD rainbow, fresh water in a 1-litre jug, inward and
+outward in the global links step, the my country idea, the UAE economy in the pace of change
+step). Not changed, for the reviewer: the slanted
+capitals chant leaves out the stroke back up; the ice, water and steam step calls the steam you see
+water vapour (it is tiny drops); the spectrum poster asks for a risk while the bracket lists only
+uses; the India project's 22 officially recognised languages (the scheduled languages; Hindi and
+English are the Union's official languages); can not for cannot in two life-skills steps; stones in
+the bottom of a pot for drainage (disputed by gardeners).

@@ -9,7 +9,7 @@ import type { LadderStatus, StepState } from '../core/engine/ladder';
 import { Button, Card, Notice, Pill, Row, Section, Txt } from './kit';
 import { colors } from './theme';
 import { useT } from '../i18n';
-import { useStepFields } from '../i18n/steps';
+import { useStepFields, useStepTeach } from '../i18n/steps';
 
 const ICON: Record<StepState, string> = { done: '✅', now: '👉', ready: '🔓', later: '🔒' };
 
@@ -27,6 +27,8 @@ export function LadderView({
   const t = useT();
   // Round 16 (D-139): the key words, mistakes and things to say in the UI language (adults only).
   const fields = useStepFields(adult ? ladder.subject : undefined);
+  // Round 17 (D-141): the idea (the adult's, and the child's on the step they are on) and how to teach it.
+  const teach = useStepTeach(ladder.subject);
   const done = ladder.steps.filter((s) => status.states.get(s.id) === 'done').length;
   return (
     <View style={{ gap: 12 }} testID="ladder">
@@ -63,8 +65,8 @@ export function LadderView({
                   </Txt>
                 </View>
               </Row>
-              {adult || st === 'now' ? <Txt variant="small">{s.idea}</Txt> : null}
-              {adult ? <AdultNotes step={s} fields={fields(s)} /> : null}
+              {adult || st === 'now' ? <Txt variant="small">{teach(s).idea}</Txt> : null}
+              {adult ? <AdultNotes step={s} fields={fields(s)} teach={teach(s).teach} /> : null}
             </Card>
           );
         })}
@@ -73,12 +75,12 @@ export function LadderView({
   );
 }
 
-function AdultNotes({ step, fields }: { step: LadderStep; fields: Pick<LadderStep, 'words' | 'mistakes' | 'say'> }) {
+function AdultNotes({ step, fields, teach }: { step: LadderStep; fields: Pick<LadderStep, 'words' | 'mistakes' | 'say'>; teach: string }) {
   const t = useT();
   return (
     <View style={{ gap: 4 }} testID={`teach-${step.id}`}>
       <Txt variant="label">🧑‍🏫 {t('ladder.howToTeach')}</Txt>
-      <Txt variant="small">{step.teach}</Txt>
+      <Txt variant="small">{teach}</Txt>
       <Txt variant="label">💬 {t('ladder.whatToSay')}</Txt>
       {fields.say.map((x, i) => (
         <Txt key={i} variant="small">

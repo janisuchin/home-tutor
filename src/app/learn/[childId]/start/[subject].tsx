@@ -17,6 +17,7 @@ import { ageBandFor, ageFromBirth } from '../../../../core/model';
 import { ALL_SECURE } from '../../../../core/engine/ladder';
 import { answerProbe, nextProbe, placementResult, startPlacement, maxQuestions, type PlacementState } from '../../../../core/engine/placement';
 import { learnerCountries, localise } from '../../../../core/places';
+import { useStepTeach } from '../../../../i18n/steps';
 
 export default function StartScreen() {
   const t = useT();
@@ -45,6 +46,8 @@ function Check({ ladder, childId, band, name }: { ladder: Ladder; childId: strin
   const [st, setSt] = useState<PlacementState>(() => startPlacement(ladder.steps, band));
   const [result, setResult] = useState<string>();
   const [begun, setBegun] = useState(false);
+  // Round 17 (D-141): the step's idea in the UI language.
+  const teach = useStepTeach(ladder.subject);
   const probeId = result ? undefined : nextProbe(st);
   const step = ladder.steps.find((s) => s.id === probeId);
   const probe = useMemo(
@@ -67,7 +70,7 @@ function Check({ ladder, childId, band, name }: { ladder: Ladder; childId: strin
     return (
       <Card tint={colors.greenSoft} testID="start-result">
         <Txt variant="h2">{s ? t('start.result', { step: s.title }) : t('start.allSecure')}</Txt>
-        {s ? <Txt>{s.idea}</Txt> : null}
+        {s ? <Txt>{teach(s).idea}</Txt> : null}
         <Row wrap>
           {s ? <Button testID="start-open" icon="💡" label={t('start.openLesson')} onPress={() => router.push(`/learn/${childId}/item/${s.lessons[0]}`)} /> : null}
           <Button variant="soft" icon="🪜" testID="start-ladder" label={t('ladder.open')} onPress={() => router.push(`/learn/${childId}/ladder/${ladder.subject}`)} />

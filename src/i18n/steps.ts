@@ -169,3 +169,85 @@ export function useStepFields(subject: string | undefined): <S extends StepField
   }, [lang, subject, need]);
   return useMemo(() => <S extends StepFields & { id: string }>(step: S) => (subject ? stepFields(step, subject, lang) : step), [subject, lang, ready, need]);
 }
+
+/**
+ * Round 17 (D-141): the idea of every ladder step and how to teach it in Hindi and Gujarati, one lazy
+ * chunk per language and core subject (content/i18n/steps/<lang>-step-teach-<subject>.json, checked
+ * by scripts/step-teach-i18n.ts). Shown in the ladder view (the adult's how-to-teach notes and the
+ * idea of the step the child is on) and on the starting check; offline before the chunk was cached,
+ * English. Kept apart from the step fields so the drawn step card, which needs only the fields, does
+ * not download these longer texts.
+ */
+export interface StepTeach {
+  idea: string;
+  teach: string;
+}
+type TeachFile = { language: string; steps: Record<string, StepTeach> };
+const teachFile = (m: any) => (m.default ?? m) as TeachFile;
+const teachLoaders: Record<string, Record<string, () => Promise<TeachFile>>> = {
+  hi: {
+    mathematics: () => import('../../content/i18n/steps/hi-step-teach-mathematics.json').then(teachFile),
+    science: () => import('../../content/i18n/steps/hi-step-teach-science.json').then(teachFile),
+    reading: () => import('../../content/i18n/steps/hi-step-teach-reading.json').then(teachFile),
+    writing: () => import('../../content/i18n/steps/hi-step-teach-writing.json').then(teachFile),
+    history: () => import('../../content/i18n/steps/hi-step-teach-history.json').then(teachFile),
+    geography: () => import('../../content/i18n/steps/hi-step-teach-geography.json').then(teachFile),
+  },
+  gu: {
+    mathematics: () => import('../../content/i18n/steps/gu-step-teach-mathematics.json').then(teachFile),
+    science: () => import('../../content/i18n/steps/gu-step-teach-science.json').then(teachFile),
+    reading: () => import('../../content/i18n/steps/gu-step-teach-reading.json').then(teachFile),
+    writing: () => import('../../content/i18n/steps/gu-step-teach-writing.json').then(teachFile),
+    history: () => import('../../content/i18n/steps/gu-step-teach-history.json').then(teachFile),
+    geography: () => import('../../content/i18n/steps/gu-step-teach-geography.json').then(teachFile),
+  },
+};
+const teachLoaded: Record<string, Record<string, StepTeach>> = {};
+
+/** The idea-and-teach chunks the app loads, per language (a test checks they match the files). */
+export const STEP_TEACH_CHUNKS = Object.fromEntries(Object.entries(teachLoaders).map(([l, m]) => [l, Object.keys(m)]));
+
+export async function loadStepTeach(lang: string, subject: string): Promise<Record<string, StepTeach> | undefined> {
+  const l = teachLoaders[lang]?.[subject];
+  if (!l) return undefined;
+  teachLoaded[`${lang}:${subject}`] ??= (await l()).steps ?? {};
+  return teachLoaded[`${lang}:${subject}`];
+}
+
+/** True when `lang` has no idea-and-teach texts for `subject` or they are loaded. */
+export const stepTeachLoaded = (subject: string, lang = getLanguage()) => !teachLoaders[lang]?.[subject] || !!teachLoaded[`${lang}:${subject}`];
+
+/** For tests: put a language's idea-and-teach texts of a subject in place without the chunk. */
+export function setStepTeach(lang: string, subject: string, steps: Record<string, StepTeach> | undefined) {
+  if (steps) teachLoaded[`${lang}:${subject}`] = steps;
+  else delete teachLoaded[`${lang}:${subject}`];
+}
+
+const text = (v: unknown) => (typeof v === 'string' && v.trim() ? v : undefined);
+
+/** The step's idea and how to teach it in `lang` where loaded (each text on its own), else the English. */
+export function stepTeach<S extends StepTeach & { id: string }>(step: S, subject: string, lang = getLanguage()): StepTeach {
+  const t = teachLoaded[`${lang}:${subject}`]?.[step.id];
+  return { idea: text(t?.idea) ?? step.idea, teach: text(t?.teach) ?? step.teach };
+}
+
+/** Hook: the idea and how to teach it of a subject's steps in the UI language once its chunk has loaded (English meanwhile). */
+export function useStepTeach(subject: string | undefined): <S extends StepTeach & { id: string }>(step: S) => StepTeach {
+  useT();
+  const lang = getLanguage();
+  const [ready, setReady] = useState(0);
+  const need = !!subject && !stepTeachLoaded(subject, lang);
+  useEffect(() => {
+    if (!need || !subject) return;
+    let live = true;
+    loadStepTeach(lang, subject)
+      .then(() => live && setReady((v) => v + 1))
+      .catch(() => {
+        /* offline before it was cached: English meanwhile */
+      });
+    return () => {
+      live = false;
+    };
+  }, [lang, subject, need]);
+  return useMemo(() => <S extends StepTeach & { id: string }>(step: S) => (subject ? stepTeach(step, subject, lang) : step), [subject, lang, ready, need]);
+}

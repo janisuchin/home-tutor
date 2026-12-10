@@ -25,6 +25,8 @@ import { checkCatalogChunks } from './catalog-i18n';
 import { checkCardTexts } from './card-i18n';
 import { checkAreaChunks, checkTreeChunk } from './area-i18n';
 import { checkStepFieldChunks } from './step-fields-i18n';
+import { checkStepTeachChunks } from './step-teach-i18n';
+import { checkActivityChunks } from './activity-i18n';
 import { checkLessonChunks, checkLessonTranslation, foundationIdsInBands, foundationIdsYoung, LESSON_CHUNKS_911, LESSON_CHUNKS_1214, LESSON_CHUNKS_1517, lessonSkeleton } from './lesson-i18n';
 
 /** Round 6 goal 3: every LEARN IT lesson of the 3-5 and 6-8 bands has a Hindi and a Gujarati translation. */
@@ -372,6 +374,14 @@ export function validateAll(root: string): ValidationResult {
     const stepFields = new Set<string>();
     for (const err of checkStepFieldChunks(root, lang, stepFields, src)) errors.push(err);
     stats[`stepFields:${lang}`] = stepFields.size;
+    // Round 17 (D-141): the idea and how to teach it of every ladder step, one chunk per subject.
+    const stepTeach = new Set<string>();
+    for (const err of checkStepTeachChunks(root, lang, stepTeach, src)) errors.push(err);
+    stats[`stepTeach:${lang}`] = stepTeach.size;
+    // Round 17 (D-142): the activity text of every life-skills and projects item, one chunk per area.
+    const activityTexts = new Set<string>();
+    for (const err of checkActivityChunks(root, lang, activityTexts, src)) errors.push(err);
+    stats[`activityTexts:${lang}`] = activityTexts.size;
     // Round 15 (D-134): every step and activity card can be drawn in the language from existing translations.
     const cardTexts = new Set<string>();
     for (const err of checkCardTexts(root, lang, cardTexts, src)) errors.push(err);
