@@ -25,7 +25,6 @@ export function LessonChild({ code, first, onEnded }: { code: string; first: Dev
   const [error, setError] = useState('');
 
   useEffect(() => {
-    lesson.join(code).catch(() => setError(t('join.offline')));
     const stop = follow<DeviceLessonView>({
       code,
       fetchView: () => lesson.view(code) as Promise<DeviceLessonView>,
@@ -37,6 +36,9 @@ export function LessonChild({ code, first, onEnded }: { code: string; first: Dev
         }
       },
     });
+    // Round 15 (D-133): read the room once more as soon as the join is in, so the waiting screen
+    // never depends on a single push.
+    lesson.join(code).then(() => stop.refresh(), () => setError(t('join.offline')));
     // The look is not cleared on unmount: the root layout honours it only on /join, and clearing it
     // here would re-key the root and remount this screen again (a loop).
     return stop;

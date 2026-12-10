@@ -83,26 +83,69 @@ export function socketUrl(code: string, who: { voter?: string }): string {
 
 export type LinkMode = 'socket' | 'polling';
 
+/** Round 15 (D-133): how often a screen with an open socket still re-reads the room, quietly. */
+export const QUIET_REREAD_MS = 15_000;
+/** Round 15 (D-133): after a new device shows up, the room is read once more this much later. */
+export const SETTLE_REREAD_MS = 1_500;
+
+/** For the adult's screen: true when the new view lists a device the previous one did not. */
+export function newDeviceJoined(prev: HostLessonView | undefined, next: HostLessonView): boolean {
+  const before = new Set((prev?.devices ?? []).map((d) => d.id));
+  return next.devices.some((d) => !before.has(d.id));
+}
+
+/** What follow() returns: call it to stop; `refresh()` reads the room once now (for example right after joining). */
+export type Follower = (() => void) & { refresh: () => void };
+
 /**
  * Keep a view of the room up to date: WebSocket push first, 2-second polling when that fails.
- * Returns a stop function. `onState` gets every new view; `onError` gets fetch errors (e.g. 404 when the room ended).
+ * Returns a stop function (with a `refresh` method). `onState` gets every new view; `onError` gets
+ * fetch errors (e.g. 404 when the room ended).
+ *
+ * Round 15 (D-133): a push can be missed (the socket opens after the first read, or a live link
+ * stalls while the socket stays open), and before, the view was only read again when the socket
+ * closed. Now the room is also read once when the socket opens, quietly every 15 seconds while it is
+ * open, and once more shortly after `recheck(prev, next)` says something new arrived (a device
+ * joined). Views carry the room's version, so a read that comes back after a newer push is dropped.
  */
-export function follow<T>(opts: {
+export function follow<T extends { version?: number }>(opts: {
   code: string;
   hostKey?: string;
   fetchView: () => Promise<T>;
   onState: (v: T) => void;
   onError?: (e: unknown) => void;
   onMode?: (m: LinkMode) => void;
+  /** True when a new view should be read once more shortly (e.g. a device just joined). */
+  recheck?: (prev: T | undefined, next: T) => boolean;
   /** For tests: never try the socket. */
   pollOnly?: boolean;
-}): () => void {
+}): Follower {
   let stopped = false;
   let ws: WebSocket | undefined;
   let poll: ReturnType<typeof setInterval> | undefined;
   let retry: ReturnType<typeof setTimeout> | undefined;
   let ping: ReturnType<typeof setInterval> | undefined;
-  const refresh = () => opts.fetchView().then((v) => !stopped && opts.onState(v), (e) => !stopped && opts.onError?.(e));
+  let quiet: ReturnType<typeof setInterval> | undefined;
+  let settle: ReturnType<typeof setTimeout> | undefined;
+  let last: T | undefined;
+  const apply = (v: T) => {
+    if (stopped) return;
+    // A view older than the one shown (a slow read overtaken by a push) is dropped.
+    if (last && typeof last.version === 'number' && typeof v?.version === 'number' && v.version < last.version) return;
+    const prev = last;
+    last = v;
+    opts.onState(v);
+    if (opts.recheck && !settle && opts.recheck(prev, v)) {
+      settle = setTimeout(() => {
+        settle = undefined;
+        refresh();
+      }, SETTLE_REREAD_MS);
+    }
+  };
+  const refresh = () => {
+    if (stopped) return;
+    opts.fetchView().then(apply, (e) => !stopped && opts.onError?.(e));
+  };
   const startPolling = () => {
     if (stopped || poll) return;
     opts.onMode?.('polling');
@@ -114,6 +157,10 @@ export function follow<T>(opts: {
     if (poll) clearInterval(poll);
     if (retry) clearTimeout(retry);
     poll = retry = undefined;
+  };
+  const stopQuiet = () => {
+    if (quiet) clearInterval(quiet);
+    quiet = undefined;
   };
   function openSocket() {
     if (stopped) return;
@@ -135,12 +182,17 @@ export function follow<T>(opts: {
       stopPolling();
       opts.onMode?.('socket');
       ping = setInterval(() => ws?.readyState === 1 && ws.send('ping'), 25_000);
+      // Anything that changed between the first read and the socket opening is read now, and the
+      // room is re-read quietly while the socket stays open, in case a push is lost.
+      refresh();
+      stopQuiet();
+      quiet = setInterval(refresh, QUIET_REREAD_MS);
     };
     ws.onmessage = (m) => {
       if (typeof m.data !== 'string' || m.data === 'pong') return;
       try {
         const msg = JSON.parse(m.data);
-        if (msg?.type === 'state' && !stopped) opts.onState(msg.data as T);
+        if (msg?.type === 'state') apply(msg.data as T);
       } catch {
         /* ignore */
       }
@@ -148,6 +200,7 @@ export function follow<T>(opts: {
     ws.onclose = (e) => {
       clearTimeout(failTimer);
       if (ping) clearInterval(ping);
+      stopQuiet();
       ws = undefined;
       if (stopped) return;
       if (e.code === 4404) return opts.onError?.(new LiveError(404, 'no_room'));
@@ -160,14 +213,17 @@ export function follow<T>(opts: {
   }
   refresh();
   openSocket();
-  return () => {
+  const stop = () => {
     stopped = true;
     stopPolling();
+    stopQuiet();
     if (ping) clearInterval(ping);
+    if (settle) clearTimeout(settle);
     try {
       ws?.close();
     } catch {
       /* ignore */
     }
   };
+  return Object.assign(stop, { refresh });
 }

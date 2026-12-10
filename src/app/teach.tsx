@@ -19,7 +19,7 @@ import { useChildren, useItem } from '../data/hooks';
 import { addEvent, saveClassNote, useAppState } from '../data/store';
 import { publicBase } from '../data/api';
 import { LiveError } from '../data/live-class';
-import { follow, lesson, type HostLessonView, type LinkMode, type QuestionTally } from '../data/lesson';
+import { follow, lesson, newDeviceJoined, type HostLessonView, type LinkMode, type QuestionTally } from '../data/lesson';
 import { ClassSummary } from '../ui/ClassSummary';
 import { checkScore, childView, lessonSteps, summaryRows } from '../core/lesson-plan';
 import { makeClassNote } from '../core/class-notes';
@@ -108,6 +108,9 @@ function Teach() {
         }
       },
       onMode: setMode,
+      // Round 15 (D-133): a device that just joined is read once more shortly after, so its pairing
+      // buttons and later state never wait on a single push.
+      recheck: newDeviceJoined,
       onError: (e) => {
         if (e instanceof LiveError && e.status === 404) {
           setRoom(undefined);
