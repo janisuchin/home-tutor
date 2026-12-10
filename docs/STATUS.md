@@ -17,7 +17,12 @@ summarised below.
   worker is a static file of the web build). Then:
   `E2E_BASE_URL=https://home-tutor.german-journey.workers.dev E2E_UNLOCKED_URL=https://home-tutor-unlocked.german-journey.workers.dev npx playwright test`.
   **Round 13 deploy:** see the line below, written at the close.
-- Round 13 is built and tested; the PC deploys it right after this commit (the result is recorded here at the close).
+- **Round 13 is live on both editions** (deployed from the PC on 2026-12-10, 03:19-03:20 UTC, main
+  14703b4, no migrations). Health, the classroom WebSocket and the live entry and service worker
+  versions were checked on both. Live e2e from the PC: **149 of 149 passed in one run** (4.0 min, no
+  retries), the no-leftovers check included. Databases after: normal edition 0 accounts and 0 records
+  (35 harmless test rate-limit rows); review edition unchanged (the owner's account: 1 session, 31
+  records, 1 passkey).
 
 ## Done in round 13
 
