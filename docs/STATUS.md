@@ -15,6 +15,24 @@ the PC (main 1639cd3; every live test passed in at least one run). Rounds 1 to 1
   (0001 to 0005 exist) and **no Durable Object change**: only app code, content and translation chunks. Then:
   `E2E_BASE_URL=https://home-tutor.german-journey.workers.dev E2E_UNLOCKED_URL=https://home-tutor-unlocked.german-journey.workers.dev npx playwright test`.
   **Round 16 deploy:** see the line below, written at the close.
+- **Round 16 is live on both editions** (deployed from the PC on 2026-12-10, 16:25-16:27 UTC, main
+  03cb9ad; no migration). Health, the tutor note route (401 without sign-in) and the live service worker
+  versions were checked on both; CI green on main. Live e2e from the PC: **121 of 161 in the first full
+  run** (18.4 min): the failures were page loads and requests that timed out or were reset
+  (net::ERR_TIMED_OUT, ECONNRESET, page.goto over 60 s), while direct probes loaded in under a second
+  with spikes of 3 s, so the PC's link to workers.dev stalled again, as in rounds 12 and 15. **Every
+  round 16 test passed in that run** (the Hindi area titles with the health review label, Hindi search
+  and the skill trees, the Gujarati adult ladder view, the Hindi step card with key words, and the
+  tutor test with the New marks and counts). Two class mode deletes timed out, so two example.org test
+  accounts were left; they were deleted through the normal delete-account route with the tests' own
+  sessions. Reruns: 23 of 41 with two workers, 11 of 19 with one (a passkey test account left by a
+  reset delete was signed in to and deleted the same way), 3 of 3 for the tests without a sign-up;
+  after 18:00 UTC (a new sign-up hour) the cloud second device and passkey tests 2 of 2, live class 1
+  of 1 and class mode on desktop passed on its retry after two page-load timeouts. **Every live test
+  passed in at least one run**, and no test account is left (0 of every run's addresses on both
+  editions). Databases after: normal edition 0 accounts, 0 records, 0 tutor notes (this run's 11
+  rate-limit rows deleted, 30 older harmless test rows remain); review edition unchanged (the owner's
+  account: 1 session, 31 records, 1 passkey; 0 tutor notes).
 - **Round 15 was live on both editions** (deployed from the PC on 2026-12-10, about 09:27 UTC, main
   1639cd3; migration 0005 applied to both databases). Health, the new tutor note route (401 without
   sign-in), the classroom WebSocket route and the live service worker versions were checked on both.
