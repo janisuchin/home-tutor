@@ -126,7 +126,7 @@ Legend: ✅ done (round 1 unless marked R2) · 🟡 partly done · ⬜ not start
 1. ✅ Deploy, then run the e2e suite against the live URL (done from the owner's PC).
 2. ✅ Hindi UI (R2); Gujarati UI next, plus translated content for the most-used items.
 3. Professional reviews of content (medical, first aid, languages); ✅ a translation review workflow (R13: CSV export and checked import, docs/TRANSLATION_REVIEW.md).
-4. ✅ Passkeys and tutor invite accounts (R2); next: tutor session notes the parent sees.
+4. ✅ Passkeys and tutor invite accounts (R2); ✅ tutor session notes the parent sees (R14).
 5. ✅ Realtime classroom (R3 polls, R4 WebSocket push and Teach together); ✅ attendance sync and class reports (R2).
 6. Native builds (Android first) with EAS; ✅ share sheet for exports (R2); native print.
 7. AI tutor, only if the owner chooses a provider and budget (the seam is ready).
@@ -149,3 +149,10 @@ Legend: ✅ done (round 1 unless marked R2) · 🟡 partly done · ⬜ not start
 - ✅ Translation review: CSV export per language and area, a checked import, the reviewer's guide and the open-terms checklist.
 - ✅ The class report prints on one A4 page with the term dates (a class of 30, e2e print check).
 - ⬜ A native speaker to review with the new workflow; the medical and first-aid review.
+
+## Round 14 additions (run on the owner's PC)
+- ✅ Tutor session notes: practised, went well, next, linked to ladder steps; on the child page, the progress letter and the tutors page (migration 0004, server-side, private to the family).
+- ✅ Family settings: whether Hindi or Gujarati is saved for use without internet, with Save now.
+- ✅ Hindi and Gujarati titles and summaries for the other 199 core items (lazy per subject); lists show translated titles of practice items and lessons too.
+- ✅ The five English wording slips from round 13 decided and fixed in three languages.
+- ⬜ A native speaker to review with the workflow (about 770 titles per language now); the medical and first-aid review.

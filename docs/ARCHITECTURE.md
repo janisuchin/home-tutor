@@ -17,7 +17,8 @@
  │  /api/*  auth, passkeys, sync, tutors, Progress Keys, export, delete, AI stub│
  │  else    static assets (dist/) from the edge, SPA fallback                  │
  │  D1: accounts, sessions, records, progress_keys, snapshots, rate_limits,    │
- │      tutor_links (0002), passkeys + webauthn_challenges (0003)              │
+ │      tutor_links (0002), passkeys + webauthn_challenges (0003),             │
+ │      tutor_notes (0004)                                                     │
  └─────────────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -98,6 +99,12 @@ the event log on the device.
 
 - Parent routes: `POST/GET /api/tutors`, `PUT/DELETE /api/tutors/:id` (only the parent's own links).
 - Tutor routes: `POST /api/tutor/accept`, `GET /api/tutor/links`, `POST /api/tutor/links/:id/sync`.
+- Session notes (round 14, D-129, `api/src/tutor-notes.ts`): `POST/GET /api/tutor/links/:id/notes`
+  (the tutor writes and reads the link's notes for children still shared), `GET /api/tutor-notes` and
+  `DELETE /api/tutor-notes/:id` (the parent). Rows in `tutor_notes` are keyed by the parent account and
+  the link, never by the tutor's account id; one `INSERT ... SELECT ... WHERE` checks both accounts,
+  the link, the child's sharing and the child record (D-114). The parent's copy is cached per account
+  in `src/data/tutor-notes.ts`; the tutor's unsent notes wait in the tutored family (`pendingNotes`).
 - The server never returns the family record (it holds the PIN hash) to a tutor, rejects deletes and
   any other record kind, and overlays only `levelOverrides`, `interests`, `goals`, `strengths`,
   `growingAreas` and `learningStyles` onto the parent's child record. A removed link answers 403 and
@@ -409,3 +416,21 @@ and no key exists.
 - **Class report on one A4 page (D-128).** While the report is open, a print-only style scales the
   page (zoom 0.72, like the class letter), tightens the table rows and sets the learning areas in three
   columns; an e2e test prints a class of 30 to a PDF and counts one page.
+
+## Round 14
+
+- **Tutor session notes (D-129).** See the tutor section above: migration `0004_tutor_notes.sql`,
+  helpers in `src/core/engine/tutor-notes.ts` (cleaning, step choices, notes per child and period),
+  shown by `src/ui/TutorNoteLines.tsx` on the child page, the progress letter and the Tutors page.
+- **Language status (D-130).** The service worker source is `scripts/sw-source.ts` (used by
+  `scripts/postbuild-pwa.ts`, run by a unit test against a fake cache store). Besides the plain
+  `cache-language` message it answers on a `MessageChannel` port: `language-status` gives
+  `{ saved, total, saving }` for a language from `ht-lang-v1` and `LANGS`; `cache-language` with a
+  port replies `{ ok }` when the one shared run for that language ends. `src/data/language-offline.ts`
+  wraps both for Family settings.
+- **Catalogue titles (D-131).** `content/i18n/catalog/<lang>-catalog-<subject>.json` hold the title and
+  summary of every core item that is not a LEARN IT lesson, not on a ladder step and not among the top
+  items; `scripts/catalog-i18n.ts` computes that set and checks the chunks (run by the validator).
+  `src/i18n/items.ts` loads a subject's chunk the first time an untranslated item of it is shown (and
+  the item's practice or lesson chunk through `loadItemTitleChunks()`), then redraws every screen that
+  uses `useItemText()`.

@@ -17,8 +17,8 @@ This writes five CSV files per language into `i18n-review/` (the folder is not c
 
 | File | What it holds | Texts per language |
 |---|---|---|
-| `<lang>-ui.csv` | every word on the app's screens and buttons | about 1,140 |
-| `<lang>-titles.csv` | titles and one-line summaries of the most used activities | about 370 |
+| `<lang>-ui.csv` | every word on the app's screens and buttons | about 1,175 |
+| `<lang>-titles.csv` | titles and one-line summaries of the most used activities (186) and, since round 14, of every other core activity not on a ladder (199, mostly country history and geography) | about 770 |
 | `<lang>-lessons.csv` | the LEARN IT lessons of every ladder step and the top activities | about 25,000 |
 | `<lang>-practice.csv` | the practice activities of the ladder steps | about 10,000 |
 | `<lang>-steps.csv` | the names of the 305 ladder steps | 305 |
@@ -152,7 +152,25 @@ History and geography
       lake झील / તળાવ or સરોવર.
 - [ ] Gujarati: the young practice items use the તમે forms, the older gu-writing-911 items use તું.
 
-English wording the helpers noticed (the English, not the translations; the owner decides): the catch-the-globe
-hook says ball; the dissolve hook compares sugar with sand while the cups hold sugar, salt and rice; the laundry
-tally steps say tops and check 2 says shirts; the parrot treasure step 6 says the 3 where either 3 could be meant;
-the dough capitals summary says like a big c and the steps say like small c (and never make Q).
+English wording the helpers noticed in round 13: decided in round 14 (D-132). Catch the globe, rice in the
+dissolve hook, tops in the laundry tally and the clearer parrot treasure step were fixed in all three languages;
+the dough capitals keep like a big c (the shape) and like small c (the movement) and now make Q too.
+
+**Round 14 (titles and summaries of the other core activities, mostly country history and geography)**
+
+Hindi
+- [ ] Place and people names: Mleiha मलीहा; dhow धौ नाव; falaj फ़लज; Edhi ईधी; Ajrak अजरक; wadi वादी; khor ख़ोर.
+- [ ] Lion Capital सिंह शीर्ष; Salt March दांडी मार्च; segregation नस्लीय अलगाव; glacier हिमनद.
+- [ ] UK as ब्रिटेन; OS maps ओएस; the Gulf खाड़ी; Ammachi दादी.
+- [ ] Big numbers: 68 मिलियन kept as in the English; millions of people as लाखों: does that read right?
+- [ ] The little pearl diver नन्हा मोती-गोताखोर is masculine-generic: acceptable, or rephrase?
+- [ ] The westward expansion summary says 1800 के बाद के सौ सालों में for the 1800s (a century, not a decade).
+
+Gujarati
+- [ ] Mleiha મલેહા; dhow ઢાઉ; Sadu weaving સદુ; Salt March દાંડી કૂચ; layer થર.
+- [ ] The pearl diver as a neutral બાળક; millions of people as લાખો; 68 મિલિયન kept as in the English.
+- [ ] Renewable energy પુનઃપ્રાપ્ય ઊર્જા; pediment મુખત્રિકોણ; epidemiology રોગચાળાશાસ્ત્ર; OS maps ઓએસ.
+
+Screens (both languages)
+- [ ] The offline language card (ઇન્ટરનેટ વગર {language} / {language} बिना इंटरनेट) and the tutor note labels
+      Practised, Went well, Next (in the tutor and parent screens and the progress letter).
