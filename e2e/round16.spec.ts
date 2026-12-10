@@ -63,6 +63,7 @@ test('the adult ladder view shows key words, mistakes and things to say in Gujar
   await seed(page, { children: [{ name: 'Asha', birth: '2019-03' }] });
   await chooseLanguage(page, 'gu');
   await page.goto('/parent/ladder?child=child-0&subject=mathematics');
+  await enterPin(page);
   await expect(tid(page, 'adult-ladder')).toBeVisible({ timeout: 20_000 });
   const notes = tid(page, 'teach-mf-what-is-a-number');
   await expect(notes).toContainText(gu.say[0], { timeout: 20_000 });
@@ -73,6 +74,7 @@ test('the adult ladder view shows key words, mistakes and things to say in Gujar
   await chooseLanguage(page, 'en');
   const en = read('content/curriculum/ladders/mathematics.json').steps.find((s: { id: string }) => s.id === 'mf-what-is-a-number');
   await page.goto('/parent/ladder?child=child-0&subject=mathematics');
+  await enterPin(page);
   await expect(tid(page, 'teach-mf-what-is-a-number')).toContainText(en.say[0], { timeout: 20_000 });
 });
 

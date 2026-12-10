@@ -190,3 +190,56 @@ Both languages
       new sentence in the tutor rules.
 - [ ] Ladder report: Steps tutors linked in their notes ट्यूटर ने अपने नोट में जिन कदमों को जोड़ा /
       ટ્યૂટરે પોતાની નોંધોમાં જોડેલાં પગલાં, and in a tutor note.
+
+**Round 16 (titles outside the core subjects, skill tree names, the step fields, New marks)**
+
+The new texts: titles and summaries of the 375 activities outside the core subjects and the names of
+the 46 skill trees and their 326 nodes (in the `titles` file), and the key words, common mistakes and
+things to say of all 305 ladder steps (in the `steps` file, about 4,200 texts). An independent helper
+rechecked every maths text and every number: circle written as sphere (Hindi गोला) and millions of
+years written as lakhs (Hindi and Gujarati) were fixed; half past now notes डेढ़ / ढाई and દોઢ / અઢી.
+Health and first-aid titles keep the awaiting-review label; their meaning was checked line by line.
+
+Both languages
+- [ ] Terms the lessons and step titles spell two ways (the step fields follow the step's own lesson):
+      Hindi syllable शब्दांश / अक्षरांश, natural selection प्राकृतिक वरण / चयन, inverse उल्टी क्रिया / प्रतिलोम;
+      Gujarati provenance ઉદ્ભવ / મૂળ, corroborate પુષ્ટિ / સમર્થન, hypothesis પરિકલ્પના / પૂર્વધારણા,
+      conclusion તારણ / નિષ્કર્ષ, climate zone વિભાગ / પ્રદેશ, renewable પુનઃપ્રાપ્ય / નવીનીકરણીય,
+      dependent variable આધારિત / આશ્રિત, fossil fuel અશ્મિ / અશ્મિભૂત, edit ફેરફાર / સંપાદન, caption,
+      rhetorical question (three words), orbit પ્રદક્ષિણા / પરિક્રમા. Pick one each?
+- [ ] Words that carry English: sound glosses (ar, or, ur, ear, air, er, th, oi), tricky words (the,
+      you), I spy, Snap!, BIDMAS (BODMAS in India), SOH CAH TOA, sine, the flat-itude pun, the bike ABC
+      check (Air, Brakes, Chain), from and to in note-taking, Never Eat Soggy Waffles as a local rhyme
+      (उठो, पूरी दाल पकाओ / ઉ-પૂ-દ-પ, ગોળ ગોળ ફરીએ).
+- [ ] Mistakes about English number sounds (thirteen and thirty; you hear four first) in the count to 20
+      and teens steps do not fit Hindi or Gujarati number words: rewrite them for these languages?
+- [ ] Puberty and body words (Hindi किशोरावस्था, इरेक्शन, वेट ड्रीम; Gujarati ઉત્થાન, ઊંઘમાં વીર્યસ્ખલન,
+      not સ્વપ્નદોષ; testicle વૃષણ, not અંડકોષ), choking, shock, heatstroke, recovery position, triage,
+      DRSABCD in Latin letters: with the medical review.
+- [ ] Teen numbers (ग्यारह से उन्नीस तक / અગિયારથી ઓગણીસ સુધી), bridge through ten (दस से होकर / દસ મારફતે
+      પુલ), place holder, am and pm (दोपहर से पहले / બપોર પહેલાં), sample space, bearing, break-even.
+- [ ] New mark and counts (adult register): नया / નવું; ट्यूटर के नए नोट: {n} / ટ્યૂટરની નવી નોંધો: {n};
+      the Tutors page line; card labels Key words मुख्य शब्द / મુખ્ય શબ્દો, Watch out ध्यान दें / ધ્યાન રાખો,
+      Try saying ऐसे कहकर देखें / આમ કહી જુઓ.
+
+Hindi
+- [ ] Inference अनुमान (the lesson says निष्कर्ष, which is also conclusion); sequence सिलसिला (अनुक्रम);
+      intended and unintended सोचा-समझा / अनसोचा; empathy समानुभूति; numeral and digit both अंक.
+- [ ] Scrambled eggs अंडा भुर्जी; herbs with examples; job shadow; worldview जीवन-दृष्टि; I feel statements.
+
+Gujarati
+- [ ] Multiple ગુણક (lessons) or અવયવી (school books); inverse ઊલટી ક્રિયા (6-8) and વ્યસ્ત (12-17);
+      Sun સૂરજ to age 8, સૂર્ય after; mean સરેરાશ (મધ્યક); index અકારાદિ સૂચિ next to contents અનુક્રમણિકા.
+- [ ] Biome જીવસૃષ્ટિ-વિભાગ (heavy?); evacuation as a description (સ્થળાંતર is migration); emigrate and
+      immigrate as descriptions; vertebrates પૃષ્ઠવંશી with કરોડસ્તંભ for backbone (કરોડ is also ten million).
+- [ ] Grooming a horse માવજત; pond dipping; wind sock; tread water; Is it fair? આ ન્યાયી છે? for ages 3-5.
+
+English wording the helpers noticed in round 16 (D-140): five slips were fixed in all three languages
+(unit prices, cupped hands, Mumbai, crossing out, the Learning Passport). Not changed, for the
+reviewer: strawberries cheaper in summer (a winter fruit in India); greetings in Hindi in the India
+project; A tour of world worldviews; the Peru project's mountains and Andes; the choking item titled
+adult while it also covers children over one; puberty happens to everyone in one of the two puberty
+items only; near-duplicate titles (saving jar, water a plant); the circuits step's open the gap; the
+day and night question; the listen-to-sounds mistakes that describe the adult; capital letters for
+emphasis (HERE, IS); the compass mistake whose bracket gives the rule; the capitals step that leaves
+out I; per cent and percent; gradient and slope; numerals 0-5 titled 1 to 5.
