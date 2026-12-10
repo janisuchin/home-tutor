@@ -71,18 +71,42 @@ const PRECACHE = ${JSON.stringify(shell)};
 const LANGS = ${JSON.stringify(languages)};
 const LANG_FILES = new Set(Object.values(LANGS).flat());
 
-/** Fetches one language's chunks into the language cache, one at a time; stops quietly when offline. */
-async function cacheLanguage(lang) {
-  const cache = await caches.open(LANG);
-  for (const path of LANGS[lang] || []) {
-    if (await cache.match(path)) continue;
-    try {
-      const res = await fetch(path);
-      if (res.ok) await cache.put(path, res);
-    } catch (e) {
-      return; // offline: the next visit asks again
+// Round 14 (D-130): the language being saved right now, so the page can show progress.
+const SAVING = {};
+
+/**
+ * Fetches one language's chunks into the language cache, one at a time; stops quietly when offline.
+ * Resolves true when every chunk of the language is in the cache. One run per language at a time.
+ */
+function cacheLanguage(lang) {
+  if (SAVING[lang]) return SAVING[lang];
+  SAVING[lang] = (async () => {
+    const cache = await caches.open(LANG);
+    let ok = true;
+    for (const path of LANGS[lang] || []) {
+      if (await cache.match(path)) continue;
+      try {
+        const res = await fetch(path);
+        if (res.ok) await cache.put(path, res);
+        else ok = false;
+      } catch (e) {
+        return false; // offline: the next visit asks again
+      }
     }
-  }
+    return ok;
+  })().finally(() => {
+    delete SAVING[lang];
+  });
+  return SAVING[lang];
+}
+
+/** How much of one language is saved for offline use (D-130). */
+async function languageStatus(lang) {
+  const cache = await caches.open(LANG);
+  const files = LANGS[lang] || [];
+  let saved = 0;
+  for (const path of files) if (await cache.match(path)) saved++;
+  return { type: 'language-status', lang, saved, total: files.length, saving: !!SAVING[lang] };
 }
 
 self.addEventListener('install', (event) => {
@@ -103,7 +127,15 @@ self.addEventListener('activate', (event) => {
 
 self.addEventListener('message', (event) => {
   const d = event.data;
-  if (d && d.type === 'cache-language' && LANGS[d.lang]) event.waitUntil(cacheLanguage(d.lang));
+  const port = event.ports && event.ports[0];
+  if (d && d.type === 'cache-language' && LANGS[d.lang]) {
+    // With a reply port (Save now in Family settings, D-130) the page hears the result when it is done.
+    const done = cacheLanguage(d.lang);
+    event.waitUntil(port ? done.then((ok) => languageStatus(d.lang).then((s) => port.postMessage(Object.assign(s, { ok })))) : done);
+  }
+  if (d && d.type === 'language-status' && port) {
+    event.waitUntil(LANGS[d.lang] ? languageStatus(d.lang).then((s) => port.postMessage(s)) : Promise.resolve(port.postMessage({ type: 'language-status', lang: d.lang, saved: 0, total: 0, saving: false })));
+  }
 });
 
 self.addEventListener('fetch', (event) => {

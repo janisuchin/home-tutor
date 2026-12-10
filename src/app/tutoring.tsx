@@ -6,19 +6,23 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import { View } from 'react-native';
 import { router } from 'expo-router';
-import { Button, Card, Field, Grid, Notice, Pill, Row, Screen, Section, Txt } from '../ui/kit';
+import { Button, Card, Chip, Field, Grid, Notice, Pill, Row, Screen, Section, Txt } from '../ui/kit';
 import { ParentGate } from '../ui/ParentGate';
 import { colors, useTheme } from '../ui/theme';
 import { useT } from '../i18n';
 import { useAppState } from '../data/store';
 import { useCatalog } from '../data/hooks';
 import { ApiError } from '../data/api';
-import { acceptTutorInvite, addTutorEvent, loadTutoring, syncTutoring, useTutoring, type TutoredFamily } from '../data/tutoring';
+import { acceptTutorInvite, addTutorEvent, addTutorNote, loadTutoring, syncTutoring, useTutoring, type TutoredFamily } from '../data/tutoring';
+import { useCatalogLadders } from '../data/ladder-hooks';
+import { noteStepChoices, notesForChild, NOTE_FIELD_MAX, type TutorNote } from '../core/engine/tutor-notes';
+import { SUBJECT_EMOJI } from '../core/subjects';
+import { NoteLines } from '../ui/TutorNoteLines';
 import { SubjectBars } from '../ui/Subjects';
 import { deriveProgress } from '../core/engine/progress';
 import { recommend } from '../core/engine/recommend';
 import { tutorInsights } from '../core/engine/insights';
-import { ageFromBirth, type Child } from '../core/model';
+import { ageBandFor, ageFromBirth, type Child } from '../core/model';
 import { reasonText } from '../ui/reasons';
 
 export default function TutoringScreen() {
@@ -97,23 +101,44 @@ function FamilyBlock({ f }: { f: TutoredFamily }) {
     <Section title={`👪 ${f.familyLabel || t('tutoring.aFamily')}`} testID={`tutored-family-${f.familyLabel}`}>
       {kids.length === 0 ? <Txt variant="small">{t('common.loading')}</Txt> : null}
       {kids.map((c) => (
-        <ChildBlock key={c.id} linkId={f.id} c={c} events={f.events} />
+        <ChildBlock key={c.id} linkId={f.id} c={c} events={f.events} notes={[...(f.pendingNotes ?? []), ...(f.notes ?? [])]} pending={new Set((f.pendingNotes ?? []).map((n) => n.id))} />
       ))}
     </Section>
   );
 }
 
-function ChildBlock({ linkId, c, events }: { linkId: string; c: Child; events: TutoredFamily['events'] }) {
+function ChildBlock({ linkId, c, events, notes, pending }: { linkId: string; c: Child; events: TutoredFamily['events']; notes: TutorNote[]; pending: Set<string> }) {
   const t = useT();
   const th = useTheme();
   const catalog = useCatalog();
+  const ladders = useCatalogLadders();
   const mine = useMemo(() => events.filter((e) => e.childId === c.id), [events, c.id]);
+  // Round 14 (D-129): the steps a note may name, and the step titles in the UI language.
+  const choices = useMemo(() => (ladders ? noteStepChoices(ladders, mine, ageBandFor(ageFromBirth(c.birth))) : []), [ladders, mine, c.birth]);
+  const stepInfo = useMemo(() => new Map((ladders ?? []).flatMap((l) => l.steps.map((s) => [s.id, { title: s.title, subject: l.subject }] as const))), [ladders]);
+  const [practised, setPractised] = useState('');
+  const [wentWell, setWentWell] = useState('');
+  const [next, setNext] = useState('');
+  const [steps, setSteps] = useState<string[]>([]);
+  const [saved, setSaved] = useState(false);
+  const hasText = !!(practised.trim() || wentWell.trim() || next.trim());
+  const save = (minutes?: number) => {
+    if (minutes) addTutorEvent(linkId, { childId: c.id, type: 'minutes', minutes });
+    if (hasText) {
+      addTutorNote(linkId, { childId: c.id, at: Date.now(), ...(minutes ? { minutes } : {}), practised: practised.trim(), wentWell: wentWell.trim(), next: next.trim(), stepIds: steps });
+      setPractised('');
+      setWentWell('');
+      setNext('');
+      setSteps([]);
+      setSaved(true);
+    }
+  };
+  const recentNotes = notesForChild(notes, c.id, 3);
   const data = useMemo(() => {
     if (!catalog) return undefined;
     const p = deriveProgress(c, mine, catalog);
     return { p, recs: recommend(c, undefined, catalog, mine, { progress: p }).slice(0, 3), insights: tutorInsights(c, undefined, catalog, mine) };
   }, [c, mine, catalog]);
-  const [note, setNote] = useState('');
   if (!data || !catalog) return <Txt variant="small">{t('common.loading')}</Txt>;
   const sessions = mine.filter((e) => e.by === 'tutor' && e.type === 'minutes').length;
   return (
@@ -156,30 +181,48 @@ function ChildBlock({ linkId, c, events }: { linkId: string; c: Child; events: T
           </Card>
         ))}
       </Grid>
-      <Field
-        testID={`note-${c.name}`}
-        label={t('tutoring.note')}
-        hint={t('tutoring.noteHint')}
-        value={note}
-        onChangeText={(v) => setNote(v.slice(0, 500))}
-        multiline
-      />
-      <Row wrap>
-        {[30, 45, 60].map((m) => (
-          <Button
-            key={m}
-            small
-            variant="secondary"
-            icon="⏱️"
-            testID={`log-${c.name}-${m}`}
-            label={t('tutoring.logSession', { n: m })}
-            onPress={() => {
-              addTutorEvent(linkId, { childId: c.id, type: 'minutes', minutes: m, ...(note.trim() ? { text: note.trim() } : {}) });
-              setNote('');
-            }}
-          />
-        ))}
-      </Row>
+      <View testID={`note-form-${c.name}`} style={{ gap: 6 }}>
+        <Txt variant="label">📝 {t('tutorNotes.title')}</Txt>
+        <Txt variant="small">{t('tutorNotes.hint')}</Txt>
+        <Field testID={`note-practised-${c.name}`} label={t('tutorNotes.practised')} value={practised} onChangeText={(v) => (setPractised(v.slice(0, NOTE_FIELD_MAX)), setSaved(false))} multiline />
+        <Field testID={`note-well-${c.name}`} label={t('tutorNotes.wentWell')} value={wentWell} onChangeText={(v) => (setWentWell(v.slice(0, NOTE_FIELD_MAX)), setSaved(false))} multiline />
+        <Field testID={`note-next-${c.name}`} label={t('tutorNotes.next')} value={next} onChangeText={(v) => (setNext(v.slice(0, NOTE_FIELD_MAX)), setSaved(false))} multiline />
+        {choices.length ? (
+          <>
+            <Txt variant="small">{t('tutorNotes.steps')}</Txt>
+            <Row wrap>
+              {choices.map((s) => {
+                const on = steps.includes(s.id);
+                const subject = stepInfo.get(s.id)?.subject;
+                return (
+                  <Chip
+                    key={s.id}
+                    testID={`note-step-${s.id}`}
+                    label={`${subject ? SUBJECT_EMOJI[subject] : '🪜'} ${stepInfo.get(s.id)?.title ?? s.title}`}
+                    selected={on}
+                    onPress={() => setSteps(on ? steps.filter((x) => x !== s.id) : [...steps, s.id].slice(0, 6))}
+                  />
+                );
+              })}
+            </Row>
+          </>
+        ) : null}
+        <Row wrap>
+          {[30, 45, 60].map((m) => (
+            <Button key={m} small variant="secondary" icon="⏱️" testID={`log-${c.name}-${m}`} label={t('tutoring.logSession', { n: m })} onPress={() => save(m)} />
+          ))}
+          <Button small variant="ghost" icon="📝" testID={`save-note-${c.name}`} label={t('tutorNotes.save')} disabled={!hasText} onPress={() => save()} />
+        </Row>
+        {saved ? <Notice tone="ok" text={t('tutorNotes.saved')} /> : null}
+      </View>
+      {recentNotes.length ? (
+        <View testID={`tutor-notes-${c.name}`} style={{ gap: 2 }}>
+          <Txt variant="label">{t('tutorNotes.yours', { name: c.name })}</Txt>
+          {recentNotes.map((n) => (
+            <NoteLines key={n.id} n={n} stepTitle={(id) => stepInfo.get(id)?.title} pending={pending.has(n.id)} />
+          ))}
+        </View>
+      ) : null}
       {mine
         .filter((e) => e.by === 'tutor' && e.type === 'minutes' && e.text)
         .slice(-3)
@@ -192,3 +235,4 @@ function ChildBlock({ linkId, c, events }: { linkId: string; c: Child; events: T
     </Card>
   );
 }
+

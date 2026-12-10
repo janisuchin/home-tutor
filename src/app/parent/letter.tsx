@@ -24,6 +24,8 @@ import { ladderReport } from '../../core/engine/ladder-report';
 import { progressLetter, progressMonth, type ProgressMonth } from '../../core/engine/progress-letter';
 import { CORE_SUBJECTS } from '../../core/content-types';
 import type { CoreSubject } from '../../core/content-types';
+import { useTutorNotes } from '../../data/tutor-notes';
+import { notesInPeriod, type TutorNote } from '../../core/engine/tutor-notes';
 
 export default function LetterScreen() {
   const t = useT();
@@ -91,7 +93,7 @@ function Letter() {
       </View>
       {weeksAgo === 4 ? (
         month ? (
-          <MonthView month={month} name={name} family={family?.name} />
+          <MonthView month={month} name={name} family={family?.name} notes={<LetterNotes childId={child.id} name={name} from={month.from} to={month.to} />} />
         ) : (
           <Txt>{t('common.loading')}</Txt>
         )
@@ -154,6 +156,7 @@ function Letter() {
             <Txt>• {t('letter.tipShort')}</Txt>
             <Txt>• {t('letter.tipPraise')}</Txt>
           </View>
+          <LetterNotes childId={child.id} name={name} from={letter.from} to={letter.to} />
           <Txt variant="small">{t('letter.footer')}</Txt>
         </Card>
       )}
@@ -201,7 +204,7 @@ function MinutesChart({ days }: { days: { day: string; minutes: number }[] }) {
  * day) and a table of lessons per subject per week. Plain views, so it prints anywhere; every number
  * is printed as text and each row is read out in its accessible label.
  */
-function MonthView({ month, name, family }: { month: ProgressMonth; name: string; family?: string }) {
+function MonthView({ month, name, family, notes }: { month: ProgressMonth; name: string; family?: string; notes?: React.ReactNode }) {
   const t = useT();
   const lang = getLanguage();
   const weekday = (day: string) => {
@@ -333,8 +336,37 @@ function MonthView({ month, name, family }: { month: ProgressMonth; name: string
             {t('letter.monthNoSteps', { name })}
           </Txt>
         )}
+        {notes}
         <Txt variant="small">{t('letter.footer')}</Txt>
       </View>
     </Card>
+  );
+}
+
+/**
+ * Round 14 (D-129): From the tutor: up to three tutor session notes whose session day falls in the
+ * letter's week or four weeks, one short line each (so the letter stays one A4 page). Nothing when
+ * there are none, or when the family does not use the cloud.
+ */
+function LetterNotes({ childId, name, from, to }: { childId: string; name: string; from: string; to: string }) {
+  const t = useT();
+  const { notes } = useTutorNotes();
+  const { shown, total } = notesInPeriod(notes, childId, from, to, 3);
+  if (!shown.length) return null;
+  const line = (n: TutorNote) =>
+    [n.practised && t('tutorNotes.practisedShort', { text: n.practised }), n.wentWell && t('tutorNotes.wentWellShort', { text: n.wentWell }), n.next && t('tutorNotes.nextShort', { text: n.next })]
+      .filter(Boolean)
+      .join(' · ');
+  return (
+    <View testID="letter-tutor-notes" style={{ gap: 2 }}>
+      <Txt variant="h3">{t('tutorNotes.letterTitle')}</Txt>
+      {shown.map((n) => (
+        <Txt key={n.id} variant="small">
+          <Txt variant="small" bold>{`${new Date(n.at).toLocaleDateString()} · ${n.tutorLabel}${n.minutes ? ` · ${t('tutorNotes.minutes', { n: n.minutes })}` : ''}: `}</Txt>
+          {line(n)}
+        </Txt>
+      ))}
+      {total > shown.length ? <Txt variant="small">{t('tutorNotes.letterMore', { n: total - shown.length, name })}</Txt> : null}
+    </View>
   );
 }

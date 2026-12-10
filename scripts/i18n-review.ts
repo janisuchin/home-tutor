@@ -34,6 +34,8 @@ export const CSV_HEADER = ['area', 'item', 'field', 'english', 'translation', 'n
 const FILE_AREAS: [RegExp, Area][] = [
   [/^src\/i18n\/locales\/(hi|gu)\.json$/, 'ui'],
   [/^content\/i18n\/(hi|gu)\.json$/, 'titles'],
+  // Round 14 (D-131): the other core items' titles and summaries, the same shape as <lang>.json.
+  [/^content\/i18n\/catalog\/(hi|gu)-catalog-[a-z]+\.json$/, 'titles'],
   [/^content\/i18n\/(hi|gu)-lessons\.json$/, 'lessons'],
   [/^content\/i18n\/lessons\/(hi|gu)-[a-z0-9-]+\.json$/, 'lessons'],
   [/^content\/i18n\/practice\/(hi|gu)-[a-z0-9-]+\.json$/, 'practice'],
@@ -62,6 +64,7 @@ export function translationFiles(root: string, lang: string): string[] {
   return [
     `src/i18n/locales/${lang}.json`,
     `content/i18n/${lang}.json`,
+    ...list('content/i18n/catalog'),
     `content/i18n/${lang}-lessons.json`,
     ...list('content/i18n/lessons'),
     ...list('content/i18n/practice'),

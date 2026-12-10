@@ -15,6 +15,10 @@ import { tutorInsights } from '../../../core/engine/insights';
 import { ageFromBirth } from '../../../core/model';
 import { minutesLeft } from '../../../core/screen-time';
 import { reasonText } from '../../../ui/reasons';
+import { deleteTutorNote, useTutorNotes } from '../../../data/tutor-notes';
+import { useCatalogLadders } from '../../../data/ladder-hooks';
+import { notesForChild } from '../../../core/engine/tutor-notes';
+import { NoteLines } from '../../../ui/TutorNoteLines';
 
 export default function ParentChildScreen() {
   const t = useT();
@@ -41,6 +45,13 @@ function ParentChild() {
     [child, catalog, family, events, plan],
   );
   const insights = useMemo(() => (child && catalog ? tutorInsights(child, family, catalog, events) : []), [child, catalog, family, events]);
+  // Round 14 (D-129): the tutors' session notes about this child.
+  const tutorNotes = useTutorNotes();
+  const ladders = useCatalogLadders();
+  const stepTitle = useMemo(() => {
+    const m = new Map((ladders ?? []).flatMap((l) => l.steps.map((s) => [s.id, s.title] as const)));
+    return (id: string) => m.get(id);
+  }, [ladders]);
   if (!child || !catalog || !progress) return <Screen title={t('common.loading')}>{null}</Screen>;
 
   const byId = new Map(catalog.items.map((i) => [i.id, i]));
@@ -104,6 +115,33 @@ function ParentChild() {
           <Button small variant="secondary" icon="🧭" testID="parent-start-check" label={t('start.title')} onPress={() => router.push(`/learn/${child.id}/start/mathematics`)} />
         </Row>
       </Section>
+
+      {tutorNotes.signedIn ? (
+        <Section title={`🧑‍🏫 ${t('tutorNotes.parentTitle')}`} testID="parent-tutor-notes">
+          {(() => {
+            const mine = notesForChild(tutorNotes.notes, child.id, 5);
+            if (!mine.length) return <Txt variant="small">{t('tutorNotes.none')}</Txt>;
+            return mine.map((n) => (
+              <Row key={n.id} wrap>
+                <View style={{ flex: 1, minWidth: 220 }}>
+                  <NoteLines n={n} stepTitle={stepTitle} who={n.tutorLabel} />
+                </View>
+                <Button
+                  small
+                  variant="ghost"
+                  icon="🗑️"
+                  testID={`delete-tutor-note-${n.id}`}
+                  label={t('tutorNotes.delete')}
+                  onPress={async () => {
+                    if (await confirmAsync(t('tutorNotes.deleteConfirm', { tutor: n.tutorLabel }))) await deleteTutorNote(n.id).catch(() => {});
+                  }}
+                />
+              </Row>
+            ));
+          })()}
+          {tutorNotes.stale && tutorNotes.notes.length ? <Txt variant="small">{t('tutorNotes.cached')}</Txt> : null}
+        </Section>
+      ) : null}
 
       <Section title={`📈 ${t('parent.progress')}`}>
         <Row wrap>

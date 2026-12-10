@@ -16,6 +16,10 @@ import { api, ApiError, type TutorInfo } from '../../data/api';
 import { syncNow } from '../../data/sync';
 import { formatCode } from '../../core/crypto';
 import { colors } from '../../ui/theme';
+import { useTutorNotes } from '../../data/tutor-notes';
+import { useCatalogLadders } from '../../data/ladder-hooks';
+import { byNewest } from '../../core/engine/tutor-notes';
+import { NoteLines } from '../../ui/TutorNoteLines';
 
 export default function TutorsScreen() {
   const t = useT();
@@ -40,6 +44,10 @@ function Tutors() {
   const [error, setError] = useState('');
   const [busy, setBusy] = useState(false);
   const name = (id: string) => children.find((c) => c.id === id)?.name ?? '?';
+  // Round 14 (D-129): each tutor's latest session notes.
+  const tutorNotes = useTutorNotes();
+  const ladders = useCatalogLadders();
+  const stepTitles = new Map((ladders ?? []).flatMap((l) => l.steps.map((s) => [s.id, s.title] as const)));
 
   const reload = useCallback(async () => {
     if (!account) return;
@@ -138,6 +146,13 @@ function Tutors() {
                       {e.note ? ` · 📝 ${e.note}` : ''}
                     </Txt>
                   ))}
+                  {tutorNotes.notes
+                    .filter((n) => n.tutorLinkId === tu.id)
+                    .sort(byNewest)
+                    .slice(0, 3)
+                    .map((n) => (
+                      <NoteLines key={n.id} n={n} stepTitle={(id) => stepTitles.get(id)} who={name(n.childId)} />
+                    ))}
                 </View>
               );
             })()}

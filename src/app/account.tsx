@@ -13,6 +13,7 @@ import { getState, saveFamily, setAccount, unlockParent, useAppState, wipeDevice
 import { api, ApiError } from '../data/api';
 import { syncNow } from '../data/sync';
 import { clearTutoring, syncTutoring } from '../data/tutoring';
+import { clearTutorNotes } from '../data/tutor-notes';
 import { addPasskey, passkeysSupported, signInWithPasskey } from '../data/passkeys';
 import { formatCode, hashPin, randomBytes, toHex } from '../core/crypto';
 import { downloadJson } from '../ui/download';
@@ -131,6 +132,7 @@ function Account() {
                 await api.logout(account.token).catch(() => {});
                 setAccount(undefined);
                 await clearTutoring();
+                await clearTutorNotes();
               }}
             />
           </Row>
@@ -171,6 +173,7 @@ function Account() {
               try {
                 await api.deleteAccount(account.token);
                 await clearTutoring();
+                await clearTutorNotes();
                 await wipeDevice();
                 router.replace('/');
               } catch (e) {

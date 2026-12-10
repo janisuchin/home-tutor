@@ -2,13 +2,16 @@
 import { confirmAsync } from '../../ui/confirm';
 import React, { useState } from 'react';
 import { router } from 'expo-router';
-import { Button, Card, Chip, Choice, Field, Notice, Row, Screen, Section, Txt } from '../../ui/kit';
+import { Button, Card, Chip, Choice, Field, Notice, ProgressBar, Row, Screen, Section, Txt } from '../../ui/kit';
+import { Platform, View } from 'react-native';
+import { fullySaved, useLanguageOffline } from '../../data/language-offline';
 import { ParentGate } from '../../ui/ParentGate';
 import { downloadJson } from '../../ui/download';
 import { useT, availableLanguages } from '../../i18n';
 import { getState, saveFamily, useAppState, wipeDevice } from '../../data/store';
 import { downloadAllForOffline } from '../../content/loader';
 import { clearTutoring } from '../../data/tutoring';
+import { clearTutorNotes } from '../../data/tutor-notes';
 import { hashPin, randomBytes, toHex } from '../../core/crypto';
 import { EQUIPMENT, MODES, type FamilySettings, type ModeId } from '../../core/model';
 import { COUNTRIES } from '../../core/countries';
@@ -136,6 +139,7 @@ function Settings() {
             }}
           />
           {dl ? <Txt variant="small">{dl}</Txt> : null}
+          {s.uiLanguage === 'hi' || s.uiLanguage === 'gu' ? <LanguageOffline lang={s.uiLanguage} /> : null}
         </Card>
       </Section>
 
@@ -156,6 +160,7 @@ function Settings() {
               const ok = await confirmAsync(t('settings.wipeConfirm'));
               if (!ok) return;
               await clearTutoring();
+              await clearTutorNotes();
               await wipeDevice();
               router.replace('/');
             }}
@@ -164,5 +169,51 @@ function Settings() {
         </Card>
       </Section>
     </Screen>
+  );
+}
+
+/**
+ * Round 14 (D-130): is the family's Hindi or Gujarati saved on this device for use without internet?
+ * Asks the service worker how many of the language's parts are in its language cache, shows it, and
+ * offers Save now while some are missing. In the native app every language is built in.
+ */
+function LanguageOffline({ lang }: { lang: string }) {
+  const t = useT();
+  const language = t(`langName.${lang}`);
+  if (Platform.OS !== 'web') {
+    return (
+      <Txt variant="small" testID="language-offline">
+        ✅ {t('langOffline.builtIn', { language })}
+      </Txt>
+    );
+  }
+  return <WebLanguageOffline lang={lang} language={language} />;
+}
+
+function WebLanguageOffline({ lang, language }: { lang: string; language: string }) {
+  const t = useT();
+  const { status, checked, busy, failed, saveNow } = useLanguageOffline(lang);
+  const full = fullySaved(status);
+  const text = !checked
+    ? t('common.loading')
+    : !status || !status.total
+      ? t('langOffline.noWorker', { language })
+      : busy
+        ? t('langOffline.saving', { language, saved: status.saved, total: status.total })
+        : full
+          ? t('langOffline.saved', { language, total: status.total })
+          : t('langOffline.partial', { language, saved: status.saved, total: status.total });
+  return (
+    <View testID="language-offline" style={{ gap: 6 }}>
+      <Txt variant="label">{t('langOffline.title', { language })}</Txt>
+      <Txt testID="language-offline-status" accessibilityLiveRegion="polite">
+        {full ? '✅' : busy ? '⏳' : '⚠️'} {text}
+      </Txt>
+      {status && status.total && !full ? <ProgressBar value={status.saved / status.total} label={t('langOffline.title', { language })} /> : null}
+      {failed && !busy ? <Notice tone="danger" text={t('langOffline.failed')} /> : null}
+      {status && status.total && !full ? (
+        <Button small icon="💾" testID="language-save-now" label={busy ? t('langOffline.savingButton') : t('langOffline.saveNow')} disabled={busy} onPress={() => void saveNow()} />
+      ) : null}
+    </View>
   );
 }

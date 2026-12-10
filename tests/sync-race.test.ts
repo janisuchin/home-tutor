@@ -98,9 +98,11 @@ async function rowsFor(id: string) {
     passkeys: await q('SELECT COUNT(*) AS n FROM passkeys WHERE account_id = ?', id),
     challenges: await q('SELECT COUNT(*) AS n FROM webauthn_challenges WHERE account_id = ?', id),
     rateLimits: await q("SELECT COUNT(*) AS n FROM rate_limits WHERE key LIKE '%' || ? || '%'", id),
+    // Round 14 (D-129): tutor session notes belong to the family (the parent's account).
+    tutorNotes: await q('SELECT COUNT(*) AS n FROM tutor_notes WHERE parent_account_id = ?', id),
   };
 }
-const NONE = { accounts: 0, records: 0, sessions: 0, keys: 0, snapshots: 0, links: 0, passkeys: 0, challenges: 0, rateLimits: 0 };
+const NONE = { accounts: 0, records: 0, sessions: 0, keys: 0, snapshots: 0, links: 0, passkeys: 0, challenges: 0, rateLimits: 0, tutorNotes: 0 };
 
 const childRec = (id: string, updatedAt = 1000) => ({ kind: 'child', id, updatedAt, data: { id, name: id, health: { modules: {} }, interests: [] } });
 const classNote = (id: string) => ({ kind: 'classNote', id, updatedAt: 2000, data: { id, groupId: 'g1', at: 2000, answered: 3, right: 2 } });
@@ -177,6 +179,40 @@ describe('tutor sync racing an account delete (D-114)', () => {
     const after = await rowsFor(parent.id);
     expect(after.records).toBe(before.records); // the tutor's event was not written
     expect(after.links).toBe(0); // the link went with the tutor account
+  });
+
+  // Round 14 (D-129): a tutor session note is written in one statement that checks both accounts,
+  // the link and the shared child.
+  const note = (id: string) => ({ id, childId: 'asha', at: Date.now() - 60_000, minutes: 30, practised: 'Halves with a pizza', wentWell: '', next: '', stepIds: [] });
+
+  it('a tutor note racing the parent account delete leaves no note', async () => {
+    const { parent, tutor, linkId } = await linked();
+    race.on(/^INSERT OR IGNORE INTO tutor_notes/, deleteNow(parent.token));
+    const r = await call('POST', `/tutor/links/${linkId}/notes`, note('note-race-1'), tutor.token);
+    expect(race.armed()).toBe(false);
+    expect(r.status).toBe(403);
+    expect(await rowsFor(parent.id)).toEqual(NONE);
+  });
+
+  it('a tutor note racing the tutor account delete is not written', async () => {
+    const { parent, tutor, linkId } = await linked();
+    race.on(/^INSERT OR IGNORE INTO tutor_notes/, deleteNow(tutor.token));
+    const r = await call('POST', `/tutor/links/${linkId}/notes`, note('note-race-2'), tutor.token);
+    expect(race.armed()).toBe(false);
+    expect(r.status).toBe(403);
+    expect(await rowsFor(tutor.id)).toEqual(NONE);
+    expect((await rowsFor(parent.id)).tutorNotes).toBe(0);
+  });
+
+  it('a tutor note racing the child delete is not written', async () => {
+    const { parent, tutor, linkId } = await linked();
+    race.on(/^INSERT OR IGNORE INTO tutor_notes/, async () => {
+      expect((await call('POST', '/sync', { cursor: 0, changes: [{ ...childRec('asha', 9000), deleted: true }] }, parent.token)).status).toBe(200);
+    });
+    const r = await call('POST', `/tutor/links/${linkId}/notes`, note('note-race-3'), tutor.token);
+    expect(race.armed()).toBe(false);
+    expect(r.status).toBe(404);
+    expect((await rowsFor(parent.id)).tutorNotes).toBe(0);
   });
 });
 

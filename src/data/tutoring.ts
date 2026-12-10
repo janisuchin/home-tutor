@@ -7,6 +7,7 @@
 import { useSyncExternalStore } from 'react';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import type { Child, ProgressEvent } from '../core/model';
+import type { TutorNote } from '../core/engine/tutor-notes';
 import type { SyncRecord } from '../core/sync/merge';
 export type { TutoredFamily } from '../core/sync/tutor-merge';
 import { mergeTutorSync, type TutoredFamily } from '../core/sync/tutor-merge';
@@ -81,6 +82,8 @@ function recordFor(f: TutoredFamily, key: string): SyncRecord | undefined {
 }
 
 let running = false;
+/** Set when a sync was asked for while one was running: run once more at the end (D-129). */
+let again = false;
 /** Accepts the code, then syncs every tutored family. */
 export async function acceptTutorInvite(code: string) {
   const account = getState().account;
@@ -99,18 +102,26 @@ export async function acceptTutorInvite(code: string) {
 export async function syncTutoring(): Promise<'ok' | 'signed-out' | 'offline' | 'error'> {
   const account = getState().account;
   if (!account) return 'signed-out';
-  if (running) return 'ok';
+  if (running) {
+    again = true;
+    return 'ok';
+  }
   running = true;
+  again = false;
   try {
     await loadTutoring();
     if (state.accountId && state.accountId !== account.accountId) state = { families: {} };
     const { links } = await api.tutorLinks(account.token);
     const families: Record<string, TutoredFamily> = {};
+    const sentKeys = new Set<string>();
+    const sentNotes = new Set<string>();
     for (const l of links) families[l.id] = state.families[l.id] ?? { id: l.id, familyLabel: l.familyLabel, childIds: [], cursor: 0, children: {}, events: [], dirty: [] };
     for (const id of Object.keys(families)) {
       let f = families[id];
+      for (const n of f.pendingNotes ?? []) sentNotes.add(n.id);
       for (let round = 0; round < 20; round++) {
         const sent = [...f.dirty];
+        for (const k of sent) sentKeys.add(k);
         const changes = sent.map((k) => recordFor(f, k)).filter((r): r is SyncRecord => !!r);
         try {
           const res = await api.tutorSync(account.token, id, f.cursor, changes);
@@ -125,7 +136,19 @@ export async function syncTutoring(): Promise<'ok' | 'signed-out' | 'offline' | 
           throw e;
         }
       }
-      if (families[id]) families[id] = f;
+      if (families[id]) families[id] = await syncNotes(account.token, f);
+    }
+    // Round 14 (D-129): keep what the tutor recorded while this sync ran (events, child changes and
+    // notes written after the snapshot above); the next sync sends them.
+    for (const [id, f] of Object.entries(families)) {
+      const cur = state.families[id];
+      if (!cur) continue;
+      const have = new Set(f.events.map((e) => e.id));
+      const newEvents = cur.events.filter((e) => !have.has(e.id) && f.childIds.includes(e.childId));
+      const known = new Set([...(f.pendingNotes ?? []), ...(f.notes ?? [])].map((n) => n.id));
+      const newNotes = (cur.pendingNotes ?? []).filter((n) => !known.has(n.id) && !sentNotes.has(n.id));
+      if (newEvents.length || newNotes.length || cur.dirty.some((k) => !f.dirty.includes(k)))
+        families[id] = { ...f, events: [...f.events, ...newEvents], dirty: [...new Set([...f.dirty, ...cur.dirty.filter((k) => !sentKeys.has(k))])], pendingNotes: [...(f.pendingNotes ?? []), ...newNotes] };
     }
     set({ accountId: account.accountId, families });
     return 'ok';
@@ -135,7 +158,41 @@ export async function syncTutoring(): Promise<'ok' | 'signed-out' | 'offline' | 
     return 'error';
   } finally {
     running = false;
+    if (again) {
+      again = false;
+      void syncTutoring();
+    }
   }
+}
+
+/**
+ * Round 14 (D-129): sends this device's unsent session notes for one family, then reads the link's
+ * notes. A note the server refuses for good (the child is no longer shared, or it is invalid) is
+ * dropped; when offline it stays queued for the next sync. A removed link answers 403 earlier.
+ */
+async function syncNotes(token: string, f: TutoredFamily): Promise<TutoredFamily> {
+  const left: TutorNote[] = [];
+  for (const n of f.pendingNotes ?? []) {
+    try {
+      await api.writeTutorNote(token, f.id, { id: n.id, childId: n.childId, at: n.at, minutes: n.minutes, practised: n.practised, wentWell: n.wentWell, next: n.next, stepIds: n.stepIds });
+    } catch (e) {
+      if (e instanceof ApiError && (e.code === 'offline' || e.status >= 500 || e.status === 401)) left.push(n);
+    }
+  }
+  try {
+    const { notes } = await api.tutorLinkNotes(token, f.id);
+    return { ...f, notes, pendingNotes: left };
+  } catch {
+    return { ...f, pendingNotes: left };
+  }
+}
+
+/** Round 14 (D-129): the tutor writes a session note; it is sent with the next sync (now, when online). */
+export function addTutorNote(linkId: string, n: Omit<TutorNote, 'id' | 'tutorLinkId' | 'tutorLabel' | 'createdAt'>) {
+  const note: TutorNote = { ...n, id: randomId(), tutorLinkId: linkId, tutorLabel: '', createdAt: Date.now() };
+  updateFamily(linkId, (f) => ({ ...f, pendingNotes: [...(f.pendingNotes ?? []), note] }));
+  void syncTutoring();
+  return note;
 }
 
 function updateFamily(linkId: string, fn: (f: TutoredFamily) => TutoredFamily) {

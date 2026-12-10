@@ -6,6 +6,7 @@ import { Platform } from 'react-native';
 import Constants from 'expo-constants';
 import type { SyncRecord } from '../core/sync/merge';
 import type { PassportSnapshot } from '../core/engine/passport';
+import type { TutorNote } from '../core/engine/tutor-notes';
 
 const DEFAULT_REMOTE = 'https://home-tutor.german-journey.workers.dev';
 
@@ -108,6 +109,12 @@ export const api = {
   tutorLinks: (token: string) => call<{ links: TutorLink[] }>('/tutor/links', { token }),
   tutorSync: (token: string, linkId: string, cursor: number, changes: SyncRecord[]) =>
     call<TutorSyncResult>(`/tutor/links/${linkId}/sync`, { method: 'POST', token, body: JSON.stringify({ cursor, changes }) }),
+  // Round 14 (D-129): tutor session notes. The tutor writes through a link; the parent reads them all.
+  writeTutorNote: (token: string, linkId: string, note: Omit<TutorNote, 'tutorLinkId' | 'tutorLabel' | 'createdAt'>) =>
+    call<{ id: string; existed?: boolean }>(`/tutor/links/${linkId}/notes`, { method: 'POST', token, body: JSON.stringify(note) }),
+  tutorLinkNotes: (token: string, linkId: string) => call<{ notes: TutorNote[] }>(`/tutor/links/${linkId}/notes`, { token }),
+  parentTutorNotes: (token: string) => call<{ notes: TutorNote[] }>('/tutor-notes', { token }),
+  deleteTutorNote: (token: string, id: string) => call<{ ok: true }>(`/tutor-notes/${encodeURIComponent(id)}`, { method: 'DELETE', token }),
   aiTutor: (token: string, question: string) =>
     call<{ enabled: false }>('/ai-tutor', { method: 'POST', token, body: JSON.stringify({ question }) }),
 };

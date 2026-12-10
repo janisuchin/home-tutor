@@ -242,6 +242,27 @@ export function lessonText<T extends { id: string }>(item: T, lang = getLanguage
   return tr ? overlay(item, tr) : item;
 }
 
+/**
+ * Round 14 (D-131): an item's title and summary from the lesson and practice chunks already loaded
+ * (a LEARN IT lesson's list title is its young framing's title, as in English), for the lists.
+ */
+export function loadedItemTitle(item: Lessonish, lang = getLanguage()): { title?: string; summary?: string } | undefined {
+  const tr = [...chunksFor(item.id), ...practiceChunkFor({ ...item, ageBands: PRACTICE_BANDS })].map((c) => chunkLoaded[`${lang}:${c}`]?.[item.id]).find(Boolean) as
+    | { title?: string; summary?: string; learn?: { young?: { title?: string; summary?: string } } }
+    | undefined;
+  if (!tr) return undefined;
+  const t = tr.learn?.young ?? tr;
+  return typeof t.title === 'string' ? { title: t.title, summary: typeof t.summary === 'string' ? t.summary : undefined } : undefined;
+}
+
+/** Round 14 (D-131): loads the chunks that hold an item's translated title; true when one was new. */
+export async function loadItemTitleChunks(item: Lessonish, lang = getLanguage()): Promise<boolean> {
+  const need = allChunksFor(item).filter((c) => chunkLoaders[lang]?.[c] && !chunkLoaded[`${lang}:${c}`]);
+  if (!need.length) return false;
+  await Promise.all(need.map((c) => loadLessonChunk(lang, c).catch(() => {})));
+  return need.some((c) => !!chunkLoaded[`${lang}:${c}`]);
+}
+
 export async function loadLessonTexts(lang: string): Promise<Record<string, unknown> | undefined> {
   if (!loaders[lang]) return undefined;
   loaded[lang] ??= (await loaders[lang]()).items;

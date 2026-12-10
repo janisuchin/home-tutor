@@ -9,6 +9,7 @@ import { aiTutorStub } from './ai-tutor';
 import { handleClass } from './classroom';
 export { ClassroomRoom } from './classroom';
 import { acceptInvite, createInvite, deleteTutorLinks, exportTutorLinks, listTutors, removeTutor, tutorLinks, tutorSync, updateTutor } from './tutors';
+import { deleteChildNotesStmt, deleteTutorNote, deleteTutorNoteStmts, exportTutorNotes, NOTE_ID, parentTutorNotes, tutorLinkNotes, writeTutorNote } from './tutor-notes';
 import { deletePasskey, deletePasskeyStmts, listPasskeys, loginOptions, loginVerify, registerOptions, registerVerify } from './passkeys';
 import { ACCOUNT_LIVE, accountLive, clientIp, err, HttpError, json, rateLimit, readJson, type D1Stmt, type Env } from './http';
 
@@ -181,6 +182,8 @@ export async function sync(req: Request, env: Env, accountId: string) {
         stmts.push(env.DB.prepare("DELETE FROM records WHERE account_id = ? AND kind = 'event' AND child_id = ?").bind(accountId, w.id));
         stmts.push(env.DB.prepare('DELETE FROM passport_snapshots WHERE account_id = ? AND child_id = ?').bind(accountId, w.id));
         stmts.push(env.DB.prepare('UPDATE progress_keys SET revoked_at = ? WHERE account_id = ? AND child_id = ? AND revoked_at IS NULL').bind(Date.now(), accountId, w.id));
+        // Round 14 (D-129): and the tutors' session notes about them.
+        stmts.push(deleteChildNotesStmt(env, accountId, w.id));
       }
     });
     await env.DB.batch(stmts);
@@ -258,6 +261,7 @@ async function exportAll(env: Env, accountId: string) {
     progressKeys: keys.results,
     passportSnapshots: snaps.results.map((s) => ({ ...s, data: JSON.parse(s.data) })),
     tutors: await exportTutorLinks(env, accountId),
+    tutorNotes: await exportTutorNotes(env, accountId),
     passkeys: (await env.DB.prepare('SELECT id, label, created_at, last_used_at FROM passkeys WHERE account_id = ?').bind(accountId).all<any>()).results,
   });
 }
@@ -269,6 +273,7 @@ async function deleteAccount(env: Env, accountId: string) {
     env.DB.prepare('DELETE FROM passport_snapshots WHERE account_id = ?').bind(accountId),
     env.DB.prepare('DELETE FROM sessions WHERE account_id = ?').bind(accountId),
     ...deleteTutorLinks(env, accountId),
+    ...deleteTutorNoteStmts(env, accountId),
     ...deletePasskeyStmts(env, accountId),
     // The only rate-limit counter keyed by an account id (D-114).
     env.DB.prepare('DELETE FROM rate_limits WHERE key = ?').bind(`tutor-accept:${accountId}`),
@@ -349,6 +354,13 @@ export async function handleApi(req: Request, env: Env): Promise<Response> {
     if (path === '/tutor/links' && m === 'GET') return await tutorLinks(env, accountId);
     const ts = path.match(/^\/tutor\/links\/([0-9a-f-]{36})\/sync$/);
     if (ts && m === 'POST') return await tutorSync(req, env, accountId, ts[1]);
+    // Round 14 (D-129): tutor session notes.
+    const tn = path.match(/^\/tutor\/links\/([0-9a-f-]{36})\/notes$/);
+    if (tn && m === 'POST') return await writeTutorNote(req, env, accountId, tn[1]);
+    if (tn && m === 'GET') return await tutorLinkNotes(env, accountId, tn[1]);
+    if (path === '/tutor-notes' && m === 'GET') return await parentTutorNotes(env, accountId);
+    const pn = path.match(/^\/tutor-notes\/([^/]+)$/);
+    if (pn && m === 'DELETE' && NOTE_ID.test(pn[1])) return await deleteTutorNote(env, accountId, pn[1]);
     return err(404, 'not_found');
   } catch (e) {
     if (e instanceof HttpError) return err(e.status, e.code);

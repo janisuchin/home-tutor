@@ -1,5 +1,6 @@
 /** Pure merge for the tutor's copy of a shared family (used by src/data/tutoring.ts and the tests). */
 import type { Child, ProgressEvent } from '../model';
+import type { TutorNote } from '../engine/tutor-notes';
 import { pickWinner, type SyncRecord } from './merge';
 
 export interface TutoredFamily {
@@ -11,6 +12,9 @@ export interface TutoredFamily {
   events: ProgressEvent[];
   /** Records written on this device and not yet accepted by the server ("child:id" / "event:id"). */
   dirty: string[];
+  /** Round 14 (D-129): session notes from the server (this link's, newest first) and notes not yet sent. */
+  notes?: TutorNote[];
+  pendingNotes?: TutorNote[];
   lastSyncAt?: number;
 }
 
