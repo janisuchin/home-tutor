@@ -18,7 +18,7 @@
  │  else    static assets (dist/) from the edge, SPA fallback                  │
  │  D1: accounts, sessions, records, progress_keys, snapshots, rate_limits,    │
  │      tutor_links (0002), passkeys + webauthn_challenges (0003),             │
- │      tutor_notes (0004)                                                     │
+ │      tutor_notes (0004, edited_at 0005)                                     │
  └─────────────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -105,6 +105,11 @@ the event log on the device.
   the link, never by the tutor's account id; one `INSERT ... SELECT ... WHERE` checks both accounts,
   the link, the child's sharing and the child record (D-114). The parent's copy is cached per account
   in `src/data/tutor-notes.ts`; the tutor's unsent notes wait in the tutored family (`pendingNotes`).
+- Round 15 (D-136): `PUT/DELETE /api/tutor/links/:id/notes/:noteId` let the tutor change (texts and
+  steps) or delete their own note until 24 hours after the server stored it; one `UPDATE` or `DELETE`
+  checks the link, the 24 hours, both accounts and the child's sharing. Changes wait on the tutor's
+  device in `noteOps` and are sent in order after `pendingNotes`; `edited_at` (migration 0005) marks a
+  changed note for the parent.
 - The server never returns the family record (it holds the PIN hash) to a tutor, rejects deletes and
   any other record kind, and overlays only `levelOverrides`, `interests`, `goals`, `strengths`,
   `growingAreas` and `learningStyles` onto the parent's child record. A removed link answers 403 and
@@ -434,3 +439,24 @@ and no key exists.
   `src/i18n/items.ts` loads a subject's chunk the first time an untranslated item of it is shown (and
   the item's practice or lesson chunk through `loadItemTitleChunks()`), then redraws every screen that
   uses `useItemText()`.
+
+## Round 15
+
+- **Teach together (D-133).** `follow()` in `src/data/lesson.ts` re-reads the room when the socket
+  opens, every 15 s while it is open and 1.5 s after a new device appears; views carry the room's
+  version so an older read never replaces a newer push.
+- **Cards in Hindi and Gujarati (D-134).** `src/i18n/cards.ts` builds a card's texts from existing
+  translations (step: title, lesson summary, see, together; activity: title, hook and summary, first
+  check); `src/ui/CardText.tsx` (`PictureOrCard`) draws them in the card's subject colours and falls
+  back to the English image while a chunk is missing. `scripts/card-i18n.ts` checks all 286 cards per
+  language in the validator.
+- **Search (D-135).** `scripts/search-index.ts` (run by `npm run content`) writes
+  `src/content-generated/search/<lang>-search-<group>.json` (not in git); `src/i18n/search.ts` loads
+  them on the first search; `src/core/search.ts` matches and ranks (pure). Hindi and Gujarati search
+  chunks are translation chunks of the language (`LANGS`); English ones are kept by the worker after
+  first use (`onFirstUse` in `scripts/pwa-precache.ts`). The worker's `/content/` route falls back to
+  the precache.
+- **Tutor note changes and linked steps (D-136).** See the tutor section above; the ladder report
+  lists the steps tutors linked (`notedSteps` in `src/core/engine/tutor-notes.ts`) from the parent's
+  copy of the notes, or the tutor's own with `&link=`.
+

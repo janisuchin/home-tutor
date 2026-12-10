@@ -174,3 +174,19 @@ Gujarati
 Screens (both languages)
 - [ ] The offline language card (ઇન્ટરનેટ વગર {language} / {language} बिना इंटरनेट) and the tutor note labels
       Practised, Went well, Next (in the tutor and parent screens and the progress letter).
+
+**Round 15 (drawn cards, search, tutor note changes)**
+
+Both languages
+- [ ] The cards drawn in Hindi and Gujarati (D-134) reuse texts already in this review (step titles, LEARN IT
+      summaries, See it, Try it together, item hooks and checks). Check how they read together on one card:
+      open a 10-year-old's ladder step in Hindi, for example Rivers, and an activity card such as Best value pack.
+- [ ] Card labels: Step card कदम का कार्ड / પગલાનું કાર્ડ; Activity card गतिविधि कार्ड / પ્રવૃત્તિ કાર્ડ; Big idea
+      मुख्य बात / મુખ્ય વાત; The challenge चुनौती / પડકાર.
+- [ ] Search in Explore (child register, तुम / તું): गतिविधियाँ खोजो / પ્રવૃત્તિઓ શોધ; the hint, the count, the
+      more and none messages, the partial note and Clear search.
+- [ ] Tutor note changes (adult register, आप / તમે): Change बदलें / બદલો; Delete हटाएँ / કાઢી નાખો; Save the
+      change; changed later बाद में बदला गया / પછીથી બદલી; the 24-hour line and the too-late notice; the
+      new sentence in the tutor rules.
+- [ ] Ladder report: Steps tutors linked in their notes ट्यूटर ने अपने नोट में जिन कदमों को जोड़ा /
+      ટ્યૂટરે પોતાની નોંધોમાં જોડેલાં પગલાં, and in a tutor note.

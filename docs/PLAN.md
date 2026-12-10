@@ -156,3 +156,10 @@ Legend: ✅ done (round 1 unless marked R2) · 🟡 partly done · ⬜ not start
 - ✅ Hindi and Gujarati titles and summaries for the other 199 core items (lazy per subject); lists show translated titles of practice items and lessons too.
 - ✅ The five English wording slips from round 13 decided and fixed in three languages.
 - ⬜ A native speaker to review with the workflow (about 770 titles per language now); the medical and first-aid review.
+
+## Round 15 additions (run on the owner's PC)
+- ✅ Teach together re-reads the room while the socket is open and after a device joins; the e2e waits are bounded so the clean-up always runs.
+- ✅ Step and activity cards in Hindi and Gujarati, drawn by the app as text from the existing translations (286 per language, checked by the validator).
+- ✅ Search in Explore, in English and the family's Hindi or Gujarati, from a small generated index; works offline for what is cached.
+- ✅ A tutor may change or delete their own note for 24 hours (migration 0005); the ladder report shows the steps tutors linked.
+- ⬜ A native speaker to review with the workflow; the medical and first-aid review.
