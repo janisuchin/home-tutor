@@ -113,7 +113,8 @@ describe('the activity text of the life-skills and projects items (D-142)', () =
     for (const lang of LANGS) {
       const done = new Set<string>();
       expect(checkActivityChunks(root, lang, done, src)).toEqual([]);
-      expect(done.size).toBe(51);
+      // Round 18 added four more areas (tests/round18.test.ts); these 51 must stay among them.
+      for (const a of ['life-skills', 'projects']) for (const it of byArea.get(a)!) expect(done.has(it.id), `${lang} ${it.id}`).toBe(true);
     }
   });
 
@@ -174,7 +175,8 @@ describe('review workflow (D-141, D-142)', () => {
       const teach = out.steps.filter((r) => r[6].includes('-step-teach-'));
       expect(teach).toHaveLength(610);
       for (const r of teach.slice(0, 50)) expect(englishFor(s, 'steps', r[7])).toBe(r[3]);
-      expect(new Set(out.activities.map((r) => r[1])).size).toBe(51);
+      const exported = new Set(out.activities.map((r) => r[1]));
+      for (const it of [...activityItems(src).get('life-skills')!, ...activityItems(src).get('projects')!]) expect(exported.has(it.id)).toBe(true);
       for (const r of out.activities) expect(englishFor(s, 'activities', r[7])).toBe(r[3]);
     }
   });

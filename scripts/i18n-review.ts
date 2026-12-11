@@ -7,7 +7,9 @@
  * Areas: ui (the app's screens), titles (item titles and summaries), lessons (the top items' lessons and
  * every LEARN IT lesson), practice (the practice items of the ladder steps), steps (ladder step
  * titles, and since rounds 16 and 17 their key words, mistakes, things to say, idea and how to teach
- * it) and, since round 17, activities (the activity text of the life-skills and projects items). Each row holds one text: area, item, field, the English, the translation, an empty note
+ * it) and, since round 17, activities (the activity text of the life-skills and projects items; since
+ * round 18 also nature and animals, physical education, environment and financial literacy) and,
+ * since round 18, careers (the 55 careers and their families, subjects and interests). Each row holds one text: area, item, field, the English, the translation, an empty note
  * column for the reviewer, and the file and JSON pointer it came from. The reviewer changes only the
  * translation column (and may write in the note column), in Excel, LibreOffice or Google Sheets, and
  * saves the file as CSV (UTF-8).
@@ -28,9 +30,11 @@ import { practiceSkeleton } from './practice-i18n';
 import { validateAll } from './validate-content';
 import { treeTexts } from './area-i18n';
 import { activitySkeleton, checkActivityTranslation } from './activity-i18n';
+import { careerSkeleton, careerWords, readCareers } from './career-i18n';
+import type { Career } from '../src/core/content-types';
 
 export const REVIEW_LANGS = ['hi', 'gu'] as const;
-export const AREAS = ['ui', 'titles', 'lessons', 'practice', 'steps', 'activities'] as const;
+export const AREAS = ['ui', 'titles', 'lessons', 'practice', 'steps', 'activities', 'careers'] as const;
 export type Area = (typeof AREAS)[number];
 export const CSV_HEADER = ['area', 'item', 'field', 'english', 'translation', 'note', 'file', 'path'];
 
@@ -53,6 +57,9 @@ const FILE_AREAS: [RegExp, Area][] = [
   [/^content\/i18n\/steps\/(hi|gu)-step-teach-[a-z]+\.json$/, 'steps'],
   // Round 17 (D-142): the activity text of the life-skills and projects items (/items/<id>/...).
   [/^content\/i18n\/activities\/(hi|gu)-activity-[a-z-]+\.json$/, 'activities'],
+  // Round 18 (D-147): the careers (/careers/<id>/title, description, tryAtHome/<n>) and the words
+  // around them (/families/<word>, /subjects/<word>, /interests/<word>).
+  [/^content\/i18n\/careers\/(hi|gu)-careers\.json$/, 'careers'],
 ];
 
 /** The area and language of a translation file (repo-relative path), or undefined for any other file. */
@@ -84,6 +91,7 @@ export function translationFiles(root: string, lang: string): string[] {
     ...list('content/i18n/practice'),
     ...list('content/i18n/steps'),
     ...list('content/i18n/activities'),
+    ...list('content/i18n/careers'),
   ].filter((f) => existsSync(join(root, f)) && fileArea(f)?.lang === lang);
 }
 
@@ -126,6 +134,9 @@ export interface Sources {
   trees: Map<string, { title: string; nodes: Map<string, string> }>;
   /** Round 17: the English idea and how to teach it of every step. */
   stepTeach: Map<string, Record<string, string>>;
+  /** Round 18: the careers by id, and the family, subject and interest words. */
+  careers: Map<string, Career>;
+  careerWords: Record<string, Set<string>>;
 }
 
 export function loadSources(root: string): Sources {
@@ -137,7 +148,14 @@ export function loadSources(root: string): Sources {
     stepFields: new Map(src.ladders.flatMap((l) => l.steps.map((s) => [s.id, { words: s.words, mistakes: s.mistakes, say: s.say }] as [string, Record<string, string[]>]))),
     trees: treeTexts(src),
     stepTeach: new Map(src.ladders.flatMap((l) => l.steps.map((s) => [s.id, { idea: s.idea, teach: s.teach }] as [string, Record<string, string>]))),
+    ...careerSources(root),
   };
+}
+
+function careerSources(root: string): Pick<Sources, 'careers' | 'careerWords'> {
+  const careers = readCareers(root);
+  const w = careerWords(careers);
+  return { careers: new Map(careers.map((c) => [c.id, c])), careerWords: { families: new Set(w.families), subjects: new Set(w.subjects), interests: new Set(w.interests) } };
 }
 
 /** The English text a translated text at `ptr` of a file of `area` stands for, or undefined. */
@@ -152,6 +170,15 @@ export function englishFor(s: Sources, area: Area, ptr: string): string | undefi
     // Round 17 (D-141): /steps/<id>/idea and /steps/<id>/teach.
     if (parts.length === 3 && (parts[2] === 'idea' || parts[2] === 'teach')) return s.stepTeach.get(parts[1])?.[parts[2]];
     return undefined;
+  }
+  if (area === 'careers') {
+    // Round 18 (D-147): /careers/<id>/<field>[/<n>], or /<families|subjects|interests>/<word> (the word is its own English).
+    if (parts[0] === 'careers' && parts.length >= 3) {
+      const c = s.careers.get(parts[1]);
+      const v = c ? getAt(careerSkeleton(c), parts.slice(2)) : undefined;
+      return typeof v === 'string' ? v : undefined;
+    }
+    return parts.length === 2 && s.careerWords[parts[0]]?.has(parts[1]) ? parts[1] : undefined;
   }
   if (area === 'titles' && parts[0] === 'trees') {
     // Round 16 (D-138): /trees/<tree>/title and /trees/<tree>/nodes/<node>.
@@ -174,6 +201,7 @@ export function englishFor(s: Sources, area: Area, ptr: string): string | undefi
 function itemField(area: Area, ptr: string): [string, string] {
   const parts = pointerParts(ptr);
   if (area === 'ui') return [parts[0], ''];
+  if (area === 'careers' && parts[0] !== 'careers') return [parts[0], parts[1]];
   const rest = parts.slice(2).map((p) => (/^\d+$/.test(p) ? String(Number(p) + 1) : p));
   return [parts[1], rest.join(' ')];
 }
@@ -228,7 +256,7 @@ export function exportRows(root: string, lang: string, s = loadSources(root)): R
     const doc = JSON.parse(readFileSync(join(root, file), 'utf8'));
     for (const [ptr, text] of leaves(doc)) {
       // Only the translated texts: every screen string, the step titles, and the items (never `language` or a file `note`).
-      if (area !== 'ui' && !ptr.startsWith(area === 'steps' ? '/steps/' : '/items/') && !(area === 'titles' && ptr.startsWith('/trees/'))) continue;
+      if (area === 'careers' ? ptr === '/language' : area !== 'ui' && !ptr.startsWith(area === 'steps' ? '/steps/' : '/items/') && !(area === 'titles' && ptr.startsWith('/trees/'))) continue;
       const english = englishFor(s, area, ptr);
       if (english === undefined) throw new Error(`${file} ${ptr}: no English text for it (run npm run validate)`);
       const [item, field] = itemField(area, ptr);
@@ -317,7 +345,7 @@ export function importRows(root: string, table: string[][], s = loadSources(root
     setAt(doc, parts, text);
     res.changed.set(file, doc);
     res.applied++;
-    if (fa.area === 'lessons' || fa.area === 'practice' || fa.area === 'activities') {
+    if (fa.area === 'lessons' || fa.area === 'practice' || fa.area === 'activities' || (fa.area === 'careers' && parts[0] === 'careers')) {
       if (!touchedItems.has(file)) touchedItems.set(file, new Set());
       touchedItems.get(file)!.add(parts[1]);
     }
@@ -327,8 +355,13 @@ export function importRows(root: string, table: string[][], s = loadSources(root
     const fa = fileArea(file)!;
     if (fa.area === 'ui') res.errors.push(...checkUiLocale(s.en, doc as Record<string, string>, file));
     for (const id of touchedItems.get(file) ?? []) {
-      const item = s.items.get(id)!;
       const errs: string[] = [];
+      if (fa.area === 'careers') {
+        checkActivityTranslation(careerSkeleton(s.careers.get(id)!), (doc as any).careers[id], id, LESSON_SCRIPTS[fa.lang], errs);
+        res.errors.push(...errs.map((e) => `${file} ${e}`));
+        continue;
+      }
+      const item = s.items.get(id)!;
       if (fa.area === 'activities') checkActivityTranslation(activitySkeleton(item), (doc as any).items[id], id, LESSON_SCRIPTS[fa.lang], errs);
       else checkLessonTranslation(fa.area === 'practice' ? practiceSkeleton(item) : lessonSkeleton(item), (doc as any).items[id], id, LESSON_SCRIPTS[fa.lang], errs);
       res.errors.push(...errs.map((e) => `${file} ${e}`));

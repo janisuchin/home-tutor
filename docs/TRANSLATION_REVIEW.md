@@ -13,7 +13,7 @@ In the project folder:
 npm run i18n:export hi        (or: npm run i18n:export gu)
 ```
 
-This writes six CSV files per language into `i18n-review/` (the folder is not committed):
+This writes seven CSV files per language into `i18n-review/` (the folder is not committed):
 
 | File | What it holds | Texts per language |
 |---|---|---|
@@ -22,9 +22,10 @@ This writes six CSV files per language into `i18n-review/` (the folder is not co
 | `<lang>-lessons.csv` | the LEARN IT lessons of every ladder step and the top activities | about 25,000 |
 | `<lang>-practice.csv` | the practice activities of the ladder steps | about 10,000 |
 | `<lang>-steps.csv` | the names of the 305 ladder steps and, since round 16, their key words, common mistakes and things to say (the `field` part of the pointer says which: `/steps/<id>/words/0`), and since round 17 each step's idea and how to teach it (`/steps/<id>/idea`, `/steps/<id>/teach`) | about 5,100 |
-| `<lang>-activities.csv` | since round 17, the activity text of the 34 life-skills and 17 projects items: steps, safety lines, the Basic, Better and Advanced versions, substitutions, the adult and certification notes, the checks and the leaking-sink simulation | about 1,280 |
+| `<lang>-activities.csv` | since round 17, the activity text of the 34 life-skills and 17 projects items, and since round 18 of the 33 nature and animals, 31 physical education, 18 environment and 17 financial literacy items: steps, safety lines, the Basic, Better and Advanced versions, substitutions, the adult and certification notes, the checks and the simulations | about 3,180 |
+| `<lang>-careers.csv` | since round 18, the 55 careers (title, description, three things to try at home) and the words around them: the career families (section headings), the subjects (pills) and the interests (`item` is `families`, `subjects` or `interests` and `field` the English word) | about 340 |
 
-Start with `ui`, `steps` and `titles` (small and seen most), then `activities` (its safety lines first), `practice`, then `lessons`. The
+Start with `ui`, `steps` and `titles` (small and seen most), then `careers` and `activities` (its safety lines first), `practice`, then `lessons`. The
 `lessons` and `practice` files can be filtered by the `item` column; item ids start with the subject
 (`ma-`/`mf-` maths, `sc-`/`sf-` science, `re-`/`rf-` reading, `wr-`/`wf-` writing, `hi-`/`hf-`
 history, `ge-`/`gf-` geography) and LEARN IT lessons have `-l-` in them.

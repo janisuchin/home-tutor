@@ -27,6 +27,7 @@ import { checkAreaChunks, checkTreeChunk } from './area-i18n';
 import { checkStepFieldChunks } from './step-fields-i18n';
 import { checkStepTeachChunks } from './step-teach-i18n';
 import { checkActivityChunks } from './activity-i18n';
+import { checkCareerChunk } from './career-i18n';
 import { checkLessonChunks, checkLessonTranslation, foundationIdsInBands, foundationIdsYoung, LESSON_CHUNKS_911, LESSON_CHUNKS_1214, LESSON_CHUNKS_1517, lessonSkeleton } from './lesson-i18n';
 
 /** Round 6 goal 3: every LEARN IT lesson of the 3-5 and 6-8 bands has a Hindi and a Gujarati translation. */
@@ -382,6 +383,11 @@ export function validateAll(root: string): ValidationResult {
     const activityTexts = new Set<string>();
     for (const err of checkActivityChunks(root, lang, activityTexts, src)) errors.push(err);
     stats[`activityTexts:${lang}`] = activityTexts.size;
+    // Round 18 (D-147): the 55 careers (title, description, things to try at home) and their families,
+    // subjects and interests, one chunk per language.
+    const careerTexts = new Set<string>();
+    for (const err of checkCareerChunk(root, lang, careerTexts)) errors.push(err);
+    stats[`careerTexts:${lang}`] = careerTexts.size;
     // Round 15 (D-134): every step and activity card can be drawn in the language from existing translations.
     const cardTexts = new Set<string>();
     for (const err of checkCardTexts(root, lang, cardTexts, src)) errors.push(err);

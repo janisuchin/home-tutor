@@ -13,6 +13,9 @@
  * framings), and for Hindi and Gujarati the top titles, the catalogue chunks, the LEARN IT lesson
  * chunks (both framings), the practice chunks and (round 16, D-138) the area chunks. An entry is [title, summary] or [title, summary,
  * more], where more is the other framing's title and summary (searched, not shown).
+ * Round 18 (D-148): [title, summary, more, uses] for an activity with a Basic version: uses is its
+ * materials (English from the packs; Hindi and Gujarati from the activity chunks, D-142 and D-146),
+ * searched, and shown under the summary when a word was found there.
  *
  * Run: npx tsx scripts/search-index.ts (prints the sizes)
  */
@@ -25,7 +28,7 @@ import { coreSubjectName } from '../src/core/subjects';
 export const SEARCH_LANGS = ['en', 'hi', 'gu'] as const;
 export const SEARCH_GROUPS = ['mathematics', 'science', 'reading', 'writing', 'history', 'geography', 'other'] as const;
 export type SearchGroup = (typeof SEARCH_GROUPS)[number];
-export type SearchEntry = [string, string] | [string, string, string];
+export type SearchEntry = [string, string] | [string, string, string] | [string, string, string, string];
 export interface SearchFile {
   language: string;
   group: SearchGroup;
@@ -35,7 +38,16 @@ export const searchDir = (root: string) => join(root, 'src', 'content-generated'
 export const searchBase = (lang: string, group: string) => `${lang}-search-${group}`;
 
 const s = (v: unknown) => (typeof v === 'string' ? v.trim() : '');
-type Tr = { title?: unknown; summary?: unknown; learn?: { young?: Tr; older?: Tr } };
+type Tr = { title?: unknown; summary?: unknown; learn?: { young?: Tr; older?: Tr }; versions?: { basic?: { materials?: unknown } } };
+
+/** Round 18 (D-148): the Basic version's materials as one text, or ''. */
+export function usesText(tr: Tr | undefined): string {
+  const m = tr?.versions?.basic?.materials;
+  return Array.isArray(m) ? m.map(s).filter(Boolean).join(' · ') : '';
+}
+
+/** An entry with `uses` added as the fourth element when there is one. */
+const withUses = (e: SearchEntry, uses: string): SearchEntry => (uses ? [e[0], e[1], e[2] ?? '', uses] : e);
 
 function readItems(f: string): Record<string, Tr> {
   return existsSync(f) ? ((JSON.parse(readFileSync(f, 'utf8')).items ?? {}) as Record<string, Tr>) : {};
@@ -62,6 +74,12 @@ function translated(root: string, lang: string): Map<string, SearchEntry> {
   for (const f of dirFiles('practice')) for (const [id, tr] of Object.entries(readItems(join(i18n, 'practice', f)))) put(id, tr);
   // Round 16 (D-138): the items outside the core subjects (the area chunks; the tree file has no items).
   for (const f of dirFiles('areas')) for (const [id, tr] of Object.entries(readItems(join(i18n, 'areas', f)))) put(id, tr);
+  // Round 18 (D-148): what an activity needs, from its translated activity text (titles come from above).
+  for (const f of dirFiles('activities'))
+    for (const [id, tr] of Object.entries(readItems(join(i18n, 'activities', f)))) {
+      const e = out.get(id);
+      if (e) out.set(id, withUses(e, usesText(tr)));
+    }
   return out;
 }
 
@@ -83,7 +101,7 @@ export function buildSearchIndex(root: string, src: Sources = readSources(root))
       if (lang === 'en') {
         const older = (it as { learn?: { older?: Tr } }).learn?.older;
         const more = older ? [s(older.title), s(older.summary)].filter(Boolean).join(' · ') : '';
-        entry = more ? [it.title, it.summary, more] : [it.title, it.summary];
+        entry = withUses(more ? [it.title, it.summary, more] : [it.title, it.summary], usesText(it as Tr));
       } else entry = tr!.get(it.id);
       if (entry) byGroup.get(searchGroup(it))![it.id] = entry;
     }

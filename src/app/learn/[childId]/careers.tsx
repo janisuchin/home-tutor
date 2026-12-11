@@ -1,9 +1,15 @@
-/** Career families (brief section 31): exposure, never an early choice. */
+/**
+ * Career families (brief section 31): exposure, never an early choice.
+ * Round 18 (D-147): in Hindi or Gujarati the titles, descriptions, things to try at home, family
+ * headings and subject pills come from the language's careers chunk (src/i18n/careers.ts); English
+ * until it has loaded.
+ */
 import React, { useEffect, useMemo, useState } from 'react';
 import { useLocalSearchParams } from 'expo-router';
 import { Card, Grid, Pill, Row, Screen, Section, Txt } from '../../../ui/kit';
 import { colors, useTheme } from '../../../ui/theme';
-import { useT } from '../../../i18n';
+import { getLanguage, useT } from '../../../i18n';
+import { careerText, familyLabel, subjectLabel, useCareerChunk } from '../../../i18n/careers';
 import { useChild } from '../../../data/hooks';
 import { loadCareers } from '../../../content/loader';
 import type { Career } from '../../../core/content-types';
@@ -20,6 +26,8 @@ export default function Careers() {
   const child = useChild(childId)!;
   const [careers, setCareers] = useState<Career[]>([]);
   const photoData = usePhotoData();
+  const lang = getLanguage();
+  const chunk = useCareerChunk(lang);
   useEffect(() => {
     loadCareers().then(setCareers).catch(() => {});
   }, []);
@@ -28,16 +36,22 @@ export default function Careers() {
     const list = careers.filter((c) => isUnlocked() || c.ageBands.includes(band));
     const fams = [...new Set(list.map((c) => c.family))];
     const score = (c: Career) => c.interests.filter((i) => child.interests.includes(i)).length;
-    return fams.map((f) => ({ family: f, careers: list.filter((c) => c.family === f).sort((a, b) => score(b) - score(a)) }));
-  }, [careers, band, child.interests]);
+    return fams.map((f) => ({
+      family: f,
+      careers: list
+        .filter((c) => c.family === f)
+        .sort((a, b) => score(b) - score(a))
+        .map((c) => careerText(c, chunk)),
+    }));
+  }, [careers, band, child.interests, chunk]);
   return (
     <Screen title={t('careers.title')} testID="careers">
       <Txt>{t('careers.intro')}</Txt>
       {families.map((f) => (
-        <Section key={f.family} title={f.family}>
+        <Section key={f.family} title={familyLabel(f.family, chunk)} testID={`career-family-${f.family.replace(/ /g, '-')}`}>
           <Grid columns={th.layout === 'phone' ? 1 : 2}>
             {f.careers.map((c) => (
-              <Card key={c.id} tint={c.interests.some((i) => child.interests.includes(i)) ? colors.amberSoft : undefined}>
+              <Card key={c.id} testID={`career-${c.id}`} tint={c.interests.some((i) => child.interests.includes(i)) ? colors.amberSoft : undefined}>
                 <Txt variant="h3">
                   {c.emoji} {c.title}
                 </Txt>
@@ -46,7 +60,7 @@ export default function Careers() {
                 {c.tryAtHome.length ? <Txt>🏠 {t('careers.try', { list: c.tryAtHome.slice(0, 2).join('; ') })}</Txt> : null}
                 <Row wrap>
                   {c.subjects.slice(0, 4).map((s) => (
-                    <Pill key={s} text={s} />
+                    <Pill key={s} text={subjectLabel(s, chunk)} />
                   ))}
                 </Row>
               </Card>

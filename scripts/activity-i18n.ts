@@ -4,6 +4,8 @@
  * (cost, materials, description), the substitutions, the adult note, the certification note, the
  * check questions and, for the one simulation, its scenario, prompts, choices and feedback. Their
  * titles and summaries are already in the area chunks (D-138) or in content/i18n/<lang>.json.
+ * Round 18 (D-146): the same for nature and animals, physical education, environment and financial
+ * literacy.
  *
  * One lazy chunk per language and area, content/i18n/activities/<lang>-activity-<area>.json,
  * { language, items: { <id>: <the skeleton below, translated> } }, laid over the English item by
@@ -27,7 +29,7 @@ import { LESSON_SCRIPTS } from './lesson-i18n';
 import { checkFieldText } from './step-fields-i18n';
 
 export const ACTIVITY_LANGS = ['hi', 'gu'];
-export const ACTIVITY_AREAS = ['life-skills', 'projects'];
+export const ACTIVITY_AREAS = ['life-skills', 'projects', 'nature-animals', 'physical-education', 'environment', 'financial-literacy'];
 export const activityChunkName = (lang: string, area: string) => `content/i18n/activities/${lang}-activity-${area}.json`;
 
 const q = (c: { question: string; options: string[]; explain: string }) => ({ question: c.question, options: c.options, explain: c.explain });

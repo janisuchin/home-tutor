@@ -3,6 +3,7 @@
  * Round 15 (D-135): a search box finds activities by title and summary, in English and in the
  * family's Hindi or Gujarati (src/core/search.ts, texts from src/i18n/search.ts).
  * Round 17 (D-143): it also finds the child's books and the careers of the child's age.
+ * Round 18 (D-147): careers are found and shown in the family's Hindi or Gujarati too.
  */
 import React, { useEffect, useMemo, useState } from 'react';
 import { View } from 'react-native';
@@ -21,6 +22,7 @@ import { isUnlocked } from '../../../core/edition';
 import { BookCard } from '../../../ui/BookCard';
 import type { Book, Career } from '../../../core/content-types';
 import { loadSearchTexts, searchState, searchTexts, useSearchVersion } from '../../../i18n/search';
+import { careerText, localCareerSearchTexts, useCareerChunk } from '../../../i18n/careers';
 import { learnerCountries, localise } from '../../../core/places';
 
 /** At most this many results are listed; more words narrow them down. */
@@ -100,10 +102,13 @@ export default function Explore() {
   const myCareers = useMemo(() => (careers ?? []).filter((c) => isUnlocked() || c.ageBands.includes(band)), [careers, band]);
   const bookTexts = useMemo(() => bookSearchTexts(myBooks), [myBooks]);
   const careerTexts = useMemo(() => careerSearchTexts(myCareers), [myCareers]);
+  // Round 18 (D-147): the careers chunk of the family's language loads with the first search.
+  const careerChunk = useCareerChunk(lang, searching);
+  const careerLocal = useMemo(() => (lang === 'en' ? undefined : localCareerSearchTexts(myCareers, careerChunk)), [lang, myCareers, careerChunk]);
   const bookHits = useMemo(() => (searching ? searchActivities(myBooks, query, { en: bookTexts }) : []), [searching, myBooks, query, bookTexts]);
-  const careerHits = useMemo(() => (searching ? searchActivities(myCareers, query, { en: careerTexts }) : []), [searching, myCareers, query, careerTexts]);
+  const careerHits = useMemo(() => (searching ? searchActivities(myCareers, query, { en: careerTexts, local: careerLocal }) : []), [searching, myCareers, query, careerTexts, careerLocal]);
   const bookById = useMemo(() => new Map(myBooks.map((b) => [b.id, b])), [myBooks]);
-  const careerById = useMemo(() => new Map(myCareers.map((c) => [c.id, c])), [myCareers]);
+  const careerById = useMemo(() => new Map(myCareers.map((c) => [c.id, careerText(c, careerChunk)])), [myCareers, careerChunk]);
   const found = hits.length + bookHits.length + careerHits.length;
 
   return (
@@ -134,6 +139,11 @@ export default function Explore() {
                 {h.summary ? (
                   <Txt variant="small" numberOfLines={2}>
                     {h.summary}
+                  </Txt>
+                ) : null}
+                {h.uses ? (
+                  <Txt variant="small" numberOfLines={2} testID={`search-uses-${h.id}`}>
+                    🧺 {t('explore.searchUses', { list: h.uses })}
                   </Txt>
                 ) : null}
               </Card>
