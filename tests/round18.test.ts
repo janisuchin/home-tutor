@@ -155,7 +155,7 @@ describe('the careers in Hindi and Gujarati (D-147)', () => {
   it('search finds a career by its Hindi title and by a Gujarati subject, and shows it in the language', () => {
     const en = careerSearchTexts(careers);
     const hi = careerChunk('hi')!;
-    const hits = searchActivities(careers, hi.careers.veterinarian.title, { en, local: localCareerSearchTexts(careers, hi) });
+    const hits = searchActivities(careers, hi.careers.veterinarian.title!, { en, local: localCareerSearchTexts(careers, hi) });
     expect(hits[0].id).toBe('veterinarian');
     expect(hits[0].title).toBe(hi.careers.veterinarian.title);
     const gu = careerChunk('gu')!;

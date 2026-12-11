@@ -91,6 +91,9 @@ export function searchActivities(
       }
       score += s;
     }
+    // Round 18: a title that is exactly the query comes first (a Hindi career title can sit inside a
+    // longer one, such as the vet inside the horse vet).
+    if (score && [it.title, en?.[0], local?.[0]].some((t) => t && normalise(fix(t)) === normalise(query))) score += 10;
     if (score) {
       const hit: SearchHit = { id: it.id, title: fix(local?.[0] || en?.[0] || it.title), summary: fix(local?.[1] || en?.[1] || ''), score };
       const uses = local?.[3] || en?.[3];
