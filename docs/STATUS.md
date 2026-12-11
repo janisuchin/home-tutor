@@ -15,6 +15,17 @@ the PC (main 8670530; every live test passed in at least one run). Rounds 1 to 1
   (0001 to 0005 exist) and **no Durable Object change**: only app code, content and translation chunks. Then:
   `E2E_BASE_URL=https://home-tutor.german-journey.workers.dev E2E_UNLOCKED_URL=https://home-tutor-unlocked.german-journey.workers.dev npx playwright test`.
   **Round 18 deploy:** see the line below, written at the close.
+- **Round 18 is live on both editions** (deployed from the PC on 2026-12-11, 04:32-04:34 UTC, main
+  36a8d95; no migration). Health, the classroom WebSocket, the live service worker and the new Hindi
+  careers chunk were checked on both; CI green on the branch and on main. Live e2e from the PC: **168
+  of 169 in the first full run** (7.3 min): **all four round 18 tests passed**, and so did the
+  no-leftovers check; the tutor test ran out of time once while the tutor's page was still loading the
+  shared family (the PC's link to workers.dev, as in rounds 12 and 15 to 17). That run used all 10
+  sign-ups of the 04:00 UTC hour, so the tutor test was rerun at 05:01 UTC (a new sign-up hour):
+  **passed** (58.7 s), no account left. **Every live test passed in at least one run.** Databases
+  after: normal edition 0 accounts, 0 records, 0 tutor notes (this run's 10 rate-limit rows deleted,
+  29 older harmless test rows remain); review edition unchanged (the owner's account: 1 session, 31
+  records, 1 passkey; 0 tutor notes).
 - **Round 17 was live on both editions** (deployed from the PC on 2026-12-10, 19:10-19:12 UTC, main
   2d54d63; no migration). Health, the classroom WebSocket, the live service worker versions and the new
   Hindi and Gujarati teach and activity chunks were checked on both; CI green on main. Live e2e from the
