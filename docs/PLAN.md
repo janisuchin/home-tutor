@@ -177,3 +177,10 @@ Legend: ✅ done (round 1 unless marked R2) · 🟡 partly done · ⬜ not start
 - ✅ Polish: the explore search also finds the child's books and careers.
 - ✅ Nine English slips the translators found were fixed in three languages.
 - ⬜ A native speaker to review with the workflow; the medical and first-aid review; New marks across devices (open question 6).
+
+## Round 18 additions (run on the owner's PC)
+
+- ✅ The activity text of the 33 nature and animals, 31 physical education, 18 environment and 17 financial literacy items in Hindi and Gujarati (150 items per language in all; checked, rechecked, exported for review).
+- ✅ The 55 careers in Hindi and Gujarati with their families, subjects and interests: careers screen, explore search, a seventh review file.
+- ✅ Polish: the explore search finds an activity by what it needs (its Basic materials) and says so; an exact title comes first.
+- ✅ Five English slips fixed, two of them safety lines (D-149).

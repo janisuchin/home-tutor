@@ -506,3 +506,17 @@ and no key exists.
   `src/core/search.ts` build English search texts for the existing `searchActivities()`; the explore
   screen loads `/content/books.json` and `/content/careers.json` on the first search and filters them
   as the books and careers pages do (`booksFor`, the child's band).
+- **Four more activity areas (D-146).** Round 18 adds nature-animals, physical-education, environment
+  and financial-literacy to `ACTIVITY_AREAS` (both in `scripts/activity-i18n.ts` and
+  `src/i18n/lessons.ts`, kept equal by a test); nothing else changes.
+- **Careers in Hindi and Gujarati (D-147).** `content/i18n/careers/<lang>-careers.json`
+  (`{ language, careers: { <id>: { title, description, tryAtHome } }, families, subjects, interests }`,
+  the last three keyed by the English word) is loaded by `src/i18n/careers.ts` (`useCareerChunk`,
+  `loadCareerTexts`); `careerText()` lays a career over the English one, `familyLabel()` and
+  `subjectLabel()` give the heading and the pills, and `localCareerSearchTexts()` gives the explore
+  search its local texts. `scripts/career-i18n.ts` (`checkCareerChunk()`, run by the validator) checks
+  it; the review workflow has a seventh area, `careers` (`/careers/<id>/...`, `/families/<word>` and so on).
+- **Search by materials (D-148).** A search entry may have a fourth element, `uses` (the Basic
+  version's materials; `usesText()` in `scripts/search-index.ts`, English from the packs, Hindi and
+  Gujarati from the activity chunks). `searchActivities()` matches it like a summary word and returns
+  `uses` on a hit found only through it; an exact title match gets a bonus so it comes first.

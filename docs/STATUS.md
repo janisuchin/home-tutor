@@ -1,8 +1,8 @@
 # Status
 
-**Round 17** (2026-12-10, **run on the owner's PC**, like rounds 12 to 16). Branch:
-`claude/home-tutor-round-17-pc`, fast-forwarded to `main`. Round 16 was deployed on both editions from
-the PC (main c61aa1b; every live test passed in at least one run). Rounds 1 to 16 are summarised below.
+**Round 18** (2026-12-11, **run on the owner's PC**, like rounds 12 to 17). Branch:
+`claude/home-tutor-round-18-pc`, fast-forwarded to `main`. Round 17 was deployed on both editions from
+the PC (main 8670530; every live test passed in at least one run). Rounds 1 to 17 are summarised below.
 
 ## Live links
 
@@ -11,11 +11,11 @@ the PC (main c61aa1b; every live test passed in at least one run). Rounds 1 to 1
 - **Review edition (owner only, everything unlocked, not indexed):** https://home-tutor-unlocked.german-journey.workers.dev
   (Worker `home-tutor-unlocked`, its own D1 `home-tutor-unlocked`).
 - Deploy from the PC: `bash scripts/deploy.sh` (normal) and `bash scripts/deploy.sh unlocked` (review),
-  in Git Bash with `NODE_OPTIONS=--dns-result-order=ipv4first`. Round 17 adds **no D1 migration**
+  in Git Bash with `NODE_OPTIONS=--dns-result-order=ipv4first`. Round 18 adds **no D1 migration**
   (0001 to 0005 exist) and **no Durable Object change**: only app code, content and translation chunks. Then:
   `E2E_BASE_URL=https://home-tutor.german-journey.workers.dev E2E_UNLOCKED_URL=https://home-tutor-unlocked.german-journey.workers.dev npx playwright test`.
-  **Round 17 deploy:** see the line below, written at the close.
-- **Round 17 is live on both editions** (deployed from the PC on 2026-12-10, 19:10-19:12 UTC, main
+  **Round 18 deploy:** see the line below, written at the close.
+- **Round 17 was live on both editions** (deployed from the PC on 2026-12-10, 19:10-19:12 UTC, main
   2d54d63; no migration). Health, the classroom WebSocket, the live service worker versions and the new
   Hindi and Gujarati teach and activity chunks were checked on both; CI green on main. Live e2e from the
   PC: **141 of 165 in the first full run** (17.4 min): the failures were tests that ran out of time
@@ -80,6 +80,49 @@ the PC (main c61aa1b; every live test passed in at least one run). Rounds 1 to 1
   retries), the no-leftovers check included. Databases after: normal edition 0 accounts and 0 records
   (35 harmless test rate-limit rows); review edition unchanged (the owner's account: 1 session, 31
   records, 1 passkey).
+
+## Done in round 18
+
+0. **Round 17 leftovers.** The native-speaker review still needs a person; its checklist now ends with
+   round 18's terms (docs/TRANSLATION_REVIEW.md). The D-140 and D-144 English wording slips still wait
+   for the owner's word (round 18 adds three small ones to the list, open question 7). Open question 6
+   stays open: the New marks on tutor notes stay per device (D-145).
+1. **Activity text of four more areas (goal 1, D-146).** The full activity text of the **33 nature and
+   animals**, **31 physical education**, **18 environment** and **17 financial literacy** items in Hindi
+   and Gujarati (steps, hook, safety hazards and notes, the Basic, Better and Advanced versions,
+   substitutions, the adult and certification notes, the checks with their options and explanations,
+   and the simulations): 1,903 texts per language, lazy per area (4 chunks per language, 7.9 to 23.1 KB
+   gzip), laid over the English item like round 17's (ratings, answers, correct flags and sources never
+   change). **150 items per language now have their activity text.** Checked by the validator (the
+   whole shape, the script, the tokens, the same numbers in the same order) and exported in the review
+   activities file (3,178 texts per language). Health and first aid stay English until the medical
+   review.
+2. **The 55 careers in Hindi and Gujarati (goal 2, D-147).** Each career's title, description and
+   three things to try at home, and the 16 career families (the section headings), 28 subjects (the
+   pills) and 18 interests: 337 texts per language in one lazy chunk per language (8.5 KB gzip, never
+   precached). The careers screen shows them in the UI language; the explore search finds a career by
+   its Hindi or Gujarati title, description, family, subjects, interests and things to try at home, and
+   shows it in that language. Checked by `scripts/career-i18n.ts` (run by the validator), exported in a
+   new seventh review file (`<lang>-careers.csv`). In English the family headings now start with a
+   capital letter.
+3. **Checks.** An independent helper per file rechecked every text with a number, recomputed every
+   money sum from the translation alone, and read every safety line and every check answer. Fixed: over
+   50 million years read as more than 50 million (Hindi), millions of years written as લાખો (Gujarati,
+   now કરોડો), the Gujarati accountant line, and the five lines whose English changed (below).
+4. **English slips (D-149).** Five fixed in all three languages, two of them safety lines: the shade
+   test now says to touch the sunny ground with the back of the hand and lift it at once if hot (as its
+   own safety note); the water survival step now says float first while the cold water shock passes
+   (it said stay calm for a minute, then float); counting coins starts with the coins worth the most
+   (not the biggest); the water audit example; plant-like plankton make the oxygen. Three small ones are
+   listed for the reviewer.
+5. **Polish: search by what an activity needs (goal 3, D-148).** The explore search now also matches
+   each activity's Basic materials (242 activities; English from the packs, Hindi and Gujarati from the
+   activity chunks), and a result found that way shows *What you need:* with the list, so a family can
+   type ball, box, rice or bucket and find something to do now. The search box hint says so, and a
+   title that is exactly the query now comes first. Chosen because a family most often starts from what
+   is at hand; searching every lesson text would have grown the search chunks several times.
+6. **Budgets (goal 4).** Entry **166.6 KB gzip** in all (budget 185), precache **129 files, 585.4 KB
+   gzip** (budget 800), no translation chunk in it.
 
 ## Done in round 17
 
@@ -732,17 +775,17 @@ the PC (main c61aa1b; every live test passed in at least one run). Rounds 1 to 1
 
 | Check | Result |
 |---|---|
-| Content validator | **passed**: 1447 items, 1049 core, 206 milestones, 305 ladder steps and LEARN IT lessons, 729 pictures, 389 books, every LEARN IT lesson, every step title, every practice item of every ladder step, the titles of the other 199 core items, **the titles and summaries of the 375 items outside the core subjects, the names of the 46 skill trees and 326 nodes, the key words, mistakes and things to say of all 305 steps, the idea and how to teach it of all 305 steps and the activity text of the 34 life-skills and 17 projects items** in Hindi and Gujarati, 0 errors |
+| Content validator | **passed**: 1447 items, 1049 core, 206 milestones, 305 ladder steps and LEARN IT lessons, 729 pictures, 389 books, 55 careers, every LEARN IT lesson, every step title, every practice item of every ladder step, the titles of the other 199 core items, the titles and summaries of the 375 items outside the core subjects, the names of the 46 skill trees and 326 nodes, the key words, mistakes and things to say and the idea and how to teach it of all 305 steps, **the activity text of 150 items (life skills, projects, nature and animals, physical education, environment, financial literacy) and the 55 careers with their families, subjects and interests** in Hindi and Gujarati, 0 errors |
 | TypeScript (`tsc --noEmit`, strict) | **passed**: 0 errors |
-| Unit tests (Vitest) | **476 / 476 passed** in 47 files; round 17 adds 12 (all 305 steps' idea and how to teach in both languages pass the checks; one chunk per language and subject, small and never precached; every maths number kept in order; the ladder view's per-text English fallback; the checker refusing an English text, a lost number, a missing step and a step of another subject; the 34 life-skills and 17 projects items in full in both languages; their chunks small, loaded only for their area, never precached; the item page overlay keeps ratings, answers, correct flags and sources; every number kept; the review export knows the new files and gives the English of every text; an activity correction checked like the validator; search finds a book by title, author or theme and a career by title or subjects). Round 16 added 26 (New marks: the stamp and watermark rules, counts per child, marking a child seen, the device store per account, sign-out keeps and delete forgets; the 375 area items and 46 trees in both languages and the checker refusing a wrong id, English text, a lost token or a changed number; the chunk list matches the files, sizes, never precached; item and tree names loaded; the search other group; health keeps its review status; all 305 steps' fields in both languages, chunk sizes, maths numbers kept, the per-list fallback, the card picks the same entries as the English picture and falls back while a chunk is missing; the review export counts and English for each pointer, an import of a corrected field, an English text and a changed number refused). Round 15 added 41 |
-| E2E (Playwright, Chromium) | locally **165 / 165 passed in one run** (3.7 min, no retries): phone 102, desktop 24, projector 19, tablet 15, review edition 3, run set-up 1, no-leftovers check 1. Round 17 adds 4, none of them signs up (the Hindi adult ladder view with the idea and how to teach it, English again for an English family; a Gujarati life-skills activity with its steps, safety notes, a version and the adult note; a Hindi project with its steps and safety notes; the Explore search finding a book and a career, with See all careers). Round 16 added 4 and extended the tutor test |
+| Unit tests (Vitest) | **490 / 490 passed** in 48 files; round 18 adds 14 (the 99 new items' activity text in both languages passes the checks, 150 per language in all; their chunks small, loaded only for their area and never precached, health and first aid still none; the Hindi physical education text on the item page with ratings, answers and sources unchanged; the review export of all 150 items; all 55 careers and every family, subject and interest in both languages; the careers chunk small and never precached; the checker refusing English, a lost number, a missing career, a short list, an unknown word and a wrong language; the careers screen overlay keeping ids, emoji, bands and keys, with the English fallback; search finding a career by its Hindi title and a Gujarati subject; the careers review export and a checked correction; every activity with a Basic version carrying its materials in English, Hindi and Gujarati; search by a material showing What you need, a title match not; a Hindi material finding the composting activity; the search chunks small). Round 17 added 12 (all 305 steps' idea and how to teach in both languages pass the checks; one chunk per language and subject, small and never precached; every maths number kept in order; the ladder view's per-text English fallback; the checker refusing an English text, a lost number, a missing step and a step of another subject; the 34 life-skills and 17 projects items in full in both languages; their chunks small, loaded only for their area, never precached; the item page overlay keeps ratings, answers, correct flags and sources; every number kept; the review export knows the new files and gives the English of every text; an activity correction checked like the validator; search finds a book by title, author or theme and a career by title or subjects). Round 16 added 26 (New marks: the stamp and watermark rules, counts per child, marking a child seen, the device store per account, sign-out keeps and delete forgets; the 375 area items and 46 trees in both languages and the checker refusing a wrong id, English text, a lost token or a changed number; the chunk list matches the files, sizes, never precached; item and tree names loaded; the search other group; health keeps its review status; all 305 steps' fields in both languages, chunk sizes, maths numbers kept, the per-list fallback, the card picks the same entries as the English picture and falls back while a chunk is missing; the review export counts and English for each pointer, an import of a corrected field, an English text and a changed number refused). Round 15 added 41 |
+| E2E (Playwright, Chromium) | locally **169 / 169 passed in one run** (3.7 min, no retries): phone 106, desktop 24, projector 19, tablet 15, review edition 3, run set-up 1, no-leftovers check 1. Round 18 adds 4, none of them signs up (a Hindi physical education activity with its safety notes, versions and adult note; a Gujarati money and a Gujarati nature activity; the careers screen in Hindi with the family heading and subject pills, and the Hindi search finding the vet; the search finding pond dipping by strainer with What you need, and the composting activity by its first material in Hindi). Round 17 added 4, none of them signs up (the Hindi adult ladder view with the idea and how to teach it, English again for an English family; a Gujarati life-skills activity with its steps, safety notes, a version and the adult note; a Hindi project with its steps and safety notes; the Explore search finding a book and a career, with See all careers). Round 16 added 4 and extended the tutor test |
 | Accessibility (axe, WCAG 2 A/AA, serious and critical) | **0 violations** |
 | Print | the class report (a class of 30, with the term dates), the ladder report, the progress letter (this week, last week, the month view) and the class letter each print to exactly 1 A4 page |
-| Web bundle (`npm run check:bundle`) | entry **166.5 KB gzip** in all (budget 185 KB), both editions; precache **128 files, 583.5 KB gzip** (budget 800 KB), no translation chunk in it; 334 lazy chunks, the largest 46.6 KB (budget 60 KB); on first use Hindi 104 chunks (1463 KB), Gujarati 104 (1415 KB) |
+| Web bundle (`npm run check:bundle`) | entry **166.6 KB gzip** in all (budget 185 KB), both editions; precache **129 files, 585.4 KB gzip** (budget 800 KB), no translation chunk in it; 345 lazy chunks, the largest 46.6 KB (budget 60 KB); on first use Hindi 109 chunks (1535 KB), Gujarati 109 (1484 KB) |
 
 E2E clean-up: every test that signs up deletes its account, and the run fails if any is left. The
 no-leftovers check only counts, and only ever looks at example.org test addresses; no test or script
-touches any other account. Round 17 adds no sign-ups (the tutor test still signs up two accounts and deletes both).
+touches any other account. Round 18 adds no sign-ups (the tutor test still signs up two accounts and deletes both).
 
 ## Content now
 
@@ -783,57 +826,62 @@ touches any other account. Round 17 adds no sign-ups (the tutor test still signs
   on the drawn step card and in the adult ladder view.
   Since round 17 also **the idea and how to teach it of all 305 ladder steps** (610 texts per language,
   lazy per subject) in the adult ladder view, and **the activity text of the 34 life-skills and 17
-  projects items** (about 1,280 texts per language, lazy per area) on the item page. Health and
-  first-aid text stays English until the medical review; the activity text of the other areas outside
-  the core subjects is still English (their titles and summaries are translated).
+  projects items** (about 1,280 texts per language, lazy per area) on the item page.
+  Since round 18 also **the activity text of the 33 nature and animals, 31 physical education, 18
+  environment and 17 financial literacy items** (1,903 texts per language, lazy per area; 150 items in
+  all), and **the 55 careers** with their families, subjects and interests (337 texts per language) on
+  the careers screen and in search. Health and first-aid text stays English until the medical review;
+  the activity text of the other eight areas outside the core subjects is still English (their titles
+  and summaries are translated), and so are the 389 books.
 
 ## What to open in the review edition (after deploying)
 
-1. **How to teach in Hindi:** Family settings, choose Hindi. From the parent side open a child's ladder
-   (Ladders): each step's idea and its How to teach notes are in Hindi, next to the key words, mistakes
-   and things to say from round 16. Choose Gujarati for the same in Gujarati, and English to see the
-   English again.
-2. **A life-skills activity in Gujarati:** with Gujarati chosen, as a 10-year-old (or View as) open
-   Explore, Life skills, Find the water shut-off valve: the steps, the safety lines, the Basic, Better
-   and Advanced versions and the adult note are in Gujarati.
-3. **A project in Hindi:** with Hindi chosen, open a project for a young child (for example Watch a
-   bean grow): the steps and the safety notes are in Hindi. Health and first-aid activities stay in English
-   with the awaiting-review label.
-4. **Search for books and careers:** in English, search Explore for a book title or author (for example
-   angry river or ruskin bond) and for a job (veterinarian, or stethoscope): the books and careers show
-   below the activities, with See all books and See all careers.
-5. **English fixes:** in English, the maths step The 7 times table now says which facts are left after
-   the 2, 3, 4, 5, 6, 8 and 10 tables, and the science step Series and parallel circuits, current and voltage says to join
-   three or four lemons to light an LED.
+1. **A physical education activity in Hindi:** Family settings, choose Hindi. As a 10-year-old (or View
+   as) open Explore, Physical education, Reach or throw, don't go: the steps, the water safety lines, the
+   Basic, Better and Advanced versions and the adult note are in Hindi. Water survival skills now says
+   to float first while the cold water shock passes.
+2. **Money and nature in Gujarati:** choose Gujarati and open Explore, Financial literacy (for example My
+   savings jar or Count coins and give change) and Nature and animals (for example the window bird watch): the steps,
+   safety lines and checks are in Gujarati.
+3. **Careers in Hindi or Gujarati:** with Hindi chosen, open Careers from the child's Explore page: the
+   family headings, the job titles, descriptions, things to try at home and the subject pills are in
+   Hindi. Then search Explore for पशु चिकित्सक: the vet is found and shown in Hindi. In English the
+   family headings now start with a capital letter.
+4. **Search by what you have at home:** in English, search Explore for strainer, bucket or rice: the
+   activities that need it are found, and each says *What you need:* with its materials. In Hindi, a
+   material such as बाल्टी works the same way for the translated areas.
+5. **English fixes:** the environment activity Why trees keep us cool (touch with the back of the hand first)
+   and Count coins and give change (the coins worth the most first).
 
 ## Not done or partly done (honest list)
 
 - **Translations need a native speaker:** UI strings, 186 titles, the 199 other titles and summaries,
   the 375 titles and summaries outside the core subjects, the 46 tree and 326 node names, 34 item
   lessons, all 305 LEARN IT lessons, the 305 step titles with their key words, mistakes and things to
-  say, their ideas and how to teach them, the activity text of the 34 life-skills and 17 projects
-  items, and the 487 practice items per language were drafted by helper agents with gender-neutral
+  say, their ideas and how to teach them, the activity text of the 150 items of six areas, the 55
+  careers, and the 487 practice items per language were drafted by helper agents with gender-neutral
   wording. The workflow is ready (`docs/TRANSLATION_REVIEW.md`, with a checklist of
   the terms the helpers were unsure of, round 13's included: big numbers in lakh, faces and edges,
   waterproof, bossy verb, finger space, the Gujarati tu and tame forms and so on, and round 14's names
-  and terms, and round 16's and round 17's at the end); the person is not.
+  and terms, and round 16's, 17's and 18's at the end); the person is not.
 - **Tutor notes** are text only (three fields of up to 300 characters); a tutor can change or delete
   their own note only for 24 hours (then only the parent can delete it). New notes are marked and
   counted when the parent opens the app (no push or email), and the marks are per device: a parent on
   two devices clears them on each.
-- **Translations still English in Hindi and Gujarati:** the activity text of the items outside the core
-  subjects other than life skills and projects (nature and animals 33, physical education 31,
-  technology and AI 21, civics 20, languages 20, philosophy 20, special interests 20, arts 19, careers
-  19, independent learning 19, environment 18, financial literacy 17; their titles and summaries are
-  translated), health and first aid (until the medical review), the 55 careers and the 389 books.
+- **Translations still English in Hindi and Gujarati:** the activity text of the items of eight areas
+  outside the core subjects (technology and AI 21, civics 20, languages 20, philosophy 20, special
+  interests 20, arts 19, careers area 19, independent learning 19; their titles and summaries are
+  translated), health and first aid (until the medical review) and the 389 books (title, why it is
+  suggested, genre).
 - **Offline in Hindi or Gujarati** needs the background save of that language (about 1 MB) to have
   finished once while online; Family settings now shows whether it has, with Save now.
 - **Pictures:** the 286 cards are original diagrams drawn from the lesson text with English words
   baked into the image; in Hindi and Gujarati the app draws them as text instead, from the lesson's
   translated sections, now with the step's key words, a common mistake and something to say; the
   place-value item reuses its step's card.
-- **Search** finds activities by title and summary, and since round 17 the child's books and careers
-  (in English only, as their text is English); not the lesson text.
+- **Search** finds activities by title and summary and, since round 18, by their Basic materials
+  (What you need), and the child's books and careers; careers in Hindi and Gujarati too since round 18,
+  books in English only (their text is English). It does not search the rest of the lesson text.
 - **Class ladder overview and class letter** count only children of the family's own groups on this
   device; the school calendar syncs, the class report's period choice does not (it is per visit).
 - **Native apps** were bundle-checked in round 4, not run on a device. Passkeys still web-only.
@@ -856,8 +904,9 @@ touches any other account. Round 17 adds no sign-ups (the tutor test still signs
 7. **English wording for the reviewer** (D-140, D-144): strawberries cheaper in summer, greetings in
    Hindi in the India project, the slanted capitals chant, steam called water vapour, the spectrum
    poster's risk, the India project's 22 languages, can not for cannot, stones in a pot for drainage,
-   and the other slips listed in TRANSLATION_REVIEW.md.
+   and the other slips listed in TRANSLATION_REVIEW.md (round 18 adds three small ones: the rain gauge
+   in mm with a ruler in cm, a toddler activity planned with an adult, collect signs).
 
 ## Next session prompt
 
-HOME TUTOR - BUILD ROUND 18 (one session; rounds 12 to 17 ran on the owner's PC, this one may run on the PC or once in the cloud). Left over from round 17: (a) the native-speaker review of the Hindi and Gujarati text, now with round 17's terms at the end of the checklist (the workflow is in docs/TRANSLATION_REVIEW.md; it needs a person, not code); (b) the English wording slips listed for the reviewer in D-140 and D-144 (strawberries cheaper in summer, greetings in Hindi in the India project, steam called water vapour, the India project's 22 languages and the others), which wait for the owner's word; (c) open question 6 in docs/STATUS.md: the New marks on tutor notes stay per device for now (D-145) until the owner says otherwise. Never ask questions, decide yourself and record each decision with its reason in docs/DECISIONS.md, and push your branch after every finished step (a save point at least every 15-20 minutes). Read docs/STATUS.md, docs/PLAN.md, docs/ARCHITECTURE.md, docs/DECISIONS.md, docs/LADDERS.md, docs/CURRICULUM.md and docs/TRANSLATION_REVIEW.md first, then the brief docs/brief/MASTER_PROMPT_V2.md where needed. Work on a new claude/ branch from main. Up to 5 parallel helper agents are fine for research and content; you integrate and verify their work, and have an independent helper recheck every maths answer, every translated number and every safety line. Both editions are deployed from the owner's PC with bash scripts/deploy.sh and bash scripts/deploy.sh unlocked; do not deploy inside the build round, keep everything deployable from the PC, keep D1 migrations additive (0001 to 0005 exist) and add a new Durable Object migration tag for any class change. Every new write of a row keyed by an account id must stay conditional on the account existing in the same statement (D-114). Sign-up is rate-limited to 10 per hour per IP, so keep the number of e2e sign-ups per run where it is or lower. The review edition database holds the owner's own real account (with a passkey and progress records): no test, script or clean-up may touch accounts that are not example.org test accounts, and the no-leftovers route must only count or delete example.org test accounts. Unit tests must keep passing on Windows too (forward slashes, CRLF ignored). Goals in order: (1) The activity text of four more areas outside the core subjects in Hindi and Gujarati: nature and animals (33 items), physical education (31), environment (18) and financial literacy (17), the same way as life skills and projects in round 17 (scripts/activity-i18n.ts: the full shape, lazy per area, laid over the English item, checked by the validator for script, tokens and the same numbers in the same order, exported in the review activities file); health and first-aid text stays English until the medical review. (2) The 55 careers in Hindi and Gujarati (title, description and the things to try at home), lazy like the other translation chunks and never precached, shown on the careers screen in the UI language, found by the Explore search in that language, with the same checks and a review export. (3) A small round of polish from docs/STATUS.md's honest list: pick the item with the most value for a family and record why. (4) Keep the web entry at 185 KB gzip or less and the precache at 800 KB gzip or less. Keep the rule that every e2e test that signs up deletes its account (the no-leftovers check must pass and must only ever count or delete example.org test accounts), keep all tests green, add tests for new work, keep CI passing, update docs/STATUS.md with test numbers, content counts per subject and band, ladder steps per subject, what the owner should open in the review edition and a new Next session prompt with no double quotes in it (put anything left over at the top of it), then fast-forward main to your branch and push both. When you have finished and pushed main, stop; the owner's PC deploys and runs the live e2e. Never commit secrets, account IDs, database ids, personal data or the owner name or email; the repo is public. Do not add a licence. Do not call any paid AI API; the AI tutor stays off and hidden.
+HOME TUTOR - BUILD ROUND 19 (one session; rounds 12 to 18 ran on the owner's PC, this one may run on the PC or once in the cloud). Left over from round 18: (a) the native-speaker review of the Hindi and Gujarati text, now with round 18's terms at the end of the checklist (the workflow is in docs/TRANSLATION_REVIEW.md; it needs a person, not code), including the question of one address form for Gujarati (the screens use tu forms, the activity and career texts tame forms); (b) the English wording slips listed for the reviewer in D-140, D-144 and round 18 (strawberries cheaper in summer, greetings in Hindi in the India project, steam called water vapour, the India project's 22 languages, the rain gauge in mm with a ruler in cm and the others), which wait for the owner's word; (c) open question 6 in docs/STATUS.md: the New marks on tutor notes stay per device for now (D-145) until the owner says otherwise. Never ask questions, decide yourself and record each decision with its reason in docs/DECISIONS.md, and push your branch after every finished step (a save point at least every 15-20 minutes). Read docs/STATUS.md, docs/PLAN.md, docs/ARCHITECTURE.md, docs/DECISIONS.md, docs/LADDERS.md, docs/CURRICULUM.md and docs/TRANSLATION_REVIEW.md first, then the brief docs/brief/MASTER_PROMPT_V2.md where needed. Work on a new claude/ branch from main. Up to 5 parallel helper agents are fine for research and content; you integrate and verify their work, and have an independent helper recheck every maths answer, every translated number and every safety line. Both editions are deployed from the owner's PC with bash scripts/deploy.sh and bash scripts/deploy.sh unlocked; do not deploy inside the build round, keep everything deployable from the PC, keep D1 migrations additive (0001 to 0005 exist) and add a new Durable Object migration tag for any class change. Every new write of a row keyed by an account id must stay conditional on the account existing in the same statement (D-114). Sign-up is rate-limited to 10 per hour per IP, so keep the number of e2e sign-ups per run where it is or lower. The review edition database holds the owner's own real account (with a passkey and progress records): no test, script or clean-up may touch accounts that are not example.org test accounts, and the no-leftovers route must only count or delete example.org test accounts. Unit tests must keep passing on Windows too (forward slashes, CRLF ignored). Goals in order: (1) The activity text of four more areas outside the core subjects in Hindi and Gujarati: technology and AI (21 items), civics and social (20), languages (20) and philosophy and worldviews (20), the same way as rounds 17 and 18 (scripts/activity-i18n.ts: add the areas, the full shape, lazy per area, laid over the English item, checked by the validator for script, tokens and the same numbers in the same order, exported in the review activities file); health and first-aid text stays English until the medical review; the languages area teaches other languages, so the words and phrases it teaches stay in their own language and script with a gloss. (2) The 389 books in Hindi and Gujarati where a family reads them: why each book is suggested, its genre and type labels (the book titles and authors stay as published; a book with a Hindi or Gujarati edition may show that edition's title), lazy like the other translation chunks and never precached, shown on the books screen and the explore search results in the UI language and found by the Explore search in that language, with a checker run by the validator and a review export. (3) A small round of polish from docs/STATUS.md's honest list: pick the item with the most value for a family and record why. (4) Keep the web entry at 185 KB gzip or less and the precache at 800 KB gzip or less. Keep the rule that every e2e test that signs up deletes its account (the no-leftovers check must pass and must only ever count or delete example.org test accounts), keep all tests green, add tests for new work, keep CI passing, update docs/STATUS.md with test numbers, content counts per subject and band, ladder steps per subject, what the owner should open in the review edition and a new Next session prompt with no double quotes in it (put anything left over at the top of it), then fast-forward main to your branch and push both. When you have finished and pushed main, stop; the owner's PC deploys and runs the live e2e. Never commit secrets, account IDs, database ids, personal data or the owner name or email; the repo is public. Do not add a licence. Do not call any paid AI API; the AI tutor stays off and hidden.

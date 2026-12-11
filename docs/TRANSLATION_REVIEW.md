@@ -292,3 +292,38 @@ water vapour (it is tiny drops); the spectrum poster asks for a risk while the b
 uses; the India project's 22 officially recognised languages (the scheduled languages; Hindi and
 English are the Union's official languages); can not for cannot in two life-skills steps; stones in
 the bottom of a pot for drainage (disputed by gardeners).
+
+**Round 18: the activity text of nature and animals, physical education, environment and financial literacy, and the 55 careers**
+
+Drafted by helper agents and rechecked by independent helpers (every text with a number, every money
+sum recomputed from the translation alone, every safety line, every check question and its answer).
+The rechecks fixed: over 50 million years read as more than 50 million (Hindi), millions of years as
+લાખો, which is hundreds of thousands (Gujarati, now કરોડો), and the Gujarati accountant line, which
+dropped whose money is tracked. Five English slips were fixed first (D-149) and their translations
+redone: the shade test's hand, float first in cold water, coins by value, the water audit example and
+phytoplankton.
+
+Both languages
+- [ ] Address forms: the activity and career texts use तुम (Hindi) and તમે (Gujarati) for the child, as
+      round 17's; the Gujarati screens use તું (શોધ, જો, અજમાવ). Which should the whole app use?
+- [ ] Water safety words: Float to Live kept in Latin with a translation (जान बचाने के लिए पानी पर लेटो /
+      તરતા રહો, જીવતા રહો), cold water shock ठंडे पानी का झटका / ઠંડા પાણીનો આંચકો, rip current रिप करंट /
+      રિપ કરંટ (with a short explanation), lifeguarded pool लाइफ़गार्ड वाला पूल / લાઇફગાર્ડવાળો પૂલ.
+- [ ] Concussion कन्कशन / મગજને આંચકો (કન્કશન); safeguarding-checked coach (no single word in either
+      language); warm up and cool down kept as वॉर्म-अप / વૉર્મ-અપ.
+- [ ] Animals: fledgling, arachnids, crustaceans and molluscs, woodlouse, millipede and slug (Hindi keeps
+      the English names), horse words (poll, withers, hock, fetlock, trot, canter, farrier नालबंद / નાળબંધ,
+      groom સાઈસ), chrysalis કોશેટો, zoonoses.
+- [ ] Big numbers kept as digits: 50 मिलियन / 50 મિલિયન (a crore would change the digits); the late 1800s
+      as the century (1800 वाली सदी के आख़िरी दशक / 1800ના સૈકાના અંતભાગ).
+- [ ] Money: net and gross pay (हाथ में आने वाला वेतन / कुल वेतन), pocket money ખિસ્સાખર્ચ, till गल्ला /
+      ગલ્લો, one-time codes (OTP), cost labels (Varies, Second-hand price, Lesson fee).
+- [ ] Careers: teacher टीचर (Hindi, gender-neutral) but શિક્ષક (Gujarati, the app's own word); actor
+      अभिनय कलाकार / અભિનય કલાકાર; firefighter दमकलकर्मी / અગ્નિશામક; police officer पुलिसकर्मी; the
+      families hospitality मेहमाननवाज़ी and skilled trades हुनर वाले काम; the subject communication संवाद;
+      actuary एक्चुअरी; cress हालिम / અસાળિયો; games રમતો for play but ગેમ for digital games.
+
+English wording the helpers noticed in round 18, not changed (for the reviewer): the rain gauge is
+read in millimetres while its ruler substitution marks centimetres on tape; plan an activity for a
+toddler with an adult (the early years educator's things to try at home) could be read either way;
+collect signs (the graphic designer's) means collect examples of signs.
