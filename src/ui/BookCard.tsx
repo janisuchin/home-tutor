@@ -1,15 +1,23 @@
-/** An original illustrated book card (no publisher cover images: they are copyrighted). */
+/**
+ * An original illustrated book card (no publisher cover images: they are copyrighted).
+ * Round 19 (D-151): in Hindi or Gujarati why the book is suggested, its note for adults and its genre
+ * pill come from the language's books chunk (src/i18n/books.ts); the title and author stay as
+ * published. English until the chunk has loaded.
+ */
 import React from 'react';
 import { View } from 'react-native';
 import { Pill, Row, Txt } from './kit';
 import { colors, radius, space } from './theme';
-import { useT } from '../i18n';
+import { getLanguage, useT } from '../i18n';
+import { bookText, genreLabel, useBookChunk } from '../i18n/books';
 import { bookCardLook } from '../core/engine/books';
 import type { Book } from '../core/content-types';
 
-export function BookCard({ book, children, testID }: { book: Book; children?: React.ReactNode; testID?: string }) {
+export function BookCard({ book: en, children, testID }: { book: Book; children?: React.ReactNode; testID?: string }) {
   const t = useT();
-  const look = bookCardLook(book);
+  const chunk = useBookChunk(getLanguage());
+  const book = bookText(en, chunk);
+  const look = bookCardLook(en);
   return (
     <View testID={testID} style={{ flexDirection: 'row', gap: space.md, backgroundColor: colors.surface, borderRadius: radius.md, borderWidth: 1, borderColor: colors.border, padding: space.md }}>
       <View
@@ -27,7 +35,7 @@ export function BookCard({ book, children, testID }: { book: Book; children?: Re
         <Txt>{book.why}</Txt>
         <Row wrap>
           <Pill text={t(book.type === 'fiction' ? 'books.fiction' : 'books.nonFiction')} />
-          <Pill text={book.genre} />
+          <Pill text={genreLabel(book.genre, chunk)} />
           {(book.languages ?? []).filter((l) => l !== 'en').map((l) => (
             <Pill key={l} text={t(`books.lang.${l === 'hi' || l === 'gu' ? l : 'other'}`)} bg={colors.tealSoft} />
           ))}

@@ -179,13 +179,14 @@ chunkLoaders.gu['practice-geography-68'] = () => import('../../content/i18n/prac
 /**
  * Round 17 (D-142): the activity text (steps, safety lines, versions, substitutions, adult and
  * certification notes, checks and the simulation) of every life-skills and projects item (round 18,
- * D-146: also nature and animals, physical education, environment and financial literacy), one lazy
+ * D-146: also nature and animals, physical education, environment and financial literacy; round 19,
+ * D-150: technology and AI, civics, languages and philosophy), one lazy
  * chunk per language and area (content/i18n/activities/<lang>-activity-<area>.json, checked by
  * scripts/activity-i18n.ts), registered as chunk names `activity-<area>`. Only the item page loads
  * them (lists take titles from the area chunks, D-138). Health and first aid stay English until the
  * medical review.
  */
-export const ACTIVITY_AREAS = ['life-skills', 'projects', 'nature-animals', 'physical-education', 'environment', 'financial-literacy'] as const;
+export const ACTIVITY_AREAS = ['life-skills', 'projects', 'nature-animals', 'physical-education', 'environment', 'financial-literacy', 'technology-ai', 'civics-social', 'languages', 'philosophy-worldviews'] as const;
 chunkLoaders.hi['activity-life-skills'] = () => import('../../content/i18n/activities/hi-activity-life-skills.json').then(file);
 chunkLoaders.hi['activity-projects'] = () => import('../../content/i18n/activities/hi-activity-projects.json').then(file);
 chunkLoaders.gu['activity-life-skills'] = () => import('../../content/i18n/activities/gu-activity-life-skills.json').then(file);
@@ -199,6 +200,15 @@ chunkLoaders.gu['activity-nature-animals'] = () => import('../../content/i18n/ac
 chunkLoaders.gu['activity-physical-education'] = () => import('../../content/i18n/activities/gu-activity-physical-education.json').then(file);
 chunkLoaders.gu['activity-environment'] = () => import('../../content/i18n/activities/gu-activity-environment.json').then(file);
 chunkLoaders.gu['activity-financial-literacy'] = () => import('../../content/i18n/activities/gu-activity-financial-literacy.json').then(file);
+// Round 19 (D-150): technology and AI, civics, languages and philosophy, the same way.
+chunkLoaders.hi['activity-technology-ai'] = () => import('../../content/i18n/activities/hi-activity-technology-ai.json').then(file);
+chunkLoaders.hi['activity-civics-social'] = () => import('../../content/i18n/activities/hi-activity-civics-social.json').then(file);
+chunkLoaders.hi['activity-languages'] = () => import('../../content/i18n/activities/hi-activity-languages.json').then(file);
+chunkLoaders.hi['activity-philosophy-worldviews'] = () => import('../../content/i18n/activities/hi-activity-philosophy-worldviews.json').then(file);
+chunkLoaders.gu['activity-technology-ai'] = () => import('../../content/i18n/activities/gu-activity-technology-ai.json').then(file);
+chunkLoaders.gu['activity-civics-social'] = () => import('../../content/i18n/activities/gu-activity-civics-social.json').then(file);
+chunkLoaders.gu['activity-languages'] = () => import('../../content/i18n/activities/gu-activity-languages.json').then(file);
+chunkLoaders.gu['activity-philosophy-worldviews'] = () => import('../../content/i18n/activities/gu-activity-philosophy-worldviews.json').then(file);
 
 /** The activity chunk an item's page needs (D-142), or none. */
 export function activityChunkFor(item: { area?: string }): string[] {

@@ -28,6 +28,7 @@ import { checkStepFieldChunks } from './step-fields-i18n';
 import { checkStepTeachChunks } from './step-teach-i18n';
 import { checkActivityChunks } from './activity-i18n';
 import { checkCareerChunk } from './career-i18n';
+import { checkBookChunk } from './book-i18n';
 import { checkLessonChunks, checkLessonTranslation, foundationIdsInBands, foundationIdsYoung, LESSON_CHUNKS_911, LESSON_CHUNKS_1214, LESSON_CHUNKS_1517, lessonSkeleton } from './lesson-i18n';
 
 /** Round 6 goal 3: every LEARN IT lesson of the 3-5 and 6-8 bands has a Hindi and a Gujarati translation. */
@@ -388,6 +389,10 @@ export function validateAll(root: string): ValidationResult {
     const careerTexts = new Set<string>();
     for (const err of checkCareerChunk(root, lang, careerTexts)) errors.push(err);
     stats[`careerTexts:${lang}`] = careerTexts.size;
+    // Round 19 (D-151): the 389 books (why each is suggested, its note for adults) and the genre labels, one chunk per language.
+    const bookTexts = new Set<string>();
+    for (const err of checkBookChunk(root, lang, bookTexts)) errors.push(err);
+    stats[`bookTexts:${lang}`] = bookTexts.size;
     // Round 15 (D-134): every step and activity card can be drawn in the language from existing translations.
     const cardTexts = new Set<string>();
     for (const err of checkCardTexts(root, lang, cardTexts, src)) errors.push(err);

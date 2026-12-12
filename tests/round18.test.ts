@@ -39,7 +39,8 @@ describe('the activity text of four more areas (D-146)', () => {
     for (const lang of LANGS) {
       const done = new Set<string>();
       expect(checkActivityChunks(root, lang, done, src)).toEqual([]);
-      expect(done.size).toBe(150);
+      // Round 19 added four more areas (tests/round19.test.ts): 231 in all; these must stay among them.
+      expect(done.size).toBeGreaterThanOrEqual(150);
       for (const a of NEW_AREAS) for (const it of byArea.get(a)!) expect(done.has(it.id), `${lang} ${it.id}`).toBe(true);
     }
   });
@@ -52,7 +53,7 @@ describe('the activity text of four more areas (D-146)', () => {
         expect(bases[lang].has(`${lang}-activity-${area}`)).toBe(true);
         expect(activityChunkFor({ area })).toEqual([`activity-${area}`]);
       }
-    for (const area of ['health', 'first-aid', 'technology-ai']) expect(activityChunkFor({ area })).toEqual([]);
+    for (const area of ['health', 'first-aid']) expect(activityChunkFor({ area })).toEqual([]);
   });
 
   it('the item page gets the Hindi text; ratings, answers and sources never change', () => {
@@ -77,7 +78,7 @@ describe('the activity text of four more areas (D-146)', () => {
     const s = loadSources(root);
     for (const lang of LANGS) {
       const rows = exportRows(root, lang, s).activities;
-      expect(new Set(rows.map((r) => r[1])).size).toBe(150);
+      expect(new Set(rows.map((r) => r[1])).size).toBeGreaterThanOrEqual(150);
       for (const r of rows.filter((x) => x[6].includes('-activity-financial-literacy'))) expect(englishFor(s, 'activities', r[7])).toBe(r[3]);
     }
   });

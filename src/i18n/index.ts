@@ -32,6 +32,21 @@ function keepLanguageOffline(lang: string) {
   const sw = typeof navigator !== 'undefined' ? (navigator as any).serviceWorker : undefined;
   if (!sw?.ready) return;
   sw.ready.then((r: any) => r?.active?.postMessage({ type: 'cache-language', lang })).catch(() => {});
+  resumeWhenOnline();
+}
+
+/**
+ * Round 19 (D-152): a background save cut short by a lost signal used to wait for the next app start.
+ * Now, when the device is back online, the save of the language in use goes on (the worker skips what
+ * is already saved, and runs one save per language at a time). Listens once; web only.
+ */
+let resumeListening = false;
+function resumeWhenOnline() {
+  if (resumeListening || typeof window === 'undefined' || typeof window.addEventListener !== 'function') return;
+  resumeListening = true;
+  window.addEventListener('online', () => {
+    if (loaders[wanted]) keepLanguageOffline(wanted);
+  });
 }
 
 /** Switches the UI language; a language that is not loaded yet is fetched first (English meanwhile). */

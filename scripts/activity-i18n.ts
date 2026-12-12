@@ -29,7 +29,7 @@ import { LESSON_SCRIPTS } from './lesson-i18n';
 import { checkFieldText } from './step-fields-i18n';
 
 export const ACTIVITY_LANGS = ['hi', 'gu'];
-export const ACTIVITY_AREAS = ['life-skills', 'projects', 'nature-animals', 'physical-education', 'environment', 'financial-literacy'];
+export const ACTIVITY_AREAS = ['life-skills', 'projects', 'nature-animals', 'physical-education', 'environment', 'financial-literacy', 'technology-ai', 'civics-social', 'languages', 'philosophy-worldviews'];
 export const activityChunkName = (lang: string, area: string) => `content/i18n/activities/${lang}-activity-${area}.json`;
 
 const q = (c: { question: string; options: string[]; explain: string }) => ({ question: c.question, options: c.options, explain: c.explain });

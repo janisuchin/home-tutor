@@ -11,7 +11,7 @@
 import { readFileSync, writeFileSync, readdirSync, statSync, copyFileSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import { createHash } from 'node:crypto';
-import { planPrecache, translationBases } from './pwa-precache';
+import { languageSaveRanks, planPrecache, translationBases } from './pwa-precache';
 import { serviceWorkerSource } from './sw-source';
 
 const root = join(__dirname, '..');
@@ -53,7 +53,7 @@ const files = walk(dist).map((f) => '/' + relative(dist, f).split('\\').join('/'
 const html = readFileSync(join(dist, 'index.html'), 'utf8');
 const entryScripts = [...html.matchAll(/src="([^"]+\.js)"/g)].map((m) => m[1]);
 const bases = translationBases(root);
-const { shell, languages } = planPrecache(files, entryScripts, bases);
+const { shell, languages } = planPrecache(files, entryScripts, bases, languageSaveRanks(root));
 // Every translation file must have become a chunk the worker knows (else a language chunk could slip
 // into the precache under another name, or never be cached for offline use).
 for (const [lang, set] of Object.entries(bases)) {

@@ -13,7 +13,7 @@ In the project folder:
 npm run i18n:export hi        (or: npm run i18n:export gu)
 ```
 
-This writes seven CSV files per language into `i18n-review/` (the folder is not committed):
+This writes eight CSV files per language into `i18n-review/` (the folder is not committed):
 
 | File | What it holds | Texts per language |
 |---|---|---|
@@ -22,10 +22,11 @@ This writes seven CSV files per language into `i18n-review/` (the folder is not 
 | `<lang>-lessons.csv` | the LEARN IT lessons of every ladder step and the top activities | about 25,000 |
 | `<lang>-practice.csv` | the practice activities of the ladder steps | about 10,000 |
 | `<lang>-steps.csv` | the names of the 305 ladder steps and, since round 16, their key words, common mistakes and things to say (the `field` part of the pointer says which: `/steps/<id>/words/0`), and since round 17 each step's idea and how to teach it (`/steps/<id>/idea`, `/steps/<id>/teach`) | about 5,100 |
-| `<lang>-activities.csv` | since round 17, the activity text of the 34 life-skills and 17 projects items, and since round 18 of the 33 nature and animals, 31 physical education, 18 environment and 17 financial literacy items: steps, safety lines, the Basic, Better and Advanced versions, substitutions, the adult and certification notes, the checks and the simulations | about 3,180 |
+| `<lang>-activities.csv` | since round 17, the activity text of the 34 life-skills and 17 projects items, since round 18 of the 33 nature and animals, 31 physical education, 18 environment and 17 financial literacy items, and since round 19 of the 21 technology and AI, 20 civics, 20 languages and 20 philosophy items: steps, safety lines, the Basic, Better and Advanced versions, substitutions, the adult and certification notes, the checks and the simulations | about 5,000 |
 | `<lang>-careers.csv` | since round 18, the 55 careers (title, description, three things to try at home) and the words around them: the career families (section headings), the subjects (pills) and the interests (`item` is `families`, `subjects` or `interests` and `field` the English word) | about 340 |
+| `<lang>-books.csv` | since round 19, why each of the 389 books is suggested, its note for adults (191 books have one) and the 68 genre labels on the pills (`item` is the book id, or `genres` with `field` the English genre). The book titles and authors stay as published and are not in the file | about 650 |
 
-Start with `ui`, `steps` and `titles` (small and seen most), then `careers` and `activities` (its safety lines first), `practice`, then `lessons`. The
+Start with `ui`, `steps` and `titles` (small and seen most), then `careers`, `books` (the notes for adults first) and `activities` (its safety lines first), `practice`, then `lessons`. The
 `lessons` and `practice` files can be filtered by the `item` column; item ids start with the subject
 (`ma-`/`mf-` maths, `sc-`/`sf-` science, `re-`/`rf-` reading, `wr-`/`wf-` writing, `hi-`/`hf-`
 history, `ge-`/`gf-` geography) and LEARN IT lessons have `-l-` in them.
