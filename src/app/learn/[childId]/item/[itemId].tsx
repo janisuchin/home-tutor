@@ -25,11 +25,11 @@ import {
 } from '../../../../ui/kit';
 import { Mascot } from '../../../../ui/Mascot';
 import { areaColors, colors, space, useTheme } from '../../../../ui/theme';
-import { useT } from '../../../../i18n';
+import { getLanguage, useT } from '../../../../i18n';
 import { useChild, useItem, useProgress, useVocab } from '../../../../data/hooks';
 import { addEvent, useAppState } from '../../../../data/store';
 import { learnerCountries, localise } from '../../../../core/places';
-import { useLessonText } from '../../../../i18n/lessons';
+import { lessonLanguage, useLessonText, type LessonLanguage } from '../../../../i18n/lessons';
 const GameHost = React.lazy(() => import('../../../../games/GameHost').then((m) => ({ default: m.GameHost })));
 const LearnIt = React.lazy(() => import('../../../../ui/LearnIt').then((m) => ({ default: m.LearnIt })));
 import { framingFor, SECURE_SCORE } from '../../../../core/engine/ladder';
@@ -55,6 +55,8 @@ export default function ItemScreen() {
   const child = useChild(childId)!;
   const { item: english, loading } = useItem(itemId);
   const raw = useLessonText(english); // Hindi and Gujarati steps and checks where they exist (D-080)
+  // Round 20 (D-156): whether those steps are in the UI language, and if not, why (shown on the page).
+  const inLanguage = english ? lessonLanguage(english) : undefined;
   const family = useAppState((s) => s.family);
   // {cur}, {curName} and {country} become the family's own currency and country (D-063).
   const tx = useItemText(); // Hindi and Gujarati titles and summaries where they exist (D-071)
@@ -71,10 +73,17 @@ export default function ItemScreen() {
         <Mascot mood="think" />
       </Screen>
     );
-  return <Player key={item.id} item={item} childId={child.id} />;
+  return <Player key={item.id} item={item} childId={child.id} inLanguage={inLanguage} />;
 }
 
-function Player({ item, childId }: { item: ContentItem; childId: string }) {
+/** Round 20 (D-156): why a Hindi or Gujarati family sees this lesson's steps in English, if it does. */
+function InEnglishNote({ state }: { state?: LessonLanguage }) {
+  const t = useT();
+  if (state !== 'medical' && state !== 'later' && state !== 'offline') return null;
+  return <Notice tone="info" icon="🔤" text={t(`item.inEnglish.${state}`, { language: t(`langName.${getLanguage()}`) })} testID="lesson-in-english" />;
+}
+
+function Player({ item, childId, inLanguage }: { item: ContentItem; childId: string; inLanguage?: LessonLanguage }) {
   const t = useT();
   const th = useTheme();
   const child = useChild(childId)!;
@@ -138,6 +147,7 @@ function Player({ item, childId }: { item: ContentItem; childId: string }) {
       {photo && !photoFirst ? <PictureOrCard photo={photo} maxHeight={picture ? 300 : 240} framing={cardFraming} country={cardCountry} /> : null}
 
       {item.reviewStatus === 'awaiting-medical-review' ? <Notice tone="warn" icon="🩺" text={t('item.awaitingReview')} /> : null}
+      <InEnglishNote state={inLanguage} />
       {guidance === 'parent' ? <Notice text={t('item.guidance.parent')} icon="👪" /> : null}
       {guidance === 'tutor' ? <Notice text={t('item.guidance.tutor')} icon="🧑‍🏫" /> : null}
       {item.healthModule || item.area === 'health' ? <Notice text={t('item.medicalDisclaimer')} /> : null}

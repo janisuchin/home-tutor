@@ -576,7 +576,7 @@ export function Section({ title, children, right, testID }: { title: string; chi
   );
 }
 
-export function Notice({ text, tone = 'info', icon }: { text: string; tone?: 'info' | 'warn' | 'danger' | 'ok'; icon?: string }) {
+export function Notice({ text, tone = 'info', icon, testID }: { text: string; tone?: 'info' | 'warn' | 'danger' | 'ok'; icon?: string; testID?: string }) {
   const c = {
     info: { fg: colors.sky, bg: colors.skySoft, i: 'ℹ️' },
     warn: { fg: colors.amber, bg: colors.amberSoft, i: '⚠️' },
@@ -584,7 +584,7 @@ export function Notice({ text, tone = 'info', icon }: { text: string; tone?: 'in
     ok: { fg: colors.green, bg: colors.greenSoft, i: '✅' },
   }[tone];
   return (
-    <View accessibilityRole={tone === 'danger' ? 'alert' : undefined} style={{ flexDirection: 'row', gap: space.sm, backgroundColor: c.bg, borderRadius: radius.md, padding: space.md, borderLeftWidth: 5, borderLeftColor: c.fg }}>
+    <View testID={testID} accessibilityRole={tone === 'danger' ? 'alert' : undefined} style={{ flexDirection: 'row', gap: space.sm, backgroundColor: c.bg, borderRadius: radius.md, padding: space.md, borderLeftWidth: 5, borderLeftColor: c.fg }}>
       <Text style={{ fontSize: 18 }}>{icon ?? c.i}</Text>
       <Txt style={{ flex: 1 }}>{text}</Txt>
     </View>

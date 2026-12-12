@@ -180,13 +180,29 @@ chunkLoaders.gu['practice-geography-68'] = () => import('../../content/i18n/prac
  * Round 17 (D-142): the activity text (steps, safety lines, versions, substitutions, adult and
  * certification notes, checks and the simulation) of every life-skills and projects item (round 18,
  * D-146: also nature and animals, physical education, environment and financial literacy; round 19,
- * D-150: technology and AI, civics, languages and philosophy), one lazy
+ * D-150: technology and AI, civics, languages and philosophy; round 20, D-154: special interests,
+ * arts and creativity, the careers area and independent learning), one lazy
  * chunk per language and area (content/i18n/activities/<lang>-activity-<area>.json, checked by
  * scripts/activity-i18n.ts), registered as chunk names `activity-<area>`. Only the item page loads
  * them (lists take titles from the area chunks, D-138). Health and first aid stay English until the
  * medical review.
  */
-export const ACTIVITY_AREAS = ['life-skills', 'projects', 'nature-animals', 'physical-education', 'environment', 'financial-literacy', 'technology-ai', 'civics-social', 'languages', 'philosophy-worldviews'] as const;
+export const ACTIVITY_AREAS = [
+  'life-skills',
+  'projects',
+  'nature-animals',
+  'physical-education',
+  'environment',
+  'financial-literacy',
+  'technology-ai',
+  'civics-social',
+  'languages',
+  'philosophy-worldviews',
+  'special-interests',
+  'arts-creativity',
+  'careers',
+  'independent-learning',
+] as const;
 chunkLoaders.hi['activity-life-skills'] = () => import('../../content/i18n/activities/hi-activity-life-skills.json').then(file);
 chunkLoaders.hi['activity-projects'] = () => import('../../content/i18n/activities/hi-activity-projects.json').then(file);
 chunkLoaders.gu['activity-life-skills'] = () => import('../../content/i18n/activities/gu-activity-life-skills.json').then(file);
@@ -209,6 +225,46 @@ chunkLoaders.gu['activity-technology-ai'] = () => import('../../content/i18n/act
 chunkLoaders.gu['activity-civics-social'] = () => import('../../content/i18n/activities/gu-activity-civics-social.json').then(file);
 chunkLoaders.gu['activity-languages'] = () => import('../../content/i18n/activities/gu-activity-languages.json').then(file);
 chunkLoaders.gu['activity-philosophy-worldviews'] = () => import('../../content/i18n/activities/gu-activity-philosophy-worldviews.json').then(file);
+// Round 20 (D-154): special interests, arts and creativity, the careers area and independent learning,
+// the last areas outside the core subjects (health and first aid stay English until the medical review).
+chunkLoaders.hi['activity-special-interests'] = () => import('../../content/i18n/activities/hi-activity-special-interests.json').then(file);
+chunkLoaders.hi['activity-arts-creativity'] = () => import('../../content/i18n/activities/hi-activity-arts-creativity.json').then(file);
+chunkLoaders.hi['activity-careers'] = () => import('../../content/i18n/activities/hi-activity-careers.json').then(file);
+chunkLoaders.hi['activity-independent-learning'] = () => import('../../content/i18n/activities/hi-activity-independent-learning.json').then(file);
+chunkLoaders.gu['activity-special-interests'] = () => import('../../content/i18n/activities/gu-activity-special-interests.json').then(file);
+chunkLoaders.gu['activity-arts-creativity'] = () => import('../../content/i18n/activities/gu-activity-arts-creativity.json').then(file);
+chunkLoaders.gu['activity-careers'] = () => import('../../content/i18n/activities/gu-activity-careers.json').then(file);
+chunkLoaders.gu['activity-independent-learning'] = () => import('../../content/i18n/activities/gu-activity-independent-learning.json').then(file);
+
+/**
+ * Round 20 (D-155): the full lesson text (steps, hook, checks, adult note, and where an item has them
+ * its safety lines, versions and substitutions) of the history items that so far had only their
+ * titles and summaries (the 99 catalogue items of D-131 and 17 with a top title, 116 in all). Every one belongs to one country and its id says which
+ * (hi-<cc>-...), and a family sees only its own and its heritage country, so there is one lazy chunk
+ * per language, subject and country (content/i18n/catalog-lessons/<lang>-history-<cc>.json, checked
+ * by scripts/catalog-lessons-i18n.ts), registered as chunk names `catalog-history-<cc>`.
+ */
+export const CATALOG_LESSON_SUBJECTS = ['history'] as const;
+export const CATALOG_LESSON_COUNTRIES = ['ae', 'gb', 'in', 'pk', 'us'] as const;
+chunkLoaders.hi['catalog-history-ae'] = () => import('../../content/i18n/catalog-lessons/hi-history-ae.json').then(file);
+chunkLoaders.hi['catalog-history-gb'] = () => import('../../content/i18n/catalog-lessons/hi-history-gb.json').then(file);
+chunkLoaders.hi['catalog-history-in'] = () => import('../../content/i18n/catalog-lessons/hi-history-in.json').then(file);
+chunkLoaders.hi['catalog-history-pk'] = () => import('../../content/i18n/catalog-lessons/hi-history-pk.json').then(file);
+chunkLoaders.hi['catalog-history-us'] = () => import('../../content/i18n/catalog-lessons/hi-history-us.json').then(file);
+chunkLoaders.gu['catalog-history-ae'] = () => import('../../content/i18n/catalog-lessons/gu-history-ae.json').then(file);
+chunkLoaders.gu['catalog-history-gb'] = () => import('../../content/i18n/catalog-lessons/gu-history-gb.json').then(file);
+chunkLoaders.gu['catalog-history-in'] = () => import('../../content/i18n/catalog-lessons/gu-history-in.json').then(file);
+chunkLoaders.gu['catalog-history-pk'] = () => import('../../content/i18n/catalog-lessons/gu-history-pk.json').then(file);
+chunkLoaders.gu['catalog-history-us'] = () => import('../../content/i18n/catalog-lessons/gu-history-us.json').then(file);
+
+/** The catalogue lesson chunk an item's page may need (D-155): a core history item whose id names its country. */
+export function catalogLessonChunkFor(item: { id: string; subject?: string; learn?: unknown }): string[] {
+  if (item.learn) return [];
+  const subject = item.subject ? coreSubjectName(item.subject) : undefined;
+  if (!subject || !(CATALOG_LESSON_SUBJECTS as readonly string[]).includes(subject)) return [];
+  const cc = item.id.match(/^hi-([a-z]{2})-/)?.[1];
+  return cc && (CATALOG_LESSON_COUNTRIES as readonly string[]).includes(cc) ? [`catalog-${subject}-${cc}`] : [];
+}
 
 /** The activity chunk an item's page needs (D-142), or none. */
 export function activityChunkFor(item: { area?: string }): string[] {
@@ -252,8 +308,8 @@ export async function loadLessonChunk(lang: string, chunk: string): Promise<void
 type Lessonish = { id: string; subject?: string; area?: string; ageBands?: readonly string[]; learn?: unknown };
 /** Every chunk an item needs: its LEARN IT lesson chunk by band, or its subject's practice chunk. */
 const allChunksFor = (item: Lessonish, bands = item.ageBands) => [...chunksFor(item.id, bands), ...practiceChunkFor(item)];
-/** Round 17: what the item page loads, the chunks above and the item's activity chunk (D-142). */
-const pageChunksFor = (item: Lessonish) => [...allChunksFor(item), ...activityChunkFor(item)];
+/** Round 17: what the item page loads, the chunks above and the item's activity chunk (D-142); round 20 its country lesson chunk (D-155). */
+const pageChunksFor = (item: Lessonish) => [...allChunksFor(item), ...activityChunkFor(item), ...catalogLessonChunkFor(item)];
 
 const pending = (lang: string, item: Lessonish) => [
   ...(loaders[lang] && !loaded[lang] ? ['top'] : []),
@@ -274,13 +330,41 @@ export function overlay<T>(base: T, tr: unknown): T {
   return base;
 }
 
-export function lessonText<T extends { id: string }>(item: T, lang = getLanguage()): T {
-  const tr =
+/** The raw translation of an item's lesson text in the chunks loaded so far, or undefined. */
+function translationOf(item: { id: string }, lang: string): unknown {
+  return (
     loaded[lang]?.[item.id] ??
-    [...chunksFor(item.id), ...practiceChunkFor({ ...(item as Lessonish), ageBands: PRACTICE_BANDS }), ...activityChunkFor(item as Lessonish)]
+    [
+      ...chunksFor(item.id),
+      ...practiceChunkFor({ ...(item as Lessonish), ageBands: PRACTICE_BANDS }),
+      ...activityChunkFor(item as Lessonish),
+      ...catalogLessonChunkFor(item as Lessonish),
+    ]
       .map((c) => chunkLoaded[`${lang}:${c}`]?.[item.id])
-      .find(Boolean);
+      .find(Boolean)
+  );
+}
+
+export function lessonText<T extends { id: string }>(item: T, lang = getLanguage()): T {
+  const tr = translationOf(item, lang);
   return tr ? overlay(item, tr) : item;
+}
+
+/** Items whose chunks could not be loaded (offline before the language was saved), `<lang>:<id>`. */
+const failedItems = new Set<string>();
+
+/**
+ * Round 20 (D-156): is an item's lesson text in the UI language? undefined in English (or a language
+ * without lesson texts); 'translated'; 'loading' while its chunks load; 'offline' when they could not
+ * be loaded (no internet before the language was saved); 'medical' for a health or first-aid lesson
+ * (English until the medical review); 'later' for a lesson whose text is not translated yet.
+ */
+export type LessonLanguage = 'translated' | 'loading' | 'offline' | 'medical' | 'later';
+export function lessonLanguage(item: Lessonish, lang = getLanguage()): LessonLanguage | undefined {
+  if (!loaders[lang]) return undefined;
+  if (translationOf(item, lang)) return 'translated';
+  if (pending(lang, item).length) return failedItems.has(`${lang}:${item.id}`) ? 'offline' : 'loading';
+  return item.area === 'health' || item.area === 'first-aid' ? 'medical' : 'later';
 }
 
 /**
@@ -331,9 +415,14 @@ export function useLessonText<T extends { id: string; ageBands?: readonly string
     if (!need.length || !item) return;
     let live = true;
     Promise.all([loadLessonTexts(lang), ...pageChunksFor(item).map((c) => loadLessonChunk(lang, c))])
-      .then(() => live && setV((v) => v + 1))
+      .then(() => {
+        failedItems.delete(`${lang}:${id}`);
+        if (live) setV((v) => v + 1);
+      })
       .catch(() => {
-        /* offline before it was cached: English meanwhile */
+        // Offline before it was cached: English meanwhile, and the page says why (D-156).
+        failedItems.add(`${lang}:${id}`);
+        if (live) setV((v) => v + 1);
       });
     return () => {
       live = false;

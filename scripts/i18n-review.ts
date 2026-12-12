@@ -11,7 +11,10 @@
  * round 18 also nature and animals, physical education, environment and financial literacy) and,
  * since round 18, careers (the 55 careers and their families, subjects and interests) and, since round
  * 19, books (why each of the 389 books is suggested, its note for adults and the genre labels; round 19
- * also adds technology and AI, civics, languages and philosophy to activities). Each row holds one text: area, item, field, the English, the translation, an empty note
+ * also adds technology and AI, civics, languages and philosophy to activities) and, since round 20,
+ * country-lessons (the full lesson text of the country history items that had only their titles,
+ * D-155; round 20 also adds special interests, arts, the careers area and independent learning to
+ * activities). Each row holds one text: area, item, field, the English, the translation, an empty note
  * column for the reviewer, and the file and JSON pointer it came from. The reviewer changes only the
  * translation column (and may write in the note column), in Excel, LibreOffice or Google Sheets, and
  * saves the file as CSV (UTF-8).
@@ -37,7 +40,7 @@ import { bookGenres, bookSkeleton, readBooks } from './book-i18n';
 import type { Book, Career } from '../src/core/content-types';
 
 export const REVIEW_LANGS = ['hi', 'gu'] as const;
-export const AREAS = ['ui', 'titles', 'lessons', 'practice', 'steps', 'activities', 'careers', 'books'] as const;
+export const AREAS = ['ui', 'titles', 'lessons', 'practice', 'steps', 'activities', 'careers', 'books', 'country-lessons'] as const;
 export type Area = (typeof AREAS)[number];
 export const CSV_HEADER = ['area', 'item', 'field', 'english', 'translation', 'note', 'file', 'path'];
 
@@ -65,6 +68,8 @@ const FILE_AREAS: [RegExp, Area][] = [
   [/^content\/i18n\/careers\/(hi|gu)-careers\.json$/, 'careers'],
   // Round 19 (D-151): the books (/books/<id>/why, /books/<id>/contentNotes) and the genre labels (/genres/<word>).
   [/^content\/i18n\/books\/(hi|gu)-books\.json$/, 'books'],
+  // Round 20 (D-155): the lesson text of the country history items (/items/<id>/..., the activity shape).
+  [/^content\/i18n\/catalog-lessons\/(hi|gu)-[a-z]+-[a-z]{2}\.json$/, 'country-lessons'],
 ];
 
 /** The area and language of a translation file (repo-relative path), or undefined for any other file. */
@@ -98,6 +103,7 @@ export function translationFiles(root: string, lang: string): string[] {
     ...list('content/i18n/activities'),
     ...list('content/i18n/careers'),
     ...list('content/i18n/books'),
+    ...list('content/i18n/catalog-lessons'),
   ].filter((f) => existsSync(join(root, f)) && fileArea(f)?.lang === lang);
 }
 
@@ -216,7 +222,7 @@ export function englishFor(s: Sources, area: Area, ptr: string): string | undefi
   if (!item) return undefined;
   const rest = parts.slice(2);
   if (area === 'titles') return rest.length === 1 && (rest[0] === 'title' || rest[0] === 'summary') ? (item[rest[0]] as string | undefined) : undefined;
-  const sk = area === 'practice' ? practiceSkeleton(item) : area === 'activities' ? activitySkeleton(item) : lessonSkeleton(item);
+  const sk = area === 'practice' ? practiceSkeleton(item) : area === 'activities' || area === 'country-lessons' ? activitySkeleton(item) : lessonSkeleton(item);
   const v = getAt(sk, rest);
   return typeof v === 'string' ? v : undefined;
 }
@@ -370,7 +376,7 @@ export function importRows(root: string, table: string[][], s = loadSources(root
     setAt(doc, parts, text);
     res.changed.set(file, doc);
     res.applied++;
-    if (fa.area === 'lessons' || fa.area === 'practice' || fa.area === 'activities' || (fa.area === 'careers' && parts[0] === 'careers') || (fa.area === 'books' && parts[0] === 'books')) {
+    if (fa.area === 'lessons' || fa.area === 'practice' || fa.area === 'activities' || fa.area === 'country-lessons' || (fa.area === 'careers' && parts[0] === 'careers') || (fa.area === 'books' && parts[0] === 'books')) {
       if (!touchedItems.has(file)) touchedItems.set(file, new Set());
       touchedItems.get(file)!.add(parts[1]);
     }
@@ -392,7 +398,7 @@ export function importRows(root: string, table: string[][], s = loadSources(root
         continue;
       }
       const item = s.items.get(id)!;
-      if (fa.area === 'activities') checkActivityTranslation(activitySkeleton(item), (doc as any).items[id], id, LESSON_SCRIPTS[fa.lang], errs);
+      if (fa.area === 'activities' || fa.area === 'country-lessons') checkActivityTranslation(activitySkeleton(item), (doc as any).items[id], id, LESSON_SCRIPTS[fa.lang], errs);
       else checkLessonTranslation(fa.area === 'practice' ? practiceSkeleton(item) : lessonSkeleton(item), (doc as any).items[id], id, LESSON_SCRIPTS[fa.lang], errs);
       res.errors.push(...errs.map((e) => `${file} ${e}`));
     }

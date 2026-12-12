@@ -43,8 +43,8 @@ export function translationBases(root: string): Record<string, Set<string>> {
  * Round 19 (D-152): the order in which the worker saves a language in the background (`cache-language`
  * fetches one chunk at a time and stops at the first failure, so a save cut short by a lost signal
  * keeps what comes first). Lower first: the screens and the top titles, then every title, summary and
- * step title, then the search and the lessons, the practice items, the teaching fields and activity
- * texts, and last the careers and books. Per base name (file name without .json).
+ * step title, then the search and the lessons, the practice items (and since round 20 the country
+ * lessons), the teaching fields and activity texts, and last the careers and books. Per base name (file name without .json).
  */
 export const LANGUAGE_SAVE_ORDER: [RegExp, number][] = [
   [/^src\/i18n\/locales\//, 0],
@@ -55,6 +55,8 @@ export const LANGUAGE_SAVE_ORDER: [RegExp, number][] = [
   [/^content\/i18n\/(hi|gu)-lessons\.json$/, 2],
   [/^content\/i18n\/lessons\//, 2],
   [/^content\/i18n\/practice\//, 3],
+  // Round 20 (D-155): the lesson text of the country history items, beside the practice items.
+  [/^content\/i18n\/catalog-lessons\//, 3],
   [/^content\/i18n\/(steps|activities)\//, 4],
   [/^content\/i18n\/(careers|books)\//, 5],
 ];
