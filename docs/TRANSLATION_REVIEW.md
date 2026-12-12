@@ -328,3 +328,42 @@ English wording the helpers noticed in round 18, not changed (for the reviewer):
 read in millimetres while its ruler substitution marks centimetres on tape; plan an activity for a
 toddler with an adult (the early years educator's things to try at home) could be read either way;
 collect signs (the graphic designer's) means collect examples of signs.
+
+### Round 19: technology and AI, civics, languages, philosophy, and the books
+
+Hindi
+- [ ] AI kept as AI (the app's titles write it so), glossed कृत्रिम बुद्धि on first use; LED एलईडी; sense, think,
+      act भाँपना, सोचना, काम करना; tally marks टैली के निशान / गट्ठा; syllable शब्दांश (सिलेबल).
+- [ ] The example passwords written in Devanagari (केतली-नदी-वायलिन, फ़्लफ़ी1) because every option must be in
+      the script: should they stay in Latin with a gloss, as the Gujarati does?
+- [ ] Civics: referendum जनमत-संग्रह, presidential / parliamentary अध्यक्षीय / संसदीय, absolute monarchy पूर्ण
+      राजतंत्र, first past the post and ranked choice written as they sound, the Convention on the Rights of the
+      Child बाल अधिकार समझौता, gender जेंडर (not लिंग), Indigenous मूलनिवासी (not आदिवासी, to stay
+      country-neutral), secret ballot गुप्त रूप से and चुपके से in two activities.
+- [ ] Philosophy: premise, valid, invalid आधार-वाक्य, वैध, अवैध; straw man, bandwagon, slippery slope; covenant
+      वाचा; Zoroastrianism पारसी (ज़रथुस्त्री) धर्म; fair निष्पक्ष in civics but इंसाफ़ in Is it fair? (the titles).
+- [ ] Books: genres such as concept book अवधारणा पुस्तक, early reader शुरुआती पठन, dystopian डिस्टोपियन कथा,
+      vignettes शब्द-चित्र; dated terms पुराने पड़ चुके शब्द; Black (person) अश्वेत; bullying बुलीइंग; animal
+      names in The Wind in the Willows translated as animal words; grandmother दादी (नानी only in Lon Po Po).
+
+Gujarati
+- [ ] AI kept as AI with કૃત્રિમ બુદ્ધિ on first use; computer કમ્પ્યૂટર (the app's spelling); bug and debugging
+      બગ, ડીબગિંગ; secret છૂપી વાત (apart from ખાનગી, private); user ઉપયોગકર્તા; shadowing શેડોઇંગ; prefix,
+      root, suffix પૂર્વગ, મૂળ, પ્રત્યય.
+- [ ] Civics and philosophy: referendum જનમત સંગ્રહ, bill ખરડો, absolute monarchy નિરંકુશ રાજાશાહી, one-party
+      state એકપક્ષીય રાજ્ય, premise આધારવાક્ય, valid માન્ય, testimony સાક્ષી-કથન, stereotypes બીબાંઢાળ ધારણાઓ,
+      gender લિંગ, Brahman પરમ તત્ત્વ (બ્રહ્મ), covenant કરાર, Optional equipment મરજિયાત સાધનો.
+- [ ] Books: racism વંશીય ભેદભાવ (not જાતિવાદ, which suggests caste), apartheid રંગભેદ, bullying દાદાગીરી,
+      witch જાદુગરણી, dystopian અંધકારમય ભવિષ્યની કથા, concept book સંકલ્પના પુસ્તક; the dated words quoted in
+      the Pippi note kept in English rather than made into a Gujarati slur; Bombay મુંબઈ.
+
+Both languages
+- [ ] The languages area's examples that only work in English (I spy mmm-ilk, blending c-a-t) are kept in
+      English with a gloss; a reviewer may prefer an example word from the family's own language.
+- [ ] millions of trees (Unbowed) written as millions (मिलियन / મિલિયન), never lakhs or crores.
+
+English wording the helpers noticed in round 19, not changed (for the reviewer): the culture project's
+learn the names of five foods and kitchen items (five in all, or five foods and some kitchen items?);
+the family vote offers 3 or 4 options but ranks them 1, 2, 3; the community project's substitutions
+name a litter picker and poster printing, which its version lists do not have; Festivals of light
+uses a lantern emoji for lighting lamps.

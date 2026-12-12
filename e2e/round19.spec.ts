@@ -77,6 +77,8 @@ test('the books in Hindi on the books screen and in the search, and in Gujarati 
   await chooseLanguage(page, 'gu');
   await page.goto('/parent/books');
   await enterPin(page);
+  // The reading list opens on ages 6-8; Black Beauty is a 9-11 book.
+  await tid(page, 'books-band-9-11').click();
   await expect(tid(page, `pbook-${id}`)).toContainText(gu.books[id].why, { timeout: 20_000 });
   await expect(tid(page, `pbook-${id}`)).toContainText(gu.genres[book.genre]);
 });

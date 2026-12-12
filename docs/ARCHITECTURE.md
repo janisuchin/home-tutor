@@ -520,3 +520,17 @@ and no key exists.
   version's materials; `usesText()` in `scripts/search-index.ts`, English from the packs, Hindi and
   Gujarati from the activity chunks). `searchActivities()` matches it like a summary word and returns
   `uses` on a hit found only through it; an exact title match gets a bonus so it comes first.
+- **Four more activity areas (D-150).** Round 19 adds technology-ai, civics-social, languages and
+  philosophy-worldviews to `ACTIVITY_AREAS` (both lists, kept equal by a test); nothing else changes.
+- **Books in Hindi and Gujarati (D-151).** `content/i18n/books/<lang>-books.json`
+  (`{ language, books: { <id>: { why, contentNotes? } }, genres: { <genre>: text } }`) is loaded by
+  `src/i18n/books.ts` (`useBookChunk`, `loadBookTexts`); `BookCard` lays each book over the English one
+  (`bookText()`, `genreLabel()`), so the child's books screen, the parent's reading list and the search
+  results all show it; `localBookSearchTexts()` gives the explore search its local texts (plus the type
+  pill and interest words from the UI strings). `scripts/book-i18n.ts` (`checkBookChunk()`, run by the
+  validator) checks it; the review workflow has an eighth area, `books` (`/books/<id>/why`,
+  `/books/<id>/contentNotes`, `/genres/<word>`).
+- **Language save order and resume (D-152).** `planPrecache()` takes the ranks from
+  `languageSaveRanks()` (`LANGUAGE_SAVE_ORDER` in `scripts/pwa-precache.ts`, matched on each translation
+  file's repo path), so the worker's `LANGS` lists are in save order; `src/i18n/index.ts` adds one
+  `online` listener that posts `cache-language` again for the language in use.
