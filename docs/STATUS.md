@@ -1,8 +1,9 @@
 # Status
 
 **Round 19** (2026-12-12, **run on the owner's PC**, like rounds 12 to 18). Branch:
-`claude/home-tutor-round-19-pc`, fast-forwarded to `main`. Round 18 was deployed on both editions from
-the PC (main 5094790; every live test passed in at least one run). Rounds 1 to 18 are summarised below.
+`claude/home-tutor-round-19-pc`, fast-forwarded to `main` (ed92ccd). **Round 19 is live on both
+editions**, deployed from the PC; every live test passed in the first run. Rounds 1 to 18 are summarised
+below.
 
 ## Live links
 
@@ -14,7 +15,14 @@ the PC (main 5094790; every live test passed in at least one run). Rounds 1 to 1
   in Git Bash with `NODE_OPTIONS=--dns-result-order=ipv4first`. Round 19 adds **no D1 migration**
   (0001 to 0005 exist) and **no Durable Object change**: only app code, content and translation chunks. Then:
   `E2E_BASE_URL=https://home-tutor.german-journey.workers.dev E2E_UNLOCKED_URL=https://home-tutor-unlocked.german-journey.workers.dev npx playwright test`.
-  **Round 19 deploy:** see the line below, written at the close.
+- **Round 19 is live on both editions** (deployed from the PC on 2026-12-12, 04:28-04:31 UTC, main
+  ed92ccd; no migration). Health, the classroom WebSocket, the live service worker and the new Hindi
+  books chunk were checked on both; CI green on the branch and on main. Live e2e from the PC: **173 of
+  173 in the first full run** (5.0 min, no retries), **all four round 19 tests** and the no-leftovers
+  check among them: the first round where every live test passed in one run. Databases after: normal
+  edition 0 accounts, 0 records, 0 tutor notes (this run's 10 rate-limit rows deleted, 29 older harmless
+  test rows remain); review edition unchanged (the owner's account: 1 session, 31 records, 1 passkey;
+  0 tutor notes).
 - **Round 18 was live on both editions** (deployed from the PC on 2026-12-11, 04:32-04:34 UTC, main
   36a8d95; no migration). Health, the classroom WebSocket, the live service worker and the new Hindi
   careers chunk were checked on both; CI green on the branch and on main. Live e2e from the PC: **168
