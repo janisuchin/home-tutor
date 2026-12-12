@@ -534,3 +534,25 @@ and no key exists.
   `languageSaveRanks()` (`LANGUAGE_SAVE_ORDER` in `scripts/pwa-precache.ts`, matched on each translation
   file's repo path), so the worker's `LANGS` lists are in save order; `src/i18n/index.ts` adds one
   `online` listener that posts `cache-language` again for the language in use.
+- **The last four activity areas (D-154).** Round 20 adds special-interests, arts-creativity, careers
+  and independent-learning to `ACTIVITY_AREAS` (both lists, kept equal by a test). `activityChunkFor()`
+  now returns nothing only for health and first-aid.
+- **Country history lessons (D-155).** `content/i18n/catalog-lessons/<lang>-<subject>-<cc>.json`
+  (`{ language, items: { <id>: <activity skeleton> } }`, the same shape as the activity chunks) hold the
+  lesson text of the core items that have no LEARN IT lesson, are on no ladder step and are not top
+  items: so far `history` for AE, GB, IN, PK and US. `src/i18n/lessons.ts` registers them as chunks
+  `catalog-<subject>-<cc>` (`CATALOG_LESSON_SUBJECTS`, `CATALOG_LESSON_COUNTRIES`); `catalogLessonChunkFor(item)`
+  reads the country from the id (`hi-<cc>-`) and `pageChunksFor()` adds it, so only the item page loads it.
+  `translationOf(item, lang)` (split out of `lessonText()`) looks in the top, LEARN IT, practice,
+  activity and country chunks in that order. `scripts/catalog-lessons-i18n.ts` (`catalogLessonIds()`,
+  `catalogLessonItems()`, `checkCatalogLessonChunks()`; CLI `skeleton`, `check`, `check-file`) works out
+  the items, requires one known country per item, and checks shape, script, tokens and numbers; the
+  validator runs it (`catalogLessons:<lang>`). In the save order (`LANGUAGE_SAVE_ORDER`) they rank with the
+  practice items (3). The review workflow has a ninth area, `country-lessons`, which uses the activity
+  skeleton for its English and its import check. A new subject is one more entry in the two subject
+  lists, its skeletons and its chunks.
+- **Lesson language notice (D-156).** `lessonLanguage(item, lang)` in `src/i18n/lessons.ts` returns
+  `translated`, `loading` (a chunk the item needs is still loading), `offline` (that load failed:
+  `useLessonText()` records the failure per language and item, clears it when a later load works),
+  `medical` (health and first-aid) or `later` (no chunk has its text), and nothing for English. The item
+  page shows `InEnglishNote` (a `Notice` with `testID="lesson-in-english"`) for the last three.

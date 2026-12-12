@@ -13,20 +13,21 @@ In the project folder:
 npm run i18n:export hi        (or: npm run i18n:export gu)
 ```
 
-This writes eight CSV files per language into `i18n-review/` (the folder is not committed):
+This writes nine CSV files per language into `i18n-review/` (the folder is not committed):
 
 | File | What it holds | Texts per language |
 |---|---|---|
-| `<lang>-ui.csv` | every word on the app's screens and buttons | about 1,175 |
+| `<lang>-ui.csv` | every word on the app's screens and buttons | about 1,210 |
 | `<lang>-titles.csv` | titles and one-line summaries of the most used activities (186), since round 14 of every other core activity not on a ladder (199, mostly country history and geography), and since round 16 of the 375 activities outside the core subjects (life skills, health, first aid, projects, simulations and the other areas) and the names of the 46 skill trees and their 326 nodes | about 1,890 |
 | `<lang>-lessons.csv` | the LEARN IT lessons of every ladder step and the top activities | about 25,000 |
 | `<lang>-practice.csv` | the practice activities of the ladder steps | about 10,000 |
 | `<lang>-steps.csv` | the names of the 305 ladder steps and, since round 16, their key words, common mistakes and things to say (the `field` part of the pointer says which: `/steps/<id>/words/0`), and since round 17 each step's idea and how to teach it (`/steps/<id>/idea`, `/steps/<id>/teach`) | about 5,100 |
-| `<lang>-activities.csv` | since round 17, the activity text of the 34 life-skills and 17 projects items, since round 18 of the 33 nature and animals, 31 physical education, 18 environment and 17 financial literacy items, and since round 19 of the 21 technology and AI, 20 civics, 20 languages and 20 philosophy items: steps, safety lines, the Basic, Better and Advanced versions, substitutions, the adult and certification notes, the checks and the simulations | about 5,000 |
+| `<lang>-activities.csv` | since round 17, the activity text of the 34 life-skills and 17 projects items, since round 18 of the 33 nature and animals, 31 physical education, 18 environment and 17 financial literacy items, since round 19 of the 21 technology and AI, 20 civics, 20 languages and 20 philosophy items, and since round 20 of the 20 special interests, 19 arts and creativity, 19 careers and 19 independent learning items (every area outside the core subjects except health and first aid, which stay English): steps, safety lines, the Basic, Better and Advanced versions, substitutions, the adult and certification notes, the checks and the simulations | about 5,800 |
 | `<lang>-careers.csv` | since round 18, the 55 careers (title, description, three things to try at home) and the words around them: the career families (section headings), the subjects (pills) and the interests (`item` is `families`, `subjects` or `interests` and `field` the English word) | about 340 |
 | `<lang>-books.csv` | since round 19, why each of the 389 books is suggested, its note for adults (191 books have one) and the 68 genre labels on the pills (`item` is the book id, or `genres` with `field` the English genre). The book titles and authors stay as published and are not in the file | about 650 |
+| `<lang>-country-lessons.csv` | since round 20, the full lesson text of the 116 country history activities that are not on a ladder (the 99 of the country catalog and 17 more that already had a translated title): hook, steps, safety lines, the Basic, Better and Advanced versions, the adult note and the checks. `item` is the activity id (`hi-in-`, `hi-ae-`, `hi-gb-`, `hi-us-`, `hi-pk-`) | about 1,930 |
 
-Start with `ui`, `steps` and `titles` (small and seen most), then `careers`, `books` (the notes for adults first) and `activities` (its safety lines first), `practice`, then `lessons`. The
+Start with `ui`, `steps` and `titles` (small and seen most), then `careers`, `books` (the notes for adults first), `activities` (its safety lines first) and `country-lessons` (dates and names first), `practice`, then `lessons`. The
 `lessons` and `practice` files can be filtered by the `item` column; item ids start with the subject
 (`ma-`/`mf-` maths, `sc-`/`sf-` science, `re-`/`rf-` reading, `wr-`/`wf-` writing, `hi-`/`hf-`
 history, `ge-`/`gf-` geography) and LEARN IT lessons have `-l-` in them.
@@ -367,3 +368,48 @@ learn the names of five foods and kitchen items (five in all, or five foods and 
 the family vote offers 3 or 4 options but ranks them 1, 2, 3; the community project's substitutions
 name a litter picker and poster printing, which its version lists do not have; Festivals of light
 uses a lantern emoji for lighting lamps.
+
+### Round 20: the last four activity areas and the country history lessons
+
+Hindi
+- [ ] Special interests and careers: trace fossil छाप जीवाश्म; the ocean zones धूप वाला, धुंधलके वाला and आधी रात
+      वाला ज़ोन; postal worker डाककर्मी; cook रसोइया; builder राजमिस्त्री; variable चर; truss bridge ट्रस पुल (with
+      a gloss); mentor मार्गदर्शक (मेंटर).
+- [ ] Arts and independent learning: beat ताल; crotchet क्रॉचेट (क्वार्टर नोट); quaver क्वेवर (एट्थ नोट); rest
+      रेस्ट (विराम); bar ताल-खंड; motif मोटिफ़; the note letters C D E G A kept in Latin; confounder छिपा कारण
+      (कन्फ़ाउंडर); survivorship bias उत्तरजीविता पक्षपात; randomised controlled trial यादृच्छिक नियंत्रित परीक्षण.
+- [ ] History, India and the UAE: oasis नख़लिस्तान; gahwa गहवा; Trucial States ट्रूशियल स्टेट्स; British rule
+      अंग्रेज़ी शासन; INA आज़ाद हिंद फ़ौज; Drafting Committee प्रारूप समिति; choking hazard गले में अटकने का ख़तरा.
+- [ ] History, the UK, the USA and Pakistan: NHS and Hansard kept in Latin (NHS glossed); About 1 in 4 written
+      लगभग 1/4 (एक चौथाई) because the digits must stay in order; Black (person) अश्वेत; evacuees इवैक्युई; Trail of
+      Tears आँसुओं की राह; incarceration camps बंदी शिविर; Lahore Resolution लाहौर प्रस्ताव; Balochistan बलोचिस्तान.
+- [ ] The UK is ब्रिटेन in the lessons but यूके in some catalog titles: choose one.
+
+Gujarati
+- [ ] Special interests and careers: the ocean zones સૂર્યપ્રકાશ, સંધ્યાપ્રકાશ and મધ્યરાત્રિ ક્ષેત્ર; trace fossil
+      છાપ અશ્મિ; builder કડિયો; cook રસોઈ કરનાર; job shadowing કામ નજીકથી જોવું; truss bridge ત્રિકોણોના
+      માળખાવાળો (ટ્રસ) પુલ; interest journal રસની ડાયરી.
+- [ ] Arts and independent learning: beat માત્રા (બીટ) in notation but તાલ for the youngest; crotchet ક્રૉચેટ
+      (ક્વાર્ટર નોટ); rest વિરામ (રેસ્ટ); mean, median, mode, range મધ્યક, મધ્યસ્થ, બહુલક, વિસ્તાર; outlier
+      અસામાન્ય કિંમત; confounder છુપાયેલું પરિબળ; craft knife ક્રાફ્ટ કટર.
+- [ ] History: Jinnah ઝીણા (કાયદે-આઝમ once); Taxila તક્ષશિલા; Independence Day આઝાદી દિવસ; Black અશ્વેત;
+      immigrants સ્થળાંતરિતો but settlers વસાહતીઓ; devolution સત્તાનું હસ્તાંતરણ (ડિવોલ્યુશન); Royal Assent શાહી
+      મંજૂરી (રૉયલ ઍસેન્ટ); bill ખરડો, Act અધિનિયમ; Suffragists and Suffragettes written as they sound; disabled
+      people દિવ્યાંગ લોકો; About 1 in 4 લગભગ 1/4 ભાગ (the digits must stay in order).
+- [ ] Names to confirm: Caernarfon કાર્નાર્વન, Cadw કાડુ, Haudenosaunee હોડેનોશોની, Diné ડિને, Tlingit ત્લિંગિત.
+- [ ] Short glosses the English does not have: ઇવેક્યુઈ (ખસેડાયેલાં બાળકો), બ્લિટ્ઝ (હવાઈ બૉમ્બમારો), ટીપી તંબુ.
+
+Both languages
+- [ ] A century such as the 1800s is a सदी / સદી (1800 वाली सदी, 1800ની સદી), never a दशक / દાયકો; a real decade
+      such as the 1960s stays a दशक / દાયકો. Round 20 also corrected this in the older history lessons.
+- [ ] Millions with no number (the Partition lessons) is written लाखों / લાખો, as in the catalog summaries; a
+      reviewer may prefer a word that does not suggest lakhs.
+
+English wording the helpers noticed in round 20, not changed (for the reviewer): algae called sea plants
+(ocean zones); a strip of paper marked with a ruler at a library (the garden experiment's substitution);
+more rice makes the shaker louder or fuller; ten daily values called a week and a half (statistics
+basics); turmeric juice (colour mixing); five thousand years from Harappa to the republic; Savitribai
+Phule about 175 years ago; the family story box's photo step can be read two ways; the horse's single
+toe; slavery legal in the colonies and the US until 1865 (several Northern states ended it earlier);
+today historians disagree strongly (Reconstruction) can be read as disagreeing with the 1920 view or
+with each other; the pearl merchants box asks for five questions but gives four prompts.
