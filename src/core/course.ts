@@ -153,3 +153,11 @@ export function countryItems<T extends { id: string; countries?: string[]; ageBa
   for (const c of list) for (const i of items) if (i.countries?.includes(c) && subjectOf(i) === subject && i.ageBands.includes(band) && !out.includes(i)) out.push(i);
   return out;
 }
+
+/**
+ * A board line laid out in columns (a column sum, a grid, a table): it starts with a space or has two
+ * spaces in a row between words. The Board shows such a line in an even-width font so it lines up.
+ */
+export function isAlignedLine(line: string): boolean {
+  return /^ +\S/.test(line) || /\S {2,}\S/.test(line);
+}

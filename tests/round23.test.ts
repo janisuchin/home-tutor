@@ -35,6 +35,7 @@ import {
   chapterId,
   chapterProgress,
   findInBook,
+  isAlignedLine,
   isCourseEventId,
   lessonAfter,
   parseChapterId,
@@ -168,6 +169,14 @@ describe('the class book engine (D-166)', () => {
     const all = bookProgress(book, both, new Map([['ma-911-c01-test', 0.9], ['ma-911-c02-test', 0.8]]));
     expect(all.next).toBeUndefined(); // only planned chapters are left
   });
+  it('shows a board line laid out in columns in an even-width font, and an ordinary line in chalk handwriting', () => {
+    expect(isAlignedLine('   347')).toBe(true);
+    expect(isAlignedLine('+  125')).toBe(true);
+    expect(isAlignedLine('Row 2:  [ ]  [ ]  [▲]')).toBe(true);
+    expect(isAlignedLine('1 part = 36 / 3 = 12')).toBe(false);
+    expect(isAlignedLine('Equivalent fractions name the same amount')).toBe(false);
+  });
+
   it('finds lessons, the lesson after and scores a test', () => {
     expect(findInBook(book, 'ma-911-c02-l2')).toMatchObject({ chapter: { id: 'ma-911-c02' }, index: 1 });
     expect(findInBook(book, 'ma-911-c02-test')?.chapter.id).toBe('ma-911-c02');

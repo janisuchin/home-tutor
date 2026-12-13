@@ -4,10 +4,10 @@
  * who is not a teacher, and the Quiz is the chapter test (answers shown after the child hands it in).
  */
 import React, { useState } from 'react';
-import { View } from 'react-native';
+import { Platform, View } from 'react-native';
 import type { CheckQuestion, CourseExample, TutorScript } from '../core/content-types';
 import type { ChapterStatus } from '../core/course';
-import { PASS_MARK, scoreTest } from '../core/course';
+import { PASS_MARK, isAlignedLine, scoreTest } from '../core/course';
 import { Button, Card, Notice, Pill, Row, SpeakButton, Txt } from './kit';
 import { colors, radius, space, useTheme } from './theme';
 import { useT } from '../i18n';
@@ -15,6 +15,9 @@ import { BOARD } from './looks';
 
 /** Chalk on a green board with a wooden frame: high contrast in every look (WCAG AA well above 4.5:1). */
 export { BOARD };
+
+/** Column sums and grids line up only in an even-width font. */
+const MONO = Platform.select({ web: 'ui-monospace, Menlo, Consolas, "Courier New", monospace', ios: 'Menlo', default: 'monospace' });
 
 export function Board({ lines, title, testID }: { lines: string[]; title?: string; testID?: string }) {
   const th = useTheme();
@@ -30,11 +33,17 @@ export function Board({ lines, title, testID }: { lines: string[]; title?: strin
           {title}
         </Txt>
       ) : null}
-      {lines.map((l, i) => (
-        <Txt key={i} variant="h3" color={BOARD.text} style={{ fontFamily: th.headingFont }}>
-          {l}
-        </Txt>
-      ))}
+      {lines.map((l, i) =>
+        isAlignedLine(l) ? (
+          <Txt key={i} variant="body" color={BOARD.text} style={{ fontFamily: MONO }}>
+            {l}
+          </Txt>
+        ) : (
+          <Txt key={i} variant="h3" color={BOARD.text} style={{ fontFamily: th.headingFont }}>
+            {l}
+          </Txt>
+        ),
+      )}
     </View>
   );
 }
