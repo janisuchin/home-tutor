@@ -14,6 +14,7 @@ import { afterEach, describe, expect, it } from 'vitest';
 import { root } from './helpers';
 import {
   ADULT_LOOKS,
+  BOARD,
   DEFAULT_ADULT_LOOK,
   LOOKS,
   PAPER_LOOK,
@@ -27,7 +28,6 @@ import {
   sproutByDefault,
   themeForChild,
 } from '../src/ui/looks';
-import { BOARD } from '../src/ui/Course';
 import {
   PASS_MARK,
   bookKey,

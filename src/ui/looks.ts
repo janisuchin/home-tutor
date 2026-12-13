@@ -334,3 +334,6 @@ export function themeForChild(
   const id = activeTheme(stage, age, child.theme, child.themeLocked);
   return { id, stage, sprout: child.sprout ?? sproutByDefault(stage, age) };
 }
+
+/** The class book's board (D-166): chalk on a green board in a wooden frame, in every look. */
+export const BOARD = { bg: '#183323', text: '#F7F9F3', chalk: '#F6D77A', frame: '#7B4A22' };

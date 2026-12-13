@@ -11,9 +11,10 @@ import { PASS_MARK, scoreTest } from '../core/course';
 import { Button, Card, Notice, Pill, Row, SpeakButton, Txt } from './kit';
 import { colors, radius, space, useTheme } from './theme';
 import { useT } from '../i18n';
+import { BOARD } from './looks';
 
 /** Chalk on a green board with a wooden frame: high contrast in every look (WCAG AA well above 4.5:1). */
-export const BOARD = { bg: '#183323', text: '#F7F9F3', chalk: '#F6D77A', frame: '#7B4A22' };
+export { BOARD };
 
 export function Board({ lines, title, testID }: { lines: string[]; title?: string; testID?: string }) {
   const th = useTheme();
