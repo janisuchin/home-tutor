@@ -1,8 +1,9 @@
 # Status
 
 **Round 21** (2026-12-13, **run on the owner's PC**, like rounds 12 to 20). Branch:
-`claude/home-tutor-round-21-pc`, fast-forwarded to `main`. Deployed from the PC after the build (see
-Live links). Rounds 1 to 20 are summarised below.
+`claude/home-tutor-round-21-pc`, fast-forwarded to `main` (841be27). **Round 21 is live on both
+editions**, deployed from the PC; every live test passed (182 of 183 in the first run, the last on a
+rerun). Rounds 1 to 20 are summarised below.
 
 ## Live links
 
@@ -14,7 +15,17 @@ Live links). Rounds 1 to 20 are summarised below.
   in Git Bash with `NODE_OPTIONS=--dns-result-order=ipv4first`. Round 21 adds **no D1 migration**
   (0001 to 0005 exist) and **no Durable Object change**: only app code, content and translation chunks. Then:
   `E2E_BASE_URL=https://home-tutor.german-journey.workers.dev E2E_UNLOCKED_URL=https://home-tutor-unlocked.german-journey.workers.dev npx playwright test`.
-- **Round 20 is live on both editions** (deployed from the PC on 2026-12-12, 06:24-06:26 UTC, main
+- **Round 21 is live on both editions** (deployed from the PC on 2026-12-13, 09:17-09:20 UTC, main
+  841be27; no migration). Health, the classroom WebSocket, the live service worker and the new Hindi and
+  Gujarati geography and core chunks were checked on both; CI green on the branch and on main. Live e2e
+  from the PC: **182 of 183 in the first full run** (7.4 min, no retries), **all four round 21 tests**
+  and the no-leftovers check among them; the one failure was a tablet layout check whose page load was
+  reset (net::ERR_CONNECTION_RESET, the PC's link to workers.dev, as in earlier rounds); it signs up
+  nobody and **passed on its rerun**. **Every live test passed in at least one run.** Databases after:
+  normal edition 0 accounts, 0 records, 0 tutor notes (this run's 10 rate-limit rows deleted, 29 older
+  harmless test rows remain); review edition unchanged (the owner's account: 1 session, 31 records, 1
+  passkey; 0 tutor notes).
+- **Round 20 was live on both editions** (deployed from the PC on 2026-12-12, 06:24-06:26 UTC, main
   3f6884f; no migration). Health, the classroom WebSocket, the live service worker and the new Hindi and
   Gujarati history chunks were checked on both; CI green on the branch and on main. Live e2e from the PC:
   **179 of 179 in the first full run** (5.5 min, no retries), **all six round 20 tests** and the
