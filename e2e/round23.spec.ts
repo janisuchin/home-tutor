@@ -89,7 +89,7 @@ test('the maths class book: contents, a chapter, a lesson that teaches page by p
   // The chapter test: answer every question, hand it in, see the score.
   await page.goto('/learn/child-0/chapter/ma-911-c01?test=1');
   await expect(tid(page, 'chapter-quiz')).toBeVisible();
-  const n = await page.locator('[data-testid^="test-q-"][data-testid$="-0"]').locator('visible=true').count();
+  const n = await page.$$eval('[data-testid^="test-q-"]', (els) => new Set(els.map((e) => e.getAttribute('data-testid')).filter((id) => /^test-q-\d+$/.test(id ?? ''))).size);
   expect(n).toBeGreaterThanOrEqual(8);
   for (let qi = 0; qi < n; qi++) await tid(page, `test-q-${qi}-0`).click();
   await tid(page, 'test-submit').click();
@@ -101,8 +101,8 @@ test('a planned chapter shows its plan and the steps that already teach it; anot
   await seed(page, { children: [{ name: 'Asha', birth: '2016-05' }] });
   await page.goto('/learn/child-0/book/history');
   await expect(tid(page, 'course-contents')).toBeVisible();
-  const planned = page.locator('[data-testid^="chapter-hi-911-c"]').locator('visible=true').first();
-  await planned.click();
+  // Chapter 1 is written; chapter 5 is still planned.
+  await tid(page, 'chapter-hi-911-c05').click();
   await expect(tid(page, 'course-chapter')).toBeVisible();
   await expect(tid(page, 'chapter-planned')).toBeVisible();
   await page.goto('/learn/child-0/book/science?band=12-14');
