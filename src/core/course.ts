@@ -136,3 +136,20 @@ export const COURSE_BANDS: readonly AgeBand[] = AGE_BANDS;
 export function bookKey(subject: CourseSubject, band: AgeBand): string {
   return `${subject}-${band}`;
 }
+
+/**
+ * A "Your country" chapter (history and geography) lists the family's own country items: native to
+ * the home or heritage country, in the chapter's subject and age band, home country first.
+ */
+export function countryItems<T extends { id: string; countries?: string[]; ageBands: readonly string[] }>(
+  items: readonly T[],
+  subjectOf: (i: T) => string | undefined,
+  subject: CourseSubject,
+  band: AgeBand,
+  countries: { home?: string; heritage?: string },
+): T[] {
+  const list = [countries.home, countries.heritage].filter((c): c is string => !!c);
+  const out: T[] = [];
+  for (const c of list) for (const i of items) if (i.countries?.includes(c) && subjectOf(i) === subject && i.ageBands.includes(band) && !out.includes(i)) out.push(i);
+  return out;
+}

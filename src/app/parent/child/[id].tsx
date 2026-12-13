@@ -12,13 +12,14 @@ import { SubjectBars } from '../../../ui/Subjects';
 import { useCatalog, useChild, useChildEvents, useProgress } from '../../../data/hooks';
 import { recommend, todayPlan } from '../../../core/engine/recommend';
 import { tutorInsights } from '../../../core/engine/insights';
-import { ageFromBirth } from '../../../core/model';
+import { ageBandFor, ageFromBirth } from '../../../core/model';
 import { minutesLeft } from '../../../core/screen-time';
 import { reasonText } from '../../../ui/reasons';
 import { deleteTutorNote, useChildNotesSeen, useTutorNotes } from '../../../data/tutor-notes';
 import { useCatalogLadders } from '../../../data/ladder-hooks';
 import { notesForChild } from '../../../core/engine/tutor-notes';
 import { NoteLines } from '../../../ui/TutorNoteLines';
+import { BookProgressList } from '../../../ui/BookProgress';
 
 export default function ParentChildScreen() {
   const t = useT();
@@ -116,6 +117,11 @@ function ParentChild() {
           <Button small variant="soft" icon="✉️" testID="parent-letter" label={t('letter.open')} onPress={() => router.push(`/parent/letter?child=${child.id}`)} />
           <Button small variant="secondary" icon="🧭" testID="parent-start-check" label={t('start.title')} onPress={() => router.push(`/learn/${child.id}/start/mathematics`)} />
         </Row>
+      </Section>
+
+      <Section title={`📖 ${t('course.parentTitle')}`} testID="parent-books">
+        <Txt variant="small">{t('course.parentHint')}</Txt>
+        <BookProgressList child={child} band={ageBandFor(ageFromBirth(child.birth))} completed={progress.completed} scores={progress.checkScores} />
       </Section>
 
       {tutorNotes.signedIn ? (

@@ -9,10 +9,14 @@ import { router, useLocalSearchParams } from 'expo-router';
 import { Button, Card, Notice, Row, Screen, Section, Txt } from '../../../../ui/kit';
 import { colors } from '../../../../ui/theme';
 import { useT, getLanguage } from '../../../../i18n';
-import { useChild, useProgress } from '../../../../data/hooks';
+import { useCatalog, useChild, useProgress } from '../../../../data/hooks';
+import { useAppState } from '../../../../data/store';
+import { learnerCountries } from '../../../../core/places';
+import { coreSubjectOf } from '../../../../core/subjects';
+import { useItemText } from '../../../../i18n/items';
 import { addEvent } from '../../../../data/store';
 import { useCourseBook } from '../../../../data/course';
-import { chapterProgress, parseChapterId, testIdOf } from '../../../../core/course';
+import { chapterProgress, countryItems, parseChapterId, testIdOf } from '../../../../core/course';
 import type { LadderStep } from '../../../../core/content-types';
 import { loadLadders } from '../../../../content/loader';
 import { stepTitle } from '../../../../i18n/steps';
@@ -29,6 +33,17 @@ export default function ChapterScreen() {
   const cp = useMemo(() => (chapter && progress ? chapterProgress(chapter, progress.completed, progress.checkScores) : undefined), [chapter, progress]);
   const [steps, setSteps] = useState<LadderStep[]>([]);
   const [testing, setTesting] = useState(test === '1');
+  const catalog = useCatalog();
+  const family = useAppState((s) => s.family);
+  const tx = useItemText();
+  // "Your country" chapters (history, geography): the family's own country items for this band.
+  const native = useMemo(
+    () =>
+      chapter?.country && catalog && parsed
+        ? countryItems(catalog.items, coreSubjectOf, parsed.subject, parsed.band, learnerCountries(child.country, family?.country, family?.heritageCountry)).slice(0, 12)
+        : [],
+    [chapter?.id, catalog, parsed?.subject, parsed?.band, child.country, family?.country, family?.heritageCountry],
+  );
   useEffect(() => {
     if (!chapter?.steps.length) return;
     loadLadders()
@@ -123,6 +138,24 @@ export default function ChapterScreen() {
               <Button testID="chapter-test-start" icon="📝" label={t('course.takeTest')} onPress={() => setTesting(true)} />
               <Txt variant="small">{t('course.testHint', { n: chapter.test.length })}</Txt>
             </Row>
+          )}
+        </Section>
+      ) : null}
+
+      {chapter.country ? (
+        <Section title={`🏳️ ${t('course.yourCountry')}`} testID="chapter-country">
+          {native.length ? (
+            <View style={{ gap: 8 }}>
+              {native.map((it) => (
+                <Card key={it.id} testID={`chapter-country-${it.id}`} onPress={() => router.push(`/learn/${childId}/item/${it.id}`)}>
+                  <Txt variant="h3">
+                    {it.emoji} {tx(it).title}
+                  </Txt>
+                </Card>
+              ))}
+            </View>
+          ) : (
+            <Txt variant="small">{t('course.noCountry')}</Txt>
           )}
         </Section>
       ) : null}
