@@ -244,8 +244,10 @@ chunkLoaders.gu['activity-independent-learning'] = () => import('../../content/i
  * per language, subject and country (content/i18n/catalog-lessons/<lang>-history-<cc>.json, checked
  * by scripts/catalog-lessons-i18n.ts), registered as chunk names `catalog-history-<cc>`.
  */
-export const CATALOG_LESSON_SUBJECTS = ['history'] as const;
+export const CATALOG_LESSON_SUBJECTS = ['history', 'geography'] as const;
 export const CATALOG_LESSON_COUNTRIES = ['ae', 'gb', 'in', 'pk', 'us'] as const;
+/** The id prefix of a subject's country items (round 21: geography items are ge-<cc>-...). */
+const CATALOG_LESSON_PREFIX: Record<(typeof CATALOG_LESSON_SUBJECTS)[number], string> = { history: 'hi', geography: 'ge' };
 chunkLoaders.hi['catalog-history-ae'] = () => import('../../content/i18n/catalog-lessons/hi-history-ae.json').then(file);
 chunkLoaders.hi['catalog-history-gb'] = () => import('../../content/i18n/catalog-lessons/hi-history-gb.json').then(file);
 chunkLoaders.hi['catalog-history-in'] = () => import('../../content/i18n/catalog-lessons/hi-history-in.json').then(file);
@@ -256,13 +258,61 @@ chunkLoaders.gu['catalog-history-gb'] = () => import('../../content/i18n/catalog
 chunkLoaders.gu['catalog-history-in'] = () => import('../../content/i18n/catalog-lessons/gu-history-in.json').then(file);
 chunkLoaders.gu['catalog-history-pk'] = () => import('../../content/i18n/catalog-lessons/gu-history-pk.json').then(file);
 chunkLoaders.gu['catalog-history-us'] = () => import('../../content/i18n/catalog-lessons/gu-history-us.json').then(file);
+// Round 21 (D-158): the 107 geography country items, the same way (ids ge-<cc>-...).
+chunkLoaders.hi['catalog-geography-ae'] = () => import('../../content/i18n/catalog-lessons/hi-geography-ae.json').then(file);
+chunkLoaders.hi['catalog-geography-gb'] = () => import('../../content/i18n/catalog-lessons/hi-geography-gb.json').then(file);
+chunkLoaders.hi['catalog-geography-in'] = () => import('../../content/i18n/catalog-lessons/hi-geography-in.json').then(file);
+chunkLoaders.hi['catalog-geography-pk'] = () => import('../../content/i18n/catalog-lessons/hi-geography-pk.json').then(file);
+chunkLoaders.hi['catalog-geography-us'] = () => import('../../content/i18n/catalog-lessons/hi-geography-us.json').then(file);
+chunkLoaders.gu['catalog-geography-ae'] = () => import('../../content/i18n/catalog-lessons/gu-geography-ae.json').then(file);
+chunkLoaders.gu['catalog-geography-gb'] = () => import('../../content/i18n/catalog-lessons/gu-geography-gb.json').then(file);
+chunkLoaders.gu['catalog-geography-in'] = () => import('../../content/i18n/catalog-lessons/gu-geography-in.json').then(file);
+chunkLoaders.gu['catalog-geography-pk'] = () => import('../../content/i18n/catalog-lessons/gu-geography-pk.json').then(file);
+chunkLoaders.gu['catalog-geography-us'] = () => import('../../content/i18n/catalog-lessons/gu-geography-us.json').then(file);
 
-/** The catalogue lesson chunk an item's page may need (D-155): a core history item whose id names its country. */
+/**
+ * Round 21 (D-159): the 19 core items without a country whose lesson text was in no translation file
+ * (science 9, writing 3, maths 2, reading 2, money 2 and one world geography item), one small lazy
+ * chunk per language (content/i18n/catalog-lessons/<lang>-core.json), registered as `catalog-core`.
+ * Their ids are listed here (scripts/catalog-lessons-i18n.ts works out the same list, a test keeps
+ * them equal), so only these items' pages load it.
+ */
+export const CORE_LESSON_IDS = [
+  'ac-shape-hunt',
+  'ac-needs-and-wants',
+  'ac-fractions-with-recipes',
+  'ac-heart-and-lungs-pulse',
+  'ac-friction-ramp',
+  'ac-world-map-compass',
+  'ac-write-a-paragraph',
+  'ac-cells-to-organs',
+  'ac-genetics-traits',
+  'ac-cabbage-indicator',
+  'ac-supply-and-demand',
+  'ac-homeostasis',
+  'ac-epidemiology-basics',
+  'ac-nutrition-science',
+  'ac-argument-essay',
+  'ac-household-electricity',
+  're-market-morning-clues',
+  're-grandma-letter-clues',
+  'wr-match-report-paragraphs',
+] as const;
+const CORE_LESSON_SET = new Set<string>(CORE_LESSON_IDS);
+chunkLoaders.hi['catalog-core'] = () => import('../../content/i18n/catalog-lessons/hi-core.json').then(file);
+chunkLoaders.gu['catalog-core'] = () => import('../../content/i18n/catalog-lessons/gu-core.json').then(file);
+
+/**
+ * The catalogue lesson chunk an item's page may need: a core history (D-155) or geography (D-158) item
+ * whose id names its country, or one of the core items of D-159.
+ */
 export function catalogLessonChunkFor(item: { id: string; subject?: string; learn?: unknown }): string[] {
   if (item.learn) return [];
+  if (CORE_LESSON_SET.has(item.id)) return ['catalog-core'];
   const subject = item.subject ? coreSubjectName(item.subject) : undefined;
   if (!subject || !(CATALOG_LESSON_SUBJECTS as readonly string[]).includes(subject)) return [];
-  const cc = item.id.match(/^hi-([a-z]{2})-/)?.[1];
+  const prefix = CATALOG_LESSON_PREFIX[subject as (typeof CATALOG_LESSON_SUBJECTS)[number]];
+  const cc = item.id.startsWith(`${prefix}-`) ? item.id.match(/^[a-z]+-([a-z]{2})-/)?.[1] : undefined;
   return cc && (CATALOG_LESSON_COUNTRIES as readonly string[]).includes(cc) ? [`catalog-${subject}-${cc}`] : [];
 }
 
@@ -308,7 +358,7 @@ export async function loadLessonChunk(lang: string, chunk: string): Promise<void
 type Lessonish = { id: string; subject?: string; area?: string; ageBands?: readonly string[]; learn?: unknown };
 /** Every chunk an item needs: its LEARN IT lesson chunk by band, or its subject's practice chunk. */
 const allChunksFor = (item: Lessonish, bands = item.ageBands) => [...chunksFor(item.id, bands), ...practiceChunkFor(item)];
-/** Round 17: what the item page loads, the chunks above and the item's activity chunk (D-142); round 20 its country lesson chunk (D-155). */
+/** Round 17: what the item page loads, the chunks above and the item's activity chunk (D-142); round 20 its country lesson chunk (D-155, D-158) or the core chunk (D-159). */
 const pageChunksFor = (item: Lessonish) => [...allChunksFor(item), ...activityChunkFor(item), ...catalogLessonChunkFor(item)];
 
 const pending = (lang: string, item: Lessonish) => [

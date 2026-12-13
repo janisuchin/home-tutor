@@ -31,8 +31,28 @@ function emit() {
 function keepLanguageOffline(lang: string) {
   const sw = typeof navigator !== 'undefined' ? (navigator as any).serviceWorker : undefined;
   if (!sw?.ready) return;
-  sw.ready.then((r: any) => r?.active?.postMessage({ type: 'cache-language', lang })).catch(() => {});
+  const message = { type: 'cache-language', lang, ...(saveCountries ? { countries: saveCountries } : {}) };
+  sw.ready.then((r: any) => r?.active?.postMessage(message)).catch(() => {});
   resumeWhenOnline();
+}
+
+/**
+ * Round 21 (D-160): the countries the family uses (src/core/places.ts familyCountries), lower case.
+ * The worker's background save then skips the country lesson chunks (history and geography, one per
+ * country) of every other country: a family sees only its own and its heritage country's items
+ * (D-063). Undefined (no family yet, the review edition) saves every country. A change while Hindi or
+ * Gujarati is in use asks the worker again; the worker follows the latest list.
+ */
+let saveCountries: string[] | undefined;
+export function setLanguageCountries(countries: readonly string[] | undefined) {
+  const next = countries?.length ? [...new Set(countries.map((c) => c.toLowerCase()))].sort() : undefined;
+  if (String(next) === String(saveCountries)) return;
+  saveCountries = next;
+  if (loaders[wanted]) keepLanguageOffline(wanted);
+}
+/** The countries the background save keeps (undefined: all). */
+export function languageCountries(): string[] | undefined {
+  return saveCountries;
 }
 
 /**

@@ -5,6 +5,7 @@
  * worker (native app, a browser without one, the first second of a visit) the answer is undefined.
  */
 import { useCallback, useEffect, useRef, useState } from 'react';
+import { languageCountries } from '../i18n';
 
 export interface LanguageStatus {
   lang: string;
@@ -48,14 +49,20 @@ async function ask(message: Record<string, unknown>, timeoutMs: number): Promise
   });
 }
 
+/** Round 21 (D-160): the family's countries go with each message, so the worker counts and saves only those country lessons. */
+const withCountries = (m: Record<string, unknown>) => {
+  const countries = languageCountries();
+  return countries ? { ...m, countries } : m;
+};
+
 /** How much of `lang` is saved for offline use, or undefined when no service worker answers. */
 export function languageStatus(lang: string, timeoutMs = 5000) {
-  return ask({ type: 'language-status', lang }, timeoutMs);
+  return ask(withCountries({ type: 'language-status', lang }), timeoutMs);
 }
 
 /** Saves the rest of `lang` now and resolves when the worker is done (or gives up offline). */
 export function saveLanguageNow(lang: string, timeoutMs = 120_000) {
-  return ask({ type: 'cache-language', lang }, timeoutMs);
+  return ask(withCountries({ type: 'cache-language', lang }), timeoutMs);
 }
 
 /**

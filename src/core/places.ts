@@ -94,3 +94,23 @@ export function learnerCountries(childCountry: string | undefined, familyCountry
   const home = familyCountry && familyCountry !== 'OTHER' ? familyCountry : childCountry;
   return { home: home && home !== 'OTHER' ? home : undefined, heritage: heritage && heritage !== 'OTHER' && heritage !== home ? heritage : undefined };
 }
+
+/**
+ * Round 21 (D-160): every country whose native items some child of the family can see (each child's
+ * home and heritage country, as learnerCountries works them out), lower case and sorted; empty without
+ * a family. The background save of Hindi or Gujarati skips the country lessons of the other countries.
+ */
+export function familyCountries(
+  family: { country?: string; heritageCountry?: string } | undefined,
+  children: readonly { country?: string; deleted?: boolean }[],
+): string[] {
+  if (!family) return [];
+  const out = new Set<string>();
+  const add = (c: { home?: string; heritage?: string }) => {
+    if (c.home) out.add(c.home.toLowerCase());
+    if (c.heritage) out.add(c.heritage.toLowerCase());
+  };
+  add(learnerCountries(undefined, family.country, family.heritageCountry));
+  for (const ch of children) if (!ch.deleted) add(learnerCountries(ch.country, family.country, family.heritageCountry));
+  return [...out].sort();
+}

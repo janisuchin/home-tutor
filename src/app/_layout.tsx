@@ -6,7 +6,8 @@ import { SafeAreaProvider } from 'react-native-safe-area-context';
 import * as Font from 'expo-font';
 import { loadState, useAppState } from '../data/store';
 import { startAutoSync } from '../data/sync';
-import { availableLanguages, isRtl, setLanguage } from '../i18n';
+import { availableLanguages, isRtl, setLanguage, setLanguageCountries } from '../i18n';
+import { familyCountries } from '../core/places';
 import { defaultsFromLocale, deviceLocaleTag } from '../core/locale';
 import { applyLook, colors } from '../ui/theme';
 import { LOOKS, themeForChild } from '../ui/looks';
@@ -46,6 +47,14 @@ export default function RootLayout() {
       }
     });
   }, []);
+
+  // Round 21 (D-160): the background save of Hindi or Gujarati keeps only the family's countries'
+  // lessons (all of them in the review edition, where every country is open). Before the language
+  // effect below, so the first save already knows them.
+  const countries = useAppState((s) => familyCountries(s.family, Object.values(s.children)).join(','));
+  useEffect(() => {
+    setLanguageCountries(isUnlocked() || !countries ? undefined : countries.split(','));
+  }, [countries]);
 
   useEffect(() => {
     // Before a family exists (welcome screen), follow the device locale; English otherwise.

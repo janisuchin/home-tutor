@@ -68,8 +68,9 @@ const FILE_AREAS: [RegExp, Area][] = [
   [/^content\/i18n\/careers\/(hi|gu)-careers\.json$/, 'careers'],
   // Round 19 (D-151): the books (/books/<id>/why, /books/<id>/contentNotes) and the genre labels (/genres/<word>).
   [/^content\/i18n\/books\/(hi|gu)-books\.json$/, 'books'],
-  // Round 20 (D-155): the lesson text of the country history items (/items/<id>/..., the activity shape).
-  [/^content\/i18n\/catalog-lessons\/(hi|gu)-[a-z]+-[a-z]{2}\.json$/, 'country-lessons'],
+  // Round 20 (D-155): the lesson text of the country history items (/items/<id>/..., the activity shape);
+  // round 21 the geography country items (D-158) and the core items without a country (<lang>-core.json, D-159).
+  [/^content\/i18n\/catalog-lessons\/(hi|gu)-[a-z]+(?:-[a-z]{2})?\.json$/, 'country-lessons'],
 ];
 
 /** The area and language of a translation file (repo-relative path), or undefined for any other file. */
