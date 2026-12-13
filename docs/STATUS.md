@@ -1,7 +1,9 @@
 # Status
 
 **Round 22** (2026-12-13, **run on the owner's PC**, like rounds 12 to 21). Branch:
-`claude/home-tutor-round-22-pc`, fast-forwarded to `main`. One spelling per term in Hindi and Gujarati
+`claude/home-tutor-round-22-pc`, fast-forwarded to `main` (08aa5ba). **Round 22 is live on both
+editions**, deployed from the PC; every live test passed (182 of 185 in the first run, the other three
+on reruns). One spelling per term in Hindi and Gujarati
 (a house glossary the validator checks), search that finds the house spelling from a keyboard
 spelling, and five centuries that were called decades. Rounds 1 to 21 are summarised below.
 
@@ -15,7 +17,18 @@ spelling, and five centuries that were called decades. Rounds 1 to 21 are summar
   in Git Bash with `NODE_OPTIONS=--dns-result-order=ipv4first`. Round 22 adds **no D1 migration**
   (0001 to 0005 exist) and **no Durable Object change**: only app code, content and translation chunks. Then:
   `E2E_BASE_URL=https://home-tutor.german-journey.workers.dev E2E_UNLOCKED_URL=https://home-tutor-unlocked.german-journey.workers.dev npx playwright test`.
-- **Round 21 is live on both editions** (deployed from the PC on 2026-12-13, 09:17-09:20 UTC, main
+- **Round 22 is live on both editions** (deployed from the PC on 2026-12-13, 10:38-10:44 UTC, main
+  08aa5ba; no migration). Health, the classroom WebSocket and the live service worker were checked on
+  both; CI green on the branch. Live e2e from the PC: **182 of 185 in the first full run** (11.0 min, no
+  retries), **both round 22 tests** and the no-leftovers check among them. The three failures were the
+  PC's link to workers.dev again (one page load timed out, the Hindi offline save did not finish in
+  120 s on a slow run) and teach together's live-answer wait; **all three passed on their reruns** (the
+  two language-save tests at once in 31 and 41 s, teach together after the next sign-up hour, no
+  leftovers). **Every live test passed in at least one run.** Databases after: normal edition 0
+  accounts, 0 records, 0 tutor notes (this run's 10 rate-limit rows deleted, 29 older harmless test rows
+  remain); review edition unchanged (the owner's account: 1 session, 34 records, 1 passkey; 0 tutor
+  notes).
+- **Round 21 was live on both editions** (deployed from the PC on 2026-12-13, 09:17-09:20 UTC, main
   841be27; no migration). Health, the classroom WebSocket, the live service worker and the new Hindi and
   Gujarati geography and core chunks were checked on both; CI green on the branch and on main. Live e2e
   from the PC: **182 of 183 in the first full run** (7.4 min, no retries), **all four round 21 tests**
