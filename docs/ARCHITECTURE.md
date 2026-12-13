@@ -556,3 +556,21 @@ and no key exists.
   `useLessonText()` records the failure per language and item, clears it when a later load works),
   `medical` (health and first-aid) or `later` (no chunk has its text), and nothing for English. The item
   page shows `InEnglishNote` (a `Notice` with `testID="lesson-in-english"`) for the last three.
+- **Geography country lessons and the core chunk (D-158, D-159).** Round 21 adds `geography` to both
+  subject lists, with `CATALOG_LESSON_PREFIX` (history `hi-`, geography `ge-`): `catalogLessonChunkFor()`
+  reads the country only when the id starts with its subject's prefix. The core items without a country
+  whose lesson text is in no other file go in one chunk per language, `content/i18n/catalog-lessons/<lang>-core.json`
+  (chunk `catalog-core`, checker key `core`): `coreLessonIds()` in the script works them out, the app
+  lists the same ids (`CORE_LESSON_IDS`, a test keeps them equal) and `catalogLessonChunkFor()` returns
+  `catalog-core` for them. `catalogLessonChunkName(lang, subject, cc?)` names both kinds; the review
+  export's file pattern and the checker's file-name check accept `<lang>-core.json`. The skeleton CLI
+  also writes each item's subject and takes the money items' titles from the core-academics area chunk.
+- **Country-aware language save (D-160).** `familyCountries(family, children)` (`src/core/places.ts`)
+  gives the lower-case countries of the family and every child (home and heritage); `RootLayout` passes
+  them to `setLanguageCountries()` (`src/i18n/index.ts`; none in the review edition), which re-asks the
+  worker when they change while Hindi or Gujarati is in use; `keepLanguageOffline()`,
+  `languageStatus()` and `saveLanguageNow()` (`src/data/language-offline.ts`, via `languageCountries()`)
+  add `countries` to their messages. In the worker, `wanted(path, countries)` skips the country lesson
+  chunks (`COUNTRY_CHUNK`: `<lang>-(history|geography)-(ae|gb|in|pk|us)-<hash>.js`) of other countries;
+  `KEEP[lang]` holds the latest save request's list, and `cacheLanguage()` makes one more pass when it
+  changes during a run. Messages without a list save and count every chunk.
