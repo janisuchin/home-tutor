@@ -139,17 +139,56 @@ function allowed(text: string, index: number, r: HouseRule): boolean {
 }
 
 /** The forms to avoid in one text, given where it is (`<file><json path>`, for the `where` rules). */
-export function findSlips(text: string, rules: HouseRule[], place = ''): HouseSlip[] {
-  const live = rules.filter((r) => !r.where || r.where.test(place));
-  if (!live.length) return [];
-  const byForm = new Map<string, HouseRule>();
-  for (const r of live) byForm.set(r.avoid, r);
-  const out: HouseSlip[] = [];
-  for (const m of text.matchAll(matcher(live.map((r) => r.avoid)))) {
-    const r = byForm.get(m[0])!;
-    if (!allowed(text, m.index!, r)) out.push({ avoid: r.avoid, use: r.use, index: m.index! });
+/**
+ * A word of a text: a run of Latin letters and digits, or a run of other letters, signs and digits, so
+ * a Gujarati ending joined to a Latin form (UAEમાં) makes two words.
+ */
+const WORD = /[A-Za-z0-9]+|(?:(?![A-Za-z0-9])[\p{L}\p{M}\p{N}])+/gu;
+const ONE_WORD = /^(?:[A-Za-z0-9]+|(?:(?![A-Za-z0-9])[\p{L}\p{M}\p{N}])+)$/u;
+interface LiveRules {
+  /** One-word forms, looked up word by word. */
+  words: Map<string, HouseRule>;
+  /** Forms of more than one word, found with one regex when a text holds the first word of one. */
+  phrases: { re: RegExp; first: Set<string>; byForm: Map<string, HouseRule> } | null;
+}
+/** The rules that apply at a place, grouped once per rule list and set of scoped rules (not per text). */
+const cache = new WeakMap<HouseRule[], Map<string, LiveRules | null>>();
+function liveRules(rules: HouseRule[], place: string): LiveRules | null {
+  let byKey = cache.get(rules);
+  if (!byKey) cache.set(rules, (byKey = new Map()));
+  const key = rules.map((r, i) => (r.where && r.where.test(place) ? i : '')).join(',');
+  if (!byKey.has(key)) {
+    const live = rules.filter((r) => !r.where || r.where.test(place));
+    const words = new Map<string, HouseRule>();
+    const byForm = new Map<string, HouseRule>();
+    for (const r of live) (ONE_WORD.test(r.avoid) ? words : byForm).set(r.avoid, r);
+    const first = new Set([...byForm.keys()].map((f) => f.match(WORD)?.[0] ?? f));
+    const phrases = byForm.size ? { re: matcher([...byForm.keys()]), first, byForm } : null;
+    byKey.set(key, live.length ? { words, phrases } : null);
   }
-  return out;
+  return byKey.get(key)!;
+}
+
+export function findSlips(text: string, rules: HouseRule[], place = ''): HouseSlip[] {
+  const live = liveRules(rules, place);
+  if (!live) return [];
+  const out: HouseSlip[] = [];
+  const tokens = [...text.matchAll(WORD)];
+  // Phrases first: a word inside a phrase that is found is not found again on its own.
+  const taken: [number, number][] = [];
+  if (live.phrases && tokens.some((t) => live.phrases!.first.has(t[0]))) {
+    for (const m of text.matchAll(live.phrases.re)) {
+      const r = live.phrases.byForm.get(m[0])!;
+      taken.push([m.index!, m.index! + m[0].length]);
+      if (!allowed(text, m.index!, r)) out.push({ avoid: r.avoid, use: r.use, index: m.index! });
+    }
+  }
+  for (const t of tokens) {
+    const r = live.words.get(t[0]);
+    if (!r || taken.some(([a, b]) => t.index! >= a && t.index! < b)) continue;
+    if (!allowed(text, t.index!, r)) out.push({ avoid: r.avoid, use: r.use, index: t.index! });
+  }
+  return out.sort((a, b) => a.index - b.index);
 }
 
 /** The text with every form to avoid replaced by its house form (repeated, so a join rule sees the new form). */

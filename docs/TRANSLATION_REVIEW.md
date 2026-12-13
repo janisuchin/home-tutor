@@ -500,10 +500,12 @@ kept. Done:
       Gujarati was already ટકાઉ.
 - [x] The UK's four nations: राष्ट्र / રાષ્ટ્રો, as the history lessons and the ladder say; देश / દેશ stays
       for a country in general and in the question एक देश या चार?.
-- [x] One spelling for 137 Hindi and 253 Gujarati word families: the nuqta (काग़ज़, ख़ाली, ग़लत, but
-      तरीका, कदम, नक्शा, as the lessons wrote them most), the chandrabindu (उँगली), ये or ए endings (पहिये,
-      किराए), हिंदी, कम्पास; Gujarati ૉ and ૅ (બોટલ, ચૉકલેટ, પૅકેટ, સ્ટૉપ, કૅનેડા), long or short i and u
-      (કમ્પ્યૂટર). Rust is ज़ंग in two lessons that had जंग (war).
+- [x] One spelling for 137 Hindi and 248 Gujarati word families: the nuqta (काग़ज़, ख़ाली, ग़लत, but
+      तरीका, कदम, नक्शा, as the lessons wrote them most; गुफा without it), the chandrabindu (उँगली), ये or
+      ए endings (पहिये, किराए), हिंदी, कंपास, टिंबकटू; Gujarati ૉ and ૅ (બોટલ, ચૉકલેટ, પૅકેટ, સ્ટૉપ, કૅનેડા), long or short i and u
+      (કમ્પ્યૂટર). Rust is ज़ंग in two lessons that had जंग (war). The name Kofi stays કોફી (coffee is
+      કૉફી), and the sound hint stap (સ્ટૅપ) keeps its sign.
+- [x] The 1800s, and the 1400s and 1500s, are centuries in five older lines that said decades (D-164).
 - [x] Search folds these spellings (D-163), so a parent who types खाली or બોટલ still finds the lesson.
 
 Please check, as a reviewer (not changed, a matter of taste or of meaning):
@@ -512,5 +514,12 @@ Please check, as a reviewer (not changed, a matter of taste or of meaning):
 - [ ] Words that only look alike were left out on purpose, listed in the glossary note (राज / राज़,
       खाना / ख़ाना, Gujarati પુલ / પૂલ, પેન / પૅન, બેટ / બૅટ, કોલમ / કૉલમ and others): please say if one
       of them is used in the wrong sense somewhere.
+- [ ] Endings: the lessons now write पहिये, तकिये, तौलिये but किराए, नज़रिए, रसोइए (each as written most);
+      one rule for all may read better.
+- [ ] The goals are टिकाऊ विकास लक्ष्य with the official name सतत विकास लक्ष्य in brackets at first use;
+      NCERT books say सतत पोषणीय विकास. One lesson says उत्तरी आयरलैंड is one of ब्रिटेन के चार राष्ट्र, where
+      ब्रिटेन stands for the UK.
+- [ ] Gujarati: the writing lesson's 'Sam' (સેમ) follows the name in the other lessons; સૅમ would show the
+      English sound better.
 - [ ] The questions of taste stay open: one address form for Gujarati, लाखों / લાખો for millions without
       a number, and the Hindi example passwords in Latin.

@@ -131,6 +131,30 @@ describe('the repository', () => {
     expect(r.stats['houseForms:hi']).toBe(hi.length);
     expect(r.stats['houseForms:gu']).toBe(gu.length);
   });
+  it('keeps the look-alikes the checker found apart: the name Kofi, the sound of stap, a cave', () => {
+    const w = JSON.parse(readFileSync(join(root, 'content', 'i18n', 'lessons', 'gu-writing.json'), 'utf8')).items;
+    expect(w['wf-l-my-name'].learn.older.together.options[2]).toBe('Kofi Mensah (કોફી મેન્સા)');
+    expect(w['wf-l-segment-spell'].learn.older.alone[0].options[1]).toBe('stap (સ્ટૅપ)');
+    expect(glossary.gu.spellings['કોફી']).toBeUndefined();
+    expect(glossary.gu.spellings['સ્ટૅપ']).toBeUndefined();
+    expect(glossary.hi.spellings['गुफ़ा']).toBe('गुफा');
+    expect(glossary.hi.spellings['कम्पास']).toBe('कंपास');
+  });
+  it('writes a century such as the 1800s as a century, never a decade', () => {
+    const decade = /[0-9]{2}00 ?(के दशक|ના દાયકા)/u;
+    const flat = (v: unknown, p: string, out: [string, string][]): [string, string][] => {
+      if (typeof v === 'string') out.push([p, v]);
+      else if (v && typeof v === 'object') for (const [k, x] of Object.entries(v)) flat(x, `${p}/${k}`, out);
+      return out;
+    };
+    const found: string[] = [];
+    for (const lang of ['hi', 'gu'] as const)
+      for (const f of houseFiles(root, lang).filter((x) => x.endsWith('.json')))
+        for (const [p, t] of flat(JSON.parse(readFileSync(join(root, f), 'utf8')), '', []))
+          // The railways spread from the 1830s to the 1900s: two decades, as the English means.
+          if (decade.test(t) && !p.includes('hf-l-consequences')) found.push(`${f}${p}`);
+    expect(found).toEqual([]);
+  });
   it('keeps the Hindi language name in the house spelling', () => {
     const words = JSON.parse(readFileSync(join(root, 'content', 'languages', 'hi.json'), 'utf8'));
     expect(JSON.stringify(words)).not.toContain('हिन्दी');
