@@ -16,44 +16,46 @@
         "Describe the physical and human landscape shown on a map extract"
       ],
       "plan": [
-        "Bearings and the 16-point compass",
-        "Distance, area and scale",
-        "Contours, height and gradient",
-        "Cross-sections and transects",
+        "Bearings, distance and area",
+        "Height, gradient and cross-sections",
         "Describing a map extract"
       ],
       "words": [
         {
           "word": "bearing",
-          "meaning": ""
-        },
-        {
-          "word": "gradient",
-          "meaning": ""
-        },
-        {
-          "word": "contour interval",
-          "meaning": ""
-        },
-        {
-          "word": "cross-section",
-          "meaning": ""
-        },
-        {
-          "word": "transect",
-          "meaning": ""
-        },
-        {
-          "word": "map extract",
-          "meaning": ""
+          "meaning": "a direction given as a three-figure angle measured clockwise from north, from 000° to 360°"
         },
         {
           "word": "grid north",
-          "meaning": ""
+          "meaning": "the direction of the vertical grid lines (eastings) on a map; exam bearings are measured from it"
         },
         {
           "word": "representative fraction",
-          "meaning": ""
+          "meaning": "a scale written as a ratio such as 1:50 000: one unit on the map stands for 50 000 of the same units on the ground"
+        },
+        {
+          "word": "contour interval",
+          "meaning": "the difference in height between neighbouring contour lines, printed in the map margin"
+        },
+        {
+          "word": "gradient",
+          "meaning": "the steepness of a slope: the vertical rise divided by the horizontal distance, as a ratio (1:n) or a percentage"
+        },
+        {
+          "word": "cross-section",
+          "meaning": "a side-view profile of the land surface along a straight line between two points"
+        },
+        {
+          "word": "transect",
+          "meaning": "a line across an area along which changes in relief, land use or other features are recorded"
+        },
+        {
+          "word": "intervisibility",
+          "meaning": "whether one point can be seen from another, with no higher land blocking the line of sight"
+        },
+        {
+          "word": "map extract",
+          "meaning": "a section of a topographic map, with its key and scale, used for study or in an exam"
         }
       ],
       "boards": [
@@ -81,7 +83,883 @@
         "gf-lat-long"
       ],
       "hardPart": "Bearings are measured clockwise from north in three figures, and students often measure from the wrong point or the wrong way.",
-      "teachTip": "Practise with a cheap protractor on a local map: always draw a north line at the starting point first, then measure clockwise."
+      "teachTip": "Practise with a cheap protractor on a local map: always draw a north line at the starting point first, then measure clockwise.",
+      "lessons": [
+        {
+          "id": "ge-1517-c01-l1",
+          "title": "Bearings, distance and area",
+          "minutes": 45,
+          "goal": "Give directions with the 16-point compass and three-figure bearings, measure straight and winding distances, and estimate areas on 1:25 000 and 1:50 000 maps.",
+          "hook": "Mountain rescue teams, ship navigators and examiners all ask the same two questions: exactly which way, and exactly how far? 'North-east-ish, a few kilometres' could send a rescue team into the wrong valley. A bearing and a measured distance turn a vague direction into an exact one.",
+          "warmUp": {
+            "question": "What is the six-figure grid reference of a point 3 tenths east of easting 41 and 8 tenths north of northing 07?",
+            "options": [
+              "413078",
+              "41378",
+              "078413"
+            ],
+            "answer": 0,
+            "explain": "Easting 41 plus 3 tenths = 413; northing 07 plus 8 tenths = 078 (keep the zero). Easting first: 413078."
+          },
+          "pages": [
+            {
+              "heading": "The 16-point compass",
+              "text": "The eight-point compass can be split again. Halfway between N and NE is north-north-east (NNE); halfway between NE and E is east-north-east (ENE); and so on round the circle. Each new name starts with the cardinal point nearer to it, followed by the eight-point direction it lies next to. That gives 16 points, each 22.5° from the next, because 360 ÷ 16 = 22.5. Examiners for the Cambridge IGCSE and many other papers expect these names when you describe the direction a river flows, the way a settlement has grown or the line of a road or valley. Learn them in order, clockwise from north.",
+              "board": [
+                "N 000° · NNE 022.5° · NE 045° · ENE 067.5° · E 090°",
+                "ESE 112.5° · SE 135° · SSE 157.5° · S 180°",
+                "SSW 202.5° · SW 225° · WSW 247.5° · W 270°",
+                "WNW 292.5° · NW 315° · NNW 337.5° · N 360° = 000°",
+                "360 ÷ 16 = 22.5° between points"
+              ],
+              "check": {
+                "question": "Which direction lies halfway between south and south-west?",
+                "options": [
+                  "SSW",
+                  "WSW",
+                  "SSE"
+                ],
+                "answer": 0,
+                "explain": "Between S (180°) and SW (225°) lies south-south-west, SSW (202.5°)."
+              }
+            },
+            {
+              "heading": "What a bearing is",
+              "text": "A bearing is a direction given as an angle measured clockwise from north, always written with three figures: 045°, not 45°; 007°, not 7°. Bearings run from 000° to 360°, and 360° is the same direction as 000°. Due east is 090°, due south 180° and due west 270°. On topographic maps, bearings are measured from grid north, the direction of the vertical grid lines. Two other norths exist. True north points to the North Pole along the lines of longitude. Magnetic north is where a compass needle points; it moves slowly from year to year, and its difference from grid north is printed in the map margin. Exam answers use grid north unless the question says otherwise.",
+              "board": [
+                "bearing = angle measured clockwise from north",
+                "three figures: 045°, 007°, 270°",
+                "on a map, measure from grid north",
+                "grid, true and magnetic north differ slightly"
+              ]
+            },
+            {
+              "heading": "Measuring a bearing",
+              "text": "Follow the same steps every time. First, mark the point you are measuring FROM and the point you are going TO, and join them with a straight pencil line. Second, draw a north line through the FROM point, parallel to the eastings. Third, put the centre of the protractor exactly on the FROM point, with 0° on the north line. Fourth, measure clockwise from north round to your line. With a 180° protractor, if the TO point lies to the west, measure the angle anticlockwise from north and subtract it from 360°. Finally, write the answer with three figures and the degree sign. Most errors come from measuring at the wrong point or in the wrong direction, so say 'from ... to ...' aloud before you start.",
+              "board": [
+                "1. join FROM to TO",
+                "2. draw a north line at FROM",
+                "3. protractor centre on FROM, 0° on north",
+                "4. measure clockwise",
+                "TO point to the west? 360° − anticlockwise angle",
+                "5. write three figures and °"
+              ]
+            },
+            {
+              "heading": "Back bearings",
+              "text": "A back bearing is the bearing of the return journey, from B back to A. It points the opposite way, so it differs by exactly 180°. If the bearing from A to B is less than 180°, add 180°; if it is 180° or more, subtract 180°. A to B 065° gives B to A 245°. A to B 290° gives B to A 110°. Back bearings are a quick check on your measuring: measure both ways, and if the answers do not differ by 180°, give or take a degree, something has gone wrong. Walkers use them to retrace a route in mist, and examiners like them because they test whether you understand that a bearing depends on where you start.",
+              "board": [
+                "back bearing = bearing ± 180°",
+                "under 180°: add 180°",
+                "180° or more: subtract 180°",
+                "065° → 245°; 290° → 110°"
+              ],
+              "check": {
+                "question": "The bearing from a farm to a mast is 312°. What is the bearing from the mast back to the farm?",
+                "options": [
+                  "132°",
+                  "492°",
+                  "048°"
+                ],
+                "answer": 0,
+                "explain": "312° is 180° or more, so subtract 180°: 312 − 180 = 132°."
+              }
+            },
+            {
+              "heading": "Distance: straight and winding",
+              "text": "The representative fraction (RF) is the scale written as a ratio. 1:50 000 means 1 cm on the map is 50 000 cm on the ground, which is 500 m, so 2 cm is 1 km. 1:25 000 means 1 cm is 250 m, so 4 cm is 1 km. On many topographic maps, including Ordnance Survey maps at both these scales, each grid square is 1 km across, which gives a quick check. For a straight-line distance, measure with a ruler and convert. For a winding road or river, lay the straight edge of a strip of paper along the first straight stretch, then pivot the paper at each bend, ticking as you go, and measure the total length against the scale line. A piece of thread laid along the route works too.",
+              "board": [
+                "RF 1:50 000 → 1 cm = 500 m (2 cm = 1 km)",
+                "RF 1:25 000 → 1 cm = 250 m (4 cm = 1 km)",
+                "straight: ruler, then convert",
+                "winding: pivot a paper edge, or use thread"
+              ]
+            },
+            {
+              "heading": "Estimating area",
+              "text": "To estimate the area of a wood, a lake or a town, use the grid squares. On a map with 1 km squares, each square is 1 km². Count every square that is completely covered. Then count every square that is more than half covered as a whole square, and ignore squares that are less than half covered. Add the two counts. For example, a forest that fills 6 squares completely and covers more than half of 5 others is about 6 + 5 = 11 km². This is an estimate: the part squares you add and the part squares you leave out roughly cancel each other out. On a 1:25 000 map with 1 km squares, the method is exactly the same.",
+              "board": [
+                "1 km square = 1 km²",
+                "count the whole squares",
+                "more than half covered → count 1",
+                "less than half covered → count 0",
+                "6 whole + 5 more-than-half ≈ 11 km²"
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "problem": "On a 1:50 000 map with 1 km grid squares, a church is at 236453 and a radio mast at 266483. Give the bearing and the straight-line distance from the church to the mast.",
+              "steps": [
+                "Change in easting: 266 − 236 = 30 tenths = 3 km east.",
+                "Change in northing: 483 − 453 = 30 tenths = 3 km north.",
+                "Equal distances east and north mean the mast is exactly north-east of the church: bearing 045°.",
+                "Distance by Pythagoras: √(3² + 3²) = √18 ≈ 4.24 km.",
+                "Check with a ruler: 4.24 km at 1:50 000 is 4.24 × 2 cm ≈ 8.5 cm on the map."
+              ],
+              "answer": "Bearing 045°, distance about 4.2 km."
+            },
+            {
+              "problem": "The bearing from a farm to a summit is 312°. What is the bearing from the summit back to the farm, and which 16-point direction is closest?",
+              "steps": [
+                "312° is 180° or more, so subtract 180°.",
+                "312 − 180 = 132°.",
+                "132° lies between ESE (112.5°) and SE (135°), only 3° from SE."
+              ],
+              "answer": "132°, roughly south-east."
+            },
+            {
+              "problem": "A winding road measured with thread is 7.4 cm long on a 1:50 000 map. How long is it? How long would the same 7.4 cm stand for on a 1:25 000 map?",
+              "steps": [
+                "1:50 000: 1 cm = 500 m, so 7.4 × 500 = 3700 m = 3.7 km.",
+                "1:25 000: 1 cm = 250 m, so 7.4 × 250 = 1850 m = 1.85 km."
+              ],
+              "answer": "3.7 km on the 1:50 000 map; 1.85 km on the 1:25 000 map."
+            }
+          ],
+          "together": [
+            {
+              "question": "A walker goes from A to B on a bearing of 070°. What is the bearing from B back to A?",
+              "options": [
+                "250°",
+                "110°",
+                "290°"
+              ],
+              "answer": 0,
+              "explain": "070° is less than 180°, so add 180°: 250°."
+            },
+            {
+              "question": "A lake completely covers 3 grid squares and covers more than half of 4 others (1 km squares). Estimate its area.",
+              "options": [
+                "About 7 km²",
+                "About 3 km²",
+                "About 12 km²"
+              ],
+              "answer": 0,
+              "explain": "3 whole squares + 4 more-than-half squares = 7 squares, about 7 km². Multiplying 3 × 4 = 12 is not how areas add up."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What is the bearing of south-west?",
+              "options": [
+                "225°",
+                "135°",
+                "315°"
+              ],
+              "answer": 0,
+              "explain": "South is 180° and west is 270°; halfway between them is 225°."
+            },
+            {
+              "question": "Which 16-point direction has a bearing of 292.5°?",
+              "options": [
+                "WNW",
+                "NNW",
+                "WSW"
+              ],
+              "answer": 0,
+              "explain": "292.5° is halfway between W (270°) and NW (315°): west-north-west."
+            },
+            {
+              "question": "How should due east be written as a bearing?",
+              "options": [
+                "090°",
+                "90° E",
+                "009°"
+              ],
+              "answer": 0,
+              "explain": "Bearings always have three figures: due east is 090°."
+            },
+            {
+              "question": "The bearing from A to B is 155°. What is the bearing from B to A?",
+              "options": [
+                "335°",
+                "025°",
+                "205°"
+              ],
+              "answer": 0,
+              "explain": "155° is less than 180°, so add 180°: 335°."
+            },
+            {
+              "question": "On a 1:25 000 map, how many centimetres stand for 1 km?",
+              "options": [
+                "4 cm",
+                "2.5 cm",
+                "25 cm"
+              ],
+              "answer": 0,
+              "explain": "1 km = 100 000 cm, and 100 000 ÷ 25 000 = 4 cm."
+            },
+            {
+              "question": "A river measured with thread is 9.2 cm long on a 1:50 000 map. What is its real length?",
+              "options": [
+                "4.6 km",
+                "46 km",
+                "0.46 km"
+              ],
+              "answer": 0,
+              "explain": "1 cm = 0.5 km, so 9.2 × 0.5 = 4.6 km."
+            },
+            {
+              "question": "A wood covers 4 whole grid squares and more than half of 6 others (1 km squares). Estimate its area.",
+              "options": [
+                "About 10 km²",
+                "About 4 km²",
+                "About 24 km²"
+              ],
+              "answer": 0,
+              "explain": "4 whole squares + 6 more-than-half squares = 10 squares, about 10 km²."
+            },
+            {
+              "question": "Point P is at 410220 and point Q at 410260 (1 km squares). What are the bearing and distance from P to Q?",
+              "options": [
+                "000°, 4 km",
+                "090°, 4 km",
+                "000°, 40 km"
+              ],
+              "answer": 0,
+              "explain": "The easting does not change and the northing grows by 40 tenths (4 km), so Q is due north (000°), 4 km away."
+            }
+          ],
+          "remember": [
+            "16 points, 22.5° apart; the nearer cardinal point comes first (NNE, ENE).",
+            "A bearing is measured clockwise from grid north at the FROM point, in three figures.",
+            "Back bearing = bearing ± 180°.",
+            "1:50 000 → 2 cm = 1 km; 1:25 000 → 4 cm = 1 km.",
+            "Winding distances: pivot a paper edge or use thread. Area: whole squares + more-than-half squares."
+          ],
+          "activity": {
+            "title": "Bearings on a local map",
+            "materials": [
+              "a printed topographic or street map of your area (for example from OpenStreetMap or your national mapping agency)",
+              "a 360° or 180° protractor",
+              "a sharp pencil and a ruler",
+              "thread",
+              "a phone compass app (optional)"
+            ],
+            "steps": [
+              "Mark five landmarks on the map, such as a school, a place of worship, a park, a station and your street.",
+              "Draw a north line at your home, parallel to the grid lines or the side edge of the map, and measure the bearing to each landmark.",
+              "Work out each back bearing, then check it by measuring from the landmark.",
+              "Measure the straight-line distance to two landmarks, and the walking distance along the roads with thread. Compare them.",
+              "Optional: stand at a safe, open spot with an adult and use the phone compass to face along one bearing. Does the landmark lie that way?"
+            ],
+            "safety": "Outdoors, go with an adult, keep away from roads and water, and do not walk while looking at a phone. In hot weather go early or late and take water."
+          },
+          "tutor": {
+            "prepare": "A protractor, ruler, sharp pencil, thread and calculator. A printed map of your area or a map extract with a grid (online topographic maps can be printed). Read the pages first and measure one bearing yourself (10 minutes).",
+            "steps": [
+              "Ask the warm-up question. Read the hook and ask: why is 'north-east-ish' not good enough for a rescue team?",
+              "Read page 1. Draw a 16-point compass rose together and label every point with its bearing.",
+              "Read pages 2 and 3. Draw two points on paper and measure a bearing together, saying 'from ... to ...' aloud. Then do one where the TO point is to the west.",
+              "Read page 4. Measure the back bearing and check that the two answers differ by 180°.",
+              "Read pages 5 and 6. Measure a winding road on the map with a paper edge and with thread; estimate the area of a park by counting squares.",
+              "Work through the examples and the together questions.",
+              "Let the student do the practice alone, then the activity."
+            ],
+            "mistakes": [
+              "Measuring from the TO point instead of the FROM point: circle the FROM point first and draw the north line there.",
+              "Reading the wrong scale on the protractor (60° instead of 120°): estimate first by asking 'is it more or less than 090°?'",
+              "Writing two figures (45° instead of 045°): bearings always have three figures.",
+              "Measuring a winding river as a straight line: use thread or a pivoting paper edge.",
+              "Converting the scale wrongly (1:50 000 as 50 m per cm): 50 000 cm ÷ 100 = 500 m."
+            ],
+            "ifStuck": "Use a clock face: 12 o'clock is 000°, 3 o'clock is 090°, 6 o'clock is 180° and 9 o'clock is 270°. Each hour is 30°. Then go back to the protractor.",
+            "stretch": "Ask: from a summit at 312485 to a bridge at 352455 (1 km squares), what are the distance and the bearing? (4 km east and 3 km south, so 5 km; bearing 090° + tan⁻¹(3 ÷ 4) ≈ 090° + 36.9° ≈ 127°, roughly south-east.)"
+          }
+        },
+        {
+          "id": "ge-1517-c01-l2",
+          "title": "Height, gradient and cross-sections",
+          "minutes": 45,
+          "goal": "Calculate height differences and gradients from contours and spot heights, and draw and annotate a cross-section or transect.",
+          "hook": "A road sign in the mountains warns '12%'. A wheelchair ramp must be gentle enough to push up. A cyclist plans a race up a pass. All of them need one number: the gradient. From a contour map you can calculate it exactly, and with a cross-section you can see the whole climb at once.",
+          "warmUp": {
+            "question": "On a 1:50 000 map, two points are 3 cm apart. How far apart are they on the ground?",
+            "options": [
+              "1.5 km",
+              "150 m",
+              "15 km"
+            ],
+            "answer": 0,
+            "explain": "1 cm = 500 m, so 3 cm = 1500 m = 1.5 km."
+          },
+          "pages": [
+            {
+              "heading": "Reading heights",
+              "text": "Heights on topographic maps come from spot heights (a dot with a number), triangulation pillars (a small triangle symbol with a height) and contours. The contour interval is printed in the margin. Ordnance Survey 1:50 000 maps use 10 m; their 1:25 000 maps usually use 5 m, with 10 m in mountain areas; many other national maps use 20 m. Always check before counting lines. To find the height of a point between two contours, estimate its position between them: a point halfway between the 120 m and 130 m contours is about 125 m. The height difference between two points is the higher height minus the lower one.",
+              "board": [
+                "spot heights, trig points, contours",
+                "contour interval: check the margin first",
+                "halfway between 120 m and 130 m ≈ 125 m",
+                "height difference = higher − lower"
+              ]
+            },
+            {
+              "heading": "Gradient",
+              "text": "Gradient measures steepness: how much the land rises or falls over a horizontal distance. Many textbooks, including India's practical geography books, call the two parts the vertical interval (VI), the height difference, and the horizontal equivalent (HE), the distance measured flat on the map. Gradient = VI ÷ HE, with both in the same units, usually metres. It can be written as a ratio, 1:n, where n = HE ÷ VI, meaning 'up 1 for every n along'. Or it can be written as a percentage, (VI ÷ HE) × 100. A rise of 50 m over 1 km (1000 m) is 1:20, or 5%. The smaller the n, the steeper the slope: 1:8 is steeper than 1:15. Road signs in many countries show gradient as a percentage.",
+              "board": [
+                "gradient = vertical interval (VI) ÷ horizontal equivalent (HE)",
+                "same units: metres!",
+                "ratio 1:n, where n = HE ÷ VI",
+                "percentage = VI ÷ HE × 100",
+                "50 m up in 1000 m → 1:20 = 5%"
+              ],
+              "check": {
+                "question": "Write a gradient of 1:25 as a percentage.",
+                "options": [
+                  "4%",
+                  "25%",
+                  "0.25%"
+                ],
+                "answer": 0,
+                "explain": "1 ÷ 25 = 0.04, and 0.04 × 100 = 4%."
+              }
+            },
+            {
+              "heading": "Calculating gradient step by step",
+              "text": "One: find the height of each point from spot heights or contours. Two: subtract to get the vertical interval. Three: measure the horizontal distance on the map and convert it to metres with the scale. Four: divide the horizontal distance by the vertical interval to get n, and write 1:n. Five: for a percentage, divide the vertical interval by the horizontal distance and multiply by 100. Six: say which way is uphill. For example, from a bridge at 85 m to a spot height of 245 m, 4 cm apart on a 1:50 000 map: VI = 160 m, HE = 2000 m, n = 2000 ÷ 160 = 12.5, so the gradient is 1:12.5, or 8%, rising towards the spot height.",
+              "board": [
+                "VI = 245 − 85 = 160 m",
+                "HE = 4 × 500 m = 2000 m",
+                "n = 2000 ÷ 160 = 12.5 → 1:12.5",
+                "% = 160 ÷ 2000 × 100 = 8%"
+              ]
+            },
+            {
+              "heading": "Cross-sections for exams",
+              "text": "You have drawn cross-sections before; exams add precision. Use the map's horizontal scale exactly, so the section is as long as the line on the map. Use the vertical scale the question gives, and state the vertical exaggeration: what 1 cm stands for across divided by what 1 cm stands for up, in the same units. Plot every contour crossing, join with a smooth curve, and round hilltops slightly above the top contour and valley floors slightly below the lowest. Then annotate: add labels that explain, such as 'steep slope: contours 1 mm apart' or 'river in a V-shaped valley at 452238'. Mark roads, railways, settlements and woodland in their places above the line. A neat, accurate section with clear labels gains the marks.",
+              "board": [
+                "exact horizontal length; the vertical scale given",
+                "VE = horizontal ÷ vertical (same units)",
+                "smooth curve; hilltops just above the top contour",
+                "annotate: label + explanation + grid reference"
+              ]
+            },
+            {
+              "heading": "Transects and intervisibility",
+              "text": "A transect is a line across an area along which you record how things change, on a map or in fieldwork. A map transect is often drawn as a cross-section with bands of land use above it: woodland on the steep upper slopes, rough grazing, fields on the gentler middle slopes, and the settlement and main road on the flat valley floor. This links relief to human activity, which is exactly what many exam questions ask. Cross-sections also answer intervisibility questions: can point A be seen from point B? Draw a straight line of sight between the two points on your section. If any land rises above that line, the view is blocked. If the land stays below it all the way, the points are intervisible.",
+              "board": [
+                "transect = record the changes along a line",
+                "land-use bands above the cross-section",
+                "line of sight A–B: any land above it → view blocked"
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "problem": "On a 1:25 000 map, a footpath climbs from the 120 m contour to a summit with a spot height of 310 m. The horizontal distance on the map is 6 cm. Calculate the gradient as a ratio and as a percentage.",
+              "steps": [
+                "VI = 310 − 120 = 190 m.",
+                "HE = 6 × 250 m = 1500 m.",
+                "n = 1500 ÷ 190 ≈ 7.9, so the gradient is about 1:7.9.",
+                "Percentage = 190 ÷ 1500 × 100 ≈ 12.7%."
+              ],
+              "answer": "About 1:7.9, or about 12.7%, uphill towards the summit."
+            },
+            {
+              "problem": "Which is steeper: a road that climbs 30 m in 600 m, or a path that climbs 45 m in 500 m?",
+              "steps": [
+                "Road: n = 600 ÷ 30 = 20, so 1:20; 30 ÷ 600 × 100 = 5%.",
+                "Path: n = 500 ÷ 45 ≈ 11.1, so about 1:11; 45 ÷ 500 × 100 = 9%.",
+                "The smaller n, or the bigger percentage, is the steeper slope."
+              ],
+              "answer": "The path (about 1:11, 9%) is steeper than the road (1:20, 5%)."
+            },
+            {
+              "problem": "From a viewpoint at 300 m, can you see a village at 100 m that is 3 km away, if a ridge 250 m high lies exactly halfway between them?",
+              "steps": [
+                "The line of sight falls steadily from 300 m to 100 m over 3 km.",
+                "Halfway along (1.5 km), the line of sight is at (300 + 100) ÷ 2 = 200 m.",
+                "The ridge reaches 250 m, which is 50 m above the line of sight."
+              ],
+              "answer": "No: the ridge blocks the view, so the viewpoint and the village are not intervisible."
+            }
+          ],
+          "together": [
+            {
+              "question": "A path rises 40 m over a horizontal distance of 800 m. What is its gradient?",
+              "options": [
+                "1:20 (5%)",
+                "1:40 (2.5%)",
+                "1:8 (12.5%)"
+              ],
+              "answer": 0,
+              "explain": "n = 800 ÷ 40 = 20, so 1:20; and 40 ÷ 800 × 100 = 5%."
+            }
+          ],
+          "practice": [
+            {
+              "question": "The contour interval is 10 m. A point lies halfway between the 150 m and 160 m contours. What is its estimated height?",
+              "options": [
+                "About 155 m",
+                "About 150.5 m",
+                "About 165 m"
+              ],
+              "answer": 0,
+              "explain": "Halfway between 150 m and 160 m is about 155 m."
+            },
+            {
+              "question": "Which slope is steeper?",
+              "options": [
+                "1:8",
+                "1:15",
+                "They are equally steep"
+              ],
+              "answer": 0,
+              "explain": "1:8 rises 1 m in every 8 m; 1:15 needs 15 m to rise 1 m. The smaller n is steeper."
+            },
+            {
+              "question": "A road climbs 60 m in 1.2 km. What is its gradient?",
+              "options": [
+                "1:20",
+                "1:2",
+                "1:200"
+              ],
+              "answer": 0,
+              "explain": "1.2 km = 1200 m, and 1200 ÷ 60 = 20, so 1:20."
+            },
+            {
+              "question": "On a 1:50 000 map, two points 3 cm apart differ in height by 100 m. What is the gradient between them?",
+              "options": [
+                "1:15",
+                "1:30",
+                "1:150"
+              ],
+              "answer": 0,
+              "explain": "HE = 3 × 500 m = 1500 m; 1500 ÷ 100 = 15, so 1:15."
+            },
+            {
+              "question": "A gradient of 1:10, written as a percentage, is...",
+              "options": [
+                "10%",
+                "1%",
+                "90%"
+              ],
+              "answer": 0,
+              "explain": "1 ÷ 10 × 100 = 10%."
+            },
+            {
+              "question": "The horizontal scale is 1:25 000 and the vertical scale is 1 cm = 25 m. What is the vertical exaggeration?",
+              "options": [
+                "×10",
+                "×5",
+                "×25"
+              ],
+              "answer": 0,
+              "explain": "1 cm across = 250 m; 1 cm up = 25 m; 250 ÷ 25 = ×10."
+            },
+            {
+              "question": "What is a transect?",
+              "options": [
+                "A line along which changes in land use or features are recorded",
+                "A type of contour line",
+                "The title of a map"
+              ],
+              "answer": 0,
+              "explain": "A transect records how things change along a line, on a map or in fieldwork."
+            },
+            {
+              "question": "A viewpoint is at 420 m and a farm 2 km away is at 220 m. Halfway between them, a hill rises to 340 m. Can you see the farm from the viewpoint?",
+              "options": [
+                "No: the line of sight is only 320 m there, below the hilltop",
+                "Yes: the viewpoint is higher than the hill",
+                "Yes: the farm is only 2 km away"
+              ],
+              "answer": 0,
+              "explain": "Halfway, the line of sight is at (420 + 220) ÷ 2 = 320 m. The hill reaches 340 m, so it blocks the view."
+            }
+          ],
+          "remember": [
+            "Height difference (VI) = higher − lower; estimate heights between contours.",
+            "Gradient = VI ÷ HE in the same units: as a ratio 1:n (n = HE ÷ VI) or as a percentage.",
+            "A smaller n, or a bigger percentage, means a steeper slope.",
+            "Exam cross-sections: exact horizontal scale, the given vertical scale, a smooth curve, annotations and the VE stated.",
+            "Two points are intervisible if the line of sight between them stays above all the land in between."
+          ],
+          "activity": {
+            "title": "Measure a real gradient",
+            "materials": [
+              "a straight stick or broom handle about 1 m long",
+              "a tape measure or metre ruler",
+              "a spirit level or a phone level app",
+              "a notebook and a calculator"
+            ],
+            "steps": [
+              "Choose a gentle grassy slope or a ramp, away from roads, steps and water.",
+              "Rest one end of the stick on the slope and hold the stick out level, pointing downhill (check with the level).",
+              "Measure the gap from the far end of the stick straight down to the ground: that is the vertical interval over 1 m.",
+              "Gradient = gap ÷ 1 m. For example, a gap of 0.08 m over 1 m is 1:12.5, or 8%.",
+              "Repeat at three places from the top to the bottom of the slope and compare. Is the slope steeper near the top or near the bottom? Is it convex or concave?"
+            ],
+            "safety": "An adult is present. Choose a gentle, dry slope away from roads, steps, drops and water, and do not do this in wet or icy weather."
+          },
+          "tutor": {
+            "prepare": "A calculator, a ruler, graph paper, a strip of paper and a map extract or printed topographic map with contours. Read the pages and do the worked calculation on page 3 yourself first (10 minutes).",
+            "steps": [
+              "Ask the warm-up question, then read the hook. Ask: what does a 12% road sign mean?",
+              "Read page 1. Find spot heights and the contour interval on your map; estimate the height of three points between contours.",
+              "Read pages 2 and 3. Work through the bridge-to-spot-height calculation together, writing each line like the board.",
+              "Pick two points on your map and let the student calculate the gradient alone.",
+              "Read page 4. Draw a short cross-section from your map and add three annotations.",
+              "Read page 5. Add land-use bands above the section and test one line of sight.",
+              "Work through the examples and the together question, then the practice alone."
+            ],
+            "mistakes": [
+              "Mixing metres and kilometres in the gradient: change both distances to metres before dividing.",
+              "Dividing the wrong way round: n = horizontal ÷ vertical; the percentage = vertical ÷ horizontal × 100.",
+              "Thinking 1:20 is steeper than 1:10 because 20 is bigger: ask how far you must walk to climb 1 m.",
+              "Labels without explanation: an annotation says what and why, for example 'steep: contours close together'."
+            ],
+            "ifStuck": "Use a staircase at home: measure the rise of one step and its depth, and work out its gradient (for example 18 cm up for 25 cm along is about 1:1.4, or 72%). Then go back to the map.",
+            "stretch": "Ask: a road climbs 380 m from a bridge to a summit 5 km away (horizontal distance). What is the average gradient? Why might parts of the road be much steeper than this? (5000 ÷ 380 ≈ 13.2, so about 1:13, or 7.6%; the slope changes along the way, so some stretches are steeper than the average.)"
+          }
+        },
+        {
+          "id": "ge-1517-c01-l3",
+          "title": "Describing a map extract",
+          "minutes": 45,
+          "goal": "Describe the physical and human landscape of a map extract, using grid references, heights, distances and directions as evidence.",
+          "hook": "In the exam you are handed a map of a place you have never seen. In twenty minutes you must describe its hills and rivers, explain where its town grew and suggest why its railway runs where it does. Geographers can read a landscape from a map; the trick is a clear order and precise evidence.",
+          "warmUp": {
+            "question": "A river flows through V-shaped contours. Which way do the points of the Vs face?",
+            "options": [
+              "Upstream, towards higher ground",
+              "Downstream, towards lower ground",
+              "Towards the nearest road"
+            ],
+            "answer": 0,
+            "explain": "In a valley the contours bend into Vs that point uphill, which is upstream."
+          },
+          "pages": [
+            {
+              "heading": "Reading an extract like an examiner",
+              "text": "A map extract is a piece of a topographic map, usually at 1:25 000 or 1:50 000, with a key and a scale. Before you answer anything, take two minutes to survey it in a fixed order: relief (high and low ground, slopes), drainage (rivers, lakes, marsh), vegetation (woods, rough grassland), settlement (towns, villages, farms), communications (roads, railways, paths) and land use (farming, industry, tourism). Then read the question's command word. Describe means say what is there and where, with evidence. Explain means give reasons. Suggest means give a sensible reason that the map supports but cannot prove. Compare means say how two areas are alike and different, using words such as 'whereas'.",
+              "board": [
+                "order: relief → drainage → vegetation → settlement → communications → land use",
+                "describe = what and where, with evidence",
+                "explain = why",
+                "suggest = a sensible reason the map supports",
+                "compare = alike and different"
+              ]
+            },
+            {
+              "heading": "A practice extract: Riverford",
+              "text": "Here is a practice extract, described in words. Scale 1:50 000, grid squares 1 km, contour interval 10 m. Eastings run from 30 to 37 and northings from 44 to 50. In the west, Black Hill rises to a spot height of 412 m at 312485. Its contours are packed close together on its eastern side, in square 3248, and woodland covers that slope. The River Senna rises near 318492 at about 320 m and flows south-east, then east. Between eastings 35 and 37 it crosses a flat floodplain about 1 km wide, below 40 m. The town of Riverford is centred on a bridge at 352455, where an A road crosses the river. Most of its buildings stand just north of the river, between the 40 m and 60 m contours, clustered round the bridge and stretching east along the road. A railway follows the north side of the valley. Scattered farms lie on gentle slopes in the north-east, and there is a campsite and a viewpoint near the top of Black Hill.",
+              "board": [
+                "Black Hill: 412 m at 312485; steep, wooded east side in 3248",
+                "River Senna: source near 318492, flows SE then E",
+                "floodplain below 40 m between eastings 35 and 37",
+                "Riverford: bridge at 352455, A road, buildings at 40-60 m",
+                "railway on the north side of the valley; farms in the NE"
+              ]
+            },
+            {
+              "heading": "Describing the physical landscape",
+              "text": "Start with the general pattern, then add detail and evidence. For relief, give the highest and lowest points with their heights and grid references, the general direction of slope, and where slopes are steep or gentle, quoting the contour spacing. For drainage, name the river, give its direction of flow (always from higher to lower contours) and describe its valley: narrow and V-shaped in the uplands, wide and flat on a floodplain lower down. Name the drainage pattern if it is clear: dendritic, branching like a tree, which is the most common; or radial, with streams flowing outwards from a central hill like the spokes of a wheel. Use numbers, not vague words: '412 m' beats 'quite high'.",
+              "board": [
+                "highest and lowest points: height + grid reference",
+                "general direction of slope",
+                "steep or gentle: quote the contour spacing",
+                "rivers flow from higher to lower contours",
+                "dendritic = tree-like; radial = spokes from a hill"
+              ]
+            },
+            {
+              "heading": "Describing the human landscape",
+              "text": "For a settlement, describe its site, the land it is built on: for example a bridging point, a dry point above a floodplain, a sheltered valley or a spring line. Describe its situation, its position in the wider area, such as a route centre where several roads meet. Describe its pattern: nucleated (clustered round a centre), linear (stretched along a road, river or valley) or dispersed (scattered farms). Use symbols to suggest functions: a station, schools, places of worship, a hospital or a tourist information centre show a service centre. Roads and railways follow gentle gradients, so they keep to valley floors and avoid steep slopes and floodplains where they can, using bridges, cuttings and embankments. Land use often follows relief: woodland on steep slopes, farming on gentle ones.",
+              "board": [
+                "site = the land it is built on",
+                "situation = its position in the wider area",
+                "patterns: nucleated · linear · dispersed",
+                "roads and railways follow gentle gradients"
+              ]
+            },
+            {
+              "heading": "Writing an answer that scores",
+              "text": "Examiners usually give a mark for each accurate point and more for developed points. A developed point makes a statement, supports it with map evidence and, if the command word asks for it, explains it. For example: 'Riverford is a bridging point (statement): the A road crosses the River Senna at 352455 (evidence), so the town grew as a route centre where people and goods met (explanation).' Use grid references (six figures for a point, four for a square), heights, distances and directions as evidence. Never list symbols without saying what they show, and avoid vague words such as 'big', 'lots' or 'near'. Keep to the area the question asks about, and match the length of your answer to the marks available.",
+              "board": [
+                "statement → evidence → explanation",
+                "evidence = grid reference, height, distance, direction",
+                "no lists, no vague words",
+                "stay inside the area asked about"
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Describe the relief of the Riverford extract.",
+              "steps": [
+                "Highest point: Black Hill, 412 m at 312485, in the west.",
+                "General slope: the land falls from the west towards the east and south-east.",
+                "Steep slopes: the contours are packed close together on the east side of Black Hill, in square 3248.",
+                "Lowest land: the flat floodplain of the River Senna, below 40 m, between eastings 35 and 37."
+              ],
+              "answer": "The land is highest in the west, at 412 m on Black Hill (312485), and falls towards the east; the steepest slopes are on the east side of the hill in 3248, and the lowest land is the flat floodplain below 40 m between eastings 35 and 37."
+            },
+            {
+              "problem": "Suggest two reasons for the site of Riverford.",
+              "steps": [
+                "Look at the site: the town is centred on a bridge at 352455.",
+                "Reason 1: it is a bridging point, where the A road crosses the river, so routes meet there.",
+                "Reason 2: most buildings stand between 40 m and 60 m, just above the floodplain, so they are less likely to flood.",
+                "Careful: the railway along the north side of the valley is part of the town's situation (its links to other places), not its site, so it is not one of the two site reasons."
+              ],
+              "answer": "It is a bridging point where the A road crosses the river at 352455, making it a route centre; and it is a dry-point site just above the floodplain (40-60 m), which reduces the risk of flooding."
+            },
+            {
+              "problem": "Give the distance and bearing from the summit of Black Hill (312485) to the bridge at 352455.",
+              "steps": [
+                "Easting change: 352 − 312 = 40 tenths = 4 km east.",
+                "Northing change: 455 − 485 = −30 tenths = 3 km south.",
+                "Distance: √(4² + 3²) = √25 = 5 km.",
+                "Bearing: measured with a protractor, about 127°. (Check: 090° + tan⁻¹(3 ÷ 4) = 090° + 36.9° ≈ 127°.)",
+                "127° is closest to SE (135°) on the 16-point compass."
+              ],
+              "answer": "5 km on a bearing of about 127°, roughly south-east."
+            }
+          ],
+          "together": [
+            {
+              "question": "A river's source is near the 300 m contour at 214563, and it crosses the 100 m contour at 236541. In which general direction does it flow?",
+              "options": [
+                "South-east",
+                "North-west",
+                "North-east"
+              ],
+              "answer": 0,
+              "explain": "It flows downhill from 214563 to 236541: the easting grows by 22 (east) and the northing falls by 22 (south), so it flows south-east."
+            }
+          ],
+          "practice": [
+            {
+              "question": "A settlement whose buildings stretch out along a main road has...",
+              "options": [
+                "a linear pattern",
+                "a nucleated pattern",
+                "a dispersed pattern"
+              ],
+              "answer": 0,
+              "explain": "Linear means stretched along a line, such as a road, river or valley."
+            },
+            {
+              "question": "Single farms scattered widely across an area form...",
+              "options": [
+                "a dispersed pattern",
+                "a nucleated pattern",
+                "a linear pattern"
+              ],
+              "answer": 0,
+              "explain": "Dispersed means spread out, with buildings far apart."
+            },
+            {
+              "question": "Which is the best evidence for 'the land is steepest in the north-west'?",
+              "options": [
+                "The contours are closest together in square 3248, in the north-west",
+                "There is woodland in the north-west",
+                "There are no roads in the north-west"
+              ],
+              "answer": 0,
+              "explain": "Contour spacing is direct evidence of steepness. Woodland or a lack of roads may hint at it but do not prove it."
+            },
+            {
+              "question": "A river flows...",
+              "options": [
+                "from higher contours towards lower contours",
+                "always from north to south",
+                "towards the highest spot height"
+              ],
+              "answer": 0,
+              "explain": "Water flows downhill, so a river always crosses contours from higher to lower heights."
+            },
+            {
+              "question": "Why do railways usually follow valley floors?",
+              "options": [
+                "Trains need gentle gradients",
+                "Valleys are always dry",
+                "Valleys have no rivers to cross"
+              ],
+              "answer": 0,
+              "explain": "Trains cannot climb steep slopes easily, so railways keep to the gentle gradients of valley floors."
+            },
+            {
+              "question": "A 'dry point' site is...",
+              "options": [
+                "slightly raised land above wet or flood-prone ground",
+                "a site in a desert",
+                "a site with no water supply"
+              ],
+              "answer": 0,
+              "explain": "A dry point is raised just above land that floods or is marshy, so buildings stay dry."
+            },
+            {
+              "question": "Which answer would score best for 'Describe the relief of the Riverford area'?",
+              "options": [
+                "The land rises from below 40 m on the floodplain in the east to 412 m at 312485, with steep slopes in 3248 where the contours are close together",
+                "It is quite hilly and there are some rivers",
+                "There are lots of brown lines and a blue line"
+              ],
+              "answer": 0,
+              "explain": "It uses heights, grid references and contour spacing as evidence. The others are vague or just list symbols."
+            },
+            {
+              "question": "A dendritic drainage pattern looks like...",
+              "options": [
+                "the branches of a tree",
+                "the spokes of a wheel coming from a central hill",
+                "one straight line"
+              ],
+              "answer": 0,
+              "explain": "Dendritic means tree-like: small streams join bigger ones like twigs joining branches. Spokes from a hill are radial."
+            }
+          ],
+          "remember": [
+            "Survey in order: relief, drainage, vegetation, settlement, communications, land use.",
+            "Describe = what and where, with evidence; explain = why; suggest = a sensible reason.",
+            "Site (the land), situation (the surroundings), pattern (nucleated, linear, dispersed).",
+            "Rivers flow from higher to lower contours; roads and railways follow gentle gradients.",
+            "Every point: statement + evidence (grid reference, height, distance, direction) + explanation if asked."
+          ],
+          "activity": {
+            "title": "Describe a real place",
+            "materials": [
+              "a topographic map of any area, printed or on screen (for example from your national mapping agency or OpenTopoMap)",
+              "paper and a pen",
+              "a ruler and a protractor"
+            ],
+            "steps": [
+              "Choose an area about 10 km by 10 km with hills, a river and a town.",
+              "Survey it in the six-part order and make quick notes.",
+              "Write 150-200 words on the relief and drainage, using at least two heights and two grid references.",
+              "Write a paragraph on the town's site, situation and pattern, including one distance and one bearing.",
+              "Check your work against 'statement, evidence, explanation' and underline every piece of evidence you used."
+            ]
+          },
+          "tutor": {
+            "prepare": "A topographic map extract (a past exam extract or any printed topographic map), a ruler, a protractor and a calculator. Read the Riverford page carefully and sketch it roughly on squared paper so you can point to places (10 minutes).",
+            "steps": [
+              "Ask the warm-up question, then read the hook.",
+              "Read page 1. Write the six-part order on a card for the student to keep beside the map.",
+              "Read page 2. Sketch the Riverford extract together on squared paper (eastings 30 to 37, northings 44 to 50) and mark the hill, the river, the town, the railway and the farms.",
+              "Read pages 3 and 4. Ask the student to describe the relief aloud, then the settlement, pointing at the sketch.",
+              "Read page 5. Turn one weak answer ('it is hilly') into a developed point together.",
+              "Work through the examples and the together question, then the practice alone.",
+              "Finish with the activity on a real map, timed at 20 minutes like an exam."
+            ],
+            "mistakes": [
+              "Describing without evidence: after every sentence ask 'where is your grid reference or height?'",
+              "Mixing up site and situation: the site is the ground under the town; the situation is its place in the wider area.",
+              "Saying a river flows towards higher ground: check the contour heights along it.",
+              "Listing symbols (church, school, post office) without saying what they show: link them to a function, such as a service centre.",
+              "Writing about places outside the area asked about: draw a box round that area on the map first."
+            ],
+            "ifStuck": "Start with only two things: the highest point and the river. Write one sentence for each with a number in it. Then add one sentence about the town.",
+            "stretch": "Ask: suggest one advantage and one problem of building new houses on the floodplain between eastings 35 and 37 near Riverford. (Advantage: flat land, easy to build on and close to the town. Problem: a high risk of flooding.)"
+          }
+        }
+      ],
+      "test": [
+        {
+          "question": "What is the bearing of WSW?",
+          "options": [
+            "247.5°",
+            "202.5°",
+            "292.5°"
+          ],
+          "answer": 0,
+          "explain": "WSW is halfway between SW (225°) and W (270°): 247.5°."
+        },
+        {
+          "question": "The bearing from X to Y is 024°. What is the bearing from Y to X?",
+          "options": [
+            "204°",
+            "336°",
+            "156°"
+          ],
+          "answer": 0,
+          "explain": "024° is less than 180°, so add 180°: 204°."
+        },
+        {
+          "question": "In exam map work, bearings are normally measured...",
+          "options": [
+            "clockwise from grid north",
+            "anticlockwise from magnetic north",
+            "clockwise from east"
+          ],
+          "answer": 0,
+          "explain": "Bearings are measured clockwise from north; on a map extract that means grid north unless the question says otherwise."
+        },
+        {
+          "question": "On a 1:50 000 map, a road is 5.6 cm long. How long is it on the ground?",
+          "options": [
+            "2.8 km",
+            "28 km",
+            "280 m"
+          ],
+          "answer": 0,
+          "explain": "1 cm = 0.5 km, so 5.6 × 0.5 = 2.8 km."
+        },
+        {
+          "question": "Point A is at 120340 and point B at 150380 (1 km squares). What is the straight-line distance from A to B?",
+          "options": [
+            "5 km",
+            "7 km",
+            "50 km"
+          ],
+          "answer": 0,
+          "explain": "B is 3 km east (30 tenths) and 4 km north (40 tenths) of A. By Pythagoras, √(3² + 4²) = √25 = 5 km. Adding 3 + 4 = 7 is wrong for a diagonal."
+        },
+        {
+          "question": "A slope rises 75 m over a horizontal distance of 1.5 km. What is its gradient?",
+          "options": [
+            "1:20 (5%)",
+            "1:2 (50%)",
+            "1:200 (0.5%)"
+          ],
+          "answer": 0,
+          "explain": "1.5 km = 1500 m; 1500 ÷ 75 = 20, so 1:20; and 75 ÷ 1500 × 100 = 5%."
+        },
+        {
+          "question": "Which gradient is the steepest?",
+          "options": [
+            "12%",
+            "1:10",
+            "1:20"
+          ],
+          "answer": 0,
+          "explain": "1:10 = 10% and 1:20 = 5%, so 12% is the steepest."
+        },
+        {
+          "question": "A cross-section has a horizontal scale of 1:50 000 and a vertical scale of 1 cm = 20 m. What is the vertical exaggeration?",
+          "options": [
+            "×25",
+            "×10",
+            "×2.5"
+          ],
+          "answer": 0,
+          "explain": "1 cm across = 500 m; 1 cm up = 20 m; 500 ÷ 20 = ×25."
+        },
+        {
+          "question": "A town grew where a main road crosses a river by a bridge. This site is best described as...",
+          "options": [
+            "a bridging point",
+            "a dispersed settlement",
+            "a plateau"
+          ],
+          "answer": 0,
+          "explain": "A bridging point is a place where a route crosses a river, which often becomes a route centre."
+        },
+        {
+          "question": "Which sentence is a developed point for 'Explain the route of the railway'?",
+          "options": [
+            "The railway follows the valley floor along the north side of the river, because the gentle gradient suits trains",
+            "There is a railway on the map",
+            "The railway is shown as a black line"
+          ],
+          "answer": 0,
+          "explain": "It gives the route, the evidence (valley floor, north side of the river) and the reason (gentle gradient)."
+        }
+      ]
     },
     {
       "id": "ge-1517-c02",

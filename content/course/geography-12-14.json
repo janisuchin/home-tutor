@@ -16,44 +16,46 @@
         "Use latitude, longitude and scale together on atlas maps"
       ],
       "plan": [
-        "Spot heights and contour lines",
-        "Reading slopes, valleys and ridges",
+        "Spot heights, contours and the shape of the land",
         "Drawing a cross-section",
-        "Map projections: peeling the orange",
-        "Putting it together on an atlas map"
+        "Map projections and atlas maps"
       ],
       "words": [
         {
+          "word": "relief",
+          "meaning": "the height and shape of the land: hills, valleys, slopes and flat areas"
+        },
+        {
           "word": "contour",
-          "meaning": ""
+          "meaning": "a line on a map joining places that are the same height above sea level"
+        },
+        {
+          "word": "contour interval",
+          "meaning": "the difference in height between one contour line and the next"
         },
         {
           "word": "spot height",
-          "meaning": ""
-        },
-        {
-          "word": "relief",
-          "meaning": ""
+          "meaning": "a dot on a map with a number giving the exact height of that point in metres above sea level"
         },
         {
           "word": "gradient",
-          "meaning": ""
+          "meaning": "how steep a slope is: how much the land rises or falls over a horizontal distance"
         },
         {
           "word": "cross-section",
-          "meaning": ""
+          "meaning": "a side view of the land along a straight line, as if the land had been sliced through"
         },
         {
           "word": "projection",
-          "meaning": ""
+          "meaning": "a method of drawing the curved surface of the Earth on a flat map"
         },
         {
           "word": "distortion",
-          "meaning": ""
+          "meaning": "a change in the size, shape, distance or direction of places caused by flattening the Earth onto a map"
         },
         {
           "word": "atlas",
-          "meaning": ""
+          "meaning": "a book or collection of maps of the world, its continents and countries"
         }
       ],
       "boards": [
@@ -88,7 +90,878 @@
         "gf-lat-long"
       ],
       "hardPart": "Seeing a 3-D hill in flat contour lines takes practice; many children think closely spaced lines mean a high place rather than a steep slope.",
-      "teachTip": "Build a hill from modelling clay, slice it at equal heights with thread and trace each slice onto paper to make a contour map."
+      "teachTip": "Build a hill from modelling clay, slice it at equal heights with thread and trace each slice onto paper to make a contour map.",
+      "lessons": [
+        {
+          "id": "ge-1214-c01-l1",
+          "title": "Spot heights, contours and the shape of the land",
+          "minutes": 45,
+          "goal": "Read heights from spot heights and contours, and describe slopes, hills, valleys, spurs, ridges and plateaus from contour patterns.",
+          "hook": "Hikers planning a route up Mount Kilimanjaro, engineers choosing where a road can cross the Andes and farmers deciding which hillside to terrace all need to know the shape of the land. A flat sheet of paper cannot rise up into hills, so maps use a code of lines and numbers. Learn the code and a flat map becomes a landscape in your head.",
+          "warmUp": {
+            "question": "On a 1:50 000 map, what real distance does 1 cm stand for?",
+            "options": [
+              "500 m",
+              "50 m",
+              "50 km"
+            ],
+            "answer": 0,
+            "explain": "1 cm on the map is 50 000 cm on the ground, and 50 000 cm = 500 m."
+          },
+          "pages": [
+            {
+              "heading": "Showing height on a flat map",
+              "text": "Relief means the height and shape of the land. Heights on maps are measured in metres above mean sea level, the average level of the sea. Maps show relief in several ways. A spot height is a dot with a number beside it, giving the exact height of that point, for example 512. A triangulation pillar, or trig point, is a marker, often a concrete pillar, that surveyors used for measuring; many maps show it as a small triangle with a dot and its height. Atlas maps often use layer colouring: green for lowland, then yellow and brown for higher land, with the highest land in dark brown, purple or white, explained in a colour key. Hill shading adds grey shadows so slopes stand out. On detailed maps the most exact method is the contour line.",
+              "board": [
+                "relief = the height and shape of the land",
+                "heights in metres above sea level",
+                "spot height: · 512",
+                "layer colours: green (low) → brown (high)",
+                "contour lines: the most exact method"
+              ]
+            },
+            {
+              "heading": "Contour lines",
+              "text": "A contour line joins places that are the same height above sea level. Imagine walking all the way round a hill without going up or down at all: your path would trace a contour. The contour interval is the difference in height between neighbouring lines, and it is printed in the map's margin; many 1:50 000 maps use 10 m or 20 m. Not every line is labelled. Often every fifth line is drawn thicker and carries its height, and you count up or down from it. Contour heights are usually printed so that the top of the number faces uphill. Contour lines never cross each other, although at a vertical cliff they may run together into one line.",
+              "board": [
+                "contour = a line joining places of equal height",
+                "contour interval = the height gap between lines",
+                "count up or down from a labelled line",
+                "contours never cross (at a cliff they may merge)"
+              ],
+              "check": {
+                "question": "The contour interval is 10 m. You start on the 230 m contour and cross three more contours going uphill. How high are you?",
+                "options": [
+                  "260 m",
+                  "233 m",
+                  "240 m"
+                ],
+                "answer": 0,
+                "explain": "Each line adds 10 m: 240, 250, 260. Three lines above 230 m is 260 m."
+              }
+            },
+            {
+              "heading": "Steep or gentle?",
+              "text": "The spacing of contours shows the slope. When the lines are close together, the height changes quickly over a short distance, so the slope is steep. When the lines are far apart, the slope is gentle. Where there are no contours over a wide area, the land is flat or almost flat. Be careful: close lines do not mean the land is high. A low sea cliff only 30 m high can have its lines packed together, while the flat top of a high plateau may have hardly any lines at all. Spacing can also change along one slope. Lines far apart near the top and close together near the bottom show a convex slope, which bulges outwards. Lines close together near the top and far apart near the bottom show a concave slope, which curves inwards.",
+              "board": [
+                "close contours → steep slope",
+                "wide contours → gentle slope",
+                "no contours → flat land",
+                "close lines ≠ high land!",
+                "far apart at the top, close at the bottom → convex"
+              ]
+            },
+            {
+              "heading": "Hills, valleys and spurs",
+              "text": "Contour patterns make shapes you can learn to read. A hill or summit shows as rings of contours, one inside another, with the heights rising towards the middle; the top often has a spot height. A valley shows as contours bent into V shapes, or U shapes in a wide valley, with the point of each V facing higher ground, that is, upstream. A river or stream often runs along the bottom, through the points of the Vs. A spur is a tongue of high land sticking out from a hill into lower ground. Its contours also make V or U shapes, but the points face downhill, towards lower ground. To tell a valley from a spur, always read the numbers: do they rise or fall towards the point of the V?",
+              "board": [
+                "hill: rings, with heights rising inwards",
+                "valley: Vs point uphill (upstream)",
+                "spur: Vs point downhill",
+                "read the numbers to tell them apart"
+              ],
+              "check": {
+                "question": "Contours form V shapes with their points facing lower ground. What do they show?",
+                "options": [
+                  "A spur",
+                  "A valley",
+                  "A summit"
+                ],
+                "answer": 0,
+                "explain": "On a spur the Vs point downhill. On a valley they point uphill, upstream."
+              }
+            },
+            {
+              "heading": "Ridges, plateaus and cols",
+              "text": "A ridge is a long, narrow strip of high land, with the ground falling away on both sides; its contours are long and stretched out in the direction of the ridge. A plateau is a large area of high, fairly flat land. Its edges have contours packed close together, but on top there is a wide space with few or no lines. Well-known examples include the Deccan Plateau in India and the Tibetan Plateau in Asia. A col, also called a saddle, is a dip between two hilltops on a ridge: on the map you see two sets of rings with a lower gap between them. Mountain passes, such as the Khyber Pass between Afghanistan and Pakistan, are routes through low points like these.",
+              "board": [
+                "ridge: long stretched contours; land falls away on both sides",
+                "plateau: close lines at the edges, a wide gap on top",
+                "col (saddle): a dip between two summits"
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A footpath crosses contours labelled, in order, 150 m, 160 m, 170 m and 180 m. Is it going up or down, and by how much?",
+              "steps": [
+                "The heights increase along the path, so it is going uphill.",
+                "The contour interval is 160 − 150 = 10 m.",
+                "From 150 m to 180 m is a climb of 180 − 150 = 30 m."
+              ],
+              "answer": "Uphill, climbing 30 m."
+            },
+            {
+              "problem": "Contours bend into sharp Vs, and a stream runs through the point of each V. The points of the Vs face towards the 300 m contour at the head of the valley, and the contours get lower (290 m, 280 m, 270 m) going away from the points. Is this a valley or a spur, and which way does the stream flow?",
+              "steps": [
+                "The points of the Vs face higher ground (towards 300 m).",
+                "Vs pointing uphill show a valley; on a spur they would point downhill.",
+                "Water flows downhill, so the stream flows away from the points of the Vs, from 300 m towards 270 m."
+              ],
+              "answer": "A valley; the stream flows away from the points of the Vs, downhill."
+            },
+            {
+              "problem": "On the west side of a hill the contours are 2 mm apart; on the east side they are 8 mm apart. The summit spot height is 386 m and the contour interval is 20 m. Which side is steeper, and what is the highest contour you would expect to see?",
+              "steps": [
+                "Closer lines mean a steeper slope, so the west side (2 mm) is steeper.",
+                "Contours come in multiples of the interval: 20 m, 40 m, 60 m and so on.",
+                "The highest contour must not be above the summit: 380 m is the largest multiple of 20 that is not above 386 m."
+              ],
+              "answer": "The west side is steeper; the highest contour is 380 m."
+            }
+          ],
+          "together": [
+            {
+              "question": "Contours are drawn every 20 m. How many contour lines lie between the 300 m line and the 400 m line?",
+              "options": [
+                "4",
+                "5",
+                "10"
+              ],
+              "answer": 0,
+              "explain": "Between them come 320, 340, 360 and 380 m: four lines."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What does a contour line join?",
+              "options": [
+                "Places of equal height above sea level",
+                "Places with the same temperature",
+                "Places on the same road"
+              ],
+              "answer": 0,
+              "explain": "A contour joins points at the same height above sea level."
+            },
+            {
+              "question": "Contours very close together show...",
+              "options": [
+                "a steep slope",
+                "high land",
+                "flat land"
+              ],
+              "answer": 0,
+              "explain": "Close lines mean the height changes fast over a short distance: a steep slope. They do not tell you the land is high."
+            },
+            {
+              "question": "A spot height of 512 means...",
+              "options": [
+                "the ground at that dot is 512 m above sea level",
+                "the hill is 512 m wide",
+                "the slope is 512 m long"
+              ],
+              "answer": 0,
+              "explain": "A spot height gives the height of that exact point in metres above sea level."
+            },
+            {
+              "question": "A large area of the map with no contours at all is most likely...",
+              "options": [
+                "flat land",
+                "a cliff",
+                "a steep valley"
+              ],
+              "answer": 0,
+              "explain": "No lines means the height hardly changes, so the land is flat or nearly flat."
+            },
+            {
+              "question": "Contours bend into V shapes pointing towards higher ground, with a stream through them. This is...",
+              "options": [
+                "a valley",
+                "a spur",
+                "a summit"
+              ],
+              "answer": 0,
+              "explain": "Vs pointing uphill (upstream), with a stream in the bottom, show a valley."
+            },
+            {
+              "question": "Rings of contours with the highest number in the middle show...",
+              "options": [
+                "a hill or summit",
+                "a lake",
+                "a valley"
+              ],
+              "answer": 0,
+              "explain": "Heights rising towards the centre of the rings show a hill, with its top in the middle."
+            },
+            {
+              "question": "On a plateau, the contours are...",
+              "options": [
+                "close together at the edges, with a wide space on top",
+                "close together everywhere",
+                "bent into tight Vs on top"
+              ],
+              "answer": 0,
+              "explain": "A plateau has steep edges (close lines) and a high, fairly flat top (few lines)."
+            },
+            {
+              "question": "A hilltop has a spot height of 846 m and the contour interval is 20 m. What are the highest contour around the top and the next one down?",
+              "options": [
+                "840 m and 820 m",
+                "846 m and 826 m",
+                "850 m and 830 m"
+              ],
+              "answer": 0,
+              "explain": "Contours are multiples of 20 m. The largest one not above 846 m is 840 m; the next one down is 820 m."
+            }
+          ],
+          "remember": [
+            "Heights are in metres above sea level: a spot height gives one point; contours join points of equal height.",
+            "The contour interval is the height gap between lines; count up or down from a labelled line.",
+            "Close contours = steep; far apart = gentle; none = flat. Close does not mean high.",
+            "Valley: Vs point uphill. Spur: Vs point downhill. Hill: rings rising inwards.",
+            "Plateau: steep edges and a wide flat top. Col: a dip between two summits."
+          ],
+          "activity": {
+            "title": "Clay hill contour map",
+            "materials": [
+              "modelling clay or play dough",
+              "a sheet of paper on a piece of cardboard",
+              "a ruler",
+              "strong thread or dental floss",
+              "2 cocktail sticks",
+              "a pencil"
+            ],
+            "steps": [
+              "On the paper, build a hill about 5 cm tall with one steep side and one gentle side. Press a small valley into the gentle side with your finger.",
+              "Draw round the base of the hill: this is the 0 m line. Push the two cocktail sticks straight down through the hill and into the paper, then pull them out: they leave holes in every layer and in the paper.",
+              "Stand the ruler upright beside the hill. With the thread, slice the hill across at 4 cm, 3 cm, 2 cm and 1 cm above the paper.",
+              "Take the layer that starts at 1 cm, line up its two holes over the holes in the paper and draw round its base: this is the 100 m line (1 cm of clay = 100 m). Do the same for the 2, 3 and 4 cm layers (200, 300 and 400 m).",
+              "Label your contours. Find the steep side, the gentle side and the V shapes of the valley on your contour map."
+            ],
+            "safety": "Cocktail sticks are sharp: point them away from fingers and keep them away from small children. Slice with thread, not a knife. Wash your hands after using clay."
+          },
+          "tutor": {
+            "prepare": "Modelling clay, a ruler, thread, two cocktail sticks, paper on cardboard and a pencil. If you can, find a real map with contours (a walking map, or a free online topographic map such as OpenTopoMap) to look at together. Read the pages yourself first (10 minutes).",
+            "steps": [
+              "Ask the warm-up question, then read the hook. Ask: how could a flat map show a mountain?",
+              "Read page 1. Find a spot height and the colour key on an atlas page or an online map.",
+              "Read page 2. Draw three rings on paper and label them 100, 110 and 120 m. Ask: what is the contour interval?",
+              "Read page 3. Draw two hills: one with rings close together, one with rings far apart. Ask which is steeper and which is higher.",
+              "Read pages 4 and 5. Draw a valley and a spur side by side with their heights and ask the student to say which is which.",
+              "Work through the examples aloud, then the together question.",
+              "Let the student do the practice alone, then build the clay hill and make its contour map."
+            ],
+            "mistakes": [
+              "Thinking close contours mean high land: compare a low sea cliff (close lines, low height) with a high plateau (few lines, high land).",
+              "Mixing up valleys and spurs: always read the heights; Vs pointing to higher numbers are valleys.",
+              "Forgetting the contour interval when counting: write the interval in the corner of the page before counting lines.",
+              "Taking the highest contour as the top of the hill: the top is a little higher than the last ring; look for a spot height."
+            ],
+            "ifStuck": "Look at a staircase from the side and from above. Each step edge is like a contour: all along it the height is the same. Steps close together make a steep stair; steps far apart make a gentle one. Then go back to the clay hill.",
+            "stretch": "Ask: a path starts on the 120 m contour and finishes on the 180 m contour, 600 m further on (measured flat on the map). How much does it climb, and how many metres along does it go for each metre up? (60 m; 600 ÷ 60 = 10 m along for every 1 m up.)"
+          }
+        },
+        {
+          "id": "ge-1214-c01-l2",
+          "title": "Drawing a cross-section",
+          "minutes": 45,
+          "goal": "Draw a cross-section from a contour map, choose a vertical scale and work out the vertical exaggeration.",
+          "hook": "Engineers planning a railway across the hills of Ethiopia, and organisers planning a cycle race up an Alpine pass, draw a cross-section first. It shows every climb and drop along the way in one picture. You can make one from any contour map with a strip of paper and a pencil.",
+          "warmUp": {
+            "question": "Contours are close together on the west side of a hill and far apart on the east side. Which side is steeper?",
+            "options": [
+              "The west side",
+              "The east side",
+              "Both sides are the same"
+            ],
+            "answer": 0,
+            "explain": "Close contours mean a steep slope, so the west side is steeper."
+          },
+          "pages": [
+            {
+              "heading": "What a cross-section shows",
+              "text": "A cross-section is a side view of the land along a straight line, as if you had cut through the landscape like a cake and looked at the cut face. The line is usually marked on the map from a point A to a point B. The finished drawing shows the profile of the land: where it rises and falls, how steep each slope is, where the hilltops and valley bottoms are, and what sits on the surface, such as a river, a road or a village. Geographers use cross-sections to compare landscapes, to plan routes and to explain why things were built where they are. The height graph on a hiking or cycling app is a cross-section along a route.",
+              "board": [
+                "cross-section = a side view along a line A–B",
+                "shows rises, falls, steep and gentle slopes",
+                "label rivers, roads and villages on it"
+              ]
+            },
+            {
+              "heading": "Step 1: mark the strip",
+              "text": "Lay the straight edge of a strip of paper along the line from A to B and hold it still. Mark A and B on the strip. Then make a small tick on the strip at every point where a contour line crosses the edge, and write the contour's height beside each tick. Also tick features such as rivers, roads and spot heights that lie on the line. Take your time: one missed contour changes the shape of the whole section. Where two neighbouring ticks have the same height, the land between them is either a hilltop or a valley bottom, so note which, using the contours on either side and any river or spot height.",
+              "board": [
+                "lay the paper edge along A–B",
+                "mark A and B",
+                "tick every contour and write its height",
+                "tick rivers, roads and spot heights",
+                "same height twice → hilltop or valley: note which"
+              ]
+            },
+            {
+              "heading": "Step 2: draw the axes",
+              "text": "On graph paper, draw a horizontal line exactly as long as A–B on the map. This is the horizontal axis, so its scale is the map's scale. At each end draw a vertical axis for height. Choose a vertical scale that fits the range of heights: for example, 1 cm for 20 m if the land goes from 100 m to 200 m. Start the vertical axis at a round number just below the lowest height, not always at sea level, so that the section fills the space. Label both axes with their units, and write A at the left end and B at the right.",
+              "board": [
+                "horizontal axis = the length of A–B (map scale)",
+                "vertical axis = height in metres",
+                "choose a vertical scale that fits the heights",
+                "label axes and units, A and B"
+              ]
+            },
+            {
+              "heading": "Step 3: plot and join",
+              "text": "Lay the paper strip along the horizontal axis with A and B matching its ends. Above each tick, put a small dot at the correct height on the vertical scale. Join the dots with a smooth freehand curve, not straight ruler lines, because real land curves. On a hilltop the land keeps rising a little above the highest contour, so round off the top slightly above it, or up to the spot height if there is one. In a valley the land dips a little below the lowest contour. Finally label features with arrows (river, road, woodland), add a title and write both scales.",
+              "board": [
+                "a dot at the right height above each tick",
+                "join the dots with a smooth curve",
+                "hilltops round off above the top contour",
+                "valleys dip below the lowest contour",
+                "title, labels and both scales"
+              ]
+            },
+            {
+              "heading": "Vertical exaggeration",
+              "text": "Real hills are much wider than they are tall, so a cross-section drawn with the same scale up and across would look almost flat. We stretch the vertical scale to make the shape clear. The vertical exaggeration says how many times it is stretched: divide what 1 cm stands for across by what 1 cm stands for up, in the same units. On a 1:50 000 map, 1 cm across stands for 500 m. If 1 cm up stands for 100 m, the vertical exaggeration is 500 ÷ 100 = 5, written ×5. Always state it, because a stretched section makes slopes look steeper than they really are.",
+              "board": [
+                "VE = horizontal scale ÷ vertical scale (same units)",
+                "1:50 000 → 1 cm = 500 m across",
+                "1 cm = 100 m up",
+                "VE = 500 ÷ 100 = ×5"
+              ],
+              "check": {
+                "question": "The horizontal scale is 1:50 000 and the vertical scale is 1 cm = 250 m. What is the vertical exaggeration?",
+                "options": [
+                  "×2",
+                  "×5",
+                  "×200"
+                ],
+                "answer": 0,
+                "explain": "1 cm across = 500 m and 1 cm up = 250 m, so VE = 500 ÷ 250 = ×2."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A cross-section line runs from A in the west to B in the east and is 6 cm long on a 1:50 000 map. The strip has these ticks (distance from A, height): 0 cm 100 m; 1.0 cm 120 m; 1.4 cm 140 m; 1.8 cm 160 m; 3.0 cm 160 m; 3.8 cm 140 m; 4.8 cm 120 m; 6.0 cm 100 m. Describe the section and give its length on the ground.",
+              "steps": [
+                "Draw a 6 cm horizontal axis and a vertical axis from 100 m to 180 m (1 cm = 20 m).",
+                "Plot each height above its distance and join the dots with a smooth curve.",
+                "Between the two 160 m ticks (1.8 cm and 3.0 cm) is the hilltop, so round it off a little above 160 m.",
+                "On the west side the ticks near the top are 0.4 cm apart; on the east side they are 0.8 to 1.2 cm apart, so the west slope is steeper.",
+                "Ground length: 6 cm × 500 m = 3000 m = 3 km."
+              ],
+              "answer": "One hill, between 160 m and 180 m high at the top, steeper on the west (A) side; the section is 3 km long."
+            },
+            {
+              "problem": "A map is at 1:25 000. The cross-section's vertical scale is 1 cm to 50 m. What is the vertical exaggeration?",
+              "steps": [
+                "Horizontal: 1 cm on the map = 25 000 cm = 250 m.",
+                "Vertical: 1 cm = 50 m.",
+                "VE = 250 ÷ 50 = 5."
+              ],
+              "answer": "×5"
+            },
+            {
+              "problem": "A student's cross-section has a flat top drawn exactly at the highest contour (280 m), and straight ruler lines between the dots. A spot height of 291 m lies on the line. What should the student fix?",
+              "steps": [
+                "Real land does not change slope in sharp corners, so the dots should be joined with a smooth curve.",
+                "Between the two 280 m ticks the land rises above 280 m.",
+                "The spot height shows that the top is 291 m, so the curve should rise to 291 m at that point."
+              ],
+              "answer": "Join the dots with a smooth curve and round the top up to 291 m at the spot height."
+            }
+          ],
+          "together": [
+            {
+              "question": "On a 1:50 000 map, a cross-section line is 8 cm long. How long is it on the ground?",
+              "options": [
+                "4 km",
+                "400 m",
+                "40 km"
+              ],
+              "answer": 0,
+              "explain": "1 cm = 500 m, so 8 cm = 8 × 500 m = 4000 m = 4 km."
+            }
+          ],
+          "practice": [
+            {
+              "question": "A cross-section drawn from a contour map shows...",
+              "options": [
+                "the side view of the land's surface along a line",
+                "the land seen from directly above",
+                "the layers of rock deep underground"
+              ],
+              "answer": 0,
+              "explain": "A cross-section from contours shows the profile of the surface along the line A–B."
+            },
+            {
+              "question": "On the paper strip, you should mark...",
+              "options": [
+                "every point where a contour crosses the line, with its height",
+                "only the start and the end",
+                "every road on the whole map"
+              ],
+              "answer": 0,
+              "explain": "Every contour crossing gives a height to plot; missing one changes the shape."
+            },
+            {
+              "question": "Why is the vertical scale usually stretched?",
+              "options": [
+                "To make the shape of the land easy to see",
+                "Because hills are taller than they are wide",
+                "To make the line A–B longer"
+              ],
+              "answer": 0,
+              "explain": "Real hills are far wider than they are tall, so without stretching the section would look almost flat."
+            },
+            {
+              "question": "The horizontal scale is 1:25 000 and the vertical scale is 1 cm = 25 m. What is the vertical exaggeration?",
+              "options": [
+                "×10",
+                "×25",
+                "×1"
+              ],
+              "answer": 0,
+              "explain": "1 cm across = 250 m; 1 cm up = 25 m; 250 ÷ 25 = ×10."
+            },
+            {
+              "question": "Where the ticks on the strip are close together, the cross-section...",
+              "options": [
+                "rises or falls steeply",
+                "is flat",
+                "is always at its highest point"
+              ],
+              "answer": 0,
+              "explain": "Close ticks mean the height changes over a short distance: a steep slope."
+            },
+            {
+              "question": "The highest contour crossed by A–B is 380 m, the contour interval is 20 m, and there is no spot height. The hilltop along the line is...",
+              "options": [
+                "at least 380 m but below 400 m",
+                "exactly 400 m",
+                "below 380 m"
+              ],
+              "answer": 0,
+              "explain": "The land reaches 380 m but the line never crosses the 400 m contour, so the top is between them."
+            },
+            {
+              "question": "The dots on a cross-section should be joined with...",
+              "options": [
+                "a smooth freehand curve",
+                "straight ruler lines",
+                "dotted lines only"
+              ],
+              "answer": 0,
+              "explain": "Real land curves gently, so a smooth freehand curve is more accurate."
+            },
+            {
+              "question": "A cross-section line on a 1:25 000 map is 12 cm long. How long is it on the ground?",
+              "options": [
+                "3 km",
+                "300 m",
+                "30 km"
+              ],
+              "answer": 0,
+              "explain": "1 cm = 250 m, so 12 cm = 12 × 250 m = 3000 m = 3 km."
+            }
+          ],
+          "remember": [
+            "A cross-section is a side view of the land along a straight line A–B.",
+            "Tick every contour crossing on a paper strip, then plot each height above its tick.",
+            "Join the dots with a smooth curve; round hilltops slightly above the top contour.",
+            "Vertical exaggeration = horizontal scale ÷ vertical scale, in the same units; always state it.",
+            "Label the features, both scales, A and B, and give a title."
+          ],
+          "activity": {
+            "title": "Cross-section of your clay hill",
+            "materials": [
+              "the contour map of your clay hill from lesson 1 (or any contour map)",
+              "the clay hill layers, if you kept them",
+              "a strip of paper",
+              "a ruler",
+              "graph or squared paper",
+              "a pencil"
+            ],
+            "steps": [
+              "Draw a straight line A–B across your contour map, through the top of the hill.",
+              "Lay the paper strip along A–B and tick every contour, writing its height.",
+              "Draw the axes on graph paper: the horizontal axis as long as A–B, and the vertical axis from 0 m to 500 m at 1 cm = 100 m.",
+              "Plot the dots and join them with a smooth curve.",
+              "Stack the clay layers back together and look at the hill from the side along the same line. Do the steep and gentle sides match your drawing?"
+            ]
+          },
+          "tutor": {
+            "prepare": "Graph or squared paper, a strip of paper, a ruler and a pencil. Draw or print a simple contour map with a line A–B, or use the clay-hill map from lesson 1. Read the pages first and try one cross-section yourself (10 minutes).",
+            "steps": [
+              "Ask the warm-up question, then read the hook. If you can, show the height graph of a route on a hiking or cycling app: that is a cross-section.",
+              "Read page 1. Ask: what will a cross-section show that the map does not?",
+              "Read page 2. Mark the strip together on your contour map, saying each height aloud.",
+              "Read page 3. Draw the axes together; let the student choose the vertical scale.",
+              "Read page 4. The student plots the dots and joins them; check that the hilltop is rounded above the top contour.",
+              "Read page 5. Work out the vertical exaggeration together.",
+              "Work through the examples and the together question, then the practice alone."
+            ],
+            "mistakes": [
+              "Missing a contour on the strip: count the lines crossing A–B on the map and the ticks on the strip; the two numbers must match.",
+              "Joining dots with a ruler: real land curves, so draw freehand.",
+              "Flat tops at the highest contour: the land keeps rising between the two highest ticks.",
+              "Mixing units when working out vertical exaggeration: change both scales into metres first."
+            ],
+            "ifStuck": "Make a cross-section of a staircase: measure the height and depth of each step, plot them on squared paper, and see the zigzag profile. Then try a hill with only three contours.",
+            "stretch": "Ask: on your section, could a person standing at A see a house at B? Draw a straight line of sight from A to B; if the land rises above it anywhere, the view is blocked."
+          }
+        },
+        {
+          "id": "ge-1214-c01-l3",
+          "title": "Map projections and atlas maps",
+          "minutes": 45,
+          "goal": "Explain why every flat world map distorts the Earth, choose a suitable projection, and use latitude, longitude and scale together on atlas maps.",
+          "hook": "On many world maps, Greenland looks about as big as Africa. In fact Africa is about 14 times bigger. The map is not wrong on purpose: it is impossible to flatten a round Earth without changing something. Knowing what each map changes stops you being fooled.",
+          "warmUp": {
+            "question": "Which lines measure how far north or south of the Equator a place is?",
+            "options": [
+              "Lines of latitude",
+              "Lines of longitude",
+              "Contour lines"
+            ],
+            "answer": 0,
+            "explain": "Latitude measures distance north or south of the Equator, from 0° to 90°."
+          },
+          "pages": [
+            {
+              "heading": "Peeling the orange",
+              "text": "The Earth is very nearly a sphere. Try to flatten the peel of an orange and it splits and tears; stretch it to fill the gaps and it bulges. Mapmakers face the same problem. A map projection is a method of transferring the curved surface of the Earth onto a flat map. Every projection distorts at least one of four things: the areas (sizes) of places, their shapes, the distances between them, or the directions from one to another. Only a globe shows all four correctly, but a globe cannot show much detail, cannot show the whole world at once and is awkward to carry. So mapmakers choose the projection that keeps true the property they need most.",
+              "board": [
+                "projection = round Earth → flat map",
+                "it always distorts: area, shape, distance or direction",
+                "only a globe keeps all four true",
+                "choose the projection for the job"
+              ]
+            },
+            {
+              "heading": "The Mercator projection",
+              "text": "In 1569 the Flemish mapmaker Gerardus Mercator published a world map for sailors. On his projection, a straight line between two ports is a line of constant compass bearing, so a navigator can steer one fixed direction all the way. It also keeps the shapes of small areas true. The price is size: the map stretches places more and more the further they are from the Equator. Greenland (about 2.2 million km²) looks as big as Africa (about 30.4 million km²), and Antarctica becomes a huge band along the bottom of the map. Many online street maps use a version of Mercator, because when you zoom in, the shapes of streets and the angles at junctions stay true.",
+              "board": [
+                "Mercator (1569): made for sailors",
+                "straight line = constant compass bearing",
+                "true shapes of small areas",
+                "sizes grow towards the poles",
+                "Africa ≈ 14 × Greenland"
+              ],
+              "check": {
+                "question": "On a Mercator map, which looks much bigger than it really is?",
+                "options": [
+                  "Greenland",
+                  "Kenya, on the Equator",
+                  "Nothing: Mercator shows true sizes"
+                ],
+                "answer": 0,
+                "explain": "Mercator stretches places far from the Equator, so Greenland looks far too big. Places on the Equator are hardly stretched."
+              }
+            },
+            {
+              "heading": "Equal-area maps and compromises",
+              "text": "An equal-area projection shows every country at its true size compared with the others, so Africa really does look about 14 times bigger than Greenland. The Gall-Peters projection and the newer Equal Earth projection (2018) are examples. To keep areas true, they squash or stretch shapes, especially near the edges of the map. Other projections are compromises: the Robinson and Winkel tripel projections get no single property perfect, but keep every distortion fairly small, so the world looks about right. Many atlases and wall maps use them. Choose by purpose: for sailing or street maps, Mercator; for a map comparing the sizes, forest cover or population density of countries, an equal-area projection; for a general world wall map, a compromise.",
+              "board": [
+                "equal-area: true sizes, shapes squashed (Gall-Peters, Equal Earth)",
+                "compromise: small errors everywhere (Robinson, Winkel tripel)",
+                "sailing → Mercator; comparing sizes → equal-area"
+              ]
+            },
+            {
+              "heading": "Finding places with latitude and longitude",
+              "text": "Atlas maps carry a grid of latitude and longitude, often drawn every 10° or 15°. Latitude, given first, tells you how far north or south of the Equator a place is, from 0° to 90°N or 90°S. Longitude tells you how far east or west of the Prime Meridian (0°, which runs through Greenwich in London) it is, from 0° to 180°E or 180°W. Between the drawn lines, estimate: halfway between 20°N and 30°N is about 25°N. For example, Cairo is at about 30°N 31°E, Nairobi about 1°S 37°E, Tokyo about 36°N 140°E and Buenos Aires about 35°S 58°W. Always include the letters N or S and E or W, or the position is meaningless.",
+              "board": [
+                "latitude first: 0°–90° N or S of the Equator",
+                "longitude second: 0°–180° E or W of the Prime Meridian",
+                "Cairo ≈ 30°N 31°E · Nairobi ≈ 1°S 37°E",
+                "Buenos Aires ≈ 35°S 58°W"
+              ],
+              "check": {
+                "question": "Which city is in both the Southern and the Western Hemispheres?",
+                "options": [
+                  "Buenos Aires",
+                  "Tokyo",
+                  "Cairo"
+                ],
+                "answer": 0,
+                "explain": "Buenos Aires is at about 35°S 58°W: south of the Equator and west of the Prime Meridian."
+              }
+            },
+            {
+              "heading": "Distance on an atlas map",
+              "text": "Atlas maps are small-scale maps: they show large areas with little detail. A scale of 1:10 000 000 means 1 cm on the map stands for 10 000 000 cm, which is 100 km. Measure the straight distance with a ruler, then multiply. You can also use the grid: every degree of latitude is about 111 km, because lines of latitude are evenly spaced. So two places on the same line of longitude, 10° apart, are about 1110 km apart. Degrees of longitude shrink towards the poles, because the meridians meet there: one degree is about 111 km at the Equator but only about 56 km at 60°N. On a world map the true scale changes from place to place, so measure most carefully on maps of smaller regions.",
+              "board": [
+                "1:10 000 000 → 1 cm = 100 km",
+                "1° of latitude ≈ 111 km",
+                "1° of longitude: ≈ 111 km at the Equator, ≈ 56 km at 60°",
+                "world maps: the scale changes across the map"
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Why does Greenland look as big as Africa on a Mercator map, and how big is Africa really compared with it?",
+              "steps": [
+                "Mercator stretches places more the further they are from the Equator.",
+                "Greenland lies far north, between about 60°N and 83°N, so it is stretched a great deal.",
+                "Africa lies across the Equator, so it is stretched much less.",
+                "Real areas: Africa about 30.4 million km², Greenland about 2.2 million km²; 30.4 ÷ 2.2 ≈ 14."
+              ],
+              "answer": "Mercator exaggerates high-latitude places; Africa is really about 14 times bigger than Greenland."
+            },
+            {
+              "problem": "Choose a projection for (a) a ship's navigation chart and (b) a map comparing the forest area of every country.",
+              "steps": [
+                "(a) A navigator needs a straight line on the chart to be a constant compass bearing: Mercator does this.",
+                "(b) Comparing areas needs true sizes, so an equal-area projection is right.",
+                "Mercator would be a poor choice for (b): it would exaggerate the areas of northern countries such as Canada and Russia compared with tropical countries such as Brazil and the DR Congo."
+              ],
+              "answer": "(a) Mercator; (b) an equal-area projection."
+            },
+            {
+              "problem": "Oslo is at about 60°N 11°E and Rome at about 42°N 12°E. Estimate the distance between them.",
+              "steps": [
+                "Their longitudes are almost the same (11°E and 12°E), so they lie nearly on one meridian.",
+                "The difference in latitude is 60° − 42° = 18°.",
+                "Each degree of latitude is about 111 km: 18 × 111 = 1998 km."
+              ],
+              "answer": "About 2000 km."
+            }
+          ],
+          "together": [
+            {
+              "question": "An atlas map has a scale of 1:10 000 000. Two cities are 4.5 cm apart on it. How far apart are they really?",
+              "options": [
+                "450 km",
+                "45 km",
+                "4500 km"
+              ],
+              "answer": 0,
+              "explain": "1 cm = 100 km, so 4.5 cm = 4.5 × 100 km = 450 km."
+            }
+          ],
+          "practice": [
+            {
+              "question": "Why does every flat world map distort the Earth?",
+              "options": [
+                "A curved surface cannot be flattened without stretching, squashing or tearing",
+                "Mapmakers make mistakes on purpose",
+                "The Earth is flat near the Equator"
+              ],
+              "answer": 0,
+              "explain": "Like orange peel, the Earth's curved surface cannot lie flat without some distortion."
+            },
+            {
+              "question": "On a Mercator map, Greenland looks...",
+              "options": [
+                "far bigger than it really is",
+                "smaller than it really is",
+                "exactly its true size"
+              ],
+              "answer": 0,
+              "explain": "Mercator stretches high-latitude places, so Greenland looks about as big as Africa."
+            },
+            {
+              "question": "Which type of projection should you use to compare the areas of countries?",
+              "options": [
+                "An equal-area projection",
+                "The Mercator projection",
+                "Any projection, because they all show area correctly"
+              ],
+              "answer": 0,
+              "explain": "Only an equal-area projection shows every country at its true relative size."
+            },
+            {
+              "question": "What was the Mercator projection first made for?",
+              "options": [
+                "Navigation at sea",
+                "Comparing the sizes of countries",
+                "Showing the height of mountains"
+              ],
+              "answer": 0,
+              "explain": "Mercator made it for sailors: a straight line on it is a constant compass bearing."
+            },
+            {
+              "question": "Cairo is at about 30°N 31°E. In which hemispheres is it?",
+              "options": [
+                "Northern and Eastern",
+                "Southern and Western",
+                "Northern and Western"
+              ],
+              "answer": 0,
+              "explain": "N means north of the Equator and E means east of the Prime Meridian."
+            },
+            {
+              "question": "Two places on the same meridian are 5° of latitude apart. About how far apart are they?",
+              "options": [
+                "About 555 km",
+                "About 55 km",
+                "About 5550 km"
+              ],
+              "answer": 0,
+              "explain": "Each degree of latitude is about 111 km: 5 × 111 = 555 km."
+            },
+            {
+              "question": "On a map with a scale of 1:5 000 000, what does 1 cm stand for?",
+              "options": [
+                "50 km",
+                "5 km",
+                "500 km"
+              ],
+              "answer": 0,
+              "explain": "5 000 000 cm = 50 000 m = 50 km."
+            },
+            {
+              "question": "Why is a degree of longitude shorter near the poles than at the Equator?",
+              "options": [
+                "Lines of longitude meet at the poles",
+                "Lines of latitude meet at the poles",
+                "The Earth is wider at the poles"
+              ],
+              "answer": 0,
+              "explain": "Meridians (lines of longitude) get closer together until they meet at the poles, so a degree of longitude covers less distance there."
+            }
+          ],
+          "remember": [
+            "A projection turns the round Earth into a flat map, and always distorts area, shape, distance or direction.",
+            "Mercator keeps directions and local shapes for navigation but exaggerates sizes towards the poles.",
+            "Equal-area maps show true sizes; compromise maps keep every error small.",
+            "Latitude first, then longitude, always with N or S and E or W.",
+            "1° of latitude ≈ 111 km; use the scale for atlas distances, carefully on world maps."
+          ],
+          "activity": {
+            "title": "Peel the orange",
+            "materials": [
+              "an orange",
+              "a washable marker",
+              "a knife (for the adult only)",
+              "a sheet of paper",
+              "a globe, or a world map in an atlas or online"
+            ],
+            "steps": [
+              "Draw a rough Equator and a few blobs for continents on the orange with the marker.",
+              "The adult scores the peel from top to bottom with the knife in four to six strips, without cutting into the fruit.",
+              "Peel it off in as few pieces as possible and try to lay the peel flat on the paper.",
+              "Notice what happens: the pieces split, gaps open, and shapes stretch if you press them flat.",
+              "Compare Greenland and Africa on a globe and on a Mercator-style map (many online street maps). Which shows the true sizes?"
+            ],
+            "safety": "Only the adult uses the knife. Wash your hands after handling the marker and the peel."
+          },
+          "tutor": {
+            "prepare": "An orange, a marker, a knife for you, a globe if you have one, and an atlas or an online world map. A ruler and a calculator. Read the pages first (10 minutes).",
+            "steps": [
+              "Ask the warm-up question, then read the hook. Ask: which looks bigger on a classroom world map, Greenland or Africa?",
+              "Read page 1, then do the orange-peel activity together.",
+              "Read page 2. Find Greenland and Africa on a Mercator-style map, then on a globe.",
+              "Read page 3. Ask: which projection would you choose for a map of world population density, and why?",
+              "Read page 4. Find three cities in an atlas from their latitude and longitude, then give the latitude and longitude of your own town.",
+              "Read page 5. Measure the distance between two cities on an atlas map using the scale.",
+              "Work through the examples and the together question, then the practice alone."
+            ],
+            "mistakes": [
+              "Thinking one projection is the 'right' map: every projection is a choice; ask what it keeps true and what it changes.",
+              "Giving longitude before latitude, or leaving out N, S, E or W: write 'lat, long' at the top of the page as a reminder.",
+              "Converting scales wrongly: 1 000 000 cm is 10 km, not 1 km; divide centimetres by 100 000 to get kilometres.",
+              "Using the 111 km rule for longitude: it works for latitude everywhere, but for longitude only at the Equator."
+            ],
+            "ifStuck": "Use a ball and a sheet of paper: try to wrap the paper round the ball without creases or gaps. It cannot be done, and that is the projection problem.",
+            "stretch": "Ask: Quito (about 0°, 78°W) and Singapore (about 1°N, 104°E) are both near the Equator. About how many degrees of longitude apart are they, going the shorter way? (78 + 104 = 182°, so the shorter way round is 360 − 182 = 178°.)"
+          }
+        }
+      ],
+      "test": [
+        {
+          "question": "The contour interval is 5 m. A point lies on the third contour above the 50 m line. How high is it?",
+          "options": [
+            "65 m",
+            "53 m",
+            "55 m"
+          ],
+          "answer": 0,
+          "explain": "The contours above 50 m are 55, 60 and 65 m, so the third one is 65 m."
+        },
+        {
+          "question": "Which contour pattern shows a gentle slope?",
+          "options": [
+            "Contours far apart",
+            "Contours close together",
+            "Contours that cross"
+          ],
+          "answer": 0,
+          "explain": "Far-apart lines mean the height changes slowly: a gentle slope. Contours never cross."
+        },
+        {
+          "question": "A river flows through V-shaped contours. Which way do the points of the Vs face?",
+          "options": [
+            "Upstream, towards higher ground",
+            "Downstream, towards lower ground",
+            "Towards the river's mouth"
+          ],
+          "answer": 0,
+          "explain": "In a valley the Vs point uphill, which is upstream."
+        },
+        {
+          "question": "Which statement about closely spaced contours is correct?",
+          "options": [
+            "They show a steep slope, which may be on high or low land",
+            "They always show the highest land on the map",
+            "They show flat land"
+          ],
+          "answer": 0,
+          "explain": "Spacing shows steepness, not height: a low sea cliff and a high mountain face can both have close lines."
+        },
+        {
+          "question": "On a cross-section, how should the land be drawn between two neighbouring ticks that are both 220 m, on a hilltop?",
+          "options": [
+            "Rising a little above 220 m",
+            "Flat at exactly 220 m",
+            "Dipping below 220 m"
+          ],
+          "answer": 0,
+          "explain": "On a hilltop the land between the two crossings of the 220 m contour is higher than 220 m."
+        },
+        {
+          "question": "The horizontal scale is 1:50 000 and the vertical scale is 1 cm = 50 m. What is the vertical exaggeration?",
+          "options": [
+            "×10",
+            "×5",
+            "×50"
+          ],
+          "answer": 0,
+          "explain": "1 cm across = 500 m; 1 cm up = 50 m; 500 ÷ 50 = ×10."
+        },
+        {
+          "question": "A world map shows Africa about 14 times bigger than Greenland. Which kind of projection is it most likely to be?",
+          "options": [
+            "Equal-area",
+            "Mercator",
+            "One that shows true sizes only near the poles"
+          ],
+          "answer": 0,
+          "explain": "Africa really is about 14 times bigger, so the map keeps true areas: an equal-area projection."
+        },
+        {
+          "question": "Why do many online street maps use a version of Mercator?",
+          "options": [
+            "When you zoom in, the shapes and angles of streets stay true",
+            "It shows the true sizes of continents",
+            "It has no distortion at all"
+          ],
+          "answer": 0,
+          "explain": "Mercator keeps local shapes and angles true, which matters on a street map; sizes on a whole-world view are distorted."
+        },
+        {
+          "question": "Nairobi is at about 1°S 37°E. Which is true?",
+          "options": [
+            "It is just south of the Equator and east of the Prime Meridian",
+            "It is far north of the Equator",
+            "It is west of the Prime Meridian"
+          ],
+          "answer": 0,
+          "explain": "1°S is just south of the Equator, and 37°E is east of the Prime Meridian."
+        },
+        {
+          "question": "Two towns lie on the same meridian at 10°N and 25°N. Roughly how far apart are they?",
+          "options": [
+            "About 1665 km",
+            "About 1110 km",
+            "About 3885 km"
+          ],
+          "answer": 0,
+          "explain": "They are 25° − 10° = 15° of latitude apart, and 15 × 111 km = 1665 km."
+        }
+      ]
     },
     {
       "id": "ge-1214-c02",
