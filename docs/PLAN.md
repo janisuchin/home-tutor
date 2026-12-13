@@ -185,6 +185,13 @@ Legend: ✅ done (round 1 unless marked R2) · 🟡 partly done · ⬜ not start
 - ✅ Polish: the explore search finds an activity by what it needs (its Basic materials) and says so; an exact title comes first.
 - ✅ Five English slips fixed, two of them safety lines (D-149).
 
+## Round 22 additions (run on the owner's PC)
+
+- ✅ One spelling per term in Hindi and Gujarati: a house glossary the content validator checks, applied in every chunk (2,128 texts), the round 20 and 21 checklist items ticked (D-162).
+- ✅ Polish: the explore search finds the house spelling from a keyboard spelling (D-163).
+- ✅ Five older lines that called a century a decade, with a test (D-164).
+- ⬜ A native speaker to review with the workflow (now with the house glossary); the medical and first-aid review, then health and first aid in Hindi and Gujarati; New marks across devices (open question 6).
+
 ## Round 21 additions (run on the owner's PC)
 
 - ✅ The full lesson text of the 107 country geography items in Hindi and Gujarati, lazy per language and country like history (checked, rechecked, exported for review; D-158).

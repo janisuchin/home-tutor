@@ -574,3 +574,18 @@ and no key exists.
   chunks (`COUNTRY_CHUNK`: `<lang>-(history|geography)-(ae|gb|in|pk|us)-<hash>.js`) of other countries;
   `KEEP[lang]` holds the latest save request's list, and `cacheLanguage()` makes one more pass when it
   changes during a run. Messages without a list save and count every chunk.
+- **House glossary (D-162).** `content/house-glossary.json` holds, per language, `terms` (a house form
+  `use`, the forms to `avoid`, a reason, optional `where` (a regex on file and JSON path), `except`
+  phrases, `gloss` and `join` for the Gujarati endings written joined) and `spellings` (avoided form to
+  house form). `scripts/house-glossary.ts`: `houseRules()` flattens a language, `glossaryProblems()`
+  checks the glossary itself, `findSlips()` splits a text into words (a Latin run and an Indic run are
+  two words, so UAEમાં is found) and looks one-word forms up in a set, with one regex only for the
+  forms of more than one word; a form right after the house form inside brackets (a gloss) or inside an
+  `except` phrase is allowed. `houseFiles()` lists the Hindi or Gujarati lesson and catalogue chunks,
+  the app strings, the language words and the game files (a game line is read only when it is in that
+  language's script). `checkHouseGlossary()` runs in `validateAll()` (stats `houseForms:<lang>`);
+  `npx tsx scripts/house-glossary.ts --fix` writes the house forms and keeps CRLF or LF.
+- **Search folding (D-163).** `foldSpelling()` and `matchForm()` in `src/core/search.ts` fold the
+  nuqta, the chandrabindu, the open e and o, long i and u, a half nasal before a consonant and ये after a
+  vowel, for the query and the texts alike; `normalise()` is unchanged and the shown texts are never
+  folded.
