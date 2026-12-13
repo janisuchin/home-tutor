@@ -500,7 +500,7 @@ kept. Done:
       Gujarati was already ટકાઉ.
 - [x] The UK's four nations: राष्ट्र / રાષ્ટ્રો, as the history lessons and the ladder say; देश / દેશ stays
       for a country in general and in the question एक देश या चार?.
-- [x] One spelling for 137 Hindi and 248 Gujarati word families: the nuqta (काग़ज़, ख़ाली, ग़लत, but
+- [x] One spelling for 139 Hindi and 248 Gujarati word families: the nuqta (काग़ज़, ख़ाली, ग़लत, but
       तरीका, कदम, नक्शा, as the lessons wrote them most; गुफा without it), the chandrabindu (उँगली), ये or
       ए endings (पहिये, किराए), हिंदी, कंपास, टिंबकटू; Gujarati ૉ and ૅ (બોટલ, ચૉકલેટ, પૅકેટ, સ્ટૉપ, કૅનેડા), long or short i and u
       (કમ્પ્યૂટર). Rust is ज़ंग in two lessons that had जंग (war). The name Kofi stays કોફી (coffee is
