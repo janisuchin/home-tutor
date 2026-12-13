@@ -79,14 +79,16 @@ function checkLesson(w: string, l: CourseLesson, e: string[], stats: Record<stri
   }
 }
 
-function checkChapter(book: CourseBook, ch: CourseChapter, i: number, ctx: { chapterIds: Set<string>; stepIds: Set<string> }, e: string[], stats: Record<string, number>) {
+export function checkChapter(book: CourseBook, ch: CourseChapter, i: number, ctx: { chapterIds: Set<string>; stepIds: Set<string> }, e: string[], stats: Record<string, number>) {
   const w = `course ${bookKey(book.subject, book.band)} chapter ${i + 1}`;
   if (ch.n !== i + 1) e.push(`${w}: n must be ${i + 1}`);
   if (ch.id !== chapterId(book.subject, book.band, i + 1)) e.push(`${w}: id must be ${chapterId(book.subject, book.band, i + 1)} (is ${ch.id})`);
   for (const f of ['title', 'bigIdea', 'hardPart', 'teachTip'] as const) if (!str(ch[f])) e.push(`${w}: ${f} required`);
   if (between(w, 'learn', ch.learn, 3, 7, e)) for (const s of ch.learn) if (!str(s)) e.push(`${w}: learn lines need text`);
   if (between(w, 'plan', ch.plan, 2, 5, e)) for (const s of ch.plan) if (!str(s)) e.push(`${w}: plan lines need text`);
-  if (between(w, 'words', ch.words, 3, 14, e)) for (const k of ch.words) if (!str(k?.word) || !str(k?.meaning)) e.push(`${w}: every key word needs word and meaning`);
+  // Key words: a written chapter gives every word its meaning; a planned one may list the words only.
+  if (between(w, 'words', ch.words, 3, 14, e))
+    for (const k of ch.words) if (!str(k?.word) || (ch.lessons !== undefined && !str(k?.meaning))) e.push(`${w}: every key word needs word${ch.lessons !== undefined ? ' and meaning' : ''}`);
   if (between(w, 'boards', ch.boards, 2, 8, e))
     for (const b of ch.boards) if (!str(b?.board) || !str(b?.where) || !/^https:\/\//.test(b?.url ?? '')) e.push(`${w}: every board needs board, where and an https url`);
   if (!Array.isArray(ch.needs)) e.push(`${w}: needs must be a list`);

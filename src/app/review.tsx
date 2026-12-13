@@ -12,7 +12,7 @@ import { useAppState, saveChild, getState } from '../data/store';
 import { loadBooks, loadCareers } from '../content/loader';
 import { isUnlocked } from '../core/edition';
 import { AGE_BANDS, AREA_IDS, type AgeBand, type AreaId, type Career, type SafetyRating } from '../core/content-types';
-import { CORE_SUBJECTS, type CoreSubject } from '../core/content-types';
+import { COURSE_SUBJECTS, CORE_SUBJECTS, type CoreSubject } from '../core/content-types';
 import { SUBJECT_EMOJI } from '../core/subjects';
 import { allEntries, ENTRY_TYPES, filterEntries, viewAs, viewAsChildren, type BookLike, type EntryType, type ViewAsGroup } from '../core/engine/review';
 
@@ -99,6 +99,20 @@ export default function Review() {
             {group !== 'mixed' ? <Button testID="viewas-open" label="Open the child home as this child" icon="👀" onPress={openAs} /> : <Txt variant="small">A mixed group shares only items every member may do; health lessons are never shared.</Txt>}
           </Card>
         ) : null}
+      </Section>
+
+      <Section title="Class books (round 23)" testID="review-books">
+        <Txt variant="small">One book per subject and age band, chapters in school order from strong school boards. Written chapters teach page by page with board notes, worked examples and a tutor guide before any questions; planned chapters show their plan and the steps that already teach them.</Txt>
+        {COURSE_SUBJECTS.map((s) => (
+          <Row key={s} wrap>
+            <Txt bold>
+              {SUBJECT_EMOJI[s]} {s}
+            </Txt>
+            {AGE_BANDS.map((b) => (
+              <Button key={b} small variant="soft" testID={`review-book-${s}-${b}`} label={b} onPress={() => open(`book/${s}?band=${b}`)} />
+            ))}
+          </Row>
+        ))}
       </Section>
 
       <Section title="Ladders: foundations first" testID="review-ladders">

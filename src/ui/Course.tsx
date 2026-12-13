@@ -124,6 +124,8 @@ export function Quiz({ questions, onDone, testID }: { questions: CheckQuestion[]
     <View style={{ gap: space.md }} testID={testID}>
       {questions.map((q, qi) => {
         const picked = answers[qi];
+        // The same fixed mix of the options as the practice questions, so the right answer is not always first.
+        const order = q.options.map((_, i) => i).sort((a, b) => ((a * 7 + q.question.length) % 5) - ((b * 7 + q.question.length) % 5));
         return (
           <Card key={qi} testID={`test-q-${qi}`}>
             <Row>
@@ -132,7 +134,8 @@ export function Quiz({ questions, onDone, testID }: { questions: CheckQuestion[]
               </Txt>
               <SpeakButton text={`${q.question}. ${q.options.join('. ')}`} />
             </Row>
-            {q.options.map((o, oi) => {
+            {order.map((oi) => {
+              const o = q.options[oi];
               const chosen = picked === oi;
               const marked = score !== undefined;
               const right = oi === q.answer;

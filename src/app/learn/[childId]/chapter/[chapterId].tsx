@@ -70,7 +70,8 @@ export default function ChapterScreen() {
           <Card>
             {chapter.words.map((w, i) => (
               <Txt key={i}>
-                <Txt bold>{w.word}</Txt>: {w.meaning}
+                <Txt bold>{w.word}</Txt>
+                {w.meaning ? `: ${w.meaning}` : ''}
               </Txt>
             ))}
           </Card>
