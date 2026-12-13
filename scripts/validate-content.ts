@@ -39,6 +39,7 @@ import { statSync } from 'node:fs';
 import { readSources } from './content-source';
 import { validateCurriculum } from './validate-curriculum';
 import { validateLadders } from './validate-ladders';
+import { checkHouseGlossary, loadGlossary, houseRules, HOUSE_LANGS, GLOSSARY_FILE } from './house-glossary';
 
 export interface ValidationResult {
   errors: string[];
@@ -403,6 +404,14 @@ export function validateAll(root: string): ValidationResult {
     const cardTexts = new Set<string>();
     for (const err of checkCardTexts(root, lang, cardTexts, src)) errors.push(err);
     stats[`cardTexts:${lang}`] = cardTexts.size;
+  }
+
+  // Round 22 (D-162): one spelling per term in the Hindi and Gujarati text. The house glossary names the
+  // house form of each term, and a form it avoids may not come back (a gloss in brackets after the house form is fine).
+  for (const err of checkHouseGlossary(root)) errors.push(err);
+  if (existsSync(join(root, GLOSSARY_FILE))) {
+    const g = loadGlossary(root);
+    for (const lang of HOUSE_LANGS) stats[`houseForms:${lang}`] = houseRules(g, lang).length;
   }
 
   // Books (D-053): real books only, each with a library verification key, an age band and a type.

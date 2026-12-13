@@ -7,8 +7,8 @@ import { useGameText } from './text';
 
 const TEXT = {
   en: { mode: 'How do you want to play?', race: 'Race (60 seconds)', calm: 'Calm (20 questions, no timer)', start: 'Start', left: '{n} seconds left', got: 'Correct: {n}', yes: 'Yes!', no: 'Not quite: {a} x {b} = {c}', best: 'Your best so far: {n}', finish: 'Finish' },
-  hi: { mode: 'कैसे खेलना है?', race: 'रेस (60 सेकंड)', calm: 'आराम से (20 सवाल, बिना टाइमर)', start: 'शुरू करो', left: '{n} सेकंड बाकी', got: 'सही: {n}', yes: 'हाँ!', no: 'लगभग: {a} x {b} = {c}', best: 'अब तक तुम्हारा सबसे अच्छा: {n}', finish: 'खत्म करो' },
-  gu: { mode: 'કેવી રીતે રમવું છે?', race: 'રેસ (60 સેકન્ડ)', calm: 'શાંતિથી (20 પ્રશ્નો, ટાઈમર વગર)', start: 'શરૂ કરો', left: '{n} સેકન્ડ બાકી', got: 'સાચા: {n}', yes: 'હા!', no: 'લગભગ: {a} x {b} = {c}', best: 'અત્યાર સુધીનું તમારું શ્રેષ્ઠ: {n}', finish: 'પૂરું કરો' },
+  hi: { mode: 'कैसे खेलना है?', race: 'रेस (60 सेकंड)', calm: 'आराम से (20 सवाल, बिना टाइमर)', start: 'शुरू करो', left: '{n} सेकंड बाक़ी', got: 'सही: {n}', yes: 'हाँ!', no: 'लगभग: {a} x {b} = {c}', best: 'अब तक तुम्हारा सबसे अच्छा: {n}', finish: 'ख़त्म करो' },
+  gu: { mode: 'કેવી રીતે રમવું છે?', race: 'રેસ (60 સેકન્ડ)', calm: 'શાંતિથી (20 પ્રશ્નો, ટાઇમર વગર)', start: 'શરૂ કરો', left: '{n} સેકન્ડ બાકી', got: 'સાચા: {n}', yes: 'હા!', no: 'લગભગ: {a} x {b} = {c}', best: 'અત્યાર સુધીનું તમારું શ્રેષ્ઠ: {n}', finish: 'પૂરું કરો' },
 };
 
 function rng(seed: number) {

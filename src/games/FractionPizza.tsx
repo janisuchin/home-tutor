@@ -10,7 +10,7 @@ import { useGameText } from './text';
 const TEXT = {
   en: { show: 'Make the pizza show {f}', slices: 'This pizza has {n} equal slices. Tap a slice to add topping.', check: 'Check', yes: 'Yes! {k} of {n} slices is {f}.', no: 'You coloured {k} of {n}. {f} means {t} of {n} slices. Try again!', slice: 'Slice {i}, {state}', on: 'with topping', off: 'plain', round: 'Pizza {a} of {b}', next: 'Next pizza' },
   hi: { show: 'पिज़्ज़ा पर {f} दिखाओ', slices: 'इस पिज़्ज़ा में {n} बराबर टुकड़े हैं। टॉपिंग लगाने के लिए टुकड़े पर टैप करो।', check: 'जाँचो', yes: 'हाँ! {n} में से {k} टुकड़े {f} हैं।', no: 'तुमने {n} में से {k} रंगे। {f} का मतलब {n} में से {t} टुकड़े। फिर से कोशिश करो!', slice: 'टुकड़ा {i}, {state}', on: 'टॉपिंग के साथ', off: 'सादा', round: 'पिज़्ज़ा {a} / {b}', next: 'अगला पिज़्ज़ा' },
-  gu: { show: 'પિઝા પર {f} બતાવો', slices: 'આ પિઝામાં {n} સરખા ટુકડા છે. ટોપિંગ મૂકવા ટુકડા પર ટેપ કરો.', check: 'તપાસો', yes: 'હા! {n}માંથી {k} ટુકડા {f} છે.', no: 'તમે {n}માંથી {k} રંગ્યા. {f} એટલે {n}માંથી {t} ટુકડા. ફરી પ્રયત્ન કરો!', slice: 'ટુકડો {i}, {state}', on: 'ટોપિંગ સાથે', off: 'સાદો', round: 'પિઝા {a} / {b}', next: 'આગળનો પિઝા' },
+  gu: { show: 'પિઝા પર {f} બતાવો', slices: 'આ પિઝામાં {n} સરખા ટુકડા છે. ટૉપિંગ મૂકવા ટુકડા પર ટેપ કરો.', check: 'તપાસો', yes: 'હા! {n}માંથી {k} ટુકડા {f} છે.', no: 'તમે {n}માંથી {k} રંગ્યા. {f} એટલે {n}માંથી {t} ટુકડા. ફરી પ્રયત્ન કરો!', slice: 'ટુકડો {i}, {state}', on: 'ટૉપિંગ સાથે', off: 'સાદો', round: 'પિઝા {a} / {b}', next: 'આગળનો પિઝા' },
 };
 const ROUNDS = 4;
 

@@ -9,7 +9,7 @@ import { useGameText } from './text';
 
 const TEXT = {
   en: { goal: 'Hop to {target}!', at: 'The frog is on {n}.', jumps: 'Jumps: {n}', star: 'You got there in the fewest jumps!', there: 'You made it! Can you do it in fewer jumps next time?', next: 'Next target', round: 'Round {a} of {b}', done: 'All done!' },
-  hi: { goal: '{target} तक कूदो!', at: 'मेंढक {n} पर है।', jumps: 'छलांगें: {n}', star: 'सबसे कम छलांगों में पहुँच गए!', there: 'पहुँच गए! अगली बार कम छलांगों में कर सकते हो?', next: 'अगला लक्ष्य', round: 'राउंड {a} / {b}', done: 'सब पूरा!' },
+  hi: { goal: '{target} तक कूदो!', at: 'मेंढक {n} पर है।', jumps: 'छलाँगें: {n}', star: 'सबसे कम छलाँगों में पहुँच गए!', there: 'पहुँच गए! अगली बार कम छलाँगों में कर सकते हो?', next: 'अगला लक्ष्य', round: 'राउंड {a} / {b}', done: 'सब पूरा!' },
   gu: { goal: '{target} સુધી કૂદો!', at: 'દેડકો {n} પર છે.', jumps: 'કૂદકા: {n}', star: 'સૌથી ઓછા કૂદકામાં પહોંચી ગયા!', there: 'પહોંચી ગયા! આવતી વખતે ઓછા કૂદકામાં કરી શકશો?', next: 'આગળનું લક્ષ્ય', round: 'રાઉન્ડ {a} / {b}', done: 'બધું પૂરું!' },
 };
 const ROUNDS = 5;
