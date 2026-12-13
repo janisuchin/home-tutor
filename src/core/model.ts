@@ -131,6 +131,8 @@ export interface FamilySettings {
   aiTutor: false;
   /** Reading list choices (D-053): a parent can hide a book or mark it approved. */
   bookPrefs?: Record<string, 'hidden' | 'approved'>;
+  /** Round 23 (D-165): the look of the adult screens; the chalkboard when unset. */
+  adultLook?: ThemeId;
 }
 
 export interface Family {

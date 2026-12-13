@@ -7,6 +7,10 @@
  *   12-14 study    calmer, more grown-up
  *   15-17 young-adult clean; Sprout optional and off by default; no cartoon decoration
  *   from 8 (or once the level reaches the 9-11 stage): chalkboard and notebook (owner request)
+ *   round 23 (D-165, owner): from the 11th birthday the DEFAULT look is the chalkboard (a green board
+ *   and chalk, a school feel) and Sprout is off by default; the other looks stay open to pick. Adult
+ *   screens use the chalkboard too (Family settings can change it), and the screens that print use
+ *   a white paper look.
  *
  * Pure data and functions (unit tested, including WCAG AA contrast for every palette).
  */
@@ -248,12 +252,43 @@ export function parentThemes(age: number, stage: number): ThemeId[] {
   return schoolThemesOpen(age, stage) ? [...looks, 'chalkboard', 'notebook'] : looks;
 }
 
-/** The theme in use: the child's pick when it is allowed (or the parent locked it), else the stage look. */
+/** Round 23 (D-165): the age from which the chalkboard is the default look and Sprout is off by default. */
+export const SCHOOL_LOOK_AGE = 11;
+
+/** The look a child gets when nobody picked one: the chalkboard from 11, else the look of their stage. */
+export function defaultLook(stage: number, age: number): ThemeId {
+  return age >= SCHOOL_LOOK_AGE ? 'chalkboard' : (LOOK_STAGES[Math.min(stage, 4)] as LookStage);
+}
+
+/** The theme in use: the child's pick when it is allowed (or the parent locked it), else the default look. */
 export function activeTheme(stage: number, age: number, picked: ThemeId | undefined, locked: boolean | undefined): ThemeId {
-  const own = LOOK_STAGES[Math.min(stage, 4)] as LookStage;
+  const own = defaultLook(stage, age);
   if (!picked) return own;
   if (locked) return picked;
   return childThemes(age, stage).includes(picked) || parentThemes(age, stage).includes(picked) ? picked : own;
+}
+
+/** Sprout by default: until the 11th birthday (and never from the 15-17 stage); a child or parent can switch it. */
+export function sproutByDefault(stage: number, age: number): boolean {
+  return age < SCHOOL_LOOK_AGE && stage < 4;
+}
+
+/** Looks a family can choose for the adult screens (Family settings); the chalkboard is the default. */
+export const ADULT_LOOKS: ThemeId[] = ['chalkboard', 'classroom', 'notebook', 'young-adult', 'playful'];
+export const DEFAULT_ADULT_LOOK: ThemeId = 'chalkboard';
+/** The white paper look of the screens that print (letters, reports, the passport, the class summary). */
+export const PAPER_LOOK: ThemeId = 'young-adult';
+const PRINT_ROUTES = ['/print/', '/parent/letter', '/parent/ladder-report', '/classroom/ladder', '/classroom/letter', '/classroom/notes', '/classroom/report', '/teach'];
+
+/** True for a screen that can print: it keeps a white page so chalk-white text never prints on white paper. */
+export function isPrintRoute(path: string): boolean {
+  return PRINT_ROUTES.some((r) => path === r || path.startsWith(r.endsWith('/') ? r : `${r}/`) || path.startsWith(`${r}?`));
+}
+
+/** The look of an adult screen: paper for the screens that print, else the family's adult look (the chalkboard by default). */
+export function adultLookFor(path: string, picked: ThemeId | undefined): ThemeId {
+  if (isPrintRoute(path)) return PAPER_LOOK;
+  return picked && ADULT_LOOKS.includes(picked) ? picked : DEFAULT_ADULT_LOOK;
 }
 
 // WCAG contrast helpers (used by the unit test and the theme picker).
@@ -297,5 +332,5 @@ export function themeForChild(
   const age = ageFromBirth(child.birth, now);
   const stage = reachedStage(child.lookReached, age, 0);
   const id = activeTheme(stage, age, child.theme, child.themeLocked);
-  return { id, stage, sprout: child.sprout ?? stage < 4 };
+  return { id, stage, sprout: child.sprout ?? sproutByDefault(stage, age) };
 }

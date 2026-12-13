@@ -3,7 +3,9 @@
  * and cached by the service worker, so the JavaScript bundle stays small for slow connections.
  */
 import type { Catalog } from '../core/catalog';
-import type { AreaPack, Book, Career, CurriculumSpine, EmergencyNumber, Ladder, Photo, VocabPack } from '../core/content-types';
+import type { AgeBand, AreaPack, Book, Career, CourseBook, CourseSubject, CurriculumSpine, EmergencyNumber, Ladder, Photo, VocabPack } from '../core/content-types';
+import { COURSE_BANDS, bookKey } from '../core/course';
+import { COURSE_SUBJECTS } from '../core/content-types';
 
 let catalog: Catalog | undefined;
 const packCache = new Map<string, AreaPack>();
@@ -39,6 +41,8 @@ export const loadCareers = () => getJson<Career[]>('/content/careers.json');
 export const loadBooks = () => getJson<Book[]>('/content/books.json');
 export const loadPhotos = () => getJson<Photo[]>('/content/photos.json');
 export const loadVocab = (code: string) => getJson<VocabPack>(`/content/languages/${code}.json`).catch(() => undefined);
+/** Round 23 (D-166): one class book (subject and age band), fetched on first use and cached by the service worker. */
+export const loadCourseBook = (subject: CourseSubject, band: AgeBand) => getJson<CourseBook>(`/content/course/${bookKey(subject, band)}.json`).catch(() => undefined);
 
 /** Fetch every pack once so the service worker keeps them for offline use. */
 export async function downloadAllForOffline(onProgress?: (done: number, total: number) => void): Promise<number> {
@@ -54,6 +58,7 @@ export async function downloadAllForOffline(onProgress?: (done: number, total: n
     '/content/books.json',
     '/content/photos.json',
     ...langs.map((l) => `/content/languages/${l}.json`),
+    ...COURSE_SUBJECTS.flatMap((s) => COURSE_BANDS.map((b) => `/content/course/${bookKey(s, b)}.json`)),
   ];
   let done = 0;
   for (const p of paths) {

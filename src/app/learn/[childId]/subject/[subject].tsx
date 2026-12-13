@@ -22,6 +22,7 @@ import { useLadderStatus } from '../../../../data/ladder-hooks';
 import { LadderActions } from '../../../../ui/LadderView';
 import { startFromBeginning } from '../../../../data/ladder-actions';
 import { loadLadders } from '../../../../content/loader';
+import { isCourseSubject } from '../../../../core/course';
 
 export default function SubjectScreen() {
   const t = useT();
@@ -61,6 +62,16 @@ export default function SubjectScreen() {
         onChange={(s) => router.replace(`/learn/${childId}/subject/${s}`)}
         options={CORE_SUBJECTS.map((s) => ({ value: s, label: t(`subject.${s}`), icon: SUBJECT_EMOJI[s] }))}
       />
+      {isCourseSubject(subject) ? (
+        <Card tint={colors.skySoft} testID="course-card">
+          <Txt variant="label">📖 {t('course.bookTitle', { subject: t(`subject.${subject}`) })}</Txt>
+          <Txt variant="h3">{t('course.cardTitle', { band })}</Txt>
+          <Txt variant="small">{t('course.cardBody')}</Txt>
+          <Row wrap>
+            <Button small icon="📖" testID="course-open" label={t('course.open')} onPress={() => router.push(`/learn/${childId}/book/${subject}`)} />
+          </Row>
+        </Card>
+      ) : null}
       <Card tint={colors.primarySoft} testID="ladder-card">
         <Txt variant="label">🪜 {t('ladder.now')}</Txt>
         {nextStep ? (

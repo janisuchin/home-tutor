@@ -93,7 +93,7 @@ export interface Theme {
 }
 
 export const AgeLookContext = createContext<AgeLook>('full');
-/** The child's theme choices (set by the learn layout); adult screens use the warm look. */
+/** The child's theme choices (set by the learn layout); adult screens use the applied adult look (D-165). */
 export const ChildLookContext = createContext<{ id: ThemeId; sprout: boolean } | undefined>(undefined);
 
 export function useTheme(): Theme {
@@ -103,7 +103,8 @@ export function useTheme(): Theme {
   const childLook = useContext(ChildLookContext);
   const settings = useAppState((s) => s.family?.settings);
   const fontsReady = useHandwritingReady();
-  const lk = LOOKS[childLook?.id ?? 'playful'] ?? LOOKS.playful;
+  // Round 23 (D-165): an adult screen uses the look the root layout applied (chalkboard, paper...).
+  const lk = childLook ? (LOOKS[childLook.id] ?? LOOKS.playful) : getLook();
   return useMemo(() => {
     const layout: LayoutKind = projector ? 'projector' : width < 600 ? 'phone' : width < 1024 ? 'tablet' : 'desktop';
     const dys = !!settings?.dyslexiaFont;
@@ -127,14 +128,15 @@ export function useTheme(): Theme {
       maxWidth: layout === 'projector' ? 1600 : 1100,
       fs: (size: number) => Math.round(size * scale),
       lookId: lk.id,
-      sprout: childLook ? childLook.sprout : true,
+      // Sprout is for children: adult screens never show it (D-165).
+      sprout: childLook ? childLook.sprout : false,
       pictures: lk.pictures,
       // The dyslexia-friendly font wins over handwriting headings.
       headingFont: !dys && lk.handwriting && fontsReady ? HANDWRITING_FONT : undefined,
       tick: lk.tick,
       round: lk.round,
     };
-  }, [width, projector, look, settings?.dyslexiaFont, settings?.largeText, settings?.highContrast, childLook?.id, childLook?.sprout, fontsReady]);
+  }, [width, projector, look, settings?.dyslexiaFont, settings?.largeText, settings?.highContrast, childLook?.id, childLook?.sprout, lk.id, fontsReady]);
 }
 
 /** Handwriting headings for the chalkboard and notebook themes: Kalam (SIL OFL), self-hosted, loaded with the theme (D-066). */

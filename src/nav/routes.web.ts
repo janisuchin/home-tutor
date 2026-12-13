@@ -32,6 +32,10 @@ export const ROUTES: WebRoute[] = [
   { path: '/learn/[childId]/ladder/[subject]', layout: 'learn', load: () => import('../app/learn/[childId]/ladder/[subject]') },
   { path: '/learn/[childId]/start/[subject]', layout: 'learn', load: () => import('../app/learn/[childId]/start/[subject]') },
   { path: '/learn/[childId]/item/[itemId]', layout: 'learn', load: () => import('../app/learn/[childId]/item/[itemId]') },
+  // Round 23 (D-166): the class book, its chapters and lessons.
+  { path: '/learn/[childId]/book/[subject]', layout: 'learn', load: () => import('../app/learn/[childId]/book/[subject]') },
+  { path: '/learn/[childId]/chapter/[chapterId]', layout: 'learn', load: () => import('../app/learn/[childId]/chapter/[chapterId]') },
+  { path: '/learn/[childId]/lesson/[lessonId]', layout: 'learn', load: () => import('../app/learn/[childId]/lesson/[lessonId]') },
   { path: '/learn/[childId]/passport', layout: 'learn', load: () => import('../app/learn/[childId]/passport') },
   { path: '/learn/[childId]/pathway/[id]', layout: 'learn', load: () => import('../app/learn/[childId]/pathway/[id]') },
   { path: '/learn/[childId]/skills', layout: 'learn', load: () => import('../app/learn/[childId]/skills') },

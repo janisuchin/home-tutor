@@ -15,6 +15,7 @@ import { clearTutorNotes } from '../../data/tutor-notes';
 import { hashPin, randomBytes, toHex } from '../../core/crypto';
 import { EQUIPMENT, MODES, type FamilySettings, type ModeId } from '../../core/model';
 import { COUNTRIES } from '../../core/countries';
+import { ADULT_LOOKS, DEFAULT_ADULT_LOOK } from '../../ui/looks';
 
 export default function SettingsScreen() {
   const t = useT();
@@ -103,6 +104,9 @@ function Settings() {
             <Chip testID="large-text" label={t('settings.largeText')} selected={s.largeText} onPress={() => setS({ largeText: !s.largeText })} />
             <Chip label={t('settings.highContrast')} selected={s.highContrast} onPress={() => setS({ highContrast: !s.highContrast })} />
           </Row>
+          <Txt variant="label">{t('settings.adultLook')}</Txt>
+          <Choice testID="adult-look" value={s.adultLook ?? DEFAULT_ADULT_LOOK} onChange={(adultLook) => setS({ adultLook })} options={ADULT_LOOKS.map((id) => ({ value: id, label: t(`look.${id}`) }))} />
+          <Txt variant="small">{t('settings.adultLookHint')}</Txt>
         </Card>
       </Section>
 

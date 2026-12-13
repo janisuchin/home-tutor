@@ -439,3 +439,121 @@ export interface FoundationLesson {
   older: LearnFraming;
   another: string;
 }
+
+// ---------------------------------------------------------------------------------------------
+// Round 23 (D-166, owner): the class book. Each core subject has one book per age band: chapters in
+// school order, chosen from what strong school boards teach at that age (docs/SYLLABUS.md). A written
+// chapter has 2-5 lessons that TEACH first (pages with board notes, worked examples, a question done
+// together) before any practice, a points-to-remember box, a tutor script for a parent who is not a
+// teacher, and a chapter test. A planned chapter shows its plan and the steps that already teach it.
+// ---------------------------------------------------------------------------------------------
+
+/** Subjects that have a class book (reading and writing keep their ladders for now). */
+export const COURSE_SUBJECTS = ['mathematics', 'science', 'history', 'geography'] as const;
+export type CourseSubject = (typeof COURSE_SUBJECTS)[number];
+
+/** One page of a lesson: a short explanation the child reads (or the adult reads aloud), with board notes. */
+export interface CoursePage {
+  heading: string;
+  /** 40-180 words, plain sentences. */
+  text: string;
+  /** What a teacher would write on the board: a rule, a formula, a labelled list, a worked line (1-6 short lines). */
+  board?: string[];
+  /** An optional do-you-follow question at the end of the page (practice only, nothing recorded). */
+  check?: CheckQuestion;
+}
+
+export interface CourseExample {
+  /** The problem, a source or a case. */
+  problem: string;
+  steps: string[];
+  answer: string;
+}
+
+/** The tutor's script: what to get ready, what to say and do in order, the usual mistakes and what to do if stuck. */
+export interface TutorScript {
+  prepare: string;
+  steps: string[];
+  mistakes: string[];
+  ifStuck: string;
+  stretch: string;
+}
+
+export interface CourseActivity {
+  title: string;
+  materials: string[];
+  steps: string[];
+  /** A safety line when anything could hurt (heat, sharp, small parts, outdoors, chemicals). */
+  safety?: string;
+}
+
+export interface CourseLesson {
+  /** <chapter id>-l<n>, e.g. ma-911-c03-l2. */
+  id: string;
+  title: string;
+  minutes: number;
+  /** By the end you can ... (one sentence). */
+  goal: string;
+  /** A real-world opener: why this matters. */
+  hook: string;
+  /** Remember the step before (a question on what the child should already know). */
+  warmUp?: CheckQuestion;
+  /** The learning: 3-6 pages. */
+  pages: CoursePage[];
+  /** 2-3 worked examples (a source or case study in history and geography). */
+  examples: CourseExample[];
+  /** 1-2 questions done together with the adult. */
+  together: CheckQuestion[];
+  /** 5-8 questions on your own, easy to harder, each with an explanation. */
+  practice: CheckQuestion[];
+  /** Points to remember: 3-6 short lines, like a textbook summary box. */
+  remember: string[];
+  activity?: CourseActivity;
+  tutor: TutorScript;
+}
+
+export interface CourseKeyWord {
+  word: string;
+  meaning: string;
+}
+
+export interface CourseBoardRef {
+  board: string;
+  where: string;
+  url: string;
+}
+
+export interface CourseChapter {
+  /** <prefix>-<band digits>-c<nn>, e.g. sc-1214-c04. */
+  id: string;
+  n: number;
+  title: string;
+  bigIdea: string;
+  /** You will learn to ... (learning objectives). */
+  learn: string[];
+  /** Lesson titles from the syllabus (the plan; written chapters have the same titles in `lessons`). */
+  plan: string[];
+  words: CourseKeyWord[];
+  /** Which school boards teach this at about this age (our own summary, with the source). */
+  boards: CourseBoardRef[];
+  /** Earlier chapters this one builds on (any band). */
+  needs: string[];
+  /** Existing ladder steps that teach part of it (practice and LEARN IT lessons). */
+  steps: string[];
+  hardPart: string;
+  teachTip: string;
+  /** "Your country" chapters are filled with the family's country items. */
+  country?: boolean;
+  /** Written chapters only. */
+  lessons?: CourseLesson[];
+  /** Written chapters only: 8-10 questions; 70% or more passes the chapter. */
+  test?: CheckQuestion[];
+}
+
+export interface CourseBook {
+  subject: CourseSubject;
+  band: AgeBand;
+  /** A short introduction for the adult: what this year covers and how to use the book. */
+  intro: string;
+  chapters: CourseChapter[];
+}

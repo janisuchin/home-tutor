@@ -39,6 +39,7 @@ import { statSync } from 'node:fs';
 import { readSources } from './content-source';
 import { validateCurriculum } from './validate-curriculum';
 import { validateLadders } from './validate-ladders';
+import { validateCourse } from './validate-course';
 import { checkHouseGlossary, loadGlossary, houseRules, HOUSE_LANGS, GLOSSARY_FILE } from './house-glossary';
 
 export interface ValidationResult {
@@ -198,6 +199,8 @@ export function validateAll(root: string): ValidationResult {
   errors.push(...validateLadders({ ladders: src.ladders, foundations: src.foundations, itemIds, trees, spine: src.spine }, stats));
   for (const s of ['mathematics', 'science', 'reading', 'writing', 'history', 'geography'])
     if (!src.ladders.some((l) => l.subject === s)) errors.push(`missing ladder content/curriculum/ladders/${s}.json`);
+  // Round 23 (D-166): the class books (one per subject and age band), their chapters, lessons and tests.
+  errors.push(...validateCourse(root, new Set(src.ladders.flatMap((l) => l.steps.map((st) => st.id))), stats));
   for (const pack of packs)
     for (const pw of pack.pathways ?? []) {
       if (!Array.isArray(pw.steps) || pw.steps.length < 3) errors.push(`pathway ${pw.id}: needs 3+ steps`);

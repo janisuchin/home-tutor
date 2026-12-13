@@ -10,7 +10,7 @@ import { availableLanguages, isRtl, setLanguage, setLanguageCountries } from '..
 import { familyCountries } from '../core/places';
 import { defaultsFromLocale, deviceLocaleTag } from '../core/locale';
 import { applyLook, colors } from '../ui/theme';
-import { LOOKS, themeForChild } from '../ui/looks';
+import { LOOKS, adultLookFor, themeForChild } from '../ui/looks';
 import { loadHandwritingFont } from '../ui/fonts';
 import { useLookOverride } from '../ui/look-override';
 import { Mascot } from '../ui/Mascot';
@@ -23,15 +23,16 @@ let started = false;
 export default function RootLayout() {
   const [ready, setReady] = useState(false);
   const settings = useAppState((s) => s.family?.settings);
-  // Round 4 (D-065): child screens use the child's look; adult screens keep the warm look. The
-  // palette is applied here, before any screen renders, and a new look remounts the screens.
+  // Round 4 (D-065): child screens use the child's look. Round 23 (D-165): adult screens use the
+  // family's adult look (the chalkboard by default) and the screens that print a white paper look.
+  // The palette is applied here, before any screen renders, and a new look remounts the screens.
   const path = usePathname() ?? '/';
   const childId = path.startsWith('/learn/') ? path.split('/')[2] : undefined;
   const child = useAppState((s) => (childId ? s.children[childId] : undefined));
   const lookOverride = useLookOverride();
   // Only the child's side of Teach together (/join) uses a look without a child record.
   const override = path.startsWith('/join') ? lookOverride : undefined;
-  const lookId = override ?? (child && !child.deleted ? themeForChild(child).id : 'playful');
+  const lookId = override ?? (child && !child.deleted ? themeForChild(child).id : adultLookFor(path, settings?.adultLook));
   applyLook(lookId, !!settings?.highContrast);
   useEffect(() => {
     if (LOOKS[lookId]?.handwriting) loadHandwritingFont();

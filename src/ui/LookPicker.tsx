@@ -7,7 +7,7 @@ import { View } from 'react-native';
 import { Chip, Choice, Notice, Row, Txt } from './kit';
 import { useT } from '../i18n';
 import { ageFromBirth, type Child, type ThemeId } from '../core/model';
-import { childThemes, parentThemes, themeForChild } from './looks';
+import { SCHOOL_LOOK_AGE, childThemes, parentThemes, themeForChild } from './looks';
 
 const ICON: Record<ThemeId, string> = { playful: '🎈', bright: '🌈', classroom: '🏫', study: '📘', 'young-adult': '◻️', chalkboard: '🟩', notebook: '📓' };
 
@@ -20,8 +20,9 @@ export function LookPicker({ child, mode, onChange }: { child: Child; mode: 'chi
   return (
     <View style={{ gap: 8 }} testID={`look-picker-${mode}`}>
       <Txt variant="small">{mode === 'parent' ? t('look.parentHint') : t('look.pick')}</Txt>
+      {mode === 'parent' ? <Txt variant="small">{t('look.schoolHint')}</Txt> : null}
       <Choice testID="look-choice" value={cur.id} onChange={(id) => onChange({ ...child, theme: id })} options={options} />
-      {mode === 'parent' || age >= 12 ? (
+      {mode === 'parent' || age >= SCHOOL_LOOK_AGE ? (
         <Row>
           <Chip testID="look-sprout" icon="🌱" label={t('look.sprout')} selected={cur.sprout} onPress={() => onChange({ ...child, sprout: !cur.sprout })} />
         </Row>
