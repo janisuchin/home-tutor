@@ -147,7 +147,10 @@ describe('the lesson text of the history items that had only their titles (D-155
     for (const id of ids.slice(99)) expect(id in top, id).toBe(true);
     const { chunks, problems } = catalogLessonItems(root, src);
     expect(problems).toEqual([]);
-    expect(Object.fromEntries([...chunks].map(([k, v]) => [k, v.length]))).toEqual(Object.fromEntries(Object.entries(COUNTS).map(([cc, n]) => [`history-${cc}`, n])));
+    // Round 21 adds the geography chunks and the core chunk (tests/round21.test.ts).
+    expect(Object.fromEntries([...chunks].filter(([k]) => k.startsWith('history-')).map(([k, v]) => [k, v.length]))).toEqual(
+      Object.fromEntries(Object.entries(COUNTS).map(([cc, n]) => [`history-${cc}`, n])),
+    );
   });
 
   it('every history item that is not a LEARN IT lesson now has its lesson text in both languages somewhere', () => {
@@ -157,7 +160,7 @@ describe('the lesson text of the history items that had only their titles (D-155
       for (const f of ['911', '1214', '1517', '35', '68']) for (const id of Object.keys(read(`content/i18n/practice/${lang}-history-${f}.json`).items)) practice.add(id);
       const done = new Set<string>();
       expect(checkCatalogLessonChunks(root, lang, done, src)).toEqual([]);
-      expect(done.size).toBe(116);
+      expect([...done].filter((id) => coreSubjectOf(items.get(id)!) === 'history')).toHaveLength(116);
       for (const i of items.values()) {
         if (coreSubjectOf(i) !== 'history' || i.learn) continue;
         expect(done.has(i.id) || practice.has(i.id) || i.id in topLessons, `${lang} ${i.id}`).toBe(true);
@@ -181,7 +184,8 @@ describe('the lesson text of the history items that had only their titles (D-155
   it('the item page loads the country chunk only for a history item whose id names its country', () => {
     expect(catalogLessonChunkFor(items.get('hi-ae-al-ain-falaj')!)).toEqual(['catalog-history-ae']);
     expect(catalogLessonChunkFor(items.get('hi-in-isro-significance')!)).toEqual(['catalog-history-in']);
-    expect(catalogLessonChunkFor(items.get('ge-ae-coasts-khors-wadis')!)).toEqual([]);
+    // Round 21 (D-158): geography items have their own country chunks; a history id prefix is still needed for history.
+    expect(catalogLessonChunkFor({ id: 'ge-ae-made-up', subject: 'history' })).toEqual([]);
     const learnIt = [...items.values()].find((i) => i.learn && coreSubjectOf(i) === 'history')!;
     expect(catalogLessonChunkFor(learnIt)).toEqual([]);
     expect(catalogLessonChunkFor({ id: 'hi-zz-made-up', subject: 'history' })).toEqual([]);
@@ -275,7 +279,8 @@ describe('the lesson text of the history items that had only their titles (D-155
 
 describe('the item page says why a lesson is still in English (D-156)', () => {
   it('nothing in English; loading until the chunks are there; translated, medical or later after', async () => {
-    const geo = items.get('ge-ae-coasts-khors-wadis')!;
+    // Round 21 translated the geography items (D-158), so a made-up core item stands in for one without a translation.
+    const geo = { id: 'ac-made-up-geo', subject: 'geography', area: 'core-academics', ageBands: ['9-11'] as const };
     const firstAid = items.get('fa-spot-danger')!;
     const history = items.get('hi-pk-taxila-gandhara')!;
     expect(lessonLanguage(geo, 'en')).toBeUndefined();

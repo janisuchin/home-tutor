@@ -17,11 +17,16 @@ async function swControls(page: Page) {
   if (!(await page.evaluate(() => !!navigator.serviceWorker.controller))) await page.reload();
   await page.waitForFunction(() => !!navigator.serviceWorker.controller, undefined, { timeout: 15_000 });
 }
-/** The translation chunks the worker knows for a language. */
-const langFiles = async (page: Page, lang: string): Promise<string[]> => {
+/**
+ * The translation chunks the worker saves for a language. Round 21 (D-160): the seeded family lives in
+ * India with no heritage country, so the country lessons of the other four countries are left out.
+ */
+const OTHER_COUNTRIES = /\/[a-z]{2}-(?:history|geography)-(?:ae|gb|pk|us)-[0-9a-f]{32}\.js$/;
+const allLangFiles = async (page: Page, lang: string): Promise<string[]> => {
   const sw = await page.evaluate(async () => (await fetch('/sw.js')).text());
   return JSON.parse(sw.match(/const LANGS = (\{[^\n]*\});/)![1])[lang];
 };
+const langFiles = async (page: Page, lang: string) => (await allLangFiles(page, lang)).filter((p) => !OTHER_COUNTRIES.test(p));
 const savedCount = (page: Page, files: string[]) =>
   page.evaluate(async (fs) => {
     const c = await caches.open('ht-lang-v1');
@@ -46,6 +51,10 @@ test('choosing Hindi saves it for use without internet and Family settings say s
   await expect(tid(page, 'language-offline-saved')).toBeVisible({ timeout: 120_000 });
   await expect(tid(page, 'language-offline-saved')).toContainText(`${files.length}`);
   expect(await savedCount(page, files)).toBe(files.length);
+  // Round 21 (D-160): the other countries' lessons are not saved (8 chunks: history and geography of 4 countries).
+  const others = (await allLangFiles(page, 'hi')).filter((p) => OTHER_COUNTRIES.test(p));
+  expect(others).toHaveLength(8);
+  expect(await savedCount(page, others)).toBe(0);
   await expect(page.getByTestId('language-save-now')).toHaveCount(0);
   await expectNoSeriousA11y(page);
 });

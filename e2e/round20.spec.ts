@@ -1,7 +1,8 @@
 /**
  * Round 20: the activity text of the last four areas outside the core subjects in Hindi and Gujarati
  * (D-154), the lesson text of the history items that had only their titles (D-155), and the item page
- * saying why a lesson's steps are still in English (D-156). Nothing here signs up.
+ * saying why a lesson's steps are still in English (D-156). Nothing here signs up. Round 21 shows the
+ * note with a first-aid lesson (the geography items are translated now, D-158).
  */
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
@@ -71,18 +72,19 @@ test('an India history lesson in Hindi and a Pakistan history lesson in Gujarati
   await expect(tid(page, 'adult-note')).toContainText(pak.adultNote);
 });
 
-test('a geography lesson still in English says so in Hindi; an English family sees no such note', async ({ page }) => {
+// Round 21 translated the geography items (D-158), so the note is shown with a first-aid lesson,
+// which stays English until the medical review.
+test('a first-aid lesson still in English says why in Hindi; an English family sees no such note', async ({ page }) => {
   const hi = read('src/i18n/locales/hi.json');
-  const geo = english('ge-ae-coasts-khors-wadis', 'geography');
-  await seed(page, { children: [{ name: 'Ira', birth: '2016-05' }] });
-  await page.goto('/learn/child-0/item/ge-ae-coasts-khors-wadis');
-  await expect(tid(page, 'item')).toContainText(geo.steps[0], { timeout: 20_000 });
+  const fa = read('content/areas/first-aid.json').items.find((i: { id: string }) => i.id === 'fa-spot-danger') as { steps: string[] };
+  await seed(page, { children: [{ name: 'Ira', birth: '2020-05' }] });
+  await page.goto('/learn/child-0/item/fa-spot-danger');
+  await expect(tid(page, 'item')).toContainText(fa.steps[0], { timeout: 20_000 });
   await expect(tid(page, 'lesson-in-english')).toHaveCount(0);
   await chooseLanguage(page, 'hi');
-  await page.goto('/learn/child-0/item/ge-ae-coasts-khors-wadis');
-  const note = tid(page, 'lesson-in-english');
-  await expect(note).toContainText(hi['item.inEnglish.later'].replace('{language}', hi['langName.hi']), { timeout: 20_000 });
-  await expect(tid(page, 'item')).toContainText(geo.steps[0]);
+  await page.goto('/learn/child-0/item/fa-spot-danger');
+  await expect(tid(page, 'lesson-in-english')).toContainText(hi['item.inEnglish.medical'], { timeout: 20_000 });
+  await expect(tid(page, 'item')).toContainText(fa.steps[0]);
   await expectNoSeriousA11y(page);
 });
 
