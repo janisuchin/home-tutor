@@ -10,6 +10,9 @@
  * Round 18 (D-148): an entry may also hold what the activity needs (its Basic version's materials),
  * so a family can search for something they have at home (a ball, a box, rice). A hit found through
  * those words carries them in `uses`, and the list shows them under the summary.
+ *
+ * Round 22 (D-163): Hindi and Gujarati words are also matched in a folded form (see foldSpelling), so
+ * a word typed the way a phone keyboard writes it finds the house spelling of the lessons.
  */
 
 /**
@@ -48,8 +51,55 @@ export function normalise(s: string): string {
     .trim();
 }
 
+/**
+ * Round 22 (D-163): one form for the spellings a family may type differently from the lessons. The
+ * lessons keep one house spelling per word (content/house-glossary.json), but a phone keyboard rarely
+ * types the nuqta or the chandrabindu, and people write long or short i and u, a half n or the
+ * anusvara, and the Gujarati ૅ and ૉ signs either way. Both the query and the texts are folded the
+ * same way, so खाली finds ख़ाली, उंगली finds उँगली, हिन्दी finds हिंदी and બોટલ finds બૉટલ. Used for matching
+ * only, never shown.
+ */
+export function foldSpelling(s: string): string {
+  return (
+    s
+      // the nuqta (NFC writes क़ as क and a nuqta)
+      .replace(/[\u093C\u0ABC]/g, '')
+      // chandrabindu as anusvara
+      .replace(/\u0901/g, '\u0902')
+      .replace(/\u0A81/g, '\u0A82')
+      // the open e and o (ॅ ॉ ऍ ऑ, ૅ ૉ ઍ ઑ) as e and o
+      .replace(/\u0945/g, '\u0947')
+      .replace(/\u0949/g, '\u094B')
+      .replace(/\u090D/g, '\u090F')
+      .replace(/\u0911/g, '\u0913')
+      .replace(/\u0AC5/g, '\u0AC7')
+      .replace(/\u0AC9/g, '\u0ACB')
+      .replace(/\u0A8D/g, '\u0A8F')
+      .replace(/\u0A91/g, '\u0A93')
+      // long i and u as short
+      .replace(/\u0940/g, '\u093F')
+      .replace(/\u0942/g, '\u0941')
+      .replace(/\u0908/g, '\u0907')
+      .replace(/\u090A/g, '\u0909')
+      .replace(/\u0AC0/g, '\u0ABF')
+      .replace(/\u0AC2/g, '\u0AC1')
+      .replace(/\u0A88/g, '\u0A87')
+      .replace(/\u0A8A/g, '\u0A89')
+      // a half nasal before a consonant as the anusvara (हिन्दी, हिंदी)
+      .replace(/[\u0919\u091E\u0923\u0928\u092E]\u094D(?=[\u0915-\u0939])/g, '\u0902')
+      .replace(/[\u0A99\u0A9E\u0AA3\u0AA8\u0AAE]\u0ACD(?=[\u0A95-\u0AB9])/g, '\u0A82')
+      // ये and यि after a vowel as ए and इ (पहिये, पहिए; रसोइये, रसोइए)
+      .replace(/([\u093E-\u094C\u0905-\u0914])\u092F([\u0947\u093F])/g, (_m, v: string, e: string) => v + (e === '\u0947' ? '\u090F' : '\u0907'))
+  );
+}
+
+/** The form a text or query is matched in: normalised, then folded. */
+export function matchForm(s: string): string {
+  return foldSpelling(normalise(s));
+}
+
 export function queryWords(q: string): string[] {
-  return [...new Set(normalise(q).split(' ').filter(Boolean))];
+  return [...new Set(matchForm(q).split(' ').filter(Boolean))];
 }
 
 function scoreWord(word: string, title: string, rest: string): number {
@@ -74,9 +124,9 @@ export function searchActivities(
   for (const it of items) {
     const en = texts.en?.[it.id];
     const local = texts.local?.[it.id];
-    const titles = normalise(fix([it.title, en?.[0], local?.[0]].filter(Boolean).join(' · ')));
-    const rest = normalise(fix([en?.[1], en?.[2], local?.[1], local?.[2]].filter(Boolean).join(' · ')));
-    const usesText = normalise(fix([en?.[3], local?.[3]].filter(Boolean).join(' · ')));
+    const titles = matchForm(fix([it.title, en?.[0], local?.[0]].filter(Boolean).join(' · ')));
+    const rest = matchForm(fix([en?.[1], en?.[2], local?.[1], local?.[2]].filter(Boolean).join(' · ')));
+    const usesText = matchForm(fix([en?.[3], local?.[3]].filter(Boolean).join(' · ')));
     let score = 0;
     let byUses = false;
     for (const w of words) {
@@ -93,7 +143,7 @@ export function searchActivities(
     }
     // Round 18: a title that is exactly the query comes first (a Hindi career title can sit inside a
     // longer one, such as the vet inside the horse vet).
-    if (score && [it.title, en?.[0], local?.[0]].some((t) => t && normalise(fix(t)) === normalise(query))) score += 10;
+    if (score && [it.title, en?.[0], local?.[0]].some((t) => t && matchForm(fix(t)) === matchForm(query))) score += 10;
     if (score) {
       const hit: SearchHit = { id: it.id, title: fix(local?.[0] || en?.[0] || it.title), summary: fix(local?.[1] || en?.[1] || ''), score };
       const uses = local?.[3] || en?.[3];

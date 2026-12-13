@@ -2,6 +2,9 @@
  * Round 22: one spelling per term across the Hindi and Gujarati text (D-162). The house glossary in
  * content/house-glossary.json names the house form of each term; the validator refuses the forms it
  * avoids, and `npx tsx scripts/house-glossary.ts --fix` writes the house form everywhere.
+ * The polish item (D-163): search folds the spellings a family may type differently (nuqta,
+ * chandrabindu, long or short i and u, a half nasal, the Gujarati open e and o), so a word typed on a
+ * phone keyboard still finds the house spelling.
  */
 import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
@@ -22,6 +25,9 @@ import {
   type HouseGlossary,
 } from '../scripts/house-glossary';
 import { validateAll } from '../scripts/validate-content';
+import { readSources } from '../scripts/content-source';
+import { buildSearchIndex } from '../scripts/search-index';
+import { foldSpelling, matchForm, normalise, searchActivities, type SearchTexts } from '../src/core/search';
 
 const glossary = loadGlossary(root);
 const hi = houseRules(glossary, 'hi');
@@ -164,5 +170,64 @@ describe('fixing a copy of the files', () => {
   it('reports a missing glossary instead of passing', () => {
     dir = mkdtempSync(join(tmpdir(), 'house-'));
     expect(checkHouseGlossary(dir)).toEqual([`${GLOSSARY_FILE} missing`]);
+  });
+});
+
+describe('search finds the house spelling from a keyboard spelling (D-163)', () => {
+  it('folds the common spelling differences to one form', () => {
+    const same = (a: string, b: string) => expect(foldSpelling(normalise(a)), `${a} ${b}`).toBe(foldSpelling(normalise(b)));
+    same('ख़ाली', 'खाली');
+    same('काग़ज़', 'कागज');
+    same('उँगली', 'उंगली');
+    same('हिन्दी', 'हिंदी');
+    same('कम्पास', 'कंपास');
+    same('पहिये', 'पहिए');
+    same('रसोइये', 'रसोइए');
+    same('कॉफ़ी', 'कोफी');
+    same('બૉટલ', 'બોટલ');
+    same('ઇંગ્લૅન્ડ', 'ઇંગ્લેંડ');
+    same('કમ્પ્યૂટર', 'કંપ્યુટર');
+    same('ઑનલાઇન', 'ઓનલાઈન');
+  });
+  it('leaves English, digits and spaces alone and keeps the shown text', () => {
+    expect(matchForm('Rivers, LAKES 2 the sea!')).toBe('rivers lakes 2 the sea');
+    expect(normalise('नदी।')).toBe('नदी');
+    expect(matchForm('नदी।')).toBe('नदि');
+    expect(matchForm('ये किताबें').startsWith('ये ')).toBe(true);
+  });
+  it('folds every avoided spelling of the house glossary to its house form', () => {
+    for (const lang of ['hi', 'gu'] as const)
+      for (const [avoid, use] of Object.entries(glossary[lang].spellings)) expect(matchForm(avoid), `${lang} ${avoid}`).toBe(matchForm(use));
+  });
+  it('finds an activity by a word typed without the nuqta or with the other e and o', () => {
+    const items = [
+      { id: 'a', title: 'Paper boats' },
+      { id: 'b', title: 'Bottle garden' },
+    ];
+    const local: SearchTexts = { a: ['काग़ज़ की नाव', 'ख़ाली डिब्बे से'], b: ['બૉટલમાં બગીચો', 'જૂની બૉટલ'] };
+    expect(searchActivities(items, 'कागज', { local }).map((h) => h.id)).toEqual(['a']);
+    expect(searchActivities(items, 'खाली', { local }).map((h) => h.id)).toEqual(['a']);
+    expect(searchActivities(items, 'બોટલ', { local }).map((h) => h.id)).toEqual(['b']);
+    // The hit still shows the lesson's own spelling.
+    expect(searchActivities(items, 'कागज', { local })[0].title).toBe('काग़ज़ की नाव');
+    expect(searchActivities(items, 'काग़ज़ की नाव', { local })[0].score).toBeGreaterThan(10);
+  });
+  it('finds real Hindi and Gujarati activities when the nuqta and the open o are left out', () => {
+    const src = readSources(root);
+    const index = buildSearchIndex(root, src);
+    const list = src.packs.flatMap((p) => p.items).map((i) => ({ id: i.id, title: i.title, area: i.area }));
+    // Hindi without the nuqta; Gujarati with the plain o for the open o.
+    const ways = { hi: { sign: /\u093C/, plain: (w: string) => w.replace(/\u093C/g, '') }, gu: { sign: /\u0AC9/, plain: (w: string) => w.replace(/\u0AC9/g, '\u0ACB') } };
+    for (const lang of ['hi', 'gu'] as const) {
+      const { sign, plain } = ways[lang];
+      const local = Object.assign({}, ...index.filter((f) => f.language === lang).map((f) => f.items)) as SearchTexts;
+      const withSign = Object.entries(local).filter(([, e]) => sign.test(e[0].normalize('NFC')));
+      expect(withSign.length, lang).toBeGreaterThan(5);
+      for (const [id, e] of withSign.slice(0, 40)) {
+        const word = e[0].normalize('NFC').split(/\s+/).find((w) => sign.test(w))!;
+        const hits = searchActivities(list, plain(word), { local }).map((h) => h.id);
+        expect(hits, `${lang} ${id} ${word}`).toContain(id);
+      }
+    }
   });
 });

@@ -61,6 +61,11 @@ Columns: `area`, `item`, `field` (which part of the activity, counted from 1), `
   child reads, spells or writes stay in Latin letters, with a short gloss in brackets: `cat (बिल्ली)`.
 - Never change what is right or wrong in a question: the answer is stored as a position, so the
   options must stay in the same order and mean the same.
+- One spelling per term (round 22). `content/house-glossary.json` holds the house form of each term
+  and word the helpers wrote two ways (for example ब्रिटेन, हिमनद, काग़ज़; યુકે, ડિસેલિનેશન, બોટલ), and
+  the content validator refuses the other form, so a correction that writes it is refused at import.
+  A gloss in brackets after the house form is fine: हिमनद (ग्लेशियर). To prefer the other form, see
+  section 3.
 
 ## 3. Import the corrections (the owner, on the PC)
 
@@ -81,6 +86,15 @@ anything. Before writing, it checks every changed text and refuses the whole fil
 
 A row whose English changed since the export is skipped and listed (export again for those). After
 writing, the whole content validator runs; if it finds anything, the old files are put back.
+
+**Changing a house form.** If the reviewer prefers the other spelling of a term (say ग्लेशियर over
+हिमनद), change it in `content/house-glossary.json` first: put the preferred form in `use` (or as the
+value in `spellings`) and the old one in `avoid` (or as the key). Then:
+
+```
+npx tsx scripts/house-glossary.ts --fix     writes the house form in every Hindi and Gujarati file
+npm run validate && npm test                then import the reviewer's files as above
+```
 
 ## 4. Terms to check first
 
@@ -383,7 +397,7 @@ Hindi
 - [ ] History, the UK, the USA and Pakistan: NHS and Hansard kept in Latin (NHS glossed); About 1 in 4 written
       लगभग 1/4 (एक चौथाई) because the digits must stay in order; Black (person) अश्वेत; evacuees इवैक्युई; Trail of
       Tears आँसुओं की राह; incarceration camps बंदी शिविर; Lahore Resolution लाहौर प्रस्ताव; Balochistan बलोचिस्तान.
-- [ ] The UK is ब्रिटेन in the lessons but यूके in some catalog titles: choose one.
+- [x] The UK is ब्रिटेन in the lessons but यूके in some catalog titles: choose one. Round 22: ब्रिटेन (D-162).
 
 Gujarati
 - [ ] Special interests and careers: the ocean zones સૂર્યપ્રકાશ, સંધ્યાપ્રકાશ and મધ્યરાત્રિ ક્ષેત્ર; trace fossil
@@ -424,11 +438,14 @@ Hindi
 - [ ] Geography, the UK: Bannau Brycheiniog बनाइ ब्रखाइनियोग; Eryri एरिरी; Yr Wyddfa अर विदवा; Lough Neagh लॉक
       नेय; nation देश (the history lessons say राष्ट्र); relief rain पर्वतीय वर्षा; rock armour चट्टानी कवच; Great
       Britain ग्रेट ब्रिटेन but the UK ब्रिटेन (यूनाइटेड किंगडम glossed once).
+      Round 22 (D-162): the four nations are राष्ट्र in the geography lessons too.
 - [ ] Geography, Pakistan: Murree मरी; Sukkur सक्खर; GLOF हिमनद-झील फटने से आई बाढ़; Karakoram anomaly काराकोरम
       विसंगति; remittances प्रेषण (रेमिटेंस); the agency short names written पीबीएस, पीएमडी, एनडीएमए.
 - [ ] Geography, India and the UAE: desalination अलवणीकरण (one older lesson says विलवणीकरण); glacier हिमनद (the
       older lessons say ग्लेशियर); barjeel बरजील (हवा पकड़ने वाली मीनारें); estuary ज्वारनदमुख; sustainable
       टिकाऊ in the UAE lessons but सतत in the Indian ones: choose one; the hand trick keeps the letter L.
+      Round 22 (D-162): desalination विलवणीकरण (used most), glacier हिमनद (glossed हिमनद (ग्लेशियर) at first
+      use), sustainable टिकाऊ (the goals with their official name सतत विकास लक्ष्य in brackets).
 - [ ] Core: topic sentence विषय वाक्य; alkali क्षार; homeostasis terms उद्दीपन, ग्राही, प्रभावक, अनुक्रिया, निर्धारित
       बिंदु (सेट पॉइंट); epidemiology आपतन, व्यापकता, प्रकोप, महामारी, वैश्विक महामारी; R प्रजनन संख्या; Ammachi
       दादी; the energy answer 6 kWh (यूनिट) adds the bill word unit, which the English does not have.
@@ -439,7 +456,8 @@ Gujarati
       ફેલાવો; no-till ખેડ વગરની ખેતી; county કાઉન્ટી (જિલ્લા).
 - [ ] Geography, the UK: Yr Wyddfa અર વિથવા; Eryri એરરી; Lough Neagh લૉક નેઈ; eastings and northings ઈસ્ટિંગ,
       નૉર્થિંગ; North Atlantic Drift ઉત્તર એટલાન્ટિક ડ્રિફ્ટ (ગરમ દરિયાઈ પ્રવાહ); three catalog summaries still write
-      UK in Latin (climate change, the UK in the world, urban regeneration).
+      UK in Latin (climate change, the UK in the world, urban regeneration). Round 22 (D-162): યુકે in all
+      three, and the four nations are રાષ્ટ્રો with the ૅ sign (ઇંગ્લૅન્ડ, સ્કૉટલૅન્ડ, આયર્લૅન્ડ).
 - [ ] Geography, Pakistan: Murree મરી is also the word for black pepper, and Attock અટક also means surname: a
       gloss may help; delta મુખત્રિકોણ (ડેલ્ટા); barrage બૅરેજ; hill station ગિરિમથક; temperature ડિગ્રી but angle
       અંશ.
@@ -465,3 +483,34 @@ English wording noticed in round 21, not changed (for the reviewer): the Tropic 
 gives a rule for the child (never play near fast rivers); the bazaar check's left-hand L shows only
 with the backs of the hands towards the child; the heart lesson's hook says 20 star jumps and its step
 says 30 seconds of star jumps.
+
+### Round 22: one spelling per term
+
+The helpers had written some terms two ways. Round 22 picked one house form for each, from the forms
+the lessons used most (a tie went to the dictionary form), wrote it in every Hindi and Gujarati file
+and added the house glossary that the validator checks (D-162). Every number, token and answer was
+kept. Done:
+
+- [x] The UK: ब्रिटेन in Hindi (no यूके or UK), યુકે in Gujarati (no UK in Latin); બ્રિટન stays where the
+      text means Britain. The UAE यूएई / યુએઈ and the US अमेरिका / અમેરિકા, never in Latin inside a sentence.
+- [x] Desalination: विलवणीकरण in Hindi; ડિસેલિનેશન in Gujarati, explained once as દરિયાના પાણીમાંથી મીઠું દૂર
+      કરવું (the old phrase ખારા પાણીને મીઠું કરવું read both ways, since મીઠું is also salt).
+- [x] Glacier: हिमनद, with हिमनद (ग्लेशियर) at first use in three lessons; Gujarati was already હિમનદી.
+- [x] Sustainable: टिकाऊ; the goals टिकाऊ विकास लक्ष्य (सतत विकास लक्ष्य); सतत meaning continuous stays.
+      Gujarati was already ટકાઉ.
+- [x] The UK's four nations: राष्ट्र / રાષ્ટ્રો, as the history lessons and the ladder say; देश / દેશ stays
+      for a country in general and in the question एक देश या चार?.
+- [x] One spelling for 137 Hindi and 253 Gujarati word families: the nuqta (काग़ज़, ख़ाली, ग़लत, but
+      तरीका, कदम, नक्शा, as the lessons wrote them most), the chandrabindu (उँगली), ये or ए endings (पहिये,
+      किराए), हिंदी, कम्पास; Gujarati ૉ and ૅ (બોટલ, ચૉકલેટ, પૅકેટ, સ્ટૉપ, કૅનેડા), long or short i and u
+      (કમ્પ્યૂટર). Rust is ज़ंग in two lessons that had जंग (war).
+- [x] Search folds these spellings (D-163), so a parent who types खाली or બોટલ still finds the lesson.
+
+Please check, as a reviewer (not changed, a matter of taste or of meaning):
+
+- [ ] Any house form you would rather have the other way round (see section 3, Changing a house form).
+- [ ] Words that only look alike were left out on purpose, listed in the glossary note (राज / राज़,
+      खाना / ख़ाना, Gujarati પુલ / પૂલ, પેન / પૅન, બેટ / બૅટ, કોલમ / કૉલમ and others): please say if one
+      of them is used in the wrong sense somewhere.
+- [ ] The questions of taste stay open: one address form for Gujarati, लाखों / લાખો for millions without
+      a number, and the Hindi example passwords in Latin.
