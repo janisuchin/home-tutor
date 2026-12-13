@@ -184,3 +184,11 @@ Legend: ✅ done (round 1 unless marked R2) · 🟡 partly done · ⬜ not start
 - ✅ The 55 careers in Hindi and Gujarati with their families, subjects and interests: careers screen, explore search, a seventh review file.
 - ✅ Polish: the explore search finds an activity by what it needs (its Basic materials) and says so; an exact title comes first.
 - ✅ Five English slips fixed, two of them safety lines (D-149).
+
+## Round 21 additions (run on the owner's PC)
+
+- ✅ The full lesson text of the 107 country geography items in Hindi and Gujarati, lazy per language and country like history (checked, rechecked, exported for review; D-158).
+- ✅ The lesson text of the 19 other core items that were still English (science, writing, maths, reading, money, the world map) in one lazy chunk per language; every core item now has its lesson text, only health and first aid stay English (D-159).
+- ✅ Polish: the background save of a language keeps only the family's own and heritage countries' lessons, and the family settings count only those (D-160).
+- ✅ Nineteen English slips fixed in three languages, two of them safety lines (D-161).
+- ⬜ A native speaker to review with the workflow; the medical and first-aid review, then health and first aid in Hindi and Gujarati; New marks across devices (open question 6).

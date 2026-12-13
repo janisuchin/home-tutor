@@ -25,7 +25,7 @@ This writes nine CSV files per language into `i18n-review/` (the folder is not c
 | `<lang>-activities.csv` | since round 17, the activity text of the 34 life-skills and 17 projects items, since round 18 of the 33 nature and animals, 31 physical education, 18 environment and 17 financial literacy items, since round 19 of the 21 technology and AI, 20 civics, 20 languages and 20 philosophy items, and since round 20 of the 20 special interests, 19 arts and creativity, 19 careers and 19 independent learning items (every area outside the core subjects except health and first aid, which stay English): steps, safety lines, the Basic, Better and Advanced versions, substitutions, the adult and certification notes, the checks and the simulations | about 5,800 |
 | `<lang>-careers.csv` | since round 18, the 55 careers (title, description, three things to try at home) and the words around them: the career families (section headings), the subjects (pills) and the interests (`item` is `families`, `subjects` or `interests` and `field` the English word) | about 340 |
 | `<lang>-books.csv` | since round 19, why each of the 389 books is suggested, its note for adults (191 books have one) and the 68 genre labels on the pills (`item` is the book id, or `genres` with `field` the English genre). The book titles and authors stay as published and are not in the file | about 650 |
-| `<lang>-country-lessons.csv` | since round 20, the full lesson text of the 116 country history activities that are not on a ladder (the 99 of the country catalog and 17 more that already had a translated title): hook, steps, safety lines, the Basic, Better and Advanced versions, the adult note and the checks. `item` is the activity id (`hi-in-`, `hi-ae-`, `hi-gb-`, `hi-us-`, `hi-pk-`) | about 1,930 |
+| `<lang>-country-lessons.csv` | since round 20, the full lesson text of the 116 country history activities that are not on a ladder (the 99 of the country catalog and 17 more that already had a translated title); since round 21 also the 107 country geography activities (`ge-in-`, `ge-ae-`, `ge-gb-`, `ge-us-`, `ge-pk-`) and the 19 other core activities that had no lesson text in Hindi or Gujarati (9 science, 3 writing, 2 maths, 2 reading, 2 money and the world map and compass item; `ac-`, `re-` and `wr-` ids): hook, steps, safety lines, the Basic, Better and Advanced versions, the adult note and the checks. `item` is the activity id (`hi-in-`, `hi-ae-`, `hi-gb-`, `hi-us-`, `hi-pk-` for history) | about 4,130 |
 
 Start with `ui`, `steps` and `titles` (small and seen most), then `careers`, `books` (the notes for adults first), `activities` (its safety lines first) and `country-lessons` (dates and names first), `practice`, then `lessons`. The
 `lessons` and `practice` files can be filtered by the `item` column; item ids start with the subject
@@ -413,3 +413,55 @@ Phule about 175 years ago; the family story box's photo step can be read two way
 toe; slavery legal in the colonies and the US until 1865 (several Northern states ended it earlier);
 today historians disagree strongly (Reconstruction) can be read as disagreeing with the 1920 view or
 with each other; the pearl merchants box asks for five questions but gives four prompts.
+
+### Round 21: the country geography lessons and the last core lessons
+
+Hindi
+- [ ] Geography, the USA: tornado watch and warning 'वॉच' (सतर्कता) and 'वॉर्निंग' (चेतावनी); hurricane हरिकेन
+      (समुद्री तूफ़ान); tornado बवंडर (टॉरनेडो); map key संकेत-सूची (कुंजी); prescribed burn नियोजित आग; Midwest
+      मध्य-पश्चिम (मिडवेस्ट); Corn Belt कॉर्न बेल्ट (मक्का पट्टी); tribal nations जनजातीय राष्ट्र; county काउंटी;
+      barges बजरे; the agency short names NOAA, USGS, USDA kept in Latin.
+- [ ] Geography, the UK: Bannau Brycheiniog बनाइ ब्रखाइनियोग; Eryri एरिरी; Yr Wyddfa अर विदवा; Lough Neagh लॉक
+      नेय; nation देश (the history lessons say राष्ट्र); relief rain पर्वतीय वर्षा; rock armour चट्टानी कवच; Great
+      Britain ग्रेट ब्रिटेन but the UK ब्रिटेन (यूनाइटेड किंगडम glossed once).
+- [ ] Geography, Pakistan: Murree मरी; Sukkur सक्खर; GLOF हिमनद-झील फटने से आई बाढ़; Karakoram anomaly काराकोरम
+      विसंगति; remittances प्रेषण (रेमिटेंस); the agency short names written पीबीएस, पीएमडी, एनडीएमए.
+- [ ] Geography, India and the UAE: desalination अलवणीकरण (one older lesson says विलवणीकरण); glacier हिमनद (the
+      older lessons say ग्लेशियर); barjeel बरजील (हवा पकड़ने वाली मीनारें); estuary ज्वारनदमुख; sustainable
+      टिकाऊ in the UAE lessons but सतत in the Indian ones: choose one; the hand trick keeps the letter L.
+- [ ] Core: topic sentence विषय वाक्य; alkali क्षार; homeostasis terms उद्दीपन, ग्राही, प्रभावक, अनुक्रिया, निर्धारित
+      बिंदु (सेट पॉइंट); epidemiology आपतन, व्यापकता, प्रकोप, महामारी, वैश्विक महामारी; R प्रजनन संख्या; Ammachi
+      दादी; the energy answer 6 kWh (यूनिट) adds the bill word unit, which the English does not have.
+
+Gujarati
+- [ ] Geography, the USA: tornado watch and warning keep the Latin words inside their gloss ('વૉચ' (Watch,
+      સાવચેતી)); aquifer જલભૃત સ્તર (ભૂગર્ભ જળભંડાર); prescribed burn નિર્ધારિત આગ; trade-offs સમાધાનો; sprawl શહેરી
+      ફેલાવો; no-till ખેડ વગરની ખેતી; county કાઉન્ટી (જિલ્લા).
+- [ ] Geography, the UK: Yr Wyddfa અર વિથવા; Eryri એરરી; Lough Neagh લૉક નેઈ; eastings and northings ઈસ્ટિંગ,
+      નૉર્થિંગ; North Atlantic Drift ઉત્તર એટલાન્ટિક ડ્રિફ્ટ (ગરમ દરિયાઈ પ્રવાહ); three catalog summaries still write
+      UK in Latin (climate change, the UK in the world, urban regeneration).
+- [ ] Geography, Pakistan: Murree મરી is also the word for black pepper, and Attock અટક also means surname: a
+      gloss may help; delta મુખત્રિકોણ (ડેલ્ટા); barrage બૅરેજ; hill station ગિરિમથક; temperature ડિગ્રી but angle
+      અંશ.
+- [ ] Geography, India and the UAE: fresh water is મીઠું (ખારાશ વગરનું) પાણી because મીઠું alone also means salt;
+      khor દરિયાની ખાડી કે ફાંટો; heat action plan હીટ ઍક્શન પ્લાન (ગરમી સામેની કાર્ય-યોજના); non-renewable
+      બિન-પુનઃપ્રાપ્ય.
+- [ ] Core: topic sentence વિષય-વાક્ય; acid, base and alkali ઍસિડ, બેઝ, આલ્કલી (ક્ષાર means salt in the other
+      lessons); negative feedback loop નેગેટિવ ફીડબેક લૂપ (ઋણ પ્રતિપોષણ ચક્ર); incidence, prevalence, outbreak
+      ઇન્સિડન્સ, પ્રિવેલન્સ, આઉટબ્રેક (with Gujarati glosses); epidemic રોગચાળો, pandemic મહામારી; the energy answer
+      6 kWh (યુનિટ), as in Hindi.
+- [ ] Core: the third heart and lungs check can also be read as which organ carries oxygen in the blood; the
+      answer, the lungs, stays right either way, but a clearer word order may help.
+
+Both languages
+- [ ] Millions with no number is again लाखों / લાખો (feeds millions, millions of years, millions of containers)
+      and a few hundred thousand is कुछ लाख / થોડા લાખ; tens of thousands of miles and hundreds of millions of years
+      use the nearest Indian words. The reviewer decides, as for round 20.
+- [ ] The capital and city names follow the round 20 history lessons of the same country (one spelling in each
+      file); please check that the geography and history lessons of one country now agree.
+
+English wording noticed in round 21, not changed (for the reviewer): the Tropic of Cancer is
+23.4° N in the UAE lessons and 23.5° N in the Indian ones (both are used); the Mississippi adult note
+gives a rule for the child (never play near fast rivers); the bazaar check's left-hand L shows only
+with the backs of the hands towards the child; the heart lesson's hook says 20 star jumps and its step
+says 30 seconds of star jumps.
