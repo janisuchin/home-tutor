@@ -523,3 +523,92 @@ Please check, as a reviewer (not changed, a matter of taste or of meaning):
       English sound better.
 - [ ] The questions of taste stay open: one address form for Gujarati, लाखों / લાખો for millions without
       a number, and the Hindi example passwords in Latin.
+
+### Round 24: one word per key word
+
+The ladder steps' key words used two words for 105 English terms in Hindi and 107 in Gujarati. Round 24
+picked one for each (or a listed split by meaning: audience is श्रोता for a speech and पाठक वर्ग for a
+text), from the word the lessons use most in that meaning, and the validator now refuses a key word
+written two ways (D-171). Each choice and its reason is in `content/house-glossary.json`
+(`hi.keyWordChoices`, `gu.keyWordChoices`, the splits under `senses`). Done:
+
+- [x] Hindi: 70 single words and 35 splits; 92 step key words rewritten; plain variants written through
+      the lessons as house terms: खाद्य शृंखला (was also आहार शृंखला), प्रकाश संश्लेषण, तथ्य परिवार,
+      एल्गोरिदम, संदर्भ-सूची, परस्पर निर्भरता, and the standard spelling आलंकारिक (the lessons had
+      अलंकारिक 19 times).
+- [x] Gujarati: 68 single words and 39 splits; 90 step key words rewritten; house terms written through
+      the lessons: સ્તંભાલેખ (was also સ્તંભ આલેખ and લંબ આલેખ), રેખા આલેખ, વસ્તી ગણતરી, અશ્મિભૂત બળતણ,
+      સંખ્યા-કુટુંબ, આહાર-શૃંખલા, ગૌણ સ્રોત, અલ્ગોરિધમ, સંદર્ભસૂચિ, સજીવારોપણ (personification).
+- [x] The class book's translators use the same house word for every key word on the list.
+
+Please check, as a reviewer (Hindi):
+
+- [ ] audience: Hindi splits listeners (श्रोता, wf-speech) from readers (पाठक वर्ग); rf-historical-context
+      (a classic's first audience) and hf-reliability-provenance (whom a source was made for) now take
+      पाठक वर्ग. Is one word wanted instead?
+- [ ] bar chart: near tie, NCERT दंड आलेख chosen over बार चार्ट (2 key words in science and geography);
+      line graph stays रेखा ग्राफ़.
+- [ ] gradient: near tie, NCERT ढाल chosen over प्रवणता.
+- [ ] food chain: खाद्य शृंखला matches food web = खाद्य जाल; NCERT writes आहार श्रृंखला / आहार जाल, so
+      swap both together if preferred.
+- [ ] primary data: प्राथमिक डेटा matches data = डेटा and secondary data = द्वितीयक डेटा; NCERT says
+      प्राथमिक / द्वितीयक आँकड़े.
+- [ ] rhetorical: the lessons wrote अलंकारिक 19 times; the house now uses the standard spelling आलंकारिक
+      everywhere (including rhetoric = आलंकारिक कला). Is that right?
+- [ ] column: कॉलम chosen; the column addition and subtraction lessons call the place-value columns खाने
+      (इकाई का खाना), and NCERT says स्तंभ.
+- [ ] box words: the grid square (gf-compass-grid) and the column lessons' खाना / खाने mean ख़ाना (box),
+      which the glossary keeps apart from खाना (food); the nukta spelling may be wanted.
+- [ ] liquid, sound, pitch, vibrate: the lessons' words तरल, आवाज़, सुर, काँपना were kept; NCERT science
+      uses द्रव, ध्वनि, तारत्व, कंपन करना (mainly the 12-14 steps sf-particles and sf-waves).
+- [ ] remainder: शेष (the remainder lessons' word) chosen over NCERT शेषफल; mf-remainders then shows शेष
+      for both remainder and r.
+- [ ] speed: चाल (physics) also goes to reading speed in rf-read-with-expression, where रफ़्तार may sound
+      more natural.
+- [ ] hf-perspectives lists perspective, viewpoint and point of view: perspective and viewpoint both
+      become दृष्टिकोण there (point of view stays नज़रिया); choose a third word if all three should
+      differ.
+- [ ] observe: अवलोकन करना is a hard word for 3-5 year olds (sf-observe-with-senses), but ध्यान से देखना
+      covers only looking.
+- [ ] after: बाद में chosen over के बाद (368 in the text, as X के बाद) to pair with before = पहले;
+      hf-order-of-events had से पहले / के बाद.
+- [ ] first: rf-first-sound will show सबसे पहले while its lesson says पहली आवाज़ (22 times).
+- [ ] carry: हासिल also for short division (mf-written-division), whose lesson says 1 आगे ले जाओ.
+- [ ] windy: हवा वाला chosen; the lessons also write हवादार दिन (6), and हवादार usually means airy.
+- [ ] cost: दाम लगना also in mf-budget (9-11); ख़र्च or कुल दाम may read better there.
+- [ ] inverse: प्रतिलोम now also for 6-8 (mf-add-sub-within-20, mf-division-undoes-multiplication), where
+      उल्टी क्रिया was the simpler word.
+
+Please check, as a reviewer (Gujarati):
+
+- [ ] bar chart / line graph: સ્તંભાલેખ is written joined but રેખા આલેખ spaced (19 against રેખાઆલેખ 16, a
+      near tie); should both follow one style as in the Gujarat board books?
+- [ ] now: હવે won by count (385, mostly 'now, let us...'); the timeline step reads 'આજ એટલે અત્યારે' and
+      'ત્યારે અને અત્યારે' is a natural pair. Keep હવે or prefer અત્યારે?
+- [ ] scale (map and graph): સ્કેલ (41, plus સ્કેલ બાર, મોટો/નાનો સ્કેલ) was chosen over the board term
+      પ્રમાણમાપ (10); children also call a ruler સ્કેલ. Which should the key word be?
+- [ ] pitch: પિચ (14) won by count; Gujarat board science calls pitch તારત્વ. Switch?
+- [ ] landmark: near tie, સીમાચિહ્ન 3 against જાણીતી નિશાની 2; is સીમાચિહ્ન too formal for the 3-5 step
+      'Stories of our place'?
+- [ ] tenth: a tie (દશાંશ ભાગ 11, દસમો ભાગ 11); દશાંશ ભાગ was taken as the school word. Agree?
+- [ ] inverse: વ્યસ્ત (also 'busy') now names inverse in the 6-8 add/subtract steps too; keep ઊલટી ક્રિયા
+      as the gloss there?
+- [ ] change: the fair-test step (6-8) now says પરિવર્તન for 'change one thing'; would બદલવું or ફેરફાર be
+      better there (that would need a verb sense)?
+- [ ] next: split into પછી (next, then...) and પછીની (the next number), so 'after' (પછી) and 'next' differ
+      in mf-order-before-after. Is the split right, or should next be plain પછી everywhere?
+- [ ] Same word for two key words in one step after this round: after and next both પછી (mf-day-order,
+      hf-order-of-events); price and worth both કિંમત (mf-coins-and-shop); result and consequence both
+      પરિણામ (hf-consequences); viewpoint and perspective both દૃષ્ટિકોણ (hf-perspectives). Does the
+      second word of each pair need its own Gujarati word?
+- [ ] cross: ક્રૉસ (a loanword) now stands for the cross on t and for X; would a teacher rather say આડી
+      લીટી for t and ચોકડી for X?
+- [ ] audience: the provenance step's શ્રોતા/વાચક now reads વાચકવર્ગ; a source that was a speech would
+      need શ્રોતાઓ. Fine?
+- [ ] loop: ગાંઠ means a knot; for the loop of a written 6 or 9, is ગોળો or ગોળ વળાંક better?
+- [ ] sort and partition now look alike (છૂટું પાડવું, છૂટા પાડવા); the board books say વર્ગીકરણ for
+      sorting materials. Use વર્ગીકરણ કરવું for sort?
+- [ ] beach: રેતાળ કિનારો was chosen because દરિયાકિનારો is coast in the same step; children often just
+      say બીચ. Which for the 3-5 step?
+- [ ] material: પદાર્થ now names the material of old buildings too, where બાંધકામની સામગ્રી is the usual
+      phrase. Acceptable?
