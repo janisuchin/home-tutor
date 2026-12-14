@@ -17,7 +17,16 @@ before they ask and a script for the tutor). Rounds 1 to 22 are summarised below
   in Git Bash with `NODE_OPTIONS=--dns-result-order=ipv4first`. Round 23 adds **no D1 migration**
   (0001 to 0005 exist) and **no Durable Object change**: only app code and content (the class books). Then:
   `E2E_BASE_URL=https://home-tutor.german-journey.workers.dev E2E_UNLOCKED_URL=https://home-tutor-unlocked.german-journey.workers.dev npx playwright test`.
-- **Round 22 is live on both editions** (deployed from the PC on 2026-12-13, 10:38-10:44 UTC, main
+- **Round 23 is live on both editions** (deployed from the PC on 2026-12-14, 04:10-04:12 UTC, main
+  a7c6f10; no migration, "No migrations to apply" on both). Health (the right edition on each), the
+  classroom WebSocket, the live service worker (07057fca9b normal, 5da9e16192 review) and a class book
+  (mathematics 9-11) were checked on both; CI green on main. Live e2e from the PC: **197 of 197 in the
+  first full run** (5.5 min, no retries), **all round 23 tests** (the school look, the class book, the
+  lesson slides, the tutor guide, the end-of-chapter test, the board layout) and the no-leftovers check
+  among them. Databases after: normal edition 0 accounts, 0 records, 0 tutor notes (this run's 10
+  rate-limit rows deleted, 29 older harmless test rows remain); review edition unchanged (the owner's
+  account: 1 session, 34 records, 1 passkey; 0 tutor notes).
+- **Round 22 was live on both editions** (deployed from the PC on 2026-12-13, 10:38-10:44 UTC, main
   08aa5ba; no migration). Health, the classroom WebSocket and the live service worker were checked on
   both; CI green on the branch. Live e2e from the PC: **182 of 185 in the first full run** (11.0 min, no
   retries), **both round 22 tests** and the no-leftovers check among them. The three failures were the
