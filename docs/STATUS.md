@@ -21,9 +21,9 @@ before they ask and a script for the tutor). Rounds 1 to 22 are summarised below
   a7c6f10; no migration, "No migrations to apply" on both). Health (the right edition on each), the
   classroom WebSocket, the live service worker (07057fca9b normal, 5da9e16192 review) and a class book
   (mathematics 9-11) were checked on both; CI green on main. Live e2e from the PC: **197 of 197 in the
-  first full run** (5.5 min, no retries), **all round 23 tests** (the school look, the class book, the
-  lesson slides, the tutor guide, the end-of-chapter test, the board layout) and the no-leftovers check
-  among them. Databases after: normal edition 0 accounts, 0 records, 0 tutor notes (this run's 10
+  first full run** (5.5 min, no retries), **all round 23 tests** (the school look for children and
+  adults with white-paper letters, the maths class book from contents to the chapter test, planned
+  chapters, the book and a lesson passing axe on every screen) and the no-leftovers check among them. Databases after: normal edition 0 accounts, 0 records, 0 tutor notes (this run's 10
   rate-limit rows deleted, 29 older harmless test rows remain); review edition unchanged (the owner's
   account: 1 session, 34 records, 1 passkey; 0 tutor notes).
 - **Round 22 was live on both editions** (deployed from the PC on 2026-12-13, 10:38-10:44 UTC, main
