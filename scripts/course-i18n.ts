@@ -31,6 +31,8 @@
  *
  * Run: npx tsx scripts/course-i18n.ts skeleton <outDir> [chapter ids...]   English skeletons to translate
  *      npx tsx scripts/course-i18n.ts toc-skeleton <outDir> [--skip written,<id>,...] [book keys...]
+ *      npx tsx scripts/course-i18n.ts lessons-skeleton <outDir> [chapter ids...]   lessons and test only
+ *        (a lessons draft {id, lessons, test} merges over the chapter's translated contents)
  *                                                                            the contents of books
  *      npx tsx scripts/course-i18n.ts check [lang]                           checks the book files
  *      npx tsx scripts/course-i18n.ts check-draft <lang> <file...>           checks drafts (chapter or toc)
@@ -93,6 +95,11 @@ export function tocSkeleton(ch: CourseChapter): Record<string, unknown> {
     hardPart: ch.hardPart,
     teachTip: ch.teachTip,
   };
+}
+
+/** A written chapter's lessons and test only (its contents are translated with the book's contents). */
+export function lessonsSkeleton(ch: CourseChapter): Record<string, unknown> {
+  return { lessons: ch.lessons!.map(lessonSkeleton), test: (ch.test ?? []).map(question) };
 }
 
 /** A chapter's whole translatable text: the contents and, when written, every lesson and the test. */
@@ -257,6 +264,12 @@ export function checkDraft(root: string, lang: string, file: string, books = rea
   const ch = books.get(bookKey(p.subject, p.band))?.chapters.find((c) => c.id === d.id);
   if (!ch) return [`${file}: no chapter ${d.id}`];
   const { id: _id, ...tr } = d;
+  if (!('title' in tr) && 'lessons' in tr) {
+    // A lessons draft: the lessons and test of a written chapter whose contents come from the book's contents.
+    if (!isWritten(ch)) return [`${file}: ${d.id} has no lessons in English yet`];
+    checkActivityTranslation(lessonsSkeleton(ch), tr, `${file}: ${d.id}`, LESSON_SCRIPTS[lang], errors);
+    return errors;
+  }
   checkChapterTranslation(ch, tr, `${file}: ${d.id}`, lang, errors);
   if (!('lessons' in tr) && isWritten(ch)) errors.push(`${file}: ${d.id} is written in English, so the draft must translate its lessons and test too`);
   return errors;
@@ -274,7 +287,9 @@ export function mergeDrafts(root: string, lang: string, files: string[]): string
     return docs.get(key)!;
   };
   const drafts = files.map((f) => ({ f, d: JSON.parse(readFileSync(f, 'utf8')) as Record<string, any> }));
-  drafts.sort((a, b) => Number(typeof b.d.book === 'string') - Number(typeof a.d.book === 'string'));
+  // Contents first, then whole chapters, then lessons drafts (which need the chapter's contents).
+  const rank = (d: Record<string, any>) => (typeof d.book === 'string' ? 0 : 'title' in d ? 1 : 2);
+  drafts.sort((a, b) => rank(a.d) - rank(b.d));
   for (const { f, d } of drafts) {
     if (typeof d.book === 'string') {
       const doc = load(d.book);
@@ -292,7 +307,12 @@ export function mergeDrafts(root: string, lang: string, files: string[]): string
       const key = bookKey(p.subject, p.band);
       const doc = load(key);
       const { id, ...tr } = d;
-      doc.chapters[id] = tr;
+      if ('title' in tr) doc.chapters[id] = tr;
+      else {
+        const prev = doc.chapters[id];
+        if (!prev?.title) throw new Error(`${f}: translate the contents of ${id} (the ${key} contents draft) before its lessons`);
+        doc.chapters[id] = { ...prev, lessons: tr.lessons, test: tr.test, plan: (tr.lessons as { title: string }[]).map((l) => l.title) };
+      }
       out.push(`${f}: ${id} in ${key}`);
     }
   }
@@ -322,6 +342,17 @@ if (process.argv[1]?.replace(/\\/g, '/').endsWith('scripts/course-i18n.ts')) {
         n++;
       }
     console.log(`${n} chapter skeletons in ${outDir}`);
+  } else if (cmd === 'lessons-skeleton') {
+    const [outDir, ...ids] = args;
+    mkdirSync(outDir, { recursive: true });
+    let n = 0;
+    for (const b of books.values())
+      for (const ch of b.chapters) {
+        if (!isWritten(ch) || (ids.length && !ids.includes(ch.id))) continue;
+        writeFileSync(join(outDir, `${ch.id}.json`), JSON.stringify({ id: ch.id, ...lessonsSkeleton(ch) }, null, 2) + '\n');
+        n++;
+      }
+    console.log(`${n} lessons skeletons in ${outDir}`);
   } else if (cmd === 'toc-skeleton') {
     // --skip <id,id,...> leaves out chapters (those translated in full with their lessons).
     const skipAt = args.indexOf('--skip');

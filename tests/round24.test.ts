@@ -14,7 +14,7 @@ import { afterEach, describe, expect, it } from 'vitest';
 import { root } from './helpers';
 import type { CourseBook } from '../src/core/content-types';
 import { chapterTextIsFull, courseTextNotice, translateBook, type CourseBookText } from '../src/i18n/course-text';
-import { chapterSkeleton, checkBookTranslation, checkCourseI18n, checkDraft, courseI18nName, keyWordBase, mergeDrafts, readBooks, tocSkeleton, type CourseI18nStats } from '../scripts/course-i18n';
+import { chapterSkeleton, checkBookTranslation, checkCourseI18n, checkDraft, courseI18nName, keyWordBase, lessonsSkeleton, mergeDrafts, readBooks, tocSkeleton, type CourseI18nStats } from '../scripts/course-i18n';
 import { checkKeyWords, keyWordTable } from '../scripts/key-words';
 
 const books = readBooks(root);
@@ -156,6 +156,33 @@ describe('round 24: the class book checker (D-170)', () => {
     mergeDrafts(dir, 'hi', [tocDraft]);
     const again = JSON.parse(readFileSync(join(dir, courseI18nName('hi', 'mathematics-9-11')), 'utf8'));
     expect(again.chapters[written.id].lessons.length).toBe(written.lessons!.length);
+  });
+
+  it('a lessons draft merges over the translated contents and its plan becomes the lesson titles', () => {
+    const dir = mkdtempSync(join(tmpdir(), 'ht-course-'));
+    tmp.push(dir);
+    cpSync(join(root, 'content', 'course'), join(dir, 'content', 'course'), { recursive: true });
+    mkdirSync(join(dir, 'drafts'));
+    const tocDraft = join(dir, 'drafts', 'toc.json');
+    writeFileSync(tocDraft, JSON.stringify({ book: 'mathematics-9-11', intro: fake(ma911.intro), chapters: Object.fromEntries(ma911.chapters.map((c) => [c.id, fake(tocSkeleton(c))])) }));
+    const lessonsDraft = join(dir, 'drafts', `${written.id}.json`);
+    const lessons = fake(lessonsSkeleton(written)) as { lessons: { title: string }[] };
+    lessons.lessons[0].title = 'अनुवाद नया शीर्षक';
+    writeFileSync(lessonsDraft, JSON.stringify({ id: written.id, ...lessons }));
+    expect(checkDraft(dir, 'hi', lessonsDraft)).toEqual([]);
+    // A lessons draft of a chapter with no English lessons is refused.
+    const plannedDraft = join(dir, 'drafts', 'planned.json');
+    writeFileSync(plannedDraft, JSON.stringify({ id: planned.id, lessons: [], test: [] }));
+    expect(checkDraft(dir, 'hi', plannedDraft).join('\n')).toMatch(/no lessons in English yet/);
+    // Without the chapter's contents the lessons cannot be merged.
+    expect(() => mergeDrafts(dir, 'hi', [lessonsDraft])).toThrow(/contents/);
+    mergeDrafts(dir, 'hi', [lessonsDraft, tocDraft]);
+    const file = JSON.parse(readFileSync(join(dir, courseI18nName('hi', 'mathematics-9-11')), 'utf8'));
+    expect(file.chapters[written.id].title.startsWith('अनुवाद')).toBe(true);
+    expect(file.chapters[written.id].plan[0]).toBe('अनुवाद नया शीर्षक');
+    const st: CourseI18nStats = { books: 0, chapters: 0, fullChapters: 0, lessons: 0, writtenChapters: 0 };
+    expect(checkCourseI18n(dir, 'hi', st)).toEqual([]);
+    expect(st.fullChapters).toBe(1);
   });
 
   it('a key word base drops a gloss in brackets', () => {
