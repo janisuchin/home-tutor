@@ -976,43 +976,50 @@
         "Make a simple thematic map from data"
       ],
       "plan": [
-        "Aerial photos: vertical and oblique",
-        "Satellite images: what can we spot?",
+        "Aerial photos and satellite images",
         "Layers: how GIS works",
         "Making a thematic map"
       ],
       "words": [
         {
           "word": "aerial photo",
-          "meaning": ""
+          "meaning": "a photograph taken from an aircraft, drone or balloon, looking down at the land; it can be vertical (straight down) or oblique (at an angle)"
         },
         {
           "word": "satellite image",
-          "meaning": ""
+          "meaning": "a picture of the Earth recorded by a sensor on a satellite in orbit, often including light our eyes cannot see"
         },
         {
-          "word": "GIS",
-          "meaning": ""
+          "word": "resolution",
+          "meaning": "the size of ground covered by one pixel of an image; on a 10 m image each pixel covers 10 m by 10 m"
         },
         {
-          "word": "layer",
-          "meaning": ""
-        },
-        {
-          "word": "GPS",
-          "meaning": ""
-        },
-        {
-          "word": "thematic map",
-          "meaning": ""
-        },
-        {
-          "word": "data",
-          "meaning": ""
+          "word": "false-colour image",
+          "meaning": "a satellite image in which colours are swapped, for example so that healthy plants appear red, to reveal things our eyes cannot see"
         },
         {
           "word": "land use",
-          "meaning": ""
+          "meaning": "what the land is used for, such as housing, farming, industry, forest or recreation"
+        },
+        {
+          "word": "GIS",
+          "meaning": "geographic information system: a computer system that stores, displays and analyses data linked to locations"
+        },
+        {
+          "word": "layer",
+          "meaning": "one set of map data on a single theme, such as roads or rivers, that can be switched on and off or stacked with other layers"
+        },
+        {
+          "word": "GPS",
+          "meaning": "Global Positioning System: a network of satellites that lets a receiver, such as a phone, work out its exact location"
+        },
+        {
+          "word": "data",
+          "meaning": "facts and figures collected to be studied, such as the number of people in each district"
+        },
+        {
+          "word": "thematic map",
+          "meaning": "a map that shows one topic, such as population density or rainfall, across an area"
         }
       ],
       "boards": [
@@ -1044,7 +1051,1003 @@
         "gf-gis"
       ],
       "hardPart": "Children struggle to match what they see in an oblique photo with a flat map of the same place.",
-      "teachTip": "Lay tracing paper over a printed map and draw one layer per sheet (roads, rivers, schools), then stack the sheets to show how GIS layers combine."
+      "teachTip": "Lay tracing paper over a printed map and draw one layer per sheet (roads, rivers, schools), then stack the sheets to show how GIS layers combine.",
+      "lessons": [
+        {
+          "id": "ge-1214-c02-l1",
+          "title": "Aerial photos and satellite images",
+          "minutes": 45,
+          "goal": "Compare vertical and oblique aerial photos, satellite images and maps of the same place, and identify land uses on a satellite image.",
+          "hook": "In 1972 the first Landsat satellite began photographing the Earth's land from space, and newer Landsat satellites still do the job today. With those images you can watch a city such as Dubai spread across the desert, or see a river shift its course over fifty years. Today you learn to read the Earth from above.",
+          "warmUp": {
+            "question": "On a map, contour lines that are very close together show...",
+            "options": [
+              "a steep slope",
+              "flat land",
+              "a river"
+            ],
+            "answer": 0,
+            "explain": "Close contours mean the height changes quickly over a short distance: a steep slope."
+          },
+          "pages": [
+            {
+              "heading": "Vertical aerial photos",
+              "text": "An aerial photograph is taken from the air, by a camera in a plane, a helicopter, a drone or even a balloon. A vertical aerial photo is taken looking straight down. It looks rather like a map: you see the roofs of buildings, the pattern of roads and the shapes of fields, all from directly above. Because every part of the photo is seen from the same angle, the scale is roughly the same across the whole photo, so distances can be measured on it. That is why mapmakers use vertical photos to draw and update maps. The difficulty is that things look unfamiliar from above: a tree is a round blob, a tall tower is only a small square roof, and a car park can look like a flat roof.",
+              "board": [
+                "vertical = looking straight down",
+                "looks like a map; scale roughly the same everywhere",
+                "used to draw and update maps",
+                "hard part: features look unfamiliar from above"
+              ]
+            },
+            {
+              "heading": "Oblique aerial photos",
+              "text": "An oblique aerial photo is taken at an angle, looking down and across the land. In a low oblique photo the camera is tilted, but not far enough for the horizon to be seen. In a high oblique photo the camera is tilted much further, so the horizon appears and a far wider area is covered. Oblique photos are easier to recognise because you see the sides of buildings, the height of hills and the shape of valleys, much as you would from a hilltop. But the scale changes across the photo: things in the foreground look big and things in the background look small, so distances cannot be measured accurately. To match an oblique photo to a map, find two or three big features first, such as a river, a main road or a bridge, then work outwards from them.",
+              "board": [
+                "oblique = taken at an angle",
+                "low oblique: no horizon;  high oblique: horizon visible",
+                "easy to recognise: you see sides and heights",
+                "scale changes: foreground big, background small",
+                "match to a map: big features first, then work outwards"
+              ],
+              "check": {
+                "question": "Which kind of aerial photo shows the horizon?",
+                "options": [
+                  "High oblique",
+                  "Low oblique",
+                  "Vertical"
+                ],
+                "answer": 0,
+                "explain": "In a high oblique photo the camera is tilted far enough for the horizon to appear."
+              }
+            },
+            {
+              "heading": "Satellite images",
+              "text": "Satellites orbit hundreds of kilometres above the Earth and record images of huge areas, again and again. Some, such as the European Sentinel-2 satellites and the American Landsat satellites, image almost all of the Earth's land every few days or weeks, and their images are free for anyone to use. That makes them ideal for watching change: a city spreading, a forest being cleared, a river flooding or a glacier shrinking. Satellite sensors record not only the light we can see but also infrared light, which our eyes cannot detect. A satellite image is made of tiny squares called pixels. Its resolution is the size of ground that each pixel covers: about 10 m for Sentinel-2's sharpest images and about 30 m for most Landsat images, while some commercial satellites can pick out objects smaller than a metre.",
+              "board": [
+                "satellites: hundreds of km up, repeat images every few days or weeks",
+                "free images: Sentinel-2 (about 10 m), Landsat (about 30 m)",
+                "resolution = ground size of one pixel",
+                "sensors record visible and infrared light",
+                "great for spotting change over time"
+              ],
+              "check": {
+                "question": "On an image with 10 m resolution, how much ground does one pixel cover?",
+                "options": [
+                  "10 m by 10 m",
+                  "10 cm by 10 cm",
+                  "10 km by 10 km"
+                ],
+                "answer": 0,
+                "explain": "Resolution is the ground size of one pixel: each pixel covers a square 10 m by 10 m."
+              }
+            },
+            {
+              "heading": "Spotting land use",
+              "text": "Geographers read images using a set of clues: colour or tone, shape, size, texture, pattern, shadow, and what is next to what (association). Water usually looks dark and smooth. Forest is dark green with a rough, bumpy texture. Farmland makes a patchwork of straight-edged fields in different colours, which change through the seasons. Towns look grey or brown, with a network of roads, and the centre is usually the most densely built. An airport shows long, straight runways. In dry places such as parts of Saudi Arabia, Egypt and the central USA, neat green circles are often fields watered by centre-pivot irrigation: a long sprinkler arm turns slowly around a central point, watering a circle of crops.",
+              "board": [
+                "clues: tone, shape, size, texture, pattern, shadow, association",
+                "water: dark, smooth",
+                "forest: dark green, rough texture",
+                "farmland: patchwork of straight-edged fields",
+                "town: grey, road network; airport: long straight runways",
+                "green circles in a desert: centre-pivot irrigation"
+              ],
+              "check": {
+                "question": "On a satellite image of a desert you see neat green circles, each several hundred metres across. What are they most likely to be?",
+                "options": [
+                  "Irrigated fields",
+                  "Lakes",
+                  "Sand dunes"
+                ],
+                "answer": 0,
+                "explain": "Perfect green circles in a desert are crops watered by centre-pivot irrigation."
+              }
+            },
+            {
+              "heading": "False-colour images",
+              "text": "Because satellites record infrared light, scientists can make false-colour images. In the most common type, infrared light is shown as red, red light is shown as green, and green light is shown as blue. Healthy green plants reflect a great deal of infrared light, so in this kind of image they look bright red. Water absorbs infrared, so lakes and rivers look very dark blue or black. Towns and bare rock look blue-grey, and bare soil looks brown or tan. False colour makes it easy to judge how healthy crops and forests are, to find the edge of a flood, or to spot land burned by a wildfire, which shows up dark. The colours are not wrong: they are a code, and the key explains it.",
+              "board": [
+                "standard false colour: infrared → red, red → green, green → blue",
+                "healthy plants: bright red",
+                "water: very dark blue or black",
+                "towns, bare rock: blue-grey",
+                "burned land: dark"
+              ],
+              "check": {
+                "question": "In a standard false-colour image, a bright red area is most likely...",
+                "options": [
+                  "healthy vegetation",
+                  "a lake",
+                  "a town centre"
+                ],
+                "answer": 0,
+                "explain": "Healthy plants reflect lots of infrared light, which this kind of image shows as red."
+              }
+            },
+            {
+              "heading": "Photo, image or map?",
+              "text": "Each view has its strengths. A map is simplified and labelled: it names places and shows things you cannot see from above, such as boundaries, contour lines and street names. A vertical aerial photo or a satellite image shows exactly what was there on the day it was taken, including new features that are not yet on the map, but nothing is labelled, and clouds or shadows can hide things. An oblique photo is the easiest for most people to recognise but the hardest to measure. Images also go out of date, so always check when an image was taken. Geographers use all three together, for example laying a map over a new satellite image to see where a town has grown.",
+              "board": [
+                "map: simplified, labelled, shows invisible things (boundaries, names)",
+                "vertical photo / satellite image: real detail on one day, no labels",
+                "oblique photo: easy to recognise, hard to measure",
+                "always check the date of an image"
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A high oblique photo shows a river flowing towards the camera, a road bridge in the foreground, a village on the far bank and mountains on the horizon. How do you match it to a map of the same area?",
+              "steps": [
+                "Find the biggest feature, the river, on the map.",
+                "Find the bridge: on the map it is where a road crosses the river.",
+                "The river flows towards the camera, so the camera was looking upstream from near the bridge.",
+                "Find the village on the map on the opposite bank, and check the shape of its roads against the photo.",
+                "The mountains on the horizon are far away, so they may be beyond the edge of a large-scale map."
+              ],
+              "answer": "Match the river and the bridge first, then work outwards to the village; the far mountains may be off the map."
+            },
+            {
+              "problem": "A square field 300 m by 300 m appears on a Landsat image (30 m pixels) and on a Sentinel-2 image (10 m pixels). How many pixels cover the field on each image?",
+              "steps": [
+                "Landsat: 300 ÷ 30 = 10 pixels along each side.",
+                "10 × 10 = 100 pixels.",
+                "Sentinel-2: 300 ÷ 10 = 30 pixels along each side.",
+                "30 × 30 = 900 pixels."
+              ],
+              "answer": "100 pixels on Landsat and 900 on Sentinel-2: nine times as many, so far more detail."
+            },
+            {
+              "problem": "After a long dry spell, a standard false-colour image of farmland shows some fields bright red and others a dull pinkish-brown. What does this tell the farmer?",
+              "steps": [
+                "In standard false colour, healthy plants reflect lots of infrared and look bright red.",
+                "Plants under stress, for example from too little water, reflect less infrared, so they look duller.",
+                "So the bright red fields have healthy crops and the dull fields are struggling.",
+                "The farmer could check the dull fields first, perhaps to water them."
+              ],
+              "answer": "The bright red fields are healthy; the dull fields are stressed and need checking."
+            }
+          ],
+          "together": [
+            {
+              "question": "Which view would you use to measure the length of a runway accurately?",
+              "options": [
+                "A vertical aerial photo",
+                "A high oblique photo",
+                "A low oblique photo"
+              ],
+              "answer": 0,
+              "explain": "A vertical photo has roughly the same scale everywhere. In oblique photos the scale changes from the foreground to the background."
+            },
+            {
+              "question": "On a satellite image, a large area is dark and smooth, with a wiggly edge. What is it most likely to be?",
+              "options": [
+                "A lake",
+                "A forest",
+                "A town"
+              ],
+              "answer": 0,
+              "explain": "Water absorbs most light, so it looks dark and smooth. Forest has a rough texture, and towns show a network of roads."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What is a vertical aerial photo?",
+              "options": [
+                "A photo taken looking straight down",
+                "A photo taken at an angle, showing the horizon",
+                "A drawing copied from a map"
+              ],
+              "answer": 0,
+              "explain": "Vertical means the camera points straight down, so the photo looks like a map."
+            },
+            {
+              "question": "Why is an oblique photo easier to recognise than a vertical one?",
+              "options": [
+                "You see the sides and heights of features",
+                "It always has labels",
+                "It has the same scale everywhere"
+              ],
+              "answer": 0,
+              "explain": "An oblique photo shows buildings and hills from the side, much as we see them from the ground."
+            },
+            {
+              "question": "Why can't you measure distances accurately on an oblique photo?",
+              "options": [
+                "The scale changes from the foreground to the background",
+                "Oblique photos are always blurry",
+                "Oblique photos are in black and white"
+              ],
+              "answer": 0,
+              "explain": "Near things look big and far things look small, so one centimetre does not stand for the same distance everywhere."
+            },
+            {
+              "question": "A satellite image has 30 m resolution. Which of these could you NOT pick out as a separate object?",
+              "options": [
+                "A single car",
+                "A large lake",
+                "A long airport runway"
+              ],
+              "answer": 0,
+              "explain": "A car is about 4 to 5 m long, far smaller than one 30 m pixel. A lake or a runway covers many pixels."
+            },
+            {
+              "question": "In a standard false-colour image, a lake usually looks...",
+              "options": [
+                "very dark blue or black",
+                "bright red",
+                "white"
+              ],
+              "answer": 0,
+              "explain": "Water absorbs infrared light, so it looks very dark. Bright red shows healthy plants."
+            },
+            {
+              "question": "On a satellite image you see long, straight, grey strips, each a few kilometres long, with large buildings beside them. What is this most likely to be?",
+              "options": [
+                "An airport",
+                "A forest",
+                "A river delta"
+              ],
+              "answer": 0,
+              "explain": "Long, straight strips with large buildings beside them are runways and terminals: an airport."
+            },
+            {
+              "question": "Why do geographers check the date of a satellite image?",
+              "options": [
+                "The land may have changed since it was taken",
+                "Older images are always sharper",
+                "The date shows the scale"
+              ],
+              "answer": 0,
+              "explain": "Cities grow, forests are cleared and rivers move, so an old image may not show what is there now."
+            },
+            {
+              "question": "Two images of the same place were taken in the same month, ten years apart. A forest on the older image is bare brown ground on the newer one. What is the best conclusion?",
+              "options": [
+                "The forest has been lost since then, for example by clearing or fire",
+                "The newer satellite was broken",
+                "Forests always look brown in that month"
+              ],
+              "answer": 0,
+              "explain": "Both images were taken in the same month, so a change of season cannot explain it. The forest has been lost."
+            }
+          ],
+          "remember": [
+            "Vertical photos look straight down and have roughly the same scale everywhere; oblique photos are taken at an angle.",
+            "High oblique photos show the horizon; low oblique photos do not.",
+            "Satellite images are repeated over time, so they are ideal for spotting change.",
+            "Resolution is the ground size of one pixel: smaller pixels, more detail.",
+            "Read images with clues: tone, shape, size, texture, pattern, shadow and association.",
+            "In standard false colour, healthy plants are red and water is very dark."
+          ],
+          "activity": {
+            "title": "Then and now from space",
+            "materials": [
+              "a computer or tablet, used with an adult",
+              "a free tool: Google Earth (the Pro version for computers has a time slider for older images), NASA Worldview or Copernicus Browser",
+              "paper and a pencil"
+            ],
+            "steps": [
+              "Find your town, or a fast-growing city such as Dubai, Lagos or Shenzhen, in Google Earth.",
+              "Switch to the satellite view and list five land uses you can see, with the clue that told you each one.",
+              "In Google Earth Pro, use the historical imagery time slider to see the same place about 20 years ago.",
+              "Sketch the two views side by side and label what has changed: new roads and buildings, lost fields or forest.",
+              "Optional: in Copernicus Browser, show the same area in a false-colour view and find the parks and farmland that appear red."
+            ],
+            "safety": "Use online tools with an adult. Some need a free account, which the adult should set up. Never share your home address or exact location online."
+          },
+          "tutor": {
+            "prepare": "A computer or tablet with Google Earth or any free map with a satellite view. If possible, have a printed map and a satellite view of the same area. Read the pages and try the time slider yourself first (10 minutes).",
+            "steps": [
+              "Ask the warm-up question and read the hook.",
+              "Read pages 1 and 2. Sketch a house from directly above and from an angle. Ask which is easier to recognise and which is easier to measure.",
+              "Read page 3. Work out the pixel sum for a 300 m field together.",
+              "Read page 4. Open a satellite view of your area and find water, fields, the town centre and a main road using the clues.",
+              "Read page 5. If you can, open a false-colour view and find the red parks and fields.",
+              "Read page 6, work through the examples, then do the together questions.",
+              "Let the student do the practice alone.",
+              "Do the 'then and now' activity."
+            ],
+            "mistakes": [
+              "Treating an oblique photo like a map and measuring on it: remind them the scale changes from front to back.",
+              "Thinking red in a false-colour image means heat or fire: in standard false colour, red means healthy plants.",
+              "Mistaking shadows for water or dark roofs: check the shape and what is next to it.",
+              "Assuming a satellite image is up to date: always check its date."
+            ],
+            "ifStuck": "Start with a very familiar place, such as your own street, in satellite view. Find a roof you know, then the nearest road, then the nearest park. Then move on to an unfamiliar place.",
+            "stretch": "Ask: a city covers 9 km by 6 km. How many 30 m Landsat pixels cover it? (9000 ÷ 30 = 300 and 6000 ÷ 30 = 200, so 300 × 200 = 60 000 pixels.)"
+          }
+        },
+        {
+          "id": "ge-1214-c02-l2",
+          "title": "Layers: how GIS works",
+          "minutes": 45,
+          "goal": "Explain how a GIS stores data in layers tied to locations, tell GIS from GPS, and use a free online map to measure a distance and find a route.",
+          "hook": "When planners in a growing city want to build a new school, they ask: where do most children live? Which sites are safe from flooding? Which are close to a bus route? No single map answers all three questions. A GIS stacks the answers on top of each other, layer by layer, and shows the best places.",
+          "warmUp": {
+            "question": "What does 'resolution' mean for a satellite image?",
+            "options": [
+              "The ground size of one pixel",
+              "The date the image was taken",
+              "The height of the satellite"
+            ],
+            "answer": 0,
+            "explain": "Resolution is how much ground one pixel covers, such as 10 m by 10 m."
+          },
+          "pages": [
+            {
+              "heading": "What a GIS is",
+              "text": "A geographic information system (GIS) is a computer system that stores, displays and analyses data linked to places. Every piece of data in a GIS has a location, usually given as latitude and longitude or as grid coordinates. That is what makes it different from an ordinary spreadsheet: a GIS knows where each school, well, road or flood zone is, so it can draw them on a map and compare them. Governments use GIS to plan roads, schools and hospitals; emergency services use it to send help quickly; farmers use it to decide where to water or fertilise; and conservationists use it to track forests and wildlife. The map apps on phones are built on GIS data too.",
+              "board": [
+                "GIS = geographic information system",
+                "stores, displays and analyses data linked to places",
+                "every piece of data has a location (latitude and longitude)",
+                "used by planners, emergency services, farmers, conservationists"
+              ]
+            },
+            {
+              "heading": "Layers",
+              "text": "A GIS organises its data in layers. Each layer holds one theme: one for roads, one for rivers, one for schools, one for land height, one for population. Layers can be switched on and off and stacked on top of each other in any order, like sheets of tracing paper. When you stack layers, patterns start to appear: perhaps most new houses are close to the main road, or the newest neighbourhoods are far from any school. A satellite image can be one of the layers, with roads and labels laid on top of it. That is exactly what the 'satellite with labels' or 'hybrid' view does in a map app.",
+              "board": [
+                "one layer = one theme",
+                "roads | rivers | schools | height | population",
+                "switch layers on and off, stack them",
+                "stacking layers reveals patterns"
+              ],
+              "check": {
+                "question": "In a GIS, a layer usually holds...",
+                "options": [
+                  "one theme of data, such as all the roads",
+                  "every kind of data at once",
+                  "only the map's title and key"
+                ],
+                "answer": 0,
+                "explain": "Each layer holds one theme, so layers can be switched on, off and combined."
+              }
+            },
+            {
+              "heading": "Points, lines, areas and grids",
+              "text": "There are two main kinds of layer. Vector layers store features as points, lines or areas (polygons). A point marks one spot, such as a well or a bus stop. A line follows a road, a river or a railway. An area outlines a shape, such as a lake, a park or a district. Each feature has a row in an attribute table: information about it, such as a school's name and how many pupils it has. Raster layers are grids of cells, each holding one value, such as a satellite image, a map of land height or a map of rainfall. In a GIS you can click a feature to read its attributes, or ask the GIS to select every feature that matches a rule, such as 'schools with more than 500 pupils'.",
+              "board": [
+                "vector: point (well) · line (road) · area or polygon (lake)",
+                "attribute table: information about each feature",
+                "raster: a grid of cells, one value each (image, height, rainfall)",
+                "query: select the features that match a rule"
+              ],
+              "check": {
+                "question": "In a vector layer, how would a river most likely be stored?",
+                "options": [
+                  "As a line",
+                  "As a point",
+                  "As a single grid cell"
+                ],
+                "answer": 0,
+                "explain": "A river is long and thin, so it is stored as a line."
+              }
+            },
+            {
+              "heading": "Asking questions with layers",
+              "text": "A GIS can combine layers to answer questions. A buffer draws a zone a set distance around a feature, such as 500 m around every bus stop. An overlay finds where layers meet, such as land that is inside a buffer and also outside a flood zone. Planners looking for a site for a new school might combine four layers: empty land, land outside the flood zone, land within 500 m of a bus route, and districts with many young children. Only the places that pass every test are left on the map. After the 2022 floods in Pakistan, satellite images and GIS were used to map the flooded land so that help could go where it was needed most.",
+              "board": [
+                "buffer: a zone a set distance around a feature",
+                "overlay: where two or more layers meet",
+                "empty land + outside flood zone + within 500 m of a bus route",
+                "= possible school sites"
+              ]
+            },
+            {
+              "heading": "GPS and GIS are not the same",
+              "text": "GPS, the Global Positioning System, is a network of about thirty American satellites. A receiver, such as the chip in a phone, picks up signals from several satellites at once and works out where it is. Many phones also use Europe's Galileo, Russia's GLONASS and China's BeiDou; together with GPS these are called GNSS, global navigation satellite systems. India also has its own regional system, NavIC. Under an open sky a phone is usually accurate to within about 5 m. So GPS answers the question 'Where am I?', while a GIS stores and analyses data about many places. They work together: a scientist can stand beside a river, record the position with GPS, and add that point and her measurements to a GIS layer.",
+              "board": [
+                "GPS: satellites + receiver → 'Where am I?'",
+                "other systems: Galileo (Europe), GLONASS (Russia), BeiDou (China), NavIC (India)",
+                "GIS: stores and analyses data about many places",
+                "GPS collects locations; GIS uses them"
+              ],
+              "check": {
+                "question": "Which statement is correct?",
+                "options": [
+                  "GPS finds a location; a GIS stores and analyses data about places",
+                  "GPS and GIS are two names for the same thing",
+                  "A GIS is a kind of satellite"
+                ],
+                "answer": 0,
+                "explain": "GPS works out where a receiver is. A GIS is software that stores and analyses location data, including points collected by GPS."
+              }
+            },
+            {
+              "heading": "Free tools a family can use",
+              "text": "You can try GIS ideas at home for free. OpenStreetMap is a world map made by volunteers, a little like an encyclopedia that anyone can improve; its website can also plan routes for walking, cycling and driving. After the 2010 Haiti earthquake, volunteers around the world traced roads and buildings from satellite images into OpenStreetMap to help rescue teams. Google Maps and Google Earth switch between map and satellite views, and both have a tool for measuring the straight-line distance between points. NASA Worldview shows new satellite images of the whole planet every day, which is useful for watching storms, smoke and floods. Copernicus Browser shows free Sentinel images, including false colour. QGIS is a free, full GIS program for computers, used by professionals. Some of these need a free account, which an adult should set up.",
+              "board": [
+                "OpenStreetMap: volunteer world map + route planner",
+                "Google Maps / Google Earth: satellite view, measure distance",
+                "NASA Worldview: daily images of the whole Earth",
+                "Copernicus Browser: free Sentinel images, false colour",
+                "QGIS: free desktop GIS"
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A town council wants a site for a new playground. It must be on council land, outside the flood zone, and within 400 m of at least 200 homes. How would a GIS find suitable sites?",
+              "steps": [
+                "Switch on the layer of council-owned land (areas).",
+                "Overlay the flood-zone layer and remove any council land inside it.",
+                "Draw a 400 m buffer around each remaining site.",
+                "Use the homes layer (points) to count the homes inside each buffer.",
+                "Keep only the sites with 200 or more homes inside their buffer."
+              ],
+              "answer": "Overlay land and flood layers, buffer each site by 400 m, count the homes, and keep the sites with 200 or more."
+            },
+            {
+              "problem": "Point, line or area? Decide how each feature would be stored in a vector layer: a well, a railway, a national park, a bus stop, a river.",
+              "steps": [
+                "A well and a bus stop are single spots: points.",
+                "A railway and a river are long and thin: lines.",
+                "A national park covers a space with a boundary: an area (polygon)."
+              ],
+              "answer": "Points: well, bus stop. Lines: railway, river. Area: national park."
+            },
+            {
+              "problem": "Using a free online map, Kofi measures the straight-line distance from his home to his school as 1.8 km. The route planner gives a walking route of 2.6 km. Why are they different, and which should he use to plan his walk?",
+              "steps": [
+                "The measuring tool draws a straight line, as the crow flies.",
+                "The route planner follows real roads and paths, which bend and go round buildings.",
+                "So the route is longer: 2.6 − 1.8 = 0.8 km longer.",
+                "To plan the walk, the route distance is the one that matters."
+              ],
+              "answer": "The walking route is 0.8 km longer because it follows the roads; he should plan with 2.6 km."
+            }
+          ],
+          "together": [
+            {
+              "question": "A GIS has a layer of villages (points) and a layer of rivers (lines). A planner wants every village within 1 km of a river. Which GIS tool should be used first?",
+              "options": [
+                "A 1 km buffer around the rivers",
+                "A false-colour image",
+                "A new title for the map"
+              ],
+              "answer": 0,
+              "explain": "A buffer draws a 1 km zone around each river; the villages inside that zone are the ones wanted."
+            },
+            {
+              "question": "Which feature would be stored as an area (polygon) in a vector layer?",
+              "options": [
+                "A lake",
+                "A post box",
+                "A footpath"
+              ],
+              "answer": 0,
+              "explain": "A lake covers a space with a boundary, so it is an area. A post box is a point and a footpath is a line."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What does GIS stand for?",
+              "options": [
+                "Geographic information system",
+                "Global imaging satellite",
+                "Grid information scale"
+              ],
+              "answer": 0,
+              "explain": "GIS stands for geographic information system."
+            },
+            {
+              "question": "What makes data in a GIS different from data in an ordinary table?",
+              "options": [
+                "Every item is linked to a location",
+                "It is always in colour",
+                "It never changes"
+              ],
+              "answer": 0,
+              "explain": "In a GIS every feature has a location, so it can be mapped and compared with other layers."
+            },
+            {
+              "question": "How would a bus stop usually be stored in a vector layer?",
+              "options": [
+                "As a point",
+                "As a line",
+                "As an area"
+              ],
+              "answer": 0,
+              "explain": "A bus stop is a single spot, so it is stored as a point."
+            },
+            {
+              "question": "Which is an example of a raster layer?",
+              "options": [
+                "A satellite image",
+                "A layer of school points",
+                "A layer of road lines"
+              ],
+              "answer": 0,
+              "explain": "A satellite image is a grid of pixels, each with a value: a raster. Points and lines are vector data."
+            },
+            {
+              "question": "What is an attribute table?",
+              "options": [
+                "The information stored about each feature, such as a name or a number",
+                "A list of the satellites above you",
+                "The scale bar of a GIS map"
+              ],
+              "answer": 0,
+              "explain": "Each feature has a row of attributes, such as a school's name and its number of pupils."
+            },
+            {
+              "question": "What does a buffer do in a GIS?",
+              "options": [
+                "Draws a zone a set distance around features",
+                "Shows the map in false colour",
+                "Prints the map"
+              ],
+              "answer": 0,
+              "explain": "A buffer marks everything within a chosen distance of a feature, such as 500 m around a road."
+            },
+            {
+              "question": "Your phone shows a blue dot where you are standing. What mainly worked out that position?",
+              "options": [
+                "Navigation satellites such as GPS",
+                "A GIS attribute table",
+                "A thematic map"
+              ],
+              "answer": 0,
+              "explain": "The phone's receiver uses signals from navigation satellites (GPS and other GNSS) to find where it is."
+            },
+            {
+              "question": "A planner overlays a flood-risk layer on a layer of new houses. What can this show?",
+              "options": [
+                "Which new houses are at risk of flooding",
+                "Who lives in each house",
+                "How much each house cost"
+              ],
+              "answer": 0,
+              "explain": "The overlay shows where the two layers meet: the new houses that lie inside the flood-risk zone."
+            }
+          ],
+          "remember": [
+            "A GIS stores, displays and analyses data linked to locations.",
+            "Data is organised in layers, one theme each, which can be stacked to reveal patterns.",
+            "Vector layers store points, lines and areas, each with attributes; raster layers are grids of cells.",
+            "Buffers and overlays let a GIS answer 'where?' questions.",
+            "GPS finds a location; a GIS uses location data.",
+            "Free tools include OpenStreetMap, Google Maps and Google Earth, NASA Worldview, Copernicus Browser and QGIS."
+          ],
+          "activity": {
+            "title": "Tracing-paper GIS",
+            "materials": [
+              "a printed map of your local area (from OpenStreetMap or a town map)",
+              "3 or 4 sheets of tracing paper or baking paper",
+              "coloured pens",
+              "paper clips"
+            ],
+            "steps": [
+              "Clip the first sheet over the map and trace all the main roads in black. Label it 'Layer 1: roads'.",
+              "On a second sheet, trace rivers, lakes and canals in blue. Label it 'Layer 2: water'.",
+              "On a third sheet, mark schools, places of worship and shops as dots in different colours, with a key. Label it 'Layer 3: services'.",
+              "Stack the layers in different combinations, with and without the map underneath. What patterns do you see? Are most services near the main roads?",
+              "Using the map's scale bar, draw a 500 m buffer around one school and count the services inside it.",
+              "Optional, with an adult: in a free online map, measure the straight-line distance between two places you know, ask the route planner for the walking route, and compare."
+            ],
+            "safety": "Use online maps with an adult. Do not post your finished local map or your home address online."
+          },
+          "tutor": {
+            "prepare": "A printed local map, tracing or baking paper, coloured pens and paper clips; a computer or phone with a free online map. Read the pages yourself first (10 minutes).",
+            "steps": [
+              "Ask the warm-up question and read the hook. Ask: which three facts would you need to choose a site for a new school?",
+              "Read pages 1 and 2. Switch layers on and off in a map app together, such as the satellite view, traffic or public transport.",
+              "Read page 3. Sort ten local features into points, lines and areas on paper.",
+              "Read page 4. Work through example 1 aloud, drawing simple circles for the buffers.",
+              "Read page 5. Ask: is the blue dot on your phone GPS or GIS? (Satellites find the dot; the map around it is GIS data.)",
+              "Read page 6. Measure one straight-line distance and one route in a free online map.",
+              "Do the together questions, then let the student do the practice alone.",
+              "Make the tracing-paper GIS."
+            ],
+            "mistakes": [
+              "Thinking a GIS is just a picture of a map: show that you can switch a layer off, or click a feature and read its attributes.",
+              "Mixing up GPS and GIS: GPS answers 'Where am I?'; a GIS answers 'What is where, and why?'",
+              "Storing everything as points: ask, is it a spot, a line, or a space with a boundary?",
+              "Treating straight-line and route distances as the same: ask which one you could actually walk."
+            ],
+            "ifStuck": "Start with two layers only, roads and schools, on tracing paper, and ask one question: which schools are next to a main road? Then add a third layer.",
+            "stretch": "Ask: which layers would a GIS need to choose a site for a new solar farm, and what rule would you set for each? (For example: sunny, flat land; not a protected area; near a power line; not good farmland.)"
+          }
+        },
+        {
+          "id": "ge-1214-c02-l3",
+          "title": "Making a thematic map",
+          "minutes": 45,
+          "goal": "Choose the right type of thematic map for a set of data, and make a simple choropleth map with classes and a key.",
+          "hook": "News reports and atlases are full of maps that show one topic: rainfall, population, internet access, election results. These thematic maps turn columns of numbers into patterns you can see at a glance, but only if they are made carefully. Today you learn to make one yourself.",
+          "warmUp": {
+            "question": "In a GIS, what kind of layer is a satellite image?",
+            "options": [
+              "Raster",
+              "Point",
+              "Line"
+            ],
+            "answer": 0,
+            "explain": "A satellite image is a grid of pixels, each with one value: a raster layer."
+          },
+          "pages": [
+            {
+              "heading": "What a thematic map is",
+              "text": "A general map, such as a road map or a topographic map, shows many kinds of feature at once. A thematic map shows one theme, such as population, rainfall, crops or the share of homes with internet. The data usually comes from a census, a survey, weather stations or satellites. A good thematic map has a clear title saying what it shows, where and when; a key explaining its colours or symbols; a scale and north arrow if they are needed; and the source of the data, so that readers can check it. Choosing the right type of map for your data matters as much as getting the numbers right.",
+              "board": [
+                "thematic map = one theme",
+                "data from: census, surveys, weather stations, satellites",
+                "needs: title (what, where, when), key, source",
+                "choose the right map type for the data"
+              ]
+            },
+            {
+              "heading": "Choropleth maps",
+              "text": "A choropleth map shades areas, such as countries, states or districts, according to a value. Darker shades usually mean higher values. The values are grouped into classes, for example 0-999, 1000-2999, 3000-4999 and 5000 or more, and each class has one shade. Choropleths work best for rates and ratios, such as people per square kilometre or the percentage of homes with electricity, not for totals. A big district will usually have more people in total simply because it is big, so shading the totals can mislead the reader. For totals, a dot map or proportional symbols work better, as the next page shows.",
+              "board": [
+                "choropleth: areas shaded by value",
+                "darker = higher",
+                "values grouped into 4-6 classes",
+                "use rates (per km², %), not totals"
+              ],
+              "check": {
+                "question": "Which data suits a choropleth map best?",
+                "options": [
+                  "Population density (people per km²)",
+                  "The total population of each district",
+                  "The location of every school"
+                ],
+                "answer": 0,
+                "explain": "Density is a rate, so it is fair to compare areas of different sizes. Totals favour big areas, and schools are points."
+              }
+            },
+            {
+              "heading": "Dots, circles, lines and arrows",
+              "text": "Other thematic maps suit other kinds of data. A dot map uses one dot for a fixed number, for example 1 dot = 1000 people, with the dots placed where those people live, so it shows how a population is spread out. A proportional symbol map puts a circle or bar on each place, sized by its value, such as the population of each city. An isoline map joins places with the same value: contour lines join equal heights, isobars join equal air pressure and isotherms join equal temperature. A flow-line map uses arrows whose width shows how much is moving, for example migrants or goods travelling between countries.",
+              "board": [
+                "dot map: 1 dot = a fixed number",
+                "proportional symbols: circles or bars sized by value",
+                "isolines: lines joining equal values (contours, isobars, isotherms)",
+                "flow lines: arrow width shows the amount moving"
+              ],
+              "check": {
+                "question": "Which type of map joins places of equal rainfall with lines?",
+                "options": [
+                  "An isoline map",
+                  "A dot map",
+                  "A choropleth map"
+                ],
+                "answer": 0,
+                "explain": "Isolines join places with the same value; lines of equal rainfall are called isohyets."
+              }
+            },
+            {
+              "heading": "Calculating a rate",
+              "text": "To make a fair choropleth you often need to calculate a rate first. Population density is the number of people divided by the area: density = population ÷ area. A district with 120 000 people in 40 km² has a density of 120 000 ÷ 40 = 3000 people per km². A district with 45 000 people in 90 km² has 45 000 ÷ 90 = 500 people per km². The first district has fewer than three times as many people, but six times the density. Percentages work in a similar way: if 3600 of 4800 homes have internet, that is 3600 ÷ 4800 × 100 = 75%.",
+              "board": [
+                "density = population ÷ area",
+                "120 000 ÷ 40 km² = 3000 per km²",
+                "45 000 ÷ 90 km² = 500 per km²",
+                "percentage = part ÷ whole × 100",
+                "3600 ÷ 4800 × 100 = 75%"
+              ],
+              "check": {
+                "question": "A district has 84 000 people and covers 12 km². What is its population density?",
+                "options": [
+                  "7000 per km²",
+                  "1008 per km²",
+                  "700 per km²"
+                ],
+                "answer": 0,
+                "explain": "Density = population ÷ area = 84 000 ÷ 12 = 7000 people per km²."
+              }
+            },
+            {
+              "heading": "Classes and shading",
+              "text": "Choose four to six classes. Too few classes hide real differences; too many shades become hard to tell apart. One simple method is equal intervals: split the range of values into steps of the same size. Make sure the classes do not overlap and leave no gaps: 0-999 and 1000-1999, not 0-1000 and 1000-2000, or nobody can tell which class 1000 belongs to. Use one colour in shades from light to dark, so readers see at once that darker means more. Avoid a rainbow of unrelated colours: it looks bright but does not show any order. Finally, write each class and its shade in the key, lowest at the bottom or on the left.",
+              "board": [
+                "4-6 classes",
+                "no overlaps, no gaps:  0-999 | 1000-1999 | 2000-2999",
+                "one colour, light → dark",
+                "darker = more"
+              ]
+            },
+            {
+              "heading": "Reading and judging a thematic map",
+              "text": "When you read a thematic map, describe the pattern first: where are the values highest and lowest, and is there a cluster, a gradual change, or an anomaly that does not fit? Then suggest reasons, using other knowledge or other layers, such as relief, rivers, coasts or cities. Finally, judge the map itself: are the classes sensible? Does it use rates or totals? How old is the data? Remember that a choropleth hides variation inside each area: a district shaded 'low density' may still contain one crowded town. Good geographers point this out in their answers, and they quote figures from the key to support what they say.",
+              "board": [
+                "describe: highest, lowest, clusters, anomalies",
+                "explain: link to relief, rivers, coasts, cities",
+                "judge: classes, rates or totals, date of the data",
+                "choropleths hide variation inside each area"
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Make a choropleth of population density for four districts. A: 120 000 people in 40 km². B: 45 000 people in 90 km². C: 200 000 people in 25 km². D: 60 000 people in 60 km². Use the classes 0-999, 1000-2999, 3000-4999 and 5000 or more (people per km²).",
+              "steps": [
+                "A: 120 000 ÷ 40 = 3000 per km², so class 3000-4999.",
+                "B: 45 000 ÷ 90 = 500 per km², so class 0-999.",
+                "C: 200 000 ÷ 25 = 8000 per km², so class 5000 or more.",
+                "D: 60 000 ÷ 60 = 1000 per km², so class 1000-2999.",
+                "Shade B lightest, then D, then A, with C darkest. Add a title, a key and the source."
+              ],
+              "answer": "B lightest (500), then D (1000), then A (3000), with C darkest (8000)."
+            },
+            {
+              "problem": "A dot map uses 1 dot = 500 people. Town X has 6000 people and village Y has 1500. How many dots does each get, and where do they go?",
+              "steps": [
+                "Town X: 6000 ÷ 500 = 12 dots.",
+                "Village Y: 1500 ÷ 500 = 3 dots.",
+                "Place the dots where the people actually live, not spread evenly over the whole area."
+              ],
+              "answer": "12 dots for town X and 3 for village Y, placed where people live."
+            },
+            {
+              "problem": "Rainfall is measured at five weather stations across a region. Which kind of thematic map suits this data, and why?",
+              "steps": [
+                "Rainfall changes gradually across the land; it does not jump at district boundaries.",
+                "The data are measurements at points (the stations).",
+                "An isoline map joins places of equal rainfall (isohyets), showing the smooth pattern between the stations.",
+                "A choropleth would make the rainfall jump suddenly at boundaries, which does not happen in nature."
+              ],
+              "answer": "An isoline map, because rainfall changes gradually and is measured at points."
+            }
+          ],
+          "together": [
+            {
+              "question": "A district has 3000 homes, and 2400 of them have electricity. What percentage of homes have electricity?",
+              "options": [
+                "80%",
+                "24%",
+                "8%"
+              ],
+              "answer": 0,
+              "explain": "2400 ÷ 3000 × 100 = 80%."
+            },
+            {
+              "question": "Which set of classes is correctly made for a choropleth of percentages (whole numbers)?",
+              "options": [
+                "0-24, 25-49, 50-74, 75-100",
+                "0-25, 25-50, 50-75, 75-100",
+                "0-20, 30-50, 60-80, 90-100"
+              ],
+              "answer": 0,
+              "explain": "Classes must not overlap or leave gaps. In the overlapping set, 25 belongs to two classes; in the set with gaps, values such as 25 or 55 fit nowhere."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What does a thematic map show?",
+              "options": [
+                "One theme, such as rainfall or population",
+                "Every feature of an area",
+                "Only roads"
+              ],
+              "answer": 0,
+              "explain": "A thematic map focuses on one theme; a general map shows many kinds of feature."
+            },
+            {
+              "question": "On a choropleth map, darker shading usually means...",
+              "options": [
+                "a higher value",
+                "a lower value",
+                "no data"
+              ],
+              "answer": 0,
+              "explain": "Shades usually go from light (low) to dark (high)."
+            },
+            {
+              "question": "A district has 150 000 people in 50 km². What is its population density?",
+              "options": [
+                "3000 per km²",
+                "300 per km²",
+                "7500 per km²"
+              ],
+              "answer": 0,
+              "explain": "150 000 ÷ 50 = 3000 people per km²."
+            },
+            {
+              "question": "On a dot map where 1 dot = 1000 people, how many dots does a town of 25 000 people get?",
+              "options": [
+                "25",
+                "250",
+                "2.5"
+              ],
+              "answer": 0,
+              "explain": "25 000 ÷ 1000 = 25 dots."
+            },
+            {
+              "question": "Which map would best show the populations of a country's ten largest cities?",
+              "options": [
+                "Proportional circles, one on each city",
+                "A choropleth of total population by district",
+                "An isoline map"
+              ],
+              "answer": 0,
+              "explain": "Each city is a place with its own value, so a circle sized by population suits it best."
+            },
+            {
+              "question": "Isobars on a weather map join places with equal...",
+              "options": [
+                "air pressure",
+                "temperature",
+                "rainfall"
+              ],
+              "answer": 0,
+              "explain": "Isobars join equal air pressure; isotherms join equal temperature."
+            },
+            {
+              "question": "Why should a choropleth usually show rates, such as people per km², rather than totals?",
+              "options": [
+                "Big areas tend to have big totals just because they are big",
+                "Totals are always wrong",
+                "Rates make the map more colourful"
+              ],
+              "answer": 0,
+              "explain": "A rate compares areas fairly, whatever their size. Shading totals makes big areas look important just for being big."
+            },
+            {
+              "question": "A choropleth shades a whole district 'low density', but the district contains one crowded town. What weakness of choropleths does this show?",
+              "options": [
+                "They hide variation inside each area",
+                "They always leave out the key",
+                "They use too many classes"
+              ],
+              "answer": 0,
+              "explain": "One shade covers the whole district, so a crowded town inside it is hidden."
+            }
+          ],
+          "remember": [
+            "A thematic map shows one theme; it needs a title, a key and a source.",
+            "Choropleth: areas shaded light to dark by value; use rates, not totals.",
+            "Dot maps show spread; proportional symbols show amounts at places; isolines join equal values; flow lines show movement.",
+            "Density = population ÷ area; percentage = part ÷ whole × 100.",
+            "Use 4-6 classes with no overlaps or gaps.",
+            "Describe the pattern, explain it, then judge the map."
+          ],
+          "activity": {
+            "title": "My own choropleth",
+            "materials": [
+              "an outline map of 4 to 8 districts, states or countries (trace one from an atlas or print a blank outline map)",
+              "a table of data for those areas, such as population and area from a census or an atlas",
+              "a calculator",
+              "one coloured pencil used in four shades, light to dark",
+              "optional: a computer, used with an adult, with a free mapping tool such as QGIS or Datawrapper"
+            ],
+            "steps": [
+              "Choose 4 to 8 areas, such as the states of your country or the countries of one region, and collect their population and area.",
+              "Calculate the population density of each area (population ÷ area) and write it in a new column.",
+              "Choose 4 classes with no overlaps or gaps, and one shade for each, from light to dark.",
+              "Shade each area, then add a title (what, where, when), a key and the source of the data.",
+              "Describe the pattern in two sentences and suggest one reason for it.",
+              "Optional: make the same map in a free online tool with an adult, and compare it with your hand-drawn map."
+            ]
+          },
+          "tutor": {
+            "prepare": "A calculator, an outline map of a few districts or countries, census or atlas data for them, and coloured pencils. Read the pages and work out example 1 yourself first (10 minutes).",
+            "steps": [
+              "Ask the warm-up question and read the hook. Look at a thematic map in an atlas or on a news site together and ask: what is its one theme?",
+              "Read pages 1 to 3. Match five data sets to the best map type: city populations, rainfall, population density, migration between countries, where farms are.",
+              "Read page 4. Do two density sums and one percentage on paper.",
+              "Read page 5. Make classes together for the numbers in example 1 and check them for overlaps and gaps.",
+              "Read page 6. Describe a real choropleth aloud: highest, lowest, any anomaly.",
+              "Work through the examples and the together questions, then let the student do the practice alone.",
+              "Start the 'my own choropleth' activity; it can be finished in a second session."
+            ],
+            "mistakes": [
+              "Shading totals instead of rates: ask, 'Is this district dark because it has many people per km², or just because it is big?'",
+              "Overlapping classes (0-1000, 1000-2000): ask which class 1000 belongs to.",
+              "Using unrelated bright colours: use one colour from light to dark so the order is obvious.",
+              "Leaving out the title, key or source: tick them off on a checklist.",
+              "Dividing the wrong way (area ÷ population): density is people per km², so the people go on top."
+            ],
+            "ifStuck": "Start with two districts and one simple rate: 1000 people in 10 km² (100 per km²) against 1000 people in 100 km² (10 per km²). The totals are the same; the densities are very different.",
+            "stretch": "Ask: on a proportional symbol map, city P has four times the population of city Q. If the circles' areas are in proportion to population, how many times wider is P's circle? (Twice as wide: a circle's area depends on the radius squared, and 2 × 2 = 4.)"
+          }
+        }
+      ],
+      "test": [
+        {
+          "question": "What is the main difference between a vertical and an oblique aerial photo?",
+          "options": [
+            "A vertical photo looks straight down; an oblique photo is taken at an angle",
+            "A vertical photo is in colour; an oblique photo is black and white",
+            "A vertical photo comes from a satellite; an oblique photo comes from a drone"
+          ],
+          "answer": 0,
+          "explain": "The difference is the camera angle: straight down for vertical, tilted for oblique. Either kind can be taken from a plane or a drone."
+        },
+        {
+          "question": "Why are satellite images especially useful for studying change?",
+          "options": [
+            "The same place is imaged again and again over the years",
+            "They are always sharper than aerial photos",
+            "They show the names of places"
+          ],
+          "answer": 0,
+          "explain": "Satellites pass over the same places regularly, so images from different dates can be compared."
+        },
+        {
+          "question": "An image has 30 m resolution. How many pixels cover a square field 600 m by 600 m?",
+          "options": [
+            "400",
+            "20",
+            "3600"
+          ],
+          "answer": 0,
+          "explain": "600 ÷ 30 = 20 pixels along each side, and 20 × 20 = 400 pixels."
+        },
+        {
+          "question": "In a standard false-colour image, why do healthy plants look red?",
+          "options": [
+            "They reflect a lot of infrared light, which is shown as red",
+            "They absorb all light",
+            "Red is the colour of chlorophyll"
+          ],
+          "answer": 0,
+          "explain": "Healthy leaves reflect strongly in the infrared, and this kind of image shows infrared as red. Chlorophyll itself looks green to our eyes."
+        },
+        {
+          "question": "Which clue would best help you spot an airport on a satellite image?",
+          "options": [
+            "Long, straight runways",
+            "A rough, dark green texture",
+            "Green circles in a desert"
+          ],
+          "answer": 0,
+          "explain": "Runways are long, straight and wide. A rough dark green texture suggests forest, and green circles suggest irrigated fields."
+        },
+        {
+          "question": "In a GIS, which tool would find all the homes within 300 m of a busy road?",
+          "options": [
+            "A 300 m buffer around the road",
+            "A false-colour image of the road",
+            "A dot map of the road"
+          ],
+          "answer": 0,
+          "explain": "A buffer marks everything within 300 m of the road; the homes inside it can then be selected."
+        },
+        {
+          "question": "Which feature would be stored as a line in a vector layer?",
+          "options": [
+            "A canal",
+            "A lighthouse",
+            "A forest"
+          ],
+          "answer": 0,
+          "explain": "A canal is long and thin: a line. A lighthouse is a point and a forest is an area."
+        },
+        {
+          "question": "Which statement about GPS and GIS is correct?",
+          "options": [
+            "GPS works out locations; a GIS stores and analyses data about places",
+            "A GIS works out your location from satellites",
+            "GPS and GIS mean the same thing"
+          ],
+          "answer": 0,
+          "explain": "GPS satellites and receivers find positions. A GIS is the system that stores, maps and analyses data about places."
+        },
+        {
+          "question": "District P has 90 000 people in 30 km². District Q has 90 000 people in 180 km². Which statement is true?",
+          "options": [
+            "P has 3000 people per km² and Q has 500, so P is denser",
+            "They have the same density because they have the same population",
+            "Q is denser because it is bigger"
+          ],
+          "answer": 0,
+          "explain": "P: 90 000 ÷ 30 = 3000 per km². Q: 90 000 ÷ 180 = 500 per km². Same total, very different density."
+        },
+        {
+          "question": "Which map type best shows the numbers of tourists travelling from five different countries to Thailand?",
+          "options": [
+            "A flow-line map with arrows sized by the number of tourists",
+            "An isoline map",
+            "A choropleth of Thailand's land height"
+          ],
+          "answer": 0,
+          "explain": "Flow lines show movement between places, with the arrow width showing how many people travel."
+        }
+      ]
     },
     {
       "id": "ge-1214-c03",

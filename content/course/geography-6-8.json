@@ -922,42 +922,45 @@
       ],
       "plan": [
         "Why maps need symbols",
-        "Reading a key",
-        "Making my own symbols",
-        "Map detectives"
+        "Reading a key: map detectives",
+        "Making my own symbols and key"
       ],
       "words": [
         {
+          "word": "map",
+          "meaning": "a drawing of a place as if you were looking down on it from above"
+        },
+        {
           "word": "symbol",
-          "meaning": ""
+          "meaning": "a small picture, letter, line or colour on a map that stands for a real thing"
         },
         {
           "word": "key",
-          "meaning": ""
+          "meaning": "the box on a map that tells you what each symbol means"
         },
         {
           "word": "legend",
-          "meaning": ""
+          "meaning": "another name for a map's key"
         },
         {
           "word": "colour",
-          "meaning": ""
+          "meaning": "maps use colours as symbols too, such as blue for water and green for parks"
         },
         {
           "word": "feature",
-          "meaning": ""
+          "meaning": "a thing you can find in a place, like a river, a road, a hill or a school"
         },
         {
           "word": "road",
-          "meaning": ""
+          "meaning": "a hard, wide way for cars, buses and bikes; on a map it is a long line"
         },
         {
           "word": "river",
-          "meaning": ""
+          "meaning": "water that flows along a long channel to a lake or the sea; on a map it is a blue line"
         },
         {
           "word": "park",
-          "meaning": ""
+          "meaning": "a green space with grass and trees where people play and relax"
         }
       ],
       "boards": [
@@ -984,7 +987,853 @@
         "gf-map-symbols"
       ],
       "hardPart": "Children make symbols too detailed or forget to put them all in the key.",
-      "teachTip": "Make a treasure map of the home or garden with five invented symbols and a key, then swap with someone and follow each other's maps."
+      "teachTip": "Make a treasure map of the home or garden with five invented symbols and a key, then swap with someone and follow each other's maps.",
+      "lessons": [
+        {
+          "id": "ge-68-c02-l1",
+          "title": "Why maps need symbols",
+          "minutes": 20,
+          "goal": "Explain why maps use symbols, and name four kinds of symbol: pictures, letters, lines and colours.",
+          "hook": "Imagine a map with a big, beautiful drawing of every house, every tree and every car in your town. It would be as big as a football pitch! Mapmakers have a clever trick to fit a whole town onto one sheet of paper. Today you find out what it is.",
+          "warmUp": {
+            "question": "A plan shows a place as if you are looking from...",
+            "options": [
+              "above, like a bird",
+              "the side, like a photo of the front of a house",
+              "inside a cupboard"
+            ],
+            "answer": 0,
+            "explain": "A plan is drawn from above, like a bird's-eye view."
+          },
+          "pages": [
+            {
+              "heading": "A map is a drawing from above",
+              "text": "In the last chapter you drew plans: maps seen from above, the way a bird looks down. A map of a whole town is much smaller than the real town. A long street might be shorter than your finger on the map! There is no room to draw every house, tree and car properly. If we tried, the map would be a crowded mess and nobody could read it.",
+              "board": [
+                "map = a drawing of a place from above",
+                "much smaller than the real place",
+                "no room for big pictures"
+              ],
+              "check": {
+                "question": "Why can't a town map show a big drawing of every house?",
+                "options": [
+                  "There is not enough room",
+                  "Houses are not important",
+                  "Maps cannot show houses"
+                ],
+                "answer": 0,
+                "explain": "A town map is tiny compared with the real town, so there is no room for big drawings."
+              }
+            },
+            {
+              "heading": "Symbols stand for things",
+              "text": "So mapmakers use symbols. A symbol is a small, simple mark that stands for a real thing. It can be a tiny picture, like a little tree for a wood or a tent for a campsite. It can be a letter, like P for a car park. It can be a line, like a blue line for a river. Or it can be a colour, like green for a park.",
+              "board": [
+                "picture symbol: a little tree = wood",
+                "letter symbol: P = car park",
+                "line symbol: a blue line = river",
+                "colour symbol: green = park"
+              ],
+              "check": {
+                "question": "On many maps around the world, what does the letter P stand for?",
+                "options": [
+                  "A car park",
+                  "A pond",
+                  "A playground"
+                ],
+                "answer": 0,
+                "explain": "P is used on maps and signs in many countries to show a car park (a parking place)."
+              }
+            },
+            {
+              "heading": "Map colours",
+              "text": "Colours help us read a map quickly. Most maps show water in blue: rivers, lakes and the sea. Green often shows parks, woods and other green spaces. Roads are drawn as lines, and big roads are usually drawn thicker than small roads. Buildings are often grey or brown blocks, but colours can change from one map to another, so we always check.",
+              "board": [
+                "blue = water (rivers, lakes, sea)",
+                "green = parks and woods",
+                "thick line = big road; thin line = small road",
+                "colours can change: always check!"
+              ],
+              "check": {
+                "question": "On a map, a big patch of blue is most likely...",
+                "options": [
+                  "a lake or the sea",
+                  "a park",
+                  "a road"
+                ],
+                "answer": 0,
+                "explain": "Blue is used for water on most maps, so a big blue patch is a lake or the sea."
+              }
+            },
+            {
+              "heading": "Good symbols are simple",
+              "text": "A good symbol is quick to draw and easy to spot. A tiny tree shape is better than a tree with every leaf drawn. Each symbol means only one thing, so a star cannot mean a shop and a school on the same map. Different maps may use different symbols for the same thing. That is why every good map has a key that explains its symbols.",
+              "board": [
+                "simple and quick to draw",
+                "easy to tell apart",
+                "one symbol = one meaning",
+                "every good map has a key"
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A map of a city park shows a blue patch, lots of tiny tree shapes, and a P next to the gate. What might each symbol stand for?",
+              "steps": [
+                "The blue patch is water: probably a pond or a lake.",
+                "The tiny tree shapes are picture symbols: they show trees or a wood.",
+                "P is a letter symbol: on most maps it means a car park.",
+                "Check the key to be sure."
+              ],
+              "answer": "A pond, trees and a car park by the gate."
+            },
+            {
+              "problem": "Why does a town map show a river as a thin blue line instead of a big drawing of water with boats and fish?",
+              "steps": [
+                "The real river is long, but on the map it must fit in a small space.",
+                "A big drawing would cover the roads and houses beside the river.",
+                "A thin blue line shows where the river goes and is quick to read."
+              ],
+              "answer": "The line is simple, fits on the map and is easy to read."
+            },
+            {
+              "problem": "Jaya draws a map of her school. She draws a star for the library and a star for the canteen. What is wrong?",
+              "steps": [
+                "One symbol should mean only one thing.",
+                "With two stars, nobody can tell the library from the canteen.",
+                "She could keep the star for the library and draw a little cup for the canteen."
+              ],
+              "answer": "She used the same symbol for two things; she needs two different symbols."
+            }
+          ],
+          "together": [
+            {
+              "question": "Which would make the best symbol for a tree on a map?",
+              "options": [
+                "A small, simple tree shape",
+                "A drawing of a tree with every leaf",
+                "A long blue line"
+              ],
+              "answer": 0,
+              "explain": "A good symbol is simple and quick to draw. Drawing every leaf takes far too long, and a blue line usually means a river."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What is a map symbol?",
+              "options": [
+                "A small mark that stands for a real thing",
+                "A story about a place",
+                "The name of the map"
+              ],
+              "answer": 0,
+              "explain": "A symbol is a small picture, letter, line or colour that stands for a real thing."
+            },
+            {
+              "question": "What colour usually shows water on a map?",
+              "options": [
+                "Blue",
+                "Red",
+                "Black"
+              ],
+              "answer": 0,
+              "explain": "Most maps use blue for rivers, lakes and the sea."
+            },
+            {
+              "question": "On a map, a green area often shows...",
+              "options": [
+                "a park or a wood",
+                "a river",
+                "a road"
+              ],
+              "answer": 0,
+              "explain": "Green is often used for parks, woods and other green spaces."
+            },
+            {
+              "question": "What kind of symbol is a blue line for a river?",
+              "options": [
+                "A line symbol",
+                "A letter symbol",
+                "A picture symbol"
+              ],
+              "answer": 0,
+              "explain": "A river is long and thin, so it is shown with a line symbol."
+            },
+            {
+              "question": "A map uses the letter P for a car park. What kind of symbol is P?",
+              "options": [
+                "A letter symbol",
+                "A colour symbol",
+                "A line symbol"
+              ],
+              "answer": 0,
+              "explain": "P is a letter, so it is a letter symbol."
+            },
+            {
+              "question": "On a map, a thick red line and a thin red line are both roads. Which is probably the bigger road?",
+              "options": [
+                "The thick line",
+                "The thin line"
+              ],
+              "answer": 0,
+              "explain": "Big roads are usually drawn thicker than small roads."
+            },
+            {
+              "question": "Why do maps use symbols instead of big pictures?",
+              "options": [
+                "Symbols are small and quick to read, so everything fits",
+                "Big pictures are not allowed",
+                "Symbols are always prettier"
+              ],
+              "answer": 0,
+              "explain": "Symbols are small and simple, so a whole town fits on the map and it is easy to read."
+            }
+          ],
+          "remember": [
+            "A symbol is a small picture, letter, line or colour that stands for a real thing.",
+            "Maps use symbols because there is no room for big pictures.",
+            "Blue usually means water, and green often means parks or woods.",
+            "A good symbol is simple and means only one thing.",
+            "Different maps can use different symbols, so always check the key."
+          ],
+          "activity": {
+            "title": "Symbol hunt on a real map",
+            "materials": [
+              "a real map: a town map, a park or zoo leaflet, a bus or train map, or a map app on a phone with your grown-up",
+              "paper and a pencil"
+            ],
+            "steps": [
+              "Look at the map together.",
+              "Find three picture symbols, one letter symbol, one line symbol and one colour symbol.",
+              "Draw each one on your paper and write what you think it means.",
+              "Check your guesses in the map's key.",
+              "Count how many you guessed right."
+            ]
+          },
+          "tutor": {
+            "prepare": "A real map with a key if you can find one: a town or park map, a tourist leaflet, a bus map or a map app on your phone. Paper and pencils. Read the pages yourself first (5 minutes).",
+            "steps": [
+              "Ask the warm-up question. Read the hook.",
+              "Read page 1. Ask: how big would the map be if we drew every house properly?",
+              "Read page 2. Draw a picture symbol, a letter symbol, a line symbol and a colour symbol on paper, like the board.",
+              "Read page 3. On your real map, find blue for water and green for parks.",
+              "Read page 4. Draw a tree with every leaf, then a quick tree shape. Ask which is better for a map, and why.",
+              "Work through the examples aloud and do the together question.",
+              "Let the child do the practice alone. Read the questions aloud if needed.",
+              "Do the symbol hunt."
+            ],
+            "mistakes": [
+              "Drawing symbols that are too detailed: count to three while they draw. Can they finish in three seconds?",
+              "Thinking a symbol must look exactly like the real thing: a blue line does not show the real colour of a river; it just means 'river'.",
+              "Guessing what a symbol means without checking: say 'map detectives always check the key'."
+            ],
+            "ifStuck": "Use real objects: put a button on the table to stand for a car and a piece of string for a road. Say: the button is not a car, it stands for a car. That is what a symbol does.",
+            "stretch": "Ask the child to invent symbols for a bus stop, a fountain and a bridge, each one simple enough to draw in three seconds."
+          }
+        },
+        {
+          "id": "ge-68-c02-l2",
+          "title": "Reading a key: map detectives",
+          "minutes": 25,
+          "goal": "Use a map's key to find out what symbols mean and to answer questions about a map.",
+          "hook": "Detectives look for clues. On a map, the clues are the symbols, and the key is your decoder: it tells you what every symbol means. With a key you can answer questions about a place you have never even visited.",
+          "warmUp": {
+            "question": "On most maps, what colour shows water?",
+            "options": [
+              "Blue",
+              "Green",
+              "Yellow"
+            ],
+            "answer": 0,
+            "explain": "Most maps show rivers, lakes and the sea in blue."
+          },
+          "pages": [
+            {
+              "heading": "The key",
+              "text": "The key is a box on the map, often in a corner. It lists every symbol, and next to each symbol it says what the symbol means. Some maps call the key a legend; it is the same thing. Before you read a map, read its key first, just as you read the title of a book before the story.",
+              "board": [
+                "KEY (or LEGEND)",
+                " ~~~  river",
+                " ===  main road",
+                " P    car park",
+                " T    tree"
+              ],
+              "check": {
+                "question": "What is another name for a map's key?",
+                "options": [
+                  "Legend",
+                  "Title",
+                  "Route"
+                ],
+                "answer": 0,
+                "explain": "The key is also called the legend. Both explain the map's symbols."
+              }
+            },
+            {
+              "heading": "From symbol to meaning",
+              "text": "To find out what a symbol means, do three things. First, find the symbol on the map. Next, find the same symbol in the key. Then read the words next to it. If you see a little book shape on the map, look for the book shape in the key. Perhaps it says 'library'. Now you know there is a library there.",
+              "board": [
+                "1. find the symbol on the map",
+                "2. find the same symbol in the key",
+                "3. read what it means"
+              ]
+            },
+            {
+              "heading": "From meaning to symbol",
+              "text": "Sometimes we go the other way. To find the swimming pool, look for the words 'swimming pool' in the key first. See its symbol, perhaps a blue square with wavy lines. Then search the map for that symbol. Move your finger slowly along the map, row by row, so you do not miss it.",
+              "board": [
+                "want to find something?",
+                "1. find the word in the key",
+                "2. see its symbol",
+                "3. search the map, row by row"
+              ]
+            },
+            {
+              "heading": "Map detectives: Sunny Park",
+              "text": "Let's be map detectives. The board shows a map of Sunny Park drawn with letters and one wavy sign, in three rows. Read the key first: T is a tree, ~ is the pond, S is the swings, C is the café, G is the gate and P is the car park. Now look at the map. Count the trees: there are three. The café is right in the middle. The pond is on the right-hand side, in the top row and the middle row.",
+              "board": [
+                " Sunny Park map",
+                "  T   T   ~",
+                "  S   C   ~",
+                "  G   P   T",
+                " KEY:  T tree   ~ pond   S swings",
+                "       C café   G gate   P car park"
+              ],
+              "check": {
+                "question": "Sunny Park map (top row: tree, tree, pond; middle row: swings, café, pond; bottom row: gate, car park, tree). What is between the swings and the pond?",
+                "options": [
+                  "The café",
+                  "The gate",
+                  "A tree"
+                ],
+                "answer": 0,
+                "explain": "In the middle row the swings are on the left, the café is in the middle and the pond is on the right."
+              }
+            },
+            {
+              "heading": "Real maps, real keys",
+              "text": "Real maps have many more symbols. A train map shows each line in its own colour, and the key tells you which colour is which line. The metro maps of Delhi, Dubai, London and Tokyo all do this. A walking map may show paths as dashed lines and a campsite as a little tent. Every map is a little different, so good detectives always read the key.",
+              "board": [
+                "train map: one colour for each line",
+                "walking map: dashed line = path",
+                "every map has its own key"
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Sunny Park map (top row: tree, tree, pond; middle row: swings, café, pond; bottom row: gate, car park, tree). You come in at the gate. What is next to the gate in the same row?",
+              "steps": [
+                "Find G, the gate, in the key, then on the map: bottom row, on the left.",
+                "Look along the bottom row to the next symbol: P.",
+                "Look up P in the key: car park."
+              ],
+              "answer": "The car park"
+            },
+            {
+              "problem": "A town map key says: blue square with wavy lines = swimming pool; black square with a flag = school; green patch = park. Lina sees a green patch next to a black square with a flag. What is next to the park?",
+              "steps": [
+                "Look up the green patch in the key: park.",
+                "Look up the black square with a flag: school.",
+                "So the park is next to a school."
+              ],
+              "answer": "A school"
+            },
+            {
+              "problem": "A bus map key shows: orange line = bus 5; purple line = bus 9. Ahmed's home is on the purple line. Which bus should he take?",
+              "steps": [
+                "Find Ahmed's home on the map: it is on a purple line.",
+                "Look up purple in the key: bus 9.",
+                "So bus 9 stops near his home."
+              ],
+              "answer": "Bus 9"
+            }
+          ],
+          "together": [
+            {
+              "question": "Sunny Park map (top row: tree, tree, pond; middle row: swings, café, pond; bottom row: gate, car park, tree). How many trees are in the park?",
+              "options": [
+                "3",
+                "2",
+                "4"
+              ],
+              "answer": 0,
+              "explain": "There are two trees in the top row and one in the bottom row: 2 + 1 = 3."
+            }
+          ],
+          "practice": [
+            {
+              "question": "Where do you look to find out what a symbol means?",
+              "options": [
+                "In the key",
+                "In the title",
+                "On the back of the map"
+              ],
+              "answer": 0,
+              "explain": "The key (or legend) explains every symbol on the map."
+            },
+            {
+              "question": "What should you do first, before reading a map?",
+              "options": [
+                "Read the key",
+                "Draw on the map",
+                "Fold the map"
+              ],
+              "answer": 0,
+              "explain": "Read the key first, so you know what the symbols mean."
+            },
+            {
+              "question": "A key says: tent = campsite. You see a tent on the map. What is there?",
+              "options": [
+                "A campsite",
+                "A shop",
+                "A school"
+              ],
+              "answer": 0,
+              "explain": "The key says a tent stands for a campsite."
+            },
+            {
+              "question": "Sunny Park map (top row: tree, tree, pond; middle row: swings, café, pond; bottom row: gate, car park, tree). What is in the middle of the park?",
+              "options": [
+                "The café",
+                "The swings",
+                "The pond"
+              ],
+              "answer": 0,
+              "explain": "The middle of the middle row is the café."
+            },
+            {
+              "question": "Sunny Park map (top row: tree, tree, pond; middle row: swings, café, pond; bottom row: gate, car park, tree). Which row has the swings?",
+              "options": [
+                "The middle row",
+                "The top row",
+                "The bottom row"
+              ],
+              "answer": 0,
+              "explain": "The swings are on the left of the middle row."
+            },
+            {
+              "question": "Sunny Park map (top row: tree, tree, pond; middle row: swings, café, pond; bottom row: gate, car park, tree). What is just above the swings?",
+              "options": [
+                "A tree",
+                "The gate",
+                "The café"
+              ],
+              "answer": 0,
+              "explain": "The swings are on the left of the middle row. Just above them, on the left of the top row, is a tree."
+            },
+            {
+              "question": "A key says: black square = house; black square with a cross = church. You see a black square with no cross. What is it?",
+              "options": [
+                "A house",
+                "A church",
+                "A shop"
+              ],
+              "answer": 0,
+              "explain": "A plain black square means a house. Only the square with a cross is a church."
+            },
+            {
+              "question": "You want to find the library on a town map. What do you do first?",
+              "options": [
+                "Find 'library' in the key and see its symbol",
+                "Look for the biggest building",
+                "Guess where it might be"
+              ],
+              "answer": 0,
+              "explain": "Go from meaning to symbol: find the word in the key, see its symbol, then search the map."
+            }
+          ],
+          "remember": [
+            "The key (or legend) tells you what every symbol means.",
+            "Read the key first, before you read the map.",
+            "Symbol to meaning: find it on the map, find it in the key, read it.",
+            "Meaning to symbol: find the word in the key, then search the map for its symbol.",
+            "Every map has its own key, so always check it."
+          ],
+          "activity": {
+            "title": "Map detective cards",
+            "materials": [
+              "a real map with a key (a town, park or zoo map, or a map app with your grown-up), or your drawing of Sunny Park",
+              "5 small cards or pieces of paper",
+              "a pencil"
+            ],
+            "steps": [
+              "The grown-up writes five detective questions on cards, such as: How many car parks are there? What is next to the river?",
+              "Read the map's key together first.",
+              "Pick a card, find the answer on the map and say which symbol helped you.",
+              "Score a point for every answer you can show on the map.",
+              "Swap: the child writes or says a question for the grown-up to answer."
+            ]
+          },
+          "tutor": {
+            "prepare": "Draw the Sunny Park map from page 4 on paper as a 3 by 3 grid with its key. Have a real map with a key if possible. Read the pages yourself first (5 minutes).",
+            "steps": [
+              "Ask the warm-up question and read the hook.",
+              "Read page 1. Find the key on your real map and point to two symbols and their meanings.",
+              "Read pages 2 and 3. Practise both ways: point at a symbol and ask what it is; then name a thing and ask the child to find it.",
+              "Read page 4. Use your Sunny Park drawing: count the trees, find the café, and find what is between the swings and the pond.",
+              "Read page 5. If you have a train or bus map, find a line by its colour.",
+              "Work through the examples and do the together question.",
+              "Let the child do the practice alone.",
+              "Play the detective cards game."
+            ],
+            "mistakes": [
+              "Guessing instead of using the key: before each answer, ask 'What does the key say?'",
+              "Missing symbols when searching: move a finger slowly along each row.",
+              "Mixing up two symbols that look alike, such as a black square and a black square with a cross: look closely at the small details in the key."
+            ],
+            "ifStuck": "Draw a tiny map with just two symbols, such as T = tree and H = house, and a key. Ask one question at a time, then add a third symbol.",
+            "stretch": "Ask the child to write two new detective questions about Sunny Park for you to answer, and to check your answers with the key."
+          }
+        },
+        {
+          "id": "ge-68-c02-l3",
+          "title": "Making my own symbols and key",
+          "minutes": 25,
+          "goal": "Invent clear symbols for things in a place, use them on a map and make a key that explains every one.",
+          "hook": "Explorers who reach a new place have to make the first map of it, and they choose the symbols. Today you are the mapmaker. You will invent your own symbols, draw a map of your home or garden and make a key so that anyone can read it.",
+          "warmUp": {
+            "question": "Where on a map do you find out what a symbol means?",
+            "options": [
+              "The key",
+              "The title",
+              "The edge of the paper"
+            ],
+            "answer": 0,
+            "explain": "The key (or legend) explains every symbol on the map."
+          },
+          "pages": [
+            {
+              "heading": "Choosing what to show",
+              "text": "A map does not show everything. First decide what your map is for. A treasure map of your bedroom might show the bed, the door, the window, a cupboard and a rug. It does not need every sock and pencil! Choose the important features: the things someone needs to find their way around.",
+              "board": [
+                "What is my map for?",
+                "choose the important features",
+                "leave out tiny things"
+              ]
+            },
+            {
+              "heading": "Spot, line or patch",
+              "text": "Think about the shape of each feature. Small things in one spot, like a tree, a bench or a lamp, get a small picture or a letter. Long, thin things, like a path, a fence or a stream, get a line. Big areas, like a lawn, a sandpit or a pond, get a colour or a pattern. Mapmakers call these point, line and area symbols.",
+              "board": [
+                "spot (point): tree, bench → small picture or letter",
+                "line: path, fence, stream → a line",
+                "patch (area): lawn, pond → a colour or pattern"
+              ],
+              "check": {
+                "question": "What kind of symbol would you use for a long garden path?",
+                "options": [
+                  "A line",
+                  "A small picture",
+                  "A big patch of colour"
+                ],
+                "answer": 0,
+                "explain": "A path is long and thin, so it gets a line symbol."
+              }
+            },
+            {
+              "heading": "Making good symbols",
+              "text": "Good symbols are simple, so you can draw them in a few seconds. They look different from each other, so nobody mixes them up. Each symbol means one thing only. It helps if a symbol gives a clue: a little cup for a café, a tent for a campsite, wavy lines for water. Colours give clues too: blue for water and green for grass.",
+              "board": [
+                "simple: draw it in 3 seconds",
+                "different from the others",
+                "one symbol, one meaning",
+                "give a clue: cup = café, wavy lines = water"
+              ],
+              "check": {
+                "question": "Which is the best symbol for a pond?",
+                "options": [
+                  "A small blue patch with wavy lines",
+                  "A red star",
+                  "A drawing of every fish and plant"
+                ],
+                "answer": 0,
+                "explain": "Blue and wavy lines give a clue that it is water, and the patch is simple to draw."
+              }
+            },
+            {
+              "heading": "Making the key",
+              "text": "Draw a box in a corner of your map and write KEY at the top. Put every symbol from your map in the box, and next to it write what it means. Check every symbol twice: is it in the key? A symbol that is not in the key is a mystery nobody can solve. Last of all, give your map a title, such as 'My bedroom' or 'Grandma's garden'.",
+              "board": [
+                "draw a box: KEY",
+                "every symbol + its meaning",
+                "check: is every symbol in the key?",
+                "add a title"
+              ]
+            },
+            {
+              "heading": "Test your map",
+              "text": "The best test is to give your map to someone else. Can they find things using only your map and its key? If they get stuck, ask which symbol confused them, then make it clearer. Maybe two symbols looked too alike, or one was missing from the key. Real mapmakers check their maps too, and they keep making them better.",
+              "board": [
+                "swap maps",
+                "can they find things?",
+                "make any confusing symbol clearer"
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Tomás wants to map his garden: a big lawn, a path, two trees and a tap. Which kind of symbol suits each one?",
+              "steps": [
+                "The lawn is a big area: use a green patch.",
+                "The path is long and thin: use a line, perhaps a dashed one.",
+                "Each tree is in one spot: use a small tree shape for each.",
+                "The tap is also in one spot: use a tiny water-drop shape, or a letter such as W."
+              ],
+              "answer": "Lawn: green patch; path: line; trees: small tree shapes; tap: a drop or a letter."
+            },
+            {
+              "problem": "Fatima's key shows: star = bed, square = cupboard, circle = door. On her map there is also a triangle. What is wrong, and how can she fix it?",
+              "steps": [
+                "Check each symbol on the map: star, square, circle and triangle.",
+                "Check the key: the triangle is not there.",
+                "Nobody can tell what the triangle means.",
+                "She adds the triangle to the key with its meaning, for example 'window'."
+              ],
+              "answer": "The triangle is missing from the key; she adds it with its meaning."
+            },
+            {
+              "problem": "Hiroshi draws the café on his map as a full picture with tables, chairs and people. It takes him five minutes. How can he make a better symbol?",
+              "steps": [
+                "A good symbol is quick to draw.",
+                "Choose one clue that means café: a cup.",
+                "Draw a small cup in a few seconds and write 'café' next to it in the key."
+              ],
+              "answer": "Use a small, simple cup shape and add it to the key."
+            }
+          ],
+          "together": [
+            {
+              "question": "Which set of symbols is best for a garden map?",
+              "options": [
+                "Green patch = lawn, dashed line = path, small tree shape = tree",
+                "Green patch = lawn, green patch = bushes, green patch = trees",
+                "A detailed drawing of every flower"
+              ],
+              "answer": 0,
+              "explain": "Each symbol in the good set is simple and different. Using the same green patch for three things would be confusing, and detailed drawings take far too long."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What kind of symbol suits a fence?",
+              "options": [
+                "A line",
+                "A small picture in one spot",
+                "A patch of colour"
+              ],
+              "answer": 0,
+              "explain": "A fence is long and thin, so it gets a line."
+            },
+            {
+              "question": "What kind of symbol suits a big sandpit?",
+              "options": [
+                "A colour or pattern covering its area",
+                "A thin line",
+                "A tiny dot"
+              ],
+              "answer": 0,
+              "explain": "A sandpit covers an area, so it gets a patch of colour or pattern."
+            },
+            {
+              "question": "Which is the best symbol for a bench?",
+              "options": [
+                "A small, simple bench shape",
+                "A long blue line",
+                "A drawing of a bench with people sitting on it"
+              ],
+              "answer": 0,
+              "explain": "A small, simple shape is quick to draw and gives a clue. A blue line would look like a river."
+            },
+            {
+              "question": "Why must every symbol on your map be in the key?",
+              "options": [
+                "So people know what each one means",
+                "So the key looks full",
+                "Because keys must be big"
+              ],
+              "answer": 0,
+              "explain": "A symbol that is not in the key is a mystery: nobody can tell what it stands for."
+            },
+            {
+              "question": "Aisha uses a red dot for the shop and a red dot for the school. What is the problem?",
+              "options": [
+                "People cannot tell the shop from the school",
+                "Red is not allowed on maps",
+                "Dots are too simple"
+              ],
+              "answer": 0,
+              "explain": "One symbol should mean one thing only. She needs a different symbol for each."
+            },
+            {
+              "question": "Which colour would most people expect for a pond on your map?",
+              "options": [
+                "Blue",
+                "Orange",
+                "Black"
+              ],
+              "answer": 0,
+              "explain": "Blue is used for water on most maps, so readers will understand it at once."
+            },
+            {
+              "question": "You have finished your map. What is the best way to test it?",
+              "options": [
+                "Ask someone to find things using only your map and key",
+                "Hide it in a drawer",
+                "Make every symbol bigger"
+              ],
+              "answer": 0,
+              "explain": "If someone else can use it to find things, your symbols and key work."
+            }
+          ],
+          "remember": [
+            "Choose the important features and leave out tiny things.",
+            "Spots get small pictures or letters, long things get lines, big areas get colours or patterns.",
+            "Good symbols are simple, different from each other and mean one thing.",
+            "Every symbol goes in the key, and the map needs a title.",
+            "Test your map by swapping it with someone."
+          ],
+          "activity": {
+            "title": "Treasure map of my home or garden",
+            "materials": [
+              "paper and a pencil",
+              "coloured pencils or crayons",
+              "a ruler (optional)",
+              "a treasure, such as a soft toy or a wrapped snack"
+            ],
+            "steps": [
+              "Choose a room or the garden and pick five features to show, such as a door, a bed, a table, a window and a rug.",
+              "Invent a simple symbol for each feature. Draw a plan from above with the symbols in the right places.",
+              "Draw a key box with all five symbols and their meanings, and add a title.",
+              "Hide the treasure, mark its place with an X, and add 'X = treasure' to the key.",
+              "Swap maps with someone and follow each other's maps to find the treasures."
+            ],
+            "safety": "In a garden, stay with a grown-up, away from roads, ponds and other water. Use a treasure too big for little children to swallow."
+          },
+          "tutor": {
+            "prepare": "Paper, pencils, crayons and a treasure. Choose a room or a safe garden space to map. Read the pages yourself first (5 minutes).",
+            "steps": [
+              "Ask the warm-up question and read the hook.",
+              "Read page 1. Stand in the room you will map and choose five features together.",
+              "Read page 2. Sort the five features into spots, lines and patches.",
+              "Read page 3. The child invents a symbol for each feature. Count to three while they draw each one.",
+              "Read pages 4 and 5. Draw the map and the key together, ticking each symbol as it goes into the key.",
+              "Work through the examples and the together question, then the practice alone.",
+              "Do the treasure map activity and swap maps."
+            ],
+            "mistakes": [
+              "Symbols that are too detailed: ask the child to draw each one in about three seconds.",
+              "Forgetting a symbol in the key: point at each symbol on the map and find it in the key together, ticking as you go.",
+              "Two different things with the same symbol: ask, 'How would someone tell these apart?'",
+              "Drawing the room from the side: remind them a map is a bird's-eye view, drawn from above."
+            ],
+            "ifStuck": "Make a map with only three features and three symbols. Copy symbols from a real map first, then invent new ones.",
+            "stretch": "Ask the child to add a route from the door to the treasure as a dashed line, put it in the key, and write directions using position words such as next to, behind and between."
+          }
+        }
+      ],
+      "test": [
+        {
+          "question": "Why do maps use symbols?",
+          "options": [
+            "Real things are too big to draw in full on a small map",
+            "Symbols are more colourful",
+            "Maps are not allowed to have words"
+          ],
+          "answer": 0,
+          "explain": "A map is much smaller than the real place, so small, simple symbols are used instead of big pictures."
+        },
+        {
+          "question": "What does the key on a map tell you?",
+          "options": [
+            "What each symbol means",
+            "Who drew the map",
+            "How old the map is"
+          ],
+          "answer": 0,
+          "explain": "The key explains the meaning of every symbol."
+        },
+        {
+          "question": "What is another name for a map's key?",
+          "options": [
+            "Legend",
+            "Index",
+            "Cover"
+          ],
+          "answer": 0,
+          "explain": "The key is also called the legend."
+        },
+        {
+          "question": "On most maps, blue is used for...",
+          "options": [
+            "water",
+            "roads",
+            "buildings"
+          ],
+          "answer": 0,
+          "explain": "Rivers, lakes and the sea are usually shown in blue."
+        },
+        {
+          "question": "A map's key shows a dashed line as 'footpath'. What is a dashed line on that map?",
+          "options": [
+            "A path for walking",
+            "A railway",
+            "A river"
+          ],
+          "answer": 0,
+          "explain": "The key says a dashed line is a footpath, a path for walking."
+        },
+        {
+          "question": "A key says: tent = campsite, cup = café, P = car park. You see a cup on the map. What is there?",
+          "options": [
+            "A café",
+            "A campsite",
+            "A car park"
+          ],
+          "answer": 0,
+          "explain": "The key says a cup stands for a café."
+        },
+        {
+          "question": "Which feature should get a line symbol?",
+          "options": [
+            "A river",
+            "A bench",
+            "A big lawn"
+          ],
+          "answer": 0,
+          "explain": "A river is long and thin, so it gets a line. A bench is a spot and a lawn is an area."
+        },
+        {
+          "question": "Which is the best symbol for a swing on a park map?",
+          "options": [
+            "A small, simple swing shape",
+            "A detailed drawing of a child on a swing",
+            "A blue line"
+          ],
+          "answer": 0,
+          "explain": "A good symbol is small, simple and gives a clue. A blue line would look like a river."
+        },
+        {
+          "question": "Ben's map has a star, a square and a circle, but his key shows only the star and the square. What should he do?",
+          "options": [
+            "Add the circle and its meaning to the key",
+            "Throw away the key",
+            "Make the star bigger"
+          ],
+          "answer": 0,
+          "explain": "Every symbol must be in the key, so he adds the circle with its meaning."
+        },
+        {
+          "question": "Sunny Park map (top row: tree, tree, pond; middle row: swings, café, pond; bottom row: gate, car park, tree). What is just above the car park?",
+          "options": [
+            "The café",
+            "The pond",
+            "The gate"
+          ],
+          "answer": 0,
+          "explain": "The car park is in the middle of the bottom row. Just above it, in the middle of the park, is the café."
+        }
+      ]
     },
     {
       "id": "ge-68-c03",

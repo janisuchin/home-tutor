@@ -980,42 +980,45 @@
       ],
       "plan": [
         "What scale means",
-        "Using a scale bar",
-        "Measuring winding routes",
+        "Using a scale bar and measuring winding routes",
         "Large-scale and small-scale maps"
       ],
       "words": [
         {
           "word": "scale",
-          "meaning": ""
+          "meaning": "how much smaller a map is than the real place; it links a distance on the map to the real distance"
         },
         {
           "word": "scale bar",
-          "meaning": ""
+          "meaning": "a line on a map marked in real distances (such as 0, 1, 2, 3 km), used like a ruler"
         },
         {
           "word": "ratio",
-          "meaning": ""
+          "meaning": "a way of comparing two amounts; a scale of 1:50 000 means 1 unit on the map stands for 50 000 of the same units on the ground"
         },
         {
           "word": "distance",
-          "meaning": ""
+          "meaning": "how far it is from one place to another"
+        },
+        {
+          "word": "straight-line distance",
+          "meaning": "the shortest distance between two places, measured in a straight line (also called 'as the crow flies')"
         },
         {
           "word": "kilometre",
-          "meaning": ""
+          "meaning": "1000 metres, written km; an adult walks it in about 10 to 15 minutes"
         },
         {
           "word": "large scale",
-          "meaning": ""
+          "meaning": "a map that shows a small area in lots of detail, such as a town plan"
         },
         {
           "word": "small scale",
-          "meaning": ""
+          "meaning": "a map that shows a big area with little detail, such as a world map in an atlas"
         },
         {
           "word": "detail",
-          "meaning": ""
+          "meaning": "the small things a map can show, like single buildings, footpaths and footbridges"
         }
       ],
       "boards": [
@@ -1042,7 +1045,921 @@
         "gf-scale"
       ],
       "hardPart": "A 'large-scale' map shows a small area in detail, which feels backwards to most children.",
-      "teachTip": "Measure the room with a tape, then draw it on squared paper at one square to half a metre, so the child makes their own scale."
+      "teachTip": "Measure the room with a tape, then draw it on squared paper at one square to half a metre, so the child makes their own scale.",
+      "lessons": [
+        {
+          "id": "ge-911-c02-l1",
+          "title": "What scale means",
+          "minutes": 35,
+          "goal": "Explain what a map scale means and use it to change centimetres on a map into real metres and kilometres.",
+          "hook": "A football pitch is about 100 metres long, yet on a map of your town it may be smaller than your fingernail. Every map is the real world shrunk down. The scale tells you exactly how much it was shrunk, so you can work out how far away anything really is.",
+          "warmUp": {
+            "question": "On many walking maps the grid squares are 1 km across. Which square is directly east of square 2345?",
+            "options": [
+              "2445",
+              "2346",
+              "2245"
+            ],
+            "answer": 0,
+            "explain": "Going east, the easting goes up by one (23 to 24) and the northing stays the same: 2445."
+          },
+          "pages": [
+            {
+              "heading": "A shrunken picture",
+              "text": "A map shows a real place, but much smaller. Imagine photographing your town from a plane, then shrinking the picture until it fits on one sheet of paper. Everything shrinks by the same amount: roads, fields, rivers and the gaps between them. Because the shrinking is the same everywhere, we can measure on the map and work out the real distance. The scale tells us how much the map was shrunk. Every proper map has a scale, usually printed near the key.",
+              "board": [
+                "map = the real place shrunk down",
+                "everything shrinks by the same amount",
+                "scale = how much it was shrunk",
+                "look for the scale near the key"
+              ]
+            },
+            {
+              "heading": "Units of length",
+              "text": "Before we use scales, we need to change between units. There are 100 centimetres in 1 metre and 1000 metres in 1 kilometre. So 1 kilometre is 1000 × 100 = 100 000 centimetres. To change centimetres into metres, divide by 100. To change metres into kilometres, divide by 1000. For example, 250 000 cm ÷ 100 = 2500 m, and 2500 m ÷ 1000 = 2.5 km. To go the other way, multiply: 3 km × 1000 = 3000 m.",
+              "board": [
+                "100 cm = 1 m",
+                "1000 m = 1 km",
+                "1 km = 1000 × 100 = 100 000 cm",
+                "cm ÷ 100 → m     m ÷ 1000 → km",
+                "250 000 cm = 2500 m = 2.5 km"
+              ],
+              "check": {
+                "question": "How many metres are 3.5 km?",
+                "options": [
+                  "3500 m",
+                  "350 m",
+                  "35 m"
+                ],
+                "answer": 0,
+                "explain": "Multiply kilometres by 1000 to get metres: 3.5 × 1000 = 3500 m."
+              }
+            },
+            {
+              "heading": "Scale in words",
+              "text": "The easiest scale to read is written in words, such as '1 cm to 1 km' or '1 cm represents 2 km'. It means that every centimetre on the map stands for that real distance. If 1 cm stands for 1 km and two towns are 6 cm apart on the map, they are 6 km apart in real life. If 1 cm stands for 2 km, the same 6 cm means 6 × 2 = 12 km. So: multiply the distance on the map by what 1 cm stands for.",
+              "board": [
+                "1 cm to 1 km:  6 cm → 6 km",
+                "1 cm to 2 km:  6 cm → 6 × 2 = 12 km",
+                "real distance = map cm × what 1 cm stands for"
+              ],
+              "check": {
+                "question": "A map's scale says 1 cm to 5 km. Two lakes are 3 cm apart on the map. How far apart are they really?",
+                "options": [
+                  "15 km",
+                  "8 km",
+                  "3 km"
+                ],
+                "answer": 0,
+                "explain": "Each centimetre stands for 5 km, so 3 cm stands for 3 × 5 = 15 km."
+              }
+            },
+            {
+              "heading": "Scale as a ratio",
+              "text": "Many maps write the scale as a ratio, such as 1:50 000 (say 'one to fifty thousand'). It means 1 unit on the map stands for 50 000 of the same units on the ground. So 1 cm on the map is 50 000 cm in real life. Divide by 100 to get metres: 50 000 cm = 500 m. On a 1:50 000 map, then, 1 cm stands for 500 m, and 2 cm stand for 1 km. On a 1:25 000 map, 1 cm stands for 25 000 cm = 250 m, so 4 cm stand for 1 km.",
+              "board": [
+                "1:50 000 → 1 cm = 50 000 cm = 500 m",
+                "so 2 cm = 1 km",
+                "1:25 000 → 1 cm = 25 000 cm = 250 m",
+                "so 4 cm = 1 km",
+                "quick trick: cross off two zeros to change cm into m"
+              ],
+              "check": {
+                "question": "On a 1:50 000 map, what real distance does 1 cm stand for?",
+                "options": [
+                  "500 m",
+                  "50 m",
+                  "50 km"
+                ],
+                "answer": 0,
+                "explain": "1 cm stands for 50 000 cm, and 50 000 ÷ 100 = 500 m."
+              }
+            },
+            {
+              "heading": "Making your own scale",
+              "text": "You can make a scale drawing yourself. Measure your bedroom with a tape measure. Say it is 4 m long and 3 m wide. On squared paper, let each 1 cm square stand for 50 cm, which is half a metre. Every metre is then 2 squares, so 4 m becomes 8 squares and 3 m becomes 6 squares. Draw the walls, then measure the bed and the door and add them at the same scale. Write the scale under your plan: 1 square = 50 cm.",
+              "board": [
+                "scale: 1 square = 50 cm",
+                "1 m = 2 squares",
+                "4 m = 8 squares",
+                "3 m = 6 squares"
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A map of a national park in Kenya has the scale '1 cm to 2 km'. The gate and a waterhole are 7 cm apart on the map. How far apart are they really?",
+              "steps": [
+                "Each centimetre on the map stands for 2 km.",
+                "The map distance is 7 cm.",
+                "7 × 2 = 14."
+              ],
+              "answer": "14 km"
+            },
+            {
+              "problem": "On a 1:50 000 map, a village and a bridge are 5 cm apart. How far apart are they in real life?",
+              "steps": [
+                "A scale of 1:50 000 means 1 cm = 50 000 cm.",
+                "50 000 cm ÷ 100 = 500 m, so 1 cm = 500 m.",
+                "5 × 500 m = 2500 m.",
+                "2500 m ÷ 1000 = 2.5 km. Check: 2 cm = 1 km, so 5 cm = 2.5 km."
+              ],
+              "answer": "2.5 km (2500 m)"
+            },
+            {
+              "problem": "On a 1:25 000 map, a straight footpath is 6 cm long. How long is the real path?",
+              "steps": [
+                "A scale of 1:25 000 means 1 cm = 25 000 cm = 250 m.",
+                "6 × 250 m = 1500 m.",
+                "1500 m ÷ 1000 = 1.5 km.",
+                "Check: 4 cm = 1 km, and 6 cm is one and a half times 4 cm, so 1.5 km."
+              ],
+              "answer": "1.5 km (1500 m)"
+            }
+          ],
+          "together": [
+            {
+              "question": "On a 1:50 000 map, two farms are 8 cm apart. How far apart are they really?",
+              "options": [
+                "4 km",
+                "8 km",
+                "40 km"
+              ],
+              "answer": 0,
+              "explain": "1 cm = 500 m, so 8 cm = 4000 m = 4 km. Or use 2 cm = 1 km: 8 ÷ 2 = 4 km."
+            },
+            {
+              "question": "Your room is 5 m long. On squared paper, 1 square = 50 cm. How many squares long is your plan?",
+              "options": [
+                "10",
+                "5",
+                "25"
+              ],
+              "answer": 0,
+              "explain": "Each metre is 2 squares, so 5 m is 5 × 2 = 10 squares."
+            }
+          ],
+          "practice": [
+            {
+              "question": "How many centimetres are in 1 metre?",
+              "options": [
+                "100",
+                "10",
+                "1000"
+              ],
+              "answer": 0,
+              "explain": "There are 100 centimetres in 1 metre."
+            },
+            {
+              "question": "How many metres are in 1 kilometre?",
+              "options": [
+                "1000",
+                "100",
+                "10 000"
+              ],
+              "answer": 0,
+              "explain": "Kilo means a thousand: 1 km = 1000 m."
+            },
+            {
+              "question": "A map's scale says 1 cm to 1 km. A road is 9 cm long on the map. How long is the real road?",
+              "options": [
+                "9 km",
+                "90 km",
+                "0.9 km"
+              ],
+              "answer": 0,
+              "explain": "Each centimetre stands for 1 km, so 9 cm stands for 9 km."
+            },
+            {
+              "question": "A map's scale says 1 cm to 3 km. Two villages are 4 cm apart. How far apart are they?",
+              "options": [
+                "12 km",
+                "7 km",
+                "4 km"
+              ],
+              "answer": 0,
+              "explain": "Multiply: 4 × 3 = 12 km. Adding 4 and 3 would be a mistake."
+            },
+            {
+              "question": "On a 1:50 000 map, what real distance do 2 cm stand for?",
+              "options": [
+                "1 km",
+                "2 km",
+                "100 m"
+              ],
+              "answer": 0,
+              "explain": "1 cm = 500 m, so 2 cm = 1000 m = 1 km."
+            },
+            {
+              "question": "On a 1:25 000 map, 1 cm stands for...",
+              "options": [
+                "250 m",
+                "25 m",
+                "2.5 km"
+              ],
+              "answer": 0,
+              "explain": "25 000 cm ÷ 100 = 250 m."
+            },
+            {
+              "question": "On a 1:25 000 map, a lake is 8 cm long. How long is the real lake?",
+              "options": [
+                "2 km",
+                "8 km",
+                "200 m"
+              ],
+              "answer": 0,
+              "explain": "8 × 250 m = 2000 m = 2 km. Or: 4 cm = 1 km, so 8 cm = 2 km."
+            },
+            {
+              "question": "What does the scale 1:50 000 mean?",
+              "options": [
+                "1 cm on the map stands for 50 000 cm on the ground",
+                "1 cm on the map stands for 50 000 km on the ground",
+                "The map is 50 000 cm wide"
+              ],
+              "answer": 0,
+              "explain": "The units are the same on both sides of a ratio: 1 cm stands for 50 000 cm, which is 500 m, not 50 000 km."
+            }
+          ],
+          "remember": [
+            "A map is the real place shrunk down; the scale says by how much.",
+            "100 cm = 1 m and 1000 m = 1 km, so 1 km = 100 000 cm.",
+            "Real distance = distance on the map × what 1 cm stands for.",
+            "1:50 000 means 1 cm = 500 m (2 cm = 1 km).",
+            "1:25 000 means 1 cm = 250 m (4 cm = 1 km)."
+          ],
+          "activity": {
+            "title": "Draw my room to scale",
+            "materials": [
+              "a tape measure",
+              "squared paper with 1 cm squares (or draw 1 cm squares with a ruler)",
+              "a pencil and a ruler"
+            ],
+            "steps": [
+              "Measure the length and width of the room with the tape, to the nearest half metre.",
+              "Use the scale 1 square = 50 cm, so every metre is 2 squares.",
+              "Draw the walls, then measure the bed, a table and the door and add them at the same scale.",
+              "Write the scale under the plan: 1 square = 50 cm.",
+              "Test it: measure something on your plan, change it back into real metres, and check it with the tape."
+            ],
+            "safety": "Measure along the floor; do not climb on furniture. Ask an adult before moving anything heavy."
+          },
+          "tutor": {
+            "prepare": "A tape measure, squared paper, a ruler and a pencil. If you have a map with a scale (a town map, a walking map or an atlas), have it ready. Read the pages yourself first (5 minutes).",
+            "steps": [
+              "Ask the warm-up question and read the hook.",
+              "Read page 1. Ask: if a map is shrunk, how can we know real distances? (We use the scale.)",
+              "Read page 2. Practise five quick conversions aloud: 300 cm to m, 2 km to m, 4500 m to km, 1.5 km to m, 100 000 cm to km.",
+              "Read page 3. Measure two places on any map with a ruler and use a scale written in words.",
+              "Read page 4. Write 1:50 000 → 1 cm = 50 000 cm = 500 m on paper like a board, and cross off two zeros together.",
+              "Read page 5 and measure the room together for the activity.",
+              "Work through the examples and the together questions, then let the child do the practice alone.",
+              "Draw the room plan to scale."
+            ],
+            "mistakes": [
+              "Thinking 1:50 000 means 50 000 km or 50 000 m: the units are the same on both sides, so it is 50 000 cm. Divide by 100 to get metres.",
+              "Dividing when they should multiply: ask, 'Is the real place bigger or smaller than the map?' Bigger, so multiply.",
+              "Muddling 500 m and 5 km: write each step: 50 000 cm ÷ 100 = 500 m; 500 m ÷ 1000 = 0.5 km.",
+              "Forgetting to change units at the end (writing 2500 m when the question asks for km): read the question again before answering."
+            ],
+            "ifStuck": "Start with the simplest scale, 1 cm to 1 km, then 1 cm to 2 km. Only then move to ratios, starting with 1:100 000, where 1 cm = 1 km.",
+            "stretch": "Ask: on a 1:100 000 map, what does 1 cm stand for? And on a 1:10 000 map? (1 km and 100 m.)"
+          }
+        },
+        {
+          "id": "ge-911-c02-l2",
+          "title": "Using a scale bar and measuring winding routes",
+          "minutes": 40,
+          "goal": "Measure straight-line distances with a scale bar, and measure winding routes with string or a paper strip.",
+          "hook": "A sign on a mountain path in the hills of Nepal says the next village is 3 km away, but the map shows it is only 2 km away in a straight line. Who is right? Both of them! The path winds round the hillside, so it is longer than the straight line. Today you learn to measure both.",
+          "warmUp": {
+            "question": "On a 1:50 000 map, how far is 4 cm in real life?",
+            "options": [
+              "2 km",
+              "4 km",
+              "200 m"
+            ],
+            "answer": 0,
+            "explain": "1 cm = 500 m, so 4 cm = 2000 m = 2 km."
+          },
+          "pages": [
+            {
+              "heading": "The scale bar",
+              "text": "Most maps also have a scale bar, sometimes called a line scale: a ruler drawn on the map and marked in real distances. On a 1:50 000 map it might be marked 0, 1, 2 and 3 km, with each kilometre 2 cm long. A scale bar has one great advantage. If the map is enlarged or shrunk on a photocopier or a screen, the bar grows or shrinks with it, so it stays correct. A ratio printed on a shrunken copy would be wrong.",
+              "board": [
+                " 0    1    2    3 km",
+                " |----|----|----|",
+                "each km = 2 cm on a 1:50 000 map",
+                "copy the map bigger or smaller: the bar changes too, so it stays right"
+              ],
+              "check": {
+                "question": "Why is a scale bar still correct when a map is enlarged on a photocopier?",
+                "options": [
+                  "The bar is enlarged by the same amount as the map",
+                  "The bar is printed in special ink",
+                  "Photocopiers leave scale bars the same size"
+                ],
+                "answer": 0,
+                "explain": "The bar is part of the map, so it grows by exactly the same amount and still matches the map."
+              }
+            },
+            {
+              "heading": "Straight-line distance",
+              "text": "The straight-line distance is the shortest distance between two places, sometimes called 'as the crow flies'. To measure it, lay the straight edge of a strip of paper between the two places and make a small mark on the edge at each place. Then move the paper down to the scale bar, put the first mark exactly on 0 and read the real distance at the second mark. You can also measure in centimetres with a ruler and use the scale, as you did in the last lesson.",
+              "board": [
+                "mark both places on a paper edge",
+                "move the paper to the scale bar, first mark on 0",
+                "read the distance at the second mark",
+                "or: ruler in cm, then use the scale"
+              ]
+            },
+            {
+              "heading": "Reading between the numbers",
+              "text": "The second mark often falls between two numbers on the scale bar. Look at how far between them it lands. If it is halfway between 2 km and 3 km, the distance is about 2.5 km. If it is just past 4 km, it is a little more than 4 km. Many scale bars split one kilometre into ten small parts of 100 m each, so you can read more exactly. When you estimate like this, say 'about' in your answer.",
+              "board": [
+                "halfway between 2 km and 3 km → about 2.5 km",
+                "small divisions are often 100 m each",
+                "estimating? say 'about'"
+              ],
+              "check": {
+                "question": "Your paper mark lands halfway between 4 km and 5 km on a scale bar. About how far is it?",
+                "options": [
+                  "4.5 km",
+                  "4 km",
+                  "45 km"
+                ],
+                "answer": 0,
+                "explain": "Halfway between 4 km and 5 km is about 4.5 km."
+              }
+            },
+            {
+              "heading": "Winding routes: the string method",
+              "text": "Roads, rivers and paths bend, so a straight ruler will not measure them. Take a piece of string or thread. Hold one end at the start of the route and lay the string carefully along every bend, pressing it down as you go. Pinch the string at the end of the route. Then straighten it along a ruler or the scale bar. The length of the string is the length of the route on the map. Change it into a real distance with the scale.",
+              "board": [
+                "lay the string along every bend",
+                "pinch it at the end",
+                "straighten it on a ruler or the scale bar",
+                "change it to real distance with the scale"
+              ]
+            },
+            {
+              "heading": "Winding routes: the paper-strip method",
+              "text": "You can also use the straight edge of a paper strip. Make a mark on the edge at the start. Lay the edge along the first straight bit of the route and mark where the route begins to bend. Turn the paper at that mark so the edge follows the next straight bit, and mark again. Keep going to the end. The distance from the first mark to the last mark is the length of the route. A winding route is always longer than the straight line between its two ends.",
+              "board": [
+                "mark the start",
+                "lay the edge along each straight bit, mark, then turn",
+                "first mark to last mark = length of the route",
+                "winding route > straight line"
+              ],
+              "check": {
+                "question": "A river measures 9 cm with string, but its two ends are only 6 cm apart in a straight line. Why is the river longer?",
+                "options": [
+                  "The river bends",
+                  "The string stretched",
+                  "The map is wrong"
+                ],
+                "answer": 0,
+                "explain": "Every bend adds length, so a winding river is longer than the straight line between its ends."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A school and a temple are 7 cm apart in a straight line on a 1:50 000 map. How far apart are they?",
+              "steps": [
+                "On a 1:50 000 map, 1 cm = 500 m (and 2 cm = 1 km).",
+                "7 × 500 m = 3500 m.",
+                "3500 m ÷ 1000 = 3.5 km.",
+                "Check on the scale bar: 7 cm is three and a half lots of 2 cm, so 3.5 km."
+              ],
+              "answer": "3.5 km"
+            },
+            {
+              "problem": "A road from a village to a beach in Sri Lanka winds along the coast. String laid along it measures 11 cm on a 1:50 000 map. The straight line between the two ends is 8 cm. How long is the road, and how much longer is it than the straight line?",
+              "steps": [
+                "Road: 11 × 500 m = 5500 m = 5.5 km.",
+                "Straight line: 8 × 500 m = 4000 m = 4 km.",
+                "Difference: 5.5 km − 4 km = 1.5 km.",
+                "Check: the difference on the map is 11 − 8 = 3 cm, and 3 × 500 m = 1.5 km."
+              ],
+              "answer": "The road is 5.5 km long, 1.5 km longer than the straight line (4 km)."
+            },
+            {
+              "problem": "A stretch of river on a 1:25 000 map is measured with the paper-strip method. The marks on the strip are at 0, 3 cm, 5.5 cm, 9 cm and 12 cm. How long is this stretch of river?",
+              "steps": [
+                "The length of the route runs from the first mark (0) to the last mark (12 cm).",
+                "A scale of 1:25 000 means 1 cm = 250 m.",
+                "12 × 250 m = 3000 m = 3 km.",
+                "Check: 4 cm = 1 km, so 12 cm = 3 km."
+              ],
+              "answer": "3 km"
+            }
+          ],
+          "together": [
+            {
+              "question": "On a 1:50 000 map, a winding road measures 13 cm with string. How long is the real road?",
+              "options": [
+                "6.5 km",
+                "13 km",
+                "65 km"
+              ],
+              "answer": 0,
+              "explain": "1 cm = 500 m, so 13 cm = 6500 m = 6.5 km."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What is a scale bar?",
+              "options": [
+                "A line on the map marked in real distances, used like a ruler",
+                "A list of the map's symbols",
+                "The title of the map"
+              ],
+              "answer": 0,
+              "explain": "A scale bar is a ruler drawn on the map, marked in real distances such as kilometres."
+            },
+            {
+              "question": "What does 'as the crow flies' mean?",
+              "options": [
+                "The straight-line distance",
+                "The distance along the roads",
+                "The height of a hill"
+              ],
+              "answer": 0,
+              "explain": "A crow can fly straight over everything, so 'as the crow flies' means the straight-line distance."
+            },
+            {
+              "question": "Which method is best for measuring a winding river on a map?",
+              "options": [
+                "Laying string along it",
+                "Measuring a straight line between its ends with a ruler",
+                "Guessing from the river's colour"
+              ],
+              "answer": 0,
+              "explain": "String can follow every bend. A straight line would miss the bends and come out too short."
+            },
+            {
+              "question": "On a scale bar where each kilometre is 2 cm long, your paper mark lands at 6 cm. How far is that?",
+              "options": [
+                "3 km",
+                "6 km",
+                "12 km"
+              ],
+              "answer": 0,
+              "explain": "Each 2 cm is 1 km, so 6 cm is 6 ÷ 2 = 3 km."
+            },
+            {
+              "question": "On a 1:50 000 map, two villages are 9 cm apart in a straight line. How far apart are they?",
+              "options": [
+                "4.5 km",
+                "9 km",
+                "45 km"
+              ],
+              "answer": 0,
+              "explain": "9 × 500 m = 4500 m = 4.5 km."
+            },
+            {
+              "question": "On a 1:25 000 map, a winding path measures 10 cm with string. How long is the real path?",
+              "options": [
+                "2.5 km",
+                "10 km",
+                "25 km"
+              ],
+              "answer": 0,
+              "explain": "10 × 250 m = 2500 m = 2.5 km."
+            },
+            {
+              "question": "A road measures 14 cm with string on a 1:50 000 map, and its ends are 10 cm apart in a straight line. How much further is it by road?",
+              "options": [
+                "2 km",
+                "4 km",
+                "7 km"
+              ],
+              "answer": 0,
+              "explain": "Road: 14 × 500 m = 7 km. Straight line: 10 × 500 m = 5 km. 7 − 5 = 2 km further."
+            },
+            {
+              "question": "A 1:50 000 map is enlarged to twice its size on a photocopier. Which still gives correct distances on the copy?",
+              "options": [
+                "The scale bar",
+                "The ratio 1:50 000 printed on it",
+                "Neither of them"
+              ],
+              "answer": 0,
+              "explain": "The scale bar doubled along with the map, so it still fits. The printed ratio did not change, but the copy is now really 1:25 000, so the ratio is wrong."
+            }
+          ],
+          "remember": [
+            "A scale bar is a ruler on the map, marked in real distances.",
+            "A scale bar stays correct when a map is enlarged or shrunk; a printed ratio does not.",
+            "Straight-line distance: mark a paper edge (or use a ruler), then read it on the scale bar.",
+            "Winding routes: lay string along every bend, or turn a paper strip at each bend.",
+            "A winding route is always longer than the straight line between its ends."
+          ],
+          "activity": {
+            "title": "Route detective on a real map",
+            "materials": [
+              "a printed map with a scale bar (a local street map, a walking map, or a map printed from a free website such as OpenStreetMap)",
+              "string or thread",
+              "a strip of paper",
+              "a ruler and a pencil"
+            ],
+            "steps": [
+              "Choose two places on the map, such as your school and a park.",
+              "Measure the straight-line distance with a paper strip and the scale bar.",
+              "Measure the walking route along the roads with string.",
+              "Change both into metres or kilometres. How much longer is the walking route?",
+              "Optional: with an adult, walk the route and time it. About how many minutes does each kilometre take?"
+            ],
+            "safety": "If you walk the route, go with an adult, use pavements and proper crossings, and keep away from busy roads and water. In hot weather go early or late and take water."
+          },
+          "tutor": {
+            "prepare": "A printed map with a scale bar (a street map, a walking map or a free online map printed out), string, a strip of paper, a ruler and a pencil. Read the pages and try the string method once yourself first (10 minutes).",
+            "steps": [
+              "Ask the warm-up question and read the hook. Ask: how can a path be 3 km when the straight line is 2 km?",
+              "Read page 1. Find the scale bar on your map and measure how many centimetres make 1 km.",
+              "Read pages 2 and 3. Measure a straight line between two places with a paper edge on the scale bar, then check with a ruler.",
+              "Read page 4. The child lays string along a winding road; you hold the start while they press the string down at each bend.",
+              "Read page 5. Measure the same road with the paper-strip method. Do the two methods give nearly the same answer?",
+              "Work through the examples and the together question, then let the child do the practice alone.",
+              "Do the route detective activity."
+            ],
+            "mistakes": [
+              "Measuring a winding route with a straight ruler: ask, 'Could you walk in a straight line through all those houses?'",
+              "Starting the scale bar reading at the wrong end: put the first mark exactly on 0.",
+              "Letting the string slip off the bends: hold the start firmly and press the string down every few centimetres.",
+              "Mixing up centimetres on the map with kilometres in real life: write the units every time."
+            ],
+            "ifStuck": "Draw a zigzag route on paper made of three straight lines (3 cm, 2 cm and 4 cm). Measure each piece with a ruler and add them (9 cm). Then lay string along the same zigzag and check it is also 9 cm.",
+            "stretch": "Ask: a cycle route is 18 cm long on a 1:25 000 map. How long is it? If you cycle at 15 km an hour, how many minutes will it take? (4.5 km; 18 minutes.)"
+          }
+        },
+        {
+          "id": "ge-911-c02-l3",
+          "title": "Large-scale and small-scale maps",
+          "minutes": 35,
+          "goal": "Compare large-scale and small-scale maps, say which shows more detail, and choose the right map for a job.",
+          "hook": "Zoom in on a map app and you can see single houses and footpaths. Zoom out and whole countries appear, but the houses vanish. You have just changed the scale. Today you learn which maps are 'large scale' and which are 'small scale', and why the names seem backwards.",
+          "warmUp": {
+            "question": "On a 1:25 000 map, how many centimetres stand for 1 km?",
+            "options": [
+              "4 cm",
+              "25 cm",
+              "2 cm"
+            ],
+            "answer": 0,
+            "explain": "1 cm = 250 m, and 4 × 250 m = 1000 m = 1 km."
+          },
+          "pages": [
+            {
+              "heading": "Same paper, different areas",
+              "text": "Imagine three maps, each printed on the same size of paper. The first shows one village, the second shows a whole region, and the third shows a whole continent. On the village map, every house and footpath fits in. On the region map, only towns and main roads fit. On the continent map, a whole city is just a dot. The bigger the area a map covers, the more it must be shrunk, and the less detail it can show.",
+              "board": [
+                "same size of paper:",
+                "village → lots of detail (houses, paths)",
+                "region → towns and main roads",
+                "continent → cities are just dots"
+              ]
+            },
+            {
+              "heading": "Large scale and small scale",
+              "text": "Maps that show a small area in lots of detail are called large-scale maps. Maps that show a large area with little detail are called small-scale maps. It sounds backwards! Think of it this way: on a large-scale map, things look large, so a house is big enough to draw. On a small-scale map, things look small, so a house is far too tiny to see. Remember: large scale = large things = lots of detail. A plan of your school is large scale; a map of the whole world is small scale.",
+              "board": [
+                "LARGE scale: small area, things look large, lots of detail",
+                "SMALL scale: large area, things look small, little detail",
+                "large scale = large things = lots of detail"
+              ],
+              "check": {
+                "question": "Which map shows more detail?",
+                "options": [
+                  "A large-scale map",
+                  "A small-scale map"
+                ],
+                "answer": 0,
+                "explain": "On a large-scale map things look large, so small details such as single houses fit in."
+              }
+            },
+            {
+              "heading": "Reading the ratio",
+              "text": "The ratio tells you which map is which. Compare 1:10 000 and 1:1 000 000. On the first, 1 cm stands for 10 000 cm, which is 100 m. On the second, 1 cm stands for 1 000 000 cm, which is 10 km. So the smaller the number after the colon, the larger the scale and the more detail. You can also think of the scale as a fraction: 1/10 000 is a bigger fraction than 1/1 000 000, so 1:10 000 is the larger scale.",
+              "board": [
+                "1:10 000 → 1 cm = 100 m (large scale)",
+                "1:50 000 → 1 cm = 500 m",
+                "1:1 000 000 → 1 cm = 10 km (small scale)",
+                "smaller number after the colon = larger scale"
+              ],
+              "check": {
+                "question": "Which of these scales is the largest?",
+                "options": [
+                  "1:5000",
+                  "1:50 000",
+                  "1:500 000"
+                ],
+                "answer": 0,
+                "explain": "The smallest number after the colon gives the largest scale: 1:5000, where 1 cm = 50 m."
+              }
+            },
+            {
+              "heading": "Choosing the right map",
+              "text": "Pick the scale that suits the job. A town plan at about 1:10 000 helps you find a street. A walking map at 1:25 000 shows paths, fences and streams. A road map at about 1:250 000 helps you plan a long car journey between towns. An atlas map of a whole continent, at perhaps 1:20 000 000, shows countries, mountains and great rivers but no streets at all. If you tried to find your friend's house on the continent map, you would not even see their town's streets.",
+              "board": [
+                "find a street → town plan (about 1:10 000)",
+                "go walking → walking map (1:25 000)",
+                "drive between towns → road map (about 1:250 000)",
+                "see countries → atlas map (1:20 000 000 or smaller)"
+              ]
+            },
+            {
+              "heading": "Zooming on a screen",
+              "text": "Map apps on phones and computers change scale as you zoom. Most of them do not show a ratio; instead they show a small scale bar that changes as you zoom. Zoomed in, the bar might show 50 m; zoomed out, it might show 500 km. Zooming in makes the map larger scale: more detail, smaller area. Zooming out makes it smaller scale: less detail, bigger area. Always check the scale bar before you judge a distance on a screen.",
+              "board": [
+                "zoom in → larger scale → more detail, smaller area",
+                "zoom out → smaller scale → less detail, bigger area",
+                "check the scale bar on the screen"
+              ],
+              "check": {
+                "question": "You zoom out on a map app. What happens?",
+                "options": [
+                  "The map shows a bigger area with less detail",
+                  "The map shows a smaller area with more detail",
+                  "Nothing changes"
+                ],
+                "answer": 0,
+                "explain": "Zooming out makes the map smaller scale: you see more land, but small things disappear."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Put these maps in order from the largest scale to the smallest: a world map at 1:50 000 000, a town plan at 1:10 000, a walking map at 1:25 000.",
+              "steps": [
+                "Look at the number after the colon: the smaller the number, the larger the scale.",
+                "10 000 is the smallest number, then 25 000, then 50 000 000.",
+                "So the order is: town plan, walking map, world map."
+              ],
+              "answer": "Town plan (1:10 000), walking map (1:25 000), world map (1:50 000 000)."
+            },
+            {
+              "problem": "Lucía wants to walk from her village in Spain to a waterfall in the hills, using small footpaths. Should she take a 1:25 000 map or a 1:1 000 000 map?",
+              "steps": [
+                "She needs to see small paths and streams.",
+                "A scale of 1:25 000 is a large scale (1 cm = 250 m), so footpaths are shown.",
+                "A scale of 1:1 000 000 is a small scale (1 cm = 10 km), so footpaths are far too small to show."
+              ],
+              "answer": "The 1:25 000 map."
+            },
+            {
+              "problem": "On a 1:1 000 000 road map, two cities are 7.5 cm apart. How far apart are they in real life?",
+              "steps": [
+                "A scale of 1:1 000 000 means 1 cm = 1 000 000 cm.",
+                "1 000 000 cm ÷ 100 = 10 000 m, and 10 000 m ÷ 1000 = 10 km.",
+                "So 1 cm = 10 km.",
+                "7.5 × 10 km = 75 km."
+              ],
+              "answer": "75 km"
+            }
+          ],
+          "together": [
+            {
+              "question": "Which map would you use to find the footpath to a hilltop near your town?",
+              "options": [
+                "A 1:25 000 walking map",
+                "A 1:20 000 000 atlas map of the continent",
+                "A 1:5 000 000 map of the whole country"
+              ],
+              "answer": 0,
+              "explain": "Only the large-scale 1:25 000 map shows small features such as footpaths. The other two are small-scale maps."
+            }
+          ],
+          "practice": [
+            {
+              "question": "A large-scale map shows...",
+              "options": [
+                "a small area in lots of detail",
+                "a large area with little detail",
+                "only the oceans"
+              ],
+              "answer": 0,
+              "explain": "Large scale means things look large, so a small area fits on the paper in lots of detail."
+            },
+            {
+              "question": "Which of these is a small-scale map?",
+              "options": [
+                "A map of the whole world",
+                "A plan of your school",
+                "A map of one park"
+              ],
+              "answer": 0,
+              "explain": "The world map covers a huge area, so it is shrunk a lot: it is small scale."
+            },
+            {
+              "question": "Which scale shows the most detail?",
+              "options": [
+                "1:10 000",
+                "1:100 000",
+                "1:1 000 000"
+              ],
+              "answer": 0,
+              "explain": "The smallest number after the colon is the largest scale, with the most detail."
+            },
+            {
+              "question": "On a 1:10 000 map, 1 cm stands for...",
+              "options": [
+                "100 m",
+                "10 m",
+                "1 km"
+              ],
+              "answer": 0,
+              "explain": "10 000 cm ÷ 100 = 100 m."
+            },
+            {
+              "question": "On a 1:1 000 000 map, 1 cm stands for...",
+              "options": [
+                "10 km",
+                "1 km",
+                "100 km"
+              ],
+              "answer": 0,
+              "explain": "1 000 000 cm = 10 000 m = 10 km."
+            },
+            {
+              "question": "Which map is best for planning a car journey between two cities 300 km apart?",
+              "options": [
+                "A 1:1 000 000 road map",
+                "A 1:5000 street plan",
+                "A 1:10 000 town plan"
+              ],
+              "answer": 0,
+              "explain": "At 1:1 000 000, 300 km is 30 cm, so both cities fit on one map. The street and town plans show only a tiny area."
+            },
+            {
+              "question": "You zoom in on a map app until you can see single houses. The map is now...",
+              "options": [
+                "larger scale",
+                "smaller scale",
+                "without any scale"
+              ],
+              "answer": 0,
+              "explain": "Zooming in shows a smaller area in more detail, which makes the map larger scale."
+            },
+            {
+              "question": "On a 1:50 000 map, a village is 2 cm across. How wide is it on a 1:25 000 map of the same place?",
+              "options": [
+                "4 cm",
+                "1 cm",
+                "2 cm"
+              ],
+              "answer": 0,
+              "explain": "Real width: 2 × 500 m = 1000 m. On a 1:25 000 map, 1 cm = 250 m, so 1000 ÷ 250 = 4 cm."
+            }
+          ],
+          "remember": [
+            "Large-scale maps show a small area in lots of detail; small-scale maps show a large area with little detail.",
+            "Large scale = things look large = more detail.",
+            "The smaller the number after the colon, the larger the scale.",
+            "Choose the scale for the job: town plan, walking map, road map or atlas.",
+            "Zooming in on a screen makes the map larger scale; zooming out makes it smaller scale."
+          ],
+          "activity": {
+            "title": "Zoom ladder",
+            "materials": [
+              "a free online map on a computer or phone (for example OpenStreetMap or Google Maps), used with an adult",
+              "paper and a pencil",
+              "an atlas, if you have one"
+            ],
+            "steps": [
+              "Find your school, or a park you know, on the online map, zoomed in until you can see single buildings.",
+              "Write down what the scale bar shows and list five things you can see.",
+              "Zoom out three times. Each time, write what the scale bar shows, what new things appear and what disappears.",
+              "Find the same area in an atlas, if you have one, and read its ratio scale.",
+              "Put your views in order from the largest scale to the smallest."
+            ],
+            "safety": "Use the online map with an adult. Never share your home address or location with anyone online."
+          },
+          "tutor": {
+            "prepare": "A phone or computer with a free map website, and an atlas or any printed map with a ratio scale if you have one. Read the pages yourself first (5 minutes).",
+            "steps": [
+              "Ask the warm-up question and read the hook. Zoom in and out on a map app together.",
+              "Read page 1. Ask: on which map would a whole city be just a dot?",
+              "Read page 2. Say the rule together: large scale = large things = lots of detail.",
+              "Read page 3. Work out what 1 cm stands for at 1:10 000, 1:50 000 and 1:1 000 000 on paper.",
+              "Read page 4. Ask which map you would take for a walk, for a long drive, and for a project about a continent.",
+              "Read page 5, then work through the examples and the together question.",
+              "Let the child do the practice alone.",
+              "Do the zoom ladder activity together."
+            ],
+            "mistakes": [
+              "Thinking a small-scale map shows a small area: say 'small scale, small things': a house is too small to see because the area is large.",
+              "Thinking 1:1 000 000 is a large scale because the number is large: compare the fractions 1/10 000 and 1/1 000 000; the first is bigger.",
+              "Judging a distance on a screen without checking the scale bar: the same 2 cm on a screen can be 100 m or 100 km."
+            ],
+            "ifStuck": "Use photos: a close-up of one flower, then a photo of a whole garden. The close-up shows a smaller area in more detail, just like a large-scale map.",
+            "stretch": "Ask: a field is 3 cm long on a 1:10 000 map. How long is it in real life, and how long would it be on a 1:50 000 map? (300 m; 0.6 cm.)"
+          }
+        }
+      ],
+      "test": [
+        {
+          "question": "What does the scale of a map tell you?",
+          "options": [
+            "How much smaller the map is than the real place",
+            "What the symbols mean",
+            "Which way is north"
+          ],
+          "answer": 0,
+          "explain": "The scale links distances on the map to real distances. The key explains symbols, and the north arrow shows north."
+        },
+        {
+          "question": "How many centimetres are in 1 kilometre?",
+          "options": [
+            "100 000",
+            "1000",
+            "10 000"
+          ],
+          "answer": 0,
+          "explain": "1 km = 1000 m, and 1 m = 100 cm, so 1 km = 1000 × 100 = 100 000 cm."
+        },
+        {
+          "question": "On a 1:50 000 map, two places are 3 cm apart. How far apart are they?",
+          "options": [
+            "1.5 km",
+            "3 km",
+            "15 km"
+          ],
+          "answer": 0,
+          "explain": "3 × 500 m = 1500 m = 1.5 km."
+        },
+        {
+          "question": "On a 1:25 000 map, a straight road is 12 cm long. How long is the real road?",
+          "options": [
+            "3 km",
+            "12 km",
+            "30 km"
+          ],
+          "answer": 0,
+          "explain": "12 × 250 m = 3000 m = 3 km."
+        },
+        {
+          "question": "A map's scale says 1 cm to 4 km. Two towns are 5 cm apart. How far apart are they?",
+          "options": [
+            "20 km",
+            "9 km",
+            "1.25 km"
+          ],
+          "answer": 0,
+          "explain": "Multiply: 5 × 4 = 20 km."
+        },
+        {
+          "question": "Why is string used to measure a river on a map?",
+          "options": [
+            "It can follow the bends",
+            "It is longer than a ruler",
+            "It makes the river look shorter"
+          ],
+          "answer": 0,
+          "explain": "String can be laid along every bend, so it measures the true length of a winding route."
+        },
+        {
+          "question": "A winding road measures 7 cm with string on a 1:50 000 map. How long is the real road?",
+          "options": [
+            "3.5 km",
+            "7 km",
+            "35 km"
+          ],
+          "answer": 0,
+          "explain": "7 × 500 m = 3500 m = 3.5 km."
+        },
+        {
+          "question": "Which map is large scale?",
+          "options": [
+            "A 1:5000 plan of a town centre",
+            "A 1:5 000 000 map of a country",
+            "A 1:50 000 000 map of the world"
+          ],
+          "answer": 0,
+          "explain": "1:5000 has the smallest number after the colon, so it is the largest scale and shows the most detail."
+        },
+        {
+          "question": "Why is a scale bar more useful than a ratio when a map is shrunk on a photocopier?",
+          "options": [
+            "The bar shrinks with the map, so it stays correct",
+            "The printed ratio shrinks with the map",
+            "A scale bar has more numbers on it"
+          ],
+          "answer": 0,
+          "explain": "The bar shrinks by the same amount as the map. The printed ratio stays the same, so it no longer matches the shrunken copy."
+        },
+        {
+          "question": "Amir's route on a 1:50 000 map is 9 cm long. Fatou's route on a 1:25 000 map is 16 cm long. Whose route is longer in real life?",
+          "options": [
+            "Amir's route",
+            "Fatou's route",
+            "They are the same length"
+          ],
+          "answer": 0,
+          "explain": "Amir: 9 × 500 m = 4500 m = 4.5 km. Fatou: 16 × 250 m = 4000 m = 4 km. Amir's route is longer, even though it looks shorter on paper."
+        }
+      ]
     },
     {
       "id": "ge-911-c03",
