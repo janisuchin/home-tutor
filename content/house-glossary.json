@@ -70,6 +70,62 @@
         ],
         "where": "/items/(ge|hi)-gb-",
         "why": "As चार राष्ट्र."
+      },
+      {
+        "use": "एल्गोरिदम",
+        "avoid": [
+          "एल्गोरिद्म"
+        ],
+        "why": "Round 24 key word \"algorithm\": एल्गोरिदम 31 in the text vs एल्गोरिद्म 6: a spelling variant."
+      },
+      {
+        "use": "संदर्भ-सूची",
+        "avoid": [
+          "ग्रंथ-सूची"
+        ],
+        "why": "Round 24 key word \"bibliography\": संदर्भ-सूची 16 in the text vs ग्रंथ-सूची 2; same meaning, and reference list is संदर्भ-सूची too."
+      },
+      {
+        "use": "तथ्य परिवार",
+        "avoid": [
+          "तथ्य-परिवार"
+        ],
+        "why": "Round 24 key word \"fact family\": तथ्य परिवार 16 vs तथ्य-परिवार 6: a hyphen variant."
+      },
+      {
+        "use": "खाद्य शृंखला",
+        "avoid": [
+          "आहार शृंखला"
+        ],
+        "why": "Round 24 key word \"food chain\": Near tie (आहार शृंखला 17, खाद्य शृंखला 16); खाद्य matches food web = खाद्य जाल (26 in the text, आहार जाल 0)."
+      },
+      {
+        "use": "परस्पर निर्भरता",
+        "avoid": [
+          "आपसी निर्भरता"
+        ],
+        "why": "Round 24 key word \"interdependence\": परस्पर निर्भरता 9 vs आपसी निर्भरता 1."
+      },
+      {
+        "use": "पहचान की जगह",
+        "avoid": [
+          "पहचान वाली जगह"
+        ],
+        "why": "Round 24 key word \"landmark\": पहचान की जगह 2 vs पहचान वाली जगह 1."
+      },
+      {
+        "use": "प्रकाश संश्लेषण",
+        "avoid": [
+          "प्रकाश-संश्लेषण"
+        ],
+        "why": "Round 24 key word \"photosynthesis\": प्रकाश संश्लेषण 22 vs प्रकाश-संश्लेषण 11: a hyphen variant (NCERT writes it open)."
+      },
+      {
+        "use": "आलंकारिक प्रश्न",
+        "avoid": [
+          "अलंकारिक प्रश्न"
+        ],
+        "why": "Round 24 key word \"rhetorical question\": आलंकारिक is the standard spelling of the adjective (from अलंकार); the lessons also wrote अलंकारिक, which the house spelling now changes everywhere."
       }
     ],
     "spellings": {
@@ -211,7 +267,433 @@
       "संभालना": "सँभालना",
       "सुराग़": "सुराग",
       "सुराग़ों": "सुरागों",
-      "हिन्दी": "हिंदी"
+      "हिन्दी": "हिंदी",
+      "अलंकारिक": "आलंकारिक"
+    },
+    "keyWordChoices": {
+      "after": {
+        "use": "बाद में",
+        "why": "बाद में 3 key word uses, 181 in the text; के बाद (1, 368) is the postposition 'X के बाद', and before is पहले, so the pair is पहले / बाद में."
+      },
+      "algorithm": {
+        "use": "एल्गोरिदम",
+        "why": "एल्गोरिदम 31 in the text vs एल्गोरिद्म 6: a spelling variant."
+      },
+      "bar chart": {
+        "use": "दंड आलेख",
+        "why": "Near tie (बार चार्ट 32 and 2 key word uses, दंड आलेख 29 and 1): दंड आलेख is the NCERT term."
+      },
+      "before": {
+        "use": "पहले",
+        "why": "पहले 4 key word uses, 1545 in the text; से पहले (1, 367) is the postposition form."
+      },
+      "bibliography": {
+        "use": "संदर्भ-सूची",
+        "why": "संदर्भ-सूची 16 in the text vs ग्रंथ-सूची 2; same meaning, and reference list is संदर्भ-सूची too."
+      },
+      "carry": {
+        "use": "हासिल",
+        "why": "हासिल 2 key word uses, 30 in the text vs आगे ले जाना 1, 1: the amount carried to the next column in any written method."
+      },
+      "circle": {
+        "use": "वृत्त",
+        "why": "वृत्त 42 and the NCERT word; most of गोला's 145 are sphere (its house sense in mf-shapes-3d), loop and ball."
+      },
+      "column": {
+        "use": "कॉलम",
+        "why": "कॉलम 73, all in the column sense; स्तंभ 54 includes pillars and sea stacks, and खाना's 413 are mostly food (its box sense is the grid square)."
+      },
+      "comma": {
+        "use": "कॉमा",
+        "why": "कॉमा 74 in the text vs अल्पविराम 23; the writing steps teach English punctuation."
+      },
+      "contrast": {
+        "use": "अंतर दिखाना",
+        "why": "Tie (1 key word use and 1 in the text each); अंतर is the school-book word (107 in the text, फ़र्क़ 82)."
+      },
+      "cost": {
+        "use": "दाम लगना",
+        "why": "In all three steps cost is what you pay for things (the shop and budget lessons say दाम and क़ीमत); लागत's 41 are business and loan costs."
+      },
+      "cross": {
+        "use": "आड़ी लकीर",
+        "why": "आड़ी लकीर 25 vs काटना 17: the short line across t and across the middle of A."
+      },
+      "curl": {
+        "use": "मोड़",
+        "why": "मोड़ 110 vs घुमाव 51; घुमाव is already curve in wf-capitals-curves."
+      },
+      "edit": {
+        "use": "संपादन",
+        "why": "संपादन 16 in the text vs सुधारना 5."
+      },
+      "effect": {
+        "use": "असर",
+        "why": "असर 180 in the text vs प्रभाव 38."
+      },
+      "end": {
+        "use": "अंत",
+        "why": "अंत 3 key word uses, 184 in the text vs आख़िरी हिस्सा 1, 14."
+      },
+      "evidence": {
+        "use": "सबूत",
+        "why": "सबूत 10 key word uses, 384 in the text vs साक्ष्य 1, 37."
+      },
+      "fact family": {
+        "use": "तथ्य परिवार",
+        "why": "तथ्य परिवार 16 vs तथ्य-परिवार 6: a hyphen variant."
+      },
+      "fair": {
+        "use": "निष्पक्ष",
+        "why": "निष्पक्ष 151 in the text, used for fair rules, turns and votes even for young children; सही बँटवारा 1."
+      },
+      "first": {
+        "use": "सबसे पहले",
+        "why": "सबसे पहले 2 key word uses, 102 in the text, means only first; पहले (1545) is the house word for before (mf-day-order lists both) and पहली is the feminine adjective."
+      },
+      "food chain": {
+        "use": "खाद्य शृंखला",
+        "why": "Near tie (आहार शृंखला 17, खाद्य शृंखला 16); खाद्य matches food web = खाद्य जाल (26 in the text, आहार जाल 0)."
+      },
+      "forecast": {
+        "use": "पूर्वानुमान",
+        "why": "पूर्वानुमान 2 key word uses, 64 vs the phrase मौसम का पूर्वानुमान 1, 19."
+      },
+      "full stop": {
+        "use": "फ़ुल स्टॉप",
+        "why": "फ़ुल स्टॉप 2 key word uses, 57 vs पूर्ण विराम 1, 18, which in Hindi is the danda (।)."
+      },
+      "gradient": {
+        "use": "ढाल",
+        "why": "Near tie (प्रवणता 28, ढाल 26); ढाल is the NCERT word for the slope of a line."
+      },
+      "interdependence": {
+        "use": "परस्पर निर्भरता",
+        "why": "परस्पर निर्भरता 9 vs आपसी निर्भरता 1."
+      },
+      "interview": {
+        "use": "बातचीत",
+        "why": "बातचीत 50 in the text (9 in the oral-history lesson) vs साक्षात्कार 7; the gloss इंटरव्यू stays."
+      },
+      "inverse": {
+        "use": "प्रतिलोम",
+        "why": "प्रतिलोम 16 vs उल्टी क्रिया 2 (2 key word uses each)."
+      },
+      "join": {
+        "use": "जोड़ना",
+        "why": "जोड़ना 88 vs मिलाना 26."
+      },
+      "judgement": {
+        "use": "फ़ैसला",
+        "why": "फ़ैसला 70 vs निर्णय 19."
+      },
+      "label": {
+        "use": "लेबल",
+        "why": "लेबल 2 key word uses, 173; नाम's 578 are name (wf-labels lists name = नाम beside label)."
+      },
+      "landmark": {
+        "use": "पहचान की जगह",
+        "why": "पहचान की जगह 2 vs पहचान वाली जगह 1."
+      },
+      "left over": {
+        "use": "बचे हुए",
+        "why": "बचे हुए 21 vs बचा हुआ 6; what is left over is counted things or money (बचे हुए पैसे), and left uses बचे हुए too."
+      },
+      "liquid": {
+        "use": "तरल",
+        "why": "तरल 58 vs द्रव 26."
+      },
+      "loud": {
+        "use": "तेज़ आवाज़",
+        "why": "तेज़ आवाज़ is clear on its own; bare तेज़ (344) is mostly fast, and it pairs with quiet = धीमी आवाज़."
+      },
+      "material": {
+        "use": "पदार्थ",
+        "why": "पदार्थ 115 vs बनाने का सामान 5."
+      },
+      "message": {
+        "use": "संदेश",
+        "why": "संदेश 74 vs मैसेज 42."
+      },
+      "method": {
+        "use": "तरीका",
+        "why": "तरीका 2 key word uses, 147 vs विधि 1, 51."
+      },
+      "next": {
+        "use": "अगला",
+        "why": "अगला 5 of 8 key word uses (65 in the text); फिर (1734) and आगे (587) mostly mean then/again and ahead, and उसके बाद (38) goes with then."
+      },
+      "now": {
+        "use": "अब",
+        "why": "अब 510 vs अभी 164 (1 key word use each); तब और अब is the set pair."
+      },
+      "observe": {
+        "use": "अवलोकन करना",
+        "why": "The lessons' word for observing is अवलोकन (23, sf-l-observe-with-senses); ध्यान से देखना (8) only means look carefully, and observing uses all the senses."
+      },
+      "omission": {
+        "use": "छोड़ी गई बातें",
+        "why": "छोड़ी गई बातें (2) says what was left out; चूक (12) mostly means a slip or a miss, only 3 times omission."
+      },
+      "pace": {
+        "use": "रफ़्तार",
+        "why": "रफ़्तार 52 vs गति 42 (गति is mostly motion in the physics lessons)."
+      },
+      "partition": {
+        "use": "तोड़ना",
+        "why": "तोड़ना 16 vs हिस्सों में तोड़ना 2 (the bare word); split takes बाँटना."
+      },
+      "perspective": {
+        "use": "दृष्टिकोण",
+        "why": "Near tie (दृष्टिकोण 36, नज़रिया 34): दृष्टिकोण, the school-book word, as for viewpoint."
+      },
+      "photosynthesis": {
+        "use": "प्रकाश संश्लेषण",
+        "why": "प्रकाश संश्लेषण 22 vs प्रकाश-संश्लेषण 11: a hyphen variant (NCERT writes it open)."
+      },
+      "pinch": {
+        "use": "चुटकी",
+        "why": "चुटकी 42 vs चुटकी से पकड़ना 2."
+      },
+      "pitch": {
+        "use": "सुर",
+        "why": "सुर 36 vs तारत्व 13; high and low are ऊँचा सुर and नीचा सुर."
+      },
+      "price": {
+        "use": "दाम",
+        "why": "दाम 199 vs क़ीमत 153; worth is क़ीमत in mf-coins-and-shop."
+      },
+      "primary data": {
+        "use": "प्राथमिक डेटा",
+        "why": "Tie (5 and 5); डेटा matches data = डेटा and secondary data = द्वितीयक डेटा."
+      },
+      "quiet": {
+        "use": "धीमी आवाज़",
+        "why": "धीमी आवाज़ is clear on its own; bare धीमी (63) is mostly slow, and it pairs with loud = तेज़ आवाज़."
+      },
+      "range": {
+        "use": "परिसर",
+        "why": "परिसर 3 key word uses, 62 vs परास 1, 18; the same statistical range."
+      },
+      "reason": {
+        "use": "कारण",
+        "why": "कारण 327 vs वजह 142."
+      },
+      "remainder": {
+        "use": "शेष",
+        "why": "शेष 62, the remainder lessons' own word (7 ÷ 2 = 3 शेष 1), vs शेषफल 15."
+      },
+      "results": {
+        "use": "नतीजे",
+        "why": "नतीजे 2 key word uses, 150 vs परिणाम 1, 85."
+      },
+      "rhetorical question": {
+        "use": "आलंकारिक प्रश्न",
+        "why": "आलंकारिक is the standard spelling of the adjective (from अलंकार); the lessons also wrote अलंकारिक, which the house spelling now changes everywhere."
+      },
+      "same": {
+        "use": "एक जैसा",
+        "why": "एक जैसा 4 key word uses, 95 (masculine dictionary form); एक जैसी is its feminine and उतने ही (33) means as many."
+      },
+      "segment": {
+        "use": "शब्द तोड़ना",
+        "why": "शब्द तोड़ना 3 (also the step title) vs आवाज़ों में तोड़ना 1."
+      },
+      "sequence": {
+        "use": "अनुक्रम",
+        "why": "अनुक्रम 39 vs सिलसिला 3 (which already carries the gloss अनुक्रम)."
+      },
+      "shadow": {
+        "use": "छाया",
+        "why": "छाया 55 vs परछाईं 47, and the NCERT word."
+      },
+      "sound": {
+        "use": "आवाज़",
+        "why": "आवाज़ 6 key word uses, 635 vs ध्वनि 1, 92."
+      },
+      "space": {
+        "use": "जगह",
+        "why": "जगह 942 vs the phrase शब्दों के बीच की जगह 4; finger space is उँगली वाली जगह."
+      },
+      "speed": {
+        "use": "चाल",
+        "why": "चाल 112 (nearly all speed in the science and maths lessons) vs रफ़्तार 52."
+      },
+      "split": {
+        "use": "बाँटना",
+        "why": "बाँटना 3 key word uses, 45 vs तोड़ना 1, 16."
+      },
+      "tally": {
+        "use": "टैली",
+        "why": "टैली 2 key word uses, 51 vs मिलान निशान 1, 5."
+      },
+      "tenth": {
+        "use": "दसवाँ भाग",
+        "why": "12 of the 20 दसवाँ are inside दसवाँ भाग or दसवाँ हिस्सा, bare दसवाँ is also the ordinal 10th, and hundredth is सौवाँ भाग."
+      },
+      "turn": {
+        "use": "घुमाव",
+        "why": "घुमाव 51 vs घुमाना 7."
+      },
+      "turning point": {
+        "use": "मोड़",
+        "why": "मोड़ 110 vs मोड़ का बिंदु 9."
+      },
+      "vibrate": {
+        "use": "काँपना",
+        "why": "काँपना 10 (the sound lesson's word) vs कंपन करना 1."
+      },
+      "viewpoint": {
+        "use": "दृष्टिकोण",
+        "why": "दृष्टिकोण 3 key word uses, 36; राय (133) is the house word for opinion (rf-author-purpose lists both), नज़रिया 34."
+      },
+      "windy": {
+        "use": "हवा वाला",
+        "why": "Near tie (हवादार 6, हवा वाला 4); हवा वाला matches धूप वाला, बारिश वाला, बादलों वाला, and हवादार usually means airy."
+      }
+    },
+    "senses": {
+      "audience": [
+        "श्रोता",
+        "पाठक वर्ग"
+      ],
+      "because": [
+        "क्योंकि",
+        "because"
+      ],
+      "capital": [
+        "कैपिटल अक्षर",
+        "राजधानी"
+      ],
+      "cell": [
+        "सेल",
+        "कोशिका"
+      ],
+      "change": [
+        "छुट्टे पैसे",
+        "बदलाव"
+      ],
+      "double": [
+        "दोगुना",
+        "दोहरा अक्षर"
+      ],
+      "ear": [
+        "कान",
+        "ear"
+      ],
+      "exchange": [
+        "बदलना",
+        "लेन-देन"
+      ],
+      "expression": [
+        "व्यंजक",
+        "भाव"
+      ],
+      "index": [
+        "घातांक",
+        "अनुक्रमणिका"
+      ],
+      "left": [
+        "बाएँ",
+        "बचे हुए"
+      ],
+      "letter": [
+        "अक्षर",
+        "चिट्ठी"
+      ],
+      "line": [
+        "पंक्ति",
+        "लाइन"
+      ],
+      "loop": [
+        "गोला",
+        "लूप"
+      ],
+      "ocean": [
+        "समुद्र",
+        "महासागर"
+      ],
+      "opposite": [
+        "उलटा",
+        "सम्मुख भुजा"
+      ],
+      "origin": [
+        "मूलबिंदु",
+        "मूल"
+      ],
+      "place": [
+        "स्थान",
+        "जगह"
+      ],
+      "plan": [
+        "योजना",
+        "प्लान"
+      ],
+      "point": [
+        "बात",
+        "नोक"
+      ],
+      "power": [
+        "घात",
+        "शक्ति"
+      ],
+      "product": [
+        "गुणनफल",
+        "उत्पाद"
+      ],
+      "r": [
+        "शेष",
+        "r"
+      ],
+      "record": [
+        "लिखना",
+        "रिकॉर्ड"
+      ],
+      "root": [
+        "मूल",
+        "जड़"
+      ],
+      "scale": [
+        "तराज़ू",
+        "पैमाना",
+        "स्तर"
+      ],
+      "solution": [
+        "हल",
+        "घोल"
+      ],
+      "source": [
+        "स्रोत",
+        "उद्गम"
+      ],
+      "square": [
+        "वर्ग",
+        "खाना"
+      ],
+      "symbol": [
+        "प्रतीक",
+        "चिह्न"
+      ],
+      "ten": [
+        "दस",
+        "दहाई"
+      ],
+      "tens": [
+        "दहाइयाँ",
+        "दस-दस"
+      ],
+      "then": [
+        "फिर",
+        "तब"
+      ],
+      "voice": [
+        "स्वर",
+        "आवाज़"
+      ],
+      "wave": [
+        "तरंग",
+        "लहर"
+      ]
     }
   },
   "gu": {
