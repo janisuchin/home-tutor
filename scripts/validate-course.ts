@@ -58,6 +58,7 @@ function checkLesson(w: string, l: CourseLesson, e: string[], stats: Record<stri
   if (between(w, 'examples', l.examples, 2, 4, e))
     l.examples.forEach((x, i) => {
       if (!str(x.problem) || !Array.isArray(x.steps) || !x.steps.length || x.steps.some((s) => !str(s)) || !str(x.answer)) e.push(`${w} example ${i + 1}: problem, steps and answer required`);
+      else if (x.steps.some(numbered)) e.push(`${w} example ${i + 1}: a step starts with its own number (the screen numbers the steps)`);
     });
   if (between(w, 'together', l.together, 1, 2, e)) l.together.forEach((q, i) => checkQ(`${w} together ${i + 1}`, q, e));
   if (between(w, 'practice', l.practice, 5, 10, e)) l.practice.forEach((q, i) => checkQ(`${w} practice ${i + 1}`, q, e));
@@ -67,17 +68,22 @@ function checkLesson(w: string, l: CourseLesson, e: string[], stats: Record<stri
     const a = l.activity;
     if (!str(a.title) || !Array.isArray(a.materials) || !a.materials.length || !Array.isArray(a.steps) || !a.steps.length) e.push(`${w} activity: title, materials and steps required`);
     if (a.safety !== undefined && !str(a.safety)) e.push(`${w} activity: safety must have text`);
+    if (Array.isArray(a.steps) && a.steps.some(numbered)) e.push(`${w} activity: a step starts with its own number (the screen numbers the steps)`);
   }
   const t = l.tutor;
   if (!t) e.push(`${w}: tutor script required`);
   else {
     if (!str(t.prepare)) e.push(`${w} tutor: prepare required`);
     if (between(`${w} tutor`, 'steps', t.steps, 4, 10, e)) for (const s of t.steps) if (!str(s)) e.push(`${w} tutor: steps need text`);
+    if (Array.isArray(t.steps) && t.steps.some(numbered)) e.push(`${w} tutor: a step starts with its own number (the screen numbers the steps)`);
     if (between(`${w} tutor`, 'mistakes', t.mistakes, 2, 6, e)) for (const s of t.mistakes) if (!str(s)) e.push(`${w} tutor: mistakes need text`);
     if (!str(t.ifStuck)) e.push(`${w} tutor: ifStuck required`);
     if (!str(t.stretch)) e.push(`${w} tutor: stretch required`);
   }
 }
+
+/** Steps are numbered on screen, so a step that starts with its own number would show twice (1. 1. ...). */
+const numbered = (s: unknown) => typeof s === 'string' && /^\s*(step\s*)?\d+[.)]\s/i.test(s);
 
 export function checkChapter(book: CourseBook, ch: CourseChapter, i: number, ctx: { chapterIds: Set<string>; stepIds: Set<string> }, e: string[], stats: Record<string, number>) {
   const w = `course ${bookKey(book.subject, book.band)} chapter ${i + 1}`;

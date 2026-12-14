@@ -242,10 +242,12 @@ describe('the class books (D-166)', () => {
     ch.lessons![0].pages = ch.lessons![0].pages.slice(0, 1);
     ch.lessons![0].practice[0].answer = 9;
     ch.boards = [{ board: 'X', where: 'Y', url: 'http://not-secure.example' }];
+    ch.lessons![1].examples[0].steps[0] = '1. Count the tens.';
     writeFileSync(file, JSON.stringify(bk));
     const errs = validateCourse(tmp, steps).join('\n');
     expect(errs).toContain('pages needs 3-6');
     expect(errs).toContain('answer index out of range');
     expect(errs).toContain('boards needs 2-8');
+    expect(errs).toContain('a step starts with its own number');
   });
 });
