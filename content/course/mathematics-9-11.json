@@ -3788,37 +3788,41 @@
       "plan": [
         "The grid (area) method",
         "Short multiplication in columns",
-        "Long multiplication: multiply by the tens, then the ones",
+        "Long multiplication: multiply by the ones, then the tens",
         "Estimate and check"
       ],
       "words": [
         {
           "word": "grid method",
-          "meaning": ""
-        },
-        {
-          "word": "short multiplication",
-          "meaning": ""
-        },
-        {
-          "word": "long multiplication",
-          "meaning": ""
-        },
-        {
-          "word": "carry",
-          "meaning": ""
+          "meaning": "a way to multiply by splitting a number into hundreds, tens and ones, multiplying each part in a grid, then adding the answers"
         },
         {
           "word": "partial product",
-          "meaning": ""
+          "meaning": "the answer to one part of a multiplication, such as 7 × 30 = 210 when you work out 7 × 36"
+        },
+        {
+          "word": "short multiplication",
+          "meaning": "a column method for multiplying by a one-digit number, working from the ones to the left"
+        },
+        {
+          "word": "long multiplication",
+          "meaning": "a column method for multiplying by a two-digit number: one row for the ones digit, one row for the tens digit, then add the rows"
+        },
+        {
+          "word": "carry",
+          "meaning": "when a column makes 10 or more, write the ones digit and move the tens into the next column; also called exchanging or regrouping"
+        },
+        {
+          "word": "placeholder",
+          "meaning": "a zero that holds an empty place, such as the 0 in 720, so the other digits stay in the right columns"
         },
         {
           "word": "estimate",
-          "meaning": ""
+          "meaning": "a quick, rough answer found by rounding the numbers first"
         },
         {
           "word": "place value",
-          "meaning": ""
+          "meaning": "what a digit is worth because of its place: in 352 the 5 is worth 50"
         }
       ],
       "boards": [
@@ -3851,7 +3855,1168 @@
         "mf-written-multiplication"
       ],
       "hardPart": "In long multiplication children forget the placeholder zero when they multiply by the tens digit.",
-      "teachTip": "Start each problem on a rectangle split into place-value parts, then show the same partial products lined up in the column method."
+      "teachTip": "Start each problem on a rectangle split into place-value parts, then show the same partial products lined up in the column method.",
+      "lessons": [
+        {
+          "id": "ma-911-c04-l1",
+          "title": "The grid (area) method",
+          "minutes": 35,
+          "goal": "Multiply a two- or three-digit number by a one-digit number by splitting it into hundreds, tens and ones on a grid.",
+          "hook": "A bakery puts 36 bread rolls on each tray and bakes 7 trays every morning. How many rolls is that? You know 7 × 6 by heart, but not 7 × 36. Today you learn to split a big number into easy parts, multiply each part, and put the answers back together.",
+          "warmUp": {
+            "question": "What is 40 × 6?",
+            "options": [
+              "240",
+              "24",
+              "2,400"
+            ],
+            "answer": 0,
+            "explain": "4 × 6 = 24, so 4 tens × 6 = 24 tens, which is 240."
+          },
+          "pages": [
+            {
+              "heading": "Multiplying tens and hundreds",
+              "text": "Before we split numbers, we need one tool. You know 3 × 7 = 21. What is 30 × 7? 30 is 3 tens, so 30 × 7 is 3 tens times 7, which is 21 tens, and 21 tens is 210. In the same way, 300 × 7 is 21 hundreds, which is 2,100. So: multiply the digits you know, then write the zeros back. This works because of place value: each place is worth ten times the place to its right. Be careful when the fact you know already ends in zero. 50 × 4 is 5 tens × 4 = 20 tens, which is 200, with two zeros, not one.",
+              "board": [
+                "3 × 7 = 21",
+                "30 × 7 = 21 tens = 210",
+                "300 × 7 = 21 hundreds = 2,100",
+                "50 × 4 = 20 tens = 200"
+              ],
+              "check": {
+                "question": "What is 60 × 8?",
+                "options": [
+                  "480",
+                  "48",
+                  "4,800"
+                ],
+                "answer": 0,
+                "explain": "6 × 8 = 48, so 6 tens × 8 = 48 tens, which is 480."
+              }
+            },
+            {
+              "heading": "Split the number into parts",
+              "text": "Back to the bakery: 7 trays of 36 rolls. Split 36 into its place-value parts: 3 tens and 6 ones, so 36 = 30 + 6. Now multiply each part by 7. 7 × 30 = 210 and 7 × 6 = 42. Each of these answers is called a partial product, because it is part of the full answer. Add the partial products: 210 + 42 = 252. So the bakery bakes 252 rolls. Splitting works because 7 trays of 36 rolls are the same as 7 trays of 30 rolls together with 7 trays of 6 rolls. Nothing is lost and nothing is counted twice.",
+              "board": [
+                "7 × 36",
+                "36 = 30 + 6",
+                "7 × 30 = 210     7 × 6 = 42",
+                "210 + 42 = 252"
+              ]
+            },
+            {
+              "heading": "Draw a grid",
+              "text": "A grid keeps the parts tidy. Picture 7 rows of 36 squares: a rectangle 36 squares long and 7 squares high. Cut it into two pieces, one 30 squares long and one 6 squares long. The big piece holds 7 × 30 = 210 squares and the small piece holds 7 × 6 = 42. That is why this is also called the area method: the answer is the area of the whole rectangle. To draw the grid, write the parts of the big number across the top and the one-digit number down the side. Fill each box with its product, then add the boxes. The grid does not need to be drawn to scale: a quick sketch is enough.",
+              "board": [
+                " ×  |  30  |  6",
+                " 7  | 210  | 42",
+                "210 + 42 = 252"
+              ],
+              "check": {
+                "question": "In the grid for 4 × 58, what goes in the box under the 50?",
+                "options": [
+                  "200",
+                  "20",
+                  "54"
+                ],
+                "answer": 0,
+                "explain": "4 × 50 = 4 × 5 tens = 20 tens = 200. (The box under the 8 holds 4 × 8 = 32.)"
+              }
+            },
+            {
+              "heading": "Three-digit numbers",
+              "text": "A three-digit number splits into three parts, so its grid has three boxes. For 4 × 238, write 238 = 200 + 30 + 8. Then 4 × 200 = 800, 4 × 30 = 120 and 4 × 8 = 32. Add the three partial products: 800 + 120 = 920, and 920 + 32 = 952. So 4 × 238 = 952. Say each part aloud as you work: '4 times 2 hundreds is 8 hundreds', '4 times 3 tens is 12 tens'. Saying the place stops the most common slip, which is writing 4 × 30 as 12 instead of 120.",
+              "board": [
+                " ×  |  200 |  30 |  8",
+                " 4  |  800 | 120 | 32",
+                "800 + 120 + 32 = 952"
+              ]
+            },
+            {
+              "heading": "Adding the partial products in columns",
+              "text": "When the partial products get big, add them in columns, as you learned in column addition. Take 6 × 347. The grid gives 6 × 300 = 1,800, 6 × 40 = 240 and 6 × 7 = 42. Write them under each other with the ones lined up on the right. Add each column, starting from the ones. Ones: 0 + 0 + 2 = 2. Tens: 0 + 4 + 4 = 8. Hundreds: 8 + 2 = 10, so write 0 and carry 1 into the thousands. Thousands: 1 + 1 = 2. So 6 × 347 = 2,082. Notice the 0 in the hundreds place: it holds the place, so the 2 stays in the thousands.",
+              "board": [
+                "  1 8 0 0",
+                "    2 4 0",
+                "+     4 2",
+                "  -------",
+                "  2 0 8 2"
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Work out 5 × 67 with the grid method.",
+              "steps": [
+                "Split 67 into 60 + 7.",
+                "5 × 60 = 300 and 5 × 7 = 35.",
+                "Add the partial products: 300 + 35 = 335."
+              ],
+              "answer": "5 × 67 = 335"
+            },
+            {
+              "problem": "Work out 3 × 429.",
+              "steps": [
+                "Split 429 into 400 + 20 + 9.",
+                "3 × 400 = 1,200, 3 × 20 = 60 and 3 × 9 = 27.",
+                "Add: 1,200 + 60 + 27 = 1,287."
+              ],
+              "answer": "3 × 429 = 1,287"
+            },
+            {
+              "problem": "A school in Lima orders 8 boxes of pencils with 144 pencils in each box. How many pencils is that?",
+              "steps": [
+                "We need 8 × 144. Split 144 into 100 + 40 + 4.",
+                "8 × 100 = 800, 8 × 40 = 320 and 8 × 4 = 32.",
+                "Add: 800 + 320 + 32 = 1,152."
+              ],
+              "answer": "1,152 pencils"
+            }
+          ],
+          "together": [
+            {
+              "question": "Work out 6 × 53 on a grid. Which two partial products do you add?",
+              "options": [
+                "300 and 18",
+                "30 and 18",
+                "300 and 15"
+              ],
+              "answer": 0,
+              "explain": "6 × 50 = 300 and 6 × 3 = 18. Add them: 6 × 53 = 318."
+            },
+            {
+              "question": "Work out 7 × 125.",
+              "options": [
+                "875",
+                "749",
+                "735"
+              ],
+              "answer": 0,
+              "explain": "7 × 100 = 700, 7 × 20 = 140 and 7 × 5 = 35. 700 + 140 + 35 = 875. 749 comes from writing 7 × 20 as 14, and 735 from leaving out the tens."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What is 70 × 4?",
+              "options": [
+                "280",
+                "28",
+                "2,800"
+              ],
+              "answer": 0,
+              "explain": "7 × 4 = 28, so 7 tens × 4 = 28 tens, which is 280."
+            },
+            {
+              "question": "Work out 3 × 42.",
+              "options": [
+                "126",
+                "1,206",
+                "45"
+              ],
+              "answer": 0,
+              "explain": "3 × 40 = 120 and 3 × 2 = 6. Add them: 120 + 6 = 126. Writing 120 and 6 side by side gives 1,206, which is wrong."
+            },
+            {
+              "question": "Work out 4 × 75.",
+              "options": [
+                "300",
+                "280",
+                "2,820"
+              ],
+              "answer": 0,
+              "explain": "4 × 70 = 280 and 4 × 5 = 20. 280 + 20 = 300."
+            },
+            {
+              "question": "Which grid is right for 6 × 34?",
+              "options": [
+                "30 → 180 and 4 → 24",
+                "30 → 18 and 4 → 24",
+                "3 → 18 and 4 → 24"
+              ],
+              "answer": 0,
+              "explain": "6 × 30 = 18 tens = 180 and 6 × 4 = 24. The total is 180 + 24 = 204."
+            },
+            {
+              "question": "Work out 5 × 213.",
+              "options": [
+                "1,065",
+                "1,050",
+                "1,015"
+              ],
+              "answer": 0,
+              "explain": "5 × 200 = 1,000, 5 × 10 = 50 and 5 × 3 = 15. 1,000 + 50 + 15 = 1,065."
+            },
+            {
+              "question": "Work out 9 × 306.",
+              "options": [
+                "2,754",
+                "324",
+                "2,700"
+              ],
+              "answer": 0,
+              "explain": "306 = 300 + 6 (there are no tens). 9 × 300 = 2,700 and 9 × 6 = 54. 2,700 + 54 = 2,754. 324 is 9 × 36, which forgets that the 3 is worth 300."
+            },
+            {
+              "question": "A hall has 9 rows with 28 seats in each row. How many seats are there?",
+              "options": [
+                "252",
+                "37",
+                "1,872"
+              ],
+              "answer": 0,
+              "explain": "9 × 28: 9 × 20 = 180 and 9 × 8 = 72. 180 + 72 = 252. (37 comes from adding 9 + 28.)"
+            },
+            {
+              "question": "Seeds come in packets of 145. A farmer buys 6 packets. How many seeds is that?",
+              "options": [
+                "870",
+                "630",
+                "151"
+              ],
+              "answer": 0,
+              "explain": "6 × 100 = 600, 6 × 40 = 240 and 6 × 5 = 30. 600 + 240 + 30 = 870. 630 leaves out the tens."
+            }
+          ],
+          "remember": [
+            "Multiply tens and hundreds with facts you know: 30 × 7 = 21 tens = 210.",
+            "Split the bigger number into hundreds, tens and ones.",
+            "Multiply each part: each answer is a partial product.",
+            "Add the partial products, lining up the ones.",
+            "Watch the zeros: 4 × 30 is 120, not 12."
+          ],
+          "activity": {
+            "title": "Rectangle multiplication",
+            "materials": [
+              "squared paper",
+              "a pencil and a ruler",
+              "two coloured pencils"
+            ],
+            "steps": [
+              "Draw a rectangle 14 squares long and 6 squares high.",
+              "Draw a line down after 10 squares, so the rectangle is cut into a 10-by-6 piece and a 4-by-6 piece.",
+              "Colour the two pieces in different colours and work out the squares in each: 60 and 24.",
+              "Add them to find 6 × 14 = 84. Check by counting the squares row by row.",
+              "Now draw 5 × 23 the same way and find the answer."
+            ]
+          },
+          "tutor": {
+            "prepare": "Squared paper, a pencil, a ruler and two coloured pencils. Read the pages yourself first (5 minutes) and try 7 × 36 on a grid.",
+            "steps": [
+              "Ask the warm-up question. Say: today we multiply big numbers by splitting them into parts we already know.",
+              "Show: write 3 × 7 = 21, then 30 × 7 = 210 and 300 × 7 = 2,100. Ask: what changes each time? (The digits stay the same; the place value grows.)",
+              "Do: read the bakery hook. Split 36 into 30 + 6 and work out 7 × 30 and 7 × 6 together. Add them.",
+              "Show: draw the grid with 30 and 6 across the top and 7 down the side. Fill the boxes and add.",
+              "Do: 4 × 238 on a three-box grid. Ask the child to say each part aloud, such as '4 times 2 hundreds is 8 hundreds'.",
+              "Do: 6 × 347, adding the partial products in columns.",
+              "Work through the examples and the together questions, then let the child do the practice alone."
+            ],
+            "mistakes": [
+              "Dropping a zero (4 × 30 written as 12): say the place aloud, '4 times 3 tens is 12 tens', and write 120.",
+              "Writing the partial products side by side (120 and 6 written as 1,206): remind the child to add the parts, not join them.",
+              "Forgetting a part, such as the ones: tick each box of the grid when it is filled.",
+              "Adding the two numbers instead of multiplying (6 + 34): ask how many rows there are and how many are in each row."
+            ],
+            "ifStuck": "Use squared paper and draw the real rectangle, or use bundles of ten straws: 3 bundles and 6 single straws, laid out 7 times. Count the bundles (21 tens) and the singles (42).",
+            "stretch": "Use a grid to work out 8 × 1,234. (8 × 1,000 = 8,000, 8 × 200 = 1,600, 8 × 30 = 240, 8 × 4 = 32; the total is 9,872.)"
+          }
+        },
+        {
+          "id": "ma-911-c04-l2",
+          "title": "Short multiplication in columns",
+          "minutes": 40,
+          "goal": "Multiply a number with up to four digits by a one-digit number with short multiplication, carrying (exchanging) when a column makes 10 or more.",
+          "hook": "The grid method is clear, but it takes up a lot of space. Shopkeepers, builders and you in a test need something quicker. Short multiplication does exactly the same work as the grid in just a few lines, one column at a time.",
+          "warmUp": {
+            "question": "Work out 4 × 23 with the grid method.",
+            "options": [
+              "92",
+              "82",
+              "812"
+            ],
+            "answer": 0,
+            "explain": "4 × 20 = 80 and 4 × 3 = 12. 80 + 12 = 92."
+          },
+          "pages": [
+            {
+              "heading": "The same steps in columns",
+              "text": "Write the bigger number on top and the one-digit number under its ones digit, then draw a line. Start with the ones, on the right. For 3 × 23: 3 × 3 = 9, so write 9 in the ones column. Then the tens: 3 × 2 tens = 6 tens, so write 6 in the tens column. The answer is 69. This is the grid method squeezed into one line: 3 × 20 = 60 and 3 × 3 = 9, and the columns add the parts for you. Always start on the right, with the ones, because the ones may make extra tens that have to be moved into the tens column.",
+              "board": [
+                "     2 3",
+                "  ×    3",
+                "  ------",
+                "     6 9",
+                "ones: 3 × 3 = 9    tens: 3 × 2 = 6"
+              ]
+            },
+            {
+              "heading": "Carrying (exchanging)",
+              "text": "When a column makes 10 or more, we carry, just as in column addition. This is also called exchanging or regrouping: ten ones are exchanged for one ten. Take 4 × 36. Ones: 4 × 6 = 24. That is 2 tens and 4 ones, so write 4 in the ones column and carry the 2 tens: write a small 2 under the tens column, below the answer line. Tens: 4 × 3 tens = 12 tens. Now add the carried 2: 12 + 2 = 14 tens. Write 4 in the tens column and 1 in the hundreds column. The answer is 144. Multiply first, then add the carry. Never add the carry before you multiply.",
+              "board": [
+                "     3 6",
+                "  ×    4",
+                "  ------",
+                "   1 4 4",
+                "     2      ← carried ten",
+                "ones: 4 × 6 = 24 → write 4, carry 2",
+                "tens: 4 × 3 = 12, then 12 + 2 = 14"
+              ],
+              "check": {
+                "question": "Work out 5 × 47 in columns.",
+                "options": [
+                  "235",
+                  "205",
+                  "2,035"
+                ],
+                "answer": 0,
+                "explain": "Ones: 5 × 7 = 35, write 5 and carry 3. Tens: 5 × 4 = 20, and 20 + 3 = 23. The answer is 235. 205 forgets the carried 3."
+              }
+            },
+            {
+              "heading": "Three-digit numbers",
+              "text": "Three-digit numbers just need one more column. Here is 4 × 238, the question we did on a grid in lesson 1. Ones: 8 × 4 = 32, so write 2 and carry 3. Tens: 3 × 4 = 12, plus the carried 3 makes 15, so write 5 and carry 1. Hundreds: 2 × 4 = 8, plus the carried 1 makes 9, so write 9. The answer is 952, exactly the same as the grid gave. Write each carried digit small and clearly under the next column, and cross it out once you have used it, so you never add it twice.",
+              "board": [
+                "     2 3 8",
+                "  ×      4",
+                "  --------",
+                "     9 5 2",
+                "     1 3       ← carried",
+                "8 × 4 = 32 → write 2, carry 3",
+                "3 × 4 = 12, + 3 = 15 → write 5, carry 1",
+                "2 × 4 = 8, + 1 = 9 → write 9"
+              ]
+            },
+            {
+              "heading": "Zeros in the number",
+              "text": "A zero in the number still has its own column. Do not skip it. Take 7 × 408. Ones: 8 × 7 = 56, so write 6 and carry 5. Tens: 0 × 7 = 0, plus the carried 5 makes 5, so write 5. Hundreds: 4 × 7 = 28, so write 28. The answer is 2,856. If you skipped the zero and worked out 7 × 48, you would get 336, which is far too small. The answer can contain a zero too. For 6 × 205: 6 × 5 = 30, so write 0 and carry 3; 6 × 0 = 0, + 3 = 3; 6 × 2 = 12. The answer is 1,230.",
+              "board": [
+                "     4 0 8",
+                "  ×      7",
+                "  --------",
+                "   2 8 5 6",
+                "       5       ← carried",
+                "8 × 7 = 56 → write 6, carry 5",
+                "0 × 7 = 0, + 5 = 5 → write 5",
+                "4 × 7 = 28 → write 28"
+              ],
+              "check": {
+                "question": "Work out 3 × 507.",
+                "options": [
+                  "1,521",
+                  "1,501",
+                  "171"
+                ],
+                "answer": 0,
+                "explain": "Ones: 7 × 3 = 21, write 1 and carry 2. Tens: 0 × 3 = 0, + 2 = 2. Hundreds: 5 × 3 = 15. The answer is 1,521. 1,501 forgets the carried 2, and 171 skips the zero."
+              }
+            },
+            {
+              "heading": "Money and measures",
+              "text": "Short multiplication works for money and measures too: just write the unit in your answer. A family buys 4 train tickets at {cur}165 each. Ones: 4 × 5 = 20, write 0 and carry 2. Tens: 4 × 6 = 24, + 2 = 26, write 6 and carry 2. Hundreds: 4 × 1 = 4, + 2 = 6. The tickets cost {cur}660. A carpenter needs 85 cm of wood for each of 6 shelves. Ones: 6 × 5 = 30, write 0 and carry 3. Tens: 6 × 8 = 48, + 3 = 51. That is 510 cm of wood, which is 5 m and 10 cm.",
+              "board": [
+                "     1 6 5",
+                "  ×      4",
+                "  --------",
+                "     6 6 0",
+                "     2 2       ← carried",
+                "4 tickets × {cur}165 = {cur}660",
+                "6 shelves × 85 cm = 510 cm = 5 m 10 cm"
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Work out 6 × 1,425 by short multiplication.",
+              "steps": [
+                "Ones: 6 × 5 = 30. Write 0, carry 3.",
+                "Tens: 6 × 2 = 12, + 3 = 15. Write 5, carry 1.",
+                "Hundreds: 6 × 4 = 24, + 1 = 25. Write 5, carry 2.",
+                "Thousands: 6 × 1 = 6, + 2 = 8. Write 8."
+              ],
+              "answer": "6 × 1,425 = 8,550"
+            },
+            {
+              "problem": "Work out 9 × 263.",
+              "steps": [
+                "Ones: 9 × 3 = 27. Write 7, carry 2.",
+                "Tens: 9 × 6 = 54, + 2 = 56. Write 6, carry 5.",
+                "Hundreds: 9 × 2 = 18, + 5 = 23. Write 23.",
+                "Check another way: 10 × 263 = 2,630, and 2,630 − 263 = 2,367."
+              ],
+              "answer": "9 × 263 = 2,367"
+            },
+            {
+              "problem": "A school in Manila buys 7 footballs at {cur}38 each. What is the total cost?",
+              "steps": [
+                "We need 7 × 38.",
+                "Ones: 7 × 8 = 56. Write 6, carry 5.",
+                "Tens: 7 × 3 = 21, + 5 = 26. Write 26."
+              ],
+              "answer": "{cur}266"
+            }
+          ],
+          "together": [
+            {
+              "question": "Work out 3 × 74 in columns. What do you carry from the ones column?",
+              "options": [
+                "1",
+                "2",
+                "12"
+              ],
+              "answer": 0,
+              "explain": "3 × 4 = 12: write 2 in the ones and carry 1 ten. Then 3 × 7 = 21, + 1 = 22, so 3 × 74 = 222."
+            },
+            {
+              "question": "Work out 8 × 305.",
+              "options": [
+                "2,440",
+                "2,400",
+                "280"
+              ],
+              "answer": 0,
+              "explain": "Ones: 8 × 5 = 40, write 0 and carry 4. Tens: 8 × 0 = 0, + 4 = 4. Hundreds: 8 × 3 = 24. The answer is 2,440. 2,400 forgets the carried 4, and 280 skips the zero (8 × 35)."
+            }
+          ],
+          "practice": [
+            {
+              "question": "Work out 2 × 34.",
+              "options": [
+                "68",
+                "64",
+                "38"
+              ],
+              "answer": 0,
+              "explain": "Ones: 2 × 4 = 8. Tens: 2 × 3 = 6. No carrying is needed, so the answer is 68."
+            },
+            {
+              "question": "Work out 6 × 27.",
+              "options": [
+                "162",
+                "122",
+                "1,242"
+              ],
+              "answer": 0,
+              "explain": "Ones: 6 × 7 = 42, write 2 and carry 4. Tens: 6 × 2 = 12, + 4 = 16. The answer is 162. 122 forgets the carried 4."
+            },
+            {
+              "question": "Work out 4 × 156.",
+              "options": [
+                "624",
+                "424",
+                "604"
+              ],
+              "answer": 0,
+              "explain": "Ones: 4 × 6 = 24, write 4, carry 2. Tens: 4 × 5 = 20, + 2 = 22, write 2, carry 2. Hundreds: 4 × 1 = 4, + 2 = 6. The answer is 624."
+            },
+            {
+              "question": "Work out 5 × 208.",
+              "options": [
+                "1,040",
+                "1,000",
+                "140"
+              ],
+              "answer": 0,
+              "explain": "Ones: 5 × 8 = 40, write 0, carry 4. Tens: 5 × 0 = 0, + 4 = 4. Hundreds: 5 × 2 = 10. The answer is 1,040."
+            },
+            {
+              "question": "Work out 7 × 1,234.",
+              "options": [
+                "8,638",
+                "7,638",
+                "8,618"
+              ],
+              "answer": 0,
+              "explain": "Ones: 7 × 4 = 28, write 8, carry 2. Tens: 7 × 3 = 21, + 2 = 23, write 3, carry 2. Hundreds: 7 × 2 = 14, + 2 = 16, write 6, carry 1. Thousands: 7 × 1 = 7, + 1 = 8. The answer is 8,638."
+            },
+            {
+              "question": "A ticket to a science museum costs {cur}45. How much do 8 tickets cost?",
+              "options": [
+                "{cur}360",
+                "{cur}320",
+                "{cur}3,240"
+              ],
+              "answer": 0,
+              "explain": "8 × 45: ones 8 × 5 = 40, write 0, carry 4; tens 8 × 4 = 32, + 4 = 36. The total is {cur}360. {cur}320 forgets the carried 4."
+            },
+            {
+              "question": "Ravi wrote 6 × 58 = 308. What is his mistake?",
+              "options": [
+                "He forgot to add the carried 4",
+                "He multiplied 5 × 8",
+                "There is no mistake"
+              ],
+              "answer": 0,
+              "explain": "6 × 8 = 48: write 8, carry 4. 6 × 5 = 30, and 30 + 4 = 34. The answer is 348, not 308."
+            },
+            {
+              "question": "A lorry carries 9 crates, and each crate holds 144 bottles. How many bottles is that?",
+              "options": [
+                "1,296",
+                "996",
+                "1,266"
+              ],
+              "answer": 0,
+              "explain": "Ones: 9 × 4 = 36, write 6, carry 3. Tens: 9 × 4 = 36, + 3 = 39, write 9, carry 3. Hundreds: 9 × 1 = 9, + 3 = 12. The answer is 1,296. Check: 10 × 144 = 1,440, and 1,440 − 144 = 1,296."
+            }
+          ],
+          "remember": [
+            "Start with the ones, on the right, and work to the left.",
+            "Multiply first, then add the carried digit.",
+            "When a column makes 10 or more, write the ones digit and carry the tens (also called exchanging or regrouping).",
+            "A zero in the number still gets its turn: 0 × 7 = 0, then add any carry.",
+            "Short multiplication is the grid method in one line: both give the same answer."
+          ],
+          "activity": {
+            "title": "Price list maths",
+            "materials": [
+              "a shop flyer, a menu or a price list with whole-number prices",
+              "paper and a pencil",
+              "a calculator for checking only"
+            ],
+            "steps": [
+              "Choose four items and decide how many of each you would buy (from 2 to 9 of each).",
+              "Work out the cost of each item by short multiplication.",
+              "Check each answer with the grid method or a calculator.",
+              "Add the four costs to find the total bill."
+            ]
+          },
+          "tutor": {
+            "prepare": "Squared paper (one digit per square) and a pencil. Read the pages and try 4 × 238 yourself first.",
+            "steps": [
+              "Ask the warm-up question. Say: today we do the same work in fewer lines.",
+              "Show: 3 × 23 in columns, with no carrying. Point out that the ones are done first.",
+              "Do: 4 × 36 together. Say: 4 times 6 is 24, write the 4, carry the 2 tens. Write the small 2 under the tens column.",
+              "Ask: in the tens column, do we multiply first or add first? (Multiply 4 × 3 = 12, then add the 2.)",
+              "Do: 4 × 238 and compare the answer with the grid from lesson 1: both give 952.",
+              "Show: 7 × 408. Ask: what is 0 × 7? Do we still add the carry? (Yes.)",
+              "Work through the examples and the together questions, then let the child do the practice alone. Ask them to check two answers with a grid."
+            ],
+            "mistakes": [
+              "Adding the carry before multiplying (working out 4 × 5 instead of 4 × 3 + 2): say 'multiply, then add the carry'.",
+              "Forgetting the carry: write the carried digit clearly under the next column and cross it out once used.",
+              "Skipping a zero (7 × 408 worked as 7 × 48): every digit, even 0, gets its turn.",
+              "Writing a two-digit column answer, such as 24, in one column: only one digit goes in each column; carry the rest."
+            ],
+            "ifStuck": "Go back to the grid for the same question and put the two methods side by side. Squared paper, one digit per square, keeps the columns straight.",
+            "stretch": "Find the missing digit: 6 × 4?3 = 2,898. (6 × 483 = 2,898, so the missing digit is 8.)"
+          }
+        },
+        {
+          "id": "ma-911-c04-l3",
+          "title": "Long multiplication: multiply by the ones, then the tens",
+          "minutes": 45,
+          "goal": "Multiply a two- or three-digit number by a two-digit number with long multiplication, using a placeholder zero in the tens row.",
+          "hook": "A stadium section has 24 rows with 36 seats in each row. How many seats is that? 24 is not a single digit, so short multiplication alone is not enough. Long multiplication splits 24 into 20 and 4, does two short multiplications and adds the answers.",
+          "warmUp": {
+            "question": "What is 36 × 20?",
+            "options": [
+              "720",
+              "72",
+              "7,200"
+            ],
+            "answer": 0,
+            "explain": "36 × 2 = 72, and × 20 is ten times as much: 720."
+          },
+          "pages": [
+            {
+              "heading": "Multiplying by a multiple of ten",
+              "text": "To multiply by 20, multiply by 2 and then by 10. 36 × 2 = 72, and 72 × 10 = 720. Multiplying by 10 moves every digit one place to the left, and a zero fills the empty ones place. That zero is called a placeholder: it holds the ones place so that the other digits stay in the right columns. Without it, 720 would shrink to 72. In the same way, 36 × 30 = 108 × 10 = 1,080 and 36 × 40 = 144 × 10 = 1,440. In long multiplication, the placeholder zero is the most important digit you write.",
+              "board": [
+                "36 × 20 = 36 × 2 × 10",
+                "36 × 2 = 72",
+                "72 × 10 = 720   ← the 0 is a placeholder",
+                "36 × 40 = 144 × 10 = 1,440"
+              ],
+              "check": {
+                "question": "What is 23 × 30?",
+                "options": [
+                  "690",
+                  "69",
+                  "6,900"
+                ],
+                "answer": 0,
+                "explain": "23 × 3 = 69, and × 10 gives 690. The placeholder 0 holds the ones place."
+              }
+            },
+            {
+              "heading": "Grid first",
+              "text": "Let us work out 24 × 36 on a grid. Split 36 into 30 + 6 across the top and 24 into 20 + 4 down the side. There are four boxes: 20 × 30 = 600, 20 × 6 = 120, 4 × 30 = 120 and 4 × 6 = 24. Now add each row. The 20 row makes 600 + 120 = 720, which is 20 × 36. The 4 row makes 120 + 24 = 144, which is 4 × 36. The total is 720 + 144 = 864 seats. Keep those two row totals in mind: 144 and 720. Long multiplication writes exactly these two numbers, one under the other, and adds them.",
+              "board": [
+                "  ×  |  30  |   6 |",
+                " 20  | 600  | 120 |  → 720",
+                "  4  | 120  |  24 |  → 144",
+                "720 + 144 = 864"
+              ]
+            },
+            {
+              "heading": "Long multiplication in columns",
+              "text": "Now write the same rows in columns. Put 36 on top and 24 underneath, ones under ones. Row 1: multiply 36 by the 4 ones with short multiplication. 6 × 4 = 24, write 4 and carry 2; 3 × 4 = 12, + 2 = 14. Row 1 is 144. Row 2: multiply 36 by the 2 tens. First write a 0 in the ones column, the placeholder, because we are multiplying by 20, not by 2. Then 6 × 2 = 12, write 2 and carry 1; 3 × 2 = 6, + 1 = 7. Row 2 is 720. Finally, add the two rows: 144 + 720 = 864. Cross out the carried digits from row 1 before you start row 2, so they are not added again.",
+              "board": [
+                "        3 6",
+                "    ×   2 4",
+                "    -------",
+                "      1 4 4    ← 36 × 4",
+                "      7 2 0    ← 36 × 20 (placeholder 0)",
+                "    -------",
+                "      8 6 4"
+              ]
+            },
+            {
+              "heading": "Bigger numbers, and which row first",
+              "text": "Long multiplication works the same way for a three-digit number. For 245 × 23, row 1 is 245 × 3 = 735. Row 2 is 245 × 20: write the placeholder 0, then 245 × 2 = 490, so the row reads 4,900. Add: 735 + 4,900 = 5,635. Some schools write the tens row first and the ones row second. The order of the rows does not matter, because they are added at the end. What matters is the placeholder zero in the tens row. Some books mark the empty ones place with a cross instead of a 0; it does the same job.",
+              "board": [
+                "        2 4 5",
+                "    ×     2 3",
+                "    ---------",
+                "        7 3 5    ← 245 × 3",
+                "      4 9 0 0    ← 245 × 20",
+                "    ---------",
+                "      5 6 3 5"
+              ],
+              "check": {
+                "question": "In 245 × 23, why does row 2 start with a 0?",
+                "options": [
+                  "Because the 2 in 23 is worth 20",
+                  "Because 245 ends in 5",
+                  "To make the answer look bigger"
+                ],
+                "answer": 0,
+                "explain": "The 2 in 23 is 2 tens, so row 2 is 245 × 20. The placeholder 0 moves the digits one place to the left."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Work out 47 × 26.",
+              "steps": [
+                "Row 1, 47 × 6: 7 × 6 = 42, write 2, carry 4; 4 × 6 = 24, + 4 = 28. Row 1 is 282.",
+                "Row 2, 47 × 20: write the placeholder 0. 7 × 2 = 14, write 4, carry 1; 4 × 2 = 8, + 1 = 9. Row 2 is 940.",
+                "Add the rows: 282 + 940 = 1,222."
+              ],
+              "answer": "47 × 26 = 1,222"
+            },
+            {
+              "problem": "Work out 312 × 15.",
+              "steps": [
+                "Row 1, 312 × 5: 2 × 5 = 10, write 0, carry 1; 1 × 5 = 5, + 1 = 6; 3 × 5 = 15. Row 1 is 1,560.",
+                "Row 2, 312 × 10: write the placeholder 0, then 312 × 1 = 312. Row 2 is 3,120.",
+                "Add the rows: 1,560 + 3,120 = 4,680."
+              ],
+              "answer": "312 × 15 = 4,680"
+            },
+            {
+              "problem": "A ferry makes 28 trips a day and carries up to 65 passengers on each trip. What is the greatest number of passengers it can carry in a day?",
+              "steps": [
+                "We need 65 × 28.",
+                "Row 1, 65 × 8: 5 × 8 = 40, write 0, carry 4; 6 × 8 = 48, + 4 = 52. Row 1 is 520.",
+                "Row 2, 65 × 20: placeholder 0, then 5 × 2 = 10, write 0, carry 1; 6 × 2 = 12, + 1 = 13. Row 2 is 1,300.",
+                "Add: 520 + 1,300 = 1,820."
+              ],
+              "answer": "1,820 passengers"
+            }
+          ],
+          "together": [
+            {
+              "question": "In 34 × 12, what is the second row (34 × 10)?",
+              "options": [
+                "340",
+                "34",
+                "3,400"
+              ],
+              "answer": 0,
+              "explain": "With the placeholder 0, 34 × 10 = 340. Row 1 is 34 × 2 = 68, so 34 × 12 = 68 + 340 = 408."
+            },
+            {
+              "question": "Work out 56 × 23.",
+              "options": [
+                "1,288",
+                "280",
+                "1,188"
+              ],
+              "answer": 0,
+              "explain": "Row 1: 56 × 3 = 168. Row 2: 56 × 20 = 1,120. 168 + 1,120 = 1,288. 280 comes from leaving out the placeholder (168 + 112)."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What is 43 × 20?",
+              "options": [
+                "860",
+                "86",
+                "8,600"
+              ],
+              "answer": 0,
+              "explain": "43 × 2 = 86, and × 10 gives 860."
+            },
+            {
+              "question": "Work out 21 × 13.",
+              "options": [
+                "273",
+                "84",
+                "203"
+              ],
+              "answer": 0,
+              "explain": "Row 1: 21 × 3 = 63. Row 2: 21 × 10 = 210. 63 + 210 = 273. 84 comes from leaving out the placeholder (63 + 21)."
+            },
+            {
+              "question": "Work out 35 × 14.",
+              "options": [
+                "490",
+                "175",
+                "350"
+              ],
+              "answer": 0,
+              "explain": "Row 1: 35 × 4 = 140. Row 2: 35 × 10 = 350. 140 + 350 = 490."
+            },
+            {
+              "question": "In 62 × 37, what is the tens row (62 × 30)?",
+              "options": [
+                "1,860",
+                "186",
+                "434"
+              ],
+              "answer": 0,
+              "explain": "62 × 3 = 186, and the placeholder 0 makes it 1,860. (434 is the ones row, 62 × 7.)"
+            },
+            {
+              "question": "Work out 62 × 37.",
+              "options": [
+                "2,294",
+                "620",
+                "1,294"
+              ],
+              "answer": 0,
+              "explain": "Row 1: 62 × 7 = 434. Row 2: 62 × 30 = 1,860. 434 + 1,860 = 2,294. 620 leaves out the placeholder."
+            },
+            {
+              "question": "A shop orders 24 cartons of juice with 48 bottles in each carton. How many bottles is that?",
+              "options": [
+                "1,152",
+                "288",
+                "1,052"
+              ],
+              "answer": 0,
+              "explain": "48 × 24: row 1 is 48 × 4 = 192; row 2 is 48 × 20 = 960. 192 + 960 = 1,152."
+            },
+            {
+              "question": "Work out 135 × 21.",
+              "options": [
+                "2,835",
+                "405",
+                "2,735"
+              ],
+              "answer": 0,
+              "explain": "Row 1: 135 × 1 = 135. Row 2: 135 × 20 = 2,700. 135 + 2,700 = 2,835."
+            },
+            {
+              "question": "Ali says 53 × 16 = 371. What is his mistake?",
+              "options": [
+                "He left out the placeholder zero in the tens row",
+                "He forgot to carry in 3 × 6",
+                "He should have subtracted the rows"
+              ],
+              "answer": 0,
+              "explain": "Row 1: 53 × 6 = 318. Row 2 is 53 × 10 = 530, not 53. 318 + 530 = 848."
+            }
+          ],
+          "remember": [
+            "Long multiplication is two short multiplications and one addition.",
+            "Row 1: multiply by the ones digit.",
+            "Row 2: write a placeholder 0 first, then multiply by the tens digit.",
+            "Add the rows to get the answer.",
+            "Cross out carried digits once used, so they are not added again."
+          ],
+          "activity": {
+            "title": "Big totals at home",
+            "materials": [
+              "a calendar",
+              "paper and a pencil",
+              "a calculator for checking"
+            ],
+            "steps": [
+              "Work out how many hours there are in 31 days (24 × 31) by long multiplication.",
+              "Work out how many minutes there are in a day (60 × 24) by long multiplication.",
+              "Work out how many days there are in 52 weeks (52 × 7) by short multiplication.",
+              "Check all three with a calculator and correct any mistakes you find."
+            ]
+          },
+          "tutor": {
+            "prepare": "Squared paper (one digit per square), a pencil and a ruler. Try 36 × 24 yourself first and check that you get 864.",
+            "steps": [
+              "Ask the warm-up question. Say: multiplying by 20 is multiplying by 2 and then by 10.",
+              "Show: 36 × 20 = 720. Point to the 0 and say: this placeholder keeps the 7 and the 2 in the right places.",
+              "Do: draw the grid for 24 × 36 together and add each row: 720 and 144.",
+              "Show: the same question in columns. Say each step aloud: row 1, 36 times 4; row 2, write the 0, then 36 times 2.",
+              "Ask: why do we write the 0 before row 2? (We are multiplying by 2 tens, not by 2.)",
+              "Do: 245 × 23 together, the child writing and you saying the steps.",
+              "Work through the examples and the together questions, then the practice alone. Check one answer with a calculator."
+            ],
+            "mistakes": [
+              "Leaving out the placeholder zero (36 × 24 worked as 144 + 72 = 216): ask, 'is the 2 in 24 worth 2 or 20?'",
+              "Using the carried digits from row 1 in row 2: cross them out as soon as row 1 is done.",
+              "Digits drifting out of their columns: use squared paper, one digit per square.",
+              "Forgetting to add the rows at the end, or adding them without carrying."
+            ],
+            "ifStuck": "Go back to the grid and write each row's total beside it, then show the same two totals in the column layout. Start with an easy one, such as 12 × 11 = 12 + 120 = 132.",
+            "stretch": "Work out 99 × 99 by long multiplication, then find a quicker way. (9,801. Quicker: 99 × 100 = 9,900, and 9,900 − 99 = 9,801.)"
+          }
+        },
+        {
+          "id": "ma-911-c04-l4",
+          "title": "Estimate and check",
+          "minutes": 35,
+          "goal": "Estimate an answer before multiplying, check the exact answer in more than one way, and solve money and measure problems.",
+          "hook": "Mei worked out 48 × 21 and got 1,008. Her friend got 10,008. One of them slipped a digit. Without doing the whole sum again, can you tell who is right? A quick estimate tells you in a few seconds.",
+          "warmUp": {
+            "question": "Round 48 to the nearest 10.",
+            "options": [
+              "50",
+              "40",
+              "48"
+            ],
+            "answer": 0,
+            "explain": "48 is closer to 50 than to 40, so it rounds to 50."
+          },
+          "pages": [
+            {
+              "heading": "Round, then multiply",
+              "text": "An estimate is a quick, rough answer. To estimate a multiplication, round each number to a friendly number, usually to the nearest 10 or 100, then multiply in your head. For 48 × 21, 48 rounds to 50 and 21 rounds to 20. 5 × 2 = 10, then write the two zeros back: 50 × 20 = 1,000. So the answer must be near 1,000. Mei's 1,008 is close to that; 10,008 is about ten times too big. We write ≈ for 'is about equal to'. An estimate does not give the exact answer, but it catches big slips: a lost zero, an extra digit or a number in the wrong column.",
+              "board": [
+                "48 × 21 ≈ 50 × 20 = 1,000",
+                "Mei: 1,008  ✓ close to 1,000",
+                "10,008  ✗ about ten times too big",
+                "≈ means 'is about equal to'"
+              ],
+              "check": {
+                "question": "Estimate 39 × 52.",
+                "options": [
+                  "2,000",
+                  "200",
+                  "20,000"
+                ],
+                "answer": 0,
+                "explain": "39 rounds to 40 and 52 rounds to 50. 4 × 5 = 20, then two zeros: 40 × 50 = 2,000."
+              }
+            },
+            {
+              "heading": "Choosing friendly numbers",
+              "text": "Round so that each number has just one digit that is not zero. Then the multiplication is a times-table fact with zeros. For 6 × 487, round 487 to 500: 6 × 500 = 3,000. The exact answer is 2,922. Because 487 was rounded up, the estimate is a little too big, and the exact answer is a little smaller. For 73 × 28, round to 70 × 30 = 2,100; the exact answer is 2,044. Here one number was rounded down and one up, so the estimate is close. If an exact answer is far away from your estimate, do the working again and look for the slip.",
+              "board": [
+                "6 × 487 ≈ 6 × 500 = 3,000     exact: 2,922",
+                "73 × 28 ≈ 70 × 30 = 2,100     exact: 2,044",
+                "rounded up → estimate a bit too big",
+                "rounded down → estimate a bit too small"
+              ]
+            },
+            {
+              "heading": "Three quick checks",
+              "text": "Here are three ways to check an answer. Is 36 × 24 = 864? First, the estimate: 40 × 20 = 800, which is near 864. Second, the last digit: the ones digit of the answer always comes from the ones digits multiplied together. 6 × 4 = 24, so the answer must end in 4, and 864 does. Third, work it out a different way: swap the numbers and do 24 × 36 = 144 + 720 = 864, or use a grid. If all three checks agree, you can be confident. The last-digit check is very quick, and it catches small slips that an estimate can miss.",
+              "board": [
+                "36 × 24 = 864 ?",
+                "estimate: 40 × 20 = 800  ✓ near",
+                "last digit: 6 × 4 = 24 → ends in 4  ✓",
+                "other way: 24 × 36 = 144 + 720 = 864  ✓"
+              ],
+              "check": {
+                "question": "Leila says 27 × 13 = 352. Which check shows at once that she is wrong?",
+                "options": [
+                  "The last digit: 7 × 3 = 21, so the answer must end in 1",
+                  "The estimate: 30 × 10 = 300",
+                  "No check: 352 is right"
+                ],
+                "answer": 0,
+                "explain": "7 × 3 = 21, so 27 × 13 must end in 1, not 2. The exact answer is 351. The estimate, 300, is close to 352, so it cannot catch this small slip."
+              }
+            },
+            {
+              "heading": "Money and measures",
+              "text": "For a word problem, follow the same steps every time. Read: what is being counted, and how many groups are there? Estimate. Calculate with a written method. Check the answer against the estimate, and write it with its units, such as {cur}, m or kg. A school trip for 32 children costs {cur}48 for each child. Estimate: 30 × 50 = 1,500. Calculate: 48 × 32 = 96 + 1,440 = 1,536. The trip costs {cur}1,536, close to the estimate. A roll of ribbon holds 25 m. How much ribbon is on 18 rolls? 25 × 18 = 200 + 250 = 450 m, near the estimate 25 × 20 = 500 m.",
+              "board": [
+                "read → estimate → calculate → check → answer with units",
+                "32 × {cur}48 ≈ 30 × 50 = {cur}1,500",
+                "exact: 48 × 32 = 96 + 1,440 = 1,536 → {cur}1,536",
+                "18 rolls × 25 m = 450 m"
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Estimate, then work out 7 × 396.",
+              "steps": [
+                "Estimate: 396 is about 400, and 7 × 400 = 2,800.",
+                "Short multiplication: 6 × 7 = 42, write 2, carry 4; 9 × 7 = 63, + 4 = 67, write 7, carry 6; 3 × 7 = 21, + 6 = 27.",
+                "2,772 is just under 2,800. That makes sense, because 396 was rounded up."
+              ],
+              "answer": "7 × 396 = 2,772"
+            },
+            {
+              "problem": "Is 58 × 43 = 2,494 correct? Use two checks.",
+              "steps": [
+                "Estimate: 60 × 40 = 2,400, which is near 2,494.",
+                "Last digit: 8 × 3 = 24, so the answer must end in 4. It does.",
+                "To be sure, work it out: 58 × 3 = 174 and 58 × 40 = 2,320; 174 + 2,320 = 2,494."
+              ],
+              "answer": "Yes, 58 × 43 = 2,494"
+            },
+            {
+              "problem": "A garden shop in Cape Town sells packs of 36 seedlings. A farm orders 125 packs. How many seedlings is that?",
+              "steps": [
+                "Estimate: 125 × 36 ≈ 100 × 40 = 4,000.",
+                "Row 1: 125 × 6 = 750.",
+                "Row 2: 125 × 30 = 3,750 (placeholder 0, then 125 × 3 = 375).",
+                "Add: 750 + 3,750 = 4,500, which is near the estimate."
+              ],
+              "answer": "4,500 seedlings"
+            }
+          ],
+          "together": [
+            {
+              "question": "Which is the best estimate for 61 × 29?",
+              "options": [
+                "60 × 30 = 1,800",
+                "60 × 20 = 1,200",
+                "70 × 30 = 2,100"
+              ],
+              "answer": 0,
+              "explain": "61 rounds to 60 and 29 rounds to 30. The exact answer is 1,769, close to 1,800."
+            },
+            {
+              "question": "Tomas says 312 × 6 = 18,720. Is he right?",
+              "options": [
+                "No: the estimate is 300 × 6 = 1,800, and the answer is 1,872",
+                "Yes: 312 × 6 = 18,720",
+                "No: the answer is 1,812"
+              ],
+              "answer": 0,
+              "explain": "300 × 6 = 1,800, so the answer must be near 1,800. Short multiplication: 2 × 6 = 12, write 2, carry 1; 1 × 6 = 6, + 1 = 7; 3 × 6 = 18. The answer is 1,872."
+            }
+          ],
+          "practice": [
+            {
+              "question": "Which is the best estimate for 49 × 8?",
+              "options": [
+                "400",
+                "320",
+                "4,000"
+              ],
+              "answer": 0,
+              "explain": "49 rounds to 50, and 50 × 8 = 400. (The exact answer is 392.)"
+            },
+            {
+              "question": "Which is the best estimate for 32 × 19?",
+              "options": [
+                "600",
+                "300",
+                "6,000"
+              ],
+              "answer": 0,
+              "explain": "32 rounds to 30 and 19 rounds to 20. 30 × 20 = 600. (The exact answer is 608.)"
+            },
+            {
+              "question": "Estimate 512 × 4.",
+              "options": [
+                "2,000",
+                "200",
+                "20,000"
+              ],
+              "answer": 0,
+              "explain": "512 rounds to 500, and 500 × 4 = 2,000. (The exact answer is 2,048.)"
+            },
+            {
+              "question": "Without working it out fully, which answer to 38 × 42 is possible?",
+              "options": [
+                "1,596",
+                "15,960",
+                "159"
+              ],
+              "answer": 0,
+              "explain": "The estimate is 40 × 40 = 1,600, so only 1,596 is near it. (38 × 42 = 1,520 + 76 = 1,596.)"
+            },
+            {
+              "question": "What must the last digit of 47 × 23 be?",
+              "options": [
+                "1",
+                "7",
+                "3"
+              ],
+              "answer": 0,
+              "explain": "7 × 3 = 21, so the answer ends in 1. (47 × 23 = 1,081.)"
+            },
+            {
+              "question": "One school bag costs {cur}29. Which is the best estimate for the cost of 21 bags?",
+              "options": [
+                "{cur}600",
+                "{cur}400",
+                "{cur}6,000"
+              ],
+              "answer": 0,
+              "explain": "30 × 20 = 600, so about {cur}600. (The exact cost is 29 × 21 = {cur}609.)"
+            },
+            {
+              "question": "A bricklayer lays 128 bricks an hour for 7 hours. How many bricks is that?",
+              "options": [
+                "896",
+                "846",
+                "135"
+              ],
+              "answer": 0,
+              "explain": "Estimate: 130 × 7 = 910. Exact: 8 × 7 = 56, write 6, carry 5; 2 × 7 = 14, + 5 = 19, write 9, carry 1; 1 × 7 = 7, + 1 = 8. The answer is 896, near the estimate. (135 comes from adding 128 + 7.)"
+            },
+            {
+              "question": "24 people each buy a ticket costing {cur}65. Ana works out the total as {cur}1,560 and Ben as {cur}390. Who is right?",
+              "options": [
+                "Ana",
+                "Ben",
+                "Neither of them"
+              ],
+              "answer": 0,
+              "explain": "Estimate: 70 × 20 = 1,400. Exact: 65 × 4 = 260 and 65 × 20 = 1,300; 260 + 1,300 = 1,560. Ben left out the placeholder: 260 + 130 = 390."
+            }
+          ],
+          "remember": [
+            "Estimate first: round each number, then multiply in your head.",
+            "≈ means 'is about equal to'.",
+            "If the answer is far from the estimate, look for a lost zero or a slip in a column.",
+            "The last digit of the answer comes from the ones digits multiplied together.",
+            "In word problems: read, estimate, calculate, check, and write the units."
+          ],
+          "activity": {
+            "title": "Things in rows",
+            "materials": [
+              "something at home set out in equal rows: floor or wall tiles, an egg tray, a box of chocolates or an ice-cube tray",
+              "paper and a pencil"
+            ],
+            "steps": [
+              "Count how many things are in one row and how many rows there are.",
+              "Estimate the total by rounding, then work it out exactly with a written method.",
+              "Count a few rows one by one to check that the rows really are equal.",
+              "Make up a bigger problem from it, such as 'How many tiles in 26 rooms like this?', and solve it by long multiplication."
+            ]
+          },
+          "tutor": {
+            "prepare": "Paper and a pencil, and a calculator for checking at the end. Read the hook and the pages first.",
+            "steps": [
+              "Ask the warm-up question. Read the hook and ask: who do you think is right, and why?",
+              "Show: round 48 to 50 and 21 to 20, and multiply in your head: 1,000. Say: so the answer is about 1,000.",
+              "Do: estimate 6 × 487 and 73 × 28 together. Ask: did we round up or down? Will the exact answer be bigger or smaller?",
+              "Show: the last-digit check on 36 × 24 (6 × 4 = 24, so it ends in 4).",
+              "Do: Leila's 27 × 13 = 352 together. Ask which check catches the slip.",
+              "Do: the school trip problem with the steps read, estimate, calculate, check.",
+              "Work through the examples and the together questions, then the practice alone."
+            ],
+            "mistakes": [
+              "Thinking the estimate is the answer: say 'about' every time and write ≈.",
+              "Rounding too roughly (48 to 100 or 21 to 0): round to the nearest 10 or 100 so one digit that is not zero is left.",
+              "Losing zeros in the estimate (50 × 20 = 100): multiply 5 × 2 = 10, then write back both zeros: 1,000.",
+              "Forgetting the units in money and measure answers."
+            ],
+            "ifStuck": "Use money: 48 × 21 is like 21 things at about {cur}50 each, which is about 20 × {cur}50 = {cur}1,000.",
+            "stretch": "Without working them out exactly, put these in order of size, smallest first: 19 × 52, 31 × 29, 48 × 11. (Estimates 1,000, 900 and 500; exact 988, 899 and 528. So 48 × 11, then 31 × 29, then 19 × 52.)"
+          }
+        }
+      ],
+      "test": [
+        {
+          "question": "Work out 7 × 46 with the grid method.",
+          "options": [
+            "322",
+            "2,842",
+            "53"
+          ],
+          "answer": 0,
+          "explain": "7 × 40 = 280 and 7 × 6 = 42. 280 + 42 = 322. Writing 280 and 42 side by side gives 2,842, and 53 comes from adding 7 + 46."
+        },
+        {
+          "question": "Work out 8 × 76.",
+          "options": [
+            "608",
+            "568",
+            "5,648"
+          ],
+          "answer": 0,
+          "explain": "Ones: 8 × 6 = 48, write 8, carry 4. Tens: 8 × 7 = 56, + 4 = 60. The answer is 608. 568 forgets the carried 4."
+        },
+        {
+          "question": "Work out 4 × 2,315.",
+          "options": [
+            "9,260",
+            "8,260",
+            "9,240"
+          ],
+          "answer": 0,
+          "explain": "5 × 4 = 20, write 0, carry 2; 1 × 4 = 4, + 2 = 6; 3 × 4 = 12, write 2, carry 1; 2 × 4 = 8, + 1 = 9. The answer is 9,260."
+        },
+        {
+          "question": "Work out 9 × 607.",
+          "options": [
+            "5,463",
+            "5,403",
+            "603"
+          ],
+          "answer": 0,
+          "explain": "7 × 9 = 63, write 3, carry 6; 0 × 9 = 0, + 6 = 6; 6 × 9 = 54. The answer is 5,463. 5,403 forgets the carry, and 603 skips the zero (9 × 67)."
+        },
+        {
+          "question": "In the long multiplication 57 × 34, what is the tens row (57 × 30)?",
+          "options": [
+            "1,710",
+            "171",
+            "228"
+          ],
+          "answer": 0,
+          "explain": "57 × 3 = 171, and the placeholder 0 makes it 1,710. (228 is the ones row, 57 × 4.)"
+        },
+        {
+          "question": "Work out 57 × 34.",
+          "options": [
+            "1,938",
+            "399",
+            "1,738"
+          ],
+          "answer": 0,
+          "explain": "Row 1: 57 × 4 = 228. Row 2: 57 × 30 = 1,710. 228 + 1,710 = 1,938. 399 comes from leaving out the placeholder (228 + 171)."
+        },
+        {
+          "question": "Which is the best estimate for 413 × 7?",
+          "options": [
+            "2,800",
+            "28,000",
+            "2,100"
+          ],
+          "answer": 0,
+          "explain": "413 rounds to 400, and 400 × 7 = 2,800. (The exact answer is 2,891.)"
+        },
+        {
+          "question": "A bakery sells 236 loaves a day. How many loaves is that in 14 days?",
+          "options": [
+            "3,304",
+            "1,180",
+            "3,204"
+          ],
+          "answer": 0,
+          "explain": "Row 1: 236 × 4 = 944. Row 2: 236 × 10 = 2,360. 944 + 2,360 = 3,304. 1,180 leaves out the placeholder (944 + 236)."
+        },
+        {
+          "question": "What must the last digit of 86 × 47 be?",
+          "options": [
+            "2",
+            "6",
+            "7",
+            "3"
+          ],
+          "answer": 0,
+          "explain": "6 × 7 = 42, so the answer ends in 2. (86 × 47 = 602 + 3,440 = 4,042.)"
+        },
+        {
+          "question": "Sara says 39 × 21 = 8,190. What is wrong?",
+          "options": [
+            "The answer is ten times too big: 39 × 21 = 819",
+            "Nothing: 39 × 21 = 8,190",
+            "The answer is too small: 39 × 21 = 81,900"
+          ],
+          "answer": 0,
+          "explain": "Estimate: 40 × 20 = 800, so the answer must be near 800. Exact: 39 × 1 = 39 and 39 × 20 = 780; 39 + 780 = 819."
+        }
+      ]
     },
     {
       "id": "ma-911-c05",
@@ -3874,35 +5039,35 @@
       "words": [
         {
           "word": "divide",
-          "meaning": ""
+          "meaning": "share into equal groups, or find how many equal groups fit"
         },
         {
           "word": "dividend",
-          "meaning": ""
+          "meaning": "the number being divided: in 84 ÷ 4, the dividend is 84"
         },
         {
           "word": "divisor",
-          "meaning": ""
+          "meaning": "the number you divide by: in 84 ÷ 4, the divisor is 4"
         },
         {
           "word": "quotient",
-          "meaning": ""
+          "meaning": "the answer to a division: 84 ÷ 4 = 21, so the quotient is 21"
         },
         {
           "word": "remainder",
-          "meaning": ""
+          "meaning": "what is left over when a number does not divide exactly; it is always smaller than the divisor"
         },
         {
           "word": "short division",
-          "meaning": ""
+          "meaning": "a quick written way to divide by a one-digit number, also called the bus-stop method"
         },
         {
           "word": "long division",
-          "meaning": ""
+          "meaning": "a written way to divide by a two-digit number that writes out every divide, multiply, subtract and bring-down step"
         },
         {
           "word": "exchange",
-          "meaning": ""
+          "meaning": "swap one of a bigger place for ten of the next place down, such as 1 ten for 10 ones"
         }
       ],
       "boards": [
@@ -3941,7 +5106,1190 @@
         "mf-remainders"
       ],
       "hardPart": "Children lose their place in long division, forget to bring the next digit down, or leave out a zero in the answer.",
-      "teachTip": "Share toy-money hundreds, tens and ones onto plates, exchange a leftover ten for ten ones, then write the same steps in the bus-stop layout."
+      "teachTip": "Share toy-money hundreds, tens and ones onto plates, exchange a leftover ten for ten ones, then write the same steps in the bus-stop layout.",
+      "lessons": [
+        {
+          "id": "ma-911-c05-l1",
+          "title": "Sharing hundreds, tens and ones",
+          "minutes": 35,
+          "goal": "Divide a two- or three-digit number by a one-digit number by sharing hundreds, tens and ones, exchanging when a place cannot be shared equally.",
+          "hook": "Grandpa Kofi gives his 3 grandchildren {cur}72 to share equally. The money is in pieces worth {cur}10 and {cur}1: seven {cur}10 pieces and two {cur}1 pieces. Seven {cur}10 pieces will not split into 3 equal piles. How can they share fairly? Today you find out.",
+          "warmUp": {
+            "question": "What is 24 ÷ 3?",
+            "options": [
+              "8",
+              "6",
+              "7"
+            ],
+            "answer": 0,
+            "explain": "3 × 8 = 24, so 24 ÷ 3 = 8."
+          },
+          "pages": [
+            {
+              "heading": "Two meanings of division",
+              "text": "Division has two meanings. Sharing: 12 sweets shared equally between 3 children gives 4 each. Grouping: 12 sweets put into bags of 3 fills 4 bags. Both are written 12 ÷ 3 = 4. Division undoes multiplication: 3 × 4 = 12, so 12 ÷ 3 = 4. That is why your times tables are also division facts. Each number in a division has a name. The number being divided, 12, is the dividend. The number you divide by, 3, is the divisor. The answer, 4, is the quotient. You can always check a division by multiplying back: quotient × divisor = dividend.",
+              "board": [
+                "12 ÷ 3 = 4",
+                "sharing: 12 between 3 → 4 each",
+                "grouping: 12 in 3s → 4 groups",
+                "dividend ÷ divisor = quotient",
+                "check: 4 × 3 = 12"
+              ],
+              "check": {
+                "question": "In 35 ÷ 5 = 7, which number is the divisor?",
+                "options": [
+                  "5",
+                  "35",
+                  "7"
+                ],
+                "answer": 0,
+                "explain": "The divisor is the number we divide by: 5. 35 is the dividend and 7 is the quotient."
+              }
+            },
+            {
+              "heading": "Share the biggest place first",
+              "text": "To divide a bigger number, share it one place at a time, starting with the biggest place, on the left. This is the opposite of multiplication, where we start with the ones. Share {cur}69 between 3 people. The money is 6 pieces worth {cur}10 and 9 pieces worth {cur}1. First share the tens: 6 tens ÷ 3 = 2 tens each. Then share the ones: 9 ones ÷ 3 = 3 ones each. Each person gets 2 tens and 3 ones, which is {cur}23. So 69 ÷ 3 = 23. Check: 23 × 3 = 69.",
+              "board": [
+                "69 ÷ 3",
+                "6 tens ÷ 3 = 2 tens each",
+                "9 ones ÷ 3 = 3 ones each",
+                "69 ÷ 3 = 23     check: 23 × 3 = 69"
+              ]
+            },
+            {
+              "heading": "Exchanging a leftover ten",
+              "text": "Now Grandpa Kofi's {cur}72 between 3. Share the tens first: 7 tens ÷ 3 = 2 tens each, because 3 × 2 = 6. One ten is left over (7 − 6 = 1). One {cur}10 piece cannot be split between 3 people, so exchange it for ten {cur}1 pieces. Now there are 10 + 2 = 12 ones. Share them: 12 ÷ 3 = 4 ones each. Each grandchild gets 2 tens and 4 ones, which is {cur}24. So 72 ÷ 3 = 24. Check: 24 × 3 = 72. Exchanging is the key step in all division: whatever is left in one place becomes ten times as many in the next place down.",
+              "board": [
+                "72 ÷ 3",
+                "7 tens ÷ 3 = 2 tens each, 1 ten left",
+                "exchange: 1 ten = 10 ones → 10 + 2 = 12 ones",
+                "12 ones ÷ 3 = 4 ones each",
+                "72 ÷ 3 = 24     check: 24 × 3 = 72"
+              ],
+              "check": {
+                "question": "Share 56 between 4. How many tens does each person get first, and how many tens are left?",
+                "options": [
+                  "1 ten each, 1 ten left",
+                  "2 tens each, 0 left",
+                  "1 ten each, 2 tens left"
+                ],
+                "answer": 0,
+                "explain": "5 tens ÷ 4 = 1 ten each, because 4 × 1 = 4, and 5 − 4 = 1 ten is left. Exchange it: 16 ones ÷ 4 = 4. So 56 ÷ 4 = 14."
+              }
+            },
+            {
+              "heading": "Hundreds too",
+              "text": "Three-digit numbers work the same way. Share 534 between 3. Hundreds: 5 ÷ 3 = 1 each, with 2 hundreds left. Exchange them for 20 tens; with the 3 tens already there, that makes 23 tens. Tens: 23 ÷ 3 = 7 each (3 × 7 = 21), with 2 tens left. Exchange them for 20 ones; with the 4 ones, that makes 24 ones. Ones: 24 ÷ 3 = 8 each. So 534 ÷ 3 = 178. If the first digit is too small to share, such as 2 hundreds between 4, exchange all of them for tens straight away: 252 ÷ 4 starts with 25 tens.",
+              "board": [
+                "534 ÷ 3",
+                "5 hundreds ÷ 3 = 1 each, 2 left → 20 + 3 = 23 tens",
+                "23 tens ÷ 3 = 7 each, 2 left → 20 + 4 = 24 ones",
+                "24 ones ÷ 3 = 8 each",
+                "534 ÷ 3 = 178     check: 178 × 3 = 534"
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Share 84 between 4.",
+              "steps": [
+                "8 tens ÷ 4 = 2 tens each, with nothing left.",
+                "4 ones ÷ 4 = 1 one each.",
+                "Check: 21 × 4 = 84."
+              ],
+              "answer": "84 ÷ 4 = 21"
+            },
+            {
+              "problem": "Share 96 between 4.",
+              "steps": [
+                "9 tens ÷ 4 = 2 tens each (4 × 2 = 8), with 1 ten left.",
+                "Exchange the ten: 10 + 6 = 16 ones.",
+                "16 ones ÷ 4 = 4 ones each.",
+                "Check: 24 × 4 = 96."
+              ],
+              "answer": "96 ÷ 4 = 24"
+            },
+            {
+              "problem": "252 books are shared equally between 4 classrooms. How many books does each classroom get?",
+              "steps": [
+                "2 hundreds cannot give each classroom a whole hundred, so exchange them: 25 tens.",
+                "25 tens ÷ 4 = 6 tens each (4 × 6 = 24), with 1 ten left.",
+                "Exchange the ten: 10 + 2 = 12 ones. 12 ÷ 4 = 3 ones each.",
+                "Check: 63 × 4 = 252."
+              ],
+              "answer": "63 books each"
+            }
+          ],
+          "together": [
+            {
+              "question": "Share 48 between 3. How many tens does each person get first?",
+              "options": [
+                "1",
+                "2",
+                "16"
+              ],
+              "answer": 0,
+              "explain": "4 tens ÷ 3 = 1 ten each, with 1 ten left. Exchange it: 18 ones ÷ 3 = 6. So 48 ÷ 3 = 16."
+            },
+            {
+              "question": "Share 365 between 5.",
+              "options": [
+                "73",
+                "63",
+                "703"
+              ],
+              "answer": 0,
+              "explain": "3 hundreds cannot be shared in whole hundreds, so start with 36 tens: 36 ÷ 5 = 7 each, 1 ten left. Exchange: 15 ones ÷ 5 = 3. So 73. Check: 73 × 5 = 365."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What is 36 ÷ 3?",
+              "options": [
+                "12",
+                "11",
+                "13"
+              ],
+              "answer": 0,
+              "explain": "3 tens ÷ 3 = 1 ten, and 6 ones ÷ 3 = 2 ones. So 12. Check: 12 × 3 = 36."
+            },
+            {
+              "question": "Share 88 between 4.",
+              "options": [
+                "22",
+                "21",
+                "42"
+              ],
+              "answer": 0,
+              "explain": "8 tens ÷ 4 = 2 tens and 8 ones ÷ 4 = 2 ones. So 22."
+            },
+            {
+              "question": "Share 54 between 3.",
+              "options": [
+                "18",
+                "17",
+                "24"
+              ],
+              "answer": 0,
+              "explain": "5 tens ÷ 3 = 1 ten each, 2 tens left. Exchange: 20 + 4 = 24 ones, and 24 ÷ 3 = 8. So 18. Check: 18 × 3 = 54."
+            },
+            {
+              "question": "In 91 ÷ 7, how many tens are left over after sharing the tens?",
+              "options": [
+                "2",
+                "1",
+                "7"
+              ],
+              "answer": 0,
+              "explain": "9 tens ÷ 7 = 1 ten each (7 × 1 = 7), and 9 − 7 = 2 tens are left. Then 21 ones ÷ 7 = 3, so 91 ÷ 7 = 13."
+            },
+            {
+              "question": "Share 75 between 5.",
+              "options": [
+                "15",
+                "14",
+                "25"
+              ],
+              "answer": 0,
+              "explain": "7 tens ÷ 5 = 1 ten each, 2 tens left. Exchange: 25 ones ÷ 5 = 5. So 15. Check: 15 × 5 = 75."
+            },
+            {
+              "question": "Share 426 between 3.",
+              "options": [
+                "142",
+                "132",
+                "122"
+              ],
+              "answer": 0,
+              "explain": "4 hundreds ÷ 3 = 1 each, 1 left. Exchange: 12 tens ÷ 3 = 4 each. 6 ones ÷ 3 = 2. So 142. Check: 142 × 3 = 426."
+            },
+            {
+              "question": "A ribbon 96 cm long is cut into 6 equal pieces. How long is each piece?",
+              "options": [
+                "16 cm",
+                "15 cm",
+                "14 cm"
+              ],
+              "answer": 0,
+              "explain": "9 tens ÷ 6 = 1 ten, 3 tens left. Exchange: 36 ones ÷ 6 = 6. So 16 cm. Check: 16 × 6 = 96."
+            },
+            {
+              "question": "Share 216 between 4.",
+              "options": [
+                "54",
+                "504",
+                "64"
+              ],
+              "answer": 0,
+              "explain": "2 hundreds cannot be shared in whole hundreds, so start with 21 tens: 21 ÷ 4 = 5 each, 1 ten left. Exchange: 16 ones ÷ 4 = 4. So 54. Check: 54 × 4 = 216."
+            }
+          ],
+          "remember": [
+            "Division shares into equal groups, or finds how many groups: 12 ÷ 3 = 4.",
+            "dividend ÷ divisor = quotient.",
+            "Start with the biggest place, on the left.",
+            "Exchange what is left over for ten of the next place down.",
+            "Check by multiplying back: quotient × divisor = dividend."
+          ],
+          "activity": {
+            "title": "Share the money",
+            "materials": [
+              "paper slips marked {cur}100, {cur}10 and {cur}1 (about 10 of each), or toy money",
+              "4 paper plates",
+              "paper and a pencil"
+            ],
+            "steps": [
+              "Make {cur}72 with seven {cur}10 slips and two {cur}1 slips.",
+              "Share the {cur}10 slips onto 3 plates. Exchange the leftover {cur}10 slip for ten {cur}1 slips.",
+              "Share the {cur}1 slips and count what is on one plate: {cur}24.",
+              "Now share {cur}534 onto 3 plates and {cur}252 onto 4 plates, writing down each step."
+            ],
+            "safety": "If you use real coins, keep them away from babies and toddlers, and count them back in at the end."
+          },
+          "tutor": {
+            "prepare": "Paper slips marked {cur}100, {cur}10 and {cur}1 (or toy money), 4 paper plates, 12 counters, paper and a pencil.",
+            "steps": [
+              "Ask the warm-up question. Say: division undoes multiplication, so 3 × 8 = 24 tells us 24 ÷ 3 = 8.",
+              "Show: share 12 counters onto 3 plates (sharing), then put them into groups of 3 (grouping). Both give 4.",
+              "Do: share {cur}69 onto 3 plates, tens first. Write 69 ÷ 3 = 23.",
+              "Do: share {cur}72 onto 3 plates. When one {cur}10 slip is left, ask: how can we share it? Exchange it for ten {cur}1 slips.",
+              "Say: we always start with the biggest place. Write the steps from page 3 on paper like a board.",
+              "Do: 534 ÷ 3 with the money slips, then on paper.",
+              "Work through the examples and the together questions, then let the child do the practice alone. Ask them to check each answer by multiplying back."
+            ],
+            "mistakes": [
+              "Starting with the ones: say 'division starts on the left, with the biggest place'.",
+              "Forgetting to exchange the leftover: ask 'is anything left? Change it into ten of the next place.'",
+              "Forgetting the ones already there after exchanging (72 ÷ 3 worked with 10 ones instead of 12): add the exchanged ones to the ones you had.",
+              "Not checking: multiply the answer by the divisor; it must give the starting number."
+            ],
+            "ifStuck": "Use real objects: bundles of 10 straws or sticks and single straws. Share the bundles first, untie a leftover bundle, then share the single straws.",
+            "stretch": "Share 1,236 between 4. (1 thousand cannot be shared, so start with 12 hundreds: 3 each. 3 tens ÷ 4 gives 0 tens each, so exchange them: 36 ones ÷ 4 = 9. The answer is 309.)"
+          }
+        },
+        {
+          "id": "ma-911-c05-l2",
+          "title": "Short division: the bus-stop method",
+          "minutes": 40,
+          "goal": "Divide numbers with up to four digits by a one-digit number with short division (the bus-stop method), including answers with a zero inside.",
+          "hook": "Short division is often called the bus-stop method because of its shape: the number being divided waits under a shelter, like people at a bus stop, and the divisor stands outside. It writes the sharing steps from the last lesson in one neat line.",
+          "warmUp": {
+            "question": "Share 72 between 3.",
+            "options": [
+              "24",
+              "21",
+              "34"
+            ],
+            "answer": 0,
+            "explain": "7 tens ÷ 3 = 2 tens, 1 ten left. Exchange: 12 ones ÷ 3 = 4. So 24."
+          },
+          "pages": [
+            {
+              "heading": "Setting out the bus stop",
+              "text": "Write the dividend, 72, under the shelter and the divisor, 3, outside on the left. The quotient goes on the roof, each digit above the digit it comes from. Start on the left. 7 ÷ 3 = 2, with 1 left over (3 × 2 = 6, and 7 − 6 = 1). Write 2 on the roof above the 7. The leftover 1 ten is exchanged for 10 ones: write a small 1 in front of the 2, so it reads 12. Then 12 ÷ 3 = 4: write 4 on the roof above the 2. The answer is 24. This is exactly the money sharing from the last lesson, written in one line.",
+              "board": [
+                "      2  4",
+                "    ------",
+                "  3 ) 7 ¹2",
+                "7 ÷ 3 = 2, 1 left → write 2, carry 1 to make 12",
+                "12 ÷ 3 = 4 → write 4",
+                "check: 24 × 3 = 72"
+              ]
+            },
+            {
+              "heading": "Three-digit numbers",
+              "text": "Here is 534 ÷ 3 from the last lesson as a bus stop. 5 ÷ 3 = 1, with 2 left: write 1 on the roof and a small 2 in front of the 3, making 23. 23 ÷ 3 = 7, with 2 left (3 × 7 = 21): write 7 on the roof and a small 2 in front of the 4, making 24. 24 ÷ 3 = 8: write 8. The answer is 178. Check by multiplying back: 178 × 3 = 534. Each small digit is the leftover from one place, moved one place to the right, where it is worth ten times as much.",
+              "board": [
+                "      1  7  8",
+                "    ---------",
+                "  3 ) 5 ²3 ²4",
+                "5 ÷ 3 = 1, 2 left → 23",
+                "23 ÷ 3 = 7, 2 left → 24",
+                "24 ÷ 3 = 8      check: 178 × 3 = 534"
+              ],
+              "check": {
+                "question": "Work out 84 ÷ 6 with the bus stop.",
+                "options": [
+                  "14",
+                  "12",
+                  "104"
+                ],
+                "answer": 0,
+                "explain": "8 ÷ 6 = 1, 2 left: carry 2 to make 24. 24 ÷ 6 = 4. So 14. Check: 14 × 6 = 84."
+              }
+            },
+            {
+              "heading": "When the first digit is too small",
+              "text": "Sometimes the first digit is smaller than the divisor. In 252 ÷ 4, 2 ÷ 4 does not give a whole one, so the answer has no hundreds digit. Carry the 2 into the next place: a small 2 in front of the 5 makes 25. 25 ÷ 4 = 6, with 1 left (4 × 6 = 24): write 6 above the 5, and a small 1 in front of the 2 makes 12. 12 ÷ 4 = 3. The answer is 63. Some people write a 0 above the first 2. That is fine while working, but a whole number is never written with a 0 at the front: 063 is just 63.",
+              "board": [
+                "         6  3",
+                "    ---------",
+                "  4 ) 2 ²5 ¹2",
+                "2 ÷ 4 does not go → carry 2 to make 25",
+                "25 ÷ 4 = 6, 1 left → 12",
+                "12 ÷ 4 = 3      check: 63 × 4 = 252"
+              ],
+              "check": {
+                "question": "Work out 195 ÷ 5 with the bus stop.",
+                "options": [
+                  "39",
+                  "309",
+                  "49"
+                ],
+                "answer": 0,
+                "explain": "1 ÷ 5 does not go, so carry 1 to make 19. 19 ÷ 5 = 3, 4 left: carry 4 to make 45. 45 ÷ 5 = 9. So 39. Check: 39 × 5 = 195."
+              }
+            },
+            {
+              "heading": "Zeros inside the answer",
+              "text": "Watch out for a digit in the middle that is smaller than the divisor. In 618 ÷ 3: 6 ÷ 3 = 2, so write 2. Next, 1 ÷ 3: 3 does not go into 1, so write 0 on the roof and carry the 1, making 18. Then 18 ÷ 3 = 6. The answer is 206. Forgetting that 0 is the most common slip in division: 26 × 3 is only 78, nowhere near 618. Every digit under the shelter must have a digit above it on the roof (except a 0 at the very front). Check: 206 × 3 = 618.",
+              "board": [
+                "      2  0  6",
+                "    ---------",
+                "  3 ) 6  1 ¹8",
+                "1 ÷ 3 does not go → write 0, carry 1 to make 18",
+                "every digit under the shelter gets a digit on the roof",
+                "check: 206 × 3 = 618"
+              ],
+              "check": {
+                "question": "Work out 824 ÷ 4.",
+                "options": [
+                  "206",
+                  "26",
+                  "216"
+                ],
+                "answer": 0,
+                "explain": "8 ÷ 4 = 2. 2 ÷ 4 does not go: write 0 and carry 2 to make 24. 24 ÷ 4 = 6. So 206. Check: 206 × 4 = 824."
+              }
+            },
+            {
+              "heading": "Four-digit numbers and checking",
+              "text": "Four-digit numbers take one more step. For 5,736 ÷ 6: 5 ÷ 6 does not go, so carry the 5 to make 57. 57 ÷ 6 = 9, with 3 left (6 × 9 = 54). Carry 3 to make 33. 33 ÷ 6 = 5, with 3 left (6 × 5 = 30). Carry 3 to make 36. 36 ÷ 6 = 6. The answer is 956. Two checks keep you safe. Estimate first: 5,736 is close to 6,000, and 6,000 ÷ 6 = 1,000, so the answer should be a little under 1,000. Then multiply back: 956 × 6 = 5,736, exactly the dividend.",
+              "board": [
+                "         9  5  6",
+                "    ------------",
+                "  6 ) 5 ⁵7 ³3 ³6",
+                "carries: the 5 makes 57, then 3 makes 33, then 3 makes 36",
+                "estimate: 6,000 ÷ 6 = 1,000",
+                "check: 956 × 6 = 5,736"
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Work out 87 ÷ 3 by short division.",
+              "steps": [
+                "8 ÷ 3 = 2, with 2 left. Write 2 on the roof and carry 2 to make 27.",
+                "27 ÷ 3 = 9. Write 9 on the roof.",
+                "Check: 29 × 3 = 87."
+              ],
+              "answer": "87 ÷ 3 = 29"
+            },
+            {
+              "problem": "Work out 4,272 ÷ 8.",
+              "steps": [
+                "4 ÷ 8 does not go, so carry 4 to make 42.",
+                "42 ÷ 8 = 5, with 2 left (8 × 5 = 40). Carry 2 to make 27.",
+                "27 ÷ 8 = 3, with 3 left (8 × 3 = 24). Carry 3 to make 32.",
+                "32 ÷ 8 = 4. Check: 534 × 8 = 4,272."
+              ],
+              "answer": "4,272 ÷ 8 = 534"
+            },
+            {
+              "problem": "A school in Seoul shares 1,535 exercise books equally between 5 classes. How many books does each class get?",
+              "steps": [
+                "1 ÷ 5 does not go, so carry 1 to make 15.",
+                "15 ÷ 5 = 3, nothing left.",
+                "3 ÷ 5 does not go: write 0 on the roof and carry 3 to make 35.",
+                "35 ÷ 5 = 7. Check: 307 × 5 = 1,535."
+              ],
+              "answer": "307 books each"
+            }
+          ],
+          "together": [
+            {
+              "question": "Work out 96 ÷ 4 with the bus stop. What small digit do you carry?",
+              "options": [
+                "1",
+                "2",
+                "4"
+              ],
+              "answer": 0,
+              "explain": "9 ÷ 4 = 2 with 1 left, so carry 1 to make 16. 16 ÷ 4 = 4. The answer is 24."
+            },
+            {
+              "question": "Work out 721 ÷ 7.",
+              "options": [
+                "103",
+                "13",
+                "113"
+              ],
+              "answer": 0,
+              "explain": "7 ÷ 7 = 1. 2 ÷ 7 does not go: write 0 and carry 2 to make 21. 21 ÷ 7 = 3. So 103. Check: 103 × 7 = 721."
+            }
+          ],
+          "practice": [
+            {
+              "question": "Work out 68 ÷ 2.",
+              "options": [
+                "34",
+                "32",
+                "43"
+              ],
+              "answer": 0,
+              "explain": "6 ÷ 2 = 3 and 8 ÷ 2 = 4, with nothing to carry. So 34."
+            },
+            {
+              "question": "Work out 92 ÷ 4.",
+              "options": [
+                "23",
+                "22",
+                "33"
+              ],
+              "answer": 0,
+              "explain": "9 ÷ 4 = 2, 1 left: carry 1 to make 12. 12 ÷ 4 = 3. So 23. Check: 23 × 4 = 92."
+            },
+            {
+              "question": "Work out 445 ÷ 5.",
+              "options": [
+                "89",
+                "809",
+                "99"
+              ],
+              "answer": 0,
+              "explain": "4 ÷ 5 does not go: carry 4 to make 44. 44 ÷ 5 = 8, 4 left: carry 4 to make 45. 45 ÷ 5 = 9. So 89. Check: 89 × 5 = 445."
+            },
+            {
+              "question": "Work out 636 ÷ 6.",
+              "options": [
+                "106",
+                "16",
+                "116"
+              ],
+              "answer": 0,
+              "explain": "6 ÷ 6 = 1. 3 ÷ 6 does not go: write 0 and carry 3 to make 36. 36 ÷ 6 = 6. So 106."
+            },
+            {
+              "question": "Work out 912 ÷ 8.",
+              "options": [
+                "114",
+                "104",
+                "124"
+              ],
+              "answer": 0,
+              "explain": "9 ÷ 8 = 1, 1 left: 11. 11 ÷ 8 = 1, 3 left: 32. 32 ÷ 8 = 4. So 114. Check: 114 × 8 = 912."
+            },
+            {
+              "question": "Work out 3,248 ÷ 4.",
+              "options": [
+                "812",
+                "8,012",
+                "821"
+              ],
+              "answer": 0,
+              "explain": "3 ÷ 4 does not go: 32 ÷ 4 = 8. 4 ÷ 4 = 1. 8 ÷ 4 = 2. So 812. Check: 812 × 4 = 3,248."
+            },
+            {
+              "question": "7 friends share {cur}1,771 equally. How much does each friend get?",
+              "options": [
+                "{cur}253",
+                "{cur}243",
+                "{cur}2,053"
+              ],
+              "answer": 0,
+              "explain": "1 ÷ 7 does not go: 17 ÷ 7 = 2, 3 left: 37 ÷ 7 = 5, 2 left: 21 ÷ 7 = 3. So {cur}253. Check: 253 × 7 = 1,771."
+            },
+            {
+              "question": "Kemi worked out 816 ÷ 8 and got 12. What went wrong?",
+              "options": [
+                "She left out the 0 on the roof: the answer is 102",
+                "She should have started with the ones",
+                "Nothing: 816 ÷ 8 = 12"
+              ],
+              "answer": 0,
+              "explain": "8 ÷ 8 = 1. Then 1 ÷ 8 does not go, so write 0 and carry 1 to make 16. 16 ÷ 8 = 2. The answer is 102. Check: 12 × 8 = 96, far from 816."
+            }
+          ],
+          "remember": [
+            "Bus stop: the dividend goes under the shelter, the divisor outside, and the quotient on the roof.",
+            "Start on the left. Carry each leftover as a small digit in front of the next digit.",
+            "If a digit is too small to divide, write 0 on the roof (except at the very front) and carry it.",
+            "Every digit under the shelter gets a digit above it.",
+            "Estimate first, and multiply back to check."
+          ],
+          "activity": {
+            "title": "Division detective cards",
+            "materials": [
+              "8 small cards or paper slips",
+              "a pencil",
+              "a calculator for checking"
+            ],
+            "steps": [
+              "The adult writes 4 short divisions on cards, two of them with a zero in the answer (for example 618 ÷ 3 and 1,535 ÷ 5).",
+              "The child works out each one with the bus-stop method.",
+              "For each card, the child checks the answer by multiplying back.",
+              "Swap roles: the child makes up a division with a zero in the answer by multiplying first. For example, 4 × 302 = 1,208, so 1,208 ÷ 4 = 302."
+            ]
+          },
+          "tutor": {
+            "prepare": "Paper, a pencil and the money slips from lesson 1. Try 618 ÷ 3 yourself first and make sure you get 206.",
+            "steps": [
+              "Ask the warm-up question. Say: today we write the same sharing steps in the bus-stop layout.",
+              "Show: draw the bus stop for 72 ÷ 3. Say each step aloud: 7 divided by 3 is 2, with 1 left over; carry the 1 to make 12; 12 divided by 3 is 4.",
+              "Ask: what does the small 1 mean? (One ten exchanged for ten ones.)",
+              "Do: 534 ÷ 3 together, then 252 ÷ 4. Ask: why is there no digit above the first 2?",
+              "Show: 618 ÷ 3. Stop at the 1 and ask: how many 3s are there in 1? (None.) Write 0 and carry.",
+              "Do: 5,736 ÷ 6 with an estimate first and a multiply-back check at the end.",
+              "Work through the examples and the together questions, then the practice alone."
+            ],
+            "mistakes": [
+              "Leaving out a zero in the answer (618 ÷ 3 = 26): check that every digit under the shelter has a digit on the roof, and multiply back.",
+              "Forgetting to carry the leftover: write the small digit before moving on.",
+              "Carrying the wrong number (the roof digit instead of the leftover): ask 'how many are left over?' each time.",
+              "Writing the leftover on the roof as an extra digit: the leftover goes in front of the next digit under the shelter."
+            ],
+            "ifStuck": "Go back to the money slips for the same question and write each sharing step on the bus stop as you do it.",
+            "stretch": "Find the missing digit: 7,?36 ÷ 8 = 917. (917 × 8 = 7,336, so the missing digit is 3.)"
+          }
+        },
+        {
+          "id": "ma-911-c05-l3",
+          "title": "What to do with remainders",
+          "minutes": 40,
+          "goal": "Find a remainder, say what it means in a story, decide whether to round up or down, and write a remainder as a fraction or a decimal.",
+          "hook": "29 children are going on a trip and each car holds 4 children. 29 ÷ 4 = 7 remainder 1. So do they need 7 cars and leave one child at home? Of course not: they need 8 cars. The same division can give different answers depending on the story.",
+          "warmUp": {
+            "question": "What is 17 ÷ 5?",
+            "options": [
+              "3 remainder 2",
+              "3 remainder 5",
+              "4 remainder 3"
+            ],
+            "answer": 0,
+            "explain": "3 × 5 = 15 and 17 − 15 = 2. So 17 ÷ 5 = 3 remainder 2."
+          },
+          "pages": [
+            {
+              "heading": "What a remainder is",
+              "text": "Sometimes a number does not divide exactly. Put 14 sweets into bags of 4: you fill 3 bags (12 sweets) and 2 are left over. We write 14 ÷ 4 = 3 r 2, where r stands for remainder. The remainder must always be smaller than the divisor: if 4 or more were left, you could fill another bag. Check by multiplying back and adding the remainder: 3 × 4 + 2 = 14. In short division, a leftover at the very end becomes the remainder. For 437 ÷ 4: 4 ÷ 4 = 1; 3 ÷ 4 does not go, so write 0 and carry 3; 37 ÷ 4 = 9 with 1 left. So 437 ÷ 4 = 109 r 1.",
+              "board": [
+                "14 ÷ 4 = 3 r 2     check: 3 × 4 + 2 = 14",
+                "the remainder is always smaller than the divisor",
+                "      1  0  9 r 1",
+                "    ---------",
+                "  4 ) 4  3 ³7",
+                "3 ÷ 4 does not go → write 0, carry 3 to make 37",
+                "check: 109 × 4 + 1 = 437"
+              ],
+              "check": {
+                "question": "What is 38 ÷ 5?",
+                "options": [
+                  "7 r 3",
+                  "6 r 8",
+                  "7 r 8"
+                ],
+                "answer": 0,
+                "explain": "5 × 7 = 35 and 38 − 35 = 3, so 7 r 3. A remainder of 8 is impossible, because 8 is bigger than 5."
+              }
+            },
+            {
+              "heading": "Round up or round down?",
+              "text": "When a division comes from a story, the remainder has to be turned into a sensible answer, and the story decides how. Round up when everyone or everything must be included. 29 children in cars that hold 4: 29 ÷ 4 = 7 r 1. Seven cars take 28 children, and the last child still needs a car, so the answer is 8 cars. Round down when only full groups count. You have {cur}29 and an ice cream costs {cur}4: 29 ÷ 4 = 7 r 1, so you can buy 7 ice creams, with {cur}1 left over. You cannot buy part of an ice cream. Ask yourself: does the leftover need a group of its own?",
+              "board": [
+                "29 ÷ 4 = 7 r 1",
+                "cars for 29 children, 4 in each → 8 cars (round UP)",
+                "ice creams at {cur}4 with {cur}29 → 7 ice creams (round DOWN)",
+                "ask: does the leftover need a group of its own?"
+              ]
+            },
+            {
+              "heading": "Sometimes the remainder is the answer",
+              "text": "Read the question carefully, because it may ask about the full groups, the groups needed, or what is left over. 53 cards are dealt equally to 4 players. 53 ÷ 4 = 13 r 1, because 13 × 4 = 52. Each player gets 13 cards, and 1 card is left over. Now 100 eggs are packed into boxes of 6. 100 ÷ 6 = 16 r 4, because 16 × 6 = 96. That one division answers three different questions. How many full boxes? 16. How many boxes are needed to pack all the eggs? 17. How many eggs are in the box that is not full? 4.",
+              "board": [
+                "53 ÷ 4 = 13 r 1 → 1 card left over",
+                "100 eggs ÷ 6 per box = 16 r 4",
+                "full boxes: 16    boxes needed: 17    eggs in the last box: 4"
+              ],
+              "check": {
+                "question": "100 eggs are packed in boxes of 6. How many boxes are needed to pack all the eggs?",
+                "options": [
+                  "17",
+                  "16",
+                  "4"
+                ],
+                "answer": 0,
+                "explain": "100 ÷ 6 = 16 r 4. 16 boxes hold 96 eggs and 4 eggs still need a box, so 17 boxes are needed."
+              }
+            },
+            {
+              "heading": "Remainders as fractions",
+              "text": "When the leftover can be cut into equal parts, like a cake, a pizza or a piece of rope, the remainder can become a fraction. Share 7 pizzas equally between 2 people: 7 ÷ 2 = 3 r 1. Each person gets 3 whole pizzas, and the last pizza is cut in half, so each gets 3 and a half pizzas, written 3 1/2. The rule: the remainder becomes the numerator, and the divisor becomes the denominator. 13 ÷ 4 = 3 r 1 = 3 1/4. 17 ÷ 3 = 5 r 2 = 5 2/3, because 2 leftover cakes shared by 3 people gives each person 2/3 of a cake. A number such as 3 1/2, made of a whole number and a fraction, is called a mixed number.",
+              "board": [
+                "7 ÷ 2 = 3 r 1 = 3 1/2",
+                "13 ÷ 4 = 3 r 1 = 3 1/4",
+                "17 ÷ 3 = 5 r 2 = 5 2/3",
+                "remainder → numerator,  divisor → denominator"
+              ]
+            },
+            {
+              "heading": "Remainders as decimals",
+              "text": "With money and measurements we usually use decimals. Share {cur}7 between 2: each gets {cur}3, and the {cur}1 left over is split in half. Half of {cur}1 is {cur}0.50, so each gets {cur}3.50. As a decimal, 7 ÷ 2 = 3 1/2 = 3.5. In the same way, 13 ÷ 4 = 3 1/4 = 3.25, because a quarter is 0.25, and 3 3/4 = 3.75. Be careful: a remainder is not a decimal digit. 9 ÷ 2 = 4 r 1, and that is 4 1/2 = 4.5, not 4.1. Turn the remainder into a fraction first, then into a decimal.",
+              "board": [
+                "{cur}7 shared by 2 → {cur}3.50 each",
+                "7 ÷ 2 = 3 r 1 = 3 1/2 = 3.5",
+                "1/2 = 0.5     1/4 = 0.25     3/4 = 0.75",
+                "9 ÷ 2 = 4 r 1 = 4 1/2 = 4.5   (not 4.1!)"
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Work out 250 ÷ 7 and check the answer.",
+              "steps": [
+                "2 ÷ 7 does not go, so carry 2 to make 25.",
+                "25 ÷ 7 = 3, with 4 left (7 × 3 = 21). Carry 4 to make 40.",
+                "40 ÷ 7 = 5, with 5 left (7 × 5 = 35). Nothing is left to carry into, so 5 is the remainder.",
+                "Check: 35 × 7 + 5 = 245 + 5 = 250."
+              ],
+              "answer": "250 ÷ 7 = 35 r 5"
+            },
+            {
+              "problem": "125 children from a school in Nairobi are going to a sports day. Each minibus holds 9 children. How many minibuses are needed?",
+              "steps": [
+                "1 ÷ 9 does not go: carry 1 to make 12.",
+                "12 ÷ 9 = 1, with 3 left: carry 3 to make 35.",
+                "35 ÷ 9 = 3, with 8 left. So 125 ÷ 9 = 13 r 8.",
+                "13 minibuses carry 117 children and 8 children are still waiting, so one more minibus is needed."
+              ],
+              "answer": "14 minibuses"
+            },
+            {
+              "problem": "4 children share 9 pancakes equally. How much does each child get?",
+              "steps": [
+                "9 ÷ 4 = 2 r 1, because 2 × 4 = 8.",
+                "Each child gets 2 whole pancakes, and 1 pancake is left.",
+                "Cut the last pancake into 4 equal parts: each child gets 1/4 more."
+              ],
+              "answer": "2 1/4 pancakes each"
+            }
+          ],
+          "together": [
+            {
+              "question": "Aarav has {cur}50. Notebooks cost {cur}6 each. How many notebooks can he buy?",
+              "options": [
+                "8",
+                "9",
+                "2"
+              ],
+              "answer": 0,
+              "explain": "50 ÷ 6 = 8 r 2. He can buy 8 notebooks and has {cur}2 left. He cannot buy part of a notebook, so round down."
+            },
+            {
+              "question": "Write 11 ÷ 4 as a mixed number.",
+              "options": [
+                "2 3/4",
+                "2 1/4",
+                "3 3/4"
+              ],
+              "answer": 0,
+              "explain": "11 ÷ 4 = 2 r 3. The remainder 3 becomes the numerator and the divisor 4 the denominator: 2 3/4."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What is 23 ÷ 4?",
+              "options": [
+                "5 r 3",
+                "6 r 1",
+                "5 r 4"
+              ],
+              "answer": 0,
+              "explain": "4 × 5 = 20 and 23 − 20 = 3. So 5 r 3. (6 × 4 = 24 is too big, and a remainder of 4 would make another group.)"
+            },
+            {
+              "question": "What is 61 ÷ 8?",
+              "options": [
+                "7 r 5",
+                "8 r 3",
+                "6 r 13"
+              ],
+              "answer": 0,
+              "explain": "8 × 7 = 56 and 61 − 56 = 5. So 7 r 5. A remainder of 13 is impossible, because 13 is bigger than 8."
+            },
+            {
+              "question": "Which remainder is impossible when you divide by 6?",
+              "options": [
+                "7",
+                "5",
+                "0",
+                "3"
+              ],
+              "answer": 0,
+              "explain": "The remainder must be smaller than the divisor, so it can only be 0, 1, 2, 3, 4 or 5. A remainder of 7 would hold another 6."
+            },
+            {
+              "question": "A shelf holds 8 books. How many shelves are needed for 50 books?",
+              "options": [
+                "7",
+                "6",
+                "2"
+              ],
+              "answer": 0,
+              "explain": "50 ÷ 8 = 6 r 2. Six shelves hold 48 books, and the last 2 books need another shelf: 7 shelves."
+            },
+            {
+              "question": "Tickets cost {cur}9 each. How many tickets can you buy with {cur}60?",
+              "options": [
+                "6",
+                "7",
+                "6 r 6"
+              ],
+              "answer": 0,
+              "explain": "60 ÷ 9 = 6 r 6. You can buy 6 tickets and have {cur}6 left, which is not enough for another ticket."
+            },
+            {
+              "question": "73 marbles are shared equally between 5 children. How many marbles are left over?",
+              "options": [
+                "3",
+                "14",
+                "2"
+              ],
+              "answer": 0,
+              "explain": "73 ÷ 5 = 14 r 3, because 14 × 5 = 70. Each child gets 14 marbles and 3 are left over."
+            },
+            {
+              "question": "3 children share 7 cakes equally. How much does each child get?",
+              "options": [
+                "2 1/3 cakes",
+                "2 1/7 cakes",
+                "3 1/3 cakes"
+              ],
+              "answer": 0,
+              "explain": "7 ÷ 3 = 2 r 1. The last cake is cut into 3 equal parts, so each child gets 2 1/3 cakes."
+            },
+            {
+              "question": "{cur}9 is shared equally between 2 friends. How much does each friend get?",
+              "options": [
+                "{cur}4.50",
+                "{cur}4.10",
+                "{cur}4"
+              ],
+              "answer": 0,
+              "explain": "9 ÷ 2 = 4 r 1, and the {cur}1 left is split in half: 4 1/2 = 4.5, so {cur}4.50 each. {cur}4.10 wrongly writes the remainder as a decimal digit."
+            }
+          ],
+          "remember": [
+            "A remainder is what is left over; it is always smaller than the divisor.",
+            "Check: quotient × divisor + remainder = dividend.",
+            "Round up when everything must fit (cars, boxes); round down when only full groups count (what you can buy).",
+            "A remainder can become a fraction: 7 ÷ 2 = 3 r 1 = 3 1/2.",
+            "With money and measures use decimals: 4 r 1 when dividing by 2 is 4.5, not 4.1."
+          ],
+          "activity": {
+            "title": "Party planner",
+            "materials": [
+              "paper and a pencil"
+            ],
+            "steps": [
+              "Plan a party for 27 guests on paper.",
+              "Paper cups come in packs of 8. How many packs do you need? Decide whether to round up or down.",
+              "Each table seats 6 guests. How many tables do you need?",
+              "You have {cur}50 for balloons, and balloons cost {cur}3 each. How many can you buy, and how much money is left?",
+              "Check every answer by multiplying back and adding the remainder."
+            ]
+          },
+          "tutor": {
+            "prepare": "20 counters (buttons or dried beans), 5 small cups or bags, paper circles for pancakes, paper and a pencil.",
+            "steps": [
+              "Ask the warm-up question. Put 14 counters into cups of 4 and show the 2 left over. Write 14 ÷ 4 = 3 r 2.",
+              "Ask: could the remainder be 5 when we divide by 4? (No: 4 of them would fill another cup.)",
+              "Read the hook. Ask: 7 cars or 8? Then ask: with {cur}29 and ice creams at {cur}4, how many can you buy? Talk about why one rounds up and the other rounds down.",
+              "Do: page 3 together. Ask the three questions about the eggs: full boxes, boxes needed, eggs in the last box.",
+              "Show: share 7 paper pancakes between 2: 3 each, then cut the last one in half: 3 1/2.",
+              "Show: {cur}7 between 2 is {cur}3.50, not {cur}3.10. Say: the remainder 1 is half of the divisor 2.",
+              "Work through the examples and the together questions, then the practice alone. For every story question ask: what does the remainder mean here?"
+            ],
+            "mistakes": [
+              "A remainder bigger than the divisor (38 ÷ 5 = 6 r 8): ask 'can you make another group from the leftover?'",
+              "Giving 'r' in a story answer (7 r 1 cars): ask what the remainder means and answer in words.",
+              "Always rounding down: for cars, boxes and buses, everyone must fit, so round up.",
+              "Writing the remainder after a decimal point (9 ÷ 2 = 4.1): turn it into a fraction first (4 1/2), then into a decimal (4.5)."
+            ],
+            "ifStuck": "Act each story out with counters and cups: count the full cups, then look at the leftover counters and decide together what they need.",
+            "stretch": "Find the smallest number bigger than 1 that leaves a remainder of 1 when it is divided by 2, by 3 and by 4. (13: 12 is the smallest number that 2, 3 and 4 all divide, so 12 + 1 = 13.)"
+          }
+        },
+        {
+          "id": "ma-911-c05-l4",
+          "title": "Long division step by step",
+          "minutes": 45,
+          "goal": "Divide a three- or four-digit number by a two-digit number with long division: divide, multiply, subtract, bring down.",
+          "hook": "A school has 432 chairs to set out in rows of 18 for a concert. How many rows will there be? The 18 times table is not one you know by heart, so doing it all in your head is hard. Long division writes down every step, so nothing gets lost.",
+          "warmUp": {
+            "question": "What is 18 × 4?",
+            "options": [
+              "72",
+              "62",
+              "74"
+            ],
+            "answer": 0,
+            "explain": "10 × 4 = 40 and 8 × 4 = 32. 40 + 32 = 72."
+          },
+          "pages": [
+            {
+              "heading": "Make a list of multiples first",
+              "text": "Before dividing by 18, write the first multiples of 18 down the side of your page. Build them by adding 18 each time: 18, 36, 54, 72, 90, 108, 126, 144, 162. Then check the list: 18 × 10 = 180, which is 162 + 18. With this list beside you, every 'how many 18s fit?' question becomes a quick look-up instead of a guess. Making the list takes a minute, and it saves many mistakes. For a divisor such as 12 or 15 you may know some multiples already, but writing them down still helps.",
+              "board": [
+                "18 × 1 = 18     18 × 2 = 36     18 × 3 = 54",
+                "18 × 4 = 72     18 × 5 = 90     18 × 6 = 108",
+                "18 × 7 = 126    18 × 8 = 144    18 × 9 = 162",
+                "check: 18 × 10 = 180"
+              ],
+              "check": {
+                "question": "Which is 18 × 6?",
+                "options": [
+                  "108",
+                  "96",
+                  "118"
+                ],
+                "answer": 0,
+                "explain": "18 × 5 = 90, and one more 18 makes 90 + 18 = 108."
+              }
+            },
+            {
+              "heading": "Divide, multiply, subtract, bring down",
+              "text": "Set out 432 ÷ 18 like a bus stop. 18 does not go into 4, so look at 43. Divide: how many 18s are in 43? The list says 2 (18 × 2 = 36, and 18 × 3 = 54 is too big). Write 2 on the roof above the 3. Multiply: 2 × 18 = 36; write it under 43. Subtract: 43 − 36 = 7. Bring down the next digit, 2, next to the 7 to make 72. Now repeat. Divide: 72 ÷ 18 = 4. Multiply: 4 × 18 = 72. Subtract: 72 − 72 = 0. There are no digits left to bring down, so the answer is 24. The school can set out 24 rows of chairs.",
+              "board": [
+                "          2 4",
+                "      -------",
+                "  1 8 ) 4 3 2",
+                "      − 3 6        2 × 18 = 36",
+                "          7 2      43 − 36 = 7, bring down 2",
+                "      −   7 2      4 × 18 = 72",
+                "            0      72 − 72 = 0",
+                "432 ÷ 18 = 24      check: 24 × 18 = 432"
+              ]
+            },
+            {
+              "heading": "Long division with a remainder",
+              "text": "Not every long division comes out exactly. Share 900 sheets of paper between 16 classes. 16 does not go into 9, so start with 90. 90 ÷ 16 = 5 (16 × 5 = 80, and 16 × 6 = 96 is too big). Subtract: 90 − 80 = 10. Bring down the 0 to make 100. 100 ÷ 16 = 6 (16 × 6 = 96). Subtract: 100 − 96 = 4. No digits are left, so 4 is the remainder: 900 ÷ 16 = 56 r 4. Each class gets 56 sheets and 4 are left over. After every subtraction, the number left must be smaller than the divisor. If it is not, your roof digit was too small.",
+              "board": [
+                "          5 6 r 4",
+                "      -------",
+                "  1 6 ) 9 0 0",
+                "      − 8 0          5 × 16 = 80",
+                "        1 0 0        90 − 80 = 10, bring down 0",
+                "      −   9 6        6 × 16 = 96",
+                "            4        100 − 96 = 4 → remainder",
+                "check: 56 × 16 + 4 = 900"
+              ],
+              "check": {
+                "question": "In a long division by 16, you subtract and get 19. What does this tell you?",
+                "options": [
+                  "The roof digit is too small: one more 16 fits",
+                  "Carry on and bring down the next digit",
+                  "The division is finished"
+                ],
+                "answer": 0,
+                "explain": "What is left must be smaller than the divisor. 19 is bigger than 16, so another 16 fits: make the roof digit one bigger."
+              }
+            },
+            {
+              "heading": "Zeros in the answer",
+              "text": "Just like short division, long division can have a 0 inside the answer. Take 2,448 ÷ 24. 24 into 24 goes 1 exactly, leaving 0. Bring down the 4: 24 into 4 does not go, so write 0 on the roof. This is the step children most often forget. Then bring down the next digit, the 8, to make 48. 24 into 48 goes 2, leaving 0. The answer is 102. Without the 0 you would write 12, and 12 × 24 = 288, nowhere near 2,448. An estimate catches this slip: 2,448 ÷ 24 is about 2,400 ÷ 24 = 100.",
+              "board": [
+                "          1 0 2",
+                "      ---------",
+                "  2 4 ) 2 4 4 8",
+                "      − 2 4            1 × 24 = 24",
+                "            4          24 − 24 = 0, bring down 4: 24 into 4 does not go",
+                "            4 8        write 0 on the roof, bring down 8",
+                "      −     4 8        2 × 24 = 48",
+                "              0"
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Work out 672 ÷ 12.",
+              "steps": [
+                "12 does not go into 6, so start with 67. 67 ÷ 12 = 5, because 12 × 5 = 60 and 12 × 6 = 72 is too big.",
+                "Subtract: 67 − 60 = 7. Bring down 2 to make 72.",
+                "72 ÷ 12 = 6, because 12 × 6 = 72. Subtract: 0.",
+                "Check: 56 × 12 = 672."
+              ],
+              "answer": "672 ÷ 12 = 56"
+            },
+            {
+              "problem": "Work out 1,035 ÷ 15.",
+              "steps": [
+                "15 does not go into 1 or into 10, so start with 103.",
+                "103 ÷ 15 = 6, because 15 × 6 = 90 and 15 × 7 = 105 is too big. Subtract: 103 − 90 = 13.",
+                "Bring down 5 to make 135. 135 ÷ 15 = 9, because 15 × 9 = 135. Subtract: 0.",
+                "Check: 69 × 15 = 1,035."
+              ],
+              "answer": "1,035 ÷ 15 = 69"
+            },
+            {
+              "problem": "A delivery company has 950 parcels, and each van carries 36 parcels. How many vans are needed?",
+              "steps": [
+                "Start with 95: 95 ÷ 36 = 2, because 36 × 2 = 72. Subtract: 95 − 72 = 23.",
+                "Bring down 0 to make 230. 230 ÷ 36 = 6, because 36 × 6 = 216 and 36 × 7 = 252 is too big. Subtract: 230 − 216 = 14.",
+                "So 950 ÷ 36 = 26 r 14. Check: 26 × 36 + 14 = 936 + 14 = 950.",
+                "26 full vans leave 14 parcels, which need one more van."
+              ],
+              "answer": "27 vans"
+            }
+          ],
+          "together": [
+            {
+              "question": "Work out 384 ÷ 16. How many 16s are in 38?",
+              "options": [
+                "2",
+                "3",
+                "1"
+              ],
+              "answer": 0,
+              "explain": "16 × 2 = 32 and 16 × 3 = 48 is too big, so 2. Then 38 − 32 = 6; bring down 4 to make 64, and 64 ÷ 16 = 4. So 384 ÷ 16 = 24."
+            },
+            {
+              "question": "Work out 800 ÷ 25.",
+              "options": [
+                "32",
+                "302",
+                "3 r 5"
+              ],
+              "answer": 0,
+              "explain": "80 ÷ 25 = 3 (25 × 3 = 75), and 80 − 75 = 5. Bring down 0 to make 50; 50 ÷ 25 = 2. So 32. Check: 32 × 25 = 800."
+            }
+          ],
+          "practice": [
+            {
+              "question": "Work out 264 ÷ 12.",
+              "options": [
+                "22",
+                "21",
+                "202"
+              ],
+              "answer": 0,
+              "explain": "26 ÷ 12 = 2 (24), and 26 − 24 = 2. Bring down 4 to make 24; 24 ÷ 12 = 2. So 22."
+            },
+            {
+              "question": "Work out 345 ÷ 15.",
+              "options": [
+                "23",
+                "22",
+                "203"
+              ],
+              "answer": 0,
+              "explain": "34 ÷ 15 = 2 (30), and 34 − 30 = 4. Bring down 5 to make 45; 45 ÷ 15 = 3. So 23. Check: 23 × 15 = 345."
+            },
+            {
+              "question": "Work out 588 ÷ 21.",
+              "options": [
+                "28",
+                "27",
+                "38"
+              ],
+              "answer": 0,
+              "explain": "58 ÷ 21 = 2 (42), and 58 − 42 = 16. Bring down 8 to make 168; 168 ÷ 21 = 8. So 28. Check: 28 × 21 = 588."
+            },
+            {
+              "question": "In 625 ÷ 25, how many 25s are in 62?",
+              "options": [
+                "2",
+                "3",
+                "6"
+              ],
+              "answer": 0,
+              "explain": "25 × 2 = 50 and 25 × 3 = 75 is too big, so 2. Then 62 − 50 = 12; bring down 5 to make 125, and 125 ÷ 25 = 5. So 625 ÷ 25 = 25."
+            },
+            {
+              "question": "Work out 700 ÷ 32.",
+              "options": [
+                "21 r 28",
+                "21 r 8",
+                "22 r 4"
+              ],
+              "answer": 0,
+              "explain": "70 ÷ 32 = 2 (64), and 70 − 64 = 6. Bring down 0 to make 60; 60 ÷ 32 = 1, and 60 − 32 = 28. So 21 r 28. Check: 21 × 32 + 28 = 672 + 28 = 700."
+            },
+            {
+              "question": "Work out 4,284 ÷ 42.",
+              "options": [
+                "102",
+                "12",
+                "1,002"
+              ],
+              "answer": 0,
+              "explain": "42 ÷ 42 = 1, leaving 0. Bring down 8: 42 does not go into 8, so write 0. Bring down 4 to make 84; 84 ÷ 42 = 2. So 102. Check: 102 × 42 = 4,284."
+            },
+            {
+              "question": "A farm packs 1,000 eggs into trays of 30. How many full trays are there?",
+              "options": [
+                "33",
+                "34",
+                "10"
+              ],
+              "answer": 0,
+              "explain": "100 ÷ 30 = 3 (90), leaving 10. Bring down 0 to make 100; 100 ÷ 30 = 3, leaving 10. So 1,000 ÷ 30 = 33 r 10: 33 full trays, with 10 eggs left over."
+            },
+            {
+              "question": "Chairs are set out in rows of 24. How many rows are needed to seat 500 people?",
+              "options": [
+                "21",
+                "20",
+                "20 r 20"
+              ],
+              "answer": 0,
+              "explain": "50 ÷ 24 = 2 (48), leaving 2. Bring down 0 to make 20: 24 does not go, so write 0. So 500 ÷ 24 = 20 r 20. The last 20 people need one more row: 21 rows."
+            }
+          ],
+          "remember": [
+            "Long division repeats four steps: divide, multiply, subtract, bring down.",
+            "Write a list of the divisor's multiples first.",
+            "After subtracting, the number left must be smaller than the divisor.",
+            "If the divisor does not go, write 0 on the roof and bring down the next digit.",
+            "Estimate first, and check by multiplying back (then adding any remainder)."
+          ],
+          "activity": {
+            "title": "How many weeks?",
+            "materials": [
+              "a calendar",
+              "paper and a pencil",
+              "a calculator for checking"
+            ],
+            "steps": [
+              "Divide 365 by 7 with short division: how many whole weeks are in a year, and how many days are left over?",
+              "Divide 365 by 12 with long division: if every month had the same number of whole days, how many would each get, and how many days would be left?",
+              "Count the days from today to a special day later in the year, and find how many weeks and days away it is.",
+              "Check each answer with a calculator by multiplying back and adding the remainder."
+            ]
+          },
+          "tutor": {
+            "prepare": "Squared paper, a pencil and a ruler. Try 432 ÷ 18 yourself first.",
+            "steps": [
+              "Ask the warm-up question. Say: today we divide by two-digit numbers and write down every step.",
+              "Do: write the multiples of 18 together, adding 18 each time; check that 18 × 10 = 180.",
+              "Show: 432 ÷ 18 step by step. Say the four words aloud each time: divide, multiply, subtract, bring down.",
+              "Ask: after subtracting, why must the number left be smaller than 18? (Otherwise another 18 fits.)",
+              "Do: 900 ÷ 16 together and talk about what the remainder 4 means.",
+              "Show: 2,448 ÷ 24 and stop at '24 into 4'. Ask: what do we write on the roof? (0.)",
+              "Work through the examples and the together questions, then the practice alone. Let the child check one answer with a calculator."
+            ],
+            "mistakes": [
+              "Forgetting to bring down the next digit: draw a small arrow from the digit down to its new place.",
+              "Leaving out a 0 in the answer: when the divisor does not go, write 0 on the roof before bringing down again.",
+              "Choosing a roof digit that is too big, so the product is bigger than the number: check the list of multiples.",
+              "Digits drifting out of their columns: use squared paper, one digit per square."
+            ],
+            "ifStuck": "Start with a divisor from the times tables, such as 12 (672 ÷ 12), and the list of multiples. Or do the same question by short division first and then compare the steps.",
+            "stretch": "Work out 9,999 ÷ 11 by long division. (909: 99 ÷ 11 = 9, then 11 does not go into 9 so write 0, then 99 ÷ 11 = 9.)"
+          }
+        }
+      ],
+      "test": [
+        {
+          "question": "In 56 ÷ 7 = 8, which number is the quotient?",
+          "options": [
+            "8",
+            "56",
+            "7"
+          ],
+          "answer": 0,
+          "explain": "The quotient is the answer to the division: 8. 56 is the dividend and 7 is the divisor."
+        },
+        {
+          "question": "Share 78 between 3.",
+          "options": [
+            "26",
+            "25",
+            "216"
+          ],
+          "answer": 0,
+          "explain": "7 tens ÷ 3 = 2 tens, 1 ten left. Exchange: 18 ones ÷ 3 = 6. So 26. Check: 26 × 3 = 78."
+        },
+        {
+          "question": "Work out 945 ÷ 5 by short division.",
+          "options": [
+            "189",
+            "179",
+            "199"
+          ],
+          "answer": 0,
+          "explain": "9 ÷ 5 = 1, 4 left: 44. 44 ÷ 5 = 8, 4 left: 45. 45 ÷ 5 = 9. So 189. Check: 189 × 5 = 945."
+        },
+        {
+          "question": "Work out 2,436 ÷ 6.",
+          "options": [
+            "406",
+            "46",
+            "460"
+          ],
+          "answer": 0,
+          "explain": "2 ÷ 6 does not go: 24 ÷ 6 = 4. 3 ÷ 6 does not go: write 0 and carry 3 to make 36. 36 ÷ 6 = 6. So 406. Check: 406 × 6 = 2,436."
+        },
+        {
+          "question": "What is 47 ÷ 6?",
+          "options": [
+            "7 r 5",
+            "6 r 11",
+            "8 r 1"
+          ],
+          "answer": 0,
+          "explain": "6 × 7 = 42 and 47 − 42 = 5. So 7 r 5. A remainder of 11 is bigger than 6, so 6 r 11 is not allowed."
+        },
+        {
+          "question": "An egg box holds 6 eggs. How many boxes are needed for 75 eggs?",
+          "options": [
+            "13",
+            "12",
+            "3"
+          ],
+          "answer": 0,
+          "explain": "75 ÷ 6 = 12 r 3. Twelve boxes hold 72 eggs, and the last 3 eggs need another box: 13 boxes."
+        },
+        {
+          "question": "Pens cost {cur}7 each. How many pens can you buy with {cur}45?",
+          "options": [
+            "6",
+            "7",
+            "3"
+          ],
+          "answer": 0,
+          "explain": "45 ÷ 7 = 6 r 3. You can buy 6 pens and have {cur}3 left, which is not enough for another pen."
+        },
+        {
+          "question": "Write 19 ÷ 4 as a mixed number.",
+          "options": [
+            "4 3/4",
+            "4 1/4",
+            "3 3/4"
+          ],
+          "answer": 0,
+          "explain": "19 ÷ 4 = 4 r 3. The remainder 3 becomes the numerator and the divisor 4 the denominator: 4 3/4."
+        },
+        {
+          "question": "Work out 756 ÷ 18.",
+          "options": [
+            "42",
+            "41",
+            "402"
+          ],
+          "answer": 0,
+          "explain": "75 ÷ 18 = 4 (72), and 75 − 72 = 3. Bring down 6 to make 36; 36 ÷ 18 = 2. So 42. Check: 42 × 18 = 756."
+        },
+        {
+          "question": "Ola worked out 3,224 ÷ 31 and got 14. What is the right answer?",
+          "options": [
+            "104",
+            "14",
+            "140"
+          ],
+          "answer": 0,
+          "explain": "Check: 14 × 31 = 434, far too small. 32 ÷ 31 = 1, leaving 1. Bring down 2: 31 does not go into 12, so write 0. Bring down 4: 124 ÷ 31 = 4. The answer is 104. Check: 104 × 31 = 3,224."
+        }
+      ]
     },
     {
       "id": "ma-911-c06",
