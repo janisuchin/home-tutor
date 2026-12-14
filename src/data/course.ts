@@ -1,29 +1,45 @@
 /**
  * Round 23 (D-166): the class book on the device. Loads one book (subject and age band), fills the
  * {cur}, {curName} and {country} tokens with the family's own, and keeps it for the session.
+ * Round 24 (D-170): in Hindi or Gujarati the book's translation is loaded too and laid over the
+ * English book before the tokens are filled; `full` lists the written chapters translated in full.
  */
 import { useEffect, useMemo, useState } from 'react';
 import type { AgeBand, CourseBook, CourseSubject } from '../core/content-types';
 import { learnerCountries, localise } from '../core/places';
-import { loadCourseBook } from '../content/loader';
+import { loadCourseBook, loadCourseBookText } from '../content/loader';
+import { getLanguage, useT } from '../i18n';
+import { COURSE_TEXT_LANGS, courseTextNotice, translateBook, type CourseBookText, type CourseTextNotice, type TranslatedBook } from '../i18n/course-text';
 import { useAppState } from './store';
 
-export function useCourseBook(subject: CourseSubject | undefined, band: AgeBand | undefined, childCountry?: string): { book?: CourseBook; loading: boolean } {
+export interface CourseBookState {
+  book?: CourseBook;
+  loading: boolean;
+  /** The translated book (language and the chapters translated in full); undefined while loading. */
+  text?: TranslatedBook;
+  /** What to tell the family about the language of the book, or of `chapterId`'s chapter. */
+  notice: (chapterId?: string) => CourseTextNotice;
+}
+
+export function useCourseBook(subject: CourseSubject | undefined, band: AgeBand | undefined, childCountry?: string): CourseBookState {
   const family = useAppState((s) => s.family);
-  const [state, setState] = useState<{ key: string; book?: CourseBook; loading: boolean }>({ key: '', loading: true });
-  const key = subject && band ? `${subject}-${band}` : '';
+  useT(); // re-render when the language changes
+  const lang = getLanguage();
+  const [state, setState] = useState<{ key: string; book?: CourseBook; text?: CourseBookText; loading: boolean }>({ key: '', loading: true });
+  const key = subject && band ? `${lang}:${subject}-${band}` : '';
   useEffect(() => {
     if (!subject || !band) return;
     let live = true;
     setState({ key, loading: true });
-    loadCourseBook(subject, band).then((b) => {
-      if (live) setState({ key, book: b, loading: false });
+    Promise.all([loadCourseBook(subject, band), COURSE_TEXT_LANGS.includes(lang) ? loadCourseBookText(lang, subject, band) : Promise.resolve(undefined)]).then(([b, text]) => {
+      if (live) setState({ key, book: b, text, loading: false });
     });
     return () => {
       live = false;
     };
   }, [key]);
   const home = learnerCountries(childCountry, family?.country, family?.heritageCountry).home;
-  const book = useMemo(() => (state.key === key && state.book ? localise(state.book, home) : undefined), [state, key, home]);
-  return { book, loading: state.key !== key || state.loading };
+  const translated = useMemo(() => (state.key === key && state.book ? translateBook(state.book, state.text) : undefined), [state, key]);
+  const book = useMemo(() => (translated ? localise(translated.book, home) : undefined), [translated, home]);
+  return { book, loading: state.key !== key || state.loading, text: translated, notice: (chapterId?: string) => courseTextNotice(lang, translated, chapterId) };
 }

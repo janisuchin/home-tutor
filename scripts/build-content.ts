@@ -6,7 +6,7 @@
  *  - src/content-generated/index.ts   the same data bundled for native builds (works with no network)
  *  - src/content-generated/search/    the explore search index per language and group (D-135)
  */
-import { readFileSync, writeFileSync, mkdirSync, readdirSync, rmSync } from 'node:fs';
+import { existsSync, readFileSync, writeFileSync, mkdirSync, readdirSync, rmSync } from 'node:fs';
 import { join } from 'node:path';
 import { createHash } from 'node:crypto';
 import { AREA_IDS, type AreaPack } from '../src/core/content-types';
@@ -42,6 +42,11 @@ for (const f of langFiles) hash.update(readFileSync(join(root, 'content', 'langu
 const courseDir = join(root, 'content', 'course');
 const courseFiles = readdirSync(courseDir).filter((f) => f.endsWith('.json') && !f.startsWith('syllabus'));
 for (const f of courseFiles) hash.update(readFileSync(join(courseDir, f), 'utf8'));
+// Round 24 (D-170): the class books in Hindi and Gujarati (content/i18n/course/<lang>-<subject>-<band>.json),
+// laid over the English book by the app; served as public/content/course/<lang>/<subject>-<band>.json.
+const courseTextDir = join(root, 'content', 'i18n', 'course');
+const courseTextFiles = existsSync(courseTextDir) ? readdirSync(courseTextDir).filter((f) => /^(hi|gu)-[a-z]+-\d+-\d+\.json$/.test(f)).sort() : [];
+for (const f of courseTextFiles) hash.update(readFileSync(join(courseTextDir, f), 'utf8'));
 const version = hash.digest('hex').slice(0, 12);
 
 const catalog = buildCatalog(packs, version, partOf, src.ladders);
@@ -65,6 +70,14 @@ for (const f of langFiles)
   writeFileSync(join(out, 'languages', f), JSON.stringify(JSON.parse(readFileSync(join(root, 'content', 'languages', f), 'utf8'))));
 
 for (const f of courseFiles) writeFileSync(join(out, 'course', f), JSON.stringify(JSON.parse(readFileSync(join(courseDir, f), 'utf8'))));
+const courseTextKeys: string[] = [];
+for (const lang of ['hi', 'gu']) rmSync(join(out, 'course', lang), { recursive: true, force: true });
+for (const f of courseTextFiles) {
+  const [, lang, key] = f.match(/^(hi|gu)-(.+)\.json$/)!;
+  mkdirSync(join(out, 'course', lang), { recursive: true });
+  writeFileSync(join(out, 'course', lang, `${key}.json`), JSON.stringify(JSON.parse(readFileSync(join(courseTextDir, f), 'utf8'))));
+  courseTextKeys.push(`${lang}/${key}`);
+}
 
 const langCodes = langFiles.map((f) => f.replace(/\.json$/, ''));
 const lines = [
@@ -87,10 +100,14 @@ const lines = [
   'export const course: Record<string, any> = {',
   ...courseFiles.map((f) => `  ${JSON.stringify(f.replace(/\.json$/, ''))}: require('../../public/content/course/${f}'),`),
   '};',
+  '// Round 24 (D-170): the class books in Hindi and Gujarati, keyed <lang>/<subject>-<band>.',
+  'export const courseText: Record<string, any> = {',
+  ...courseTextKeys.map((k) => `  ${JSON.stringify(k)}: require('../../public/content/course/${k}.json'),`),
+  '};',
   '',
 ];
 writeFileSync(join(gen, 'index.ts'), lines.join('\n'));
 // Round 15 (D-135): the explore list's search index, one lazy chunk per language and group.
 const searchFiles = writeSearchIndex(root, src);
 const size = JSON.stringify(catalog).length;
-console.log(`content ${version}: ${catalog.items.length} items, catalog ${Math.round(size / 1024)} KB, ${langCodes.length} languages, ${courseFiles.length} class books, ${searchFiles.length} search files`);
+console.log(`content ${version}: ${catalog.items.length} items, catalog ${Math.round(size / 1024)} KB, ${langCodes.length} languages, ${courseFiles.length} class books (${courseTextFiles.length} in Hindi or Gujarati), ${searchFiles.length} search files`);

@@ -55,8 +55,16 @@ export interface HouseTerm {
 }
 export interface HouseGlossary {
   note?: string;
-  hi: { terms: HouseTerm[]; spellings: Record<string, string> };
-  gu: { terms: HouseTerm[]; spellings: Record<string, string> };
+  hi: HouseLangGlossary;
+  gu: HouseLangGlossary;
+}
+export interface HouseLangGlossary {
+  terms: HouseTerm[];
+  spellings: Record<string, string>;
+  /** Round 24 (D-171, scripts/key-words.ts): English key words with two meanings, each meaning's word. */
+  senses?: Record<string, string[]>;
+  /** Round 24 (D-171): the word chosen for an English key word that helpers had written two ways, and why. */
+  keyWordChoices?: Record<string, { use: string; why: string }>;
 }
 export interface HouseRule {
   avoid: string;

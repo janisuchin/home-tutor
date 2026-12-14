@@ -12,6 +12,7 @@ import { Button, Card, Notice, Pill, Row, SpeakButton, Txt } from './kit';
 import { colors, radius, space, useTheme } from './theme';
 import { useT } from '../i18n';
 import { BOARD } from './looks';
+import type { CourseTextNotice } from '../i18n/course-text';
 
 /** Chalk on a green board with a wooden frame: high contrast in every look (WCAG AA well above 4.5:1). */
 export { BOARD };
@@ -44,6 +45,27 @@ export function Board({ lines, title, testID }: { lines: string[]; title?: strin
           </Txt>
         ),
       )}
+    </View>
+  );
+}
+
+/**
+ * Round 24 (D-170): what a Hindi or Gujarati family is told about the language of the class book: the
+ * whole book still in English, some chapters still in English, or this chapter's lessons in English.
+ */
+export function CourseLanguageNotice({ notice }: { notice: CourseTextNotice }) {
+  const t = useT();
+  if (!notice) return null;
+  const key = notice === 'book-english' ? 'course.inEnglish' : notice === 'some-english' ? 'course.someInEnglish' : 'course.chapterInEnglish';
+  return <Notice icon="🔤" text={t(key)} testID={`course-${notice}`} />;
+}
+
+/** Round 24 (D-170): the small In English tag on a chapter whose lessons are not translated yet. */
+export function EnglishTag({ testID }: { testID?: string }) {
+  const t = useT();
+  return (
+    <View testID={testID}>
+      <Pill text={`🔤 ${t('course.englishTag')}`} fg={colors.text} bg={colors.amberSoft} />
     </View>
   );
 }

@@ -41,6 +41,8 @@ import { validateCurriculum } from './validate-curriculum';
 import { validateLadders } from './validate-ladders';
 import { validateCourse } from './validate-course';
 import { checkHouseGlossary, loadGlossary, houseRules, HOUSE_LANGS, GLOSSARY_FILE } from './house-glossary';
+import { checkCourseI18n, COURSE_I18N_LANGS, type CourseI18nStats } from './course-i18n';
+import { checkKeyWords, KEY_WORD_LANGS } from './key-words';
 
 export interface ValidationResult {
   errors: string[];
@@ -416,6 +418,18 @@ export function validateAll(root: string): ValidationResult {
     const g = loadGlossary(root);
     for (const lang of HOUSE_LANGS) stats[`houseForms:${lang}`] = houseRules(g, lang).length;
   }
+
+  // Round 24 (D-170): the class books in Hindi and Gujarati: the whole contents of a translated book and
+  // the full text of written chapters, laid over the English book (answers never move).
+  for (const lang of COURSE_I18N_LANGS) {
+    const st: CourseI18nStats = { books: 0, chapters: 0, fullChapters: 0, lessons: 0, writtenChapters: 0 };
+    for (const err of checkCourseI18n(root, lang, st)) errors.push(err);
+    stats[`courseBooks:${lang}`] = st.books;
+    stats[`courseChapters:${lang}`] = st.fullChapters;
+    stats[`courseLessons:${lang}`] = st.lessons;
+  }
+  // Round 24 (D-171): one Hindi and one Gujarati word for each English key word (steps and class books).
+  for (const lang of KEY_WORD_LANGS) for (const err of checkKeyWords(root, lang, stats)) errors.push(err);
 
   // Books (D-053): real books only, each with a library verification key, an age band and a type.
   const booksFile = join(root, 'content', 'books.json');

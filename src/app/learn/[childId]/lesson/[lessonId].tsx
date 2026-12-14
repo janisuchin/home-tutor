@@ -9,13 +9,14 @@ import { View } from 'react-native';
 import { router, useLocalSearchParams } from 'expo-router';
 import { Button, Card, Notice, ProgressBar, Row, Screen, SpeakButton, Txt } from '../../../../ui/kit';
 import { colors } from '../../../../ui/theme';
-import { useT, getLanguage } from '../../../../i18n';
+import { useT } from '../../../../i18n';
 import { useChild } from '../../../../data/hooks';
 import { addEvent } from '../../../../data/store';
 import { useCourseBook } from '../../../../data/course';
 import { findInBook, lessonAfter, parseChapterId, parseLessonId } from '../../../../core/course';
 import type { CourseLesson } from '../../../../core/content-types';
-import { Board, Example, TutorGuide } from '../../../../ui/Course';
+import { Board, CourseLanguageNotice, Example, TutorGuide } from '../../../../ui/Course';
+import type { CourseTextNotice } from '../../../../i18n/course-text';
 import { Practice } from '../../../../ui/Practice';
 
 type Slide = { key: string; title: string };
@@ -37,7 +38,7 @@ export default function LessonScreen() {
   const child = useChild(childId)!;
   const lp = parseLessonId(lessonId);
   const parsed = lp ? parseChapterId(lp.chapterId) : undefined;
-  const { book, loading } = useCourseBook(parsed?.subject, parsed?.band, child.country);
+  const { book, loading, notice } = useCourseBook(parsed?.subject, parsed?.band, child.country);
   const found = book ? findInBook(book, lessonId) : undefined;
   if (!found?.lesson || !parsed) {
     return (
@@ -46,10 +47,10 @@ export default function LessonScreen() {
       </Screen>
     );
   }
-  return <Player key={lessonId} childId={childId} lesson={found.lesson} index={found.index ?? 0} chapterId={found.chapter.id} chapterN={found.chapter.n} next={lessonAfter(found.chapter, lessonId)} hasTest={!!found.chapter.test?.length} />;
+  return <Player key={lessonId} childId={childId} lesson={found.lesson} index={found.index ?? 0} chapterId={found.chapter.id} chapterN={found.chapter.n} next={lessonAfter(found.chapter, lessonId)} hasTest={!!found.chapter.test?.length} langNotice={notice(found.chapter.id)} />;
 }
 
-function Player({ childId, lesson, index, chapterId, chapterN, next, hasTest }: { childId: string; lesson: CourseLesson; index: number; chapterId: string; chapterN: number; next?: CourseLesson; hasTest: boolean }) {
+function Player({ childId, lesson, index, chapterId, chapterN, next, hasTest, langNotice }: { childId: string; lesson: CourseLesson; index: number; chapterId: string; chapterN: number; next?: CourseLesson; hasTest: boolean; langNotice: CourseTextNotice }) {
   const t = useT();
   const slides = useMemo(() => slidesFor(lesson, t), [lesson]);
   const [i, setI] = useState(0);
@@ -69,7 +70,7 @@ function Player({ childId, lesson, index, chapterId, chapterN, next, hasTest }: 
 
   return (
     <Screen title={`${t('course.lessonN', { n: index + 1 })}: ${lesson.title}`} back={`/learn/${childId}/chapter/${chapterId}`} testID="course-lesson">
-      {getLanguage() !== 'en' ? <Notice icon="🔤" text={t('course.inEnglish')} /> : null}
+      <CourseLanguageNotice notice={langNotice} />
       <Txt variant="label">
         {t('course.chapterN', { n: chapterN })} · {t('course.minutes', { n: lesson.minutes })}
       </Txt>

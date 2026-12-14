@@ -7,14 +7,14 @@ import { View } from 'react-native';
 import { router, useLocalSearchParams } from 'expo-router';
 import { Button, Card, Choice, Notice, ProgressBar, Row, Screen, Section, Txt } from '../../../../ui/kit';
 import { colors } from '../../../../ui/theme';
-import { useT, getLanguage } from '../../../../i18n';
+import { useT } from '../../../../i18n';
 import { useChild, useProgress } from '../../../../data/hooks';
 import { useCourseBook } from '../../../../data/course';
 import { AGE_BANDS, type AgeBand } from '../../../../core/content-types';
 import { ageBandFor, ageFromBirth } from '../../../../core/model';
 import { bookProgress, isCourseSubject } from '../../../../core/course';
 import { SUBJECT_EMOJI } from '../../../../core/subjects';
-import { StatusPill } from '../../../../ui/Course';
+import { CourseLanguageNotice, EnglishTag, StatusPill } from '../../../../ui/Course';
 
 export default function BookScreen() {
   const t = useT();
@@ -23,7 +23,8 @@ export default function BookScreen() {
   const child = useChild(childId)!;
   const own = ageBandFor(ageFromBirth(child.birth));
   const band: AgeBand = (AGE_BANDS as readonly string[]).includes(rawBand ?? '') ? (rawBand as AgeBand) : own;
-  const { book, loading } = useCourseBook(subject, band, child.country);
+  const { book, loading, notice } = useCourseBook(subject, band, child.country);
+  const bookNotice = notice();
   const progress = useProgress(child);
   const bp = useMemo(() => (book && progress ? bookProgress(book, progress.completed, progress.checkScores) : undefined), [book, progress]);
   const title = `📖 ${t('course.bookTitle', { subject: t(`subject.${subject}`) })}`;
@@ -37,7 +38,7 @@ export default function BookScreen() {
         onChange={(b) => router.replace(`/learn/${childId}/book/${subject}?band=${b}`)}
         options={AGE_BANDS.map((b) => ({ value: b, label: b === own ? `${t('course.ages', { band: b })} ★` : t('course.ages', { band: b }) }))}
       />
-      {getLanguage() !== 'en' ? <Notice icon="🔤" text={t('course.inEnglish')} testID="course-in-english" /> : null}
+      <CourseLanguageNotice notice={bookNotice} />
       {loading ? <Txt>{t('common.loading')}</Txt> : null}
       {!loading && !book ? <Notice tone="warn" text={t('course.missing')} testID="course-missing" /> : null}
       {book && bp ? (
@@ -78,6 +79,7 @@ export default function BookScreen() {
                     <Txt variant="label" style={{ flex: 1 }}>
                       {SUBJECT_EMOJI[subject]} {t('course.chapterN', { n: c.chapter.n })}
                     </Txt>
+                    {bookNotice === 'some-english' && notice(c.chapter.id) === 'chapter-english' ? <EnglishTag testID={`english-${c.chapter.id}`} /> : null}
                     <StatusPill status={c.status} />
                   </Row>
                   <Txt variant="h3">{c.chapter.title}</Txt>

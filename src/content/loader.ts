@@ -6,6 +6,7 @@ import type { Catalog } from '../core/catalog';
 import type { AgeBand, AreaPack, Book, Career, CourseBook, CourseSubject, CurriculumSpine, EmergencyNumber, Ladder, Photo, VocabPack } from '../core/content-types';
 import { bookKey } from '../core/course';
 import * as gen from '../content-generated';
+import type { CourseBookText } from '../i18n/course-text';
 
 export async function loadCatalog(): Promise<Catalog> {
   return gen.catalog as Catalog;
@@ -24,6 +25,8 @@ export const loadBooks = async () => gen.books as Book[];
 export const loadPhotos = async () => gen.photos as Photo[];
 export const loadVocab = async (code: string) => gen.languages[code] as VocabPack | undefined;
 export const loadCourseBook = async (subject: CourseSubject, band: AgeBand) => gen.course[bookKey(subject, band)] as CourseBook | undefined;
+/** Round 24 (D-170): a class book's Hindi or Gujarati text (bundled on native). */
+export const loadCourseBookText = async (lang: string, subject: CourseSubject, band: AgeBand) => gen.courseText[`${lang}/${bookKey(subject, band)}`] as CourseBookText | undefined;
 export async function downloadAllForOffline(_onProgress?: (done: number, total: number) => void): Promise<number> {
   return 0; // already on the device
 }

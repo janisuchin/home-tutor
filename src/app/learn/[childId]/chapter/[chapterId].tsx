@@ -8,7 +8,7 @@ import { View } from 'react-native';
 import { router, useLocalSearchParams } from 'expo-router';
 import { Button, Card, Notice, Row, Screen, Section, Txt } from '../../../../ui/kit';
 import { colors } from '../../../../ui/theme';
-import { useT, getLanguage } from '../../../../i18n';
+import { useT } from '../../../../i18n';
 import { useCatalog, useChild, useProgress } from '../../../../data/hooks';
 import { useAppState } from '../../../../data/store';
 import { learnerCountries } from '../../../../core/places';
@@ -20,14 +20,14 @@ import { chapterProgress, countryItems, parseChapterId, testIdOf } from '../../.
 import type { LadderStep } from '../../../../core/content-types';
 import { loadLadders } from '../../../../content/loader';
 import { stepTitle } from '../../../../i18n/steps';
-import { Board, Quiz, StatusPill } from '../../../../ui/Course';
+import { Board, CourseLanguageNotice, Quiz, StatusPill } from '../../../../ui/Course';
 
 export default function ChapterScreen() {
   const t = useT();
   const { childId, chapterId, test } = useLocalSearchParams<{ childId: string; chapterId: string; test?: string }>();
   const child = useChild(childId)!;
   const parsed = parseChapterId(chapterId);
-  const { book, loading } = useCourseBook(parsed?.subject, parsed?.band, child.country);
+  const { book, loading, notice } = useCourseBook(parsed?.subject, parsed?.band, child.country);
   const progress = useProgress(child);
   const chapter = book?.chapters.find((c) => c.id === chapterId);
   const cp = useMemo(() => (chapter && progress ? chapterProgress(chapter, progress.completed, progress.checkScores) : undefined), [chapter, progress]);
@@ -65,7 +65,7 @@ export default function ChapterScreen() {
   const written = !!chapter.lessons?.length;
   return (
     <Screen title={`${t('course.chapterN', { n: chapter.n })}: ${chapter.title}`} back={backTo} testID="course-chapter">
-      {getLanguage() !== 'en' ? <Notice icon="🔤" text={t('course.inEnglish')} /> : null}
+      <CourseLanguageNotice notice={notice(chapter.id)} />
       <Row>
         <Txt variant="label" style={{ flex: 1 }}>
           {t('course.yearOf', { band: parsed.band, subject: t(`subject.${parsed.subject}`) })}
