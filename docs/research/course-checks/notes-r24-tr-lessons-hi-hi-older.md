@@ -1,0 +1,190 @@
+# Recheck tr-lessons-hi-hi-older (Hindi lessons of hi-1214-c01 and hi-1517-c01)
+
+I compared 886 texts line by line: 437 in hi-1214-c01 and 449 in hi-1517-c01. That covers every lesson title, goal, hook, warm-up, page, board line, check, worked example, together question, practice question, remember box, activity, tutor guide and the chapter test. I compared them with the English as it is now. The English lessons match the English books, with no text differences and no shape problems. Before this recheck, the Hindi drafts were the same as the Hindi already in the app. Lessons, pages, steps, options and test questions are counted from 1 below.
+
+## What passed with no change
+
+- **Questions.** I worked all 88 questions again (44 in each chapter). In every one, the option at the English answer's position is still the only right option in the Hindi wording. Each question's options all differ, every explanation agrees with its answer, and no explanation names an option by its place.
+- **Titles.** The six lesson titles read exactly as the chapter plan lines.
+- **Dates and history in hi-1214-c01.**
+  - The pearl trade fell in the late 1920s and the 1930s (दशक). The interview was made in the 1990s, about a 1930s childhood.
+  - The 1885 painting of Akbar's court came about 300 years after his reign (1556-1605).
+  - Mansa Musa passed through Cairo in 1324, and al-Umari wrote about twelve years later. Mali is placed in the 1300s (1300 वाली सदी). The Catalan Atlas is dated 1375.
+  - Savarkar's 1909 book is secondary for 1857 but primary for 'Indian nationalists in the early 1900s' (1900 वाली सदी की शुरुआत).
+  - The 1920 shopping list and the 1920 school photo are dated as in the English.
+  - The 1995 film about the 1850s is dated as in the English.
+- **Dates and history in hi-1517-c01.**
+  - Cortés and the march of 1519-1521. Díaz finished about 1568, some fifty years later. The Tenochtitlan siege was in 1521, and the elders spoke about thirty years later.
+  - Book 12 of the Florentine Codex, Sahagún (ईसाई भिक्षु), Tlaxcala and smallpox are all as in the English.
+  - The Bayeux Tapestry is about 70 metres long, made in the 1070s, about 1066.
+  - The 1853-54 Japanese prints and more than 200 years of limits on foreign contact are as in the English. Marco Polo wrote about 1298-1299, and the Ming wall is as in the English.
+  - Ashoka: ईसा पूर्व 3री सदी and लगभग 261 ईसा पूर्व. The Kalinga sites धौली and जौगड़ are named as in NCERT Hindi.
+  - Great Zimbabwe was built by the ancestors of today's Shona, mostly 1000 वाली सदी से 1400 वाली सदी. The early-1900s colonial claim, the 1970s Rhodesian rule and the wrong option "built in the 1900s" match the English and keep its balanced words.
+- **Balance.**
+  - 1857 keeps both names side by side: 'सिपाही विद्रोह' and 'प्रथम स्वतंत्रता संग्राम'. Savarkar's book keeps its title.
+  - The Spanish and Nahua accounts are treated with the same caution as in the English. No faith, nation or judgement is added.
+  - Ashoka's remorse edict and the colonial passages stay as balanced as the English.
+- **Source-work terms.** Each keeps its precise sense:
+  - provenance = उत्पत्ति, origin = मूल, purpose = उद्देश्य
+  - reliability for a question = '... के लिए विश्वसनीय', utility = उपयोगिता
+  - corroboration = पुष्टि / समर्थन, cross-reference = स्रोतों का आपस में मिलान
+  - interpretation = व्याख्या, significance = महत्व, hindsight = बाद की समझ
+- **Address.** The learner is तुम and the adult is आप throughout.
+- **check-draft.** It printed ok for both files after the fixes.
+
+## Fixes (one line each)
+
+- hi-1214-c01, lesson 1 hook: "the pearling trade ... declined steeply" was "बहुत बुरी तरह गिर गया". decline = गिरावट. Changed it to "मोती निकालने के उस व्यापार में ... भारी गिरावट आई". (word choice)
+- hi-1214-c01, lesson 1 page 1 text: song changed from "गीत" to "गाना" (song = गाना). The question "why did the Gulf pearl trade decline?" changed from "क्यों गिरा" to "में गिरावट क्यों आई". (word choice)
+- hi-1214-c01, lesson 1 page 2 text: "a former pearl diver" was "किसी पुराने मोती-गोताखोर", which also reads as "an old diver". Changed it to "पहले मोती-गोताखोर रह चुके किसी आदमी से". Also objects changed from चीज़ें to वस्तुएँ (object = वस्तु), and "one viewpoint" from नज़रिया to दृष्टिकोण (house decision). (meaning)
+- hi-1214-c01, lesson 1 page 2 board line 4: "one viewpoint" changed from "एक नज़रिया" to "एक दृष्टिकोण". (word choice)
+- hi-1214-c01, lesson 1 page 3 text: "causes and results" changed from "कारण और परिणाम" to "कारण और नतीजे" (results = नतीजे; परिणाम is the key word for consequence). (word choice)
+- hi-1214-c01, lesson 1 example 3 problem: "Mughal emperor Akbar" changed from "बादशाह" to "सम्राट" (emperor = सम्राट). (word choice)
+- hi-1214-c01, lesson 1 together option 3: "A website summary of the event written in 2022" read "एक वेबसाइट सार". Changed it to "2022 में किसी वेबसाइट पर लिखा गया उस घटना का एक सारांश" (summary = सारांश). (style)
+- hi-1214-c01, lesson 1 tutor prepare: "your town" changed from "आपका शहर" to "आपका क़स्बा" (town = क़स्बा). (word choice)
+- hi-1214-c01, lesson 1 tutor if stuck: "someone else's account a year later" changed from "ब्योरा" to "विवरण" (account = विवरण). (word choice)
+- hi-1214-c01, lesson 1 tutor stretch: "1995 attitudes" changed from "1995 की सोच" to "1995 की सोच और नज़रियों" (attitudes = सोच और नज़रिए). (word choice)
+- hi-1214-c01, lesson 2 hook: "al-Umari collected stories" changed from "क़िस्से इकट्ठा किए" to "कहानियाँ इकट्ठा कीं" (story = कहानी). (word choice)
+- hi-1214-c01, lesson 2 warm-up explanation: "He took part in what he describes" read "जिस बात का ब्योरा देता है"; ब्योरा is the word for detail. Changed it to "वह जिन बातों के बारे में बताता है, उनमें उसने ख़ुद हिस्सा लिया था". (style)
+- hi-1214-c01, lesson 2 page 1 text: "everyday life" changed from "रोज़ की ज़िंदगी" to "रोज़मर्रा के जीवन". "no reason to hide" changed from "कोई वजह नहीं थी" to "कोई कारण नहीं था" (reason = कारण, house decision). (word choice)
+- hi-1214-c01, lesson 2 page 4 text and board line 2: "modern ideas" changed from "आज के विचार" to "आधुनिक विचार" (modern = आधुनिक). (word choice)
+- hi-1214-c01, lesson 2 example 1 problem: "al-Umari's account" changed from "वृत्तांत" to "विवरण" (account = विवरण, as the other history chapters write it). (word choice)
+- hi-1214-c01, lesson 2 example 1 answer: "wanted their power seen" changed from "ताक़त" to "शक्ति". (word choice)
+- hi-1214-c01, lesson 2 example 3 problem: "weights that fit one fixed set of sizes" read "आकारों". The same sentence already says "घन के आकार के" (cube-shaped), and आकार is the key word for shape. Changed it to "मापों के एक ही तय समूह में". (meaning)
+- hi-1214-c01, lesson 2 example 3 step 3: "this is less certain" changed from "कम पक्का" to "कम निश्चित" (certain = निश्चित). (word choice)
+- hi-1214-c01, lesson 2 tutor steps 1 and 4: "al-Umari's story" and "this story" changed from "क़िस्से" to "कहानी". (word choice)
+- hi-1214-c01, lesson 2 tutor mistake 4: "reading modern ideas into the past" changed from "आज के विचार" to "आधुनिक विचार". (word choice)
+- hi-1214-c01, lesson 2 tutor if stuck:
+  - "a familiar modern object" changed from "आज की किसी चीज़" to "किसी आधुनिक वस्तु".
+  - "route" changed from "रास्ता" to "रूट" (route = रूट).
+  - "that the town has buses" changed from "शहर" to "क़स्बे". (word choice)
+- hi-1214-c01, lesson 2 tutor stretch: "al-Umari's account" changed from "वृत्तांत" to "विवरण". (word choice)
+- hi-1214-c01, lesson 3 page 1 text: "not a reason to give up" and "no shared reason" changed from "वजह" to "कारण". (word choice)
+- hi-1214-c01, lesson 3 page 3 text: "no reason to take sides" changed from "कोई वजह" to "कोई कारण". (word choice)
+- hi-1214-c01, lesson 3 page 4 text: "repeating stories" changed from "क़िस्से" to "कहानियाँ". (word choice)
+- hi-1214-c01, lesson 3 example 1 problem: "al-Umari's account" changed from "वृत्तांत" to "विवरण". (word choice)
+- hi-1214-c01, lesson 3 example 1 answer: "exact amounts are less certain" changed from "कम पक्की" to "कम निश्चित". (word choice)
+- hi-1214-c01, lesson 3 together option 1: "a dated newspaper report" changed from "अख़बार की ख़बर" to "अख़बार की रिपोर्ट" (report = रिपोर्ट). (word choice)
+- hi-1214-c01, lesson 3 together explanation: "reasons to tell it their way" changed from "वजहें" to "कारण". (word choice)
+- hi-1214-c01, lesson 3 activity material 1: "your family, town or country" changed from "शहर" to "क़स्बे", and "a newspaper report" changed from "ख़बर" to "रिपोर्ट". (word choice)
+- hi-1214-c01, lesson 3 tutor prepare: "a family or local example" changed from "परिवार या आसपास का कोई उदाहरण" to "परिवार का या कोई स्थानीय उदाहरण" (local = स्थानीय). (word choice)
+- hi-1214-c01, lesson 3 tutor if stuck: "an everyday case" changed from "रोज़ की ज़िंदगी का कोई मामला" to "रोज़मर्रा का कोई मामला". (word choice)
+- hi-1214-c01, test question 4, option 3: "the richest port in the region" changed from "इलाके" to "क्षेत्र" (region = क्षेत्र). (word choice)
+- hi-1214-c01, test question 6 question and explanation: "his account" and "second-hand accounts" changed from "वृत्तांत" to "विवरण". (word choice)
+- hi-1214-c01, test question 7: "the crowd at a festival" changed from "उत्सव" to "त्योहार" (festival = त्योहार). (word choice)
+- hi-1214-c01, test question 10, option 1: "a foreign traveller's account" changed from "वृत्तांत" to "विवरण". (word choice)
+- hi-1517-c01, lesson 1 warm-up explanation: "does not make it certain" changed from "पक्का" to "निश्चित". (word choice)
+- hi-1517-c01, lesson 1 page 2 check explanation: "choices and edits shape what they show" was "चुनाव और बदलाव" (changes). Changed it to "चुनाव और संपादन" (edit = संपादन). (word choice)
+- hi-1517-c01, lesson 1 page 3 text and board line 3: "other accounts" and "his account" changed from "वृत्तांत" to "विवरण" (three places). (word choice)
+- hi-1517-c01, lesson 1 page 4 text: "plays down setbacks" was "नाकामियों को कम करके बताती हैं" (failures). A setback is a check on the way, not a failure. Changed it to "झटकों को कम करके बताती हैं". (meaning)
+- hi-1517-c01, lesson 1 page 5 text: "a balanced account" changed from "वृत्तांत" to "विवरण", and "praises the emperor" changed from "बादशाह" to "सम्राट". (word choice)
+- hi-1517-c01, lesson 1 example 1 step 4 and answer: "a neutral account" and "an account of the Mexica side" changed from "वृत्तांत" to "विवरण". (word choice)
+- hi-1517-c01, lesson 1 together question: "Bernal Díaz's account" changed from "वृत्तांत" to "विवरण". (word choice)
+- hi-1517-c01, lesson 1 practice 3 explanation: "governments have reasons to look good" changed from "वजहें" to "कारण". (word choice)
+- hi-1517-c01, lesson 1 practice 4 question: "his account" changed from "वृत्तांत" to "विवरण". (word choice)
+- hi-1517-c01, lesson 1 tutor prepare: "A short extract from a translation of Cortés's second letter or of Bernal Díaz" read "कोर्टेस की दूसरी चिट्ठी या बर्नाल डियाज़ के किसी अनुवाद का". That reads as the letter itself, or a translation of Díaz only. Changed it to "कोर्टेस की दूसरी चिट्ठी के या बर्नाल डियाज़ की किताब के किसी अनुवाद से एक छोटा-सा अंश". (meaning)
+- hi-1517-c01, lesson 1 tutor if stuck: "a modern pair" changed from "आज के ज़माने की" to "आधुनिक ज़माने की". (word choice)
+- hi-1517-c01, lesson 1 tutor stretch: "a European traveller's account" changed from "वृत्तांत" to "विवरण". "a balanced judgement of Akbar" changed from "संतुलित मूल्यांकन" to "अकबर पर संतुलित फ़ैसले" (judgement = फ़ैसला, as the chapter's "अच्छा फ़ैसला" writes it). (word choice)
+- hi-1517-c01, lesson 2 page 2 text:
+  - "Look for four signs" changed from "निशानों" to "संकेतों". निशान is a mark; the sign meant here is an indication. The change was made in four places.
+  - "each label carries a judgement" changed from "हर नाम के साथ" to "हर लेबल के साथ" (label = लेबल). (word choice)
+- hi-1517-c01, lesson 2 page 4 heading: "Usefulness (utility) depends on the question" lost the "(utility)" the English gives. Changed it to "उपयोगिता (utility) सवाल पर निर्भर करती है". (word choice)
+- hi-1517-c01, lesson 2 page 4 text: "a neutral account" changed from "वृत्तांत" to "विवरण". (word choice)
+- hi-1517-c01, lesson 2 example 1 answer: "and for that reason" changed from "इसी वजह से" to "इसी कारण". (word choice)
+- hi-1517-c01, lesson 2 example 2 step 4: "no single balanced account" changed from "वृत्तांत" to "विवरण". (word choice)
+- hi-1517-c01, lesson 2 practice 2 question: "the clearest sign of bias by omission" changed from "निशान" to "संकेत". (word choice)
+- hi-1517-c01, lesson 2 practice 4, option 1: "attitudes and aims" changed from "सोच और लक्ष्यों" to "सोच और नज़रियों तथा लक्ष्यों" (attitudes = सोच और नज़रिए). (word choice)
+- hi-1517-c01, lesson 2 practice 7 explanation: "makes the account unfair" changed from "वृत्तांत" to "विवरण". (word choice)
+- hi-1517-c01, lesson 2 activity step 3: "what each leaves out (price, ...)" changed from "क़ीमत" to "दाम" (price = दाम; क़ीमत is worth). (word choice)
+- hi-1517-c01, lesson 2 tutor step 3 and tutor mistake 3: "the four signs" and "stronger signs" changed from "निशान" to "संकेत". (word choice)
+- hi-1517-c01, lesson 2 tutor mistake 1: "useful for attitudes and aims" changed from "सोच और लक्ष्यों" to "सोच और नज़रियों तथा लक्ष्यों". (word choice)
+- hi-1517-c01, lesson 3 hook: "the first accounts", "their own account" and "the Spanish and Nahua accounts" changed from "वृत्तांत" to "विवरण". (word choice)
+- hi-1517-c01, lesson 3 warm-up option 1: "its maker's attitudes and aims" changed from "सोच और लक्ष्य" to "सोच और नज़रिए तथा लक्ष्य". (word choice)
+- hi-1517-c01, lesson 3 page 2 text, check question and check option 3: "Spanish accounts", "the Nahua account" and "the Spanish account" changed from "वृत्तांत" to "विवरण". (word choice)
+- hi-1517-c01, lesson 3 page 3 text: "one side's account for the other's" changed from "वृत्तांत" to "विवरण" (two places). (word choice)
+- hi-1517-c01, lesson 3 page 5 check option 2: "so it plays down setbacks" changed from "नाकामियों" to "झटकों", as on lesson 1 page 4. (meaning)
+- hi-1517-c01, lesson 3 example 1 step 4: "Cross-reference:" changed from "मिलान:" to "स्रोतों का आपस में मिलान:" (cross-reference = स्रोतों का आपस में मिलान, as the hook and the tutor prepare line write it). (word choice)
+- hi-1517-c01, lesson 3 example 2 problem: "Marco Polo's account of China" changed from "वृत्तांत" to "विवरण". (word choice)
+- hi-1517-c01, lesson 3 example 2 step 4: "these omissions" changed from "छूटी हुई बातें" to "छोड़ी गई बातें" (omission = छोड़ी गई बातें). (word choice)
+- hi-1517-c01, lesson 3 example 2 answer: changed to "स्रोतों के आपस में मिलान से पोलो के विवरण ...; छोड़ी गई बातें सावधानी का कारण हैं". This puts cross-reference, account, omission and reason into the house words. (word choice)
+- hi-1517-c01, lesson 3 example 3 step 4: "Context and cross-reference:" changed from "संदर्भ और मिलान:" to "संदर्भ और स्रोतों का आपस में मिलान:". (word choice)
+- hi-1517-c01, lesson 3 example 3 answer: "Very useful for popular attitudes; limited for official decision-making" read "आम लोगों की सोच ...; सरकारी फ़ैसलों के लिए सीमित". Changed it to "आम लोगों की सोच और नज़रियों के लिए बहुत उपयोगी; सरकार ने निर्णय कैसे लिए, इसके लिए सीमित, जिसके लिए सरकारी रिकॉर्ड चाहिए". The terms used are attitudes = सोच और नज़रिए and decision-making = निर्णय लेना. (word choice)
+- hi-1517-c01, lesson 3 practice 4, option 1: "a reason for caution" changed from "एक वजह" to "एक कारण", and "his account" changed from "वृत्तांत" to "विवरण". (word choice)
+- hi-1517-c01, lesson 3 practice 4 explanation: "An omission alone does not prove" was "सिर्फ़ किसी बात का छूट जाना". Changed it to "अकेले कोई छोड़ी गई बात किसी स्रोत को ग़लत साबित नहीं करती". (word choice)
+- hi-1517-c01, lesson 3 practice 5, option 3: "a summary of the whole source" changed from "सार" to "सारांश" (summary = सारांश). The verb "summarise" stays "सार लिखना", as in the chapter contents. (word choice)
+- hi-1517-c01, lesson 3 practice 6, option 2: "List every source you know" read "तुम्हें पता हर स्रोत की सूची दे". Changed it to "जितने स्रोत तुम्हें पता हैं, उन सबकी सूची दे". (style)
+- hi-1517-c01, lesson 3 practice 6, option 3: "impossible" changed from "नामुमकिन" to "असंभव" (impossible = असंभव). (word choice)
+- hi-1517-c01, lesson 3 practice 7 question and option 1: "a Spanish account" and "a Nahua account" changed from "वृत्तांत" to "विवरण". (word choice)
+- hi-1517-c01, lesson 3 practice 7 explanation: "the strongest check" changed from "परख" to "जाँच" (check = जाँचना). (word choice)
+- hi-1517-c01, lesson 3 remember 1: "Cross-reference with three checks" changed from "मिलान करो" to "स्रोतों का आपस में मिलान करो". (word choice)
+- hi-1517-c01, lesson 3 tutor prepare, tutor step 5 and tutor step 8: "planning grid", "the five-box planning grid" and "against the grid" changed from "तालिका" (table) to "ग्रिड" (grid = ग्रिड). (word choice)
+- hi-1517-c01, lesson 3 tutor steps 1 and 3: "Spanish and Nahua accounts" and "two Spanish accounts" changed from "वृत्तांत" to "विवरण". (word choice)
+- hi-1517-c01, lesson 3 tutor step 2: "the three cross-referencing checks" changed from "मिलान की तीनों जाँचें" to "स्रोतों के आपस में मिलान की तीनों जाँचें". (word choice)
+- hi-1517-c01, test question 2 explanation: "authors protect their reputations" changed from "साख बचाते हैं" to "साख की रक्षा करते हैं" (protect = रक्षा करना). (word choice)
+- hi-1517-c01, test question 4, option 3: "a diary with spelling mistakes" changed from "वर्तनी" to "स्पेलिंग", the word the app uses for spelling. (word choice)
+- hi-1517-c01, test question 6, option 1: "had reasons to show" changed from "वजहें थीं" to "कारण थे". (word choice)
+- hi-1517-c01, test question 7, option 2: "an Arab merchant's travel account" changed from "यात्रा-वृत्तांत" to "यात्रा-विवरण". (word choice)
+
+## Kept on purpose
+
+- reliable = विश्वसनीय. Here it means a source that can be trusted for a given question. The plan line and the other history chapters use विश्वसनीय; the house भरोसेमंद is the everyday and science word.
+- persuade = क़ायल करना. This matches the chapter contents, which use it for the purpose and propaganda meanings. The house word is मनाना. This is for the reviewer to settle, together with the contents.
+- one-sided = एकतरफ़ा, as the contents' bias meaning writes it. The house spelling is एक-तरफ़ा.
+- reference a source = स्रोत का हवाला देना. In these chapters संदर्भ means context, so it cannot also stand for reference.
+- list = सूची. The app and the history chapters mostly write सूची; the house word is लिस्ट.
+- island = द्वीप, kept in "मायोर्का द्वीप", a place name. The house word is टापू.
+- tax = कर, kept in history (NCERT). The house word is टैक्स.
+- kind = तरह, as the contents' nature meaning writes it ("किस तरह का"). The house word is किस्म.
+- fare = "सफ़र का किराया", kept for "the price of travel".
+- summarise = "सार लिखना", kept as the contents' hard part writes it. Only the noun summary became सारांश.
+- Key words that are not in the list are used the same way each time:
+  - hindsight = बाद की समझ
+  - silence = चुप्पी
+  - content = सामग्री
+  - omen = अपशकुन
+  - smallpox = चेचक
+- edict = शासनादेश, the list word, and Rock Edict = शिला-शासनादेश.
+
+## Needs a sense
+
+- needs a sense: sign = संकेत (an indication or clue of bias in a source), hi-1517-c01 lesson 2. The list's हस्ताक्षर करना (to sign your name) and चिह्न (a symbol in maths) do not fit here.
+- needs a sense: power = शक्ति (a ruler's might, shown off with gold), hi-1214-c01 lesson 2. The list's शक्ति is electrical power in watts. power = सत्ता is used for "an authority set the standard" and for falling from power.
+- needs a sense: neutral = निष्पक्ष (an account that is fair and unbiased), hi-1517-c01. "stayed neutral" (took no side) = तटस्थ. The list's उदासीन is the chemistry word.
+- needs a sense: allies = सहयोगी (Cortés's Indigenous allies, such as Tlaxcala), hi-1517-c01. The list's मित्र राष्ट्र is the world-war Allies.
+- needs a sense: weights = बाट (standard stone weights for trade), hi-1214-c01 lesson 2.
+- needs a sense: notice = सूचना (a public notice or poster), hi-1214-c01.
+- needs a sense: subjects = प्रजा (the people a ruler governs), hi-1517-c01.
+- needs a sense: copy = नकल करना (one source copying another), both chapters.
+- needs a sense: test = परखना (to test a claim against other sources), both chapters.
+- needs a sense: report = विवरण (al-Umari's written account) in hi-1214-c01. रिपोर्ट stays for a newspaper or official report.
+- needs a sense: scan = स्कैन (a scanned copy of a document), hi-1214-c01.
+- needs a sense: record = दर्ज करना / रिकॉर्ड करना (to record a memory or an interview), hi-1214-c01. The noun "records" = रिकॉर्ड.
+- needs a sense: credit = श्रेय (credit for a deed, as in "gave Cortés the credit"), hi-1517-c01.
+- needs a sense: interest = हित / फ़ायदा (whose interest a telling serves), hi-1517-c01.
+- needs a sense: rule = शासन (a ruler's or a state's rule over a city), both chapters.
+- needs a sense: salt = नमक and money = मुद्रा (paper money in Polo's China), hi-1517-c01 lesson 3.
+- needs a sense: relief = राहत (famine relief), hi-1517-c01.
+- needs a sense: argument = बहस (a dispute to win), hi-1214-c01 lesson 3.
+- needs a sense: model = नमूना (a model answer), hi-1517-c01.
+- needs a sense: mark = जाँचना (to mark the learner's work), hi-1517-c01 tutor.
+- needs a sense: position = स्थिति (in a position to know), both chapters.
+- needs a sense: area = इलाका (the area a source covers), hi-1214-c01. land = इलाका ("the richest king in the land"), hi-1214-c01 lesson 3.
+- needs a sense: disaster = तबाही (the fall of Tenochtitlan), hi-1517-c01 lesson 3.
+- needs a sense: distortion = तोड़-मरोड़ (twisting the truth), as in the contents, hi-1517-c01.
+- needs a sense: product = सामान (goods in an advert), as in the contents' teach tip, hi-1517-c01.
+- needs a sense: celebrate = गुणगान करना (a source that praises a ruler), hi-1517-c01.
+- needs a sense: hook = the app label "यह क्यों ज़रूरी है", in the tutor steps of both chapters.
+
+## Results
+
+- **Texts compared:** 886 (437 + 449). Of these, 97 changed: 39 in hi-1214-c01 and 58 in hi-1517-c01. They are given above in 85 fix lines.
+- **Fixes by kind (fix lines):**
+  - meaning 5: former diver, sizes against shapes, setbacks (two places) and the tutor-prepare translation line
+  - number or date 0
+  - question 0
+  - safety 0
+  - word choice 77: account = विवरण in about 41 places, plus sign, viewpoint, emperor, reason, attitudes, cross-reference, grid, modern, certain, town, story, price and others
+  - style 3
+- **Not changed:** questions, answers, titles, dates and balance passed with no change.
+- **check-draft:** ok for both files.
+- **For the merge:** the app's Hindi course text for these two chapters still holds the old lesson text. It should take these files.
