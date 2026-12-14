@@ -18,7 +18,19 @@ each English key word**. Rounds 1 to 23 are summarised below.
   (0001 to 0005 exist) and **no Durable Object change**: only app code and content (the class books and
   their Hindi and Gujarati files). Then:
   `E2E_BASE_URL=https://home-tutor.german-journey.workers.dev E2E_UNLOCKED_URL=https://home-tutor-unlocked.german-journey.workers.dev npx playwright test`.
-- **Round 23 is live on both editions** (deployed from the PC on 2026-12-14, 04:10-04:12 UTC, main
+- **Round 24 is live on both editions** (deployed from the PC on 2026-12-14, 10:47-10:49 UTC, main
+  fb429e8; no migration, "No migrations to apply" on both). Health (the right edition on each), the
+  classroom WebSocket, the live service worker (212ea1157c normal, 32f1259c4b review) and the class books
+  (the Hindi maths 9-11 file, the Gujarati history 15-17 file, the corrected science 15-17 English) were
+  checked on both; CI green on main. Live e2e from the PC: **198 of 201 in the first full run** (12.4
+  min, a slow link): three timed out waiting for the network (the Hindi practice item of 9-11, its
+  Gujarati twin passing; the full Hindi offline save over 150 s; teach together on the desktop) and all
+  three passed on an immediate rerun (phone 4 of 4, desktop 3 of 3 with the no-leftovers check), so
+  every live test passed, **the 4 round 24 tests** (the class book in Hindi and Gujarati) in the first
+  run. Databases after: normal edition 0 accounts, 0 records, 0 tutor notes (this run's 9 rate-limit
+  rows deleted, 29 older harmless test rows remain); review edition unchanged (the owner's account: 1
+  session, 34 records, 1 passkey; 0 tutor notes).
+- **Round 23 was live on both editions** (deployed from the PC on 2026-12-14, 04:10-04:12 UTC, main
   a7c6f10; no migration, "No migrations to apply" on both). Health (the right edition on each), the
   classroom WebSocket, the live service worker (07057fca9b normal, 5da9e16192 review) and a class book
   (mathematics 9-11) were checked on both; CI green on main. Live e2e from the PC: **197 of 197 in the
