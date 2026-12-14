@@ -26,7 +26,11 @@ function checkQ(where: string, q: CheckQuestion | undefined, e: string[]) {
   if (new Set(q.options.map((o) => o.trim().toLowerCase())).size !== q.options.length) e.push(`${where}: options must differ`);
   if (!Number.isInteger(q.answer) || q.answer < 0 || q.answer >= q.options.length) e.push(`${where}: answer index out of range`);
   if (!str(q.explain)) e.push(`${where}: explain required`);
+  else if (BY_POSITION.test(q.explain)) e.push(`${where}: the explanation names an option by its place (the screen mixes the order)`);
 }
+
+/** The screen mixes the order of the options, so "the first option" or "option B" can point at the wrong one. */
+const BY_POSITION = /\b(first|second|third|fourth|last|top|bottom)( two| three)? (options?|answers?|choices?)\b|\b(option|answer|choice) ?[(]?[A-D1-4]\b[)]?/i;
 
 function between(where: string, what: string, list: unknown, lo: number, hi: number, e: string[]): list is unknown[] {
   if (!Array.isArray(list)) {
