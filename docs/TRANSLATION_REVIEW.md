@@ -13,7 +13,7 @@ In the project folder:
 npm run i18n:export hi        (or: npm run i18n:export gu)
 ```
 
-This writes nine CSV files per language into `i18n-review/` (the folder is not committed):
+This writes ten CSV files per language into `i18n-review/` (the folder is not committed):
 
 | File | What it holds | Texts per language |
 |---|---|---|
@@ -26,8 +26,9 @@ This writes nine CSV files per language into `i18n-review/` (the folder is not c
 | `<lang>-careers.csv` | since round 18, the 55 careers (title, description, three things to try at home) and the words around them: the career families (section headings), the subjects (pills) and the interests (`item` is `families`, `subjects` or `interests` and `field` the English word) | about 340 |
 | `<lang>-books.csv` | since round 19, why each of the 389 books is suggested, its note for adults (191 books have one) and the 68 genre labels on the pills (`item` is the book id, or `genres` with `field` the English genre). The book titles and authors stay as published and are not in the file | about 650 |
 | `<lang>-country-lessons.csv` | since round 20, the full lesson text of the 116 country history activities that are not on a ladder (the 99 of the country catalog and 17 more that already had a translated title); since round 21 also the 107 country geography activities (`ge-in-`, `ge-ae-`, `ge-gb-`, `ge-us-`, `ge-pk-`) and the 19 other core activities that had no lesson text in Hindi or Gujarati (9 science, 3 writing, 2 maths, 2 reading, 2 money and the world map and compass item; `ac-`, `re-` and `wr-` ids): hook, steps, safety lines, the Basic, Better and Advanced versions, the adult note and the checks. `item` is the activity id (`hi-in-`, `hi-ae-`, `hi-gb-`, `hi-us-`, `hi-pk-` for history) | about 4,130 |
+| `<lang>-class-book.csv` | since round 24, the class books (D-170): each book's introduction and the contents of all 280 chapters (title, big idea, what the child will learn, the lesson plan, key words, what children find hard and the teaching tip), and the full text of chapter 1 of every book (20 chapters, 70 lessons: pages, board notes, worked examples, the questions with their options and explanations, the remember box, the activity with its safety line, the tutor guide and the chapter test). `item` is the chapter id (`ma-911-c01` is maths 9-11 chapter 1; `ma-`, `sc-`, `hi-`, `ge-` for maths, science, history and geography), or `intro` for the book's introduction | about 17,660 |
 
-Start with `ui`, `steps` and `titles` (small and seen most), then `careers`, `books` (the notes for adults first), `activities` (its safety lines first) and `country-lessons` (dates and names first), `practice`, then `lessons`. The
+Start with `ui`, `steps` and `titles` (small and seen most), then `careers`, `books` (the notes for adults first), `activities` (its safety lines first) and `country-lessons` (dates and names first), `class-book` (the chapter 1 questions and safety lines first, then the contents), `practice`, then `lessons`. The
 `lessons` and `practice` files can be filtered by the `item` column; item ids start with the subject
 (`ma-`/`mf-` maths, `sc-`/`sf-` science, `re-`/`rf-` reading, `wr-`/`wf-` writing, `hi-`/`hf-`
 history, `ge-`/`gf-` geography) and LEARN IT lessons have `-l-` in them.
@@ -612,3 +613,153 @@ Please check, as a reviewer (Gujarati):
       say બીચ. Which for the 3-5 step?
 - [ ] material: પદાર્થ now names the material of old buildings too, where બાંધકામની સામગ્રી is the usual
       phrase. Acceptable?
+
+### Round 24: the class book
+
+Round 24 translated the class books (D-170, D-172): the introduction and contents of all 20 books (280
+chapters) and the full text of chapter 1 of every book (70 lessons and 20 chapter tests) in each
+language; the other chapters show their lessons in English with a note. Every file was drafted by one
+helper and rechecked by another, who worked every question again (notes in
+`docs/research/course-checks/notes-r24-tr-*.md`). They are in `<lang>-class-book.csv`. Done:
+
+- [x] The house words of the key word list (D-171) in every chapter; a key word with a real second
+      meaning is listed under `senses` (Hindi 70, Gujarati 71).
+- [x] Every date and number kept in the English order; a century (the 1800s) is a सदी / સદી, a decade
+      (the 1850s) a दशक / દાયકો; BCE as ई.पू. / ઈ.સ. પૂર્વે.
+- [x] Names that read as a word got a safe spelling: Ling लीना / લીના (लिंग, લિંગ mean gender), Juma
+      जोमो (जुमा is Friday), Ana एना / અના, Ade આદે, Esi એસિ (એસી reads as AC), Sara સારાહ (સારા is
+      good), Ben બૅન (બેન is sister), Mere मैरे, River Senna सेन्ना / સેન્ના (सेना is army).
+- [x] Gujarati: clockwise ઘડિયાળની દિશામાં and anticlockwise ઘડિયાળની ઊંધી દિશામાં, block graph
+      બ્લૉક-આલેખ, Rosetta રોસેટા, મિલિમીટર and ઉલટાવો are now house terms; a bike is a bicycle (સાઇકલ).
+
+Please check, as a reviewer (Hindi):
+
+- [ ] word problem: शब्द-सवाल (a calque, in every maths book) or the traditional इबारती सवाल?
+- [ ] fair test: सही जाँच (house word, the steps and the 6-8 and 9-11 books; the 6-8 board bridges it as
+      निष्पक्ष जाँच (सही जाँच)); fair on its own stays निष्पक्ष. सही जाँच can also read as the correct
+      test (9-11 warm-up: इनमें से सही जाँच कौन-सी है?).
+- [ ] millions of years: लाखों साल everywhere in the app (strictly too small; दसियों लाख or करोड़ों
+      would be exact).
+- [ ] गर्माहट and गरमाहट are both used.
+- [ ] seaweed = समुद्री घास (सीवीड); salt: लवण is the chemistry key word, नमक for table salt.
+- [ ] Roman numerals (maths 9-11 and 12-14): each line carries a Hindi word (यानी, लिखेंगे, रोमन अंकों
+      में) so the script check passes; the I V X L C D M memory line stays English with a Hindi gloss;
+      BIDMAS keeps the English words in brackets; place-value headings are written in full (मिलियन | सौ
+      हज़ार | ...); a few lines use an unusual word order to keep the numbers in the English order (9-11
+      test question 8 is the most awkward).
+- [ ] history: centuries are written N वाली सदी (the 1800s = 1800 वाली सदी), decades N का दशक; is that
+      natural? The 9-11 test asks 1800 वाले साल so the answer is not given away; digit ordinals 4थी,
+      3री, 19वीं सदी.
+- [ ] tomb = क़ब्र (मक़बरा may read better for royal tombs); संदर्भ is the house word for reference and
+      context (history 15-17 chapter 15 keeps हवाला in its pages, as the steps do).
+- [ ] science 9-11: anomaly = असामान्य नतीजा (house) where the LEARN IT lesson says विसंगति; units in
+      words (सेमी, सेकंड, मिलीलीटर), mL once.
+- [ ] science 15-17: the house words light = रोशनी and sun = सूरज now stand in the teenage chapter too,
+      where NCERT science says प्रकाश and सूर्य (प्रकाश संश्लेषण stays); integer = पूर्णांक (NCERT
+      पूर्ण संख्या is 0, 1, 2, ... only).
+- [ ] maths 15-17 and science 12-14: proof by contradiction = विरोधाभास द्वारा उपपत्ति (or विरोधोक्ति);
+      truncate = अंक काटना (no NCERT term found); HCF and LCM named in full once, then in Latin letters;
+      hazard in science = ख़तरा (geography uses संकट); block = ब्लॉक (गुटका is also a tobacco product).
+- [ ] geography: record = लिखना reads narrowly where the record is a photo or a drawing; bodies of
+      water = जल-स्रोत; push and pull factors = धक्का / खिंचाव कारक where NCERT says प्रतिकर्ष /
+      अपकर्ष कारक; megacity = महानगर; vulnerability = संवेदनशीलता; town = क़स्बा.
+- [ ] geography 9-11 chapter 1: the compass rose lines NW N NE / SW S SE carry a Hindi gloss after the
+      last column; the grid board label स्तंभ has extra spaces to line A B C up (Devanagari widths vary
+      in the board font); direction options are Hindi words with (N, NE, ...) in the explanation; the WE
+      (West-East) trick stays in English letters; Never Eat Soggy Waffles = उठो, पूरी दाल पकाओ (as in
+      the steps); column = कॉलम (house) where NCERT maths says स्तंभ; the grid square is ख़ाना with the
+      nukta in one book and खाना in the contents.
+- [ ] geography 12-14 chapter 1: shape = आकार and size = माप (distortion = a change in माप, आकार, दूरी
+      या दिशा).
+- [ ] geography 15-17 chapter 1: horizontal equivalent = क्षैतिज तुल्यमान (NCERT practical geography may
+      say क्षैतिज तुल्यांक); back bearing = पश्च दिक्कोण (older NCERT surveying says दिक्मान for
+      bearing); nucleated and dispersed = गुच्छित / बिखरा हुआ (NCERT परिक्षिप्त is given once, where the
+      patterns are defined); spring line = ज़मीन से फूटने वाले झरनों की रेखा; railway = रेलवे लाइन
+      (house) where the draft said रेलमार्ग; drainage pattern =
+      अपवाह पैटर्न (NCERT प्रतिरूप); command word = निर्देश शब्द; viewpoint (a map symbol) = दृश्य-बिंदु;
+      options in letters only (SSW) carry the Hindi name in brackets; a British A road = A सड़क (मुख्य
+      सड़क).
+- [ ] history chapter 1: Qin Shi Huang = चिन शी हुआंग (books also write छिन or किन); grandparents and
+      aunts are fixed as paternal or maternal in each example (नानी एसी, दादा वेई, हसन चाचा, फ़ातिमा
+      बुआ); Grandma Amina = अमीना, बच्चों की दादी-नानी.
+- [ ] history 12-17 chapter 1: reliable = विश्वसनीय (the plan and the key word विश्वसनीयता) where the list
+      says भरोसेमंद; Mexica = मेक्सिका (मेशीका is closer); Sima Qian = सिमा चियान; Rock Edict =
+      शिला-शासनादेश (books also say शिलालेख); Mutiny and First War of Independence = सिपाही विद्रोह /
+      प्रथम स्वतंत्रता संग्राम; the 15-17 contents say क़ायल करना (persuade) and एकतरफ़ा (one-sided)
+      where the house list says मनाना and एक-तरफ़ा, and the lessons follow the contents.
+
+Please check, as a reviewer (Gujarati):
+
+- [ ] multiple: the app says ગુણક (the lessons' word, kept by the one-word rule) for multiple and for
+      multiplier; GSEB says અવયવી for multiple (લ.સા.અ. = લઘુતમ સામાન્ય અવયવી, now used for LCM in the
+      class book) and ગુણક for multiplier. Switch multiple to અવયવી everywhere?
+- [ ] series: શ્રેણી is also sequence; GSEB says શ્રેઢી.
+- [ ] composite: સંયોજિત (house) where GSEB says વિભાજ્ય સંખ્યા (not used because વિભાજ્ય is divisible
+      in the same chapter).
+- [ ] counters: ગોટી (young book) and કાઉન્ટર (the others); cost: ખર્ચ reads as expense in the young
+      book, where કિંમત may fit better.
+- [ ] maths 3-5 and 6-8 chapter 1: the English warns that fourteen and forty sound alike and that
+      children say thirty-ten after 39; Gujarati number names (ચૌદ / ચાલીસ, ઓગણચાલીસ / ચાલીસ) do not
+      invite these slips, so a slip Gujarati children really make could replace them. Goose = હંસ (also
+      swan); Amara = આમારા (અમારા means our).
+- [ ] hundred square: the key word is સો-ખાનાં, the lessons and plan write 100-ખાનાં (the digit keeps the
+      number check).
+- [ ] maths 9-11 and 12-14 chapter 1: Roman numerals carry a Gujarati word (લખાય, એટલે, રોમન અંકમાં);
+      colour counters પ / લ (પીળું / લાલ); BIDMAS keeps the English words in brackets; bank balance =
+      બૅલેન્સ (older lessons) while the chapter's learn line says બૅન્ક ખાતાની બાકી રકમ; diver = મરજીવો
+      (masculine; the English diver is she, so the lines stay neutral).
+- [ ] maths 15-17 and science 12-14 chapter 1: prefix = પૂર્વગ (GSEB physics; ઉપસર્ગ is grammar);
+      measuring cylinder = માપન નળાકાર (GSEB may say અંકિત નળાકાર); interpolation and extrapolation =
+      આંતરવેશન / બહિર્વેશન; balance = વજનકાંટો or ત્રાજવું; simplest form = અતિસંક્ષિપ્ત સ્વરૂપ; IV and DV
+      written out as સ્વતંત્ર ચલ / આધારિત ચલ; axis (અક્ષ) is feminine in science 12-14 and masculine in
+      most other files.
+- [ ] science: smooth = સરળ (the steps' key word) where a surface is લીસું in the lessons; table column =
+      કૉલમ in the lessons (key word સ્તંભ, which is also a bar in સ્તંભાલેખ); plate (a dish) = ડિશ;
+      amount = પ્રમાણ; table sugar and salt = ખાંડ, મીઠું (the key words શર્કરા, ક્ષાર are the chemistry
+      words); fair meaning reasonable = વાજબી; leaf = પાંદડું (the list's પાન reads like page next to
+      પાનું); start each step with a doing word = દરેક પગલું ક્રિયા બતાવતા શબ્દથી લખો (Gujarati puts the
+      verb last).
+- [ ] science contents: volume = ઘનફળ (house) where GSEB science also says કદ; solute and soluble share
+      one word (solute = દ્રાવ્ય પદાર્થ?); sound = ધ્વનિ glossed (અવાજ) at first use; plants as a group
+      = વનસ્પતિ; xylem = જલવાહક; larva = ડિંભ (ઇયળ is a caterpillar).
+- [ ] science 15-17 and history 12-14 chapter 1: categoric and continuous = વર્ગીકૃત / સતત ચલ; zero error
+      = શૂન્ય ત્રુટિ; parallax error = દૃષ્ટિસ્થાનભેદની ત્રુટિ; peer review = સમકક્ષ સમીક્ષા; the
+      balance is ત્રાજવું (house) where kitchen and digital scales are વજનકાંટો; hindsight = પાછળથી મળેલી
+      સમજ; 1857 uprising = 1857નો વિપ્લવ; Savarkar's book is translated from the English quote (the
+      Gujarati edition is better known as 1857નું સ્વાતંત્ર્ય સમર, which would add a number); Joon = જુન
+      (not June); southern Africa = આફ્રિકાનો દક્ષિણ ભાગ; respectful plural for Mansa Musa and al-Umari.
+- [ ] hazard and disaster: the class book says સંકટ for hazard and આપત્તિ for disaster so they can be told
+      apart; the geography lessons say આપત્તિ for hazard.
+- [ ] desalination: the house word is a colon gloss (ડિસેલિનેશન: પાણીમાંથી મીઠું દૂર કરવું); coined words:
+      easting પૂર્વાંક, northing ઉત્તરાંક, ice core બરફનો નમૂનો, beach nourishment રેતી પૂરણ.
+- [ ] scale: સ્કેલ (house) everywhere in the geography chapters, and map scale નકશાનું પ્રમાણમાપ in the
+      list; symbol on maps = સંકેત (house) where the lessons say ચિહ્ન; drought = દુષ્કાળ in the class
+      book where the lessons also say દુકાળ; tithe = દશાંશ કર (દશાંશ alone is decimal); guild = મહાજન
+      (શ્રેણી is series).
+- [ ] geography contents: sun = સૂરજ (house, the 3-5 book) where older books and lessons say સૂર્ય; globe
+      = ગ્લોબ (house) where a LEARN IT lesson says ગોળો; millions of years = લાખો વર્ષો; જળાશયો for
+      bodies of water and for reservoir; renewable is written પુનઃપ્રાપ્ય and નવીનીકરણીય.
+- [ ] geography 3-5 to 9-11 chapter 1: house = બંગલો (kept apart from building = મકાન; it can suggest a
+      villa); tuk-tuk glossed રિક્ષા જેવું વાહન; the compass memory line Never Eat Soggy Waffles is kept
+      with a Gujarati one, ઉમા પૂરી દાળ પીરસે (ઉ પૂ દ પ); ઈશાન, અગ્નિ, નૈઋત્ય, વાયવ્ય are named next to
+      the compound directions; column and row = સ્તંભ and હાર (the list) where the compass-grid step says
+      કૉલમ and હરોળ; SCHOOL in capitals on a map = [શાળા]; Leo is લિયો here and લીઓ elsewhere.
+- [ ] geography 12-14 and 15-17 chapter 1: spur = પર્વતસ્કંધ (સ્પર), col = કોલ (કાઠી); vertical interval
+      and vertical exaggeration = ઊર્ધ્વ અંતરાલ / ઊર્ધ્વ અતિશયોક્તિ (as the NCERT Hindi terms, always with
+      VI or VE); horizontal equivalent = ક્ષૈતિજ સમકક્ષ is the least sure (Gujarati books often write
+      સમક્ષિતિજ for horizontal); back bearing = વળતો દિશાકોણ; nucleated, linear and dispersed = ગુચ્છિત,
+      રેખીય, છૂટીછવાઈ; communications = વાહનવ્યવહાર; wood = જંગલ; lake = સરોવર; command word = હુકમનો
+      શબ્દ; descent = ઉતાર (ઉતરાણ is also the kite festival).
+- [ ] history contents and chapter 1: corroborate = પુષ્ટિ કરવી and corroboration = સમર્થન (one root may
+      be better); tomb = કબર for royal tombs too; Gandhi = ગાંધી as in the English (Gujarati books often
+      say ગાંધીજી); cousin = પિતરાઈ ભાઈ-બહેન (strictly the father's side; the contents gloss કઝિન);
+      life story = જીવનની વાર્તા (the plan) where the house word is જીવનકથા; BCE dates ઈ.સ. પૂર્વે 196 with
+      ઈ.સ.પૂ. introduced once; CE, BCE, BC and AD kept in Latin letters where the lesson teaches the
+      abbreviations.
+- [ ] history 15-17 chapter 1: reliable = વિશ્વસનીય (the plan title શાના માટે વિશ્વસનીય? and the key word
+      વિશ્વસનીયતા) where the house list says ભરોસાપાત્ર; persuade = મનાવવું (the contents) where the list
+      says સમજાવવું, which is also explain; salt (the trade) = મીઠું; Mutiny = 'સિપાઈ બળવો'; Rock Edict
+      13 = ખડક-રાજાજ્ઞા 13 (શિલાલેખ 13 is more common); conquistador = સ્પૅનિશ વિજેતા (કૉન્કિસ્ટાડોર);
+      chronicle = તવારીખ; NOP and the C/P/C/C/J board keep the English letters with Gujarati glosses.
+- [ ] names: Kofi = કોફી (also coffee) and Sami = સામી (also opposite) are kept as the app has spelled
+      them (68 and 16 uses); a safe spelling would be કોફિ / સામિ, changed in every book at once.

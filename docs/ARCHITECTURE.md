@@ -589,3 +589,30 @@ and no key exists.
   nuqta, the chandrabindu, the open e and o, long i and u, a half nasal before a consonant and ये after a
   vowel, for the query and the texts alike; `normalise()` is unchanged and the shown texts are never
   folded.
+
+## Rounds 23 and 24: the class book
+
+- **Books (D-166).** `content/course/<subject>-<band>.json`: one book for each of maths, science,
+  history and geography per age band (20 books, 280 chapters in school order). A chapter has its
+  contents (title, big idea, what the child will learn, plan, key words, boards with links, the
+  chapters it builds on, the ladder steps that practise it) and, once written, `lessons` (pages with
+  board notes, worked examples, questions done together, practice, a remember box, an activity with a
+  safety line and a tutor guide) and a chapter `test`. `scripts/validate-course.ts` checks every book in
+  the validator; `docs/SYLLABUS.md` is generated from them (`npm run syllabus:doc`).
+- **Loading.** The build copies the books to `public/content/course/`; the web app fetches a book
+  when it is opened (`loadCourseBook` in `src/content/loader.web.ts`), the service worker keeps it
+  (stale-while-revalidate, never precached) and Download for offline saves them all. Engine helpers
+  (ids, status, the next lesson or test) are in `src/core/course.ts`, the screens in `src/ui/Course.tsx`.
+  Progress is ordinary progress events (two per lesson, one per test), so nothing new is stored.
+- **Hindi and Gujarati (D-170, D-172).** `content/i18n/course/<lang>-<subject>-<band>.json` (`intro`,
+  `chapters: { id: text }`) is copied to `public/content/course/<lang>/` and fetched with the book when
+  the family language is Hindi or Gujarati (`loadCourseBookText`); the native build bundles them.
+  `translateBook()` in `src/i18n/course-text.ts` lays it over the English book: a string replaces a
+  string, a list keeps its length, answers, ids and links are never in the file, and a chapter is shown
+  translated only when all its lessons and its test are (otherwise its contents only, with a notice).
+  These files are not translation chunks: the precache plan (`scripts/pwa-precache.ts`) and the
+  background language save leave them out. `scripts/course-i18n.ts` checks them in the validator and
+  gives translators skeletons, a draft check and a merge.
+- **One word per key word (D-171).** `scripts/key-words.ts` collects every English key word of the
+  ladder steps and the class book with its Hindi and Gujarati word; the validator refuses a key word
+  written two ways unless each meaning is listed under `<lang>.senses` in `content/house-glossary.json`.
