@@ -1,9 +1,7 @@
 # Recheck notes: science ages 15-17, chapters 1-3 (round 23)
 
-Files fixed in place, all in `C:\Users\DELL\AppData\Local\Temp\claude\s\553758514181\scratchpad\r23\chapters\`:
+Files fixed in place (the helper's working copies, merged into `content/course/science-15-17.json`):
 `sc-1517-c01.json`, `sc-1517-c02.json`, `sc-1517-c03.json`.
-Originals backed up in `C:\Users\DELL\AppData\Local\Temp\claude\s\553758514181\scratchpad\r23\recheck\backup-sc1517\`.
-Fix script: `C:\Users\DELL\AppData\Local\Temp\claude\s\553758514181\scratchpad\r23\recheck\tools-sc1517\apply-fixes.js` (+ `fix2.js`).
 The files were saved with standard 2-space JSON formatting (the writer had put small objects on one line); content, ids and shape are unchanged except for the edits below.
 
 Checker: `check-chapter.ts` prints `ok` for all three (c01 4 lessons, 20 pages, 12 test questions; c02 4 / 21 / 12; c03 4 / 23 / 12).
