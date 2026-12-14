@@ -37,10 +37,11 @@ import { treeTexts } from './area-i18n';
 import { activitySkeleton, checkActivityTranslation } from './activity-i18n';
 import { careerSkeleton, careerWords, readCareers } from './career-i18n';
 import { bookGenres, bookSkeleton, readBooks } from './book-i18n';
-import type { Book, Career } from '../src/core/content-types';
+import type { Book, Career, CourseBook } from '../src/core/content-types';
+import { chapterSkeleton as courseChapterSkeleton, checkChapterTranslation, readBooks as readCourseBooks } from './course-i18n';
 
 export const REVIEW_LANGS = ['hi', 'gu'] as const;
-export const AREAS = ['ui', 'titles', 'lessons', 'practice', 'steps', 'activities', 'careers', 'books', 'country-lessons'] as const;
+export const AREAS = ['ui', 'titles', 'lessons', 'practice', 'steps', 'activities', 'careers', 'books', 'country-lessons', 'class-book'] as const;
 export type Area = (typeof AREAS)[number];
 export const CSV_HEADER = ['area', 'item', 'field', 'english', 'translation', 'note', 'file', 'path'];
 
@@ -71,6 +72,8 @@ const FILE_AREAS: [RegExp, Area][] = [
   // Round 20 (D-155): the lesson text of the country history items (/items/<id>/..., the activity shape);
   // round 21 the geography country items (D-158) and the core items without a country (<lang>-core.json, D-159).
   [/^content\/i18n\/catalog-lessons\/(hi|gu)-[a-z]+(?:-[a-z]{2})?\.json$/, 'country-lessons'],
+  // Round 24 (D-170): the class books (/intro, /chapters/<id>/<field>..., the chapter skeleton of scripts/course-i18n.ts).
+  [/^content\/i18n\/course\/(hi|gu)-[a-z]+-\d+-\d+\.json$/, 'class-book'],
 ];
 
 /** The area and language of a translation file (repo-relative path), or undefined for any other file. */
@@ -105,6 +108,7 @@ export function translationFiles(root: string, lang: string): string[] {
     ...list('content/i18n/careers'),
     ...list('content/i18n/books'),
     ...list('content/i18n/catalog-lessons'),
+    ...list('content/i18n/course'),
   ].filter((f) => existsSync(join(root, f)) && fileArea(f)?.lang === lang);
 }
 
@@ -153,6 +157,8 @@ export interface Sources {
   /** Round 19: the books by id, and the genre words. */
   books: Map<string, Book>;
   genres: Set<string>;
+  /** Round 24: the class books by key (<subject>-<band>). */
+  courseBooks: Map<string, CourseBook>;
 }
 
 export function loadSources(root: string): Sources {
@@ -166,6 +172,7 @@ export function loadSources(root: string): Sources {
     stepTeach: new Map(src.ladders.flatMap((l) => l.steps.map((s) => [s.id, { idea: s.idea, teach: s.teach }] as [string, Record<string, string>]))),
     ...careerSources(root),
     ...bookSources(root),
+    courseBooks: readCourseBooks(root),
   };
 }
 
@@ -178,6 +185,27 @@ function careerSources(root: string): Pick<Sources, 'careers' | 'careerWords'> {
   const careers = readCareers(root);
   const w = careerWords(careers);
   return { careers: new Map(careers.map((c) => [c.id, c])), careerWords: { families: new Set(w.families), subjects: new Set(w.subjects), interests: new Set(w.interests) } };
+}
+
+/**
+ * Round 24 (D-170): the English of a class-book text: /intro of the file's book, or
+ * /chapters/<id>/<path> in the chapter's skeleton (contents, lessons, test).
+ */
+export function courseEnglishFor(s: Sources, file: string, ptr: string): string | undefined {
+  const key = file.replace(/\\/g, '/').match(/(?:hi|gu)-([a-z]+-\d+-\d+)\.json$/)?.[1];
+  const book = key ? s.courseBooks.get(key) : undefined;
+  if (!book) return undefined;
+  const parts = pointerParts(ptr);
+  if (parts.length === 1 && parts[0] === 'intro') return book.intro;
+  if (parts[0] !== 'chapters' || parts.length < 3) return undefined;
+  const ch = book.chapters.find((c) => c.id === parts[1]);
+  const v = ch ? getAt(courseChapterSkeleton(ch), parts.slice(2)) : undefined;
+  return typeof v === 'string' ? v : undefined;
+}
+
+/** The English of a text in a translation file (any area). */
+export function englishOf(s: Sources, file: string, area: Area, ptr: string): string | undefined {
+  return area === 'class-book' ? courseEnglishFor(s, file, ptr) : englishFor(s, area, ptr);
 }
 
 /** The English text a translated text at `ptr` of a file of `area` stands for, or undefined. */
@@ -234,6 +262,7 @@ function itemField(area: Area, ptr: string): [string, string] {
   if (area === 'ui') return [parts[0], ''];
   if (area === 'careers' && parts[0] !== 'careers') return [parts[0], parts[1]];
   if (area === 'books' && parts[0] !== 'books') return [parts[0], parts[1]];
+  if (area === 'class-book' && parts[0] === 'intro') return ['intro', ''];
   const rest = parts.slice(2).map((p) => (/^\d+$/.test(p) ? String(Number(p) + 1) : p));
   return [parts[1], rest.join(' ')];
 }
@@ -288,8 +317,8 @@ export function exportRows(root: string, lang: string, s = loadSources(root)): R
     const doc = JSON.parse(readFileSync(join(root, file), 'utf8'));
     for (const [ptr, text] of leaves(doc)) {
       // Only the translated texts: every screen string, the step titles, and the items (never `language` or a file `note`).
-      if (area === 'careers' || area === 'books' ? ptr === '/language' : area !== 'ui' && !ptr.startsWith(area === 'steps' ? '/steps/' : '/items/') && !(area === 'titles' && ptr.startsWith('/trees/'))) continue;
-      const english = englishFor(s, area, ptr);
+      if (area === 'class-book' ? ptr === '/language' || ptr === '/book' : area === 'careers' || area === 'books' ? ptr === '/language' : area !== 'ui' && !ptr.startsWith(area === 'steps' ? '/steps/' : '/items/') && !(area === 'titles' && ptr.startsWith('/trees/'))) continue;
+      const english = englishOf(s, file, area, ptr);
       if (english === undefined) throw new Error(`${file} ${ptr}: no English text for it (run npm run validate)`);
       const [item, field] = itemField(area, ptr);
       out[area].push([area, item, field, english, text, '', file, ptr]);
@@ -365,7 +394,7 @@ export function importRows(root: string, table: string[][], s = loadSources(root
     const key = `${file}#${ptr}`;
     if (seen.has(key) && seen.get(key) !== text) return void res.errors.push(`${line}: ${file} ${ptr} appears twice with different translations`);
     seen.set(key, text);
-    const current = englishFor(s, fa.area, ptr);
+    const current = englishOf(s, file, fa.area, ptr);
     if (current === undefined) return void res.errors.push(`${line}: ${file} ${ptr} has no English text`);
     if (current !== english) return void res.skipped.push(`${line}: ${file} ${ptr}: the English changed since the export (export again for this text)`);
     if (!text || text === old) return void res.unchanged++;
@@ -377,7 +406,7 @@ export function importRows(root: string, table: string[][], s = loadSources(root
     setAt(doc, parts, text);
     res.changed.set(file, doc);
     res.applied++;
-    if (fa.area === 'lessons' || fa.area === 'practice' || fa.area === 'activities' || fa.area === 'country-lessons' || (fa.area === 'careers' && parts[0] === 'careers') || (fa.area === 'books' && parts[0] === 'books')) {
+    if (fa.area === 'lessons' || fa.area === 'practice' || fa.area === 'activities' || fa.area === 'country-lessons' || (fa.area === 'careers' && parts[0] === 'careers') || (fa.area === 'books' && parts[0] === 'books') || (fa.area === 'class-book' && parts[0] === 'chapters')) {
       if (!touchedItems.has(file)) touchedItems.set(file, new Set());
       touchedItems.get(file)!.add(parts[1]);
     }
@@ -395,6 +424,13 @@ export function importRows(root: string, table: string[][], s = loadSources(root
       }
       if (fa.area === 'books') {
         checkActivityTranslation(bookSkeleton(s.books.get(id)!), (doc as any).books[id], id, LESSON_SCRIPTS[fa.lang], errs);
+        res.errors.push(...errs.map((e) => `${file} ${e}`));
+        continue;
+      }
+      if (fa.area === 'class-book') {
+        const key = file.match(/(?:hi|gu)-([a-z]+-\d+-\d+)\.json$/)![1];
+        const ch = s.courseBooks.get(key)!.chapters.find((c) => c.id === id)!;
+        checkChapterTranslation(ch, (doc as any).chapters[id], id, fa.lang, errs);
         res.errors.push(...errs.map((e) => `${file} ${e}`));
         continue;
       }
