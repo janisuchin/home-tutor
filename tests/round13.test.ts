@@ -24,7 +24,9 @@ describe('precache plan (D-125)', () => {
   const bases = translationBases(root);
   it('knows every Hindi and Gujarati translation file by its chunk name, and nothing in English', () => {
     // Round 15 (D-135): the Hindi and Gujarati search files (written by npm run content) are translation chunks too.
-    const files = [...walk(join(root, 'content', 'i18n')), ...walk(join(root, 'src', 'i18n', 'locales')), ...walk(join(root, 'src', 'content-generated', 'search'))].filter((f) => f.endsWith('.json'));
+    // Round 24 (D-170): the class-book translations (content/i18n/course) are fetched with their book, not chunks.
+    const course = join(root, 'content', 'i18n', 'course');
+    const files = [...walk(join(root, 'content', 'i18n')), ...walk(join(root, 'src', 'i18n', 'locales')), ...walk(join(root, 'src', 'content-generated', 'search'))].filter((f) => f.endsWith('.json') && !f.startsWith(course));
     for (const lang of LAZY_LANGUAGES) {
       const own = files.filter((f) => /^(hi|gu)(-|\.json)/.test(f.split(/[\\/]/).pop()!) && f.split(/[\\/]/).pop()!.startsWith(lang));
       // hi.json exists twice (screens and item titles): both become a chunk named hi-<hash>.js.
