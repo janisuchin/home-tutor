@@ -16,6 +16,7 @@ import type { CourseBook } from '../src/core/content-types';
 import { chapterTextIsFull, courseTextNotice, translateBook, type CourseBookText } from '../src/i18n/course-text';
 import { chapterSkeleton, checkBookTranslation, checkCourseI18n, checkDraft, courseI18nName, keyWordBase, lessonsSkeleton, mergeDrafts, readBooks, tocSkeleton, type CourseI18nStats } from '../scripts/course-i18n';
 import { checkKeyWords, keyWordTable } from '../scripts/key-words';
+import { languageSaveRanks, translationBases } from '../scripts/pwa-precache';
 
 const books = readBooks(root);
 const ma911 = books.get('mathematics-9-11')!;
@@ -215,5 +216,15 @@ describe('round 24: one word per English key word (D-171)', () => {
       files = [];
     }
     for (const f of files) expect(f).toMatch(/^(hi|gu)-(mathematics|science|history|geography)-(3-5|6-8|9-11|12-14|15-17)\.json$/);
+  });
+
+  it('the class-book translations are fetched with their book, so the background save of a language leaves them out', () => {
+    const bases = translationBases(root);
+    const ranks = languageSaveRanks(root);
+    for (const lang of ['hi', 'gu'] as const) {
+      expect(bases[lang].has(`${lang}-mathematics-9-11`)).toBe(false);
+      expect(bases[lang].has(`${lang}-mathematics-911`) || bases[lang].has(`${lang}-mathematics-2-911`)).toBe(true);
+      for (const b of bases[lang]) expect(ranks.get(b), b).toBeLessThan(6);
+    }
   });
 });

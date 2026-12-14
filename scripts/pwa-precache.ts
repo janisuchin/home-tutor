@@ -26,12 +26,15 @@ function walk(dir: string): string[] {
 /**
  * The base names (file name without .json) of every translation file, per lazy language. Round 15
  * (D-135): the Hindi and Gujarati search files that `npm run content` writes into
- * src/content-generated/search are translation chunks too.
+ * src/content-generated/search are translation chunks too. Round 24 (D-170): the class-book
+ * translations (content/i18n/course) are not chunks: the web app fetches them as JSON with their
+ * book, like the English books, so they are left out.
  */
 export function translationBases(root: string): Record<string, Set<string>> {
   const out: Record<string, Set<string>> = Object.fromEntries(LAZY_LANGUAGES.map((l) => [l, new Set<string>()]));
+  const course = join(root, 'content', 'i18n', 'course');
   for (const f of [...walk(join(root, 'content', 'i18n')), ...walk(join(root, 'src', 'i18n', 'locales')), ...walk(join(root, 'src', 'content-generated', 'search'))]) {
-    if (!f.endsWith('.json')) continue;
+    if (!f.endsWith('.json') || f.startsWith(course)) continue;
     const base = basename(f, '.json');
     const lang = base.split('-')[0];
     if (lang in out) out[lang].add(base);
