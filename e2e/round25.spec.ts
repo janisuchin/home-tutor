@@ -1,7 +1,7 @@
 /**
  * Round 25: the class books are served split (D-174). A book opens from its contents; a chapter's
- * lessons and test load when the chapter opens; Download for offline saves every part; chapters 2 and 3
- * are in Hindi and Gujarati (D-173). Nothing here signs up.
+ * lessons and test load when the chapter opens; Download for offline saves every part; chapter 2 is in
+ * Hindi and Gujarati (D-173); the new English chapters open (D-175). Nothing here signs up.
  */
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
@@ -120,15 +120,29 @@ test('a Hindi family opens chapter 2 of the science book for ages 9 to 11 and ta
   await expectNoSeriousA11y(page);
 });
 
-test('a Hindi family reads chapter 3 of the history book for ages 12 to 14 in Hindi', async ({ page }) => {
-  const c03 = fullChapter('hi', 'history-12-14', 'hi-1214-c03');
-  test.skip(!c03, 'chapter 3 is not translated in full yet');
-  await seed(page, { children: [{ name: 'Ira', birth: '2013-05' }] });
+test('a Hindi family reads chapter 2 of the history book for ages 6 to 8 in Hindi', async ({ page }) => {
+  const c02 = fullChapter('hi', 'history-6-8', 'hi-68-c02');
+  test.skip(!c02, 'chapter 2 is not translated in full yet');
+  await seed(page, { children: [{ name: 'Ira', birth: '2019-05' }] });
   await chooseLanguage(page, 'hi');
-  await page.goto('/learn/child-0/chapter/hi-1214-c03');
-  await expect(tid(page, 'lesson-hi-1214-c03-l1')).toContainText(c03.lessons[0].title, { timeout: 20_000 });
+  await page.goto('/learn/child-0/chapter/hi-68-c02');
+  await expect(tid(page, 'lesson-hi-68-c02-l1')).toContainText(c02.lessons[0].title, { timeout: 20_000 });
   await expect(tid(page, 'course-chapter-english')).toHaveCount(0);
   await tid(page, 'chapter-test-start').click();
-  await expect(tid(page, 'chapter-quiz')).toContainText(c03.test[0].question.slice(0, 30));
+  await expect(tid(page, 'chapter-quiz')).toContainText(c02.test[0].question.slice(0, 30));
+  await expectNoSeriousA11y(page);
+});
+
+// The new English chapters (D-175): science 6-8 chapter 7 opens with its lessons and test.
+test('a new chapter of round 25 opens with its lessons and test: science 6-8 chapter 7', async ({ page }) => {
+  const c07 = read('content/course/science-6-8.json').chapters.find((c: { id: string }) => c.id === 'sc-68-c07');
+  await seed(page, { children: [{ name: 'Ira', birth: '2019-05' }] });
+  await page.goto('/learn/child-0/book/science');
+  await expect(tid(page, 'chapter-sc-68-c07')).toContainText(c07.title, { timeout: 20_000 });
+  await tid(page, 'chapter-sc-68-c07').click();
+  await expect(tid(page, 'lesson-sc-68-c07-l1')).toContainText(c07.lessons[0].title, { timeout: 20_000 });
+  await expect(tid(page, 'chapter-test-start')).toBeVisible();
+  await tid(page, 'lesson-sc-68-c07-l1').click();
+  await expect(tid(page, 'lesson-goal')).toContainText(c07.lessons[0].goal.slice(0, 30), { timeout: 20_000 });
   await expectNoSeriousA11y(page);
 });
