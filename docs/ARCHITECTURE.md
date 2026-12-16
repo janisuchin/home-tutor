@@ -590,7 +590,7 @@ and no key exists.
   vowel, for the query and the texts alike; `normalise()` is unchanged and the shown texts are never
   folded.
 
-## Rounds 23 and 24: the class book
+## Rounds 23 to 25: the class book
 
 - **Books (D-166).** `content/course/<subject>-<band>.json`: one book for each of maths, science,
   history and geography per age band (20 books, 280 chapters in school order). A chapter has its
@@ -613,6 +613,16 @@ and no key exists.
   These files are not translation chunks: the precache plan (`scripts/pwa-precache.ts`) and the
   background language save leave them out. `scripts/course-i18n.ts` checks them in the validator and
   gives translators skeletons, a draft check and a merge.
+- **Served split (D-174, round 25).** The build (`scripts/course-split.ts`) writes each book as its
+  contents (`public/content/course/<book>.json`: every chapter without lessons and test, with an
+  `outline` for each written chapter: lesson ids, titles, minutes, goals and the test size) and one part
+  per written chapter (`public/content/course/<book>/<chapter id>.json`), and each translation the same
+  way (`<lang>/<book>.json` with an outline for each chapter translated in full, `<lang>/<book>/<chapter
+  id>.json`). The book screens read the outline (`lessonOutlines`, `testCount`, `isWritten`); the chapter
+  and lesson screens call `useCourseBook(subject, band, country, chapterId)`, which loads that chapter's
+  part (and its translated part) and lays it in (`bookWithPart`) before the overlay. Download for
+  offline saves every part (`courseOfflinePaths`); the native build bundles them (`courseParts`,
+  `courseTextParts` in the generated index). The source files stay whole, so the tools are unchanged.
 - **One word per key word (D-171).** `scripts/key-words.ts` collects every English key word of the
   ladder steps and the class book with its Hindi and Gujarati word; the validator refuses a key word
   written two ways unless each meaning is listed under `<lang>.senses` in `content/house-glossary.json`.
