@@ -198,13 +198,13 @@ describe('round 25: the chapters written and translated (D-173, D-175)', () => {
     }
   });
 
-  it('chapter 2 of every maths and science book reads in full in Hindi and Gujarati, and Hindi history 3-5 to 9-11 too', () => {
+  it('chapter 2 of every maths and science book and of history 3-5 to 9-11 reads in full in Hindi and Gujarati', () => {
     for (const lang of ['hi', 'gu']) {
       for (const { key, text } of texts(lang)) {
         const full = translateBook(books.get(key)!, text).full;
         const p = books.get(key)!.chapters[0].id.replace(/-c01$/, '');
         if (key.startsWith('mathematics') || key.startsWith('science')) expect(full.has(`${p}-c02`), `${lang} ${key}`).toBe(true);
-        if (lang === 'hi' && ['history-3-5', 'history-6-8', 'history-9-11'].includes(key)) expect(full.has(`${p}-c02`), key).toBe(true);
+        if (['history-3-5', 'history-6-8', 'history-9-11'].includes(key)) expect(full.has(`${p}-c02`), key).toBe(true);
         expect(full.has(`${p}-c01`), `${lang} ${key}`).toBe(true);
       }
     }

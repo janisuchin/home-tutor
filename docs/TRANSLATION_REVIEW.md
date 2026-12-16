@@ -26,7 +26,7 @@ This writes ten CSV files per language into `i18n-review/` (the folder is not co
 | `<lang>-careers.csv` | since round 18, the 55 careers (title, description, three things to try at home) and the words around them: the career families (section headings), the subjects (pills) and the interests (`item` is `families`, `subjects` or `interests` and `field` the English word) | about 340 |
 | `<lang>-books.csv` | since round 19, why each of the 389 books is suggested, its note for adults (191 books have one) and the 68 genre labels on the pills (`item` is the book id, or `genres` with `field` the English genre). The book titles and authors stay as published and are not in the file | about 650 |
 | `<lang>-country-lessons.csv` | since round 20, the full lesson text of the 116 country history activities that are not on a ladder (the 99 of the country catalog and 17 more that already had a translated title); since round 21 also the 107 country geography activities (`ge-in-`, `ge-ae-`, `ge-gb-`, `ge-us-`, `ge-pk-`) and the 19 other core activities that had no lesson text in Hindi or Gujarati (9 science, 3 writing, 2 maths, 2 reading, 2 money and the world map and compass item; `ac-`, `re-` and `wr-` ids): hook, steps, safety lines, the Basic, Better and Advanced versions, the adult note and the checks. `item` is the activity id (`hi-in-`, `hi-ae-`, `hi-gb-`, `hi-us-`, `hi-pk-` for history) | about 4,130 |
-| `<lang>-class-book.csv` | since round 24, the class books (D-170): each book's introduction and the contents of all 280 chapters (title, big idea, what the child will learn, the lesson plan, key words, what children find hard and the teaching tip), and the full text of chapter 1 of every book and, since round 25, chapter 2 of every maths and science book (30 chapters, 110 lessons: pages, board notes, worked examples, the questions with their options and explanations, the remember box, the activity with its safety line, the tutor guide and the chapter test). `item` is the chapter id (`ma-911-c01` is maths 9-11 chapter 1; `ma-`, `sc-`, `hi-`, `ge-` for maths, science, history and geography), or `intro` for the book's introduction | about 24,020 |
+| `<lang>-class-book.csv` | since round 24, the class books (D-170): each book's introduction and the contents of all 280 chapters (title, big idea, what the child will learn, the lesson plan, key words, what children find hard and the teaching tip), and the full text of chapter 1 of every book and, since round 25, chapter 2 of every maths and science book and of history 3-5, 6-8 and 9-11 (33 chapters, 119 lessons: pages, board notes, worked examples, the questions with their options and explanations, the remember box, the activity with its safety line, the tutor guide and the chapter test). `item` is the chapter id (`ma-911-c01` is maths 9-11 chapter 1; `ma-`, `sc-`, `hi-`, `ge-` for maths, science, history and geography), or `intro` for the book's introduction | about 25,290 |
 
 Start with `ui`, `steps` and `titles` (small and seen most), then `careers`, `books` (the notes for adults first), `activities` (its safety lines first) and `country-lessons` (dates and names first), `class-book` (the chapter 1 questions and safety lines first, then the contents), `practice`, then `lessons`. The
 `lessons` and `practice` files can be filtered by the `item` column; item ids start with the subject
@@ -767,7 +767,7 @@ Please check, as a reviewer (Gujarati):
 ### Round 25: chapter 2 of the maths and science books
 
 Round 25 translated chapter 2 of every maths and science book in full (D-173: 10 chapters, 40 lessons and
-10 chapter tests in each language) and, in Hindi, chapter 2 of history 3-5, 6-8 and 9-11, and the contents of the new English chapters (maths and science 3-5
+10 chapter tests in each language) and chapter 2 of history 3-5, 6-8 and 9-11 in both languages, and the contents of the new English chapters (maths and science 3-5
 and 6-8 chapters 7 and 8, maths 9-11 and 12-14 chapters 7 and 8, history chapter 4, D-175). Every file
 was drafted by one helper and rechecked by another, who worked every question again (notes in
 `docs/research/course-checks/notes-r25-tr-*.md` and `notes-r25-toc-*.md`). They are in
@@ -797,7 +797,7 @@ Please check, as a reviewer (Hindi):
 - [ ] side of an equation = तरफ़ (the 12-14 lessons and steps); पक्ष only in the 15-17 book.
 - [ ] units of measure = माप की इकाइयाँ (every इकाई stands next to metres, litres or grams); cousin =
       कज़िन (house word); Mama = मम्मी (मामा is the mother's brother); fingerprint = उँगलियों की छाप.
-- [ ] history 3-5 to 9-11 chapter 2 (Hindi only so far): names Hiro = हिरो and Nana = नाना, each with a
+- [ ] history 3-5 to 9-11 chapter 2: names Hiro = हिरो and Nana = नाना, each with a
       name marker at the first mention (हिरो नाम का एक लड़का, नाना नाम की एक किसान), so a parent does not
       read hero or grandfather; tax = टैक्स (the key word list) where other contents say कर (टैक्स);
       बीते कल / आने वाले कल as adverbs (बीते कल मैंने...) read a little bookish; अगला as an order word
@@ -820,3 +820,11 @@ Please check, as a reviewer (Gujarati):
 - [ ] teeth: incisor and canine = છેદક દાંત and રાક્ષી દાંત (school words), molar = દાઢ.
 - [ ] sunflower is સૂરજમુખી in the 3-5 and 6-8 books and સૂર્યમુખી in the 9-11 book; fins = પાંખિયાં
       (does a 9-11 child know it?); the mist from breath = ઝાકળ.
+- [ ] history 3-5 to 9-11 chapter 2: Nana = નાનાહ (નાના is small or the maternal grandfather; with the
+      name marker plain નાના might do, as the Hindi keeps नाना); Magan = મગન પ્રદેશ (મગન is also a boy's
+      name); Hiro = હિરો નામનો એક છોકરો; the spellings આનયાંગ, ચાતાલહોયુક and આસ્વાન; before and after
+      = વહેલું and મોડેથી (મોડેથી can also mean late, પાછળથી may fit better); open questions use કયું,
+      કેવું, કેવી રીતે, કેમ because શું also marks a yes/no question, and the magic words શું તમે મને એના
+      વિશે વધુ કહી શકો? start the same way as the closed ones; kind questions = પ્રેમભર્યા પ્રશ્નો where
+      the app elsewhere says માયાળુ for kind; the past and future forms to the child are masculine
+      plural, as in chapter 1.
