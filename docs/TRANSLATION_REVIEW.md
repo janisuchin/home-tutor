@@ -767,7 +767,7 @@ Please check, as a reviewer (Gujarati):
 ### Round 25: chapter 2 of the maths and science books
 
 Round 25 translated chapter 2 of every maths and science book in full (D-173: 10 chapters, 40 lessons and
-10 chapter tests in each language), and the contents of the new English chapters (maths and science 3-5
+10 chapter tests in each language) and, in Hindi, chapter 2 of history 3-5, 6-8 and 9-11, and the contents of the new English chapters (maths and science 3-5
 and 6-8 chapters 7 and 8, maths 9-11 and 12-14 chapters 7 and 8, history chapter 4, D-175). Every file
 was drafted by one helper and rechecked by another, who worked every question again (notes in
 `docs/research/course-checks/notes-r25-tr-*.md` and `notes-r25-toc-*.md`). They are in
@@ -797,6 +797,12 @@ Please check, as a reviewer (Hindi):
 - [ ] side of an equation = तरफ़ (the 12-14 lessons and steps); पक्ष only in the 15-17 book.
 - [ ] units of measure = माप की इकाइयाँ (every इकाई stands next to metres, litres or grams); cousin =
       कज़िन (house word); Mama = मम्मी (मामा is the mother's brother); fingerprint = उँगलियों की छाप.
+- [ ] history 3-5 to 9-11 chapter 2 (Hindi only so far): names Hiro = हिरो and Nana = नाना, each with a
+      name marker at the first mention (हिरो नाम का एक लड़का, नाना नाम की एक किसान), so a parent does not
+      read hero or grandfather; tax = टैक्स (the key word list) where other contents say कर (टैक्स);
+      बीते कल / आने वाले कल as adverbs (बीते कल मैंने...) read a little bookish; अगला as an order word
+      where speech says उसके बाद; पूर्णांकन (rounding) may be heavy for ages 9 to 11; the past and
+      future forms addressed to the child are masculine, as in chapter 1.
 
 Please check, as a reviewer (Gujarati):
 
