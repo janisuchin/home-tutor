@@ -2193,7 +2193,7 @@
             },
             {
               "heading": "Proofs about odd and even numbers",
-              "text": "Algebra lets us prove facts about all whole numbers at once. If n is any integer, then 2n is always even and 2n + 1 is always odd. Two consecutive integers can be written n and n + 1. Prove that the sum of any two consecutive odd numbers is a multiple of 4. Write the odd numbers as 2n + 1 and 2n + 3. Their sum is 4n + 4 = 4(n + 1). Because n + 1 is a whole number, 4(n + 1) is a multiple of 4. Another favourite: prove that the difference between the squares of two consecutive integers is odd. (n + 1)^2 - n^2 = n^2 + 2n + 1 - n^2 = 2n + 1, which is odd. Finish every proof with a sentence that says why the last line proves the claim.",
+              "text": "Algebra lets us prove facts about all whole numbers at once. If n is any integer, then 2n is always even and 2n + 1 is always odd. Two consecutive integers can be written n and n + 1. Prove that the sum of any two consecutive odd numbers is a multiple of 4. Write the odd numbers as 2n + 1 and 2n + 3. Their sum is 4n + 4 = 4(n + 1). Because n + 1 is an integer, 4(n + 1) is a multiple of 4. Another favourite: prove that the difference between the squares of two consecutive integers is odd. (n + 1)^2 - n^2 = n^2 + 2n + 1 - n^2 = 2n + 1, which is odd. Finish every proof with a sentence that says why the last line proves the claim.",
               "board": [
                 "even: 2n      odd: 2n + 1      consecutive: n, n + 1",
                 "(2n + 1) + (2n + 3) = 4n + 4 = 4(n + 1)   →   a multiple of 4",
@@ -2209,7 +2209,7 @@
                   "6n + 2"
                 ],
                 "answer": 0,
-                "explain": "3n + 6 = 3(n + 2), and n + 2 is a whole number. The others fail: for example, n = 1 makes 3n + 1 and n + 3 equal 4, and 6n + 2 equal 8, and none of these is a multiple of 3."
+                "explain": "3n + 6 = 3(n + 2), and n + 2 is an integer. The others fail: for example, n = 1 makes 3n + 1 and n + 3 equal 4, and 6n + 2 equal 8, and none of these is a multiple of 3."
               }
             }
           ],
@@ -2238,7 +2238,7 @@
               "steps": [
                 "(3n + 1)^2 = 9n^2 + 6n + 1 and (3n - 1)^2 = 9n^2 - 6n + 1.",
                 "Subtract: 9n^2 + 6n + 1 - 9n^2 + 6n - 1 = 12n.",
-                "12n = 12 × n, and n is a whole number, so the result is a multiple of 12.",
+                "12n = 12 × n, and n is an integer, so the result is a multiple of 12.",
                 "Check n = 2: 7^2 - 5^2 = 49 - 25 = 24 = 12 × 2."
               ],
               "answer": "The expression equals 12n, a multiple of 12"
@@ -2782,7 +2782,7 @@
           "explain": "Top: 5(x - 4) - 3(x + 2) = 5x - 20 - 3x - 6 = 2x - 26. Check x = 0: 5/2 + 3/4 = 13/4, and -26/(-8) = 13/4."
         },
         {
-          "question": "Rohan shows that (2n + 1)^2 - (2n - 1)^2 is a multiple of 8. Line 1: (4n^2 + 4n + 1) - (4n^2 - 4n + 1). Line 2: = 4n^2 + 4n + 1 - 4n^2 - 4n + 1. Line 3: = 2. Which line has the first mistake?",
+          "question": "Rohan tries to show that (2n + 1)^2 - (2n - 1)^2 is a multiple of 8. Line 1: (4n^2 + 4n + 1) - (4n^2 - 4n + 1). Line 2: = 4n^2 + 4n + 1 - 4n^2 - 4n + 1. Line 3: = 2. Which line has the first mistake?",
           "options": [
             "No line is wrong",
             "Line 1",
