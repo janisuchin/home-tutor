@@ -26,7 +26,7 @@ This writes ten CSV files per language into `i18n-review/` (the folder is not co
 | `<lang>-careers.csv` | since round 18, the 55 careers (title, description, three things to try at home) and the words around them: the career families (section headings), the subjects (pills) and the interests (`item` is `families`, `subjects` or `interests` and `field` the English word) | about 340 |
 | `<lang>-books.csv` | since round 19, why each of the 389 books is suggested, its note for adults (191 books have one) and the 68 genre labels on the pills (`item` is the book id, or `genres` with `field` the English genre). The book titles and authors stay as published and are not in the file | about 650 |
 | `<lang>-country-lessons.csv` | since round 20, the full lesson text of the 116 country history activities that are not on a ladder (the 99 of the country catalog and 17 more that already had a translated title); since round 21 also the 107 country geography activities (`ge-in-`, `ge-ae-`, `ge-gb-`, `ge-us-`, `ge-pk-`) and the 19 other core activities that had no lesson text in Hindi or Gujarati (9 science, 3 writing, 2 maths, 2 reading, 2 money and the world map and compass item; `ac-`, `re-` and `wr-` ids): hook, steps, safety lines, the Basic, Better and Advanced versions, the adult note and the checks. `item` is the activity id (`hi-in-`, `hi-ae-`, `hi-gb-`, `hi-us-`, `hi-pk-` for history) | about 4,130 |
-| `<lang>-class-book.csv` | since round 24, the class books (D-170): each book's introduction and the contents of all 280 chapters (title, big idea, what the child will learn, the lesson plan, key words, what children find hard and the teaching tip), and the full text of chapter 1 of every book (20 chapters, 70 lessons: pages, board notes, worked examples, the questions with their options and explanations, the remember box, the activity with its safety line, the tutor guide and the chapter test). `item` is the chapter id (`ma-911-c01` is maths 9-11 chapter 1; `ma-`, `sc-`, `hi-`, `ge-` for maths, science, history and geography), or `intro` for the book's introduction | about 17,660 |
+| `<lang>-class-book.csv` | since round 24, the class books (D-170): each book's introduction and the contents of all 280 chapters (title, big idea, what the child will learn, the lesson plan, key words, what children find hard and the teaching tip), and the full text of chapter 1 of every book and, since round 25, chapter 2 of every maths and science book (30 chapters, 110 lessons: pages, board notes, worked examples, the questions with their options and explanations, the remember box, the activity with its safety line, the tutor guide and the chapter test). `item` is the chapter id (`ma-911-c01` is maths 9-11 chapter 1; `ma-`, `sc-`, `hi-`, `ge-` for maths, science, history and geography), or `intro` for the book's introduction | about 24,020 |
 
 Start with `ui`, `steps` and `titles` (small and seen most), then `careers`, `books` (the notes for adults first), `activities` (its safety lines first) and `country-lessons` (dates and names first), `class-book` (the chapter 1 questions and safety lines first, then the contents), `practice`, then `lessons`. The
 `lessons` and `practice` files can be filtered by the `item` column; item ids start with the subject
@@ -763,3 +763,54 @@ Please check, as a reviewer (Gujarati):
       chronicle = તવારીખ; NOP and the C/P/C/C/J board keep the English letters with Gujarati glosses.
 - [ ] names: Kofi = કોફી (also coffee) and Sami = સામી (also opposite) are kept as the app has spelled
       them (68 and 16 uses); a safe spelling would be કોફિ / સામિ, changed in every book at once.
+
+### Round 25: chapter 2 of the maths and science books
+
+Round 25 translated chapter 2 of every maths and science book in full (D-173: 10 chapters, 40 lessons and
+10 chapter tests in each language), and the contents of the new English chapters (maths and science 3-5
+and 6-8 chapters 7 and 8, maths 9-11 and 12-14 chapters 7 and 8, history chapter 4, D-175). Every file
+was drafted by one helper and rechecked by another, who worked every question again (notes in
+`docs/research/course-checks/notes-r25-tr-*.md` and `notes-r25-toc-*.md`). They are in
+`<lang>-class-book.csv`. Done:
+
+- [x] Hindi leaf = पत्ती in every chapter (the chapter 1s too); playing cards stay ताश के पत्ते.
+- [x] Hindi dot = बिंदी (decimal point stays दशमलव बिंदु); fair test = सही जाँच; above = ऊपर से for a
+      view from above and ऊपर for a position (two senses).
+- [x] Gujarati Ben = બૅન everywhere; Doha = દોહા શહેર (દોહા alone is couplets); Jin = जिन / જિન with a
+      boy named Jin at the first mention.
+- [x] Science 12-14 chapter 2 no longer names a disease, a pathogen or the body's defences, in any
+      language (the English was trimmed first, D-173).
+
+Please check, as a reviewer (Hindi):
+
+- [ ] on (a position word) = ऊपर, the same word as above.
+- [ ] teeth: incisor, canine, molar = कृंतक, रदनक, दाढ़ (the app's science lessons already say so).
+- [ ] shoot system = अंकुर तंत्र (house word) with NCERT प्ररोह in brackets once.
+- [ ] feathers and wings are both पंख: the birds questions now say शरीर पर पंख होना (feathers on the
+      body), so bats and insects do not seem to fit; is that clear to a child?
+- [ ] basil = तुलसी (holy basil; sweet basil is a different plant).
+- [ ] names: Jin = जिन (जिन से in the later chapters reads as from whom: keep the name marker or choose
+      another spelling for all books); Amir = आमिर (अमीर is rich) and Lena = लीना (लेना is to take).
+- [ ] plebiscite = जनमत-संग्रह, the NCERT word, which the civics activity also uses for referendum.
+- [ ] BODMAS: chapter 2 of maths 12-14 says its O is orders, chapter 1 says 'of' या 'order'.
+- [ ] factorise = गुणनखंड करना where the contents also say गुणनखंडन (factorisation).
+- [ ] side of an equation = तरफ़ (the 12-14 lessons and steps); पक्ष only in the 15-17 book.
+- [ ] units of measure = माप की इकाइयाँ (every इकाई stands next to metres, litres or grams); cousin =
+      कज़िन (house word); Mama = मम्मी (मामा is the mother's brother); fingerprint = उँगलियों की छाप.
+
+Please check, as a reviewer (Gujarati):
+
+- [ ] backbone = કરોડરજ્જુ (house word) and spinal cord = મેરુરજ્જુ; kept apart in the science books.
+- [ ] leaf = પાંદડું in running text, while the key word is પાન (which reads like page next to પાનું).
+- [ ] composite: સંયોજિત (house word) and વિભાજ્ય સંખ્યા (GSEB, already in maths 15-17 chapter 1) are
+      both in the app; one word for all books may be better.
+- [ ] differentiation = વિભેદીકરણ (GSEB biology says વિભેદન, which these books keep for resolution);
+      plasmolysis = જીવરસ સંકોચન; hundreds of millions = સેંકડો મિલિયન.
+- [ ] index form = ઘાતાંક સ્વરૂપ (GSEB often ઘાતાંકીય સ્વરૂપ); scientific notation glossed વૈજ્ઞાનિક
+      સંકેતલિપિ; overlapping circles = એકબીજા પર ચડતાં બે વર્તુળ.
+- [ ] names: Jin = જિન; Lena = લેના (લેવું is to take); 3 hundreds = 3 સો.
+- [ ] plebiscite = લોકમત; khanate = ખાનરાજ્ય (a made word: ખાનત is not known); the Mongol post system =
+      ટપાલ-ચોકી વ્યવસ્થા (yam), since યામ is the maths word for coordinates.
+- [ ] teeth: incisor and canine = છેદક દાંત and રાક્ષી દાંત (school words), molar = દાઢ.
+- [ ] sunflower is સૂરજમુખી in the 3-5 and 6-8 books and સૂર્યમુખી in the 9-11 book; fins = પાંખિયાં
+      (does a 9-11 child know it?); the mist from breath = ઝાકળ.
