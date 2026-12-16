@@ -170,6 +170,65 @@ describe('round 25: the books are served split (D-174)', () => {
   });
 });
 
+describe('round 25: the chapters written and translated (D-173, D-175)', () => {
+  const chapter = (key: string, id: string) => books.get(key)!.chapters.find((c) => c.id === id)!;
+  const childText = (c: CourseChapter) =>
+    JSON.stringify({ title: c.title, bigIdea: c.bigIdea, learn: c.learn, plan: c.plan, words: c.words, hardPart: c.hardPart, teachTip: c.teachTip, lessons: c.lessons, test: c.test });
+
+  it('chapters 7 and 8 of maths and science 3-5 and 6-8 and maths 9-11 and 12-14, and chapter 4 of every history book, are written', () => {
+    const want = [
+      ...['mathematics-3-5:ma-35', 'mathematics-6-8:ma-68', 'mathematics-9-11:ma-911', 'mathematics-12-14:ma-1214', 'science-3-5:sc-35', 'science-6-8:sc-68'].flatMap((x) => {
+        const [key, p] = x.split(':');
+        return [`${key}:${p}-c07`, `${key}:${p}-c08`];
+      }),
+      ...['3-5:35', '6-8:68', '9-11:911', '12-14:1214', '15-17:1517'].map((x) => `history-${x.split(':')[0]}:hi-${x.split(':')[1]}-c04`),
+    ];
+    expect(want).toHaveLength(17);
+    for (const w of want) {
+      const [key, id] = w.split(':');
+      const c = chapter(key, id);
+      expect(isWritten(c), id).toBe(true);
+      expect(c.lessons!.map((l) => l.title), id).toEqual(c.plan);
+      expect(c.test!.length, id).toBeGreaterThanOrEqual(8);
+      for (const lang of ['hi', 'gu']) {
+        const t = read<CourseBookText>(textFile(lang, key)).chapters[id] as { title?: string; plan?: string[] };
+        expect(t?.title, `${lang} ${id}`).toBeTruthy();
+        expect(t?.plan?.length, `${lang} ${id}`).toBe(c.plan!.length);
+      }
+    }
+  });
+
+  it('chapter 2 of every maths and science book reads in full in Hindi and Gujarati, and Hindi history 3-5 to 9-11 too', () => {
+    for (const lang of ['hi', 'gu']) {
+      for (const { key, text } of texts(lang)) {
+        const full = translateBook(books.get(key)!, text).full;
+        const p = books.get(key)!.chapters[0].id.replace(/-c01$/, '');
+        if (key.startsWith('mathematics') || key.startsWith('science')) expect(full.has(`${p}-c02`), `${lang} ${key}`).toBe(true);
+        if (lang === 'hi' && ['history-3-5', 'history-6-8', 'history-9-11'].includes(key)) expect(full.has(`${p}-c02`), key).toBe(true);
+        expect(full.has(`${p}-c01`), `${lang} ${key}`).toBe(true);
+      }
+    }
+  });
+
+  it('the scope rule holds: science 12-14 chapters 2 and 3 name no disease, pathogen or immune defence, and science 6-8 chapter 7 teaches no diet or health topic', () => {
+    const disease = /antibod|pathogen|influenza|\bflu\b|malaria|tubercul|measles|chickenpox|cholera|covid|vaccin|immun|infect|disease|food poisoning/i;
+    for (const id of ['sc-1214-c02', 'sc-1214-c03']) expect(childText(chapter('science-12-14', id)), id).not.toMatch(disease);
+    expect(childText(chapter('science-6-8', 'sc-68-c07'))).not.toMatch(/diet|food group|tooth decay|disease|vitamin|calorie|nutri|puberty|medicine/i);
+  });
+
+  it('house words settled this round stay settled: the Hindi leaf is पत्ती, the Gujarati Ben is બૅન', () => {
+    for (const key of ['mathematics-3-5', 'science-3-5', 'science-6-8', 'science-9-11']) {
+      const s = JSON.stringify(read(textFile('hi', key)));
+      expect(s.replace(/ताश के पत्ते/g, ''), key).not.toMatch(/पत्त[ाे]/);
+    }
+    for (const key of ['mathematics-3-5', 'science-6-8']) {
+      const s = JSON.stringify(read(textFile('gu', key)));
+      expect(s, key).toMatch(/બૅન/);
+      expect(s, key).not.toMatch(/બેન([^ીો]|$)/);
+    }
+  });
+});
+
 describe('round 25: the built files and Download for offline (D-174)', () => {
   const pub = join(root, 'public', 'content', 'course');
   const built = existsSync(pub);
