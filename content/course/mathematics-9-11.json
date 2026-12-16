@@ -7227,37 +7227,37 @@
         "Adding and subtracting like fractions",
         "Making the denominators the same",
         "Mixed numbers",
-        "Multiplying fractions: a fraction of a fraction",
+        "Multiplying fractions and dividing by a whole number",
         "Fraction word problems with bar models"
       ],
       "words": [
         {
           "word": "common denominator",
-          "meaning": ""
+          "meaning": "a denominator that two or more fractions share, such as 6 when we write 1/2 = 3/6 and 1/3 = 2/6"
         },
         {
           "word": "like fractions",
-          "meaning": ""
+          "meaning": "fractions with the same denominator, such as 2/7 and 3/7"
         },
         {
           "word": "mixed number",
-          "meaning": ""
+          "meaning": "a whole number and a fraction together, such as 2 1/4"
         },
         {
           "word": "product",
-          "meaning": ""
+          "meaning": "the answer when you multiply numbers: the product of 2/3 and 3/4 is 1/2"
         },
         {
           "word": "reciprocal",
-          "meaning": ""
+          "meaning": "a number turned upside down as a fraction: the reciprocal of 3 (which is 3/1) is 1/3"
         },
         {
           "word": "bar model",
-          "meaning": ""
+          "meaning": "a drawing of a long bar cut into equal parts, used to show the numbers in a word problem"
         },
         {
           "word": "simplify",
-          "meaning": ""
+          "meaning": "write a fraction with the smallest possible numbers, such as 4/8 = 1/2"
         }
       ],
       "boards": [
@@ -7297,7 +7297,1428 @@
       ],
       "steps": [],
       "hardPart": "Children add the denominators as well as the numerators, so 1/2 + 1/3 becomes 2/5.",
-      "teachTip": "Draw both fractions as bars of the same length cut into sixths, so the child sees 1/2 = 3/6 and 1/3 = 2/6 before adding."
+      "teachTip": "Draw both fractions as bars of the same length cut into sixths, so the child sees 1/2 = 3/6 and 1/3 = 2/6 before adding.",
+      "lessons": [
+        {
+          "id": "ma-911-c07-l1",
+          "title": "Adding and subtracting like fractions",
+          "minutes": 30,
+          "goal": "Add and subtract fractions with the same denominator, simplify the answer and change answers bigger than one into mixed numbers.",
+          "hook": "Kofi eats 3/8 of a pizza and his friend Lina eats 2/8. How much of the pizza have they eaten together, and how much is left? When the slices are all the same size, adding fractions is as easy as counting slices.",
+          "warmUp": {
+            "question": "Simplify 6/8.",
+            "options": [
+              "3/4",
+              "3/8",
+              "2/3"
+            ],
+            "answer": 0,
+            "explain": "2 divides both: 6 ÷ 2 = 3 and 8 ÷ 2 = 4, so 6/8 = 3/4."
+          },
+          "pages": [
+            {
+              "heading": "Counting same-sized parts",
+              "text": "When fractions have the same denominator, their parts are all the same size, so adding them is just counting parts. Think of 2/8 + 3/8 as 2 eighths and 3 eighths. Just as 2 apples and 3 apples make 5 apples, 2 eighths and 3 eighths make 5 eighths: 5/8. The denominator tells you the name of the parts, eighths, and it does not change when you add. Only the numerator changes, because it counts how many parts you have. Fractions with the same denominator are called like fractions. Draw a bar cut into 8 equal parts, colour 2 parts, then colour 3 more: 5 of the 8 parts are coloured.",
+              "board": [
+                " 2 eighths + 3 eighths = 5 eighths",
+                " [##|##|**|**|**|  |  |  ]   5 of 8 parts coloured",
+                "2/8 + 3/8 = 5/8",
+                "add the numerators, keep the denominator"
+              ],
+              "check": {
+                "question": "What is 3/7 + 2/7?",
+                "options": [
+                  "5/7",
+                  "5/14",
+                  "6/7"
+                ],
+                "answer": 0,
+                "explain": "3 sevenths and 2 sevenths make 5 sevenths: 5/7. The denominator stays 7."
+              }
+            },
+            {
+              "heading": "Why we never add the denominators",
+              "text": "A common mistake is to add the bottoms as well: 2/8 + 3/8 = 5/16. Look at what that would mean. Sixteenths are smaller than eighths, and 5/16 is less than 3/8, because 3/8 = 6/16. Adding more cannot give you less than you started with! Here is an even clearer test. Half a pizza plus another half a pizza is a whole pizza. If you add the tops and the bottoms, 1/2 + 1/2 becomes 2/4, which is still only half a pizza. That cannot be right. The denominator only names the size of the pieces. When you add eighths to eighths, you still have eighths.",
+              "board": [
+                "1/2 + 1/2 = 2/2 = 1 whole",
+                "NOT 2/4: that is still only one half",
+                "2/8 + 3/8 = 5/8, NOT 5/16"
+              ],
+              "check": {
+                "question": "Mina says 1/4 + 1/4 = 2/8. Is she right?",
+                "options": [
+                  "No: 1/4 + 1/4 = 1/2",
+                  "Yes, 2/8 is right",
+                  "No: 1/4 + 1/4 = 1/8"
+                ],
+                "answer": 0,
+                "explain": "1 quarter and 1 quarter make 2 quarters: 2/4 = 1/2. Mina added the denominators too, and 2/8 is only 1/4. (1/8 is smaller than one of the quarters she started with.)"
+              }
+            },
+            {
+              "heading": "Subtracting like fractions",
+              "text": "Subtracting works the same way. 7/10 - 3/10 means 7 tenths take away 3 tenths, which leaves 4 tenths: 4/10. Take away the numerators and keep the denominator. Then look at the answer: can it be simplified? You learned how in chapter 6. Both 4 and 10 divide by 2, so 4/10 = 2/5. Always give the answer in its simplest form unless the question says otherwise. You can check a subtraction by adding back: 4/10 + 3/10 = 7/10. That is the number we started with, so the answer is right.",
+              "board": [
+                "7/10 - 3/10 = 4/10",
+                "4/10 = (4 ÷ 2)/(10 ÷ 2) = 2/5",
+                "check: 4/10 + 3/10 = 7/10"
+              ],
+              "check": {
+                "question": "Work out 5/6 - 1/6 and simplify.",
+                "options": [
+                  "2/3",
+                  "3/4",
+                  "1/6"
+                ],
+                "answer": 0,
+                "explain": "5 sixths take away 1 sixth leaves 4 sixths: 4/6. Both divide by 2: 4/6 = 2/3."
+              }
+            },
+            {
+              "heading": "One whole and more",
+              "text": "Sometimes the answer is more than one whole. 3/5 + 4/5 = 7/5. Seven fifths is an improper fraction, so change it into a mixed number as you did in chapter 6: 7 ÷ 5 = 1 remainder 2, so 7/5 = 1 2/5. Other times you need to subtract from a whole. How much of a cake is left if you eat 3/8 of it? One whole cake is 8 eighths, so write 1 as 8/8. Then 8/8 - 3/8 = 5/8. One whole can be written with any denominator: 2/2, 4/4, 10/10 and 100/100 all equal 1.",
+              "board": [
+                "3/5 + 4/5 = 7/5 = 1 2/5",
+                "1 = 2/2 = 4/4 = 8/8 = 10/10",
+                "1 - 3/8 = 8/8 - 3/8 = 5/8"
+              ],
+              "check": {
+                "question": "What is 1 - 2/7?",
+                "options": [
+                  "5/7",
+                  "3/7",
+                  "1/5"
+                ],
+                "answer": 0,
+                "explain": "Write 1 as 7/7. Then 7/7 - 2/7 = 5/7."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Work out 2/9 + 5/9.",
+              "steps": [
+                "Both fractions are ninths, so the parts are the same size.",
+                "Add the numerators: 2 + 5 = 7.",
+                "Keep the denominator 9."
+              ],
+              "answer": "7/9"
+            },
+            {
+              "problem": "Work out 11/12 - 5/12 and simplify.",
+              "steps": [
+                "Both are twelfths: take away the numerators, 11 - 5 = 6.",
+                "That gives 6/12.",
+                "6 divides both 6 and 12: 6 ÷ 6 = 1 and 12 ÷ 6 = 2.",
+                "Check: 6/12 + 5/12 = 11/12."
+              ],
+              "answer": "1/2"
+            },
+            {
+              "problem": "A bottle holds 1 litre of water. Amir drinks 3/10 of a litre in the morning and 4/10 of a litre in the afternoon. How much water is left?",
+              "steps": [
+                "Amir drinks 3/10 + 4/10 = 7/10 of a litre.",
+                "The full bottle is 1 litre = 10/10.",
+                "Left: 10/10 - 7/10 = 3/10."
+              ],
+              "answer": "3/10 of a litre"
+            }
+          ],
+          "together": [
+            {
+              "question": "Work out 4/9 + 2/9 + 1/9.",
+              "options": [
+                "7/9",
+                "7/27",
+                "6/9"
+              ],
+              "answer": 0,
+              "explain": "4 + 2 + 1 = 7 ninths: 7/9. (7/27 adds the denominators too.)"
+            },
+            {
+              "question": "Work out 5/8 + 7/8 and write it as a mixed number in simplest form.",
+              "options": [
+                "1 1/2",
+                "12/16",
+                "1 1/4"
+              ],
+              "answer": 0,
+              "explain": "5/8 + 7/8 = 12/8. 12 ÷ 8 = 1 remainder 4, so 1 4/8, and 4/8 = 1/2: 1 1/2."
+            }
+          ],
+          "practice": [
+            {
+              "question": "Work out 1/5 + 2/5.",
+              "options": [
+                "3/5",
+                "3/10",
+                "2/5"
+              ],
+              "answer": 0,
+              "explain": "1 fifth and 2 fifths make 3 fifths: 3/5. (3/10 adds the denominators too.)"
+            },
+            {
+              "question": "Work out 6/7 - 4/7.",
+              "options": [
+                "2/7",
+                "10/7",
+                "2/14"
+              ],
+              "answer": 0,
+              "explain": "6 sevenths take away 4 sevenths leaves 2 sevenths: 2/7."
+            },
+            {
+              "question": "Work out 3/8 + 3/8 and give the answer in its simplest form.",
+              "options": [
+                "3/4",
+                "6/16",
+                "1/2"
+              ],
+              "answer": 0,
+              "explain": "3/8 + 3/8 = 6/8, and 2 divides both: 6/8 = 3/4."
+            },
+            {
+              "question": "Work out 9/10 - 3/10 and give the answer in its simplest form.",
+              "options": [
+                "3/5",
+                "6/20",
+                "3/10"
+              ],
+              "answer": 0,
+              "explain": "9/10 - 3/10 = 6/10, and 2 divides both: 6/10 = 3/5."
+            },
+            {
+              "question": "Work out 4/6 + 5/6 as a mixed number in simplest form.",
+              "options": [
+                "1 1/2",
+                "9/12",
+                "1 1/3"
+              ],
+              "answer": 0,
+              "explain": "4/6 + 5/6 = 9/6. 9 ÷ 6 = 1 remainder 3, so 1 3/6 = 1 1/2."
+            },
+            {
+              "question": "What is 1 - 5/12?",
+              "options": [
+                "7/12",
+                "5/12",
+                "1/12"
+              ],
+              "answer": 0,
+              "explain": "Write 1 as 12/12. Then 12/12 - 5/12 = 7/12."
+            },
+            {
+              "question": "A ribbon is cut into 10 equal pieces. Ola uses 3 pieces for a card and 4 pieces for a gift. What fraction of the ribbon is left?",
+              "options": [
+                "3/10",
+                "7/10",
+                "3/20"
+              ],
+              "answer": 0,
+              "explain": "Ola uses 3/10 + 4/10 = 7/10. Left: 10/10 - 7/10 = 3/10. (7/10 is what she used.)"
+            },
+            {
+              "question": "Ravi says 2/5 + 1/5 = 3/10. What went wrong?",
+              "options": [
+                "He added the denominators; it is 3/5",
+                "Nothing: 3/10 is right",
+                "He should have multiplied to get 2/25"
+              ],
+              "answer": 0,
+              "explain": "The parts are fifths before and after adding, so only the numerators are added: 2/5 + 1/5 = 3/5."
+            }
+          ],
+          "remember": [
+            "Like fractions have the same denominator.",
+            "To add or subtract like fractions, add or subtract the numerators and keep the denominator.",
+            "Never add the denominators: 1/2 + 1/2 = 1, not 2/4.",
+            "Simplify the answer, and change an improper fraction into a mixed number.",
+            "One whole can be written as 4/4, 8/8 or 10/10: use this to subtract from 1."
+          ],
+          "activity": {
+            "title": "Strip sums",
+            "materials": [
+              "4 long strips of paper the same length (an adult cuts them from A4 paper)",
+              "two coloured pencils",
+              "a ruler and a pencil"
+            ],
+            "steps": [
+              "Fold one strip in half, in half again and in half again, then open it: it has 8 equal parts.",
+              "Colour 2 parts in one colour and 3 parts in the other colour. Write the sum and the answer under the strip.",
+              "On a new strip folded into eighths, colour 7 parts, then cross out 4 of them. Write the subtraction.",
+              "Make up two more sums for your partner to show on a strip."
+            ],
+            "safety": "An adult does any cutting with scissors."
+          },
+          "tutor": {
+            "prepare": "Paper strips of the same length (A4 cut lengthwise), two coloured pencils and the fraction wall from chapter 6. Read the pages yourself first (5 minutes).",
+            "steps": [
+              "Say: Today we add and subtract fractions. Ask the warm-up question.",
+              "Show: fold a strip into eighths. Colour 2 eighths in one colour and 3 eighths in another. Ask: how many eighths are coloured?",
+              "Say: 2 eighths and 3 eighths make 5 eighths, just like 2 apples and 3 apples make 5 apples. Write 2/8 + 3/8 = 5/8 like on a board.",
+              "Ask: what happens if we add the bottoms too? Show that 1/2 + 1/2 would come out as 2/4, only half, but two halves make a whole.",
+              "Do: 7/10 - 3/10 = 4/10 together, then simplify it to 2/5 and check by adding back.",
+              "Do: 3/5 + 4/5 = 7/5, and change it into 1 2/5 as in chapter 6.",
+              "Work through the examples aloud, then the together questions.",
+              "Let the child do the practice alone. Do not give answers; ask them to show it on a strip instead."
+            ],
+            "mistakes": [
+              "Adding the denominators: 2/8 + 3/8 = 5/16. Fold a strip: the parts are still eighths.",
+              "Forgetting to simplify: 4/10 left as it is when the question asks for simplest form. Ask: can the top and bottom be divided by the same number?",
+              "Leaving 7/5 when the question asks for a mixed number: divide 7 by 5 as in chapter 6.",
+              "Subtracting from 1 without writing 1 as a fraction: write 1 = 8/8 first."
+            ],
+            "ifStuck": "Use real things: cut a chapati or a sheet of paper into 4 equal pieces and add pieces. 1 quarter and 2 quarters make 3 quarters.",
+            "stretch": "Work out 1/9 + 2/9 + 3/9 + 4/9 + 5/9 as a mixed number in simplest form. (15/9 = 1 6/9 = 1 2/3.)"
+          }
+        },
+        {
+          "id": "ma-911-c07-l2",
+          "title": "Making the denominators the same",
+          "minutes": 35,
+          "goal": "Add and subtract fractions with different denominators by first changing them into equivalent fractions with a common denominator.",
+          "hook": "A drink recipe needs 1/2 a cup of mango juice and 1/3 of a cup of orange juice. How much juice is that altogether? Halves and thirds are pieces of different sizes, so we cannot just count them. First we cut them into pieces of the same size.",
+          "warmUp": {
+            "question": "1/3 = ?/6",
+            "options": [
+              "2",
+              "1",
+              "3"
+            ],
+            "answer": 0,
+            "explain": "3 × 2 = 6, so multiply the top by 2 too: 1 × 2 = 2. So 1/3 = 2/6."
+          },
+          "pages": [
+            {
+              "heading": "Pieces of different sizes",
+              "text": "Now try 1/2 + 1/3. Halves and thirds are different sizes, so we cannot just count them: 1 half and 1 third is not 2 of anything. Draw two bars of the same length. Cut one into halves and shade 1 part. Cut the other into thirds and shade 1 part. Now cut both bars into sixths. The shaded half covers 3 sixths and the shaded third covers 2 sixths. Now the parts are the same size, so we can count them: 3 sixths + 2 sixths = 5 sixths. So 1/2 + 1/3 = 5/6. It is not 2/5, because 2/5 is less than 1/2 on its own.",
+              "board": [
+                " 1/2  [##|##|##|  |  |  ]  = 3/6",
+                " 1/3  [##|##|  |  |  |  ]  = 2/6",
+                "1/2 + 1/3 = 3/6 + 2/6 = 5/6",
+                "NOT 2/5 (2/5 is less than 1/2)"
+              ],
+              "check": {
+                "question": "Use sixths: what is 1/2 + 1/6?",
+                "options": [
+                  "2/3",
+                  "2/8",
+                  "1/4"
+                ],
+                "answer": 0,
+                "explain": "1/2 = 3/6, so 3/6 + 1/6 = 4/6, and 4/6 = 2/3."
+              }
+            },
+            {
+              "heading": "Finding a common denominator",
+              "text": "The new denominator must be a number that both denominators go into: a common multiple, which you met in chapter 3. We call it a common denominator. To add 2/3 + 1/4, list the multiples of the bigger denominator, 4: 4, 8, 12. Stop at the first one that 3 also goes into: 12. This is the lowest common multiple, and using it keeps the numbers small. Change both fractions into twelfths: 2/3 = 8/12 (times 4 on top and bottom) and 1/4 = 3/12 (times 3 on top and bottom). Now add: 8/12 + 3/12 = 11/12. If one denominator is a multiple of the other, as with 2 and 8, the bigger one is the common denominator: 1/2 + 3/8 = 4/8 + 3/8 = 7/8.",
+              "board": [
+                "2/3 + 1/4",
+                "multiples of 4: 4, 8, 12 → 3 goes into 12",
+                "2/3 = 8/12     1/4 = 3/12",
+                "8/12 + 3/12 = 11/12"
+              ],
+              "check": {
+                "question": "What is the lowest common denominator of 1/4 and 1/6?",
+                "options": [
+                  "12",
+                  "24",
+                  "10"
+                ],
+                "answer": 0,
+                "explain": "Multiples of 6: 6, 12. 4 goes into 12, so 12 is the lowest. 24 works too but is not the lowest; 10 is 4 + 6, which is not a multiple of either."
+              }
+            },
+            {
+              "heading": "Subtracting with different denominators",
+              "text": "Subtraction uses the same idea. For 3/4 - 2/3, the common denominator is 12. 3/4 = 9/12 and 2/3 = 8/12, so 3/4 - 2/3 = 9/12 - 8/12 = 1/12. For 5/6 - 1/2, 6 is a multiple of 2, so use sixths: 1/2 = 3/6, and 5/6 - 3/6 = 2/6. Then simplify: 2/6 = 1/3. Check by adding back: 1/3 + 1/2 = 2/6 + 3/6 = 5/6. Remember to change the numerator whenever you change the denominator. Whatever you multiply the bottom by, multiply the top by the same number.",
+              "board": [
+                "3/4 - 2/3 = 9/12 - 8/12 = 1/12",
+                "5/6 - 1/2 = 5/6 - 3/6 = 2/6 = 1/3",
+                "check: 1/3 + 1/2 = 2/6 + 3/6 = 5/6"
+              ],
+              "check": {
+                "question": "What is 1/2 - 1/5?",
+                "options": [
+                  "3/10",
+                  "0",
+                  "1/10"
+                ],
+                "answer": 0,
+                "explain": "Use tenths: 1/2 = 5/10 and 1/5 = 2/10, so 5/10 - 2/10 = 3/10."
+              }
+            },
+            {
+              "heading": "Estimate, then work it out",
+              "text": "Before you work out an answer, make a quick estimate. Compare each fraction with 1/2. In 3/4 + 2/3, both fractions are more than a half, so the answer must be more than 1. Work it out: 9/12 + 8/12 = 17/12, which is 1 5/12. The estimate agrees. If you had added the tops and the bottoms and got 5/7, the estimate would warn you, because 5/7 is less than 1. You can add three fractions the same way. For 1/2 + 1/4 + 1/8, the common denominator is 8: 4/8 + 2/8 + 1/8 = 7/8.",
+              "board": [
+                "3/4 + 2/3: both more than 1/2 → the answer is more than 1",
+                "9/12 + 8/12 = 17/12 = 1 5/12",
+                "1/2 + 1/4 + 1/8 = 4/8 + 2/8 + 1/8 = 7/8"
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Work out 1/4 + 3/8.",
+              "steps": [
+                "8 is a multiple of 4, so use eighths.",
+                "1/4 = 2/8 (times 2 on top and bottom).",
+                "2/8 + 3/8 = 5/8."
+              ],
+              "answer": "5/8"
+            },
+            {
+              "problem": "Work out 5/6 - 3/4.",
+              "steps": [
+                "Multiples of 6: 6, 12. 4 goes into 12, so use twelfths.",
+                "5/6 = 10/12 (times 2) and 3/4 = 9/12 (times 3).",
+                "10/12 - 9/12 = 1/12.",
+                "Check: 1/12 + 9/12 = 10/12 = 5/6."
+              ],
+              "answer": "1/12"
+            },
+            {
+              "problem": "Wanjiru walks 2/5 km to the bus stop and then 1/2 km from the bus to school. How far does she walk?",
+              "steps": [
+                "Use tenths: 2/5 = 4/10 and 1/2 = 5/10.",
+                "4/10 + 5/10 = 9/10.",
+                "Estimate: a bit less than 1/2 plus 1/2, so a bit less than 1 km."
+              ],
+              "answer": "9/10 km"
+            }
+          ],
+          "together": [
+            {
+              "question": "Work out 1/3 + 1/6.",
+              "options": [
+                "1/2",
+                "2/9",
+                "1/3"
+              ],
+              "answer": 0,
+              "explain": "1/3 = 2/6, so 2/6 + 1/6 = 3/6 = 1/2. (2/9 adds the tops and the bottoms.)"
+            },
+            {
+              "question": "Work out 4/5 - 1/3.",
+              "options": [
+                "7/15",
+                "3/2",
+                "3/15"
+              ],
+              "answer": 0,
+              "explain": "Use fifteenths: 4/5 = 12/15 and 1/3 = 5/15, so 12/15 - 5/15 = 7/15. (3/2 takes away the tops and the bottoms.)"
+            }
+          ],
+          "practice": [
+            {
+              "question": "Work out 1/2 + 1/4.",
+              "options": [
+                "3/4",
+                "2/6",
+                "1/3"
+              ],
+              "answer": 0,
+              "explain": "1/2 = 2/4, so 2/4 + 1/4 = 3/4. (2/6 adds the tops and the bottoms.)"
+            },
+            {
+              "question": "Work out 2/3 - 1/6.",
+              "options": [
+                "1/2",
+                "1/3",
+                "1/6"
+              ],
+              "answer": 0,
+              "explain": "2/3 = 4/6, so 4/6 - 1/6 = 3/6 = 1/2."
+            },
+            {
+              "question": "Work out 1/3 + 1/4.",
+              "options": [
+                "7/12",
+                "2/7",
+                "1/12"
+              ],
+              "answer": 0,
+              "explain": "Use twelfths: 1/3 = 4/12 and 1/4 = 3/12, so 4/12 + 3/12 = 7/12."
+            },
+            {
+              "question": "Work out 3/5 + 1/10.",
+              "options": [
+                "7/10",
+                "4/15",
+                "4/10"
+              ],
+              "answer": 0,
+              "explain": "3/5 = 6/10, so 6/10 + 1/10 = 7/10. (4/10 forgets to change the 3 when the 5 becomes 10.)"
+            },
+            {
+              "question": "Work out 7/8 - 1/4.",
+              "options": [
+                "5/8",
+                "6/4",
+                "3/4"
+              ],
+              "answer": 0,
+              "explain": "1/4 = 2/8, so 7/8 - 2/8 = 5/8."
+            },
+            {
+              "question": "Work out 2/3 + 3/4 as a mixed number.",
+              "options": [
+                "1 5/12",
+                "5/7",
+                "1 1/12"
+              ],
+              "answer": 0,
+              "explain": "2/3 = 8/12 and 3/4 = 9/12, so 8/12 + 9/12 = 17/12 = 1 5/12. Both fractions are more than 1/2, so the answer must be more than 1."
+            },
+            {
+              "question": "What is the lowest common denominator of 3/8 and 5/6?",
+              "options": [
+                "24",
+                "48",
+                "14"
+              ],
+              "answer": 0,
+              "explain": "Multiples of 8: 8, 16, 24. 6 goes into 24, so 24 is the lowest. 48 works but is not the lowest; 14 is 8 + 6."
+            },
+            {
+              "question": "A jug is 3/4 full of juice. Tom pours out 1/3 of a jugful. What fraction of the jug is full now?",
+              "options": [
+                "5/12",
+                "7/12",
+                "1/12"
+              ],
+              "answer": 0,
+              "explain": "Use twelfths: 3/4 = 9/12 and 1/3 = 4/12, so 9/12 - 4/12 = 5/12. (7/12 adds instead of subtracting.)"
+            }
+          ],
+          "remember": [
+            "To add or subtract fractions with different denominators, first make the denominators the same.",
+            "A common denominator is a common multiple of the denominators; the lowest one keeps the numbers small.",
+            "Change each fraction into an equivalent fraction: whatever you do to the bottom, do to the top.",
+            "Then add or subtract the numerators, simplify, and change improper fractions into mixed numbers.",
+            "Estimate first: 3/4 + 2/3 must be more than 1."
+          ],
+          "tutor": {
+            "prepare": "Paper strips of the same length, coloured pencils, and a list of the multiples of 2 to 10 (or the 12 × 12 multiplication grid from chapter 2).",
+            "steps": [
+              "Ask the warm-up question. Read the hook and ask: can we add 1 half and 1 third straight away?",
+              "Show: one strip folded into halves and one folded into thirds, side by side. Ask: are the parts the same size?",
+              "Do: fold both strips into sixths (fold the halves strip into 3, and the thirds strip in half). Write 1/2 = 3/6 and 1/3 = 2/6.",
+              "Write: 3/6 + 2/6 = 5/6 like on a board. Ask: why is 2/5 wrong? (2/5 is less than 1/2 on its own.)",
+              "Say: the new denominator is a common multiple. List the multiples of 4 until one is also a multiple of 3 (12).",
+              "Do: 2/3 + 1/4 and 3/4 - 2/3 together.",
+              "Work through the examples and the together questions, then let the child do the practice alone."
+            ],
+            "mistakes": [
+              "Adding the tops and the bottoms: 1/2 + 1/3 = 2/5. Ask: is 2/5 bigger than 1/2? It should be, but it is not.",
+              "Changing only the denominator: 1/3 written as 1/12. Whatever you multiply the bottom by, multiply the top by too.",
+              "Choosing a denominator that is not a multiple of both, such as 7 for thirds and quarters. List the multiples.",
+              "Forgetting to simplify, or leaving 17/12 instead of changing it into 1 5/12."
+            ],
+            "ifStuck": "Stay with halves, quarters and eighths first, where one denominator is a multiple of the other: 1/2 + 1/4 with a strip folded into quarters.",
+            "stretch": "Work out 1/2 + 1/3 + 1/6. (3/6 + 2/6 + 1/6 = 6/6 = 1.) Then 1/2 - 1/3 + 1/4. (6/12 - 4/12 + 3/12 = 5/12.)"
+          }
+        },
+        {
+          "id": "ma-911-c07-l3",
+          "title": "Mixed numbers",
+          "minutes": 35,
+          "goal": "Add and subtract mixed numbers, by working with the wholes and the fractions or by changing them into improper fractions.",
+          "hook": "A tailor has 2 1/2 m of cloth and buys 1 3/4 m more. How much cloth does she have now? Then she uses 2 1/4 m for a dress. How much is left? Mixed numbers turn up whenever we measure cloth, rope, flour or time.",
+          "warmUp": {
+            "question": "Write 2 3/4 as an improper fraction.",
+            "options": [
+              "11/4",
+              "5/4",
+              "9/4"
+            ],
+            "answer": 0,
+            "explain": "2 wholes are 2 × 4 = 8 quarters, plus 3 quarters makes 11 quarters: 11/4. (5/4 adds 2 + 3.)"
+          },
+          "pages": [
+            {
+              "heading": "Wholes first, then fractions",
+              "text": "A mixed number is a whole number and a fraction together, like 2 1/5. To add two mixed numbers, add the whole numbers, then add the fractions. For 2 1/5 + 1 2/5, the wholes make 2 + 1 = 3 and the fractions make 1/5 + 2/5 = 3/5, so the answer is 3 3/5. On a number line, start at 2 1/5, jump 1 whole to 3 1/5, then jump 2 fifths to 3 3/5. If the fractions have different denominators, make them the same first, as in lesson 2. In 1 1/2 + 2 1/4, use quarters: 1 2/4 + 2 1/4 = 3 3/4.",
+              "board": [
+                "2 1/5 + 1 2/5",
+                "wholes: 2 + 1 = 3     fractions: 1/5 + 2/5 = 3/5",
+                "= 3 3/5",
+                "1 1/2 + 2 1/4 = 1 2/4 + 2 1/4 = 3 3/4"
+              ],
+              "check": {
+                "question": "Work out 3 1/4 + 2 1/2.",
+                "options": [
+                  "5 3/4",
+                  "5 2/6",
+                  "6 3/4"
+                ],
+                "answer": 0,
+                "explain": "Wholes: 3 + 2 = 5. Fractions: 1/4 + 2/4 = 3/4. So 5 3/4. (5 2/6 adds the tops and the bottoms of the fractions.)"
+              }
+            },
+            {
+              "heading": "When the fractions make more than one",
+              "text": "Sometimes the fractions add up to more than a whole. For 1 3/4 + 2 1/2, the wholes make 1 + 2 = 3. The fractions are 3/4 + 2/4 = 5/4, which is more than one whole: 5/4 = 1 1/4. Carry that 1 whole across to the wholes: 3 + 1 1/4 = 4 1/4. This is just like carrying in column addition, where 10 ones become 1 ten. Here 4 quarters become 1 whole. Do not leave an answer like 3 5/4: in a mixed number, the fraction part should be smaller than 1.",
+              "board": [
+                "1 3/4 + 2 1/2",
+                "wholes: 1 + 2 = 3     fractions: 3/4 + 2/4 = 5/4 = 1 1/4",
+                "3 + 1 1/4 = 4 1/4",
+                "4 quarters = 1 whole: carry it to the wholes"
+              ],
+              "check": {
+                "question": "Work out 2 2/3 + 1 2/3.",
+                "options": [
+                  "4 1/3",
+                  "3 1/3",
+                  "4 2/3"
+                ],
+                "answer": 0,
+                "explain": "Wholes: 2 + 1 = 3. Fractions: 2/3 + 2/3 = 4/3 = 1 1/3. Then 3 + 1 1/3 = 4 1/3."
+              }
+            },
+            {
+              "heading": "Subtracting mixed numbers",
+              "text": "To subtract, take away the wholes and take away the fractions. 4 5/6 - 1 1/6 = 3 4/6, which simplifies to 3 2/3. But what about 4 1/4 - 1 3/4? You cannot take 3 quarters away from 1 quarter. So exchange: break one of the 4 wholes into 4 quarters. Now 4 1/4 is 3 wholes and 5 quarters, written 3 5/4. Then 3 5/4 - 1 3/4 = 2 2/4 = 2 1/2. This is like exchanging (borrowing) in column subtraction, where 1 ten becomes 10 ones. Here 1 whole becomes 4 quarters.",
+              "board": [
+                "4 5/6 - 1 1/6 = 3 4/6 = 3 2/3",
+                "4 1/4 - 1 3/4: 1/4 is too small to take 3/4 from",
+                "exchange 1 whole for 4 quarters: 4 1/4 = 3 5/4",
+                "3 5/4 - 1 3/4 = 2 2/4 = 2 1/2"
+              ],
+              "check": {
+                "question": "Work out 5 1/3 - 2 2/3.",
+                "options": [
+                  "2 2/3",
+                  "3 1/3",
+                  "3 2/3"
+                ],
+                "answer": 0,
+                "explain": "1/3 is too small to take 2/3 from, so exchange: 5 1/3 = 4 4/3. Then 4 4/3 - 2 2/3 = 2 2/3. (3 1/3 takes the smaller fraction from the bigger one.)"
+              }
+            },
+            {
+              "heading": "Another way: improper fractions",
+              "text": "There is another way that always works: change both mixed numbers into improper fractions, add or subtract, then change back. 2 1/2 + 1 3/4 = 5/2 + 7/4. Use quarters: 10/4 + 7/4 = 17/4, and 17 ÷ 4 = 4 remainder 1, so the answer is 4 1/4. For 4 1/4 - 1 3/4: 17/4 - 7/4 = 10/4 = 2 2/4 = 2 1/2. This way needs no exchanging, but the numbers get bigger, so it suits small mixed numbers best. Using both ways is a good check, because they must give the same answer.",
+              "board": [
+                "2 1/2 + 1 3/4 = 5/2 + 7/4 = 10/4 + 7/4 = 17/4 = 4 1/4",
+                "4 1/4 - 1 3/4 = 17/4 - 7/4 = 10/4 = 2 1/2",
+                "both ways must give the same answer"
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Work out 1 2/3 + 2 1/6.",
+              "steps": [
+                "Wholes: 1 + 2 = 3.",
+                "Fractions: 2/3 = 4/6, so 4/6 + 1/6 = 5/6.",
+                "Put them together: 3 and 5/6."
+              ],
+              "answer": "3 5/6"
+            },
+            {
+              "problem": "Work out 5 1/4 - 2 1/2.",
+              "steps": [
+                "Use quarters: 2 1/2 = 2 2/4.",
+                "1/4 is too small to take 2/4 from, so exchange 1 whole: 5 1/4 = 4 5/4.",
+                "4 5/4 - 2 2/4 = 2 3/4.",
+                "Check with improper fractions: 21/4 - 10/4 = 11/4 = 2 3/4."
+              ],
+              "answer": "2 3/4"
+            },
+            {
+              "problem": "The tailor from the hook has 2 1/2 m of cloth, buys 1 3/4 m more and then uses 2 1/4 m. How much is left?",
+              "steps": [
+                "Add: 2 1/2 + 1 3/4 = 3 + 2/4 + 3/4 = 3 + 5/4 = 4 1/4 m.",
+                "Subtract: 4 1/4 - 2 1/4 = 2 m.",
+                "Check: 2 + 2 1/4 = 4 1/4."
+              ],
+              "answer": "2 m"
+            }
+          ],
+          "together": [
+            {
+              "question": "Work out 3 3/8 + 1 1/8 and simplify.",
+              "options": [
+                "4 1/2",
+                "4 4/16",
+                "3 1/2"
+              ],
+              "answer": 0,
+              "explain": "Wholes: 3 + 1 = 4. Fractions: 3/8 + 1/8 = 4/8 = 1/2. So 4 1/2."
+            },
+            {
+              "question": "Work out 6 - 2 3/5.",
+              "options": [
+                "3 2/5",
+                "4 3/5",
+                "4 2/5"
+              ],
+              "answer": 0,
+              "explain": "Exchange 1 whole for 5 fifths: 6 = 5 5/5. Then 5 5/5 - 2 3/5 = 3 2/5. (4 3/5 takes 2 from 6 and then adds the 3/5 instead of taking it away.)"
+            }
+          ],
+          "practice": [
+            {
+              "question": "Work out 2 1/7 + 3 4/7.",
+              "options": [
+                "5 5/7",
+                "5 5/14",
+                "6 5/7"
+              ],
+              "answer": 0,
+              "explain": "Wholes: 2 + 3 = 5. Fractions: 1/7 + 4/7 = 5/7. So 5 5/7."
+            },
+            {
+              "question": "Work out 4 7/9 - 1 4/9 and simplify.",
+              "options": [
+                "3 1/3",
+                "5 1/3",
+                "3 1/9"
+              ],
+              "answer": 0,
+              "explain": "Wholes: 4 - 1 = 3. Fractions: 7/9 - 4/9 = 3/9 = 1/3. So 3 1/3."
+            },
+            {
+              "question": "Work out 1 3/5 + 2 4/5.",
+              "options": [
+                "4 2/5",
+                "3 2/5",
+                "4 7/10"
+              ],
+              "answer": 0,
+              "explain": "Wholes: 1 + 2 = 3. Fractions: 3/5 + 4/5 = 7/5 = 1 2/5. Then 3 + 1 2/5 = 4 2/5."
+            },
+            {
+              "question": "Work out 3 1/2 + 1 1/4.",
+              "options": [
+                "4 3/4",
+                "4 2/6",
+                "4 1/4"
+              ],
+              "answer": 0,
+              "explain": "Use quarters: 3 2/4 + 1 1/4 = 4 3/4."
+            },
+            {
+              "question": "Work out 5 1/6 - 3 5/6 and simplify.",
+              "options": [
+                "1 1/3",
+                "2 2/3",
+                "1 2/3"
+              ],
+              "answer": 0,
+              "explain": "Exchange: 5 1/6 = 4 7/6. Then 4 7/6 - 3 5/6 = 1 2/6 = 1 1/3. Check: 31/6 - 23/6 = 8/6 = 1 1/3."
+            },
+            {
+              "question": "Work out 4 - 1 1/3.",
+              "options": [
+                "2 2/3",
+                "3 1/3",
+                "3 2/3"
+              ],
+              "answer": 0,
+              "explain": "Exchange 1 whole: 4 = 3 3/3. Then 3 3/3 - 1 1/3 = 2 2/3."
+            },
+            {
+              "question": "A water tank holds 10 litres. On Monday 3 1/2 litres are used and on Tuesday 4 3/4 litres. How much water is left?",
+              "options": [
+                "1 3/4 litres",
+                "2 1/4 litres",
+                "1 1/4 litres"
+              ],
+              "answer": 0,
+              "explain": "Used: 3 2/4 + 4 3/4 = 7 5/4 = 8 1/4 litres. Left: 10 - 8 1/4 = 9 4/4 - 8 1/4 = 1 3/4 litres."
+            },
+            {
+              "question": "Use improper fractions to work out 3 1/4 - 1 3/4.",
+              "options": [
+                "1 1/2",
+                "2 1/2",
+                "1 3/4"
+              ],
+              "answer": 0,
+              "explain": "3 1/4 = 13/4 and 1 3/4 = 7/4. 13/4 - 7/4 = 6/4 = 1 2/4 = 1 1/2."
+            }
+          ],
+          "remember": [
+            "Add the wholes, then add the fractions; if the fractions make more than 1, carry the whole.",
+            "To subtract when the fraction part is too small, exchange 1 whole: 4 1/4 = 3 5/4.",
+            "Or change both mixed numbers into improper fractions, work it out, then change back.",
+            "Make the denominators the same before you add or subtract the fraction parts.",
+            "Check with the other method: both ways must give the same answer."
+          ],
+          "activity": {
+            "title": "Kitchen measures",
+            "materials": [
+              "a 1 cup measure, a 1/2 cup measure and a 1/4 cup measure (no cup measures at home? Use a straight-sided plastic cup as the 1 cup: an adult marks it with a pen at half and at a quarter of its height)",
+              "an empty jug or bowl",
+              "cold water",
+              "a tray or the sink"
+            ],
+            "steps": [
+              "Work out on paper: 1 1/2 cups + 3/4 of a cup.",
+              "Pour 1 full cup of water into the empty jug, then 1 half cup, then 1 quarter cup three times.",
+              "Scoop the water back out with the full cup as many times as you can, then measure what is left with the half and quarter cups. Do you get 2 1/4 cups, as on paper?",
+              "Make up your own mixed-number sum, work it out on paper, then check it with water."
+            ],
+            "safety": "Use cold water only and work over the sink or a tray; wipe up spills so that nobody slips."
+          },
+          "tutor": {
+            "prepare": "Paper circles (or paper plates) cut into quarters from chapter 6, paper and a pencil.",
+            "steps": [
+              "Ask the warm-up question. Read the hook.",
+              "Show: 2 whole circles and 1 quarter, then 1 whole and 2 quarters. Ask: how many wholes and quarters altogether? (3 3/4.) Write 2 1/4 + 1 2/4 = 3 3/4.",
+              "Do: 1 3/4 + 2 1/2 with circles. The quarters make 5 quarters: swap 4 of them for 1 whole circle. Write 4 1/4.",
+              "Say: this is like carrying in column addition.",
+              "Do: 4 1/4 - 1 3/4. Ask: can we take 3 quarters from 1 quarter? Break one whole into 4 quarters: 3 5/4. Then take away.",
+              "Show: the improper-fraction way for the same sums, and check that the answers match.",
+              "Work through the examples and the together questions, then let the child do the practice alone."
+            ],
+            "mistakes": [
+              "Leaving 3 5/4 as the answer: 5/4 is more than a whole, so carry 1 to make 4 1/4.",
+              "Taking the smaller fraction from the bigger one: 4 1/4 - 1 3/4 written as 3 2/4. Exchange a whole first.",
+              "Forgetting the whole number when changing into an improper fraction: 2 1/2 written as 1/2. Count all the halves: 5/2.",
+              "Adding fractions with different denominators without making them the same first."
+            ],
+            "ifStuck": "Use real wholes and parts: 2 whole paper circles and 3 quarters. Put them together with 1 whole and 2 quarters, then swap 4 quarters for a whole.",
+            "stretch": "Work out 2 1/2 + 1 2/3 + 3 5/6. (Wholes: 6. Fractions: 3/6 + 4/6 + 5/6 = 12/6 = 2. Total 8.)"
+          }
+        },
+        {
+          "id": "ma-911-c07-l4",
+          "title": "Multiplying fractions and dividing by a whole number",
+          "minutes": 40,
+          "goal": "Multiply a fraction by a whole number and by another fraction, and divide a fraction by a whole number.",
+          "hook": "Half a chocolate bar is left, and you share it equally with a friend. What fraction of the whole bar does each of you get? And if 4 friends each drink 3/4 of a cup of juice, how many cups is that altogether? Today you learn to multiply and divide with fractions.",
+          "warmUp": {
+            "question": "What is 3/4 + 3/4 + 3/4?",
+            "options": [
+              "2 1/4",
+              "9/12",
+              "1 3/4"
+            ],
+            "answer": 0,
+            "explain": "3 + 3 + 3 = 9 quarters: 9/4 = 2 1/4."
+          },
+          "pages": [
+            {
+              "heading": "A whole number times a fraction",
+              "text": "4 × 3/4 means 4 lots of 3/4: 3/4 + 3/4 + 3/4 + 3/4. That is 12 quarters, 12/4, which is 3 wholes. So to multiply a fraction by a whole number, multiply the numerator by the whole number and keep the denominator: 4 × 3/4 = 12/4 = 3. The denominator stays the same because the pieces are still quarters; there are just more of them. Another example: 5 × 2/3 = 10/3 = 3 1/3. It does not matter which way round you write it: 2/3 × 5 is also 10/3. Simplify or change into a mixed number at the end.",
+              "board": [
+                "4 × 3/4 = 3/4 + 3/4 + 3/4 + 3/4 = 12/4 = 3",
+                "multiply the numerator, keep the denominator",
+                "5 × 2/3 = 10/3 = 3 1/3"
+              ],
+              "check": {
+                "question": "What is 3 × 2/5?",
+                "options": [
+                  "1 1/5",
+                  "6/15",
+                  "2/15"
+                ],
+                "answer": 0,
+                "explain": "3 × 2 = 6, so 3 × 2/5 = 6/5 = 1 1/5. (6/15 multiplies the denominator too.)"
+              }
+            },
+            {
+              "heading": "A fraction of a fraction",
+              "text": "Back to the chocolate: you each get half of a half. Fold a sheet of paper in half, then fold it in half again the other way. Open it out: there are 4 equal parts, so half of a half is 1/4. In maths, 'of' means multiply, so 1/2 of 1/2 = 1/2 × 1/2 = 1/4. Now try a third of a half. Fold the paper in half and shade one half. Then fold it into 3 equal strips the other way. The paper now has 6 equal parts. Shade one third of your half in a second colour: it is 1 of the 6 parts. So 1/3 × 1/2 = 1/6.",
+              "board": [
+                "1/2 of 1/2 = 1/2 × 1/2 = 1/4",
+                "1/3 of 1/2 = 1/3 × 1/2 = 1/6",
+                "'of' means multiply"
+              ]
+            },
+            {
+              "heading": "Multiply the tops, multiply the bottoms",
+              "text": "Look at the answers: 1/2 × 1/2 = 1/4 and 1/3 × 1/2 = 1/6. The rule is: multiply the numerators, then multiply the denominators. For 2/3 × 3/4, multiply 2 × 3 = 6 and 3 × 4 = 12, so the answer is 6/12, which simplifies to 1/2. You can see it on paper too. Fold a square into 3 columns and shade 2 of them (2/3). Fold it into 4 rows and shade 3 rows in another colour (3/4). The square now has 3 × 4 = 12 parts, and 2 × 3 = 6 of them are shaded twice: 6/12. Notice that the answer is smaller than both fractions, because taking a part of a part always gives less.",
+              "board": [
+                " [X][X][-]",
+                " [X][X][-]",
+                " [X][X][-]",
+                " [/][/][ ]",
+                "X = shaded twice: 6 of 12 parts",
+                "/ = only the 2/3 colour     - = only the 3/4 colour",
+                "2/3 × 3/4 = (2 × 3)/(3 × 4) = 6/12 = 1/2"
+              ],
+              "check": {
+                "question": "What is 3/5 × 1/2?",
+                "options": [
+                  "3/10",
+                  "4/7",
+                  "3/5"
+                ],
+                "answer": 0,
+                "explain": "Tops: 3 × 1 = 3. Bottoms: 5 × 2 = 10. So 3/10. (4/7 adds instead of multiplying.)"
+              }
+            },
+            {
+              "heading": "Dividing a fraction by a whole number",
+              "text": "Half a pizza is shared equally by 3 friends. What fraction of the whole pizza does each friend get? Cut the half into 3 equal pieces: the whole pizza would have 6 such pieces, so each friend gets 1/6. So 1/2 ÷ 3 = 1/6. Sharing between 3 is the same as taking 1/3 of it, so 1/2 ÷ 3 = 1/2 × 1/3. The number 1/3 is called the reciprocal of 3: write 3 as 3/1 and turn it upside down. To divide a fraction by a whole number, multiply by its reciprocal: 3/4 ÷ 2 = 3/4 × 1/2 = 3/8. If the numerator divides exactly, there is a short cut: 6/7 ÷ 3 = 2/7.",
+              "board": [
+                "1/2 ÷ 3 = 1/2 × 1/3 = 1/6",
+                "reciprocal of 3 = 1/3   (3/1 turned upside down)",
+                "÷ 2 is the same as × 1/2:   3/4 ÷ 2 = 3/8",
+                "short cut: 6/7 ÷ 3 = 2/7"
+              ],
+              "check": {
+                "question": "What is 2/5 ÷ 4?",
+                "options": [
+                  "1/10",
+                  "8/5",
+                  "2/9"
+                ],
+                "answer": 0,
+                "explain": "2/5 ÷ 4 = 2/5 × 1/4 = 2/20 = 1/10. (8/5 multiplies by 4 instead of dividing.)"
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Work out 6 × 2/9.",
+              "steps": [
+                "Multiply the numerator: 6 × 2 = 12, so 12/9.",
+                "12 ÷ 9 = 1 remainder 3, so 1 3/9.",
+                "Simplify: 3/9 = 1/3."
+              ],
+              "answer": "1 1/3"
+            },
+            {
+              "problem": "Work out 3/4 × 2/5.",
+              "steps": [
+                "Multiply the tops: 3 × 2 = 6.",
+                "Multiply the bottoms: 4 × 5 = 20.",
+                "6/20 simplifies by 2: 3/10."
+              ],
+              "answer": "3/10"
+            },
+            {
+              "problem": "2/3 of a cake is left. Zara eats 1/4 of what is left. What fraction of the whole cake does she eat?",
+              "steps": [
+                "She eats 1/4 of 2/3, and 'of' means multiply.",
+                "1/4 × 2/3 = (1 × 2)/(4 × 3) = 2/12.",
+                "Simplify: 2/12 = 1/6."
+              ],
+              "answer": "1/6 of the cake"
+            }
+          ],
+          "together": [
+            {
+              "question": "What is 1/2 of 3/4?",
+              "options": [
+                "3/8",
+                "4/6",
+                "6/4"
+              ],
+              "answer": 0,
+              "explain": "1/2 × 3/4 = (1 × 3)/(2 × 4) = 3/8. Half of 3 quarters is 3 eighths."
+            },
+            {
+              "question": "What is 4/5 ÷ 2?",
+              "options": [
+                "2/5",
+                "8/5",
+                "2/10"
+              ],
+              "answer": 0,
+              "explain": "4 divides by 2 exactly, so 4/5 ÷ 2 = 2/5. Or 4/5 × 1/2 = 4/10 = 2/5."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What is 5 × 1/8?",
+              "options": [
+                "5/8",
+                "5/40",
+                "1/40"
+              ],
+              "answer": 0,
+              "explain": "5 lots of 1 eighth make 5 eighths: 5/8."
+            },
+            {
+              "question": "What is 3 × 3/4?",
+              "options": [
+                "2 1/4",
+                "9/12",
+                "3 3/4"
+              ],
+              "answer": 0,
+              "explain": "3 × 3 = 9, so 9/4 = 2 1/4. (9/12 multiplies the denominator too.)"
+            },
+            {
+              "question": "What is 1/2 × 1/5?",
+              "options": [
+                "1/10",
+                "2/7",
+                "1/5"
+              ],
+              "answer": 0,
+              "explain": "Tops: 1 × 1 = 1. Bottoms: 2 × 5 = 10. Half of a fifth is a tenth."
+            },
+            {
+              "question": "What is 2/3 × 1/4 in simplest form?",
+              "options": [
+                "1/6",
+                "3/7",
+                "2/3"
+              ],
+              "answer": 0,
+              "explain": "2 × 1 = 2 and 3 × 4 = 12, so 2/12 = 1/6."
+            },
+            {
+              "question": "What is 3/5 × 5/6 in simplest form?",
+              "options": [
+                "1/2",
+                "8/11",
+                "15/11"
+              ],
+              "answer": 0,
+              "explain": "3 × 5 = 15 and 5 × 6 = 30, so 15/30 = 1/2."
+            },
+            {
+              "question": "What is 1/3 ÷ 2?",
+              "options": [
+                "1/6",
+                "2/3",
+                "1/5"
+              ],
+              "answer": 0,
+              "explain": "1/3 ÷ 2 = 1/3 × 1/2 = 1/6. Sharing a third between 2 makes the pieces smaller. (2/3 multiplies by 2 instead.)"
+            },
+            {
+              "question": "Which is bigger: 1/2 × 3/4 or 3/4?",
+              "options": [
+                "3/4",
+                "1/2 × 3/4",
+                "They are equal"
+              ],
+              "answer": 0,
+              "explain": "1/2 × 3/4 = 3/8, which is half of 3/4. Multiplying by a fraction less than 1 makes the answer smaller."
+            },
+            {
+              "question": "A path is 3/4 km long. Lin has walked 2/3 of it. How far has she walked?",
+              "options": [
+                "1/2 km",
+                "5/7 km",
+                "1/12 km"
+              ],
+              "answer": 0,
+              "explain": "2/3 of 3/4 = 2/3 × 3/4 = 6/12 = 1/2 km. (1/12 km takes 2/3 away from 3/4 instead.)"
+            }
+          ],
+          "remember": [
+            "Whole number × fraction: multiply the numerator, keep the denominator: 4 × 3/4 = 12/4 = 3.",
+            "'Of' means multiply: 1/2 of 1/2 = 1/2 × 1/2 = 1/4.",
+            "Fraction × fraction: multiply the tops, multiply the bottoms, then simplify.",
+            "Multiplying by a fraction less than 1 makes the answer smaller.",
+            "Dividing by a whole number is the same as multiplying by its reciprocal: ÷ 3 is × 1/3."
+          ],
+          "activity": {
+            "title": "Fold a fraction of a fraction",
+            "materials": [
+              "3 square sheets of paper (an adult cuts them from A4 paper)",
+              "two coloured pencils"
+            ],
+            "steps": [
+              "Fold a square into 3 equal columns, open it and shade 2 columns in one colour: that is 2/3.",
+              "Fold the same square into 4 equal rows, open it and shade 3 rows in the other colour: that is 3/4.",
+              "Count all the small parts and the parts shaded twice. Write the multiplication.",
+              "Use the other squares to show 1/2 × 1/3 and 3/4 × 1/2. Check each answer with the rule."
+            ],
+            "safety": "An adult does the cutting with scissors."
+          },
+          "tutor": {
+            "prepare": "Square sheets of paper (an adult cuts them from A4), two coloured pencils and a few paper strips.",
+            "steps": [
+              "Ask the warm-up question. Say: 3/4 + 3/4 + 3/4 is 3 lots of 3/4, so it is 3 × 3/4.",
+              "Show: 4 × 3/4 with four strips, each with 3 quarters shaded. Put the shaded quarters together: 12 quarters = 3 wholes.",
+              "Do: fold a square in half, then in half the other way. Ask: what fraction is one small part? (1/4.) Write 1/2 × 1/2 = 1/4.",
+              "Do: fold a square into 3 columns and shade 2 (2/3). Fold it into 4 rows and shade 3 rows in another colour (3/4). Count the parts shaded twice: 6 of 12.",
+              "Say: multiply the tops, multiply the bottoms: 2/3 × 3/4 = 6/12 = 1/2.",
+              "Ask: we multiplied, so why did the answer get smaller? (We took a part of a part.)",
+              "Show: draw half a pizza shared by 3 friends. Write 1/2 ÷ 3 = 1/2 × 1/3 = 1/6.",
+              "Work through the examples and the together questions, then let the child do the practice alone."
+            ],
+            "mistakes": [
+              "Multiplying the denominator by the whole number too: 3 × 2/5 = 6/15. Use repeated addition: 2/5 + 2/5 + 2/5 = 6/5.",
+              "Adding instead of multiplying: 2/3 × 3/4 = 5/7. Fold the paper to see the real answer.",
+              "Expecting multiplication always to make a number bigger: show that 1/2 of something is smaller than the thing.",
+              "Multiplying when dividing: 1/2 ÷ 3 written as 3/2. Ask: should sharing make the pieces bigger or smaller?"
+            ],
+            "ifStuck": "Use paper folding only: halves of halves, then halves of thirds. Say 'half of a third' aloud and fold it.",
+            "stretch": "What is 2/3 of 3/4 of 4/5? (2/3 × 3/4 × 4/5 = 24/60 = 2/5.)"
+          }
+        },
+        {
+          "id": "ma-911-c07-l5",
+          "title": "Fraction word problems with bar models",
+          "minutes": 40,
+          "goal": "Use bar models to find a fraction of an amount, find the whole from a part, and solve two-step fraction problems.",
+          "hook": "A shop has 20 kites and sells 3/5 of them on a windy day. How many kites are sold? Another day, Lena spends 2/5 of her money and has {cur}30 left. How much did she start with? A bar model turns both puzzles into simple drawings.",
+          "warmUp": {
+            "question": "What is 1/4 of 12?",
+            "options": [
+              "3",
+              "4",
+              "48"
+            ],
+            "answer": 0,
+            "explain": "Share 12 into 4 equal groups: 12 ÷ 4 = 3."
+          },
+          "pages": [
+            {
+              "heading": "A fraction of an amount",
+              "text": "A shop has 20 kites and sells 3/5 of them. How many is that? Draw a bar to stand for all 20 kites. The denominator is 5, so cut the bar into 5 equal parts. Each part is 20 ÷ 5 = 4 kites. The numerator is 3, so we want 3 parts: 3 × 4 = 12 kites. So 3/5 of 20 = 12. The rule is: divide by the denominator to find one part, then multiply by the numerator. You can check with multiplication from lesson 4: 3/5 × 20 = 60/5 = 12.",
+              "board": [
+                " 20  [  4  |  4  |  4  |  4  |  4  ]",
+                "      <---- sold ----->",
+                "1 part = 20 ÷ 5 = 4",
+                "3 parts = 3 × 4 = 12, so 3/5 of 20 = 12"
+              ],
+              "check": {
+                "question": "What is 2/3 of 18?",
+                "options": [
+                  "12",
+                  "6",
+                  "27"
+                ],
+                "answer": 0,
+                "explain": "1 part = 18 ÷ 3 = 6, and 2 parts = 2 × 6 = 12. (27 divides by 2 and multiplies by 3, the wrong way round.)"
+              }
+            },
+            {
+              "heading": "Fractions of money and measures",
+              "text": "The same rule works for money and measures. For 5/8 of {cur}40, one part is 40 ÷ 8 = 5, and 5 parts are 5 × 5 = 25, so the answer is {cur}25. For measures, change to a smaller unit if the division does not work out exactly. What is 3/4 of 2 kg? 2 ÷ 4 is not a whole number, so use grams: 2 kg = 2,000 g. One part is 2,000 ÷ 4 = 500 g, and 3 parts are 1,500 g, which is 1 1/2 kg. Time works too: 3/4 of an hour is 45 minutes, because an hour is 60 minutes, 60 ÷ 4 = 15 and 3 × 15 = 45.",
+              "board": [
+                "5/8 of {cur}40: 40 ÷ 8 = 5, then 5 × 5 = 25 → {cur}25",
+                "3/4 of 2 kg = 3/4 of 2,000 g: 2,000 ÷ 4 = 500, then 3 × 500 = 1,500 g",
+                "3/4 of 1 hour = 3/4 of 60 minutes: 60 ÷ 4 = 15, then 3 × 15 = 45 minutes"
+              ],
+              "check": {
+                "question": "What is 2/5 of 1 hour, in minutes?",
+                "options": [
+                  "24 minutes",
+                  "40 minutes",
+                  "12 minutes"
+                ],
+                "answer": 0,
+                "explain": "1 hour = 60 minutes. 60 ÷ 5 = 12, and 2 × 12 = 24 minutes. (40 minutes treats an hour as 100 minutes.)"
+              }
+            },
+            {
+              "heading": "Finding the whole from a part",
+              "text": "Now turn it round. Lena spends 2/5 of her money and has {cur}30 left. How much did she start with? Draw a bar for all her money, cut into 5 equal parts. She spent 2 parts, so 3 parts are left, and those 3 parts are worth {cur}30. One part is 30 ÷ 3 = {cur}10. The whole bar is 5 parts: 5 × 10 = {cur}50. Check: 2/5 of {cur}50 is {cur}20, and 50 - 20 = 30. The key is always the same: find what one part is worth. Then you can find any number of parts, including the whole.",
+              "board": [
+                " money  [spent|spent| 10  | 10  | 10  ]",
+                "3 parts left = {cur}30 → 1 part = 30 ÷ 3 = {cur}10",
+                "5 parts = 5 × 10 = {cur}50",
+                "check: 2/5 of 50 = 20, and 50 - 20 = 30"
+              ],
+              "check": {
+                "question": "3/4 of a number is 27. What is the number?",
+                "options": [
+                  "36",
+                  "9",
+                  "108"
+                ],
+                "answer": 0,
+                "explain": "3 parts = 27, so 1 part = 27 ÷ 3 = 9, and 4 parts = 4 × 9 = 36. (9 is only one part; 108 multiplies 27 by 4.)"
+              }
+            },
+            {
+              "heading": "Two-step problems",
+              "text": "Some problems take two steps, and the words need careful reading. Musa has {cur}60. He spends 1/3 of it on a book and then 1/4 of the rest on lunch. How much does he have left? First, the book costs 1/3 of 60 = {cur}20, so {cur}40 is left. Next, lunch is 1/4 of the rest, so it is 1/4 of 40 = {cur}10, not 1/4 of 60. He has 40 - 10 = {cur}30 left. Draw a second bar for 'the rest' under the 2 parts that are left, just as long as them, and cut it into 4 parts. Always check whether a fraction is of the whole amount or of what is left.",
+              "board": [
+                " all 60:   [   book    |    20     |    20     ]",
+                " rest 40:              [lunch| 10  | 10  | 10  ]",
+                "book: 1/3 of 60 = 20 → rest = 40",
+                "lunch: 1/4 of 40 = 10 → left = 40 - 10 = {cur}30",
+                "'of the rest' → draw a new bar for what is left"
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A class has 32 children, and 3/8 of them walk to school. How many walk?",
+              "steps": [
+                "Draw a bar for 32 cut into 8 equal parts.",
+                "1 part = 32 ÷ 8 = 4 children.",
+                "3 parts = 3 × 4 = 12 children."
+              ],
+              "answer": "12 children"
+            },
+            {
+              "problem": "Priya has read 5/6 of her book, which is 150 pages. How many pages does the book have?",
+              "steps": [
+                "Draw a bar of 6 parts and label 5 of them 150 pages.",
+                "1 part = 150 ÷ 5 = 30 pages.",
+                "6 parts = 6 × 30 = 180 pages.",
+                "Check: 5/6 of 180 = 5 × 30 = 150."
+              ],
+              "answer": "180 pages"
+            },
+            {
+              "problem": "A baker makes 120 rolls. She sells 3/4 of them in the morning and 1/2 of the rest in the afternoon. How many rolls are left?",
+              "steps": [
+                "Morning: 120 ÷ 4 = 30, so 3/4 is 3 × 30 = 90 rolls sold.",
+                "The rest: 120 - 90 = 30 rolls.",
+                "Afternoon: 1/2 of 30 = 15 rolls sold.",
+                "Left: 30 - 15 = 15 rolls."
+              ],
+              "answer": "15 rolls"
+            }
+          ],
+          "together": [
+            {
+              "question": "What is 4/5 of 35?",
+              "options": [
+                "28",
+                "7",
+                "140"
+              ],
+              "answer": 0,
+              "explain": "1 part = 35 ÷ 5 = 7, and 4 parts = 4 × 7 = 28."
+            },
+            {
+              "question": "Kemi spent 3/7 of her money and had {cur}28 left. How much did she have at first?",
+              "options": [
+                "{cur}49",
+                "{cur}21",
+                "{cur}12"
+              ],
+              "answer": 0,
+              "explain": "She has 4/7 left, so 4 parts = {cur}28 and 1 part = {cur}7. 7 parts = 7 × 7 = {cur}49. ({cur}21 is only the 3 parts she spent.)"
+            }
+          ],
+          "practice": [
+            {
+              "question": "What is 1/6 of 42?",
+              "options": [
+                "7",
+                "6",
+                "252"
+              ],
+              "answer": 0,
+              "explain": "42 ÷ 6 = 7."
+            },
+            {
+              "question": "What is 2/9 of 45?",
+              "options": [
+                "10",
+                "5",
+                "9"
+              ],
+              "answer": 0,
+              "explain": "1 part = 45 ÷ 9 = 5, and 2 parts = 2 × 5 = 10."
+            },
+            {
+              "question": "What is 3/10 of 2 metres, in centimetres?",
+              "options": [
+                "60 cm",
+                "30 cm",
+                "6 cm"
+              ],
+              "answer": 0,
+              "explain": "2 m = 200 cm. 200 ÷ 10 = 20, and 3 × 20 = 60 cm."
+            },
+            {
+              "question": "What is 5/8 of {cur}72?",
+              "options": [
+                "{cur}45",
+                "{cur}9",
+                "{cur}40"
+              ],
+              "answer": 0,
+              "explain": "1 part = 72 ÷ 8 = 9, and 5 parts = 5 × 9 = 45, so {cur}45."
+            },
+            {
+              "question": "2/3 of a number is 16. What is the number?",
+              "options": [
+                "24",
+                "8",
+                "32"
+              ],
+              "answer": 0,
+              "explain": "2 parts = 16, so 1 part = 8, and 3 parts = 24. Check: 2/3 of 24 = 16."
+            },
+            {
+              "question": "A farmer has 90 goats. 2/5 of them are brown and the rest are white. How many are white?",
+              "options": [
+                "54",
+                "36",
+                "18"
+              ],
+              "answer": 0,
+              "explain": "1 part = 90 ÷ 5 = 18. Brown: 2 × 18 = 36. White: 3 parts = 3 × 18 = 54. (36 is the brown goats.)"
+            },
+            {
+              "question": "Sipho had {cur}48. He spent 1/4 of it on a game and 1/3 of the rest on a book. How much does he have left?",
+              "options": [
+                "{cur}24",
+                "{cur}20",
+                "{cur}12"
+              ],
+              "answer": 0,
+              "explain": "Game: 48 ÷ 4 = 12, so 36 is left. Book: 1/3 of 36 = 12, so 36 - 12 = {cur}24 is left. ({cur}20 takes 1/3 of 48 for the book instead of 1/3 of the rest.)"
+            },
+            {
+              "question": "A rope is cut into two pieces. One piece is 3/4 of the whole rope and the other piece is 5 m long. How long was the rope?",
+              "options": [
+                "20 m",
+                "15 m",
+                "6 2/3 m"
+              ],
+              "answer": 0,
+              "explain": "The 5 m piece is the other 1/4 of the rope, so 1 part = 5 m and 4 parts = 20 m. (15 m is only the longer piece.)"
+            }
+          ],
+          "remember": [
+            "To find a fraction of an amount, divide by the denominator, then multiply by the numerator.",
+            "Draw a bar and cut it into as many equal parts as the denominator.",
+            "Find what 1 part is worth first: it unlocks every other part and the whole.",
+            "If you know a part, divide to find 1 part, then multiply to find the whole.",
+            "In two-step problems, 'of the rest' means of what is left, not of the whole amount."
+          ],
+          "activity": {
+            "title": "Bar-model puzzles",
+            "materials": [
+              "paper strips",
+              "a ruler",
+              "a pencil",
+              "small cards or pieces of paper"
+            ],
+            "steps": [
+              "Each player writes a 'fraction of an amount' puzzle on a card, such as 'What is 3/4 of 24?'",
+              "Swap cards and solve your partner's puzzle with a bar drawn on a paper strip.",
+              "Now each player writes a 'find the whole' puzzle, such as 'I spent 2/3 of my money and have {cur}5 left. How much did I have?'",
+              "Swap again, solve, and check each other's bars and answers."
+            ]
+          },
+          "tutor": {
+            "prepare": "Paper strips, a ruler and 20 counters or dried beans. Read the pages and try Musa's problem yourself.",
+            "steps": [
+              "Ask the warm-up question, sharing 12 counters into 4 groups.",
+              "Show: 20 counters (the kites) shared into 5 equal groups. Ask: how many in 1 group? In 3 groups?",
+              "Draw: the bar for 20 cut into 5 parts. Write 1 part = 4, 3 parts = 12.",
+              "Say: divide by the bottom number, then multiply by the top number.",
+              "Do: Lena's money. Draw a bar of 5 parts, mark 2 parts as spent and label the other 3 parts {cur}30. Ask: what is 1 part worth?",
+              "Do: Musa's problem. Draw a second bar for 'the rest' under the 2 parts that are left.",
+              "Work through the examples and the together questions, then let the child do the practice alone. Ask for a bar every time."
+            ],
+            "mistakes": [
+              "Dividing by the wrong number: 3/5 of 20 worked as 20 ÷ 3 × 5. Say: the bottom number tells you how many equal parts.",
+              "Answering with 1 part instead of the parts asked for: 3/5 of 20 = 4. Ask: how many parts do we need?",
+              "Finding the whole wrongly: '2/5 of a number is 12' answered as 2/5 of 12. Draw the bar and label the 2 parts 12.",
+              "In 'of the rest' problems, taking the fraction of the whole amount: draw a new bar for the rest."
+            ],
+            "ifStuck": "Use counters and share them into equal groups first; draw the bar only after the counters show the answer.",
+            "stretch": "Ama gives 1/4 of her stickers to Kofi and then 1/3 of the rest to Esi. She has 30 stickers left. How many did she start with? (After Kofi she has 3/4 of them; Esi takes 1/3 of that, which is 1/4 of the start, so 1/2 is left. Half the start is 30, so she started with 60. Check: 15 to Kofi, 15 to Esi, 30 left.)"
+          }
+        }
+      ],
+      "test": [
+        {
+          "question": "Work out 3/11 + 5/11.",
+          "options": [
+            "8/11",
+            "8/22",
+            "2/11"
+          ],
+          "answer": 0,
+          "explain": "Like fractions: add the numerators, 3 + 5 = 8, and keep the denominator 11."
+        },
+        {
+          "question": "Work out 5/6 - 1/3 in simplest form.",
+          "options": [
+            "1/2",
+            "4/3",
+            "2/3"
+          ],
+          "answer": 0,
+          "explain": "1/3 = 2/6, so 5/6 - 2/6 = 3/6 = 1/2."
+        },
+        {
+          "question": "Work out 1/4 + 2/3.",
+          "options": [
+            "11/12",
+            "3/7",
+            "3/12"
+          ],
+          "answer": 0,
+          "explain": "Use twelfths: 1/4 = 3/12 and 2/3 = 8/12, so 3/12 + 8/12 = 11/12. (3/7 adds the tops and the bottoms.)"
+        },
+        {
+          "question": "Work out 2 3/5 + 1 4/5.",
+          "options": [
+            "4 2/5",
+            "3 2/5",
+            "3 7/10"
+          ],
+          "answer": 0,
+          "explain": "Wholes: 2 + 1 = 3. Fractions: 3/5 + 4/5 = 7/5 = 1 2/5. Then 3 + 1 2/5 = 4 2/5."
+        },
+        {
+          "question": "Work out 6 1/4 - 2 3/4.",
+          "options": [
+            "3 1/2",
+            "4 1/2",
+            "3 1/4"
+          ],
+          "answer": 0,
+          "explain": "Exchange 1 whole: 6 1/4 = 5 5/4. Then 5 5/4 - 2 3/4 = 3 2/4 = 3 1/2. (4 1/2 takes 1/4 from 3/4 instead.)"
+        },
+        {
+          "question": "What is 4 × 2/7?",
+          "options": [
+            "1 1/7",
+            "8/28",
+            "6/7"
+          ],
+          "answer": 0,
+          "explain": "4 × 2 = 8, so 8/7 = 1 1/7. (8/28 multiplies the denominator too.)"
+        },
+        {
+          "question": "What is 3/4 × 2/3 in simplest form?",
+          "options": [
+            "1/2",
+            "5/7",
+            "9/8"
+          ],
+          "answer": 0,
+          "explain": "3 × 2 = 6 and 4 × 3 = 12, so 6/12 = 1/2."
+        },
+        {
+          "question": "What is 2/3 ÷ 4?",
+          "options": [
+            "1/6",
+            "8/3",
+            "2/7"
+          ],
+          "answer": 0,
+          "explain": "2/3 ÷ 4 = 2/3 × 1/4 = 2/12 = 1/6. (8/3 multiplies by 4 instead of dividing.)"
+        },
+        {
+          "question": "What is 5/9 of 63?",
+          "options": [
+            "35",
+            "7",
+            "28"
+          ],
+          "answer": 0,
+          "explain": "1 part = 63 ÷ 9 = 7, and 5 parts = 5 × 7 = 35. (28 is the other 4 parts.)"
+        },
+        {
+          "question": "Leila spends 3/8 of her pocket money and has {cur}35 left. How much did she have?",
+          "options": [
+            "{cur}56",
+            "{cur}21",
+            "{cur}40"
+          ],
+          "answer": 0,
+          "explain": "She has 5/8 left, so 5 parts = {cur}35 and 1 part = {cur}7. 8 parts = 8 × 7 = {cur}56. ({cur}21 is only the part she spent.)"
+        }
+      ]
     },
     {
       "id": "ma-911-c08",
@@ -7322,35 +8743,35 @@
       "words": [
         {
           "word": "decimal",
-          "meaning": ""
+          "meaning": "a number written with a decimal point, such as 3.75, that can show parts of a whole"
         },
         {
           "word": "decimal point",
-          "meaning": ""
+          "meaning": "the dot that separates the whole ones from the parts smaller than one"
         },
         {
           "word": "tenth",
-          "meaning": ""
+          "meaning": "one of 10 equal parts of a whole: 1/10, written 0.1"
         },
         {
           "word": "hundredth",
-          "meaning": ""
+          "meaning": "one of 100 equal parts of a whole: 1/100, written 0.01"
         },
         {
           "word": "thousandth",
-          "meaning": ""
+          "meaning": "one of 1000 equal parts of a whole: 1/1000, written 0.001"
         },
         {
           "word": "place value",
-          "meaning": ""
+          "meaning": "what a digit is worth because of the place it stands in: in 4.7 the 7 is worth 7 tenths"
         },
         {
           "word": "round",
-          "meaning": ""
+          "meaning": "change a number to a simpler number that is close to it, such as 3.86 to 3.9"
         },
         {
           "word": "decimal place",
-          "meaning": ""
+          "meaning": "a place after the decimal point: 2.45 has two decimal places"
         }
       ],
       "boards": [
@@ -7393,7 +8814,1467 @@
         "mf-decimals-tenths"
       ],
       "hardPart": "Children think 0.25 is bigger than 0.5 because 25 is bigger than 5.",
-      "teachTip": "Use a metre stick: 0.5 m is 50 cm and 0.25 m is 25 cm, so the child can see straight away which is longer."
+      "teachTip": "Use a metre stick: 0.5 m is 50 cm and 0.25 m is 25 cm, so the child can see straight away which is longer.",
+      "lessons": [
+        {
+          "id": "ma-911-c08-l1",
+          "title": "Tenths and hundredths with money and metre sticks",
+          "minutes": 35,
+          "goal": "Read and write tenths and hundredths as decimals and as fractions, using a metre stick, a hundred square and money.",
+          "hook": "A pencil is 15 cm long. What part of a metre is that? Lengths like 1.5 m and prices like {cur}2.75 are everywhere. The dot in them, the decimal point, opens up new places to the right of the ones, for parts smaller than one.",
+          "warmUp": {
+            "question": "In 352, what is the 5 worth?",
+            "options": [
+              "50",
+              "5",
+              "500"
+            ],
+            "answer": 0,
+            "explain": "The 5 is in the tens place, so it is worth 5 tens, which is 50."
+          },
+          "pages": [
+            {
+              "heading": "Tenths",
+              "text": "Take one whole, such as a metre stick, a bar of chocolate or a strip of paper, and cut it into 10 equal parts. Each part is one tenth of the whole, written as the fraction 1/10 or as the decimal 0.1. The dot is the decimal point. Everything to its left is whole ones; everything to its right is a part of a one. So 0.3 means 0 ones and 3 tenths, the same as 3/10. On a metre stick, each 10 cm piece is one tenth of a metre: 10 cm = 0.1 m and 30 cm = 0.3 m. Ten tenths make one whole: 10 × 0.1 = 1.",
+              "board": [
+                "1 whole ÷ 10 = 1 tenth = 1/10 = 0.1",
+                "3/10 = 0.3      7/10 = 0.7",
+                "10 tenths = 1 whole",
+                "10 cm = 0.1 m      30 cm = 0.3 m"
+              ],
+              "check": {
+                "question": "Write 7/10 as a decimal.",
+                "options": [
+                  "0.7",
+                  "7.10",
+                  "0.07"
+                ],
+                "answer": 0,
+                "explain": "7 tenths is written with a 7 in the tenths place, just after the point: 0.7."
+              }
+            },
+            {
+              "heading": "Hundredths",
+              "text": "Now cut one tenth into 10 equal parts. The whole is now cut into 10 × 10 = 100 parts, and each tiny part is one hundredth: 1/100, written 0.01. On a metre stick, 1 cm is one hundredth of a metre, so 1 cm = 0.01 m. Look at a hundred square, a big square cut into 100 small squares. Shade 45 of them: that is 45/100, written 0.45. The 45 small squares make 4 full columns of ten (4 tenths) and 5 more squares (5 hundredths). So 0.45 means 4 tenths and 5 hundredths. Say it 'zero point four five', one digit at a time.",
+              "board": [
+                "1 tenth ÷ 10 = 1 hundredth = 1/100 = 0.01",
+                "1 cm = 0.01 m",
+                "45/100 = 0.45 = 4 tenths + 5 hundredths",
+                "say: zero point four five"
+              ],
+              "check": {
+                "question": "Write 0.06 as a fraction.",
+                "options": [
+                  "6/100",
+                  "6/10",
+                  "1/6"
+                ],
+                "answer": 0,
+                "explain": "The 6 is in the second place after the point, the hundredths place, so 0.06 = 6/100."
+              }
+            },
+            {
+              "heading": "The place-value chart grows",
+              "text": "You already know that each place in a whole number is worth 10 times the place to its right: a ten is 10 ones, and a hundred is 10 tens. Decimals carry on the same pattern to the right of the ones. A tenth is a one cut into 10, and a hundredth is a tenth cut into 10. The decimal point sits between the ones and the tenths. In 2.45, the 2 means 2 ones, the 4 means 4 tenths and the 5 means 5 hundredths. A length of 2.45 m is 2 m and 45 cm, because 45 hundredths of a metre is 45 cm.",
+              "board": [
+                " T  O  .  t  h",
+                "    2  .  4  5",
+                "2.45 = 2 ones + 4 tenths + 5 hundredths",
+                "2.45 m = 2 m 45 cm"
+              ],
+              "check": {
+                "question": "In 3.82, what is the 8 worth?",
+                "options": [
+                  "8 tenths",
+                  "8 hundredths",
+                  "8 ones"
+                ],
+                "answer": 0,
+                "explain": "The 8 is just after the decimal point, in the tenths place, so it is worth 8 tenths (0.8)."
+              }
+            },
+            {
+              "heading": "Money and decimals",
+              "text": "Prices use decimals too. In many currencies one unit is split into 100 smaller units, so a price of {cur}3.45 means 3 whole units and 45 hundredths of a unit. Such prices are written with two decimal places, so three and a half units is {cur}3.50 rather than {cur}3.5. Both mean the same amount, because 5 tenths = 50 hundredths: 0.5 = 0.50. A zero at the end, after the decimal point, does not change the value. But a zero in the middle does matter: {cur}3.05 (3 units and 5 hundredths) is much less than {cur}3.50. That zero holds the tenths place.",
+              "board": [
+                "{cur}3.45 = 3 units + 45 hundredths of a unit",
+                "0.5 = 0.50   (5 tenths = 50 hundredths)",
+                "{cur}3.05 is less than {cur}3.50",
+                "a zero in the middle holds a place"
+              ],
+              "check": {
+                "question": "Which number is the same as 0.3?",
+                "options": [
+                  "0.30",
+                  "0.03",
+                  "3.0"
+                ],
+                "answer": 0,
+                "explain": "3 tenths = 30 hundredths, so 0.3 = 0.30. A zero at the end does not change the value."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Write 2 m 7 cm in metres.",
+              "steps": [
+                "7 cm is 7 hundredths of a metre: 0.07 m.",
+                "There are no tenths, so a 0 holds the tenths place.",
+                "2 m + 0.07 m = 2.07 m."
+              ],
+              "answer": "2.07 m"
+            },
+            {
+              "problem": "Write 0.64 as a fraction and in words.",
+              "steps": [
+                "The last digit, 4, is in the hundredths place, so 0.64 = 64/100.",
+                "That is 6 tenths and 4 hundredths.",
+                "Simplify if you like: 4 divides both, so 64/100 = 16/25.",
+                "Say it one digit at a time: zero point six four."
+              ],
+              "answer": "64/100 (= 16/25), zero point six four"
+            },
+            {
+              "problem": "Mia has 3 pieces of money worth {cur}1 each, 4 pieces worth {cur}0.10 each and 2 pieces worth {cur}0.01 each. How much money is that?",
+              "steps": [
+                "3 pieces worth {cur}1: {cur}3.",
+                "4 pieces worth {cur}0.10: 4 tenths = {cur}0.40.",
+                "2 pieces worth {cur}0.01: 2 hundredths = {cur}0.02.",
+                "3 + 0.4 + 0.02 = 3.42."
+              ],
+              "answer": "{cur}3.42"
+            }
+          ],
+          "together": [
+            {
+              "question": "What is 0.4 m in centimetres?",
+              "options": [
+                "40 cm",
+                "4 cm",
+                "400 cm"
+              ],
+              "answer": 0,
+              "explain": "0.4 m is 4 tenths of a metre, and each tenth is 10 cm, so 4 × 10 = 40 cm."
+            },
+            {
+              "question": "Write 3 + 6/10 + 9/100 as a decimal.",
+              "options": [
+                "3.69",
+                "3.96",
+                "369"
+              ],
+              "answer": 0,
+              "explain": "3 ones, 6 tenths and 9 hundredths: 3.69."
+            }
+          ],
+          "practice": [
+            {
+              "question": "Write 9/10 as a decimal.",
+              "options": [
+                "0.9",
+                "9.10",
+                "0.09"
+              ],
+              "answer": 0,
+              "explain": "9 tenths: 0.9."
+            },
+            {
+              "question": "Write 23/100 as a decimal.",
+              "options": [
+                "0.23",
+                "2.3",
+                "0.023"
+              ],
+              "answer": 0,
+              "explain": "23 hundredths is 2 tenths and 3 hundredths: 0.23."
+            },
+            {
+              "question": "Which fraction is equal to 0.5?",
+              "options": [
+                "1/2",
+                "1/5",
+                "5/100"
+              ],
+              "answer": 0,
+              "explain": "0.5 = 5/10, and 5/10 simplifies to 1/2. (5/100 is 0.05.)"
+            },
+            {
+              "question": "In 6.17, what is the 7 worth?",
+              "options": [
+                "7 hundredths",
+                "7 tenths",
+                "7 ones"
+              ],
+              "answer": 0,
+              "explain": "The 7 is the second digit after the point, in the hundredths place."
+            },
+            {
+              "question": "Write 1 m 35 cm in metres.",
+              "options": [
+                "1.35 m",
+                "135 m",
+                "13.5 m"
+              ],
+              "answer": 0,
+              "explain": "35 cm is 35 hundredths of a metre, so 1 m 35 cm = 1.35 m."
+            },
+            {
+              "question": "How many hundredths are there in 0.3?",
+              "options": [
+                "30",
+                "3",
+                "300"
+              ],
+              "answer": 0,
+              "explain": "Each tenth is 10 hundredths, so 3 tenths = 30 hundredths: 0.3 = 0.30."
+            },
+            {
+              "question": "{cur}5.08 is 5 whole units and how much more?",
+              "options": [
+                "8 hundredths of a unit",
+                "8 tenths of a unit",
+                "80 hundredths of a unit"
+              ],
+              "answer": 0,
+              "explain": "The 0 holds the tenths place and the 8 is in the hundredths place, so it is 8 hundredths of a unit."
+            },
+            {
+              "question": "Which decimal has 2 ones, 0 tenths and 4 hundredths?",
+              "options": [
+                "2.04",
+                "2.4",
+                "20.4"
+              ],
+              "answer": 0,
+              "explain": "2 ones, then the point, then 0 in the tenths place and 4 in the hundredths place: 2.04. (2.4 has 4 tenths.)"
+            }
+          ],
+          "remember": [
+            "One tenth = 1/10 = 0.1; one hundredth = 1/100 = 0.01.",
+            "The decimal point separates the whole ones from the parts of a one.",
+            "Each place is worth 10 times the place to its right.",
+            "0.5 = 0.50: a zero at the end, after the point, does not change the value.",
+            "10 cm = 0.1 m and 1 cm = 0.01 m."
+          ],
+          "activity": {
+            "title": "Metre stick hunt",
+            "materials": [
+              "a metre stick or a tape measure",
+              "paper and a pencil"
+            ],
+            "steps": [
+              "Find 5 things at home that are less than 2 m long, such as a book, a table or a door handle.",
+              "Measure each one in centimetres.",
+              "Write each length in metres too, such as 45 cm = 0.45 m and 1 m 20 cm = 1.20 m.",
+              "Put the lengths in order from shortest to longest."
+            ]
+          },
+          "tutor": {
+            "prepare": "A metre stick or a tape measure, a hundred square (or squared paper), and a few coins. Read the pages yourself first.",
+            "steps": [
+              "Ask the warm-up question. Say: today the place-value chart grows to the right of the ones.",
+              "Show: the metre stick. Ask: how many 10 cm pieces fit into 1 m? (10.) Say: each one is one tenth, 0.1 m.",
+              "Show: 1 cm. Ask: how many centimetres are in 1 m? (100.) Say: each one is one hundredth, 0.01 m.",
+              "Do: shade 45 squares of a hundred square. Write 45/100 = 0.45 = 4 tenths and 5 hundredths.",
+              "Draw: the place-value chart T O . t h and put 2.45 in it. Point to each digit and say what it is worth.",
+              "Show: a price such as {cur}3.45. Ask: how many whole units? How many hundredths?",
+              "Work through the examples and the together questions, then let the child do the practice alone.",
+              "End: ask the hook question again. (15 cm is 15 hundredths of a metre, 0.15 m.)"
+            ],
+            "mistakes": [
+              "Writing 7 cm as 0.7 m: 7 cm is 7 hundredths of a metre, 0.07 m. Use the place-value chart.",
+              "Reading 0.45 as 'zero point forty-five': say each digit, 'zero point four five'.",
+              "Forgetting the 0 that holds the tenths place: 2 m 7 cm written as 2.7 m.",
+              "Thinking 0.50 is more than 0.5: 50 hundredths are the same amount as 5 tenths."
+            ],
+            "ifStuck": "Use money: 10 pieces worth {cur}0.10 make {cur}1, and 100 pieces worth {cur}0.01 make {cur}1. Count them in tenths and hundredths.",
+            "stretch": "Write 3/4 and 2/5 as decimals. (3/4 = 75/100 = 0.75; 2/5 = 4/10 = 0.4.)"
+          }
+        },
+        {
+          "id": "ma-911-c08-l2",
+          "title": "Thousandths on the place-value chart",
+          "minutes": 35,
+          "goal": "Read, write and explain decimals with up to three decimal places, and use them with metric measures.",
+          "hook": "A kitchen scale shows 1.250 kg, and a ruler is marked in millimetres. Both use thousandths: a gram is one thousandth of a kilogram, and a millimetre is one thousandth of a metre. Today the place-value chart grows one more place to the right.",
+          "warmUp": {
+            "question": "Write 0.07 as a fraction.",
+            "options": [
+              "7/100",
+              "7/10",
+              "7/1000"
+            ],
+            "answer": 0,
+            "explain": "The 7 is in the hundredths place, so 0.07 = 7/100."
+          },
+          "pages": [
+            {
+              "heading": "Thousandths",
+              "text": "Cut one hundredth into 10 equal parts and you get one thousandth: the whole is now cut into 1000 parts. One thousandth is written 1/1000 or 0.001. Thousandths are tiny, but we use them all the time with metric units, because so many units are linked by 1000. A metre is 1000 millimetres, so 1 mm = 0.001 m. A kilogram is 1000 grams, so 1 g = 0.001 kg. A litre is 1000 millilitres, so 1 ml = 0.001 litre. Ten thousandths make one hundredth, just as ten hundredths make one tenth.",
+              "board": [
+                "1 hundredth ÷ 10 = 1 thousandth = 1/1000 = 0.001",
+                "1 mm = 0.001 m     1 g = 0.001 kg     1 ml = 0.001 litre",
+                "10 thousandths = 1 hundredth"
+              ],
+              "check": {
+                "question": "How many thousandths make one hundredth?",
+                "options": [
+                  "10",
+                  "100",
+                  "1000"
+                ],
+                "answer": 0,
+                "explain": "A thousandth is a hundredth cut into 10 equal parts, so 10 thousandths make one hundredth."
+              }
+            },
+            {
+              "heading": "Three places after the point",
+              "text": "Add a thousandths column to the place-value chart. Now 3.475 fits like this: 3 ones, 4 tenths, 7 hundredths and 5 thousandths. Written with fractions, 3.475 = 3 + 4/10 + 7/100 + 5/1000. Read it as 'three point four seven five'. A number with three digits after the point has three decimal places. You can also read the whole part after the point as thousandths: 0.475 is 475 thousandths, 475/1000. So a mass of 3.475 kg is 3 kg and 475 g.",
+              "board": [
+                " O  .  t  h  th",
+                " 3  .  4  7  5",
+                "3.475 = 3 + 4/10 + 7/100 + 5/1000",
+                "3.475 kg = 3 kg 475 g"
+              ],
+              "check": {
+                "question": "In 5.209, what is the 9 worth?",
+                "options": [
+                  "9 thousandths",
+                  "9 hundredths",
+                  "9 tenths"
+                ],
+                "answer": 0,
+                "explain": "The 9 is the third digit after the point, in the thousandths place."
+              }
+            },
+            {
+              "heading": "Zeros that hold places",
+              "text": "Zeros inside a decimal are important. 2.5, 2.05 and 2.005 are three different numbers. In 2.05 the zero says there are no tenths, and it keeps the 5 in the hundredths place. Leave it out and you get 2.5, which is much bigger. Zeros at the end, after the last digit following the point, do not change the value: 2.5 = 2.50 = 2.500. This matters when you change units. 1 kg 60 g is 1 kg and 60 thousandths of a kilogram, so it is 1.060 kg, which is 1.06 kg. Writing 1.6 kg would mean 1 kg 600 g. And 75 g is 0.075 kg: the zero shows there are no tenths.",
+              "board": [
+                "2.5     2.05     2.005  → three different numbers",
+                "2.5 = 2.50 = 2.500   (zeros at the end)",
+                "1 kg 60 g = 1.060 kg = 1.06 kg",
+                "75 g = 0.075 kg"
+              ],
+              "check": {
+                "question": "Write 4 m 8 cm in metres.",
+                "options": [
+                  "4.08 m",
+                  "4.8 m",
+                  "4.008 m"
+                ],
+                "answer": 0,
+                "explain": "8 cm is 8 hundredths of a metre, so the 8 goes in the hundredths place and a 0 holds the tenths place: 4.08 m. (4.8 m would be 4 m 80 cm.)"
+              }
+            },
+            {
+              "heading": "Decimals and fractions",
+              "text": "Every decimal is a fraction with 10, 100 or 1000 on the bottom, and many of them simplify. 0.5 = 5/10 = 1/2. 0.25 = 25/100 = 1/4, and 0.75 = 75/100 = 3/4. 0.2 = 2/10 = 1/5. 0.125 = 125/1000, and 125 goes into 1000 exactly 8 times, so 0.125 = 1/8. Learn these by heart, because they come up again and again in prices, measures and, later, percentages. To change a fraction into a decimal, make the denominator 10, 100 or 1000 if you can: 3/5 = 6/10 = 0.6, and 7/20 = 35/100 = 0.35.",
+              "board": [
+                "0.5 = 1/2      0.25 = 1/4      0.75 = 3/4",
+                "0.2 = 1/5      0.125 = 1/8",
+                "3/5 = 6/10 = 0.6",
+                "7/20 = 35/100 = 0.35"
+              ],
+              "check": {
+                "question": "Which fraction is equal to 0.25?",
+                "options": [
+                  "1/4",
+                  "1/25",
+                  "2/5"
+                ],
+                "answer": 0,
+                "explain": "0.25 = 25/100, and 25 divides both: 25/100 = 1/4. (2/5 is 0.4.)"
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Write 4 m 35 mm in metres.",
+              "steps": [
+                "1 mm = 0.001 m, so 35 mm = 35 thousandths of a metre = 0.035 m.",
+                "There are no tenths, so a 0 holds the tenths place.",
+                "4 m + 0.035 m = 4.035 m."
+              ],
+              "answer": "4.035 m"
+            },
+            {
+              "problem": "Write 2.408 with fractions and in words.",
+              "steps": [
+                "2 ones, 4 tenths, 0 hundredths and 8 thousandths.",
+                "2.408 = 2 + 4/10 + 0/100 + 8/1000.",
+                "Say it one digit at a time after the point."
+              ],
+              "answer": "2 + 4/10 + 8/1000; two point four zero eight"
+            },
+            {
+              "problem": "A parcel weighs 0.85 kg. How many grams is that?",
+              "steps": [
+                "0.85 = 0.850, which is 850 thousandths.",
+                "1 g is one thousandth of a kilogram.",
+                "So 0.85 kg = 850 g. Check: 850 ÷ 1000 = 0.85."
+              ],
+              "answer": "850 g"
+            }
+          ],
+          "together": [
+            {
+              "question": "Which number has a 6 in the thousandths place?",
+              "options": [
+                "0.316",
+                "0.361",
+                "6.13"
+              ],
+              "answer": 0,
+              "explain": "In 0.316 the digits after the point are 3 tenths, 1 hundredth and 6 thousandths. (0.361 has 6 hundredths; 6.13 has 6 ones.)"
+            },
+            {
+              "question": "Write 750 g in kilograms.",
+              "options": [
+                "0.75 kg",
+                "7.5 kg",
+                "0.075 kg"
+              ],
+              "answer": 0,
+              "explain": "750 g is 750 thousandths of a kilogram: 0.750 kg = 0.75 kg."
+            }
+          ],
+          "practice": [
+            {
+              "question": "Write 3/1000 as a decimal.",
+              "options": [
+                "0.003",
+                "0.03",
+                "0.3"
+              ],
+              "answer": 0,
+              "explain": "3 thousandths: 3 in the third place after the point, with zeros holding the tenths and hundredths: 0.003."
+            },
+            {
+              "question": "Write 47/1000 as a decimal.",
+              "options": [
+                "0.047",
+                "0.47",
+                "4.7"
+              ],
+              "answer": 0,
+              "explain": "47 thousandths is 4 hundredths and 7 thousandths, so a 0 holds the tenths place: 0.047."
+            },
+            {
+              "question": "In 8.163, what is the 3 worth?",
+              "options": [
+                "3 thousandths",
+                "3 hundredths",
+                "3 tenths",
+                "3 ones"
+              ],
+              "answer": 0,
+              "explain": "The 3 is the third digit after the point, in the thousandths place."
+            },
+            {
+              "question": "Write 2 litres 250 ml in litres.",
+              "options": [
+                "2.25 litres",
+                "2.025 litres",
+                "22.5 litres"
+              ],
+              "answer": 0,
+              "explain": "250 ml is 250 thousandths of a litre, 0.250, so 2 litres 250 ml = 2.250 = 2.25 litres."
+            },
+            {
+              "question": "How many grams is 1.4 kg?",
+              "options": [
+                "1,400 g",
+                "140 g",
+                "1,004 g"
+              ],
+              "answer": 0,
+              "explain": "1 kg = 1000 g and 0.4 kg = 4 tenths of 1000 g = 400 g, so 1,000 + 400 = 1,400 g."
+            },
+            {
+              "question": "Which number is equal to 0.6?",
+              "options": [
+                "0.600",
+                "0.006",
+                "0.06"
+              ],
+              "answer": 0,
+              "explain": "Zeros at the end do not change the value: 0.6 = 0.60 = 0.600."
+            },
+            {
+              "question": "Write 5 + 3/100 + 7/1000 as a decimal.",
+              "options": [
+                "5.037",
+                "5.37",
+                "5.307"
+              ],
+              "answer": 0,
+              "explain": "5 ones, 0 tenths, 3 hundredths and 7 thousandths: 5.037."
+            },
+            {
+              "question": "A pencil is 0.15 m long. How long is it in millimetres?",
+              "options": [
+                "150 mm",
+                "15 mm",
+                "1,500 mm"
+              ],
+              "answer": 0,
+              "explain": "0.15 m = 0.150 m, which is 150 thousandths of a metre, and 1 mm is a thousandth of a metre: 150 mm."
+            }
+          ],
+          "remember": [
+            "One thousandth = 1/1000 = 0.001.",
+            "After the point come tenths, hundredths and thousandths; each place is worth 10 times the place to its right.",
+            "Zeros between digits hold a place: 2.05 is not 2.5.",
+            "1 mm = 0.001 m, 1 g = 0.001 kg and 1 ml = 0.001 litre.",
+            "Learn these: 0.5 = 1/2, 0.25 = 1/4, 0.75 = 3/4, 0.2 = 1/5 and 0.125 = 1/8."
+          ],
+          "activity": {
+            "title": "Kitchen labels",
+            "materials": [
+              "5 food or drink packets with the mass or volume printed on them",
+              "paper and a pencil"
+            ],
+            "steps": [
+              "Read the mass or volume on each label, such as 500 g or 750 ml.",
+              "Write each one in kilograms or litres too: 500 g = 0.5 kg, 750 ml = 0.75 litre.",
+              "Put the packets in order of mass or volume.",
+              "Find the total mass of two packets in grams, then write it in kilograms."
+            ],
+            "safety": "Use food and drink packets only and do not open them; leave cleaning products alone."
+          },
+          "tutor": {
+            "prepare": "A ruler marked in millimetres, a few food packets with labels in g and kg, and the place-value chart from lesson 1.",
+            "steps": [
+              "Ask the warm-up question. Say: a hundredth can be cut into 10 equal parts too.",
+              "Show: on a ruler, 1 cm is 10 mm. Ask: how many millimetres are in 1 m? (1000.) Say: so 1 mm = 0.001 m.",
+              "Draw: the place-value chart with a thousandths column. Put 3.475 in it and say what each digit is worth.",
+              "Do: read the mass on a packet, such as 500 g, and write it in kilograms: 0.5 kg.",
+              "Ask: what is the difference between 2.05 and 2.5? (The 5 is in a different place.)",
+              "Do: change 0.25, 0.5 and 0.75 into fractions.",
+              "Work through the examples and the together questions, then let the child do the practice alone."
+            ],
+            "mistakes": [
+              "Writing 35 mm as 0.35 m: 35 mm is 35 thousandths of a metre, 0.035 m.",
+              "Dropping a middle zero: 2.408 written as 2.48.",
+              "Thinking 0.125 is bigger than 0.5 because 125 is bigger than 5: put both in the chart and compare the tenths.",
+              "Writing 1 kg 60 g as 1.60 kg: 60 g is 60 thousandths of a kilogram, 0.060 kg."
+            ],
+            "ifStuck": "Use grams: 1 kg = 1000 g, so 1 g is one thousandth of a kilogram. A 250 g packet is 250 thousandths of a kilogram, 0.250 kg.",
+            "stretch": "Write 7/8 as a decimal. (1/8 = 0.125, so 7/8 = 7 × 0.125 = 0.875.)"
+          }
+        },
+        {
+          "id": "ma-911-c08-l3",
+          "title": "Comparing, ordering and rounding decimals",
+          "minutes": 35,
+          "goal": "Compare and order decimals by place value, and round decimals to the nearest whole number, tenth or hundredth.",
+          "hook": "In a long-jump contest, Ana jumps 3.4 m and Zoe jumps 3.35 m. Who jumped further? Many children say Zoe, because 35 is more than 4. Today you find out why that is wrong, and how to compare any two decimals.",
+          "warmUp": {
+            "question": "Which is bigger: 0.5 or 0.25?",
+            "options": [
+              "0.5",
+              "0.25",
+              "They are equal"
+            ],
+            "answer": 0,
+            "explain": "0.5 m is 50 cm and 0.25 m is 25 cm, so 0.5 is bigger."
+          },
+          "pages": [
+            {
+              "heading": "Line up and compare from the left",
+              "text": "Which is bigger, 0.5 or 0.25? Many people say 0.25, because 25 is bigger than 5. But think of a metre stick: 0.5 m is 50 cm and 0.25 m is 25 cm, so 0.5 is bigger. To compare decimals, write them under each other with the decimal points lined up. Then compare the digits from the left, place by place. 0.5 and 0.25 have the same ones (0), and in the tenths place 5 is more than 2, so 0.5 is bigger. If it helps, fill the empty places with zeros: 0.50 and 0.25. Now both are in hundredths, and 50 hundredths beat 25 hundredths.",
+              "board": [
+                " 0 . 5 0",
+                " 0 . 2 5",
+                "same ones; tenths: 5 > 2 → 0.5 > 0.25",
+                "0.5 m = 50 cm     0.25 m = 25 cm"
+              ],
+              "check": {
+                "question": "Which is bigger: 0.7 or 0.69?",
+                "options": [
+                  "0.7",
+                  "0.69",
+                  "They are equal"
+                ],
+                "answer": 0,
+                "explain": "Write 0.70 and 0.69. The tenths are 7 and 6, and 7 is more, so 0.7 is bigger."
+              }
+            },
+            {
+              "heading": "Ordering decimals",
+              "text": "To put several decimals in order, give them all the same number of decimal places by adding zeros at the end. Order 2.3, 2.03, 2.33 and 2.303 from smallest to largest. Write them with three places: 2.300, 2.030, 2.330 and 2.303. Now they are all in thousandths, so you can compare them like whole numbers: 2030, 2300, 2303, 2330. The order is 2.03, 2.3, 2.303, 2.33. A number line from 2 to 2.4 shows the same order from left to right. Give the answer with the numbers written as they were in the question.",
+              "board": [
+                "2.3 → 2.300      2.03 → 2.030",
+                "2.33 → 2.330     2.303 → 2.303",
+                "smallest first: 2.03, 2.3, 2.303, 2.33"
+              ],
+              "check": {
+                "question": "Put in order, smallest first: 0.6, 0.06, 0.66",
+                "options": [
+                  "0.06, 0.6, 0.66",
+                  "0.6, 0.06, 0.66",
+                  "0.66, 0.6, 0.06"
+                ],
+                "answer": 0,
+                "explain": "With two places: 0.60, 0.06 and 0.66. So 0.06 is smallest, then 0.60, then 0.66."
+              }
+            },
+            {
+              "heading": "Rounding to the nearest whole number",
+              "text": "Rounding gives a simpler number that is close to the real one. To round a decimal to the nearest whole number, look at the tenths digit. If it is 5 or more, round up to the next whole number. If it is less than 5, round down, which means keep the whole number as it is. 3.7 rounds to 4, because 3.7 is nearer to 4 than to 3 on a number line. 3.2 rounds to 3. 3.5 is exactly halfway, and halfway rounds up, so 3.5 rounds to 4. Only the tenths digit decides: 12.49 rounds to 12, because its tenths digit is 4.",
+              "board": [
+                "look at the tenths digit: 5 or more → round up",
+                "3.7 → 4      3.2 → 3      3.5 → 4 (halfway rounds up)",
+                "12.49 → 12   (tenths digit 4)"
+              ],
+              "check": {
+                "question": "Round 6.5 to the nearest whole number.",
+                "options": [
+                  "7",
+                  "6",
+                  "6.5"
+                ],
+                "answer": 0,
+                "explain": "The tenths digit is 5, so round up: 7. Halfway rounds up."
+              }
+            },
+            {
+              "heading": "Rounding to decimal places",
+              "text": "To round to one decimal place (the nearest tenth), look at the hundredths digit. 4.86 has 6 hundredths, so round up to 4.9. 4.83 rounds down to 4.8. To round to two decimal places (the nearest hundredth), look at the thousandths digit: 2.718 rounds to 2.72, and 0.304 rounds to 0.30. Keep the zero at the end of 0.30: it shows that the answer is given to two decimal places. Take care when a 9 rounds up. 9.97 to one decimal place: 9 tenths plus 1 tenth is 10 tenths, which is 1 whole, so the answer is 10.0, not 9.10.",
+              "board": [
+                "1 decimal place: look at the hundredths    4.86 → 4.9    4.83 → 4.8",
+                "2 decimal places: look at the thousandths    2.718 → 2.72    0.304 → 0.30",
+                "9.97 → 10.0   (10 tenths = 1 whole)"
+              ],
+              "check": {
+                "question": "Round 7.349 to 1 decimal place.",
+                "options": [
+                  "7.3",
+                  "7.4",
+                  "7.35"
+                ],
+                "answer": 0,
+                "explain": "Look only at the hundredths digit, 4, which is less than 5, so round down: 7.3. (7.4 comes from rounding twice: 7.349 to 7.35, then to 7.4.)"
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Order these long jumps from longest to shortest: 3.4 m, 3.35 m, 3.46 m, 3.06 m.",
+              "steps": [
+                "Write them all with two decimal places: 3.40, 3.35, 3.46, 3.06.",
+                "All have 3 ones, so compare the tenths and hundredths: 46, 40, 35, 06.",
+                "Longest first: 3.46, 3.40, 3.35, 3.06."
+              ],
+              "answer": "3.46 m, 3.4 m, 3.35 m, 3.06 m"
+            },
+            {
+              "problem": "Round 18.65 kg to the nearest whole kilogram and to 1 decimal place.",
+              "steps": [
+                "Nearest whole: the tenths digit is 6, so round up: 19 kg.",
+                "1 decimal place: the hundredths digit is 5, so round up: 18.7 kg.",
+                "Halfway rounds up."
+              ],
+              "answer": "19 kg; 18.7 kg"
+            },
+            {
+              "problem": "A runner's time is 12.468 seconds. Round it to 2 decimal places and to 1 decimal place.",
+              "steps": [
+                "2 decimal places: the thousandths digit is 8, so round up: 12.47 s.",
+                "1 decimal place: go back to 12.468 and look at the hundredths digit, 6, so round up: 12.5 s.",
+                "Always round from the original number, not from an answer you have already rounded."
+              ],
+              "answer": "12.47 s; 12.5 s"
+            }
+          ],
+          "together": [
+            {
+              "question": "Which is the biggest: 0.8, 0.75 or 0.799?",
+              "options": [
+                "0.8",
+                "0.75",
+                "0.799"
+              ],
+              "answer": 0,
+              "explain": "With three places: 0.800, 0.750 and 0.799. 0.800 is the biggest."
+            },
+            {
+              "question": "Round 5.064 to 2 decimal places.",
+              "options": [
+                "5.06",
+                "5.07",
+                "5.1"
+              ],
+              "answer": 0,
+              "explain": "Look at the thousandths digit, 4, which is less than 5, so round down: 5.06."
+            }
+          ],
+          "practice": [
+            {
+              "question": "Which is bigger: 0.4 or 0.38?",
+              "options": [
+                "0.4",
+                "0.38",
+                "They are equal"
+              ],
+              "answer": 0,
+              "explain": "0.40 and 0.38: the tenths are 4 and 3, so 0.4 is bigger."
+            },
+            {
+              "question": "Which sign makes this true? 2.09 ___ 2.1",
+              "options": [
+                "<",
+                ">",
+                "="
+              ],
+              "answer": 0,
+              "explain": "2.09 and 2.10: the tenths are 0 and 1, so 2.09 is smaller: 2.09 < 2.1."
+            },
+            {
+              "question": "Put in order, smallest first: 1.5, 1.05, 1.55",
+              "options": [
+                "1.05, 1.5, 1.55",
+                "1.5, 1.05, 1.55",
+                "1.5, 1.55, 1.05"
+              ],
+              "answer": 0,
+              "explain": "With two places: 1.50, 1.05, 1.55. Smallest first: 1.05, 1.50, 1.55."
+            },
+            {
+              "question": "Round 8.46 to the nearest whole number.",
+              "options": [
+                "8",
+                "9",
+                "8.5"
+              ],
+              "answer": 0,
+              "explain": "The tenths digit is 4, which is less than 5, so round down: 8."
+            },
+            {
+              "question": "Round 0.73 to the nearest whole number.",
+              "options": [
+                "1",
+                "0",
+                "0.7"
+              ],
+              "answer": 0,
+              "explain": "The tenths digit is 7, so round up: 0.73 is nearer to 1 than to 0."
+            },
+            {
+              "question": "Round 3.27 to 1 decimal place.",
+              "options": [
+                "3.3",
+                "3.2",
+                "3.0"
+              ],
+              "answer": 0,
+              "explain": "The hundredths digit is 7, so round up the tenths: 3.3."
+            },
+            {
+              "question": "Round 6.997 to 2 decimal places.",
+              "options": [
+                "7.00",
+                "6.99",
+                "6.10"
+              ],
+              "answer": 0,
+              "explain": "The thousandths digit is 7, so round up: 6.99 + 0.01 = 7.00. Keep both zeros to show 2 decimal places."
+            },
+            {
+              "question": "In a race, Ade took 12.35 s, Bo took 12.4 s and Cy took 12.09 s. Who was fastest?",
+              "options": [
+                "Cy",
+                "Bo",
+                "Ade"
+              ],
+              "answer": 0,
+              "explain": "The fastest runner has the shortest time. With two places: 12.35, 12.40, 12.09. The smallest is 12.09, so Cy."
+            }
+          ],
+          "remember": [
+            "Line up the decimal points and compare the digits from the left.",
+            "Fill empty places with zeros to compare: 0.5 = 0.50, which is more than 0.25.",
+            "A decimal with more digits is not always bigger: 3.4 > 3.35.",
+            "To round, look at the next digit to the right: 5 or more rounds up, less than 5 rounds down.",
+            "Halfway rounds up: 3.5 → 4 and 18.65 → 18.7."
+          ],
+          "activity": {
+            "title": "Standing long jump",
+            "materials": [
+              "a tape measure",
+              "a piece of string or chalk to mark the start line",
+              "paper and a pencil"
+            ],
+            "steps": [
+              "Stand with your toes on the start line and jump forwards with both feet.",
+              "Measure from the line to the back of your heels, in metres to two decimal places (for example 1.27 m).",
+              "Take three jumps each and write all the lengths in a table.",
+              "Put all the jumps in order and round each one to 1 decimal place."
+            ],
+            "safety": "Jump on grass, or on a soft mat that cannot slide, in a clear space, away from furniture and roads, with an adult watching. Wear shoes with a good grip, not socks."
+          },
+          "tutor": {
+            "prepare": "A metre stick or tape measure, paper for a number line, and the place-value chart.",
+            "steps": [
+              "Ask the warm-up question. If the child picks 0.25, show 0.25 m and 0.5 m on the metre stick.",
+              "Say: line up the points and compare from the left. Write 3.40 and 3.35 under each other.",
+              "Do: order 2.3, 2.03, 2.33 and 2.303 by writing each with 3 decimal places.",
+              "Draw: a number line from 3 to 4 in tenths. Mark 3.2 and 3.7 and ask which whole number each one is nearer to.",
+              "Say: 5 or more rounds up. Show that 3.5 rounds up to 4.",
+              "Do: round 4.86 to 1 decimal place by looking at the hundredths digit, then 9.97, which becomes 10.0.",
+              "Work through the examples and the together questions, then let the child do the practice alone."
+            ],
+            "mistakes": [
+              "Thinking the decimal with more digits is bigger: 3.35 > 3.4. Fill with zeros: 3.40 and 3.35.",
+              "Looking at the wrong digit when rounding: to round to 1 decimal place, look at the hundredths digit.",
+              "Rounding twice: 7.349 → 7.35 → 7.4. Look only at the digit just after the place you are rounding to.",
+              "Writing 9.97 to 1 decimal place as 9.10: 9 tenths plus 1 tenth is 10 tenths, which is 1 whole: 10.0."
+            ],
+            "ifStuck": "Use money: would you rather have {cur}0.50 or {cur}0.25? Then write both with two decimal places and compare.",
+            "stretch": "How many numbers with 2 decimal places round to 4.3 (to 1 decimal place)? What do they all round to as whole numbers? (4.25 to 4.34: 10 numbers. They all round to 4.)"
+          }
+        },
+        {
+          "id": "ma-911-c08-l4",
+          "title": "Adding and subtracting decimals",
+          "minutes": 40,
+          "goal": "Add and subtract decimals in columns by lining up the decimal points, and check by estimating and by the inverse.",
+          "hook": "At a market you buy rice for {cur}3.75 and fruit for {cur}2.40, and you pay with a note worth {cur}10. How much change should you get? Decimals add and subtract just like whole numbers, once the points are lined up.",
+          "warmUp": {
+            "question": "What is 348 + 275?",
+            "options": [
+              "623",
+              "613",
+              "523"
+            ],
+            "answer": 0,
+            "explain": "8 + 5 = 13: write 3, carry 1. 4 + 7 + 1 = 12: write 2, carry 1. 3 + 2 + 1 = 6. So 623."
+          },
+          "pages": [
+            {
+              "heading": "Line up the decimal points",
+              "text": "Adding decimals is just like adding whole numbers, as long as every digit is in the right column. The trick is to line up the decimal points, one under the other. Then ones sit under ones, tenths under tenths and hundredths under hundredths. For 3.75 + 2.40, start on the right: 5 + 0 = 5 hundredths. Then 7 + 4 = 11 tenths. Eleven tenths is 1 one and 1 tenth, so write 1 in the tenths column and carry 1 into the ones. Then 3 + 2 + 1 = 6 ones. Put the decimal point in the answer straight under the others: 6.15.",
+              "board": [
+                "   3.75",
+                " + 2.40",
+                " ------",
+                "   6.15",
+                "   1      carry: 7 + 4 = 11 tenths = 1 one + 1 tenth"
+              ],
+              "check": {
+                "question": "Work out 4.6 + 2.7.",
+                "options": [
+                  "7.3",
+                  "6.13",
+                  "7.13"
+                ],
+                "answer": 0,
+                "explain": "6 + 7 = 13 tenths: write 3, carry 1. 4 + 2 + 1 = 7 ones. So 7.3."
+              }
+            },
+            {
+              "heading": "Different numbers of decimal places",
+              "text": "What if the numbers have different numbers of decimal places, like 5.6 + 2.35? Line up the points, and fill the empty place with a zero: 5.6 becomes 5.60. Now both numbers have two decimal places and every column is full: 5.60 + 2.35 = 7.95. A whole number has its decimal point at the end, after the ones, even though we do not usually write it. So 12 + 3.45 is 12.00 + 3.45 = 15.45. A common mistake is to line up the last digits on the right instead of the points. That would put the 6 tenths under the 5 hundredths, and the answer would be wrong.",
+              "board": [
+                "   5.60",
+                " + 2.35",
+                " ------",
+                "   7.95",
+                "12 = 12.00   →   12.00 + 3.45 = 15.45"
+              ],
+              "check": {
+                "question": "Work out 4.5 + 0.25.",
+                "options": [
+                  "4.75",
+                  "0.70",
+                  "4.7"
+                ],
+                "answer": 0,
+                "explain": "Line up the points: 4.50 + 0.25 = 4.75. (0.70 comes from lining up the last digits instead of the points.)"
+              }
+            },
+            {
+              "heading": "Subtracting decimals",
+              "text": "Subtract in the same way: line up the points, fill empty places with zeros, and work from the right, exchanging (borrowing) when you need to. Your food costs {cur}6.15 and you pay with a note worth {cur}10. Write 10 as 10.00. There are no hundredths to take 5 from, so exchange: 1 ten becomes 10 ones, 1 one becomes 10 tenths, and 1 tenth becomes 10 hundredths. Now 10 - 5 = 5 hundredths, 9 - 1 = 8 tenths, 9 - 6 = 3 ones, and there are no tens left: 3.85. Check by adding back: 3.85 + 6.15 = 10.00. Your change is {cur}3.85.",
+              "board": [
+                "   10.00",
+                " -  6.15",
+                " -------",
+                "    3.85",
+                "check: 3.85 + 6.15 = 10.00"
+              ],
+              "check": {
+                "question": "Work out 5.2 - 1.75.",
+                "options": [
+                  "3.45",
+                  "4.55",
+                  "3.55"
+                ],
+                "answer": 0,
+                "explain": "5.20 - 1.75: exchange to get 10 - 5 = 5 hundredths, 11 - 7 = 4 tenths and 4 - 1 = 3 ones: 3.45. Check: 3.45 + 1.75 = 5.20. (4.55 takes the smaller digit from the bigger one in each column.)"
+              }
+            },
+            {
+              "heading": "Estimate first",
+              "text": "Before you add or subtract, make a rough estimate by rounding each number to the nearest whole number. For 7.89 + 3.2, think 8 + 3 = 11. The exact answer is 11.09, which is close to 11, so it looks right. If you had lined up the digits wrongly and got 8.21, the estimate would warn you at once. Estimates also help you choose a quick mental method. For 4.99 + 2.5, notice that 4.99 is just 0.01 less than 5: 5 + 2.5 = 7.5, then take away 0.01 to get 7.49. This is called compensation: round, work it out, then adjust.",
+              "board": [
+                "7.89 + 3.2 ≈ 8 + 3 = 11   →   exact 11.09 (close to 11)",
+                "4.99 + 2.5 = 5 + 2.5 - 0.01 = 7.49",
+                "≈ means 'is about'"
+              ],
+              "check": {
+                "question": "Which is the best estimate of 19.8 - 6.1?",
+                "options": [
+                  "about 14",
+                  "about 1.4",
+                  "about 140"
+                ],
+                "answer": 0,
+                "explain": "Round each number: 20 - 6 = 14. The exact answer is 13.7, which is close to 14."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Work out 23.6 + 8.75.",
+              "steps": [
+                "Estimate: 24 + 9 = 33.",
+                "Line up the points and write 23.6 as 23.60.",
+                "Hundredths: 0 + 5 = 5. Tenths: 6 + 7 = 13, write 3 and carry 1.",
+                "Ones: 3 + 8 + 1 = 12, write 2 and carry 1. Tens: 2 + 1 = 3.",
+                "The answer is 32.35, close to the estimate."
+              ],
+              "answer": "32.35"
+            },
+            {
+              "problem": "Work out 15 - 7.38.",
+              "steps": [
+                "Write 15 as 15.00 and line up the points.",
+                "Exchange to get 10 hundredths: 10 - 8 = 2. Then 9 - 3 = 6 tenths.",
+                "Ones: 4 - 7 does not go, so exchange a ten: 14 - 7 = 7. No tens are left.",
+                "Check by adding back: 7.62 + 7.38 = 15.00."
+              ],
+              "answer": "7.62"
+            },
+            {
+              "problem": "Kamal runs 2.45 km on Monday and 3.8 km on Tuesday. How far does he run altogether, and how much further does he run on Tuesday?",
+              "steps": [
+                "Altogether: 2.45 + 3.80 = 6.25 km.",
+                "Difference: 3.80 - 2.45 = 1.35 km.",
+                "Check: 2.45 + 1.35 = 3.80."
+              ],
+              "answer": "6.25 km altogether; 1.35 km further on Tuesday"
+            }
+          ],
+          "together": [
+            {
+              "question": "Work out 6.25 + 3.9.",
+              "options": [
+                "10.15",
+                "6.64",
+                "9.15"
+              ],
+              "answer": 0,
+              "explain": "6.25 + 3.90: 5 + 0 = 5, 2 + 9 = 11 (write 1, carry 1), 6 + 3 + 1 = 10. So 10.15. (6.64 lines up the last digits instead of the points.)"
+            },
+            {
+              "question": "Work out 8 - 2.6.",
+              "options": [
+                "5.4",
+                "6.6",
+                "6.4"
+              ],
+              "answer": 0,
+              "explain": "8.0 - 2.6: exchange 1 one for 10 tenths: 10 - 6 = 4 tenths and 7 - 2 = 5 ones. So 5.4. Check: 5.4 + 2.6 = 8."
+            }
+          ],
+          "practice": [
+            {
+              "question": "Work out 3.4 + 2.5.",
+              "options": [
+                "5.9",
+                "5.09",
+                "59"
+              ],
+              "answer": 0,
+              "explain": "4 + 5 = 9 tenths and 3 + 2 = 5 ones: 5.9."
+            },
+            {
+              "question": "Work out 7.65 + 1.48.",
+              "options": [
+                "9.13",
+                "8.13",
+                "9.03"
+              ],
+              "answer": 0,
+              "explain": "5 + 8 = 13: write 3, carry 1. 6 + 4 + 1 = 11: write 1, carry 1. 7 + 1 + 1 = 9. So 9.13. (8.13 forgets the carry into the ones.)"
+            },
+            {
+              "question": "Work out 9.8 - 4.3.",
+              "options": [
+                "5.5",
+                "5.1",
+                "14.1"
+              ],
+              "answer": 0,
+              "explain": "8 - 3 = 5 tenths and 9 - 4 = 5 ones: 5.5."
+            },
+            {
+              "question": "Work out 6.4 - 2.75.",
+              "options": [
+                "3.65",
+                "4.35",
+                "3.75"
+              ],
+              "answer": 0,
+              "explain": "6.40 - 2.75: 10 - 5 = 5 hundredths, 13 - 7 = 6 tenths, 5 - 2 = 3 ones: 3.65. Check: 3.65 + 2.75 = 6.40. (4.35 takes the smaller digit from the bigger one in each column.)"
+            },
+            {
+              "question": "Work out 12 + 0.7 + 3.45.",
+              "options": [
+                "16.15",
+                "15.45",
+                "22.45"
+              ],
+              "answer": 0,
+              "explain": "12.00 + 0.70 + 3.45 = 16.15. (15.45 leaves out the 0.7; 22.45 reads 0.7 as 7.)"
+            },
+            {
+              "question": "Work out 20 - 13.06.",
+              "options": [
+                "6.94",
+                "7.06",
+                "7.94"
+              ],
+              "answer": 0,
+              "explain": "20.00 - 13.06 = 6.94. Check: 6.94 + 13.06 = 20.00."
+            },
+            {
+              "question": "Rice costs {cur}4.35 and oil costs {cur}6.80. You pay with a note worth {cur}20. How much change do you get?",
+              "options": [
+                "{cur}8.85",
+                "{cur}9.85",
+                "{cur}11.15"
+              ],
+              "answer": 0,
+              "explain": "Total: 4.35 + 6.80 = 11.15. Change: 20.00 - 11.15 = 8.85. Check: 8.85 + 11.15 = 20.00. ({cur}11.15 is the total cost, not the change.)"
+            },
+            {
+              "question": "Which is the best estimate of 31.7 + 9.86?",
+              "options": [
+                "42",
+                "4.2",
+                "420"
+              ],
+              "answer": 0,
+              "explain": "Round each number: 32 + 10 = 42. The exact answer, 41.56, is close to 42."
+            }
+          ],
+          "remember": [
+            "Line up the decimal points, so that each digit sits under the same place.",
+            "Fill empty places with zeros: 12 = 12.00 and 5.6 = 5.60.",
+            "Carry and exchange exactly as you do with whole numbers.",
+            "Put the decimal point in the answer straight under the other points.",
+            "Estimate first, and check a subtraction by adding back."
+          ],
+          "activity": {
+            "title": "Market stall",
+            "materials": [
+              "paper and pencils",
+              "6 small cards for price labels"
+            ],
+            "steps": [
+              "Make a price label for 6 things at your market stall, such as bread {cur}2.35 or mangoes {cur}4.80.",
+              "Your partner buys two or three things. Write the sum in columns and work out the total.",
+              "Your partner pays with a note worth {cur}20. Work out the change and check it by adding back.",
+              "Swap jobs and play again."
+            ]
+          },
+          "tutor": {
+            "prepare": "Squared paper (one digit in each square helps to line up the columns), a few coins or play money, and a pencil.",
+            "steps": [
+              "Ask the warm-up question to warm up carrying.",
+              "Say: decimals add like whole numbers if the points are in a straight line. Write 3.75 + 2.40 in columns on squared paper.",
+              "Do: add from the right. At the tenths, 7 + 4 = 11 tenths: write 1 and carry 1 into the ones.",
+              "Show: 5.6 + 2.35. Ask: where does the 6 go? Write 5.60 so that both numbers have 2 places.",
+              "Do: 10 - 6.15 by writing 10.00 and exchanging. Check by adding back.",
+              "Ask: before working it out, about how much is 7.89 + 3.2? (About 11.)",
+              "Work through the examples and the together questions, then let the child do the practice alone."
+            ],
+            "mistakes": [
+              "Lining up the right-hand digits instead of the points: 4.5 + 0.25 = 0.70. Always line up the points.",
+              "Leaving out the point in the answer, or putting it in the wrong place: bring it straight down.",
+              "Taking the smaller digit from the bigger one in subtraction: 6.40 - 2.75 = 4.35. Exchange instead.",
+              "Not filling in zeros: 10 - 6.15 is hard until you write 10.00."
+            ],
+            "ifStuck": "Use money: work out {cur}3.75 + {cur}2.40 with pieces worth {cur}1, {cur}0.10 and {cur}0.01 (real or drawn on paper). Swap ten {cur}0.10 pieces for one {cur}1 piece.",
+            "stretch": "Find two numbers with 2 decimal places that add up to exactly 10, where no digit is a 0. (For example 3.46 + 6.54 = 10.00.)"
+          }
+        },
+        {
+          "id": "ma-911-c08-l5",
+          "title": "Multiplying and dividing decimals",
+          "minutes": 40,
+          "goal": "Multiply and divide decimals by 10, 100 and 1000, and multiply and divide a decimal by a whole number.",
+          "hook": "One notebook costs {cur}1.25. How much do 10 notebooks cost? And 100? A ribbon 2.4 m long is cut into 3 equal pieces: how long is each piece? Multiplying and dividing decimals answers questions like these every day.",
+          "warmUp": {
+            "question": "What is 45 × 100?",
+            "options": [
+              "4,500",
+              "450",
+              "45,000"
+            ],
+            "answer": 0,
+            "explain": "× 100 moves every digit two places to the left: 45 × 100 = 4,500."
+          },
+          "pages": [
+            {
+              "heading": "Times 10, 100 and 1000",
+              "text": "In chapter 2 you multiplied whole numbers by 10, 100 and 1000 by moving every digit to the left. Decimals follow exactly the same rule. Multiply by 10 and every digit moves one place to the left, so it is worth 10 times as much: 3.45 × 10 = 34.5. The 3 ones became 3 tens, the 4 tenths became 4 ones, and the 5 hundredths became 5 tenths. Multiply by 100 and the digits move two places: 3.45 × 100 = 345. Multiply by 1000 and they move three places: 3.45 × 1000 = 3,450, with a 0 to fill the empty ones place. The decimal point does not move; the digits do.",
+              "board": [
+                "× 10 → 1 place left     × 100 → 2 places     × 1000 → 3 places",
+                "3.45 × 10 = 34.5",
+                "3.45 × 100 = 345",
+                "3.45 × 1000 = 3,450   (a 0 fills the empty ones place)"
+              ],
+              "check": {
+                "question": "What is 0.72 × 100?",
+                "options": [
+                  "72",
+                  "7.2",
+                  "0.7200"
+                ],
+                "answer": 0,
+                "explain": "× 100 moves every digit two places to the left: 7 tenths become 7 tens and 2 hundredths become 2 ones, so 72. (0.7200 just adds zeros, which does not change the value.)"
+              }
+            },
+            {
+              "heading": "Dividing by 10, 100 and 1000",
+              "text": "Dividing moves the digits the other way, to the right, so each digit is worth less. 45 ÷ 10 = 4.5: the 4 tens became 4 ones and the 5 ones became 5 tenths. 45 ÷ 100 = 0.45, and 45 ÷ 1000 = 0.045. When every digit has moved to the right of the point, we write a 0 in the ones place so that the decimal point is easy to see, and zeros hold any empty places after the point. This is how you change small units into big ones: 350 cm ÷ 100 = 3.5 m, and 1,250 g ÷ 1000 = 1.25 kg.",
+              "board": [
+                "÷ 10 → 1 place right     ÷ 100 → 2 places     ÷ 1000 → 3 places",
+                "45 ÷ 10 = 4.5     45 ÷ 100 = 0.45     45 ÷ 1000 = 0.045",
+                "350 cm = 350 ÷ 100 = 3.5 m",
+                "1,250 g = 1,250 ÷ 1000 = 1.25 kg"
+              ],
+              "check": {
+                "question": "What is 6 ÷ 100?",
+                "options": [
+                  "0.06",
+                  "0.6",
+                  "600"
+                ],
+                "answer": 0,
+                "explain": "÷ 100 moves the 6 two places to the right, into the hundredths place: 0.06."
+              }
+            },
+            {
+              "heading": "Multiplying a decimal by a whole number",
+              "text": "What do 3 notebooks at {cur}1.25 cost? You could add 1.25 + 1.25 + 1.25 = 3.75. A quicker way is to ignore the point and multiply the whole numbers: 125 × 3 = 375. Then put the point back so that the answer has the same number of decimal places as 1.25, which has two: 3.75. Check with an estimate: 1.25 is about 1, and 1 × 3 = 3, so 3.75 makes sense, while 37.5 or 0.375 do not. You can also think in tenths: 0.8 × 6 is 8 tenths × 6 = 48 tenths, which is 4.8.",
+              "board": [
+                "1.25 × 3   →   125 × 3 = 375   →   2 decimal places   →   3.75",
+                "estimate: 1 × 3 = 3",
+                "0.8 × 6 = 8 tenths × 6 = 48 tenths = 4.8"
+              ],
+              "check": {
+                "question": "What is 2.4 × 4?",
+                "options": [
+                  "9.6",
+                  "8.16",
+                  "96"
+                ],
+                "answer": 0,
+                "explain": "24 × 4 = 96, and 2.4 has one decimal place, so 9.6. Estimate: 2 × 4 = 8. (8.16 multiplies the 2 and the 0.4 separately and writes 8 and 16 side by side.)"
+              }
+            },
+            {
+              "heading": "Dividing a decimal by a whole number",
+              "text": "Back to the hook: a 2.4 m ribbon is cut into 3 equal pieces. 2.4 is 24 tenths, and 24 tenths ÷ 3 = 8 tenths, so each piece is 0.8 m, or 80 cm. For harder divisions, use short division (the bus-stop method) from chapter 5, and put the decimal point in the answer straight above the point in the number. For 7.65 ÷ 5: 7 ÷ 5 = 1 remainder 2, so carry the 2 to make 26 tenths. 26 ÷ 5 = 5 remainder 1, so carry the 1 to make 15 hundredths. 15 ÷ 5 = 3. The answer is 1.53. Check: 1.53 × 5 = 7.65.",
+              "board": [
+                "2.4 ÷ 3 = 24 tenths ÷ 3 = 8 tenths = 0.8",
+                "7.65 ÷ 5:  7 ÷ 5 = 1 r 2  →  26 tenths ÷ 5 = 5 r 1  →  15 hundredths ÷ 5 = 3",
+                "answer 1.53   (the point goes above the point)",
+                "check: 1.53 × 5 = 7.65"
+              ],
+              "check": {
+                "question": "What is 4.8 ÷ 4?",
+                "options": [
+                  "1.2",
+                  "12",
+                  "0.12"
+                ],
+                "answer": 0,
+                "explain": "4 ones ÷ 4 = 1 and 8 tenths ÷ 4 = 2 tenths, so 1.2. Check: 1.2 × 4 = 4.8."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A notebook costs {cur}1.25. How much do 10 notebooks cost, and how much do 100 cost?",
+              "steps": [
+                "× 10: every digit moves one place left: 1.25 × 10 = 12.5, which as money is {cur}12.50.",
+                "× 100: every digit moves two places left: 1.25 × 100 = 125.",
+                "Check: 100 notebooks should cost 10 times as much as 10 notebooks: 12.5 × 10 = 125."
+              ],
+              "answer": "{cur}12.50 and {cur}125"
+            },
+            {
+              "problem": "Work out 4.36 × 7.",
+              "steps": [
+                "Estimate: 4 × 7 = 28.",
+                "Multiply without the point: 436 × 7 = 3,052 (400 × 7 = 2,800 and 36 × 7 = 252).",
+                "4.36 has two decimal places, so the answer has two: 30.52.",
+                "30.52 is close to the estimate of 28."
+              ],
+              "answer": "30.52"
+            },
+            {
+              "problem": "9.36 kg of rice is shared equally into 4 bags. How much rice is in each bag?",
+              "steps": [
+                "Use the bus-stop method: 9 ÷ 4 = 2 remainder 1. Write 2, then the point above the point.",
+                "Carry the 1 to make 13 tenths: 13 ÷ 4 = 3 remainder 1.",
+                "Carry the 1 to make 16 hundredths: 16 ÷ 4 = 4.",
+                "Check: 2.34 × 4 = 9.36."
+              ],
+              "answer": "2.34 kg"
+            }
+          ],
+          "together": [
+            {
+              "question": "What is 0.35 × 1000?",
+              "options": [
+                "350",
+                "35",
+                "0.35000"
+              ],
+              "answer": 0,
+              "explain": "× 1000 moves every digit three places to the left: 0.35 → 3.5 → 35 → 350."
+            },
+            {
+              "question": "What is 5.6 ÷ 8?",
+              "options": [
+                "0.7",
+                "7",
+                "0.07"
+              ],
+              "answer": 0,
+              "explain": "5.6 is 56 tenths, and 56 ÷ 8 = 7, so 7 tenths: 0.7. Check: 0.7 × 8 = 5.6."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What is 2.7 × 10?",
+              "options": [
+                "27",
+                "2.70",
+                "270"
+              ],
+              "answer": 0,
+              "explain": "× 10 moves every digit one place left: 2.7 → 27. (2.70 just adds a zero, which does not change the value.)"
+            },
+            {
+              "question": "What is 58 ÷ 100?",
+              "options": [
+                "0.58",
+                "5.8",
+                "5,800"
+              ],
+              "answer": 0,
+              "explain": "÷ 100 moves every digit two places right: 58 → 0.58."
+            },
+            {
+              "question": "What is 1.08 × 100?",
+              "options": [
+                "108",
+                "10.8",
+                "1.0800"
+              ],
+              "answer": 0,
+              "explain": "× 100 moves every digit two places left: 1.08 → 108."
+            },
+            {
+              "question": "What is 3.4 ÷ 10?",
+              "options": [
+                "0.34",
+                "34",
+                "0.034"
+              ],
+              "answer": 0,
+              "explain": "÷ 10 moves every digit one place right: 3.4 → 0.34. Dividing makes the number smaller."
+            },
+            {
+              "question": "What is 0.6 × 7?",
+              "options": [
+                "4.2",
+                "0.42",
+                "42"
+              ],
+              "answer": 0,
+              "explain": "6 tenths × 7 = 42 tenths, which is 4.2."
+            },
+            {
+              "question": "What is 3.25 × 4?",
+              "options": [
+                "13",
+                "12.25",
+                "1.3"
+              ],
+              "answer": 0,
+              "explain": "325 × 4 = 1,300, and 3.25 has two decimal places, so 13.00, which is 13. Estimate: 3 × 4 = 12."
+            },
+            {
+              "question": "What is 8.4 ÷ 6?",
+              "options": [
+                "1.4",
+                "14",
+                "0.14"
+              ],
+              "answer": 0,
+              "explain": "8 ÷ 6 = 1 remainder 2. Carry 2 to make 24 tenths: 24 ÷ 6 = 4. So 1.4. Check: 1.4 × 6 = 8.4."
+            },
+            {
+              "question": "6 pens cost {cur}10.50 altogether. How much does one pen cost?",
+              "options": [
+                "{cur}1.75",
+                "{cur}1.57",
+                "{cur}63"
+              ],
+              "answer": 0,
+              "explain": "10.50 ÷ 6: 10 ÷ 6 = 1 r 4, 45 tenths ÷ 6 = 7 r 3, 30 hundredths ÷ 6 = 5. So {cur}1.75. Check: 1.75 × 6 = 10.50."
+            }
+          ],
+          "remember": [
+            "× 10, × 100, × 1000: every digit moves 1, 2 or 3 places to the left; the point stays still.",
+            "÷ 10, ÷ 100, ÷ 1000: every digit moves 1, 2 or 3 places to the right.",
+            "Decimal × whole number: multiply as whole numbers, then give the answer the same number of decimal places.",
+            "Decimal ÷ whole number: use the bus-stop method and put the point above the point.",
+            "Estimate first, and check a division by multiplying back."
+          ],
+          "tutor": {
+            "prepare": "A place-value chart on paper (thousands to thousandths), small paper squares with digits written on them, and a calculator for checking only.",
+            "steps": [
+              "Ask the warm-up question. Say: the same rule works with decimals.",
+              "Show: put 3.45 on the chart with the digit squares. Multiply by 10 by sliding every square one place left. Read 34.5.",
+              "Do: × 100 and × 1000, then ÷ 10 and ÷ 100 by sliding right. Ask: did the point move? (No, the digits did.)",
+              "Show: 1.25 × 3 as 3 lots of {cur}1.25, then as 125 × 3 = 375 → 3.75.",
+              "Do: 2.4 ÷ 3 as 24 tenths shared by 3. Then 7.65 ÷ 5 as a bus stop, with the point above the point.",
+              "Ask: about how big should 4.36 × 7 be? (About 28.)",
+              "Work through the examples and the together questions, then let the child do the practice alone."
+            ],
+            "mistakes": [
+              "'Just add a zero': 2.7 × 10 = 2.70. The digits move: 27.",
+              "Moving the digits the wrong way when dividing: 3.4 ÷ 10 = 34. Dividing by 10 makes the number smaller.",
+              "Putting the point in the wrong place after multiplying: 4.36 × 7 = 305.2. Estimate first: about 28.",
+              "Multiplying the whole and decimal parts separately and joining them: 2.4 × 4 = 8.16. Think 24 tenths × 4 = 96 tenths = 9.6."
+            ],
+            "ifStuck": "Use money and measures: ten pieces worth {cur}0.10 make {cur}1, and 10 × 10 cm = 100 cm = 1 m. Then try 0.3 × 10.",
+            "stretch": "1000 paper clips weigh 850 g. How much does one clip weigh? How much do 30 clips weigh? (850 ÷ 1000 = 0.85 g; 0.85 × 30 = 25.5 g.)"
+          }
+        }
+      ],
+      "test": [
+        {
+          "question": "Write 3/100 as a decimal.",
+          "options": [
+            "0.03",
+            "0.3",
+            "0.003"
+          ],
+          "answer": 0,
+          "explain": "3 hundredths: a 0 holds the tenths place and the 3 goes in the hundredths place: 0.03."
+        },
+        {
+          "question": "In 4.582, what is the 8 worth?",
+          "options": [
+            "8 hundredths",
+            "8 tenths",
+            "8 thousandths"
+          ],
+          "answer": 0,
+          "explain": "The 8 is the second digit after the point, in the hundredths place."
+        },
+        {
+          "question": "Which is the biggest: 0.5, 0.45 or 0.405?",
+          "options": [
+            "0.5",
+            "0.45",
+            "0.405"
+          ],
+          "answer": 0,
+          "explain": "With three places: 0.500, 0.450 and 0.405. The tenths digit of 0.500 is the biggest, so 0.5 is biggest."
+        },
+        {
+          "question": "Write 2 kg 75 g in kilograms.",
+          "options": [
+            "2.075 kg",
+            "2.75 kg",
+            "2.0075 kg"
+          ],
+          "answer": 0,
+          "explain": "75 g is 75 thousandths of a kilogram, 0.075 kg, so 2 kg 75 g = 2.075 kg. (2.75 kg would be 2 kg 750 g.)"
+        },
+        {
+          "question": "Round 14.47 to the nearest whole number.",
+          "options": [
+            "14",
+            "15",
+            "14.5"
+          ],
+          "answer": 0,
+          "explain": "The tenths digit is 4, which is less than 5, so round down: 14."
+        },
+        {
+          "question": "Round 0.682 to 2 decimal places.",
+          "options": [
+            "0.68",
+            "0.69",
+            "0.7"
+          ],
+          "answer": 0,
+          "explain": "Look at the thousandths digit, 2, which is less than 5, so round down: 0.68."
+        },
+        {
+          "question": "Work out 5.75 + 2.6.",
+          "options": [
+            "8.35",
+            "6.01",
+            "7.35"
+          ],
+          "answer": 0,
+          "explain": "5.75 + 2.60: 5 + 0 = 5, 7 + 6 = 13 (write 3, carry 1), 5 + 2 + 1 = 8. So 8.35. (6.01 lines up the last digits; 7.35 forgets the carry.)"
+        },
+        {
+          "question": "Work out 10 - 3.48.",
+          "options": [
+            "6.52",
+            "7.48",
+            "7.52"
+          ],
+          "answer": 0,
+          "explain": "10.00 - 3.48 = 6.52. Check: 6.52 + 3.48 = 10.00."
+        },
+        {
+          "question": "What is 0.047 × 100?",
+          "options": [
+            "4.7",
+            "47",
+            "0.47"
+          ],
+          "answer": 0,
+          "explain": "× 100 moves every digit two places to the left: 0.047 → 0.47 → 4.7."
+        },
+        {
+          "question": "4 friends share {cur}13.20 equally. How much does each friend get?",
+          "options": [
+            "{cur}3.30",
+            "{cur}3.05",
+            "{cur}52.80"
+          ],
+          "answer": 0,
+          "explain": "13 ÷ 4 = 3 r 1. Carry 1 to make 12 tenths: 12 ÷ 4 = 3. Then 0 hundredths. So {cur}3.30. Check: 3.30 × 4 = 13.20. ({cur}52.80 multiplies by 4.)"
+        }
+      ]
     },
     {
       "id": "ma-911-c09",

@@ -8535,42 +8535,42 @@
       "plan": [
         "Writing expressions",
         "Collecting like terms",
-        "Expanding and factorising single brackets",
+        "Expanding brackets and factorising",
         "Substituting into formulae",
         "Changing the subject"
       ],
       "words": [
         {
           "word": "expression",
-          "meaning": ""
+          "meaning": "a group of numbers, letters and operation signs with no equals sign, such as 3x + 5"
         },
         {
           "word": "term",
-          "meaning": ""
+          "meaning": "one part of an expression, joined to the others by + or - signs: 3x + 5 has the terms 3x and 5"
         },
         {
           "word": "like terms",
-          "meaning": ""
+          "meaning": "terms with exactly the same letters raised to the same powers, such as 4a and -7a, or 2x^2 and x^2"
         },
         {
           "word": "coefficient",
-          "meaning": ""
+          "meaning": "the number in front of the letters in a term: in 5y the coefficient is 5, and in -y it is -1"
         },
         {
           "word": "expand",
-          "meaning": ""
+          "meaning": "multiply out brackets, so that 3(x + 2) becomes 3x + 6"
         },
         {
           "word": "factorise",
-          "meaning": ""
+          "meaning": "put an expression into brackets by taking out a common factor: 6x + 9 = 3(2x + 3)"
         },
         {
           "word": "formula",
-          "meaning": ""
+          "meaning": "a rule that links two or more quantities using letters, such as A = lw for the area of a rectangle"
         },
         {
           "word": "subject",
-          "meaning": ""
+          "meaning": "the letter on its own on one side of a formula: in v = u + at, v is the subject"
         }
       ],
       "boards": [
@@ -8613,7 +8613,1526 @@
         "mf-expressions"
       ],
       "hardPart": "Children combine unlike terms, writing 3a + 2b = 5ab, and forget to multiply every term inside a bracket.",
-      "teachTip": "Cut out long rectangles for x and small squares for 1, and build 3(x + 2) as three rows to see that it equals 3x + 6."
+      "teachTip": "Cut out long rectangles for x and small squares for 1, and build 3(x + 2) as three rows to see that it equals 3x + 6.",
+      "lessons": [
+        {
+          "id": "ma-1214-c07-l1",
+          "title": "Writing expressions",
+          "minutes": 40,
+          "goal": "Write expressions from words and diagrams using the conventions of algebra, and tell an expression from an equation, a formula and an identity.",
+          "hook": "A taxi company charges {cur}3 to start and {cur}2 for every kilometre. What does a 5 km ride cost? A 12 km ride? Instead of working out every ride separately, one short expression, 3 + 2k, gives the fare for any number of kilometres k.",
+          "warmUp": {
+            "question": "Work out 3 + 2 × 5.",
+            "options": [
+              "25",
+              "13",
+              "10",
+              "30"
+            ],
+            "answer": 1,
+            "explain": "Multiplication comes before addition: 2 × 5 = 10, then 3 + 10 = 13. (25 works from left to right, which ignores the order of operations.)"
+          },
+          "pages": [
+            {
+              "heading": "Letters stand for numbers",
+              "text": "In algebra a letter stands for a number. It may be a number we do not know yet, or a number that can change, called a variable. The taxi fare 3 + 2k works for any number of kilometres k: for a 5 km ride, 3 + 2 × 5 = {cur}13. Algebra has its own way of writing. We leave out the × sign and write the number first: 3 × n is written 3n, and n × 3 is also 3n. a × b is written ab. A letter times itself uses a power: n × n = n^2 (n squared). Division is usually written as a fraction: n ÷ 4 = n/4. And 1 × n is just n. These rules make expressions short and clear, but they do not change the order of operations you learned in chapter 1: 3n^2 means 3 × n^2, so square first.",
+              "board": [
+                "3 × n = 3n        n × 3 = 3n   (number first)",
+                "a × b = ab        n × n = n^2",
+                "n ÷ 4 = n/4       1 × n = n",
+                "taxi: 3 + 2k  →  k = 5: 3 + 2 × 5 = {cur}13"
+              ],
+              "check": {
+                "question": "How is 5 × y × y written in algebra?",
+                "options": [
+                  "10y",
+                  "(5y)^2",
+                  "5 + y^2",
+                  "5y^2"
+                ],
+                "answer": 3,
+                "explain": "y × y = y^2, and the number goes first: 5y^2. ((5y)^2 would square the 5 as well, giving 25y^2.)"
+              }
+            },
+            {
+              "heading": "From words to expressions",
+              "text": "Many expressions start as words. 'Seven more than x' is x + 7, and since adding works in either order, 7 + x is just as good. Subtraction and division are different, because order matters. 'Seven less than x' means start with x and take 7 away, so x - 7. But 'x less than 7' is 7 - x. Test with a number if you are not sure: 7 less than 10 is 3, and 10 - 7 = 3. 'Twice x' is 2x, 'half of x' is x/2, and 'the square of x' is x^2. Brackets show what must be done first: 'three times the sum of x and 4' is 3(x + 4), because the adding happens before the multiplying. Without the brackets, 3x + 4 means multiply x by 3 and then add 4, which is a different expression.",
+              "board": [
+                "7 more than x → x + 7          7 less than x → x - 7",
+                "x less than 7 → 7 - x          twice x → 2x",
+                "half of x → x/2                the square of x → x^2",
+                "3 times the sum of x and 4 → 3(x + 4)   (not 3x + 4)"
+              ],
+              "check": {
+                "question": "Write 'subtract 5 from twice n' as an expression.",
+                "options": [
+                  "5 - 2n",
+                  "2(n - 5)",
+                  "2n + 5",
+                  "2n - 5"
+                ],
+                "answer": 3,
+                "explain": "Twice n is 2n, and subtracting 5 from it gives 2n - 5. (5 - 2n subtracts the other way round.)"
+              }
+            },
+            {
+              "heading": "Expressions from diagrams",
+              "text": "Shapes give expressions too. A rectangle is x cm long and 3 cm wide. Its perimeter is the distance all the way round: x + 3 + x + 3. In the next lesson you will learn to shorten this to 2x + 6. Its area is length × width: 3 × x = 3x cm^2. An isosceles triangle with two sides of a cm and a base of b cm has perimeter a + a + b = 2a + b. A rod made from a piece p cm long and a piece 5 cm long is p + 5 cm long. When you write an expression for a diagram, say in words what you are adding or multiplying before you write it. It is also good to check with a number: if x = 10, the rectangle's perimeter is 10 + 3 + 10 + 3 = 26 cm, and 2 × 10 + 6 = 26 too.",
+              "board": [
+                "rectangle x by 3:   perimeter x + 3 + x + 3 = 2x + 6     area 3x",
+                "triangle with sides a, a, b:   perimeter 2a + b",
+                "check x = 10:   10 + 3 + 10 + 3 = 26   and   2 × 10 + 6 = 26"
+              ],
+              "check": {
+                "question": "A square has sides of s cm. Which expression gives its perimeter in cm?",
+                "options": [
+                  "s^2",
+                  "4s",
+                  "s + 4",
+                  "2s"
+                ],
+                "answer": 1,
+                "explain": "The four equal sides add up to s + s + s + s = 4s. (s^2 is the area.)"
+              }
+            },
+            {
+              "heading": "Expression, equation, formula or identity?",
+              "text": "These words sound alike but mean different things. An expression is a group of terms with no equals sign, such as 2x + 6 or 3 + 2k. It has a value only once you know the letters. An equation has an equals sign and is true only for certain values: 2x + 6 = 20 is true only when x = 7. You will solve equations in the next chapter. A formula is a rule that links two or more quantities, each with its own letter: P = 2l + 2w gives the perimeter P of any rectangle from its length l and width w, and F = 3 + 2k gives the taxi fare F for k kilometres. An identity is true for every value of the letter, such as 2(x + 3) = 2x + 6. Some books write an identity with the sign ≡ instead of =.",
+              "board": [
+                "expression:   2x + 6              (no = sign)",
+                "equation:     2x + 6 = 20         (true only when x = 7)",
+                "formula:      P = 2l + 2w         (a rule linking quantities)",
+                "identity:     2(x + 3) = 2x + 6   (true for every x)"
+              ],
+              "check": {
+                "question": "Which of these is an equation?",
+                "options": [
+                  "5x - 1",
+                  "5x + 4x",
+                  "x^2 + 1",
+                  "5x - 1 = 14"
+                ],
+                "answer": 3,
+                "explain": "Only 5x - 1 = 14 has an equals sign, and it is true only when x = 3. The others are expressions."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Pens cost {cur}4 each and a ruler costs {cur}3. Write an expression for the cost in {cur} of p pens and one ruler.",
+              "steps": [
+                "p pens at {cur}4 each cost 4 × p = 4p.",
+                "Add the ruler: 4p + 3.",
+                "Check with p = 2: 2 pens and a ruler cost 8 + 3 = {cur}11, and 4 × 2 + 3 = 11."
+              ],
+              "answer": "4p + 3"
+            },
+            {
+              "problem": "Amira is a years old. Her cousin is 3 years older than Amira, and her grandmother is 4 times as old as the cousin. Write expressions for the two ages.",
+              "steps": [
+                "The cousin is 3 years older: a + 3.",
+                "The grandmother is 4 times the cousin's age, so the whole of a + 3 is multiplied: 4(a + 3).",
+                "Check with a = 12: the cousin is 15 and the grandmother is 60, and 4 × (12 + 3) = 60."
+              ],
+              "answer": "cousin a + 3; grandmother 4(a + 3)"
+            },
+            {
+              "problem": "A rectangle is (x + 5) cm long and 4 cm wide. Write expressions for its perimeter and its area.",
+              "steps": [
+                "Perimeter: add all four sides: (x + 5) + 4 + (x + 5) + 4.",
+                "Next lesson you will shorten this to 2x + 18.",
+                "Area: length × width = 4 × (x + 5), written 4(x + 5).",
+                "Check with x = 1: the sides are 6 and 4, the perimeter is 20 and the area is 24; 2 × 1 + 18 = 20 and 4 × 6 = 24."
+              ],
+              "answer": "perimeter x + 5 + 4 + x + 5 + 4 (= 2x + 18); area 4(x + 5) cm^2"
+            }
+          ],
+          "together": [
+            {
+              "question": "Write 'n divided by 3, then add 8' as an expression.",
+              "options": [
+                "n/3 + 8",
+                "(n + 8)/3",
+                "3n + 8",
+                "n/(3 + 8)"
+              ],
+              "answer": 0,
+              "explain": "First n ÷ 3 = n/3, then add 8: n/3 + 8. ((n + 8)/3 adds first and divides afterwards.)"
+            },
+            {
+              "question": "Adult tickets cost {cur}t each and child tickets cost {cur}5 each. Which expression gives the cost in {cur} of 2 adult and 3 child tickets?",
+              "options": [
+                "2t + 3",
+                "5t + 15",
+                "2 + t + 15",
+                "2t + 15"
+              ],
+              "answer": 3,
+              "explain": "2 adults cost 2 × t = 2t, and 3 children cost 3 × 5 = 15, so 2t + 15. (2t + 3 forgets to multiply the 3 children by {cur}5.)"
+            }
+          ],
+          "practice": [
+            {
+              "question": "Write 'y more than 9' as an expression.",
+              "options": [
+                "9y",
+                "y + 9",
+                "y - 9",
+                "9 - y"
+              ],
+              "answer": 1,
+              "explain": "More than means add: 9 + y, which is the same as y + 9."
+            },
+            {
+              "question": "Write 'x less than 20' as an expression.",
+              "options": [
+                "20 - x",
+                "x - 20",
+                "20x",
+                "x/20"
+              ],
+              "answer": 0,
+              "explain": "Start with 20 and take x away: 20 - x. Test: 5 less than 20 is 15, and 20 - 5 = 15."
+            },
+            {
+              "question": "How is 4 × a × b written in algebra?",
+              "options": [
+                "4 + ab",
+                "4ab",
+                "4a + 4b",
+                "a + b + 4"
+              ],
+              "answer": 1,
+              "explain": "Leave out the × signs and write the number first: 4ab."
+            },
+            {
+              "question": "Write 'square m, then multiply by 3' as an expression.",
+              "options": [
+                "3m^2",
+                "(3m)^2",
+                "m^3",
+                "6m"
+              ],
+              "answer": 0,
+              "explain": "m squared is m^2, and 3 times that is 3m^2. ((3m)^2 multiplies by 3 first and then squares, which gives 9m^2.)"
+            },
+            {
+              "question": "A pack holds b biscuits. Which expression gives the number of biscuits in 6 packs after 4 biscuits have been eaten?",
+              "options": [
+                "6(b - 4)",
+                "4 - 6b",
+                "6 + b - 4",
+                "6b - 4"
+              ],
+              "answer": 3,
+              "explain": "6 packs hold 6b biscuits; take away the 4 eaten: 6b - 4. (6(b - 4) would mean 4 eaten from every pack.)"
+            },
+            {
+              "question": "A rectangle is 2x cm long and 5 cm wide. Which expression gives its area in cm^2?",
+              "options": [
+                "10x",
+                "2x + 5",
+                "4x + 10",
+                "7x"
+              ],
+              "answer": 0,
+              "explain": "Area = length × width = 2x × 5 = 10x. (4x + 10 is the perimeter.)"
+            },
+            {
+              "question": "Which of these is an expression, not an equation?",
+              "options": [
+                "3y = 12",
+                "3(y - 2)",
+                "y - 2 = 5",
+                "y^2 = 49"
+              ],
+              "answer": 1,
+              "explain": "3(y - 2) has no equals sign, so it is an expression. The other three are equations."
+            },
+            {
+              "question": "A phone plan costs {cur}15 a month plus {cur}0.10 for each text. Which expression gives the monthly cost in {cur} for t texts?",
+              "options": [
+                "15.1t",
+                "15 + 0.1t",
+                "0.1 + 15t",
+                "15t + 0.1"
+              ],
+              "answer": 1,
+              "explain": "t texts cost 0.1 × t = 0.1t, plus the fixed {cur}15: 15 + 0.1t. Check: 100 texts cost 15 + 10 = {cur}25."
+            }
+          ],
+          "remember": [
+            "A letter stands for a number that is unknown or can change.",
+            "Write 3n, not 3 × n or n3; write n^2 for n × n and n/4 for n ÷ 4.",
+            "Order matters for - and ÷: '5 less than n' is n - 5.",
+            "An expression has no equals sign; an equation has one and is true only for certain values.",
+            "A formula is a rule linking quantities, such as P = 2l + 2w; an identity is true for every value."
+          ],
+          "tutor": {
+            "prepare": "Paper and a pencil. Read the pages and work out the taxi fares in the hook yourself.",
+            "steps": [
+              "Ask the warm-up question. Say: algebra follows the same order of operations.",
+              "Read the hook. Ask: what does a 5 km ride cost? A 12 km ride? ({cur}13 and {cur}27.) Write 3 + 2k.",
+              "Show: the rules for writing: 3n, ab, n^2, n/4.",
+              "Do: turn the phrases on page 2 into expressions together. Then ask the child to make one up for you.",
+              "Draw: a rectangle x by 3 and ask for its perimeter and its area.",
+              "Say: an expression has no equals sign; an equation does. Ask for one example of each.",
+              "Work through the examples and the together questions, then let the child do the practice alone."
+            ],
+            "mistakes": [
+              "Writing 'x less than 20' as x - 20: test with numbers. 5 less than 20 is 20 - 5.",
+              "Writing n^2 as 2n: n^2 is n × n, but 2n is n + n. Try n = 5: 25 and 10.",
+              "Writing 3 times (x + 4) as 3x + 4: the 3 multiplies the whole bracket, so keep the brackets.",
+              "Mixing up perimeter and area: perimeter adds the sides; area multiplies length by width."
+            ],
+            "ifStuck": "Use numbers first: 'a number plus 7' when the number is 2, 10 and 100. Then say 'any number n': n + 7.",
+            "stretch": "Write an expression for the sum of three whole numbers in a row if the smallest is n. Why is the sum always a multiple of 3? (n + (n + 1) + (n + 2) = 3n + 3 = 3(n + 1), which is 3 times a whole number.)"
+          }
+        },
+        {
+          "id": "ma-1214-c07-l2",
+          "title": "Collecting like terms",
+          "minutes": 40,
+          "goal": "Identify terms and coefficients, simplify expressions by collecting like terms (including negative terms and powers), and simplify products and quotients of terms.",
+          "hook": "A fruit seller has 3 boxes of apples and 2 bags of oranges, then a lorry brings 4 more boxes of apples. She now has 7 boxes of apples and 2 bags of oranges, not '9 boxes-and-bags'. Algebra works in the same way: 3a + 2b + 4a = 7a + 2b.",
+          "warmUp": {
+            "question": "What is -3 + 8?",
+            "options": [
+              "-11",
+              "11",
+              "5",
+              "-5"
+            ],
+            "answer": 2,
+            "explain": "Start at -3 and move 8 to the right on the number line: -3 + 8 = 5."
+          },
+          "pages": [
+            {
+              "heading": "Terms and coefficients",
+              "text": "An expression is built from terms, joined by + and - signs. In 5x - 3y + 7 the terms are 5x, -3y and +7. The sign in front of a term belongs to that term, so the middle term is -3y, not 3y. The number in front of the letters is the coefficient: the coefficient of x is 5 and the coefficient of y is -3. A term with no letter, like 7, is called a constant, because its value never changes. When no number is written, the coefficient is 1: in x + 4 the coefficient of x is 1, and in 6 - y the coefficient of y is -1. Writing 1x or -1y is not wrong, but it is unusual; we write x and -y.",
+              "board": [
+                "5x - 3y + 7",
+                "terms:   5x    -3y    +7",
+                "coefficient of x: 5     coefficient of y: -3     constant: 7",
+                "x means 1x        -y means -1y"
+              ],
+              "check": {
+                "question": "In 4a - 9b + 2, what is the coefficient of b?",
+                "options": [
+                  "-9",
+                  "9",
+                  "b",
+                  "2"
+                ],
+                "answer": 0,
+                "explain": "The term is -9b: the minus sign belongs to the term, so the coefficient is -9."
+              }
+            },
+            {
+              "heading": "Like terms",
+              "text": "Like terms have exactly the same letters, raised to the same powers. 3a and 5a are like terms. So are 2xy and -yx, because xy and yx are the same product. x^2 and 4x^2 are like terms. But 3a and 3b are not, x and x^2 are not, and 2x and 2 are not. Like terms can be collected, which means added or subtracted into one term, by working with their coefficients: 3a + 5a = 8a, just as 3 apples + 5 apples = 8 apples. Unlike terms cannot be collected, so 3a + 2b stays as it is. It is never 5ab, which is a product. Test it with numbers: if a = 1 and b = 10, then 3a + 2b = 3 + 20 = 23, but 5ab = 5 × 1 × 10 = 50.",
+              "board": [
+                "like terms:     3a, 5a      2xy, -yx      x^2, 4x^2",
+                "not like:       3a, 3b      x, x^2        2x, 2",
+                "3a + 5a = 8a",
+                "3a + 2b cannot be simplified   (NOT 5ab)",
+                "test a = 1, b = 10:   3a + 2b = 23   but   5ab = 50"
+              ],
+              "check": {
+                "question": "Which pair are like terms?",
+                "options": [
+                  "3x and 3y",
+                  "x^2 and 2x",
+                  "4xy and -yx",
+                  "5 and 5m"
+                ],
+                "answer": 2,
+                "explain": "xy and yx are the same product, so 4xy and -yx are like terms. The others have different letters or different powers."
+              }
+            },
+            {
+              "heading": "Collecting terms with negatives",
+              "text": "To simplify a longer expression, find the like terms, ring each one together with the sign in front of it, and add the coefficients. In 7x + 2y - 3x + 5y, the x terms are +7x and -3x, which make 4x. The y terms are +2y and +5y, which make 7y. So the expression simplifies to 4x + 7y. Use the integer rules from chapter 1 for the coefficients. In 4p - 6 - 9p + 10, the p terms are 4p and -9p, and 4 + (-9) = -5, so they make -5p. The constants are -6 and +10, which make +4. The answer is -5p + 4, which can also be written 4 - 5p; both are correct. Terms can be written in any order, as long as each one keeps its own sign.",
+              "board": [
+                "7x + 2y - 3x + 5y",
+                "x terms: 7x - 3x = 4x        y terms: 2y + 5y = 7y",
+                "= 4x + 7y",
+                "4p - 6 - 9p + 10 = -5p + 4   (or 4 - 5p)"
+              ],
+              "check": {
+                "question": "Simplify 6m - 2n - 8m + 5n.",
+                "options": [
+                  "-2m + 3n",
+                  "14m + 3n",
+                  "-2m - 7n",
+                  "m + 3n"
+                ],
+                "answer": 0,
+                "explain": "m terms: 6m - 8m = -2m. n terms: -2n + 5n = 3n. So -2m + 3n. (14m + 3n adds 8m instead of subtracting it.)"
+              }
+            },
+            {
+              "heading": "Multiplying and dividing terms",
+              "text": "Multiplying terms is different from collecting them: any two terms can be multiplied, like or not. Multiply the numbers, then multiply the letters. 3a × 4b = 3 × 4 × a × b = 12ab. 2x × 5x = 10 × x × x = 10x^2. 4p × (-2q) = -8pq. Dividing works like simplifying a fraction: 12xy ÷ 4x is 12xy/4x. Divide the numbers, 12 ÷ 4 = 3, and cancel the x on the top and the bottom, leaving 3y. Check by multiplying back: 3y × 4x = 12xy. Keep the two ideas apart. Adding 2x + 5x gives 7x (collecting), but multiplying 2x × 5x gives 10x^2.",
+              "board": [
+                "3a × 4b = 12ab",
+                "2x × 5x = 10x^2        (but 2x + 5x = 7x)",
+                "4p × (-2q) = -8pq",
+                "12xy ÷ 4x = 3y         check: 3y × 4x = 12xy"
+              ],
+              "check": {
+                "question": "Simplify 5p × 3p.",
+                "options": [
+                  "15p^2",
+                  "8p",
+                  "15p",
+                  "8p^2"
+                ],
+                "answer": 0,
+                "explain": "Multiply the numbers, 5 × 3 = 15, and the letters, p × p = p^2: 15p^2. (8p adds instead of multiplying.)"
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Simplify 5a + 3b - 2a + b.",
+              "steps": [
+                "a terms: 5a - 2a = 3a.",
+                "b terms: 3b + b = 4b (b means 1b).",
+                "Check with a = 1, b = 1: the original gives 5 + 3 - 2 + 1 = 7, and 3a + 4b gives 3 + 4 = 7."
+              ],
+              "answer": "3a + 4b"
+            },
+            {
+              "problem": "Simplify 3x^2 + 4x - x^2 - 7x + 2.",
+              "steps": [
+                "x^2 terms: 3x^2 - x^2 = 2x^2.",
+                "x terms: 4x - 7x = -3x.",
+                "Constant: +2.",
+                "Check with x = 2: the original gives 12 + 8 - 4 - 14 + 2 = 4, and 2x^2 - 3x + 2 gives 8 - 6 + 2 = 4."
+              ],
+              "answer": "2x^2 - 3x + 2"
+            },
+            {
+              "problem": "A triangle has sides of (2x + 3) cm, (x - 1) cm and (3x + 5) cm. Write its perimeter as simply as possible.",
+              "steps": [
+                "Add the three sides: 2x + 3 + x - 1 + 3x + 5.",
+                "x terms: 2x + x + 3x = 6x.",
+                "Constants: 3 - 1 + 5 = 7.",
+                "Check with x = 4: the sides are 11, 3 and 17, which add to 31, and 6 × 4 + 7 = 31."
+              ],
+              "answer": "(6x + 7) cm"
+            }
+          ],
+          "together": [
+            {
+              "question": "Simplify 8y + 3 - 5y - 7.",
+              "options": [
+                "3y + 10",
+                "13y - 4",
+                "-y",
+                "3y - 4"
+              ],
+              "answer": 3,
+              "explain": "y terms: 8y - 5y = 3y. Constants: 3 - 7 = -4. So 3y - 4. (-y comes from adding all the numbers together, which mixes unlike terms.)"
+            },
+            {
+              "question": "Simplify 4ab × 3a.",
+              "options": [
+                "7a^2b",
+                "12ab",
+                "12a^2b",
+                "7ab + a"
+              ],
+              "answer": 2,
+              "explain": "4 × 3 = 12, and ab × a = a × a × b = a^2b. So 12a^2b."
+            }
+          ],
+          "practice": [
+            {
+              "question": "Simplify 2t + 9t.",
+              "options": [
+                "18t",
+                "11t",
+                "11t^2",
+                "11"
+              ],
+              "answer": 1,
+              "explain": "Like terms: add the coefficients, 2 + 9 = 11, so 11t."
+            },
+            {
+              "question": "Simplify 7k - k.",
+              "options": [
+                "7",
+                "8k",
+                "6k",
+                "6"
+              ],
+              "answer": 2,
+              "explain": "k means 1k, so 7k - 1k = 6k."
+            },
+            {
+              "question": "Simplify 4a + 3b + a - 5b.",
+              "options": [
+                "5a + 8b",
+                "4a - 2b",
+                "5a - 2b",
+                "3ab"
+              ],
+              "answer": 2,
+              "explain": "a terms: 4a + a = 5a. b terms: 3b - 5b = -2b. So 5a - 2b."
+            },
+            {
+              "question": "Which expression cannot be simplified?",
+              "options": [
+                "3x + 3x",
+                "3x + 3y",
+                "3xy - xy",
+                "3x^2 + x^2"
+              ],
+              "answer": 1,
+              "explain": "3x and 3y are unlike terms, so 3x + 3y stays as it is. The others simplify to 6x, 2xy and 4x^2."
+            },
+            {
+              "question": "Simplify x^2 + 5x + 2x^2 - x.",
+              "options": [
+                "7x^3",
+                "3x^2 + 4x",
+                "3x^2 + 6x",
+                "2x^2 + 4x"
+              ],
+              "answer": 1,
+              "explain": "x^2 terms: x^2 + 2x^2 = 3x^2. x terms: 5x - x = 4x. x^2 and x are unlike, so they stay apart."
+            },
+            {
+              "question": "Simplify 6x × 2y.",
+              "options": [
+                "8xy",
+                "12x + 2y",
+                "12xy",
+                "12x^2y"
+              ],
+              "answer": 2,
+              "explain": "6 × 2 = 12 and x × y = xy, so 12xy."
+            },
+            {
+              "question": "Simplify 18pq ÷ 6p.",
+              "options": [
+                "3q",
+                "12q",
+                "3pq",
+                "3"
+              ],
+              "answer": 0,
+              "explain": "18 ÷ 6 = 3, and the p cancels: 3q. Check: 3q × 6p = 18pq."
+            },
+            {
+              "question": "A rectangle is (3x + 2) cm long and (x - 1) cm wide. Which expression gives its perimeter in cm?",
+              "options": [
+                "4x + 1",
+                "8x + 6",
+                "4x^2 + 2",
+                "8x + 2"
+              ],
+              "answer": 3,
+              "explain": "Add all four sides: 3x + 2 + x - 1 + 3x + 2 + x - 1. x terms: 8x. Constants: 2 - 1 + 2 - 1 = 2. So 8x + 2. (4x + 1 adds only two sides; 8x + 6 treats each -1 as +1.)"
+            }
+          ],
+          "remember": [
+            "Terms are joined by + and - signs; the sign belongs to the term after it.",
+            "The coefficient is the number in front of the letters: in -3y it is -3.",
+            "Only like terms can be collected: the same letters with the same powers.",
+            "3a + 2b cannot be simplified: it is never 5ab.",
+            "Any terms can be multiplied: 2x × 5x = 10x^2, but 2x + 5x = 7x.",
+            "Check a simplification by putting a number in for each letter."
+          ],
+          "tutor": {
+            "prepare": "Paper, two colours of pencil, and about 20 small cards. Read the pages first.",
+            "steps": [
+              "Ask the warm-up question. Read the hook about the apples and oranges.",
+              "Show: 5x - 3y + 7. Ring each term together with its sign. Ask for the coefficient of y. (-3.)",
+              "Do: write 3a, 5b, -2a, 4ab, a^2 and 7b on cards. The child sorts them into piles of like terms.",
+              "Say: 3a + 2b is not 5ab. Test it together with a = 1 and b = 10.",
+              "Do: 7x + 2y - 3x + 5y together, ringing the x terms in one colour and the y terms in the other.",
+              "Show: 3a × 4b = 12ab and 2x × 5x = 10x^2. Say: multiply the numbers, then the letters.",
+              "Work through the examples and the together questions, then let the child do the practice alone."
+            ],
+            "mistakes": [
+              "Collecting unlike terms: 3a + 2b = 5ab. Put numbers in to show it is false.",
+              "Losing a sign: in 7x + 2y - 3x, using +3x. The sign in front belongs to the term.",
+              "Treating x and x^2 as like terms: x^2 + x is not 2x^2. Try x = 3: 9 + 3 = 12, but 2 × 9 = 18.",
+              "Writing 2x × 5x = 10x: x × x = x^2, so the answer is 10x^2."
+            ],
+            "ifStuck": "Use objects: a for apples and b for bananas. 3 apples + 2 bananas + 1 apple = 4 apples + 2 bananas, written 3a + 2b + a = 4a + 2b.",
+            "stretch": "Find the missing term: 5x - 3y + ? = 2x + y. (-3x + 4y: 5x - 3x = 2x and -3y + 4y = y.)"
+          }
+        },
+        {
+          "id": "ma-1214-c07-l3",
+          "title": "Expanding brackets and factorising",
+          "minutes": 45,
+          "goal": "Expand single brackets, including a negative or a letter outside, factorise by taking out the highest common factor, and expand a pair of brackets.",
+          "hook": "Three friends each buy a sandwich costing {cur}x and a juice costing {cur}2. The bill is 3 × (x + 2). The shopkeeper could also add up 3 sandwiches and 3 juices: 3x + 6. Both ways must give the same total, and today you learn to switch between them.",
+          "warmUp": {
+            "question": "Simplify 4x + 7 - x + 2.",
+            "options": [
+              "5x + 9",
+              "3x + 5",
+              "3x + 9",
+              "12x"
+            ],
+            "answer": 2,
+            "explain": "x terms: 4x - x = 3x. Constants: 7 + 2 = 9. So 3x + 9."
+          },
+          "pages": [
+            {
+              "heading": "Expanding: multiply every term",
+              "text": "Because the two bills must be equal, 3(x + 2) = 3x + 6. Writing an expression without its brackets is called expanding, or multiplying out. The number outside multiplies every term inside: 3 × x and 3 × 2. You can see it with algebra tiles: three rows, each made of one long x strip and two small unit squares, give three strips and six squares altogether. A grid shows the same thing: a rectangle 3 high and x + 2 wide splits into two parts, 3 × x and 3 × 2, and the whole area is the sum of the parts. The rule works with subtraction too: 5(2y - 3) = 5 × 2y - 5 × 3 = 10y - 15. Every term inside the bracket must be multiplied, not just the first one.",
+              "board": [
+                "        x     2",
+                "  3 |  3x  |  6  |",
+                "3(x + 2) = 3 × x + 3 × 2 = 3x + 6",
+                "5(2y - 3) = 10y - 15"
+              ],
+              "check": {
+                "question": "Expand 4(a + 5).",
+                "options": [
+                  "4a + 20",
+                  "4a + 5",
+                  "4a + 9",
+                  "9a"
+                ],
+                "answer": 0,
+                "explain": "Multiply both terms by 4: 4 × a = 4a and 4 × 5 = 20. (4a + 5 multiplies only the first term.)"
+              }
+            },
+            {
+              "heading": "Negatives and letters outside",
+              "text": "The term outside the bracket can be negative, or can contain a letter. Use the sign rules from chapter 1 for every product. -2(x - 4) means -2 × x and -2 × (-4), which gives -2x + 8: negative times negative is positive. A letter outside multiplies just like a number: a(a + 3) = a × a + a × 3 = a^2 + 3a, and 2p(3p - 1) = 6p^2 - 2p. Often you expand two brackets and then collect like terms: 3(x + 4) - 2(x - 1) = 3x + 12 - 2x + 2 = x + 14. Here the -2 multiplies both x and -1, so the last term is +2, not -2. Check with a number: if x = 1, then 3 × 5 - 2 × 0 = 15, and x + 14 = 15 too.",
+              "board": [
+                "-2(x - 4) = -2x + 8     (-2 × -4 = +8)",
+                "a(a + 3) = a^2 + 3a",
+                "2p(3p - 1) = 6p^2 - 2p",
+                "3(x + 4) - 2(x - 1) = 3x + 12 - 2x + 2 = x + 14"
+              ],
+              "check": {
+                "question": "Expand -3(y - 5).",
+                "options": [
+                  "-3y - 15",
+                  "-3y + 15",
+                  "3y - 15",
+                  "-3y - 5"
+                ],
+                "answer": 1,
+                "explain": "-3 × y = -3y and -3 × (-5) = +15. So -3y + 15. (-3y - 15 forgets that negative × negative is positive.)"
+              }
+            },
+            {
+              "heading": "Factorising: the reverse",
+              "text": "Factorising undoes expanding: it puts an expression back into brackets. Find the highest common factor (HCF) of all the terms, which you met in chapter 2, and write it outside the bracket. For 6x + 9, the HCF of 6 and 9 is 3, so 6x + 9 = 3(2x + 3). To find what goes inside, divide each term by the factor outside: 6x ÷ 3 = 2x and 9 ÷ 3 = 3. Then check by expanding: 3(2x + 3) = 6x + 9. The common factor can include letters: x^2 + 7x = x(x + 7), and 10a - 15ab = 5a(2 - 3b). 'Factorise fully' means take out the highest common factor. 12y + 8 = 2(6y + 4) is true, but 6 and 4 still share the factor 2, so the full answer is 4(3y + 2).",
+              "board": [
+                "6x + 9 = 3(2x + 3)        HCF of 6 and 9 is 3",
+                "check: 3(2x + 3) = 6x + 9",
+                "x^2 + 7x = x(x + 7)       10a - 15ab = 5a(2 - 3b)",
+                "12y + 8 = 4(3y + 2) fully   (not 2(6y + 4))"
+              ],
+              "check": {
+                "question": "Factorise 8m + 12 fully.",
+                "options": [
+                  "2(4m + 6)",
+                  "4(2m + 3)",
+                  "8(m + 12)",
+                  "4(2m + 12)"
+                ],
+                "answer": 1,
+                "explain": "The HCF of 8 and 12 is 4: 8m ÷ 4 = 2m and 12 ÷ 4 = 3, so 4(2m + 3). (2(4m + 6) is true but not full, because 4 and 6 still share 2.)"
+              }
+            },
+            {
+              "heading": "A pair of brackets",
+              "text": "To expand a pair of brackets such as (x + 2)(x + 3), every term in the first bracket must multiply every term in the second. That makes 2 × 2 = 4 products. A grid keeps them in order: write x and +2 down the side, x and +3 along the top, and fill in each box. The boxes hold x^2, 3x, 2x and 6. Add them and collect the like terms: x^2 + 3x + 2x + 6 = x^2 + 5x + 6. Check with x = 1: (1 + 2)(1 + 3) = 12, and 1 + 5 + 6 = 12. Negative terms work the same way: (x + 4)(x - 1) = x^2 - x + 4x - 4 = x^2 + 3x - 4. A common mistake is to multiply only the first terms and the last terms, which gives x^2 + 6 and misses the two middle terms.",
+              "board": [
+                "  ×  |  x    |  +3",
+                "  x  |  x^2  |  3x",
+                " +2  |  2x   |  6",
+                "(x + 2)(x + 3) = x^2 + 3x + 2x + 6 = x^2 + 5x + 6",
+                "check x = 1:   3 × 4 = 12   and   1 + 5 + 6 = 12"
+              ],
+              "check": {
+                "question": "Expand (x + 1)(x + 5).",
+                "options": [
+                  "x^2 + 5",
+                  "x^2 + 6x + 5",
+                  "x^2 + 5x + 6",
+                  "2x + 6"
+                ],
+                "answer": 1,
+                "explain": "The four products are x^2, 5x, x and 5, and 5x + x = 6x, so x^2 + 6x + 5. (x^2 + 5 misses the two middle terms.)"
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Expand and simplify 4(2x + 3) + 3(x - 5).",
+              "steps": [
+                "Expand: 4(2x + 3) = 8x + 12 and 3(x - 5) = 3x - 15.",
+                "Collect: 8x + 3x = 11x and 12 - 15 = -3.",
+                "Check with x = 1: 4 × 5 + 3 × (-4) = 20 - 12 = 8, and 11 - 3 = 8."
+              ],
+              "answer": "11x - 3"
+            },
+            {
+              "problem": "Factorise 15a^2 - 10a fully.",
+              "steps": [
+                "The HCF of 15 and 10 is 5, and both terms contain a, so take out 5a.",
+                "15a^2 ÷ 5a = 3a and 10a ÷ 5a = 2.",
+                "Check: 5a × 3a = 15a^2 and 5a × (-2) = -10a."
+              ],
+              "answer": "5a(3a - 2)"
+            },
+            {
+              "problem": "Expand (x - 3)(x + 7).",
+              "steps": [
+                "Grid: x × x = x^2, x × 7 = 7x, -3 × x = -3x, -3 × 7 = -21.",
+                "Collect the middle terms: 7x - 3x = 4x.",
+                "Check with x = 1: (-2) × 8 = -16, and 1 + 4 - 21 = -16."
+              ],
+              "answer": "x^2 + 4x - 21"
+            }
+          ],
+          "together": [
+            {
+              "question": "Expand and simplify 5(y + 2) - 3(y + 1).",
+              "options": [
+                "2y + 7",
+                "2y + 13",
+                "2y + 9",
+                "8y + 7"
+              ],
+              "answer": 0,
+              "explain": "5y + 10 - 3y - 3 = 2y + 7. (2y + 13 treats -3 × 1 as +3; 2y + 9 forgets to multiply the 1 by 3.)"
+            },
+            {
+              "question": "Factorise 12x^2 + 18x fully.",
+              "options": [
+                "6x(2x + 3)",
+                "6(2x^2 + 3x)",
+                "3x(4x + 6)",
+                "x(12x + 18)"
+              ],
+              "answer": 0,
+              "explain": "The HCF of 12x^2 and 18x is 6x: 12x^2 ÷ 6x = 2x and 18x ÷ 6x = 3. The other answers are true but not full, because the bracket still has a common factor."
+            }
+          ],
+          "practice": [
+            {
+              "question": "Expand 6(m - 2).",
+              "options": [
+                "6m - 2",
+                "6m - 12",
+                "6m + 12",
+                "4m"
+              ],
+              "answer": 1,
+              "explain": "6 × m = 6m and 6 × (-2) = -12."
+            },
+            {
+              "question": "Expand -4(2k + 3).",
+              "options": [
+                "-8k - 12",
+                "-8k + 12",
+                "8k - 12",
+                "-8k + 3"
+              ],
+              "answer": 0,
+              "explain": "-4 × 2k = -8k and -4 × 3 = -12."
+            },
+            {
+              "question": "Expand x(x - 9).",
+              "options": [
+                "2x - 9",
+                "x^2 - 9",
+                "x^2 + 9x",
+                "x^2 - 9x"
+              ],
+              "answer": 3,
+              "explain": "x × x = x^2 and x × (-9) = -9x. (x^2 - 9 multiplies only the first term by x.)"
+            },
+            {
+              "question": "Expand and simplify 2(3a + 1) + 4(a - 2).",
+              "options": [
+                "10a + 10",
+                "10a - 6",
+                "10a - 1",
+                "7a - 1"
+              ],
+              "answer": 1,
+              "explain": "6a + 2 + 4a - 8 = 10a - 6. (10a + 10 treats 4 × (-2) as +8.)"
+            },
+            {
+              "question": "Factorise 14y - 21 fully.",
+              "options": [
+                "7(2y - 21)",
+                "7(y - 3)",
+                "14(y - 3)",
+                "7(2y - 3)"
+              ],
+              "answer": 3,
+              "explain": "The HCF of 14 and 21 is 7: 14y ÷ 7 = 2y and 21 ÷ 7 = 3. Check: 7(2y - 3) = 14y - 21."
+            },
+            {
+              "question": "Factorise 9p^2 + 6p fully.",
+              "options": [
+                "3(3p^2 + 2p)",
+                "p(9p + 6)",
+                "3p(3p + 2)",
+                "3p(3p + 6)"
+              ],
+              "answer": 2,
+              "explain": "The HCF is 3p: 9p^2 ÷ 3p = 3p and 6p ÷ 3p = 2. Check: 3p(3p + 2) = 9p^2 + 6p."
+            },
+            {
+              "question": "Expand (x + 4)(x + 2).",
+              "options": [
+                "x^2 + 8",
+                "x^2 + 8x + 6",
+                "2x + 6",
+                "x^2 + 6x + 8"
+              ],
+              "answer": 3,
+              "explain": "x^2 + 2x + 4x + 8 = x^2 + 6x + 8. Check with x = 1: 5 × 3 = 15 and 1 + 6 + 8 = 15."
+            },
+            {
+              "question": "Show that 4(x + 3) - 2(x + 6) = 2x for every value of x. Which working is correct?",
+              "options": [
+                "4x + 3 - 2x + 6 = 2x + 9",
+                "4x + 12 - 2x + 12 = 2x + 24",
+                "4x + 12 - 2x - 12 = 2x"
+              ],
+              "answer": 2,
+              "explain": "Each bracket is multiplied out in full, and -2 × 6 = -12, so the constants cancel: 12 - 12 = 0, leaving 2x."
+            }
+          ],
+          "remember": [
+            "Expanding: multiply every term inside the bracket by the term outside.",
+            "A negative outside changes every sign inside: -2(x - 4) = -2x + 8.",
+            "Factorising is the reverse: take out the highest common factor of all the terms.",
+            "Check a factorisation by expanding it again.",
+            "A pair of brackets gives 4 products: multiply each term in one bracket by each term in the other, then collect like terms."
+          ],
+          "activity": {
+            "title": "Algebra tiles",
+            "materials": [
+              "thin card or cereal-box card",
+              "a ruler and a pencil",
+              "scissors"
+            ],
+            "steps": [
+              "Cut 2 big squares 7 cm by 7 cm (each stands for x^2), 6 long strips 7 cm by 1.5 cm (each stands for x) and 10 small squares 1.5 cm by 1.5 cm (each stands for 1).",
+              "Build 3(x + 2) as three rows, each with one strip and two small squares. Count the pieces and write the expanded form.",
+              "Build 2(2x + 1) and write its expanded form.",
+              "Take 4 strips and 6 small squares and share them into 2 equal rows. Write the factorised form.",
+              "Build a rectangle (x + 2) wide and (x + 1) tall with one big square, strips and small squares. Write its area expanded."
+            ],
+            "safety": "An adult helps with the scissors, or draw the tiles on squared paper instead of cutting them out."
+          },
+          "tutor": {
+            "prepare": "Algebra tiles cut from card (see the activity) or drawn on squared paper, and paper and a pencil.",
+            "steps": [
+              "Ask the warm-up question. Read the hook and ask: are 3(x + 2) and 3x + 6 the same?",
+              "Show: build three rows of (x + 2) with tiles. Count the strips and squares: 3x + 6.",
+              "Say: multiply every term inside by the term outside. Draw the grid for 3(x + 2).",
+              "Do: -2(x - 4) together. Ask: what is -2 × -4? (+8, from chapter 1.)",
+              "Show: factorising 6x + 9 as the reverse. Ask: what is the biggest number that divides both 6 and 9?",
+              "Do: (x + 2)(x + 3) on a 2 by 2 grid, then check with x = 1.",
+              "Work through the examples and the together questions, then let the child do the practice alone."
+            ],
+            "mistakes": [
+              "Multiplying only the first term: 3(x + 2) = 3x + 2. Build the three rows: there are 6 small squares.",
+              "Sign slips with a negative outside: -2(x - 4) = -2x - 8. Negative × negative is positive.",
+              "Not factorising fully: 12y + 8 = 2(6y + 4). Ask: do 6 and 4 still share a factor?",
+              "Expanding (x + 2)(x + 3) as x^2 + 6: there are 4 products, not 2. Use the grid."
+            ],
+            "ifStuck": "Use numbers: 3 × (10 + 2) = 3 × 12 = 36, and 3 × 10 + 3 × 2 = 30 + 6 = 36. Brackets work in the same way with letters.",
+            "stretch": "Expand (x + 3)^2. Is it x^2 + 9? (No: (x + 3)(x + 3) = x^2 + 3x + 3x + 9 = x^2 + 6x + 9. Check with x = 1: 4^2 = 16 and 1 + 6 + 9 = 16.)"
+          }
+        },
+        {
+          "id": "ma-1214-c07-l4",
+          "title": "Substituting into formulae",
+          "minutes": 40,
+          "goal": "Substitute positive and negative values into expressions and formulae, following the order of operations, and use formulae from real life.",
+          "hook": "Engineers, bakers and weather forecasters use formulae every day. The formula F = 1.8C + 32 changes a temperature in degrees Celsius into degrees Fahrenheit, a scale some countries still use. What is 25 degrees Celsius in Fahrenheit? You find out by putting 25 in place of C.",
+          "warmUp": {
+            "question": "Work out (-3) × 4.",
+            "options": [
+              "12",
+              "1",
+              "-12",
+              "-7"
+            ],
+            "answer": 2,
+            "explain": "A negative times a positive is negative: (-3) × 4 = -12."
+          },
+          "pages": [
+            {
+              "heading": "Substitute, then follow the order",
+              "text": "To substitute means to put a number in place of a letter. At first, write each number in brackets, so that you keep the multiplication signs that algebra hides. Then work it out in the right order: brackets, indices (powers), division and multiplication, then addition and subtraction, as in chapter 1. Take a = 5 and b = 3. Then 4a - 2b = 4 × 5 - 2 × 3 = 20 - 6 = 14. ab = 5 × 3 = 15, not 53, because two letters side by side are multiplied. a^2 = 5^2 = 25. For 3b^2, square first, then multiply: 3 × 3^2 = 3 × 9 = 27. It is not (3 × 3)^2 = 81, because the power belongs only to the b. If the whole of 3b were to be squared, the expression would say (3b)^2.",
+              "board": [
+                "a = 5, b = 3",
+                "4a - 2b = 4 × 5 - 2 × 3 = 20 - 6 = 14",
+                "ab = 5 × 3 = 15          a^2 = 5^2 = 25",
+                "3b^2 = 3 × 3^2 = 3 × 9 = 27     (NOT 81)"
+              ],
+              "check": {
+                "question": "If x = 4, what is 5x^2?",
+                "options": [
+                  "400",
+                  "40",
+                  "80",
+                  "25"
+                ],
+                "answer": 2,
+                "explain": "Square first: 4^2 = 16, then 5 × 16 = 80. (400 squares 5 × 4 = 20 instead; 40 doubles x instead of squaring it.)"
+              }
+            },
+            {
+              "heading": "Negative values",
+              "text": "Negative numbers are where most substitution slips happen, so the brackets matter even more. Take x = -3. Then 2x + 7 = 2 × (-3) + 7 = -6 + 7 = 1. x^2 = (-3)^2 = (-3) × (-3) = 9: a negative number squared is positive. 10 - x = 10 - (-3) = 10 + 3 = 13: subtracting a negative is the same as adding. 4 - x^2 = 4 - 9 = -5: square first, then subtract. x^3 = (-3) × (-3) × (-3) = -27: an odd power of a negative number stays negative. Many calculators give -9 if you type -3^2 without brackets, because they square the 3 first and then apply the minus sign, so type (-3)^2 with the brackets.",
+              "board": [
+                "x = -3",
+                "2x + 7 = 2 × (-3) + 7 = -6 + 7 = 1",
+                "x^2 = (-3)^2 = 9            10 - x = 10 - (-3) = 13",
+                "4 - x^2 = 4 - 9 = -5        x^3 = (-3)^3 = -27"
+              ],
+              "check": {
+                "question": "If y = -2, what is 3y - y^2?",
+                "options": [
+                  "-10",
+                  "-2",
+                  "2",
+                  "10"
+                ],
+                "answer": 0,
+                "explain": "3y = 3 × (-2) = -6 and y^2 = (-2)^2 = 4, so -6 - 4 = -10. (-2 comes from taking y^2 as -4.)"
+              }
+            },
+            {
+              "heading": "Formulae in real life",
+              "text": "A formula links quantities, so substituting into it answers real questions. Temperatures in degrees Celsius change into degrees Fahrenheit with F = 1.8C + 32. For C = 25: F = 1.8 × 25 + 32 = 45 + 32 = 77. For C = -10: F = 1.8 × (-10) + 32 = -18 + 32 = 14. In science, v = u + at gives the speed v of an object that starts at speed u and gains a metres per second of speed every second, after t seconds. If u = 5 m/s, a = 2 and t = 3 s, then v = 5 + 2 × 3 = 11 m/s. From chapter 6 you know that distance = speed × time, which in letters is D = St. Always give the units with the answer: 77 degrees Fahrenheit, 11 m/s.",
+              "board": [
+                "F = 1.8C + 32",
+                "C = 25:  F = 1.8 × 25 + 32 = 77        C = -10:  F = -18 + 32 = 14",
+                "v = u + at:   u = 5, a = 2, t = 3   →   v = 5 + 6 = 11 m/s",
+                "D = St   (distance = speed × time)"
+              ],
+              "check": {
+                "question": "Use v = u + at with u = 10, a = -2 and t = 3.",
+                "options": [
+                  "16",
+                  "24",
+                  "-6",
+                  "4"
+                ],
+                "answer": 3,
+                "explain": "at = (-2) × 3 = -6, so v = 10 + (-6) = 4. The object is slowing down. (16 treats a as +2; 24 works out (10 - 2) × 3; -6 leaves out u.)"
+              }
+            },
+            {
+              "heading": "Fraction lines and brackets",
+              "text": "Many formulae contain a fraction line or brackets. A fraction line works like a bracket: work out the whole top and the whole bottom before you divide. The area of a trapezium with parallel sides a and b and height h is A = (a + b)h/2. For a = 5, b = 9 and h = 4: A = (5 + 9) × 4 ÷ 2 = 14 × 4 ÷ 2 = 28. The mean of three numbers x, y and z is m = (x + y + z)/3. For 4, -2 and 7, m = 9/3 = 3. The perimeter of a rectangle is P = 2(l + w). For l = 8 and w = 3, P = 2 × 11 = 22. A common slip is to forget the brackets and work out a + bh/2 instead, which gives 5 + 18 = 23 for the trapezium, not 28.",
+              "board": [
+                "A = (a + b)h/2:   a = 5, b = 9, h = 4   →   (14 × 4)/2 = 28",
+                "m = (x + y + z)/3:   4, -2, 7   →   9/3 = 3",
+                "P = 2(l + w):   l = 8, w = 3   →   2 × 11 = 22",
+                "a fraction line is a bracket: work out the top first"
+              ],
+              "check": {
+                "question": "Use A = (a + b)h/2 with a = 3, b = 7 and h = 5.",
+                "options": [
+                  "50",
+                  "20.5",
+                  "25",
+                  "12.5"
+                ],
+                "answer": 2,
+                "explain": "(3 + 7) × 5 ÷ 2 = 10 × 5 ÷ 2 = 25. (50 forgets to divide by 2; 20.5 leaves out the bracket: 3 + 7 × 5 ÷ 2.)"
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Find the value of 3p^2 - 2q when p = 4 and q = -5.",
+              "steps": [
+                "Substitute with brackets: 3 × (4)^2 - 2 × (-5).",
+                "Power first: 4^2 = 16, so 3 × 16 = 48.",
+                "2 × (-5) = -10, and 48 - (-10) = 48 + 10 = 58."
+              ],
+              "answer": "58"
+            },
+            {
+              "problem": "Change -40 degrees Celsius into degrees Fahrenheit with F = 1.8C + 32.",
+              "steps": [
+                "F = 1.8 × (-40) + 32.",
+                "1.8 × (-40) = -72.",
+                "-72 + 32 = -40."
+              ],
+              "answer": "-40 degrees Fahrenheit: the one temperature that is the same on both scales"
+            },
+            {
+              "problem": "Hiring a bike costs C = 5 + 3h in {cur}, where h is the number of hours. Find C for 4 hours. How many hours can you hire it for with {cur}26?",
+              "steps": [
+                "h = 4: C = 5 + 3 × 4 = 5 + 12 = 17.",
+                "For {cur}26, work backwards: take off the fixed {cur}5 to get 21.",
+                "Then divide by {cur}3 an hour: 21 ÷ 3 = 7 hours.",
+                "Check: 5 + 3 × 7 = 26."
+              ],
+              "answer": "{cur}17; 7 hours"
+            }
+          ],
+          "together": [
+            {
+              "question": "If a = 6 and b = -2, what is a^2 + b^2?",
+              "options": [
+                "40",
+                "32",
+                "16",
+                "20"
+              ],
+              "answer": 0,
+              "explain": "a^2 = 36 and b^2 = (-2)^2 = 4, so 36 + 4 = 40. (32 takes b^2 as -4; 16 works out (a + b)^2.)"
+            },
+            {
+              "question": "Use s = ut + 0.5at^2 with u = 0, a = 10 and t = 3.",
+              "options": [
+                "450",
+                "45",
+                "15",
+                "900"
+              ],
+              "answer": 1,
+              "explain": "ut = 0 × 3 = 0. t^2 = 9, so 0.5 × 10 × 9 = 45. Then s = 0 + 45 = 45. (450 squares at instead of t: 0.5 × 30^2.)"
+            }
+          ],
+          "practice": [
+            {
+              "question": "If n = 7, what is 4n - 9?",
+              "options": [
+                "28",
+                "-5",
+                "1",
+                "19"
+              ],
+              "answer": 3,
+              "explain": "4 × 7 = 28, and 28 - 9 = 19."
+            },
+            {
+              "question": "If x = -5, what is x + 8?",
+              "options": [
+                "-13",
+                "13",
+                "3",
+                "-3"
+              ],
+              "answer": 2,
+              "explain": "-5 + 8 = 3: start at -5 and move 8 to the right."
+            },
+            {
+              "question": "If a = 3, what is 2a^2?",
+              "options": [
+                "36",
+                "12",
+                "9",
+                "18"
+              ],
+              "answer": 3,
+              "explain": "Square first: 3^2 = 9, then 2 × 9 = 18. (36 squares 2 × 3 = 6.)"
+            },
+            {
+              "question": "If t = -4, what is t^2 - 3t?",
+              "options": [
+                "4",
+                "-4",
+                "28",
+                "-28"
+              ],
+              "answer": 2,
+              "explain": "t^2 = (-4)^2 = 16 and 3t = 3 × (-4) = -12, so 16 - (-12) = 16 + 12 = 28. (4 comes from 16 - 12, forgetting that 3t is negative.)"
+            },
+            {
+              "question": "Use P = 2(l + w) with l = 8.5 and w = 3.",
+              "options": [
+                "23",
+                "20",
+                "25.5",
+                "11.5"
+              ],
+              "answer": 0,
+              "explain": "l + w = 11.5, and 2 × 11.5 = 23. (20 multiplies only the l by 2; 25.5 is l × w, the area.)"
+            },
+            {
+              "question": "Use F = 1.8C + 32 to change 30 degrees Celsius into degrees Fahrenheit.",
+              "options": [
+                "86",
+                "54",
+                "62",
+                "111.6"
+              ],
+              "answer": 0,
+              "explain": "1.8 × 30 = 54, and 54 + 32 = 86. (111.6 adds first: 1.8 × (30 + 32).)"
+            },
+            {
+              "question": "If p = -2 and q = 3, what is p^2q?",
+              "options": [
+                "-12",
+                "36",
+                "12",
+                "-36"
+              ],
+              "answer": 2,
+              "explain": "p^2 = (-2)^2 = 4, and 4 × 3 = 12. Only the p is squared. (36 squares pq = -6.)"
+            },
+            {
+              "question": "The mean of three numbers is m = (a + b + c)/3. Find m when a = -4, b = 7 and c = 12.",
+              "options": [
+                "7.67",
+                "5",
+                "23",
+                "7"
+              ],
+              "answer": 1,
+              "explain": "a + b + c = -4 + 7 + 12 = 15, and 15 ÷ 3 = 5. (7 divides only c by 3; 7.67 uses +4 instead of -4.)"
+            }
+          ],
+          "remember": [
+            "Substitute: replace each letter by its number, written in brackets.",
+            "Then follow the order of operations: brackets, indices, divide and multiply, add and subtract.",
+            "3b^2 means 3 × b^2: square first, then multiply.",
+            "A negative number squared is positive: (-3)^2 = 9; type the brackets on a calculator.",
+            "A fraction line works like a bracket: work out the whole top first."
+          ],
+          "activity": {
+            "title": "Make a temperature converter",
+            "materials": [
+              "paper and a pencil",
+              "a calculator for checking"
+            ],
+            "steps": [
+              "Draw a table with two columns: degrees Celsius and degrees Fahrenheit.",
+              "Use F = 1.8C + 32 to fill in the Fahrenheit column for C = -20, -10, 0, 10, 20, 30, 40 and 100.",
+              "Look at the column: by how much does F go up each time C goes up by 10? Why?",
+              "Use your table to say roughly what 25 degrees Celsius and -5 degrees Celsius are in Fahrenheit, then check with the formula."
+            ]
+          },
+          "tutor": {
+            "prepare": "Paper, a pencil and a calculator for checking. Revise the order of operations and the sign rules from chapter 1.",
+            "steps": [
+              "Ask the warm-up question. Read the hook and change 25 degrees Celsius into Fahrenheit together.",
+              "Show: a = 5, b = 3 and 4a - 2b. Write 4 × 5 - 2 × 3 = 20 - 6 = 14.",
+              "Ask: what is 3b^2 when b = 3? If the child says 81, show the order: square first.",
+              "Do: x = -3 in 2x + 7, x^2 and 10 - x, writing each negative in brackets.",
+              "Show: the formulae on page 3. Ask which one the child has met before. (D = St, in chapter 6.)",
+              "Do: the trapezium formula, and say: the fraction line is a bracket.",
+              "Work through the examples and the together questions, then let the child do the practice alone."
+            ],
+            "mistakes": [
+              "Reading 3a as 35 when a = 5: 3a means 3 × a, which is 15.",
+              "Squaring a negative without brackets: -3^2 written as -9 on paper or typed on a calculator. Write (-3)^2 = 9.",
+              "Squaring the coefficient as well: 3b^2 with b = 3 worked out as 81. Only the b is squared: 3 × 9 = 27.",
+              "Subtracting a negative wrongly: 10 - (-3) = 7. Taking away a negative adds: 13."
+            ],
+            "ifStuck": "Start with one letter and small positive whole numbers: n + 4, 2n and n^2 for n = 1, 2 and 3. Add negatives once that is easy.",
+            "stretch": "Find the temperature that is the same in degrees Celsius and degrees Fahrenheit. (Put F = C: C = 1.8C + 32, so -0.8C = 32 and C = -40, as in example 2.)"
+          }
+        },
+        {
+          "id": "ma-1214-c07-l5",
+          "title": "Changing the subject",
+          "minutes": 40,
+          "goal": "Rearrange a formula to change its subject, using inverse operations in reverse order, and check the new formula with numbers.",
+          "hook": "The formula F = 1.8C + 32 changes Celsius into Fahrenheit. But a traveller sees 95 degrees Fahrenheit on a weather report and wants it in Celsius. She could solve an equation every time, or she could rearrange the formula once, so that C is on its own: C = (F - 32)/1.8.",
+          "warmUp": {
+            "question": "In the formula A = lw, which letter is on its own?",
+            "options": [
+              "A",
+              "l",
+              "w",
+              "lw"
+            ],
+            "answer": 0,
+            "explain": "A is on its own on the left: the formula tells you how to work out A from l and w."
+          },
+          "pages": [
+            {
+              "heading": "The subject of a formula",
+              "text": "In the formula A = lw, A is on its own on the left. It is called the subject: the formula tells you how to work out A. But sometimes you know A and want something else. A rectangle has an area of 24 cm^2 and a length of 6 cm. How wide is it? You need w as the subject. Changing the subject means rearranging the formula so that a different letter is on its own. You do it exactly like solving an equation: do the same thing to both sides. Divide both sides of A = lw by l: A/l = w, which we turn round and write as w = A/l. Now 24/6 = 4, so the width is 4 cm. In the same way, y = x + 5 becomes x = y - 5 by subtracting 5 from both sides.",
+              "board": [
+                "A = lw    (A is the subject)",
+                "÷ l on both sides:   A/l = w   →   w = A/l",
+                "rectangle: w = 24/6 = 4 cm",
+                "y = x + 5   → - 5 on both sides →   x = y - 5"
+              ],
+              "check": {
+                "question": "Make x the subject of y = x - 8.",
+                "options": [
+                  "x = y + 8",
+                  "x = y - 8",
+                  "x = 8 - y",
+                  "x = 8y"
+                ],
+                "answer": 0,
+                "explain": "Undo the - 8 by adding 8 to both sides: y + 8 = x, so x = y + 8. Test: x = 10 gives y = 2, and 2 + 8 = 10."
+              }
+            },
+            {
+              "heading": "Undo in reverse order",
+              "text": "For a formula with two steps, think about how it was built. In y = 3x + 2, start with x, multiply by 3, then add 2 to get y. To get back to x, undo the steps in reverse order, using inverse operations: start with y, subtract 2, then divide by 3. So x = (y - 2)/3. The brackets matter: the whole of y - 2 is divided by 3. It is like getting dressed: socks go on before shoes, but shoes come off before socks. Test the new formula with numbers. If x = 4, the old formula gives y = 3 × 4 + 2 = 14. Put y = 14 into the new formula: (14 - 2)/3 = 12/3 = 4. You get back to x = 4, so the rearrangement is right.",
+              "board": [
+                "build:   x  → × 3 → + 2 →  y",
+                "undo:    y  → - 2 → ÷ 3 →  x",
+                "y = 3x + 2   →   x = (y - 2)/3",
+                "test: x = 4 → y = 14 → (14 - 2)/3 = 4"
+              ],
+              "check": {
+                "question": "Make x the subject of y = 5x - 4.",
+                "options": [
+                  "x = y/5 + 4",
+                  "x = (y - 4)/5",
+                  "x = (y + 4)/5",
+                  "x = 5y + 4"
+                ],
+                "answer": 2,
+                "explain": "Undo the - 4 first (add 4), then the × 5 (divide by 5): x = (y + 4)/5. Test: x = 2 gives y = 6, and (6 + 4)/5 = 2. (y/5 + 4 undoes the steps in the wrong order.)"
+              }
+            },
+            {
+              "heading": "Balancing both sides",
+              "text": "For longer formulae, write one step on each line and do the same operation to both sides every time. To make t the subject of v = u + at, subtract u from both sides to get v - u = at, then divide both sides by a to get (v - u)/a = t, which we write as t = (v - u)/a. To make C the subject of F = 1.8C + 32, subtract 32 from both sides, F - 32 = 1.8C, then divide both sides by 1.8: C = (F - 32)/1.8. Now the weather report of 95 degrees Fahrenheit is easy to change: (95 - 32)/1.8 = 63/1.8 = 35 degrees Celsius. When the letter you want is inside a bracket, you can expand first, or divide both sides by the number outside: from P = 2(l + w), P/2 = l + w, so w = P/2 - l.",
+              "board": [
+                "v = u + at",
+                "- u on both sides:   v - u = at",
+                "÷ a on both sides:   t = (v - u)/a",
+                "F = 1.8C + 32  →  C = (F - 32)/1.8  →  95 F: 63/1.8 = 35 C",
+                "P = 2(l + w)  →  P/2 = l + w  →  w = P/2 - l"
+              ],
+              "check": {
+                "question": "Make a the subject of v = u + at.",
+                "options": [
+                  "a = (v - u)/t",
+                  "a = v - u - t",
+                  "a = (v + u)/t",
+                  "a = v/t - u"
+                ],
+                "answer": 0,
+                "explain": "Subtract u from both sides: v - u = at. Divide both sides by t: a = (v - u)/t."
+              }
+            },
+            {
+              "heading": "Powers, roots and fractions",
+              "text": "Squares and square roots undo each other. The area of a square is A = s^2, so s = √A, taking only the positive root because a length cannot be negative. A cube has a surface area of A = 6s^2. To make s the subject, divide both sides by 6 first, then take the square root: s^2 = A/6, so s = √(A/6). Fractions are undone by multiplying. If y = x/4 + 1, subtract 1 first, y - 1 = x/4, then multiply both sides by 4: x = 4(y - 1). Sometimes the letter you want ends up on the right-hand side. That is fine, because an equals sign works both ways: just turn the formula round at the end, so 4(y - 1) = x becomes x = 4(y - 1).",
+              "board": [
+                "A = s^2   →   s = √A",
+                "A = 6s^2   → ÷ 6 →   s^2 = A/6   → √ →   s = √(A/6)",
+                "y = x/4 + 1   → - 1 →   y - 1 = x/4   → × 4 →   x = 4(y - 1)"
+              ],
+              "check": {
+                "question": "Make r the subject of V = 5r^2.",
+                "options": [
+                  "r = √(V/5)",
+                  "r = √V ÷ 5",
+                  "r = V/10",
+                  "r = (V/5)^2"
+                ],
+                "answer": 0,
+                "explain": "Divide both sides by 5: r^2 = V/5. Then take the square root: r = √(V/5). (V/10 treats squaring as doubling.)"
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Make w the subject of P = 2l + 2w.",
+              "steps": [
+                "Subtract 2l from both sides: P - 2l = 2w.",
+                "Divide both sides by 2: (P - 2l)/2 = w.",
+                "Test with l = 5 and w = 3: P = 16, and (16 - 10)/2 = 3."
+              ],
+              "answer": "w = (P - 2l)/2, which can also be written w = P/2 - l"
+            },
+            {
+              "problem": "Make C the subject of F = 1.8C + 32, and use it to change 95 degrees Fahrenheit into Celsius.",
+              "steps": [
+                "Subtract 32 from both sides: F - 32 = 1.8C.",
+                "Divide both sides by 1.8: C = (F - 32)/1.8.",
+                "F = 95: C = (95 - 32)/1.8 = 63/1.8 = 35.",
+                "Check with the old formula: 1.8 × 35 + 32 = 63 + 32 = 95."
+              ],
+              "answer": "C = (F - 32)/1.8; 95 degrees Fahrenheit is 35 degrees Celsius"
+            },
+            {
+              "problem": "Make h the subject of A = (a + b)h/2, the area of a trapezium.",
+              "steps": [
+                "Multiply both sides by 2: 2A = (a + b)h.",
+                "Divide both sides by (a + b): h = 2A/(a + b).",
+                "Test with a = 3, b = 7, h = 5: A = 25, and 2 × 25/(3 + 7) = 50/10 = 5."
+              ],
+              "answer": "h = 2A/(a + b)"
+            }
+          ],
+          "together": [
+            {
+              "question": "Make t the subject of D = St.",
+              "options": [
+                "t = DS",
+                "t = S/D",
+                "t = D - S",
+                "t = D/S"
+              ],
+              "answer": 3,
+              "explain": "Divide both sides by S: t = D/S. This is time = distance ÷ speed, from chapter 6."
+            },
+            {
+              "question": "Make x the subject of y = (x + 3)/2.",
+              "options": [
+                "x = 2y - 3",
+                "x = y/2 - 3",
+                "x = 2(y - 3)",
+                "x = 2y + 3"
+              ],
+              "answer": 0,
+              "explain": "Undo the ÷ 2 first by multiplying both sides by 2: 2y = x + 3. Then subtract 3: x = 2y - 3. Test: x = 5 gives y = 4, and 2 × 4 - 3 = 5."
+            }
+          ],
+          "practice": [
+            {
+              "question": "Make a the subject of b = a + 12.",
+              "options": [
+                "a = b + 12",
+                "a = 12 - b",
+                "a = b - 12",
+                "a = 12b"
+              ],
+              "answer": 2,
+              "explain": "Subtract 12 from both sides: b - 12 = a, so a = b - 12."
+            },
+            {
+              "question": "Make m the subject of k = 4m.",
+              "options": [
+                "m = k/4",
+                "m = 4k",
+                "m = k - 4",
+                "m = 4/k"
+              ],
+              "answer": 0,
+              "explain": "Divide both sides by 4: m = k/4."
+            },
+            {
+              "question": "Make x the subject of y = 2x + 7.",
+              "options": [
+                "x = y/2 - 7",
+                "x = (y + 7)/2",
+                "x = 2y - 7",
+                "x = (y - 7)/2"
+              ],
+              "answer": 3,
+              "explain": "Subtract 7 from both sides, y - 7 = 2x, then divide by 2: x = (y - 7)/2. Test: x = 1 gives y = 9, and (9 - 7)/2 = 1."
+            },
+            {
+              "question": "Make u the subject of v = u + at.",
+              "options": [
+                "u = v - at",
+                "u = v + at",
+                "u = (v - a)/t",
+                "u = at - v"
+              ],
+              "answer": 0,
+              "explain": "Subtract at from both sides: v - at = u, so u = v - at."
+            },
+            {
+              "question": "Make r the subject of C = 2πr (the circumference of a circle).",
+              "options": [
+                "r = 2πC",
+                "r = C/(2π)",
+                "r = C - 2π",
+                "r = C/2 - π"
+              ],
+              "answer": 1,
+              "explain": "r is multiplied by 2π, so divide both sides by 2π: r = C/(2π)."
+            },
+            {
+              "question": "Make x the subject of y = x/3 - 5.",
+              "options": [
+                "x = 3y + 5",
+                "x = 3(y + 5)",
+                "x = (y + 5)/3",
+                "x = 3(y - 5)"
+              ],
+              "answer": 1,
+              "explain": "Add 5 to both sides, y + 5 = x/3, then multiply both sides by 3: x = 3(y + 5). Test: x = 6 gives y = -3, and 3 × (-3 + 5) = 6."
+            },
+            {
+              "question": "Make b the subject of a = √b.",
+              "options": [
+                "b = a^2",
+                "b = √a",
+                "b = a/2",
+                "b = 2a"
+              ],
+              "answer": 0,
+              "explain": "Squaring undoes the square root: square both sides to get a^2 = b, so b = a^2."
+            },
+            {
+              "question": "A taxi fare in {cur} is f = 3 + 2k for k kilometres. Make k the subject, then find how far you can go for {cur}25.",
+              "options": [
+                "k = (f - 3)/2, so 11 km",
+                "k = f/2 - 3, so 9.5 km",
+                "k = (f + 3)/2, so 14 km",
+                "k = 2f - 3, so 47 km"
+              ],
+              "answer": 0,
+              "explain": "Subtract 3 from both sides, f - 3 = 2k, then divide by 2: k = (f - 3)/2. For f = 25: 22/2 = 11 km. Check: 3 + 2 × 11 = 25."
+            }
+          ],
+          "remember": [
+            "The subject is the letter on its own on one side of a formula.",
+            "To change the subject, do the same to both sides, just as when you solve an equation.",
+            "Undo the operations in reverse order: the last thing done is the first thing undone.",
+            "Use brackets to keep a whole side together: x = (y - 2)/3.",
+            "Test the new formula by putting numbers into the old one and the new one."
+          ],
+          "tutor": {
+            "prepare": "Paper, a pencil and a calculator. Have the formula F = 1.8C + 32 from lesson 4 ready.",
+            "steps": [
+              "Ask the warm-up question. Read the hook.",
+              "Say: the subject is the letter on its own. Make x the subject of y = x + 5 by taking 5 from both sides.",
+              "Draw: the build-and-undo diagram for y = 3x + 2. Write x = (y - 2)/3.",
+              "Do: test it with numbers. x = 4 gives y = 14; put 14 into the new formula to get 4 back.",
+              "Do: make t the subject of v = u + at step by step, writing the same operation on both sides on each line.",
+              "Show: C = (F - 32)/1.8, and change 95 degrees Fahrenheit into Celsius together.",
+              "Work through the examples and the together questions, then let the child do the practice alone."
+            ],
+            "mistakes": [
+              "Undoing in the wrong order: y = 3x + 2 → x = y/3 - 2. Undo the + 2 first.",
+              "Doing an operation to one side only: from y = 2x + 7, writing y = 2x. Whatever you do, do it to both sides.",
+              "Losing the brackets: writing x = y - 2/3 instead of x = (y - 2)/3. The whole of y - 2 is divided by 3.",
+              "Using the wrong inverse: undoing ÷ 3 by dividing again. The inverse of ÷ is ×."
+            ],
+            "ifStuck": "Use a 'think of a number' puzzle: I think of a number, multiply by 3 and add 2, and get 20. What was it? Undo it: 20 - 2 = 18 and 18 ÷ 3 = 6. Then do the same with letters.",
+            "stretch": "Make x the subject of ax + b = cx + d. (Collect the x terms: ax - cx = d - b. Factorise: x(a - c) = d - b. Divide: x = (d - b)/(a - c).)"
+          }
+        }
+      ],
+      "test": [
+        {
+          "question": "Write 'four less than three times n' as an expression.",
+          "options": [
+            "4 - 3n",
+            "3(n - 4)",
+            "3n - 4",
+            "3n + 4"
+          ],
+          "answer": 2,
+          "explain": "Three times n is 3n, and four less than that is 3n - 4."
+        },
+        {
+          "question": "Simplify 5x + 2y - 3x + 6y.",
+          "options": [
+            "8x + 8y",
+            "2x + 8y",
+            "2x - 4y",
+            "10xy"
+          ],
+          "answer": 1,
+          "explain": "x terms: 5x - 3x = 2x. y terms: 2y + 6y = 8y. So 2x + 8y."
+        },
+        {
+          "question": "Which pair are like terms?",
+          "options": [
+            "3a^2 and -a^2",
+            "3a and 3a^2",
+            "2ab and 2a",
+            "5b and 5"
+          ],
+          "answer": 0,
+          "explain": "3a^2 and -a^2 have the same letter with the same power. The others differ in letters or powers."
+        },
+        {
+          "question": "Expand -5(2x - 3).",
+          "options": [
+            "-10x - 15",
+            "10x - 15",
+            "-10x + 15",
+            "-10x - 3"
+          ],
+          "answer": 2,
+          "explain": "-5 × 2x = -10x and -5 × (-3) = +15."
+        },
+        {
+          "question": "Expand and simplify 3(2a + 4) - 2(a - 1).",
+          "options": [
+            "4a + 10",
+            "4a + 14",
+            "4a + 11",
+            "8a + 14"
+          ],
+          "answer": 1,
+          "explain": "6a + 12 - 2a + 2 = 4a + 14. (4a + 10 treats -2 × (-1) as -2.)"
+        },
+        {
+          "question": "Factorise 20y^2 - 15y fully.",
+          "options": [
+            "5(4y^2 - 3y)",
+            "5y(4y - 3)",
+            "y(20y - 15)",
+            "5y(4y - 15)"
+          ],
+          "answer": 1,
+          "explain": "The HCF of 20y^2 and 15y is 5y: 20y^2 ÷ 5y = 4y and 15y ÷ 5y = 3. Check: 5y(4y - 3) = 20y^2 - 15y."
+        },
+        {
+          "question": "Expand (x + 6)(x - 2).",
+          "options": [
+            "x^2 - 12",
+            "x^2 + 4x - 12",
+            "x^2 + 8x - 12",
+            "x^2 + 4x + 12"
+          ],
+          "answer": 1,
+          "explain": "x^2 - 2x + 6x - 12 = x^2 + 4x - 12. Check with x = 1: 7 × (-1) = -7, and 1 + 4 - 12 = -7."
+        },
+        {
+          "question": "If a = -3 and b = 2, what is a^2 - 4b?",
+          "options": [
+            "1",
+            "-17",
+            "17",
+            "-1"
+          ],
+          "answer": 0,
+          "explain": "a^2 = (-3)^2 = 9 and 4b = 8, so 9 - 8 = 1. (-17 takes a^2 as -9.)"
+        },
+        {
+          "question": "A plumber charges C = 30 + 25h in {cur} for h hours of work. What is the charge for 2.5 hours?",
+          "options": [
+            "{cur}137.50",
+            "{cur}55",
+            "{cur}62.50",
+            "{cur}92.50"
+          ],
+          "answer": 3,
+          "explain": "25 × 2.5 = 62.5, and 30 + 62.5 = 92.5, so {cur}92.50. ({cur}137.50 adds first: (30 + 25) × 2.5.)"
+        },
+        {
+          "question": "Make r the subject of p = 3r - q.",
+          "options": [
+            "r = (p - q)/3",
+            "r = p/3 + q",
+            "r = (p + q)/3",
+            "r = 3(p + q)"
+          ],
+          "answer": 2,
+          "explain": "Add q to both sides, p + q = 3r, then divide both sides by 3: r = (p + q)/3."
+        }
+      ]
     },
     {
       "id": "ma-1214-c08",
@@ -8637,35 +10156,35 @@
       "words": [
         {
           "word": "equation",
-          "meaning": ""
+          "meaning": "a statement that two expressions are equal, such as 3x + 2 = 14"
         },
         {
           "word": "solve",
-          "meaning": ""
+          "meaning": "find the value of the unknown that makes an equation (or inequality) true"
         },
         {
           "word": "balance",
-          "meaning": ""
+          "meaning": "keep both sides equal by doing the same thing to both sides of an equation"
         },
         {
           "word": "inverse operation",
-          "meaning": ""
+          "meaning": "the operation that undoes another: + undoes -, and × undoes ÷"
         },
         {
           "word": "unknown",
-          "meaning": ""
+          "meaning": "the letter in an equation whose value you are trying to find"
         },
         {
           "word": "inequality",
-          "meaning": ""
+          "meaning": "a statement that one side is less than or greater than the other, using <, >, ≤ or ≥"
         },
         {
           "word": "solution",
-          "meaning": ""
+          "meaning": "a value that makes an equation or inequality true: x = 4 is the solution of 3x + 2 = 14"
         },
         {
           "word": "substitute",
-          "meaning": ""
+          "meaning": "put a number in place of a letter, for example to check an answer"
         }
       ],
       "boards": [
@@ -8707,7 +10226,1551 @@
         "mf-linear-equations"
       ],
       "hardPart": "Children move terms across the equals sign as a trick without knowing why, and so lose track of the signs.",
-      "teachTip": "Draw a balance with bags (x) and marbles on each pan, and cross out the same thing from both sides at every step."
+      "teachTip": "Draw a balance with bags (x) and marbles on each pan, and cross out the same thing from both sides at every step.",
+      "lessons": [
+        {
+          "id": "ma-1214-c08-l1",
+          "title": "The balance method",
+          "minutes": 40,
+          "goal": "Solve one-step and two-step equations by doing the same to both sides, using inverse operations, and check each answer by substituting it.",
+          "hook": "A market scale balances. On one pan are 3 bags of rice, all the same, and a 2 kg weight. On the other pan are 14 kg of weights. How heavy is one bag? Take 2 kg off both pans: 3 bags balance 12 kg, so one bag is 4 kg. You have just solved the equation 3x + 2 = 14.",
+          "warmUp": {
+            "question": "What undoes 'multiply by 5'?",
+            "options": [
+              "subtract 5",
+              "divide by 5",
+              "multiply by -5",
+              "add 5"
+            ],
+            "answer": 1,
+            "explain": "Multiplying and dividing undo each other: × 5 then ÷ 5 gets you back where you started."
+          },
+          "pages": [
+            {
+              "heading": "An equation is a balance",
+              "text": "An equation says that two expressions are equal, like the two pans of a balance. In 3x + 2 = 14, the unknown x is the number that makes the statement true, and to solve the equation means to find it. The rule is simple: whatever you do to one side, do the same to the other, so it stays balanced. Take 2 away from both sides: 3x = 12. Then divide both sides by 3: x = 4. The value x = 4 is the solution. Write each step on a new line, with the equals signs under each other, and say what you did to both sides. This keeps your working clear, and makes slips easy to find.",
+              "board": [
+                "3x + 2 = 14",
+                "- 2 on both sides:   3x = 12",
+                "÷ 3 on both sides:   x = 4",
+                "the solution is x = 4"
+              ],
+              "check": {
+                "question": "Solve x + 9 = 15.",
+                "options": [
+                  "24",
+                  "6",
+                  "9",
+                  "-6"
+                ],
+                "answer": 1,
+                "explain": "Take 9 from both sides: x = 15 - 9 = 6. Check: 6 + 9 = 15. (24 adds the 9 instead of taking it away.)"
+              }
+            },
+            {
+              "heading": "Inverse operations",
+              "text": "Every operation has an inverse that undoes it: + and - undo each other, and × and ÷ undo each other. To get x on its own, use the inverse of whatever is being done to x. In x - 7 = 12, 7 is subtracted, so add 7 to both sides: x = 19. In 5x = 35, x is multiplied by 5, so divide by 5: x = 7. In x/4 = 6, x is divided by 4, so multiply by 4: x = 24. In a two-step equation, undo the steps in reverse order, just as you did when changing the subject in chapter 7. In 4x - 5 = 23, add 5 first, 4x = 28, then divide by 4, x = 7. Answers can be negative: 2x + 9 = 3 gives 2x = -6, so x = -3.",
+              "board": [
+                "x - 7 = 12   → + 7 →   x = 19",
+                "5x = 35      → ÷ 5 →   x = 7",
+                "x/4 = 6      → × 4 →   x = 24",
+                "4x - 5 = 23  → + 5 →   4x = 28  → ÷ 4 →  x = 7",
+                "2x + 9 = 3   → - 9 →   2x = -6  → ÷ 2 →  x = -3"
+              ],
+              "check": {
+                "question": "Solve 4x - 5 = 23.",
+                "options": [
+                  "4.5",
+                  "7",
+                  "18",
+                  "112"
+                ],
+                "answer": 1,
+                "explain": "Add 5 to both sides, 4x = 28, then divide by 4: x = 7. (4.5 takes the 5 away instead of adding it: 18 ÷ 4.)"
+              }
+            },
+            {
+              "heading": "Check by substituting",
+              "text": "You can always check a solution: substitute it into the original equation and see whether both sides match. For 4x - 5 = 23 and x = 7: 4 × 7 - 5 = 28 - 5 = 23, which matches the right-hand side, so x = 7 is right. If the sides do not match, look for a slip. Solutions are not always whole numbers. In 6x + 1 = 4, take 1 from both sides, 6x = 3, then divide by 6: x = 3/6 = 1/2, or 0.5. Check: 6 × 0.5 + 1 = 4. The unknown does not have to be on the left. In 20 = 3x - 1, add 1 to both sides, 21 = 3x, and divide by 3: 7 = x. Then write it the usual way round: x = 7.",
+              "board": [
+                "check x = 7 in 4x - 5 = 23:   4 × 7 - 5 = 23   (it matches)",
+                "6x + 1 = 4  →  6x = 3  →  x = 1/2   (check: 3 + 1 = 4)",
+                "20 = 3x - 1  →  21 = 3x  →  x = 7"
+              ],
+              "check": {
+                "question": "Solve 8x + 3 = 9.",
+                "options": [
+                  "3/4",
+                  "1.5",
+                  "4/3",
+                  "12"
+                ],
+                "answer": 0,
+                "explain": "Take 3 from both sides, 8x = 6, then divide by 8: x = 6/8 = 3/4. Check: 8 × 0.75 + 3 = 9. (1.5 adds the 3 instead: 12 ÷ 8.)"
+              }
+            },
+            {
+              "heading": "When the x term is negative",
+              "text": "Some equations have a negative x term, such as 12 - 3x = 18. Do the same as before: subtract 12 from both sides to get -3x = 6, then divide both sides by -3 to get x = -2. Check: 12 - 3 × (-2) = 12 + 6 = 18. If dividing by a negative number worries you, there is another way. Add 3x to both sides first, so the x term becomes positive: 12 = 18 + 3x. Then subtract 18 from both sides: -6 = 3x, so x = -2, the same answer. A simple case is 10 - x = 3. Add x to both sides, 10 = 3 + x, so x = 7. Check: 10 - 7 = 3.",
+              "board": [
+                "12 - 3x = 18   → - 12 →   -3x = 6   → ÷ (-3) →   x = -2",
+                "or:  + 3x →  12 = 18 + 3x  → - 18 →  -6 = 3x  →  x = -2",
+                "check: 12 - 3 × (-2) = 12 + 6 = 18   (it matches)",
+                "10 - x = 3  →  10 = 3 + x  →  x = 7"
+              ],
+              "check": {
+                "question": "Solve 20 - 4x = 8.",
+                "options": [
+                  "-3",
+                  "3",
+                  "7",
+                  "-7"
+                ],
+                "answer": 1,
+                "explain": "Take 20 from both sides, -4x = -12, then divide by -4: x = 3. Check: 20 - 12 = 8. (-3 loses a minus sign; 7 adds 20 and 8, then divides by 4.)"
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Solve 5x + 8 = 43.",
+              "steps": [
+                "Take 8 from both sides: 5x = 35.",
+                "Divide both sides by 5: x = 7.",
+                "Check: 5 × 7 + 8 = 35 + 8 = 43."
+              ],
+              "answer": "x = 7"
+            },
+            {
+              "problem": "Solve x/6 - 2 = 3.",
+              "steps": [
+                "Add 2 to both sides: x/6 = 5.",
+                "Multiply both sides by 6: x = 30.",
+                "Check: 30 ÷ 6 - 2 = 5 - 2 = 3."
+              ],
+              "answer": "x = 30"
+            },
+            {
+              "problem": "Solve 7 - 2x = 15.",
+              "steps": [
+                "Take 7 from both sides: -2x = 8.",
+                "Divide both sides by -2: x = -4.",
+                "Check: 7 - 2 × (-4) = 7 + 8 = 15."
+              ],
+              "answer": "x = -4"
+            }
+          ],
+          "together": [
+            {
+              "question": "Solve 3x - 4 = 11.",
+              "options": [
+                "7/3",
+                "15",
+                "-5",
+                "5"
+              ],
+              "answer": 3,
+              "explain": "Add 4 to both sides, 3x = 15, then divide by 3: x = 5. Check: 15 - 4 = 11. (7/3 takes the 4 away instead of adding it; 15 forgets to divide by 3.)"
+            },
+            {
+              "question": "Solve x/3 + 4 = 10.",
+              "options": [
+                "18",
+                "2",
+                "42",
+                "6"
+              ],
+              "answer": 0,
+              "explain": "Take 4 from both sides, x/3 = 6, then multiply by 3: x = 18. Check: 18 ÷ 3 + 4 = 10. (2 divides 6 by 3 instead of multiplying.)"
+            }
+          ],
+          "practice": [
+            {
+              "question": "Solve x + 13 = 30.",
+              "options": [
+                "43",
+                "17",
+                "-17",
+                "13"
+              ],
+              "answer": 1,
+              "explain": "Take 13 from both sides: x = 17. Check: 17 + 13 = 30."
+            },
+            {
+              "question": "Solve 6x = 54.",
+              "options": [
+                "48",
+                "324",
+                "60",
+                "9"
+              ],
+              "answer": 3,
+              "explain": "Divide both sides by 6: x = 9. Check: 6 × 9 = 54. (48 subtracts 6 instead of dividing.)"
+            },
+            {
+              "question": "Solve x/5 = 8.",
+              "options": [
+                "1.6",
+                "13",
+                "3",
+                "40"
+              ],
+              "answer": 3,
+              "explain": "Multiply both sides by 5: x = 40. Check: 40 ÷ 5 = 8. (1.6 divides by 5 again.)"
+            },
+            {
+              "question": "Solve 2x + 7 = 19.",
+              "options": [
+                "13",
+                "12",
+                "8",
+                "6"
+              ],
+              "answer": 3,
+              "explain": "Take 7 from both sides, 2x = 12, then divide by 2: x = 6. (13 adds the 7; 12 forgets to divide by 2.)"
+            },
+            {
+              "question": "Solve 3x - 8 = -2.",
+              "options": [
+                "-2",
+                "6",
+                "-10/3",
+                "2"
+              ],
+              "answer": 3,
+              "explain": "Add 8 to both sides, 3x = 6, then divide by 3: x = 2. Check: 6 - 8 = -2. (-10/3 takes the 8 away instead of adding it.)"
+            },
+            {
+              "question": "Solve 9 - x = 4.",
+              "options": [
+                "-5",
+                "13",
+                "-13",
+                "5"
+              ],
+              "answer": 3,
+              "explain": "Add x to both sides, 9 = 4 + x, so x = 5. Check: 9 - 5 = 4."
+            },
+            {
+              "question": "Solve 15 = 4x + 3.",
+              "options": [
+                "3",
+                "4.5",
+                "12",
+                "48"
+              ],
+              "answer": 0,
+              "explain": "Take 3 from both sides, 12 = 4x, then divide by 4: x = 3. Check: 4 × 3 + 3 = 15. (4.5 adds the 3: 18 ÷ 4.)"
+            },
+            {
+              "question": "Sara thinks of a number, multiplies it by 4 and subtracts 6. She gets 30. What was her number?",
+              "options": [
+                "6",
+                "24",
+                "9",
+                "36"
+              ],
+              "answer": 2,
+              "explain": "4n - 6 = 30. Add 6: 4n = 36. Divide by 4: n = 9. Check: 4 × 9 - 6 = 30. (6 takes the 6 away instead: 24 ÷ 4.)"
+            }
+          ],
+          "remember": [
+            "An equation is like a balance: do the same thing to both sides.",
+            "Use inverse operations: + undoes -, and × undoes ÷.",
+            "In a two-step equation, undo the adding or subtracting first, then the multiplying or dividing.",
+            "The solution is the value that makes the equation true.",
+            "Check by substituting the solution into the original equation."
+          ],
+          "activity": {
+            "title": "Cups and counters",
+            "materials": [
+              "3 paper cups",
+              "about 30 counters, buttons or dried beans",
+              "a sheet of paper with a line down the middle"
+            ],
+            "steps": [
+              "Without the child looking, a helper hides the same number of counters under each of the 3 cups.",
+              "The helper puts the 3 cups and 2 loose counters on the left of the line, and counts the same total out as loose counters on the right. (With 4 under each cup, that is 14.)",
+              "The child writes the equation, for example 3x + 2 = 14, then takes 2 loose counters away from each side.",
+              "The child shares the counters left on the right equally between the 3 cups to find x, then lifts the cups to check.",
+              "Swap roles and make new puzzles, such as 2x + 5 = 13."
+            ],
+            "safety": "Counters, buttons and dried beans are small: keep them away from young children who might swallow them."
+          },
+          "tutor": {
+            "prepare": "Three paper cups and some counters (see the activity), and paper and a pencil.",
+            "steps": [
+              "Ask the warm-up question. Read the hook and act it out with cups and counters.",
+              "Write 3x + 2 = 14. Say: do the same to both sides. Show the two steps on separate lines.",
+              "Show: the inverse pairs on page 2. Ask the child to solve x - 7 = 12, 5x = 35 and x/4 = 6 aloud.",
+              "Do: 4x - 5 = 23 together. Ask: which step do we undo first? (The - 5, by adding 5.)",
+              "Say: always check by substituting. Check x = 7 in 4x - 5 = 23.",
+              "Do: 12 - 3x = 18 both ways from page 4.",
+              "Work through the examples and the together questions, then let the child do the practice alone."
+            ],
+            "mistakes": [
+              "Doing something to one side only: from 3x + 2 = 14 writing 3x = 14. Take the 2 from both sides.",
+              "Undoing in the wrong order: in 4x - 5 = 23, dividing by 4 first. Undo the - 5 first.",
+              "Using the wrong inverse: from 3x = 12 writing x = 9 (taking 3 away). 3x means 3 × x, so divide by 3.",
+              "Losing a minus sign: from -2x = 8 writing x = 4. 8 ÷ (-2) = -4."
+            ],
+            "ifStuck": "Go back to the cups and counters, or use a 'think of a number' puzzle and undo it step by step.",
+            "stretch": "Solve 0.5x + 1.25 = 4. (Take 1.25 from both sides: 0.5x = 2.75. Divide by 0.5: x = 5.5. Check: 2.75 + 1.25 = 4.)"
+          }
+        },
+        {
+          "id": "ma-1214-c08-l2",
+          "title": "Unknowns on both sides",
+          "minutes": 40,
+          "goal": "Solve equations with the unknown on both sides by first collecting the unknown terms on one side, and use them to compare two price plans.",
+          "hook": "Plan A for a phone costs {cur}20 a month plus {cur}2 for each gigabyte of data. Plan B costs {cur}8 a month plus {cur}5 for each gigabyte. For how many gigabytes do the two plans cost the same? Writing both costs with the letter g gives 20 + 2g = 8 + 5g, an equation with g on both sides.",
+          "warmUp": {
+            "question": "Solve 3x + 4 = 19.",
+            "options": [
+              "5",
+              "15",
+              "23/3",
+              "45"
+            ],
+            "answer": 0,
+            "explain": "Take 4 from both sides, 3x = 15, then divide by 3: x = 5. (23/3 adds the 4 instead.)"
+          },
+          "pages": [
+            {
+              "heading": "Letters on both sides",
+              "text": "Take 5x + 3 = 2x + 15. Think of a balance with 5 bags and 3 kg on the left, and 2 bags and 15 kg on the right. Take 2 bags off both pans, which means subtracting 2x from both sides: 3x + 3 = 15. Now it is a two-step equation like those in lesson 1. Take 3 from both sides, 3x = 12, and divide by 3: x = 4. Check by working out both sides with x = 4: the left is 5 × 4 + 3 = 23 and the right is 2 × 4 + 15 = 23. Both sides match, so x = 4 is right. A useful tip: subtract the smaller x term, so that the x term you keep is positive.",
+              "board": [
+                "5x + 3 = 2x + 15",
+                "- 2x on both sides:   3x + 3 = 15",
+                "- 3 on both sides:    3x = 12",
+                "÷ 3 on both sides:    x = 4",
+                "check: left 5 × 4 + 3 = 23     right 2 × 4 + 15 = 23"
+              ],
+              "check": {
+                "question": "Solve 7x + 2 = 4x + 14.",
+                "options": [
+                  "12",
+                  "4",
+                  "16/3",
+                  "3"
+                ],
+                "answer": 1,
+                "explain": "Take 4x from both sides, 3x + 2 = 14, then 3x = 12, so x = 4. Check: 30 = 30. (16/3 adds the 2 instead of taking it away; 12 forgets to divide by 3.)"
+              }
+            },
+            {
+              "heading": "When the bigger x term is on the right",
+              "text": "In 2x + 11 = 5x - 4, the smaller x term, 2x, is on the left. Subtract 2x from both sides: 11 = 3x - 4. Now the x term is on the right, which is fine. Add 4 to both sides: 15 = 3x. Divide by 3: 5 = x, which we write as x = 5. Check: the left is 2 × 5 + 11 = 21 and the right is 5 × 5 - 4 = 21. You could also subtract 5x from both sides, which gives -3x + 11 = -4, then -3x = -15 and x = 5. The answer is the same, but there are more minus signs to look after, so subtracting the smaller x term is usually easier.",
+              "board": [
+                "2x + 11 = 5x - 4",
+                "- 2x:   11 = 3x - 4",
+                "+ 4:    15 = 3x",
+                "÷ 3:    x = 5",
+                "check: 2 × 5 + 11 = 21     5 × 5 - 4 = 21"
+              ],
+              "check": {
+                "question": "Solve 3x + 5 = 7x - 15.",
+                "options": [
+                  "-5",
+                  "-2.5",
+                  "20",
+                  "5"
+                ],
+                "answer": 3,
+                "explain": "Take 3x from both sides, 5 = 4x - 15. Add 15: 20 = 4x, so x = 5. Check: 20 = 20. (-2.5 takes 15 from 5 instead of adding: -10 ÷ 4.)"
+              }
+            },
+            {
+              "heading": "Negative x terms",
+              "text": "In 3 - 2x = x + 12, the left side has -2x. Add 2x to both sides to remove it: 3 = 3x + 12. Then subtract 12 from both sides: -9 = 3x. Divide by 3: x = -3. Check: the left is 3 - 2 × (-3) = 3 + 6 = 9, and the right is -3 + 12 = 9. You may hear the shortcut 'change the side, change the sign'. It describes what happens when you do the inverse to both sides: the -2x seems to jump across and become +2x. The shortcut is quick, but it is easy to misuse. It works only for terms that are added or subtracted: in 3x = 12 the 3 does not jump across as -3; you divide both sides by 3. Saying 'add 2x to both sides' tells you exactly what you are doing, and why.",
+              "board": [
+                "3 - 2x = x + 12",
+                "+ 2x on both sides:   3 = 3x + 12",
+                "- 12 on both sides:   -9 = 3x",
+                "÷ 3:   x = -3",
+                "check: 3 - 2 × (-3) = 9     -3 + 12 = 9"
+              ],
+              "check": {
+                "question": "Solve 10 - 3x = 2x - 5.",
+                "options": [
+                  "-3",
+                  "1",
+                  "3",
+                  "15"
+                ],
+                "answer": 2,
+                "explain": "Add 3x to both sides, 10 = 5x - 5. Add 5: 15 = 5x, so x = 3. Check: 10 - 9 = 1 and 6 - 5 = 1. (1 is the value of both sides, not x.)"
+              }
+            },
+            {
+              "heading": "Comparing two plans",
+              "text": "Back to the phone plans: 20 + 2g = 8 + 5g. Subtract 2g from both sides: 20 = 8 + 3g. Subtract 8: 12 = 3g. Divide by 3: g = 4. With 4 gigabytes, Plan A costs 20 + 2 × 4 = {cur}28 and Plan B costs 8 + 5 × 4 = {cur}28. For less data, Plan B is cheaper: with 2 gigabytes, A costs {cur}24 and B costs {cur}18. For more data, Plan A is cheaper: with 10 gigabytes, A costs {cur}40 and B costs {cur}58. So solving the equation tells you where the two plans swap over. Questions like this come up whenever you compare a large fixed charge and a low rate with a small fixed charge and a high rate.",
+              "board": [
+                "20 + 2g = 8 + 5g",
+                "- 2g:   20 = 8 + 3g",
+                "- 8:    12 = 3g   →   g = 4",
+                "4 GB:   A = {cur}28,  B = {cur}28",
+                "2 GB:   B is cheaper        10 GB:   A is cheaper"
+              ],
+              "check": {
+                "question": "Taxi P charges {cur}5 plus {cur}2 per km. Taxi Q charges {cur}11 plus {cur}1.50 per km. For what distance do they cost the same?",
+                "options": [
+                  "12 km",
+                  "6 km",
+                  "3 km",
+                  "32 km"
+                ],
+                "answer": 0,
+                "explain": "5 + 2k = 11 + 1.5k. Take 1.5k from both sides: 5 + 0.5k = 11. Take 5: 0.5k = 6, so k = 12. Check: 5 + 24 = {cur}29 and 11 + 18 = {cur}29. (6 km forgets to divide by 0.5.)"
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Solve 8x - 3 = 5x + 9.",
+              "steps": [
+                "Take 5x from both sides: 3x - 3 = 9.",
+                "Add 3 to both sides: 3x = 12.",
+                "Divide by 3: x = 4.",
+                "Check: 8 × 4 - 3 = 29 and 5 × 4 + 9 = 29."
+              ],
+              "answer": "x = 4"
+            },
+            {
+              "problem": "Solve 4 - 3x = 2x + 19.",
+              "steps": [
+                "Add 3x to both sides: 4 = 5x + 19.",
+                "Take 19 from both sides: -15 = 5x.",
+                "Divide by 5: x = -3.",
+                "Check: 4 - 3 × (-3) = 4 + 9 = 13 and 2 × (-3) + 19 = 13."
+              ],
+              "answer": "x = -3"
+            },
+            {
+              "problem": "Gym A costs {cur}50 to join and {cur}15 a month. Gym B costs {cur}20 to join and {cur}21 a month. After how many months have both cost the same in total?",
+              "steps": [
+                "Let m be the number of months: 50 + 15m = 20 + 21m.",
+                "Take 15m from both sides: 50 = 20 + 6m.",
+                "Take 20 from both sides: 30 = 6m, so m = 5.",
+                "Check: A costs 50 + 75 = {cur}125 and B costs 20 + 105 = {cur}125."
+              ],
+              "answer": "after 5 months (both {cur}125)"
+            }
+          ],
+          "together": [
+            {
+              "question": "Solve 6x + 1 = 2x + 17.",
+              "options": [
+                "4.5",
+                "16",
+                "-4",
+                "4"
+              ],
+              "answer": 3,
+              "explain": "Take 2x from both sides, 4x + 1 = 17. Take 1: 4x = 16, so x = 4. Check: 25 = 25. (4.5 adds the 1 instead: 18 ÷ 4.)"
+            },
+            {
+              "question": "Solve 5 - x = 3x - 7.",
+              "options": [
+                "6",
+                "-3",
+                "3",
+                "1/2"
+              ],
+              "answer": 2,
+              "explain": "Add x to both sides, 5 = 4x - 7. Add 7: 12 = 4x, so x = 3. Check: 5 - 3 = 2 and 9 - 7 = 2. (6 treats the -x as +x: 5 + x = 3x - 7.)"
+            }
+          ],
+          "practice": [
+            {
+              "question": "Solve 4x + 3 = x + 18.",
+              "options": [
+                "5",
+                "7",
+                "15",
+                "4.2"
+              ],
+              "answer": 0,
+              "explain": "Take x from both sides, 3x + 3 = 18. Take 3: 3x = 15, so x = 5. Check: 23 = 23. (7 adds the 3 instead: 21 ÷ 3.)"
+            },
+            {
+              "question": "Solve 9x - 2 = 4x + 13.",
+              "options": [
+                "3",
+                "2.2",
+                "15",
+                "-3"
+              ],
+              "answer": 0,
+              "explain": "Take 4x from both sides, 5x - 2 = 13. Add 2: 5x = 15, so x = 3. Check: 25 = 25. (2.2 takes the 2 away instead of adding: 11 ÷ 5.)"
+            },
+            {
+              "question": "Solve 2x + 9 = 5x.",
+              "options": [
+                "-3",
+                "3",
+                "9/7",
+                "1/3"
+              ],
+              "answer": 1,
+              "explain": "Take 2x from both sides: 9 = 3x, so x = 3. Check: 6 + 9 = 15 and 5 × 3 = 15."
+            },
+            {
+              "question": "Solve 3x + 4 = 5x - 6.",
+              "options": [
+                "-1",
+                "5",
+                "10",
+                "-5"
+              ],
+              "answer": 1,
+              "explain": "Take 3x from both sides, 4 = 2x - 6. Add 6: 10 = 2x, so x = 5. Check: 19 = 19. (-1 takes 6 from 4 instead of adding: -2 ÷ 2.)"
+            },
+            {
+              "question": "Solve 7 - 2x = 3x - 8.",
+              "options": [
+                "-3",
+                "15",
+                "3",
+                "0.2"
+              ],
+              "answer": 2,
+              "explain": "Add 2x to both sides, 7 = 5x - 8. Add 8: 15 = 5x, so x = 3. Check: 7 - 6 = 1 and 9 - 8 = 1."
+            },
+            {
+              "question": "Solve x - 4 = 10 - x.",
+              "options": [
+                "3",
+                "-7",
+                "7",
+                "14"
+              ],
+              "answer": 2,
+              "explain": "Add x to both sides, 2x - 4 = 10. Add 4: 2x = 14, so x = 7. Check: 7 - 4 = 3 and 10 - 7 = 3. (3 is the value of both sides.)"
+            },
+            {
+              "question": "Solve 0.5x + 6 = 2x.",
+              "options": [
+                "12",
+                "3",
+                "4",
+                "9"
+              ],
+              "answer": 2,
+              "explain": "Take 0.5x from both sides: 6 = 1.5x. Divide by 1.5: x = 4. Check: 2 + 6 = 8 and 2 × 4 = 8. (12 divides by 0.5; 3 divides by 2.)"
+            },
+            {
+              "question": "Lina has {cur}40 and saves {cur}6 a week. Omar has {cur}10 and saves {cur}11 a week. After how many weeks will they have the same amount?",
+              "options": [
+                "10 weeks",
+                "3 weeks",
+                "30 weeks",
+                "6 weeks"
+              ],
+              "answer": 3,
+              "explain": "40 + 6w = 10 + 11w. Take 6w from both sides: 40 = 10 + 5w. Take 10: 30 = 5w, so w = 6. Check: 40 + 36 = {cur}76 and 10 + 66 = {cur}76."
+            }
+          ],
+          "remember": [
+            "With the unknown on both sides, first collect the unknown terms on one side by doing the same to both sides.",
+            "Subtract the smaller x term, so that the x term you keep is positive.",
+            "Then solve the two-step equation that is left.",
+            "Check by working out both sides with your answer: they must give the same number.",
+            "'Change the side, change the sign' is a shortcut for doing the inverse to both sides."
+          ],
+          "activity": {
+            "title": "Where do the plans cross?",
+            "materials": [
+              "squared paper",
+              "a pencil and a ruler"
+            ],
+            "steps": [
+              "Make a table of the cost of Plan A (20 + 2g) and Plan B (8 + 5g) for 0, 1, 2, 3, 4, 5 and 6 gigabytes.",
+              "Find the number of gigabytes where the two costs are equal. Does it match the answer from the equation?",
+              "Draw both plans on one graph, with gigabytes across and cost up. Where do the two lines cross?",
+              "Find two real price plans, for example for buses or a sports club, and write an equation to compare them."
+            ]
+          },
+          "tutor": {
+            "prepare": "Paper, a pencil and a ruler. Read the hook and work out where the phone plans cost the same.",
+            "steps": [
+              "Ask the warm-up question. Read the hook and write 20 + 2g = 8 + 5g.",
+              "Show: 5x + 3 = 2x + 15 as a balance with bags. Ask: what can we take off both pans? (2 bags, so 2x.)",
+              "Do: finish it together and check both sides with x = 4.",
+              "Do: 2x + 11 = 5x - 4. Ask: which x term is smaller? Subtract it.",
+              "Show: 3 - 2x = x + 12. Say: add 2x to both sides to get rid of the minus sign.",
+              "Do: solve the phone plans equation, then the table in the activity.",
+              "Work through the examples and the together questions, then let the child do the practice alone."
+            ],
+            "mistakes": [
+              "Subtracting an x term from one side only. Say aloud what is done to both sides.",
+              "Moving a term without changing its sign: 5x + 3 = 2x + 15 → 7x + 3 = 15. Taking 2x from both sides gives 3x.",
+              "Sign slips with negative x terms: in 3 - 2x = x + 12, subtracting 2x instead of adding it.",
+              "Checking only one side: both sides must be worked out with the answer and must match."
+            ],
+            "ifStuck": "Draw a balance: bags for x and blocks for numbers. Cross out the same number of bags from both pans first.",
+            "stretch": "Solve 0.4x + 3 = 0.1x + 4.5. (Take 0.1x from both sides: 0.3x + 3 = 4.5. Take 3: 0.3x = 1.5, so x = 5. Check: 2 + 3 = 5 and 0.5 + 4.5 = 5.)"
+          }
+        },
+        {
+          "id": "ma-1214-c08-l3",
+          "title": "Equations with brackets and fractions",
+          "minutes": 45,
+          "goal": "Solve equations that contain brackets or fractions by expanding the brackets or clearing the fractions first.",
+          "hook": "A rectangular garden is 3 m longer than it is wide, and 34 m of fence goes all the way round it. How wide is the garden? If the width is w metres, the length is w + 3, and the perimeter is 2(w + w + 3) = 2(2w + 3). So 2(2w + 3) = 34: an equation with a bracket.",
+          "warmUp": {
+            "question": "Expand 3(x - 4).",
+            "options": [
+              "3x - 4",
+              "3x + 12",
+              "3x - 12",
+              "x - 12"
+            ],
+            "answer": 2,
+            "explain": "Multiply both terms by 3: 3 × x = 3x and 3 × (-4) = -12. (3x - 4 multiplies only the first term.)"
+          },
+          "pages": [
+            {
+              "heading": "Brackets: expand first, or divide",
+              "text": "To solve 3(x - 4) = 15, you can expand the bracket first, as in chapter 7: 3x - 12 = 15. Add 12, 3x = 27, and divide by 3, x = 9. Or, because 15 divides exactly by 3, you can divide both sides by 3 first: x - 4 = 5, so x = 9. Either way, check: 3 × (9 - 4) = 3 × 5 = 15. Now the garden: 2(2w + 3) = 34. Divide both sides by 2: 2w + 3 = 17. Take 3: 2w = 14, so w = 7. The garden is 7 m wide and 7 + 3 = 10 m long. Check with the story: the fence is 2 × (7 + 10) = 34 m. Always answer the question that was asked, with units.",
+              "board": [
+                "3(x - 4) = 15",
+                "expand:   3x - 12 = 15  →  3x = 27  →  x = 9",
+                "or ÷ 3:   x - 4 = 5  →  x = 9",
+                "garden:   2(2w + 3) = 34  →  2w + 3 = 17  →  w = 7",
+                "7 m by 10 m    check: 2 × (7 + 10) = 34"
+              ],
+              "check": {
+                "question": "Solve 4(x + 2) = 28.",
+                "options": [
+                  "6.5",
+                  "26",
+                  "5",
+                  "9"
+                ],
+                "answer": 2,
+                "explain": "Divide both sides by 4, x + 2 = 7, so x = 5. Check: 4 × 7 = 28. (6.5 expands to 4x + 2, multiplying only the x: 26 ÷ 4.)"
+              }
+            },
+            {
+              "heading": "Brackets on both sides",
+              "text": "When there are brackets on both sides, expand them all, then solve as in lesson 2. 4(x + 1) = 2(x + 7) becomes 4x + 4 = 2x + 14. Take 2x from both sides, 2x + 4 = 14, then 2x = 10 and x = 5. Check: 4 × 6 = 24 and 2 × 12 = 24. Take extra care with a minus sign in front of a bracket. In 5(2x - 1) - 3(x - 4) = 21, the -3 multiplies both terms: -3 × x = -3x and -3 × (-4) = +12. So 10x - 5 - 3x + 12 = 21. Collect like terms: 7x + 7 = 21. Then 7x = 14 and x = 2. Check: 5 × 3 - 3 × (-2) = 15 + 6 = 21.",
+              "board": [
+                "4(x + 1) = 2(x + 7)",
+                "4x + 4 = 2x + 14  →  2x = 10  →  x = 5",
+                "5(2x - 1) - 3(x - 4) = 21",
+                "10x - 5 - 3x + 12 = 21   (-3 × -4 = +12)",
+                "7x + 7 = 21  →  7x = 14  →  x = 2"
+              ],
+              "check": {
+                "question": "Solve 3(x + 2) = x + 14.",
+                "options": [
+                  "6",
+                  "8",
+                  "4",
+                  "2"
+                ],
+                "answer": 2,
+                "explain": "Expand: 3x + 6 = x + 14. Take x: 2x + 6 = 14. Take 6: 2x = 8, so x = 4. Check: 3 × 6 = 18 and 4 + 14 = 18. (6 multiplies only the x by 3: 3x + 2 = x + 14.)"
+              }
+            },
+            {
+              "heading": "Fractions: multiply to clear them",
+              "text": "Fractions are undone by multiplying. In x/4 + 2 = 7, take 2 from both sides, x/4 = 5, then multiply by 4: x = 20. When a whole side is a fraction, multiply both sides by the denominator first. In (x + 3)/5 = 4, multiply by 5: x + 3 = 20, so x = 17. Check: (17 + 3)/5 = 20/5 = 4. If the other side has more than one term, put it in brackets before you multiply, so that every term is multiplied. In (2x - 1)/3 = x - 2, multiply both sides by 3: 2x - 1 = 3(x - 2) = 3x - 6. Take 2x from both sides, -1 = x - 6, so x = 5. Check: (10 - 1)/3 = 3 and 5 - 2 = 3.",
+              "board": [
+                "x/4 + 2 = 7  →  x/4 = 5  →  x = 20",
+                "(x + 3)/5 = 4   → × 5 →   x + 3 = 20  →  x = 17",
+                "(2x - 1)/3 = x - 2   → × 3 →   2x - 1 = 3(x - 2)",
+                "2x - 1 = 3x - 6  →  x = 5"
+              ],
+              "check": {
+                "question": "Solve (x - 2)/3 = 5.",
+                "options": [
+                  "13",
+                  "15",
+                  "7/3",
+                  "17"
+                ],
+                "answer": 3,
+                "explain": "Multiply both sides by 3: x - 2 = 15, so x = 17. Check: 15 ÷ 3 = 5. (13 takes the 2 away instead of adding it; 7/3 adds 2 to the 5 and then divides by 3 instead of multiplying.)"
+              }
+            },
+            {
+              "heading": "More than one fraction",
+              "text": "When an equation has two fractions, multiply every term on both sides by the lowest common multiple (LCM) of the denominators, which you met in chapter 2. In x/2 + x/3 = 10, the LCM of 2 and 3 is 6. Multiply every term by 6: x/2 × 6 = 3x, x/3 × 6 = 2x, and 10 × 6 = 60. So 3x + 2x = 60, 5x = 60 and x = 12. Check: 12/2 + 12/3 = 6 + 4 = 10. Do not forget the term without a fraction: the 10 must be multiplied by 6 too. With a fraction on each side, (x + 1)/2 = (x + 5)/4, multiply both sides by 4: 2(x + 1) = x + 5, so 2x + 2 = x + 5 and x = 3. Check: 4/2 = 2 and 8/4 = 2.",
+              "board": [
+                "x/2 + x/3 = 10        LCM of 2 and 3 = 6",
+                "× 6 every term:   3x + 2x = 60  →  5x = 60  →  x = 12",
+                "check: 6 + 4 = 10",
+                "(x + 1)/2 = (x + 5)/4   → × 4 →   2(x + 1) = x + 5  →  x = 3"
+              ],
+              "check": {
+                "question": "Solve x/3 + x/6 = 5.",
+                "options": [
+                  "45",
+                  "5/3",
+                  "10",
+                  "30"
+                ],
+                "answer": 2,
+                "explain": "Multiply every term by 6: 2x + x = 30, so 3x = 30 and x = 10. Check: 10/3 + 10/6 = 20/6 + 10/6 = 5. (45 adds the denominators, x/9 = 5; 5/3 forgets to multiply the 5 by 6.)"
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Solve 6(2x - 3) = 4(x + 5) + 2.",
+              "steps": [
+                "Expand both brackets: 12x - 18 = 4x + 20 + 2 = 4x + 22.",
+                "Take 4x from both sides: 8x - 18 = 22.",
+                "Add 18: 8x = 40, so x = 5.",
+                "Check: 6 × 7 = 42 and 4 × 10 + 2 = 42."
+              ],
+              "answer": "x = 5"
+            },
+            {
+              "problem": "Solve (3x + 1)/4 = 7.",
+              "steps": [
+                "Multiply both sides by 4: 3x + 1 = 28.",
+                "Take 1: 3x = 27, so x = 9.",
+                "Check: (27 + 1)/4 = 28/4 = 7."
+              ],
+              "answer": "x = 9"
+            },
+            {
+              "problem": "Solve x/3 + x/5 = 8.",
+              "steps": [
+                "The LCM of 3 and 5 is 15. Multiply every term by 15: 5x + 3x = 120.",
+                "Collect: 8x = 120, so x = 15.",
+                "Check: 15/3 + 15/5 = 5 + 3 = 8."
+              ],
+              "answer": "x = 15"
+            }
+          ],
+          "together": [
+            {
+              "question": "Solve 2(x + 5) = 3(x - 1).",
+              "options": [
+                "7",
+                "-13",
+                "6",
+                "13"
+              ],
+              "answer": 3,
+              "explain": "Expand: 2x + 10 = 3x - 3. Take 2x: 10 = x - 3, so x = 13. Check: 2 × 18 = 36 and 3 × 12 = 36. (7 treats 3 × (-1) as +3.)"
+            },
+            {
+              "question": "Solve (x + 4)/2 = x - 1.",
+              "options": [
+                "6",
+                "5",
+                "3",
+                "-6"
+              ],
+              "answer": 0,
+              "explain": "Multiply both sides by 2: x + 4 = 2(x - 1) = 2x - 2. Take x: 4 = x - 2, so x = 6. Check: 10/2 = 5 and 6 - 1 = 5. (5 forgets to multiply the 1 by 2.)"
+            }
+          ],
+          "practice": [
+            {
+              "question": "Solve 5(x - 2) = 30.",
+              "options": [
+                "8",
+                "6.4",
+                "4",
+                "32"
+              ],
+              "answer": 0,
+              "explain": "Divide both sides by 5, x - 2 = 6, so x = 8. Check: 5 × 6 = 30. (6.4 expands to 5x - 2: 32 ÷ 5.)"
+            },
+            {
+              "question": "Solve 3(2x + 1) = 27.",
+              "options": [
+                "4",
+                "13",
+                "13/3",
+                "5"
+              ],
+              "answer": 0,
+              "explain": "Divide by 3, 2x + 1 = 9, so 2x = 8 and x = 4. Check: 3 × 9 = 27. (13/3 expands to 6x + 1: 26 ÷ 6.)"
+            },
+            {
+              "question": "Solve 2(x + 3) = x + 10.",
+              "options": [
+                "7",
+                "8",
+                "13",
+                "4"
+              ],
+              "answer": 3,
+              "explain": "Expand: 2x + 6 = x + 10. Take x: x + 6 = 10, so x = 4. Check: 2 × 7 = 14 and 4 + 10 = 14. (7 multiplies only the x: 2x + 3 = x + 10.)"
+            },
+            {
+              "question": "Solve 7(x - 1) - 2(x + 3) = 2.",
+              "options": [
+                "0.6",
+                "-3",
+                "3",
+                "1"
+              ],
+              "answer": 2,
+              "explain": "Expand: 7x - 7 - 2x - 6 = 2, so 5x - 13 = 2. Then 5x = 15 and x = 3. Check: 7 × 2 - 2 × 6 = 14 - 12 = 2. (0.6 treats -2 × 3 as +6.)"
+            },
+            {
+              "question": "Solve x/5 - 3 = 1.",
+              "options": [
+                "-10",
+                "0.8",
+                "20",
+                "8"
+              ],
+              "answer": 2,
+              "explain": "Add 3: x/5 = 4. Multiply by 5: x = 20. Check: 20 ÷ 5 - 3 = 1. (-10 takes 3 away instead of adding: -2 × 5.)"
+            },
+            {
+              "question": "Solve (x + 6)/4 = 3.",
+              "options": [
+                "18",
+                "-5.25",
+                "6",
+                "-3"
+              ],
+              "answer": 2,
+              "explain": "Multiply both sides by 4: x + 6 = 12, so x = 6. Check: 12 ÷ 4 = 3. (18 adds the 6 instead of taking it away.)"
+            },
+            {
+              "question": "Solve x/2 + x/4 = 9.",
+              "options": [
+                "54",
+                "12",
+                "3",
+                "36"
+              ],
+              "answer": 1,
+              "explain": "Multiply every term by 4: 2x + x = 36, so 3x = 36 and x = 12. Check: 6 + 3 = 9. (54 adds the denominators: x/6 = 9; 3 forgets to multiply the 9 by 4.)"
+            },
+            {
+              "question": "Solve (x - 1)/2 = (x + 2)/3.",
+              "options": [
+                "3",
+                "-7",
+                "7",
+                "1"
+              ],
+              "answer": 2,
+              "explain": "Multiply both sides by 6: 3(x - 1) = 2(x + 2), so 3x - 3 = 2x + 4 and x = 7. Check: 6/2 = 3 and 9/3 = 3. (3 multiplies only the x terms: 3x - 1 = 2x + 2.)"
+            }
+          ],
+          "remember": [
+            "With brackets, expand first, or divide both sides by the number outside if it goes exactly.",
+            "A minus in front of a bracket changes the sign of every term inside.",
+            "With fractions, multiply every term on both sides by the denominator, or the LCM of the denominators.",
+            "When you multiply a side with more than one term, put it in brackets: 3(x - 2).",
+            "Check the answer in the original equation, not in a later line."
+          ],
+          "tutor": {
+            "prepare": "Paper and a pencil. Revise expanding brackets (chapter 7) and the LCM (chapter 2).",
+            "steps": [
+              "Ask the warm-up question. Read the hook and write 2(2w + 3) = 34.",
+              "Show: 3(x - 4) = 15 solved both ways. Ask: which way is quicker here?",
+              "Do: solve the garden equation and give the answer in metres.",
+              "Show: 5(2x - 1) - 3(x - 4) = 21. Ask: what is -3 × -4? (+12.)",
+              "Do: (x + 3)/5 = 4 and then (2x - 1)/3 = x - 2. Say: brackets round the other side before you multiply.",
+              "Show: x/2 + x/3 = 10. Ask: what number clears both fractions? (6.) Check that the 10 is multiplied too.",
+              "Work through the examples and the together questions, then let the child do the practice alone."
+            ],
+            "mistakes": [
+              "Multiplying only the first term in a bracket: 3(x - 4) = 3x - 4.",
+              "Sign slips after a minus in front of a bracket: -3(x - 4) = -3x - 12. It is -3x + 12.",
+              "Multiplying only some terms by the denominator: in x/2 + x/3 = 10, forgetting to multiply the 10 by 6.",
+              "Forgetting brackets: (2x - 1)/3 = x - 2 becoming 2x - 1 = 3x - 2. The whole of x - 2 is multiplied by 3."
+            ],
+            "ifStuck": "Do one bracket or one fraction at a time, and write a new line after each step. When you have an answer, put it into the original equation to check it.",
+            "stretch": "Solve (x + 1)/3 - (x - 1)/4 = 2. (Multiply every term by 12: 4(x + 1) - 3(x - 1) = 24, so 4x + 4 - 3x + 3 = 24, x + 7 = 24 and x = 17. Check: 18/3 - 16/4 = 6 - 4 = 2.)"
+          }
+        },
+        {
+          "id": "ma-1214-c08-l4",
+          "title": "Forming equations from stories",
+          "minutes": 45,
+          "goal": "Turn a word problem into an equation, solve it, and answer the question in words with units, checking the answer against the story.",
+          "hook": "Kwame thinks of a number. He doubles it and adds 7. Yuki takes the same number, multiplies it by 5 and subtracts 8. They get the same answer. What is the number? Guessing could take a long time, but one equation answers it straight away.",
+          "warmUp": {
+            "question": "Which expression means 'five less than three times n'?",
+            "options": [
+              "5 - 3n",
+              "3n - 5",
+              "3(n - 5)",
+              "3n + 5"
+            ],
+            "answer": 1,
+            "explain": "Three times n is 3n, and five less than that is 3n - 5."
+          },
+          "pages": [
+            {
+              "heading": "From words to an equation",
+              "text": "Solving a story problem has four parts. First, choose a letter for the unknown and say exactly what it stands for, with units if there are any. Next, write the other quantities in the story using that letter. Then find the fact that says two things are equal, and write it as an equation. Finally, solve it, answer the question in words, and check the answer against the story, not just against your equation. For the hook, let n be the number. Kwame gets 2n + 7 and Yuki gets 5n - 8. They are equal, so 2n + 7 = 5n - 8. Take 2n from both sides, 7 = 3n - 8, add 8, 15 = 3n, so n = 5. Check with the story: Kwame gets 10 + 7 = 17 and Yuki gets 25 - 8 = 17.",
+              "board": [
+                "let n = the number",
+                "Kwame: 2n + 7        Yuki: 5n - 8",
+                "same answer:   2n + 7 = 5n - 8  →  15 = 3n  →  n = 5",
+                "check: 2 × 5 + 7 = 17     5 × 5 - 8 = 17"
+              ],
+              "check": {
+                "question": "I think of a number, add 9, then multiply by 2. The answer is 30. Which equation fits?",
+                "options": [
+                  "2(n + 9) = 30",
+                  "2n + 9 = 30",
+                  "n + 9 × 2 = 30",
+                  "2n = 30 + 9"
+                ],
+                "answer": 0,
+                "explain": "The adding happens first, so the whole of n + 9 is doubled: 2(n + 9) = 30. It gives n = 6, and (6 + 9) × 2 = 30."
+              }
+            },
+            {
+              "heading": "Sharing and prices",
+              "text": "Leila and Sam share 30 sweets, and Sam gets 4 more than Leila. Let s be the number of sweets Leila gets. Then Sam gets s + 4, and together they have 30: s + s + 4 = 30. So 2s + 4 = 30, 2s = 26 and s = 13. Leila gets 13 and Sam gets 17. Check: 13 + 17 = 30, and 17 is 4 more than 13. Prices work the same way. A pen costs {cur}3 more than a pencil, and 2 pens and 5 pencils cost {cur}20 altogether. Let p be the price of a pencil in {cur}. Then a pen costs p + 3, and 2(p + 3) + 5p = 20. Expand: 2p + 6 + 5p = 20, so 7p = 14 and p = 2. A pencil costs {cur}2 and a pen {cur}5. Check: 2 × 5 + 5 × 2 = 20.",
+              "board": [
+                "let s = Leila's sweets:   s + (s + 4) = 30  →  s = 13",
+                "Leila 13, Sam 17     check: 13 + 17 = 30",
+                "let p = price of a pencil in {cur}:   2(p + 3) + 5p = 20",
+                "7p + 6 = 20  →  p = 2     pencil {cur}2, pen {cur}5"
+              ],
+              "check": {
+                "question": "Two numbers add up to 50, and one is 8 more than the other. What is the smaller number?",
+                "options": [
+                  "29",
+                  "25",
+                  "21",
+                  "42"
+                ],
+                "answer": 2,
+                "explain": "Let x be the smaller: x + x + 8 = 50, so 2x = 42 and x = 21. The numbers are 21 and 29. Check: 21 + 29 = 50. (29 is the larger number.)"
+              }
+            },
+            {
+              "heading": "Shapes and angles",
+              "text": "Facts about shapes give equations too. The angles of a triangle add up to 180 degrees. If the angles are x, 2x and x + 20 degrees, then x + 2x + x + 20 = 180. Collect: 4x + 20 = 180, so 4x = 160 and x = 40. The angles are 40, 80 and 60 degrees. Check: 40 + 80 + 60 = 180. An isosceles triangle has two equal sides of (x + 3) cm and a base of 2x cm, and its perimeter is 30 cm. Then 2(x + 3) + 2x = 30, so 4x + 6 = 30, 4x = 24 and x = 6. The sides are 9 cm, 9 cm and 12 cm. Check: 9 + 9 + 12 = 30. Notice that finding x is not always the end: the question may ask for the angles or the sides.",
+              "board": [
+                "triangle angles: x + 2x + (x + 20) = 180",
+                "4x + 20 = 180  →  x = 40   →   40°, 80°, 60°",
+                "isosceles: 2(x + 3) + 2x = 30  →  4x + 6 = 30  →  x = 6",
+                "sides 9 cm, 9 cm, 12 cm"
+              ],
+              "check": {
+                "question": "The angles of a triangle are x, x + 10 and 3x - 5 degrees. What is x?",
+                "options": [
+                  "37",
+                  "36",
+                  "175",
+                  "35"
+                ],
+                "answer": 3,
+                "explain": "x + x + 10 + 3x - 5 = 180, so 5x + 5 = 180, 5x = 175 and x = 35. The angles are 35, 45 and 100 degrees, which add to 180. (37 adds the 5 instead: 185 ÷ 5; 175 forgets to divide.)"
+              }
+            },
+            {
+              "heading": "Two kinds of thing, and answers that make sense",
+              "text": "Some stories mix two kinds of thing. 12 tickets were sold for {cur}75 in total. Adult tickets cost {cur}8 and child tickets {cur}5. Let a be the number of adult tickets. The other 12 - a tickets are for children, so 8a + 5(12 - a) = 75. Expand: 8a + 60 - 5a = 75, so 3a = 15 and a = 5. There were 5 adult and 7 child tickets. Check: 40 + 35 = 75. Always ask whether the answer makes sense. A minibus seats 14 people. How many are needed for 63 people? 14b = 63 gives b = 4.5, but you cannot hire half a minibus, and 4 minibuses seat only 56. So 5 minibuses are needed. The equation gives a number; the story decides the answer.",
+              "board": [
+                "let a = number of adult tickets   →   children: 12 - a",
+                "8a + 5(12 - a) = 75  →  3a + 60 = 75  →  a = 5",
+                "5 adult, 7 child     check: 40 + 35 = 75",
+                "minibuses: 14b = 63  →  b = 4.5  →  5 minibuses"
+              ],
+              "check": {
+                "question": "A farm has 20 animals, all chickens or goats, with 56 legs altogether. Let g be the number of goats. Which equation fits?",
+                "options": [
+                  "4g + 2(20 - g) = 56",
+                  "4g + 2g = 56",
+                  "4g + 2(20 + g) = 56",
+                  "4(20 - g) + 2g = 56"
+                ],
+                "answer": 0,
+                "explain": "Goats have 4 legs, so they have 4g legs. The other 20 - g animals are chickens with 2 legs each: 2(20 - g). So 4g + 2(20 - g) = 56, which gives g = 8: 8 goats and 12 chickens, with 32 + 24 = 56 legs."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Three whole numbers in a row add up to 72. Find them.",
+              "steps": [
+                "Let n be the smallest. The others are n + 1 and n + 2.",
+                "n + (n + 1) + (n + 2) = 72, so 3n + 3 = 72.",
+                "Take 3: 3n = 69, so n = 23.",
+                "Check: 23 + 24 + 25 = 72."
+              ],
+              "answer": "23, 24 and 25"
+            },
+            {
+              "problem": "The length of a rectangle is 5 cm more than twice its width. Its perimeter is 46 cm. Find the length and the width.",
+              "steps": [
+                "Let w be the width in cm. The length is 2w + 5.",
+                "Perimeter: 2(w + 2w + 5) = 46, so 2(3w + 5) = 46.",
+                "Divide by 2: 3w + 5 = 23, so 3w = 18 and w = 6.",
+                "The length is 2 × 6 + 5 = 17. Check: 2 × (6 + 17) = 46."
+              ],
+              "answer": "width 6 cm, length 17 cm"
+            },
+            {
+              "problem": "Musa has 3 times as much money as Rosa. If Musa gives Rosa {cur}10, they will have the same amount. How much does each have?",
+              "steps": [
+                "Let r be Rosa's money in {cur}. Musa has 3r.",
+                "After the gift Musa has 3r - 10 and Rosa has r + 10, so 3r - 10 = r + 10.",
+                "Take r from both sides: 2r - 10 = 10, so 2r = 20 and r = 10.",
+                "Check: Rosa {cur}10 and Musa {cur}30; after the gift both have {cur}20."
+              ],
+              "answer": "Rosa {cur}10, Musa {cur}30"
+            }
+          ],
+          "together": [
+            {
+              "question": "Ravi is 4 times as old as his cousin Mei. In 12 years he will be twice as old as her. How old is Mei now?",
+              "options": [
+                "24",
+                "3",
+                "12",
+                "6"
+              ],
+              "answer": 3,
+              "explain": "Let m be Mei's age now; Ravi is 4m. In 12 years: 4m + 12 = 2(m + 12) = 2m + 24, so 2m = 12 and m = 6. Check: now 6 and 24; in 12 years 18 and 36, and 36 = 2 × 18. (24 is Ravi's age now.)"
+            },
+            {
+              "question": "A taxi charges {cur}4 plus {cur}1.50 per km. A ride cost {cur}19. How far was it?",
+              "options": [
+                "15 km",
+                "10 km",
+                "12.67 km",
+                "15.33 km"
+              ],
+              "answer": 1,
+              "explain": "4 + 1.5k = 19. Take 4: 1.5k = 15. Divide by 1.5: k = 10. Check: 4 + 15 = {cur}19. (15 km forgets to divide by 1.5; 12.67 km leaves out the {cur}4.)"
+            }
+          ],
+          "practice": [
+            {
+              "question": "A number is multiplied by 3 and then 7 is subtracted. The result is 29. What is the number?",
+              "options": [
+                "7.33",
+                "36",
+                "12",
+                "10"
+              ],
+              "answer": 2,
+              "explain": "3n - 7 = 29. Add 7: 3n = 36, so n = 12. Check: 36 - 7 = 29. (7.33 takes the 7 away instead: 22 ÷ 3.)"
+            },
+            {
+              "question": "Two numbers add up to 40 and their difference is 6. What is the larger number?",
+              "options": [
+                "17",
+                "23",
+                "20",
+                "34"
+              ],
+              "answer": 1,
+              "explain": "Let x be the larger; the smaller is x - 6. x + x - 6 = 40, so 2x = 46 and x = 23. The numbers are 23 and 17. Check: 23 + 17 = 40 and 23 - 17 = 6."
+            },
+            {
+              "question": "Two angles on a straight line are 4x and x + 30 degrees. What is x?",
+              "options": [
+                "42",
+                "36",
+                "30",
+                "150"
+              ],
+              "answer": 2,
+              "explain": "Angles on a straight line add up to 180: 5x + 30 = 180, so 5x = 150 and x = 30. The angles are 120 and 60 degrees. (42 adds the 30: 210 ÷ 5.)"
+            },
+            {
+              "question": "A rectangle's length is 3 times its width, and its perimeter is 64 cm. What is its width?",
+              "options": [
+                "16 cm",
+                "24 cm",
+                "8 cm",
+                "32 cm"
+              ],
+              "answer": 2,
+              "explain": "Let w be the width: 2(w + 3w) = 64, so 8w = 64 and w = 8 cm. The length is 24 cm. Check: 2 × (8 + 24) = 64. (16 cm adds only one length and one width: 4w = 64.)"
+            },
+            {
+              "question": "Ana is 7 years older than Tom. In 5 years' time their ages will add up to 41. How old is Tom now?",
+              "options": [
+                "14.5",
+                "17",
+                "19",
+                "12"
+              ],
+              "answer": 3,
+              "explain": "Let t be Tom's age now; Ana is t + 7. In 5 years: (t + 5) + (t + 12) = 41, so 2t + 17 = 41, 2t = 24 and t = 12. Check: in 5 years Tom is 17 and Ana is 24, and 17 + 24 = 41. (14.5 adds the 5 years only once.)"
+            },
+            {
+              "question": "20 concert tickets were sold for {cur}190. Adult tickets cost {cur}12 and child tickets {cur}7. How many adult tickets were sold?",
+              "options": [
+                "9.5",
+                "38",
+                "14",
+                "10"
+              ],
+              "answer": 3,
+              "explain": "Let a be the number of adult tickets: 12a + 7(20 - a) = 190. Expand: 12a + 140 - 7a = 190, so 5a = 50 and a = 10. Check: 120 + 70 = 190."
+            },
+            {
+              "question": "Chairs are set out in rows of 15. How many rows are needed to seat 100 people?",
+              "options": [
+                "6 rows",
+                "6.67 rows",
+                "7 rows",
+                "8 rows"
+              ],
+              "answer": 2,
+              "explain": "15r = 100 gives r = 6.67, but there are no part rows: 6 rows seat only 90, so 7 rows are needed (105 seats)."
+            },
+            {
+              "question": "Repair shop A charges {cur}25 to come out plus {cur}30 an hour. Shop B charges {cur}40 an hour and nothing to come out. For how many hours do they cost the same?",
+              "options": [
+                "0.36 hours",
+                "2.5 hours",
+                "10 hours",
+                "25 hours"
+              ],
+              "answer": 1,
+              "explain": "25 + 30h = 40h. Take 30h from both sides: 25 = 10h, so h = 2.5. Check: 25 + 75 = {cur}100 and 40 × 2.5 = {cur}100. (0.36 adds 30h and 40h: 25 ÷ 70.)"
+            }
+          ],
+          "remember": [
+            "Say what the letter stands for, with units: 'let p be the price of a pencil in {cur}'.",
+            "Write the other quantities with the same letter.",
+            "Find the fact in the story that says two things are equal, and write it as an equation.",
+            "Answer the question that was asked, in words, and check it against the story.",
+            "Make sure the answer makes sense: you cannot hire half a minibus."
+          ],
+          "tutor": {
+            "prepare": "Paper and a pencil. Read the four parts on page 1 and work out the hook yourself.",
+            "steps": [
+              "Ask the warm-up question. Read the hook and let the child try a few guesses first.",
+              "Say: the four parts. Write 'let n = the number' and build the two expressions together.",
+              "Do: solve 2n + 7 = 5n - 8 and check the answer in the story.",
+              "Do: the sweets problem. Ask: what does s stand for? What is Sam's share in terms of s?",
+              "Show: the triangle on page 3. Ask: what fact gives the equation? (The angles add to 180 degrees.)",
+              "Do: the tickets problem, and then the minibus question. Ask: does 4.5 make sense?",
+              "Work through the examples and the together questions, then let the child do the practice alone."
+            ],
+            "mistakes": [
+              "Not saying what the letter means, then answering with the wrong quantity (giving Rosa's money when Musa's was asked).",
+              "Writing 'add 9 then double' as 2n + 9: the whole of n + 9 is doubled, so 2(n + 9).",
+              "Stopping at x: if the question asks for the angles or the sides, work them out from x.",
+              "Leaving an answer that does not make sense, such as 4.5 minibuses or 6.67 rows."
+            ],
+            "ifStuck": "Try a number first: 'if the pencil cost {cur}1, what would the pens cost, and the total?' Then replace the number with a letter.",
+            "stretch": "A grandparent is 60 and a grandchild is 12. In how many years will the grandparent be 3 times as old as the grandchild? (60 + y = 3(12 + y), so 60 + y = 36 + 3y, 24 = 2y and y = 12. Check: 72 = 3 × 24.)"
+          }
+        },
+        {
+          "id": "ma-1214-c08-l5",
+          "title": "Inequalities on a number line",
+          "minutes": 40,
+          "goal": "Use the inequality signs, show inequalities on a number line, solve linear inequalities (reversing the sign when multiplying or dividing by a negative number) and list integer solutions.",
+          "hook": "A lift can carry at most 600 kg. A worker who weighs 80 kg is taking boxes of 40 kg each up to the top floor. How many boxes can go up with the worker? The total must not be more than 600 kg, so this is not an equation: it is 80 + 40b ≤ 600, an inequality.",
+          "warmUp": {
+            "question": "Which is greater, -5 or -2?",
+            "options": [
+              "-2",
+              "-5",
+              "they are equal"
+            ],
+            "answer": 0,
+            "explain": "On the number line -2 is to the right of -5, so -2 is greater."
+          },
+          "pages": [
+            {
+              "heading": "Inequality signs",
+              "text": "Four signs compare two values. < means 'is less than' and > means 'is greater than'. ≤ means 'is less than or equal to' and ≥ means 'is greater than or equal to'. The narrow end of the sign points to the smaller value: 3 < 7 and 7 > 3 say the same thing. With negative numbers, think of the number line: -3 < -1 because -3 is further to the left. An inequality with a letter, such as x > 2, has many solutions: x could be 2.1, 5 or 100, but not 2 itself. The inequality x ≤ 4 includes 4. In words, 'at least 5' means x ≥ 5, and 'at most 13' means x ≤ 13.",
+              "board": [
+                "<  less than               >  greater than",
+                "≤  less than or equal to   ≥  greater than or equal to",
+                "3 < 7     7 > 3     -3 < -1",
+                "at least 5:  x ≥ 5        at most 13:  x ≤ 13"
+              ],
+              "check": {
+                "question": "Which number satisfies x ≥ 6?",
+                "options": [
+                  "6",
+                  "5.9",
+                  "0",
+                  "-7"
+                ],
+                "answer": 0,
+                "explain": "≥ includes the number itself, so 6 satisfies x ≥ 6. The other numbers are all less than 6."
+              }
+            },
+            {
+              "heading": "Showing inequalities on a number line",
+              "text": "A number line shows all the solutions at once. Put a circle on the boundary number. An open circle, o, means the number is not included, and is used for < and >. A filled circle, ●, means the number is included, and is used for ≤ and ≥. Then draw a line from the circle in the direction of the solutions, with an arrow if they go on for ever. x > 2 has an open circle at 2 and a line going right. x ≤ -1 has a filled circle at -1 and a line going left. Two inequalities together, such as -1 < x ≤ 3, mean x is more than -1 and at most 3. The picture has an open circle at -1, a filled circle at 3, and a line between them.",
+              "board": [
+                "  -3  -2  -1   0   1   2   3   4   5",
+                "                       o------------>     x > 2",
+                "  <--------●                              x ≤ -1",
+                "           o---------------●              -1 < x ≤ 3",
+                "o = not included (< or >)     ● = included (≤ or ≥)"
+              ],
+              "check": {
+                "question": "A number line has a filled circle at 4 and a line going left. Which inequality does it show?",
+                "options": [
+                  "x < 4",
+                  "x ≥ 4",
+                  "x > 4",
+                  "x ≤ 4"
+                ],
+                "answer": 3,
+                "explain": "The filled circle means 4 is included, and going left means smaller numbers: x ≤ 4."
+              }
+            },
+            {
+              "heading": "Solving inequalities",
+              "text": "Solve an inequality just like an equation: do the same to both sides. 3x + 2 < 14 becomes 3x < 12 when you take 2 from both sides, and x < 4 when you divide by 3. Check with a number that should work, x = 3: 3 × 3 + 2 = 11, which is less than 14. Then check with one that should not, x = 5: 17 is not less than 14. Adding or subtracting any number keeps the sign the same, and so does multiplying or dividing by a positive number. Back to the lift: 80 + 40b ≤ 600. Take 80 from both sides, 40b ≤ 520, and divide by 40, b ≤ 13. So at most 13 boxes can go up with the worker.",
+              "board": [
+                "3x + 2 < 14",
+                "- 2:   3x < 12",
+                "÷ 3:   x < 4",
+                "check: x = 3 gives 11 < 14 (true);  x = 5 gives 17 < 14 (false)",
+                "lift: 80 + 40b ≤ 600  →  40b ≤ 520  →  b ≤ 13"
+              ],
+              "check": {
+                "question": "Solve 5x - 3 ≥ 17.",
+                "options": [
+                  "x ≥ 4",
+                  "x ≤ 4",
+                  "x ≥ 2.8",
+                  "x ≥ 20"
+                ],
+                "answer": 0,
+                "explain": "Add 3 to both sides, 5x ≥ 20, then divide by 5: x ≥ 4. (x ≥ 2.8 takes the 3 away instead of adding: 14 ÷ 5.)"
+              }
+            },
+            {
+              "heading": "Multiplying or dividing by a negative number",
+              "text": "There is one difference from equations. Start with 2 < 5, which is true. Multiply both sides by -1 and you get -2 and -5. But -2 is greater than -5, so the sign must turn round: -2 > -5. The rule: when you multiply or divide both sides of an inequality by a negative number, reverse the sign. So -2x < 6 becomes x > -3 when you divide by -2. Check: x = 0 gives 0 < 6, which is true, and x = -4 gives 8 < 6, which is false. You can also avoid dividing by a negative. Add 2x to both sides, 0 < 6 + 2x, then take 6, -6 < 2x, so -3 < x. That is the same as x > -3.",
+              "board": [
+                "2 < 5   → × (-1) →   -2 > -5   (the sign turns round)",
+                "-2x < 6   → ÷ (-2), turn the sign →   x > -3",
+                "check: x = 0 gives 0 < 6 (true);  x = -4 gives 8 < 6 (false)",
+                "or:  -2x < 6  → + 2x →  0 < 6 + 2x  →  -3 < x"
+              ],
+              "check": {
+                "question": "Solve -3x ≥ 12.",
+                "options": [
+                  "x ≥ -4",
+                  "x ≥ 4",
+                  "x ≤ 4",
+                  "x ≤ -4"
+                ],
+                "answer": 3,
+                "explain": "Divide both sides by -3 and reverse the sign: x ≤ -4. Check: x = -5 gives 15 ≥ 12, which is true. (x ≥ -4 forgets to turn the sign round.)"
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Solve 4x - 7 > 9 and show the solution on a number line.",
+              "steps": [
+                "Add 7 to both sides: 4x > 16.",
+                "Divide by 4: x > 4.",
+                "Number line: an open circle at 4 (4 is not included) and a line going right.",
+                "Check: x = 5 gives 13 > 9, which is true."
+              ],
+              "answer": "x > 4"
+            },
+            {
+              "problem": "Solve -1 ≤ 2x + 3 < 9 and list the integer solutions.",
+              "steps": [
+                "Take 3 from all three parts: -4 ≤ 2x < 6.",
+                "Divide all three parts by 2: -2 ≤ x < 3.",
+                "Integers from -2 up to, but not including, 3: -2, -1, 0, 1 and 2."
+              ],
+              "answer": "-2 ≤ x < 3; the integers are -2, -1, 0, 1, 2"
+            },
+            {
+              "problem": "A taxi charges {cur}4 plus {cur}2 per km. You have {cur}25. How far can you go?",
+              "steps": [
+                "Let k be the distance in km: 4 + 2k ≤ 25.",
+                "Take 4 from both sides: 2k ≤ 21.",
+                "Divide by 2: k ≤ 10.5.",
+                "Check: 10.5 km costs 4 + 21 = {cur}25."
+              ],
+              "answer": "at most 10.5 km"
+            }
+          ],
+          "together": [
+            {
+              "question": "Solve 2x + 5 ≤ 11.",
+              "options": [
+                "x ≤ 3",
+                "x ≤ 8",
+                "x ≥ 3",
+                "x < 3"
+              ],
+              "answer": 0,
+              "explain": "Take 5 from both sides, 2x ≤ 6, then divide by 2: x ≤ 3. The sign stays ≤, because 2 is positive. (x ≤ 8 adds the 5 instead.)"
+            },
+            {
+              "question": "Which integers satisfy -2 < x ≤ 2?",
+              "options": [
+                "-2, -1, 0, 1, 2",
+                "-2, -1, 0, 1",
+                "-1, 0, 1",
+                "-1, 0, 1, 2"
+              ],
+              "answer": 3,
+              "explain": "-2 is not included (< means more than -2), but 2 is included (≤). So the integers are -1, 0, 1 and 2."
+            }
+          ],
+          "practice": [
+            {
+              "question": "Which inequality means 'x is at least 5'?",
+              "options": [
+                "x > 5",
+                "x ≤ 5",
+                "x < 5",
+                "x ≥ 5"
+              ],
+              "answer": 3,
+              "explain": "At least 5 means 5 or more, so x ≥ 5. (x > 5 leaves out 5 itself.)"
+            },
+            {
+              "question": "Solve x + 7 > 3.",
+              "options": [
+                "x > 10",
+                "x < -4",
+                "x > -4",
+                "x > 4"
+              ],
+              "answer": 2,
+              "explain": "Take 7 from both sides: x > 3 - 7 = -4. (x > 10 adds the 7 instead.)"
+            },
+            {
+              "question": "Solve 3x ≤ 21.",
+              "options": [
+                "x ≤ 18",
+                "x ≥ 7",
+                "x ≤ 7",
+                "x ≤ 63"
+              ],
+              "answer": 2,
+              "explain": "Divide both sides by 3: x ≤ 7. The sign stays the same, because 3 is positive."
+            },
+            {
+              "question": "Solve x/2 - 1 < 4.",
+              "options": [
+                "x < 6",
+                "x < 10",
+                "x < 2.5",
+                "x > 10"
+              ],
+              "answer": 1,
+              "explain": "Add 1 to both sides, x/2 < 5, then multiply by 2: x < 10. (x < 6 takes the 1 away instead: 3 × 2; x < 2.5 divides by 2.)"
+            },
+            {
+              "question": "Solve 5 - 2x > 11.",
+              "options": [
+                "x > -3",
+                "x < -3",
+                "x < 3",
+                "x > 8"
+              ],
+              "answer": 1,
+              "explain": "Take 5 from both sides, -2x > 6. Divide by -2 and reverse the sign: x < -3. Check: x = -4 gives 13 > 11, which is true. (x > -3 forgets to turn the sign round.)"
+            },
+            {
+              "question": "List the integers that satisfy -3 ≤ x < 1.",
+              "options": [
+                "-3, -2, -1, 0",
+                "-2, -1, 0",
+                "-3, -2, -1, 0, 1",
+                "-2, -1, 0, 1"
+              ],
+              "answer": 0,
+              "explain": "-3 is included (≤) but 1 is not (<), so the integers are -3, -2, -1 and 0."
+            },
+            {
+              "question": "Bus tickets cost {cur}6 each, plus a {cur}5 booking fee for the whole order. You have {cur}50. What is the greatest number of tickets you can buy?",
+              "options": [
+                "7",
+                "8",
+                "7.5",
+                "9"
+              ],
+              "answer": 0,
+              "explain": "6t + 5 ≤ 50, so 6t ≤ 45 and t ≤ 7.5. Tickets are whole, so at most 7. Check: 7 tickets cost 42 + 5 = {cur}47, but 8 cost {cur}53."
+            },
+            {
+              "question": "Solve 3x - 4 ≥ x + 6.",
+              "options": [
+                "x ≥ 5",
+                "x ≥ 1",
+                "x ≤ 5",
+                "x ≥ 2.5"
+              ],
+              "answer": 0,
+              "explain": "Take x from both sides, 2x - 4 ≥ 6. Add 4: 2x ≥ 10, so x ≥ 5. Check: x = 5 gives 11 ≥ 11, which is true. (x ≥ 1 takes the 4 away instead: 2 ÷ 2.)"
+            }
+          ],
+          "remember": [
+            "< less than, > greater than, ≤ less than or equal to, ≥ greater than or equal to.",
+            "On a number line: an open circle when the number is not included, a filled circle when it is.",
+            "Solve an inequality like an equation: do the same to both sides.",
+            "Multiplying or dividing both sides by a negative number reverses the sign.",
+            "Check with one number that should work and one that should not."
+          ],
+          "activity": {
+            "title": "Table-top number line",
+            "materials": [
+              "11 small cards or pieces of paper and a marker",
+              "a paper ring and a paper disc, each about 3 cm across",
+              "a piece of string about 1 m long"
+            ],
+            "steps": [
+              "Write the numbers -5 to 5 on the cards and lay them in a row on a table.",
+              "The helper reads out an inequality, such as x > 1 or x ≤ -2.",
+              "The child puts the ring (not included) or the disc (included) on the boundary number and lays the string in the direction of the solutions.",
+              "The child names three numbers that work and one that does not.",
+              "Try two-sided ones, such as -3 < x ≤ 2, and then swap roles."
+            ]
+          },
+          "tutor": {
+            "prepare": "Paper and a pencil, and the table-top number line from the activity if you want it.",
+            "steps": [
+              "Ask the warm-up question. Read the hook about the lift.",
+              "Show: the four signs. Ask: is 4 a solution of x < 4? Of x ≤ 4?",
+              "Draw: x > 2 and x ≤ -1 on number lines. Say: open circle means not included; filled means included.",
+              "Do: solve 3x + 2 < 14 like an equation, then check with x = 3 and x = 5.",
+              "Show: 2 < 5 and multiply both sides by -1. Ask: is -2 < -5 true? Turn the sign round.",
+              "Do: -2x < 6 both ways from page 4.",
+              "Work through the examples and the together questions, then let the child do the practice alone."
+            ],
+            "mistakes": [
+              "Forgetting to reverse the sign when dividing by a negative: -2x < 6 → x < -3. Check with x = 0.",
+              "Mixing up the circles: using a filled circle for x > 2. Filled means the number is included.",
+              "Including the wrong end when listing integers: for -2 < x ≤ 2, -2 is not included.",
+              "Writing the answer as an equation, x = 4, instead of an inequality, x < 4."
+            ],
+            "ifStuck": "Test numbers one by one: for 3x + 2 < 14, try x = 2, 3, 4 and 5 and see where it stops being true.",
+            "stretch": "Find the integers that satisfy both 2x + 1 > 6 and 3x - 4 ≤ 14. (2x > 5 gives x > 2.5, and 3x ≤ 18 gives x ≤ 6. So the integers are 3, 4, 5 and 6.)"
+          }
+        }
+      ],
+      "test": [
+        {
+          "question": "Solve 7x - 4 = 31.",
+          "options": [
+            "27/7",
+            "35",
+            "5",
+            "-5"
+          ],
+          "answer": 2,
+          "explain": "Add 4 to both sides, 7x = 35, then divide by 7: x = 5. Check: 35 - 4 = 31. (27/7 takes the 4 away instead of adding it.)"
+        },
+        {
+          "question": "Solve 9 - x = 14.",
+          "options": [
+            "5",
+            "23",
+            "-5",
+            "-23"
+          ],
+          "answer": 2,
+          "explain": "Take 9 from both sides: -x = 5, so x = -5. Check: 9 - (-5) = 14."
+        },
+        {
+          "question": "Solve 5x + 2 = 2x + 20.",
+          "options": [
+            "18",
+            "22/3",
+            "-6",
+            "6"
+          ],
+          "answer": 3,
+          "explain": "Take 2x from both sides, 3x + 2 = 20. Take 2: 3x = 18, so x = 6. Check: 32 = 32. (22/3 adds the 2 instead.)"
+        },
+        {
+          "question": "Solve 3(2x - 5) = 4(x + 1).",
+          "options": [
+            "9.5",
+            "19",
+            "-5.5",
+            "3"
+          ],
+          "answer": 0,
+          "explain": "Expand: 6x - 15 = 4x + 4. Take 4x: 2x - 15 = 4. Add 15: 2x = 19, so x = 9.5. Check: 3 × 14 = 42 and 4 × 10.5 = 42. (19 forgets to divide by 2.)"
+        },
+        {
+          "question": "Solve (x + 7)/3 = x - 1.",
+          "options": [
+            "4",
+            "5",
+            "3",
+            "-5"
+          ],
+          "answer": 1,
+          "explain": "Multiply both sides by 3: x + 7 = 3(x - 1) = 3x - 3. Take x: 7 = 2x - 3, so 10 = 2x and x = 5. Check: 12/3 = 4 and 5 - 1 = 4. (4 forgets to multiply the 1 by 3.)"
+        },
+        {
+          "question": "Solve x/5 + x/2 = 14.",
+          "options": [
+            "98",
+            "2",
+            "10",
+            "20"
+          ],
+          "answer": 3,
+          "explain": "Multiply every term by 10: 2x + 5x = 140, so 7x = 140 and x = 20. Check: 4 + 10 = 14. (98 adds the denominators: x/7 = 14; 2 forgets to multiply the 14 by 10.)"
+        },
+        {
+          "question": "Liam thinks of a number, doubles it and subtracts 9. He gets the same as when he adds 4 to the number. What is the number?",
+          "options": [
+            "13",
+            "5",
+            "-13",
+            "17"
+          ],
+          "answer": 0,
+          "explain": "2n - 9 = n + 4. Take n: n - 9 = 4, so n = 13. Check: 26 - 9 = 17 and 13 + 4 = 17. (17 is the answer to both calculations, not the number.)"
+        },
+        {
+          "question": "The angles of a triangle are x, 3x and 2x + 30 degrees. What is the largest angle?",
+          "options": [
+            "25°",
+            "75°",
+            "150°",
+            "80°"
+          ],
+          "answer": 3,
+          "explain": "6x + 30 = 180, so 6x = 150 and x = 25. The angles are 25, 75 and 80 degrees, which add to 180. The largest is 80°. (25° is the smallest angle, x itself.)"
+        },
+        {
+          "question": "Which integers satisfy 5 < 2x + 1 ≤ 11?",
+          "options": [
+            "2, 3, 4, 5",
+            "3, 4",
+            "3, 4, 5",
+            "2, 3, 4"
+          ],
+          "answer": 2,
+          "explain": "Take 1 from all three parts: 4 < 2x ≤ 10. Divide by 2: 2 < x ≤ 5. So 2 is not included but 5 is: 3, 4 and 5."
+        },
+        {
+          "question": "Solve 4 - 3x > 19.",
+          "options": [
+            "x > -5",
+            "x < -5",
+            "x > 5",
+            "x < 5"
+          ],
+          "answer": 1,
+          "explain": "Take 4 from both sides, -3x > 15. Divide by -3 and reverse the sign: x < -5. Check: x = -6 gives 22 > 19, which is true. (x > -5 forgets to turn the sign round.)"
+        }
+      ]
     },
     {
       "id": "ma-1214-c09",
