@@ -104,6 +104,22 @@ test('a Gujarati family reads chapter 2 of the science book for ages 3 to 5 in G
   await expectNoSeriousA11y(page);
 });
 
+test('a Hindi family opens chapter 2 of the science book for ages 9 to 11 and takes its test in Hindi', async ({ page }) => {
+  const c02 = fullChapter('hi', 'science-9-11', 'sc-911-c02');
+  test.skip(!c02, 'chapter 2 is not translated in full yet');
+  await seed(page, { children: [{ name: 'Ira', birth: '2016-05' }] });
+  await chooseLanguage(page, 'hi');
+  await page.goto('/learn/child-0/book/science');
+  await expect(tid(page, 'chapter-sc-911-c02')).toContainText(c02.title, { timeout: 20_000 });
+  await expect(tid(page, 'english-sc-911-c02')).toHaveCount(0);
+  await tid(page, 'chapter-sc-911-c02').click();
+  await expect(tid(page, 'lesson-sc-911-c02-l1')).toContainText(c02.lessons[0].title, { timeout: 20_000 });
+  await expect(tid(page, 'course-chapter-english')).toHaveCount(0);
+  await tid(page, 'chapter-test-start').click();
+  await expect(tid(page, 'chapter-quiz')).toContainText(c02.test[0].question.slice(0, 30));
+  await expectNoSeriousA11y(page);
+});
+
 test('a Hindi family reads chapter 3 of the history book for ages 12 to 14 in Hindi', async ({ page }) => {
   const c03 = fullChapter('hi', 'history-12-14', 'hi-1214-c03');
   test.skip(!c03, 'chapter 3 is not translated in full yet');
