@@ -18,7 +18,19 @@ written, each independently rechecked. Rounds 1 to 24 are summarised below.
   (0001 to 0005 exist) and **no Durable Object change**: only app code (the split class books) and
   content (the class books and their Hindi and Gujarati files). Then:
   `E2E_BASE_URL=https://home-tutor.german-journey.workers.dev E2E_UNLOCKED_URL=https://home-tutor-unlocked.german-journey.workers.dev npx playwright test`.
-- **Round 24 is live on both editions** (deployed from the PC on 2026-12-14, 10:47-10:49 UTC, main
+- **Round 25 is live on both editions** (deployed from the PC on 2026-12-16, 18:05-18:07 UTC, main
+  5f52cab; no migration, No migrations to apply on both). Health (the right edition on each), the
+  classroom WebSocket, the live service worker (bd94269e6d normal, 2187b9f453 review) and the split class
+  books (the science 6-8 contents, the new chapter 7 part, the Hindi history 6-8 and Gujarati history 9-11
+  chapter 2 parts) were checked on both; CI green on the branch and on main. Live e2e from the PC: **205 of
+  208 in the first full run** (9.6 min): three phone tests timed out waiting for a page (the explore
+  search, the Hindi history 6-8 chapter, one look of the layout check), the PC's link to workers.dev as
+  in earlier rounds; **all three passed on an immediate rerun** (10 of 10 with the other looks), so every
+  live test passed, 6 of the 7 round 25 tests in the first run, and the no-leftovers check passed.
+  Databases after: normal edition 0 accounts, 0 records, 0 tutor notes (this run's 9 rate-limit rows
+  deleted, 29 older harmless test rows remain); review edition unchanged (the owner's account: 1
+  session, 34 records, 1 passkey; 0 tutor notes; one more harmless rate-limit row, 6 in all).
+- **Round 24 was live on both editions** (deployed from the PC on 2026-12-14, 10:47-10:49 UTC, main
   fb429e8; no migration, "No migrations to apply" on both). Health (the right edition on each), the
   classroom WebSocket, the live service worker (212ea1157c normal, 32f1259c4b review) and the class books
   (the Hindi maths 9-11 file, the Gujarati history 15-17 file, the corrected science 15-17 English) were
