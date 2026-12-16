@@ -16,7 +16,7 @@ import { coreSubjectOf } from '../../../../core/subjects';
 import { useItemText } from '../../../../i18n/items';
 import { addEvent } from '../../../../data/store';
 import { useCourseBook } from '../../../../data/course';
-import { chapterProgress, countryItems, parseChapterId, testIdOf } from '../../../../core/course';
+import { chapterProgress, countryItems, hasFullText, isWritten, lessonOutlines, parseChapterId, testIdOf } from '../../../../core/course';
 import type { LadderStep } from '../../../../core/content-types';
 import { loadLadders } from '../../../../content/loader';
 import { stepTitle } from '../../../../i18n/steps';
@@ -27,7 +27,8 @@ export default function ChapterScreen() {
   const { childId, chapterId, test } = useLocalSearchParams<{ childId: string; chapterId: string; test?: string }>();
   const child = useChild(childId)!;
   const parsed = parseChapterId(chapterId);
-  const { book, loading, notice } = useCourseBook(parsed?.subject, parsed?.band, child.country);
+  // Round 25 (D-174): the chapter's lessons and test load with it (the book is served split).
+  const { book, loading, notice } = useCourseBook(parsed?.subject, parsed?.band, child.country, chapterId);
   const progress = useProgress(child);
   const chapter = book?.chapters.find((c) => c.id === chapterId);
   const cp = useMemo(() => (chapter && progress ? chapterProgress(chapter, progress.completed, progress.checkScores) : undefined), [chapter, progress]);
@@ -62,7 +63,8 @@ export default function ChapterScreen() {
       </Screen>
     );
   }
-  const written = !!chapter.lessons?.length;
+  // Round 25 (D-174): written from the contents' outline; the lessons and test come with the chapter's part.
+  const written = isWritten(chapter);
   return (
     <Screen title={`${t('course.chapterN', { n: chapter.n })}: ${chapter.title}`} back={backTo} testID="course-chapter">
       <CourseLanguageNotice notice={notice(chapter.id)} />
@@ -96,7 +98,8 @@ export default function ChapterScreen() {
       <Section title={`📚 ${t('course.lessons')}`} testID="chapter-lessons">
         {written ? (
           <View style={{ gap: 10 }}>
-            {chapter.lessons!.map((l, i) => {
+            {!hasFullText(chapter) && !loading ? <Notice tone="warn" testID="chapter-part-missing" text={t('course.partMissing')} /> : null}
+            {lessonOutlines(chapter).map((l, i) => {
               const done = !!progress?.completed.has(l.id);
               return (
                 <Card key={l.id} testID={`lesson-${l.id}`} tint={done ? colors.greenSoft : undefined} onPress={() => router.push(`/learn/${childId}/lesson/${l.id}`)} accessibilityLabel={`${t('course.lessonN', { n: i + 1 })}: ${l.title}`}>

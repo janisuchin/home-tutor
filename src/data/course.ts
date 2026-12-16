@@ -3,11 +3,15 @@
  * {cur}, {curName} and {country} tokens with the family's own, and keeps it for the session.
  * Round 24 (D-170): in Hindi or Gujarati the book's translation is loaded too and laid over the
  * English book before the tokens are filled; `full` lists the written chapters translated in full.
+ * Round 25 (D-174): the books are served split. The book's contents load first; given a chapter id (the
+ * chapter page, a lesson), that written chapter's part (its lessons and test) loads too, and in Hindi or
+ * Gujarati the translated part of a chapter translated in full, before the overlay.
  */
 import { useEffect, useMemo, useState } from 'react';
 import type { AgeBand, CourseBook, CourseSubject } from '../core/content-types';
 import { learnerCountries, localise } from '../core/places';
-import { loadCourseBook, loadCourseBookText } from '../content/loader';
+import { loadCourseBook, loadCourseBookText, loadCourseChapter, loadCourseChapterText } from '../content/loader';
+import { bookWithPart, hasFullText, isWritten } from '../core/course';
 import { getLanguage, useT } from '../i18n';
 import { COURSE_TEXT_LANGS, courseTextNotice, translateBook, type CourseBookText, type CourseTextNotice, type TranslatedBook } from '../i18n/course-text';
 import { useAppState } from './store';
@@ -21,17 +25,37 @@ export interface CourseBookState {
   notice: (chapterId?: string) => CourseTextNotice;
 }
 
-export function useCourseBook(subject: CourseSubject | undefined, band: AgeBand | undefined, childCountry?: string): CourseBookState {
+/**
+ * Load a book's contents (and its translation), and for `chapterId` that chapter's part: the English
+ * lessons and test and, when the translation lists the chapter as translated in full, its translated
+ * lessons and test, laid into the book and the translation.
+ */
+async function loadBook(lang: string, subject: CourseSubject, band: AgeBand, chapterId?: string): Promise<{ book?: CourseBook; text?: CourseBookText }> {
+  const translated = COURSE_TEXT_LANGS.includes(lang);
+  const [contents, text] = await Promise.all([loadCourseBook(subject, band), translated ? loadCourseBookText(lang, subject, band) : Promise.resolve(undefined)]);
+  const ch = chapterId ? contents?.chapters.find((c) => c.id === chapterId) : undefined;
+  if (!contents || !ch || !isWritten(ch) || hasFullText(ch)) return { book: contents, text };
+  const trCh = text?.chapters?.[ch.id];
+  const [part, trPart] = await Promise.all([
+    loadCourseChapter(subject, band, ch.id),
+    trCh && 'outline' in trCh ? loadCourseChapterText(lang, subject, band, ch.id) : Promise.resolve(undefined),
+  ]);
+  const book = bookWithPart(contents, part);
+  if (!text || !trCh || !trPart) return { book, text };
+  return { book, text: { ...text, chapters: { ...text.chapters, [ch.id]: { ...trCh, lessons: trPart.lessons, test: trPart.test } } } };
+}
+
+export function useCourseBook(subject: CourseSubject | undefined, band: AgeBand | undefined, childCountry?: string, chapterId?: string): CourseBookState {
   const family = useAppState((s) => s.family);
   useT(); // re-render when the language changes
   const lang = getLanguage();
   const [state, setState] = useState<{ key: string; book?: CourseBook; text?: CourseBookText; loading: boolean }>({ key: '', loading: true });
-  const key = subject && band ? `${lang}:${subject}-${band}` : '';
+  const key = subject && band ? `${lang}:${subject}-${band}:${chapterId ?? ''}` : '';
   useEffect(() => {
     if (!subject || !band) return;
     let live = true;
     setState({ key, loading: true });
-    Promise.all([loadCourseBook(subject, band), COURSE_TEXT_LANGS.includes(lang) ? loadCourseBookText(lang, subject, band) : Promise.resolve(undefined)]).then(([b, text]) => {
+    loadBook(lang, subject, band, chapterId).then(({ book: b, text }) => {
       if (live) setState({ key, book: b, text, loading: false });
     });
     return () => {

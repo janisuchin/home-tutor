@@ -548,6 +548,33 @@ export interface CourseChapter {
   lessons?: CourseLesson[];
   /** Written chapters only: 8-10 questions; 70% or more passes the chapter. */
   test?: CheckQuestion[];
+  /**
+   * Round 25 (D-174): the served book is split. Its contents file gives a written chapter this outline
+   * instead of `lessons` and `test`; the chapter's part (its full lessons and test) loads when the
+   * chapter or one of its lessons opens. The source books in content/course keep everything in one file.
+   */
+  outline?: ChapterOutline;
+}
+
+/** Round 25 (D-174): what the contents of a split book say about a written chapter's lessons. */
+export interface LessonOutline {
+  id: string;
+  title: string;
+  minutes: number;
+  goal: string;
+}
+
+export interface ChapterOutline {
+  lessons: LessonOutline[];
+  /** The number of chapter-test questions. */
+  test: number;
+}
+
+/** Round 25 (D-174): one written chapter's part of a split book: /content/course/<book>/<chapter id>.json. */
+export interface CourseChapterPart {
+  id: string;
+  lessons: CourseLesson[];
+  test: CheckQuestion[];
 }
 
 export interface CourseBook {

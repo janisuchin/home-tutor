@@ -63,4 +63,34 @@ if (precacheKb > BUDGET_PRECACHE_KB) {
   console.error(`FAIL: the first visit precaches ${precacheKb.toFixed(1)} KB gzip, over the ${BUDGET_PRECACHE_KB} KB budget.`);
   failed = true;
 }
+
+// Round 25 (D-174): the class books are served split; a book opens from its contents and a chapter's
+// part loads with the chapter. None of it is precached.
+const BUDGET_BOOK_CONTENTS_KB = 30;
+const courseDir = join(dist, 'content', 'course');
+const walk = (d: string): string[] => readdirSync(d).flatMap((f) => (statSync(join(d, f)).isDirectory() ? walk(join(d, f)) : [join(d, f)]));
+const rel = (f: string) => f.slice(courseDir.length + 1).replace(/\\/g, '/');
+const courseFiles = walk(courseDir).filter((f) => f.endsWith('.json'));
+for (const lang of ['en', 'hi', 'gu']) {
+  const mine = courseFiles.filter((f) => (lang === 'en' ? !/^(hi|gu)\//.test(rel(f)) : rel(f).startsWith(`${lang}/`)));
+  const contents = mine.filter((f) => !rel(f).replace(/^(hi|gu)\//, '').includes('/'));
+  const parts = mine.filter((f) => !contents.includes(f));
+  const big = (fs: string[]) => fs.map((f) => ({ f: rel(f), kb: gz(f) })).sort((a, b) => b.kb - a.kb)[0];
+  const c = big(contents);
+  const p = parts.length ? big(parts) : undefined;
+  const all = mine.reduce((n, f) => n + gz(f), 0);
+  console.log(`class books ${lang}: ${contents.length} contents (largest ${c?.f} ${c?.kb.toFixed(1)} KB), ${parts.length} chapter parts (largest ${p?.f ?? '-'} ${p?.kb.toFixed(1) ?? '0'} KB), ${all.toFixed(0)} KB gzip in all`);
+  if (c && c.kb > BUDGET_BOOK_CONTENTS_KB) {
+    console.error(`FAIL: the class book contents ${c.f} is ${c.kb.toFixed(1)} KB gzip, over ${BUDGET_BOOK_CONTENTS_KB} KB.`);
+    failed = true;
+  }
+  if (p && p.kb > BUDGET_CHUNK_KB) {
+    console.error(`FAIL: the chapter part ${p.f} is ${p.kb.toFixed(1)} KB gzip, over ${BUDGET_CHUNK_KB} KB.`);
+    failed = true;
+  }
+}
+for (const p of precache) if (p.startsWith('/content/course/')) {
+  console.error(`FAIL: ${p} is a class book file in the precache list.`);
+  failed = true;
+}
 process.exit(failed ? 1 : 0);

@@ -3,8 +3,8 @@
  * and cached by the service worker, so the JavaScript bundle stays small for slow connections.
  */
 import type { Catalog } from '../core/catalog';
-import type { AgeBand, AreaPack, Book, Career, CourseBook, CourseSubject, CurriculumSpine, EmergencyNumber, Ladder, Photo, VocabPack } from '../core/content-types';
-import { COURSE_BANDS, bookKey } from '../core/course';
+import type { AgeBand, AreaPack, Book, Career, CourseBook, CourseChapterPart, CourseSubject, CurriculumSpine, EmergencyNumber, Ladder, Photo, VocabPack } from '../core/content-types';
+import { COURSE_BANDS, bookKey, isWritten } from '../core/course';
 import { COURSE_SUBJECTS } from '../core/content-types';
 import { COURSE_TEXT_LANGS, type CourseBookText } from '../i18n/course-text';
 import { getLanguage } from '../i18n';
@@ -51,6 +51,44 @@ export const loadCourseBook = (subject: CourseSubject, band: AgeBand) => getJson
  */
 export const loadCourseBookText = (lang: string, subject: CourseSubject, band: AgeBand) =>
   COURSE_TEXT_LANGS.includes(lang) ? getJson<CourseBookText>(`/content/course/${lang}/${bookKey(subject, band)}.json`).catch(() => undefined) : Promise.resolve(undefined);
+/**
+ * Round 25 (D-174): the books are served split. A book's file holds its contents (an outline for each
+ * written chapter); a written chapter's lessons and test are its part, fetched when the chapter or one
+ * of its lessons opens and cached by the service worker like the books.
+ */
+export const loadCourseChapter = (subject: CourseSubject, band: AgeBand, chapterId: string) =>
+  getJson<CourseChapterPart>(`/content/course/${bookKey(subject, band)}/${chapterId}.json`).catch(() => undefined);
+/** Round 25 (D-174): the Hindi or Gujarati lessons and test of a chapter translated in full. */
+export const loadCourseChapterText = (lang: string, subject: CourseSubject, band: AgeBand, chapterId: string) =>
+  COURSE_TEXT_LANGS.includes(lang)
+    ? getJson<{ lessons: unknown[]; test: unknown[] }>(`/content/course/${lang}/${bookKey(subject, band)}/${chapterId}.json`).catch(() => undefined)
+    : Promise.resolve(undefined);
+
+/**
+ * Round 25 (D-174): every file of the class books for offline use: each book's contents and the part of
+ * each written chapter, and in the family's language the contents and the parts of the chapters
+ * translated in full. The contents are read first (in memory afterwards) to know which parts exist.
+ */
+export async function courseOfflinePaths(lang: string): Promise<string[]> {
+  const keys = COURSE_SUBJECTS.flatMap((s) => COURSE_BANDS.map((b) => bookKey(s, b)));
+  const paths: string[] = [];
+  for (const key of keys) {
+    const path = `/content/course/${key}.json`;
+    paths.push(path);
+    const book = await getJson<CourseBook>(path).catch(() => undefined);
+    for (const ch of book?.chapters ?? []) if (isWritten(ch)) paths.push(`/content/course/${key}/${ch.id}.json`);
+  }
+  // Round 24 (D-170): the class books in the family's language too (a book with no translation answers 404).
+  if (COURSE_TEXT_LANGS.includes(lang)) {
+    for (const key of keys) {
+      const path = `/content/course/${lang}/${key}.json`;
+      paths.push(path);
+      const text = await getJson<CourseBookText>(path).catch(() => undefined);
+      for (const [id, ch] of Object.entries(text?.chapters ?? {})) if (ch && typeof ch === 'object' && 'outline' in ch) paths.push(`/content/course/${lang}/${key}/${id}.json`);
+    }
+  }
+  return paths;
+}
 
 /** Fetch every pack once so the service worker keeps them for offline use. */
 export async function downloadAllForOffline(onProgress?: (done: number, total: number) => void): Promise<number> {
@@ -66,11 +104,9 @@ export async function downloadAllForOffline(onProgress?: (done: number, total: n
     '/content/books.json',
     '/content/photos.json',
     ...langs.map((l) => `/content/languages/${l}.json`),
-    ...COURSE_SUBJECTS.flatMap((s) => COURSE_BANDS.map((b) => `/content/course/${bookKey(s, b)}.json`)),
+    // Round 25 (D-174): every part of the split class books (and the family language's).
+    ...(await courseOfflinePaths(getLanguage())),
   ];
-  // Round 24 (D-170): the class books in the family's language too (a book with no translation answers 404).
-  const lang = getLanguage();
-  if (COURSE_TEXT_LANGS.includes(lang)) paths.push(...COURSE_SUBJECTS.flatMap((s) => COURSE_BANDS.map((b) => `/content/course/${lang}/${bookKey(s, b)}.json`)));
   let done = 0;
   for (const p of paths) {
     await fetch(p).catch(() => undefined);

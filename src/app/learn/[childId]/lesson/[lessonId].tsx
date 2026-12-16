@@ -38,7 +38,7 @@ export default function LessonScreen() {
   const child = useChild(childId)!;
   const lp = parseLessonId(lessonId);
   const parsed = lp ? parseChapterId(lp.chapterId) : undefined;
-  const { book, loading, notice } = useCourseBook(parsed?.subject, parsed?.band, child.country);
+  const { book, loading, notice } = useCourseBook(parsed?.subject, parsed?.band, child.country, lp?.chapterId);
   const found = book ? findInBook(book, lessonId) : undefined;
   if (!found?.lesson || !parsed) {
     return (

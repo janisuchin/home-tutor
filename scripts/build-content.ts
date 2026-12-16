@@ -13,6 +13,9 @@ import { AREA_IDS, type AreaPack } from '../src/core/content-types';
 import { readSources } from './content-source';
 import { buildCatalog } from '../src/core/catalog';
 import { writeSearchIndex } from './search-index';
+import { splitBook, splitBookText } from './course-split';
+import type { CourseBook } from '../src/core/content-types';
+import type { CourseBookText } from '../src/i18n/course-text';
 
 const root = join(__dirname, '..');
 const out = join(root, 'public', 'content');
@@ -69,14 +72,41 @@ for (const e of extras) writeFileSync(join(out, `${e}.json`), JSON.stringify(JSO
 for (const f of langFiles)
   writeFileSync(join(out, 'languages', f), JSON.stringify(JSON.parse(readFileSync(join(root, 'content', 'languages', f), 'utf8'))));
 
-for (const f of courseFiles) writeFileSync(join(out, 'course', f), JSON.stringify(JSON.parse(readFileSync(join(courseDir, f), 'utf8'))));
+// Round 25 (D-174): every book is served split: its contents (outlines for the written chapters) and one
+// part per written chapter, in English and, for chapters translated in full, in Hindi and Gujarati
+// (scripts/course-split.ts). The whole course folder is written afresh, so no stale part is left.
+rmSync(join(out, 'course'), { recursive: true, force: true });
+mkdirSync(join(out, 'course'), { recursive: true });
+const courseBooks = new Map<string, CourseBook>();
+const coursePartKeys: string[] = [];
+for (const f of courseFiles) {
+  const key = f.replace(/\.json$/, '');
+  const book = JSON.parse(readFileSync(join(courseDir, f), 'utf8')) as CourseBook;
+  courseBooks.set(key, book);
+  const split = splitBook(book);
+  writeFileSync(join(out, 'course', f), JSON.stringify(split.contents));
+  if (split.parts.length) mkdirSync(join(out, 'course', key), { recursive: true });
+  for (const part of split.parts) {
+    writeFileSync(join(out, 'course', key, `${part.id}.json`), JSON.stringify(part));
+    coursePartKeys.push(`${key}/${part.id}`);
+  }
+}
 const courseTextKeys: string[] = [];
-for (const lang of ['hi', 'gu']) rmSync(join(out, 'course', lang), { recursive: true, force: true });
+const courseTextPartKeys: string[] = [];
 for (const f of courseTextFiles) {
   const [, lang, key] = f.match(/^(hi|gu)-(.+)\.json$/)!;
+  const text = JSON.parse(readFileSync(join(courseTextDir, f), 'utf8')) as CourseBookText;
+  const book = courseBooks.get(key);
+  const split = book ? splitBookText(text, book) : { contents: text, parts: {} };
   mkdirSync(join(out, 'course', lang), { recursive: true });
-  writeFileSync(join(out, 'course', lang, `${key}.json`), JSON.stringify(JSON.parse(readFileSync(join(courseTextDir, f), 'utf8'))));
+  writeFileSync(join(out, 'course', lang, `${key}.json`), JSON.stringify(split.contents));
   courseTextKeys.push(`${lang}/${key}`);
+  const ids = Object.keys(split.parts);
+  if (ids.length) mkdirSync(join(out, 'course', lang, key), { recursive: true });
+  for (const id of ids) {
+    writeFileSync(join(out, 'course', lang, key, `${id}.json`), JSON.stringify(split.parts[id]));
+    courseTextPartKeys.push(`${lang}/${key}/${id}`);
+  }
 }
 
 const langCodes = langFiles.map((f) => f.replace(/\.json$/, ''));
@@ -100,9 +130,17 @@ const lines = [
   'export const course: Record<string, any> = {',
   ...courseFiles.map((f) => `  ${JSON.stringify(f.replace(/\.json$/, ''))}: require('../../public/content/course/${f}'),`),
   '};',
+  '// Round 25 (D-174): the parts of the written chapters, keyed <subject>-<band>/<chapter id>.',
+  'export const courseParts: Record<string, any> = {',
+  ...coursePartKeys.map((k) => `  ${JSON.stringify(k)}: require('../../public/content/course/${k}.json'),`),
+  '};',
   '// Round 24 (D-170): the class books in Hindi and Gujarati, keyed <lang>/<subject>-<band>.',
   'export const courseText: Record<string, any> = {',
   ...courseTextKeys.map((k) => `  ${JSON.stringify(k)}: require('../../public/content/course/${k}.json'),`),
+  '};',
+  '// Round 25 (D-174): the chapters translated in full, keyed <lang>/<subject>-<band>/<chapter id>.',
+  'export const courseTextParts: Record<string, any> = {',
+  ...courseTextPartKeys.map((k) => `  ${JSON.stringify(k)}: require('../../public/content/course/${k}.json'),`),
   '};',
   '',
 ];
@@ -110,4 +148,4 @@ writeFileSync(join(gen, 'index.ts'), lines.join('\n'));
 // Round 15 (D-135): the explore list's search index, one lazy chunk per language and group.
 const searchFiles = writeSearchIndex(root, src);
 const size = JSON.stringify(catalog).length;
-console.log(`content ${version}: ${catalog.items.length} items, catalog ${Math.round(size / 1024)} KB, ${langCodes.length} languages, ${courseFiles.length} class books (${courseTextFiles.length} in Hindi or Gujarati), ${searchFiles.length} search files`);
+console.log(`content ${version}: ${catalog.items.length} items, catalog ${Math.round(size / 1024)} KB, ${langCodes.length} languages, ${courseFiles.length} class books (${coursePartKeys.length} chapter parts; ${courseTextFiles.length} in Hindi or Gujarati, ${courseTextPartKeys.length} chapter parts), ${searchFiles.length} search files`);

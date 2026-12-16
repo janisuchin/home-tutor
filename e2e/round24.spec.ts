@@ -6,6 +6,7 @@ import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { expect, test, type Page } from '@playwright/test';
 import { enterPin, expectNoSeriousA11y, noHorizontalScroll, seed, tid } from './helpers';
+import { splitBookText } from '../scripts/course-split';
 
 const read = (f: string) => JSON.parse(readFileSync(join(__dirname, '..', f), 'utf8'));
 
@@ -61,9 +62,10 @@ test.describe('with the translation files replaced', () => {
   test.use({ serviceWorkers: 'block' });
   test('a chapter still in English is marked In English, and a book with no translation says so', async ({ page }) => {
     const hi = read('content/i18n/course/hi-mathematics-9-11.json');
-    // The same book with chapter 2 cut back to its contents: its lessons stay English.
+    // The same book with chapter 2 cut back to its contents: its lessons stay English. Round 25 (D-174):
+    // the served translation is split, so the replacement is the contents file the build would write.
     const { lessons: _l, test: _t, ...toc } = hi.chapters['ma-911-c02'];
-    const partial = { ...hi, chapters: { ...hi.chapters, 'ma-911-c02': toc } };
+    const partial = splitBookText({ ...hi, chapters: { ...hi.chapters, 'ma-911-c02': toc } }, read('content/course/mathematics-9-11.json')).contents;
     await page.route('**/content/course/hi/mathematics-9-11.json', (r) => r.fulfill({ contentType: 'application/json', body: JSON.stringify(partial) }));
     await page.route('**/content/course/hi/science-9-11.json', (r) => r.fulfill({ status: 404, body: 'not found' }));
     await seed(page, { children: [{ name: 'Ira', birth: '2016-05' }] });

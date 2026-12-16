@@ -5,8 +5,14 @@
  * far. It is laid over the English book: strings replace strings, a list must have the same length, and
  * anything whose shape does not match stays English. Answers, ids, boards, steps and minutes come from
  * the English book only, so a translation can never move a right answer.
+ *
+ * Round 25 (D-174): the served books are split. The translation's contents file gives each chapter
+ * translated in full an `outline` (its lesson titles and goals); the lessons and test come in the
+ * chapter's part (/content/course/<lang>/<book>/<chapter id>.json) when the chapter opens, and are laid
+ * in as `lessons` and `test` before this overlay runs (src/data/course.ts).
  */
 import type { CourseBook, CourseChapter } from '../core/content-types';
+import { hasFullText, isWritten, lessonOutlines } from '../core/course';
 
 /** Languages with class-book translations. */
 export const COURSE_TEXT_LANGS: readonly string[] = ['hi', 'gu'];
@@ -32,12 +38,20 @@ function lay<T>(base: T, tr: unknown): T {
   return base;
 }
 
-/** True when a chapter's translation carries all of its lessons and its test (same counts as the English). */
+/**
+ * True when a chapter's translation carries all of its lessons and its test (same counts as the English).
+ * With the English lessons in memory the translated lessons and test must be there too; from a split
+ * book's contents (an outline only) the translation's outline must list every lesson.
+ */
 export function chapterTextIsFull(ch: CourseChapter, tr: Record<string, unknown> | undefined): boolean {
-  if (!tr || !ch.lessons?.length) return false;
-  const lessons = tr.lessons;
-  const test = tr.test;
-  return Array.isArray(lessons) && lessons.length === ch.lessons.length && Array.isArray(test) && test.length === (ch.test?.length ?? 0);
+  if (!tr || !isWritten(ch)) return false;
+  if (hasFullText(ch)) {
+    const lessons = tr.lessons;
+    const test = tr.test;
+    return Array.isArray(lessons) && lessons.length === ch.lessons!.length && Array.isArray(test) && test.length === (ch.test?.length ?? 0);
+  }
+  const outline = tr.outline as { lessons?: unknown } | undefined;
+  return !!outline && Array.isArray(outline.lessons) && outline.lessons.length === lessonOutlines(ch).length;
 }
 
 export interface TranslatedBook {
@@ -56,9 +70,9 @@ export function translateBook(book: CourseBook, text: CourseBookText | undefined
     const tr = text.chapters?.[ch.id];
     if (!tr) return ch;
     if (chapterTextIsFull(ch, tr)) full.add(ch.id);
-    // A chapter whose lessons are not translated in full keeps its English lessons and test.
-    const { lessons, test, ...toc } = tr;
-    return lay(ch, full.has(ch.id) ? { ...toc, lessons, test } : toc);
+    // A chapter whose lessons are not translated in full keeps its English lessons, test and outline.
+    const { lessons, test, outline, ...toc } = tr;
+    return lay(ch, full.has(ch.id) ? { ...toc, lessons, test, outline } : toc);
   });
   return { book: { ...book, intro: lay(book.intro, text.intro), chapters }, language: text.language, full };
 }
@@ -72,7 +86,7 @@ export function courseTextNotice(lang: string, t: TranslatedBook | undefined, ch
   if (!t.language) return 'book-english';
   if (chapterId) {
     const ch = t.book.chapters.find((c) => c.id === chapterId);
-    return ch?.lessons?.length && !t.full.has(chapterId) ? 'chapter-english' : undefined;
+    return ch && isWritten(ch) && !t.full.has(chapterId) ? 'chapter-english' : undefined;
   }
-  return t.book.chapters.some((c) => c.lessons?.length && !t.full.has(c.id)) ? 'some-english' : undefined;
+  return t.book.chapters.some((c) => isWritten(c) && !t.full.has(c.id)) ? 'some-english' : undefined;
 }

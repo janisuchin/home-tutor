@@ -7,7 +7,7 @@
  * the chapter test writes a `check` event with the test id and the score (no new event kinds, so sync,
  * the passport and the reports keep working unchanged).
  */
-import { AGE_BANDS, COURSE_SUBJECTS, type AgeBand, type CourseBook, type CourseChapter, type CourseLesson, type CourseSubject } from './content-types';
+import { AGE_BANDS, COURSE_SUBJECTS, type AgeBand, type CourseBook, type CourseChapter, type CourseChapterPart, type CourseLesson, type CourseSubject, type LessonOutline } from './content-types';
 
 export const COURSE_PREFIX: Record<CourseSubject, string> = { mathematics: 'ma', science: 'sc', history: 'hi', geography: 'ge' };
 export const BAND_DIGITS: Record<AgeBand, string> = { '3-5': '35', '6-8': '68', '9-11': '911', '12-14': '1214', '15-17': '1517' };
@@ -47,8 +47,43 @@ export function isCourseEventId(id: string): boolean {
   return LESSON_RE.test(id) || (id.endsWith('-test') && CHAPTER_RE.test(id.slice(0, -5)));
 }
 
+/**
+ * Round 25 (D-174): a written chapter's lessons as the contents list them. A split book's contents carry
+ * an outline (id, title, minutes, goal) until the chapter's part loads; a whole book has the lessons.
+ */
+export function lessonOutlines(ch: CourseChapter): LessonOutline[] {
+  if (ch.lessons?.length) return ch.lessons.map((l) => ({ id: l.id, title: l.title, minutes: l.minutes, goal: l.goal }));
+  return ch.outline?.lessons ?? [];
+}
+
+/** The number of chapter-test questions, from the test or, in a split book's contents, the outline. */
+export function testCount(ch: CourseChapter): number {
+  return ch.test?.length ?? ch.outline?.test ?? 0;
+}
+
 export function isWritten(ch: CourseChapter): boolean {
+  return lessonOutlines(ch).length > 0;
+}
+
+/** True when a written chapter's full lessons and test are in memory (a whole book, or its part has loaded). */
+export function hasFullText(ch: CourseChapter): boolean {
   return !!ch.lessons?.length;
+}
+
+/** A written chapter of a split book with its part laid in: the full lessons and test, the outline kept. */
+export function withPart(ch: CourseChapter, part: CourseChapterPart | undefined): CourseChapter {
+  if (!part || part.id !== ch.id || !Array.isArray(part.lessons) || !part.lessons.length) return ch;
+  return { ...ch, lessons: part.lessons, test: part.test ?? [] };
+}
+
+/** The book with one chapter's part laid in (the same book when the part does not fit). */
+export function bookWithPart(book: CourseBook, part: CourseChapterPart | undefined): CourseBook {
+  if (!part) return book;
+  const i = book.chapters.findIndex((c) => c.id === part.id);
+  if (i < 0) return book;
+  const chapters = book.chapters.slice();
+  chapters[i] = withPart(chapters[i], part);
+  return { ...book, chapters };
 }
 
 export type ChapterStatus = 'done' | 'started' | 'todo' | 'planned';
@@ -64,13 +99,14 @@ export interface ChapterProgress {
 
 /** Progress of one chapter from the completed lessons and the best test score. */
 export function chapterProgress(ch: CourseChapter, completed: ReadonlyMap<string, number>, scores: ReadonlyMap<string, number>): ChapterProgress {
-  const written = isWritten(ch);
-  const lessons = ch.lessons?.length ?? 0;
-  const lessonsDone = (ch.lessons ?? []).filter((l) => completed.has(l.id)).length;
+  const outlines = lessonOutlines(ch);
+  const written = outlines.length > 0;
+  const lessons = outlines.length;
+  const lessonsDone = outlines.filter((l) => completed.has(l.id)).length;
   const testScore = scores.get(testIdOf(ch.id));
   let status: ChapterStatus;
   if (!written) status = 'planned';
-  else if ((testScore ?? 0) >= PASS_MARK || (lessonsDone === lessons && !ch.test?.length)) status = 'done';
+  else if ((testScore ?? 0) >= PASS_MARK || (lessonsDone === lessons && !testCount(ch))) status = 'done';
   else if (lessonsDone > 0 || testScore !== undefined) status = 'started';
   else status = 'todo';
   return { chapter: ch, written, lessons, lessonsDone, testScore, status };
@@ -79,7 +115,7 @@ export function chapterProgress(ch: CourseChapter, completed: ReadonlyMap<string
 export interface NextInBook {
   chapter: CourseChapter;
   /** The lesson to open next; undefined means the chapter test is next. */
-  lesson?: CourseLesson;
+  lesson?: LessonOutline;
 }
 
 export interface BookProgress {
@@ -97,7 +133,7 @@ export function bookProgress(book: CourseBook, completed: ReadonlyMap<string, nu
   let next: NextInBook | undefined;
   for (const c of chapters) {
     if (!c.written || c.status === 'done') continue;
-    const lesson = c.chapter.lessons!.find((l) => !completed.has(l.id));
+    const lesson = lessonOutlines(c.chapter).find((l) => !completed.has(l.id));
     next = { chapter: c.chapter, lesson };
     break;
   }
