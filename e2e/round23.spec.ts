@@ -1,3 +1,5 @@
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
 import { expect, test, type Page } from '@playwright/test';
 import { enterPin, expectNoSeriousA11y, noHorizontalScroll, seed, tid } from './helpers';
 
@@ -101,8 +103,11 @@ test('a planned chapter shows its plan and the steps that already teach it; anot
   await seed(page, { children: [{ name: 'Asha', birth: '2016-05' }] });
   await page.goto('/learn/child-0/book/history');
   await expect(tid(page, 'course-contents')).toBeVisible();
-  // Chapter 1 is written; chapter 5 is still planned.
-  await tid(page, 'chapter-hi-911-c05').click();
+  // Chapter 1 is written; the first chapter still planned is taken from the book file, so the test keeps working as
+  // more chapters are written (round 27 wrote chapter 5, which this test used to open).
+  const history = JSON.parse(readFileSync(join(__dirname, '..', 'content', 'course', 'history-9-11.json'), 'utf8'));
+  const planned = history.chapters.find((c: { lessons?: unknown[] }) => !c.lessons?.length).id as string;
+  await tid(page, `chapter-${planned}`).click();
   await expect(tid(page, 'course-chapter')).toBeVisible();
   await expect(tid(page, 'chapter-planned')).toBeVisible();
   await page.goto('/learn/child-0/book/science?band=12-14');
