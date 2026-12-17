@@ -35,7 +35,7 @@ const R26_ENGLISH = [
   'ma-1517-c07', 'ma-1517-c08', 'sc-911-c08', 'sc-1214-c07', 'sc-1214-c08', 'sc-1517-c07', 'sc-1517-c08', 'ge-1517-c04',
 ];
 /** Chapter 3s translated in full in both languages this round. */
-const R26_C03 = ['ma-35-c03', 'ma-68-c03', 'ma-911-c03', 'ma-1214-c03', 'ma-1517-c03', 'sc-35-c03', 'sc-68-c03', 'sc-911-c03', 'sc-1214-c03', 'sc-1517-c03'];
+const R26_C03 = ['ma-35-c03', 'ma-68-c03', 'ma-911-c03', 'ma-1214-c03', 'ma-1517-c03', 'sc-35-c03', 'sc-68-c03', 'sc-911-c03', 'sc-1214-c03', 'sc-1517-c03', 'hi-35-c03', 'hi-68-c03', 'hi-911-c03', 'hi-1214-c03', 'hi-1517-c03'];
 
 describe('round 26: the 13 English chapters left over from round 25 (D-176, D-177)', () => {
   it('are written, their plan is their lesson titles, and each has a chapter test', () => {
