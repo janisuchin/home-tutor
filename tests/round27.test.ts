@@ -49,8 +49,8 @@ const R27_ENGLISH = [
 ];
 /** Chapter 4s translated in full this round, per language. */
 const R27_C04: Record<'hi' | 'gu', string[]> = {
-  hi: ['ma-35-c04', 'ma-68-c04', 'ma-911-c04', 'ma-1214-c04', 'ma-1517-c04', 'sc-35-c04', 'sc-68-c04', 'sc-911-c04', 'sc-1214-c04', 'sc-1517-c04', 'hi-35-c04', 'hi-68-c04', 'hi-911-c04', 'hi-1214-c04', 'hi-1517-c04', 'ge-35-c04', 'ge-68-c04', 'ge-911-c04'],
-  gu: ['ma-35-c04', 'ma-68-c04', 'ma-911-c04', 'ma-1214-c04', 'ma-1517-c04', 'sc-35-c04', 'sc-68-c04', 'sc-911-c04', 'sc-1214-c04', 'sc-1517-c04', 'hi-35-c04', 'hi-68-c04', 'hi-911-c04', 'hi-1214-c04', 'hi-1517-c04', 'ge-35-c04', 'ge-68-c04', 'ge-911-c04'],
+  hi: ['ma-35-c04', 'ma-68-c04', 'ma-911-c04', 'ma-1214-c04', 'ma-1517-c04', 'sc-35-c04', 'sc-68-c04', 'sc-911-c04', 'sc-1214-c04', 'sc-1517-c04', 'hi-35-c04', 'hi-68-c04', 'hi-911-c04', 'hi-1214-c04', 'hi-1517-c04', 'ge-35-c04', 'ge-68-c04', 'ge-911-c04', 'ge-1214-c04', 'ge-1517-c04'],
+  gu: ['ma-35-c04', 'ma-68-c04', 'ma-911-c04', 'ma-1214-c04', 'ma-1517-c04', 'sc-35-c04', 'sc-68-c04', 'sc-911-c04', 'sc-1214-c04', 'sc-1517-c04', 'hi-35-c04', 'hi-68-c04', 'hi-911-c04', 'hi-1214-c04', 'hi-1517-c04', 'ge-35-c04', 'ge-68-c04', 'ge-911-c04', 'ge-1214-c04', 'ge-1517-c04'],
 };
 
 describe('round 27: twelve English chapters (D-181, D-182)', () => {
@@ -132,7 +132,8 @@ describe('round 27: twelve English chapters (D-181, D-182)', () => {
 });
 
 describe('round 27: Hindi and Gujarati (D-183, D-184)', () => {
-  it('the chapter 4s translated this round read in full', () => {
+  it('the chapter 4s translated this round read in full: all 20 books in both languages', () => {
+    for (const lang of ['hi', 'gu'] as const) expect(new Set(R27_C04[lang]).size, lang).toBe(20);
     for (const lang of ['hi', 'gu'] as const) for (const id of R27_C04[lang]) expect(fullIn(lang, id), `${lang} ${id}`).toBe(true);
   });
 
