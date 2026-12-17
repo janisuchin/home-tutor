@@ -828,3 +828,60 @@ Please check, as a reviewer (Gujarati):
       વિશે વધુ કહી શકો? start the same way as the closed ones; kind questions = પ્રેમભર્યા પ્રશ્નો where
       the app elsewhere says માયાળુ for kind; the past and future forms to the child are masculine
       plural, as in chapter 1.
+
+### Round 26: chapter 2 of every book, and chapter 3
+
+Round 26 finished chapter 2 of every book in both languages (history 12-14 and 15-17 and every geography
+book, D-178) and translated chapter 3 of every book (D-178), and the contents of the 13 new English
+chapters (maths 15-17 and science 9-11 to 15-17 chapters 7 and 8, geography chapter 4, D-177). Every file
+was drafted by one helper and rechecked by another, who worked every question again (notes in
+`docs/research/course-checks/notes-r26-tr-*.md` and `notes-r26-toc-*.md`). The draft check now runs the
+house glossary too (D-179). They are in `<lang>-class-book.csv`. Done:
+
+- [x] A century is a सदी / સદી and a decade a दशक / દાયકો in every chapter 3 (1800ની સદી, 1970નો દાયકો).
+- [x] Millions without a digit = दसियों लाख / કેટલાય મિલિયન, never लाखों / લાખો (hundreds of thousands);
+      an exact hundred thousand stays एक लाख / એક લાખ.
+- [x] Hindi eagle = उकाब (चील is the kite); wings डैने and feathers पंख, as round 25 settled.
+- [x] Names that read as words carry a name marker at their first mention (रोज़ा, एसी, जो; રોઝા, કોફી,
+      લૂ-નન્ના); Enheduanna is the first of all the authors whose names we know, not the first woman writer.
+- [x] Gujarati science 15-17: volume is કદ and cube સમઘન in chapters 2 and 3 alike (chapter 2 said ઘનફળ
+      and ઘન).
+- [x] Hindi villein = भूदास, apart from the key word serf = कृषिदास (विलेन read as the film villain).
+
+Please check, as a reviewer (Hindi):
+
+- [ ] the map letter W (water) is न for नल (tap) in geography 6-8 chapter 2.
+- [ ] enhanced greenhouse effect = वर्धित ग्रीनहाउस प्रभाव (new key word); precipitation = वर्षण.
+- [ ] number-line jumps = कूद (key word, maths 6-8 chapter 3).
+- [ ] meridian = मध्याह्न रेखा (the app's word, 33 uses); NCERT says याम्योत्तर: add it in brackets once?
+- [ ] history 12-17 chapter 3: ethnic = नृजातीय; names as NCERT class 10 writes them (ज्युसेपे मेत्सिनी,
+      गैरीबॉल्डी, मैटरनिख, ज़ॉलवेराइन, विल्हेल्म प्रथम as the English says Wilhelm I); confederation =
+      परिसंघ (NCERT महासंघ, kept apart from the key word federation संघ); customs union = सीमा-शुल्क का
+      साझा समझौता; Lost Cause = 'हारा हुआ मक़सद'; vassal = अधीनस्थ (NCERT दास reads as slave).
+- [ ] history 3-11 chapter 3: the rebus examples आरा + आम = आराम and कान + ऊन = क़ानून in place of the
+      English puns; 1st century CE = ईसवी सन् की 1ली सदी (the digit stays for the number check).
+- [ ] science 12-17 chapter 3: pivot आलंब (glossed once), sieve plates चालनी पट्टिकाएँ (the kitchen sieve
+      stays छलनी), oxygenated ऑक्सीजनित in 15-17 and ऑक्सीजन से भरपूर in 12-14; the memory tricks
+      'ध' से धमनी, 'ध' से धकेलना.
+- [ ] geography 12-14 chapter 3: compaction = संहनन (दबकर कसना), kept apart from the key word condensation
+      संघनन; sediment तलछट (अवसाद); ITCZ = अंतः उष्णकटिबंधीय अभिसरण क्षेत्र; cumulonimbus कपासी-वर्षी;
+      heatwave is the key word लू and the loo winds लू नाम की पवनें.
+
+Please check, as a reviewer (Gujarati):
+
+- [ ] the scale 1:50 000 read aloud as એક ગુણોત્તર પચાસ હજાર (geography 9-11 chapter 2); the line
+      symbol લીટી-સંકેત; the map letter W = ન for નળ.
+- [ ] enhanced greenhouse effect = વધેલી ગ્રીનહાઉસ અસર; precipitation = વર્ષણ; science volume = કદ
+      (maths solid shapes ઘનફળ); millions = કેટલાય મિલિયન; immigrants = સ્થળાંતરિત (not વસાહતી).
+- [ ] sieve = ચારણી (with the verb ચાળવું) in maths and science; arc = ચાપ; curve = વક્ર in maths 15-17
+      (the list's વળાંક is the pen-stroke sense, next to the key word વળાંક-બિંદુ).
+- [ ] science 3-11 chapter 3: the identification key = સૂચિ (the house word); tuber = ગ્રંથિલ, pollen tube
+      પરાગનલિકા and nymph અર્ભક (GSEB); garden balsam = ગુલમેંદી.
+- [ ] science 12-17 chapter 3: vascular bundles = વાહીપુલો (the recheck suggested વાહિપુલો, after
+      વાહિની; neither is in the app yet); pivot = આધારબિંદુ (the GSEB lever word).
+- [ ] history 12-17 chapter 3: Mazzini મેઝિની, Garibaldi ગેરીબાલ્ડી, Cavour કાવૂર, Zollverein
+      ઝોલવેરાઇન (new to the app); homage = તાબેદારીની વિધિ; villeins = વેઠિયા ખેડૂતો (serf ભૂદાસ);
+      confederation = મહાસંઘ, apart from the key word federation સંઘ; the 1857 event = 1857નો વિપ્લવ as
+      the book's contents write it (a generic revolt is the key word બળવો).
+- [ ] history 3-11 chapter 3: the rebus examples હળ + દર = હળદર and કાન + ઊન = કાનૂન; cousin =
+      પિતરાઈ ભાઈ-બહેન where the English gives no gender.
