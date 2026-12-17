@@ -50,7 +50,7 @@ const R27_ENGLISH = [
 /** Chapter 4s translated in full this round, per language. */
 const R27_C04: Record<'hi' | 'gu', string[]> = {
   hi: ['ma-35-c04', 'ma-68-c04', 'ma-911-c04', 'ma-1214-c04', 'ma-1517-c04', 'sc-35-c04', 'sc-68-c04', 'sc-911-c04', 'sc-1214-c04', 'sc-1517-c04', 'hi-35-c04', 'hi-68-c04', 'hi-911-c04'],
-  gu: ['ma-35-c04', 'ma-68-c04', 'ma-911-c04', 'ma-1214-c04', 'ma-1517-c04', 'sc-35-c04', 'sc-68-c04', 'sc-911-c04'],
+  gu: ['ma-35-c04', 'ma-68-c04', 'ma-911-c04', 'ma-1214-c04', 'ma-1517-c04', 'sc-35-c04', 'sc-68-c04', 'sc-911-c04', 'sc-1214-c04', 'sc-1517-c04'],
 };
 
 describe('round 27: twelve English chapters (D-181, D-182)', () => {
@@ -143,6 +143,15 @@ describe('round 27: Hindi and Gujarati (D-183, D-184)', () => {
     const gu = JSON.stringify(text('gu', 'science-3-5').chapters['sc-35-c09']);
     expect(gu).toMatch(/ઊંચો અને નીચો સૂર/);
     expect(gu).not.toMatch(/ઊંચો અવાજ/);
+  });
+
+  it('name the electric lamp of a practical લૅમ્પ in Gujarati, never the oil lamp દીવો', () => {
+    const book = (key: string) => text('gu', key).chapters as Record<string, unknown>;
+    for (const [key, id] of [['science-9-11', 'sc-911-c04'], ['science-9-11', 'sc-911-c15'], ['science-12-14', 'sc-1214-c02'], ['science-12-14', 'sc-1214-c04'], ['science-12-14', 'sc-1214-c16'], ['science-15-17', 'sc-1517-c04']]) {
+      const s = JSON.stringify(book(key)[id]);
+      expect(s, id).not.toMatch(/દીવો|દીવા(?![લળ])/);
+    }
+    expect(JSON.stringify(book('science-15-17')['sc-1517-c04'])).toMatch(/લૅમ્પ/);
   });
 
   it('match one to one until the things run out in maths 3-5 chapter 4 lesson 1, in English and in the translations', () => {
