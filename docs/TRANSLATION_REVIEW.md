@@ -891,3 +891,76 @@ Please check, as a reviewer (Gujarati):
       and scrub). No GSEB book was found online to confirm અપપર્ણન (exfoliation), અપઘર્ષણ (abrasion),
       આચ્છાદન (mulch), હોરાઇઝન (soil horizons), પશ્ચિમિયા પવનો (westerlies), કેટેગરી and વિન્ડ શિયર; each is
       explained in plain words where it first appears.
+
+### Round 27: chapter 4 of every book, and the contents of the twelve new chapters
+
+Round 27 translated chapter 4 of every book in both languages (D-183) and the contents of the twelve new
+English chapters (maths and science 3-5 chapter 9, history and geography chapter 5, D-181). Every file
+was drafted by one helper and rechecked by another, who worked every question again (notes in
+`docs/research/course-checks/notes-r27-tr-*.md` and `notes-r27-toc-*.md`). English slips the
+translators found were fixed in the English first (D-184). They are in `<lang>-class-book.csv`. Done:
+
+- [x] Pitch is ऊँचा/नीचा सुर and ઊંચો/નીચો સૂર, never ऊँची आवाज़ (which reads as loud); light source प्रकाश
+      स्रोत / પ્રકાશનો સ્રોત; the Gujarati calendar પંચાંગ (science 3-5 chapter 9, history 6-8 chapter 5).
+- [x] Integers are पूर्णांक / પૂર્ણાંક wherever negative numbers are meant, never पूरी संख्या / પૂર્ણ સંખ્યા
+      (whole numbers are never negative in NCERT and GSEB terms); the English says integers there too.
+- [x] Gujarati: an electric lamp is લૅમ્પ, never દીવો (an oil lamp with a flame), in the practicals and their
+      safety lines and in five lines merged earlier (teach tips, the microscope lamp).
+- [x] Gujarati: satisfy an inequality is સંતોષવું (the draft's સમાધાન કરવું reads as making a compromise).
+- [x] ma'at is माअत / માઆત, never मात / માત (defeat); a sheet of paper is never તાવ (fever).
+- [x] Versailles is વર્સાય in Gujarati everywhere (as Hindi वर्साय); the United Nations is સંયુક્ત રાષ્ટ્ર.
+- [x] With the one key word થડ for stem, the lines that teach that a tree trunk is a stem are reworded so they
+      do not read as a trunk is a trunk.
+- [x] Names that read as words carry a frame at the first mention (Hindi एसी नाम की लड़की; Gujarati હવાના
+      શહેર, સુવા શહેર, મલિક નામનો એક છોકરો, શ્રી ઇટો); van Helmont is वान हेल्मोंट / વાન હેલ્મોન્ટ.
+- [x] Hindi history 15-17: Origin in source analysis is the book's key word मूल (chapter 3 said उत्पत्ति in five
+      steps).
+- [x] Hindi: the sea floor is समुद्र की तली, never समुद्र तल (sea level), in geography 12-14 chapter 4 (11 places)
+      and in science 12-14 chapter 1 (Wegener's sea-floor evidence, 6 lines; tested); the Arabian Plate is अरेबियन प्लेट
+      (NCERT), apart from अरब प्रायद्वीप; the earthquake drill drops to the floor (झुककर फ़र्श पर नीचे बैठ जाओ).
+- [x] Gujarati geography 15-17 chapter 4: the 1600s, 1700s and 1800s are centuries (ની સદી), never ના દાયકા; species is
+      the house word જાતિ and a coral reef પરવાળાનો ખડક; the earthquake drill drops to the floor (ફરસ પર નીચે બેસી જાઓ)
+      and holds on until the shaking stops; the tutor steps say the child (બાળક) as chapter 3 does.
+- [x] The atlas index questions of geography 9-11 chapter 4 say plainly that the order is the English spelling,
+      as in an English atlas; lines where અમેરિકા means the country say so.
+
+Please check, as a reviewer (Hindi):
+
+- [ ] maths 12-17 chapter 4: currency written number first (150 दिरहम, 3450 रुपये) with AED and INR as a gloss
+      once; constant of proportionality समानुपातिकता अचर, elimination method विलोपन विधि, critical values
+      क्रांतिक मान, repeated root दोहरा मूल, break-even बराबरी बिंदु.
+- [ ] science 12-17 chapter 4: palisade खंभ परत, guard cells द्वार कोशिकाएँ, vascular bundles संवहन बंडल, sieve
+      tubes चालनी नलिकाएँ, carpel स्त्रीकेसर, villi दीर्घरोम, metabolism उपापचय; formula-only lines carry a short
+      Hindi tag (संतुलित: ...) because the draft check wants Devanagari in them.
+- [ ] history 9-11 chapter 4 (ancient Egypt): the hieroglyph sound signs as Devanagari letters (उल्लू = म, शेर = ल,
+      चौकी = प); Ptolemy टॉलेमी with the Greek प्तोलेमाइओस so that p comes first; the rebus आरा + आम = आराम.
+- [ ] history 6-8 chapter 4: sources agree / disagree = मेल खाना / मेल न खाना.
+- [ ] history 12-14 chapter 4 (the Mongols): चिंगिस (चंगेज़) ख़ान, ओगेदेई, हुलेगू (हलाकू), गोल्डन होर्ड ('सुनहरा
+      डेरा'), 'तातार जुआ', ओझा (शमन); history 15-17 chapter 4: League bodies महासभा, परिषद, सचिवालय;
+      'कटी-छँटी जीत' (mutilated victory); 'पीठ में छुरा'.
+- [ ] geography 12-17 chapter 4: करोड़ों for tens of millions and सैकड़ों मिलियन for hundreds of millions (no digit
+      beside them); exposure संपर्क and maladaptation कुअनुकूलन (both explained at first use); 1600 वाली सदी for the
+      1600s.
+- [ ] geography 9-11: mountain range पर्वत श्रृंखला (key-word list) while chapter 10's contents write पर्वत
+      शृंखला; landlocked स्थलरुद्ध.
+
+Please check, as a reviewer (Gujarati):
+
+- [ ] stem = થડ (the house word) where GSEB science says પ્રકાંડ; settle one word with the reviewer.
+- [ ] maths 15-17: curve = વક્ર (a book exception to the list's વળાંક, as round 26); critical values
+      નિર્ણાયક કિંમતો; break-even નફો-નુકસાન વગરનું બિંદુ; strict sign બરાબર વગરનું ચિહ્ન; melon ટેટી.
+- [ ] science 12-17 chapter 4: palisade / spongy લંબોતક / શિથિલોતક, mesophyll પર્ણમધ્ય પેશી, sieve tubes
+      ચારણી-નળીઓ, vascular bundles વાહીપુલો (the round 26 item), sex cell જનનકોષ, gametes જન્યુઓ, ventilation
+      શ્વાસોચ્છ્વાસ (વેન્ટિલેશન); the phloem memory trick told as અન્નવાહક carries અન્ન, જલવાહક carries જલ;
+      balsam ગુલમેંદી without touch-me-not (which names લજામણી in India).
+- [ ] history 9-11 chapter 4: Upper / Lower Egypt ઉપલું / નીચલું ઇજિપ્ત; the sound signs as Gujarati letters;
+      the rebus હળ + દર = હળદર.
+- [ ] history 12-17 chapter 4: the League Council કાઉન્સિલ apart from the UN Security Council સલામતી સમિતિ and a
+      conference પરિષદ; Golden Horde 'સોનેરી છાવણી'; Neuilly ન્યુઇલી, Sèvres સેવ્ર, Trianon ટ્રિયાનોન.
+- [ ] geography 12-17 chapter 4: the Arabian Plate અરબી તકતી (as અરબી સમુદ્ર); the sea floor દરિયાનું તળિયું as chapter 3,
+      with sea-floor spreading સમુદ્રતળ વિસ્તરણ defined at first use, and sea level દરિયાની સપાટી; plate tectonics as a theory
+      ભૂસ્તરીય તકતીઓનો સિદ્ધાંત; anticline / syncline અપનતિ / અભિનતિ; exposure સંપર્ક, maladaptation ખોટું અનુકૂલન, coral
+      bleaching પરવાળાંનું વિરંજન, sunspot સૌર કલંક (all new in the app); the contents of climate change (for the adult)
+      say students વિદ્યાર્થીઓ while the tutor steps say the child.
+- [ ] geography: model મૉડેલ in geography 3-5 (the book's plan line; the key-word list has મૉડલ); landlocked
+      ભૂમિબદ્ધ (or ભૂમિબંધ); physical map ભૌતિક નકશો (GSEB પ્રાકૃતિક નકશો).
