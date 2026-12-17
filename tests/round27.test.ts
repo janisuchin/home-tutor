@@ -50,7 +50,7 @@ const R27_ENGLISH = [
 /** Chapter 4s translated in full this round, per language. */
 const R27_C04: Record<'hi' | 'gu', string[]> = {
   hi: ['ma-35-c04', 'ma-68-c04', 'ma-911-c04', 'ma-1214-c04', 'ma-1517-c04', 'sc-35-c04', 'sc-68-c04', 'sc-911-c04', 'sc-1214-c04', 'sc-1517-c04', 'hi-35-c04', 'hi-68-c04', 'hi-911-c04', 'hi-1214-c04', 'hi-1517-c04'],
-  gu: ['ma-35-c04', 'ma-68-c04', 'ma-911-c04', 'ma-1214-c04', 'ma-1517-c04', 'sc-35-c04', 'sc-68-c04', 'sc-911-c04', 'sc-1214-c04', 'sc-1517-c04', 'hi-35-c04', 'hi-68-c04', 'hi-911-c04', 'hi-1214-c04', 'hi-1517-c04'],
+  gu: ['ma-35-c04', 'ma-68-c04', 'ma-911-c04', 'ma-1214-c04', 'ma-1517-c04', 'sc-35-c04', 'sc-68-c04', 'sc-911-c04', 'sc-1214-c04', 'sc-1517-c04', 'hi-35-c04', 'hi-68-c04', 'hi-911-c04', 'hi-1214-c04', 'hi-1517-c04', 'ge-35-c04', 'ge-68-c04', 'ge-911-c04'],
 };
 
 describe('round 27: twelve English chapters (D-181, D-182)', () => {
