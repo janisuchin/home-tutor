@@ -187,4 +187,22 @@ describe('round 27: Hindi and Gujarati (D-183, D-184)', () => {
       expect(s, lang).not.toMatch(bad);
     }
   });
+
+  it('write the sea floor in Hindi as समुद्र की तली, never समुद्र तल (sea level), wherever the English says sea floor', () => {
+    const pairs = (en: unknown, hi: unknown, out: [string, string][] = []): [string, string][] => {
+      if (typeof en === 'string' && typeof hi === 'string') out.push([en, hi]);
+      else if (en && hi && typeof en === 'object' && typeof hi === 'object')
+        for (const k of Object.keys(hi as object)) pairs((en as Record<string, unknown>)[k], (hi as Record<string, unknown>)[k], out);
+      return out;
+    };
+    let seen = 0;
+    for (const [key, id] of [['science-12-14', 'sc-1214-c01'], ['geography-12-14', 'ge-1214-c04']]) {
+      for (const [en, hi] of pairs(chapter(id), text('hi', key).chapters[id])) {
+        if (!/sea[- ]?floor/i.test(en) || /sea level/i.test(en)) continue;
+        seen++;
+        expect(hi, `${id}: ${en}`).not.toMatch(/समुद्र तल/);
+      }
+    }
+    expect(seen).toBeGreaterThanOrEqual(8);
+  });
 });
