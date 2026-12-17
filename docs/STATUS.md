@@ -18,6 +18,20 @@ translation draft check runs the house glossary. Rounds 1 to 25 are summarised b
   (0001 to 0005 exist), **no Durable Object change** and no app code change: only content (the class books
   and their Hindi and Gujarati files) and the translation draft check. Then:
   `E2E_BASE_URL=https://home-tutor.german-journey.workers.dev E2E_UNLOCKED_URL=https://home-tutor-unlocked.german-journey.workers.dev npx playwright test`.
+- **Round 26 is live on both editions** (deployed from the PC on 2026-12-17, 07:35-07:36 UTC, main
+  922436c; no migration, No migrations to apply on both). Health (the right edition on each), the
+  classroom WebSocket, the live service worker (b962b94230 normal, acfad16fc8 review) and the split class
+  books (the new geography 15-17 chapter 4 and science 12-14 chapter 8 parts, the Gujarati geography 15-17
+  and Hindi geography 12-14 chapter 3 parts, the Gujarati geography 15-17 contents) were checked on both;
+  CI green on the branch and on main. Live e2e from the PC: **212 of 214 in the first full run** (6.5
+  min), all 6 round 26 tests among them. Teach together on the phone failed with one error, at its clean-up:
+  the request that deletes its test account got a reset connection (ECONNRESET, the PC's link to workers.dev
+  as in earlier rounds), so the no-leftovers check found that one example.org account; it was deleted at
+  once with the test's own session token, on the normal edition only. The teach together rerun after 08:00 UTC (the next sign-up hour) passed 4 of 4 (phone and
+  desktop, with the no-leftovers check), so every live test passed in at least one run. Databases after: normal
+  edition 0 accounts, 0 records, 0 tutor notes (this run's 9 rate-limit rows deleted, 29
+  older harmless test rows remain); review edition unchanged (the owner's account: 1 session, 34 records,
+  1 passkey; 0 tutor notes; one more harmless rate-limit row from the checks, 7 in all).
 - **Round 25 was live on both editions** (deployed from the PC on 2026-12-16, 18:05-18:07 UTC, main
   5f52cab; no migration, No migrations to apply on both). Health (the right edition on each), the
   classroom WebSocket, the live service worker (bd94269e6d normal, 2187b9f453 review) and the split class
