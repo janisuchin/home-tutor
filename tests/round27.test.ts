@@ -49,7 +49,7 @@ const R27_ENGLISH = [
 ];
 /** Chapter 4s translated in full this round, per language. */
 const R27_C04: Record<'hi' | 'gu', string[]> = {
-  hi: ['ma-35-c04', 'ma-68-c04', 'ma-911-c04', 'ma-1214-c04', 'ma-1517-c04', 'sc-35-c04', 'sc-68-c04', 'sc-911-c04', 'sc-1214-c04', 'sc-1517-c04'],
+  hi: ['ma-35-c04', 'ma-68-c04', 'ma-911-c04', 'ma-1214-c04', 'ma-1517-c04', 'sc-35-c04', 'sc-68-c04', 'sc-911-c04', 'sc-1214-c04', 'sc-1517-c04', 'hi-35-c04', 'hi-68-c04', 'hi-911-c04'],
   gu: ['ma-35-c04', 'ma-68-c04', 'ma-911-c04', 'ma-1214-c04', 'ma-1517-c04', 'sc-35-c04', 'sc-68-c04', 'sc-911-c04'],
 };
 
@@ -155,5 +155,13 @@ describe('round 27: Hindi and Gujarati (D-183, D-184)', () => {
       const t = text(lang, 'mathematics-3-5').chapters['ma-35-c04'] as { lessons: { together: { question: string }[] }[] };
       expect(t.lessons[0].together[0].question, lang).toMatch(lang === 'hi' ? /ख़त्म होने तक/ : /ખૂટી જાય|ખલાસ|પૂરા થાય|પતી જાય/);
     }
+  });
+
+  it('ask before giving the answer in the tutor hint of history 3-5 chapter 4 lesson 4', () => {
+    const hint = chapter('hi-35-c04').lessons![3].tutor.ifStuck;
+    expect(hint).toMatch(/could only do one thing\. Which one\?' \(Talking\.\)/);
+    expect(hint).not.toMatch(/one thing: talk/);
+    const hi = (text('hi', 'history-3-5').chapters['hi-35-c04'] as { lessons: { tutor: { ifStuck: string } }[] }).lessons[3].tutor.ifStuck;
+    expect(hi).toMatch(/कौन-सा\?' \(बात करना।\)/);
   });
 });
