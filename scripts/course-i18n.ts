@@ -43,6 +43,7 @@ import { join } from 'node:path';
 import { AGE_BANDS, COURSE_SUBJECTS, type CheckQuestion, type CourseBook, type CourseChapter, type CourseLesson } from '../src/core/content-types';
 import { bookKey, isWritten, parseChapterId } from '../src/core/course';
 import { checkActivityTranslation } from './activity-i18n';
+import { findSlips, GLOSSARY_FILE, HOUSE_LANGS, houseRules, loadGlossary, strings, type HouseLang } from './house-glossary';
 import { LESSON_SCRIPTS } from './lesson-i18n';
 
 export const COURSE_I18N_LANGS = ['hi', 'gu'] as const;
@@ -239,8 +240,39 @@ export function checkBookTranslation(book: CourseBook, data: CourseI18nFile, nam
 
 // ---- drafts (the helpers translate one chapter, or the contents of one book, per file) ----
 
-/** A chapter draft is { id, ...chapter translation }; a contents draft is { book, intro, chapters: { id: toc } }. */
+/**
+ * A chapter draft is { id, ...chapter translation }; a contents draft is { book, intro, chapters: { id: toc } }.
+ * Round 26: a draft also passes the house glossary (D-162) as it will in its book file, so a form the
+ * validator refuses (नुकसान for नुक़सान) is found by the helper and not after the merge.
+ */
 export function checkDraft(root: string, lang: string, file: string, books = readBooks(root)): string[] {
+  const errors = checkDraftShape(root, lang, file, books);
+  if (errors.length) return errors;
+  return draftHouseSlips(root, lang, file, JSON.parse(readFileSync(file, 'utf8')) as Record<string, unknown>);
+}
+
+/** The house glossary's forms to avoid in a draft, each at the path its text will have in the book file. */
+export function draftHouseSlips(root: string, lang: string, file: string, d: Record<string, unknown>): string[] {
+  if (!(HOUSE_LANGS as readonly string[]).includes(lang) || !existsSync(join(root, GLOSSARY_FILE))) return [];
+  const rules = houseRules(loadGlossary(root), lang as HouseLang);
+  let place: string;
+  let text: unknown;
+  if (typeof d.book === 'string') {
+    place = courseI18nName(lang, d.book);
+    text = { intro: d.intro, chapters: d.chapters };
+  } else {
+    const p = parseChapterId(String(d.id))!;
+    const { id, ...rest } = d;
+    place = `${courseI18nName(lang, bookKey(p.subject, p.band))}/chapters/${id}`;
+    text = rest;
+  }
+  const out: string[] = [];
+  for (const [path, s] of strings(text, '', []))
+    for (const slip of findSlips(s, rules, place + path)) out.push(`${file}${path}: ${slip.avoid} -> ${slip.use} (house glossary)`);
+  return out;
+}
+
+function checkDraftShape(root: string, lang: string, file: string, books: Map<string, CourseBook>): string[] {
   const errors: string[] = [];
   let d: Record<string, unknown>;
   try {

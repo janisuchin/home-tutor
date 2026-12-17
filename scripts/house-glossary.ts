@@ -229,7 +229,7 @@ export function houseFiles(root: string, lang: HouseLang): string[] {
   return [...json, ...extra, ...games].sort();
 }
 
-function strings(v: unknown, path: string, out: [string, string][]): [string, string][] {
+export function strings(v: unknown, path: string, out: [string, string][]): [string, string][] {
   if (typeof v === 'string') out.push([path, v]);
   else if (Array.isArray(v)) v.forEach((x, i) => strings(x, `${path}/${i}`, out));
   else if (v && typeof v === 'object') for (const [k, x] of Object.entries(v)) strings(x, `${path}/${k}`, out);
