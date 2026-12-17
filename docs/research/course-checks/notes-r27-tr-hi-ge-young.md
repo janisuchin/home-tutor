@@ -1,0 +1,33 @@
+# Round 27 recheck: Hindi geography chapter 4 (3-5, 6-8, 9-11)
+
+One line per fix: chapter, where, what was wrong, what it says now. Lessons, pages, examples and items are counted from 1.
+
+## ge-35-c04 (land and water)
+
+- Lesson 4 page 3 check explain and test item 9 explain (style, number order kept): "लगभग 7 हिस्से, हर 10 में से, पानी हैं" read awkwardly; now "पृथ्वी की बाहरी सतह के लगभग 7 हिस्से पानी हैं, हर 10 हिस्सों में से।"
+- Lesson 2 tutor stretch (style): "अगर तुम ... चढ़ो, तो ... क्यों ले जाते हो?" mixed two moods; now "अगर तुम किसी पहाड़ पर चढ़ते हो, तो धूप वाले दिन भी गरम कोट क्यों ले जाते हो?"
+- Checked, no change: Kilimanjaro "snow and ice on top" = बर्फ़ (covers both) is fine. The lesson 3 water safety page (stay close, never into water alone, never drink river, lake or sea water) and the lesson 3 activity safety line (the grown-up pours; wipe spills; never leave a young child alone with water, even a tray; sand away from eyes and mouths; wash hands) are as strong as the English, and the "never leave a young child" part speaks to the adult (छोड़ें), as the English does. Island = टापू and mountain range = पर्वत श्रृंखला as the key-word list writes them. Every question keeps its one right option.
+
+## ge-68-c04 (my local area)
+
+- Lesson 3 example 1 step 2 (style): "लोगों को पीछे रख सकते हैं" was a word-for-word "keep people back"; now "लोगों को दूर रख सकते हैं".
+- Checked, no change: the corrected English of lesson 4 example 2 step 3 (the home, singular) is already "स्कूल, घर, दुकान, पुल, पार्क और क्लिनिक लोगों ने बनाए", and the answer also has one घर. The Lakeside grid questions (south = park, north = woods, west = river, school from clinic = north, bridge + east 2 = clinic, 3 physical features) each keep one right option. The road and outdoor safety lines (go with your grown-up, hold hands near roads, stay on the pavement, cross only at a crossing together, keep away from water edges, go early or late in hot weather with a hat and water; map apps only with the grown-up; never share the address, map or home photos online; talk to people only with the grown-up there, enter a workplace only when invited) are as strong as the English. Mr Ito श्री इतो, Juan हुआन, Malik मलिक are fine.
+- Note (no change): the tutor steps of this chapter and of ge-911-c04 drop the English "Say: / Ask: / Show: / Do:" labels where the label does not fit the line ("Ask: let the child do the practice alone" became "बच्चे को अभ्यास अकेले करने दें"), and keep पूछें: where a question follows. No instruction is lost; chapters 1 to 3 of the 6-8 and 9-11 books have almost no labels, so the chapter still reads like its book. ge-35-c04 keeps the labels, as its book's chapters do.
+
+## ge-911-c04 (countries and cities of the world)
+
+- Lesson 1 page 3 text (meaning, flag 1): "in alphabetical order, from A to Z" did not say whose alphabet, while the names are in Devanagari (in Devanagari order लंदन would come before लागोस); now adds "(अंग्रेज़ी एटलस में यह क्रम नामों की अंग्रेज़ी स्पेलिंग से चलता है)".
+- Lesson 1 page 4 text (meaning, flag 1): "जगहें A से Z के क्रम में" now "जगहें उनकी अंग्रेज़ी स्पेलिंग के हिसाब से A से Z के क्रम में", so "लागोस (Lagos) लीमा (Lima) से पहले, लीमा लंदन (London) से पहले" is true as written.
+- Lesson 1 example 3 problem (question, flag 1): now "...जिसमें वे अंग्रेज़ी एटलस की अनुक्रमणिका में मिलेंगी"; the steps already reason on the Latin letters ("अंग्रेज़ी में चारों L से शुरू होते हैं"), answer लागोस, लाहौर, लीमा, लंदन.
+- Lesson 1 practice 2 question (question, flag 1): now "अंग्रेज़ी एटलस की अनुक्रमणिका में इनमें से कौन-सा नाम पहले आता है?". काहिरा (Cairo) is first by the English spelling and also by the Devanagari order (का before चे and को), so the one right option holds either way.
+- Lesson 3 page 1 text and board 3 (meaning, flag 4): "मिसिसिपी नदी अमेरिका के बीच से होकर..." in a paragraph about the continent North America could read "through the middle of the Americas"; now "संयुक्त राज्य अमेरिका के बीच से होकर" and the board "मिसिसिपी: संयुक्त राज्य अमेरिका से होकर दक्षिण की ओर बहती है" (the house glossary avoids only "USA"; अमेरिका stays everywhere else, where a capital, a border with Canada or a list of countries makes it the country).
+- Lesson 4 page 5 text, practice 7 right option and its explanation (meaning, flag 3): the UK's "cool winters" had become "सर्दियाँ ठंडी होती हैं" (cold) beside Kenya's "no cold winter"; now "हल्की ठंडी सर्दियाँ होती हैं" in all three, so the cool/cold contrast of the English is kept and the right option is still the only right one.
+- Lesson 4 example 2 step 2 and answer, practice 8 question and explanation (meaning): "50 गुना ज़्यादा लोग" did not say compared with whom (the English "as many people" means as Australia); now "ऑस्ट्रेलिया के मुक़ाबले" (and "उससे" in the answer, as the hook says); the numbers and their order are unchanged.
+- Lesson 4 tutor if-stuck (style, flag 5): "1 000 लोगों वाले किसी देश का क्षेत्रफल 10 वर्ग किमी हो" now "अगर किसी देश में 1 000 लोग 10 वर्ग किमी में रहते हों, तो वहाँ प्रति वर्ग किमी 100 लोग हैं" (same number order).
+- Flag 5, checked, no change: "लगभग 6 लोग, हर 10 में से (2024)" (board) and "1.4 अरब से ज़्यादा लोग थे (2024 के आँकड़े)" read naturally enough and keep the English number order; "हर 10 में से 6" would swap the numbers.
+- Flag 2 (no change here): this chapter keeps the key-word list forms पर्वत श्रृंखला (mountain range) and टापू (island). To align: the key-word list line "mountain range पर्वत श्रृंखला" (and its source, the step key words in hi-step-fields-geography.json, plus the few lessons, practice and catalog texts that write श्रृंखला) against ge-911-c10's "range पर्वत शृंखला". The house glossary does not list this word, but its own house term खाद्य शृंखला and 151 of 165 uses in the Hindi content write शृंखला (the dictionary spelling), so the key-word list is the file to change, then ge-35-c04 and ge-911-c04 follow. Island: टापू is the key-word list word and the 6-8 and 9-11 books use it; द्वीप in the 12-14 and 15-17 books is in names (हवाई द्वीप, हिस्पानियोला द्वीप, शहरी ऊष्मा द्वीप), which can stay, but a running "द्वीप पर" in the ge-1214-c04 draft should be checked against टापू.
+- Flags 6 and 7, checked: स्थलरुद्ध is glossed once ("चारों ओर से ज़मीन से घिरे") and used the same way after; तुर्किये follows the English Türkiye (as the 15-17 book writes it). Every capital, continent, largest/smallest and index question keeps one right option; every number, year, decade (1950 के दशक, 1960 के दशक), area, population and compass direction matches the English.
+
+## English slips
+
+- None found in these three chapters (the ge-68-c04 lesson 4 example 2 step 3 correction to "the home" is already followed).
