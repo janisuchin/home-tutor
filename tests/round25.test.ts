@@ -219,7 +219,8 @@ describe('round 25: the chapters written and translated (D-173, D-175)', () => {
   it('house words settled this round stay settled: the Hindi leaf is पत्ती, the Gujarati Ben is બૅન', () => {
     for (const key of ['mathematics-3-5', 'science-3-5', 'science-6-8', 'science-9-11']) {
       const s = JSON.stringify(read(textFile('hi', key)));
-      expect(s.replace(/ताश के पत्ते/g, ''), key).not.toMatch(/पत्त[ाे]/);
+      // cabbage (पत्तागोभी) is another word, not the leaf (round 28)
+      expect(s.replace(/ताश के पत्ते|पत्तागोभी/g, ''), key).not.toMatch(/पत्त[ाे]/);
     }
     for (const key of ['mathematics-3-5', 'science-6-8']) {
       const s = JSON.stringify(read(textFile('gu', key)));
