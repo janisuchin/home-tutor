@@ -152,8 +152,9 @@ describe('the repository', () => {
       for (const f of houseFiles(root, lang).filter((x) => x.endsWith('.json')))
         for (const [p, t] of flat(JSON.parse(readFileSync(join(root, f), 'utf8')), '', []))
           // The railways spread from the 1830s to the 1900s: two decades, as the English means.
-          // The decades lesson of history 6-8 chapter 5 counts 2003 into the 2000s, the decade 2000-2009 (round 28).
-          if (decade.test(t) && !p.includes('hf-l-consequences') && !/hi-68-c05\/lessons\/(1\/examples|2\/tutor\/stretch)/.test(p))
+          // The decades lesson of history 6-8 chapter 5 counts 2003 into the 2000s, the decade 2000-2009, and the 2000s
+          // right after the 1990s are a decade too (round 28).
+          if (decade.test(t.replace(/1990(-| और | અને )2000/gu, '')) && !p.includes('hf-l-consequences') && !/hi-68-c05\/lessons\/(1\/examples|2\/tutor\/stretch)/.test(p))
             found.push(`${f}${p}`);
     expect(found).toEqual([]);
   });
