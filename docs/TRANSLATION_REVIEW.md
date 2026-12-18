@@ -26,7 +26,7 @@ This writes ten CSV files per language into `i18n-review/` (the folder is not co
 | `<lang>-careers.csv` | since round 18, the 55 careers (title, description, three things to try at home) and the words around them: the career families (section headings), the subjects (pills) and the interests (`item` is `families`, `subjects` or `interests` and `field` the English word) | about 340 |
 | `<lang>-books.csv` | since round 19, why each of the 389 books is suggested, its note for adults (191 books have one) and the 68 genre labels on the pills (`item` is the book id, or `genres` with `field` the English genre). The book titles and authors stay as published and are not in the file | about 650 |
 | `<lang>-country-lessons.csv` | since round 20, the full lesson text of the 116 country history activities that are not on a ladder (the 99 of the country catalog and 17 more that already had a translated title); since round 21 also the 107 country geography activities (`ge-in-`, `ge-ae-`, `ge-gb-`, `ge-us-`, `ge-pk-`) and the 19 other core activities that had no lesson text in Hindi or Gujarati (9 science, 3 writing, 2 maths, 2 reading, 2 money and the world map and compass item; `ac-`, `re-` and `wr-` ids): hook, steps, safety lines, the Basic, Better and Advanced versions, the adult note and the checks. `item` is the activity id (`hi-in-`, `hi-ae-`, `hi-gb-`, `hi-us-`, `hi-pk-` for history) | about 4,130 |
-| `<lang>-class-book.csv` | since round 24, the class books (D-170): each book's introduction and the contents of all 280 chapters (title, big idea, what the child will learn, the lesson plan, key words, what children find hard and the teaching tip), and the full text of chapters 1 to 4 of every book (80 chapters, 309 lessons: pages, board notes, worked examples, the questions with their options and explanations, the remember box, the activity with its safety line, the tutor guide and the chapter test; chapter 1 since round 24, chapter 2 of maths, science and history 3-11 since round 25, the rest of chapter 2 and chapter 3 since round 26, chapter 4 since round 27). `item` is the chapter id (`ma-911-c01` is maths 9-11 chapter 1; `ma-`, `sc-`, `hi-`, `ge-` for maths, science, history and geography), or `intro` for the book's introduction | about 55,000 |
+| `<lang>-class-book.csv` | since round 24, the class books (D-170): each book's introduction and the contents of all 280 chapters (title, big idea, what the child will learn, the lesson plan, key words, what children find hard and the teaching tip), and the full text of chapters 1 to 5 of every book (100 chapters, 396 lessons: pages, board notes, worked examples, the questions with their options and explanations, the remember box, the activity with its safety line, the tutor guide and the chapter test; chapter 1 since round 24, chapter 2 of maths, science and history 3-11 since round 25, the rest of chapter 2 and chapter 3 since round 26, chapter 4 since round 27, chapter 5 since round 28). `item` is the chapter id (`ma-911-c01` is maths 9-11 chapter 1; `ma-`, `sc-`, `hi-`, `ge-` for maths, science, history and geography), or `intro` for the book's introduction | about 69,000 |
 
 Start with `ui`, `steps` and `titles` (small and seen most), then `careers`, `books` (the notes for adults first), `activities` (its safety lines first) and `country-lessons` (dates and names first), `class-book` (the chapter 1 questions and safety lines first, then the contents), `practice`, then `lessons`. The
 `lessons` and `practice` files can be filtered by the `item` column; item ids start with the subject
@@ -964,3 +964,66 @@ Please check, as a reviewer (Gujarati):
       say students વિદ્યાર્થીઓ while the tutor steps say the child.
 - [ ] geography: model મૉડેલ in geography 3-5 (the book's plan line; the key-word list has મૉડલ); landlocked
       ભૂમિબદ્ધ (or ભૂમિબંધ); physical map ભૌતિક નકશો (GSEB પ્રાકૃતિક નકશો).
+
+### Round 28: chapter 5 of every book, and the contents of the twelve new chapters
+
+Round 28 translated chapter 5 of every book in both languages (D-188) and the contents of the twelve new
+English chapters (maths and science 6-8 chapter 9, history and geography chapter 6, D-186). Every file
+was drafted by one helper and rechecked by another, who worked every question again (notes in
+`docs/research/course-checks/notes-r28-tr-*.md` and `notes-r28-toc-*.md`). Two English slips the
+translators found were fixed in the English first (D-189). They are in `<lang>-class-book.csv`. Done:
+
+- [x] Hindi mountain range and food chain: one spelling, शृंखला (the dictionary form, 176 uses), never श्रृंखला
+      (the keyboard form); search finds the word from either spelling (D-190, tested).
+- [x] Millions without a digit are never लाखों / લાખો or કરોડો (D-178): seven older lines fixed (Gujarati geography
+      9-11 chapter 10, history 12-14 chapter 10, science 9-11 chapters 2 and 7; Hindi science 9-11 chapter 7), and a
+      test now walks every line of the class book that says millions; करोड़ों / કરોડો only for tens of millions.
+- [x] The lesson on saying years reads them the Hindi and Gujarati way (उन्नीस सौ नब्बे, ઓગણીસસો નેવું), and its
+      question asks how a year is said in Hindi or Gujarati; the 2000s in the decades lesson are the decade 2000-2009.
+- [x] A seal and its impression are मुहर / मुहर की छाप and મુદ્રા / મુદ્રાની છાપ; carnelian कार्नीलियन (NCERT) in the
+      class book and the one LEARN IT line; a count such as 4 in 5 is लगभग 4 लोग (हर 5 में से) / આશરે 4 લોકો (દર 5માંથી).
+- [x] Beef is the neutral बीफ़ (गाय-बैल का मांस) / બીફ (ઢોરનું માંસ) in the rainforest chapter, never गोमांस / ગોમાંસ.
+- [x] Hindi: the name Tunde is तुंडे (टुंडे is an insult, tested); safety lines that warn of choking say the item can
+      choke (दम घोंट सकते हैं), as chapters 2 to 4 do.
+- [x] Gujarati: Marseille is માર્સે (as in La Marseillaise); moss મૉસ, apart from algae લીલ; logging કાપણી (કટાઈ reads
+      as rusted); basal metabolic rate મૂળભૂત ચયાપચય દર (આધારભૂત reads as reliable); secondary and tertiary consumer
+      દ્વિતીય / તૃતીય ઉપભોક્તા as the lessons; inland દરિયાથી દૂર (જમીનની અંદર reads as underground); regional capital
+      પ્રદેશની રાજધાની (the key word) also in the contents of geography 9-11 chapter 5.
+- [x] Names that read as words carry a frame at their first mention (Hindi जिन, जो, Gujarati કોફી, હાના, પ્રિયા,
+      યારા; पारा / પારા, the Brazilian state, reads as mercury).
+
+Please check, as a reviewer (Hindi):
+
+- [ ] science 3-5 chapter 5: a young chicken किशोर मुर्गी; maths: Ms Haddad श्रीमती हद्दाद (the app's spelling).
+- [ ] science 12-17 chapter 5: eutrophication सुपोषण, algal bloom शैवाल प्रस्फुटन, thyroid अवटु ग्रंथि (थायरॉइड),
+      adrenal अधिवृक्क ग्रंथि (एड्रेनल), thermoregulatory centre ताप-नियमन केंद्र, arteriole धमनिका; options of a number
+      and kJ written with किलोजूल.
+- [ ] history 9-11 chapter 5 (the Indus Valley): steatite सेलखड़ी, chert चर्ट, dockyard गोदीबाड़ा, Priest-King
+      पुरोहित-राजा; history 12-14 chapter 5: flagellants फ़्लैजेलेंट, miasma मियाज़्मा, demesne डिमेन (each explained);
+      history 15-17 chapter 5: dual power दोहरी सत्ता, War Communism युद्ध साम्यवाद, show trials दिखावटी मुक़दमे, Great
+      Terror महा-आतंक, Trotsky ट्रॉट्स्की; historical people in the respectful plural (वे).
+- [ ] geography 12-14 chapter 5: erratic अनियत शिलाखंड, slip-off slope स्लिप-ऑफ़ ढलान, ribbon lake फ़ीता झील,
+      infiltration अंतःस्यंदन, interception अवरोधन, the loan words स्वाश, बैकवाश, फ़ेच, ग्रोयन (explained at first use);
+      snow हिम set against ice बर्फ़ in the ice lesson. Geography 15-17 chapter 5: buttress roots पुश्ता जड़ें, drip tip
+      ड्रिप टिप, penguin colony बस्ती, the animal seal सील, a convention अभिसमय.
+- [ ] geography 9-11 chapter 5: Canada's territories टेरिटरी (क्षेत्र is region), the Gulf only खाड़ी; geography 3-5
+      chapter 5: wind is the everyday हवा (not a key word there), yesterday and tomorrow बीता हुआ कल / आने वाला कल.
+- [ ] contents of the new chapters: reversible उत्क्रमणीय, relay trade हाथ-दर-हाथ व्यापार, dhow धौ नाव,
+      totalitarian सर्वसत्तावादी, isobar समदाब रेखा, lag time विलंब समय.
+
+Please check, as a reviewer (Gujarati):
+
+- [ ] the calendar: પંચાંગ is the history key word, while maths chapter 5 says કૅલેન્ડર for a wall calendar (28 uses);
+      steel પોલાદ in the history book (as its chapter 4) and સ્ટીલ in science and geography: settle one word each.
+- [ ] model મૉડેલ (137 uses) or મૉડલ (71 uses, the key-word list): settle one spelling (the round 27 item).
+- [ ] science 3-5 chapter 5: toad ભેક, a figure-of-eight path આઠડાના આકારનો માર્ગ; science 12-17 chapter 5:
+      eutrophication સુપોષકતા, algal bloom લીલનો ફાલ, dendrite શિખાતંતુ, axon અક્ષતંતુ.
+- [ ] history 3-11 chapter 5: hopscotch ઠીકરી, tag પકડદાવ, unicorn એકશૃંગી, steatite સ્ટીએટાઇટ (સેલખડી); history
+      12-17 chapter 5: the great mortality મહામરણ and pestilence મરકી, the Reds and Whites લાલ પક્ષ / શ્વેત પક્ષ (the two
+      sides of the civil war), tens of thousands દસ હજારથી પણ ઘણા વધુ, famine દુકાળ apart from drought દુષ્કાળ.
+- [ ] geography 9-11 chapter 5: territory ટેરિટરી, landlocked ભૂમિબદ્ધ, oasis રણદ્વીપ, wadi વાદી (a dry valley);
+      geography 12-14 chapter 5: slip-off slope સરકણ ઢોળાવ, fetch ફેચ, groyne ગ્રોયન, stump ઠૂંઠો, spit રેતીની પટ્ટી apart
+      from bar રેતીનો આડબંધ; geography 15-17 chapter 5: litter store પર્ણકચરો, emergents ઊપસેલાં વૃક્ષો, understorey
+      નીચલું છત્ર, keystone species આધારસ્તંભ જાતિ.
+- [ ] contents of the new chapters: reversible પ્રતિવર્તી, relay trade તબક્કાવાર વેપાર, dhow ઢાઉ, totalitarian
+      સર્વસત્તાવાદી, isobar સમભાર રેખા, lag time વિલંબ સમય.

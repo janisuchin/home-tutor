@@ -1,0 +1,23 @@
+# Recheck notes: Gujarati, batch gu-sc-older (round 28)
+
+## sc-1214-c05
+
+Texts compared: 806 (every string, line by line with the English).
+
+Confirmed: lesson 2 tutor step 4 says કેલ્પ → અર્ચિન → ઊદબિલાડી શૃંખલા, and lesson 5 page 1 check asks આહાર-શૃંખલામાં કયા સજીવોમાં ... (which living things), as the corrected English does. Millions without a digit are કેટલાય મિલિયન everywhere (grass plants, millions of years, mangrove trees); કરોડો only for "tens of millions of trees", with no digit beside it. Digit numbers in Western digits with the English grouping (20 000, 30 000). Centuries 1700ની અને 1800ની સદી, 1800ની સદી, 1900ની સદીની શરૂઆત; decades 1940, 1950, 1960, 1970ના દાયકા. kJ options say કિલોજૂલ. New words kept, each made clear on its page: સુપોષકતા (page 2 of lesson 5 builds it up as "this chain of events"), લીલનો ફાલ (defined as the thick green layer), આક્રમક જાતિ (defined), શિંબી વનસ્પતિ (defined as plants of the pea and bean family the first time a page uses it), નાઇટ્રોજન સ્થાપન, નાઇટ્રીકરણ / વિનાઇટ્રીકરણ, પરવાળાંનું વિરંજન. Quadrat "of known area" જાણીતા ક્ષેત્રફળનું follows the science 15-17 book's own definition. Both choking lines (lesson 1 dried beans, lesson 4 seeds and beans) say ગળામાં ફસાઈને શ્વાસ રૂંધી શકે છે, as strong as chapters 2 to 4; every other safety line (adult only outdoors, sun, hanger ends taped, adult cuts bottles, gloves, mould and asthma, traffic, never pick up glass or sharp things, wash hands) is as strong as the English. Every right option is still the one right option.
+
+- Lesson 1, example 2 problem: kJ appears here for the first time in the chapter with no Gujarati word. Added "(કિલોજૂલ)" after "20 000 kJ". (word choice)
+- Whole chapter (lesson 1 pages 2 and 5 boards and text, examples, together, activity steps 4 and 5; 18 occurrences, 10 દ્વિતીયક and 8 તૃતીયક): secondary / tertiary consumer was દ્વિતીયક / તૃતીયક ઉપભોક્તા, while the app's lessons (science 9-11, geography 12-14, nature activities) say દ્વિતીય / તૃતીય ઉપભોક્તા. Changed all to દ્વિતીય / તૃતીય. (word choice)
+- Lesson 3, page 1 text, page 2 text and practice 2 option 1: surface area was સપાટી ક્ષેત્રફળ; chapters 2 to 4 of this book always say સપાટીનું ક્ષેત્રફળ. Changed all three to that form. (word choice)
+- Lesson 5, page 2 text: "untreated sewage can cause it too" read ગટરનું પાણી પણ તે કરી શકે છે (can do it). Changed to "તેનું કારણ બની શકે છે". (style)
+- Lesson 5, tutor mistake 1: "top predators are poisoned" read ઝેરી બને છે (become poisonous). Changed to "ટોચના શિકારીઓને ઝેર એટલા માટે ચડે છે કે ...". (meaning)
+- Test question 1: seaweed was દરિયાઈ શેવાળ while lesson 2 says દરિયાઈ લીલ for seaweed and the chapter's producer word is લીલ. Changed the question, option 1 and the explanation to દરિયાઈ લીલ. (word choice)
+
+## sc-1517-c05
+
+Texts compared: 677 (every string, line by line with the English; the chapter has 4 lessons).
+
+Confirmed: Amira is framed at first mention (અમીરા નામની એક છોકરી) and the child is addressed with તમે forms throughout; Kwame is ક્વામે as in the app. The new words are the course's own and each is clear on its page: મધ્યસ્થ ચેતાતંત્ર (CNS, defined as brain and spinal cord), સંવેદી / સંયોજક / ચાલક ચેતાકોષ (each defined by what it carries), અક્ષતંતુ and શિખાતંતુ (defined on the page that first shows them), નિર્ધારિત બિંદુ (સેટ પૉઇન્ટ, defined), તાપમાન-નિયમન કેન્દ્ર (defined as a coordination centre in the brain), ધમનિકા (defined as the small arteries that supply the skin capillaries), અંદરનું તાપમાન (defined as the temperature deep inside the body). Numbers with digits keep Western digits (0.23 s, 120 to 90 mg per 100 cm³, 40 °C, 150 mL); no millions in this chapter. "Mean rate" is મધ્યક દર, as in chapters of both books. Safety lines are as strong as the English: never shine a torch straight into anyone's eyes, the adult makes the holes, and the two-cup activity keeps "only comfortably warm to touch, never hot (never use water from a kettle)", cups that cannot tip, care with a glass thermometer, wipe up spills. Every right option is still the one right option.
+
+- Lesson 2, page 2 text and board 2, example 1 step 3, practice 4 option 2 (4 places): basal metabolic rate was આધારભૂત ચયાપચય દર; આધારભૂત reads as "reliable, authoritative", not "at rest, the base level", and the lesson's own stretch line already says મૂળભૂત દર. Changed all four to મૂળભૂત ચયાપચય દર. (word choice)
+- Lesson 4, page 2 text: the board on the same page names the effectors as ચામડીની ધમનિકાઓ while the text said only નાની ધમનીઓ, so the new word was not tied to its meaning until page 3. Added "(ધમનિકાઓ)" after નાની ધમનીઓ. (word choice)
