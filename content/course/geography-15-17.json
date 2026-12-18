@@ -6605,39 +6605,43 @@
       "words": [
         {
           "word": "discharge",
-          "meaning": ""
+          "meaning": "the volume of water flowing past a point in a river each second, measured in cubic metres per second (cumecs)"
         },
         {
           "word": "long profile",
-          "meaning": ""
+          "meaning": "the shape of a river's bed from source to mouth, seen from the side: steep near the source and almost flat near the mouth"
         },
         {
           "word": "hydraulic action",
-          "meaning": ""
+          "meaning": "erosion by the force of moving water, which pushes water and air into cracks in the bed and banks and breaks the rock apart"
         },
         {
           "word": "attrition",
-          "meaning": ""
+          "meaning": "erosion of the load, when stones carried by the river knock into each other and become smaller and rounder"
         },
         {
           "word": "meander",
-          "meaning": ""
+          "meaning": "a wide bend in a river, eroded on the outside of the bend and built up by deposition on the inside"
         },
         {
           "word": "ox-bow lake",
-          "meaning": ""
+          "meaning": "a horseshoe-shaped lake left behind when a river cuts through the neck of a meander and deposition seals off the old bend"
         },
         {
           "word": "levee",
-          "meaning": ""
+          "meaning": "a raised bank along a river, built naturally when floods drop their heaviest sediment beside the channel, or made higher by people"
         },
         {
           "word": "delta",
-          "meaning": ""
+          "meaning": "an area of new, flat land at a river mouth, built from sediment the river deposits where it slows down in the sea or a lake"
         },
         {
           "word": "hydrograph",
-          "meaning": ""
+          "meaning": "a graph that shows a river's discharge over time, usually with the rainfall shown as bars"
+        },
+        {
+          "word": "lag time",
+          "meaning": "the time between the peak rainfall and the peak discharge on a flood hydrograph"
         }
       ],
       "boards": [
@@ -6665,7 +6669,1607 @@
         "gf-floods-storms"
       ],
       "hardPart": "Explaining landform formation in the right order of processes (for example, how an ox-bow lake is cut off) is harder than naming the landform.",
-      "teachTip": "Draw each landform as a numbered four-step diagram with a sentence under each step, then explain it aloud without notes."
+      "teachTip": "Draw each landform as a numbered four-step diagram with a sentence under each step, then explain it aloud without notes.",
+      "lessons": [
+        {
+          "id": "ge-1517-c06-l1",
+          "title": "The drainage basin system",
+          "minutes": 45,
+          "goal": "Describe a drainage basin as a system of inputs, stores, flows and outputs, calculate discharge in cumecs, and describe how a river's long profile and cross profile change from source to mouth.",
+          "hook": "Rain that falls on Delhi and is not used or evaporated finds its way into the Yamuna, some quickly over the surface and some slowly underground, then into the Ganga, and finally reaches the Bay of Bengal, well over a thousand kilometres away. Every part of that journey happens inside one drainage basin. Today you will study a basin as a system, with inputs, stores, flows and outputs, and learn to measure how much water a river carries.",
+          "warmUp": {
+            "question": "What is the boundary between two drainage basins called?",
+            "options": [
+              "The watershed",
+              "The confluence",
+              "The floodplain"
+            ],
+            "answer": 0,
+            "explain": "A watershed is the high ground that separates one drainage basin from the next. A confluence is where two rivers meet, and a floodplain is the flat land beside a river."
+          },
+          "pages": [
+            {
+              "heading": "A drainage basin is a system",
+              "text": "A drainage basin, also called a catchment, is the area of land drained by a river and its tributaries. Its edge is the watershed, a line of high ground: rain falling on one side flows into this basin, and rain on the other side flows into the next one. Inside the basin, smaller streams called tributaries join the main river at confluences, and the river ends at its mouth, where it meets a sea, a lake or a larger river. Geographers study a drainage basin as an open system. This means that water and energy come in from outside and leave again. The main input is precipitation: rain, snow and hail. The main outputs are the river's discharge into the sea and evapotranspiration, which is water returning to the air by evaporation from surfaces and by transpiration from plants. Between the input and the outputs, water is held in stores and moves along flows, which some textbooks call transfers. Thinking of the basin as a system helps us ask useful questions, such as: if a forest is cut down, which flows will speed up?",
+              "board": [
+                "drainage basin (catchment) = the land drained by a river and its tributaries",
+                "watershed = the high ground that forms the edge of a basin",
+                "open system: water comes in from outside and goes out again",
+                "input: precipitation (rain, snow, hail)",
+                "outputs: river discharge to the sea + evapotranspiration",
+                "in between: stores (water held) and flows (water moving)"
+              ],
+              "check": {
+                "question": "Why is a drainage basin called an open system?",
+                "options": [
+                  "Water enters it from outside and leaves it again",
+                  "Its rivers are open to boats along their whole length",
+                  "Its water stays inside and is used again and again"
+                ],
+                "answer": 0,
+                "explain": "In an open system, inputs come in from outside and outputs leave. Precipitation enters the basin, and discharge and evapotranspiration leave it."
+              }
+            },
+            {
+              "heading": "Stores and flows",
+              "text": "When rain falls on a forest, some of it is caught on leaves and branches. This is interception, and the water held there is the interception store. Some drips off the leaves (throughfall) or runs down the trunks (stemflow) to the ground. Water on the ground can soak into the soil, a flow called infiltration, and join the soil moisture store. If the ground is already full of water, or hard, or covered in concrete, the water runs across the surface instead: this is overland flow, also called surface run-off. Water in the soil can seep sideways towards the river (throughflow) or sink deeper into the rock (percolation) to reach the groundwater store. Groundwater moves slowly through rocks (groundwater flow) and feeds the river even in dry weather; this steady supply is called baseflow. Overland flow can reach a river within minutes or hours, but throughflow can take days, and groundwater flow can take months or longer. So the route the water takes decides how fast a river rises after rain.",
+              "board": [
+                "stores: interception, surface (puddles, lakes), soil moisture, groundwater, the river channel",
+                "flows on the surface: throughfall, stemflow, infiltration, overland flow (surface run-off)",
+                "flows below ground: throughflow (sideways in soil), percolation (down into rock), groundwater flow",
+                "baseflow = groundwater that keeps feeding the river in dry weather",
+                "fastest route to the river: overland flow; slowest: groundwater flow"
+              ],
+              "check": {
+                "question": "Which flow carries water from the soil down into the rock below?",
+                "options": [
+                  "Percolation",
+                  "Throughflow",
+                  "Stemflow"
+                ],
+                "answer": 0,
+                "explain": "Percolation is water sinking from the soil into the rock below. Throughflow moves sideways through the soil, and stemflow runs down tree trunks."
+              }
+            },
+            {
+              "heading": "What sends water to the river quickly?",
+              "text": "The same storm can make one river rise sharply and hardly change another. The difference lies in the basin. Impermeable rock, such as granite or clay, lets little water soak in, so more runs off over the surface; permeable rock, such as chalk or sandstone, soaks up water and releases it slowly. Steep slopes make water run off faster than gentle slopes do. Trees and plants intercept rain and take up water through their roots, so a forested basin sends water to the river more slowly than bare or ploughed land. Soil that is already soaked after days of rain, baked hard after a drought, or frozen lets little water in. Towns cover the ground with roofs, roads and car parks, which are impermeable, and their drains carry rainwater straight to the river. Over a whole year, a basin's water balance can be written as: precipitation = discharge + evapotranspiration ± change in storage. In a wet season the stores fill up; in a dry season they are used up.",
+              "board": [
+                "quick to the river: impermeable rock, steep slopes, bare land, soaked or frozen ground, towns",
+                "slow to the river: permeable rock, gentle slopes, forest, soil with room to soak up water",
+                "water balance: precipitation = discharge + evapotranspiration ± change in storage",
+                "wet season: stores fill up; dry season: stores are used up"
+              ],
+              "check": {
+                "question": "Which basin is likely to send rainwater to its river most slowly?",
+                "options": [
+                  "A forested basin on permeable rock with gentle slopes",
+                  "A built-up basin on clay with steep slopes and many drains",
+                  "A ploughed basin on granite, soaked by a week of earlier rain"
+                ],
+                "answer": 0,
+                "explain": "Trees intercept rain, permeable rock soaks it up and gentle slopes slow the run-off, so the water takes longer to reach the river."
+              }
+            },
+            {
+              "heading": "Measuring discharge",
+              "text": "A river's discharge is the volume of water flowing past a point each second. It is measured in cubic metres per second, which geographers shorten to cumecs. To work it out, multiply the river's cross-sectional area by its velocity: discharge = cross-sectional area × velocity. The cross-sectional area is the width of the channel times its average depth, in square metres. The velocity is how fast the water moves, in metres per second. On fieldwork, students measure the width with a tape, the depth at several points across the channel, and the velocity by timing a float over a measured distance. Such fieldwork is only done with an adult, in a shallow, slow stream with gentle banks. A small stream may carry less than 1 cumec, while the Amazon carries far more water than any other river: on average roughly 200 000 cumecs at its mouth (estimates differ). Discharge changes all the time. It rises after heavy rain or snowmelt and falls in dry weather. Most rivers also carry more water further downstream, because each tributary adds its water to the main channel.",
+              "board": [
+                "discharge = the volume of water passing a point each second",
+                "unit: cubic metres per second (m³/s) = cumecs",
+                "discharge = cross-sectional area × velocity",
+                "cross-sectional area = width × average depth (m²)",
+                "example: 8 m wide × 1.5 m deep = 12 m²; 12 m² × 0.5 m/s = 6 cumecs"
+              ],
+              "check": {
+                "question": "A stream is 4 m wide and 0.5 m deep on average, and flows at 0.5 m/s. What is its discharge?",
+                "options": [
+                  "1 cumec",
+                  "2 cumecs",
+                  "5 cumecs"
+                ],
+                "answer": 0,
+                "explain": "Area = 4 × 0.5 = 2 m². Discharge = 2 × 0.5 = 1 cumec."
+              }
+            },
+            {
+              "heading": "From source to mouth",
+              "text": "A river's long profile is the shape of its bed from source to mouth, seen from the side. It is usually a concave curve: steep in the upper course, gentler in the middle course and almost flat in the lower course, near sea level. Its cross profile, a slice across the valley, also changes. In the upper course the river cuts down into its bed, so the valley is a steep-sided V-shape, and the channel is narrow and shallow, with large boulders. In the middle course the valley is wider, with gentler sides, and the river starts to bend. In the lower course the valley floor is a wide, flat floodplain, and the channel is wide and deep. These changes are summed up in the Bradshaw model, which you will meet in lesson 2. Remember one surprise now: although the gradient falls, the river's average velocity usually rises downstream. The tumbling water in a mountain stream looks fast, but much of its energy is lost to friction against the rocks.",
+              "board": [
+                "long profile = the river bed from source to mouth, seen from the side: steep, then gentle (concave)",
+                "upper course: narrow, steep-sided V-shaped valley; small channel with boulders",
+                "middle course: wider valley with gentler sides; the river begins to bend",
+                "lower course: wide, flat floodplain; wide, deep channel near sea level",
+                "surprise: average velocity usually rises downstream (less friction)"
+              ],
+              "check": {
+                "question": "What shape is a typical river's long profile?",
+                "options": [
+                  "A concave curve, steep near the source and flat near the mouth",
+                  "A straight line, with the same gradient from source to mouth",
+                  "A convex curve, gentle near the source and steep near the mouth"
+                ],
+                "answer": 0,
+                "explain": "The bed is steepest in the upper course and almost flat near the mouth, so the long profile curves like the inside of a bowl: it is concave."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A student measures a river 8 m wide with an average depth of 1.5 m. A float travels 10 m in 20 seconds. What is the discharge?",
+              "steps": [
+                "Find the cross-sectional area: 8 m × 1.5 m = 12 m².",
+                "Find the velocity: 10 m ÷ 20 s = 0.5 m/s.",
+                "Multiply: discharge = 12 m² × 0.5 m/s = 6 m³/s."
+              ],
+              "answer": "6 cumecs."
+            },
+            {
+              "problem": "In one year, a basin receives 900 mm of precipitation (an example figure). Evapotranspiration is 450 mm, and the stores end the year holding 50 mm more water than they started with. How much leaves the basin as river discharge?",
+              "steps": [
+                "Write the water balance: precipitation = discharge + evapotranspiration + change in storage.",
+                "Put in the numbers: 900 = discharge + 450 + 50.",
+                "Discharge = 900 − 450 − 50 = 400 mm."
+              ],
+              "answer": "400 mm of the year's precipitation leaves as discharge."
+            },
+            {
+              "problem": "Exam-style (3 marks): Explain why a river in a city may rise faster after a storm than a river in a forest.",
+              "steps": [
+                "Make a point: in the city, roofs, roads and car parks are impermeable, so rain cannot infiltrate.",
+                "Develop it: the water becomes overland flow, and drains carry it straight to the river.",
+                "Compare: in the forest, interception and infiltration slow the water down, so it reaches the river later."
+              ],
+              "answer": "Impermeable surfaces and drains send water to the city river quickly; in the forest, interception and infiltration delay it."
+            }
+          ],
+          "together": [
+            {
+              "question": "A large forest in a basin is cleared for farmland. Which flow is most likely to increase?",
+              "options": [
+                "Overland flow",
+                "Interception",
+                "Transpiration"
+              ],
+              "answer": 0,
+              "explain": "With fewer trees, less rain is intercepted and less water is transpired, so more water runs over the ground as overland flow."
+            },
+            {
+              "question": "Why does a river keep flowing in a long dry season, when it has not rained for weeks?",
+              "options": [
+                "Groundwater keeps feeding the river as baseflow",
+                "Water stored on leaves keeps dripping into the river",
+                "Evapotranspiration adds water from the air to the river"
+              ],
+              "answer": 0,
+              "explain": "Groundwater flows slowly through the rocks and seeps into the channel. This baseflow keeps the river going between rainy spells."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What is a tributary?",
+              "options": [
+                "A smaller river that joins a larger one",
+                "The place where a river meets the sea",
+                "The high ground at the edge of a basin"
+              ],
+              "answer": 0,
+              "explain": "A tributary is a smaller river or stream that flows into a larger one. The place where they meet is a confluence."
+            },
+            {
+              "question": "Which of these is an output from a drainage basin?",
+              "options": [
+                "Evapotranspiration",
+                "Precipitation",
+                "Infiltration"
+              ],
+              "answer": 0,
+              "explain": "Evapotranspiration returns water to the air, so it leaves the basin. Precipitation is an input, and infiltration is a flow inside the basin."
+            },
+            {
+              "question": "Which unit is river discharge measured in?",
+              "options": [
+                "Cubic metres per second (cumecs)",
+                "Metres per second (m/s)",
+                "Millimetres of rain (mm)"
+              ],
+              "answer": 0,
+              "explain": "Discharge is a volume of water each second, so it is measured in cubic metres per second, or cumecs. Metres per second is a unit of velocity."
+            },
+            {
+              "question": "A channel is 10 m wide and 2 m deep on average, and the water flows at 1.5 m/s. What is the discharge?",
+              "options": [
+                "30 cumecs",
+                "20 cumecs",
+                "13.5 cumecs"
+              ],
+              "answer": 0,
+              "explain": "Area = 10 × 2 = 20 m². Discharge = 20 × 1.5 = 30 cumecs."
+            },
+            {
+              "question": "Water seeps sideways through the soil towards the river. What is this flow called?",
+              "options": [
+                "Throughflow",
+                "Percolation",
+                "Stemflow"
+              ],
+              "answer": 0,
+              "explain": "Throughflow is water moving sideways through the soil. Percolation goes down into the rock, and stemflow runs down tree trunks."
+            },
+            {
+              "question": "Why is the average velocity often higher in the lower course than in the upper course?",
+              "options": [
+                "Less of the water rubs against the bed and banks",
+                "The gradient of the river is much steeper there",
+                "The rocks on the river bed are bigger and rougher"
+              ],
+              "answer": 0,
+              "explain": "In a wide, deep, smooth channel, a smaller share of the water touches the bed and banks, so less energy is lost to friction."
+            }
+          ],
+          "remember": [
+            "A drainage basin is an open system: precipitation comes in; discharge and evapotranspiration go out.",
+            "Stores hold water and flows move it. Overland flow is the fastest route to the river, and groundwater flow is the slowest.",
+            "Discharge = cross-sectional area × velocity, measured in cumecs.",
+            "Impermeable rock, steep slopes, bare or built-up land and soaked ground send water to the river quickly.",
+            "The long profile is concave, and the valley changes from a narrow V to a wide, flat floodplain downstream."
+          ],
+          "activity": {
+            "title": "A drainage basin on paper",
+            "materials": [
+              "a sheet of white paper",
+              "washable felt-tip pens in two or three colours",
+              "a spray bottle of clean water",
+              "a tray or a large baking dish",
+              "a towel for spills"
+            ],
+            "steps": [
+              "Crumple the paper into a loose ball, then open it out until it is roughly flat but still has ridges and hollows. Put it in the tray.",
+              "Run a felt-tip pen along the tops of the highest ridges. These lines are your watersheds.",
+              "Predict where the water will collect, and mark those places with small pencil dots.",
+              "Spray water gently over the paper, like rain. Watch the ink run downhill into the hollows and join up, like tributaries meeting at confluences.",
+              "Label one drainage basin, its watershed, two tributaries, a confluence and the lowest point, its mouth.",
+              "Write three sentences: where the water went, how close your prediction was, and which stores and flows from today you saw."
+            ],
+            "safety": "Spray only clean water, and point the spray at the paper, never at anyone's face. Keep the tray on a table away from electric sockets and plugs, and wipe up spills at once so nobody slips."
+          },
+          "tutor": {
+            "prepare": "Paper, washable felt-tip pens, a spray bottle of water and a tray. An online map, used with an adult, showing your nearest river is useful. Read the pages yourself first (10 minutes).",
+            "steps": [
+              "Ask: the warm-up question, then read the hook. Ask: which river does the rain from your street end up in?",
+              "Say: read page 1. Ask the student to draw a box diagram with the input on the left, stores and flows in the middle, and the outputs on the right.",
+              "Say: read page 2. Ask the student to add every store and flow to the diagram, with the fastest route to the river in one colour.",
+              "Do: the paper basin activity. Ask: where did overland flow happen, and where did water stay in a surface store?",
+              "Say: read page 3. Ask: why might your town's river rise faster now than it did a hundred years ago?",
+              "Show: read page 4 and work through example 1 together on paper.",
+              "Say: read page 5. Ask the student to sketch the long profile and three cross profiles from memory.",
+              "Do: the together questions, then the practice alone. Check each sum by asking the student to say every step aloud."
+            ],
+            "mistakes": [
+              "Mixing up the watershed and the drainage basin: the watershed is only the edge; the basin is all the land inside it.",
+              "Adding instead of multiplying to find the discharge: width × depth gives the area, and area × velocity gives the discharge.",
+              "Thinking a steep mountain stream must flow faster on average: friction with the boulders uses up much of its energy.",
+              "Treating percolation and infiltration as the same: infiltration is into the soil; percolation is from the soil down into the rock."
+            ],
+            "ifStuck": "Over a sink, pour a cup of water slowly onto a tilted chopping board, then onto a kitchen sponge laid on the tilted board. Ask which one sends the water to the bottom faster, and why. The bare board is like concrete or impermeable rock; the sponge is like soil and permeable rock.",
+            "stretch": "Ask: a float on the surface moves faster than the water near the bed, so many fieldwork guides multiply the float speed by about 0.8 to estimate the average velocity. A float takes 20 seconds to travel 10 m in a channel with a cross-sectional area of 12 m². Estimate the discharge this way. (Float speed 0.5 m/s; average velocity about 0.5 × 0.8 = 0.4 m/s; discharge about 12 × 0.4 = 4.8 cumecs.)"
+          }
+        },
+        {
+          "id": "ge-1517-c06-l2",
+          "title": "River processes",
+          "minutes": 45,
+          "goal": "Explain how a river erodes, transports and deposits its load, and use the Bradshaw model to describe and explain how a river changes downstream.",
+          "hook": "After a storm in the hills, a mountain river can turn brown and loud, and you may hear boulders knocking together on its bed. Rock that has stood for thousands of years is slowly worn away. A few days later, the same river may be calm and clear again, and the sand it carried lies on the inside of a bend. Today you will learn the processes behind both scenes.",
+          "warmUp": {
+            "question": "Which needs more energy for a river to move: a large boulder or a grain of sand?",
+            "options": [
+              "A large boulder",
+              "A grain of sand",
+              "They need the same energy"
+            ],
+            "answer": 0,
+            "explain": "A boulder is much heavier, so the water needs far more energy to move it. That is why most boulders move only in floods."
+          },
+          "pages": [
+            {
+              "heading": "A river's energy",
+              "text": "A river's energy comes from water flowing downhill. The more water there is, and the faster it moves, the more energy the river has. Most of that energy is used up overcoming friction with the bed and banks. Only the energy left over can do work: eroding the bed and banks, and transporting the load, which is all the material the river carries. When the river loses energy, it drops its load: this is deposition. Erosion happens in two directions. In the upper course, the river cuts downwards into its bed; this is vertical erosion, and it deepens the valley. Further downstream, the river swings from side to side and wears away its banks; this is lateral erosion, and it widens the valley. A river's energy changes from day to day. After heavy rain, a river with a high discharge can erode and carry large amounts of material. In a dry spell, with a low discharge, it may deposit much of its load and do little erosion.",
+              "board": [
+                "river energy depends on the amount of water and its speed",
+                "most energy is used overcoming friction with the bed and banks",
+                "spare energy → erosion and transportation",
+                "too little energy → deposition",
+                "vertical erosion deepens the valley (upper course); lateral erosion widens it (middle and lower course)"
+              ],
+              "check": {
+                "question": "Which kind of erosion makes a valley wider?",
+                "options": [
+                  "Lateral erosion",
+                  "Vertical erosion",
+                  "Headward erosion"
+                ],
+                "answer": 0,
+                "explain": "Lateral erosion wears away the banks, so the valley becomes wider. Vertical erosion cuts down into the bed and deepens it, and headward erosion makes a valley longer at its upper end."
+              }
+            },
+            {
+              "heading": "Four ways a river erodes",
+              "text": "Rivers erode in four main ways. Hydraulic action is the force of the water itself. Moving water crashes against the banks and forces air into cracks; as the water pulls back, the air pushes out again, which weakens the rock until pieces break off. Abrasion works like sandpaper: stones and sand carried by the river scrape and grind against the bed and banks and wear them away. In many rivers, abrasion does the most erosion, especially in floods. Attrition is erosion of the load itself: stones carried by the river knock into each other, so they break into smaller pieces and their edges are rounded off. Solution happens where the rock can dissolve: slightly acidic river water dissolves rocks such as limestone and chalk and carries the minerals away. Some exam boards use older names, corrasion for abrasion and corrosion for solution, so learn both. A quick way to remember the difference: abrasion wears away the bed and banks, but attrition wears away the stones the river carries.",
+              "board": [
+                "hydraulic action: the force of the water breaks rock from the bed and banks",
+                "abrasion (corrasion): carried stones scrape the bed and banks like sandpaper",
+                "attrition: carried stones knock together and become smaller and rounder",
+                "solution (corrosion): water dissolves rocks such as limestone and chalk",
+                "abrasion wears away the channel; attrition wears away the load"
+              ],
+              "check": {
+                "question": "Pebbles near a river's mouth are small and round. Which process made them like this?",
+                "options": [
+                  "Attrition",
+                  "Hydraulic action",
+                  "Solution"
+                ],
+                "answer": 0,
+                "explain": "In attrition, stones knock into each other as they are carried, so they become smaller and rounder on their way downstream."
+              }
+            },
+            {
+              "heading": "How a river carries its load",
+              "text": "A river carries its load in four ways, depending on the size of the pieces and the energy of the water. Traction is the rolling and sliding of the largest stones and boulders along the bed; this happens mostly in floods, when the river has a lot of energy. Saltation is the bouncing of smaller pebbles and sand grains along the bed: they are lifted for a moment, fall back and are lifted again. Suspension is the carrying of fine particles of silt and clay within the water, which is why a river in flood looks brown. In many rivers, most of the load is carried in suspension. Solution is the carrying of dissolved minerals; you cannot see this load, but it can be large in rivers that flow over limestone. Two more useful words: a river's competence is the size of the largest particle it can carry, and its capacity is the total amount of load it can carry. Both rise sharply when discharge and velocity rise.",
+              "board": [
+                "traction: large boulders roll and slide along the bed",
+                "saltation: pebbles and sand bounce along the bed",
+                "suspension: fine silt and clay are carried in the water (a brown river)",
+                "solution: dissolved minerals are carried, unseen",
+                "competence = the largest particle carried; capacity = the total load carried"
+              ],
+              "check": {
+                "question": "A flooded river looks brown. Which form of transport causes the colour?",
+                "options": [
+                  "Suspension of fine silt and clay",
+                  "Traction of large boulders on the bed",
+                  "Solution of minerals that cannot be seen"
+                ],
+                "answer": 0,
+                "explain": "Fine silt and clay are held up in the moving water, which is suspension. They make the water look brown."
+              }
+            },
+            {
+              "heading": "When the river drops its load",
+              "text": "Deposition happens when a river no longer has enough energy to carry its load. This happens when the velocity or the discharge falls, for example: on the inside of a bend, where the water is shallow and slow; where a river enters a lake or the sea and its flow is checked; when flood water spreads out over a floodplain and slows down; and at the end of a flood or in a dry season, when there is less water. It also happens when a river is given more load than it can carry, for example after a landslide. The heaviest material is dropped first, as soon as the water slows a little, and the finest clay is dropped last, often only in still water. So deposits are sorted by size. You can see this in a river bed: boulders and gravel where the water is faster, sand where it is slower, and soft mud in quiet pools and near the mouth. Deposition builds landforms such as point bars, levees, floodplains and deltas.",
+              "board": [
+                "deposition happens when the river loses energy",
+                "where: inside bends, river mouths, flooded floodplains, the end of a flood, dry seasons",
+                "heaviest load dropped first, finest clay last → deposits are sorted by size",
+                "deposition builds point bars, levees, floodplains and deltas"
+              ],
+              "check": {
+                "question": "As a river slows down, which part of its load is dropped first?",
+                "options": [
+                  "The largest and heaviest pieces",
+                  "The finest particles of clay",
+                  "The minerals dissolved in the water"
+                ],
+                "answer": 0,
+                "explain": "Heavy pieces need the most energy to carry, so they are dropped first when the river slows. Fine clay stays in suspension until the water is almost still."
+              }
+            },
+            {
+              "heading": "The Bradshaw model",
+              "text": "The Bradshaw model shows how a typical river changes from source to mouth. Going downstream, discharge increases, because tributaries and groundwater add water. Channel width and depth increase, so the cross-sectional area grows. Average velocity increases too, and so does the amount of load, because there is more water to carry it. At the same time, the gradient decreases, the size of the load decreases, and the bed becomes smoother, so there is less friction. Why does velocity rise when the gradient falls? It depends on how much of the water touches the bed and banks. Geographers measure this with the hydraulic radius: the cross-sectional area divided by the wetted perimeter, which is the length of bed and banks in contact with the water. A wide, deep channel has a large hydraulic radius, so a smaller share of its water is slowed by friction, and the river is more efficient. Why does the load get smaller? Attrition and abrasion break up and round off the stones as they travel. Remember that the model shows a general pattern: a real river may not match it at every point.",
+              "board": [
+                "downstream, these increase: discharge, width, depth, velocity, amount of load, hydraulic radius",
+                "downstream, these decrease: gradient, size of the load, roughness of the bed",
+                "hydraulic radius = cross-sectional area ÷ wetted perimeter",
+                "large hydraulic radius → less friction → a more efficient, faster river",
+                "the load gets smaller and rounder downstream: attrition and abrasion"
+              ],
+              "check": {
+                "question": "According to the Bradshaw model, what happens to the gradient and the size of the load going downstream?",
+                "options": [
+                  "Both decrease",
+                  "Both increase",
+                  "The gradient decreases and the load gets bigger"
+                ],
+                "answer": 0,
+                "explain": "The river becomes gentler, and its stones are broken down by attrition, so both the gradient and the size of the load decrease downstream."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Site A, in the upper course, is 4 m wide and 0.5 m deep. Site B, in the lower course, is 40 m wide and 4 m deep. Treat each channel as a rectangle and compare their hydraulic radius.",
+              "steps": [
+                "Site A: area = 4 × 0.5 = 2 m²; wetted perimeter = 0.5 + 4 + 0.5 = 5 m.",
+                "Hydraulic radius at A = 2 ÷ 5 = 0.4 m.",
+                "Site B: area = 40 × 4 = 160 m²; wetted perimeter = 4 + 40 + 4 = 48 m.",
+                "Hydraulic radius at B = 160 ÷ 48 ≈ 3.3 m."
+              ],
+              "answer": "Site B's hydraulic radius (about 3.3 m) is more than eight times site A's (0.4 m), so a much smaller share of its water is slowed by friction."
+            },
+            {
+              "problem": "Students measured three sites on a river (example results). Site 1: width 2.0 m, depth 0.2 m, velocity 0.3 m/s, average pebble length 120 mm. Site 2: 6.5 m, 0.6 m, 0.5 m/s, 60 mm. Site 3: 14 m, 1.4 m, 0.8 m/s, 25 mm. Work out the discharge at sites 1 and 3, and say whether the results fit the Bradshaw model.",
+              "steps": [
+                "Site 1: area = 2.0 × 0.2 = 0.4 m²; discharge = 0.4 × 0.3 = 0.12 cumecs.",
+                "Site 3: area = 14 × 1.4 = 19.6 m²; discharge = 19.6 × 0.8 = 15.68, about 15.7 cumecs.",
+                "Width, depth, velocity and discharge all increase downstream, while pebble length falls from 120 mm to 25 mm."
+              ],
+              "answer": "Discharge rises from 0.12 to about 15.7 cumecs. The results fit the Bradshaw model: everything measured rises downstream except the load size, which falls."
+            },
+            {
+              "problem": "Exam-style (4 marks): Explain the difference between abrasion and attrition.",
+              "steps": [
+                "Define abrasion: stones carried by the river scrape against the bed and banks and wear them away, like sandpaper.",
+                "Say what it changes: abrasion erodes the channel, making it deeper and wider.",
+                "Define attrition: stones carried by the river knock against each other and break into smaller pieces.",
+                "Say what it changes: attrition erodes the load itself, so the stones become smaller and rounder downstream."
+              ],
+              "answer": "Abrasion wears away the channel (the bed and banks); attrition wears away the load, making stones smaller and rounder. A full answer defines both and says what each one changes."
+            }
+          ],
+          "together": [
+            {
+              "question": "During a flood, a river moves boulders that stay still for the rest of the year. Which word describes the river's ability to move such large pieces?",
+              "options": [
+                "Competence",
+                "Capacity",
+                "Discharge"
+              ],
+              "answer": 0,
+              "explain": "Competence is the size of the largest particle a river can carry. It rises in a flood because the water flows faster. Capacity is the total amount of load."
+            },
+            {
+              "question": "A river flows over limestone. Its water looks clear, yet it carries a large load. How?",
+              "options": [
+                "Dissolved limestone is carried in solution",
+                "Fine clay is carried in suspension",
+                "Boulders roll along the bed every day by traction"
+              ],
+              "answer": 0,
+              "explain": "Limestone dissolves in slightly acidic water. The minerals are carried in solution, which cannot be seen, so the water stays clear. Clay in suspension would make it cloudy."
+            }
+          ],
+          "practice": [
+            {
+              "question": "Which erosion process is the force of moving water breaking rock from the banks?",
+              "options": [
+                "Hydraulic action",
+                "Attrition",
+                "Saltation"
+              ],
+              "answer": 0,
+              "explain": "Hydraulic action is erosion by the force of the water itself. Attrition wears away the load, and saltation is a way of transporting load, not of eroding."
+            },
+            {
+              "question": "Which form of transport moves pebbles along the bed in a series of small jumps?",
+              "options": [
+                "Saltation",
+                "Traction",
+                "Solution"
+              ],
+              "answer": 0,
+              "explain": "In saltation, pebbles and sand are lifted for a moment and fall back, so they bounce along the bed. Traction rolls larger stones along it."
+            },
+            {
+              "question": "Which rock is most easily eroded by solution?",
+              "options": [
+                "Limestone",
+                "Granite",
+                "Basalt"
+              ],
+              "answer": 0,
+              "explain": "Limestone and chalk dissolve in slightly acidic water. Granite and basalt do not dissolve in this way."
+            },
+            {
+              "question": "Where on a river bend does deposition usually happen?",
+              "options": [
+                "On the inside of the bend, where the water is slower",
+                "On the outside of the bend, where the water is fastest",
+                "In the deepest part of the channel on the outside"
+              ],
+              "answer": 0,
+              "explain": "On the inside of a bend, the water is shallow and slow, so it loses energy and drops its load."
+            },
+            {
+              "question": "Which of these decreases downstream in the Bradshaw model?",
+              "options": [
+                "The roughness of the bed",
+                "The depth of the channel",
+                "The river's discharge"
+              ],
+              "answer": 0,
+              "explain": "The bed becomes smoother downstream, so there is less friction. Depth and discharge both increase."
+            },
+            {
+              "question": "A channel is 6 m wide and 1 m deep (treat it as a rectangle). What is its hydraulic radius?",
+              "options": [
+                "0.75 m",
+                "6 m",
+                "1.5 m"
+              ],
+              "answer": 0,
+              "explain": "Area = 6 × 1 = 6 m². Wetted perimeter = 1 + 6 + 1 = 8 m. Hydraulic radius = 6 ÷ 8 = 0.75 m."
+            }
+          ],
+          "remember": [
+            "A river erodes and transports when it has spare energy, and deposits when it loses energy.",
+            "Erosion: hydraulic action, abrasion, attrition and solution. Abrasion wears away the channel; attrition wears away the load.",
+            "Transport: traction, saltation, suspension and solution, from the largest pieces to dissolved minerals.",
+            "Deposition sorts the load: the heaviest pieces are dropped first and the finest clay last.",
+            "Bradshaw model: downstream, discharge, width, depth, velocity and the amount of load rise; gradient, load size and bed roughness fall."
+          ],
+          "activity": {
+            "title": "Attrition and sorting in a jar",
+            "materials": [
+              "two clean plastic jars with tight screw lids (not glass)",
+              "4 or 5 sticks of blackboard chalk, broken into pieces with sharp corners",
+              "a cup each of gravel, sand and garden soil",
+              "water",
+              "a ruler and a timer"
+            ],
+            "steps": [
+              "Draw two or three chalk pieces, showing their sharp corners. Put all the chalk pieces in one jar, half fill it with water and screw the lid on tightly.",
+              "Shake the jar hard for 3 minutes. Pour the cloudy water away down a sink and compare the pieces with your drawings: note their size and shape.",
+              "Put the gravel, sand and soil in the second jar, fill it three-quarters full with water and screw the lid on tightly.",
+              "Shake it for 30 seconds, stand it on a table and watch for 5 minutes. Note what settles first, next and last. Look again the next day.",
+              "Draw the layers and label them. Write which part of the activity shows attrition, which shows suspension and which shows deposition sorted by size."
+            ],
+            "safety": "Use plastic jars, never glass, and check that each lid is screwed on tightly before shaking. Wipe up spills at once so nobody slips. Wear gloves for the garden soil or wash your hands with soap afterwards, and keep soil and chalk away from your mouth."
+          },
+          "tutor": {
+            "prepare": "Two plastic jars with lids, chalk, gravel, sand, soil and water. Read the pages yourself first (10 minutes). A short video of a river in flood, found with an adult, helps with the hook.",
+            "steps": [
+              "Ask: the warm-up question, then read the hook.",
+              "Say: read page 1. Ask: why does a river do most of its erosion during a few days of flood each year?",
+              "Say: read page 2. Ask the student to act out each erosion process with their hands, then name it.",
+              "Do: the chalk part of the activity, then ask which process it shows.",
+              "Say: read page 3. Shake the sorting jar and leave it to settle while you go on.",
+              "Say: read page 4, then look at the jar. Ask: which layer settled first, and why?",
+              "Show: read page 5. Ask the student to draw a two-column table, 'increases' and 'decreases', from memory, then work through example 1.",
+              "Do: examples 2 and 3 and the together questions, then the practice alone."
+            ],
+            "mistakes": [
+              "Swapping abrasion and attrition: abrasion wears away the bed and banks; attrition wears away the stones being carried.",
+              "Calling saltation a type of erosion: it is a way of transporting load.",
+              "Thinking deposition only happens at the mouth: it happens wherever the river slows, such as on the inside of every bend.",
+              "Saying velocity falls downstream because the gradient falls: the average velocity usually rises, because there is less friction."
+            ],
+            "ifStuck": "Outdoors, rub two rough stones together over a sheet of paper and look at the dust and the smoother edges: that is attrition, the load wearing itself down. Then rub one stone against a paving slab: the slab wearing away is abrasion. Keep fingers clear of the rubbing surfaces.",
+            "stretch": "Ask: the Hjulström curve is a graph that shows the velocity needed to pick up, carry and drop particles of different sizes. It shows that fine clay needs a faster flow to be picked up than sand does, even though clay particles are smaller. Why might that be? (Clay particles stick together and form a smooth, flat bed that the water slides over, so they are hard to lift. Once lifted, they stay in suspension even in very slow water.)"
+          }
+        },
+        {
+          "id": "ge-1517-c06-l3",
+          "title": "River landforms",
+          "minutes": 45,
+          "goal": "Explain, with the processes in the right order, how waterfalls and gorges, meanders, ox-bow lakes, floodplains and levees, and deltas form.",
+          "hook": "Look down at a lowland river from an aeroplane window and you may see shining, curved lakes beside it, shaped like horseshoes, with no river flowing through them. Each was once a bend of the river. Every landform along a river is made by the same few processes from lesson 2, working in a particular order. In an exam, naming a landform earns little; explaining that order earns the marks.",
+          "warmUp": {
+            "question": "Where on a river bend is the water fastest?",
+            "options": [
+              "On the outside of the bend",
+              "On the inside of the bend",
+              "Exactly in the middle of the channel"
+            ],
+            "answer": 0,
+            "explain": "On a bend, the fastest water swings to the outside, so erosion is strongest there. The inside is shallow and slow."
+          },
+          "pages": [
+            {
+              "heading": "Waterfalls and gorges",
+              "text": "Waterfalls often form where a band of hard, resistant rock lies on top of softer, less resistant rock. The steps happen in this order. First, the river erodes the soft rock faster than the hard rock, by hydraulic action and abrasion, so a step forms in the river bed. Second, the water falls over the step and pounds the bed below; stones swirling at the bottom deepen it by abrasion, forming a deep plunge pool. Third, spray and swirling water undercut the soft rock at the back of the fall, leaving an overhang of hard rock. Fourth, the overhang has nothing to support it and in time collapses into the plunge pool, where its broken pieces help further erosion. Then the process repeats, and each time the waterfall moves a little further upstream. Over thousands of years, this retreat leaves a steep-sided gorge downstream of the fall. High Force on the River Tees in England, about 21 m high, formed where hard dolerite lies over softer rock layers.",
+              "board": [
+                "start: hard rock lies on top of softer rock",
+                "1. the soft rock erodes faster (hydraulic action, abrasion): a step forms",
+                "2. falling water and swirling stones carve a plunge pool (abrasion)",
+                "3. the soft rock is undercut, leaving an overhang of hard rock",
+                "4. the overhang collapses; the waterfall retreats upstream",
+                "repeated retreat leaves a steep-sided gorge downstream"
+              ],
+              "check": {
+                "question": "Why does an overhang form at a waterfall?",
+                "options": [
+                  "The softer rock beneath is undercut",
+                  "The hard rock on top grows outwards",
+                  "Deposition builds up the lip of the fall"
+                ],
+                "answer": 0,
+                "explain": "Splashing and swirling water erode the softer rock under the hard layer faster, so the hard rock is left sticking out as an overhang."
+              }
+            },
+            {
+              "heading": "Meanders",
+              "text": "A meander is a wide bend in a river, usually in the middle and lower course. Meanders grow because water does not flow evenly round a bend. The line of fastest flow, called the thalweg, swings towards the outside of each bend. There the water is deep and fast, so it erodes the bank by hydraulic action and abrasion. The bank is undercut and collapses, forming a steep river cliff. On the inside of the bend, the water is shallow and slow, so it deposits sand and gravel, building a gentle slope called a slip-off slope or point bar. Water also moves round the bend in a corkscrew pattern, called helicoidal flow, which carries eroded material from the outside bank across the bed to the inside of the next bend. So a cross-section through a meander is lopsided: deep with a cliff on the outside, shallow with a gentle slope on the inside. As the outer banks keep wearing away, the meander grows wider and slowly moves downstream.",
+              "board": [
+                "the fastest water (the thalweg) swings to the outside of the bend",
+                "outside: deep, fast water → erosion → river cliff",
+                "inside: shallow, slow water → deposition → slip-off slope (point bar)",
+                "helicoidal flow: a corkscrew current carries material from the outside bank to the inside of the next bend",
+                "cross-section: deep and steep on the outside; shallow and gentle on the inside"
+              ],
+              "check": {
+                "question": "Which landform is built on the inside of a meander?",
+                "options": [
+                  "A slip-off slope (point bar)",
+                  "A river cliff (steep bank)",
+                  "A plunge pool (deep hollow)"
+                ],
+                "answer": 0,
+                "explain": "The water on the inside of a bend is slow, so it deposits sand and gravel, building a slip-off slope, also called a point bar. A river cliff forms on the outside of the bend, and a plunge pool forms below a waterfall."
+              }
+            },
+            {
+              "heading": "Ox-bow lakes",
+              "text": "An ox-bow lake is a horseshoe-shaped lake left behind when a meander is cut off from the river. It forms in this order. First, erosion on the outside of two neighbouring bends wears the banks back, so the bends move towards each other. Second, the strip of land between them, called the neck, becomes narrower and narrower. Third, during a flood, when the river has a high discharge and plenty of energy, the water cuts straight through the neck. Fourth, the river now flows along the shorter, straighter course, because that is the easiest path, and the water in the old bend slows down. Fifth, deposition of sediment seals off the ends of the old bend from the new channel, leaving an ox-bow lake. With no river flowing through it, the lake is fed only by rain and groundwater. Over many years it may fill up with sediment and plants and dry out, leaving a curved mark on the floodplain called a meander scar.",
+              "board": [
+                "1. erosion on the outside of two bends: the bends move towards each other",
+                "2. the neck of land between them narrows",
+                "3. in a flood, the river cuts through the neck",
+                "4. the river takes the shorter, straighter course; the water in the old bend slows",
+                "5. deposition seals the ends of the old bend: an ox-bow lake",
+                "later: the lake may fill in and dry out, leaving a meander scar"
+              ],
+              "check": {
+                "question": "When is the river most likely to cut through the neck of a meander?",
+                "options": [
+                  "During a flood, when it has the most energy",
+                  "In a dry season, when the water is low",
+                  "While deposition is building the point bar"
+                ],
+                "answer": 0,
+                "explain": "In a flood, the discharge and the energy are greatest, so the water can break through the narrow neck."
+              }
+            },
+            {
+              "heading": "Floodplains and levees",
+              "text": "A floodplain is the wide, flat land on either side of a river in its middle and lower course, which is covered with water when the river floods. Two processes make it. Meanders moving from side to side erode the valley sides by lateral erosion and widen the valley floor, and each flood spreads a thin layer of silt, called alluvium, over the floor, building it up. Levees are raised banks along the edges of the channel. They form in this order. First, the river floods and the water spreads out over the floodplain. Second, as it leaves the channel, the water suddenly becomes shallower and meets more friction, so it slows down. Third, it drops the largest and heaviest sediment first, right beside the channel, and carries the finer silt further across the floodplain. Fourth, after many floods, the coarse deposits build up into raised banks: levees. Deposition on the bed between floods can raise the river as well. In places, the bed of the Yellow River (Huang He) in China is several metres higher than the plain beside it.",
+              "board": [
+                "floodplain: meanders widen the valley floor (lateral erosion); floods add alluvium on top",
+                "levees, in order:",
+                "1. the river floods and the water spreads over the floodplain",
+                "2. out of the channel, the water is shallower, meets more friction and slows",
+                "3. the heaviest sediment is dropped first, beside the channel; fine silt travels further",
+                "4. after many floods, the coarse deposits form raised banks: levees"
+              ],
+              "check": {
+                "question": "Why are natural levees made of coarser material than the rest of the floodplain?",
+                "options": [
+                  "Heavy sediment is dropped first, close to the channel",
+                  "Fine silt is dropped first, close to the channel",
+                  "The river erodes the floodplain and leaves only gravel"
+                ],
+                "answer": 0,
+                "explain": "When flood water leaves the channel it slows at once, so the heaviest sediment is dropped first, right beside the river. The finer silt is carried further away."
+              }
+            },
+            {
+              "heading": "Deltas",
+              "text": "A delta is an area of new, flat land at a river mouth, built from sediment the river deposits where it meets the sea or a lake. It forms where the river brings more sediment than the tides and currents can carry away. In order: first, the river enters the still water of the sea or lake and suddenly slows down, so it loses energy. Second, it deposits its load, the coarse material first and the finer silt further out. In salty sea water, tiny clay particles also clump together and sink faster, a process called flocculation. Third, the deposits build up until they block the channel, so the river splits into smaller channels called distributaries, which flow round the new land. Fourth, as more sediment arrives, the delta grows out into the sea. Deltas have different shapes. The Nile delta in Egypt is arcuate, shaped like a fan. The Mississippi delta in the USA is a bird's-foot delta, with long fingers of land. The Tiber delta in Italy is cuspate, pointed like a tooth. The Ganges-Brahmaputra delta in India and Bangladesh is often called the largest delta in the world.",
+              "board": [
+                "1. the river enters still water, slows down and loses energy",
+                "2. it deposits its load; in salt water, clay particles clump together and sink (flocculation)",
+                "3. the deposits block the channel; the river splits into distributaries",
+                "4. the delta grows outwards while the river brings more sediment than the sea removes",
+                "shapes: arcuate (Nile), bird's-foot (Mississippi), cuspate (Tiber)"
+              ],
+              "check": {
+                "question": "What are distributaries?",
+                "options": [
+                  "Smaller channels that a river splits into on its delta",
+                  "Smaller rivers that join a main river further upstream",
+                  "Lakes that are left behind when a meander is cut off"
+                ],
+                "answer": 0,
+                "explain": "On a delta, deposits block the channel and the river divides into distributaries. Rivers that join a main river are tributaries."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Exam-style (6 marks): Explain how an ox-bow lake forms. Use a sequence of steps.",
+              "steps": [
+                "Start with erosion: on the outside of two meander bends, fast water erodes the banks by hydraulic action and abrasion, so the bends move closer together.",
+                "Describe the neck: the land between the bends becomes narrower over time.",
+                "Give the trigger: in a flood, with a high discharge and plenty of energy, the river cuts through the neck.",
+                "Explain the new course: the river flows along the shorter, straighter path, and the water in the old bend slows down.",
+                "Finish with deposition: sediment seals off the ends of the old bend, leaving a horseshoe-shaped ox-bow lake."
+              ],
+              "answer": "Erosion narrows the neck; a flood breaks through it; the river takes the straight route; deposition seals off the old bend as an ox-bow lake. Full marks need the processes in this order, and a labelled diagram helps."
+            },
+            {
+              "problem": "Put these stages of levee formation in the right order. A: coarse deposits build up into raised banks over many floods. B: the river overflows onto the floodplain. C: the heaviest sediment is dropped beside the channel. D: the water slows as it leaves the channel.",
+              "steps": [
+                "The flood comes first: B, the river overflows.",
+                "Then the cause of deposition: D, the water slows as it spreads out.",
+                "Then the deposition itself: C, the heaviest sediment is dropped first, beside the channel.",
+                "Finally the landform: A, after many floods the deposits form raised banks."
+              ],
+              "answer": "B, D, C, A."
+            },
+            {
+              "problem": "Exam-style (4 marks): Explain why a waterfall retreats upstream.",
+              "steps": [
+                "The softer rock under the hard layer is eroded faster, by hydraulic action and abrasion.",
+                "This undercutting leaves an overhang of hard rock with nothing beneath it.",
+                "In time, the overhang collapses into the plunge pool.",
+                "The lip of the waterfall is now further upstream, and the process starts again; the retreat leaves a gorge behind."
+              ],
+              "answer": "Undercutting of the soft rock, then the collapse of the hard overhang, moves the waterfall upstream step by step, leaving a gorge."
+            }
+          ],
+          "together": [
+            {
+              "question": "Which happens just before the overhang of hard rock at a waterfall collapses?",
+              "options": [
+                "The softer rock beneath it is undercut",
+                "The waterfall retreats and forms a gorge",
+                "Deposition fills the plunge pool with sand"
+              ],
+              "answer": 0,
+              "explain": "The overhang collapses because the softer rock under it has been worn away. The retreat and the gorge come after the collapse."
+            },
+            {
+              "question": "A student writes: 'Levees form because the river flows fastest beside its banks during a flood.' What is wrong?",
+              "options": [
+                "The water slows as it leaves the channel, so it deposits there",
+                "Levees are made by erosion of the banks, not by deposition",
+                "Levees form in dry seasons, when the river is very low"
+              ],
+              "answer": 0,
+              "explain": "Levees are built by deposition. When flood water spills out of the channel it becomes shallower and slower, so it drops its heaviest sediment beside the channel."
+            }
+          ],
+          "practice": [
+            {
+              "question": "Which arrangement of rocks often forms a waterfall?",
+              "options": [
+                "Hard rock lying on top of softer rock",
+                "Soft rock lying on top of harder rock",
+                "One thick layer of the same hard rock"
+              ],
+              "answer": 0,
+              "explain": "The softer rock underneath erodes faster, so a step forms and the hard rock above is undercut."
+            },
+            {
+              "question": "What is a river cliff?",
+              "options": [
+                "A steep bank on the outside of a meander, made by erosion",
+                "A gentle bank on the inside of a meander, made by deposition",
+                "A steep face of hard rock at the top of a waterfall"
+              ],
+              "answer": 0,
+              "explain": "On the outside of a bend, fast water undercuts the bank, which collapses to form a steep river cliff."
+            },
+            {
+              "question": "What seals off an ox-bow lake from the river?",
+              "options": [
+                "Deposition of sediment at the ends of the old bend",
+                "Erosion of the outer bank by hydraulic action",
+                "A landslide falling from the side of the valley"
+              ],
+              "answer": 0,
+              "explain": "Once the river takes the straighter course, the water in the old bend slows and drops sediment, which seals off its ends."
+            },
+            {
+              "question": "What is the corkscrew movement of water round a meander called?",
+              "options": [
+                "Helicoidal flow",
+                "Throughflow",
+                "Baseflow"
+              ],
+              "answer": 0,
+              "explain": "Helicoidal flow is the spiral current round a bend. It moves eroded material from the outer bank to the inside of the next bend."
+            },
+            {
+              "question": "What is flocculation?",
+              "options": [
+                "Clay particles clumping together and sinking in salt water",
+                "Fine silt bouncing along the river bed during a flood",
+                "A river splitting into many channels on its delta"
+              ],
+              "answer": 0,
+              "explain": "In salty water, tiny clay particles stick together, so they become heavier and sink faster. This helps deltas build up."
+            },
+            {
+              "question": "Which delta shape has long fingers of land, like the Mississippi delta?",
+              "options": [
+                "Bird's-foot",
+                "Arcuate",
+                "Cuspate"
+              ],
+              "answer": 0,
+              "explain": "The Mississippi delta has long fingers of land along its distributaries, so it is called a bird's-foot delta. The Nile delta is arcuate, and the Tiber delta is cuspate."
+            },
+            {
+              "question": "Which landform is made by both erosion and deposition?",
+              "options": [
+                "A meander",
+                "A plunge pool",
+                "A delta"
+              ],
+              "answer": 0,
+              "explain": "A meander is eroded on the outside of the bend and built up by deposition on the inside. A plunge pool is made by erosion, and a delta by deposition."
+            }
+          ],
+          "remember": [
+            "Landform answers need the processes in order: say what happens first, what follows and what the result is.",
+            "Waterfall: soft rock eroded, plunge pool deepened, overhang undercut and collapses, retreat leaves a gorge.",
+            "Meander: erosion on the outside (river cliff), deposition on the inside (slip-off slope).",
+            "Ox-bow lake: the neck narrows, a flood cuts through, the river straightens, deposition seals the old bend.",
+            "Levees: flood water slows as it leaves the channel and drops its heaviest sediment beside it.",
+            "Delta: the river slows at the mouth, deposits (helped by flocculation) and splits into distributaries."
+          ],
+          "activity": {
+            "title": "A river in a tray",
+            "materials": [
+              "a large baking tray or a plastic tray with sides",
+              "damp sand to fill the tray about 3 cm deep",
+              "a book or a block to raise one end of the tray",
+              "a jug of water",
+              "a bucket or a sink to catch the water",
+              "paper and a pencil"
+            ],
+            "steps": [
+              "Spread the damp sand over the tray and smooth it. Rest one end on the book so the tray slopes gently, with the low end at the edge of the sink or over the bucket.",
+              "Scratch a straight channel down the middle of the sand with your finger.",
+              "Pour water slowly and steadily into the top of the channel for about a minute. Watch where the sand is eroded and where it is deposited.",
+              "Pour again several times. Look for the channel starting to bend, sand building up on the inside of bends, and a fan of sand where the water slows at the bottom.",
+              "Draw what you see after each pour. Label any bends, river cliffs, point bars and the delta-shaped fan.",
+              "Choose one landform and draw it as a four-step diagram with one sentence under each step, then explain it aloud without notes."
+            ],
+            "safety": "Do this outdoors, or over a sink with an adult, and pour slowly so water and sand do not spill over the edge. Wipe up wet floors at once so nobody slips. Keep sand away from eyes, and wash your hands after handling it."
+          },
+          "tutor": {
+            "prepare": "A tray, damp sand, a book, a jug of water and a bucket or a sink. Read the pages yourself first, and practise drawing each landform as four steps (15 minutes).",
+            "steps": [
+              "Ask: the warm-up question, then read the hook.",
+              "Say: read page 1. Ask the student to draw the waterfall as four numbered boxes, with one sentence under each.",
+              "Say: read page 2. Ask: on which side of a bend would it be safer to build a house, and why?",
+              "Say: read page 3. Ask the student to explain the ox-bow lake aloud without notes, using the words neck, flood and deposition.",
+              "Do: the sand tray activity. Ask the student to point to places where erosion and deposition are happening.",
+              "Say: read pages 4 and 5. Ask: what do a levee and a delta have in common? (Both form where the water slows down and drops its load.)",
+              "Show: work through example 1 and mark it as an examiner would: one mark for each correct step in the right order.",
+              "Do: the together questions, then the practice alone. End with example 2 as a quick sorting game."
+            ],
+            "mistakes": [
+              "Naming the landform but leaving out the processes: write 'erosion by hydraulic action and abrasion', not just 'erosion'.",
+              "Getting the order wrong for an ox-bow lake: the flood cuts through the neck before deposition seals off the old bend.",
+              "Putting the river cliff on the inside of a meander: it forms on the outside, where the water is fastest.",
+              "Saying levees are made by erosion: they are made by deposition when flood water slows down.",
+              "Thinking a waterfall moves downstream: it retreats upstream, leaving a gorge below it."
+            ],
+            "ifStuck": "Lay a piece of string on the table in two big bends. Push the outsides of the bends towards each other until they almost touch: that is the neck being worn away. Lay a straight piece of string across the gap for the new channel, and put two small pieces of paper at the ends of the old bend for the deposits that seal it off.",
+            "stretch": "Ask: the Aswan High Dam in Egypt was finished in 1970 and traps much of the sediment the Nile used to carry. Parts of the Nile delta coast are now being worn back by the sea. Use what you know about how deltas form to explain why. (A delta grows only while the river brings more sediment than the sea removes. With less sediment arriving, the waves and currents remove more than is added, so the coast retreats.)"
+          }
+        },
+        {
+          "id": "ge-1517-c06-l4",
+          "title": "Floods and hydrographs",
+          "minutes": 45,
+          "goal": "Explain the physical and human causes of river floods, read a flood hydrograph (lag time, peak discharge, rising and falling limbs), and explain why some rivers rise faster than others.",
+          "hook": "Two rivers get the same storm on the same night. By morning, one has spilled over its banks in the town centre; the other has risen gently and stayed in its channel. The difference shows up in a simple graph called a hydrograph. Water engineers use hydrographs to plan flood warnings, and exam questions often use them, because they test both reading data and explaining it.",
+          "warmUp": {
+            "question": "Which unit is river discharge measured in?",
+            "options": [
+              "Cubic metres per second (cumecs)",
+              "Millimetres per hour (mm/h)",
+              "Metres above sea level (m)"
+            ],
+            "answer": 0,
+            "explain": "Discharge is the volume of water passing a point each second, so it is measured in cubic metres per second, or cumecs."
+          },
+          "pages": [
+            {
+              "heading": "Why rivers flood: physical causes",
+              "text": "A river floods when its discharge is more than the channel can hold, so the water spills over the banks onto the land around. The level at which this happens is called bankfull. Physical causes are natural ones. The most common is prolonged rain: after days of rain, the soil and rocks are saturated, so infiltration stops and almost all new rain becomes overland flow. Intense rain, such as a thunderstorm, can fall faster than the ground can soak it up, causing a flash flood within hours. Rapid snowmelt in spring adds large amounts of water, especially if the ground below is still frozen. In monsoon regions, heavy rain falls for weeks, and rivers such as the Brahmaputra in Assam flood in many years. The basin itself matters too. Steep slopes, impermeable rocks such as clay and granite, thin soils and a dense network of streams all move water to the river quickly. Near the coast, a storm surge or a high tide can hold back the water flowing out of a river mouth and make a flood worse.",
+              "board": [
+                "flood = discharge greater than the channel can hold (above bankfull)",
+                "prolonged rain: saturated ground, so new rain becomes overland flow",
+                "intense rain: falls faster than infiltration can take it, causing flash floods",
+                "rapid snowmelt, especially over frozen ground",
+                "steep slopes, impermeable rock, thin soil, many streams: water arrives fast",
+                "at the coast: a storm surge or high tide can hold river water back"
+              ],
+              "check": {
+                "question": "Why does prolonged rain make a flood more likely?",
+                "options": [
+                  "The ground becomes saturated, so more rain runs off",
+                  "Rain that falls for longer is always much heavier",
+                  "Long rain makes the river channel much narrower"
+                ],
+                "answer": 0,
+                "explain": "Once the soil and rocks are full of water, infiltration stops, so new rain becomes overland flow and reaches the river quickly."
+              }
+            },
+            {
+              "heading": "Why rivers flood: human causes",
+              "text": "People can make floods more likely, or make them more damaging. Urbanisation is the biggest change. Towns cover the ground with roofs, roads and car parks, which are impermeable, and drains carry rainwater straight into rivers, so the water arrives faster and in larger amounts. Deforestation removes trees that intercept rain and take up water, so more water runs off, and bare soil is washed into rivers, raising their beds. Some farming methods have similar effects: heavy machines squash the soil so less water soaks in, and ploughing up and down slopes makes channels for run-off. Straightening a river can move water away quickly from one place, but it can send a bigger flood downstream. Climate change also plays a part: the Intergovernmental Panel on Climate Change (IPCC) reported in 2021 that heavy rainfall has become more frequent and more intense since the 1950s over most land areas with good records. Finally, building homes and businesses on floodplains puts many more people and buildings in the way of the water, so the same flood does more damage.",
+              "board": [
+                "urbanisation: impermeable surfaces and drains send water to the river fast",
+                "deforestation: less interception, more run-off, more soil washed into rivers",
+                "farming: squashed soil and ploughing up and down slopes increase run-off",
+                "straightening a river can send a bigger flood downstream",
+                "climate change: heavy rain more often and more intense (IPCC report, 2021)",
+                "building on floodplains puts more people and property at risk"
+              ],
+              "check": {
+                "question": "How does building a new housing estate in a basin increase flood risk?",
+                "options": [
+                  "Impermeable surfaces and drains send rain to the river faster",
+                  "The new houses use up water that would have fed the river",
+                  "New gardens and lawns intercept more rain than the old fields"
+                ],
+                "answer": 0,
+                "explain": "Roofs, roads and pavements stop rain soaking in, and drains carry it straight to the river, so the river rises faster and higher."
+              }
+            },
+            {
+              "heading": "The flood hydrograph",
+              "text": "A flood hydrograph, also called a storm hydrograph, shows how a river's discharge changes after a period of rain. Time, in hours or days, runs along the bottom. Discharge, in cumecs, is drawn as a line and read on the left-hand axis. Rainfall, in millimetres, is drawn as bars and read on the right-hand axis. Before the rain, the river is fed by baseflow, so the line is low and flat. When rainwater starts to arrive, the line climbs: this is the rising limb. The highest point is the peak discharge. The time between the peak rainfall and the peak discharge is the lag time. After the peak, the line falls as the storm water drains away: this is the falling limb, also called the recession limb. The extra water above baseflow, which comes from overland flow and throughflow, is called storm flow or quickflow. Some hydrographs also show a horizontal line for bankfull discharge: if the peak goes above it, the river floods.",
+              "board": [
+                "x-axis: time (hours); left axis: discharge (cumecs); right axis: rainfall bars (mm)",
+                "baseflow: the steady flow fed by groundwater",
+                "rising limb: discharge increases as storm water arrives",
+                "peak discharge: the highest point of the line",
+                "lag time = time of peak discharge − time of peak rainfall",
+                "falling (recession) limb: discharge drops back towards baseflow"
+              ],
+              "check": {
+                "question": "What is lag time?",
+                "options": [
+                  "The time between peak rainfall and peak discharge",
+                  "The time between the start and the end of the rain",
+                  "The time the river takes to return to baseflow"
+                ],
+                "answer": 0,
+                "explain": "Lag time is measured from the peak of the rainfall to the peak of the discharge."
+              }
+            },
+            {
+              "heading": "Reading a hydrograph",
+              "text": "Reading a hydrograph earns easy marks if you are careful. Take an example: the heaviest rain fell at 10:00 on Monday, and the river reached its peak discharge of 45 cumecs at 04:00 on Tuesday. Before the storm, the baseflow was 5 cumecs. First, find the lag time. From 10:00 on Monday to 10:00 on Tuesday would be 24 hours, but the peak came 6 hours earlier than that, so the lag time is 18 hours. Second, find the rise in discharge: 45 − 5 = 40 cumecs. Third, describe the shape. A steep rising limb shows that water reached the river quickly; a gentle one shows that it came slowly. Always quote numbers with units from the graph, and read the scales carefully, because the two vertical axes use different units. When you describe a hydrograph, use the full terms: peak rainfall, peak discharge, lag time, rising limb, falling limb and baseflow. When you explain it, link the shape to what happens in the basin, such as the rock type or the land use.",
+              "board": [
+                "example: peak rainfall Monday 10:00; peak discharge (45 cumecs) Tuesday 04:00",
+                "lag time: Monday 10:00 to Tuesday 04:00 = 18 hours",
+                "rise in discharge: 45 − 5 = 40 cumecs above baseflow",
+                "steep rising limb = water arrives quickly",
+                "describe with numbers and units; explain with reasons from the basin"
+              ],
+              "check": {
+                "question": "Peak rainfall is at 14:00 and peak discharge is at 23:00 on the same day. What is the lag time?",
+                "options": [
+                  "9 hours",
+                  "11 hours",
+                  "37 hours"
+                ],
+                "answer": 0,
+                "explain": "From 14:00 to 23:00 is 23 − 14 = 9 hours."
+              }
+            },
+            {
+              "heading": "Flashy and subdued hydrographs",
+              "text": "Some rivers rise fast and high after rain and fall again quickly. Their hydrographs are called flashy: a short lag time, a steep rising limb and a high peak. Others rise slowly and not very high; their hydrographs are called subdued, with a long lag time and a low peak. Flashy rivers flood more easily. A basin is likely to be flashy if it is small, so the water has not far to travel, or roughly round, so water from all parts arrives at about the same time. Steep slopes, impermeable rock, thin or saturated soil, a dense network of streams, little vegetation and large built-up areas also make hydrographs flashy. The type of rain matters too: a short, intense storm gives a sharper peak than steady drizzle, and snow may not reach the river until it melts. A subdued hydrograph is likely in a large, long basin with gentle slopes, permeable rock, deep dry soil and forest. Comparing two hydrographs is a common exam task: describe the differences with figures, then explain them with these factors.",
+              "board": [
+                "flashy: short lag time, steep rising limb, high peak → floods more likely",
+                "subdued: long lag time, gentle rising limb, low peak",
+                "flashy basins: small, round, steep, impermeable rock, saturated soil, many streams, towns, few trees",
+                "subdued basins: large, long, gentle slopes, permeable rock, forest, deep dry soil",
+                "the rain matters: intense storms give sharper peaks than steady drizzle"
+              ],
+              "check": {
+                "question": "Which hydrograph would you expect from a small, steep basin on impermeable rock?",
+                "options": [
+                  "Flashy, with a short lag time and a high peak",
+                  "Subdued, with a long lag time and a low peak",
+                  "Flat, with no change in discharge at all"
+                ],
+                "answer": 0,
+                "explain": "Water runs off steep, impermeable ground quickly and has only a short way to travel in a small basin, so the river rises fast and high."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Peak rainfall was at 21:00 on Saturday, and peak discharge was at 09:00 on Sunday. What was the lag time?",
+              "steps": [
+                "From 21:00 to midnight is 3 hours.",
+                "From midnight to 09:00 is 9 hours.",
+                "Add them: 3 + 9 = 12 hours."
+              ],
+              "answer": "12 hours."
+            },
+            {
+              "problem": "Two rivers get the same storm (example results). River A: lag time 4 hours, peak 60 cumecs. River B: lag time 14 hours, peak 25 cumecs. Which basin is more likely to be largely built over, and why?",
+              "steps": [
+                "Describe: River A's lag time is 10 hours shorter than River B's, and its peak is 35 cumecs higher.",
+                "So River A's hydrograph is flashy and River B's is subdued.",
+                "Explain: impermeable roofs and roads, and drains, send water to a river faster and in larger amounts, which fits River A."
+              ],
+              "answer": "River A: its short lag time and high peak fit a built-up basin, where water runs off quickly through drains."
+            },
+            {
+              "problem": "A river's baseflow was 8 cumecs before a storm, and its peak discharge was 44 cumecs. By how many cumecs, and by how many times, did the discharge rise?",
+              "steps": [
+                "Rise in discharge: 44 − 8 = 36 cumecs.",
+                "Compare the peak with the baseflow: 44 ÷ 8 = 5.5.",
+                "As a percentage increase: 36 ÷ 8 × 100 = 450%."
+              ],
+              "answer": "It rose by 36 cumecs; the peak was 5.5 times the baseflow, an increase of 450%."
+            },
+            {
+              "problem": "Exam-style (4 marks): Explain how deforestation can change a river's flood hydrograph.",
+              "steps": [
+                "Point: with fewer trees, less rain is intercepted and less water is taken up by roots.",
+                "Develop: more rain reaches the ground and runs off as overland flow, which travels quickly.",
+                "Effect on the timing: the lag time becomes shorter and the rising limb steeper.",
+                "Effect on the peak: more water reaches the river at once, so the peak discharge is higher, and a flood is more likely."
+              ],
+              "answer": "Less interception and more overland flow give a shorter lag time, a steeper rising limb and a higher peak discharge."
+            }
+          ],
+          "together": [
+            {
+              "question": "Which change would make a river's lag time longer?",
+              "options": [
+                "Planting trees across the upper basin",
+                "Building a car park on the floodplain",
+                "Laying new drains in a growing town"
+              ],
+              "answer": 0,
+              "explain": "Trees intercept rain and slow its journey to the river, so the peak discharge comes later. The other two send water to the river faster."
+            },
+            {
+              "question": "It has rained for a week, and now a heavy storm arrives. Why might the hydrograph be flashier than usual?",
+              "options": [
+                "The soil is already saturated, so more rain runs off",
+                "Rain on wet ground evaporates faster than on dry ground",
+                "A full river carries all its water away more slowly"
+              ],
+              "answer": 0,
+              "explain": "Saturated soil cannot soak up more water, so the storm's rain becomes overland flow and reaches the river quickly. Geographers call the state of the basin before a storm the antecedent conditions."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What is the part of a hydrograph where discharge is increasing called?",
+              "options": [
+                "The rising limb",
+                "The falling limb",
+                "The baseflow"
+              ],
+              "answer": 0,
+              "explain": "The rising limb shows discharge increasing as storm water reaches the river. The falling limb shows it going down again."
+            },
+            {
+              "question": "Peak rainfall is at 06:00 and peak discharge is at 15:00 on the same day. What is the lag time?",
+              "options": [
+                "9 hours",
+                "21 hours",
+                "6 hours"
+              ],
+              "answer": 0,
+              "explain": "From 06:00 to 15:00 is 15 − 6 = 9 hours."
+            },
+            {
+              "question": "Which basin would have the shortest lag time?",
+              "options": [
+                "A small, round basin with steep slopes",
+                "A large, long basin with gentle slopes",
+                "A forested basin on permeable chalk"
+              ],
+              "answer": 0,
+              "explain": "In a small, round, steep basin, water runs off fast and has only a short way to travel, so it reaches the river quickly."
+            },
+            {
+              "question": "What does a flood hydrograph usually show as bars?",
+              "options": [
+                "Rainfall",
+                "Discharge",
+                "Baseflow"
+              ],
+              "answer": 0,
+              "explain": "Rainfall is usually shown as bars, read on the right-hand axis, and discharge as a line, read on the left-hand axis."
+            },
+            {
+              "question": "Which of these is a human cause of flooding?",
+              "options": [
+                "Covering fields with roads and buildings",
+                "Several days of heavy monsoon rain",
+                "A fast spring snowmelt in the mountains"
+              ],
+              "answer": 0,
+              "explain": "Roads and buildings are impermeable and send water to the river quickly. Monsoon rain and snowmelt are natural, physical causes."
+            },
+            {
+              "question": "A river's discharge rises from a baseflow of 10 cumecs to a peak of 35 cumecs. By how much does it rise?",
+              "options": [
+                "25 cumecs",
+                "45 cumecs",
+                "3.5 cumecs"
+              ],
+              "answer": 0,
+              "explain": "The rise is the peak minus the baseflow: 35 − 10 = 25 cumecs."
+            }
+          ],
+          "remember": [
+            "A flood happens when discharge is more than the channel can hold.",
+            "Physical causes: prolonged or intense rain, snowmelt, steep slopes, impermeable rock, saturated ground.",
+            "Human causes: urbanisation, deforestation, some farming methods and river straightening; building on floodplains raises the damage.",
+            "Lag time = time of peak discharge minus time of peak rainfall.",
+            "Flashy hydrograph: short lag time, steep rising limb, high peak. Subdued hydrograph: the opposite."
+          ],
+          "activity": {
+            "title": "Draw and read a flood hydrograph",
+            "materials": [
+              "graph paper or squared paper",
+              "a pencil, a ruler and three coloured pens",
+              "the example results in the first step (not from a real river)"
+            ],
+            "steps": [
+              "Use these example results for one storm. Rainfall: 2 mm at hour 2, 12 mm at hour 4 and 4 mm at hour 6, and none at other times. Discharge in cumecs, every 2 hours from hour 0 to hour 24: 5, 5, 6, 10, 18, 27, 33, 35, 31, 24, 17, 12, 9.",
+              "Draw the time axis from 0 to 24 hours. Put discharge on the left axis (0 to 40 cumecs) and rainfall on the right axis (0 to 15 mm).",
+              "Draw the rainfall as bars in one colour, and plot the discharge as a smooth line in another.",
+              "Label the peak rainfall, the peak discharge, the lag time, the rising limb, the falling limb and the baseflow.",
+              "Work out the lag time and the rise in discharge above baseflow, with units.",
+              "In a third colour, sketch how the line might look if a large part of the basin were covered by a new town. Write two sentences to explain your sketch."
+            ],
+            "safety": "This is a desk activity. If you want to see a river after rain, go only with an adult, stay on paths well back from the edge, keep away from fast or deep water and steep banks, and never go near a river when there is a flood warning."
+          },
+          "tutor": {
+            "prepare": "Graph paper, a ruler and coloured pens. Answers for the activity: peak rainfall at hour 4, peak discharge of 35 cumecs at hour 14, so the lag time is 10 hours; the rise above baseflow is 35 − 5 = 30 cumecs. Read the pages yourself first (10 minutes).",
+            "steps": [
+              "Ask: the warm-up question, then read the hook.",
+              "Say: read pages 1 and 2. Ask the student to sort the causes into two columns, physical and human, then star the three that matter most in your area.",
+              "Say: read page 3. Draw an empty hydrograph together and ask the student to label every part from memory.",
+              "Show: read page 4 and work through example 1. Ask the student to explain how to count hours across midnight.",
+              "Do: the activity, drawing the hydrograph from the data. Check the lag time and the rise in discharge.",
+              "Say: read page 5. Ask: which factors in your own area would make the local river flashy or subdued?",
+              "Do: examples 2 to 4 and the together questions, then the practice alone."
+            ],
+            "mistakes": [
+              "Measuring lag time from the start of the rain: it is measured from the peak rainfall to the peak discharge.",
+              "Reading the rainfall bars against the discharge axis: rainfall uses the right-hand axis, in millimetres.",
+              "Counting hours across midnight wrongly: split the time into 'up to midnight' and 'after midnight', then add.",
+              "Describing a hydrograph without numbers: quote the lag time and the peak discharge with their units."
+            ],
+            "ifStuck": "Over a sink, pour a glass of water onto a tilted plate, then onto the same plate covered with a folded towel. Count how long the water takes to start running off the lower edge each time. The bare plate is like a town (a short lag time); the towel is like soil and forest (a long lag time).",
+            "stretch": "Ask: the hydrograph you drew peaked at 35 cumecs. If the river is bankfull at 30 cumecs, for roughly how many hours was it above bankfull, and how could a town downstream use a lag time of about 10 hours? (Discharge was above 30 cumecs at hours 12, 14 and 16, so roughly from hour 11 to just after hour 16, about 5 hours. Ten hours is enough time to send flood warnings, put up flood barriers and move people and belongings to safety.)"
+          }
+        },
+        {
+          "id": "ge-1517-c06-l5",
+          "title": "Managing rivers: a case study",
+          "minutes": 45,
+          "goal": "Evaluate hard and soft ways of managing floods, explain the causes, effects and management of the 1998 Yangtze floods, and explain the sources, effects and management of river pollution.",
+          "hook": "In the summer of 1998, the Yangtze, the longest river in Asia, stayed in flood for weeks. Afterwards, China changed how it managed the whole river, from the forests in the mountains to one of the largest dams in the world. Was that the right approach? Today you will weigh up the evidence, as geographers and engineers do, and then look at another threat to rivers: pollution.",
+          "warmUp": {
+            "question": "Which change makes a river's hydrograph more flashy?",
+            "options": [
+              "Covering the basin with roads and roofs",
+              "Planting new forests across the basin",
+              "Restoring wetlands along the river"
+            ],
+            "answer": 0,
+            "explain": "Roads and roofs are impermeable, so rain reaches the river quickly, giving a shorter lag time and a higher peak. Forests and wetlands slow the water down."
+          },
+          "pages": [
+            {
+              "heading": "Hard and soft engineering",
+              "text": "There are two broad ways to manage floods. Hard engineering builds structures to control the river. Dams and reservoirs store floodwater and release it slowly, and can also supply water and electricity. Embankments (artificial levees) and flood walls raise the banks so the channel holds more water. Straightening a river and lining it with concrete move water away faster, but can send a bigger flood downstream. Flood relief channels carry extra water round a town: the Jubilee River, an 11.6 km channel beside the River Thames that opened in 2002, reduces the flood risk to about 3 000 properties in Maidenhead, Windsor and Eton (Environment Agency). Hard engineering gives strong protection to one place, but it is expensive, can harm habitats and can fail in a flood bigger than it was designed for. Soft engineering works with natural processes. Flood warnings give people time to prepare. Floodplain zoning keeps homes off the land most at risk. Planting trees, restoring wetlands and bends, and letting washlands flood on purpose all slow and store water. Soft methods usually cost less and help wildlife, but they take years to work fully and need land.",
+              "board": [
+                "hard: dams and reservoirs, embankments, flood walls, straightening, flood relief channels",
+                "hard, for: strong protection for one place; against: costly, harms habitats, can fail in very big floods",
+                "soft: flood warnings, floodplain zoning, planting trees, restoring wetlands and bends, washlands",
+                "soft, for: cheaper, good for wildlife; against: slow to work, needs land",
+                "Jubilee River (opened 2002): an 11.6 km relief channel beside the Thames"
+              ],
+              "check": {
+                "question": "Why can straightening a river cause problems further downstream?",
+                "options": [
+                  "Water arrives there faster, so the flood peak is higher",
+                  "The straight channel traps all the sediment upstream",
+                  "Rain falls more heavily on a straightened river"
+                ],
+                "answer": 0,
+                "explain": "A straighter, smoother channel moves water away quickly, so more of it reaches places downstream at the same time."
+              }
+            },
+            {
+              "heading": "Case study: the Yangtze floods of 1998",
+              "text": "The Yangtze (Chang Jiang) in China is about 6 300 km long, the longest river in Asia, and hundreds of millions of people live in its basin. In the summer of 1998, it flooded for many weeks. The physical causes: very heavy and repeated monsoon rain fell over much of the basin from June to August, so the ground was saturated and the river and its tributaries stayed high for weeks. The human causes are still debated, but many scientists point to forests cleared in the upper basin, which increased run-off and washed soil into the river, and to lakes beside the river, such as Dongting Lake, that had shrunk as the land around them was turned into farmland, so they could store less floodwater. The effects: the official death toll was more than 3 000 people, and other estimates are higher. Millions of homes were damaged or destroyed, millions of people had to leave their homes, and large areas of farmland were under water. The cost of the damage was estimated at many billions of US dollars, and estimates differ widely. Hundreds of thousands of soldiers and volunteers worked to strengthen the embankments with sandbags.",
+              "board": [
+                "Yangtze, China: about 6 300 km long; the summer floods of 1998 lasted for weeks",
+                "physical causes: heavy, repeated monsoon rain from June to August; saturated ground",
+                "human causes (debated): deforestation upstream; lakes such as Dongting shrunk by farming",
+                "effects: more than 3 000 deaths (official figure; other estimates are higher)",
+                "millions of homes damaged and millions of people moved; costs of many billions of US dollars",
+                "response: hundreds of thousands of soldiers and volunteers strengthened the banks"
+              ],
+              "check": {
+                "question": "Which was a human factor that scientists link to the 1998 Yangtze floods?",
+                "options": [
+                  "Forests cleared in the upper basin",
+                  "Heavy monsoon rain from June to August",
+                  "Snow melting in the high mountains"
+                ],
+                "answer": 0,
+                "explain": "Clearing forests reduced interception and increased run-off. Monsoon rain and snowmelt are physical, natural factors."
+              }
+            },
+            {
+              "heading": "Managing the Yangtze since 1998",
+              "text": "After 1998, China used both soft and hard engineering. Soft measures: logging was banned in the natural forests of the upper Yangtze from 1998, and from 1999 farmers on steep slopes were paid to turn their fields back into forest or grassland, in a programme known as Grain for Green. Some farmland around the lakes was returned to lakes and wetlands, giving floodwater more room. Hard measures: embankments were raised and strengthened, and the Three Gorges Dam was completed. Building began in 1994, the main dam was finished in 2006 and the project was fully working by 2012. The dam is about 2.3 km long and about 180 m high, and its reservoir stretches roughly 600 km upstream. It can hold back about 22 cubic kilometres of floodwater. In July 2010, according to the company that runs the dam, about 70 000 cumecs flowed into the reservoir at the flood peak, but the dam released only about 40 000 cumecs downstream. The dam is also the largest hydroelectric power station in the world by capacity (in 2025), producing electricity without burning coal.",
+              "board": [
+                "soft: logging ban in the natural forests of the upper basin (from 1998)",
+                "soft: Grain for Green, paying farmers to turn steep fields into forest or grassland (from 1999)",
+                "soft: some farmland returned to lakes and wetlands to store floodwater",
+                "hard: stronger embankments; the Three Gorges Dam (begun 1994, main dam 2006, fully working 2012)",
+                "dam: about 2.3 km long and 180 m high; can hold about 22 km³ of floodwater",
+                "July 2010 flood peak: about 70 000 cumecs in, about 40 000 cumecs out"
+              ],
+              "check": {
+                "question": "In July 2010, by about how many cumecs did the Three Gorges Dam reduce the flood peak flowing downstream?",
+                "options": [
+                  "About 30 000 cumecs",
+                  "About 110 000 cumecs",
+                  "About 40 000 cumecs"
+                ],
+                "answer": 0,
+                "explain": "About 70 000 cumecs flowed in and about 40 000 flowed out: 70 000 − 40 000 = 30 000 cumecs."
+              }
+            },
+            {
+              "heading": "Evaluating the Yangtze plan",
+              "text": "Was the plan a success? Supporters point to the 2010 flood peak, which the dam reduced by about 30 000 cumecs, and to the forests and wetlands that now slow and store water. The dam also generates large amounts of electricity and lets larger ships travel upstream. Critics point to the costs. Estimates of the number of people moved to make way for the reservoir range from about 1.1 million to about 1.4 million, and many towns, farms and historic sites were flooded. Together with other dams upstream, the dam traps much of the sediment the river used to carry, so less reaches the lower river and the delta, where parts of the coast are now being worn back. Rising and falling water levels in the reservoir have set off landslides on some of its slopes. And no dam can control rain that falls below it: in 2020, heavy summer rain still caused serious floods in the middle and lower basin. Most geographers conclude that the Yangtze needs both approaches together: the dam for the largest peaks, and forests, wetlands, warnings and zoning everywhere else.",
+              "board": [
+                "for: cut the 2010 flood peak; electricity without coal; larger ships can travel upstream; forests and wetlands store water",
+                "against: about 1.1 to 1.4 million people moved (estimates differ); towns, farms and historic sites flooded",
+                "against: sediment trapped, so less reaches the delta; landslides on reservoir slopes",
+                "limit: rain below the dam still caused floods in the lower basin (2020)",
+                "conclusion: hard and soft methods work best together"
+              ],
+              "check": {
+                "question": "Why can the Three Gorges Dam not stop every flood on the Yangtze?",
+                "options": [
+                  "Rain falling below the dam does not pass through it",
+                  "Its reservoir is kept completely full all year round",
+                  "It was built on a small tributary, not the main river"
+                ],
+                "answer": 0,
+                "explain": "The dam only controls water flowing down from above it. Heavy rain on the middle and lower basin and its lakes can still cause floods."
+              }
+            },
+            {
+              "heading": "River pollution: sources and effects",
+              "text": "River pollution comes from two kinds of source. Point sources come from one place that can be found, such as a pipe from a factory or a sewage works. Diffuse sources come from a wide area and are harder to control, such as run-off from many farms or from roads. The main sources are: farm run-off carrying fertilisers, animal waste and pesticides; sewage, especially when heavy rain makes drains overflow; factories releasing chemicals, oil or warm water; and plastic litter from streets and rubbish tips. Fertilisers and sewage add nutrients that can cause eutrophication, which happens in this order. First, the extra nutrients make algae grow fast and cover the water. Second, the algae block the light, so water plants below die. Third, bacteria break down the dead plants and algae and use up the oxygen in the water. Fourth, fish and other animals cannot get enough oxygen and die. Toxic chemicals can kill fish directly and build up in food chains, and animals can be trapped by plastic or swallow it. People are affected too: polluted water costs more to clean before it can be used, fishing catches fall, and the river cannot be used for farming or leisure.",
+              "board": [
+                "point sources: one place (a factory pipe, a sewage works)",
+                "diffuse sources: a wide area (run-off from many farms and roads)",
+                "main sources: farm run-off, sewage, factories, plastic litter",
+                "eutrophication: nutrients → algae cover the water → plants die → bacteria use up oxygen → fish die",
+                "effects on people: costly water cleaning, smaller fish catches, a river that cannot be used"
+              ],
+              "check": {
+                "question": "Which is a diffuse source of river pollution?",
+                "options": [
+                  "Fertiliser washed off many farms",
+                  "A waste pipe from one factory",
+                  "The outlet pipe of a sewage works"
+                ],
+                "answer": 0,
+                "explain": "Fertiliser run-off comes from a wide area, so it is diffuse. A factory pipe and a sewage works outlet are each one place: point sources."
+              }
+            },
+            {
+              "heading": "Managing river pollution",
+              "text": "Pollution can be reduced at its source, and rivers can recover. Laws set limits on what factories and sewage works may release, and inspectors test the water. Sewage treatment works clean waste water before it returns to the river. Farmers can use less fertiliser and leave buffer strips of grass and trees along rivers to catch run-off. Bins, litter laws and clean-ups reduce plastic. The Rhine shows what cooperation can do. On 1 November 1986, a fire at a chemical store at Schweizerhalle, near Basel in Switzerland, washed many tonnes of chemicals, including pesticides, into the river with the firefighting water, and eels and fish died for hundreds of kilometres downstream. In 1987 the countries along the Rhine agreed the Rhine Action Programme to cut pollution, and by about 2012 more than 6 000 adult salmon had been counted returning since 1990 (International Commission for the Protection of the Rhine). In London, parts of the tidal Thames were called biologically dead in 1957. Today the Thames Tideway Tunnel, a 25 km sewer fully in use from 2025, is expected by its builders to stop about 95 per cent of sewage spills into the tidal river in a typical year. In India, the Namami Gange programme, approved in 2014, is building sewage treatment plants along the Ganga.",
+              "board": [
+                "laws and limits, with water testing",
+                "sewage treatment works; less fertiliser; buffer strips of grass and trees",
+                "bins, litter laws and clean-ups for plastic",
+                "Rhine: chemical spill near Basel, 1 November 1986 → Rhine Action Programme, 1987 → salmon returning",
+                "Thames: called biologically dead in 1957 → Tideway Tunnel (25 km), in full use from 2025",
+                "Ganga: Namami Gange programme (approved 2014) builds sewage treatment plants"
+              ],
+              "check": {
+                "question": "How do buffer strips reduce river pollution?",
+                "options": [
+                  "Grass and trees catch run-off from fields before it reaches the river",
+                  "Floating barriers across the river collect plastic litter as it passes",
+                  "Concrete walls along the banks stop floodwater reaching the fields"
+                ],
+                "answer": 0,
+                "explain": "A buffer strip is land left with grass and trees beside a river. The plants slow down run-off and trap soil, fertiliser and other pollutants."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A town is choosing between two flood schemes (example figures). A flood wall costs {cur}12 million and would prevent damage worth about {cur}3 million in an average year. A washland upstream costs {cur}6 million and would prevent damage worth about {cur}1.5 million a year. After how many years would each scheme have saved as much as it cost?",
+              "steps": [
+                "Flood wall: 12 million ÷ 3 million = 4 years.",
+                "Washland: 6 million ÷ 1.5 million = 4 years.",
+                "Both save as much as they cost after about 4 years, so cost alone does not decide. The town must also weigh wildlife, land use and the risk of a flood bigger than either scheme was designed for."
+              ],
+              "answer": "Both after about 4 years; the choice depends on other factors too, such as the environment and how much land is available."
+            },
+            {
+              "problem": "In July 2010, about 70 000 cumecs flowed into the Three Gorges reservoir at the flood peak, and about 40 000 cumecs flowed out. By roughly what percentage did the dam reduce the peak?",
+              "steps": [
+                "Reduction: 70 000 − 40 000 = 30 000 cumecs.",
+                "As a fraction of the inflow: 30 000 ÷ 70 000 ≈ 0.43.",
+                "As a percentage: 0.43 × 100 = about 43%."
+              ],
+              "answer": "About 43%."
+            },
+            {
+              "problem": "Exam-style (6 marks): 'Hard engineering is the best way to manage flooding on the Yangtze.' To what extent do you agree?",
+              "steps": [
+                "Agree, with evidence: the Three Gorges Dam cut the July 2010 flood peak from about 70 000 to about 40 000 cumecs, and stronger embankments protect cities.",
+                "Disagree, with evidence: about 1.1 to 1.4 million people were moved, sediment is trapped, landslides have happened, and rain below the dam still caused floods in 2020.",
+                "Bring in soft measures: the logging ban, Grain for Green and restored lakes slow and store water across the whole basin.",
+                "Conclude with a judgement: hard engineering is needed for the biggest peaks, but it works best together with soft measures, so I partly agree."
+              ],
+              "answer": "A balanced answer gives evidence on both sides and ends with a clear judgement, for example: partly agree, because the dam and the soft measures work best together."
+            },
+            {
+              "problem": "Sort these into point and diffuse sources of pollution: a pipe from a paper mill; fertiliser washed off many farms; oil washed off roads across a city; an overflow pipe from a sewage works.",
+              "steps": [
+                "A pipe from a paper mill comes from one place: a point source.",
+                "Fertiliser from many farms comes from a wide area: a diffuse source.",
+                "Oil from roads across a whole city also comes from a wide area: a diffuse source.",
+                "An overflow pipe from a sewage works is one place: a point source."
+              ],
+              "answer": "Point: the paper mill pipe and the sewage overflow. Diffuse: the farm fertiliser and the road oil."
+            }
+          ],
+          "together": [
+            {
+              "question": "A small town wants to reduce flooding, help wildlife and spend as little as possible. Which plan fits best?",
+              "options": [
+                "Restore wetlands and plant trees upstream, with flood warnings",
+                "Build a large concrete dam and straighten the river channel",
+                "Raise high concrete flood walls along the whole river in town"
+              ],
+              "answer": 0,
+              "explain": "Soft measures usually cost less and help wildlife, and warnings give people time to act. A dam, straightening and concrete walls cost more and harm habitats."
+            },
+            {
+              "question": "Which order shows how eutrophication happens?",
+              "options": [
+                "Nutrients, algae block light, bacteria use oxygen, fish die",
+                "Algae block light, nutrients, fish die, bacteria use oxygen",
+                "Bacteria use oxygen, nutrients, algae block light, fish die"
+              ],
+              "answer": 0,
+              "explain": "Nutrients feed the algae, which block the light so plants die. Bacteria breaking down the dead material use up the oxygen, and then fish die."
+            }
+          ],
+          "practice": [
+            {
+              "question": "Which of these is an example of soft engineering?",
+              "options": [
+                "Floodplain zoning",
+                "A concrete flood wall",
+                "An artificial embankment"
+              ],
+              "answer": 0,
+              "explain": "Floodplain zoning uses planning rules, not structures, to keep buildings off the land most at risk. Walls and embankments are hard engineering."
+            },
+            {
+              "question": "What is a washland?",
+              "options": [
+                "Land allowed to flood on purpose to protect places downstream",
+                "A concrete channel that carries water quickly round a town",
+                "Land where river water is cleaned before people can use it"
+              ],
+              "answer": 0,
+              "explain": "A washland is farmland or meadow where floodwater is allowed to spread and be stored, so less of it reaches towns downstream."
+            },
+            {
+              "question": "In which year were the major Yangtze floods of this case study?",
+              "options": [
+                "1998",
+                "2010",
+                "1986"
+              ],
+              "answer": 0,
+              "explain": "The case study floods were in the summer of 1998. In 2010 the dam reduced a flood peak, and 1986 is the year of the Rhine chemical spill."
+            },
+            {
+              "question": "Which is a disadvantage of the Three Gorges Dam?",
+              "options": [
+                "It traps sediment, so less reaches the delta",
+                "It produces electricity without burning coal",
+                "It allows larger ships to travel upstream"
+              ],
+              "answer": 0,
+              "explain": "With less sediment arriving, parts of the delta coast are being worn back. The other two are advantages of the dam."
+            },
+            {
+              "question": "Why do fish die during eutrophication?",
+              "options": [
+                "Bacteria use up the oxygen in the water",
+                "The algae eat all the food the fish need",
+                "The fertiliser makes the water boil away"
+              ],
+              "answer": 0,
+              "explain": "Bacteria breaking down dead algae and plants use up the oxygen in the water, so fish cannot get enough of it."
+            },
+            {
+              "question": "After the 1986 spill, what helped the Rhine recover?",
+              "options": [
+                "The countries along it agreed to cut pollution together",
+                "A dam was built to hold the polluted water back",
+                "The river was straightened to wash the chemicals away"
+              ],
+              "answer": 0,
+              "explain": "In 1987 the countries along the Rhine agreed the Rhine Action Programme, and pollution fell enough for salmon to start returning."
+            },
+            {
+              "question": "Which flood method gives people time to move belongings and leave if told to?",
+              "options": [
+                "Flood warnings",
+                "Channel straightening",
+                "Concrete lining of the channel"
+              ],
+              "answer": 0,
+              "explain": "Warnings based on rain gauges, river levels and forecasts tell people hours or days ahead, so they can prepare."
+            }
+          ],
+          "remember": [
+            "Hard engineering (dams, embankments, flood walls, straightening, relief channels) gives strong protection but is costly and can harm habitats.",
+            "Soft engineering (warnings, zoning, trees, wetlands, washlands) is cheaper and better for wildlife, but slower and needs land.",
+            "Yangtze 1998: heavy monsoon rain plus debated human factors; more than 3 000 deaths (official figure); millions of people moved.",
+            "Since 1998: a logging ban, Grain for Green, restored lakes and the Three Gorges Dam, which cut the 2010 peak by about 30 000 cumecs.",
+            "Pollution has point and diffuse sources; eutrophication runs: nutrients, algae, dead plants, oxygen used up, fish die.",
+            "Laws, treatment works, buffer strips and cooperation helped the Rhine and the Thames recover."
+          ],
+          "activity": {
+            "title": "River detective and flood planner",
+            "materials": [
+              "a notebook, a pencil and a phone or camera",
+              "disposable gloves and a clean jar with a lid (only for a water sample)",
+              "soap and water for washing hands afterwards",
+              "an online map, used with an adult"
+            ],
+            "steps": [
+              "At home, with an adult, use an online map to find the nearest river or stream and a safe place to look at it, such as a footpath or a bridge with railings.",
+              "With the adult, from the path or the bridge, record any flood defences you can see (walls, embankments, gauges, warning signs) and any signs of pollution (litter, foam, oily films, pipes, an unusual colour). Take photos.",
+              "Only if the adult agrees and there is a low, gentle bank: put on gloves and let the adult fill the jar from the edge. Look at the colour and how clear it is, note what you see, then pour it back.",
+              "Back home, use your notes to suggest one hard and one soft way to protect this place from flooding, and one way to reduce its pollution.",
+              "For each idea, write one advantage and one disadvantage, then choose the best plan and give two reasons.",
+              "If you cannot visit a river, do the last two steps for a river near you, using photos and news reports found with an adult."
+            ],
+            "safety": "Go only with an adult. Stay on paths and on bridges with railings, well back from the edge; keep away from fast water, deep water and steep or crumbling banks, and never wade in. Do not go near a river after heavy rain or when there is a flood warning. Wear gloves for any water sample, never drink or taste it, do not touch pipes or foam, and wash your hands with soap afterwards."
+          },
+          "tutor": {
+            "prepare": "A notebook, gloves, a jar and soap, and an online map to plan a safe viewing place with the student (a path or a bridge with railings). If a visit is not possible, find two or three news photos of a local river with the student. Read the pages yourself first (15 minutes).",
+            "steps": [
+              "Ask: the warm-up question, then read the hook.",
+              "Say: read page 1. Ask the student to make a table of hard and soft methods, with one advantage and one disadvantage for each.",
+              "Say: read page 2. Ask: which causes of the 1998 floods were physical, and which were human?",
+              "Say: read pages 3 and 4, then work through example 2. Ask: what does the 2010 figure show, and what does it not show?",
+              "Show: work through example 3 together, and point out how each step uses a figure as evidence.",
+              "Say: read pages 5 and 6. Ask the student to retell the four stages of eutrophication in order without notes.",
+              "Do: the activity, outdoors with you or at home with photos.",
+              "Do: the together questions, then the practice alone. Finish with example 1 and ask which scheme the student would choose, and why."
+            ],
+            "mistakes": [
+              "Writing 'the dam stopped the floods': it reduced the peak in 2010, but rain below the dam still caused floods in 2020.",
+              "Giving one exact death toll as certain: say 'more than 3 000 (official figure; other estimates are higher)'.",
+              "Listing hard and soft methods without evaluating them: an exam answer needs advantages, disadvantages and a judgement.",
+              "Putting eutrophication in the wrong order: nutrients, algae, dead plants, bacteria use up the oxygen, fish die.",
+              "Calling run-off from many farms a point source: it comes from a wide area, so it is diffuse."
+            ],
+            "ifStuck": "Use a sink as the basin: the tap is the rain and the plug-hole is the river channel. Hold a cup under the tap as a reservoir. Ask: how does the cup change the amount of water reaching the plug-hole? Then ask what happens once the cup is full, and what that means for a reservoir in a long flood.",
+            "stretch": "Ask: the Three Gorges reservoir can hold about 22 km³ of floodwater. If 30 000 cumecs more flows in than flows out, roughly how many days would it take to fill that space? (One day has 86 400 seconds, so 30 000 × 86 400 = about 2 600 000 000 m³, or about 2.6 km³ a day. 22 ÷ 2.6 is about 8.5, so roughly 8 to 9 days. This is why the reservoir is lowered before the flood season.)"
+          }
+        }
+      ],
+      "test": [
+        {
+          "question": "What is the watershed of a drainage basin?",
+          "options": [
+            "The high ground that forms its boundary",
+            "The place where two rivers join together",
+            "The flat land that floods beside a river"
+          ],
+          "answer": 0,
+          "explain": "The watershed is the edge of a drainage basin, a line of high ground. Where two rivers join is a confluence, and the flat land that floods is a floodplain."
+        },
+        {
+          "question": "A river is 12 m wide, 2 m deep on average and flows at 0.5 m/s. What is its discharge?",
+          "options": [
+            "12 cumecs",
+            "24 cumecs",
+            "14.5 cumecs"
+          ],
+          "answer": 0,
+          "explain": "Area = 12 × 2 = 24 m². Discharge = 24 × 0.5 = 12 cumecs."
+        },
+        {
+          "question": "Which process makes river stones smaller and rounder as they travel downstream?",
+          "options": [
+            "Attrition",
+            "Abrasion",
+            "Traction"
+          ],
+          "answer": 0,
+          "explain": "In attrition, stones carried by the river knock into each other and break into smaller, rounder pieces. Abrasion wears away the bed and banks, and traction is a way of transporting load."
+        },
+        {
+          "question": "According to the Bradshaw model, which of these increases downstream?",
+          "options": [
+            "Discharge",
+            "Gradient",
+            "Size of the load"
+          ],
+          "answer": 0,
+          "explain": "Tributaries and groundwater add water, so discharge increases downstream. The gradient and the size of the load both decrease."
+        },
+        {
+          "question": "Which order shows how an ox-bow lake forms?",
+          "options": [
+            "Neck narrows, flood cuts through, deposition seals the bend",
+            "Deposition seals the bend, neck narrows, flood cuts through",
+            "Flood cuts through, deposition seals the bend, neck narrows"
+          ],
+          "answer": 0,
+          "explain": "Erosion first narrows the neck between two bends; a flood then cuts through it; finally deposition seals off the old bend as a lake."
+        },
+        {
+          "question": "Why is the heaviest sediment deposited closest to the channel when a levee forms?",
+          "options": [
+            "Flood water slows as soon as it leaves the channel",
+            "Flood water speeds up as it spreads over the land",
+            "Fine silt is too heavy to travel far from the river"
+          ],
+          "answer": 0,
+          "explain": "Out of the channel, the water becomes shallower and meets more friction, so it slows at once and drops its heaviest load first. Fine silt is light and is carried further."
+        },
+        {
+          "question": "Peak rainfall is at 20:00 on Friday and peak discharge is at 08:00 on Saturday. What is the lag time?",
+          "options": [
+            "12 hours",
+            "8 hours",
+            "28 hours"
+          ],
+          "answer": 0,
+          "explain": "From 20:00 to midnight is 4 hours, and from midnight to 08:00 is 8 hours: 4 + 8 = 12 hours."
+        },
+        {
+          "question": "Which hydrograph features suggest that a basin is largely built over?",
+          "options": [
+            "A short lag time and a high peak",
+            "A long lag time and a low peak",
+            "A long lag time and a high baseflow"
+          ],
+          "answer": 0,
+          "explain": "Impermeable surfaces and drains send rain to the river quickly, so the lag time is short and the peak discharge is high."
+        },
+        {
+          "question": "Which statement about the Three Gorges Dam fits the evidence?",
+          "options": [
+            "It reduced the 2010 flood peak but cannot stop all floods",
+            "It has stopped every flood on the Yangtze since 2006",
+            "It was built quickly and moved nobody from their homes"
+          ],
+          "answer": 0,
+          "explain": "The dam cut the July 2010 peak by about 30 000 cumecs, but rain below the dam still caused floods in 2020, and over a million people were moved for the reservoir."
+        },
+        {
+          "question": "Which is a good way for farmers to reduce river pollution?",
+          "options": [
+            "Leaving buffer strips of grass and trees by the river",
+            "Spreading more fertiliser just before heavy rain",
+            "Ploughing the fields right up to the river bank"
+          ],
+          "answer": 0,
+          "explain": "Buffer strips slow down run-off and trap soil and fertiliser before they reach the river. The other two would send more pollution into it."
+        }
+      ]
     },
     {
       "id": "ge-1517-c07",
