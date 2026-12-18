@@ -20,6 +20,18 @@ Rounds 1 to 27 are summarised below.
   keyboard spelling श्रृ into शृ, D-190): otherwise content (the class books and their Hindi and Gujarati
   files, the house glossary) and tests. Then:
   `E2E_BASE_URL=https://home-tutor.german-journey.workers.dev E2E_UNLOCKED_URL=https://home-tutor-unlocked.german-journey.workers.dev npx playwright test`.
+- **Round 28 is live on both editions** (deployed from the PC on 2026-12-18, 21:41-21:43 UTC, main
+  6e85515; no migration, No migrations to apply on both). Health (the right edition on each), the
+  classroom WebSocket, the live service worker (571b78e8cb normal, 8b990fdf2a review: changed this round,
+  because the search fold is app code) and the split class books (five new parts, among them the maths 6-8
+  chapter 9 and the Hindi and Gujarati chapter 5 parts, each the same size as the build) were checked on
+  both; CI green on the branch and on main. Live e2e from the PC: **225 passed and 1 skipped in the first
+  full run** (6.4 min, no retries, 0 failed), all 6 round 28 tests and the no-leftovers check among them; the
+  skip is the round 27 test of a Hindi family seeing geography 9-11 chapter 5 marked In English, which skips
+  by design now that chapter 5 is translated. Databases after: normal edition 0 accounts, 0 records, 0 tutor
+  notes (this run's 9 rate-limit rows deleted, 29 older harmless test rows remain); review edition
+  unchanged (the owner's account: 1 session, 34 records, 1 passkey; 0 tutor notes; 8 rate-limit rows, one
+  new from this run, left alone).
 - **Round 27 was live on both editions** (deployed from the PC on 2026-12-17, 14:02-14:04 UTC, main
   e9268d9; no migration, No migrations to apply on both). Health (the right edition on each), the
   classroom WebSocket, the live service worker (b962b94230 normal, acfad16fc8 review: the precached files
