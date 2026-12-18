@@ -90,6 +90,8 @@ export function foldSpelling(s: string): string {
       .replace(/[\u0A99\u0A9E\u0AA3\u0AA8\u0AAE]\u0ACD(?=[\u0A95-\u0AB9])/g, '\u0A82')
       // ये and यि after a vowel as ए and इ (पहिये, पहिए; रसोइये, रसोइए)
       .replace(/([\u093E-\u094C\u0905-\u0914])\u092F([\u0947\u093F])/g, (_m, v: string, e: string) => v + (e === '\u0947' ? '\u090F' : '\u0907'))
+      // श्रृ as शृ: the keyboard spelling of शृंखला (round 28)
+      .replace(/\u0936\u094D\u0930\u0943/g, '\u0936\u0943')
   );
 }
 
