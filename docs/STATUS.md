@@ -18,7 +18,19 @@ in the English first. Rounds 1 to 28 are summarised below.
   (0001 to 0005 exist), **no Durable Object change** and **no app code change**: content (the class books
   and their Hindi and Gujarati files), tests and docs. Then:
   `E2E_BASE_URL=https://home-tutor.german-journey.workers.dev E2E_UNLOCKED_URL=https://home-tutor-unlocked.german-journey.workers.dev npx playwright test`.
-- **Round 28 is live on both editions** (deployed from the PC on 2026-12-18, 21:41-21:43 UTC, main
+- **Round 29 is live on both editions** (deployed from the PC on 2026-12-19, 07:30-07:32 UTC, main
+  53e46f5; no migration). Health (the right edition on each), the classroom WebSocket, the live service
+  worker (571b78e8cb normal, 8b990fdf2a review: unchanged, because the precached files did not change) and
+  the split class books (four new parts, among them the history 15-17 chapter 7, science 9-11 chapter 9,
+  Hindi maths 12-14 chapter 6 and Gujarati geography 15-17 chapter 6 parts, each the same size as the build)
+  were checked on both; CI green on the branch and on main. Live e2e from the PC: **231 passed and 2 skipped
+  in the first full run** (6.3 min, no retries, 0 failed), all 7 round 29 tests and the no-leftovers check
+  among them; the two skips are the round 27 and round 28 tests of a chapter marked In English, which skip by
+  design now that those chapters are translated. Databases after: normal edition 0 accounts, 0 records, 0
+  tutor notes (this run's 9 rate-limit rows deleted, 29 older harmless test rows remain); review edition
+  unchanged (the owner's account: 1 session, 34 records, 1 passkey; 0 tutor notes; 8 rate-limit rows, left
+  alone).
+- **Round 28 was live on both editions** (deployed from the PC on 2026-12-18, 21:41-21:43 UTC, main
   6e85515; no migration, No migrations to apply on both). Health (the right edition on each), the
   classroom WebSocket, the live service worker (571b78e8cb normal, 8b990fdf2a review: changed this round,
   because the search fold is app code) and the split class books (five new parts, among them the maths 6-8
