@@ -1027,3 +1027,60 @@ Please check, as a reviewer (Gujarati):
       નીચલું છત્ર, keystone species આધારસ્તંભ જાતિ.
 - [ ] contents of the new chapters: reversible પ્રતિવર્તી, relay trade તબક્કાવાર વેપાર, dhow ઢાઉ, totalitarian
       સર્વસત્તાવાદી, isobar સમભાર રેખા, lag time વિલંબ સમય.
+
+### Round 29: chapter 6 of every book, and the contents of the twelve new chapters
+
+Round 29 translated chapter 6 of every book in both languages (D-194) and the contents of the twelve new
+English chapters (history and geography chapter 7, maths and science 9-11 chapter 9, D-192). Every file
+was drafted by one helper and rechecked by another, who worked every question again (notes in
+`docs/research/course-checks/notes-r29-tr-*.md` and `notes-r29-toc-*.md`). Two English slips the
+translators found were fixed in the English first (D-196). They are in `<lang>-class-book.csv`. Done:
+
+- [x] Autumn is the house key word पतझड़ / પાનખર (शरद ऋतु only as a gloss); seaweed is समुद्री शैवाल (समुद्री घास is
+      seagrass, right where the English says seagrass), tested.
+- [x] A season is ऋतु / ઋતુ, never the word for weather (मौसम / હવામાન), also for the rainy and dry season; the
+      Gujarati wet season of the Horn of Africa is વરસાદી ઋતુ, not the monsoon ચોમાસું.
+- [x] Castle क़िला / કિલ્લો, palace महल / મહેલ; Chinese lacquer लैकर / લૅકરકામ (लाख / લાખ is lac); a Gujarati fleet of
+      ships નૌકાકાફલો (કાફલો is the caravan key word).
+- [x] Prediction अनुमान / અનુમાન, forecast पूर्वानुमान / આગાહી (40 Gujarati maths lines had the weather word); Hindi
+      axes क्षैतिज / ऊर्ध्वाधर अक्ष, made-up बनावटी, flow rate प्रवाह दर, ruler रूलर (पैमाना is a scale), head of state
+      राष्ट्राध्यक्ष; Gujarati fixed charge નિશ્ચિત, a plant stem પ્રકાંડ (થડ is a trunk), beach રેતાળ કિનારો (પટ is the
+      river channel), snow હિમવર્ષા apart from frost હિમ.
+- [x] The Gujarati atomic bomb splits atoms (પરમાણુ), never molecules (અણુ), tested.
+- [x] Safety lines: the thunderstorm line of geography 9-11 chapter 6 exactly as the English in both languages
+      (watch from a window or a safe place, never the Sun, not during a storm); the coin line names the coins.
+
+Please check, as a reviewer (Hindi):
+
+- [ ] science 12-17 chapter 6: the memory sentence for the ranks kept in English (said to be for the English rank
+      names); domain डोमेन, Archaea आर्किया, Eukarya यूकैरियोटा; IUCN vulnerable असुरक्षित (सुभेद्य is not used in the app);
+      the peppered moth पेपर्ड मॉथ; histogram आयतचित्र.
+- [ ] history 9-11 chapter 6: Qin चिन (अंग्रेज़ी में Qin), commanderies प्रांत (कमांडरी), millet बाजरा (the grain), the
+      Xia शिया (framed: जिसका नाम शिया था); history 12-17 chapter 6: alfalfa रिजका, trillion ट्रिलियन (हज़ार अरब),
+      hyperinflation बेलगाम महँगाई, the Nazi 'आर्य' idea in quotes as Hitler's claim, disabled people विकलांग लोग.
+- [ ] geography 9-11 chapter 6: anemometer पवन वेगमापी, the Beaufort force names, overcast घटाटोप, westerly पछुआ;
+      geography 12-17 chapter 6: throughfall टपकाव, stemflow तना-प्रवाह, flashy and subdued तीव्र / मंद, washland
+      जलप्लावन भूमि, bankfull तट-पूर्ण स्तर, cuspate दंताकार, bird's-foot पंजाकार, occluded front अधिविष्ट वाताग्र,
+      flocculation ऊर्णन, sea breeze समुद्री समीर (masculine).
+- [ ] contents of the new chapters: convection संवहन, radiation विकिरण, tilt झुकाव, adaptation अनुकूलन, mansab मनसब,
+      millet मिल्लत (धार्मिक समुदाय), collaboration दुश्मन से सहयोग, resistance प्रतिरोध, Holocaust होलोकॉस्ट.
+
+Please check, as a reviewer (Gujarati):
+
+- [ ] seaweed: દરિયાઈ શેવાળ in science 6-8, દરિયાઈ લીલ in science 12-14 (each as its chapter's contents): settle one.
+- [ ] science 12-17 chapter 6: normal distribution પ્રામાણ્ય વિતરણ, survival of the fittest યોગ્યતમની ઉત્તરજીવિતા,
+      mutation ઉત્પરિવર્તન, test cross કસોટી સંકરણ, insecticide કીટનાશક apart from pesticide જંતુનાશક, the ranks
+      સૃષ્ટિ / સમુદાય / વર્ગ / ગોત્ર / કુળ / પ્રજાતિ / જાતિ.
+- [ ] history 6-8 chapter 6: telegraph ટેલિગ્રાફ (તાર is a wire); history 9-11: about with a date લગભગ (the 9-11 book),
+      આશરે in the 3-5 and 6-8 books; history 12-17 chapter 6: hyperinflation બેકાબૂ મોંઘવારી (અતિ-ફુગાવો), the Enabling
+      Act સક્ષમકારી કાયદો, authoritarian આપખુદ apart from totalitarian સર્વસત્તાવાદી, Xuanzang શ્વાનઝાંગ (હ્યુ-એન-ત્સાંગ).
+- [ ] geography 9-11 chapter 6: anemometer પવનવેગમાપક (એનિમોમીટર), overcast ઘેરાયેલું, Beaufort force બળ;
+      geography 12-17 chapter 6: inputs and outputs ઇનપુટ / આઉટપુટ (the key-word list's form, perhaps a computing
+      entry), percolation અધઃસ્રવણ apart from infiltration અંતઃસ્રવણ, flocculation ગઠ્ઠાકરણ, point bar બિંદુ-પટ્ટી,
+      flashy and subdued તીક્ષ્ણ / મંદ, washland પૂર-ઝીલણ ભૂમિ, bankfull કાંઠાપૂર, occluded front અવરુદ્ધ વાતાગ્ર, sea and
+      land breeze દરિયાઈ / જમીની લહેર, mb મિલિબાર in options.
+- [ ] contents of the new chapters: convection ઉષ્માનયન, tilt પૃથ્વીનો ઝુકાવ, the monsoon wind ચોમાસુ પવનો apart from the
+      rainy season ચોમાસું, mansab મનસબ, millet મિલ્લત (ધાર્મિક સમુદાય), collaboration દુશ્મન સાથે સહયોગ, resistance
+      પ્રતિકાર, Holocaust હોલોકૉસ્ટ, atomic bomb અણુબૉમ્બ (the common name; its meaning splits atoms, પરમાણુ).
+- [ ] outside the class book: the activities (nature and animals) write coral polyps कोरल पॉलिप / કોરલ પૉલિપ, the class
+      book प्रवाल / પરવાળાના પૉલિપ.
