@@ -165,6 +165,24 @@ export function scoreTest(answers: (number | undefined)[], correct: number[]): n
   return right / correct.length;
 }
 
+/**
+ * The order the screens show a question's options in: a fixed mix keyed on the question's length, so the
+ * stored order (many chapters keep the right answer first) is not the order the child sees.
+ */
+export function optionOrder(q: { question: string; options: readonly string[] }): number[] {
+  return q.options.map((_, i) => i).sort((a, b) => ((a * 7 + q.question.length) % 5) - ((b * 7 + q.question.length) % 5));
+}
+
+/**
+ * Round 30 (D-201): what the read-aloud button says for a question: the question, then the options in the
+ * order the screen shows them (it read them in the stored order, so it said the right answer first).
+ */
+export function spokenQuestion(q: { question: string; options: readonly string[] }): string {
+  return `${q.question}. ${optionOrder(q)
+    .map((i) => q.options[i])
+    .join('. ')}`;
+}
+
 /** Bands in order, for the band chips (a child can open a younger or older book). */
 export const COURSE_BANDS: readonly AgeBand[] = AGE_BANDS;
 

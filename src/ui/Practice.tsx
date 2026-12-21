@@ -5,11 +5,12 @@
  */
 import React, { useMemo, useState } from 'react';
 import type { CheckQuestion } from '../core/content-types';
+import { optionOrder, spokenQuestion } from '../core/course';
 import { Button, Card, Notice, Row, SpeakButton, Txt } from './kit';
 
 export function Practice({ q, id, onAnswer, label }: { q: CheckQuestion; id: string; onAnswer?: (right: boolean) => void; label?: string }) {
   const [picked, setPicked] = useState<number>();
-  const order = useMemo(() => q.options.map((_, i) => i).sort((a, b) => ((a * 7 + q.question.length) % 5) - ((b * 7 + q.question.length) % 5)), [q]);
+  const order = useMemo(() => optionOrder(q), [q]);
   return (
     <Card>
       {label ? <Txt variant="label">{label}</Txt> : null}
@@ -17,7 +18,7 @@ export function Practice({ q, id, onAnswer, label }: { q: CheckQuestion; id: str
         <Txt variant="h3" style={{ flex: 1 }}>
           {q.question}
         </Txt>
-        <SpeakButton text={`${q.question}. ${q.options.join('. ')}`} />
+        <SpeakButton text={spokenQuestion(q)} />
       </Row>
       {order.map((oi) => {
         const chosen = picked === oi;

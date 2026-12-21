@@ -7,7 +7,7 @@ import React, { useState } from 'react';
 import { Platform, View } from 'react-native';
 import type { CheckQuestion, CourseExample, TutorScript } from '../core/content-types';
 import type { ChapterStatus } from '../core/course';
-import { PASS_MARK, isAlignedLine, scoreTest } from '../core/course';
+import { PASS_MARK, isAlignedLine, optionOrder, scoreTest, spokenQuestion } from '../core/course';
 import { Button, Card, Notice, Pill, Row, SpeakButton, Txt } from './kit';
 import { colors, radius, space, useTheme } from './theme';
 import { useT } from '../i18n';
@@ -157,14 +157,14 @@ export function Quiz({ questions, onDone, testID }: { questions: CheckQuestion[]
       {questions.map((q, qi) => {
         const picked = answers[qi];
         // The same fixed mix of the options as the practice questions, so the right answer is not always first.
-        const order = q.options.map((_, i) => i).sort((a, b) => ((a * 7 + q.question.length) % 5) - ((b * 7 + q.question.length) % 5));
+        const order = optionOrder(q);
         return (
           <Card key={qi} testID={`test-q-${qi}`}>
             <Row>
               <Txt variant="h3" style={{ flex: 1 }}>
                 {qi + 1}. {q.question}
               </Txt>
-              <SpeakButton text={`${q.question}. ${q.options.join('. ')}`} />
+              <SpeakButton text={spokenQuestion(q)} />
             </Row>
             {order.map((oi) => {
               const o = q.options[oi];

@@ -11781,7 +11781,7 @@
         "Continue sequences and describe the term-to-term rule",
         "Find and use the nth term of a linear sequence",
         "Decide whether a given number is in a sequence",
-        "Recognise square, cube, triangular and Fibonacci-type sequences",
+        "Recognise square, cube, triangular and Virahanka-Fibonacci sequences",
         "Write rules for growing patterns of shapes"
       ],
       "plan": [
@@ -11794,35 +11794,47 @@
       "words": [
         {
           "word": "sequence",
-          "meaning": ""
+          "meaning": "a list of numbers in order that follows a rule, such as 5, 8, 11, 14, ..."
         },
         {
           "word": "term",
-          "meaning": ""
+          "meaning": "one number in a sequence: in 5, 8, 11, ... the second term is 8"
+        },
+        {
+          "word": "position",
+          "meaning": "the place of a term in a sequence (1st, 2nd, 3rd and so on), written n"
         },
         {
           "word": "term-to-term rule",
-          "meaning": ""
+          "meaning": "a rule that says how to get from one term to the next, such as 'add 3'"
+        },
+        {
+          "word": "common difference",
+          "meaning": "the amount added each time in a linear sequence; it is negative when the terms go down"
         },
         {
           "word": "nth term",
-          "meaning": ""
+          "meaning": "a rule in n, such as 3n + 2, that gives the term in position n without listing the terms before it"
         },
         {
           "word": "linear",
-          "meaning": ""
+          "meaning": "going up or down by the same amount each time: a linear sequence has a common difference"
+        },
+        {
+          "word": "square number",
+          "meaning": "a whole number multiplied by itself: 1, 4, 9, 16, 25, ..., with nth term n^2"
         },
         {
           "word": "triangular number",
-          "meaning": ""
+          "meaning": "a number of dots that can be laid out as a triangle: 1, 3, 6, 10, 15, ..., with nth term n(n + 1)/2"
         },
         {
-          "word": "Fibonacci",
-          "meaning": ""
+          "word": "Virahanka-Fibonacci sequence",
+          "meaning": "the sequence 1, 1, 2, 3, 5, 8, 13, ..., in which each term is the sum of the two before; described by Virahanka in India and later by Fibonacci in Italy"
         },
         {
           "word": "pattern",
-          "meaning": ""
+          "meaning": "a set of shapes or numbers that changes by a rule from one step to the next"
         }
       ],
       "boards": [
@@ -11860,7 +11872,1690 @@
         "mf-sequences"
       ],
       "hardPart": "Children see that a sequence goes up by 3 and write n + 3 instead of 3n plus or minus something.",
-      "teachTip": "Build a row of matchstick squares, count the matches for 1, 2 and 3 squares, and ask how many you would need for 100 squares."
+      "teachTip": "Build a row of squares from craft sticks or strips of card, count the sticks for 1, 2 and 3 squares, and ask how many you would need for 100 squares.",
+      "lessons": [
+        {
+          "id": "ma-1214-c09-l1",
+          "title": "Term-to-term rules",
+          "minutes": 40,
+          "goal": "Continue a sequence, find the differences between its terms, and describe its term-to-term rule in words, including rules that multiply or that change as you go.",
+          "hook": "Look at any column of a monthly calendar, for example 3, 10, 17, 24, 31. Each date is 7 more than the date above it, so if something happens on the 3rd, you know at once that the same day next week is the 10th. A list of numbers that follows a rule like this is a sequence, and spotting the rule lets you predict what comes next.",
+          "warmUp": {
+            "question": "What comes next: 4, 9, 14, 19, ...?",
+            "options": [
+              "23",
+              "24",
+              "25",
+              "29"
+            ],
+            "answer": 1,
+            "explain": "Each number is 5 more than the one before, so the next is 19 + 5 = 24."
+          },
+          "pages": [
+            {
+              "heading": "Sequences, terms and rules",
+              "text": "A sequence is a list of numbers in a fixed order that follows a rule. Each number in the list is a term. In 5, 8, 11, 14, ... the first term is 5, the second term is 8, and so on; the three dots mean that the sequence goes on. The place of a term in the list is its position: 11 is in position 3. A term-to-term rule tells you how to get from one term to the next. Here the rule is 'add 3'. To describe a sequence completely, give the first term and the rule: 'start at 5 and add 3'. The same rule with a different start gives a different sequence: 'start at 1 and add 3' gives 1, 4, 7, 10. To continue a sequence, use the rule on the last term you have: 14 + 3 = 17, then 17 + 3 = 20. Sequences can go down too. In 30, 26, 22, 18, ... the rule is 'subtract 4', and the next two terms are 14 and 10.",
+              "board": [
+                "5, 8, 11, 14, ...      first term 5,  rule: add 3",
+                "position:   1    2    3    4",
+                "term:       5    8   11   14",
+                "next terms:  14 + 3 = 17,   17 + 3 = 20",
+                "30, 26, 22, 18, ...    rule: subtract 4   →   14, 10"
+              ],
+              "check": {
+                "question": "What is the term-to-term rule of 45, 38, 31, 24, ...?",
+                "options": [
+                  "subtract 7",
+                  "add 7",
+                  "subtract 6",
+                  "divide by 2"
+                ],
+                "answer": 0,
+                "explain": "Each term is 7 less than the one before: 45 - 38 = 7, 38 - 31 = 7 and 31 - 24 = 7. So the rule is 'subtract 7', and the next term is 17."
+              }
+            },
+            {
+              "heading": "Differences and linear sequences",
+              "text": "To find a rule, work out the difference between each pair of neighbouring terms: take each term away from the term after it. For 7, 12, 17, 22 the differences are 5, 5 and 5. When the difference is the same every time, the sequence is called linear, and that difference is the common difference. You will see in chapter 10 why the word linear fits: plotted on a graph, the terms lie on a straight line. In a sequence that goes down, the common difference is negative. For 20, 17, 14, 11 it is -3, and the sequence carries on below zero: 8, 5, 2, -1, -4. Use the rules for negative numbers from chapter 1 here. The common difference can also be a decimal or a fraction. For 1.5, 2, 2.5, 3 it is 0.5, so the next term is 3.5. Always check the difference between every pair of terms you are given, not just the first pair, because a sequence may start like a linear one and then change.",
+              "board": [
+                "difference = next term - this term",
+                "7, 12, 17, 22:    differences 5, 5, 5   →   linear, common difference 5",
+                "20, 17, 14, 11:   differences -3, -3, -3   →   next: 8, 5, 2, -1, -4",
+                "1.5, 2, 2.5, 3:   common difference 0.5   →   next: 3.5"
+              ],
+              "check": {
+                "question": "What are the next two terms of 11, 7, 3, ...?",
+                "options": [
+                  "-1 and -5",
+                  "1 and -1",
+                  "-1 and -3",
+                  "0 and -4"
+                ],
+                "answer": 0,
+                "explain": "The common difference is -4, so 3 - 4 = -1 and -1 - 4 = -5. (1 and -1 take away only 2 each time.)"
+              }
+            },
+            {
+              "heading": "Rules that multiply",
+              "text": "Some sequences do not add or subtract the same amount each time. In 3, 6, 12, 24, ... each term is double the one before, so the rule is 'multiply by 2' and the next term is 48. In 2, 6, 18, 54, ... the rule is 'multiply by 3'. In 1000, 100, 10, 1, ... the rule is 'divide by 10', and the next terms are 0.1 and 0.01. Look at the differences of 3, 6, 12, 24: they are 3, 6 and 12, which are not the same, so this sequence is not linear. When the differences keep changing, try dividing each term by the one before. For 3, 6, 12, 24 you get 2 every time, which tells you that the rule is 'multiply by 2'. Sequences that multiply by the same number each time are called geometric sequences, and you will study them in more depth when you are older. Notice how fast they grow: start at 1 and double, and the 11th term is already 1024.",
+              "board": [
+                "3, 6, 12, 24, ...       rule: multiply by 2   →   48",
+                "2, 6, 18, 54, ...       rule: multiply by 3   →   162",
+                "1000, 100, 10, 1, ...   rule: divide by 10   →   0.1, 0.01",
+                "differences of 3, 6, 12, 24:   3, 6, 12   (not the same: not linear)",
+                "divide each term by the one before:   6 ÷ 3 = 12 ÷ 6 = 24 ÷ 12 = 2"
+              ],
+              "check": {
+                "question": "What is the next term of 5, 10, 20, 40, ...?",
+                "options": [
+                  "80",
+                  "45",
+                  "60",
+                  "50"
+                ],
+                "answer": 0,
+                "explain": "Each term is double the one before, so the next is 40 × 2 = 80. (45 adds 5, but the differences 5, 10, 20 are not the same.)"
+              }
+            },
+            {
+              "heading": "Two-step rules and rules that change",
+              "text": "Some rules have two steps. Start at 1 and use 'multiply by 2, then add 1': 1 × 2 + 1 = 3, then 3 × 2 + 1 = 7, then 15 and 31. Do the steps in the order given, just as you follow the order of operations. In other sequences the difference itself changes in a pattern. In 1, 2, 4, 7, 11, 16, ... the differences are 1, 2, 3, 4 and 5, so the next difference is 6 and the next term is 22. Here is a warning. A few terms on their own do not fix the rule. The terms 1, 2, 4 could go on 8, 16, 32 with the rule 'multiply by 2', or 7, 11, 16 with the rule 'add 1, then 2, then 3, and so on'. Both are correct for the terms given. So when you continue a sequence, always say which rule you used, and check that it works for every term you were given. A good test is to start from the first term, use your rule, and see whether it makes all the others.",
+              "board": [
+                "start 1,  rule: × 2 then + 1:    1, 3, 7, 15, 31",
+                "1, 2, 4, 7, 11, 16, ...   differences 1, 2, 3, 4, 5   →   next: 16 + 6 = 22",
+                "1, 2, 4, ...  could go on  8, 16, 32  (× 2)  or  7, 11, 16  (add 1, 2, 3, ...)",
+                "always say which rule you used, and test it on every term"
+              ],
+              "check": {
+                "question": "Which rule fits every term of 2, 5, 11, 23, ...?",
+                "options": [
+                  "multiply by 2, then add 1",
+                  "multiply by 3, then subtract 1",
+                  "add 3",
+                  "multiply by 2, then add 3"
+                ],
+                "answer": 0,
+                "explain": "2 × 2 + 1 = 5, 5 × 2 + 1 = 11 and 11 × 2 + 1 = 23. ('Multiply by 3, then subtract 1' works from 2 to 5, but after 5 it gives 14, not 11.)"
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Find the term-to-term rule of 13, 21, 29, 37, ... and the next two terms.",
+              "steps": [
+                "Differences: 21 - 13 = 8, 29 - 21 = 8 and 37 - 29 = 8. They are all the same, so the sequence is linear.",
+                "The rule is 'add 8'.",
+                "Next terms: 37 + 8 = 45 and 45 + 8 = 53."
+              ],
+              "answer": "add 8; the next two terms are 45 and 53"
+            },
+            {
+              "problem": "The sequence 4, __, 16, __, 28 is linear. Fill in the gaps.",
+              "steps": [
+                "From 4 to 16 is two equal steps, and 16 - 4 = 12.",
+                "So each step is 12 ÷ 2 = 6.",
+                "The missing terms are 4 + 6 = 10 and 16 + 6 = 22.",
+                "Check: 22 + 6 = 28, which matches the last term."
+              ],
+              "answer": "10 and 22"
+            },
+            {
+              "problem": "A sequence starts at 3, and its rule is 'multiply by 2, then subtract 1'. Write the first five terms.",
+              "steps": [
+                "3 × 2 - 1 = 5.",
+                "5 × 2 - 1 = 9.",
+                "9 × 2 - 1 = 17, and 17 × 2 - 1 = 33.",
+                "Check the differences: 2, 4, 8 and 16. They double, so the sequence is not linear."
+              ],
+              "answer": "3, 5, 9, 17, 33"
+            }
+          ],
+          "together": [
+            {
+              "question": "A sequence starts at 50, and the rule is 'subtract 7'. What is the 5th term?",
+              "options": [
+                "22",
+                "15",
+                "29",
+                "57"
+              ],
+              "answer": 0,
+              "explain": "50, 43, 36, 29, 22: the 5th term is 22. The first term is 50 itself, so only four subtractions of 7 reach the 5th term. (15 subtracts 7 five times, and 29 is the 4th term.)"
+            },
+            {
+              "question": "The sequence 2.5, 4, __, 7, 8.5 is linear. What is the missing term?",
+              "options": [
+                "5.5",
+                "5",
+                "6",
+                "4.5"
+              ],
+              "answer": 0,
+              "explain": "The common difference is 4 - 2.5 = 1.5, so the missing term is 4 + 1.5 = 5.5. Check: 5.5 + 1.5 = 7."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What is the next term of 6, 13, 20, 27, ...?",
+              "options": [
+                "34",
+                "33",
+                "35",
+                "28"
+              ],
+              "answer": 0,
+              "explain": "The rule is 'add 7', so the next term is 27 + 7 = 34."
+            },
+            {
+              "question": "What is the term-to-term rule of 45, 39, 33, 27, ...?",
+              "options": [
+                "subtract 6",
+                "add 6",
+                "subtract 5",
+                "subtract 12"
+              ],
+              "answer": 0,
+              "explain": "Each term is 6 less than the one before: 45 - 39 = 6, 39 - 33 = 6 and 33 - 27 = 6."
+            },
+            {
+              "question": "What are the next two terms of 9, 5, 1, ...?",
+              "options": [
+                "-3 and -7",
+                "-3 and -6",
+                "3 and 7",
+                "-4 and -8"
+              ],
+              "answer": 0,
+              "explain": "The common difference is -4: 1 - 4 = -3 and -3 - 4 = -7."
+            },
+            {
+              "question": "What is the next term of 2, 6, 18, 54, ...?",
+              "options": [
+                "162",
+                "90",
+                "108",
+                "72"
+              ],
+              "answer": 0,
+              "explain": "Each term is 3 times the one before, so the next is 54 × 3 = 162. (90 adds 36, but the differences 4, 12 and 36 are not the same.)"
+            },
+            {
+              "question": "The sequence 7, __, 19, 25 is linear. What is the missing term?",
+              "options": [
+                "13",
+                "12",
+                "14",
+                "16"
+              ],
+              "answer": 0,
+              "explain": "From 19 to 25 is 6, so the common difference is 6, and the missing term is 7 + 6 = 13. Check: 13 + 6 = 19."
+            },
+            {
+              "question": "Which of these sequences is linear?",
+              "options": [
+                "3, 7, 11, 15",
+                "1, 4, 9, 16",
+                "2, 4, 8, 16",
+                "1, 2, 4, 7"
+              ],
+              "answer": 0,
+              "explain": "3, 7, 11, 15 goes up by 4 every time. In the others the differences change: 3, 5, 7; then 2, 4, 8; then 1, 2, 3."
+            },
+            {
+              "question": "A sequence starts at 1, and the rule is 'multiply by 3, then add 1'. What is the 4th term?",
+              "options": [
+                "40",
+                "13",
+                "121",
+                "39"
+              ],
+              "answer": 0,
+              "explain": "1 × 3 + 1 = 4, 4 × 3 + 1 = 13 and 13 × 3 + 1 = 40. The terms are 1, 4, 13, 40, so the 4th term is 40. (13 is the 3rd term, and 121 is the 5th.)"
+            },
+            {
+              "question": "The differences of 1, 3, 6, 10, 15, ... are 2, 3, 4 and 5. What is the next term?",
+              "options": [
+                "21",
+                "20",
+                "25",
+                "18"
+              ],
+              "answer": 0,
+              "explain": "The next difference is 6, so the next term is 15 + 6 = 21. (20 adds 5 again.)"
+            },
+            {
+              "question": "A sequence starts at 100, and the rule is 'subtract 15'. What is the first term that is less than zero?",
+              "options": [
+                "-5",
+                "-15",
+                "0",
+                "-10"
+              ],
+              "answer": 0,
+              "explain": "100, 85, 70, 55, 40, 25, 10, -5. The first term below zero is -5. Zero itself is never reached, because 10 - 15 = -5."
+            }
+          ],
+          "remember": [
+            "A sequence is a list of numbers that follows a rule; each number is a term.",
+            "A term-to-term rule says how to get from one term to the next, such as 'add 3'. Give the first term too.",
+            "Find the differences: if they are all the same, the sequence is linear.",
+            "If the differences change, try dividing each term by the one before, or look for a pattern in the differences.",
+            "A few terms do not fix the rule: say which rule you used, and test it on every term."
+          ],
+          "activity": {
+            "title": "Calendar sequences",
+            "materials": [
+              "a page from any monthly calendar, or a month drawn as a grid with 7 columns",
+              "two coloured pencils",
+              "paper for notes"
+            ],
+            "steps": [
+              "Pick any column and write its numbers as a sequence. What is the term-to-term rule? Why is it the same in every column?",
+              "Write the numbers along one row as a sequence, then along a diagonal going down to the right. Find each rule.",
+              "Find a diagonal going down to the left. Its rule is different: what is it, and why?",
+              "Choose a date in the first row and predict the date 3 weeks later without looking. Check on the calendar.",
+              "Make up your own sequence on the calendar, such as every second date in a column, and ask the adult to find its rule."
+            ]
+          },
+          "tutor": {
+            "prepare": "A calendar page (any month), paper and a pencil. Read the four pages and work out the warm-up and the checks yourself.",
+            "steps": [
+              "Ask the warm-up question. Read the hook and look at a column of the calendar together.",
+              "Show: 5, 8, 11, 14 with the positions written above. Say: the term-to-term rule is 'add 3', and we also need the first term.",
+              "Do: find the differences of 7, 12, 17, 22 and of 20, 17, 14, 11. Ask: what comes after 11, and after that? (8, then 5.)",
+              "Show: 3, 6, 12, 24. Ask: are the differences the same? (No.) What happens to each term? (It is multiplied by 2.)",
+              "Do: start at 1 with 'multiply by 2, then add 1' together.",
+              "Say: 1, 2, 4 could go on in two ways. Ask the child to find both.",
+              "Work through the examples and the together questions, then let the child do the practice alone."
+            ],
+            "mistakes": [
+              "Taking the differences the wrong way round, so that a sequence going down seems to have a positive difference. Always do next term minus this term.",
+              "Checking only the first two terms: 2, 4, 8 looks like 'add 2' at first. Check every pair.",
+              "Counting the first term as a step: the 5th term of a sequence that starts at 50 and subtracts 7 needs only 4 subtractions.",
+              "Giving a rule without the first term: 'add 3' alone fits both 1, 4, 7 and 5, 8, 11."
+            ],
+            "ifStuck": "Use a number line. Mark the terms on it and count the jumps between them. Equal jumps mean a linear sequence.",
+            "stretch": "To get each new term, add the position of the term before it: start at 1, add 1 to get the 2nd term, add 2 to get the 3rd, and so on. Write the first six terms. (1, 2, 4, 7, 11, 16: the same sequence as on page 4.)"
+          }
+        },
+        {
+          "id": "ma-1214-c09-l2",
+          "title": "The nth term of a linear sequence",
+          "minutes": 45,
+          "goal": "Work out any term from an nth term, and find the nth term of a linear sequence, such as 3n + 2, by comparing the sequence with a times table.",
+          "hook": "A gardener plants a row of trees along a path. The first tree is 2 m from the gate, and the trees are 4 m apart. How far from the gate is the 50th tree? You could add 4 again and again, 49 times. Or you could find one short rule, 4n - 2, put in n = 50, and get the answer, 198 m, in one line.",
+          "warmUp": {
+            "question": "What is the value of 3n + 2 when n = 5?",
+            "options": [
+              "17",
+              "35",
+              "10",
+              "15"
+            ],
+            "answer": 0,
+            "explain": "3n means 3 × n, so 3 × 5 + 2 = 15 + 2 = 17. (35 puts the 3 and the 5 side by side instead of multiplying.)"
+          },
+          "pages": [
+            {
+              "heading": "The nth term: from position to term",
+              "text": "A term-to-term rule only takes you one step at a time. To find the 100th term, you would need the 99th first. A position-to-term rule is quicker: it works out a term straight from its position. We write it with the letter n for the position, and call it the nth term. If the nth term is 3n + 2, substitute the position for n, as in chapter 7. The 1st term is 3 × 1 + 2 = 5, the 2nd is 3 × 2 + 2 = 8, the 3rd is 11, and the 100th is 3 × 100 + 2 = 302, all without listing the terms in between. A table with one row for n and one row for the terms keeps your work clear. You can also start from an nth term and write out the sequence. The nth term 4n - 1 gives 3, 7, 11, 15, .... The nth term 10 - 2n gives 8, 6, 4, 2, .... Notice that the number in front of n is the common difference each time: 3, then 4, then -2.",
+              "board": [
+                " n          1    2    3    4   ...   100",
+                " 3n + 2     5    8   11   14   ...   302",
+                "4n - 1:    3, 7, 11, 15, ...",
+                "10 - 2n:   8, 6, 4, 2, ...",
+                "the number in front of n = the common difference"
+              ],
+              "check": {
+                "question": "The nth term of a sequence is 5n - 3. What is the 10th term?",
+                "options": [
+                  "47",
+                  "53",
+                  "50",
+                  "12"
+                ],
+                "answer": 0,
+                "explain": "Substitute n = 10: 5 × 10 - 3 = 50 - 3 = 47. (53 adds the 3 instead of taking it away; 12 adds 5 and 10 instead of multiplying them.)"
+              }
+            },
+            {
+              "heading": "Finding the nth term: use the times table",
+              "text": "Now work the other way: given a linear sequence, find its nth term. Take 5, 8, 11, 14, .... The common difference is 3, so compare the sequence with the 3 times table, which is 3n: 3, 6, 9, 12, .... Write the two rows under each other. Every term of the sequence is 2 more than the number of the 3 times table below it: 5 - 3 = 2, 8 - 6 = 2, and so on. So the nth term is 3n + 2. Then check it with a term you were given: for n = 4, 3 × 4 + 2 = 14, which is right. Why does this work? Moving one place along the sequence adds 3, and moving one place along the 3 times table also adds 3. So the two rows stay the same distance apart all the way along. Here is the method in three steps: find the common difference; write that times table under the sequence; find what you add or subtract to get from the times table to each term.",
+              "board": [
+                " n           1    2    3    4",
+                " sequence    5    8   11   14      common difference 3",
+                " 3n          3    6    9   12",
+                " sequence - 3n:   2    2    2    2",
+                "nth term = 3n + 2        check n = 4:   12 + 2 = 14 ✓"
+              ],
+              "check": {
+                "question": "What is the nth term of 6, 11, 16, 21, ...?",
+                "options": [
+                  "5n + 1",
+                  "n + 5",
+                  "5n + 6",
+                  "6n + 5"
+                ],
+                "answer": 0,
+                "explain": "The common difference is 5, so compare with 5n: 5, 10, 15, 20. Each term is 1 more, so the nth term is 5n + 1. Check: 5 × 4 + 1 = 21. (n + 5 gives 6, 7, 8, ..., which goes up by 1, not by 5.)"
+              }
+            },
+            {
+              "heading": "The common slip: n + 3 is not 3n",
+              "text": "Many people see that 5, 8, 11, 14 goes up by 3 and write the nth term as n + 3. Test it: n + 3 gives 1 + 3 = 4, then 5, 6, 7. That sequence goes up by 1 each time, not by 3, and it does not even start at 5. In n + 3 the 3 is added only once; in 3n the 3 is added again at every step, because 3n means 3 × n. So the number that goes in front of n is the common difference. There is a second way to find the number you add: the zero term. Step back once from the first term by taking away the common difference: 5 - 3 = 2. This would be the term in position 0, and it is the number you add: 3n + 2. For 7, 11, 15, 19 the difference is 4 and the zero term is 7 - 4 = 3, so the nth term is 4n + 3. Whichever way you use, test your rule on two of the given terms before you trust it.",
+              "board": [
+                "5, 8, 11, 14:   n + 3 gives 4, 5, 6, 7   ✗   (goes up by 1)",
+                "the common difference goes in front of n:   3n ...",
+                "zero term = first term - difference = 5 - 3 = 2   →   3n + 2",
+                "7, 11, 15, 19:   difference 4,  zero term 7 - 4 = 3   →   4n + 3",
+                "test the rule on two terms before you trust it"
+              ],
+              "check": {
+                "question": "Ben says the nth term of 9, 13, 17, 21, ... is n + 4. What is the correct nth term?",
+                "options": [
+                  "4n + 5",
+                  "n + 8",
+                  "4n + 9",
+                  "5n + 4"
+                ],
+                "answer": 0,
+                "explain": "The common difference 4 goes in front of n. The zero term is 9 - 4 = 5, so the nth term is 4n + 5. Check: 4 × 2 + 5 = 13. (Ben's n + 4 gives 5, 6, 7, ..., which goes up by 1.)"
+              }
+            },
+            {
+              "heading": "Sequences that go down, and decimals",
+              "text": "The same method works when the common difference is negative. Take 20, 17, 14, 11, .... The difference is -3, so compare with -3n: -3, -6, -9, -12. Each term of the sequence is 23 more than the number below it: 20 - (-3) = 23. So the nth term is -3n + 23, which is usually written 23 - 3n. The zero term gives the same answer: 20 + 3 = 23. Check: n = 4 gives 23 - 12 = 11, which is right. A common slip is to write 20 - 3n, starting from the first term. Test it: n = 1 gives 17, which is the second term, not the first. The common difference can be a decimal too. For 1.5, 2, 2.5, 3, ... the difference is 0.5, so compare with 0.5n: 0.5, 1, 1.5, 2. Each term is 1 more, so the nth term is 0.5n + 1. Check: n = 3 gives 1.5 + 1 = 2.5, which is right.",
+              "board": [
+                "20, 17, 14, 11:   common difference -3",
+                "-3n:   -3, -6, -9, -12   →   each term is 23 more",
+                "nth term = 23 - 3n      (not 20 - 3n: that gives 17 first)",
+                "1.5, 2, 2.5, 3:   difference 0.5   →   0.5n + 1"
+              ],
+              "check": {
+                "question": "What is the nth term of 30, 26, 22, 18, ...?",
+                "options": [
+                  "34 - 4n",
+                  "30 - 4n",
+                  "26 - 4n",
+                  "4n + 26"
+                ],
+                "answer": 0,
+                "explain": "The difference is -4, and the zero term is 30 + 4 = 34, so the nth term is 34 - 4n. Check: 34 - 4 = 30 and 34 - 16 = 18. (30 - 4n gives 26 for the first term.)"
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Find the nth term of 7, 12, 17, 22, ... and use it to find the 50th term.",
+              "steps": [
+                "The common difference is 5, so compare with 5n: 5, 10, 15, 20.",
+                "Each term is 2 more than 5n, so the nth term is 5n + 2.",
+                "Check with n = 4: 5 × 4 + 2 = 22. ✓",
+                "50th term: 5 × 50 + 2 = 252."
+              ],
+              "answer": "5n + 2; the 50th term is 252"
+            },
+            {
+              "problem": "In the hook, the trees are 2 m, 6 m, 10 m, 14 m, ... from the gate. How far from the gate is the 50th tree?",
+              "steps": [
+                "The common difference is 4, so compare with 4n: 4, 8, 12, 16.",
+                "Each distance is 2 less than 4n, so the nth term is 4n - 2.",
+                "Check with n = 3: 12 - 2 = 10. ✓",
+                "50th tree: 4 × 50 - 2 = 198."
+              ],
+              "answer": "198 m from the gate"
+            },
+            {
+              "problem": "Find the nth term of 15, 11, 7, 3, ... and its 20th term.",
+              "steps": [
+                "The common difference is -4. The zero term is 15 + 4 = 19.",
+                "So the nth term is 19 - 4n.",
+                "Check with n = 4: 19 - 16 = 3. ✓",
+                "20th term: 19 - 4 × 20 = 19 - 80 = -61."
+              ],
+              "answer": "19 - 4n; the 20th term is -61"
+            }
+          ],
+          "together": [
+            {
+              "question": "What is the nth term of 3, 9, 15, 21, ...?",
+              "options": [
+                "6n - 3",
+                "6n + 3",
+                "n + 6",
+                "3n + 6"
+              ],
+              "answer": 0,
+              "explain": "The common difference is 6, so compare with 6n: 6, 12, 18, 24. Each term is 3 less, so the nth term is 6n - 3. Check: 6 × 4 - 3 = 21. (6n + 3 gives 9 for the first term.)"
+            },
+            {
+              "question": "What is the 12th term of 40, 37, 34, ...?",
+              "options": [
+                "7",
+                "4",
+                "10",
+                "-2"
+              ],
+              "answer": 0,
+              "explain": "The difference is -3 and the zero term is 43, so the nth term is 43 - 3n. The 12th term is 43 - 36 = 7. Counting on gives the same: 40, 37, 34, 31, 28, 25, 22, 19, 16, 13, 10, 7. (4 is the 13th term.)"
+            }
+          ],
+          "practice": [
+            {
+              "question": "What are the first three terms of the sequence with nth term 2n + 5?",
+              "options": [
+                "7, 9, 11",
+                "5, 7, 9",
+                "2, 5, 8",
+                "7, 12, 17"
+              ],
+              "answer": 0,
+              "explain": "n = 1: 2 + 5 = 7; n = 2: 4 + 5 = 9; n = 3: 6 + 5 = 11. (5, 7, 9 starts from n = 0.)"
+            },
+            {
+              "question": "The nth term is 4n - 3. What is the 20th term?",
+              "options": [
+                "77",
+                "83",
+                "80",
+                "17"
+              ],
+              "answer": 0,
+              "explain": "4 × 20 - 3 = 80 - 3 = 77. (83 adds the 3; 17 is 20 - 3, which forgets to multiply by 4.)"
+            },
+            {
+              "question": "What is the nth term of 2, 4, 6, 8, ...?",
+              "options": [
+                "2n",
+                "n + 2",
+                "2n + 2",
+                "n + 1"
+              ],
+              "answer": 0,
+              "explain": "These are the 2 times table, so the nth term is 2n. (n + 2 gives 3, 4, 5, ..., and 2n + 2 starts at 4.)"
+            },
+            {
+              "question": "What is the nth term of 8, 11, 14, 17, ...?",
+              "options": [
+                "3n + 5",
+                "n + 3",
+                "3n + 8",
+                "5n + 3"
+              ],
+              "answer": 0,
+              "explain": "The difference is 3 and the zero term is 8 - 3 = 5, so the nth term is 3n + 5. Check: 3 × 4 + 5 = 17."
+            },
+            {
+              "question": "What is the nth term of 1, 8, 15, 22, ...?",
+              "options": [
+                "7n - 6",
+                "7n + 1",
+                "n + 7",
+                "7n - 1"
+              ],
+              "answer": 0,
+              "explain": "The difference is 7 and the zero term is 1 - 7 = -6, so the nth term is 7n - 6. Check: 7 × 4 - 6 = 22. (7n + 1 starts from the first term and gives 8 first.)"
+            },
+            {
+              "question": "What is the nth term of 25, 20, 15, 10, ...?",
+              "options": [
+                "30 - 5n",
+                "25 - 5n",
+                "5n + 20",
+                "30 + 5n"
+              ],
+              "answer": 0,
+              "explain": "The difference is -5 and the zero term is 25 + 5 = 30, so the nth term is 30 - 5n. Check: n = 4 gives 30 - 20 = 10."
+            },
+            {
+              "question": "What is the 100th term of 6, 10, 14, 18, ...?",
+              "options": [
+                "402",
+                "400",
+                "406",
+                "104"
+              ],
+              "answer": 0,
+              "explain": "The nth term is 4n + 2, so the 100th term is 400 + 2 = 402. (406 is the 101st term, and 104 is 100 + 4.)"
+            },
+            {
+              "question": "What is the nth term of 0.5, 1.5, 2.5, 3.5, ...?",
+              "options": [
+                "n - 0.5",
+                "n + 0.5",
+                "0.5n + 1",
+                "n + 1"
+              ],
+              "answer": 0,
+              "explain": "The difference is 1 and the zero term is 0.5 - 1 = -0.5, so the nth term is n - 0.5. Check: 4 - 0.5 = 3.5."
+            },
+            {
+              "question": "A linear sequence has nth term 5n + k, and its 3rd term is 22. What is k?",
+              "options": [
+                "7",
+                "17",
+                "22",
+                "4.4"
+              ],
+              "answer": 0,
+              "explain": "The 3rd term is 5 × 3 + k = 15 + k. So 15 + k = 22 and k = 7. The sequence is 12, 17, 22, 27, .... (17 is the 2nd term, and 4.4 is 22 ÷ 5.)"
+            }
+          ],
+          "remember": [
+            "The nth term gives any term straight from its position: substitute the position for n.",
+            "The common difference goes in front of n: a difference of 3 means 3n.",
+            "Then find what to add or subtract: compare with the times table, or use the zero term (the first term minus the difference).",
+            "Going down: a difference of -3 gives -3n, so the nth term looks like 23 - 3n.",
+            "Test your nth term on two of the given terms; n + 3 is not the same as 3n."
+          ],
+          "activity": {
+            "title": "Guess my rule",
+            "materials": [
+              "small cards or scraps of paper",
+              "a pencil each"
+            ],
+            "steps": [
+              "The adult secretly writes an nth term on a card, such as 4n + 1 or 20 - 3n.",
+              "The adult writes the first four terms of that sequence on another card and shows it to the child.",
+              "The child finds the nth term, writes it down and tests it on two of the terms, then turns over the secret card.",
+              "Swap roles: the child makes up a rule, and the adult finds it.",
+              "Make it harder: show only the 2nd and the 5th terms. (Hint: from the 2nd term to the 5th term is three steps.)"
+            ]
+          },
+          "tutor": {
+            "prepare": "Paper and a pencil, and a few small cards for the activity. Read the four pages and work out the hook yourself.",
+            "steps": [
+              "Ask the warm-up question. Read the hook and draw the gate and the first four trees.",
+              "Show: the table for 3n + 2 on page 1. Ask: what is the 100th term? (302.)",
+              "Do: write 5, 8, 11, 14 above the 3 times table. Ask: how far apart are the two rows? (2.) So the nth term is 3n + 2.",
+              "Ask: is the nth term of 5, 8, 11, 14 the same as n + 3? Test it together with n = 1 and n = 2.",
+              "Show: the zero-term method for 7, 11, 15, 19.",
+              "Do: 20, 17, 14, 11 together. Ask: does 20 - 3n work for n = 1? (No: it gives 17.)",
+              "Work through the examples and the together questions, then let the child do the practice alone."
+            ],
+            "mistakes": [
+              "Writing n + 3 instead of 3n plus or minus a number: the common difference goes in front of n.",
+              "Using the first term as the number added: 5, 8, 11 is not 3n + 5. Step back to the zero term: 3n + 2.",
+              "Sign slips going down: 20, 17, 14 is 23 - 3n, not 20 - 3n or 3n + 23.",
+              "Reading 3n as the digits 3 and n side by side: 3n means 3 × n, so when n = 5 it is 15, not 35."
+            ],
+            "ifStuck": "Write the times table of the common difference under the sequence and ask only one question: how far is each term from the number below it? Do the same for three different sequences.",
+            "stretch": "A linear sequence has 2nd term 11 and 5th term 26. Find its nth term. (From the 2nd term to the 5th term is 3 steps, and 26 - 11 = 15, so the difference is 5. The first term is 11 - 5 = 6 and the zero term is 1, so the nth term is 5n + 1. Check: 5 × 5 + 1 = 26.)"
+          }
+        },
+        {
+          "id": "ma-1214-c09-l3",
+          "title": "Is it in the sequence?",
+          "minutes": 40,
+          "goal": "Decide whether a number is a term of a linear sequence by solving an equation, find its position, and find how many terms a sequence has or which term first passes a value.",
+          "hook": "In a school corridor, the lockers next to a window are numbered 4, 11, 18, 25, and so on. Amira's locker is number 95. Is it next to a window? You could list the numbers until you reach 95 or go past it. Or you could use the nth term and one equation from chapter 8 to answer straight away.",
+          "warmUp": {
+            "question": "Solve 4n + 3 = 43.",
+            "options": [
+              "10",
+              "11.5",
+              "40",
+              "160"
+            ],
+            "answer": 0,
+            "explain": "Take 3 from both sides: 4n = 40. Divide by 4: n = 10. Check: 4 × 10 + 3 = 43. (11.5 adds the 3 instead of taking it away: 46 ÷ 4.)"
+          },
+          "pages": [
+            {
+              "heading": "Set the nth term equal to the number",
+              "text": "To find out whether a number is in a sequence, set the nth term equal to it and solve the equation for n, as in chapter 8. The sequence 3, 7, 11, 15, ... has nth term 4n - 1. Is 99 a term? Solve 4n - 1 = 99: add 1 to both sides, 4n = 100, and divide by 4, n = 25. The answer is a whole number, so 99 is in the sequence: it is the 25th term. Check: 4 × 25 - 1 = 99. Is 150 a term? Solve 4n - 1 = 150: 4n = 151, so n = 37.75. A term must sit in a whole-number position, 1st, 2nd, 3rd and so on, so 150 is not in the sequence. It falls between the 37th term, 4 × 37 - 1 = 147, and the 38th term, 151. Finding the two terms on either side is a good check that you have solved the equation correctly.",
+              "board": [
+                "3, 7, 11, 15, ...    nth term 4n - 1",
+                "is 99 a term?    4n - 1 = 99   →   4n = 100   →   n = 25   ✓  (the 25th term)",
+                "is 150 a term?   4n - 1 = 150   →   4n = 151   →   n = 37.75   ✗",
+                "37th term = 147,   38th term = 151:   150 falls between them"
+              ],
+              "check": {
+                "question": "Is 62 a term of 2, 7, 12, 17, ...?",
+                "options": [
+                  "Yes, the 13th term",
+                  "Yes, the 12th term",
+                  "No, it falls between two terms",
+                  "Yes, the 62nd term"
+                ],
+                "answer": 0,
+                "explain": "The nth term is 5n - 3. Solve 5n - 3 = 62: 5n = 65, so n = 13, a whole number. Check: 5 × 13 - 3 = 62."
+              }
+            },
+            {
+              "heading": "Positions are whole numbers from 1",
+              "text": "Terms can be negative, fractions or decimals, but positions cannot. A position is always a whole number: 1, 2, 3, and so on. So when you solve for n, there are three things to look for. If n is a whole number of 1 or more, the number is a term, and n is its position. If n is not a whole number, the number is not a term. If n is 0 or negative, the number is not a term either, because the sequence starts at position 1. Look at 47, 44, 41, ..., with nth term 50 - 3n. Is -10 a term? 50 - 3n = -10 gives 3n = 60 and n = 20, so -10 is the 20th term. Is 0 a term? 50 - 3n = 0 gives n = 16.67 to two decimal places, so it is not: the sequence jumps from 2 to -1. Is 53 a term? 50 - 3n = 53 gives n = -1, which is not a position, so 53 is not a term.",
+              "board": [
+                "47, 44, 41, ...    nth term 50 - 3n",
+                "-10:   50 - 3n = -10   →   3n = 60   →   n = 20   ✓",
+                "0:     50 - 3n = 0   →   n = 16.67...   ✗   (16th term 2, 17th term -1)",
+                "53:    50 - 3n = 53   →   n = -1   ✗   (there is no position -1)",
+                "n must be a whole number, 1 or more"
+              ],
+              "check": {
+                "question": "Which of these numbers is a term of 47, 44, 41, ..., with nth term 50 - 3n?",
+                "options": [
+                  "-13",
+                  "0",
+                  "53",
+                  "-12"
+                ],
+                "answer": 0,
+                "explain": "50 - 3n = -13 gives 3n = 63 and n = 21, a whole number. For 0 and -12, n is not a whole number, and for 53, n = -1, which is not a position."
+              }
+            },
+            {
+              "heading": "A quick check with multiples",
+              "text": "Sometimes you can tell quickly, without writing an equation. Every term of 4n - 1 is 1 less than a multiple of 4: 3, 7, 11, 15, .... So to test 99, add 1: 100 is a multiple of 4, so 99 is a term. To test 150, add 1: 151 is not a multiple of 4, so 150 is not a term. Every term of 2n + 1 is odd, so no even number, such as 50, can ever be a term. Every term of 5n + 2 ends in 2 or 7, so 1002 might be a term, but 1004 cannot be. Test 1002: 1002 - 2 = 1000 = 5 × 200, so 1002 is the 200th term. The idea is the same each time: undo the number that is added or subtracted, then see whether what is left divides exactly by the common difference. The answer to the division is the position. This is the equation method done in your head.",
+              "board": [
+                "4n - 1:   every term is 1 less than a multiple of 4",
+                "99 + 1 = 100 = 4 × 25   ✓           150 + 1 = 151   ✗",
+                "2n + 1:   every term is odd   →   50 is never a term",
+                "5n + 2:   1002 - 2 = 1000 = 5 × 200   →   the 200th term"
+              ],
+              "check": {
+                "question": "Which of these numbers is a term of 6n + 1?",
+                "options": [
+                  "61",
+                  "62",
+                  "66",
+                  "63"
+                ],
+                "answer": 0,
+                "explain": "Undo the + 1: 61 - 1 = 60 = 6 × 10, so 61 is the 10th term. For 62, 66 and 63, taking away 1 leaves 61, 65 and 62, and none of these divides exactly by 6."
+              }
+            },
+            {
+              "heading": "How many terms? Which term first passes a value?",
+              "text": "Some sequences stop. How many terms are in 5, 9, 13, ..., 101? The nth term is 4n + 1. Solve 4n + 1 = 101: 4n = 100, so n = 25. The last term is in position 25, so there are 25 terms. Another kind of question asks for the first term above a value. Which is the first term of 4n + 7 that is greater than 100? Use an inequality, as in chapter 8: 4n + 7 > 100, so 4n > 93 and n > 23.25. Positions are whole numbers, so the first one that works is n = 24, and that term is 4 × 24 + 7 = 103. Check the position before it: the 23rd term is 99, which is not greater than 100. For a sequence that goes down, an inequality finds the first term below a value. In 80, 74, 68, ..., with nth term 86 - 6n, solve 86 - 6n < 0: 6n > 86, so n > 14.33, and the 15th term, -4, is the first negative one.",
+              "board": [
+                "5, 9, 13, ..., 101:   4n + 1 = 101   →   n = 25   →   25 terms",
+                "first term of 4n + 7 above 100:   4n + 7 > 100   →   n > 23.25",
+                "→   n = 24,  term 103        (check: the 23rd term is 99)",
+                "80, 74, 68, ... (86 - 6n):   86 - 6n < 0   →   n > 14.33   →   15th term = -4"
+              ],
+              "check": {
+                "question": "What is the first term of 3n + 4 that is greater than 50?",
+                "options": [
+                  "52",
+                  "49",
+                  "50",
+                  "55"
+                ],
+                "answer": 0,
+                "explain": "3n + 4 > 50 gives 3n > 46 and n > 15.33, so n = 16 and the term is 3 × 16 + 4 = 52. The 15th term is 49, which is less than 50, and 50 itself is not a term."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "The window lockers in the hook are numbered 4, 11, 18, 25, .... Is locker 95 next to a window? Is locker 100?",
+              "steps": [
+                "The common difference is 7 and the zero term is 4 - 7 = -3, so the nth term is 7n - 3.",
+                "For 95: 7n - 3 = 95, so 7n = 98 and n = 14. This is a whole number, so 95 is the 14th window locker.",
+                "For 100: 7n - 3 = 100, so 7n = 103 and n = 14.71 to two decimal places, which is not a whole number.",
+                "Check: the 14th term is 95 and the 15th is 102, so 100 is not in the list."
+              ],
+              "answer": "Locker 95 is next to a window (the 14th such locker); locker 100 is not."
+            },
+            {
+              "problem": "Is 200 a term of 7, 13, 19, 25, ...?",
+              "steps": [
+                "The common difference is 6 and the zero term is 7 - 6 = 1, so the nth term is 6n + 1.",
+                "6n + 1 = 200 gives 6n = 199 and n = 33.17 to two decimal places.",
+                "n is not a whole number, so 200 is not a term.",
+                "Check: the 33rd term is 199 and the 34th is 205."
+              ],
+              "answer": "No: 200 falls between the 33rd term (199) and the 34th term (205)."
+            },
+            {
+              "problem": "How many terms are in the sequence 2, 9, 16, ..., 142?",
+              "steps": [
+                "The common difference is 7 and the zero term is 2 - 7 = -5, so the nth term is 7n - 5.",
+                "Set it equal to the last term: 7n - 5 = 142, so 7n = 147 and n = 21.",
+                "Check: 7 × 21 - 5 = 147 - 5 = 142. ✓",
+                "The last term is in position 21, so there are 21 terms."
+              ],
+              "answer": "21 terms"
+            }
+          ],
+          "together": [
+            {
+              "question": "Is 85 a term of 5, 8, 11, 14, ...?",
+              "options": [
+                "No: n would be 27.67",
+                "Yes: it is the 27th term",
+                "Yes: it is the 28th term",
+                "Yes: it is the 85th term"
+              ],
+              "answer": 0,
+              "explain": "The nth term is 3n + 2. 3n + 2 = 85 gives 3n = 83 and n = 27.67 to two decimal places, which is not a whole number. The 27th term is 83 and the 28th is 86."
+            },
+            {
+              "question": "How many terms are in 6, 10, 14, ..., 98?",
+              "options": [
+                "24",
+                "23",
+                "25",
+                "92"
+              ],
+              "answer": 0,
+              "explain": "The nth term is 4n + 2. 4n + 2 = 98 gives 4n = 96 and n = 24. So 98 is the 24th term, and there are 24 terms. (23 counts the gaps between the terms, 92 ÷ 4, instead of the terms.)"
+            }
+          ],
+          "practice": [
+            {
+              "question": "Is 40 a term of 4, 8, 12, 16, ...?",
+              "options": [
+                "Yes, the 10th term",
+                "Yes, the 40th term",
+                "No, it is not a term",
+                "Yes, the 9th term"
+              ],
+              "answer": 0,
+              "explain": "The nth term is 4n, and 4n = 40 gives n = 10. Check: 4 × 10 = 40."
+            },
+            {
+              "question": "In the sequence 3, 5, 7, 9, ..., with nth term 2n + 1, what is the position of 47?",
+              "options": [
+                "23",
+                "24",
+                "46",
+                "22"
+              ],
+              "answer": 0,
+              "explain": "2n + 1 = 47 gives 2n = 46 and n = 23. Check: 2 × 23 + 1 = 47. (24 adds the 1 instead of taking it away: 48 ÷ 2.)"
+            },
+            {
+              "question": "Is 100 a term of 3, 8, 13, 18, ...?",
+              "options": [
+                "No: n would be 20.4",
+                "Yes: it is the 20th term",
+                "Yes: it is the 21st term",
+                "Yes: it is the 100th term"
+              ],
+              "answer": 0,
+              "explain": "The nth term is 5n - 2. 5n - 2 = 100 gives 5n = 102 and n = 20.4, which is not a whole number. The 20th term is 98 and the 21st is 103."
+            },
+            {
+              "question": "Which of these numbers is a term of 4, 7, 10, 13, ..., with nth term 3n + 1?",
+              "options": [
+                "61",
+                "62",
+                "60",
+                "63"
+              ],
+              "answer": 0,
+              "explain": "Undo the + 1: 61 - 1 = 60 = 3 × 20, so 61 is the 20th term. For 62, 60 and 63, taking away 1 leaves 61, 59 and 62, and none of these divides exactly by 3."
+            },
+            {
+              "question": "Why can 50 never be a term of 2n + 1?",
+              "options": [
+                "Every term of 2n + 1 is odd, and 50 is even",
+                "50 is too big to be a term of 2n + 1",
+                "The position of 50 would have to be 25",
+                "50 is a multiple of 5, and 2n + 1 has none"
+              ],
+              "answer": 0,
+              "explain": "2n is always even, so 2n + 1 is always odd. Solving 2n + 1 = 50 gives n = 24.5, not a whole number. (Position 25 gives 51, not 50, and 2n + 1 does have multiples of 5, such as 5 and 15.)"
+            },
+            {
+              "question": "What is the first term of 6n - 5 that is greater than 100?",
+              "options": [
+                "103",
+                "97",
+                "101",
+                "106"
+              ],
+              "answer": 0,
+              "explain": "6n - 5 > 100 gives 6n > 105 and n > 17.5, so n = 18 and the term is 108 - 5 = 103. The 17th term is 97, which is less than 100."
+            },
+            {
+              "question": "How many terms are in 7, 10, 13, ..., 100?",
+              "options": [
+                "32",
+                "31",
+                "33",
+                "93"
+              ],
+              "answer": 0,
+              "explain": "The nth term is 3n + 4. 3n + 4 = 100 gives 3n = 96 and n = 32. (31 counts the gaps between the terms, 93 ÷ 3, instead of the terms.)"
+            },
+            {
+              "question": "The sequence 60, 57, 54, ... has nth term 63 - 3n. Which term is 0?",
+              "options": [
+                "the 21st",
+                "the 20th",
+                "the 19th",
+                "the 60th"
+              ],
+              "answer": 0,
+              "explain": "63 - 3n = 0 gives 3n = 63 and n = 21. Check: 63 - 63 = 0. (The 20th term is 3.)"
+            }
+          ],
+          "remember": [
+            "To test a number, set the nth term equal to it and solve for n.",
+            "If n is a whole number of 1 or more, the number is a term and n is its position.",
+            "If n is not a whole number, or is 0 or negative, the number is not a term.",
+            "Quick check: undo the number added or subtracted, then see whether the rest divides exactly by the common difference.",
+            "Use an inequality to find the first term above or below a value, then check the term before it."
+          ],
+          "activity": {
+            "title": "Two sequences on a hundred square",
+            "materials": [
+              "a hundred square (the numbers 1 to 100 in ten rows of ten), printed or drawn on squared paper",
+              "two coloured pencils"
+            ],
+            "steps": [
+              "Ring every term of 4n - 1 (3, 7, 11, ...) up to 100 in one colour.",
+              "Shade every term of 3n + 1 (4, 7, 10, ...) up to 100 in the other colour.",
+              "List the numbers that are both ringed and shaded. What is the pattern in this list, and what is its nth term?",
+              "Use the nth terms to predict whether 83 and 91 are in each sequence, then check on the square.",
+              "Explain why the numbers in both sequences are 12 apart. (Hint: think of the LCM from chapter 2.)"
+            ]
+          },
+          "tutor": {
+            "prepare": "Paper and a pencil, and a hundred square for the activity. Revise solving equations and inequalities from chapter 8.",
+            "steps": [
+              "Ask the warm-up question. Read the hook about the window lockers.",
+              "Show: is 99 a term of 3, 7, 11, 15? Solve 4n - 1 = 99 together and check.",
+              "Do: is 150 a term? Ask: can a term be in position 37.75? (No.) Find the terms on either side.",
+              "Say: positions are whole numbers from 1. Do the three questions on page 2 together.",
+              "Show: the quick check with multiples for 4n - 1 and for 2n + 1.",
+              "Do: find the first term of 4n + 7 above 100 with an inequality, then check the term before it.",
+              "Work through the examples and the together questions, then let the child do the practice alone."
+            ],
+            "mistakes": [
+              "Rounding n to a whole number and saying the number is a term: n = 37.75 means that 150 is not a term.",
+              "Giving the term instead of the position: 99 is the 25th term, so its position is 25, not 99.",
+              "Counting the gaps instead of the terms: 5, 9, ..., 101 has 24 gaps of 4 but 25 terms.",
+              "Forgetting that n must be 1 or more: n = -1 is not a position."
+            ],
+            "ifStuck": "List the terms in a table up to and beyond the number, and see whether it appears. Then answer the same question with the equation and compare.",
+            "stretch": "Which numbers from 1 to 100 are in both 5n + 1 and 3n + 2? (5n + 1 gives 6, 11, 16, 21, 26, ... and 3n + 2 gives 5, 8, 11, 14, 17, 20, 23, 26, .... Both: 11, 26, 41, 56, 71 and 86, which go up by 15, so their nth term is 15n - 4.)"
+          }
+        },
+        {
+          "id": "ma-1214-c09-l4",
+          "title": "Special sequences: square, triangular, Virahanka-Fibonacci",
+          "minutes": 45,
+          "goal": "Recognise and continue the square, cube and triangular numbers and Virahanka-Fibonacci sequences, explain the rule behind each one, and tell them apart from linear sequences.",
+          "hook": "In the poetry of ancient India, a short syllable takes 1 beat and a long syllable takes 2 beats. How many different rhythms fill exactly 4 beats? Some time between about 600 and 800 CE, the Indian scholar Virahanka worked out a rule that answers this for any number of beats. The numbers he found are some of the most famous in mathematics.",
+          "warmUp": {
+            "question": "What is 7^2?",
+            "options": [
+              "49",
+              "14",
+              "72",
+              "27"
+            ],
+            "answer": 0,
+            "explain": "7^2 means 7 × 7 = 49. (14 is 7 × 2.)"
+          },
+          "pages": [
+            {
+              "heading": "Square and cube numbers",
+              "text": "Arrange dots in squares: 1 dot, then 2 rows of 2, then 3 rows of 3, then 4 rows of 4. The numbers of dots, 1, 4, 9, 16, 25, ..., are the square numbers, and the nth square number is n^2. You met them in chapter 2. Their differences are 3, 5, 7, 9: the odd numbers. These are not all the same, so the square numbers are not a linear sequence, but the differences themselves go up by 2 each time. You can see why in the dot squares: to grow a 3 by 3 square into a 4 by 4 square, you add a column of 3 dots and a row of 4 dots, which is 7 more. Stack small cubes into bigger cubes and you get the cube numbers: 1, 8, 27, 64, 125, ..., where the nth cube number is n^3. A few numbers are both square and cube numbers: 64 = 8^2 and also 64 = 4^3.",
+              "board": [
+                "squares n^2:    1,  4,  9,  16,  25,  36, ...",
+                "differences:       3,  5,  7,   9,  11      (the odd numbers, going up by 2)",
+                "3 by 3  →  4 by 4:   add 3 + 4 = 7 dots",
+                "cubes n^3:      1,  8,  27,  64,  125, ...",
+                "64 = 8^2 = 4^3:   a square number and a cube number"
+              ],
+              "check": {
+                "question": "Which of these numbers is both a square number and a cube number?",
+                "options": [
+                  "64",
+                  "16",
+                  "27",
+                  "36"
+                ],
+                "answer": 0,
+                "explain": "64 = 8 × 8 and 64 = 4 × 4 × 4. 16 and 36 are square numbers but not cube numbers, and 27 is a cube number but not a square number."
+              }
+            },
+            {
+              "heading": "Triangular numbers",
+              "text": "Now arrange dots in triangles: 1 dot, then a row of 1 on a row of 2, then rows of 1, 2 and 3, and so on. The numbers of dots, 1, 3, 6, 10, 15, 21, ..., are the triangular numbers. Each new triangle adds a row one longer than the last, so the differences are 2, 3, 4, 5, 6. Can you find the 100th triangular number without adding 1 + 2 + 3 + ... + 100? Take two copies of the same triangle, turn one upside down and push them together. They make a rectangle with n rows of n + 1 dots, so the rectangle has n(n + 1) dots, and one triangle is half of that. The nth triangular number is n(n + 1)/2. Check the 4th: 4 × 5 ÷ 2 = 10, which is right. The 100th is 100 × 101 ÷ 2 = 5050. One more pattern: two triangular numbers next to each other add up to a square number, such as 6 + 10 = 16 and 10 + 15 = 25.",
+              "board": [
+                "triangular:     1,  3,  6,  10,  15,  21, ...",
+                "differences:       2,  3,  4,   5,   6",
+                "two equal triangles make a rectangle of n rows of (n + 1) dots",
+                "nth triangular number = n(n + 1)/2",
+                "4th:  4 × 5 ÷ 2 = 10          100th:  100 × 101 ÷ 2 = 5050",
+                "6 + 10 = 16        10 + 15 = 25"
+              ],
+              "check": {
+                "question": "What is the 8th triangular number?",
+                "options": [
+                  "36",
+                  "28",
+                  "45",
+                  "64"
+                ],
+                "answer": 0,
+                "explain": "8 × 9 ÷ 2 = 72 ÷ 2 = 36. Counting on gives the same: 1, 3, 6, 10, 15, 21, 28, 36. (28 is the 7th triangular number, 45 is the 9th, and 64 is 8^2.)"
+              }
+            },
+            {
+              "heading": "Virahanka's rhythms",
+              "text": "Back to the hook. Write S for a short syllable (1 beat) and L for a long syllable (2 beats). For 1 beat there is 1 rhythm: S. For 2 beats there are 2: SS and L. For 3 beats there are 3: SSS, SL and LS. For 4 beats there are 5: SSSS, SSL, SLS, LSS and LL. Virahanka saw why. Every rhythm of 4 beats ends either with S or with L. If it ends with S, the first 3 beats can be any 3-beat rhythm, which gives 3 ways. If it ends with L, the first 2 beats can be any 2-beat rhythm, which gives 2 ways. So there are 3 + 2 = 5. In the same way, 5 beats give 5 + 3 = 8 rhythms, and 6 beats give 8 + 5 = 13. The rule is: each term is the sum of the two terms before it. Virahanka described these numbers some time between about 600 and 800 CE, and later Indian scholars wrote about them too.",
+              "board": [
+                "S = short (1 beat)        L = long (2 beats)",
+                "1 beat:   S                              → 1",
+                "2 beats:  SS, L                          → 2",
+                "3 beats:  SSS, SL, LS                    → 3",
+                "4 beats:  SSSS, SSL, SLS, LSS, LL        → 5",
+                "ends in S: 3 ways   +   ends in L: 2 ways   =   5",
+                "1, 2, 3, 5, 8, 13, ...    each term = the two terms before added"
+              ],
+              "check": {
+                "question": "Using Virahanka's rule, how many rhythms fill 7 beats?",
+                "options": [
+                  "21",
+                  "18",
+                  "34",
+                  "15"
+                ],
+                "answer": 0,
+                "explain": "The counts go 1, 2, 3, 5, 8, 13 for 1 to 6 beats, and then 8 + 13 = 21 for 7 beats. (34 is the count for 8 beats.)"
+              }
+            },
+            {
+              "heading": "Fibonacci, and the Virahanka-Fibonacci sequence",
+              "text": "In 1202, in Italy, Leonardo of Pisa, known as Fibonacci, wrote a book on calculation called Liber Abaci. In it he set a puzzle about pairs of rabbits whose answers follow the same rule. Today the sequence is usually written 1, 1, 2, 3, 5, 8, 13, 21, .... So the same numbers had been written about in India at least 400 years before Fibonacci's book. Many books around the world call them the Fibonacci numbers, and the NCERT maths book for Class 6 in India calls them the Virahanka numbers; here we say the Virahanka-Fibonacci sequence. Any sequence made by adding the two terms before is a sequence of this type, whatever its first two terms are, for example 2, 5, 7, 12, 19, 31, .... These sequences are not linear, and their nth term is not like 3n + 2. The numbers often turn up in nature: many sunflower heads, pine cones and pineapples have spirals in counts such as 8, 13, 21, 34 or 55. Divide each term by the one before, and the answers get closer and closer to about 1.618.",
+              "board": [
+                "Virahanka (India, between about 600 and 800 CE):   1, 2, 3, 5, 8, 13, ...",
+                "Fibonacci (Italy, 1202, Liber Abaci):   1, 1, 2, 3, 5, 8, 13, 21, ...",
+                "rule: add the two terms before",
+                "the same rule from another start:   2, 5, 7, 12, 19, 31, ...",
+                "13 ÷ 8 = 1.625      21 ÷ 13 = 1.615...      →   about 1.618"
+              ],
+              "check": {
+                "question": "A sequence follows the rule 'add the two terms before'. What is the next term of 3, 4, 7, 11, 18, ...?",
+                "options": [
+                  "29",
+                  "25",
+                  "22",
+                  "36"
+                ],
+                "answer": 0,
+                "explain": "Add the last two terms: 11 + 18 = 29. (25 adds 7 again, as if the sequence were linear, and 36 doubles 18.)"
+              }
+            },
+            {
+              "heading": "Which kind of sequence is it?",
+              "text": "When you meet a new sequence, look at the differences first. If the differences are all the same, the sequence is linear, and you can find its nth term as in lesson 2. If the differences go up by 2 each time, as 3, 5, 7, 9 do, look for the square numbers: 2, 5, 10, 17, 26 is each square number plus 1, so its nth term is n^2 + 1. If the differences go up by 1 each time, look for the triangular numbers. If each term is the sum of the two before, it is a Virahanka-Fibonacci type. If each term is the one before multiplied by the same number, it is a multiplying sequence, as in lesson 1. Some sequences are none of these, and some famous sequences are hidden inside others: 2, 8, 18, 32, 50 is double the square numbers, so its nth term is 2n^2. Spotting a famous sequence inside a new one is a skill that grows with practice, so learn the first ten square numbers and the first ten triangular numbers well.",
+              "board": [
+                "same differences                    →   linear, like 3n + 2  (lesson 2)",
+                "differences 3, 5, 7, 9, ...         →   look for n^2:   2, 5, 10, 17, 26 = n^2 + 1",
+                "differences 2, 3, 4, 5, ...         →   look for the triangular numbers",
+                "each term = the two before added    →   Virahanka-Fibonacci type",
+                "each term × the same number         →   a multiplying sequence  (lesson 1)",
+                "2, 8, 18, 32, 50 = 2 × (1, 4, 9, 16, 25)   →   2n^2"
+              ],
+              "check": {
+                "question": "What is the nth term of 0, 3, 8, 15, 24, ...?",
+                "options": [
+                  "n^2 - 1",
+                  "3n - 3",
+                  "n^2 + 1",
+                  "n - 1"
+                ],
+                "answer": 0,
+                "explain": "Each term is 1 less than a square number: 1 - 1, 4 - 1, 9 - 1, 16 - 1 and 25 - 1. So the nth term is n^2 - 1. (3n - 3 gives 0, 3, 6, which is wrong from the 3rd term.)"
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "List the rhythms of 5 beats, using S (1 beat) and L (2 beats), and check that there are 8.",
+              "steps": [
+                "Rhythms ending in S: add S to each 4-beat rhythm: SSSSS, SSLS, SLSS, LSSS and LLS. That is 5.",
+                "Rhythms ending in L: add L to each 3-beat rhythm: SSSL, SLL and LSL. That is 3.",
+                "Check that each one fills 5 beats, for example LSL = 2 + 1 + 2 = 5.",
+                "Total: 5 + 3 = 8, as Virahanka's rule says."
+              ],
+              "answer": "8 rhythms: SSSSS, SSLS, SLSS, LSSS, LLS, SSSL, SLL and LSL"
+            },
+            {
+              "problem": "Find the 20th triangular number, and check it a second way.",
+              "steps": [
+                "Use n(n + 1)/2 with n = 20: 20 × 21 ÷ 2 = 420 ÷ 2 = 210.",
+                "Second way: the 19th triangular number is 19 × 20 ÷ 2 = 190.",
+                "The 20th triangle adds a row of 20 dots: 190 + 20 = 210. ✓"
+              ],
+              "answer": "210"
+            },
+            {
+              "problem": "A sequence follows the rule 'add the two terms before'. Its first two terms are 4 and 7. Find the 6th term.",
+              "steps": [
+                "3rd term: 4 + 7 = 11.",
+                "4th term: 7 + 11 = 18.",
+                "5th term: 11 + 18 = 29.",
+                "6th term: 18 + 29 = 47."
+              ],
+              "answer": "47 (the sequence is 4, 7, 11, 18, 29, 47)"
+            },
+            {
+              "problem": "Is 45 a triangular number? Is 50?",
+              "steps": [
+                "List the triangular numbers: 1, 3, 6, 10, 15, 21, 28, 36, 45, 55.",
+                "45 is in the list: it is the 9th triangular number. Check: 9 × 10 ÷ 2 = 45.",
+                "50 falls between 45 and 55, so it is not a triangular number."
+              ],
+              "answer": "45 is a triangular number (the 9th); 50 is not."
+            }
+          ],
+          "together": [
+            {
+              "question": "What are the next two cube numbers after 1, 8, 27, 64?",
+              "options": [
+                "125 and 216",
+                "100 and 144",
+                "91 and 128",
+                "81 and 100"
+              ],
+              "answer": 0,
+              "explain": "5^3 = 5 × 5 × 5 = 125 and 6^3 = 6 × 6 × 6 = 216. (81 and 100 are square numbers, 9^2 and 10^2.)"
+            },
+            {
+              "question": "In a Virahanka-Fibonacci type sequence, the 3rd and 4th terms are 8 and 13. What is the 2nd term?",
+              "options": [
+                "5",
+                "3",
+                "21",
+                "4"
+              ],
+              "answer": 0,
+              "explain": "The 4th term is the 2nd and 3rd terms added, so the 2nd term + 8 = 13, and the 2nd term is 5. (21 is the 5th term, 8 + 13.)"
+            }
+          ],
+          "practice": [
+            {
+              "question": "What is the 9th square number?",
+              "options": [
+                "81",
+                "18",
+                "72",
+                "64"
+              ],
+              "answer": 0,
+              "explain": "9^2 = 9 × 9 = 81. (18 is 9 × 2, and 64 is the 8th square number.)"
+            },
+            {
+              "question": "What is the next triangular number after 28?",
+              "options": [
+                "36",
+                "35",
+                "32",
+                "56"
+              ],
+              "answer": 0,
+              "explain": "28 is the 7th triangular number, and the 8th adds a row of 8 dots: 28 + 8 = 36."
+            },
+            {
+              "question": "What is the next term of 1, 1, 2, 3, 5, 8, ...?",
+              "options": [
+                "13",
+                "11",
+                "16",
+                "10"
+              ],
+              "answer": 0,
+              "explain": "Each term is the sum of the two before, so the next is 5 + 8 = 13."
+            },
+            {
+              "question": "What is 5^3, the 5th cube number?",
+              "options": [
+                "125",
+                "15",
+                "25",
+                "75"
+              ],
+              "answer": 0,
+              "explain": "5 × 5 × 5 = 25 × 5 = 125. (15 is 5 × 3, and 25 is 5^2.)"
+            },
+            {
+              "question": "Which of these numbers is both a square number and a triangular number?",
+              "options": [
+                "36",
+                "25",
+                "28",
+                "10"
+              ],
+              "answer": 0,
+              "explain": "36 = 6 × 6, and it is the 8th triangular number: 8 × 9 ÷ 2 = 36. 25 is square but not triangular; 28 and 10 are triangular but not square."
+            },
+            {
+              "question": "What is the 10th triangular number plus the 11th triangular number?",
+              "options": [
+                "121",
+                "100",
+                "110",
+                "132"
+              ],
+              "answer": 0,
+              "explain": "The 10th is 10 × 11 ÷ 2 = 55 and the 11th is 11 × 12 ÷ 2 = 66, and 55 + 66 = 121 = 11^2. Two triangular numbers next to each other always add up to a square number."
+            },
+            {
+              "question": "Using Virahanka's rule, how many rhythms fill 8 beats?",
+              "options": [
+                "34",
+                "21",
+                "29",
+                "55"
+              ],
+              "answer": 0,
+              "explain": "The counts for 1 to 8 beats are 1, 2, 3, 5, 8, 13, 21, 34. (21 is the count for 7 beats, and 55 for 9 beats.)"
+            },
+            {
+              "question": "A sequence starts 2, 2, and each term is the sum of the two before. What is the 6th term?",
+              "options": [
+                "16",
+                "12",
+                "10",
+                "26"
+              ],
+              "answer": 0,
+              "explain": "2, 2, 4, 6, 10, 16: the 6th term is 6 + 10 = 16. (10 is the 5th term, and 26 is the 7th.)"
+            },
+            {
+              "question": "Which of these sequences is NOT linear?",
+              "options": [
+                "1, 4, 9, 16, ...",
+                "2, 5, 8, 11, ...",
+                "10, 7, 4, 1, ...",
+                "0.5, 1, 1.5, 2, ..."
+              ],
+              "answer": 0,
+              "explain": "The square numbers have differences 3, 5 and 7, which are not the same. Each of the others has the same difference every time: 3, -3 and 0.5."
+            }
+          ],
+          "remember": [
+            "Square numbers n^2: 1, 4, 9, 16, 25, ...; their differences are the odd numbers.",
+            "Cube numbers n^3: 1, 8, 27, 64, 125, ....",
+            "Triangular numbers n(n + 1)/2: 1, 3, 6, 10, 15, ...; their differences go up by 1.",
+            "In a Virahanka-Fibonacci sequence each term is the sum of the two before: 1, 1, 2, 3, 5, 8, 13, ....",
+            "Virahanka described these numbers in India between about 600 and 800 CE; Fibonacci wrote about them in Italy in 1202."
+          ],
+          "activity": {
+            "title": "Clap Virahanka's rhythms",
+            "materials": [
+              "paper and a pencil",
+              "a table top to knock on gently, or just your hands"
+            ],
+            "steps": [
+              "Agree on the two sounds: a short sound is one clap (1 beat), and a long sound is one clap followed by a silent beat (2 beats).",
+              "The adult knocks a steady beat gently on the table. The child claps every rhythm that fills 3 beats, then writes them down with S and L.",
+              "Do the same for 4 beats. Swap roles and check each other: does each rhythm fill exactly 4 beats?",
+              "Use Virahanka's rule to predict how many rhythms fill 5 beats, then clap and write them all to check.",
+              "Draw dot triangles for the first six triangular numbers and dot squares for the first six square numbers. Put two equal triangles together to see the rectangle from page 2."
+            ]
+          },
+          "tutor": {
+            "prepare": "Paper, a pencil and a few dot patterns drawn in advance (squares and triangles). Practise the clapped rhythms in the activity yourself first.",
+            "steps": [
+              "Ask the warm-up question. Read the hook and ask the child to guess how many rhythms fill 4 beats.",
+              "Draw: dot squares for 1, 4, 9 and 16. Ask: how many dots do you add to make the next square? (7, then 9.)",
+              "Draw: dot triangles for 1, 3, 6 and 10. Show two equal triangles making a rectangle, and write n(n + 1)/2.",
+              "Do: list the rhythms of 1 to 4 beats with S and L, or clap them (activity).",
+              "Ask: why is the number for 4 beats the sum of the numbers for 3 beats and 2 beats? (Every rhythm ends in S or in L.)",
+              "Say: Virahanka described these numbers in India between about 600 and 800 CE, and Fibonacci wrote about them in Italy in 1202.",
+              "Show: the table on page 5 for deciding which kind of sequence it is.",
+              "Work through the examples and the together questions, then let the child do the practice alone."
+            ],
+            "mistakes": [
+              "Writing n^2 as 2n: the 5th square number is 5 × 5 = 25, not 10.",
+              "Mixing up square and triangular numbers: 10 is triangular and 9 is square. Draw the dots.",
+              "Doubling the last term in a Virahanka-Fibonacci sequence instead of adding the last two terms.",
+              "Calling every sequence with a rule linear: check that the differences are all the same."
+            ],
+            "ifStuck": "Build the patterns with coins, buttons or bottle tops on the table and count them. Write the counts in a table before looking for a rule. Keep small objects away from young children.",
+            "stretch": "Add the first odd numbers: 1, then 1 + 3, then 1 + 3 + 5, and so on. What do you notice, and why? (You get 1, 4, 9, 16, ..., the square numbers: each odd number is the L-shape of dots that grows one dot square into the next.)"
+          }
+        },
+        {
+          "id": "ma-1214-c09-l5",
+          "title": "Growing patterns",
+          "minutes": 45,
+          "goal": "Continue a growing pattern of shapes, record it in a table, find its nth term, and explain the rule by looking at how the shape grows.",
+          "hook": "A row of squares is made from sticks: 1 square needs 4 sticks, 2 squares side by side need 7, and 3 squares need 10. How many sticks would you need for a row of 100 squares? Building it would take a long time. Finding the rule, and seeing why it works, takes a few minutes.",
+          "warmUp": {
+            "question": "What is the nth term of 4, 7, 10, 13, ...?",
+            "options": [
+              "3n + 1",
+              "n + 3",
+              "3n + 4",
+              "4n + 3"
+            ],
+            "answer": 0,
+            "explain": "The difference is 3 and the zero term is 4 - 3 = 1, so the nth term is 3n + 1. Check: 3 × 4 + 1 = 13. (n + 3 goes up by 1, not by 3.)"
+          },
+          "pages": [
+            {
+              "heading": "From shapes to a table",
+              "text": "A growing pattern is a set of shapes that changes by a rule from one pattern to the next. Number the patterns 1, 2, 3, ... and count the pieces in each one. In the row of squares, pattern 1 has 4 sticks, pattern 2 has 7 and pattern 3 has 10. Draw pattern 4 as well, to see how it grows: it has 13 sticks. Put the counts in a table, with the pattern number n in one row and the number of sticks in the other. Now the pattern has become a sequence, 4, 7, 10, 13, ..., and you can use everything from lessons 2 and 3. The common difference is 3 and the zero term is 1, so pattern n has 3n + 1 sticks. For 100 squares you need 3 × 100 + 1 = 301 sticks. Always draw the first three or four patterns yourself before you trust a table, because a picture in a book may hide a piece.",
+              "board": [
+                "pattern n:    1    2    3    4   ...   100",
+                "sticks:       4    7   10   13   ...   301",
+                "difference 3,  zero term 1   →   sticks = 3n + 1",
+                "100 squares:   3 × 100 + 1 = 301 sticks"
+              ],
+              "check": {
+                "question": "Using 3n + 1, how many sticks make a row of 10 squares?",
+                "options": [
+                  "31",
+                  "40",
+                  "30",
+                  "34"
+                ],
+                "answer": 0,
+                "explain": "3 × 10 + 1 = 31. (40 counts 4 sticks for every square, but squares next to each other share a stick.)"
+              }
+            },
+            {
+              "heading": "Why 3n + 1? See it in the shape",
+              "text": "The table gives the rule, but the shape tells you why it is true. Look at how the squares are made. Start with one upright stick on the left. Every square then adds 3 sticks: one on top, one at the bottom and one on the right. With n squares, that is 1 + 3n sticks. Here is a second way to see it. Each square on its own would need 4 sticks, so n squares would need 4n sticks. But next to each other, the squares share sides: there are n - 1 shared sticks, and each was counted twice. So the number of sticks is 4n - (n - 1) = 4n - n + 1 = 3n + 1, using the algebra of chapter 7. Both ways give the same rule. Seeing the shape also shows why the rule is 3n + 1 and not n + 3: it is the 3 sticks added with every square that are multiplied by n. A rule you can explain from the shape is a rule you can trust.",
+              "board": [
+                "1 upright stick   +   3 sticks for each square   →   1 + 3n",
+                "or:   4 sticks × n squares   -   (n - 1) shared sticks",
+                "4n - (n - 1) = 4n - n + 1 = 3n + 1",
+                "each new square adds 3 sticks   →   3n,  not n + 3"
+              ],
+              "check": {
+                "question": "A row of triangles is made from sticks: 1 triangle uses 3 sticks, 2 triangles use 5 and 3 triangles use 7. How many sticks does each new triangle add?",
+                "options": [
+                  "2",
+                  "3",
+                  "1",
+                  "5"
+                ],
+                "answer": 0,
+                "explain": "5 - 3 = 2 and 7 - 5 = 2. Each new triangle shares one side with the triangle before it, so it needs only 2 new sticks, and the rule is 2n + 1."
+              }
+            },
+            {
+              "heading": "Tables and chairs",
+              "text": "Growing patterns help with planning. Square tables seat one person on each side. Push tables together in a row, end to end, and count the seats: 1 table seats 4, 2 tables seat 6 and 3 tables seat 8. The difference is 2 and the zero term is 2, so n tables seat 2n + 2 people. The shape explains it: each table has one seat at the front of the row and one at the back, which makes 2n, and there is one more seat at each end of the row, which makes 2 more. Now you can use the rule both ways. How many people do 15 tables seat? 2 × 15 + 2 = 32. How many tables are needed for 50 people? Solve 2n + 2 = 50: 2n = 48, so n = 24 tables. If the equation gives a number that is not whole, round up, as in chapter 8, because part of a table cannot be used: for 45 people, 2n + 2 = 45 gives n = 21.5, so 22 tables are needed.",
+              "board": [
+                "tables n:   1    2    3    4",
+                "seats:      4    6    8   10      →   2n + 2",
+                "2n: one seat at the front and one at the back of each table;   + 2: one at each end",
+                "15 tables:   2 × 15 + 2 = 32 seats",
+                "50 people:   2n + 2 = 50   →   n = 24 tables",
+                "45 people:   n = 21.5   →   round up to 22 tables"
+              ],
+              "check": {
+                "question": "How many tables in a row are needed to seat exactly 30 people?",
+                "options": [
+                  "14",
+                  "15",
+                  "28",
+                  "16"
+                ],
+                "answer": 0,
+                "explain": "2n + 2 = 30 gives 2n = 28 and n = 14. Check: 2 × 14 + 2 = 30. (15 tables seat 32.)"
+              }
+            },
+            {
+              "heading": "Patterns that are not linear",
+              "text": "Not every growing pattern is linear, so always check the differences. Make squares of tiles: 1 tile, then 2 by 2, then 3 by 3. The counts 1, 4, 9, 16 have differences 3, 5, 7, so pattern n has n^2 tiles, a square number, and no linear rule fits. Make staircases: 1 block, then 2 + 1, then 3 + 2 + 1. The counts 1, 3, 6, 10 are the triangular numbers. Some patterns have one part that grows in a linear way and another that does not. Put a border of tiles around an n by n square of tiles. The border has 8 tiles around 1 tile, 12 around a 2 by 2 square and 16 around a 3 by 3 square, so the border has 4n + 4 tiles, which is linear. You can see why: a row of n tiles along each of the 4 sides, and 4 corner tiles. But the whole pattern, the square and its border together, has (n + 2)^2 tiles: 9, 16, 25, ..., which is not linear.",
+              "board": [
+                "tile squares:   1, 4, 9, 16   →   n^2      (differences 3, 5, 7: not linear)",
+                "staircases:     1, 3, 6, 10   →   the triangular numbers",
+                "border round an n by n square:   8, 12, 16   →   4n + 4   (linear)",
+                "4 sides of n tiles   +   4 corners   =   4n + 4",
+                "square and border together:   9, 16, 25   →   (n + 2)^2"
+              ],
+              "check": {
+                "question": "Pattern 1 is 1 tile, pattern 2 is a 2 by 2 square of tiles, and pattern 3 is a 3 by 3 square. How many tiles are in pattern 7?",
+                "options": [
+                  "49",
+                  "19",
+                  "28",
+                  "14"
+                ],
+                "answer": 0,
+                "explain": "Pattern n is an n by n square, so it has n^2 tiles: 7 × 7 = 49. (19 treats the pattern as linear, adding 3 each time, and 14 is 7 × 2.)"
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A row of hexagons is made from sticks, each new hexagon sharing one side with the one before. Pattern 1 has 6 sticks, pattern 2 has 11 and pattern 3 has 16. How many sticks are in pattern 20?",
+              "steps": [
+                "The difference is 5 and the zero term is 6 - 5 = 1, so the rule is 5n + 1.",
+                "The shape agrees: start with the one upright stick on the left, and each hexagon then adds 5 sticks.",
+                "Check with pattern 3: 5 × 3 + 1 = 16. ✓",
+                "Pattern 20: 5 × 20 + 1 = 101."
+              ],
+              "answer": "101 sticks"
+            },
+            {
+              "problem": "Dot patterns have 5, 9, 13, 17, ... dots. Which pattern has 101 dots?",
+              "steps": [
+                "The difference is 4 and the zero term is 5 - 4 = 1, so pattern n has 4n + 1 dots.",
+                "Solve 4n + 1 = 101: 4n = 100, so n = 25.",
+                "Check: 4 × 25 + 1 = 101. ✓"
+              ],
+              "answer": "pattern 25"
+            },
+            {
+              "problem": "A square garden bed of n by n tiles has a border of paving slabs, each the size of one tile. How many slabs are in the border of a 10 by 10 bed? Check it a second way.",
+              "steps": [
+                "Use the rule 4n + 4: 4 × 10 + 4 = 44 slabs.",
+                "Second way: the bed and its border together fill a 12 by 12 square, the size of 144 tiles, and the bed itself is 10 × 10 = 100 tiles.",
+                "The border is 144 - 100 = 44 slabs. ✓"
+              ],
+              "answer": "44 slabs"
+            }
+          ],
+          "together": [
+            {
+              "question": "A row of triangles uses 3, 5, 7, ... sticks, with rule 2n + 1. How many sticks are needed for 50 triangles?",
+              "options": [
+                "101",
+                "150",
+                "100",
+                "53"
+              ],
+              "answer": 0,
+              "explain": "2 × 50 + 1 = 101. (150 gives every triangle 3 sticks of its own, but neighbours share a side; 53 adds 3 to 50.)"
+            },
+            {
+              "question": "A row of squares uses 3n + 1 sticks. Can you make a complete row of squares using exactly 50 sticks?",
+              "options": [
+                "No: 16 squares use 49 sticks, with 1 left over",
+                "Yes: 50 sticks make exactly 16 squares",
+                "Yes: 50 sticks make exactly 17 squares",
+                "No: 50 sticks make only 12 squares"
+              ],
+              "answer": 0,
+              "explain": "3n + 1 = 50 gives 3n = 49 and n = 16.33, which is not a whole number. 16 squares use 3 × 16 + 1 = 49 sticks, and 17 squares would need 52. (12 squares gives every square 4 sticks of its own: 50 ÷ 4 = 12.5.)"
+            }
+          ],
+          "practice": [
+            {
+              "question": "A pattern uses 5, 9 and 13 sticks. How many sticks are in the next pattern?",
+              "options": [
+                "17",
+                "16",
+                "18",
+                "26"
+              ],
+              "answer": 0,
+              "explain": "The pattern adds 4 sticks each time, so 13 + 4 = 17."
+            },
+            {
+              "question": "What is the nth term of the pattern 5, 9, 13, 17, ...?",
+              "options": [
+                "4n + 1",
+                "n + 4",
+                "4n + 5",
+                "5n + 4"
+              ],
+              "answer": 0,
+              "explain": "The difference is 4 and the zero term is 5 - 4 = 1, so the nth term is 4n + 1. Check: 4 × 3 + 1 = 13."
+            },
+            {
+              "question": "Square tables in a row seat 2n + 2 people. How many people can sit at 20 tables?",
+              "options": [
+                "42",
+                "40",
+                "80",
+                "22"
+              ],
+              "answer": 0,
+              "explain": "2 × 20 + 2 = 42. (80 gives each table 4 people, but tables pushed together lose the seats where they touch.)"
+            },
+            {
+              "question": "A row of squares uses 3n + 1 sticks. How many sticks are needed for 30 squares?",
+              "options": [
+                "91",
+                "120",
+                "93",
+                "90"
+              ],
+              "answer": 0,
+              "explain": "3 × 30 + 1 = 91. (120 counts 4 sticks for every square, and 90 forgets the first upright stick.)"
+            },
+            {
+              "question": "A tile pattern uses 6, 10, 14, 18, ... tiles. Which pattern uses 82 tiles?",
+              "options": [
+                "20",
+                "21",
+                "19",
+                "82"
+              ],
+              "answer": 0,
+              "explain": "The rule is 4n + 2. Solve 4n + 2 = 82: 4n = 80, so n = 20. Check: 4 × 20 + 2 = 82."
+            },
+            {
+              "question": "Pattern 1 has 6 sticks, and each new pattern adds 5 sticks. What is the rule for pattern n?",
+              "options": [
+                "5n + 1",
+                "6n + 5",
+                "n + 5",
+                "5n + 6"
+              ],
+              "answer": 0,
+              "explain": "The sticks go 6, 11, 16, ...: the difference is 5 and the zero term is 6 - 5 = 1, so 5n + 1. (5n + 6 uses the first term instead of the zero term.)"
+            },
+            {
+              "question": "A pattern has 1, 4, 9 and 16 tiles. Is it a linear pattern?",
+              "options": [
+                "No: the differences 3, 5, 7 are not the same",
+                "Yes: it goes up by 3 each time",
+                "Yes: every pattern of shapes is linear",
+                "No: it goes down after a few patterns"
+              ],
+              "answer": 0,
+              "explain": "The differences 3, 5 and 7 change, so the pattern is not linear. The counts are the square numbers, n^2."
+            },
+            {
+              "question": "An n by n square of tiles has a border of 4n + 4 tiles. Which square has a border of exactly 100 tiles?",
+              "options": [
+                "24 by 24",
+                "25 by 25",
+                "26 by 26",
+                "96 by 96"
+              ],
+              "answer": 0,
+              "explain": "4n + 4 = 100 gives 4n = 96 and n = 24. Check: 4 × 24 + 4 = 100. (25 by 25 divides 100 by 4 without first taking away the 4 corners.)"
+            },
+            {
+              "question": "Square tables in a row seat 2n + 2 people. How many tables are needed for 37 people?",
+              "options": [
+                "18",
+                "17",
+                "19",
+                "35"
+              ],
+              "answer": 0,
+              "explain": "2n + 2 = 37 gives 2n = 35 and n = 17.5. Part of a table cannot be used, so round up: 18 tables seat 38. (17 tables seat only 36.)"
+            }
+          ],
+          "remember": [
+            "Number the patterns 1, 2, 3, ... and put the counts in a table: the pattern becomes a sequence.",
+            "Find the nth term as in lesson 2, and test it on a pattern you have drawn.",
+            "Explain the rule from the shape: what is there at the start, and what does each new pattern add?",
+            "Use the rule both ways: to count the pieces in pattern n, and to find which pattern uses a given number.",
+            "Check the differences: square and staircase patterns are not linear."
+          ],
+          "activity": {
+            "title": "Stick patterns",
+            "materials": [
+              "about 40 craft sticks, cotton buds or strips of card, all the same length",
+              "paper and a pencil for a table"
+            ],
+            "steps": [
+              "Build a row of 1, 2, 3 and then 4 squares, counting the sticks each time. Record the counts in a table.",
+              "Find the nth term, and use it to predict the number of sticks for 10 squares. If you have enough sticks, build 10 squares to check.",
+              "Build a row of triangles, pointing up and down in turn, so that each new triangle shares a side with the one before. Find its rule and predict the sticks for 50 triangles.",
+              "Invent your own growing pattern, such as a row of houses (a square with a triangle roof), find its rule and explain it from the shape.",
+              "Ask the adult to give you a number of sticks, such as 61. Use your rules to say whether it makes a complete row of squares, of triangles or of houses."
+            ],
+            "safety": "If you cut strips of card, take care with the scissors, or ask the adult to cut them. Keep the sticks away from young children, who might put them in their mouths."
+          },
+          "tutor": {
+            "prepare": "About 40 craft sticks, cotton buds or card strips, and paper and a pencil. Build the first three square patterns yourself and count the sticks.",
+            "steps": [
+              "Ask the warm-up question. Read the hook and build 1, 2 and 3 squares together.",
+              "Do: make the table on page 1 and find the rule 3n + 1. Ask: how many sticks for 100 squares? (301.)",
+              "Ask: why 3n + 1? Point to the first upright stick, then to the 3 sticks that each square adds.",
+              "Show: the second way, 4n minus the shared sticks, and simplify it together.",
+              "Do: the tables-and-chairs pattern. Ask: how many tables for 50 people? For 45?",
+              "Show: the tile squares and the border on page 4. Ask: which of these is linear?",
+              "Work through the examples and the together questions, then let the child do the practice alone."
+            ],
+            "mistakes": [
+              "Writing n + 3 because each square adds 3 sticks: the 3 is added for every square, so it is 3n, and then + 1 for the first stick.",
+              "Counting 4 sticks for every square and forgetting the shared sticks: 10 squares need 31 sticks, not 40.",
+              "Trusting a table without drawing the shapes: one miscounted pattern gives a wrong rule.",
+              "Giving an answer such as 21.5 tables: round up, because part of a table cannot be used.",
+              "Calling every growing pattern linear: square patterns go 1, 4, 9, 16."
+            ],
+            "ifStuck": "Build the patterns, and move or colour the sticks that each new pattern adds. Count only the new sticks first: that number goes in front of n.",
+            "stretch": "A pattern of L-shapes has 3 tiles, then 5, then 7. Pattern n has two arms of n tiles that meet at one corner tile. Explain from the shape why the rule is 2n + 1, and find which pattern uses 99 tiles. (Two arms of n tiles and 1 corner tile make 2n + 1. Solve 2n + 1 = 99: n = 49.)"
+          }
+        }
+      ],
+      "test": [
+        {
+          "question": "What is the term-to-term rule of 17, 13, 9, 5, ...?",
+          "options": [
+            "subtract 4",
+            "add 4",
+            "subtract 3",
+            "divide by 2"
+          ],
+          "answer": 0,
+          "explain": "Each term is 4 less than the one before: 17 - 13 = 4, 13 - 9 = 4 and 9 - 5 = 4. The next term is 1."
+        },
+        {
+          "question": "What is the next term of 3, 12, 48, ...?",
+          "options": [
+            "192",
+            "84",
+            "96",
+            "57"
+          ],
+          "answer": 0,
+          "explain": "Each term is 4 times the one before, so the next is 48 × 4 = 192. (84 adds 36, but the differences 9 and 36 are not the same, so the sequence is not linear.)"
+        },
+        {
+          "question": "What is the nth term of 9, 16, 23, 30, ...?",
+          "options": [
+            "7n + 2",
+            "n + 7",
+            "7n + 9",
+            "9n + 7"
+          ],
+          "answer": 0,
+          "explain": "The difference is 7 and the zero term is 9 - 7 = 2, so the nth term is 7n + 2. Check: 7 × 4 + 2 = 30. (n + 7 goes up by 1, not by 7.)"
+        },
+        {
+          "question": "The nth term of a sequence is 3n - 7. What is the 50th term?",
+          "options": [
+            "143",
+            "157",
+            "150",
+            "46"
+          ],
+          "answer": 0,
+          "explain": "3 × 50 - 7 = 150 - 7 = 143. (157 adds the 7 instead of taking it away, and 46 adds the 3 instead of multiplying by it.)"
+        },
+        {
+          "question": "What is the nth term of 40, 35, 30, 25, ...?",
+          "options": [
+            "45 - 5n",
+            "40 - 5n",
+            "5n + 35",
+            "35 - 5n"
+          ],
+          "answer": 0,
+          "explain": "The difference is -5 and the zero term is 40 + 5 = 45, so the nth term is 45 - 5n. Check: n = 4 gives 45 - 20 = 25. (40 - 5n gives 35 for the first term.)"
+        },
+        {
+          "question": "Is 75 a term of 7, 11, 15, 19, ...?",
+          "options": [
+            "Yes, the 18th term",
+            "Yes, the 19th term",
+            "No, it falls between two terms",
+            "Yes, the 75th term"
+          ],
+          "answer": 0,
+          "explain": "The nth term is 4n + 3. 4n + 3 = 75 gives 4n = 72 and n = 18, a whole number. Check: 4 × 18 + 3 = 75."
+        },
+        {
+          "question": "How many terms are in 3, 8, 13, ..., 98?",
+          "options": [
+            "20",
+            "19",
+            "21",
+            "95"
+          ],
+          "answer": 0,
+          "explain": "The nth term is 5n - 2. 5n - 2 = 98 gives 5n = 100 and n = 20. (19 counts the gaps between the terms, 95 ÷ 5, instead of the terms.)"
+        },
+        {
+          "question": "What is the first term of 5n + 3 that is greater than 100?",
+          "options": [
+            "103",
+            "98",
+            "100",
+            "105"
+          ],
+          "answer": 0,
+          "explain": "5n + 3 > 100 gives 5n > 97 and n > 19.4, so n = 20 and the term is 5 × 20 + 3 = 103. The 19th term is 98, which is less than 100."
+        },
+        {
+          "question": "What is the 12th triangular number?",
+          "options": [
+            "78",
+            "66",
+            "91",
+            "144"
+          ],
+          "answer": 0,
+          "explain": "12 × 13 ÷ 2 = 156 ÷ 2 = 78. (66 is the 11th triangular number, 91 is the 13th, and 144 is 12^2, a square number.)"
+        },
+        {
+          "question": "In a Virahanka-Fibonacci sequence, what comes after 5, 8, 13, 21, ...?",
+          "options": [
+            "34",
+            "29",
+            "26",
+            "42"
+          ],
+          "answer": 0,
+          "explain": "Each term is the sum of the two before: 13 + 21 = 34. (29 adds 8, as if the sequence were linear, and 42 doubles 21.)"
+        },
+        {
+          "question": "Which of these numbers is a cube number?",
+          "options": [
+            "27",
+            "9",
+            "36",
+            "12"
+          ],
+          "answer": 0,
+          "explain": "27 = 3 × 3 × 3 = 3^3. 9 and 36 are square numbers, and 12 is neither a square number nor a cube number."
+        },
+        {
+          "question": "A row of triangles uses 2n + 1 sticks. How many triangles make a complete row with exactly 81 sticks?",
+          "options": [
+            "40",
+            "41",
+            "27",
+            "80"
+          ],
+          "answer": 0,
+          "explain": "2n + 1 = 81 gives 2n = 80 and n = 40. Check: 2 × 40 + 1 = 81. (27 gives every triangle 3 sticks of its own: 81 ÷ 3.)"
+        }
+      ]
     },
     {
       "id": "ma-1214-c10",
