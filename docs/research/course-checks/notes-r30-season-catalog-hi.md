@@ -1,0 +1,568 @@
+# Season sweep, Hindi, outside the class book (round 30)
+
+Rule: D-195 in docs/DECISIONS.md. A season is ऋतु (feminine), never मौसम (weather). Wet or rainy season = बरसात की ऋतु, dry season = सूखे की ऋतु; verbs, adjectives and postpositions agree (होती है, होती हैं, की, ऋतुएँ, ऋतुओं). Season as the time of something = समय, as the class book does (हरिकेन का समय).
+
+Swept: every content/i18n/**/hi*.json outside content/i18n/course/ (121 files; 356 strings with मौसम in 66 files). English found for every string by id (content/curriculum, content/curriculum/foundations and ladders, content/areas, content/books.json, content/careers.json). The learn wrapper of lesson files has no English twin, so the English path skips it.
+
+Result: 73 change lines on 70 strings in _cc-season-catalog-hi.txt (group A wet/dry/rainy 25, group B other seasons 42, group C time of something 6). Left: 264 weather lines, 15 lines that already say ऋतु for the season (their मौसम is weather), 6 lines with the adjective मौसमी, 3 lines where English says summer and Hindi says गर्मी का मौसम.
+
+Every line was checked with node: the file exists, the path is a string, the old part occurs exactly once (also after earlier lines on the same string), and digits, {placeholders} and emoji are unchanged.
+
+Quiz items: lessons/hi-geography gf-l-seasons young check[1] (both options now X की ऋतु, question ends ... होती है और...), older alone[0] and practice/hi-geography-68 ge-seasons-where-i-live check[1] (both options now feminine plural, so the question verb moves from होते हैं to होती हैं; before, होते matched only the right option मौसम). Right options stay at their place.
+
+## Changed: A wet, dry or rainy season -> बरसात की ऋतु / सूखे की ऋतु
+
+- `content/i18n/catalog/hi-catalog-geography.json` `items.ge-in-monsoon-is-coming.summary`
+  - EN (content/curriculum/geography.json): The monsoon is the rainy season that brings lots of rain to India.
+  - बारिश का मौसम है, जो भारत में ख़ूब बारिश लाता है => बरसात की ऋतु है, जो भारत में ख़ूब बारिश लाती है
+- `content/i18n/lessons/hi-geography.json` `items.gf-l-seasons.learn.young.summary`
+  - EN (content/curriculum/foundations/geography.json): Seasons repeat every year. Some places have four; some have wet and dry.
+  - कुछ जगहों पर बरसात और सूखा मौसम। => कुछ जगहों पर बरसात और सूखे की ऋतुएँ।
+- `content/i18n/lessons/hi-geography.json` `items.gf-l-seasons.learn.young.draw`
+  - EN (content/curriculum/foundations/geography.json): Draw a circle cut into four parts. Draw flowers 🌸 in spring, sun ☀️ in summer, leaves 🍂 in autumn and snow ❄️ in winter. Or draw rain 🌧️ and sun for wet and dry seasons.
+  - या बरसात और सूखे मौसम के लिए => या बरसात और सूखे की ऋतुओं के लिए
+- `content/i18n/lessons/hi-geography.json` `items.gf-l-seasons.learn.young.check[1].question`
+  - EN (content/curriculum/foundations/geography.json): Some hot countries have a wet season and a...
+  - बरसात का मौसम और एक... होता है => बरसात की ऋतु होती है और...
+- `content/i18n/lessons/hi-geography.json` `items.gf-l-seasons.learn.young.check[1].options[0]`
+  - EN (content/curriculum/foundations/geography.json): dry season
+  - सूखा मौसम => सूखे की ऋतु
+- `content/i18n/lessons/hi-geography.json` `items.gf-l-seasons.learn.young.check[1].options[1]`
+  - EN (content/curriculum/foundations/geography.json): snow season
+  - बर्फ़ का मौसम => बर्फ़ की ऋतु
+- `content/i18n/lessons/hi-geography.json` `items.gf-l-seasons.learn.young.check[1].explain`
+  - EN (content/curriculum/foundations/geography.json): Many places have wet and dry seasons.
+  - बरसात और सूखा मौसम होता है। => बरसात और सूखे की ऋतुएँ होती हैं।
+- `content/i18n/lessons/hi-geography.json` `items.gf-l-seasons.learn.older.summary`
+  - EN (content/curriculum/foundations/geography.json): The Earth is tilted. As it orbits the Sun over a year, each half is tilted towards the Sun (summer: longer days, more direct sunlight) or away (winter). Near the equator the change is small, so wet and dry seasons matter more.
+  - बरसात और सूखा मौसम ज़्यादा मायने रखते हैं। => बरसात और सूखे की ऋतुएँ ज़्यादा मायने रखती हैं।
+- `content/i18n/lessons/hi-geography.json` `items.gf-l-seasons.learn.older.write`
+  - EN (content/curriculum/foundations/geography.json): Seasons are caused by tilt, not distance. Northern and southern hemispheres have opposite seasons. Near the equator: warm all year, with wet and dry seasons. Longer days in summer, shorter in winter.
+  - बरसात और सूखे मौसम के साथ। => बरसात और सूखे की ऋतुओं के साथ।
+- `content/i18n/lessons/hi-geography.json` `items.gf-l-seasons.learn.older.alone[0].question`
+  - EN (content/curriculum/foundations/geography.json): Places near the equator often have...
+  - अक्सर होते हैं... => अक्सर होती हैं...
+- `content/i18n/lessons/hi-geography.json` `items.gf-l-seasons.learn.older.alone[0].options[1]`
+  - EN (content/curriculum/foundations/geography.json): wet and dry seasons
+  - बरसात और सूखे मौसम => बरसात और सूखे की ऋतुएँ
+- `content/i18n/lessons/hi-geography.json` `items.gf-l-seasons.learn.older.check[3].options[0]`
+  - EN (content/curriculum/foundations/geography.json): a season of heavy rain
+  - तेज़ बारिश का मौसम => तेज़ बारिश की ऋतु
+- `content/i18n/lessons/hi-geography.json` `items.gf-l-seasons.learn.older.check[3].explain`
+  - EN (content/curriculum/foundations/geography.json): Monsoons bring a wet season with heavy rain.
+  - तेज़ बारिश वाला बरसात का मौसम लाता है। => तेज़ बारिश वाली बरसात की ऋतु लाता है।
+- `content/i18n/lessons/hi-science.json` `items.sf-l-weather.learn.older.write`
+  - EN (content/curriculum/foundations/science.json): Weather = today's conditions. Season = the pattern over months. Many places have four seasons (spring, summer, autumn, winter); others have a wet season and a dry season.
+  - बरसात का मौसम और सूखा मौसम होता है। => बरसात की ऋतु और सूखे की ऋतु होती है।
+- `content/i18n/lessons/hi-science.json` `items.sf-l-weather.learn.older.alone[0].question`
+  - EN (content/curriculum/foundations/science.json): Which places might have a wet season and a dry season instead of four seasons?
+  - बरसात का मौसम और सूखा मौसम हो सकता है? => बरसात की ऋतु और सूखे की ऋतु हो सकती है?
+- `content/i18n/lessons/hi-science.json` `items.sf-l-weather.learn.older.alone[0].explain`
+  - EN (content/curriculum/foundations/science.json): Many tropical places have wet and dry seasons.
+  - बरसात और सूखे के मौसम होते हैं। => बरसात और सूखे की ऋतुएँ होती हैं।
+- `content/i18n/practice/hi-geography-68.json` `items.ge-seasons-where-i-live.steps[0]`
+  - EN (content/curriculum/geography.json): 🌞 Ask: what are the seasons in {country}? Hot and cold? Wet and dry?
+  - बरसात और सूखा मौसम? => बरसात और सूखे की ऋतुएँ?
+- `content/i18n/practice/hi-geography-68.json` `items.ge-seasons-where-i-live.check[1].question`
+  - EN (content/curriculum/geography.json): Places near the equator often have...
+  - अक्सर होते हैं... => अक्सर होती हैं...
+- `content/i18n/practice/hi-geography-68.json` `items.ge-seasons-where-i-live.check[1].options[0]`
+  - EN (content/curriculum/geography.json): Wet and dry seasons
+  - बरसात और सूखे मौसम => बरसात और सूखे की ऋतुएँ
+- `content/i18n/practice/hi-geography-68.json` `items.ge-seasons-where-i-live.check[1].options[1]`
+  - EN (content/curriculum/geography.json): Four snowy seasons
+  - चार बर्फ़ीले मौसम => चार बर्फ़ीली ऋतुएँ
+- `content/i18n/practice/hi-geography-68.json` `items.ge-68-season-myth-busters.check[1].options[0]`
+  - EN (content/curriculum/geography.json): No, some have a wet season and a dry season
+  - एक बरसात का मौसम और एक सूखा मौसम होता है => बरसात की एक ऋतु और सूखे की एक ऋतु होती है
+- `content/i18n/practice/hi-geography-68.json` `items.ge-68-season-myth-busters.check[1].explain`
+  - EN (content/curriculum/geography.json): Many places near the equator have wet and dry seasons instead.
+  - बरसात और सूखे मौसम होते हैं। => बरसात और सूखे की ऋतुएँ होती हैं।
+- `content/i18n/practice/hi-reading-1214.json` `items.re-glacier-three-sources.steps[0]`
+  - EN (content/curriculum/reading.json): Source A (a science encyclopedia website, updated 2024): Many glaciers in the tropical Andes, including in Peru, have lost a large share of their area since the 1970s, mainly because of rising temperatures. Glacier meltwater supplies rivers used for drinking and farming in the dry season.
+  - सूखे मौसम में पीने => सूखे की ऋतु में पीने
+- `content/i18n/steps/hi-step-teach-geography.json` `steps.gf-seasons.idea`
+  - EN (content/curriculum/ladders/geography.json): Seasons are patterns of weather that repeat every year. Many places have spring, summer, autumn and winter; places near the equator often have a wet season and a dry season instead. Seasons happen because the Earth is tilted as it travels round the Sun.
+  - इनकी जगह एक बरसात का मौसम और एक सूखा मौसम होता है। => इनकी जगह बरसात की एक ऋतु और सूखे की एक ऋतु होती है।
+- `content/i18n/steps/hi-step-teach-science.json` `steps.sf-weather.teach`
+  - EN (content/curriculum/ladders/science.json): Look out of the window each morning and record the weather with a simple symbol. After a few weeks talk about patterns. Talk about the seasons where you live: four seasons, or wet and dry seasons, and what clothes go with each.
+  - या बरसात और सूखे के मौसम, => या बरसात और सूखे की ऋतुएँ,
+
+## Changed: B other seasons (seasons of the year, a season, seasonal food) -> ऋतु
+
+- `content/i18n/activities/hi-activity-life-skills.json` `items.life-grow-vegetables.steps[0]`
+  - EN (content/areas/life-skills.json): 📅 Check what grows in your season and climate.
+  - तुम्हारे मौसम और जलवायु में => तुम्हारी ऋतु और जलवायु में
+- `content/i18n/activities/hi-activity-projects.json` `items.prj-vegetable-garden.steps[0]`
+  - EN (content/areas/projects.json): 📋 Plan: pick 3 vegetables that grow in your climate and season (biology, weather).
+  - जलवायु और मौसम में उगती हों => जलवायु और ऋतु में उगती हों
+- `content/i18n/areas/hi-area-life-skills.json` `items.life-home-maintenance-check.title`
+  - EN (content/areas/life-skills.json): Seasonal home safety check
+  - हर मौसम में => हर ऋतु में
+- `content/i18n/areas/hi-trees.json` `trees.life-gardening.nodes.seasons-planning`
+  - EN (content/areas/life-skills.json): Seasons and planning
+  - मौसम और योजना => ऋतुएँ और योजना
+- `content/i18n/books/hi-books.json` `books.rain-in-the-mountains.why`
+  - EN (content/books.json): Bond's notes on hill life, birds, trees and seasons in Mussoorie.
+  - पेड़ों और मौसमों पर => पेड़ों और ऋतुओं पर
+- `content/i18n/catalog/hi-catalog-geography.json` `items.ge-ae-seasons.title`
+  - EN (content/curriculum/geography.json): Seasons in the UAE
+  - यूएई के मौसम => यूएई की ऋतुएँ
+- `content/i18n/catalog/hi-catalog-geography.json` `items.ge-gb-seasons-uk.title`
+  - EN (content/curriculum/geography-gb.json): Seasons in the UK
+  - ब्रिटेन के मौसम => ब्रिटेन की ऋतुएँ
+- `content/i18n/catalog/hi-catalog-geography.json` `items.ge-gb-seasons-uk.summary`
+  - EN (content/curriculum/geography-gb.json): The UK has four seasons. Day length changes a lot because Earth is tilted.
+  - चार मौसम होते हैं। => चार ऋतुएँ होती हैं।
+- `content/i18n/catalog/hi-catalog-geography.json` `items.ge-gb-weather-wardrobe.title`
+  - EN (content/curriculum/geography-gb.json): Four seasons in one day
+  - एक दिन में चार मौसम => एक दिन में चार ऋतुएँ
+- `content/i18n/catalog/hi-catalog-geography.json` `items.ge-in-four-seasons-of-india.title`
+  - EN (content/curriculum/geography.json): India's four seasons
+  - भारत के चार मौसम => भारत की चार ऋतुएँ
+- `content/i18n/catalog/hi-catalog-geography.json` `items.ge-in-four-seasons-of-india.summary`
+  - EN (content/curriculum/geography.json): India has a hot summer, a rainy monsoon, a season after the monsoon and a cooler winter.
+  - मानसून के बाद का मौसम => मानसून के बाद की ऋतु
+- `content/i18n/catalog/hi-catalog-geography.json` `items.ge-pk-four-seasons.title`
+  - EN (content/curriculum/geography-pk.json): Pakistan's seasons
+  - पाकिस्तान के मौसम => पाकिस्तान की ऋतुएँ
+- `content/i18n/catalog/hi-catalog-geography.json` `items.ge-us-seasons-across-states.title`
+  - EN (content/curriculum/geography-us.json): Seasons in different states
+  - अलग-अलग राज्यों में मौसम => अलग-अलग राज्यों में ऋतुएँ
+- `content/i18n/catalog/hi-catalog-geography.json` `items.ge-us-seasons-across-states.summary`
+  - EN (content/curriculum/geography-us.json): Most of the US has four seasons, but they feel very different in different places.
+  - चार मौसम होते हैं, लेकिन अलग-अलग जगहों पर वे बहुत अलग महसूस होते हैं। => चार ऋतुएँ होती हैं, लेकिन अलग-अलग जगहों पर वे बहुत अलग महसूस होती हैं।
+- `content/i18n/catalog-lessons/hi-geography-ae.json` `items.ge-ae-seasons.adultNote`
+  - EN (content/curriculum/geography.json): The National Center of Meteorology gives monthly climate summaries. Compare seasons where the family has lived before.
+  - वहाँ के मौसमों से तुलना करें। => वहाँ की ऋतुओं से तुलना करें।
+- `content/i18n/catalog-lessons/hi-geography-gb.json` `items.ge-gb-farming-land-use.adultNote`
+  - EN (content/curriculum/geography-gb.json): DEFRA and ONS publish farming and jobs data. A local farm shop or market can show seasonal local food.
+  - मौसम के हिसाब से मिलने वाला => ऋतु के हिसाब से मिलने वाला
+- `content/i18n/catalog-lessons/hi-geography-gb.json` `items.ge-gb-seasons-uk.steps[5]`
+  - EN (content/curriculum/geography-gb.json): 📝 Write one thing you see in nature each season.
+  - हर मौसम में => हर ऋतु में
+- `content/i18n/catalog-lessons/hi-geography-gb.json` `items.ge-gb-seasons-uk.adultNote`
+  - EN (content/curriculum/geography-gb.json): In Shetland, summer days are much longer than in Cornwall because Shetland is further north. Royal Museums Greenwich explains the seasons well.
+  - मौसमों को अच्छी तरह समझाता है। => ऋतुओं को अच्छी तरह समझाता है।
+- `content/i18n/catalog-lessons/hi-geography-gb.json` `items.ge-gb-seasons-uk.check[1].question`
+  - EN (content/curriculum/geography-gb.json): Seasons happen because Earth is...
+  - मौसम इसलिए बदलते हैं => ऋतुएँ इसलिए बदलती हैं
+- `content/i18n/catalog-lessons/hi-geography-gb.json` `items.ge-gb-weather-wardrobe.adultNote`
+  - EN (content/curriculum/geography-gb.json): The Met Office forecast on TV, radio or online is a good way to start the day. People joke that the UK can have four seasons in one day.
+  - चारों मौसम आ सकते हैं। => चारों ऋतुएँ आ सकती हैं।
+- `content/i18n/catalog-lessons/hi-geography-in.json` `items.ge-in-four-seasons-of-india.steps[0]`
+  - EN (content/curriculum/geography.json): 📅 Weather experts in India talk about four seasons.
+  - चार मौसमों की बात => चार ऋतुओं की बात
+- `content/i18n/catalog-lessons/hi-geography-in.json` `items.ge-in-four-seasons-of-india.steps[5]`
+  - EN (content/curriculum/geography.json): 🎨 Fold paper in four. Draw each season where you live.
+  - अपने इलाके का हर मौसम बनाओ। => अपने इलाके की हर ऋतु बनाओ।
+- `content/i18n/catalog-lessons/hi-geography-in.json` `items.ge-in-four-seasons-of-india.hook.text`
+  - EN (content/curriculum/geography.json): In India, some people say there are 4 seasons and some say 6. Let us find out why.
+  - 4 मौसम होते हैं => 4 ऋतुएँ होती हैं
+- `content/i18n/catalog-lessons/hi-geography-in.json` `items.ge-in-four-seasons-of-india.adultNote`
+  - EN (content/curriculum/geography.json): The India Meteorological Department uses four seasons; the traditional calendar names six ritu. Seasons differ by region: Chennai's rain peaks later, in October to December.
+  - चार मौसम मानता है => चार ऋतुएँ मानता है
+- `content/i18n/catalog-lessons/hi-geography-in.json` `items.ge-in-four-seasons-of-india.adultNote`
+  - EN (content/curriculum/geography.json): The India Meteorological Department uses four seasons; the traditional calendar names six ritu. Seasons differ by region: Chennai's rain peaks later, in October to December.
+  - मौसम हर इलाके में अलग होते हैं => ऋतुएँ हर इलाके में अलग होती हैं
+- `content/i18n/catalog-lessons/hi-geography-in.json` `items.ge-in-four-seasons-of-india.check[1].question`
+  - EN (content/curriculum/geography.json): Why might some say there are 6 seasons?
+  - 6 मौसम क्यों => 6 ऋतुएँ क्यों
+- `content/i18n/catalog-lessons/hi-geography-pk.json` `items.ge-pk-four-seasons.steps[5]`
+  - EN (content/curriculum/geography-pk.json): 📅 Draw a season wheel with pictures for each season.
+  - मौसमों का एक पहिया => ऋतुओं का एक पहिया
+- `content/i18n/catalog-lessons/hi-geography-pk.json` `items.ge-pk-four-seasons.steps[5]`
+  - EN (content/curriculum/geography-pk.json): 📅 Draw a season wheel with pictures for each season.
+  - हर मौसम के लिए => हर ऋतु के लिए
+- `content/i18n/catalog-lessons/hi-geography-pk.json` `items.ge-pk-four-seasons.adultNote`
+  - EN (content/curriculum/geography-pk.json): Seasons differ by region: Karachi has mild winters, while the northern mountains are snowy. Check the PMD forecast together this week.
+  - मौसम इलाके के हिसाब से अलग होते हैं: => ऋतुएँ इलाके के हिसाब से अलग होती हैं:
+- `content/i18n/catalog-lessons/hi-geography-us.json` `items.ge-us-seasons-across-states.steps[4]`
+  - EN (content/curriculum/geography-us.json): 📅 Which season is it now where you live?
+  - कौन-सा मौसम है? => कौन-सी ऋतु है?
+- `content/i18n/catalog-lessons/hi-geography-us.json` `items.ge-us-seasons-across-states.check[1].question`
+  - EN (content/curriculum/geography-us.json): How many seasons do most US states have?
+  - कितने मौसम होते हैं? => कितनी ऋतुएँ होती हैं?
+- `content/i18n/catalog-lessons/hi-history-in.json` `items.hi-in-ocean-trade.check[0].explain`
+  - EN (content/curriculum/history.json): Sailors timed voyages to the monsoon winds, which change direction with the seasons.
+  - जो मौसम के साथ दिशा बदलती हैं। => जो ऋतुओं के साथ दिशा बदलती हैं।
+- `content/i18n/lessons/hi-geography-1517.json` `items.gf-l-climate-change.learn.older.check[2].explain`
+  - EN (content/curriculum/foundations/geography.json): Climate is the long-term trend, not one season.
+  - एक मौसम नहीं। => एक ऋतु नहीं।
+- `content/i18n/lessons/hi-geography.json` `items.gf-l-seasons.learn.young.title`
+  - EN (content/curriculum/foundations/geography.json): Seasons go round and round
+  - मौसम गोल-गोल घूमते हैं => ऋतुएँ गोल-गोल घूमती हैं
+- `content/i18n/lessons/hi-history-1214.json` `items.hf-l-trade-and-exchange.learn.older.check[1].options[1]`
+  - EN (content/curriculum/foundations/history.json): change direction with the seasons
+  - मौसम के साथ दिशा बदलती हैं => ऋतुओं के साथ दिशा बदलती हैं
+- `content/i18n/lessons/hi-science-1517.json` `items.sf-l-climate.learn.older.together.explain`
+  - EN (content/curriculum/foundations/science.json): Most land and forests are in the northern hemisphere, so their seasons dominate.
+  - वहाँ के मौसम हावी रहते हैं। => वहाँ की ऋतुएँ हावी रहती हैं।
+- `content/i18n/practice/hi-history-1214.json` `items.hi-1214-merchant-chest-map.steps[2]`
+  - EN (content/curriculum/history.json): 🌬️ Find out how Indian Ocean sailors used the monsoon winds, which change direction with the seasons.
+  - जो मौसम के साथ दिशा बदलती हैं। => जो ऋतुओं के साथ दिशा बदलती हैं।
+- `content/i18n/practice/hi-history-1214.json` `items.hi-1214-merchant-chest-map.check[0].options[0]`
+  - EN (content/curriculum/history.json): The winds change direction with the seasons
+  - हवाएँ मौसम के साथ दिशा बदलती हैं => हवाएँ ऋतुओं के साथ दिशा बदलती हैं
+- `content/i18n/practice/hi-history-1214.json` `items.hi-1214-merchant-chest-map.check[0].explain`
+  - EN (content/curriculum/history.json): Sailors went one way with one season's winds and returned with the next.
+  - एक मौसम की हवाओं => एक ऋतु की हवाओं
+- `content/i18n/practice/hi-history-1214.json` `items.hi-1214-merchant-chest-map.check[0].explain`
+  - EN (content/curriculum/history.json): Sailors went one way with one season's winds and returned with the next.
+  - अगले मौसम की हवाओं => अगली ऋतु की हवाओं
+- `content/i18n/practice/hi-reading-1517.json` `items.re-genre-tasting-menu.steps[1]`
+  - EN (content/curriculum/reading.json): For each opening, list two features that tell you the genre (future technology, a puzzle, magic treated as normal, a short image with a season or nature).
+  - मौसम या प्रकृति वाली => ऋतु या प्रकृति वाली
+- `content/i18n/steps/hi-step-teach-writing.json` `steps.wf-creative-forms.teach`
+  - EN (content/curriculum/ladders/writing.json): Take one moment (a goodbye at an airport, the first rain of the season) and write it in three forms: a 150-word story, a free-verse poem and a short script or monologue. Compare what each form does well. Teach key conventions: script layout with character names and stage directions, poem line breaks, monologue voice. Encourage bold, specific choices.
+  - मौसम की पहली बारिश => ऋतु की पहली बारिश
+
+## Changed: C season as the time of something (fire, hurricane, picnic, pearl-diving season) -> समय
+
+- `content/i18n/catalog/hi-catalog-geography.json` `items.ge-us-wildfire-climate.summary`
+  - EN (content/curriculum/geography-us.json): Wildfires are natural in many US landscapes, but warmer, drier conditions are making many fire seasons longer and more severe.
+  - आग के कई मौसमों को लंबा और ज़्यादा भीषण बना रहे हैं => जंगल की आग का समय लंबा कर रहे हैं और आग को ज़्यादा भीषण बना रहे हैं
+- `content/i18n/catalog-lessons/hi-geography-ae.json` `items.ge-ae-seasons.hook.text`
+  - EN (content/curriculum/geography.json): In the UAE, winter is the season for picnics. Why?
+  - पिकनिक का मौसम है। => पिकनिक का समय है।
+- `content/i18n/catalog-lessons/hi-geography-us.json` `items.ge-us-wildfire-climate.hook.text`
+  - EN (content/curriculum/geography-us.json): Fire seasons in the western US now often start earlier and end later. What evidence would you need to explain why?
+  - आग के मौसम अब अक्सर पहले शुरू होते हैं और देर से ख़त्म होते हैं। => जंगल की आग का समय अब अक्सर पहले शुरू होता है और देर से ख़त्म होता है।
+- `content/i18n/catalog-lessons/hi-geography-us.json` `items.ge-us-wildfire-climate.check[1].question`
+  - EN (content/curriculum/geography-us.json): Which factors make fire seasons longer?
+  - आग के मौसम को लंबा => जंगल की आग के समय को लंबा
+- `content/i18n/catalog-lessons/hi-geography-us.json` `items.ge-us-storm-safety.steps[0]`
+  - EN (content/curriculum/geography-us.json): 🌀 Hurricanes form over warm ocean water. The Atlantic season runs June 1 to November 30.
+  - इनका मौसम 1 जून से 30 नवंबर तक चलता है। => हरिकेन का समय 1 जून से 30 नवंबर तक चलता है।
+- `content/i18n/catalog-lessons/hi-history-ae.json` `items.hi-ae-one-voyage-many-voices.steps[1]`
+  - EN (content/curriculum/history.json): 💰 Divers often borrowed money before the season and could stay in debt for years.
+  - मौसम शुरू होने से पहले => मोती निकालने का समय शुरू होने से पहले
+
+## Left for the lead: adjective मौसमी (seasonal)
+
+The class book keeps मौसमी (hi-history-12-14 मौसमी चरागाहों, मौसमी डेरे; hi-geography-15-17 मौसमी संकटों), so these stay. If the lead wants them gone: मौसमी मानसूनी हवाओं से => ऋतुओं के साथ बदलने वाली मानसूनी हवाओं से; धीमी मौसमी बाढ़ => हर साल एक ही ऋतु में आने वाली धीमी बाढ़; मौसमी समय-सारणी => ऋतुओं से बँधी समय-सारणी; मौसमी बदलाव => ऋतुओं का बदलाव; सिर्फ़ मौसमी हैं => साल के कुछ ही महीनों की हैं.
+
+- `content/i18n/catalog-lessons/hi-history-in.json` `items.hi-in-ocean-trade.check[0].options[0]` | EN: Seasonal monsoon winds
+  - HI: मौसमी मानसूनी हवाओं से
+- `content/i18n/lessons/hi-geography-1214.json` `items.gf-l-floods-storms.learn.older.check[0].options[0]` | EN: a slow seasonal flood
+  - HI: धीमी मौसमी बाढ़
+- `content/i18n/lessons/hi-history-1214.json` `items.hf-l-trade-and-exchange.learn.older.see` | EN: Silk Roads (from about the 2nd century BCE): silk, paper and later porcelain westwards; horses, glass and silver eastwards; Buddhism spread into China. Indian Ocean: sailors used the seasonal monsoon winds; Gulf pearls, 
+  - HI: रेशम मार्ग (लगभग ईसा पूर्व दूसरी सदी से): रेशम, काग़ज़ और बाद में चीनी मिट्टी के बर्तन (porcelain) पश्चिम की ओर; घोड़े, काँच और चाँदी पूर्व की ओर; बौद्ध धर्म चीन तक फैला। हिंद महासागर: नाविक मौसमी मानसूनी हवाओं का इस्तेम
+- `content/i18n/lessons/hi-history-1214.json` `items.hf-l-trade-and-exchange.learn.older.example.answer` | EN: The winds set a seasonal timetable, which made ports into busy meeting places
+  - HI: हवाओं ने एक मौसमी समय-सारणी तय की, जिससे बंदरगाह भीड़-भाड़ वाले मिलन-स्थल बन गए
+- `content/i18n/lessons/hi-history-1214.json` `items.hf-l-trade-and-exchange.learn.older.check[1].explain` | EN: Sailors used the seasonal change.
+  - HI: नाविक मौसमी बदलाव का इस्तेमाल करते थे।
+- `content/i18n/practice/hi-writing-1517.json` `items.wr-island-tourism-essay.check[1].options[1]` | EN: Tourism creates jobs, but many are seasonal, so the benefit is less secure than it seems.
+  - HI: Tourism creates jobs, but many are seasonal, so the benefit is less secure than it seems. (पर्यटन नौकरियाँ पैदा करता है, पर उनमें से कई सिर्फ़ मौसमी हैं, इसलिए यह फ़ायदा उतना पक्का नहीं जितना दिखता है।)
+
+## Left for the lead: summer named as गर्मी का मौसम
+
+English says summer, not season. The class book keeps the same pattern (गर्मी के मौसम में in hi-geography-15-17 and hi-science-12-14, गर्मी का मौसम in hi-science-9-11), so these stay. Plain options if wanted: यूएई में गर्मियाँ बहुत, बहुत गरम होती हैं; तब ब्रिटेन में गर्मी की ऋतु होती है; गर्मियाँ गरम होती हैं.
+
+- `content/i18n/catalog-lessons/hi-geography-ae.json` `items.ge-ae-hot-days-cool-days.steps[0]` | EN: ☀️ Summer in the UAE is very, very hot.
+  - HI: ☀️ यूएई में गर्मी का मौसम बहुत, बहुत गरम होता है।
+- `content/i18n/catalog-lessons/hi-geography-gb.json` `items.ge-gb-seasons-uk.steps[2]` | EN: ☀️ When the top half leans towards the Sun, it is summer in the UK: long days.
+  - HI: ☀️ जब ऊपर वाला आधा हिस्सा सूरज की ओर झुका होता है, तब ब्रिटेन में गर्मी का मौसम होता है: दिन लंबे होते हैं।
+- `content/i18n/catalog-lessons/hi-geography-in.json` `items.ge-in-monsoon-is-coming.steps[0]` | EN: 🔥 Summer is hot. Fan your face!
+  - HI: 🔥 गर्मी का मौसम गरम है। अपने चेहरे पर हवा करो!
+
+## Left: already ऋतु for the season, मौसम here is weather
+
+- `content/i18n/areas/hi-trees.json` `trees.ac-geography.nodes.weather-seasons` | EN: Weather and seasons
+  - HI: मौसम और ऋतुएँ
+- `content/i18n/lessons/hi-geography.json` `items.gf-l-seasons.learn.older.title` | EN: Seasons: why weather follows a yearly pattern
+  - HI: ऋतुएँ: मौसम हर साल एक ढर्रे पर क्यों चलता है
+- `content/i18n/lessons/hi-science.json` `items.sf-l-weather.learn.older.title` | EN: Weather and seasons: reading the sky
+  - HI: मौसम और ऋतुएँ: आसमान को पढ़ना
+- `content/i18n/lessons/hi-science.json` `items.sf-l-weather.learn.older.summary` | EN: Weather is the daily state of the air: temperature, rain, wind and cloud. Seasons are the yearly pattern of weather.
+  - HI: मौसम हवा की रोज़ की हालत है: तापमान, बारिश, हवा और बादल। ऋतुएँ साल भर मौसम का पैटर्न हैं।
+- `content/i18n/lessons/hi-science.json` `items.sf-l-weather.learn.older.together.question` | EN: Which is weather rather than a season?
+  - HI: कौन-सा ऋतु नहीं, मौसम है?
+- `content/i18n/lessons/hi-science.json` `items.sf-l-weather.learn.older.check[1].explain` | EN: Weather can change hour to hour; seasons change over months.
+  - HI: मौसम घंटे-घंटे बदल सकता है; ऋतुएँ महीनों में बदलती हैं।
+- `content/i18n/lessons/hi-science.json` `items.sf-l-weather.learn.another` | EN: Weather is like your mood today; climate and seasons are like your usual personality across the year. Today might be rainy even in a usually sunny season.
+  - HI: मौसम तुम्हारे आज के मूड जैसा है; जलवायु और ऋतुएँ तुम्हारे साल भर के आम स्वभाव जैसी हैं। आमतौर पर धूप वाली ऋतु में भी आज बारिश हो सकती है।
+- `content/i18n/practice/hi-science-35.json` `items.sc-35-weather-window.summary` | EN: Weather changes every day, and seasons change through the year.
+  - HI: मौसम हर दिन बदलता है, और साल भर में ऋतुएँ बदलती हैं।
+- `content/i18n/practice/hi-science-35.json` `items.sc-35-weather-window.check[1].explain` | EN: Weather changes. Some seasons are hot, some cool, some wet and some dry.
+  - HI: मौसम बदलता है। कुछ ऋतुएँ गरम होती हैं, कुछ ठंडी, कुछ बारिश वाली और कुछ सूखी।
+- `content/i18n/steps/hi-step-fields-geography.json` `steps.gf-seasons.say[1]` | EN: What will the weather be like next season?
+  - HI: अगली ऋतु में मौसम कैसा होगा?
+- `content/i18n/steps/hi-step-fields-science.json` `steps.sf-weather.mistakes[2]` | EN: Mixing up today's weather with the season
+  - HI: आज के मौसम और ऋतु में गड़बड़ करना
+- `content/i18n/steps/hi-step-teach-geography.json` `steps.gf-seasons.teach` | EN: Talk about the seasons where you live: what is the weather like, what do people wear, eat and do? Keep a month-by-month weather chart. Use a lamp and a tilted ball walked round it to show why seasons happen, and compare 
+  - HI: अपने यहाँ की ऋतुओं के बारे में बात करें: मौसम कैसा होता है, लोग क्या पहनते, खाते और करते हैं? महीने-दर-महीने मौसम का चार्ट रखें। एक लैंप और उसके चारों ओर घुमाई गई एक झुकी हुई गेंद से दिखाएँ कि ऋतुएँ क्यों आती हैं, और दुनिया के दूसरे आधे हिस्से के किसी देश से त
+- `content/i18n/steps/hi-step-teach-science.json` `steps.sf-weather.idea` | EN: Weather is what the air outside is like each day: sunny, cloudy, rainy, windy, hot or cold. Over the year, weather changes in a pattern called seasons.
+  - HI: मौसम का मतलब है कि हर दिन बाहर की हवा कैसी है: धूप वाली, बादलों वाली, बारिश वाली, हवा वाली, गरम या ठंडी। साल भर में मौसम एक पैटर्न में बदलता है, जिसे ऋतुएँ कहते हैं।
+- `content/i18n/steps/hi-steps.json` `steps.sf-weather` | EN: Weather and seasons
+  - HI: मौसम और ऋतुएँ
+- `content/i18n/steps/hi-steps.json` `steps.gf-seasons` | EN: Seasons and weather patterns
+  - HI: ऋतुएँ और मौसम के पैटर्न
+
+## Left: English says weather (or meteorology, forecast, weather service, milder or drier weather)
+
+- `content/i18n/activities/hi-activity-arts-creativity.json` `items.art-comic-strip.check[0].options[1]` | EN: the weather
+- `content/i18n/activities/hi-activity-environment.json` `items.env-weather-watch.steps[2]` | EN: 🖍️ Draw today's weather.
+- `content/i18n/activities/hi-activity-environment.json` `items.env-weather-watch.steps[4]` | EN: 📅 Do it again tomorrow. Is it the same?
+- `content/i18n/activities/hi-activity-environment.json` `items.env-rain-gauge.versions.advanced.materials[0]` | EN: home weather station
+- `content/i18n/activities/hi-activity-environment.json` `items.env-rain-gauge.versions.advanced.description` | EN: Compare with a weather station or national weather service data.
+- `content/i18n/activities/hi-activity-environment.json` `items.env-why-climate-changes.steps[0]` | EN: ☀️ Weather changes every day.
+- `content/i18n/activities/hi-activity-environment.json` `items.env-why-climate-changes.steps[1]` | EN: 📅 Climate is the average of weather over 30 years or more.
+- `content/i18n/activities/hi-activity-environment.json` `items.env-nature-survey.steps[3]` | EN: 📝 Record date, time, weather and place.
+- `content/i18n/activities/hi-activity-independent-learning.json` `items.il-correlation-causation.steps[1]` | EN: Find the confounder: hot, sunny weather drives both.
+- `content/i18n/activities/hi-activity-languages.json` `items.lang-weather-report.steps[1]` | EN: Say the weather word in the study language.
+- `content/i18n/activities/hi-activity-languages.json` `items.lang-weather-report.steps[4]` | EN: Write a weather chart for the week.
+- `content/i18n/activities/hi-activity-languages.json` `items.lang-study-diary.steps[0]` | EN: Line 1: the date and the weather.
+- `content/i18n/activities/hi-activity-languages.json` `items.lang-real-conversation.steps[1]` | EN: Prepare 5 questions: about family, food, hobbies, weather and plans.
+- `content/i18n/activities/hi-activity-nature-animals.json` `items.nat-bird-survey.steps[3]` | EN: Also record the date, time, weather and any behaviour: feeding, singing, chasing, flocking, nesting material.
+- `content/i18n/activities/hi-activity-nature-animals.json` `items.nat-bird-survey.steps[4]` | EN: Make a bar chart of your results. Which bird was most common? Did weather change what you saw?
+- `content/i18n/activities/hi-activity-nature-animals.json` `items.nat-bird-survey.safety.hazards[1]` | EN: Weather exposure
+- `content/i18n/activities/hi-activity-nature-animals.json` `items.nat-bird-survey.safety.notes` | EN: Choose a safe place away from roads and water, tell an adult where you are, and dress for the weather.
+- `content/i18n/activities/hi-activity-nature-animals.json` `items.nat-behaviour-field-study.steps[3]` | EN: Repeat at different times of day or weather on at least 4 days.
+- `content/i18n/activities/hi-activity-nature-animals.json` `items.nat-behaviour-field-study.safety.hazards[1]` | EN: Weather
+- `content/i18n/activities/hi-activity-nature-animals.json` `items.nat-horse-care-project.steps[1]` | EN: Visit 4 or more times. Each time, record body language, what the horse eats and drinks, how it interacts with other horses, and the weather.
+- `content/i18n/activities/hi-activity-philosophy-worldviews.json` `items.phil-because.check[0].options[0]` | EN: "Because it is close and the weather is nice."
+- `content/i18n/activities/hi-activity-physical-education.json` `items.pe-cycling-longer-rides.safety.hazards[2]` | EN: weather
+- `content/i18n/activities/hi-activity-physical-education.json` `items.pe-family-hike.steps[1]` | EN: ☁️ Check the weather and tell someone your plan.
+- `content/i18n/activities/hi-activity-physical-education.json` `items.pe-family-hike.safety.hazards[1]` | EN: weather
+- `content/i18n/activities/hi-activity-projects.json` `items.prj-weather-station.steps[5]` | EN: 📺 Present a weather report to your family.
+- `content/i18n/activities/hi-activity-projects.json` `items.prj-weather-station.safety.notes` | EN: Use child scissors. Put the station somewhere easy and safe to reach.
+- `content/i18n/activities/hi-activity-projects.json` `items.prj-weather-station.versions.advanced.materials[0]` | EN: digital weather station
+- `content/i18n/activities/hi-activity-projects.json` `items.prj-weather-station.versions.advanced.description` | EN: Compare home readings with an electronic weather station.
+- `content/i18n/activities/hi-activity-projects.json` `items.prj-vegetable-garden.steps[6]` | EN: 📒 Keep a diary: height, weather, pests, harvest weight (responsibility).
+- `content/i18n/areas/hi-area-environment.json` `items.env-rain-gauge.title` | EN: Make a rain gauge and weather diary
+- `content/i18n/areas/hi-area-environment.json` `items.env-weather-watch.title` | EN: What is the weather today?
+- `content/i18n/areas/hi-area-environment.json` `items.env-why-climate-changes.title` | EN: Weather and climate: what is the difference?
+- `content/i18n/areas/hi-area-environment.json` `items.env-why-climate-changes.summary` | EN: Weather is today. Climate is the usual weather over many years. Scientists study both.
+- `content/i18n/areas/hi-area-languages.json` `items.lang-weather-report.title` | EN: Daily weather report
+- `content/i18n/areas/hi-area-languages.json` `items.lang-weather-report.summary` | EN: Be a weather reporter in the study language every day for a week.
+- `content/i18n/areas/hi-area-projects.json` `items.prj-weather-station.title` | EN: Build a backyard weather station
+- `content/i18n/areas/hi-area-projects.json` `items.prj-weather-station.summary` | EN: Make a rain gauge, a wind sock and a weather chart, then become a weather reporter.
+- `content/i18n/areas/hi-trees.json` `trees.env-earth-care.nodes.weather` | EN: Weather
+- `content/i18n/careers/hi-careers.json` `careers.data-scientist.tryAtHome[1]` | EN: Track the weather for a month and look for patterns
+- `content/i18n/careers/hi-careers.json` `careers.actuary.tryAtHome[1]` | EN: Work out the chance of rain from a month of weather records
+- `content/i18n/catalog/hi-catalog-geography.json` `items.ge-gb-weather-wardrobe.summary` | EN: UK weather changes a lot. We dress for rain, sun, wind and cold.
+- `content/i18n/catalog/hi-catalog-geography.json` `items.ge-us-weather-wheel.title` | EN: Weather across America
+- `content/i18n/catalog/hi-catalog-geography.json` `items.ge-us-weather-wheel.summary` | EN: The weather changes every day, and it can be very different in different parts of the country.
+- `content/i18n/catalog/hi-catalog-history.json` `items.hi-us-native-homes.summary` | EN: Long ago, Native nations built homes that fit their land, weather and way of life.
+- `content/i18n/catalog-lessons/hi-geography-ae.json` `items.ge-ae-desert-climate-hajar.adultNote` | EN: Approximate figures are fine. The National Center of Meteorology publishes climate data.
+- `content/i18n/catalog-lessons/hi-geography-ae.json` `items.ge-ae-heat-dust-floods.steps[3]` | EN: 📡 The National Center of Meteorology issues colour-coded warnings.
+- `content/i18n/catalog-lessons/hi-geography-ae.json` `items.ge-ae-heat-dust-floods.adultNote` | EN: Follow official NCM warnings. Keep the discussion calm and practical.
+- `content/i18n/catalog-lessons/hi-geography-ae.json` `items.ge-ae-hot-days-cool-days.steps[4]` | EN: 🗣️ What is the weather today?
+- `content/i18n/catalog-lessons/hi-geography-ae.json` `items.ge-ae-hot-days-cool-days.adultNote` | EN: The National Center of Meteorology gives daily forecasts and heat advice. Make "what to wear" a morning routine.
+- `content/i18n/catalog-lessons/hi-geography-ae.json` `items.ge-ae-seasons.check[1].options[0]` | EN: It is cooler and pleasant
+- `content/i18n/catalog-lessons/hi-geography-gb.json` `items.ge-gb-rivers-and-mountains.adultNote` | EN: Mountain walks need the right kit, a forecast check and an experienced adult. Learning from maps and pictures is perfect.
+- `content/i18n/catalog-lessons/hi-geography-gb.json` `items.ge-gb-seas-around-us.adultNote` | EN: A globe or free online map is enough. The Met Office shipping forecast names many sea areas around the UK, a fun thing to listen to.
+- `content/i18n/catalog-lessons/hi-geography-gb.json` `items.ge-gb-water-supply.check[0].explain` | EN: It is drier and has a large population.
+- `content/i18n/catalog-lessons/hi-geography-gb.json` `items.ge-gb-weather-wardrobe.steps[4]` | EN: 🎲 A grown-up calls out weather, you grab the right clothes!
+- `content/i18n/catalog-lessons/hi-geography-in.json` `items.ge-in-cities-grow.check[1].options[1]` | EN: Cold weather
+- `content/i18n/catalog-lessons/hi-geography-in.json` `items.ge-in-climate-tour.adultNote` | EN: Approximate is fine. The India Meteorological Department publishes climate normals by city if your child wants real numbers.
+- `content/i18n/catalog-lessons/hi-geography-in.json` `items.ge-in-cyclone-ready.steps[1]` | EN: 📡 Weather experts track them with satellites and give warnings days ahead.
+- `content/i18n/catalog-lessons/hi-geography-in.json` `items.ge-in-monsoon-is-coming.check[1].question` | EN: Before the monsoon, the weather is usually...
+- `content/i18n/catalog-lessons/hi-geography-pk.json` `items.ge-pk-census-and-population.check[0].options[1]` | EN: The Meteorological Department
+- `content/i18n/catalog-lessons/hi-geography-pk.json` `items.ge-pk-four-seasons.steps[4]` | EN: 🍂 Autumn, October and November: milder. Cotton is picked.
+- `content/i18n/catalog-lessons/hi-geography-pk.json` `items.ge-pk-hot-rainy-snowy.adultNote` | EN: The Pakistan Meteorological Department shares daily forecasts. Check one together and talk about what to wear.
+- `content/i18n/catalog-lessons/hi-geography-pk.json` `items.ge-pk-monsoon-floods.steps[1]` | EN: 📡 Look at the Pakistan Meteorological Department website for today's forecast and any warnings.
+- `content/i18n/catalog-lessons/hi-geography-pk.json` `items.ge-pk-monsoon-floods.check[0].question` | EN: Which organisation gives weather forecasts in Pakistan?
+- `content/i18n/catalog-lessons/hi-geography-pk.json` `items.ge-pk-monsoon-floods.check[0].options[0]` | EN: The Pakistan Meteorological Department
+- `content/i18n/catalog-lessons/hi-geography-pk.json` `items.ge-pk-monsoon-floods.check[0].explain` | EN: PMD issues forecasts and weather warnings.
+- `content/i18n/catalog-lessons/hi-geography-us.json` `items.ge-us-weather-wheel.steps[2]` | EN: 🪟 Every morning, look outside and point to today's weather.
+- `content/i18n/catalog-lessons/hi-geography-us.json` `items.ge-us-weather-wheel.steps[4]` | EN: 👕 Pick the right clothes for today's weather.
+- `content/i18n/catalog-lessons/hi-geography-us.json` `items.ge-us-weather-wheel.adultNote` | EN: Look at a simple weather map together on the National Weather Service or a local news site.
+- `content/i18n/catalog-lessons/hi-geography-us.json` `items.ge-us-weather-wheel.check[1].question` | EN: Is the weather the same everywhere in America on one day?
+- `content/i18n/catalog-lessons/hi-history-ae.json` `items.hi-ae-hope-probe-significance.steps[1]` | EN: 🔭 It studies the Martian atmosphere and weather and shares data openly with scientists.
+- `content/i18n/catalog-lessons/hi-history-ae.json` `items.hi-ae-hope-probe-significance.check[0].explain` | EN: Hope studies Martian weather and atmosphere across a whole Mars year.
+- `content/i18n/catalog-lessons/hi-history-in.json` `items.hi-in-isro-significance.steps[0]` | EN: 🛰️ Key moments: ISRO founded (1969, led by Vikram Sarabhai), Aryabhata satellite (1975), SLV-3 (1980), INSAT for TV and weather (1980s), Chandrayaan-1 finds signs of water on the Moon (2008-09), Mars Orbiter Mission (20
+- `content/i18n/catalog-lessons/hi-history-in.json` `items.hi-in-isro-significance.steps[3]` | EN: 🌦️ Remember everyday uses: weather forecasts, cyclone warnings, maps, TV and phones.
+- `content/i18n/catalog-lessons/hi-history-pk.json` `items.hi-pk-celebration-days.steps[3]` | EN: 🪁 In spring, some people fly kites to welcome warm weather.
+- `content/i18n/catalog-lessons/hi-history-us.json` `items.hi-us-native-homes.check[0].options[0]` | EN: They fit the land and weather
+- `content/i18n/catalog-lessons/hi-history-us.json` `items.hi-us-native-homes.check[0].explain` | EN: People used what grew nearby and built for their weather: wood in forests, adobe in the desert.
+- `content/i18n/hi-lessons.json` `items.rf-l-reading-between-lines.learn.young.together.question` | EN: Read: Ella shivered and pulled her scarf tighter. What is the weather like?
+- `content/i18n/hi-lessons.json` `items.rf-l-reading-between-lines.learn.young.check[0].question` | EN: Read: Mum came in with wet hair and a dripping umbrella. What is it like outside?
+- `content/i18n/hi-lessons.json` `items.sf-l-predict.learn.older.why` | EN: Weather forecasters, sports analysts and engineers all predict. A prediction with a reason lets you learn: if it was wrong, your reasoning needs updating.
+- `content/i18n/hi-lessons.json` `items.sf-l-predict.learn.older.check[3].question` | EN: A forecaster says 'rain tomorrow because a cold front is coming'. This is...
+- `content/i18n/lessons/hi-geography-1214.json` `items.gf-l-biomes.learn.another` | EN: A biome is like a neighbourhood with its own weather and its own residents who suit it. An ecosystem is the way those neighbours depend on each other, like a street where the baker, the farmer and the cleaner all need on
+- `content/i18n/lessons/hi-geography-1214.json` `items.gf-l-floods-storms.learn.young.why` | EN: Weather forecasters warn us early so we have time to get ready. Let us make a plan! 📻
+- `content/i18n/lessons/hi-geography-1214.json` `items.gf-l-floods-storms.learn.young.alone[0].options[1]` | EN: weather forecasters
+- `content/i18n/lessons/hi-geography-1214.json` `items.gf-l-floods-storms.learn.young.alone[0].explain` | EN: Forecasters warn us early.
+- `content/i18n/lessons/hi-geography-1517.json` `items.gf-l-fieldwork-plan.learn.older.summary` | EN: Fieldwork follows an enquiry cycle: question, plan, collect, present, analyse, conclude, evaluate. Planning includes a focused question or hypothesis, a site and time, a risk assessment, sampling strategy (random, system
+- `content/i18n/lessons/hi-geography-911.json` `items.gf-l-regions.learn.older.why` | EN: News, weather forecasts, elections, sports leagues and postcodes are all organised by region. Knowing the regions helps you understand where things happen and who makes local decisions.
+- `content/i18n/lessons/hi-geography-911.json` `items.gf-l-world-places.learn.older.why` | EN: World Cup fixtures, weather disasters, product labels and travel plans all assume you know roughly where places are. Locating them builds a mental map you will use for life.
+- `content/i18n/lessons/hi-geography-911.json` `items.gf-l-weather-climate.learn.young.summary` | EN: Weather is today. Climate is what it is usually like. ☀️🌧️
+- `content/i18n/lessons/hi-geography-911.json` `items.gf-l-weather-climate.learn.young.see` | EN: Look out of the window. Is it sunny, cloudy or rainy? That is the weather. Now think: is it usually hot here? That is the climate.
+- `content/i18n/lessons/hi-geography-911.json` `items.gf-l-weather-climate.learn.young.draw` | EN: Draw 7 boxes for 7 days. Draw the weather in each: ☀️ 🌧️ ☁️. At the end, count: what was most common?
+- `content/i18n/lessons/hi-geography-911.json` `items.gf-l-weather-climate.learn.young.write` | EN: Weather = today. Climate = usually. Write: Today it is .... Here it is usually ....
+- `content/i18n/lessons/hi-geography-911.json` `items.gf-l-weather-climate.learn.young.example.steps[0]` | EN: One snowy day is weather.
+- `content/i18n/lessons/hi-geography-911.json` `items.gf-l-weather-climate.learn.young.together.question` | EN: Today it is sunny. Is that weather or climate?
+- `content/i18n/lessons/hi-geography-911.json` `items.gf-l-weather-climate.learn.young.together.options[0]` | EN: weather
+- `content/i18n/lessons/hi-geography-911.json` `items.gf-l-weather-climate.learn.young.together.explain` | EN: Today is weather.
+- `content/i18n/lessons/hi-geography-911.json` `items.gf-l-weather-climate.learn.young.alone[0].question` | EN: The Arctic is usually very cold. Weather or climate?
+- `content/i18n/lessons/hi-geography-911.json` `items.gf-l-weather-climate.learn.young.alone[0].options[0]` | EN: weather
+- `content/i18n/lessons/hi-geography-911.json` `items.gf-l-weather-climate.learn.young.check[0].options[0]` | EN: weather
+- `content/i18n/lessons/hi-geography-911.json` `items.gf-l-weather-climate.learn.young.check[0].explain` | EN: This afternoon is weather.
+- `content/i18n/lessons/hi-geography-911.json` `items.gf-l-weather-climate.learn.young.check[1].question` | EN: Climate is what the weather is...
+- `content/i18n/lessons/hi-geography-911.json` `items.gf-l-weather-climate.learn.young.check[1].explain` | EN: Climate is the usual pattern.
+- `content/i18n/lessons/hi-geography-911.json` `items.gf-l-weather-climate.learn.young.check[2].options[1]` | EN: weather today
+- `content/i18n/lessons/hi-geography-911.json` `items.gf-l-weather-climate.learn.young.check[3].question` | EN: To learn the climate, we look at weather for...
+- `content/i18n/lessons/hi-geography-911.json` `items.gf-l-weather-climate.learn.older.title` | EN: Weather versus climate
+- `content/i18n/lessons/hi-geography-911.json` `items.gf-l-weather-climate.learn.older.summary` | EN: Weather is the state of the atmosphere at a time and place: temperature, rain, wind, cloud and humidity. Climate is the average and range of weather over a long period, usually 30 years. Climate graphs show average month
+- `content/i18n/lessons/hi-geography-911.json` `items.gf-l-weather-climate.learn.older.why` | EN: Farmers choose crops by climate but plan harvests by weather. Builders, airlines, sports organisers and holiday planners use both. Mixing them up leads to wrong conclusions, like saying a cold week disproves a warm clima
+- `content/i18n/lessons/hi-geography-911.json` `items.gf-l-weather-climate.learn.older.example.problem` | EN: Mumbai gets over 2,000 mm of rain a year, mostly from June to September. Is that weather or climate, and what does it tell a visitor?
+- `content/i18n/lessons/hi-geography-911.json` `items.gf-l-weather-climate.learn.older.check[1].options[0]` | EN: is just weather
+- `content/i18n/lessons/hi-geography-911.json` `items.gf-l-weather-climate.learn.older.check[1].explain` | EN: One week is weather; climate is the long-term pattern.
+- `content/i18n/lessons/hi-geography-911.json` `items.gf-l-weather-climate.learn.older.check[2].question` | EN: Which is a weather measurement?
+- `content/i18n/lessons/hi-geography-911.json` `items.gf-l-weather-climate.learn.older.check[2].explain` | EN: Today's wind is weather.
+- `content/i18n/lessons/hi-geography-911.json` `items.gf-l-weather-climate.learn.another` | EN: Weather is your mood today; climate is your personality. You might be grumpy one morning, but that does not change who you usually are.
+- `content/i18n/lessons/hi-geography.json` `items.gf-l-weather.learn.young.title` | EN: Dress for the weather
+- `content/i18n/lessons/hi-geography.json` `items.gf-l-weather.learn.young.summary` | EN: Weather is what it is like outside. We wear clothes to match it.
+- `content/i18n/lessons/hi-geography.json` `items.gf-l-weather.learn.young.why` | EN: Would you wear a coat on a hot beach? 🏖️ Let us dress for the weather!
+- `content/i18n/lessons/hi-geography.json` `items.gf-l-weather.learn.young.check[0].question` | EN: Which is a weather word?
+- `content/i18n/lessons/hi-geography.json` `items.gf-l-weather.learn.young.check[0].explain` | EN: Windy describes the weather.
+- `content/i18n/lessons/hi-geography.json` `items.gf-l-weather.learn.young.check[3].question` | EN: A forecast tells us...
+- `content/i18n/lessons/hi-geography.json` `items.gf-l-weather.learn.young.check[3].options[0]` | EN: what the weather might be
+- `content/i18n/lessons/hi-geography.json` `items.gf-l-weather.learn.young.check[3].explain` | EN: Forecasts say what the weather will probably be.
+- `content/i18n/lessons/hi-geography.json` `items.gf-l-weather.learn.older.title` | EN: Weather: reading it and planning for it
+- `content/i18n/lessons/hi-geography.json` `items.gf-l-weather.learn.older.summary` | EN: Weather is the short-term state of the air in one place: temperature, rain, wind, cloud and sunshine. Forecasts help people plan.
+- `content/i18n/lessons/hi-geography.json` `items.gf-l-weather.learn.older.why` | EN: Outdoor jobs, sports matches, flights, farming and even what a shop stocks depend on the weather. Reading a forecast well saves time, money and soaked clothes.
+- `content/i18n/lessons/hi-geography.json` `items.gf-l-weather.learn.older.see` | EN: Check a weather forecast in the morning, then look out at midday and evening. Note where the forecast was right and where it was wrong.
+- `content/i18n/lessons/hi-geography.json` `items.gf-l-weather.learn.older.example.steps[0]` | EN: 18 degrees is mild: a light layer is enough.
+- `content/i18n/lessons/hi-geography.json` `items.gf-l-weather.learn.older.check[0].question` | EN: Weather describes...
+- `content/i18n/lessons/hi-geography.json` `items.gf-l-weather.learn.older.check[0].explain` | EN: Weather is short-term; the long-term average is climate.
+- `content/i18n/lessons/hi-geography.json` `items.gf-l-weather.learn.older.check[3].explain` | EN: Weather varies from place to place.
+- `content/i18n/lessons/hi-geography.json` `items.gf-l-weather.learn.another` | EN: Think of weather as the outfit the sky is wearing today. It can change tomorrow or even this afternoon, so we check and choose our own outfit to match.
+- `content/i18n/lessons/hi-geography.json` `items.gf-l-seasons.learn.young.why` | EN: Every year the weather changes in a circle, like a wheel! 🌸☀️🍂❄️
+- `content/i18n/lessons/hi-geography.json` `items.gf-l-my-country.learn.older.why` | EN: News reports, weather maps, travel plans and sports competitions all refer to places in {country}. Locating them quickly is basic map literacy.
+- `content/i18n/lessons/hi-history-1214.json` `items.hf-l-perspectives.learn.older.alone[1].options[1]` | EN: A weather forecast
+- `content/i18n/lessons/hi-history.json` `items.hf-l-asking-older-people.learn.young.check[0].options[1]` | EN: tomorrow's weather
+- `content/i18n/lessons/hi-history.json` `items.hf-l-sources.learn.older.check[1].options[0]` | EN: The weather today
+- `content/i18n/lessons/hi-mathematics-2-911.json` `items.mf-l-bar-line-graphs.learn.young.why` | EN: Charts show lots of information quickly: votes, weather, scores and how many of each thing there are.
+- `content/i18n/lessons/hi-mathematics-2-911.json` `items.mf-l-bar-line-graphs.learn.older.why` | EN: News, weather, sport, school reports, screen-time charts and energy bills all use graphs. Reading the scale carefully stops you being misled.
+- `content/i18n/lessons/hi-mathematics-2-911.json` `items.mf-l-bar-line-graphs.learn.older.see` | EN: Look at a weather forecast, a screen-time chart or an energy bill. Find the title, the axes and the scale. What does one grid line stand for?
+- `content/i18n/lessons/hi-mathematics-2-911.json` `items.mf-l-chance.learn.older.why` | EN: Weather forecasts, games, sports predictions, insurance and medicine all talk about chance. Understanding it helps you spot unfair games and avoid false ideas, such as a coin being due to land on tails.
+- `content/i18n/lessons/hi-mathematics-3-1214.json` `items.mf-l-negative-numbers.learn.young.why` | EN: Freezers, winter weather, lift buttons for underground car parks and being overdrawn at the bank all use numbers below zero.
+- `content/i18n/lessons/hi-mathematics-3-1214.json` `items.mf-l-negative-numbers.learn.young.see` | EN: Look at a thermometer or a weather map. A freezer is about -18 °C. Find 0, then count down: -1, -2, -3. Each step down is one degree colder.
+- `content/i18n/lessons/hi-mathematics-3-1214.json` `items.mf-l-probability.learn.young.why` | EN: Weather forecasts, board games and sports all use chance. Knowing the chances helps you make smarter choices in games.
+- `content/i18n/lessons/hi-mathematics-3-1214.json` `items.mf-l-probability.learn.older.why` | EN: Weather forecasts (a 30% chance of rain), medical test results, insurance, sports tactics and game design all rest on probability. It also shows why betting games are designed so that the house wins in the long run.
+- `content/i18n/lessons/hi-mathematics-3-1517.json` `items.mf-l-scatter-correlation.learn.older.alone[0].options[0]` | EN: No, hot sunny weather causes both
+- `content/i18n/lessons/hi-mathematics-3-1517.json` `items.mf-l-scatter-correlation.learn.older.alone[0].explain` | EN: A third factor, the weather, drives both. Correlation does not prove causation.
+- `content/i18n/lessons/hi-mathematics-3-1517.json` `items.mf-l-tree-diagrams.learn.young.why` | EN: Games, sports and weather forecasts all involve two or more chances in a row. A tree helps you not miss any outcome.
+- `content/i18n/lessons/hi-reading-1214.json` `items.rf-l-whole-novel.learn.older.check[3].options[1]` | EN: A description of the weather
+- `content/i18n/lessons/hi-reading-911.json` `items.rf-l-reading-between-lines.learn.young.together.question` | EN: Read: Ella shivered and pulled her scarf tighter. What is the weather like?
+- `content/i18n/lessons/hi-reading.json` `items.rf-l-picture-reading.learn.older.check[1].question` | EN: Image: 🌧️☂️🚶. What is the weather?
+- `content/i18n/lessons/hi-reading.json` `items.rf-l-sounds-g-o-c-k.learn.older.why` | EN: With twelve sounds you can read STOP on a sign, cod on a menu, top up on a phone and spot on a weather map. Knowing that c and k share a sound stops a common confusion early.
+- `content/i18n/lessons/hi-reading.json` `items.rf-l-sounds-ear-air-er.learn.older.check[1].question` | EN: Read: clear. On a weather app, clear skies means?
+- `content/i18n/lessons/hi-reading.json` `items.rf-l-predict.learn.young.together.question` | EN: Read: Max put on his coat and boots and took his umbrella. What is the weather like?
+- `content/i18n/lessons/hi-reading.json` `items.rf-l-predict.learn.older.why` | EN: You predict all the time: a film trailer, a weather forecast, how a match will end. In reading, predicting keeps you engaged and helps you notice when something surprising happens.
+- `content/i18n/lessons/hi-reading.json` `items.rf-l-predict.learn.another` | EN: Think like a weather forecaster. They look at clues (clouds, wind) and say what is likely, not what is certain. Then they check what actually happened.
+- `content/i18n/lessons/hi-science-1517.json` `items.sf-l-research.learn.older.together.options[1]` | EN: They are correlated, probably both caused by sunny weather
+- `content/i18n/lessons/hi-science-1517.json` `items.sf-l-genetics.learn.young.together.options[0]` | EN: From the weather
+- `content/i18n/lessons/hi-science-1517.json` `items.sf-l-climate.learn.young.check[0].question` | EN: Weather is today. Climate is...
+- `content/i18n/lessons/hi-science-1517.json` `items.sf-l-climate.learn.young.check[0].options[1]` | EN: the usual weather over many years
+- `content/i18n/lessons/hi-science-1517.json` `items.sf-l-climate.learn.older.alone[1].options[0]` | EN: the average weather over about 30 years
+- `content/i18n/lessons/hi-science-1517.json` `items.sf-l-climate.learn.older.alone[1].options[1]` | EN: today's weather
+- `content/i18n/lessons/hi-science-911.json` `items.sf-l-water-cycle.learn.older.why` | EN: Laundry, salt pans in India and the Gulf, cooling towers, weather forecasts and drinking-water supplies all depend on evaporation and condensation. Nearly all the water on Earth has been around the cycle many times.
+- `content/i18n/lessons/hi-science.json` `items.sf-l-ask-a-question.learn.older.why` | EN: Every product test, sports-science study and weather forecast begins with a clear question, such as 'Which tyre grips best in the wet?'. A clear question tells you what to do next.
+- `content/i18n/lessons/hi-science.json` `items.sf-l-weather.learn.young.title` | EN: What is the weather today?
+- `content/i18n/lessons/hi-science.json` `items.sf-l-weather.learn.young.summary` | EN: Weather can be sunny, rainy, cloudy, windy, hot or cold.
+- `content/i18n/lessons/hi-science.json` `items.sf-l-weather.learn.young.why` | EN: Weather tells us what to wear and what to play! ☀️🌧️ Let us be weather watchers.
+- `content/i18n/lessons/hi-science.json` `items.sf-l-weather.learn.young.draw` | EN: Draw a weather chart with days of the week. Each day draw ☀️, ☁️, 🌧️ or 💨.
+- `content/i18n/lessons/hi-science.json` `items.sf-l-weather.learn.young.write` | EN: Weather words: sunny ☀️, cloudy ☁️, rainy 🌧️, windy 💨, snowy ❄️. Trace: SUN.
+- `content/i18n/lessons/hi-science.json` `items.sf-l-weather.learn.young.check[0].question` | EN: Leaves are blowing. It is...
+- `content/i18n/lessons/hi-science.json` `items.sf-l-weather.learn.young.check[1].question` | EN: Which is a weather word?
+- `content/i18n/lessons/hi-science.json` `items.sf-l-weather.learn.young.check[1].explain` | EN: Cloudy describes the sky, so it is weather.
+- `content/i18n/lessons/hi-science.json` `items.sf-l-weather.learn.young.check[2].question` | EN: Is the weather always the same?
+- `content/i18n/lessons/hi-science.json` `items.sf-l-weather.learn.young.check[2].explain` | EN: Weather changes from day to day.
+- `content/i18n/lessons/hi-science.json` `items.sf-l-weather.learn.older.why` | EN: Weather forecasts decide sports fixtures, flights, farming and what you wear. Being able to read and record weather is a real-life science skill.
+- `content/i18n/lessons/hi-science.json` `items.sf-l-weather.learn.older.draw` | EN: Make a weather log table: Day, Sky, Rain, Wind, Temperature. Use symbols like a forecast map: ☀️ ☁️ 🌧️ 💨.
+- `content/i18n/lessons/hi-science.json` `items.sf-l-weather.learn.older.check[0].explain` | EN: The sun symbol means sunny weather.
+- `content/i18n/lessons/hi-science.json` `items.sf-l-weather.learn.older.check[1].options[0]` | EN: The weather
+- `content/i18n/lessons/hi-science.json` `items.sf-l-weather.learn.older.check[3].question` | EN: Is the weather the same everywhere at once?
+- `content/i18n/lessons/hi-science.json` `items.sf-l-research.learn.older.together.options[1]` | EN: They are correlated, probably both caused by sunny weather
+- `content/i18n/lessons/hi-science.json` `items.sf-l-water-cycle.learn.older.why` | EN: Laundry, salt pans in India and the Gulf, cooling towers, weather forecasts and drinking-water supplies all depend on evaporation and condensation. Nearly all the water on Earth has been around the cycle many times.
+- `content/i18n/lessons/hi-writing-1517.json` `items.wf-l-news-article.learn.young.together.options[1]` | EN: The weather
+- `content/i18n/lessons/hi-writing-911.json` `items.wf-l-report-headings.learn.young.alone[0].options[1]` | EN: Weather
+- `content/i18n/practice/hi-geography-1214.json` `items.ge-natural-hazards.steps[0]` | EN: 🔍 Find out which hazards affect {country} from your national disaster or weather agency.
+- `content/i18n/practice/hi-geography-1214.json` `items.ge-1214-storm-ready-plan.summary` | EN: Read a weather warning, check your home's flood risk and write a simple family plan for floods and storms.
+- `content/i18n/practice/hi-geography-1214.json` `items.ge-1214-storm-ready-plan.steps[0]` | EN: 📻 With an adult, find the official weather warning service for {country} and see what the warning colours or levels mean.
+- `content/i18n/practice/hi-geography-1517.json` `items.ge-climate-change.steps[1]` | EN: 📈 Find temperature or rainfall data for {country} from your national weather service.
+- `content/i18n/practice/hi-geography-1517.json` `items.ge-1517-home-energy-audit.check[0].options[2]` | EN: Weather
+- `content/i18n/practice/hi-geography-1517.json` `items.ge-digital-maps-gis.check[1].options[1]` | EN: Only weather
+- `content/i18n/practice/hi-geography-1517.json` `items.ge-1517-fieldwork-plan-sheet.steps[2]` | EN: 📋 Design a recording sheet: site, time, litter count, weather, notes, photo number.
+- `content/i18n/practice/hi-geography-1517.json` `items.ge-1517-fieldwork-plan-sheet.steps[3]` | EN: ⚠️ Write a risk assessment: hazards (traffic, weather, strangers), who could be harmed and how you will reduce each risk.
+- `content/i18n/practice/hi-geography-35.json` `items.ge-weather-what-to-wear.title` | EN: What is the weather today?
+- `content/i18n/practice/hi-geography-35.json` `items.ge-weather-what-to-wear.summary` | EN: Weather changes each day, and we dress for it.
+- `content/i18n/practice/hi-geography-35.json` `items.ge-weather-what-to-wear.steps[0]` | EN: 🪟 Look outside. What is the weather?
+- `content/i18n/practice/hi-geography-35.json` `items.ge-weather-what-to-wear.steps[2]` | EN: 👕 Pick clothes for today's weather.
+- `content/i18n/practice/hi-geography-35.json` `items.ge-weather-what-to-wear.steps[3]` | EN: 📺 Tell the family like a weather reporter.
+- `content/i18n/practice/hi-geography-35.json` `items.ge-weather-what-to-wear.steps[4]` | EN: 📅 Draw a weather picture each day this week.
+- `content/i18n/practice/hi-geography-35.json` `items.ge-weather-what-to-wear.hook.text` | EN: Sunny, rainy, windy or cloudy? Be the weather reporter!
+- `content/i18n/practice/hi-geography-35.json` `items.ge-35-dress-teddy.title` | EN: Dress teddy for the weather
+- `content/i18n/practice/hi-geography-35.json` `items.ge-35-dress-teddy.summary` | EN: We choose clothes that suit the weather: hot, cold, wet, windy or sunny.
+- `content/i18n/practice/hi-geography-35.json` `items.ge-35-dress-teddy.steps[0]` | EN: 🖍️ Draw weather cards: sunny, rainy, cloudy, windy, hot, cold.
+- `content/i18n/practice/hi-geography-35.json` `items.ge-35-dress-teddy.steps[1]` | EN: 🃏 Pick a card. What is the weather?
+- `content/i18n/practice/hi-geography-35.json` `items.ge-35-dress-teddy.hook.text` | EN: Teddy wants to go outside! Pick a weather card and dress teddy to match.
+- `content/i18n/practice/hi-geography-35.json` `items.ge-35-dress-teddy.check[1].question` | EN: A weather forecast tells us...
+- `content/i18n/practice/hi-geography-35.json` `items.ge-35-dress-teddy.check[1].options[0]` | EN: What the weather might be like soon
+- `content/i18n/practice/hi-geography-35.json` `items.ge-35-dress-teddy.check[1].explain` | EN: A forecast says what the weather is likely to be.
+- `content/i18n/practice/hi-geography-911.json` `items.ge-regions-of-my-country.check[0].options[1]` | EN: Make the weather
+- `content/i18n/practice/hi-geography-911.json` `items.ge-911-weather-diary.title` | EN: Weather diary or climate?
+- `content/i18n/practice/hi-geography-911.json` `items.ge-911-weather-diary.summary` | EN: Keep a one-week weather diary, then compare it with the usual climate for your area.
+- `content/i18n/practice/hi-geography-911.json` `items.ge-911-weather-diary.steps[0]` | EN: 📅 Each day for a week, note the weather at the same time: sunny, cloudy, rainy or windy.
+- `content/i18n/practice/hi-geography-911.json` `items.ge-911-weather-diary.steps[1]` | EN: 🌡️ Write the temperature from a thermometer or a weather forecast.
+- `content/i18n/practice/hi-geography-911.json` `items.ge-911-weather-diary.steps[5]` | EN: ✍️ Write one sentence about the weather this week and one about the climate where you live.
+- `content/i18n/practice/hi-geography-911.json` `items.ge-911-weather-diary.hook.text` | EN: Is this week normal for your town, or is the weather playing tricks?
+- `content/i18n/practice/hi-geography-911.json` `items.ge-911-weather-diary.check[0].question` | EN: Climate is worked out from weather records over about...
+- `content/i18n/practice/hi-geography-911.json` `items.ge-911-weather-diary.check[1].options[0]` | EN: Something about the weather that day
+- `content/i18n/practice/hi-geography-911.json` `items.ge-911-weather-diary.check[1].options[2]` | EN: That climate and weather are the same
+- `content/i18n/practice/hi-geography-911.json` `items.ge-911-weather-diary.check[1].explain` | EN: One day is weather; climate is the long-term pattern.
+- `content/i18n/practice/hi-mathematics-1214.json` `items.ma-temperature-number-line.steps[5]` | EN: 🌍 Find a city in your news or forecast with a negative temperature.
+- `content/i18n/practice/hi-mathematics-1214.json` `items.ma-weather-chance-experiment.hook.text` | EN: The forecast says 30% chance of rain. What does that actually mean? Test chance with a spinner.
+- `content/i18n/practice/hi-mathematics-1517.json` `items.ma-judge-sport-headline.steps[2]` | EN: 🔍 Ask: sample size, random variation, other changes (opponent, weather).
+- `content/i18n/practice/hi-mathematics-911.json` `items.ma-weather-line-graph.steps[0]` | EN: 🌡️ Every hour from 08:00 to 16:00, write the outside temperature (from a thermometer or a weather app) in a table.
+- `content/i18n/practice/hi-reading-1214.json` `items.re-match-report-evidence.steps[4]` | EN: Write two more points with quotes about the weather or the crowd.
+- `content/i18n/practice/hi-reading-1214.json` `items.re-dickens-fog-devices.steps[6]` | EN: Look out of a window and write two sentences about the weather that repeat one word on purpose.
+- `content/i18n/practice/hi-reading-1214.json` `items.re-clickbait-headlines.steps[0]` | EN: Read these headlines: 1. You WON'T BELIEVE what this teenager found in her garden!!! 2. City council approves new cycle lanes for three main roads. 3. Doctors HATE this one weird fruit trick. 4. Heavy rain expected in Ch
+- `content/i18n/practice/hi-reading-1214.json` `items.re-clickbait-headlines.check[0].options[1]` | EN: Heavy rain expected in Chennai from Tuesday, weather service says
+- `content/i18n/practice/hi-reading-1517.json` `items.re-macbeth-in-context.check[0].options[1]` | EN: The weather is nice
+- `content/i18n/practice/hi-science-35.json` `items.sc-35-weather-window.title` | EN: Weather window
+- `content/i18n/practice/hi-science-35.json` `items.sc-35-weather-window.steps[2]` | EN: 🖍️ Draw the weather.
+- `content/i18n/practice/hi-science-35.json` `items.sc-35-weather-window.steps[4]` | EN: 📅 Do it again tomorrow. Is it the same?
+- `content/i18n/practice/hi-science-35.json` `items.sc-35-weather-window.hook.text` | EN: Be the weather reporter today! Look out of the window and tell us what you see.
+- `content/i18n/practice/hi-science-35.json` `items.sc-35-weather-window.check[1].question` | EN: Is the weather the same every day?
+- `content/i18n/practice/hi-science-35.json` `items.sc-35-dress-for-weather.title` | EN: Dress Teddy for the weather
+- `content/i18n/practice/hi-science-35.json` `items.sc-35-dress-for-weather.summary` | EN: Different weather needs different clothes, and weather changes through the year.
+- `content/i18n/practice/hi-science-35.json` `items.sc-35-dress-for-weather.steps[4]` | EN: 🪟 Look outside. What is the weather now? Dress Teddy for today.
+- `content/i18n/practice/hi-science-35.json` `items.sc-35-dress-for-weather.hook.text` | EN: Teddy wants to go outside, but what is the weather like? Help Teddy get dressed!
+- `content/i18n/practice/hi-science-35.json` `items.sc-35-dress-for-weather.check[2].question` | EN: Is the weather the same everywhere in the world today?
+- `content/i18n/practice/hi-writing-1214.json` `items.wr-match-report-summary.steps[2]` | EN: Cross out anything a reader does not need: the weather, the crowd’s songs.
+- `content/i18n/practice/hi-writing-1214.json` `items.wr-bus-stop-dialogue-story.check[2].options[0]` | EN: ‘Hello. Nice weather.’
+- `content/i18n/practice/hi-writing-1517.json` `items.wr-flash-fiction-dialogue.check[0].options[0]` | EN: With a long description of the weather
+- `content/i18n/steps/hi-step-fields-geography.json` `steps.gf-weather.words[0]` | EN: weather
+- `content/i18n/steps/hi-step-fields-geography.json` `steps.gf-weather.mistakes[1]` | EN: Thinking weather is the same everywhere at once
+- `content/i18n/steps/hi-step-fields-geography.json` `steps.gf-weather.mistakes[2]` | EN: Mixing up hot weather and sunny weather (it can be sunny and cold)
+- `content/i18n/steps/hi-step-fields-geography.json` `steps.gf-weather.say[0]` | EN: What is the weather today?
+- `content/i18n/steps/hi-step-fields-geography.json` `steps.gf-weather.say[3]` | EN: What does the forecast say for tomorrow?
+- `content/i18n/steps/hi-step-fields-geography.json` `steps.gf-weather-climate.words[0]` | EN: weather
+- `content/i18n/steps/hi-step-fields-geography.json` `steps.gf-weather-climate.mistakes[1]` | EN: Using weather and climate as the same word
+- `content/i18n/steps/hi-step-fields-geography.json` `steps.gf-weather-climate.say[0]` | EN: Is that weather or climate?
+- `content/i18n/steps/hi-step-fields-geography.json` `steps.gf-weather-climate.say[1]` | EN: What is the weather today?
+- `content/i18n/steps/hi-step-fields-geography.json` `steps.gf-floods-storms.say[0]` | EN: What does this weather warning tell us to do?
+- `content/i18n/steps/hi-step-fields-geography.json` `steps.gf-climate-change.mistakes[0]` | EN: Mixing up weather and climate (one cold winter does not disprove warming)
+- `content/i18n/steps/hi-step-fields-science.json` `steps.sf-weather.words[0]` | EN: weather
+- `content/i18n/steps/hi-step-fields-science.json` `steps.sf-weather.mistakes[0]` | EN: Thinking weather is the same everywhere at the same time
+- `content/i18n/steps/hi-step-fields-science.json` `steps.sf-weather.say[0]` | EN: What is the weather like today?
+- `content/i18n/steps/hi-step-fields-science.json` `steps.sf-weather.say[3]` | EN: Is it the same as yesterday?
+- `content/i18n/steps/hi-step-fields-science.json` `steps.sf-physiology.mistakes[0]` | EN: Thinking the body temperature changes freely with the weather
+- `content/i18n/steps/hi-step-fields-science.json` `steps.sf-climate.words[1]` | EN: weather
+- `content/i18n/steps/hi-step-fields-science.json` `steps.sf-climate.mistakes[0]` | EN: Mixing up weather (day to day) and climate (average over decades)
+- `content/i18n/steps/hi-step-fields-science.json` `steps.sf-climate.say[0]` | EN: Is this weather or climate?
+- `content/i18n/steps/hi-step-teach-geography.json` `steps.gf-weather.idea` | EN: Weather is what it is like outside today: sunny, rainy, cloudy, windy, hot or cold. We choose clothes and plans to suit the weather.
+- `content/i18n/steps/hi-step-teach-geography.json` `steps.gf-weather.teach` | EN: Each morning look outside together and choose a weather word. Pick clothes to match. Keep a weekly weather chart with symbols, and look at a weather forecast together and compare it with what really happened.
+- `content/i18n/steps/hi-step-teach-geography.json` `steps.gf-weather-climate.idea` | EN: Weather is what the air is doing today or this week: hot, rainy, windy. Climate is the usual pattern of weather in a place over many years, worked out from about 30 years of records.
+- `content/i18n/steps/hi-step-teach-geography.json` `steps.gf-weather-climate.teach` | EN: Keep a weather diary for a week: temperature, rain, wind, cloud. Then look up the average monthly temperature and rainfall for your town and compare. Say: today is weather; the 30-year average is climate. Read a simple c
+- `content/i18n/steps/hi-step-teach-geography.json` `steps.gf-climate-zones.idea` | EN: Places near the equator are usually hot, places near the poles are cold, and in between are milder zones. Height, distance from the sea and winds also change a climate, so the world has tropical, dry, temperate, cold and
+- `content/i18n/steps/hi-step-teach-geography.json` `steps.gf-floods-storms.teach` | EN: Look at a weather forecast and warning together and talk about what each colour means. Explain how cyclone shelters and warnings in Bangladesh and India have helped many more people stay safe over the years. Make a simpl
+- `content/i18n/steps/hi-step-teach-mathematics.json` `steps.mf-scatter-correlation.teach` | EN: Measure height and arm span (or hand span and foot length) for as many willing people as possible, without names. Plot each pair as one point, with axes labelled and scaled. Ask what the pattern does, then draw one strai
+- `content/i18n/steps/hi-steps.json` `steps.gf-weather` | EN: Weather and what to wear
+- `content/i18n/steps/hi-steps.json` `steps.gf-weather-climate` | EN: Weather and climate are different
+

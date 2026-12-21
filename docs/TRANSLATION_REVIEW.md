@@ -1084,3 +1084,79 @@ Please check, as a reviewer (Gujarati):
       પ્રતિકાર, Holocaust હોલોકૉસ્ટ, atomic bomb અણુબૉમ્બ (the common name; its meaning splits atoms, પરમાણુ).
 - [ ] outside the class book: the activities (nature and animals) write coral polyps कोरल पॉलिप / કોરલ પૉલિપ, the class
       book प्रवाल / પરવાળાના પૉલિપ.
+
+### Round 30: chapter 7 of every book, and the contents of the twelve new chapters
+
+Round 30 translated chapter 7 of every book in both languages (D-200) and the contents of the twelve new
+English chapters (history and geography chapter 8, maths and science 12-14 chapter 9, D-198). Every file
+was drafted by one helper and rechecked by another, who worked every question again (notes in
+`docs/research/course-checks/notes-r30-tr-*.md` and `notes-r30-toc-*.md`). English slips the translators and
+rechecks found were fixed in the English first (D-202). They are in `<lang>-class-book.csv`. Done:
+
+- [x] A season is ऋतु across the whole Hindi app now, not only in the class book: wet and dry season बरसात की
+      ऋतु / सूखे की ऋतु (feminine, the verbs agree), the seasons of the year ऋतु, the time of something समय (the
+      hurricane, growing, fire, picnic and pearl-diving season); lines where the English says weather keep मौसम
+      (notes in `notes-r30-season-catalog-hi.md`), tested.
+- [x] No question gives its answer away by grammar: verbs and adjectives that agreed with only one option
+      (jinshi, devshirme, nayaka, a coast question) reworded; two English questions that did it by plural fixed
+      in the English first, tested.
+- [x] One spelling each: Hindi समरक़ंद, म्यूनिख़, मगरमच्छ, and गर्म throughout science 12-14; Gujarati Qing છિંગ, a
+      royal tomb મકબરો (the Swahili coast's tombs too), Thar થરનું રણ; Gujarati great power મોટી સત્તા, kept apart
+      from superpower મહાસત્તા (36 lines of history 15-17 chapters 2 to 4), as Hindi keeps बड़ी शक्ति and महाशक्ति,
+      tested.
+- [x] Kenya's long and short rains लंबी / छोटी बरसात, લાંબી / ટૂંકી વરસાદી ઋતુ (not one long shower); fir and
+      beech always named as trees; the climate-graph months in both languages as the book's earlier climate
+      graph; mild air no longer read as light; a Gujarati coral reef always પરવાળાનો ખડક (never bare rock, and
+      apart from rock armour ખડક-કવચ); charcoal લાકડાનો કોલસો, not coal; historians' views नज़रिया; fair justice निष्पक्ष न्याय / નિષ્પક્ષ ન્યાય.
+- [x] Safety lines exactly as the English: only grown-ups light lamps and candles; on a real coast never stand
+      under cliffs (कभी खड़े मत हो); the adult bends the hanger and runs the warm water.
+
+Please check, as a reviewer (Hindi):
+
+- [ ] maths: triangular number त्रिकोणीय संख्या (NCERT may write त्रिभुजाकार); the pure-algebra options labelled
+      व्यंजक: / सूत्र:; the names वानजीरू and टॉम, and two girls both लीना (Lina and Lena) in maths 9-11 chapter 7;
+      the fraction-of-an-amount wording X हिस्सा, N में से; maths 9-11 says शुरुआत वाली कहानी for the lesson hook
+      where the other books say 'यह क्यों ज़रूरी है' वाला हिस्सा, the screen label (each book kept its own).
+- [ ] science: filtration निस्यंदन (the ladder says छानना); stiff कड़ा (contents अकड़ा); kneecap चपनी (6-8) and
+      घुटने की कटोरी (15-17); finches फ़िंच चिड़ियाँ; Pedro पेद्रो (science) and पेड्रो (maths); गरम and गर्म are both
+      standard and both used app-wide (the class book's science 12-14 now गर्म throughout); net movement कुल गति;
+      light intensity प्रकाश की तीव्रता and रोशनी की तीव्रता; running mean चलता माध्य; detritus feeders (NCERT
+      अपरदाहारी); IUCN vulnerable असुरक्षित (सुभेद्य); Jean Perrin ज़ाँ पेरिन.
+- [ ] history: tomb मक़बरा apart from grave क़ब्र; the eight-legged essay 'आठ अंगों वाला निबंध'; Kanun explained
+      against the everyday क़ानून; Forbidden City निषिद्ध नगर; the Chhatrapati and Kanuni questions are easier in
+      Hindi (the word shows its meaning); world beliefs: God ईश्वर in the Islamic lines (a Muslim reader may expect
+      अल्लाह or ख़ुदा), पैग़ंबर ज़रथुश्त्र, गेब्रियल; the Second World War: संपूर्ण युद्ध, ऑशविट्ज़-बिर्केनाउ, कातिन
+      हत्याकांड (kept apart from genocide नरसंहार), मृत्यु शिविर, 'बल्ज की लड़ाई', ऑपरेशन बाग्रातियोन, च्यांग काई-शेक,
+      फ़्रांसीसी हिंद-चीन, लेंड-लीज़ (उधार-पट्टा); चीनी साम्यवादी while chapter 5 has कम्युनिस्ट; करोड़ों for tens of
+      millions; surrender written आत्मसमर्पण and हथियार डालना.
+- [ ] geography: aunt मौसी (the English does not say which side); weed जंगली पौधा; fir फ़र के पेड़; अर्ध-शुष्क,
+      कुंजी (a chart key), वृक्ष रेखा; North Atlantic Drift उत्तरी अटलांटिक ड्रिफ़्ट (as the geography-gb lesson);
+      aspect ढलान की दिशा; trophic level पोषी स्तर; the coast words new to the book: उप-वायवीय, अवसर्पण / सर्पण,
+      तलछट सेल, बर्म, असंगत / संगत तट, कोव, तूफ़ानी मेड़, तटीय / अवरोधक भित्ति, ज़ूज़ैन्थेली, दीर्घ ज्वार, and the four
+      Shoreline Management Plan policies; outside the class book the adjective मौसमी (seasonal) and summer
+      गर्मी का मौसम were kept, as the class book keeps them.
+- [ ] contents of the new chapters: water stress (perhaps जल दबाव, apart from water scarcity).
+
+Please check, as a reviewer (Gujarati):
+
+- [ ] maths: points ગુણ (maths 6-8 chapters 1 and 7) and પૉઇન્ટ (chapters 2 to 4); series and sequence both
+      શ્રેણી (GSEB writes શ્રેઢી for a series).
+- [ ] science: solute દ્રાવ્ય (perhaps દ્રાવ્ય પદાર્થ app-wide); ball-and-socket joint ખલ-દસ્તા (6-8) and
+      કંદુક-ખલિકા (12-14); net movement ચોખ્ખી ગતિ (પરિણામી is resultant); heliocentric with સૂર્ય while the key
+      word Sun is સૂરજ; seaweed દરિયાઈ શેવાળ (12 lines) and દરિયાઈ લીલ (6, still open); new words હિમશિલા,
+      વિસ્તરણ સાંધા, સૂત્ર-ત્રિકોણ; Jean Perrin ઝાં પેરાં.
+- [ ] history: indulgence દંડમુક્તિ (દંડ is also a fine in money; perhaps સજામુક્તિ); the Holocaust word's
+      gender; Righteous Among the Nations; testimony સાક્ષી-કથન (civics) and the key word જુબાની; life story
+      જીવનકથા and the key word જીવનની વાર્તા; explorer શોધક in two places; philosopher ફિલસૂફ and તત્ત્વચિંતક; a Jain
+      temple મંદિર, the key word (Gujarati Jains often say દેરાસર); Gospel શુભસંદેશ (ગૉસ્પેલ) while history 12-14
+      has ગૉસ્પેલ ગ્રંથો; diyas કોડિયાં; the Confucian words રેન, લી, શ્યાઓ, જુનઝી; Mahinda મહિન્દ, the apostle
+      Thomas પ્રેરિત થોમા; the Chhatrapati and Kanuni questions are easier in Gujarati; the eight-legged essay
+      'આઠ પગવાળો નિબંધ' with its gloss; Charter ખતપત્ર (ચાર્ટર) apart from a medieval charter સનદ; Pacific
+      પ્રશાંત મહાસાગર (history) and પૅસિફિક (geography); counts with no digit (કેટલાય લાખ, કરોડો, કેટલાય મિલિયન).
+- [ ] geography: Sun સૂર્ય (6-8 and 9-11) and સૂરજ (3-5), as each book; wet season ચોમાસું for India and the
+      monsoon, વરસાદી ઋતુ elsewhere; aunts માસી; Thar થરનું રણ (the India catalogue lesson still has થાર રણ); a
+      cactus stem પ્રકાંડ (science 9-11 once has થડ); below freezing ઠારબિંદુ; the words new to geography 12-17:
+      continentality ખંડીયતા, a control of climate નિયંત્રક પરિબળ, detritus / detritivores અપરદ / અપરદાહારીઓ,
+      succession અનુક્રમણ, spring tide ઉધાન ભરતી, sediment cell કાંપ એકમ, boulder clay / till બોલ્ડર ક્લે / ટિલ,
+      atoll એટોલ, embryo dunes ભ્રૂણ ઢૂવા, fringing and barrier reef તટીય / અવરોધક પરવાળાનો ખડક, rock armour
+      ખડક-કવચ, gabions ગેબિયન, and the four Shoreline Management Plan policies.

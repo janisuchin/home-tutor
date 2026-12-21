@@ -214,6 +214,19 @@ describe('round 30: words settled with chapter 7 (D-203)', () => {
     expect(JSON.stringify(t['hi-1517-c07'])).toMatch(/મોટી સત્તા/);
     expect(JSON.stringify(text('hi', 'history-15-17').chapters['hi-1517-c07'])).toMatch(/बड़ी शक्ति/);
   });
+
+  it('keep one Gujarati word each: a coral reef પરવાળાનો ખડક (never bare rock), Thar થર, Qing છિંગ', () => {
+    const coasts = JSON.stringify(text('gu', 'geography-15-17').chapters['ge-1517-c07']);
+    expect(coasts).toMatch(/તટીય પરવાળાનો ખડક/);
+    expect(coasts).toMatch(/અવરોધક પરવાળાનો ખડક/);
+    expect(coasts).not.toMatch(/ખડકના પ્રકાર/); // the reef lesson's heading once read types of rock
+    for (const key of books.keys()) {
+      const s = JSON.stringify(text('gu', key));
+      expect(s, key).not.toMatch(/(?<![\u0A80-\u0AFF])થાર(નું|ના|ની|ને)?\s?રણ/u); // the class book writes Thar થર
+      expect(s, key).not.toMatch(/ચિંગ(?!િસ)/u); // Qing છિંગ; ચિંગિસ is Genghis
+    }
+    expect(JSON.stringify(text('gu', 'history-15-17').chapters['hi-1517-c04'])).toMatch(/છિંગ/);
+  });
 });
 
 describe('round 30: English slips found by the rechecks and translators, fixed in the English first (D-202)', () => {
