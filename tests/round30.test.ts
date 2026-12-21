@@ -1,14 +1,15 @@
 /**
  * Round 30: twelve English chapters (D-198, D-199), their contents in Hindi and Gujarati, chapter 7 of the
- * books in Hindi and Gujarati (D-200), an English slip found by a rechecker (D-202), and the read-aloud
- * button of the class book saying the options in the order the screen shows them (D-201).
+ * books in Hindi and Gujarati (D-200), English slips the rechecks and translators found (D-202), words settled
+ * (D-203), and the read-aloud button of the class book saying the options in the order the screen shows them
+ * (D-201).
  */
 import { readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import type { CourseBook, CourseChapter } from '../src/core/content-types';
 import { isWritten, optionOrder, spokenQuestion } from '../src/core/course';
-import type { CourseBookText } from '../src/i18n/course-text';
+import { translateBook, type CourseBookText } from '../src/i18n/course-text';
 
 const root = join(__dirname, '..');
 const read = <T>(p: string): T => JSON.parse(readFileSync(join(root, p), 'utf8')) as T;
@@ -31,6 +32,19 @@ const strings = (o: unknown, out: string[] = []): string[] => {
   return out;
 };
 const has = (id: string, re: RegExp) => strings(chapter(id)).filter((s) => re.test(s)).length;
+const fullIn = (lang: string, id: string) => translateBook(books.get(keyOf(id))!, text(lang, keyOf(id))).full.has(id);
+const i18nFiles = (dir: string, lang: string): string[] =>
+  readdirSync(join(root, dir), { withFileTypes: true }).flatMap((e) =>
+    e.isDirectory() ? i18nFiles(`${dir}/${e.name}`, lang) : e.name.startsWith(`${lang}-`) && e.name.endsWith('.json') ? [`${dir}/${e.name}`] : [],
+  );
+
+/** Chapter 7 of every book, translated into Hindi and Gujarati in round 30 (D-200). */
+const R30_C07 = [
+  'ma-35-c07', 'ma-68-c07', 'ma-911-c07', 'ma-1214-c07', 'ma-1517-c07',
+  'sc-35-c07', 'sc-68-c07', 'sc-911-c07', 'sc-1214-c07', 'sc-1517-c07',
+  'hi-35-c07', 'hi-68-c07', 'hi-911-c07', 'hi-1214-c07', 'hi-1517-c07',
+  'ge-35-c07', 'ge-68-c07', 'ge-911-c07', 'ge-1214-c07', 'ge-1517-c07',
+];
 
 /** The chapters written in English in round 30: history and geography chapter 8, maths and science 12-14 chapter 9. */
 const R30_ENGLISH = [
@@ -166,11 +180,66 @@ describe('round 30: words in the contents (D-203)', () => {
   });
 });
 
-describe('round 30: an English slip found by a rechecker, fixed in the English (D-202)', () => {
+describe('round 30: chapter 7 in Hindi and Gujarati (D-200)', () => {
+  it('reads in full in all 20 books in both languages', () => {
+    expect(R30_C07).toHaveLength(20);
+    for (const id of R30_C07) expect(isWritten(chapter(id)), id).toBe(true);
+    for (const lang of ['hi', 'gu'] as const) for (const id of R30_C07) expect(fullIn(lang, id), `${lang} ${id}`).toBe(true);
+  });
+});
+
+describe('round 30: words settled with chapter 7 (D-203)', () => {
+  it('write a season in Hindi as ऋतु across the app: the wet and dry season key words, and never बरसात का मौसम', () => {
+    const w = text('hi', 'geography-6-8').chapters['ge-68-c07'] as { words: { word: string }[] };
+    const en = chapter('ge-68-c07').words.map((x) => x.word);
+    expect(w.words[en.indexOf('wet season')].word).toBe('बरसात की ऋतु');
+    expect(w.words[en.indexOf('dry season')].word).toBe('सूखे की ऋतु');
+    const files = i18nFiles('content/i18n', 'hi');
+    expect(files.length).toBeGreaterThan(100);
+    for (const f of files) expect(readFileSync(join(root, f), 'utf8'), f).not.toMatch(/(बरसात|बारिश) (का|के) मौसम/);
+  });
+
+  it('keep one spelling in Hindi: गर्म in science 12-14, समरक़ंद, म्यूनिख़ and मगरमच्छ', () => {
+    const sc = JSON.stringify(text('hi', 'science-12-14'));
+    expect(sc).not.toMatch(/(?<![\u0900-\u097F])गरम/u); // a word of its own: मगरमच्छ holds the letters too
+    expect(sc).not.toMatch(/मगर्मच्छ/);
+    expect(sc).toMatch(/मगरमच्छ/);
+    expect(JSON.stringify(text('hi', 'history-12-14'))).not.toMatch(/समरकंद/);
+    expect(JSON.stringify(text('hi', 'history-15-17'))).not.toMatch(/म्यूनिख(?!़)/);
+  });
+
+  it('keep great power and superpower apart in Gujarati, as the Hindi does (મોટી સત્તા, મહાસત્તા)', () => {
+    const t = text('gu', 'history-15-17').chapters;
+    for (const id of ['hi-1517-c02', 'hi-1517-c03', 'hi-1517-c04']) expect(JSON.stringify(t[id]), id).not.toMatch(/મહાસત્તા/);
+    expect(JSON.stringify(t['hi-1517-c07'])).toMatch(/મોટી સત્તા/);
+    expect(JSON.stringify(text('hi', 'history-15-17').chapters['hi-1517-c07'])).toMatch(/बड़ी शक्ति/);
+  });
+});
+
+describe('round 30: English slips found by the rechecks and translators, fixed in the English first (D-202)', () => {
   it('say that argon is in air as single atoms, not molecules (science 12-14 chapter 8)', () => {
     const s = JSON.stringify(chapter('sc-1214-c08'));
     expect(s).toMatch(/molecules of nitrogen and oxygen and single atoms of argon/);
     expect(s).not.toMatch(/molecules of nitrogen, oxygen and argon/);
+  });
+
+  it('fix the slips the chapter 7 translators found', () => {
+    expect(JSON.stringify(chapter('ma-68-c07'))).toMatch(/not the right tidy number \(263/);
+    expect(JSON.stringify(chapter('sc-911-c07'))).toMatch(/the kind of fruit or vegetable/);
+    const ww2 = JSON.stringify(chapter('hi-1517-c07'));
+    expect(ww2).toMatch(/The war weakened the old colonial empires: the Philippines \(1946\)/);
+    expect(ww2).not.toMatch(/Europe's empires/);
+    expect(ww2).toMatch(/in 1947 a new constitution came into force in which Japan gave up war/);
+    const ge = JSON.stringify(chapter('ge-911-c07'));
+    expect(ge).toMatch(/then dry around the Tropic of Cancer, then temperate/);
+    expect(ge).toMatch(/lie mostly around the Tropics of Cancer and Capricorn/);
+  });
+
+  it('never let a question give its answer away by grammar (history 12-14 chapter 7)', () => {
+    const c = chapter('hi-1214-c07');
+    expect(c.lessons![3].warmUp!.question).toMatch(/^From chapter 5: what, from 1351, weakened/);
+    expect(c.test!.map((q) => q.question)).toContain("What was central to Guru Nanak's teaching?");
+    expect(JSON.stringify(c)).not.toMatch(/which rebellions|Which ideas were central/);
   });
 });
 
