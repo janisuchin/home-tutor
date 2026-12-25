@@ -155,3 +155,48 @@ describe('round 32: twelve English chapters (D-208, D-209)', () => {
     }
   });
 });
+
+/** Chapter 9 of every book, translated into Hindi and Gujarati in round 32 (D-210). Geography 3-5 has 8 chapters. */
+const R32_C09 = [
+  'ma-35-c09', 'ma-68-c09', 'ma-911-c09', 'ma-1214-c09', 'ma-1517-c09',
+  'sc-35-c09', 'sc-68-c09', 'sc-911-c09', 'sc-1214-c09', 'sc-1517-c09',
+  'hi-35-c09', 'hi-68-c09', 'hi-911-c09', 'hi-1214-c09', 'hi-1517-c09',
+  'ge-68-c09', 'ge-911-c09', 'ge-1214-c09', 'ge-1517-c09',
+];
+
+describe('round 32: chapter 9 of every book in Hindi and Gujarati (D-210)', () => {
+  it('reads in full in both languages', () => {
+    expect(R32_C09).toHaveLength(19);
+    for (const id of R32_C09) expect(isWritten(chapter(id)), id).toBe(true);
+    for (const lang of ['hi', 'gu'] as const) for (const id of R32_C09) expect(fullIn(lang, id), `${lang} ${id}`).toBe(true);
+  });
+});
+
+describe('round 32: words settled with chapter 9 (D-211)', () => {
+  it('call a liquid तरल in Hindi science 15-17 chapter 9', () => {
+    expect(JSON.stringify(text('hi', 'science-15-17').chapters['sc-1517-c09'])).toMatch(/तरल/);
+  });
+
+  it('call a lamp લૅમ્પ in Gujarati science 3-5 chapter 9, never a diya', () => {
+    const c = JSON.stringify(text('gu', 'science-3-5').chapters['sc-35-c09']);
+    expect(c).toMatch(/લૅમ્પ/);
+    expect(c).not.toMatch(/દીવો/);
+  });
+
+  it('give expand both Gujarati senses in the house glossary', () => {
+    const g = read<{ gu: { senses: Record<string, string[]> } }>('content/house-glossary.json');
+    expect(g.gu.senses.expand).toEqual(['વિસ્તરણ કરવું', 'વિસ્તરણ પામવું']);
+  });
+});
+
+describe('round 32: English slips fixed with chapter 9 (D-211)', () => {
+  it('ask in which form a metal reacts fastest, call Kroeber and Dobyns scholars, make U Thant acting and list the scissors', () => {
+    expect(has('sc-1517-c09', /Which piece of the same metal/)).toBe(0);
+    expect(has('sc-1517-c09', /In which form does the same metal/)).toBe(1);
+    expect(has('hi-1214-c09', /historians such as Kroeber|Two historians give/)).toBe(0);
+    expect(has('hi-1214-c09', /scholars such as Kroeber/)).toBe(1);
+    expect(has('hi-1517-c09', /acting (UN )?Secretary-General/)).toBe(2);
+    const a = chapter('ge-1214-c09').lessons![3].activity!;
+    expect(a.materials.join(' ')).toMatch(/scissors \(the adult uses them\)/);
+  });
+});
