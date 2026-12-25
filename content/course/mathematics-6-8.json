@@ -12328,10 +12328,11 @@
       "id": "ma-68-c10",
       "n": 10,
       "title": "Fractions: halves, quarters, thirds and more",
-      "bigIdea": "A fraction is a number made by splitting a whole into equal parts, and the bottom number says how many equal parts make the whole.",
+      "bigIdea": "A fraction is a number made by splitting a whole into equal parts: the bottom number says how many equal parts make the whole, and the top number says how many of them we take.",
       "learn": [
         "Split shapes, lengths and groups into equal parts",
         "Name and write halves, quarters, thirds and other unit fractions",
+        "Say what the numerator and the denominator of a fraction mean",
         "Find a half, a quarter or a third of an amount",
         "Show that two quarters are the same as one half",
         "Explain why 1/3 is bigger than 1/4",
@@ -12346,40 +12347,48 @@
       ],
       "words": [
         {
-          "word": "fraction",
-          "meaning": ""
+          "word": "whole",
+          "meaning": "one complete thing, such as one strip of paper, or one complete group, before it is split into parts"
         },
         {
           "word": "equal parts",
-          "meaning": ""
+          "meaning": "parts that are exactly the same size"
+        },
+        {
+          "word": "fraction",
+          "meaning": "a number that names some of the equal parts of a whole, such as one half (1/2) or three quarters (3/4)"
         },
         {
           "word": "half",
-          "meaning": ""
-        },
-        {
-          "word": "quarter",
-          "meaning": ""
+          "meaning": "one of 2 equal parts of a whole, written 1/2; two halves make one whole"
         },
         {
           "word": "third",
-          "meaning": ""
+          "meaning": "one of 3 equal parts of a whole, written 1/3; three thirds make one whole"
         },
         {
-          "word": "whole",
-          "meaning": ""
+          "word": "quarter",
+          "meaning": "one of 4 equal parts of a whole, written 1/4; four quarters make one whole"
         },
         {
           "word": "numerator",
-          "meaning": ""
+          "meaning": "the top number of a fraction: how many of the equal parts we take; in 3/4 it is 3"
         },
         {
           "word": "denominator",
-          "meaning": ""
+          "meaning": "the bottom number of a fraction: how many equal parts make the whole; in 3/4 it is 4"
         },
         {
           "word": "unit fraction",
-          "meaning": ""
+          "meaning": "a fraction with 1 as its numerator, such as 1/2, 1/3 or 1/4: just one of the equal parts"
+        },
+        {
+          "word": "equivalent fractions",
+          "meaning": "fractions that are worth the same amount, such as 2/4 and 1/2"
+        },
+        {
+          "word": "number line",
+          "meaning": "a straight line with numbers marked on it in order, with equal spaces between them"
         }
       ],
       "boards": [
@@ -12422,8 +12431,1604 @@
         "mf-halves-quarters-amounts",
         "mf-unit-fractions-compare"
       ],
-      "hardPart": "Children think 1/4 is bigger than 1/3 because 4 is bigger than 3, and call any two pieces halves even when they are unequal.",
-      "teachTip": "Fold paper strips of the same length into halves, thirds and quarters, label each part and lay the strips one under another to compare."
+      "hardPart": "Children think 1/4 is bigger than 1/3 because 4 is bigger than 3, and call any two pieces halves even when they are not equal.",
+      "teachTip": "The adult cuts paper strips that are all the same length; the child folds them into halves, thirds and quarters, labels each part and lays the strips one under another to compare.",
+      "lessons": [
+        {
+          "id": "ma-68-c10-l1",
+          "title": "Equal parts and fair shares",
+          "minutes": 25,
+          "goal": "Tell whether a whole is split into equal parts, check it by folding or measuring, and share one whole fairly between 2, 3 or 4 people.",
+          "hook": "Imagine two friends sharing one ribbon. If the ribbon is cut so that one friend gets a long piece and the other a short piece, is that fair? Most children say no straight away. Today you learn the idea behind that feeling: fair shares are equal parts, and equal parts are where fractions begin.",
+          "warmUp": {
+            "question": "12 shells are shared equally between 3 children. How many shells does each child get?",
+            "options": [
+              "4",
+              "9",
+              "6"
+            ],
+            "answer": 0,
+            "explain": "12 ÷ 3 = 4, as you learned in chapter 5. Check: 4 + 4 + 4 = 12."
+          },
+          "pages": [
+            {
+              "heading": "A whole and its parts",
+              "text": "A whole is one complete thing: one strip of paper, one ribbon, one sheet of paper or one round flatbread. When a whole is split, we get parts. A strip of paper folded and cut once by the adult becomes 2 parts. The parts together still make the same whole: nothing is added and nothing is lost. Put the 2 parts back side by side and you have the whole strip again.",
+              "board": [
+                "one whole:      [                    ]",
+                "split into 2 parts:  [          |          ]",
+                "the parts together make the whole again"
+              ],
+              "check": {
+                "question": "A strip of paper is cut into 2 pieces. What do the 2 pieces make when you put them back together?",
+                "options": [
+                  "The whole strip",
+                  "Half of the strip",
+                  "Two whole strips"
+                ],
+                "answer": 0,
+                "explain": "The parts together always make the whole again: nothing is added and nothing is lost."
+              }
+            },
+            {
+              "heading": "Equal parts",
+              "text": "Parts are equal when they are exactly the same size. Here is a test you can do with paper. Fold a strip so that one end lies exactly on the other end, then press the fold flat. The two parts lie exactly on top of each other: they are equal. Now fold another strip so that one end sticks out past the other. The two parts do not match: one is bigger, so they are not equal. If the parts lie exactly on top of each other, they are equal.",
+              "board": [
+                "[          |          ]   2 equal parts: they match when folded",
+                "[              |      ]   2 parts, NOT equal: one is bigger",
+                "fold test: do the parts lie exactly on top of each other?"
+              ],
+              "check": {
+                "question": "A strip is folded and one part sticks out past the other. Are the two parts equal?",
+                "options": [
+                  "No, because one part is bigger",
+                  "Yes, because there are two parts"
+                ],
+                "answer": 0,
+                "explain": "Equal parts are exactly the same size, so they lie exactly on top of each other. A part that sticks out is bigger."
+              }
+            },
+            {
+              "heading": "Fair shares",
+              "text": "In chapter 5 you shared things fairly: everyone got the same number. Sharing one whole fairly works the same way. If 2 friends share one ribbon, the ribbon is split into 2 equal parts, one for each friend. If 3 friends share it, it is split into 3 equal parts. If 4 friends share it, 4 equal parts. The number of people tells you how many equal parts you need. Fair shares are always equal parts.",
+              "board": [
+                "2 people:  [        |        ]          2 equal parts",
+                "3 people:  [     |     |     ]          3 equal parts",
+                "4 people:  [    |    |    |    ]        4 equal parts"
+              ],
+              "check": {
+                "question": "4 children share one long strip of paper fairly. How many equal parts is the strip split into?",
+                "options": [
+                  "4",
+                  "2",
+                  "8"
+                ],
+                "answer": 0,
+                "explain": "One equal part for each child, so 4 children need 4 equal parts."
+              }
+            },
+            {
+              "heading": "Checking with a ruler",
+              "text": "You can also check equal parts by measuring. Take a strip 12 cm long. To split it into 2 equal parts, each part must be 12 ÷ 2 = 6 cm. To split it into 3 equal parts, each part is 12 ÷ 3 = 4 cm. For 4 equal parts, each part is 12 ÷ 4 = 3 cm. Then check by adding: 6 + 6 = 12, 4 + 4 + 4 = 12 and 3 + 3 + 3 + 3 = 12. If a 12 cm strip is cut into a 7 cm piece and a 5 cm piece, the parts are not equal.",
+              "board": [
+                "a strip 12 cm long",
+                "2 equal parts: 12 ÷ 2 = 6 cm each     check: 6 + 6 = 12",
+                "3 equal parts: 12 ÷ 3 = 4 cm each     check: 4 + 4 + 4 = 12",
+                "4 equal parts: 12 ÷ 4 = 3 cm each     check: 3 + 3 + 3 + 3 = 12",
+                "7 cm and 5 cm: NOT equal parts"
+              ],
+              "check": {
+                "question": "A strip 10 cm long is split into 2 equal parts. How long is each part?",
+                "options": [
+                  "5 cm",
+                  "8 cm",
+                  "20 cm"
+                ],
+                "answer": 0,
+                "explain": "10 ÷ 2 = 5, so each part is 5 cm. Check: 5 + 5 = 10."
+              }
+            },
+            {
+              "heading": "Same size, not always same look",
+              "text": "Equal parts must be the same size, but there can be more than one way to make them. Fold a square of paper in half and then in half again, and you get 4 equal parts. Fold it one way twice and you get 4 thin strips. Fold it across and then down and you get 4 small squares. Fold it along both diagonals, from corner to corner, and you get 4 triangles. The parts look different each time, but in each square the 4 parts are equal.",
+              "board": [
+                "4 strips:        |  |  |  |",
+                "4 small squares:  + (one fold across, one fold down)",
+                "4 triangles:      X (fold corner to corner, both ways)",
+                "every way: 4 equal parts of the same square"
+              ],
+              "check": {
+                "question": "Mia folds a square of paper in half, and then in half again. How many equal parts does she get?",
+                "options": [
+                  "4",
+                  "2",
+                  "3"
+                ],
+                "answer": 0,
+                "explain": "The first fold makes 2 equal parts. Folding in half again splits each of those 2 parts into 2, so 2 + 2 = 4 equal parts."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Ravi and Sara share a strip of paper 10 cm long. The adult cuts it into a 6 cm piece and a 4 cm piece. Is that fair? How long should each fair share be?",
+              "steps": [
+                "Compare the pieces: 6 cm and 4 cm are not the same, so the parts are not equal and the shares are not fair.",
+                "For fair shares, split 10 cm into 2 equal parts: 10 ÷ 2 = 5 cm.",
+                "Check by adding: 5 + 5 = 10."
+              ],
+              "answer": "Not fair. Each fair share is 5 cm."
+            },
+            {
+              "problem": "A ribbon 12 cm long is shared fairly between 3 children. How long is each child's piece?",
+              "steps": [
+                "3 children need 3 equal parts.",
+                "12 ÷ 3 = 4, so each part is 4 cm.",
+                "Check: 4 + 4 + 4 = 12."
+              ],
+              "answer": "4 cm each"
+            },
+            {
+              "problem": "Leo folds a square of paper in half, then in half again, then in half once more. How many equal parts does he get?",
+              "steps": [
+                "One fold in half: 2 equal parts.",
+                "Fold again: each part splits into 2, so 2 × 2 = 4 equal parts.",
+                "Fold once more: each of the 4 parts splits into 2, so 4 × 2 = 8 equal parts."
+              ],
+              "answer": "8 equal parts"
+            }
+          ],
+          "together": [
+            {
+              "question": "A strip 8 cm long is split into 2 equal parts. How long is each part?",
+              "options": [
+                "4 cm",
+                "6 cm",
+                "16 cm"
+              ],
+              "answer": 0,
+              "explain": "8 ÷ 2 = 4, so each part is 4 cm. Check: 4 + 4 = 8."
+            },
+            {
+              "question": "Which of these shows a cake cut into equal parts?",
+              "options": [
+                "4 pieces that are all the same size",
+                "4 pieces: one big piece and 3 small ones",
+                "4 pieces: 2 big pieces and 2 small ones"
+              ],
+              "answer": 0,
+              "explain": "Equal parts are exactly the same size. Pieces of different sizes are not equal parts, even if there are 4 of them."
+            }
+          ],
+          "practice": [
+            {
+              "question": "A strip is folded so that the two parts lie exactly on top of each other. Are the parts equal?",
+              "options": [
+                "Yes, because they match exactly",
+                "No, because there is a fold"
+              ],
+              "answer": 0,
+              "explain": "When the two parts lie exactly on top of each other, they are the same size, so they are equal."
+            },
+            {
+              "question": "3 friends share one ribbon fairly. How many equal parts do they need?",
+              "options": [
+                "3",
+                "2",
+                "6"
+              ],
+              "answer": 0,
+              "explain": "One equal part for each friend, so 3 friends need 3 equal parts."
+            },
+            {
+              "question": "A 9 cm strip is cut into a 4 cm piece and a 5 cm piece. Are these equal parts?",
+              "options": [
+                "No, 4 cm and 5 cm are different",
+                "Yes, the two pieces make 9 cm"
+              ],
+              "answer": 0,
+              "explain": "Equal parts must be the same size. 4 cm and 5 cm are not the same, even though together they make the whole 9 cm."
+            },
+            {
+              "question": "A strip 20 cm long is split into 4 equal parts. How long is each part?",
+              "options": [
+                "5 cm",
+                "4 cm",
+                "16 cm"
+              ],
+              "answer": 0,
+              "explain": "20 ÷ 4 = 5, so each part is 5 cm. Check: 5 + 5 + 5 + 5 = 20."
+            },
+            {
+              "question": "A ribbon 15 cm long is shared fairly between 3 children. How long is each piece?",
+              "options": [
+                "5 cm",
+                "3 cm",
+                "12 cm"
+              ],
+              "answer": 0,
+              "explain": "15 ÷ 3 = 5, so each piece is 5 cm. Check: 5 + 5 + 5 = 15."
+            },
+            {
+              "question": "A square is folded into 4 thin strips. Another square of the same size is folded into 4 small squares. Which is true?",
+              "options": [
+                "In both squares the 4 parts are equal",
+                "Only the 4 small squares are equal parts",
+                "Only the 4 thin strips are equal parts"
+              ],
+              "answer": 0,
+              "explain": "The parts look different, but in each square all 4 parts are the same size, so both ways make 4 equal parts."
+            },
+            {
+              "question": "A strip 18 cm long is split into 2 equal parts. How long is each part?",
+              "options": [
+                "9 cm",
+                "8 cm",
+                "16 cm"
+              ],
+              "answer": 0,
+              "explain": "18 ÷ 2 = 9, so each part is 9 cm. Check: 9 + 9 = 18."
+            },
+            {
+              "question": "Lina says that any 2 pieces of a sandwich are fair shares for 2 people. Is she right?",
+              "options": [
+                "No, only if the 2 pieces are the same size",
+                "Yes, because there is one piece for each person"
+              ],
+              "answer": 0,
+              "explain": "Fair shares must be equal parts. Two pieces of different sizes are not fair, even though each person gets one piece."
+            }
+          ],
+          "remember": [
+            "A whole can be split into parts, and the parts together make the whole again.",
+            "Equal parts are exactly the same size: when folded, they lie exactly on top of each other.",
+            "Fair shares of one whole are equal parts, one for each person.",
+            "Check by measuring: a 12 cm strip in 3 equal parts is 12 ÷ 3 = 4 cm each.",
+            "Equal parts can look different but must be the same size."
+          ],
+          "activity": {
+            "title": "Fold and check",
+            "materials": [
+              "4 paper strips, each 24 cm long and about 3 cm wide, cut beforehand by the adult",
+              "2 squares of paper of the same size, cut beforehand by the adult",
+              "a ruler and a pencil"
+            ],
+            "steps": [
+              "Fold one strip so the ends meet exactly, press the fold and open it. Count the parts and check that they match.",
+              "Measure each part with the ruler. Both should be 12 cm, because 24 ÷ 2 = 12.",
+              "Fold a second strip in half and in half again. Open it, count the equal parts and measure one: 24 ÷ 4 = 6 cm.",
+              "Fold one square into 4 thin strips and the other into 4 small squares. Lay them side by side: are the parts equal in each?",
+              "Fold a third strip badly on purpose so one end sticks out. Say why its two parts are not equal.",
+              "Keep the strips and squares for the next lessons."
+            ],
+            "safety": "Only the adult cuts the paper, with scissors, before the lesson, and puts the scissors away out of reach. The child only folds, measures and draws."
+          },
+          "tutor": {
+            "prepare": "Before the lesson, cut 4 paper strips, each 24 cm long and about 3 cm wide, and 2 paper squares of the same size. Only you use the scissors; put them away before the child joins you. A ruler and a pencil. Read the pages yourself first (5 minutes).",
+            "steps": [
+              "Ask the warm-up question.",
+              "Say: imagine two friends share one ribbon, and one gets a long piece and one a short piece. Ask: is that fair? Why not?",
+              "Do: the child folds a strip so the ends meet exactly. Say: the parts lie exactly on top of each other, so they are equal.",
+              "Do: the child folds a strip so one end sticks out. Ask: are these parts equal? How can you tell?",
+              "Show: draw a strip on paper and split it for 2, 3 and 4 people, as on the board.",
+              "Ask: a strip is 12 cm long. How long is each of 3 equal parts? Measure to check.",
+              "Do: fold the two squares into 4 strips and 4 small squares. Ask: are the parts the same size?",
+              "Work through the examples and the together questions, then let the child do the practice alone.",
+              "Finish with fold and check."
+            ],
+            "mistakes": [
+              "Calling any 2 pieces fair shares: fold or measure them and ask whether they are the same size.",
+              "Counting the folds instead of the parts (one fold, so 1 part): open the strip and touch each part as you count.",
+              "Thinking equal parts must look the same (4 triangles cannot be equal to 4 strips): lay one part on top of another to compare size.",
+              "Dividing by the wrong number (a 12 cm strip for 3 people as 12 ÷ 2): say, one part for each person, so divide by the number of people."
+            ],
+            "ifStuck": "Go back to sharing real things one at a time, as in chapter 5: deal 12 counters onto 3 plates and count each plate. Then fold strips: one equal part for each plate.",
+            "stretch": "Ask: a strip is 24 cm long. How long is each part if it is split into 2, 3, 4, 6 or 8 equal parts? (12, 8, 6, 4 and 3 cm.)"
+          }
+        },
+        {
+          "id": "ma-68-c10-l2",
+          "title": "Halves, quarters and thirds of shapes",
+          "minutes": 30,
+          "goal": "Name and write halves, quarters and thirds of a shape, say what the numerator and the denominator mean, and show with strips that 2/4 is the same as 1/2.",
+          "hook": "People say half past three, a quarter of an hour and a third of the way there. Halves, quarters and thirds are everywhere in daily life. Today you learn what each one means, how to write it with two numbers and a line, and a surprise: two quarters and one half are the same amount.",
+          "warmUp": {
+            "question": "A square is folded in half and then in half again. How many equal parts are there?",
+            "options": [
+              "4",
+              "2",
+              "3"
+            ],
+            "answer": 0,
+            "explain": "One fold makes 2 equal parts, and folding in half again splits each of them into 2: 4 equal parts."
+          },
+          "pages": [
+            {
+              "heading": "Halves",
+              "text": "When a whole is split into 2 equal parts, each part is one half. We write one half as 1/2: the 2 under the line says the whole has 2 equal parts, and the 1 on top says we mean one of them. Two halves make one whole. Remember the rule from the last lesson: the parts must be equal. If a strip is cut into a big piece and a small piece, neither piece is a half.",
+              "board": [
+                "[   1/2   |   1/2   ]     2 equal parts: each is one half",
+                "1/2  →  1 part out of 2 equal parts",
+                "2 halves make 1 whole"
+              ],
+              "check": {
+                "question": "A rectangle is split into 2 equal parts and one part is coloured. What fraction is coloured?",
+                "options": [
+                  "1/2",
+                  "1/4",
+                  "2/2"
+                ],
+                "answer": 0,
+                "explain": "The whole has 2 equal parts and 1 of them is coloured: one half, written 1/2."
+              }
+            },
+            {
+              "heading": "Quarters",
+              "text": "When a whole is split into 4 equal parts, each part is one quarter, written 1/4. Fold a strip in half and then in half again, and you have quarters. Four quarters make one whole. If you colour 2 of the 4 parts, you have coloured two quarters, written 2/4. If you colour 3 of them, you have coloured three quarters, 3/4. The 4 under the line stays the same, because the whole still has 4 equal parts.",
+              "board": [
+                "[ 1/4 | 1/4 | 1/4 | 1/4 ]     4 equal parts: each is one quarter",
+                "colour 1 part: 1/4     colour 2 parts: 2/4     colour 3 parts: 3/4",
+                "4 quarters make 1 whole"
+              ],
+              "check": {
+                "question": "A square is split into 4 equal parts and 3 parts are coloured. What fraction is coloured?",
+                "options": [
+                  "3/4",
+                  "1/4",
+                  "4/3"
+                ],
+                "answer": 0,
+                "explain": "The whole has 4 equal parts, so the bottom number is 4. 3 parts are coloured, so the top number is 3: three quarters, 3/4."
+              }
+            },
+            {
+              "heading": "Thirds",
+              "text": "When a whole is split into 3 equal parts, each part is one third, written 1/3. Folding a strip into thirds takes care. Bend it into an S shape, the way a letter is folded to fit in an envelope, so that the three layers lie exactly on top of each other, then press the folds flat. Open it and check: 3 equal parts. Two of the parts are two thirds, 2/3. Three thirds make one whole. A strip 24 cm long in thirds has parts of 24 ÷ 3 = 8 cm.",
+              "board": [
+                "[  1/3  |  1/3  |  1/3  ]     3 equal parts: each is one third",
+                "colour 2 parts: 2/3",
+                "3 thirds make 1 whole       24 cm strip: 24 ÷ 3 = 8 cm each third"
+              ],
+              "check": {
+                "question": "How many thirds make one whole?",
+                "options": [
+                  "3",
+                  "2",
+                  "1"
+                ],
+                "answer": 0,
+                "explain": "A whole split into thirds has 3 equal parts, so 3 thirds make one whole."
+              }
+            },
+            {
+              "heading": "Top number and bottom number",
+              "text": "Every fraction has two numbers and a line between them. The bottom number is the denominator. It tells you how many equal parts make the whole. The top number is the numerator. It tells you how many of those parts we are talking about. In 3/4, the denominator 4 says the whole has 4 equal parts, and the numerator 3 says we take 3 of them. Read 3/4 as three quarters, or as 3 out of 4 equal parts. A fraction with 1 on top, such as 1/2, 1/3 or 1/4, is called a unit fraction: just one of the equal parts.",
+              "board": [
+                "  3   ← numerator: how many parts we take",
+                " ---",
+                "  4   ← denominator: how many equal parts make the whole",
+                "unit fractions have 1 on top:  1/2   1/3   1/4   1/5   1/8"
+              ],
+              "check": {
+                "question": "In the fraction 2/3, what does the 3 tell you?",
+                "options": [
+                  "The whole has 3 equal parts",
+                  "We take 3 of the parts",
+                  "There are 3 wholes"
+                ],
+                "answer": 0,
+                "explain": "The bottom number, the denominator, tells you how many equal parts make the whole: here, 3 equal parts. The top number, 2, says we take 2 of them."
+              }
+            },
+            {
+              "heading": "Two quarters and one half",
+              "text": "Take two strips of the same length. Fold one in half, open it and label each part 1/2. Fold the other into quarters and label each part 1/4. Lay the quarters strip under the halves strip, with the left ends lined up. Look: 2 quarters cover exactly the same length as 1 half. So 2/4 is the same amount as 1/2. Fractions that are worth the same amount are called equivalent fractions. On a 24 cm strip, 1/2 is 12 cm and each 1/4 is 6 cm, and 6 + 6 = 12.",
+              "board": [
+                "[       1/2       |       1/2       ]",
+                "[  1/4   |  1/4   |  1/4   |  1/4   ]",
+                "2/4 = 1/2         (24 cm strip: 6 + 6 = 12 cm)",
+                "4/4 = 1 whole     3/3 = 1 whole     2/2 = 1 whole"
+              ],
+              "check": {
+                "question": "How many quarters cover the same length as one half?",
+                "options": [
+                  "2",
+                  "4",
+                  "3"
+                ],
+                "answer": 0,
+                "explain": "Lay the strips one under the other: 2 quarters cover exactly the same length as 1 half, so 2/4 = 1/2."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A square is split into 4 equal parts and 3 are coloured. What fraction is coloured, and what fraction is not coloured?",
+              "steps": [
+                "The whole has 4 equal parts, so the denominator is 4.",
+                "3 parts are coloured, so the coloured fraction is 3/4.",
+                "4 - 3 = 1 part is not coloured, so the fraction not coloured is 1/4.",
+                "Check: 3 quarters and 1 quarter make 4 quarters, the whole square."
+              ],
+              "answer": "3/4 coloured, 1/4 not coloured"
+            },
+            {
+              "problem": "A round clock face is split into 3 equal parts, and 1 part is shaded. What fraction is shaded, and what fraction is not?",
+              "steps": [
+                "The whole has 3 equal parts, so the denominator is 3.",
+                "1 part is shaded: 1/3.",
+                "3 - 1 = 2 parts are not shaded: 2/3.",
+                "Check: 1 third and 2 thirds make 3 thirds, the whole circle."
+              ],
+              "answer": "1/3 shaded, 2/3 not shaded"
+            },
+            {
+              "problem": "Asha colours 2/4 of a strip. Omar colours 1/2 of a strip of the same length. Who coloured more?",
+              "steps": [
+                "Lay a quarters strip under a halves strip of the same length, left ends lined up.",
+                "2 quarters cover exactly the same length as 1 half.",
+                "On 24 cm strips: 2/4 is 6 + 6 = 12 cm and 1/2 is 12 cm."
+              ],
+              "answer": "They coloured the same amount: 2/4 = 1/2."
+            }
+          ],
+          "together": [
+            {
+              "question": "A rectangle is split into 4 equal parts and 1 part is shaded. What fraction is shaded?",
+              "options": [
+                "1/4",
+                "1/3",
+                "4/1"
+              ],
+              "answer": 0,
+              "explain": "4 equal parts make the whole, so the denominator is 4. 1 part is shaded: 1/4."
+            },
+            {
+              "question": "In the fraction 3/4, which number is the numerator?",
+              "options": [
+                "3",
+                "4",
+                "7"
+              ],
+              "answer": 0,
+              "explain": "The numerator is the top number. In 3/4 it is 3: we take 3 of the 4 equal parts."
+            }
+          ],
+          "practice": [
+            {
+              "question": "A strip is split into 2 equal parts and 1 part is coloured. What fraction is coloured?",
+              "options": [
+                "1/2",
+                "1/4",
+                "2/2"
+              ],
+              "answer": 0,
+              "explain": "2 equal parts make the whole and 1 is coloured: one half, 1/2."
+            },
+            {
+              "question": "How many quarters make one whole?",
+              "options": [
+                "4",
+                "2",
+                "3"
+              ],
+              "answer": 0,
+              "explain": "A whole split into quarters has 4 equal parts, so 4 quarters make one whole."
+            },
+            {
+              "question": "A shape is split into 3 equal parts and 2 are shaded. What fraction is shaded?",
+              "options": [
+                "2/3",
+                "1/3",
+                "3/2"
+              ],
+              "answer": 0,
+              "explain": "3 equal parts make the whole, so the denominator is 3. 2 are shaded, so the numerator is 2: 2/3."
+            },
+            {
+              "question": "In the fraction 3/4, what is the denominator?",
+              "options": [
+                "4",
+                "3",
+                "7"
+              ],
+              "answer": 0,
+              "explain": "The denominator is the bottom number, 4. It says the whole has 4 equal parts."
+            },
+            {
+              "question": "Which of these is a unit fraction?",
+              "options": [
+                "1/3",
+                "2/3",
+                "3/4"
+              ],
+              "answer": 0,
+              "explain": "A unit fraction has 1 as its numerator, the top number. 1/3 has 1 on top; 2/3 and 3/4 do not."
+            },
+            {
+              "question": "A square is split into 4 parts that are NOT the same size, and 1 part is shaded. Is the shaded part 1/4?",
+              "options": [
+                "No, because the 4 parts are not equal",
+                "Yes, because 1 of the 4 parts is shaded"
+              ],
+              "answer": 0,
+              "explain": "Quarters must be 4 equal parts. If the parts are different sizes, the shaded part is not a quarter."
+            },
+            {
+              "question": "Which fraction is the same amount as 1/2?",
+              "options": [
+                "2/4",
+                "1/4",
+                "3/4"
+              ],
+              "answer": 0,
+              "explain": "Lay a quarters strip under a halves strip: 2 quarters cover the same length as 1 half, so 2/4 = 1/2."
+            },
+            {
+              "question": "Imagine a round flatbread cut into 4 equal pieces. Leo has 1 piece and Asha has 2 pieces. What fraction of the flatbread is left?",
+              "options": [
+                "1/4",
+                "3/4",
+                "2/4"
+              ],
+              "answer": 0,
+              "explain": "4 equal pieces make the whole. 1 + 2 = 3 pieces are taken, and 4 - 3 = 1 piece is left: 1/4."
+            }
+          ],
+          "remember": [
+            "One of 2 equal parts is a half (1/2), one of 3 is a third (1/3), one of 4 is a quarter (1/4).",
+            "The denominator (bottom number) tells how many equal parts make the whole.",
+            "The numerator (top number) tells how many of those parts we take.",
+            "A unit fraction has 1 on top: 1/2, 1/3, 1/4.",
+            "2/4 = 1/2: two quarters are the same amount as one half. They are equivalent fractions.",
+            "2 halves, 3 thirds or 4 quarters make 1 whole."
+          ],
+          "activity": {
+            "title": "Make a fraction wall",
+            "materials": [
+              "4 paper strips, each 24 cm long and about 3 cm wide, cut beforehand by the adult (or the strips from lesson 1)",
+              "coloured pencils and a ruler",
+              "a large sheet of paper and a glue stick or sticky tape"
+            ],
+            "steps": [
+              "Leave one strip whole. Write 1 whole on it.",
+              "Fold the second strip in half, open it, draw a pencil line on the fold and write 1/2 on each part.",
+              "Fold the third strip in half and in half again. Open it, draw the lines and write 1/4 on each part.",
+              "Fold the fourth strip into thirds with an S-shaped fold. Open it, draw the lines and write 1/3 on each part. Measure: each third should be 8 cm.",
+              "Stick the strips one under another on the big sheet, with the left ends lined up: the whole, then halves, thirds and quarters.",
+              "Use the wall to find a fraction that is the same as 1/2. Keep the wall for lessons 4 and 5."
+            ],
+            "safety": "Only the adult cuts the strips with scissors, before the lesson. The child only folds, colours, measures and sticks."
+          },
+          "tutor": {
+            "prepare": "4 paper strips of 24 cm by about 3 cm that you have cut yourself (only you use the scissors), coloured pencils, a ruler, a large sheet of paper and a glue stick or tape. Read the pages yourself first (5 minutes).",
+            "steps": [
+              "Ask the warm-up question.",
+              "Show: fold a strip in half. Write 1/2 on each part and say: the 2 says 2 equal parts, the 1 says one of them.",
+              "Do: the child folds a strip into quarters and colours 1, then 2, then 3 parts. Write 1/4, 2/4 and 3/4 together.",
+              "Show: fold a strip into thirds with an S-shaped fold, so the three layers lie exactly on top of each other. Check with a ruler: 8 cm each.",
+              "Say: the bottom number is the denominator, the top number is the numerator. Ask: in 2/3, what does each number tell us?",
+              "Do: lay the quarters strip under the halves strip. Ask: how many quarters cover one half?",
+              "Work through the examples and the together questions, then let the child do the practice alone.",
+              "Finish by making the fraction wall."
+            ],
+            "mistakes": [
+              "Writing the fraction upside down (4/3 for three quarters): say, the bottom number is the number of equal parts in the whole.",
+              "Counting the shaded parts against the unshaded parts (1 shaded and 3 not shaded written as 1/3): count ALL the equal parts for the bottom number.",
+              "Calling unequal parts halves or quarters: fold or measure to check that the parts match.",
+              "Thinking 2/4 is more than 1/2 because 2 and 4 are bigger numbers: lay the strips one under the other and look."
+            ],
+            "ifStuck": "Work with halves only until they are easy: fold, open, colour one part and write 1/2. Then fold the same strip in half again and count the quarters.",
+            "stretch": "Ask: a strip is folded into 8 equal parts. What is each part called, and how many eighths make one half? (One eighth, 1/8; 4 eighths make one half, because 4/8 = 1/2.)"
+          }
+        },
+        {
+          "id": "ma-68-c10-l3",
+          "title": "Fractions of amounts",
+          "minutes": 30,
+          "goal": "Find a half, a quarter or a third of a group or an amount by sharing into equal groups, and find 2/3 or 3/4 of a small amount.",
+          "hook": "A whole does not have to be one thing. It can be a group: 12 stickers, 8 marbles or {cur} 20. When a family says half of the stickers are yours, how many is that? Today you learn to find a fraction of a group by sharing it into equal groups, the way you shared things in chapter 5.",
+          "warmUp": {
+            "question": "What is 20 ÷ 4?",
+            "options": [
+              "5",
+              "4",
+              "16"
+            ],
+            "answer": 0,
+            "explain": "5 × 4 = 20, so 20 ÷ 4 = 5. Or halve twice, as in chapter 9: 20 → 10 → 5."
+          },
+          "pages": [
+            {
+              "heading": "A group can be a whole",
+              "text": "Put 6 counters on the table. These 6 counters are the whole. To find half of them, share them into 2 equal groups, one at a time, like dealing cards: one here, one there, until none are left. Each group has 3 counters. So half of 6 is 3. The groups must be equal, just as the parts of a strip must be equal. A group of 4 and a group of 2 are not halves.",
+              "board": [
+                "the whole: 6 counters       ● ● ● ● ● ●",
+                "2 equal groups:             ● ● ●  |  ● ● ●",
+                "1/2 of 6 = 3"
+              ],
+              "check": {
+                "question": "8 counters are shared into 2 equal groups. How many counters are in one group?",
+                "options": [
+                  "4",
+                  "2",
+                  "6"
+                ],
+                "answer": 0,
+                "explain": "8 shared into 2 equal groups is 8 ÷ 2 = 4 in each group. So half of 8 is 4."
+              }
+            },
+            {
+              "heading": "Finding a half",
+              "text": "To find one half of an amount, share it into 2 equal groups. That is the same as dividing by 2. Half of 10 is 10 ÷ 2 = 5. Half of 14 is 14 ÷ 2 = 7. You can check a half by doubling: double 7 is 14, so 7 is half of 14. Halving and doubling undo each other, as you saw in chapter 9. Half of {cur} 16 is {cur} 8, because 8 + 8 = 16.",
+              "board": [
+                "1/2 of an amount  →  divide by 2",
+                "1/2 of 10 = 10 ÷ 2 = 5        check: 5 + 5 = 10",
+                "1/2 of 14 = 14 ÷ 2 = 7        check: double 7 = 14",
+                "1/2 of {cur} 16 = {cur} 8"
+              ],
+              "check": {
+                "question": "What is 1/2 of 18?",
+                "options": [
+                  "9",
+                  "8",
+                  "36"
+                ],
+                "answer": 0,
+                "explain": "18 ÷ 2 = 9. Check by doubling: 9 + 9 = 18. (36 is double 18, not half.)"
+              }
+            },
+            {
+              "heading": "Finding a quarter and a third",
+              "text": "To find one quarter, share into 4 equal groups: divide by 4. 1/4 of 12 is 12 ÷ 4 = 3. You can also halve and halve again, because a quarter is half of a half: 12 → 6 → 3. To find one third, share into 3 equal groups: divide by 3. 1/3 of 15 is 15 ÷ 3 = 5. Here is the rule for every unit fraction: divide the amount by the denominator. The denominator tells you how many equal groups to make.",
+              "board": [
+                "1/4 of 12 = 12 ÷ 4 = 3       or halve, then halve again: 12 → 6 → 3",
+                "1/3 of 15 = 15 ÷ 3 = 5       check: 5 + 5 + 5 = 15",
+                "a unit fraction of an amount: divide by the denominator"
+              ],
+              "check": {
+                "question": "What is 1/4 of 16?",
+                "options": [
+                  "4",
+                  "12",
+                  "8"
+                ],
+                "answer": 0,
+                "explain": "16 ÷ 4 = 4. Or halve, then halve again: 16 → 8 → 4. (8 is half of 16, not a quarter.)"
+              }
+            },
+            {
+              "heading": "Drawing a bar",
+              "text": "The bar model from chapter 4 helps here. Draw a bar for the whole amount and write the amount above it. Split the bar into as many equal parts as the denominator says. Each part is the same, so share the amount between the parts. For 1/3 of 12, draw a bar for 12 and split it into 3 equal parts. 12 ÷ 3 = 4, so each part is 4. One part is one third, so 1/3 of 12 is 4.",
+              "board": [
+                "            12",
+                "[    4    |    4    |    4    ]",
+                "3 equal parts: 12 ÷ 3 = 4      1/3 of 12 = 4"
+              ],
+              "check": {
+                "question": "A bar for 20 is split into 4 equal parts. What is each part worth?",
+                "options": [
+                  "5",
+                  "4",
+                  "16"
+                ],
+                "answer": 0,
+                "explain": "20 ÷ 4 = 5, so each part is 5. Check: 5 + 5 + 5 + 5 = 20."
+              }
+            },
+            {
+              "heading": "More than one part",
+              "text": "Sometimes the numerator is more than 1, as in 3/4 of 12. First find one part: 1/4 of 12 is 12 ÷ 4 = 3. The numerator 3 says we take 3 of those parts: 3 + 3 + 3 = 9, which is 3 × 3 = 9. So 3/4 of 12 is 9. In the same way, 2/3 of 15: one third is 15 ÷ 3 = 5, and two thirds is 5 + 5 = 10. Divide by the bottom number, then multiply by the top number.",
+              "board": [
+                "            12",
+                "[  3  |  3  |  3  |  3  ]       1/4 of 12 = 3",
+                "3/4 of 12 = 3 + 3 + 3 = 9",
+                "2/3 of 15: 15 ÷ 3 = 5, then 5 + 5 = 10",
+                "divide by the bottom number, multiply by the top number"
+              ],
+              "check": {
+                "question": "What is 2/3 of 9?",
+                "options": [
+                  "6",
+                  "3",
+                  "18"
+                ],
+                "answer": 0,
+                "explain": "One third of 9 is 9 ÷ 3 = 3. Two thirds is 2 × 3 = 6."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Kwame has 14 marbles. He gives half of them to his cousin. How many marbles does he give?",
+              "steps": [
+                "Half means 2 equal groups: 14 ÷ 2.",
+                "14 ÷ 2 = 7.",
+                "Check by doubling: 7 + 7 = 14."
+              ],
+              "answer": "7 marbles"
+            },
+            {
+              "problem": "There are 20 stickers on a sheet. One quarter of them are stars. How many stickers are stars?",
+              "steps": [
+                "One quarter means 4 equal groups: 20 ÷ 4.",
+                "Halve, then halve again: 20 → 10 → 5.",
+                "Check: 5 × 4 = 20."
+              ],
+              "answer": "5 star stickers"
+            },
+            {
+              "problem": "A string has 12 beads. 2/3 of the beads are blue. How many beads are blue?",
+              "steps": [
+                "Draw a bar for 12 and split it into 3 equal parts, because the denominator is 3.",
+                "One part: 12 ÷ 3 = 4.",
+                "Two parts: 4 + 4 = 8.",
+                "Check: the other third is 4, and 8 + 4 = 12."
+              ],
+              "answer": "8 blue beads"
+            }
+          ],
+          "together": [
+            {
+              "question": "What is 1/3 of 9?",
+              "options": [
+                "3",
+                "6",
+                "27"
+              ],
+              "answer": 0,
+              "explain": "Share 9 into 3 equal groups: 9 ÷ 3 = 3. Check: 3 + 3 + 3 = 9."
+            },
+            {
+              "question": "Nadia has {cur} 16. She spends half of it. How much does she spend?",
+              "options": [
+                "{cur} 8",
+                "{cur} 4",
+                "{cur} 32"
+              ],
+              "answer": 0,
+              "explain": "Half of 16 is 16 ÷ 2 = 8, so she spends {cur} 8. Check: 8 + 8 = 16."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What is 1/2 of 10?",
+              "options": [
+                "5",
+                "2",
+                "20"
+              ],
+              "answer": 0,
+              "explain": "10 ÷ 2 = 5. Check: 5 + 5 = 10."
+            },
+            {
+              "question": "What is 1/4 of 8?",
+              "options": [
+                "2",
+                "4",
+                "32"
+              ],
+              "answer": 0,
+              "explain": "8 ÷ 4 = 2. Or halve, then halve again: 8 → 4 → 2."
+            },
+            {
+              "question": "What is 1/3 of 12?",
+              "options": [
+                "4",
+                "3",
+                "6"
+              ],
+              "answer": 0,
+              "explain": "12 ÷ 3 = 4. Check: 4 + 4 + 4 = 12."
+            },
+            {
+              "question": "A box has 16 crayons. One quarter of them are red. How many crayons are red?",
+              "options": [
+                "4",
+                "8",
+                "12"
+              ],
+              "answer": 0,
+              "explain": "16 ÷ 4 = 4. Or halve twice: 16 → 8 → 4. So 4 crayons are red."
+            },
+            {
+              "question": "What is 1/3 of 21?",
+              "options": [
+                "7",
+                "6",
+                "18"
+              ],
+              "answer": 0,
+              "explain": "21 ÷ 3 = 7, because 7 × 3 = 21."
+            },
+            {
+              "question": "What is 3/4 of 8?",
+              "options": [
+                "6",
+                "2",
+                "4"
+              ],
+              "answer": 0,
+              "explain": "One quarter of 8 is 8 ÷ 4 = 2. Three quarters is 3 × 2 = 6. (2 is only one quarter.)"
+            },
+            {
+              "question": "A class has 15 pencils. 2/3 of them are blue. How many blue pencils are there?",
+              "options": [
+                "10",
+                "5",
+                "13"
+              ],
+              "answer": 0,
+              "explain": "One third of 15 is 15 ÷ 3 = 5. Two thirds is 5 + 5 = 10."
+            },
+            {
+              "question": "Sam says 1/4 of 12 is 48. What went wrong?",
+              "options": [
+                "He multiplied by 4 instead of dividing; it is 3",
+                "He divided by 2 instead of 4; it is 6",
+                "Nothing went wrong; 48 is right"
+              ],
+              "answer": 0,
+              "explain": "A quarter is one of 4 equal groups, so divide: 12 ÷ 4 = 3. 48 is 12 × 4, which is bigger than the whole."
+            }
+          ],
+          "remember": [
+            "A whole can be a group of things or an amount, not only a shape.",
+            "To find a unit fraction of an amount, divide by the denominator: 1/3 of 15 = 15 ÷ 3 = 5.",
+            "A half is divide by 2; a quarter is halve, then halve again.",
+            "For 3/4 of 12: one quarter is 3, so three quarters is 3 × 3 = 9.",
+            "When the numerator is smaller than the denominator, the answer is less than the whole amount."
+          ],
+          "activity": {
+            "title": "Plates and counters",
+            "materials": [
+              "about 24 counters, buttons or dried pasta pieces",
+              "4 paper plates or circles of paper",
+              "3 small cards with 1/2, 1/3 and 1/4 written on them",
+              "paper and a pencil"
+            ],
+            "steps": [
+              "Count out 12 counters. Share them between 2 plates, one at a time. Write: 1/2 of 12 = 6.",
+              "Put them back and share the 12 between 3 plates. Write: 1/3 of 12 = 4.",
+              "Share the 12 between 4 plates. Write: 1/4 of 12 = 3. Push 3 of the plates together and count: 3/4 of 12 = 9.",
+              "The adult picks a fraction card and an amount that shares out with none left over: 16, 20 or 24 for 1/2 or 1/4, and 18 or 24 for 1/3. The child shares the counters on the plates to find the answer.",
+              "Look at your list. Which is bigger: 1/3 of 12 or 1/4 of 12? Keep your answer for the next lesson."
+            ],
+            "safety": "Counters, buttons and pasta are small and can choke babies and toddlers: keep them out of reach, and pick up every piece at the end. The pasta is for counting only, never for eating."
+          },
+          "tutor": {
+            "prepare": "About 24 counters, buttons or dried pasta pieces, 4 paper plates or paper circles, 3 small cards marked 1/2, 1/3 and 1/4, paper and a pencil. Read the pages yourself first (5 minutes).",
+            "steps": [
+              "Ask the warm-up question.",
+              "Do: put out 6 counters and say: these 6 are the whole. The child shares them into 2 equal groups. Ask: how many in one group? So what is half of 6?",
+              "Show: half means divide by 2. Write 1/2 of 10 = 10 ÷ 2 = 5 and check by doubling.",
+              "Show: a quarter means 4 equal groups. Find 1/4 of 12 by sharing, then by halving twice.",
+              "Show: draw a bar for 12 split into 3 equal parts. Say: the denominator tells us how many parts.",
+              "Do: find 3/4 of 12 together. First one quarter, then 3 of them.",
+              "Work through the examples and the together questions, then let the child do the practice alone.",
+              "Finish with plates and counters."
+            ],
+            "mistakes": [
+              "Multiplying instead of dividing (1/4 of 12 = 48): ask, is a quarter of something more or less than the whole? Share the counters to see.",
+              "Dividing by the numerator (3/4 of 12 as 12 ÷ 3 = 4): say, divide by the bottom number first, then use the top number.",
+              "Stopping at one part for 3/4 (3/4 of 12 = 3): point to the numerator and ask, how many parts do we take?",
+              "Unequal groups when sharing: deal one at a time, round and round, and count each group at the end."
+            ],
+            "ifStuck": "Use real counters and plates for every question, and say the sentence aloud: 12 shared into 4 equal groups is 3 in each group, so 1/4 of 12 is 3.",
+            "stretch": "Ask: Zara has 24 stickers. She gives 1/4 to Tom and 1/3 to Mia. How many does she keep? (1/4 of 24 = 6 and 1/3 of 24 = 8, so she gives 14 and keeps 24 - 14 = 10.)"
+          }
+        },
+        {
+          "id": "ma-68-c10-l4",
+          "title": "Comparing unit fractions",
+          "minutes": 25,
+          "goal": "Compare and order unit fractions of the same whole using strips, explain why 1/3 is bigger than 1/4, and compare fractions with the same denominator such as 3/4 and 1/4.",
+          "hook": "Would you rather have a third of a ribbon or a quarter of the same ribbon? Many people choose the quarter, because 4 is bigger than 3. But think about sharing: a ribbon shared by 4 people gives each person less than a ribbon shared by 3. Today you learn to compare fractions without being tricked by the big number.",
+          "warmUp": {
+            "question": "A strip 24 cm long is split into 4 equal parts. How long is each part?",
+            "options": [
+              "6 cm",
+              "4 cm",
+              "8 cm"
+            ],
+            "answer": 0,
+            "explain": "24 ÷ 4 = 6, so each part is 6 cm. Check: 6 + 6 + 6 + 6 = 24."
+          },
+          "pages": [
+            {
+              "heading": "More parts, smaller parts",
+              "text": "Look at your fraction wall from lesson 2. Every strip is the same length, 24 cm. The halves strip has 2 parts of 12 cm. The thirds strip has 3 parts of 8 cm. The quarters strip has 4 parts of 6 cm. The more equal parts the whole is split into, the smaller each part is. So one half is the biggest of these unit fractions, and one quarter is the smallest.",
+              "board": [
+                "1 whole:  [            24 cm             ]",
+                "halves:   [    12 cm     |     12 cm     ]       1/2 = 12 cm",
+                "thirds:   [  8 cm  |  8 cm  |  8 cm  ]          1/3 = 8 cm",
+                "quarters: [ 6 cm | 6 cm | 6 cm | 6 cm ]         1/4 = 6 cm",
+                "more equal parts → smaller parts"
+              ],
+              "check": {
+                "question": "Which is bigger: 1/2 or 1/3 of the same strip?",
+                "options": [
+                  "1/2",
+                  "1/3",
+                  "They are the same"
+                ],
+                "answer": 0,
+                "explain": "Halves split the strip into 2 parts and thirds into 3 parts. Fewer parts are bigger parts: on a 24 cm strip, 1/2 is 12 cm and 1/3 is 8 cm."
+              }
+            },
+            {
+              "heading": "Why 1/3 is bigger than 1/4",
+              "text": "Here is the hard part. The number 4 is bigger than the number 3, but the fraction 1/4 is smaller than the fraction 1/3. Think of sharing one ribbon. If 3 friends share it, each gets one third. If 4 friends share the same ribbon, each gets one quarter. With more people, each share is smaller. On the 24 cm strip, 1/3 is 8 cm and 1/4 is 6 cm, and 8 is more than 6. For unit fractions of the same whole: the bigger the denominator, the smaller the fraction.",
+              "board": [
+                "3 friends share:  [  1/3  |  1/3  |  1/3  ]          each 8 cm",
+                "4 friends share:  [ 1/4 | 1/4 | 1/4 | 1/4 ]          each 6 cm",
+                "1/3 > 1/4         (8 cm > 6 cm)",
+                "bigger denominator → smaller unit fraction"
+              ],
+              "check": {
+                "question": "Which is bigger: 1/3 or 1/4 of the same ribbon?",
+                "options": [
+                  "1/3",
+                  "1/4",
+                  "They are the same"
+                ],
+                "answer": 0,
+                "explain": "Shared by 3 people, each share is bigger than when the same ribbon is shared by 4. On a 24 cm ribbon, 1/3 is 8 cm and 1/4 is 6 cm."
+              }
+            },
+            {
+              "heading": "Using < and >",
+              "text": "In chapter 1 you compared numbers with the signs < and >. The open side of the sign faces the bigger amount. 1/2 > 1/4 is read one half is greater than one quarter. 1/8 < 1/3 is read one eighth is less than one third. To put unit fractions in order, think of the strips: 1/2 is 12 cm, 1/3 is 8 cm, 1/4 is 6 cm, 1/6 is 4 cm and 1/8 is 3 cm on a 24 cm strip. From biggest to smallest: 1/2, 1/3, 1/4, 1/6, 1/8.",
+              "board": [
+                "1/2 > 1/4      one half is greater than one quarter",
+                "1/8 < 1/3      one eighth is less than one third",
+                "24 cm strip:  1/2 = 12    1/3 = 8    1/4 = 6    1/6 = 4    1/8 = 3   (cm)",
+                "biggest → smallest:  1/2,  1/3,  1/4,  1/6,  1/8"
+              ],
+              "check": {
+                "question": "Which sign goes in the gap? 1/6 __ 1/4",
+                "options": [
+                  "<",
+                  ">",
+                  "="
+                ],
+                "answer": 0,
+                "explain": "Sixths are smaller parts than quarters, because the whole is split into more parts. On a 24 cm strip, 1/6 is 4 cm and 1/4 is 6 cm, so 1/6 < 1/4."
+              }
+            },
+            {
+              "heading": "The same whole",
+              "text": "Comparing fractions only works when they are fractions of the same whole. Half of a short strip can be smaller than a quarter of a long strip. A strip 8 cm long has halves of 8 ÷ 2 = 4 cm. A strip 24 cm long has quarters of 24 ÷ 4 = 6 cm. So here the quarter is longer than the half, because its whole is much longer. That is why we use strips of the same length on the fraction wall. When you compare fractions, first ask: are they parts of the same whole?",
+              "board": [
+                "short strip, 8 cm:   [ 4 cm | 4 cm ]                 1/2 = 4 cm",
+                "long strip, 24 cm:   [ 6 cm | 6 cm | 6 cm | 6 cm ]   1/4 = 6 cm",
+                "different wholes: compare only parts of the SAME whole"
+              ],
+              "check": {
+                "question": "Why do we use strips of the same length on a fraction wall?",
+                "options": [
+                  "To compare parts of the same whole",
+                  "To make every part the same size",
+                  "So that each strip has 4 parts"
+                ],
+                "answer": 0,
+                "explain": "Fractions can only be compared fairly when they are parts of the same whole. Half of a short strip can be smaller than a quarter of a long one."
+              }
+            },
+            {
+              "heading": "The same denominator",
+              "text": "Now compare 3/4 and 1/4 of the same strip. Both are counted in quarters, so every part is the same size. 3 quarters are more than 1 quarter, just as 3 counters are more than 1 counter. So 3/4 > 1/4. In the same way, 2/3 > 1/3. When the denominators are the same, the parts are the same size, and the fraction with the bigger numerator is bigger. On the 24 cm strip, 3/4 is 6 + 6 + 6 = 18 cm and 1/4 is 6 cm.",
+              "board": [
+                "same denominator → same size parts → compare the numerators",
+                "3/4 > 1/4      (18 cm > 6 cm on a 24 cm strip)",
+                "2/3 > 1/3      (16 cm > 8 cm on a 24 cm strip)"
+              ],
+              "check": {
+                "question": "Which is bigger: 2/4 or 3/4 of the same strip?",
+                "options": [
+                  "3/4",
+                  "2/4",
+                  "They are the same"
+                ],
+                "answer": 0,
+                "explain": "Both are counted in quarters, so the parts are the same size. 3 quarters are more than 2 quarters."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Amy gets 1/3 of a ribbon. Ben gets 1/5 of the same ribbon. Who gets more?",
+              "steps": [
+                "Both are unit fractions of the same ribbon, so compare the denominators.",
+                "Thirds split the ribbon into 3 parts and fifths into 5 parts. More parts means smaller parts.",
+                "Check with a ribbon 15 cm long: 1/3 is 15 ÷ 3 = 5 cm and 1/5 is 15 ÷ 5 = 3 cm. 5 cm is more than 3 cm."
+              ],
+              "answer": "Amy gets more: 1/3 > 1/5."
+            },
+            {
+              "problem": "Put 1/4, 1/2 and 1/8 in order, smallest first.",
+              "steps": [
+                "They are unit fractions, so the biggest denominator gives the smallest fraction.",
+                "Smallest is 1/8, then 1/4, then 1/2.",
+                "Check on a 24 cm strip: 1/8 = 3 cm, 1/4 = 6 cm and 1/2 = 12 cm."
+              ],
+              "answer": "1/8, 1/4, 1/2"
+            },
+            {
+              "problem": "Imagine one pizza shared fairly. Is each share bigger if 2 friends share it or if 6 friends share it?",
+              "steps": [
+                "2 friends: each gets 1/2. 6 friends: each gets 1/6.",
+                "Both are unit fractions of the same pizza, and 6 parts are smaller than 2 parts.",
+                "So 1/2 > 1/6."
+              ],
+              "answer": "Each share is bigger when 2 friends share it."
+            }
+          ],
+          "together": [
+            {
+              "question": "Which sign goes in the gap? 1/2 __ 1/4",
+              "options": [
+                ">",
+                "<",
+                "="
+              ],
+              "answer": 0,
+              "explain": "Halves are bigger than quarters of the same whole: on a 24 cm strip, 12 cm and 6 cm. So 1/2 > 1/4."
+            },
+            {
+              "question": "Which is smaller: 1/6 or 1/3 of the same strip?",
+              "options": [
+                "1/6",
+                "1/3",
+                "They are the same"
+              ],
+              "answer": 0,
+              "explain": "Sixths split the whole into more parts than thirds, so each sixth is smaller. On a 24 cm strip, 1/6 is 4 cm and 1/3 is 8 cm."
+            }
+          ],
+          "practice": [
+            {
+              "question": "Which is bigger: 1/2 or 1/4 of the same strip?",
+              "options": [
+                "1/2",
+                "1/4",
+                "They are the same"
+              ],
+              "answer": 0,
+              "explain": "2 parts are bigger than 4 parts of the same strip: 12 cm and 6 cm on a 24 cm strip."
+            },
+            {
+              "question": "Which is bigger: 1/4 or 1/3 of the same ribbon?",
+              "options": [
+                "1/3",
+                "1/4",
+                "They are the same"
+              ],
+              "answer": 0,
+              "explain": "Shared by 3 people, each share is bigger than when shared by 4. The bigger denominator gives the smaller unit fraction."
+            },
+            {
+              "question": "Which is the smallest: 1/2, 1/5 or 1/10 of the same strip?",
+              "options": [
+                "1/10",
+                "1/5",
+                "1/2"
+              ],
+              "answer": 0,
+              "explain": "1/10 splits the strip into the most parts, 10, so each part is the smallest."
+            },
+            {
+              "question": "Which sign goes in the gap? 1/8 __ 1/6",
+              "options": [
+                "<",
+                ">",
+                "="
+              ],
+              "answer": 0,
+              "explain": "Eighths are smaller than sixths of the same whole: 3 cm and 4 cm on a 24 cm strip. So 1/8 < 1/6."
+            },
+            {
+              "question": "Which is bigger: 3/4 or 1/4 of the same strip?",
+              "options": [
+                "3/4",
+                "1/4",
+                "They are the same"
+              ],
+              "answer": 0,
+              "explain": "Both are quarters, so the parts are the same size, and 3 quarters are more than 1 quarter."
+            },
+            {
+              "question": "Put 1/3, 1/2 and 1/4 in order, biggest first.",
+              "options": [
+                "1/2, 1/3, 1/4",
+                "1/4, 1/3, 1/2",
+                "1/3, 1/2, 1/4"
+              ],
+              "answer": 0,
+              "explain": "For unit fractions, the smallest denominator gives the biggest fraction: 1/2 (12 cm), then 1/3 (8 cm), then 1/4 (6 cm) on a 24 cm strip."
+            },
+            {
+              "question": "A strip is 24 cm long. How long is 1/8 of it?",
+              "options": [
+                "3 cm",
+                "8 cm",
+                "4 cm"
+              ],
+              "answer": 0,
+              "explain": "24 ÷ 8 = 3, so 1/8 of the strip is 3 cm. Check: 3 × 8 = 24."
+            },
+            {
+              "question": "Kofi says 1/4 is bigger than 1/3 because 4 is bigger than 3. Is he right?",
+              "options": [
+                "No, 1/3 is bigger because thirds are bigger parts",
+                "Yes, 1/4 is bigger because 4 is bigger than 3"
+              ],
+              "answer": 0,
+              "explain": "The bottom number says how many parts the whole is split into. More parts are smaller parts, so 1/4 < 1/3: 6 cm and 8 cm on a 24 cm strip."
+            }
+          ],
+          "remember": [
+            "Compare fractions only when they are parts of the same whole.",
+            "The more equal parts, the smaller each part.",
+            "For unit fractions, the bigger the denominator, the smaller the fraction: 1/3 > 1/4.",
+            "From biggest to smallest: 1/2, 1/3, 1/4, 1/6, 1/8.",
+            "With the same denominator, the bigger numerator is bigger: 3/4 > 1/4."
+          ],
+          "activity": {
+            "title": "Fraction wall race",
+            "materials": [
+              "the fraction wall from lesson 2",
+              "2 more paper strips, each 24 cm long, cut beforehand by the adult",
+              "a ruler, a pencil and 10 small cards"
+            ],
+            "steps": [
+              "Fold one new strip in half, in half again and in half once more. Open it: 8 equal parts. Label each part 1/8 and measure one: 3 cm.",
+              "Fold the other strip into thirds with an S-shaped fold, then in half. Open it: 6 equal parts. Label each part 1/6 and measure one: 4 cm.",
+              "Add both strips to the fraction wall, left ends lined up.",
+              "Write 1/2, 1/3, 1/4, 1/6 and 1/8 on cards, two of each. Shuffle them and take turns to turn over two cards. Whoever says which fraction is bigger first, and shows it on the wall, keeps the pair.",
+              "At the end, put one card of each fraction in order, biggest first."
+            ],
+            "safety": "Only the adult cuts the strips with scissors, before the lesson. The child only folds, measures and labels."
+          },
+          "tutor": {
+            "prepare": "The fraction wall from lesson 2, 2 more strips of 24 cm that you cut yourself before the lesson (only you use the scissors), a ruler, a pencil and 10 small cards. Read the pages yourself first (5 minutes).",
+            "steps": [
+              "Ask the warm-up question.",
+              "Ask: would you rather have a third of a ribbon or a quarter of the same ribbon? Let the child answer, then look at the fraction wall together.",
+              "Show: point to one half, one third and one quarter on the wall. Ask: which part is longest? Measure them: 12, 8 and 6 cm.",
+              "Say: 4 is bigger than 3, but 1/4 is smaller than 1/3. More people sharing means smaller shares.",
+              "Show: write 1/2 > 1/4 and 1/8 < 1/3, and read them aloud together.",
+              "Show: half of an 8 cm strip (4 cm) beside a quarter of a 24 cm strip (6 cm). Ask: why does the quarter look bigger here?",
+              "Ask: which is bigger, 3/4 or 1/4? Count the quarters on the wall.",
+              "Work through the examples and the together questions, then let the child do the practice alone.",
+              "Finish with the fraction wall race."
+            ],
+            "mistakes": [
+              "Thinking 1/4 > 1/3 because 4 > 3: go back to sharing. Ask: would you get more if 3 people or 4 people shared the ribbon?",
+              "Comparing fractions of different wholes: lay the strips side by side and ask, are these the same whole?",
+              "Turning the sign the wrong way (1/2 < 1/4): say, the open side faces the bigger amount, and point to the bigger part on the wall.",
+              "Using the unit-fraction rule on the top numbers (saying 3/4 < 1/4 because 3 is a bigger number): say, these are all quarters, so the parts are the same size. Count them on the wall: 3 quarters are more than 1."
+            ],
+            "ifStuck": "Use only the halves and quarters strips first. Lay one quarter on top of one half and ask: which part sticks out? Then add the thirds strip.",
+            "stretch": "Ask: Zara has half of a strip 10 cm long. Omar has a quarter of a strip 40 cm long. Who has the longer piece? (Zara 10 ÷ 2 = 5 cm, Omar 40 ÷ 4 = 10 cm: Omar, because his whole is longer.)"
+          }
+        },
+        {
+          "id": "ma-68-c10-l5",
+          "title": "Fractions on a number line",
+          "minutes": 30,
+          "goal": "Split the space from 0 to 1 on a number line into equal jumps, mark and read halves, thirds and quarters on it, and see that 2/4 and 1/2 are at the same point.",
+          "hook": "When you walk from home to a friend's house, there is a point that is exactly halfway. A quarter of the way is nearer home, and three quarters of the way is nearer the friend's house. Fractions are numbers, and like all numbers they have a place on a number line. Today you find that place.",
+          "warmUp": {
+            "question": "Which fraction is the same amount as 1/2?",
+            "options": [
+              "2/4",
+              "1/4",
+              "3/4"
+            ],
+            "answer": 0,
+            "explain": "On the fraction wall, 2 quarters cover exactly the same length as 1 half, so 2/4 = 1/2."
+          },
+          "pages": [
+            {
+              "heading": "Between 0 and 1",
+              "text": "You have used number lines with whole numbers: 0, 1, 2, 3 with equal spaces between them. Now look closely at the space between 0 and 1. That space is one whole. Split it into 2 equal jumps and the mark in the middle is 1/2: one half of the way from 0 to 1. A fraction such as 1/2 is a number between 0 and 1, just as 15 is a number between 10 and 20.",
+              "board": [
+                "0 ───────────────── 1/2 ───────────────── 1",
+                "the space from 0 to 1 is one whole",
+                "2 equal jumps: the middle mark is 1/2"
+              ],
+              "check": {
+                "question": "A number line from 0 to 1 is split into 2 equal jumps. What number is at the middle mark?",
+                "options": [
+                  "1/2",
+                  "1/4",
+                  "2"
+                ],
+                "answer": 0,
+                "explain": "2 equal jumps split the whole from 0 to 1 into halves, so the middle mark is one half, 1/2."
+              }
+            },
+            {
+              "heading": "Quarters on the line",
+              "text": "Now split the space from 0 to 1 into 4 equal jumps. Count the jumps, not the marks. Each jump is one quarter. After 1 jump you are at 1/4, after 2 jumps at 2/4, after 3 jumps at 3/4, and after 4 jumps at 4/4, which is 1. Here is the hard part: a line split into 4 equal jumps has 5 marks, because 0 has a mark too. Always count the jumps to find the denominator.",
+              "board": [
+                "0 ──── 1/4 ──── 2/4 ──── 3/4 ──── 1",
+                "4 equal jumps → quarters",
+                "5 marks (0, 1/4, 2/4, 3/4, 1) but only 4 jumps: count the JUMPS",
+                "4/4 = 1"
+              ],
+              "check": {
+                "question": "A number line from 0 to 1 is split into 4 equal jumps. What is at the third mark after 0?",
+                "options": [
+                  "3/4",
+                  "1/3",
+                  "3/5"
+                ],
+                "answer": 0,
+                "explain": "4 equal jumps make quarters. The third mark after 0 is 3 jumps along: 3/4."
+              }
+            },
+            {
+              "heading": "Thirds on the line",
+              "text": "Split the space from 0 to 1 into 3 equal jumps. Each jump is one third. The marks are 0, 1/3, 2/3 and 3/3, which is 1. 1/3 is nearer to 0 and 2/3 is nearer to 1. A ruler can help you make equal jumps. Draw a line 12 cm long and write 0 at the left end and 1 at the right end. 12 ÷ 3 = 4, so make a mark every 4 cm: at 4 cm write 1/3, and at 8 cm write 2/3.",
+              "board": [
+                "0 ────── 1/3 ────── 2/3 ────── 1",
+                "3 equal jumps → thirds      3/3 = 1",
+                "12 cm line: 12 ÷ 3 = 4 cm a jump → marks at 4 cm and 8 cm"
+              ],
+              "check": {
+                "question": "On a number line from 0 to 1 split into thirds, which fraction is nearer to 1?",
+                "options": [
+                  "2/3",
+                  "1/3",
+                  "They are the same distance"
+                ],
+                "answer": 0,
+                "explain": "2/3 is 2 jumps from 0 and only 1 jump from 1, so it is nearer to 1. 1/3 is only 1 jump from 0."
+              }
+            },
+            {
+              "heading": "Same point, two names",
+              "text": "Draw a halves line and a quarters line of the same length, one under the other, with 0 under 0 and 1 under 1. Look at the middle: 1/2 on the top line is exactly above 2/4 on the bottom line. They are at the same point, so they are the same number. This is the same fact you found on the fraction wall: 2/4 and 1/2 are equivalent fractions. At the right end, 2/2 and 4/4 are both at 1.",
+              "board": [
+                "0 ─────────── 1/2 ─────────── 1",
+                "0 ──── 1/4 ──── 2/4 ──── 3/4 ──── 1",
+                "1/2 and 2/4 are at the same point: 1/2 = 2/4",
+                "2/2 = 4/4 = 1"
+              ],
+              "check": {
+                "question": "Which fraction is at the same point on the number line as 2/4?",
+                "options": [
+                  "1/2",
+                  "1/4",
+                  "2/3"
+                ],
+                "answer": 0,
+                "explain": "On lines of the same length, 2/4 is exactly under 1/2. They are equivalent fractions: 2/4 = 1/2."
+              }
+            },
+            {
+              "heading": "Counting in halves past 1",
+              "text": "The number line does not stop at 1. Count on in halves: 1/2, 1, then one and a half, then 2, then two and a half, then 3. One and a half is written 1 1/2: a whole one and one half more. You hear it in daily life: one and a half hours, or two and a half kilometres. Each jump of a half takes you halfway to the next whole number.",
+              "board": [
+                "0 ──── 1/2 ──── 1 ──── 1 1/2 ──── 2 ──── 2 1/2 ──── 3",
+                "count in halves: 1/2, 1, 1 1/2, 2, 2 1/2, 3",
+                "1 1/2 means 1 whole and 1 half more"
+              ],
+              "check": {
+                "question": "Count in halves: 1/2, 1, 1 1/2, ... What comes next?",
+                "options": [
+                  "2",
+                  "1 3/4",
+                  "3"
+                ],
+                "answer": 0,
+                "explain": "Each jump adds one half. One and a half and one more half make 2."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Mark 3/4 on a number line from 0 to 1.",
+              "steps": [
+                "The denominator is 4, so split the space from 0 to 1 into 4 equal jumps.",
+                "The numerator is 3, so count 3 jumps from 0.",
+                "Mark that point and write 3/4. Check: it is 1 jump before 1."
+              ],
+              "answer": "3/4 is at the third mark after 0, one jump before 1."
+            },
+            {
+              "problem": "A number line from 0 to 1 is split into 3 equal jumps. An arrow points at the second mark after 0. What fraction is it?",
+              "steps": [
+                "3 equal jumps between 0 and 1: the denominator is 3.",
+                "The arrow is 2 jumps from 0: the numerator is 2.",
+                "Check: 1 more jump reaches 1, and 2/3 and 1/3 make 3/3 = 1."
+              ],
+              "answer": "2/3"
+            },
+            {
+              "problem": "Ana walks from her home to the library. She stops after 1/4 of the way and again after 3/4 of the way. Which stop is nearer the library?",
+              "steps": [
+                "Draw a number line: 0 is home and 1 is the library. Split it into 4 equal jumps.",
+                "1/4 is 1 jump from home and 3 jumps from the library.",
+                "3/4 is 3 jumps from home and only 1 jump from the library."
+              ],
+              "answer": "The stop at 3/4 of the way is nearer the library."
+            }
+          ],
+          "together": [
+            {
+              "question": "A number line from 0 to 1 is split into 4 equal jumps. What is at the first mark after 0?",
+              "options": [
+                "1/4",
+                "1/5",
+                "4/1"
+              ],
+              "answer": 0,
+              "explain": "4 equal jumps make quarters, and the first mark after 0 is 1 jump along: 1/4."
+            },
+            {
+              "question": "Where is 4/4 on a number line from 0 to 1?",
+              "options": [
+                "At 1",
+                "At 1/2",
+                "At 4"
+              ],
+              "answer": 0,
+              "explain": "4 quarters make one whole, so 4/4 is 4 jumps of a quarter from 0: exactly at 1."
+            }
+          ],
+          "practice": [
+            {
+              "question": "A number line from 0 to 1 is split into 2 equal jumps. What is the middle mark?",
+              "options": [
+                "1/2",
+                "1/3",
+                "2/2"
+              ],
+              "answer": 0,
+              "explain": "2 equal jumps make halves, so the middle mark is 1/2."
+            },
+            {
+              "question": "How many equal jumps do you need between 0 and 1 to mark thirds?",
+              "options": [
+                "3",
+                "4",
+                "2"
+              ],
+              "answer": 0,
+              "explain": "The denominator says how many equal parts make the whole: thirds need 3 equal jumps."
+            },
+            {
+              "question": "A number line from 0 to 1 is split into 4 equal jumps. An arrow points at the second mark after 0. What fraction is it?",
+              "options": [
+                "2/4",
+                "2/5",
+                "1/4"
+              ],
+              "answer": 0,
+              "explain": "4 equal jumps make quarters, and 2 jumps from 0 is 2/4, the same point as 1/2."
+            },
+            {
+              "question": "Which fraction is nearer to 0?",
+              "options": [
+                "1/3",
+                "2/3",
+                "3/3"
+              ],
+              "answer": 0,
+              "explain": "On a thirds line, 1/3 is only 1 jump from 0. 2/3 is 2 jumps and 3/3 is at 1."
+            },
+            {
+              "question": "Which fraction is at the same point as 1?",
+              "options": [
+                "3/3",
+                "1/3",
+                "2/3"
+              ],
+              "answer": 0,
+              "explain": "3 thirds make one whole, so 3/3 is exactly at 1."
+            },
+            {
+              "question": "Count in halves: 1, 1 1/2, 2, ... What comes next?",
+              "options": [
+                "2 1/2",
+                "3",
+                "2 1/4"
+              ],
+              "answer": 0,
+              "explain": "Each jump adds one half, so after 2 comes two and a half, 2 1/2."
+            },
+            {
+              "question": "A line 12 cm long goes from 0 to 1. Where do you mark 1/4?",
+              "options": [
+                "At 3 cm from 0",
+                "At 4 cm from 0",
+                "At 6 cm from 0"
+              ],
+              "answer": 0,
+              "explain": "Quarters need 4 equal jumps: 12 ÷ 4 = 3 cm each, so 1/4 is at 3 cm. (4 cm would be 1/3, and 6 cm would be 1/2.)"
+            },
+            {
+              "question": "Max splits the space from 0 to 1 into equal jumps and draws 5 marks, counting 0 and 1. He says each jump is 1/5. Is he right?",
+              "options": [
+                "No, 5 marks make 4 jumps, so each jump is 1/4",
+                "Yes, 5 marks make 5 jumps, so each jump is 1/5"
+              ],
+              "answer": 0,
+              "explain": "Count the jumps, not the marks. From 0 to 1 with 5 marks there are 4 jumps, so each jump is one quarter."
+            }
+          ],
+          "remember": [
+            "Fractions are numbers: they have a place on the number line.",
+            "The space from 0 to 1 is one whole. Split it into equal jumps; the denominator says how many.",
+            "Count the jumps, not the marks: 4 jumps make quarters, even though there are 5 marks.",
+            "1/2 and 2/4 are at the same point, so they are equivalent. 2/2, 3/3 and 4/4 are all at 1.",
+            "Counting in halves: 1/2, 1, 1 1/2, 2, 2 1/2."
+          ],
+          "activity": {
+            "title": "Fold a number line",
+            "materials": [
+              "2 paper strips, each 24 cm long, cut beforehand by the adult",
+              "a ruler and a pencil",
+              "the fraction wall from lessons 2 and 4"
+            ],
+            "steps": [
+              "Draw a line along the middle of the first strip. Write 0 at the left end and 1 at the right end.",
+              "Fold the strip in half, open it and mark 1/2 on the fold. Measure: it should be 12 cm from 0.",
+              "Fold it in half again, open it and mark 1/4 and 3/4 on the new folds. Write 2/4 under 1/2. Measure: 6 cm and 18 cm from 0.",
+              "On the second strip draw a line and write 0 and 1 at the ends. Fold it into thirds, open it and mark 1/3 and 2/3. Measure: 8 cm and 16 cm from 0.",
+              "Lay the two number lines on the fraction wall, with 0 lined up with the left end. Do the marks line up with the edges of the parts?",
+              "The adult calls out a fraction, such as 3/4 or 1/3. The child points to it on the right number line."
+            ],
+            "safety": "Only the adult cuts the strips with scissors, before the lesson. The child only folds, measures and draws."
+          },
+          "tutor": {
+            "prepare": "2 paper strips of 24 cm that you cut yourself before the lesson (only you use the scissors), a ruler, a pencil and the fraction wall. Read the pages yourself first (5 minutes).",
+            "steps": [
+              "Ask the warm-up question.",
+              "Show: draw a line with 0 and 1 at the ends. Say: the space from 0 to 1 is one whole. Ask: where is halfway?",
+              "Show: split the line into 4 equal jumps. Count the jumps together with a finger: 1/4, 2/4, 3/4, 4/4.",
+              "Ask: how many marks are there? How many jumps? Which tells us the denominator?",
+              "Do: draw a 12 cm line and mark thirds every 4 cm with the ruler.",
+              "Show: draw a halves line above a quarters line of the same length. Ask: which quarter is under 1/2?",
+              "Do: count in halves past 1 together: 1/2, 1, 1 1/2, 2.",
+              "Work through the examples and the together questions, then let the child do the practice alone.",
+              "Finish with fold a number line."
+            ],
+            "mistakes": [
+              "Counting the marks instead of the jumps (calling quarters fifths): put a finger on 0 and hop it along, saying one jump, two jumps.",
+              "Unequal jumps: measure with the ruler, or fold the strip so the jumps are equal.",
+              "Starting the count at 1 instead of 0 (calling the first mark 2/4): say, 0 is where we start; the first jump takes us to 1/4.",
+              "Thinking 3/4 must be past 1 because 3 and 4 are big numbers: count the jumps and see that 4/4 is at 1, so 3/4 is just before it."
+            ],
+            "ifStuck": "Walk it on the floor: put a toy at one end of the room for 0 and another at the other end for 1. Take 4 equal steps between them and say a quarter, two quarters, three quarters, one whole.",
+            "stretch": "Ask: on a number line from 0 to 2, where is 1 1/2, and where is 3/4? (1 1/2 is halfway between 1 and 2; 3/4 is between 1/2 and 1, three quarter-jumps from 0.)"
+          }
+        }
+      ],
+      "test": [
+        {
+          "question": "A strip 12 cm long is split into 3 equal parts. How long is each part?",
+          "options": [
+            "4 cm",
+            "3 cm",
+            "9 cm"
+          ],
+          "answer": 0,
+          "explain": "12 ÷ 3 = 4, so each part is 4 cm. Check: 4 + 4 + 4 = 12."
+        },
+        {
+          "question": "A strip 12 cm long is cut into a 7 cm piece and a 5 cm piece. Is each piece a half?",
+          "options": [
+            "No, the pieces are not equal",
+            "Yes, there are 2 pieces"
+          ],
+          "answer": 0,
+          "explain": "Halves must be 2 equal parts. Half of 12 cm is 6 cm, and 7 cm and 5 cm are not the same size."
+        },
+        {
+          "question": "A circle is split into 3 equal parts and 1 part is shaded. What fraction is NOT shaded?",
+          "options": [
+            "2/3",
+            "1/3",
+            "1/2"
+          ],
+          "answer": 0,
+          "explain": "3 equal parts make the whole. 1 is shaded, so 3 - 1 = 2 parts are not shaded: 2/3."
+        },
+        {
+          "question": "In the fraction 2/5, what does the 5 tell you?",
+          "options": [
+            "The whole has 5 equal parts",
+            "We take 5 of the parts",
+            "There are 5 wholes"
+          ],
+          "answer": 0,
+          "explain": "The denominator, the bottom number, tells how many equal parts make the whole. The numerator 2 says we take 2 of them."
+        },
+        {
+          "question": "Which fraction is the same amount as 1/2?",
+          "options": [
+            "2/4",
+            "2/3",
+            "1/4"
+          ],
+          "answer": 0,
+          "explain": "On the fraction wall, 2 quarters cover exactly the same length as 1 half, so 2/4 = 1/2. They are equivalent fractions."
+        },
+        {
+          "question": "What is 1/2 of 16?",
+          "options": [
+            "8",
+            "4",
+            "32"
+          ],
+          "answer": 0,
+          "explain": "16 ÷ 2 = 8. Check by doubling: 8 + 8 = 16."
+        },
+        {
+          "question": "There are 20 children in a club. One quarter of them play chess. How many children play chess?",
+          "options": [
+            "5",
+            "4",
+            "10"
+          ],
+          "answer": 0,
+          "explain": "20 ÷ 4 = 5. Or halve, then halve again: 20 → 10 → 5. (10 is half, not a quarter.)"
+        },
+        {
+          "question": "What is 2/3 of 12?",
+          "options": [
+            "8",
+            "4",
+            "6"
+          ],
+          "answer": 0,
+          "explain": "One third of 12 is 12 ÷ 3 = 4. Two thirds is 4 + 4 = 8."
+        },
+        {
+          "question": "Which is bigger: 1/3 or 1/4 of the same ribbon?",
+          "options": [
+            "1/3",
+            "1/4",
+            "They are the same"
+          ],
+          "answer": 0,
+          "explain": "Shared by 3 people, each share is bigger than when shared by 4. On a 24 cm ribbon, 1/3 is 8 cm and 1/4 is 6 cm."
+        },
+        {
+          "question": "Put 1/8, 1/2 and 1/4 in order, biggest first.",
+          "options": [
+            "1/2, 1/4, 1/8",
+            "1/8, 1/4, 1/2",
+            "1/4, 1/2, 1/8"
+          ],
+          "answer": 0,
+          "explain": "For unit fractions, the smallest denominator gives the biggest fraction. On a 24 cm strip: 1/2 = 12 cm, 1/4 = 6 cm, 1/8 = 3 cm."
+        },
+        {
+          "question": "A number line from 0 to 1 is split into 4 equal jumps. An arrow points at the third mark after 0. What fraction is it?",
+          "options": [
+            "3/4",
+            "3/5",
+            "1/3"
+          ],
+          "answer": 0,
+          "explain": "4 equal jumps make quarters, and the arrow is 3 jumps from 0: 3/4."
+        },
+        {
+          "question": "Count in halves: 2, 2 1/2, 3, ... What comes next?",
+          "options": [
+            "3 1/2",
+            "4",
+            "3 1/4"
+          ],
+          "answer": 0,
+          "explain": "Each jump adds one half, so after 3 comes three and a half, 3 1/2."
+        }
+      ]
     },
     {
       "id": "ma-68-c11",

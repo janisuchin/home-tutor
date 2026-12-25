@@ -11958,14 +11958,15 @@
       "id": "ma-911-c10",
       "n": 10,
       "title": "Angles, triangles and quadrilaterals",
-      "bigIdea": "An angle measures an amount of turn, and triangles and quadrilaterals are sorted by their sides and angles, with angle facts that are always true.",
+      "bigIdea": "An angle measures an amount of turn in degrees, and triangles and quadrilaterals are sorted by their sides and angles, with angle facts that are always true: 180° on a straight line and in a triangle, 360° round a point and in a quadrilateral.",
       "learn": [
         "Compare angles with a right angle and name acute, obtuse and reflex angles",
-        "Measure and draw angles with a protractor",
+        "Measure and draw angles with a protractor, reading the right scale",
         "Use the facts that angles on a straight line make 180° and angles round a point make 360°",
+        "Use the fact that vertically opposite angles are equal",
         "Sort triangles into equilateral, isosceles, scalene and right-angled",
         "Use the angle sums of a triangle (180°) and a quadrilateral (360°)",
-        "Name and describe the special quadrilaterals"
+        "Name and describe the square, rectangle, parallelogram, rhombus, trapezium and kite"
       ],
       "plan": [
         "Angles as turns",
@@ -11977,43 +11978,59 @@
       "words": [
         {
           "word": "angle",
-          "meaning": ""
+          "meaning": "the amount of turn between two lines that meet at a point; the point where they meet is called the vertex"
         },
         {
           "word": "degree",
-          "meaning": ""
+          "meaning": "the unit for measuring angles, written °; a full turn is 360° and a right angle is 90°"
         },
         {
           "word": "acute",
-          "meaning": ""
+          "meaning": "an acute angle is less than a right angle: between 0° and 90°"
         },
         {
           "word": "obtuse",
-          "meaning": ""
+          "meaning": "an obtuse angle is more than a right angle but less than a straight line: between 90° and 180°"
         },
         {
           "word": "reflex",
-          "meaning": ""
+          "meaning": "a reflex angle is more than a straight line but less than a full turn: between 180° and 360°"
         },
         {
           "word": "protractor",
-          "meaning": ""
+          "meaning": "a see-through tool shaped like a half circle (or a full circle), marked in degrees, for measuring and drawing angles"
         },
         {
-          "word": "isosceles",
-          "meaning": ""
+          "word": "vertically opposite angles",
+          "meaning": "the angles opposite each other where two straight lines cross; they are always equal"
         },
         {
           "word": "equilateral",
-          "meaning": ""
+          "meaning": "an equilateral triangle has all 3 sides equal and all 3 angles equal to 60°"
+        },
+        {
+          "word": "isosceles",
+          "meaning": "an isosceles triangle has 2 equal sides, and the 2 angles opposite them are equal too"
+        },
+        {
+          "word": "scalene",
+          "meaning": "a scalene triangle has no equal sides and no equal angles"
+        },
+        {
+          "word": "quadrilateral",
+          "meaning": "any flat shape with 4 straight sides and 4 angles"
+        },
+        {
+          "word": "parallel",
+          "meaning": "parallel lines always stay the same distance apart and never meet, like the two rails of a railway track"
         },
         {
           "word": "parallelogram",
-          "meaning": ""
+          "meaning": "a quadrilateral with two pairs of parallel sides; its opposite sides are equal and its opposite angles are equal"
         },
         {
           "word": "trapezium",
-          "meaning": ""
+          "meaning": "a quadrilateral with exactly one pair of parallel sides (in the United States it is called a trapezoid)"
         }
       ],
       "boards": [
@@ -12059,8 +12076,1618 @@
       "steps": [
         "mf-angles"
       ],
-      "hardPart": "Children read the wrong scale on the protractor, so a 40° angle gets measured as 140°.",
-      "teachTip": "Make an angle maker from two paper strips and a split pin, and before each protractor reading ask whether the angle is smaller or bigger than a right angle."
+      "hardPart": "Children read the wrong scale on the protractor, so a 40° angle gets measured as 140°, and they think an angle with longer arms is a bigger angle.",
+      "teachTip": "Make an angle maker from two paper strips and a split pin (the adult pushes the pin through), and before each protractor reading ask whether the angle is smaller or bigger than a right angle.",
+      "lessons": [
+        {
+          "id": "ma-911-c10-l1",
+          "title": "Angles as turns",
+          "minutes": 35,
+          "goal": "Describe an angle as an amount of turn, use quarter, half and full turns in degrees, and name acute, right, obtuse, straight and reflex angles.",
+          "hook": "A door opens, the hands of a clock move, a football player turns to face the goal, and a pilot turns a plane onto a new direction. Each of these is a turn, and every turn has a size. Builders, map readers and engineers measure turns in degrees. Today you learn what an angle really is and how to name its size.",
+          "warmUp": {
+            "question": "How many right angles does a square have?",
+            "options": [
+              "4",
+              "2",
+              "0"
+            ],
+            "answer": 0,
+            "explain": "Each of the 4 corners of a square is a right angle, the square corner you can check with the corner of a sheet of paper."
+          },
+          "pages": [
+            {
+              "heading": "What is an angle?",
+              "text": "Hold a pencil flat on the table and turn it about one end, like the hand of a clock. The amount it turns is an angle. When two straight lines meet at a point, the angle between them is the amount of turn from one line to the other. The two lines are called the arms of the angle, and the point where they meet is the vertex. The size of an angle is how far one arm has turned from the other. It does not depend on how long the arms are: make the arms longer and the angle stays the same.",
+              "board": [
+                "        arm",
+                "       /",
+                "      /   ← the angle is the amount of turn between the arms",
+                "     /________ arm",
+                "  vertex",
+                "longer arms do NOT make a bigger angle"
+              ],
+              "check": {
+                "question": "Two angles have the same amount of turn, but one is drawn with much longer arms. Which angle is bigger?",
+                "options": [
+                  "They are the same size",
+                  "The one with longer arms",
+                  "The one with shorter arms"
+                ],
+                "answer": 0,
+                "explain": "The size of an angle is the amount of turn between the arms. The length of the arms does not change it."
+              }
+            },
+            {
+              "heading": "Quarter, half and full turns",
+              "text": "Stand up and face the window. Turn all the way round until you face the window again: that is a full turn. Turn only until you face the opposite wall: that is a half turn. A quarter turn is half of a half turn, like turning from facing the door to facing the wall beside it. A turn can go clockwise, the way the hands of a clock move, or anticlockwise, the other way. A quarter turn makes a right angle, the square corner of a book or a sheet of paper. We mark a right angle with a small square in its corner.",
+              "board": [
+                "full turn = 4 quarter turns          half turn = 2 quarter turns",
+                "quarter turn = a right angle, marked with a small square:  |_",
+                "clockwise ↻ (the way clock hands move)     anticlockwise ↺"
+              ],
+              "check": {
+                "question": "How many quarter turns make a full turn?",
+                "options": [
+                  "4",
+                  "2",
+                  "3"
+                ],
+                "answer": 0,
+                "explain": "Two quarter turns make a half turn, and two half turns make a full turn, so a full turn is 4 quarter turns."
+              }
+            },
+            {
+              "heading": "Degrees",
+              "text": "We measure angles in degrees, written with a small circle: 90° means 90 degrees. A full turn is 360°. A half turn is half of that: 360 ÷ 2 = 180°. A quarter turn, a right angle, is 360 ÷ 4 = 90°. People have split the full turn into 360 parts for a very long time. One reason it is useful is that 360 can be divided exactly by many numbers: 2, 3, 4, 5, 6, 8, 9, 10, 12 and more. A clock face shows this well. Its 12 hour marks split a full turn into 12 equal parts, so from one hour mark to the next is 360 ÷ 12 = 30°.",
+              "board": [
+                "full turn = 360°      half turn = 180°      quarter turn (right angle) = 90°",
+                "360 ÷ 2 = 180         360 ÷ 4 = 90",
+                "clock face: 12 equal parts → 360 ÷ 12 = 30° from one hour mark to the next"
+              ],
+              "check": {
+                "question": "How many degrees are in a half turn?",
+                "options": [
+                  "180°",
+                  "90°",
+                  "360°"
+                ],
+                "answer": 0,
+                "explain": "A full turn is 360°, and half of 360 is 180, so a half turn is 180°."
+              }
+            },
+            {
+              "heading": "Naming angles by size",
+              "text": "Angles get names by comparing them with a right angle and a straight line. An acute angle is smaller than a right angle: less than 90°. A right angle is exactly 90°. An obtuse angle is bigger than a right angle but smaller than a straight line: between 90° and 180°. A straight angle is a half turn, exactly 180°: the two arms make a straight line. A reflex angle is bigger than a straight line but smaller than a full turn: between 180° and 360°. A reflex angle is the big way round, outside the corner.",
+              "board": [
+                "acute:     less than 90°",
+                "right:     exactly 90°",
+                "obtuse:    between 90° and 180°",
+                "straight:  exactly 180°",
+                "reflex:    between 180° and 360°"
+              ],
+              "check": {
+                "question": "What type of angle is 130°?",
+                "options": [
+                  "Obtuse",
+                  "Acute",
+                  "Reflex"
+                ],
+                "answer": 0,
+                "explain": "130° is bigger than 90° and smaller than 180°, so it is obtuse."
+              }
+            },
+            {
+              "heading": "Checking with a right angle",
+              "text": "You can sort an angle without measuring it. Fold a scrap of paper in half. Then fold it again so that the folded edge lies exactly on top of itself: the corner where the two folds meet is a right angle. This is your right-angle checker. Put its corner on the vertex of an angle with one edge along one arm. If the other arm is inside the paper, the angle is acute. If it lies along the other edge, it is a right angle. If it is outside the paper, the angle is obtuse. Half a right angle is 45°, which helps you estimate: an angle a little more than half of the checker is about 50°.",
+              "board": [
+                "right-angle checker: fold paper in half, then fold the folded edge onto itself",
+                "other arm inside the checker → acute",
+                "other arm along the edge → right angle (90°)",
+                "other arm outside the checker → obtuse      half a right angle = 45°"
+              ],
+              "check": {
+                "question": "You put a right-angle checker on an angle. The other arm is outside the paper, and the two arms do not make a straight line. What type of angle is it?",
+                "options": [
+                  "Obtuse",
+                  "Acute",
+                  "A right angle"
+                ],
+                "answer": 0,
+                "explain": "The arm is outside the checker, so the angle has turned more than a right angle, and it is less than a straight line: it is between 90° and 180°, an obtuse angle."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "The minute hand of a clock moves from 12 to 3. How many degrees does it turn, and what type of angle is that?",
+              "steps": [
+                "From 12 to 3 is 3 hour marks.",
+                "Each hour mark is 360 ÷ 12 = 30°.",
+                "3 × 30 = 90°. Check: 12 to 3 is a quarter of the way round the clock, and a quarter turn is 90°."
+              ],
+              "answer": "90°, a right angle"
+            },
+            {
+              "problem": "Name each angle: 35°, 90°, 120°, 180° and 200°.",
+              "steps": [
+                "35° is less than 90°: acute.",
+                "90° is a right angle, and 120° is between 90° and 180°: obtuse.",
+                "180° is a straight angle, and 200° is between 180° and 360°: reflex."
+              ],
+              "answer": "acute, right, obtuse, straight, reflex"
+            },
+            {
+              "problem": "Rina faces north and turns clockwise through 180°. Which way does she face now?",
+              "steps": [
+                "180° is a half turn.",
+                "Clockwise from north, a quarter turn (90°) faces east and a second quarter turn faces south.",
+                "Check: a half turn always faces the opposite way, and the opposite of north is south."
+              ],
+              "answer": "South"
+            }
+          ],
+          "together": [
+            {
+              "question": "Ben faces north and turns clockwise through 270°. Which way does he face now?",
+              "options": [
+                "West",
+                "East",
+                "South"
+              ],
+              "answer": 0,
+              "explain": "270° is 3 quarter turns (3 × 90 = 270). Clockwise from north: east, then south, then west."
+            },
+            {
+              "question": "What type of angle is 300°?",
+              "options": [
+                "Reflex",
+                "Obtuse",
+                "Acute"
+              ],
+              "answer": 0,
+              "explain": "300° is bigger than 180° and smaller than 360°, so it is a reflex angle."
+            }
+          ],
+          "practice": [
+            {
+              "question": "How many degrees are in a right angle?",
+              "options": [
+                "90°",
+                "180°",
+                "45°"
+              ],
+              "answer": 0,
+              "explain": "A right angle is a quarter turn: 360 ÷ 4 = 90°."
+            },
+            {
+              "question": "How many degrees are in a full turn?",
+              "options": [
+                "360°",
+                "180°",
+                "100°"
+              ],
+              "answer": 0,
+              "explain": "A full turn is 360°: 4 right angles of 90°, and 4 × 90 = 360."
+            },
+            {
+              "question": "What type of angle is 75°?",
+              "options": [
+                "Acute",
+                "Obtuse",
+                "Reflex"
+              ],
+              "answer": 0,
+              "explain": "75° is less than 90°, so it is acute."
+            },
+            {
+              "question": "What type of angle is 95°?",
+              "options": [
+                "Obtuse",
+                "Acute",
+                "Right"
+              ],
+              "answer": 0,
+              "explain": "95° is just a little more than 90°, and less than 180°, so it is obtuse."
+            },
+            {
+              "question": "What type of angle is 190°?",
+              "options": [
+                "Reflex",
+                "Obtuse",
+                "Straight"
+              ],
+              "answer": 0,
+              "explain": "190° is more than a straight line (180°) and less than a full turn, so it is reflex."
+            },
+            {
+              "question": "At 4 o'clock, what is the smaller angle between the hands of a clock?",
+              "options": [
+                "120°",
+                "90°",
+                "150°"
+              ],
+              "answer": 0,
+              "explain": "The hands point to 12 and 4, which is 4 hour marks apart. Each is 30°, so 4 × 30 = 120°."
+            },
+            {
+              "question": "Maya faces east and turns anticlockwise through a quarter turn. Which way does she face now?",
+              "options": [
+                "North",
+                "South",
+                "West"
+              ],
+              "answer": 0,
+              "explain": "Anticlockwise is against the clock hands. A quarter turn anticlockwise from east faces north."
+            },
+            {
+              "question": "Ali says angle A is bigger than angle B because its arms are longer. Is he right?",
+              "options": [
+                "Not because of that: the size is the amount of turn",
+                "Yes: longer arms always make a bigger angle"
+              ],
+              "answer": 0,
+              "explain": "The size of an angle is the turn between the arms. Arm length does not change it, so we must compare the turns."
+            }
+          ],
+          "remember": [
+            "An angle is an amount of turn between two arms that meet at a vertex.",
+            "Full turn 360°, half turn 180°, quarter turn (right angle) 90°.",
+            "Acute < 90°; right = 90°; obtuse between 90° and 180°; straight = 180°; reflex between 180° and 360°.",
+            "Longer arms do not make a bigger angle.",
+            "On a clock, one hour mark to the next is 360 ÷ 12 = 30°."
+          ],
+          "activity": {
+            "title": "Make an angle maker",
+            "materials": [
+              "2 strips of card, about 15 cm by 2 cm",
+              "1 split pin (paper fastener)",
+              "a right-angle checker folded from scrap paper",
+              "paper and a pencil"
+            ],
+            "steps": [
+              "The adult pushes the split pin through one end of both strips and opens its legs flat at the back.",
+              "Lay the strips on top of each other: that is 0°. Turn the top strip to make a right angle, and check it with the right-angle checker.",
+              "Make an acute angle, an obtuse angle and a straight angle. Say the name of each one aloud.",
+              "Keep turning past the straight angle to make a reflex angle, then all the way round to a full turn.",
+              "The adult calls out an angle name or a turn, such as half turn or obtuse. The child makes it on the angle maker.",
+              "Find 3 angles in the room, such as the corner of a book or an open door, and say whether each is acute, right or obtuse."
+            ],
+            "safety": "The ends of a split pin are sharp: only the adult pushes it through the card, and split pins are kept away from young children, who could swallow them. Keep the angle maker away from eyes."
+          },
+          "tutor": {
+            "prepare": "2 strips of card about 15 cm by 2 cm, a split pin, a scrap of paper, a pencil and a clock face (a real clock or a drawing). Push the split pin through the card yourself. Read the pages yourself first (5 minutes).",
+            "steps": [
+              "Say: today we learn that an angle is a turn. Ask the warm-up question.",
+              "Do: stand up together and make a full turn, a half turn and a quarter turn, clockwise and then anticlockwise.",
+              "Show: two arms meeting at a vertex. Draw the same angle with short arms and long arms. Ask: which turn is bigger?",
+              "Say: a full turn is 360°, so a half turn is 180° and a right angle is 90°. Show the clock: 30° from one hour mark to the next.",
+              "Show: write the five angle names with their sizes, as on the board.",
+              "Do: fold the right-angle checker together and test three corners in the room.",
+              "Work through the examples and the together questions, then let the child do the practice alone.",
+              "Finish by making and using the angle maker."
+            ],
+            "mistakes": [
+              "Thinking longer arms make a bigger angle: open the angle maker to the same turn and lay a ruler along each arm to make it longer. The turn has not changed.",
+              "Calling any big-looking angle reflex (such as 150°): ask, is it more than a straight line? Lay a ruler along one arm to see the straight line.",
+              "Mixing up clockwise and anticlockwise: look at a real clock and move a finger the way the hands go.",
+              "Thinking a right angle must have one arm flat and one arm straight up: turn the paper. A right angle in any position is still 90°."
+            ],
+            "ifStuck": "Use only the angle maker and the right-angle checker: make an angle, then say smaller than, the same as or bigger than a right angle before using any names or numbers.",
+            "stretch": "Ask: what is the smaller angle between the hands of a clock at 5 o'clock, and the reflex angle on the other side? (5 × 30 = 150°; the reflex angle is 360 - 150 = 210°.)"
+          }
+        },
+        {
+          "id": "ma-911-c10-l2",
+          "title": "Measuring and drawing with a protractor",
+          "minutes": 40,
+          "goal": "Measure an acute or obtuse angle with a protractor by choosing the right scale, measure a reflex angle by taking the small angle from 360°, and draw an angle of a given size.",
+          "hook": "A carpenter cutting a roof beam, a designer drawing a ramp and a footballer planning a pass all need angles of the right size. Guessing is not good enough: 40° and 50° can look much the same. A protractor measures angles to the nearest degree. It has one well-known trap, and today you learn to avoid it.",
+          "warmUp": {
+            "question": "What type of angle is 140°?",
+            "options": [
+              "Obtuse",
+              "Acute",
+              "Reflex"
+            ],
+            "answer": 0,
+            "explain": "140° is between 90° and 180°, so it is obtuse."
+          },
+          "pages": [
+            {
+              "heading": "Meet the protractor",
+              "text": "Most protractors are a half circle of clear plastic. Along the straight edge is the baseline, and in its middle is a small mark, a cross or a hole: the centre. Round the curved edge are the degree marks from 0° to 180°. Look closely: there are two rows of numbers, an inner scale and an outer scale. One scale starts at 0 on the right end of the baseline and counts up going round to the left. The other starts at 0 on the left end and counts up going round to the right. So every mark has two numbers, such as 40 and 140, that add up to 180.",
+              "board": [
+                "half circle marked 0° to 180°",
+                "baseline: the straight edge      centre: the small cross or hole in its middle",
+                "TWO scales running opposite ways: every mark has two numbers",
+                "40 and 140     70 and 110     each pair adds up to 180"
+              ],
+              "check": {
+                "question": "A mark on a protractor shows 30 on one scale. What number does it show on the other scale?",
+                "options": [
+                  "150",
+                  "60",
+                  "130"
+                ],
+                "answer": 0,
+                "explain": "The two scales run in opposite directions, so the two numbers at a mark add up to 180: 180 - 30 = 150."
+              }
+            },
+            {
+              "heading": "Measuring an angle",
+              "text": "Follow the same steps every time. Put the centre of the protractor exactly on the vertex of the angle. Turn the protractor so that the baseline lies along one arm of the angle. Now find the 0 that sits on that arm. Follow the scale that starts from that 0, round the curve, until you reach the other arm. Read the number there. If the arms are too short to reach the scale, make them longer with a ruler and a sharp pencil line first: that does not change the angle.",
+              "board": [
+                "centre on the vertex",
+                "baseline along one arm",
+                "find the 0 on that arm and follow THAT scale",
+                "read where the other arm crosses the scale",
+                "short arms? extend them with a ruler first"
+              ],
+              "check": {
+                "question": "Where must the centre of the protractor go?",
+                "options": [
+                  "Exactly on the vertex",
+                  "At the end of one arm",
+                  "Anywhere along an arm"
+                ],
+                "answer": 0,
+                "explain": "The angle turns about the vertex, so the centre of the protractor must sit exactly on the vertex."
+              }
+            },
+            {
+              "heading": "Which scale? Estimate first",
+              "text": "Here is the trap. The other arm crosses both scales, so you see two numbers, for example 40 and 140. Only one is right. Before you read, decide whether the angle is acute or obtuse. Use your eyes or the right-angle checker. If the angle is acute, the answer must be less than 90, so it is 40°. If it is obtuse, the answer must be more than 90, so it is 140°. A second check: follow the scale whose 0 is on the arm along the baseline. Estimate first, every time.",
+              "board": [
+                "the other arm crosses BOTH scales: 40 and 140",
+                "ask first: acute or obtuse?",
+                "acute → the number under 90 (40°)       obtuse → the number over 90 (140°)",
+                "and follow the scale that starts at 0 on your baseline arm"
+              ],
+              "check": {
+                "question": "An angle is clearly smaller than a right angle. The protractor shows 65 and 115 where the other arm crosses. What is the angle?",
+                "options": [
+                  "65°",
+                  "115°",
+                  "180°"
+                ],
+                "answer": 0,
+                "explain": "The angle is acute, so it must be less than 90°. Of 65 and 115, only 65 is less than 90."
+              }
+            },
+            {
+              "heading": "Measuring a reflex angle",
+              "text": "A half-circle protractor only goes up to 180°, so it cannot measure a reflex angle in one go. Use the full turn instead. Measure the small angle on the other side of the two arms, the one inside the corner. A full turn is 360°, and the reflex angle and the small angle make a full turn together. So the reflex angle is 360° minus the small angle. If the small angle is 130°, the reflex angle is 360 - 130 = 230°. Check: 230 + 130 = 360. Some protractors are a full circle and can measure a reflex angle directly.",
+              "board": [
+                "reflex angle + small angle = 360°",
+                "measure the small angle: 130°",
+                "reflex angle = 360 - 130 = 230°        check: 230 + 130 = 360"
+              ],
+              "check": {
+                "question": "The small angle between two arms is 100°. What is the reflex angle on the other side?",
+                "options": [
+                  "260°",
+                  "80°",
+                  "200°"
+                ],
+                "answer": 0,
+                "explain": "The two angles make a full turn, so the reflex angle is 360 - 100 = 260°. Check: 260 + 100 = 360."
+              }
+            },
+            {
+              "heading": "Drawing an angle",
+              "text": "To draw an angle of 65°, use a sharp pencil and a ruler. Draw a straight line, one arm, about 8 cm long, and mark a dot at one end for the vertex. Put the centre of the protractor on the dot and the baseline along the line. Find the 0 on your line and follow that scale round to 65. Make a small dot at 65. Take the protractor away and join the vertex to the dot with the ruler. Write 65° inside the angle. Last, check by eye: 65° is acute, so your angle should be smaller than a right angle.",
+              "board": [
+                "draw one arm with a ruler, dot the vertex",
+                "centre on the vertex, baseline on the arm",
+                "from the 0 on your arm, count round to 65: dot",
+                "join vertex to dot with the ruler, label 65°",
+                "check by eye: 65° is acute"
+              ],
+              "check": {
+                "question": "You are drawing an angle of 120°. After drawing it, how should it look?",
+                "options": [
+                  "Bigger than a right angle",
+                  "Smaller than a right angle",
+                  "Exactly a straight line"
+                ],
+                "answer": 0,
+                "explain": "120° is between 90° and 180°, an obtuse angle, so it must be bigger than a right angle. If it looks acute, you used the wrong scale."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Measure an acute angle. The arm along the baseline sits on 0 of the inner scale, and the other arm crosses the scales at 40 and 140.",
+              "steps": [
+                "Estimate first: the angle is acute, so it is less than 90°.",
+                "Follow the inner scale from its 0: it reads 40 at the other arm.",
+                "Both checks agree: 40 is the number under 90, and it is on the scale that starts at 0 on the baseline arm."
+              ],
+              "answer": "40°"
+            },
+            {
+              "problem": "Draw an angle of 135°.",
+              "steps": [
+                "Estimate first: 135° is obtuse, more than a right angle, between 90° and 180°.",
+                "Draw one arm with a ruler and dot the vertex. Put the centre on the vertex and the baseline along the arm.",
+                "From the 0 on your arm, follow that scale round to 135 and make a dot. The other scale shows 45 at this mark.",
+                "Join the vertex to the dot. Check: the angle is bigger than a right angle, so it is right."
+              ],
+              "answer": "An obtuse angle of 135°, a right angle and half a right angle more (90 + 45 = 135)"
+            },
+            {
+              "problem": "The small angle between two arms measures 110°. What is the reflex angle?",
+              "steps": [
+                "The reflex angle and the small angle make a full turn of 360°.",
+                "360 - 110 = 250.",
+                "Check: 250 + 110 = 360, and 250° is between 180° and 360°, so it is reflex."
+              ],
+              "answer": "250°"
+            }
+          ],
+          "together": [
+            {
+              "question": "An angle is clearly bigger than a right angle. The protractor shows 70 and 110 where the other arm crosses. What is the angle?",
+              "options": [
+                "110°",
+                "70°",
+                "180°"
+              ],
+              "answer": 0,
+              "explain": "The angle is obtuse, so it must be more than 90°. Of 70 and 110, only 110 is more than 90."
+            },
+            {
+              "question": "The small angle between two arms is 150°. What is the reflex angle?",
+              "options": [
+                "210°",
+                "30°",
+                "250°"
+              ],
+              "answer": 0,
+              "explain": "360 - 150 = 210°. Check: 210 + 150 = 360."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What do you line up with one arm of the angle?",
+              "options": [
+                "The baseline of the protractor",
+                "The curved edge of the protractor",
+                "The number 90 on the protractor"
+              ],
+              "answer": 0,
+              "explain": "The centre goes on the vertex and the baseline, the straight edge through the centre, goes along one arm."
+            },
+            {
+              "question": "An acute angle crosses the scales at 35 and 145. What is the angle?",
+              "options": [
+                "35°",
+                "145°",
+                "55°"
+              ],
+              "answer": 0,
+              "explain": "An acute angle is less than 90°, so the answer is 35°."
+            },
+            {
+              "question": "An obtuse angle crosses the scales at 60 and 120. What is the angle?",
+              "options": [
+                "120°",
+                "60°",
+                "90°"
+              ],
+              "answer": 0,
+              "explain": "An obtuse angle is more than 90°, so the answer is 120°."
+            },
+            {
+              "question": "A mark on a protractor shows 25 on one scale. What does it show on the other?",
+              "options": [
+                "155",
+                "65",
+                "175"
+              ],
+              "answer": 0,
+              "explain": "The two numbers at any mark add up to 180: 180 - 25 = 155."
+            },
+            {
+              "question": "The small angle between two arms is 45°. What is the reflex angle?",
+              "options": [
+                "315°",
+                "135°",
+                "225°"
+              ],
+              "answer": 0,
+              "explain": "360 - 45 = 315°. Check: 315 + 45 = 360. (135 is 180 - 45, which is the other number on the protractor, not the reflex angle.)"
+            },
+            {
+              "question": "You draw an angle of 80° and it looks bigger than a right angle. What has most likely happened?",
+              "options": [
+                "You counted on the wrong scale and drew 100°",
+                "You drew the arms too long",
+                "Nothing: 80° is bigger than a right angle"
+              ],
+              "answer": 0,
+              "explain": "80° is acute, so it must look smaller than a right angle. At the 80 mark, the other scale shows 100, so drawing on the wrong scale gives an angle of 100°."
+            },
+            {
+              "question": "The small angle between two arms is 72°. What is the reflex angle?",
+              "options": [
+                "288°",
+                "108°",
+                "298°"
+              ],
+              "answer": 0,
+              "explain": "360 - 72 = 288°. Check: 288 + 72 = 360."
+            },
+            {
+              "question": "Leila measures an angle that is clearly acute and writes 140°. What should she write?",
+              "options": [
+                "40°, because an acute angle is less than 90°",
+                "140°, because that number is on the protractor",
+                "50°, because 140 - 90 = 50"
+              ],
+              "answer": 0,
+              "explain": "She read the wrong scale. An acute angle is less than 90°, and the number paired with 140 is 180 - 140 = 40."
+            }
+          ],
+          "remember": [
+            "Centre on the vertex, baseline along one arm.",
+            "Follow the scale that starts at 0 on that arm.",
+            "Estimate first: acute means under 90°, obtuse means over 90°.",
+            "The two numbers at a mark add up to 180, such as 40 and 140.",
+            "Reflex angle = 360° - the small angle."
+          ],
+          "activity": {
+            "title": "Estimate, then measure",
+            "materials": [
+              "a protractor and a ruler",
+              "a pencil and paper"
+            ],
+            "steps": [
+              "The adult draws 6 angles of different sizes with a ruler, including one reflex angle, and labels them A to F.",
+              "For each angle, the child first says acute, obtuse or reflex, then writes an estimate in degrees.",
+              "Measure each angle with the protractor and write the measurement beside the estimate.",
+              "Score 1 point for each estimate within 10° of the measurement.",
+              "Now swap: the child draws angles of 30°, 75°, 90°, 110° and 160°. The adult measures each one to check.",
+              "Talk about any angle where the estimate and the measurement were far apart. Was the wrong scale read?"
+            ]
+          },
+          "tutor": {
+            "prepare": "A protractor (a half circle is fine), a ruler, a sharp pencil and paper. Before the lesson, draw an angle of 40° and one of 140° to show the trap. Read the pages yourself first (5 minutes).",
+            "steps": [
+              "Ask the warm-up question.",
+              "Show: the protractor's baseline, centre and two scales. Ask: what numbers are at this mark? Do they add up to 180?",
+              "Do: measure the 40° angle together, step by step as on the board.",
+              "Say: before every reading, decide acute or obtuse. Measure the 140° angle and point to both numbers.",
+              "Show: a reflex angle. Measure the small angle and take it from 360.",
+              "Do: draw an angle of 65° together, then check it by eye.",
+              "Work through the examples and the together questions, then let the child do the practice alone.",
+              "Finish with estimate, then measure."
+            ],
+            "mistakes": [
+              "Reading the wrong scale (40° written as 140°): ask first, is it smaller or bigger than a right angle?",
+              "Putting the end of the protractor on the vertex instead of the centre: point to the small cross or hole and line it up first.",
+              "Lining up the bottom edge of the plastic instead of the baseline: on some protractors the baseline is a little above the edge. Find the line through the centre.",
+              "Taking a reflex angle from 180 instead of 360: say, the two angles together make a full turn, and a full turn is 360°."
+            ],
+            "ifStuck": "Measure only angles you made on the angle maker from lesson 1, where you already know acute or obtuse. Say the estimate aloud before the protractor goes down.",
+            "stretch": "Ask: draw a triangle with one angle of 50° and another of 60° on a 7 cm base, then measure the third angle. What do you notice? (It is about 70°; the next lessons show why the three always make 180°.)"
+          }
+        },
+        {
+          "id": "ma-911-c10-l3",
+          "title": "Angle facts: straight lines and full turns",
+          "minutes": 35,
+          "goal": "Find missing angles using the facts that angles on a straight line add up to 180°, angles round a point add up to 360° and vertically opposite angles are equal, giving a reason for each step.",
+          "hook": "Sometimes you cannot put a protractor on an angle: it may be on a plan, on a map or too big to reach. Mathematicians use angle facts instead, rules that are always true. With them you can work out an angle exactly, without measuring at all. Today you learn three of these facts.",
+          "warmUp": {
+            "question": "What is 180 - 65?",
+            "options": [
+              "115",
+              "125",
+              "15"
+            ],
+            "answer": 0,
+            "explain": "180 - 60 = 120, then 120 - 5 = 115. Check: 115 + 65 = 180."
+          },
+          "pages": [
+            {
+              "heading": "Angles on a straight line",
+              "text": "A straight line is a half turn, 180°. If another line starts from a point on the straight line, it splits the 180° into two angles. Together they still make the half turn, so they add up to 180°. If one angle is 130°, the other is 180 - 130 = 50°. This works for any number of angles that sit side by side on one side of a straight line, at the same point: they always add up to 180°.",
+              "board": [
+                "      \\",
+                "   a   \\    130°",
+                "  ______\\__________",
+                "angles on a straight line add up to 180°",
+                "a = 180 - 130 = 50°        check: 130 + 50 = 180"
+              ],
+              "check": {
+                "question": "Two angles sit side by side on a straight line. One is 70°. What is the other?",
+                "options": [
+                  "110°",
+                  "290°",
+                  "20°"
+                ],
+                "answer": 0,
+                "explain": "Angles on a straight line add up to 180°: 180 - 70 = 110°."
+              }
+            },
+            {
+              "heading": "Angles round a point",
+              "text": "If several lines start from the same point and go out in different directions, the angles between them fill a full turn all the way round the point. So angles round a point add up to 360°. To find a missing angle, add the angles you know and take the total from 360. If the angles you know are 110°, 90° and 75°, they add up to 275°, so the missing angle is 360 - 275 = 85°.",
+              "board": [
+                "angles round a point add up to 360°",
+                "known: 110° + 90° + 75° = 275°",
+                "missing angle = 360 - 275 = 85°",
+                "check: 110 + 90 + 75 + 85 = 360"
+              ],
+              "check": {
+                "question": "Three angles round a point are 100°, 120° and 80°. What is the fourth angle?",
+                "options": [
+                  "60°",
+                  "80°",
+                  "160°"
+                ],
+                "answer": 0,
+                "explain": "Add the known angles: 100 + 120 + 80 = 300. Angles round a point add up to 360°, so the fourth is 360 - 300 = 60°."
+              }
+            },
+            {
+              "heading": "Vertically opposite angles",
+              "text": "When two straight lines cross, they make 4 angles round the point where they cross. The angles opposite each other, across the point, are called vertically opposite angles, and they are always equal. Here is why. Call the angles a, b, c and d, going round: a above the crossing, b on the right, c below and d on the left. a and b are on a straight line, so a + b = 180. b and c are on the other straight line, so b + c = 180. Both a and c add to the same b to make 180, so a and c must be equal. In the same way, b and d are equal.",
+              "board": [
+                "      \\  a  /",
+                "       \\   /",
+                "   d     X     b",
+                "       /   \\",
+                "      /  c  \\",
+                "a is above, b on the right, c below, d on the left",
+                "a + b = 180 and b + c = 180, so a = c",
+                "vertically opposite angles are equal: a = c and b = d"
+              ],
+              "check": {
+                "question": "Two straight lines cross. One of the angles is 40°. What is the angle vertically opposite it?",
+                "options": [
+                  "40°",
+                  "140°",
+                  "320°"
+                ],
+                "answer": 0,
+                "explain": "Vertically opposite angles are always equal, so the opposite angle is also 40°."
+              }
+            },
+            {
+              "heading": "All four angles where lines cross",
+              "text": "Once you know one angle where two straight lines cross, you can find all four. Suppose one angle is 40°. The angle next to it is on a straight line with it, so it is 180 - 40 = 140°. The angle opposite the 40° is also 40°, and the angle opposite the 140° is also 140°. Check by adding all four: 40 + 140 + 40 + 140 = 360, which is right, because the four angles go all the way round the point.",
+              "board": [
+                "one angle: 40°",
+                "next to it (straight line): 180 - 40 = 140°",
+                "opposite angles equal: 40°, 140°, 40°, 140°",
+                "check round the point: 40 + 140 + 40 + 140 = 360 ✓"
+              ],
+              "check": {
+                "question": "Two straight lines cross and one angle is 65°. What is the angle next to it?",
+                "options": [
+                  "115°",
+                  "65°",
+                  "295°"
+                ],
+                "answer": 0,
+                "explain": "The angle next to it lies on a straight line with it: 180 - 65 = 115°. (65° is the angle opposite, not the one next to it.)"
+              }
+            },
+            {
+              "heading": "Show your reasons",
+              "text": "When you find a missing angle, write two things: the working and the reason. The reason is the angle fact you used. Write: a = 180 - 125 = 55°, angles on a straight line add up to 180°. Short reasons are fine: angles on a straight line, angles round a point, vertically opposite angles. A reason tells the reader why each step is true, and it helps you check that you used the right fact. One more fact helps too: two angles that make a right angle add up to 90°, so if one is 35°, the other is 90 - 35 = 55°.",
+              "board": [
+                "a = 180 - 125 = 55°       reason: angles on a straight line add up to 180°",
+                "b = 360 - 290 = 70°       reason: angles round a point add up to 360°",
+                "c = 48°                   reason: vertically opposite angles are equal",
+                "angles that make a right angle add up to 90°: 90 - 35 = 55°"
+              ],
+              "check": {
+                "question": "A right angle is split into two angles. One is 35°. What is the other?",
+                "options": [
+                  "55°",
+                  "145°",
+                  "65°"
+                ],
+                "answer": 0,
+                "explain": "The two angles together make a right angle, 90°: 90 - 35 = 55°."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Three angles sit side by side on a straight line: 50°, 60° and x. Find x and give a reason.",
+              "steps": [
+                "Add the known angles: 50 + 60 = 110.",
+                "Angles on a straight line add up to 180°, so x = 180 - 110 = 70°.",
+                "Check: 50 + 60 + 70 = 180."
+              ],
+              "answer": "x = 70° (angles on a straight line add up to 180°)"
+            },
+            {
+              "problem": "Four angles round a point are 90°, 135°, 70° and y. Find y and give a reason.",
+              "steps": [
+                "Add the known angles: 90 + 135 + 70 = 295.",
+                "Angles round a point add up to 360°, so y = 360 - 295 = 65°.",
+                "Check: 90 + 135 + 70 + 65 = 360."
+              ],
+              "answer": "y = 65° (angles round a point add up to 360°)"
+            },
+            {
+              "problem": "Two straight lines cross. One angle is 52°. Find the other three.",
+              "steps": [
+                "The angle opposite the 52° is 52°: vertically opposite angles are equal.",
+                "The angle next to the 52° is 180 - 52 = 128°: angles on a straight line.",
+                "The angle opposite the 128° is 128°: vertically opposite angles are equal.",
+                "Check: 52 + 128 + 52 + 128 = 360."
+              ],
+              "answer": "52°, 128° and 128°"
+            }
+          ],
+          "together": [
+            {
+              "question": "Two angles on a straight line are x and 145°. What is x?",
+              "options": [
+                "35°",
+                "45°",
+                "215°"
+              ],
+              "answer": 0,
+              "explain": "Angles on a straight line add up to 180°: 180 - 145 = 35°. Check: 35 + 145 = 180."
+            },
+            {
+              "question": "Three equal angles fill the space round a point. How big is each one?",
+              "options": [
+                "120°",
+                "60°",
+                "90°"
+              ],
+              "answer": 0,
+              "explain": "Angles round a point add up to 360°, and 360 ÷ 3 = 120°. Check: 120 + 120 + 120 = 360."
+            }
+          ],
+          "practice": [
+            {
+              "question": "Two angles on a straight line are 35° and x. What is x?",
+              "options": [
+                "145°",
+                "55°",
+                "325°"
+              ],
+              "answer": 0,
+              "explain": "Angles on a straight line add up to 180°: 180 - 35 = 145°. (55° would make a right angle, not a straight line.)"
+            },
+            {
+              "question": "Two straight lines cross. One angle is 75°. What is the angle opposite it?",
+              "options": [
+                "75°",
+                "105°",
+                "285°"
+              ],
+              "answer": 0,
+              "explain": "Vertically opposite angles are equal, so it is also 75°."
+            },
+            {
+              "question": "Two straight lines cross. One angle is 75°. What is the angle next to it?",
+              "options": [
+                "105°",
+                "75°",
+                "15°"
+              ],
+              "answer": 0,
+              "explain": "The angle next to it lies on a straight line with it: 180 - 75 = 105°."
+            },
+            {
+              "question": "Two angles round a point are 200° and x. What is x?",
+              "options": [
+                "160°",
+                "20°",
+                "180°"
+              ],
+              "answer": 0,
+              "explain": "Angles round a point add up to 360°: 360 - 200 = 160°."
+            },
+            {
+              "question": "Four equal angles fill the space round a point. How big is each one?",
+              "options": [
+                "90°",
+                "45°",
+                "120°"
+              ],
+              "answer": 0,
+              "explain": "360 ÷ 4 = 90°, so each angle is a right angle."
+            },
+            {
+              "question": "Three angles on a straight line are 40°, 90° and x. What is x?",
+              "options": [
+                "50°",
+                "230°",
+                "130°"
+              ],
+              "answer": 0,
+              "explain": "40 + 90 = 130, and 180 - 130 = 50°. Check: 40 + 90 + 50 = 180."
+            },
+            {
+              "question": "Angles round a point are 85°, 95°, 100° and x. What is x?",
+              "options": [
+                "80°",
+                "70°",
+                "100°"
+              ],
+              "answer": 0,
+              "explain": "85 + 95 + 100 = 280, and 360 - 280 = 80°. Check: 85 + 95 + 100 + 80 = 360."
+            },
+            {
+              "question": "Zoe finds a missing angle on a straight line next to 120° and writes 240°. What went wrong?",
+              "options": [
+                "She used 360 instead of 180; it is 60°",
+                "She added instead of taking away; it is 300°",
+                "Nothing: 240° is right"
+              ],
+              "answer": 0,
+              "explain": "Angles on a straight line add up to 180°, not 360°: 180 - 120 = 60°. She used the fact for angles round a point."
+            }
+          ],
+          "remember": [
+            "Angles on a straight line add up to 180°.",
+            "Angles round a point add up to 360°.",
+            "Vertically opposite angles are equal.",
+            "Angles that make a right angle add up to 90°.",
+            "Write the working and the reason: a = 180 - 125 = 55°, angles on a straight line."
+          ],
+          "activity": {
+            "title": "Crossing lines",
+            "materials": [
+              "a ruler, a protractor and a pencil",
+              "plain paper"
+            ],
+            "steps": [
+              "Draw two long straight lines with the ruler so that they cross. Label the four angles a, b, c and d, going round.",
+              "Measure all four angles and write them down.",
+              "Check: are a and c equal? Are b and d equal? Do a and b add up to 180°? Do all four add up to 360°?",
+              "Draw two more crossing lines at a different slant and check again. Small differences of 1° or 2° come from measuring.",
+              "Draw 5 lines out from one point like the spokes of a wheel. Measure every angle round the point and add them up.",
+              "The adult draws a straight line with one angle marked, such as 128°. The child works out the other angle first, then measures to check."
+            ]
+          },
+          "tutor": {
+            "prepare": "A ruler, a protractor, a sharp pencil and plain paper. Read the pages yourself first (5 minutes).",
+            "steps": [
+              "Ask the warm-up question.",
+              "Show: draw a straight line and a second line from a point on it. Ask: what turn is a straight line? So what do the two angles add up to?",
+              "Do: find a = 180 - 130 together and check by adding.",
+              "Show: lines out from one point. Say: angles round a point fill a full turn, 360°.",
+              "Show: two crossing lines. Measure all four angles and find the equal pairs. Explain why with a + b = 180 and b + c = 180.",
+              "Say: write a reason for every step. Write one example with its reason, as on the board.",
+              "Work through the examples and the together questions, then let the child do the practice alone.",
+              "Finish with crossing lines."
+            ],
+            "mistakes": [
+              "Using 360 for a straight line or 180 for a point: ask, is this a half turn or a full turn?",
+              "Thinking the angle next to an angle is equal to it (where lines cross): point out that only opposite angles are equal; neighbours add up to 180°.",
+              "Taking away only one of the known angles: add all the known angles first, then take the total away.",
+              "Leaving out the reason: ask, which fact did you use? Say it and write it."
+            ],
+            "ifStuck": "Use the angle maker from lesson 1 laid on a ruler: open it to 130° along the ruler and look at the gap left on the straight edge. Measure it: 50°.",
+            "stretch": "Ask: two angles on a straight line are such that one is twice the other. What are they? (Together they make 3 equal parts of 180°: 180 ÷ 3 = 60, so the angles are 60° and 120°. Check: 60 + 120 = 180.)"
+          }
+        },
+        {
+          "id": "ma-911-c10-l4",
+          "title": "Triangles and their angle sum",
+          "minutes": 40,
+          "goal": "Sort triangles by their sides (equilateral, isosceles, scalene) and by their angles (acute-angled, right-angled, obtuse-angled), and use the fact that the angles of a triangle add up to 180° to find a missing angle.",
+          "hook": "Look at a bridge, a roof, a bicycle frame or a crane, and you will see triangles. Builders like triangles because a triangle made of three straight bars cannot be pushed out of shape. Every triangle, from a tiny one on a page to a huge one in a bridge, shares one fact about its angles. Today you discover it for yourself.",
+          "warmUp": {
+            "question": "Three angles sit side by side on a straight line: 60°, 50° and x. What is x?",
+            "options": [
+              "70°",
+              "250°",
+              "80°"
+            ],
+            "answer": 0,
+            "explain": "Angles on a straight line add up to 180°: 60 + 50 = 110, and 180 - 110 = 70°."
+          },
+          "pages": [
+            {
+              "heading": "Triangles by their sides",
+              "text": "A triangle has 3 straight sides and 3 angles. We sort triangles by their sides. An equilateral triangle has all 3 sides equal. An isosceles triangle has 2 equal sides. A scalene triangle has no equal sides: all 3 are different lengths. On drawings, small dashes across the sides show which sides are equal: sides with the same number of dashes are the same length. The angles follow the sides. In an equilateral triangle all 3 angles are equal. In an isosceles triangle the 2 angles opposite the equal sides, often called the base angles, are equal. In a scalene triangle no two angles are equal.",
+              "board": [
+                "equilateral: 3 equal sides, 3 equal angles",
+                "isosceles:   2 equal sides, 2 equal angles (the base angles)",
+                "scalene:     no equal sides, no equal angles",
+                "dashes on sides: the same number of dashes = the same length"
+              ],
+              "check": {
+                "question": "A triangle has sides of 5 cm, 5 cm and 8 cm. What type of triangle is it?",
+                "options": [
+                  "Isosceles",
+                  "Equilateral",
+                  "Scalene"
+                ],
+                "answer": 0,
+                "explain": "Two sides are equal (5 cm and 5 cm) and the third is different, so it is isosceles."
+              }
+            },
+            {
+              "heading": "Triangles by their angles",
+              "text": "We can also sort triangles by their angles. A right-angled triangle has one right angle, marked with a small square. An obtuse-angled triangle has one obtuse angle. An acute-angled triangle has all 3 angles acute. A triangle can have a name from each list: a triangle with two equal sides and a right angle is a right-angled isosceles triangle, like a square folded in half along its diagonal. A triangle can never have two right angles or two obtuse angles, and the next pages show why.",
+              "board": [
+                "right-angled:  one angle of 90°",
+                "obtuse-angled: one angle between 90° and 180°",
+                "acute-angled:  all 3 angles less than 90°",
+                "a square folded along its diagonal → a right-angled isosceles triangle"
+              ],
+              "check": {
+                "question": "A triangle has angles of 30°, 60° and 90°. What type of triangle is it?",
+                "options": [
+                  "Right-angled",
+                  "Obtuse-angled",
+                  "Equilateral"
+                ],
+                "answer": 0,
+                "explain": "One of its angles is 90°, a right angle, so it is a right-angled triangle. (Its angles are all different, so it is also scalene.)"
+              }
+            },
+            {
+              "heading": "The angles of a triangle add up to 180°",
+              "text": "Here is a way to see the big fact. The adult cuts a large triangle of any shape out of paper. Colour each of its three corners and mark them with a dot. Tear off the three corners by hand. Lay them side by side so that the three dots meet at one point and the torn corners touch, with no gaps. The three angles make a straight line. A straight line is 180°, so the angles of the triangle add up to 180°. Try it with a long thin triangle and with a fat one: it works every time. This is true of every triangle drawn on a flat surface.",
+              "board": [
+                "tear off the 3 corners and put them together:",
+                "      a + b + c make a straight line",
+                "the angles of a triangle add up to 180°",
+                "a + b + c = 180°"
+              ],
+              "check": {
+                "question": "The three torn corners of a paper triangle are put together at one point. What do they make?",
+                "options": [
+                  "A straight line, 180°",
+                  "A right angle, 90°",
+                  "A full turn, 360°"
+                ],
+                "answer": 0,
+                "explain": "The three corners fit together to make a straight line, which shows that the angles of a triangle add up to 180°."
+              }
+            },
+            {
+              "heading": "Finding a missing angle",
+              "text": "If you know two angles of a triangle, you can always find the third. Add the two you know and take the total from 180. A triangle has angles of 50° and 60°. 50 + 60 = 110, so the third angle is 180 - 110 = 70°. Check: 50 + 60 + 70 = 180. In a right-angled triangle one angle is 90°, so the other two add up to 90°. If one of them is 35°, the other is 90 - 35 = 55°. Now you can see why a triangle cannot have two right angles: 90 + 90 = 180 already, which would leave 0° for the third angle. Two obtuse angles are each more than 90°, so together they would already make more than 180°.",
+              "board": [
+                "known: 50° and 60°     50 + 60 = 110     third = 180 - 110 = 70°",
+                "check: 50 + 60 + 70 = 180",
+                "right-angled with 35°: 90 + 35 = 125, third = 180 - 125 = 55°",
+                "two right angles? 90 + 90 = 180, leaving 0°: impossible"
+              ],
+              "check": {
+                "question": "A triangle has angles of 80° and 40°. What is the third angle?",
+                "options": [
+                  "60°",
+                  "240°",
+                  "40°"
+                ],
+                "answer": 0,
+                "explain": "80 + 40 = 120, and 180 - 120 = 60°. Check: 80 + 40 + 60 = 180."
+              }
+            },
+            {
+              "heading": "Isosceles and equilateral angles",
+              "text": "The equal angles give you a shortcut. In an equilateral triangle the 3 angles are equal, so each is 180 ÷ 3 = 60°. In an isosceles triangle the two base angles are equal. If the angle at the top, between the equal sides, is 40°, the base angles share what is left: 180 - 40 = 140, and 140 ÷ 2 = 70°. So the angles are 40°, 70° and 70°. If instead you know one base angle, say 65°, the other base angle is also 65°, and the top angle is 180 - 65 - 65 = 50°.",
+              "board": [
+                "equilateral: 180 ÷ 3 = 60° each",
+                "isosceles, top angle 40°: 180 - 40 = 140, 140 ÷ 2 = 70° each base angle",
+                "isosceles, base angle 65°: other base angle 65°, top = 180 - 130 = 50°",
+                "check: 40 + 70 + 70 = 180       65 + 65 + 50 = 180"
+              ],
+              "check": {
+                "question": "An isosceles triangle has a top angle of 80°. What is each base angle?",
+                "options": [
+                  "50°",
+                  "100°",
+                  "80°"
+                ],
+                "answer": 0,
+                "explain": "180 - 80 = 100, and the two equal base angles share it: 100 ÷ 2 = 50°. Check: 80 + 50 + 50 = 180."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A triangle has angles of 45° and 75°. Find the third angle and say what type of triangle it is by its angles.",
+              "steps": [
+                "Add the known angles: 45 + 75 = 120.",
+                "The angles of a triangle add up to 180°: 180 - 120 = 60°.",
+                "All three angles (45°, 75° and 60°) are less than 90°, so it is acute-angled. Check: 45 + 75 + 60 = 180."
+              ],
+              "answer": "60°, an acute-angled triangle"
+            },
+            {
+              "problem": "A ramp seen from the side is a right-angled triangle. The angle between the ramp and the ground is 20°. What is the third angle?",
+              "steps": [
+                "One angle is the right angle, 90°.",
+                "90 + 20 = 110.",
+                "180 - 110 = 70°. Check: 90 + 20 + 70 = 180."
+              ],
+              "answer": "70°"
+            },
+            {
+              "problem": "An isosceles triangle has a top angle of 30°. Find its base angles.",
+              "steps": [
+                "The base angles are equal and share what is left of 180°.",
+                "180 - 30 = 150.",
+                "150 ÷ 2 = 75°. Check: 30 + 75 + 75 = 180."
+              ],
+              "answer": "75° and 75°"
+            }
+          ],
+          "together": [
+            {
+              "question": "A triangle has angles of 100° and 30°. What is the third angle?",
+              "options": [
+                "50°",
+                "230°",
+                "60°"
+              ],
+              "answer": 0,
+              "explain": "100 + 30 = 130, and 180 - 130 = 50°. Check: 100 + 30 + 50 = 180."
+            },
+            {
+              "question": "An isosceles triangle has a base angle of 50°. What is its top angle?",
+              "options": [
+                "80°",
+                "50°",
+                "130°"
+              ],
+              "answer": 0,
+              "explain": "The other base angle is also 50°. 50 + 50 = 100, and 180 - 100 = 80°."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What size is each angle of an equilateral triangle?",
+              "options": [
+                "60°",
+                "90°",
+                "45°"
+              ],
+              "answer": 0,
+              "explain": "The 3 angles are equal and add up to 180°: 180 ÷ 3 = 60°."
+            },
+            {
+              "question": "A triangle has sides of 4 cm, 6 cm and 7 cm. What type is it?",
+              "options": [
+                "Scalene",
+                "Isosceles",
+                "Equilateral"
+              ],
+              "answer": 0,
+              "explain": "All three sides are different lengths, so it is scalene."
+            },
+            {
+              "question": "A triangle has angles of 70° and 60°. What is the third angle?",
+              "options": [
+                "50°",
+                "130°",
+                "60°"
+              ],
+              "answer": 0,
+              "explain": "70 + 60 = 130, and 180 - 130 = 50°."
+            },
+            {
+              "question": "A right-angled triangle has another angle of 62°. What is the third angle?",
+              "options": [
+                "28°",
+                "38°",
+                "118°"
+              ],
+              "answer": 0,
+              "explain": "90 + 62 = 152, and 180 - 152 = 28°. Check: 90 + 62 + 28 = 180."
+            },
+            {
+              "question": "A triangle has angles of 20° and 30°. What type of triangle is it by its angles?",
+              "options": [
+                "Obtuse-angled",
+                "Acute-angled",
+                "Right-angled"
+              ],
+              "answer": 0,
+              "explain": "The third angle is 180 - 50 = 130°, which is obtuse, so the triangle is obtuse-angled."
+            },
+            {
+              "question": "An isosceles triangle has a top angle of 50°. What is each base angle?",
+              "options": [
+                "65°",
+                "130°",
+                "50°"
+              ],
+              "answer": 0,
+              "explain": "180 - 50 = 130, and 130 ÷ 2 = 65°. Check: 50 + 65 + 65 = 180."
+            },
+            {
+              "question": "Can a triangle have angles of 100° and 90°?",
+              "options": [
+                "No, they already add up to more than 180°",
+                "Yes, if the third angle is very small",
+                "Yes, if the triangle is isosceles"
+              ],
+              "answer": 0,
+              "explain": "100 + 90 = 190, which is already more than 180°, so there is no angle left for the third corner."
+            },
+            {
+              "question": "Priya says the angles of a big triangle add up to more than the angles of a small triangle. Is she right?",
+              "options": [
+                "No, every triangle's angles add up to 180°",
+                "Yes, bigger triangles have bigger angles"
+              ],
+              "answer": 0,
+              "explain": "The size of an angle is an amount of turn, not a length. Torn corners of any triangle make a straight line, 180°."
+            }
+          ],
+          "remember": [
+            "Equilateral: 3 equal sides and 3 angles of 60°.",
+            "Isosceles: 2 equal sides and 2 equal base angles. Scalene: no equal sides.",
+            "Right-angled, obtuse-angled and acute-angled describe the angles.",
+            "The angles of a triangle add up to 180°.",
+            "Missing angle = 180° - the two angles you know."
+          ],
+          "activity": {
+            "title": "Tear the corners, then draw an equilateral triangle",
+            "materials": [
+              "3 paper triangles of different shapes, cut out beforehand by the adult",
+              "coloured pencils and a sheet of paper",
+              "a ruler, a sharp pencil and a pair of compasses",
+              "a protractor"
+            ],
+            "steps": [
+              "Colour the three corners of a paper triangle in three colours and put a dot in each corner.",
+              "Tear off the three corners by hand. Put them together with the dots meeting at one point. Do they make a straight line? Do the same with the other two triangles.",
+              "With the adult watching, draw a straight line 6 cm long with the ruler. Label its ends A and B.",
+              "Open the compasses to 6 cm. Put the point on A and draw an arc above the line. Without changing the compasses, put the point on B and draw an arc that crosses the first one. Mark the crossing C.",
+              "Join A to C and B to C with the ruler. Measure all three sides (6 cm each) and all three angles (60° each).",
+              "Add the three angles you measured. Is the total 180°, or within a degree or two of it?"
+            ],
+            "safety": "Only the adult cuts the paper triangles with scissors, before the lesson; the child only tears paper by hand. The point of a pair of compasses is sharp: the adult uses it, or the child uses it only with the adult watching, keeping the point on the paper and away from faces and fingers, and the adult puts the compasses away straight after."
+          },
+          "tutor": {
+            "prepare": "Before the lesson, cut out 3 paper triangles of different shapes (a long thin one, a right-angled one and a fat one); only you use the scissors. Coloured pencils, paper, a ruler, a sharp pencil, a protractor and a pair of compasses, which you hand over only while you watch. Read the pages yourself first (5 minutes).",
+            "steps": [
+              "Ask the warm-up question.",
+              "Show: draw an equilateral, an isosceles and a scalene triangle, with dashes on the equal sides. Ask: what is the same about each, and what is different?",
+              "Show: a right-angled, an obtuse-angled and an acute-angled triangle. Ask: can one triangle be isosceles and right-angled?",
+              "Do: tear the corners of a paper triangle together and lay them on a straight line. Say: the angles of a triangle add up to 180°.",
+              "Do: find the missing angle for 50° and 60° together, then check by adding.",
+              "Show: an isosceles triangle with a top angle of 40°. Find the base angles together.",
+              "Work through the examples and the together questions, then let the child do the practice alone.",
+              "Finish with the activity, watching closely while the compasses are in use."
+            ],
+            "mistakes": [
+              "Taking only one known angle from 180: add the two known angles first, then take the total away.",
+              "Using 360 for a triangle: tear the corners again. They make a straight line, not a full turn.",
+              "Halving the wrong number in an isosceles triangle (40 ÷ 2 = 20 for each base angle): say, first take the top angle from 180, then share what is left.",
+              "Thinking the equal angles are any two angles: say, the equal angles are opposite the equal sides. Point to the sides with dashes."
+            ],
+            "ifStuck": "Work only with the torn corners for a while: tear a new triangle, measure two corners with the protractor, guess the third, then measure it to check.",
+            "stretch": "Ask: one angle of an isosceles triangle is 100°. What are the other two, and why can the 100° not be a base angle? (The other two are 40° each, because 180 - 100 = 80 and 80 ÷ 2 = 40. Two base angles of 100° would already make 200°, more than 180°.)"
+          }
+        },
+        {
+          "id": "ma-911-c10-l5",
+          "title": "Special quadrilaterals",
+          "minutes": 40,
+          "goal": "Name and describe the square, rectangle, parallelogram, rhombus, trapezium and kite by their sides and angles, and use the fact that the angles of a quadrilateral add up to 360° to find a missing angle.",
+          "hook": "Doors, windows, tiles, kites in the sky, the sides of a ramp and the floor plan of a room are all shapes with four sides. Some of them have their own names because they have special sides or angles. Knowing these names and facts lets you describe a shape exactly, so another person can draw it without seeing it.",
+          "warmUp": {
+            "question": "What do the angles of a triangle add up to?",
+            "options": [
+              "180°",
+              "360°",
+              "90°"
+            ],
+            "answer": 0,
+            "explain": "Tear the corners off any triangle and they make a straight line: 180°."
+          },
+          "pages": [
+            {
+              "heading": "Quadrilaterals and parallel lines",
+              "text": "A quadrilateral is any flat shape with 4 straight sides and 4 angles. To sort quadrilaterals we need two words about lines. Parallel lines always stay the same distance apart and never meet, however far you draw them, like the two rails of a railway track or the two long edges of a ruler. On drawings, parallel sides are marked with small arrows: sides with the same arrows are parallel. Perpendicular lines meet at a right angle, like the corner of a page.",
+              "board": [
+                "quadrilateral: 4 straight sides, 4 angles",
+                "parallel: always the same distance apart, never meet     ═══  marked with arrows >",
+                "perpendicular: meet at a right angle   |_"
+              ],
+              "check": {
+                "question": "Which pair of lines is parallel?",
+                "options": [
+                  "The two rails of a straight railway track",
+                  "The two hands of a clock at 3 o'clock",
+                  "Two roads that cross at a crossroads"
+                ],
+                "answer": 0,
+                "explain": "The rails of a straight track always stay the same distance apart and never meet, so they are parallel. Clock hands at 3 o'clock meet at a right angle."
+              }
+            },
+            {
+              "heading": "Square and rectangle",
+              "text": "A rectangle has 4 right angles. Its opposite sides are equal and parallel. A square has 4 right angles too, and all 4 of its sides are equal. So a square is a special kind of rectangle: it has everything a rectangle has, and its sides are all equal as well. That is why every square is a rectangle, but not every rectangle is a square. A door is usually a rectangle that is not a square; many floor tiles are squares.",
+              "board": [
+                "rectangle: 4 right angles, opposite sides equal and parallel",
+                "square:    4 right angles, all 4 sides equal, opposite sides parallel",
+                "every square is a rectangle; not every rectangle is a square"
+              ],
+              "check": {
+                "question": "Is every square also a rectangle?",
+                "options": [
+                  "Yes, it has 4 right angles and equal opposite sides",
+                  "No, because its sides are all the same length",
+                  "Only if it is turned on its side"
+                ],
+                "answer": 0,
+                "explain": "A rectangle needs 4 right angles and equal opposite sides. A square has both, and its sides are all equal too, so it is a special rectangle."
+              }
+            },
+            {
+              "heading": "Parallelogram and rhombus",
+              "text": "A parallelogram has two pairs of parallel sides. It looks like a rectangle that has been pushed over. Its opposite sides are equal, and its opposite angles are equal. Two angles next to each other, along one side, add up to 180°. A rhombus is a parallelogram with all 4 sides equal, like a square pushed over. Its opposite angles are equal too. A rectangle and a square are also parallelograms, because their opposite sides are parallel, and a square is also a rhombus.",
+              "board": [
+                "parallelogram: 2 pairs of parallel sides, opposite sides equal, opposite angles equal",
+                "angles next to each other add up to 180°:  70° and 110°",
+                "rhombus: a parallelogram with all 4 sides equal",
+                "a square is a special rhombus; rectangles and squares are parallelograms"
+              ],
+              "check": {
+                "question": "A parallelogram has one angle of 70°. What is the angle opposite it?",
+                "options": [
+                  "70°",
+                  "110°",
+                  "290°"
+                ],
+                "answer": 0,
+                "explain": "Opposite angles of a parallelogram are equal, so the angle opposite is also 70°. The angles next to it are 180 - 70 = 110°."
+              }
+            },
+            {
+              "heading": "Trapezium and kite",
+              "text": "A trapezium has exactly one pair of parallel sides. Many lampshades and the sides of some bags have this shape. In this book a trapezium has exactly one pair; some books say at least one pair, and in the United States the shape is called a trapezoid. A kite has two pairs of equal sides, but the equal sides are next to each other, not opposite: two short sides at the top and two long sides at the bottom, like a toy kite. A kite has one pair of equal angles, the angles between a short side and a long side. A kite's two diagonals cross at a right angle.",
+              "board": [
+                "trapezium: exactly one pair of parallel sides (US: trapezoid)",
+                "kite: 2 pairs of equal sides, the equal sides NEXT to each other",
+                "kite: one pair of equal angles, where a short side meets a long side",
+                "kite: the diagonals cross at a right angle"
+              ],
+              "check": {
+                "question": "A quadrilateral has exactly one pair of parallel sides. What is it called?",
+                "options": [
+                  "A trapezium",
+                  "A parallelogram",
+                  "A kite"
+                ],
+                "answer": 0,
+                "explain": "A trapezium has exactly one pair of parallel sides. A parallelogram has two pairs, and a kite is described by its equal sides next to each other."
+              }
+            },
+            {
+              "heading": "The angles of a quadrilateral add up to 360°",
+              "text": "Draw any quadrilateral and draw one diagonal, a straight line from one corner to the opposite corner. The diagonal cuts the quadrilateral into 2 triangles. The angles of each triangle add up to 180°, and together the angles of the 2 triangles make up exactly the 4 angles of the quadrilateral. So the angles of a quadrilateral add up to 2 × 180 = 360°. Check with a rectangle: 4 right angles make 4 × 90 = 360°. To find a missing angle, add the three you know and take the total from 360.",
+              "board": [
+                "one diagonal → 2 triangles → 2 × 180° = 360°",
+                "the angles of a quadrilateral add up to 360°",
+                "rectangle: 90 + 90 + 90 + 90 = 360 ✓",
+                "missing angle: 80 + 95 + 110 = 285, 360 - 285 = 75°"
+              ],
+              "check": {
+                "question": "A quadrilateral has angles of 90°, 90° and 120°. What is the fourth angle?",
+                "options": [
+                  "60°",
+                  "90°",
+                  "120°"
+                ],
+                "answer": 0,
+                "explain": "90 + 90 + 120 = 300, and 360 - 300 = 60°. Check: 90 + 90 + 120 + 60 = 360."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A quadrilateral has angles of 80°, 95° and 110°. Find the fourth angle.",
+              "steps": [
+                "Add the three known angles: 80 + 95 + 110 = 285.",
+                "The angles of a quadrilateral add up to 360°: 360 - 285 = 75°.",
+                "Check: 80 + 95 + 110 + 75 = 360."
+              ],
+              "answer": "75°"
+            },
+            {
+              "problem": "A parallelogram has one angle of 65°. Find the other three angles.",
+              "steps": [
+                "The opposite angle is also 65°: opposite angles of a parallelogram are equal.",
+                "An angle next to the 65° is 180 - 65 = 115°, and the angle opposite that is also 115°.",
+                "Check: 65 + 115 + 65 + 115 = 360."
+              ],
+              "answer": "65°, 115° and 115°"
+            },
+            {
+              "problem": "A kite has its two equal angles of 100° each, and a third angle of 110°. Find the fourth angle.",
+              "steps": [
+                "Add the three known angles: 100 + 100 + 110 = 310.",
+                "The angles of a quadrilateral add up to 360°: 360 - 310 = 50°.",
+                "Check: 100 + 100 + 110 + 50 = 360."
+              ],
+              "answer": "50°"
+            }
+          ],
+          "together": [
+            {
+              "question": "Which quadrilateral has 4 equal sides but need not have any right angles?",
+              "options": [
+                "A rhombus",
+                "A rectangle",
+                "A trapezium"
+              ],
+              "answer": 0,
+              "explain": "A rhombus has 4 equal sides and looks like a square pushed over, so its angles need not be right angles. A rectangle always has 4 right angles."
+            },
+            {
+              "question": "A quadrilateral has angles of 85°, 95° and 100°. What is the fourth angle?",
+              "options": [
+                "80°",
+                "90°",
+                "70°"
+              ],
+              "answer": 0,
+              "explain": "85 + 95 + 100 = 280, and 360 - 280 = 80°. Check: 85 + 95 + 100 + 80 = 360."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What do the angles of a quadrilateral add up to?",
+              "options": [
+                "360°",
+                "180°",
+                "400°"
+              ],
+              "answer": 0,
+              "explain": "A diagonal splits a quadrilateral into 2 triangles, and 2 × 180 = 360°."
+            },
+            {
+              "question": "A shape has 4 right angles and opposite sides equal, but not all 4 sides equal. What is it?",
+              "options": [
+                "A rectangle",
+                "A square",
+                "A rhombus"
+              ],
+              "answer": 0,
+              "explain": "4 right angles with equal opposite sides is a rectangle. A square would need all 4 sides equal."
+            },
+            {
+              "question": "Which quadrilateral has two pairs of equal sides that are next to each other?",
+              "options": [
+                "A kite",
+                "A parallelogram",
+                "A rectangle"
+              ],
+              "answer": 0,
+              "explain": "In a kite the equal sides are next to each other. In a parallelogram and a rectangle the equal sides are opposite each other."
+            },
+            {
+              "question": "A quadrilateral has angles of 90°, 80° and 100°. What is the fourth angle?",
+              "options": [
+                "90°",
+                "80°",
+                "100°"
+              ],
+              "answer": 0,
+              "explain": "90 + 80 + 100 = 270, and 360 - 270 = 90°."
+            },
+            {
+              "question": "A parallelogram has one angle of 120°. What is an angle next to it?",
+              "options": [
+                "60°",
+                "120°",
+                "240°"
+              ],
+              "answer": 0,
+              "explain": "Angles next to each other in a parallelogram add up to 180°: 180 - 120 = 60°."
+            },
+            {
+              "question": "A rhombus has two opposite angles of 50° each. What are the other two angles?",
+              "options": [
+                "130° each",
+                "50° each",
+                "260° each"
+              ],
+              "answer": 0,
+              "explain": "50 + 50 = 100, and 360 - 100 = 260. The other two opposite angles are equal: 260 ÷ 2 = 130° each. Check: 50 + 130 = 180."
+            },
+            {
+              "question": "Which statement is true?",
+              "options": [
+                "Every square is a rhombus",
+                "Every rhombus is a square",
+                "Every rectangle is a square"
+              ],
+              "answer": 0,
+              "explain": "A square has 4 equal sides and two pairs of parallel sides, so it is a rhombus. A rhombus need not have right angles, so it need not be a square."
+            },
+            {
+              "question": "Sam says the angles of a quadrilateral add up to 180°, like a triangle. What would you tell him?",
+              "options": [
+                "A diagonal makes 2 triangles, so it is 360°",
+                "He is right: every shape is 180°",
+                "It depends on how long the sides are"
+              ],
+              "answer": 0,
+              "explain": "A diagonal cuts a quadrilateral into 2 triangles, each with 180°, so the 4 angles add up to 2 × 180 = 360°. Check with a rectangle: 4 × 90 = 360."
+            }
+          ],
+          "remember": [
+            "A quadrilateral has 4 straight sides; its angles add up to 360°.",
+            "Rectangle: 4 right angles. Square: 4 right angles and 4 equal sides.",
+            "Parallelogram: 2 pairs of parallel sides, opposite angles equal. Rhombus: a parallelogram with 4 equal sides.",
+            "Trapezium: exactly one pair of parallel sides. Kite: 2 pairs of equal sides next to each other.",
+            "Every square is a rectangle and a rhombus."
+          ],
+          "activity": {
+            "title": "Quadrilateral sort",
+            "materials": [
+              "squared paper or dot paper",
+              "a ruler, a pencil and a protractor",
+              "6 small cards"
+            ],
+            "steps": [
+              "On squared paper, draw one of each: a square, a rectangle, a parallelogram, a rhombus, a trapezium and a kite. Use the grid lines and dots to make sides equal and parallel.",
+              "Mark the equal sides with dashes, the parallel sides with arrows and the right angles with small squares.",
+              "Measure the 4 angles of each shape and add them up. Is each total 360°, or within a few degrees of it?",
+              "Write each shape's name on a card. The adult turns a card over and describes the shape without saying its name; the child points to the drawing.",
+              "Swap: the child describes a shape using only the words sides, equal, parallel and right angle, and the adult guesses it."
+            ]
+          },
+          "tutor": {
+            "prepare": "Squared paper or dot paper, a ruler, a pencil, a protractor and 6 small cards. Read the pages yourself first (5 minutes).",
+            "steps": [
+              "Ask the warm-up question.",
+              "Show: two parallel lines and two perpendicular lines. Ask: where do you see parallel lines in this room?",
+              "Show: draw a rectangle and a square. Ask: why is every square a rectangle?",
+              "Show: draw a parallelogram and a rhombus. Mark the parallel sides with arrows and the equal sides with dashes.",
+              "Show: draw a trapezium and a kite. Ask: how are the equal sides of a kite different from those of a parallelogram?",
+              "Do: draw a quadrilateral, draw one diagonal and say: two triangles, so 2 × 180 = 360°. Find a missing angle together.",
+              "Work through the examples and the together questions, then let the child do the practice alone.",
+              "Finish with the quadrilateral sort."
+            ],
+            "mistakes": [
+              "Thinking a square is not a rectangle: list what a rectangle needs (4 right angles, equal opposite sides) and tick each one for the square.",
+              "Calling a rhombus a diamond and not knowing its properties: say, a rhombus has 4 equal sides and 2 pairs of parallel sides; diamond is an everyday word, not the maths name.",
+              "Using 180° for a quadrilateral: draw the diagonal and count the triangles.",
+              "Mixing up kite and rhombus: a rhombus has all 4 sides equal; a kite has two short sides together and two long sides together."
+            ],
+            "ifStuck": "Work only with rectangles and squares first, measuring the sides and checking the corners with a right-angle checker. Then push a rectangle over by drawing it again on dot paper with sloping sides: it becomes a parallelogram.",
+            "stretch": "Ask: a trapezium has angles of 60° and 60° at its two bottom corners, and its top two angles are equal. What are they? (60 + 60 = 120, 360 - 120 = 240, and 240 ÷ 2 = 120° each. Check: 60 + 60 + 120 + 120 = 360.)"
+          }
+        }
+      ],
+      "test": [
+        {
+          "question": "What type of angle is 165°?",
+          "options": [
+            "Obtuse",
+            "Reflex",
+            "Acute"
+          ],
+          "answer": 0,
+          "explain": "165° is more than 90° and less than 180°, so it is obtuse."
+        },
+        {
+          "question": "At 2 o'clock, what is the smaller angle between the hands of a clock?",
+          "options": [
+            "60°",
+            "30°",
+            "120°"
+          ],
+          "answer": 0,
+          "explain": "The hands point to 12 and 2, which are 2 hour marks apart. Each hour mark is 360 ÷ 12 = 30°, so 2 × 30 = 60°."
+        },
+        {
+          "question": "An angle is clearly bigger than a right angle. Where the other arm crosses, the protractor shows 55 and 125. What is the angle?",
+          "options": [
+            "125°",
+            "55°",
+            "235°"
+          ],
+          "answer": 0,
+          "explain": "An obtuse angle is more than 90°, so of the two numbers it must be 125°. (55 + 125 = 180, as every pair of readings does.)"
+        },
+        {
+          "question": "The small angle between two arms is 125°. What is the reflex angle?",
+          "options": [
+            "235°",
+            "55°",
+            "245°"
+          ],
+          "answer": 0,
+          "explain": "The two angles make a full turn: 360 - 125 = 235°. Check: 235 + 125 = 360."
+        },
+        {
+          "question": "Two angles on a straight line are 48° and x. What is x?",
+          "options": [
+            "132°",
+            "42°",
+            "312°"
+          ],
+          "answer": 0,
+          "explain": "Angles on a straight line add up to 180°: 180 - 48 = 132°. Check: 48 + 132 = 180."
+        },
+        {
+          "question": "Angles round a point are 140°, 90° and x. What is x?",
+          "options": [
+            "130°",
+            "50°",
+            "220°"
+          ],
+          "answer": 0,
+          "explain": "140 + 90 = 230, and angles round a point add up to 360°: 360 - 230 = 130°."
+        },
+        {
+          "question": "Two straight lines cross. One angle is 110°. What are the other three angles?",
+          "options": [
+            "70°, 110° and 70°",
+            "110°, 110° and 110°",
+            "70°, 70° and 70°"
+          ],
+          "answer": 0,
+          "explain": "The angle opposite is 110° (vertically opposite angles are equal). The two angles next to it are 180 - 110 = 70° each. Check: 110 + 70 + 110 + 70 = 360."
+        },
+        {
+          "question": "A triangle has sides of 7 cm, 7 cm and 7 cm. What type of triangle is it?",
+          "options": [
+            "Equilateral",
+            "Right-angled",
+            "Scalene"
+          ],
+          "answer": 0,
+          "explain": "All three sides are equal, so it is equilateral, and each of its angles is 60°."
+        },
+        {
+          "question": "A triangle has angles of 55° and 65°. What is the third angle?",
+          "options": [
+            "60°",
+            "70°",
+            "240°"
+          ],
+          "answer": 0,
+          "explain": "55 + 65 = 120, and the angles of a triangle add up to 180°: 180 - 120 = 60°."
+        },
+        {
+          "question": "An isosceles triangle has a top angle of 70°. What is each base angle?",
+          "options": [
+            "55°",
+            "70°",
+            "110°"
+          ],
+          "answer": 0,
+          "explain": "180 - 70 = 110, and the two equal base angles share it: 110 ÷ 2 = 55°. Check: 70 + 55 + 55 = 180."
+        },
+        {
+          "question": "Which quadrilateral has two pairs of parallel sides, all 4 sides equal and no right angles?",
+          "options": [
+            "A rhombus",
+            "A square",
+            "A trapezium"
+          ],
+          "answer": 0,
+          "explain": "Two pairs of parallel sides and 4 equal sides make a rhombus. A square also has right angles, and a trapezium has only one pair of parallel sides."
+        },
+        {
+          "question": "A quadrilateral has angles of 70°, 120° and 100°. What is the fourth angle?",
+          "options": [
+            "70°",
+            "90°",
+            "170°"
+          ],
+          "answer": 0,
+          "explain": "70 + 120 + 100 = 290, and the angles of a quadrilateral add up to 360°: 360 - 290 = 70°. Check: 70 + 120 + 100 + 70 = 360."
+        }
+      ]
     },
     {
       "id": "ma-911-c11",
