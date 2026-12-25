@@ -1214,3 +1214,50 @@ Please check, as a reviewer (Gujarati):
       લોકો (also a boy's name and the word for opposite); fog and mist both ધુમ્મસ; the USGS wording; absolute water
       scarcity પાણીની અતિશય અછત; millets બાજરી-જુવાર જેવાં જાડાં ધાન્ય; population momentum વસ્તીની ગતિ; remittances
       રેમિટન્સ; the slogans મોડું, લાંબું, ઓછું and બે પર અટકો.
+
+### Round 32: chapter 9 of every book, and the contents of the twelve new chapters
+
+Round 32 translated chapter 9 of every book in both languages (19 per language; geography 3-5 has 8 chapters,
+D-210) and the contents of the twelve new English chapters (history and geography 6-17 chapter 10, maths and science
+6-11 chapter 10, D-208). Every file was drafted by one helper and rechecked by another, who worked every question
+again (notes in `docs/research/course-checks/notes-r32-tr-*.md` and `notes-r32-toc-*.md`). English slips the
+translators and rechecks found were fixed in the English first (D-211). Done:
+
+- [x] Checks where a key word shows its own answer now ask with the English word, glossed once on the page (D-206):
+      exothermic (Gujarati science 15-17), meander (Hindi geography 9-11, विसर्प shows सर्प), tributary, estuary,
+      delta, floodplain and meander (Gujarati geography 9-11), containment, deterrence and quarantine (history
+      15-17 in both languages), the Sino-Soviet split (Gujarati).
+- [x] No question gives its answer away by grammar: which piece became in which form (science 15-17, also in the
+      English), who was Malintzin asked without a gendered verb, What was X asked as X એટલે શું.
+- [x] One word each: Hindi liquid तरल (science 15-17), leaf पत्ती; Gujarati lamp લૅમ્પ (science 3-5 contents),
+      expand with both senses (house glossary), mean rate મધ્યક દર as the science book writes it, friar ફ્રાયર as
+      history 12-14 chapter 4, Byzantion बाइज़ेंटियोन / બાયઝેન્ટિયોન as chapter 8, Amara આમારા as the book,
+      Thames થેમ્સ, Cuba ક્યૂબા; U Thant the acting Secretary-General कार्यवाहक महासचिव.
+
+Please check, as a reviewer (Hindi):
+
+- [ ] maths and science: शून्यवाँ पद (zero term, coined); ऊँचाई बटा आड़ी दूरी (rise over run); मध्याह्न for midday;
+      बीता हुआ कल / आने वाला कल; छलाँग लगाकर गिनना (skip counting); तरल for the state symbol (l) (NCERT writes द्रव);
+      अग्र / पश्च अभिक्रिया; गतिक (dynamic); चट्टानी नमक (rock salt); प्रभाजक स्तंभ (NCERT may write प्रभाजी स्तंभ);
+      ऊँचा / नीचा सुर for pitch; कुचालक for insulator.
+- [ ] history: legend किंवदंती (history 9-11 chapter 3 writes दंतकथा); N बटा 10 हिस्सा for 9 in 10; लेटीन पाल,
+      कैरक, क्वाड्रंट, सामूतिरी (ज़ामोरिन); the Hindi name of the slave-trade database; परंपरावादी and
+      उत्तर-संशोधनवादी (orthodox, post-revisionist); माओ ज़ेदोंग, इमरे नाज, लेख़ वावेन्सा.
+- [ ] geography: उलुरु, अनांगु, माओरी; बजरे (barges); एबोरिजिनल (आदिवासी); Antarctica masculine; मेडेलिन, वोबान,
+      कूरीतिबा; प्रमाणित संचित कोष (proven reserves); दहलीज़ जनसंख्या (threshold population); शहरी समूह (urban
+      agglomeration); चचेरा भाई for Amara's cousin (the English gives no gender).
+
+Please check, as a reviewer (Gujarati):
+
+- [ ] maths and science: ઋણ ગુણાકાર વ્યસ્ત (negative reciprocal); શૂન્યમું પદ (coined); ચડાણ ભાગ્યા દોડ (rise over
+      run); X am/pm વાળો સમય as an option form; ગાંઠની રીત (knuckle method); દ્રાવ્ય for both solute and soluble;
+      ગાળેલું પ્રવાહી (filtrate); સંઘનક (GSEB may write કન્ડેન્સર); વિસ્તરણ પામવું; મધ્યક દર beside the maths
+      સરેરાશ દર; ઉષ્માક્ષેપક / ઉષ્માશોષક; ટેકરો for the hump of a reaction profile.
+- [ ] history: કોફી નામનો એક છોકરો (Kofi, also coffee); arena અખાડો; aqua words; tribute ખંડણી and ransom
+      છુટકારાની કિંમત (chapter 3 wrote ransom ખંડણી); ભોમિયો (ship's pilot); લૅટિન સઢ; હાતુએ, માલિન્ત્સિન,
+      તોર્દેસિયાસ; નિયંત્રણ-નીતિ, પ્રતિરોધ, દરિયાઈ ઘેરો; લાખો for hundreds of thousands of soldiers.
+- [ ] geography: Yangtze યાંગ્ત્સે (geography 15-17 writes યાંગત્સે); ઍબોરિજિનલ, અનાંગુ, ઉલુરુ, માઓરી; ટ્રિબ્યુટરી
+      and મીઍન્ડર as the Gujarati spellings of the English words; erosion ધોવાણ; run-off સપાટી પરનું વહેણ (asked
+      with the Gujarati word in chapters 8 and 9; a leftover); tailings ખાણનો કાદવ-કચરો; threshold population
+      થ્રેશોલ્ડ વસ્તી; security of tenure કબજાની સલામતી; પિતરાઈ સગું for a cousin; મેડેલિન, કુરિતિબા; fact file
+      હકીકત-ફાઇલ (geography 15-17 chapter 3 writes માહિતી-ફાઇલ).
