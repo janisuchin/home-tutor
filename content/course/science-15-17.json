@@ -11581,43 +11581,55 @@
       "words": [
         {
           "word": "symbol equation",
-          "meaning": ""
+          "meaning": "an equation that shows a reaction with chemical formulae, such as 2H₂ + O₂ → 2H₂O, with the same number of each kind of atom on both sides"
         },
         {
           "word": "state symbol",
-          "meaning": ""
+          "meaning": "letters in brackets after a formula that show its state: (s) solid, (l) liquid, (g) gas and (aq) dissolved in water"
         },
         {
           "word": "relative formula mass",
-          "meaning": ""
+          "meaning": "Mr: the total of the relative atomic masses of all the atoms in a formula, such as 18 for H₂O"
         },
         {
           "word": "mole",
-          "meaning": ""
+          "meaning": "the amount of a substance that contains 6.02 × 10²³ particles; one mole has a mass in grams equal to its Ar or Mr"
         },
         {
           "word": "exothermic",
-          "meaning": ""
+          "meaning": "describes a reaction that transfers energy to the surroundings, so the surroundings get warmer"
         },
         {
           "word": "endothermic",
-          "meaning": ""
+          "meaning": "describes a reaction that takes in energy from the surroundings, so the surroundings get colder"
+        },
+        {
+          "word": "reaction profile",
+          "meaning": "a diagram of the energy of the reactants and the products, showing the activation energy and the overall energy change"
         },
         {
           "word": "activation energy",
-          "meaning": ""
+          "meaning": "the smallest amount of energy that particles must have when they collide for them to react"
         },
         {
           "word": "rate",
-          "meaning": ""
+          "meaning": "how fast a reactant is used up or a product is made, such as grams per second or cm³ per second"
+        },
+        {
+          "word": "collision theory",
+          "meaning": "the idea that particles react only when they collide with at least the activation energy"
         },
         {
           "word": "catalyst",
-          "meaning": ""
+          "meaning": "a substance that speeds up a reaction without being used up, by giving it a route with a lower activation energy"
+        },
+        {
+          "word": "reversible reaction",
+          "meaning": "a reaction that can go both ways: the products can react to make the reactants again, shown by the sign ⇌"
         },
         {
           "word": "equilibrium",
-          "meaning": ""
+          "meaning": "the state of a reversible reaction in a closed system when the forward and backward reactions go at the same rate, so the amounts stay the same"
         }
       ],
       "boards": [
@@ -11654,8 +11666,1644 @@
       "steps": [
         "sf-equations"
       ],
-      "hardPart": "Students change the small numbers inside formulae to balance an equation and think a catalyst gets used up.",
-      "teachTip": "Drop half an antacid tablet into cold water and into warm water, then a crushed half, timing the fizzing each time, and time how long baking soda and vinegar take to blow up a balloon with different amounts of vinegar."
+      "hardPart": "Students change the small numbers inside formulae to balance an equation, think that mass is lost when a gas escapes, and think a catalyst gets used up.",
+      "teachTip": "On a tray, with an adult beside you, add a level spoon of bicarbonate of soda to vinegar in open plastic cups: weigh the cup before and after on a kitchen scale, then time the fizzing with cold and warm vinegar and with full-strength and half-strength vinegar. Never put a lid, a cork or a balloon on the cup.",
+      "lessons": [
+        {
+          "id": "sc-1517-c09-l1",
+          "title": "Balancing equations",
+          "minutes": 45,
+          "goal": "By the end you can turn a word equation into a balanced symbol equation, add state symbols, and explain why every equation must balance.",
+          "hook": "When natural gas burns on a gas cooker, methane reacts with oxygen from the air. Engineers who design cookers and boilers need to know exactly how much air each burner needs, or the gas does not burn cleanly. A balanced equation gives the answer: every methane molecule needs two oxygen molecules. In this lesson you learn to write such equations yourself, by counting atoms.",
+          "warmUp": {
+            "question": "Magnesium burns in air to make magnesium oxide. What is the word equation?",
+            "options": [
+              "magnesium + oxygen → magnesium oxide",
+              "magnesium oxide → magnesium + oxygen",
+              "magnesium + air → magnesium air"
+            ],
+            "answer": 0,
+            "explain": "The reactants, magnesium and oxygen, go on the left of the arrow, and the product, magnesium oxide, on the right. The arrow means 'react to make'. The other order describes the opposite change."
+          },
+          "pages": [
+            {
+              "heading": "From word equations to symbol equations",
+              "text": "In your 12-14 book you wrote word equations, with the reactants on the left of the arrow and the products on the right. A symbol equation uses formulae instead of names, which you met in chapter 8. Some elements exist as molecules of two atoms: hydrogen is H₂, oxygen is O₂, nitrogen is N₂ and chlorine is Cl₂. Metals and carbon are written as single atoms, such as Mg, Na and C. Take hydrogen burning in oxygen: hydrogen + oxygen → water. With formulae it is H₂ + O₂ → H₂O. Now count the atoms on each side. On the left there are 2 hydrogen atoms and 2 oxygen atoms. On the right there are 2 hydrogen atoms but only 1 oxygen atom. One oxygen atom seems to have disappeared, but atoms cannot disappear in a chemical reaction. So this equation is not finished: it is not yet balanced.",
+              "board": [
+                "word equation:     hydrogen + oxygen → water",
+                "formulae:          H₂ + O₂ → H₂O            (H₂, O₂, N₂, Cl₂ are molecules of two atoms)",
+                "count:             left  H 2,  O 2           right  H 2,  O 1      →  not balanced"
+              ],
+              "check": {
+                "question": "What is the formula of oxygen gas in a symbol equation?",
+                "options": [
+                  "O₂",
+                  "O",
+                  "2O"
+                ],
+                "answer": 0,
+                "explain": "Oxygen gas is made of molecules of two oxygen atoms joined by a covalent bond, so it is written O₂. The formula 2O would mean two separate oxygen atoms."
+              }
+            },
+            {
+              "heading": "Big numbers in front, never inside",
+              "text": "To balance an equation you may only put big numbers in front of formulae. These numbers multiply the whole formula: 2H₂O means two water molecules, which contain 4 hydrogen atoms and 2 oxygen atoms. You must never change the small numbers inside a formula. Changing H₂O to H₂O₂ would not balance the equation; it would change the product into a different substance, hydrogen peroxide. Now balance H₂ + O₂ → H₂O. The right side needs another oxygen atom, so put a 2 in front of the water: H₂ + O₂ → 2H₂O. Count again: oxygen is 2 on each side, but hydrogen is now 2 on the left and 4 on the right. So put a 2 in front of the hydrogen: 2H₂ + O₂ → 2H₂O. Count once more: hydrogen 4 = 4 and oxygen 2 = 2. The equation is balanced. It says that two hydrogen molecules react with one oxygen molecule to make two water molecules.",
+              "board": [
+                "big number in front multiplies the whole formula:   2H₂O = 4 H atoms + 2 O atoms",
+                "never change the small numbers:   H₂O₂ is hydrogen peroxide, a different substance",
+                "H₂ + O₂ → 2H₂O         H 2 → 4      O 2 = 2     (not yet)",
+                "2H₂ + O₂ → 2H₂O        H 4 = 4      O 2 = 2     ✓ balanced"
+              ],
+              "check": {
+                "question": "How many atoms of each element are there in 3CO₂?",
+                "options": [
+                  "3 carbon atoms and 6 oxygen atoms",
+                  "1 carbon atom and 6 oxygen atoms",
+                  "3 carbon atoms and 2 oxygen atoms"
+                ],
+                "answer": 0,
+                "explain": "The 3 in front multiplies the whole formula. Each CO₂ has 1 carbon and 2 oxygen atoms, so three of them have 3 carbon and 6 oxygen atoms."
+              }
+            },
+            {
+              "heading": "A method that works every time",
+              "text": "Here is a method. First, write the formulae and draw a table with every element. Second, balance one element at a time, starting with an element that is in only one substance on each side. Leave elements that appear on their own, such as O₂, until last. Third, after every change, count every element again, because one big number can change several counts. Try magnesium burning: Mg + O₂ → MgO. Oxygen is 2 on the left and 1 on the right, so write 2MgO. Now magnesium is 1 on the left and 2 on the right, so write 2Mg: 2Mg + O₂ → 2MgO. Now try methane burning: CH₄ + O₂ → CO₂ + H₂O. Carbon is already 1 = 1. Hydrogen is 4 on the left and 2 on the right, so write 2H₂O. Oxygen on the right is now 2 + 2 = 4, so write 2O₂ on the left: CH₄ + 2O₂ → CO₂ + 2H₂O. Final count: C 1 = 1, H 4 = 4, O 4 = 4.",
+              "board": [
+                "method:  table of elements  →  balance one element at a time (single elements like O₂ last)  →  recount",
+                "Mg + O₂ → MgO      →   2Mg + O₂ → 2MgO               Mg 2 = 2,   O 2 = 2",
+                "CH₄ + O₂ → CO₂ + H₂O",
+                "H: 4 and 2  →  2H₂O;      O on the right: 2 + 2 = 4  →  2O₂",
+                "CH₄ + 2O₂ → CO₂ + 2H₂O        C 1 = 1,   H 4 = 4,   O 4 = 4   ✓"
+              ],
+              "check": {
+                "question": "Which equation for sodium reacting with chlorine is balanced?",
+                "options": [
+                  "2Na + Cl₂ → 2NaCl",
+                  "Na + Cl₂ → NaCl₂",
+                  "Na + Cl₂ → NaCl"
+                ],
+                "answer": 0,
+                "explain": "Chlorine is 2 on the left, so write 2NaCl; then sodium is 2 on the right, so write 2Na. NaCl₂ changes the formula of sodium chloride, which is not allowed, and Na + Cl₂ → NaCl has 2 chlorine atoms on the left but only 1 on the right."
+              }
+            },
+            {
+              "heading": "State symbols",
+              "text": "State symbols show the state of each substance: (s) for solid, (l) for liquid, (g) for gas and (aq) for aqueous, which means dissolved in water. They make an equation tell the whole story. For example, school laboratories often show the reaction of marble chips, which are calcium carbonate, with dilute hydrochloric acid; a teacher does this, and you only read about it here. The balanced equation with state symbols is CaCO₃(s) + 2HCl(aq) → CaCl₂(aq) + H₂O(l) + CO₂(g). Count it: Ca 1 = 1, C 1 = 1, Cl 2 = 2, H 2 = 2, and O 3 on the left with 1 + 2 = 3 on the right. The state symbols tell you that a solid reacts with a solution, and that a gas is given off, which is why the mixture fizzes. Notice that water can be (l) as a liquid or (g) as steam, so the state symbol matters. Salt water is NaCl(aq), but solid salt is NaCl(s).",
+              "board": [
+                "(s) solid     (l) liquid     (g) gas     (aq) aqueous = dissolved in water",
+                "CaCO₃(s) + 2HCl(aq) → CaCl₂(aq) + H₂O(l) + CO₂(g)            (a teacher's reaction, read about only)",
+                "Ca 1 = 1    C 1 = 1    Cl 2 = 2    H 2 = 2    O 3 = 1 + 2",
+                "H₂O(l) liquid water,  H₂O(g) steam;     NaCl(s) solid salt,  NaCl(aq) salt water"
+              ],
+              "check": {
+                "question": "Which state symbol should go after the formula of salt dissolved in water?",
+                "options": [
+                  "(aq)",
+                  "(l)",
+                  "(s)"
+                ],
+                "answer": 0,
+                "explain": "(aq) means aqueous, dissolved in water. (l) is only for a substance that is itself a liquid, such as pure water, and (s) is for solid salt."
+              }
+            },
+            {
+              "heading": "Why equations balance: conservation of mass",
+              "text": "In a chemical reaction the atoms are rearranged into new substances, but no atoms are made or destroyed. So the total mass of the products always equals the total mass of the reactants. This is the law of conservation of mass, and it is why every equation must balance. In the late 1700s the French chemist Antoine Lavoisier is often credited with showing it, by weighing substances very carefully before and after reactions in closed vessels. Sometimes a measured mass seems to change, because a substance has escaped into the air or come in from it. When a teacher heats magnesium in an open crucible, the mass goes up, because oxygen atoms from the air join the magnesium. When a teacher heats calcium carbonate strongly, the mass goes down, because carbon dioxide gas escapes. If you could also weigh the gas, the totals would be equal. Never try to trap a gas by sealing a bottle: the gas can build up pressure and burst it.",
+              "board": [
+                "atoms are rearranged, never made or destroyed   →   mass of reactants = mass of products",
+                "open container, mass goes up:    magnesium + oxygen (from the air) → magnesium oxide",
+                "open container, mass goes down:  calcium carbonate → calcium oxide + carbon dioxide (escapes)",
+                "count the gas too, and the totals are always equal"
+              ],
+              "check": {
+                "question": "A teacher heats magnesium ribbon in an open crucible, and the mass of the solid goes up. Why?",
+                "options": [
+                  "Oxygen atoms from the air join the magnesium",
+                  "Heating makes the magnesium atoms heavier",
+                  "Mass is made in the reaction"
+                ],
+                "answer": 0,
+                "explain": "Magnesium + oxygen → magnesium oxide. The oxygen comes from the air, so the magnesium oxide weighs more than the magnesium did. No mass is made: the oxygen was there before, in the air."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Balance the equation for aluminium reacting with oxygen: Al + O₂ → Al₂O₃.",
+              "steps": [
+                "Oxygen is 2 on the left and 3 on the right. The lowest common multiple of 2 and 3 is 6.",
+                "Make 6 oxygen atoms on each side: 3O₂ on the left and 2Al₂O₃ on the right.",
+                "Aluminium is now 1 on the left and 2 × 2 = 4 on the right, so write 4Al.",
+                "4Al + 3O₂ → 2Al₂O₃. Count: Al 4 = 4 and O 6 = 6."
+              ],
+              "answer": "4Al + 3O₂ → 2Al₂O₃"
+            },
+            {
+              "problem": "In a blast furnace, iron oxide reacts with carbon monoxide: Fe₂O₃ + CO → Fe + CO₂. Balance it.",
+              "steps": [
+                "Iron: 2 on the left and 1 on the right, so write 2Fe.",
+                "Carbon: each CO gives one CO₂, so CO and CO₂ need the same big number.",
+                "Oxygen: Fe₂O₃ has 3, and each CO adds 1. Each CO₂ has 2. Try 3CO and 3CO₂: left 3 + 3 = 6 and right 3 × 2 = 6.",
+                "Fe₂O₃ + 3CO → 2Fe + 3CO₂. Count: Fe 2 = 2, C 3 = 3, O 6 = 6."
+              ],
+              "answer": "Fe₂O₃ + 3CO → 2Fe + 3CO₂"
+            },
+            {
+              "problem": "In chapter 8 you saw, only on video, sodium react with water to make sodium hydroxide solution and hydrogen gas. Write the balanced symbol equation with state symbols.",
+              "steps": [
+                "Formulae: Na + H₂O → NaOH + H₂.",
+                "Hydrogen is 2 on the left and 1 + 2 = 3 on the right. Write 2H₂O and 2NaOH: left 4, right 2 + 2 = 4.",
+                "Sodium is now 1 on the left and 2 on the right, so write 2Na.",
+                "Count: Na 2 = 2, H 4 = 4, O 2 = 2.",
+                "Add state symbols: sodium is a solid, water a liquid, sodium hydroxide is dissolved and hydrogen is a gas."
+              ],
+              "answer": "2Na(s) + 2H₂O(l) → 2NaOH(aq) + H₂(g)"
+            }
+          ],
+          "together": [
+            {
+              "question": "Which is the balanced equation for making ammonia from nitrogen and hydrogen?",
+              "options": [
+                "N₂ + 3H₂ → 2NH₃",
+                "N₂ + H₂ → 2NH₃",
+                "N₂ + 3H₂ → N₂H₆"
+              ],
+              "answer": 0,
+              "explain": "Nitrogen is 2 on the left, so write 2NH₃, which has 2 nitrogen and 6 hydrogen atoms. Then 3H₂ gives 6 hydrogen atoms on the left. N₂H₆ changes the formula of ammonia, which is not allowed."
+            },
+            {
+              "question": "Why can you not balance H₂ + O₂ → H₂O by writing H₂ + O₂ → H₂O₂?",
+              "options": [
+                "It changes the product into a different substance",
+                "Water molecules cannot contain two oxygen atoms in any equation",
+                "Equations must always have a 2 in front of water"
+              ],
+              "answer": 0,
+              "explain": "H₂O₂ is hydrogen peroxide, not water. The small numbers inside a formula say what the substance is, so they must stay as they are. Balance only with big numbers in front: 2H₂ + O₂ → 2H₂O."
+            }
+          ],
+          "practice": [
+            {
+              "question": "How many atoms of each element are there in 2H₂O?",
+              "options": [
+                "4 hydrogen and 2 oxygen",
+                "2 hydrogen and 1 oxygen",
+                "4 hydrogen and 1 oxygen"
+              ],
+              "answer": 0,
+              "explain": "Each H₂O has 2 hydrogen atoms and 1 oxygen atom, and the 2 in front doubles both: 4 hydrogen and 2 oxygen."
+            },
+            {
+              "question": "How many atoms of each element are there in one Ca(OH)₂?",
+              "options": [
+                "1 calcium, 2 oxygen and 2 hydrogen",
+                "1 calcium, 1 oxygen and 2 hydrogen",
+                "2 calcium, 2 oxygen and 2 hydrogen"
+              ],
+              "answer": 0,
+              "explain": "The 2 after the bracket multiplies everything inside it, so OH is taken twice: 2 oxygen and 2 hydrogen atoms. The calcium is outside the bracket, so there is 1."
+            },
+            {
+              "question": "Which equation for magnesium burning is balanced?",
+              "options": [
+                "2Mg + O₂ → 2MgO",
+                "Mg + O₂ → MgO₂",
+                "Mg + O₂ → 2MgO"
+              ],
+              "answer": 0,
+              "explain": "2Mg + O₂ → 2MgO has 2 magnesium and 2 oxygen atoms on each side. MgO₂ changes the formula, and Mg + O₂ → 2MgO has 1 magnesium atom on the left but 2 on the right."
+            },
+            {
+              "question": "Which is the balanced equation for hydrogen reacting with chlorine?",
+              "options": [
+                "H₂ + Cl₂ → 2HCl",
+                "H₂ + Cl₂ → HCl",
+                "2H₂ + Cl₂ → 2HCl"
+              ],
+              "answer": 0,
+              "explain": "Each side of H₂ + Cl₂ → 2HCl has 2 hydrogen and 2 chlorine atoms. In 2H₂ + Cl₂ → 2HCl there are 4 hydrogen atoms on the left but only 2 on the right."
+            },
+            {
+              "question": "In CaCO₃(s) + 2HCl(aq) → CaCl₂(aq) + H₂O(l) + CO₂(g), which product is a gas?",
+              "options": [
+                "Carbon dioxide",
+                "Calcium chloride",
+                "Water"
+              ],
+              "answer": 0,
+              "explain": "The state symbol (g) is after CO₂, so carbon dioxide is the gas that makes the mixture fizz. Calcium chloride is dissolved (aq), and water is a liquid (l)."
+            },
+            {
+              "question": "Propane, a gas sold in cylinders for cooking in many places, burns: C₃H₈ + ?O₂ → 3CO₂ + 4H₂O. What number goes in front of O₂?",
+              "options": [
+                "5",
+                "10",
+                "4"
+              ],
+              "answer": 0,
+              "explain": "Count the oxygen atoms on the right: 3CO₂ has 6 and 4H₂O has 4, so 10 in all. Oxygen molecules have 2 atoms each, so 10 ÷ 2 = 5O₂. Writing 10 forgets that each O₂ carries two atoms."
+            },
+            {
+              "question": "Which equation for iron reacting with chlorine is balanced?",
+              "options": [
+                "2Fe + 3Cl₂ → 2FeCl₃",
+                "Fe + Cl₂ → FeCl₃",
+                "Fe + 3Cl₂ → FeCl₃"
+              ],
+              "answer": 0,
+              "explain": "2FeCl₃ has 2 iron and 6 chlorine atoms; 2Fe and 3Cl₂ give the same on the left. Fe + 3Cl₂ → FeCl₃ has 6 chlorine atoms on the left but only 3 on the right."
+            },
+            {
+              "question": "A teacher puts marble chips and dilute acid in an open flask on a balance. The reading falls by 2.2 g. What happened to the 2.2 g?",
+              "options": [
+                "It left as carbon dioxide gas",
+                "It was destroyed in the reaction",
+                "It turned into energy"
+              ],
+              "answer": 0,
+              "explain": "Carbon dioxide gas is made and escapes from the open flask into the air. No mass is destroyed: if the gas were counted, the total mass would be the same as at the start."
+            }
+          ],
+          "remember": [
+            "A symbol equation uses formulae; reactants go on the left of the arrow and products on the right.",
+            "Balance with big numbers in front of formulae; never change the small numbers inside a formula.",
+            "Count every element on both sides after every change; a bracket multiplies everything inside it.",
+            "State symbols: (s) solid, (l) liquid, (g) gas, (aq) dissolved in water.",
+            "Atoms are rearranged, never made or destroyed, so mass is conserved; in an open container a gas can escape or join, and the measured mass changes."
+          ],
+          "activity": {
+            "title": "Paper atoms",
+            "materials": [
+              "paper in three colours, or white paper and three coloured pencils",
+              "round-ended scissors",
+              "a pencil",
+              "a large sheet of paper with an arrow drawn in the middle"
+            ],
+            "steps": [
+              "Cut about 30 small circles. Colour or label 10 as C (carbon), 10 as H (hydrogen) and 10 as O (oxygen).",
+              "On the left of the arrow, build one methane molecule (1 C and 4 H) and one oxygen molecule (2 O).",
+              "Try to rebuild them on the right as one CO₂ and two H₂O. Which circles are missing?",
+              "Add more oxygen molecules on the left until every circle on the right has a partner on the left. How many O₂ did you need?",
+              "Write the balanced equation you have built, and check it against page 3.",
+              "Repeat for hydrogen burning (H₂ and O₂ making H₂O) and for magnesium burning, using a fourth label, Mg."
+            ],
+            "safety": "In science we never taste anything, and there are no real chemicals in this activity: it uses paper only. Use round-ended scissors and keep your fingers away from the blades. Keep the small paper circles away from children under 5."
+          },
+          "tutor": {
+            "prepare": "Paper, round-ended scissors and coloured pencils for the paper atoms. Read the pages first (10 minutes).",
+            "steps": [
+              "Ask the warm-up question. Say: today the word equation becomes a symbol equation, and we count every atom.",
+              "Read page 1. Ask: where has the second oxygen atom gone in H₂ + O₂ → H₂O?",
+              "Read page 2. Ask the student to say out loud how many atoms are in 2H₂O and in 3CO₂.",
+              "Do: the paper atoms activity for methane, then read page 3 and compare.",
+              "Read page 4. Ask the student to read the marble chips equation aloud, saying the states.",
+              "Read page 5. Ask: why does the mass go up in one open container and down in another?",
+              "Work through the examples aloud and do the together questions.",
+              "Let the student do the practice alone."
+            ],
+            "mistakes": [
+              "Changing the small numbers, such as H₂O to H₂O₂: that makes a different substance. Only big numbers in front.",
+              "Writing O for oxygen gas: it is O₂, and the same for H₂, N₂ and Cl₂.",
+              "Forgetting that a big number multiplies every atom in the formula, so 2H₂O has 4 hydrogen atoms.",
+              "Not recounting after each change, so an element that was balanced becomes unbalanced.",
+              "Saying mass is lost when a gas fizzes away: the gas still has mass; it has only left the container."
+            ],
+            "ifStuck": "Go back to the paper atoms. Build the left side, then move the circles one by one to the right side to build the products. When you run out of a colour, add a whole molecule on the left (never a single atom), and count again.",
+            "stretch": "Balance the equation for ethanol burning: C₂H₅OH + O₂ → CO₂ + H₂O. (C₂H₅OH + 3O₂ → 2CO₂ + 3H₂O. Count: C 2 = 2, H 6 = 6, O 1 + 6 = 7 on the left and 4 + 3 = 7 on the right.)"
+          }
+        },
+        {
+          "id": "sc-1517-c09-l2",
+          "title": "Relative formula mass and moles",
+          "minutes": 45,
+          "goal": "By the end you can calculate the relative formula mass of a substance, use conservation of mass to find a missing mass, convert between mass and moles, and use a balanced equation to find the mass of a product.",
+          "hook": "A drop of water of about 0.05 g contains roughly 1.7 × 10²¹ water molecules, far too many to count one by one. Banks in many countries count large numbers of coins by weighing them, because every coin of one kind has the same mass. Chemists count particles in the same way: if you know how heavy one particle is compared with another, weighing tells you how many there are. The unit chemists use for this counting is called the mole.",
+          "warmUp": {
+            "question": "How many chlorine atoms are there in one MgCl₂?",
+            "options": [
+              "2",
+              "1",
+              "3"
+            ],
+            "answer": 0,
+            "explain": "The small 2 after Cl means two chlorine atoms. There is 1 magnesium atom, so 3 atoms in all, but only 2 of them are chlorine."
+          },
+          "pages": [
+            {
+              "heading": "Relative formula mass, Mr",
+              "text": "In chapter 8 you met the relative atomic mass, Ar, of an element. The relative formula mass, Mr, of a substance is the total of the Ar values of all the atoms in its formula. Here are the Ar values you will use in this chapter: H = 1, C = 12, N = 14, O = 16, Na = 23, Mg = 24, Al = 27, S = 32, Cl = 35.5, Ca = 40 and Fe = 56. For water, H₂O, there are 2 hydrogen atoms and 1 oxygen atom, so Mr = 2 × 1 + 16 = 18. For carbon dioxide, CO₂, Mr = 12 + 2 × 16 = 44. For calcium carbonate, CaCO₃, Mr = 40 + 12 + 3 × 16 = 100. When there is a bracket, multiply everything inside it first: for calcium hydroxide, Ca(OH)₂, Mr = 40 + 2 × (16 + 1) = 40 + 34 = 74. Like Ar, Mr compares masses, so it has no unit.",
+              "board": [
+                "Ar:  H 1   C 12   N 14   O 16   Na 23   Mg 24   Al 27   S 32   Cl 35.5   Ca 40   Fe 56",
+                "Mr = total of the Ar values of every atom in the formula          (no unit)",
+                "H₂O = 2 × 1 + 16 = 18          CO₂ = 12 + 2 × 16 = 44",
+                "CaCO₃ = 40 + 12 + 3 × 16 = 100          Ca(OH)₂ = 40 + 2 × (16 + 1) = 74"
+              ],
+              "check": {
+                "question": "What is the relative formula mass of sodium chloride, NaCl?",
+                "options": [
+                  "58.5",
+                  "35.5",
+                  "71"
+                ],
+                "answer": 0,
+                "explain": "Mr = 23 + 35.5 = 58.5. The value 35.5 is only the chlorine, and 71 is the Mr of chlorine gas, Cl₂ (2 × 35.5)."
+              }
+            },
+            {
+              "heading": "Conservation of mass in calculations",
+              "text": "Because atoms are conserved, the masses in a balanced equation add up. Take 2Mg + O₂ → 2MgO. On the left, 2 × 24 + 2 × 16 = 48 + 32 = 80. On the right, 2 × (24 + 16) = 2 × 40 = 80. The same on both sides. This means the masses react in a fixed ratio: 48 g of magnesium reacts with 32 g of oxygen to make 80 g of magnesium oxide. It also lets you find a missing mass. If 12 g of magnesium makes 20 g of magnesium oxide, then the oxygen that joined it was 20 - 12 = 8 g. Now take the thermal decomposition of calcium carbonate, which happens in a hot lime kiln in industry: CaCO₃ → CaO + CO₂. The Mr values are 100 → 56 + 44, and 56 + 44 = 100. So 100 g of calcium carbonate gives 56 g of calcium oxide and 44 g of carbon dioxide, and 50 g gives half of each: 28 g and 22 g.",
+              "board": [
+                "2Mg + O₂ → 2MgO:      48 + 32 = 80      →   48 g Mg + 32 g O₂ → 80 g MgO",
+                "missing mass:   12 g Mg → 20 g MgO,  so oxygen = 20 - 12 = 8 g",
+                "CaCO₃ → CaO + CO₂:      100 → 56 + 44",
+                "50 g CaCO₃  →  28 g CaO + 22 g CO₂          (half of each)"
+              ],
+              "check": {
+                "question": "10 g of calcium carbonate decomposes completely and leaves 5.6 g of calcium oxide. What mass of carbon dioxide was given off?",
+                "options": [
+                  "4.4 g",
+                  "15.6 g",
+                  "5.6 g"
+                ],
+                "answer": 0,
+                "explain": "Mass is conserved, so the carbon dioxide is 10 - 5.6 = 4.4 g. This matches the ratio 100 : 56 : 44 from the equation. The value 15.6 g adds the masses instead of subtracting."
+              }
+            },
+            {
+              "heading": "When the mass seems to change",
+              "text": "In an open container the reading on a balance can go up or down, and both fit the law of conservation of mass. If a gas is made, it escapes into the air and the reading falls. If a gas from the air joins in, the reading rises. Here are example results, not real measurements: a teacher heats 2.4 g of magnesium in an open crucible and gets 4.0 g of magnesium oxide. The gain of 1.6 g is oxygen from the air. The ratio 2.4 : 4.0 is the same as 48 : 80 from the equation, so the results fit. In the kitchen, bicarbonate of soda reacts with vinegar: sodium hydrogencarbonate + ethanoic acid → sodium ethanoate + water + carbon dioxide. In an open cup the carbon dioxide bubbles away and the mass falls by a gram or two. In a closed system nothing can get in or out, so the mass stays the same; but a closed bottle in which a gas is being made can burst, so in this book a gas reaction is only ever done in an open cup.",
+              "board": [
+                "open container:   gas made and escapes  →  reading falls;     gas from the air joins  →  reading rises",
+                "example results:  2.4 g Mg → 4.0 g MgO   gain 1.6 g of oxygen        2.4 : 4.0 = 48 : 80 ✓",
+                "sodium hydrogencarbonate + ethanoic acid → sodium ethanoate + water + carbon dioxide",
+                "open cup: CO₂ escapes, mass falls          never a closed bottle: a gas can make it burst"
+              ],
+              "check": {
+                "question": "Iron wool is heated in an open dish by a teacher and turns into iron oxide. What happens to the mass of the solid?",
+                "options": [
+                  "It goes up, because oxygen from the air joins the iron",
+                  "It goes down, because a gas escapes",
+                  "It stays exactly the same, because mass is conserved"
+                ],
+                "answer": 0,
+                "explain": "Iron + oxygen → iron oxide. The oxygen comes from the air, so the solid gets heavier. Mass is still conserved overall: the extra mass was in the air before."
+              }
+            },
+            {
+              "heading": "The mole",
+              "text": "Atoms and molecules are so small that chemists count them in very large bundles. One mole of any substance contains 6.02 × 10²³ particles; this number is called the Avogadro constant. The mole is chosen so that one mole has a mass in grams equal to the Ar or Mr. So 1 mole of carbon atoms has a mass of 12 g, 1 mole of water molecules 18 g, and 1 mole of carbon dioxide 44 g, and each of these contains 6.02 × 10²³ particles. To find the number of moles, divide the mass by the Mr: moles = mass ÷ Mr. So 36 g of water is 36 ÷ 18 = 2 moles, and 11 g of carbon dioxide is 11 ÷ 44 = 0.25 moles. To go back the other way, multiply: mass = moles × Mr. To find the number of particles, multiply the moles by the Avogadro constant: 2 moles of water contain 2 × 6.02 × 10²³ = 1.204 × 10²⁴ molecules.",
+              "board": [
+                "1 mole = 6.02 × 10²³ particles (the Avogadro constant)",
+                "mass of 1 mole = Ar or Mr in grams:    C 12 g    H₂O 18 g    CO₂ 44 g",
+                "moles = mass ÷ Mr          mass = moles × Mr",
+                "36 g H₂O = 36 ÷ 18 = 2 mol          11 g CO₂ = 11 ÷ 44 = 0.25 mol",
+                "particles = moles × 6.02 × 10²³:    2 mol water = 1.204 × 10²⁴ molecules"
+              ],
+              "check": {
+                "question": "How many moles are there in 8 g of oxygen gas, O₂?",
+                "options": [
+                  "0.25 mol",
+                  "0.5 mol",
+                  "4 mol"
+                ],
+                "answer": 0,
+                "explain": "The Mr of O₂ is 2 × 16 = 32, so moles = 8 ÷ 32 = 0.25 mol. The value 0.5 mol uses 16, the mass of one oxygen atom, instead of the molecule, and 4 mol divides the wrong way."
+              }
+            },
+            {
+              "heading": "Moles in equations",
+              "text": "The big numbers in a balanced equation count moles as well as molecules. In 2H₂ + O₂ → 2H₂O, 2 moles of hydrogen react with 1 mole of oxygen to make 2 moles of water. In grams that is 2 × 2 = 4 g of hydrogen and 32 g of oxygen making 2 × 18 = 36 g of water, and 4 + 32 = 36. This lets you work out reacting masses in three steps. First, change the mass you know into moles. Second, use the big numbers in the equation to find the moles of the substance you want. Third, change those moles back into a mass. For example, what mass of magnesium oxide is made from 6 g of magnesium? The equation is 2Mg + O₂ → 2MgO. First, 6 ÷ 24 = 0.25 mol of magnesium. Second, 2 mol of Mg gives 2 mol of MgO, a ratio of 1 : 1, so 0.25 mol of MgO. Third, 0.25 × 40 = 10 g. Check with the ratio from page 2: 48 g gives 80 g, so 6 g gives 80 ÷ 8 = 10 g.",
+              "board": [
+                "2H₂ + O₂ → 2H₂O:    2 mol + 1 mol → 2 mol          4 g + 32 g → 36 g",
+                "reacting masses:   mass → moles (÷ Mr)  →  ratio from the equation  →  moles → mass (× Mr)",
+                "6 g Mg:   6 ÷ 24 = 0.25 mol Mg   →   0.25 mol MgO (2 : 2)   →   0.25 × 40 = 10 g MgO",
+                "check: 48 g → 80 g, so 6 g → 10 g ✓"
+              ],
+              "check": {
+                "question": "Carbon burns completely: C + O₂ → CO₂. What mass of carbon dioxide is made from 6 g of carbon?",
+                "options": [
+                  "22 g",
+                  "44 g",
+                  "6 g"
+                ],
+                "answer": 0,
+                "explain": "6 ÷ 12 = 0.5 mol of carbon, which makes 0.5 mol of CO₂ (a ratio of 1 : 1), and 0.5 × 44 = 22 g. The value 44 g is the mass of a whole mole, as if 12 g of carbon had burned."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Calculate the relative formula mass of aluminium sulfate, Al₂(SO₄)₃.",
+              "steps": [
+                "Inside the bracket, SO₄ = 32 + 4 × 16 = 32 + 64 = 96.",
+                "The bracket is taken 3 times: 3 × 96 = 288.",
+                "The two aluminium atoms: 2 × 27 = 54.",
+                "Mr = 54 + 288 = 342."
+              ],
+              "answer": "342"
+            },
+            {
+              "problem": "A teacher heats 25 g of calcium carbonate strongly until it has all decomposed: CaCO₃ → CaO + CO₂. What masses of calcium oxide and carbon dioxide are made?",
+              "steps": [
+                "Moles of CaCO₃ = 25 ÷ 100 = 0.25 mol.",
+                "The equation is 1 : 1 : 1, so 0.25 mol of CaO and 0.25 mol of CO₂ are made.",
+                "Mass of CaO = 0.25 × 56 = 14 g. Mass of CO₂ = 0.25 × 44 = 11 g.",
+                "Check with conservation of mass: 14 + 11 = 25 g, the mass of calcium carbonate at the start."
+              ],
+              "answer": "14 g of calcium oxide and 11 g of carbon dioxide"
+            },
+            {
+              "problem": "What mass of water is made when 8 g of methane burns completely? CH₄ + 2O₂ → CO₂ + 2H₂O",
+              "steps": [
+                "Mr of CH₄ = 12 + 4 × 1 = 16, so moles of methane = 8 ÷ 16 = 0.5 mol.",
+                "The equation says 1 mol of CH₄ makes 2 mol of H₂O, so 0.5 mol makes 1 mol of water.",
+                "Mass of water = 1 × 18 = 18 g.",
+                "Check by ratio: 16 g of methane makes 2 × 18 = 36 g of water, so 8 g makes half of that, 18 g."
+              ],
+              "answer": "18 g of water"
+            }
+          ],
+          "together": [
+            {
+              "question": "What is the relative formula mass of magnesium hydroxide, Mg(OH)₂?",
+              "options": [
+                "58",
+                "41",
+                "57"
+              ],
+              "answer": 0,
+              "explain": "Mr = 24 + 2 × (16 + 1) = 24 + 34 = 58. The value 41 takes the OH only once, and 57 doubles the oxygen but not the hydrogen. The bracket doubles everything inside it."
+            },
+            {
+              "question": "In an open cup on a kitchen scale, vinegar and bicarbonate of soda weigh 215 g before they react and 213 g after the fizzing stops (example results). What is the best explanation?",
+              "options": [
+                "About 2 g of carbon dioxide escaped into the air",
+                "About 2 g of the atoms were destroyed",
+                "The scale is wrong, because mass cannot change"
+              ],
+              "answer": 0,
+              "explain": "Carbon dioxide is a product, and in an open cup it bubbles away into the air. If the gas could be weighed too, the total would still be 215 g, so mass is conserved."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What is the relative formula mass of water, H₂O?",
+              "options": [
+                "18",
+                "17",
+                "33"
+              ],
+              "answer": 0,
+              "explain": "Mr = 2 × 1 + 16 = 18. The value 17 counts only one hydrogen atom, and 33 doubles the oxygen instead of the hydrogen."
+            },
+            {
+              "question": "What is the relative formula mass of carbon dioxide, CO₂?",
+              "options": [
+                "44",
+                "28",
+                "56"
+              ],
+              "answer": 0,
+              "explain": "Mr = 12 + 2 × 16 = 44. The value 28 counts only one oxygen atom, and 56 doubles the carbon as well."
+            },
+            {
+              "question": "What is the relative formula mass of calcium carbonate, CaCO₃?",
+              "options": [
+                "100",
+                "68",
+                "84"
+              ],
+              "answer": 0,
+              "explain": "Mr = 40 + 12 + 3 × 16 = 40 + 12 + 48 = 100. The value 68 counts only one oxygen atom, and 84 counts two."
+            },
+            {
+              "question": "How many moles are there in 88 g of carbon dioxide?",
+              "options": [
+                "2 mol",
+                "0.5 mol",
+                "44 mol"
+              ],
+              "answer": 0,
+              "explain": "moles = mass ÷ Mr = 88 ÷ 44 = 2 mol. The value 0.5 mol divides the Mr by the mass, the wrong way round."
+            },
+            {
+              "question": "What is the mass of 0.5 mol of sodium chloride, NaCl?",
+              "options": [
+                "29.25 g",
+                "117 g",
+                "58.5 g"
+              ],
+              "answer": 0,
+              "explain": "mass = moles × Mr = 0.5 × 58.5 = 29.25 g. The value 117 g divides by 0.5 instead of multiplying, and 58.5 g is the mass of a whole mole."
+            },
+            {
+              "question": "In 2Mg + O₂ → 2MgO, 48 g of magnesium makes 80 g of magnesium oxide. What mass of oxygen reacted?",
+              "options": [
+                "32 g",
+                "128 g",
+                "16 g"
+              ],
+              "answer": 0,
+              "explain": "Mass is conserved, so oxygen = 80 - 48 = 32 g, which is also the Mr of O₂. The value 128 g adds the two masses, and 16 g is a single oxygen atom's Ar."
+            },
+            {
+              "question": "A teacher burns 12 g of magnesium completely: 2Mg + O₂ → 2MgO. What mass of magnesium oxide is made?",
+              "options": [
+                "20 g",
+                "40 g",
+                "28 g"
+              ],
+              "answer": 0,
+              "explain": "12 ÷ 24 = 0.5 mol of magnesium makes 0.5 mol of MgO (2 : 2), and 0.5 × 40 = 20 g. The value 40 g is a whole mole, and 28 g adds 16 g of oxygen to the 12 g instead of using moles."
+            },
+            {
+              "question": "How many molecules are there in 0.5 mol of water?",
+              "options": [
+                "3.01 × 10²³",
+                "6.02 × 10²³",
+                "1.204 × 10²⁴"
+              ],
+              "answer": 0,
+              "explain": "particles = moles × 6.02 × 10²³ = 0.5 × 6.02 × 10²³ = 3.01 × 10²³. The value 6.02 × 10²³ is one whole mole, and 1.204 × 10²⁴ is two moles."
+            },
+            {
+              "question": "What mass of water is made when 1 g of hydrogen burns completely? 2H₂ + O₂ → 2H₂O",
+              "options": [
+                "9 g",
+                "18 g",
+                "4.5 g"
+              ],
+              "answer": 0,
+              "explain": "The Mr of H₂ is 2, so 1 g is 0.5 mol. The ratio of H₂ to H₂O is 2 : 2, so 0.5 mol of water is made, and 0.5 × 18 = 9 g. The value 18 g uses 1 for the Mr of H₂, forgetting that the molecule has two atoms."
+            }
+          ],
+          "remember": [
+            "Mr = the total of the Ar values of every atom in the formula; a bracket multiplies everything inside it.",
+            "The masses in a balanced equation add up: mass of reactants = mass of products.",
+            "In an open container a gas can escape (the reading falls) or join from the air (the reading rises).",
+            "1 mole = 6.02 × 10²³ particles, and its mass in grams is the Ar or Mr.",
+            "moles = mass ÷ Mr, and mass = moles × Mr.",
+            "Reacting masses: mass → moles → ratio from the equation → moles → mass."
+          ],
+          "activity": {
+            "title": "Weigh a fizzing reaction in an open cup",
+            "materials": [
+              "a kitchen scale that reads to 1 g",
+              "a wide plastic cup with no lid",
+              "about 100 mL of white vinegar",
+              "1 level teaspoon of bicarbonate of soda on a small square of paper",
+              "a tray, a cloth, and safety glasses or ordinary glasses if you have them"
+            ],
+            "steps": [
+              "With the adult beside you, stand the tray on a table and the scale on the tray. Pour the vinegar into the cup.",
+              "Put the cup and the paper with the bicarbonate of soda on the scale together, and write down the total mass.",
+              "Lift the paper and tip all the powder into the vinegar, then put the empty paper back on the scale. Keep your face back while it fizzes.",
+              "When the fizzing has stopped (about 5 minutes), write down the total mass again, with the paper still on the scale.",
+              "Work out the change in mass. Example results: 214 g before and 212 g after, a fall of 2 g. Yours may be different.",
+              "Explain the change using the word equation on page 3, and say why the mass of all the atoms has not really changed.",
+              "Stretch: a level teaspoon is about 5 g of bicarbonate of soda (NaHCO₃, Mr 84). Use moles to estimate the largest mass of carbon dioxide (Mr 44) it could make, if 1 mol of NaHCO₃ makes 1 mol of CO₂. Why might your result be a little less?"
+            ],
+            "safety": "In science we never taste anything, so do not taste the vinegar, the bicarbonate of soda or the mixture. An adult stays with you the whole time. Use only an open, wide cup on a tray: never a bottle, a jar with a lid, a balloon or anything that closes, because the gas must be able to escape. Keep your face back and wear glasses if you have them, because vinegar stings if it splashes into the eyes; if it does, rinse with plenty of clean water and tell the adult. Do not mix in anything else from the kitchen or the bathroom. Pour the mixture down the sink with running water and wipe up spills."
+          },
+          "tutor": {
+            "prepare": "A kitchen scale, a wide plastic cup, white vinegar, bicarbonate of soda, a tray and a cloth for the activity, and a calculator. Read the pages first (10 minutes).",
+            "steps": [
+              "Ask the warm-up question, then read the hook. Ask: how could weighing help you count coins?",
+              "Read page 1. Give the student three formulae (such as NaCl, CO₂ and Ca(OH)₂) and ask for each Mr.",
+              "Read page 2. Ask: if 100 g of calcium carbonate gives 56 g of calcium oxide, where did the other 44 g go?",
+              "Read page 3, then do the activity together. Stay beside the student the whole time.",
+              "Read page 4. Ask: how many moles are in 9 g of water? (0.5 mol.)",
+              "Read page 5 and go through the three steps for reacting masses slowly, writing each one on its own line.",
+              "Work through the examples aloud and do the together questions.",
+              "Let the student do the practice alone."
+            ],
+            "mistakes": [
+              "Forgetting the bracket: Ca(OH)₂ has two O and two H atoms, so Mr = 40 + 2 × 17 = 74.",
+              "Using the Ar of oxygen (16) for oxygen gas: O₂ has Mr = 32.",
+              "Dividing the wrong way: moles = mass ÷ Mr, not Mr ÷ mass.",
+              "Ignoring the big numbers in the equation when changing moles of one substance into moles of another.",
+              "Thinking mass is lost when a gas fizzes away: the gas has mass too; it has only left the cup."
+            ],
+            "ifStuck": "Use a table with three columns: substance, Ar of each atom, number of atoms. Multiply along each row and add down the last column. For moles, write the triangle: mass on top, moles and Mr underneath; cover the one you want.",
+            "stretch": "The activity's stretch: 5 ÷ 84 = 0.0595 mol of NaHCO₃ makes 0.0595 mol of CO₂, and 0.0595 × 44 = 2.6 g. The measured fall is often a little less, because some carbon dioxide stays dissolved in the liquid and a kitchen scale reads only to the nearest gram."
+          }
+        },
+        {
+          "id": "sc-1517-c09-l3",
+          "title": "Energy changes and reaction profiles",
+          "minutes": 45,
+          "goal": "By the end you can tell exothermic from endothermic reactions by temperature changes, read and draw a reaction profile with its activation energy, and use average bond energies to work out an overall energy change.",
+          "hook": "Many disposable hand warmers contain iron powder that reacts slowly with oxygen from the air when the packet is opened, and the packet gets warm for hours. Some cans of food or drink heat themselves when a button is pressed, because calcium oxide and water inside react and give out energy. Other reactions do the opposite and make their surroundings colder. Where does the energy come from, and where does it go?",
+          "warmUp": {
+            "question": "In your 12-14 book, what did exothermic mean?",
+            "options": [
+              "A reaction that transfers energy to the surroundings, so they get warmer",
+              "A reaction that takes in energy, so the surroundings get colder",
+              "A reaction that only happens when it is heated"
+            ],
+            "answer": 0,
+            "explain": "Exo- means out: an exothermic reaction gives energy out to the surroundings, so a thermometer in them rises. A reaction that takes energy in is endothermic."
+          },
+          "pages": [
+            {
+              "heading": "Exothermic and endothermic",
+              "text": "Every substance has energy stored in its chemical bonds, its chemical store. When a reaction happens, the products usually have a different amount of energy from the reactants, and the difference is transferred to or from the surroundings, such as the air, the container or the water the reaction happens in. Energy is never made or destroyed, only transferred. In an exothermic reaction, energy is transferred to the surroundings, so their temperature rises. Burning fuels, the reaction of acids with alkalis, and the oxidation of iron in a hand warmer are all exothermic. In an endothermic reaction, energy is taken in from the surroundings, so their temperature falls. The thermal decomposition of calcium carbonate is endothermic, and it keeps going only while it is heated. Photosynthesis takes in energy from light. The reaction of bicarbonate of soda with vinegar is also endothermic: the mixture gets a few degrees colder.",
+              "board": [
+                "energy is transferred, never made or destroyed",
+                "exothermic:   energy OUT to the surroundings   →   temperature rises",
+                "    burning fuels,  acid + alkali,  iron in a hand warmer,  calcium oxide + water",
+                "endothermic:  energy IN from the surroundings   →   temperature falls",
+                "    thermal decomposition,  photosynthesis (light),  bicarbonate of soda + vinegar"
+              ],
+              "check": {
+                "question": "When a reaction happens in a test tube, the tube feels colder. What kind of reaction is it?",
+                "options": [
+                  "Endothermic",
+                  "Exothermic",
+                  "Neither, because no energy is transferred"
+                ],
+                "answer": 0,
+                "explain": "The reaction takes in energy from its surroundings, which include the tube and your fingers, so they get colder. That is endothermic."
+              }
+            },
+            {
+              "heading": "Measuring an energy change",
+              "text": "To measure the energy change of a reaction in solution, mix the reactants in an insulated cup, such as a polystyrene cup with a lid, and record the temperature before and at its highest or lowest point. The cup and the lid reduce the energy transferred to or from the air, so the reading shows the reaction's change more fairly. In school, a teacher often mixes dilute hydrochloric acid with sodium hydroxide solution this way; both are harmful to skin and eyes, so you only read about it. Here are example results: 25 cm³ of each solution start at 21.0 °C and reach 27.5 °C, a rise of 6.5 °C, so the reaction is exothermic. At home you can measure an endothermic reaction safely: bicarbonate of soda and vinegar in an open cup, with an adult beside you, as in the activity. Example results: 20 °C at the start and 16 °C at the lowest point, a fall of 4 °C. To compare reactions fairly, keep the volumes, the amounts and the cup the same.",
+              "board": [
+                "insulated cup + lid  →  less energy lost to or gained from the air",
+                "temperature change = final - start",
+                "example (teacher):  acid + alkali   21.0 °C → 27.5 °C   +6.5 °C   exothermic",
+                "example (home, open cup):  bicarbonate + vinegar   20 °C → 16 °C   -4 °C   endothermic",
+                "fair test: same volumes, same amounts, same cup"
+              ],
+              "check": {
+                "question": "In example results, a mixture starts at 19.0 °C and falls to 15.5 °C. What is the temperature change, and what kind of reaction is it?",
+                "options": [
+                  "-3.5 °C, endothermic",
+                  "+3.5 °C, exothermic",
+                  "-3.5 °C, exothermic"
+                ],
+                "answer": 0,
+                "explain": "Change = final - start = 15.5 - 19.0 = -3.5 °C. The temperature fell, so energy was taken in from the surroundings: endothermic."
+              }
+            },
+            {
+              "heading": "Reaction profiles",
+              "text": "A reaction profile is a diagram that shows how the energy changes during a reaction. The vertical axis is energy and the horizontal axis is the progress of the reaction, from start to finish. Draw a short flat line on the left for the energy of the reactants and another on the right for the products. Join them with a curve that rises to a hump and comes down again. For an exothermic reaction, the products line is lower than the reactants line, because energy has been given out; the drop between them is the overall energy change. For an endothermic reaction, the products line is higher than the reactants line, because energy has been taken in. In both cases the curve first has to climb over the hump. The height from the reactants up to the top of the hump is the activation energy. Draw arrows on the diagram for the activation energy and for the overall energy change, and label both.",
+              "board": [
+                "axes: energy (up),  progress of reaction (across)",
+                "exothermic:   reactants high  →  hump  →  products LOWER       drop = energy given out",
+                "endothermic:  reactants low   →  hump  →  products HIGHER      rise = energy taken in",
+                "activation energy = from the reactants up to the top of the hump"
+              ],
+              "check": {
+                "question": "On a reaction profile, the products line is higher than the reactants line. What does this show?",
+                "options": [
+                  "The reaction is endothermic",
+                  "The reaction is exothermic",
+                  "The reaction has no activation energy"
+                ],
+                "answer": 0,
+                "explain": "The products have more energy than the reactants, so energy was taken in from the surroundings: endothermic. Every reaction has an activation energy, the hump, whichever way the overall change goes."
+              }
+            },
+            {
+              "heading": "Activation energy",
+              "text": "The activation energy is the smallest amount of energy that particles must have when they collide for them to react. It explains why many exothermic reactions do not start by themselves. Paper and wood give out a lot of energy when they burn, but they do not burst into flame on a shelf: their particles do not have enough energy to get over the hump. A flame or a spark supplies the activation energy to start the reaction. (Only an adult ever lights a flame.) Once burning has started, it gives out enough energy to supply the activation energy for the next particles, so it keeps going. An endothermic reaction is different: it needs energy supplied the whole time. Thermal decomposition of calcium carbonate stops as soon as the heating stops. A reaction with a low activation energy, such as the iron in a hand warmer meeting air, can start at room temperature, which is why the packet must stay sealed until it is needed.",
+              "board": [
+                "activation energy = smallest energy particles need when they collide in order to react",
+                "a flame or spark supplies it to start burning;  burning then supplies its own (exothermic)",
+                "endothermic reactions need energy supplied all the time",
+                "low activation energy → can start at room temperature (hand warmer)"
+              ],
+              "check": {
+                "question": "Why does a fire need a flame or spark to start, but then keep going by itself?",
+                "options": [
+                  "The spark supplies the activation energy, then the exothermic reaction supplies its own",
+                  "The spark is the fuel, and it keeps burning for the whole time the fire lasts",
+                  "Burning is endothermic, so it keeps taking in energy from the first spark"
+                ],
+                "answer": 0,
+                "explain": "Particles need the activation energy to react. The spark gives it to the first particles; after that, the energy given out by burning, which is exothermic, gives the next particles enough energy."
+              }
+            },
+            {
+              "heading": "Bond breaking and bond making",
+              "text": "Some boards ask you to calculate an energy change from bond energies; check whether yours does. Breaking a chemical bond takes in energy, so it is endothermic. Making a new bond gives out energy, so it is exothermic. In a reaction, the bonds in the reactants are broken and new bonds are made in the products. The overall energy change = energy taken in to break bonds - energy given out when bonds are made. If the answer is negative, more energy is given out than taken in, so the reaction is exothermic. The values used are average bond energies, in kilojoules per mole, kJ/mol: each is an average over many molecules, so the answers are estimates. Using common data-sheet values, H-H is 436, Cl-Cl is 243 and H-Cl is 432 kJ/mol. For H₂ + Cl₂ → 2HCl, breaking one H-H and one Cl-Cl bond takes in 436 + 243 = 679 kJ. Making two H-Cl bonds gives out 2 × 432 = 864 kJ. The overall change is 679 - 864 = -185 kJ/mol, so the reaction is exothermic.",
+              "board": [
+                "breaking bonds takes energy IN (endothermic);   making bonds gives energy OUT (exothermic)",
+                "overall change = energy to break bonds - energy given out making bonds        negative → exothermic",
+                "H₂ + Cl₂ → 2HCl     average bond energies:  H-H 436,  Cl-Cl 243,  H-Cl 432 kJ/mol",
+                "break: 436 + 243 = 679       make: 2 × 432 = 864       change = 679 - 864 = -185 kJ/mol"
+              ],
+              "check": {
+                "question": "Which statement about bonds is true?",
+                "options": [
+                  "Breaking bonds takes in energy, and making bonds gives out energy",
+                  "Breaking bonds gives out energy, and making bonds takes in energy",
+                  "Both breaking and making bonds give out energy"
+                ],
+                "answer": 0,
+                "explain": "Energy is needed to pull bonded atoms apart, so breaking bonds is endothermic. When new bonds form, energy is released, so making bonds is exothermic. The balance between the two decides the overall change."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Four reactions were done in insulated cups, and these example results were recorded. A: 20 °C to 26 °C. B: 21 °C to 18 °C. C: 19 °C to 20 °C. D: 22 °C to 15 °C. Which are exothermic, which are endothermic, and which had the biggest energy change?",
+              "steps": [
+                "Work out each change as final - start: A +6 °C, B -3 °C, C +1 °C, D -7 °C.",
+                "A rise means exothermic: A and C.",
+                "A fall means endothermic: B and D.",
+                "The biggest change, ignoring the sign, is D at 7 °C, if the volumes and amounts were the same in each cup."
+              ],
+              "answer": "A and C are exothermic; B and D are endothermic; D had the biggest change"
+            },
+            {
+              "problem": "Use these average bond energies from a data sheet to estimate the energy change when methane burns: CH₄ + 2O₂ → CO₂ + 2H₂O. C-H 412, O=O 498, C=O 805, O-H 464 kJ/mol.",
+              "steps": [
+                "Bonds broken: 4 C-H and 2 O=O. Energy in = 4 × 412 + 2 × 498 = 1648 + 996 = 2644 kJ.",
+                "Bonds made: 2 C=O in CO₂ and 4 O-H in the two water molecules. Energy out = 2 × 805 + 4 × 464 = 1610 + 1856 = 3466 kJ.",
+                "Overall change = 2644 - 3466 = -822 kJ/mol.",
+                "The answer is negative, so burning methane is exothermic, as expected for a fuel. Bond energies are averages, so this is an estimate."
+              ],
+              "answer": "About -822 kJ/mol: exothermic"
+            },
+            {
+              "problem": "A reaction profile shows the reactants at 100 kJ, the top of the hump at 250 kJ and the products at 40 kJ (energies on a made-up scale). Find the activation energy and the overall energy change, and say whether the reaction is exothermic or endothermic.",
+              "steps": [
+                "Activation energy = top of the hump - reactants = 250 - 100 = 150 kJ.",
+                "Overall change = products - reactants = 40 - 100 = -60 kJ.",
+                "The products are lower than the reactants, so 60 kJ is given out: the reaction is exothermic."
+              ],
+              "answer": "Activation energy 150 kJ; overall change -60 kJ; exothermic"
+            }
+          ],
+          "together": [
+            {
+              "question": "A reaction profile has the reactants at 50 kJ, the top of the hump at 120 kJ and the products at 80 kJ (a made-up scale). What are the activation energy and the overall change?",
+              "options": [
+                "Activation energy 70 kJ; overall +30 kJ, endothermic",
+                "Activation energy 40 kJ; overall +30 kJ, endothermic",
+                "Activation energy 70 kJ; overall -30 kJ, exothermic"
+              ],
+              "answer": 0,
+              "explain": "Activation energy = 120 - 50 = 70 kJ, measured from the reactants. Overall change = 80 - 50 = +30 kJ: the products are higher, so energy is taken in and the reaction is endothermic. The value 40 kJ is measured from the products instead."
+            }
+          ],
+          "practice": [
+            {
+              "question": "Which of these is an endothermic reaction?",
+              "options": [
+                "The thermal decomposition of calcium carbonate",
+                "Methane burning in a gas cooker",
+                "The iron powder in a hand warmer reacting with air"
+              ],
+              "answer": 0,
+              "explain": "Thermal decomposition takes in energy and keeps going only while it is heated, so it is endothermic. Burning and the hand warmer both give out energy."
+            },
+            {
+              "question": "In example results, the temperature of a reaction mixture goes from 18 °C to 25 °C. What does this show?",
+              "options": [
+                "An exothermic reaction: +7 °C",
+                "An endothermic reaction: +7 °C",
+                "An exothermic reaction: -7 °C"
+              ],
+              "answer": 0,
+              "explain": "Change = 25 - 18 = +7 °C. The surroundings got warmer, so energy was given out: exothermic."
+            },
+            {
+              "question": "Why is a polystyrene cup with a lid used to measure the temperature change of a reaction?",
+              "options": [
+                "It reduces energy transfer to or from the air",
+                "It makes the reaction go faster",
+                "It stops the reaction from being exothermic"
+              ],
+              "answer": 0,
+              "explain": "Polystyrene and a lid are good insulators, so less energy escapes to the air or comes in from it, and the temperature change shows the reaction's energy more fairly."
+            },
+            {
+              "question": "What is the activation energy?",
+              "options": [
+                "The smallest energy colliding particles need in order to react",
+                "The total energy that the whole reaction gives out to the surroundings",
+                "The energy stored in the chemical bonds of the products"
+              ],
+              "answer": 0,
+              "explain": "The activation energy is the height of the hump on a reaction profile, measured from the reactants: the minimum energy for a collision to lead to a reaction. The energy given out by the whole reaction is the overall energy change."
+            },
+            {
+              "question": "On the reaction profile of an exothermic reaction, where is the products line?",
+              "options": [
+                "Lower than the reactants line",
+                "Higher than the reactants line",
+                "At the top of the hump"
+              ],
+              "answer": 0,
+              "explain": "In an exothermic reaction energy is given out, so the products have less energy than the reactants and their line is lower. The top of the hump is the point the reaction passes through on the way."
+            },
+            {
+              "question": "A reaction profile shows the reactants at 300 kJ, the top of the hump at 420 kJ and the products at 210 kJ (a made-up scale). What is the activation energy?",
+              "options": [
+                "120 kJ",
+                "210 kJ",
+                "90 kJ"
+              ],
+              "answer": 0,
+              "explain": "Activation energy = 420 - 300 = 120 kJ, from the reactants up to the top of the hump. The value 210 kJ is measured from the products, and 90 kJ is the overall energy change."
+            },
+            {
+              "question": "For the same profile (reactants 300 kJ, hump 420 kJ, products 210 kJ), what is the overall energy change?",
+              "options": [
+                "-90 kJ, exothermic",
+                "+90 kJ, endothermic",
+                "+120 kJ, endothermic"
+              ],
+              "answer": 0,
+              "explain": "Overall change = products - reactants = 210 - 300 = -90 kJ. It is negative because the products are lower, so energy is given out: exothermic."
+            },
+            {
+              "question": "Use these average bond energies: H-H 436, Br-Br 193, H-Br 366 kJ/mol. What is the overall energy change for H₂ + Br₂ → 2HBr?",
+              "options": [
+                "-103 kJ/mol",
+                "+263 kJ/mol",
+                "+103 kJ/mol"
+              ],
+              "answer": 0,
+              "explain": "Energy to break bonds = 436 + 193 = 629 kJ. Energy given out making two H-Br bonds = 2 × 366 = 732 kJ. Change = 629 - 732 = -103 kJ/mol, so it is exothermic. The value +263 kJ/mol counts only one H-Br bond."
+            }
+          ],
+          "remember": [
+            "Exothermic: energy out to the surroundings, temperature rises. Endothermic: energy in, temperature falls.",
+            "Temperature change = final - start; measure it in an insulated cup with a lid.",
+            "A reaction profile shows reactants, a hump and products: lower products mean exothermic, higher products mean endothermic.",
+            "Activation energy is measured from the reactants to the top of the hump.",
+            "Breaking bonds takes energy in; making bonds gives energy out. Overall change = bonds broken - bonds made."
+          ],
+          "activity": {
+            "title": "Does the cup get colder?",
+            "materials": [
+              "a shop kitchen thermometer (digital or with a dial), never a mercury or glass fever thermometer",
+              "2 wide plastic cups with no lids, and a tray",
+              "about 100 mL of white vinegar and 100 mL of tap water at room temperature",
+              "2 level teaspoons of bicarbonate of soda",
+              "a spoon, a timer, a pencil and paper, and glasses if you have them"
+            ],
+            "steps": [
+              "With the adult beside you, put the cups on the tray. Pour the vinegar into one cup and the water into the other, and leave them for 5 minutes to reach room temperature.",
+              "Measure the temperature of the vinegar and write it down.",
+              "Add 1 level teaspoon of bicarbonate of soda to the vinegar and stir gently. Keep your face back while it fizzes.",
+              "Read the temperature every 30 seconds for 3 minutes and write down the lowest value.",
+              "Repeat with the water and the other teaspoon of bicarbonate of soda. This shows how much of the change comes from the powder dissolving alone.",
+              "Work out each temperature change (final - start). Example results for the vinegar: 20 °C at the start and 16 °C at the lowest. Yours may be different.",
+              "Say whether the reaction is exothermic or endothermic, sketch its reaction profile, and say what you kept the same to make the comparison fair."
+            ],
+            "safety": "In science we never taste anything, so do not taste the vinegar, the bicarbonate of soda or the mixtures. An adult stays with you the whole time. Use only open, wide cups on a tray, never a bottle or anything with a lid, because the gas must escape. Use a shop kitchen thermometer, never a mercury or glass fever thermometer. Keep your face back and wear glasses if you have them; if vinegar splashes into the eyes, rinse with plenty of clean water and tell the adult. Do not mix in anything else. Pour everything down the sink with running water and wipe up spills."
+          },
+          "tutor": {
+            "prepare": "A shop kitchen thermometer, two wide plastic cups, a tray, white vinegar, bicarbonate of soda and a timer for the activity. Read the pages first (10 minutes).",
+            "steps": [
+              "Ask the warm-up question, then read the hook. Ask: is a hand warmer exothermic or endothermic?",
+              "Read page 1. Ask the student to sort these into exothermic and endothermic: burning wood, thermal decomposition, a hand warmer, photosynthesis.",
+              "Read page 2, then do the activity together. Stay beside the student the whole time.",
+              "Read page 3. Draw both reaction profiles on paper with the student, labelling every line and arrow.",
+              "Read page 4. Ask: why does a piece of paper not catch fire by itself on a shelf?",
+              "Read page 5 if the student's board asks for bond energies, and work through the H₂ + Cl₂ example on paper.",
+              "Work through the examples aloud and do the together question.",
+              "Let the student do the practice alone."
+            ],
+            "mistakes": [
+              "Thinking an endothermic reaction feels hot: it takes energy from the surroundings, so they feel colder.",
+              "Measuring the activation energy from the products: it is always from the reactants to the top of the hump.",
+              "Getting the sign of the overall change wrong: products - reactants; negative means exothermic.",
+              "Saying that breaking bonds gives out energy: breaking bonds always takes energy in.",
+              "Forgetting to multiply by the number of bonds, such as 2 H-Cl bonds in 2HCl."
+            ],
+            "ifStuck": "Think of pushing a cart over a small hill to get it into a valley. You have to push it up the hill first (the activation energy), and then it rolls down further than where it started (exothermic). If the valley is higher than the start, you have to keep putting energy in (endothermic).",
+            "stretch": "Using average bond energies: the reaction N₂ + 3H₂ → 2NH₃ breaks 1 N≡N bond (945 kJ/mol) and 3 H-H bonds (436 kJ/mol) and makes 6 N-H bonds (391 kJ/mol). Is it exothermic? (Break: 945 + 3 × 436 = 945 + 1308 = 2253 kJ. Make: 6 × 391 = 2346 kJ. Change = 2253 - 2346 = -93 kJ/mol, so it is exothermic.)"
+          }
+        },
+        {
+          "id": "sc-1517-c09-l4",
+          "title": "Rates and collision theory",
+          "minutes": 45,
+          "goal": "By the end you can calculate a mean rate of reaction from results, read a rate graph, and use collision theory to explain how temperature, concentration, pressure and surface area change the rate.",
+          "hook": "Food keeps longer in a fridge than on a warm table. A metal gate rusts over months, but a firework burns in a second. Fine flour dust in the air of a mill can catch fire far more easily than a sack of flour, which is why flour mills control their dust. All of these are about the rate of a reaction: how fast it goes. Chemists and engineers need to control rates, to make products quickly and cheaply in factories, and to keep dangerous reactions slow.",
+          "warmUp": {
+            "question": "What is the activation energy of a reaction?",
+            "options": [
+              "The smallest energy colliding particles need in order to react",
+              "The total energy that the whole reaction gives out to the surroundings",
+              "The energy needed to boil the products once the reaction is over"
+            ],
+            "answer": 0,
+            "explain": "From lesson 3: the activation energy is the hump on the reaction profile, the minimum energy for a collision to lead to a reaction. It is the key to explaining rates."
+          },
+          "pages": [
+            {
+              "heading": "What is the rate of a reaction?",
+              "text": "The rate of a reaction tells you how quickly a reactant is used up or a product is made. The mean rate over a time is the amount used or made divided by the time: mean rate = amount of product made ÷ time taken, or amount of reactant used ÷ time taken. The units depend on what is measured: grams per second (g/s) for a mass, or cubic centimetres per second (cm³/s) for a volume of gas. In school laboratories, teachers measure rates in three common ways. They collect a gas in a gas syringe and read its volume every 10 seconds. They stand an open flask on a balance and record how fast the mass falls as a gas escapes. Or they time how long a solution takes to turn cloudy, until a cross drawn under the flask disappears; one such reaction gives off a gas that is harmful to breathe, so only a teacher does it, in a well-aired room. For example, if 60 cm³ of gas is collected in 30 s, the mean rate is 60 ÷ 30 = 2 cm³/s.",
+              "board": [
+                "mean rate = amount of product made ÷ time    (or amount of reactant used ÷ time)",
+                "units:  g/s for a mass,   cm³/s for a gas volume",
+                "ways to measure (teacher): gas syringe;  mass loss on a balance;  time for a cross to disappear",
+                "60 cm³ of gas in 30 s:   60 ÷ 30 = 2 cm³/s"
+              ],
+              "check": {
+                "question": "A flask on a balance loses 0.5 g of carbon dioxide in 20 s. What is the mean rate?",
+                "options": [
+                  "0.025 g/s",
+                  "10 g/s",
+                  "40 g/s"
+                ],
+                "answer": 0,
+                "explain": "Mean rate = 0.5 ÷ 20 = 0.025 g/s. The value 10 g/s multiplies instead of dividing, and 40 g/s divides the time by the mass."
+              }
+            },
+            {
+              "heading": "Reading a rate graph",
+              "text": "Plot the amount of product against time and you get a rate graph. Here are example results for a gas collected in a syringe: 0 cm³ at 0 s, 24 cm³ at 10 s, 40 at 20 s, 50 at 30 s, 56 at 40 s, 59 at 50 s and 60 at 60 s, and still 60 at 70 s. The curve is steepest at the start, when the reactants are most concentrated, so the rate is highest then. It gets less steep as the reactants are used up, and it goes flat when one reactant has run out: the reaction has stopped. The total amount of product, here 60 cm³, depends on how much reactant there was, not on the rate. The gradient of the graph is the rate, as in your maths chapter on gradients. Over the first 10 s the mean rate is 24 ÷ 10 = 2.4 cm³/s, but from 30 s to 60 s it is only (60 - 50) ÷ 30 = 0.33 cm³/s. A steeper curve means a faster reaction.",
+              "board": [
+                "example results:   time (s)   0    10    20    30    40    50    60    70",
+                "                   gas (cm³)  0    24    40    50    56    59    60    60",
+                "steepest at the start  →  less steep  →  flat when a reactant runs out",
+                "gradient = rate:   0-10 s:  24 ÷ 10 = 2.4 cm³/s        30-60 s:  10 ÷ 30 = 0.33 cm³/s"
+              ],
+              "check": {
+                "question": "Using the example results, what is the mean rate over the first 20 s?",
+                "options": [
+                  "2 cm³/s",
+                  "40 cm³/s",
+                  "0.5 cm³/s"
+                ],
+                "answer": 0,
+                "explain": "40 cm³ of gas was made in 20 s, so the mean rate is 40 ÷ 20 = 2 cm³/s. The value 0.5 divides the time by the volume."
+              }
+            },
+            {
+              "heading": "Collision theory",
+              "text": "Collision theory explains rates using particles. For two substances to react, their particles must collide. But most collisions do nothing: the particles just bounce apart. A collision leads to a reaction only if the particles have at least the activation energy when they collide. These are called successful collisions. So the rate of a reaction depends on how often successful collisions happen: more successful collisions each second means a faster reaction. There are two ways to increase this. One is to make the particles collide more often. The other is to give more of the collisions enough energy, at least the activation energy. Each of the factors on the next pages, temperature, concentration and pressure, surface area, and catalysts in lesson 5, works in one or both of these ways. When you explain a rate change, always say which one, and use the words 'more frequent collisions' or 'more collisions with enough energy'.",
+              "board": [
+                "particles must collide, with at least the activation energy  →  successful collision",
+                "rate depends on the number of successful collisions each second",
+                "faster rate:   more frequent collisions   and/or   more collisions with enough energy"
+              ],
+              "check": {
+                "question": "According to collision theory, why do most collisions between particles not lead to a reaction?",
+                "options": [
+                  "The particles do not have enough energy when they collide",
+                  "The particles are too far apart to collide",
+                  "The products stop the collisions from happening"
+                ],
+                "answer": 0,
+                "explain": "Only collisions with at least the activation energy are successful. In most collisions the particles have less energy than that, so they bounce apart unchanged."
+              }
+            },
+            {
+              "heading": "Temperature, concentration and pressure",
+              "text": "Raising the temperature speeds up a reaction for two reasons. The particles move faster, so they collide more often. More importantly, a bigger fraction of the collisions have at least the activation energy, so more of them are successful. This is why food kept cold in a fridge changes more slowly. Increasing the concentration of a solution also speeds up the reaction. Concentration means how much substance is dissolved in a certain volume, so a more concentrated solution has more reactant particles in the same space. They collide more often, so there are more successful collisions each second. For reactions between gases, increasing the pressure works in the same way: the same number of gas particles squeezed into a smaller volume collide more often. Notice the difference. Temperature changes both how often particles collide and how much energy they have, but concentration and pressure change only how often they collide.",
+              "board": [
+                "higher temperature:  faster particles  →  more frequent collisions",
+                "                     AND more collisions with at least the activation energy (the bigger effect)",
+                "higher concentration (solutions) or pressure (gases):  more particles in the same space",
+                "                     →  more frequent collisions  →  more successful collisions per second"
+              ],
+              "check": {
+                "question": "Why does a more concentrated acid react faster with a metal?",
+                "options": [
+                  "There are more acid particles in the same volume, so collisions are more frequent",
+                  "Each acid particle has more energy, so every collision is successful",
+                  "The metal particles move faster in a concentrated acid"
+                ],
+                "answer": 0,
+                "explain": "Concentration changes how many particles there are in each cm³, so collisions happen more often. It does not give the particles more energy; that is what a higher temperature does."
+              }
+            },
+            {
+              "heading": "Surface area",
+              "text": "When a solid reacts with a liquid or a gas, only the particles on the surface of the solid can be hit. Breaking the solid into smaller pieces exposes more surface for the same mass, so collisions happen more often and the reaction is faster. You can see how fast the surface grows. A 1 cm cube has 6 faces of 1 cm² each, so its surface area is 6 cm². Cut it into 8 smaller cubes of side 0.5 cm: each has 6 × 0.5 × 0.5 = 1.5 cm², so together they have 8 × 1.5 = 12 cm², double the surface from the same amount of solid. Cut it into 1000 cubes of side 0.1 cm (1 mm) and the total is 1000 × 6 × 0.1 × 0.1 = 60 cm², ten times the surface. This is why powdered marble reacts with acid much faster than marble chips of the same mass, a reaction a teacher can show. It is also why fine dust of anything that burns, such as flour, can catch fire so quickly, and why factories that handle such dust control it carefully.",
+              "board": [
+                "only surface particles can be hit  →  smaller pieces = more surface = more frequent collisions",
+                "1 cm cube:                          6 × 1 × 1 = 6 cm²",
+                "8 cubes of 0.5 cm:      8 × 6 × 0.5 × 0.5 = 12 cm²      (×2)",
+                "1000 cubes of 0.1 cm:   1000 × 6 × 0.1 × 0.1 = 60 cm²   (×10)        same mass of solid each time",
+                "powder reacts faster than lumps"
+              ],
+              "check": {
+                "question": "A 2 cm cube is cut into 8 cubes of side 1 cm. What happens to the total surface area?",
+                "options": [
+                  "It doubles, from 24 cm² to 48 cm²",
+                  "It stays at 24 cm², because the mass is the same",
+                  "It increases 8 times, from 24 cm² to 192 cm²"
+                ],
+                "answer": 0,
+                "explain": "The 2 cm cube has 6 × 2 × 2 = 24 cm². Each 1 cm cube has 6 cm², and 8 × 6 = 48 cm², so the surface doubles. The mass is the same, but the surface is not."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Use the example results on page 2 (0, 24, 40, 50, 56, 59, 60 and 60 cm³ at 0 to 70 s). When did the reaction stop, what was the mean rate over the whole reaction, and why does the rate fall?",
+              "steps": [
+                "The volume stops rising at 60 cm³, first reached at 60 s, so the reaction stopped at about 60 s.",
+                "Mean rate over the whole reaction = 60 cm³ ÷ 60 s = 1 cm³/s.",
+                "In each 10 s the volume rises by less: 24, then 16, 10, 6, 3 and 1 cm³.",
+                "The rate falls because a reactant is being used up, so its particles become less concentrated and collide less often."
+              ],
+              "answer": "It stopped at about 60 s; the mean rate was 1 cm³/s; the rate falls as a reactant is used up"
+            },
+            {
+              "problem": "A teacher reacts 5 g of marble chips and, separately, 5 g of powdered marble with the same volume and concentration of acid. Predict and explain the results.",
+              "steps": [
+                "The powder has a much larger surface area than the chips, for the same mass.",
+                "More acid particles can hit the solid each second, so collisions are more frequent.",
+                "So the powder reacts faster: its graph of gas volume against time is steeper at the start.",
+                "The total volume of gas is the same, because the mass of marble and the acid are the same; the powder just gets there sooner."
+              ],
+              "answer": "The powder reacts faster, but both give the same total volume of gas"
+            },
+            {
+              "problem": "In example results, a student times how long the fizzing lasts when the same small amount of bicarbonate of soda is added to vinegar, with the vinegar in excess. Full-strength vinegar: 40 s. Half-strength vinegar (half vinegar, half water): 75 s. Vinegar from the fridge, full strength: 90 s. Explain the results.",
+              "steps": [
+                "A shorter time means a faster reaction, because the same amount of powder is used up sooner.",
+                "Half-strength vinegar has fewer acid particles in the same volume, so collisions are less frequent: 75 s instead of 40 s.",
+                "Cold vinegar has slower particles, so collisions are less frequent and fewer of them have the activation energy: 90 s.",
+                "To be fair, the amount of powder, the volume of liquid and the cup must be the same each time."
+              ],
+              "answer": "Lower concentration and lower temperature both mean fewer successful collisions each second, so the reaction is slower"
+            }
+          ],
+          "together": [
+            {
+              "question": "Why does raising the temperature make a reaction faster?",
+              "options": [
+                "Particles collide more often, and more collisions have at least the activation energy",
+                "Particles collide more often, but each collision has the same energy as before",
+                "The activation energy of the reaction becomes lower as the particles warm up"
+              ],
+              "answer": 0,
+              "explain": "At a higher temperature particles move faster, so they collide more often, and a bigger fraction of collisions have enough energy to react. The activation energy itself does not change with temperature; a catalyst is what lowers it."
+            }
+          ],
+          "practice": [
+            {
+              "question": "Which unit could be used for the rate of a reaction that makes a gas?",
+              "options": [
+                "cm³/s",
+                "cm³",
+                "seconds"
+              ],
+              "answer": 0,
+              "explain": "A rate is an amount divided by a time, so the volume of gas per second, cm³/s, is a rate. A volume alone or a time alone is not a rate."
+            },
+            {
+              "question": "In a reaction, 0.6 g of a reactant is used up in 30 s. What is the mean rate?",
+              "options": [
+                "0.02 g/s",
+                "18 g/s",
+                "50 g/s"
+              ],
+              "answer": 0,
+              "explain": "Mean rate = 0.6 ÷ 30 = 0.02 g/s. The value 18 g/s multiplies the mass by the time, and 50 g/s divides the time by the mass."
+            },
+            {
+              "question": "On a graph of gas volume against time, why is the curve steepest at the start?",
+              "options": [
+                "The reactants are most concentrated, so collisions are most frequent",
+                "The gas has not yet started to form, so there is nothing to slow it",
+                "The temperature of the mixture is always highest at the very start"
+              ],
+              "answer": 0,
+              "explain": "At the start there are the most reactant particles in each cm³, so successful collisions happen most often and the rate is highest. As they are used up, the curve becomes less steep."
+            },
+            {
+              "question": "Why does a rate graph become flat at the end of a reaction?",
+              "options": [
+                "One of the reactants has been used up",
+                "The particles have stopped moving",
+                "The product has turned back into reactants"
+              ],
+              "answer": 0,
+              "explain": "When one reactant runs out, no more successful collisions can make product, so the amount of product stays the same and the line is flat. The particles still move."
+            },
+            {
+              "question": "Which change gives more collisions with at least the activation energy, not only more frequent collisions?",
+              "options": [
+                "Raising the temperature",
+                "Increasing the concentration",
+                "Grinding a solid into powder"
+              ],
+              "answer": 0,
+              "explain": "A higher temperature gives particles more energy, so more collisions are successful, as well as making them collide more often. Concentration and surface area change only how often particles collide."
+            },
+            {
+              "question": "Increasing the pressure of a reaction between two gases makes it faster. Why?",
+              "options": [
+                "The gas particles are closer together, so they collide more often",
+                "The gas particles each gain more energy when they are squeezed",
+                "The gases change into liquids, which react faster than gases"
+              ],
+              "answer": 0,
+              "explain": "Higher pressure squeezes the same particles into a smaller volume, which is like a higher concentration: collisions are more frequent. It does not give each particle more energy."
+            },
+            {
+              "question": "Which piece of the same metal, with the same mass, reacts fastest with an acid?",
+              "options": [
+                "A fine powder",
+                "One large lump",
+                "A few small lumps"
+              ],
+              "answer": 0,
+              "explain": "The powder has the biggest surface area, so the most acid particles can collide with the metal each second. The same mass in one lump has the smallest surface area and reacts the slowest."
+            },
+            {
+              "question": "A 3 cm cube is cut into 27 cubes of side 1 cm. What is the new total surface area?",
+              "options": [
+                "162 cm²",
+                "54 cm²",
+                "27 cm²"
+              ],
+              "answer": 0,
+              "explain": "Each 1 cm cube has 6 cm², and 27 × 6 = 162 cm². The 3 cm cube had 6 × 3 × 3 = 54 cm², so cutting it up tripled the surface area for the same amount of solid."
+            }
+          ],
+          "remember": [
+            "Mean rate = amount of product made (or reactant used) ÷ time, in units such as g/s or cm³/s.",
+            "On a rate graph the gradient is the rate: steepest at the start, flat when a reactant runs out.",
+            "Particles react only when they collide with at least the activation energy: successful collisions.",
+            "Higher temperature: more frequent collisions and more collisions with enough energy.",
+            "Higher concentration or pressure, or a larger surface area: more frequent collisions.",
+            "The total amount of product depends on the amount of reactant, not on the rate."
+          ],
+          "activity": {
+            "title": "Time the fizzing",
+            "materials": [
+              "6 wide plastic cups with no lids, a tray and a cloth",
+              "white vinegar and tap water",
+              "bicarbonate of soda and a quarter-teaspoon measure (or a small measuring spoon)",
+              "a measuring jug, a timer, a pencil and paper, and glasses if you have them",
+              "a bowl for warm tap water, which the adult runs"
+            ],
+            "steps": [
+              "With the adult beside you, put the cups on the tray. Into 4 cups pour 50 mL of vinegar, and into the other 2 cups pour 25 mL of vinegar and 25 mL of water (half strength). Label each cup.",
+              "Concentration: add a level quarter teaspoon of bicarbonate of soda to a full-strength cup and start the timer. Stop it when the fizzing ends. Repeat with a half-strength cup.",
+              "Temperature: the adult puts one full-strength cup in the fridge for 30 minutes and stands another in a bowl of warm tap water for 5 minutes. Time the fizzing in each in the same way.",
+              "Repeat any result that looks strange, using the spare cups, and record all the times in a table.",
+              "Compare your times with the example results in example 3. Explain each difference with collision theory.",
+              "Say what you kept the same, and one reason why your timing may not be exact."
+            ],
+            "safety": "In science we never taste anything, so do not taste the vinegar, the bicarbonate of soda or the mixtures. An adult stays with you the whole time. Use only open, wide cups on a tray, never a bottle, a jar with a lid or a balloon, because the gas must escape. Only the adult runs the warm tap water, no hotter than a comfortable bath and never above 50 °C; never use a kettle or boiling water. Keep your face back and wear glasses if you have them; if vinegar splashes into the eyes, rinse with plenty of clean water and tell the adult. Do not mix in anything else. Pour everything down the sink with running water and wipe up spills."
+          },
+          "tutor": {
+            "prepare": "Six wide plastic cups, a tray, white vinegar, bicarbonate of soda, a measuring jug, a timer, and a bowl of warm tap water that you run for the activity. Put one cup of vinegar in the fridge 30 minutes before. Read the pages first (10 minutes).",
+            "steps": [
+              "Ask the warm-up question, then read the hook. Ask: why does food last longer in a fridge?",
+              "Read page 1. Ask: how could you measure the rate of a reaction that gives off a gas?",
+              "Read page 2. Plot the example results on squared paper with the student and draw a smooth curve.",
+              "Read page 3. Ask the student to explain a successful collision in their own words.",
+              "Read pages 4 and 5. For each factor, ask: more frequent collisions, more energetic collisions, or both?",
+              "Do the activity together. Stay beside the student and run the warm water yourself.",
+              "Work through the examples aloud and do the together question.",
+              "Let the student do the practice alone."
+            ],
+            "mistakes": [
+              "Saying that particles collide harder at a higher concentration: concentration changes only how often they collide.",
+              "Saying 'more collisions' without 'each second': the rate is about how often successful collisions happen.",
+              "Thinking a faster reaction makes more product: it makes the same amount, sooner.",
+              "Thinking that a bigger lump has a bigger surface area for the same mass: smaller pieces have more surface.",
+              "Forgetting that a shorter time in a timing experiment means a faster reaction."
+            ],
+            "ifStuck": "Act it out with two people in a room. Walking slowly, they rarely bump into each other (low temperature). In a small room they bump more often (high concentration). Walking fast, they bump more often and harder (high temperature). Only a hard enough bump counts as a reaction.",
+            "stretch": "In the page 2 example results, estimate the rate at exactly 20 s by drawing a tangent, as in your maths chapter on tangents. (A tangent drawn at 20 s on a smooth curve through the points has a gradient of about 1.3 cm³/s, between the mean rates 1.6 cm³/s for 10-20 s and 1.0 cm³/s for 20-30 s; answers between about 1.2 and 1.4 are fine.)"
+          }
+        },
+        {
+          "id": "sc-1517-c09-l5",
+          "title": "Catalysts and reversible reactions",
+          "minutes": 45,
+          "goal": "By the end you can explain how a catalyst speeds up a reaction without being used up, describe reversible reactions and their energy changes, and explain in simple terms what equilibrium is and how conditions can change it.",
+          "hook": "Ammonia is made in huge amounts in factories around the world, mainly to make fertilisers that help farmers grow much of the world's food. Nitrogen from the air and hydrogen react very slowly on their own, and the reaction can also run backwards. So the factories face two problems: how to make it fast enough, and how to get enough ammonia before it turns back. Catalysts and an understanding of reversible reactions solve both.",
+          "warmUp": {
+            "question": "Which change makes more collisions have at least the activation energy?",
+            "options": [
+              "Raising the temperature",
+              "Increasing the concentration",
+              "Using smaller pieces of a solid"
+            ],
+            "answer": 0,
+            "explain": "From lesson 4: a higher temperature gives particles more energy, so more collisions are successful. Concentration and surface area only make collisions more frequent. Today you meet another way: lowering the activation energy itself."
+          },
+          "pages": [
+            {
+              "heading": "What a catalyst does",
+              "text": "A catalyst is a substance that speeds up a reaction without being used up. At the end of the reaction the catalyst is still there, chemically unchanged and with the same mass, so it can be used again and again, and only a small amount is needed. A well-known example is the decomposition of hydrogen peroxide solution into water and oxygen: 2H₂O₂(aq) → 2H₂O(l) + O₂(g). On its own this is very slow. When a teacher adds a little black manganese(IV) oxide powder, the solution fizzes quickly with oxygen. Example results: 0.5 g of the powder is added, and after the reaction it is filtered out, dried and weighed again: still 0.5 g. Because a catalyst is not used up, it is not written as a reactant in the equation; its name or formula can be written above the arrow. Different reactions need different catalysts: a catalyst that speeds up one reaction may do nothing for another.",
+              "board": [
+                "catalyst: speeds up a reaction,  is not used up,  same mass at the end,  can be reused",
+                "2H₂O₂(aq) → 2H₂O(l) + O₂(g)          slow alone;  fast with manganese(IV) oxide (teacher)",
+                "example results:  0.5 g catalyst at the start  →  0.5 g after filtering and drying",
+                "write the catalyst above the arrow, not as a reactant"
+              ],
+              "check": {
+                "question": "A teacher adds 1.0 g of a catalyst to a reaction. When the reaction has finished, the catalyst is filtered out and dried. What mass is expected?",
+                "options": [
+                  "1.0 g, because a catalyst is not used up",
+                  "Less than 1.0 g, because some was used up",
+                  "0 g, because a catalyst is used up completely"
+                ],
+                "answer": 0,
+                "explain": "A catalyst is not used up in the reaction, so the same 1.0 g is left at the end (in practice a little may be lost when filtering, but none is used by the reaction)."
+              }
+            },
+            {
+              "heading": "How a catalyst works",
+              "text": "A catalyst gives the reaction a different route, or pathway, with a lower activation energy. On a reaction profile the catalysed reaction has a lower hump, but it starts and ends at the same energy levels as before. So a catalyst does not change the overall energy change of the reaction, only the activation energy. With a lower activation energy, a bigger fraction of the collisions have enough energy to react, so there are more successful collisions each second and the reaction is faster. This works at the same temperature, which is the great advantage of catalysts in industry. Without a catalyst, a factory might have to heat a reaction to a much higher temperature to make it fast enough, which uses more fuel and costs more. With a catalyst it can run at a lower temperature, saving energy and money. Catalysts do not make more product; they make the same amount, sooner.",
+              "board": [
+                "catalyst: a different route with a LOWER activation energy",
+                "profile: lower hump, same start and end levels  →  same overall energy change",
+                "more collisions have enough energy  →  more successful collisions per second  →  faster",
+                "same amount of product, sooner;  lower temperatures possible  →  less fuel, lower cost"
+              ],
+              "check": {
+                "question": "What does a catalyst change on a reaction profile?",
+                "options": [
+                  "It lowers the hump, the activation energy",
+                  "It lowers the energy of the products",
+                  "It raises the energy of the reactants"
+                ],
+                "answer": 0,
+                "explain": "A catalyst gives a route with a lower activation energy, so the hump is lower. The reactants and products stay at the same levels, so the overall energy change is the same."
+              }
+            },
+            {
+              "heading": "Catalysts at work",
+              "text": "Catalysts are used all over industry. Most petrol cars made in recent decades have a catalytic converter in the exhaust. Inside is a honeycomb coated with very small amounts of metals such as platinum, palladium and rhodium. As the exhaust gases pass over it, it speeds up reactions that change carbon monoxide, nitrogen oxides and unburnt fuel into carbon dioxide, nitrogen and water, which pollute the air less. The honeycomb shape gives a very large surface area, which you met in lesson 4. In the Haber process, which makes ammonia, iron is the catalyst. Living things make their own catalysts, called enzymes, which are proteins. Enzymes are also used in industry: biological washing powders contain enzymes that break down stains such as egg and grass at lower washing temperatures than ordinary powders need, saving energy. Each enzyme works best at a particular temperature, and too much heat changes its shape so that it stops working.",
+              "board": [
+                "catalytic converter: platinum, palladium, rhodium on a honeycomb (large surface area)",
+                "    carbon monoxide, nitrogen oxides, unburnt fuel  →  carbon dioxide, nitrogen, water",
+                "Haber process (ammonia): iron catalyst",
+                "enzymes = catalysts made by living things;  used in biological washing powders at lower temperatures"
+              ],
+              "check": {
+                "question": "Why is the catalyst in a catalytic converter spread on a honeycomb?",
+                "options": [
+                  "To give a large surface area, so the gases meet more catalyst",
+                  "To make the catalyst react and be used up faster",
+                  "To keep the exhaust gases from touching the catalyst"
+                ],
+                "answer": 0,
+                "explain": "The honeycomb has a huge surface for its size, so more of the gas particles collide with the catalyst each second. It also means only a small amount of the expensive metal is needed. The catalyst is not used up."
+              }
+            },
+            {
+              "heading": "Reversible reactions",
+              "text": "In a reversible reaction the products can react to make the reactants again. It is written with the sign ⇌, a pair of half arrows. The reaction from left to right is the forward reaction and from right to left is the backward reaction. A clear example, which a teacher can show, is copper(II) sulfate. Blue hydrated copper(II) sulfate contains water in its crystals. Heated, it turns into white anhydrous copper(II) sulfate and the water is given off as steam: hydrated copper(II) sulfate (blue) ⇌ anhydrous copper(II) sulfate (white) + water. When water is added back to the cooled white powder, it turns blue again, and it gets hot. If a reversible reaction is endothermic in one direction, it is exothermic in the other, and the same amount of energy is transferred each way. For copper(II) sulfate this is about 78 kJ for each mole: taken in when it is heated, and given out when water is added back.",
+              "board": [
+                "reversible reaction:  A + B ⇌ C + D          forward →    backward ←",
+                "hydrated copper(II) sulfate (blue)  ⇌  anhydrous copper(II) sulfate (white) + water",
+                "heating (forward): endothermic          adding water (backward): exothermic, gets hot",
+                "endothermic one way = exothermic the other way, by the same amount (about 78 kJ per mole here)"
+              ],
+              "check": {
+                "question": "The forward reaction of a reversible reaction is exothermic and gives out 50 kJ. What is true of the backward reaction?",
+                "options": [
+                  "It is endothermic and takes in 50 kJ",
+                  "It is exothermic and gives out 50 kJ",
+                  "It is endothermic and takes in 100 kJ"
+                ],
+                "answer": 0,
+                "explain": "A reversible reaction transfers the same amount of energy in each direction, but the opposite way. So if the forward reaction gives out 50 kJ, the backward reaction takes in 50 kJ."
+              }
+            },
+            {
+              "heading": "Equilibrium",
+              "text": "When a reversible reaction happens in a closed system, where nothing can get in or out, the forward reaction is fast at first because there is plenty of reactant. As products build up, the backward reaction speeds up. Soon the two go at exactly the same rate. Then the amounts of reactants and products stop changing, though both reactions are still happening. This is called equilibrium, and it is called dynamic because dynamic means moving: the reactions have not stopped. The amounts at equilibrium are steady, but they are usually not equal. Changing the conditions can move the equilibrium, so that it makes more products or more reactants. In the Haber process, N₂(g) + 3H₂(g) ⇌ 2NH₃(g), there are 4 gas molecules on the left and 2 on the right, so a higher pressure moves the equilibrium towards the fewer molecules, making more ammonia. The forward reaction is exothermic, so a lower temperature gives more ammonia, but too slowly. So factories choose a compromise; school books often give about 450 °C and about 200 atmospheres, with an iron catalyst. The catalyst does not change the amount of ammonia at equilibrium; it only gets there sooner.",
+              "board": [
+                "closed system: forward rate falls,  backward rate rises  →  equal rates = equilibrium",
+                "at equilibrium: amounts steady (usually not equal);  both reactions still happening",
+                "Haber:  N₂(g) + 3H₂(g) ⇌ 2NH₃(g)       4 gas molecules → 2:  higher pressure → more ammonia",
+                "forward exothermic: lower temperature → more ammonia but slower  →  compromise ~450 °C, ~200 atm, iron",
+                "catalyst: equilibrium reached sooner, same amounts"
+              ],
+              "check": {
+                "question": "What is true at equilibrium in a closed system?",
+                "options": [
+                  "The forward and backward reactions go at the same rate",
+                  "Both reactions have stopped",
+                  "There are always equal amounts of reactants and products"
+                ],
+                "answer": 0,
+                "explain": "At equilibrium both reactions are still happening, at the same rate, so the amounts stay steady. The amounts are usually not equal; they only stop changing."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "In example results, a teacher decomposes 50 cm³ of hydrogen peroxide solution three times: with no catalyst, with 0.5 g of manganese(IV) oxide, and with 0.5 g of sand. After 60 s the volumes of oxygen are 2 cm³, 48 cm³ and 2 cm³. What do the results show?",
+              "steps": [
+                "With no catalyst the reaction is very slow: only 2 cm³ in 60 s.",
+                "Manganese(IV) oxide makes it much faster: 48 cm³ in the same time, 24 times as much.",
+                "Sand makes no difference, so it is not a catalyst for this reaction. This shows that catalysts work only for particular reactions.",
+                "To show manganese(IV) oxide is a catalyst, the teacher would also filter, dry and weigh it at the end: still 0.5 g."
+              ],
+              "answer": "Manganese(IV) oxide catalyses the reaction; sand does not"
+            },
+            {
+              "problem": "Draw, in words, the reaction profiles for an exothermic reaction with and without a catalyst.",
+              "steps": [
+                "Draw energy up the side and the progress of the reaction across the bottom.",
+                "Draw the reactants line on the left and a lower products line on the right, because the reaction is exothermic.",
+                "Without a catalyst, join them with a tall hump: the activation energy is large.",
+                "With a catalyst, join the same two lines with a lower hump, drawn as a dashed line.",
+                "Label both activation energies from the reactants to the top of each hump, and the overall energy change, which is the same for both."
+              ],
+              "answer": "Same start and end levels; the catalysed hump is lower, so the activation energy is smaller"
+            },
+            {
+              "problem": "In the Haber process, N₂(g) + 3H₂(g) ⇌ 2NH₃(g), the forward reaction is exothermic. Explain why a higher pressure and a lower temperature each give more ammonia, and why factories do not use a very low temperature.",
+              "steps": [
+                "Count gas molecules: 1 + 3 = 4 on the left and 2 on the right.",
+                "A higher pressure moves the equilibrium towards the side with fewer gas molecules, the ammonia side.",
+                "The forward reaction gives out energy, so a lower temperature moves the equilibrium towards the forward, exothermic direction, giving more ammonia.",
+                "But at a low temperature the reaction is very slow (fewer collisions have the activation energy), so it would take too long to reach equilibrium.",
+                "A compromise temperature with an iron catalyst gives a reasonable amount of ammonia quickly enough."
+              ],
+              "answer": "Higher pressure favours the 2 molecules of ammonia; lower temperature favours the exothermic forward reaction, but too low is too slow, so a compromise is used"
+            }
+          ],
+          "together": [
+            {
+              "question": "Which statement about a catalyst is true?",
+              "options": [
+                "It lowers the activation energy and is not used up",
+                "It is used up, so it must be added again and again",
+                "It makes more product by changing the overall energy change"
+              ],
+              "answer": 0,
+              "explain": "A catalyst provides a route with a lower activation energy and is unchanged at the end. It makes the same amount of product sooner, and the overall energy change stays the same."
+            },
+            {
+              "question": "White anhydrous copper(II) sulfate turns blue and gets hot when water is added. What can you say about heating blue hydrated copper(II) sulfate?",
+              "options": [
+                "It is endothermic: it takes in the same amount of energy",
+                "It is exothermic: it also gives out energy",
+                "It is neither, because no energy is transferred"
+              ],
+              "answer": 0,
+              "explain": "Adding water is exothermic, so the reverse change, heating the blue crystals to drive the water off, is endothermic by the same amount. That is why it has to be heated the whole time."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What is a catalyst?",
+              "options": [
+                "A substance that speeds up a reaction without being used up",
+                "A substance that is used up to make a reaction go faster",
+                "A substance that slows down a reaction"
+              ],
+              "answer": 0,
+              "explain": "A catalyst speeds up a reaction and is chemically unchanged at the end, so it can be reused. A substance that is used up is a reactant."
+            },
+            {
+              "question": "How does a catalyst make a reaction faster?",
+              "options": [
+                "It provides a route with a lower activation energy",
+                "It gives the particles more energy",
+                "It increases the concentration of the reactants"
+              ],
+              "answer": 0,
+              "explain": "With a lower activation energy, more collisions are successful at the same temperature. The particles do not gain energy; the hump they must get over is lower."
+            },
+            {
+              "question": "Why do factories use catalysts?",
+              "options": [
+                "Reactions go fast enough at lower temperatures, which saves energy and money",
+                "Catalysts make more product from the same reactants",
+                "Catalysts change endothermic reactions into exothermic ones"
+              ],
+              "answer": 0,
+              "explain": "A catalyst lets a reaction go quickly without heating it as much, so less fuel is needed. It does not change the amount of product or the overall energy change."
+            },
+            {
+              "question": "Which metal is the catalyst in the Haber process for making ammonia?",
+              "options": [
+                "Iron",
+                "Platinum",
+                "Copper"
+              ],
+              "answer": 0,
+              "explain": "The Haber process uses an iron catalyst. Platinum is one of the metals in a car's catalytic converter."
+            },
+            {
+              "question": "What does the sign ⇌ in an equation mean?",
+              "options": [
+                "The reaction is reversible",
+                "The reaction is very fast",
+                "The reaction is at room temperature"
+              ],
+              "answer": 0,
+              "explain": "The pair of half arrows means the reaction can go both ways: the products can react to form the reactants again."
+            },
+            {
+              "question": "A reversible reaction is endothermic in the forward direction. What happens if you reverse it?",
+              "options": [
+                "It is exothermic, giving out the same amount of energy",
+                "It is endothermic, taking in the same amount of energy",
+                "It is exothermic, giving out twice as much energy"
+              ],
+              "answer": 0,
+              "explain": "The energy change in the backward direction is the same size but the opposite way, so it becomes exothermic and gives out the same amount of energy."
+            },
+            {
+              "question": "Why is equilibrium called dynamic?",
+              "options": [
+                "Both the forward and backward reactions are still happening",
+                "The amounts of reactants and products keep changing",
+                "The reaction has stopped completely"
+              ],
+              "answer": 0,
+              "explain": "Dynamic means moving: at equilibrium both reactions continue at the same rate. That is why the amounts stay steady even though particles keep reacting."
+            },
+            {
+              "question": "In N₂(g) + 3H₂(g) ⇌ 2NH₃(g), what happens to the amount of ammonia at equilibrium if the pressure is increased?",
+              "options": [
+                "It increases, because the right side has fewer gas molecules",
+                "It decreases, because the left side has more gas molecules",
+                "It stays the same, because pressure only changes the rate"
+              ],
+              "answer": 0,
+              "explain": "There are 4 gas molecules on the left and 2 on the right. A higher pressure moves the equilibrium towards fewer molecules, so more ammonia is made."
+            }
+          ],
+          "remember": [
+            "A catalyst speeds up a reaction and is not used up; its mass is the same at the end.",
+            "A catalyst gives a route with a lower activation energy; the overall energy change does not change.",
+            "Catalysts let factories work at lower temperatures, saving energy; enzymes are catalysts made by living things.",
+            "A reversible reaction (⇌) can go both ways; endothermic one way means exothermic the other, by the same amount.",
+            "At equilibrium in a closed system the forward and backward rates are equal, so the amounts stay steady.",
+            "Changing the pressure or temperature can move an equilibrium; a catalyst only makes it arrive sooner."
+          ],
+          "activity": {
+            "title": "A catalyst on paper",
+            "materials": [
+              "squared paper, a pencil, a ruler and two coloured pencils",
+              "the example results in example 1"
+            ],
+            "steps": [
+              "Draw the reaction profile of an exothermic reaction without a catalyst in one colour.",
+              "On the same axes, draw the catalysed reaction in the other colour, with a lower hump between the same start and end levels.",
+              "Label both activation energies and the overall energy change.",
+              "Plot the three sets of example results from example 1 as bars of oxygen volume after 60 s.",
+              "Write two sentences: one on what the graph shows, and one on what extra measurement would show that manganese(IV) oxide is a catalyst.",
+              "Then design, on paper only, a fair test of two possible catalysts for the hydrogen peroxide reaction. List what you would keep the same, and what a teacher would need to do it safely in a laboratory."
+            ],
+            "safety": "In science we never taste anything. This activity is on paper only. Hydrogen peroxide, manganese(IV) oxide and the oxygen they make are used only by a teacher in a laboratory: never try this reaction at home, and never use hydrogen peroxide or any bathroom or cleaning product for an experiment."
+          },
+          "tutor": {
+            "prepare": "Squared paper, a ruler and two colours. Read the pages first (10 minutes). No chemicals are needed for this lesson.",
+            "steps": [
+              "Ask the warm-up question, then read the hook. Ask: what two problems does an ammonia factory have?",
+              "Read page 1. Ask: how could you prove that something is a catalyst and not a reactant?",
+              "Read page 2, then draw the two reaction profiles together, as in example 2.",
+              "Read page 3. Ask: why is a honeycomb used inside a catalytic converter?",
+              "Read page 4. Ask: if adding water to the white powder makes it hot, what does heating the blue crystals do?",
+              "Read page 5 slowly. Ask the student to explain equilibrium with the picture of a busy escalator: people go up and down at the same rate, so the number on each floor stays the same.",
+              "Do the activity, then work through the examples and the together questions.",
+              "Let the student do the practice alone."
+            ],
+            "mistakes": [
+              "Thinking a catalyst is used up: it is unchanged at the end and can be reused.",
+              "Thinking a catalyst gives particles more energy: it lowers the activation energy instead.",
+              "Thinking a catalyst makes more product or changes the overall energy change: neither changes.",
+              "Thinking that both reactions stop at equilibrium: they continue at the same rate.",
+              "Thinking that the amounts are equal at equilibrium: they are steady, not necessarily equal."
+            ],
+            "ifStuck": "For a catalyst, think of a tunnel through a hill. The start and the end of the journey are at the same heights, but you do not have to climb so high, so many more travellers can make it across. For equilibrium, think of two shops passing customers to each other at the same rate: each shop stays equally busy, though people keep moving.",
+            "stretch": "In the Haber process the ammonia is cooled until it turns to liquid and is taken away, and the unreacted nitrogen and hydrogen are sent round again. Explain why taking the ammonia away helps. (Removing a product makes the backward reaction slower, so the forward reaction keeps making more ammonia; sending the gases round again means none of them is wasted.)"
+          }
+        }
+      ],
+      "test": [
+        {
+          "question": "Which is the balanced equation for methane burning?",
+          "options": [
+            "CH₄ + 2O₂ → CO₂ + 2H₂O",
+            "CH₄ + O₂ → CO₂ + H₂O",
+            "CH₄ + O₂ → CO₂ + 2H₂O"
+          ],
+          "answer": 0,
+          "explain": "Count each side of CH₄ + 2O₂ → CO₂ + 2H₂O: C 1 = 1, H 4 = 4, O 4 = 2 + 2. In CH₄ + O₂ → CO₂ + 2H₂O there are only 2 oxygen atoms on the left but 4 on the right."
+        },
+        {
+          "question": "Why must you never balance an equation by changing H₂O to H₂O₂?",
+          "options": [
+            "It turns water into a different substance, hydrogen peroxide",
+            "It makes the equation too long and too hard to read",
+            "Water can never appear in a balanced symbol equation"
+          ],
+          "answer": 0,
+          "explain": "The small numbers inside a formula say what the substance is. Only the big numbers in front may change when you balance an equation."
+        },
+        {
+          "question": "What does the state symbol (aq) mean?",
+          "options": [
+            "Dissolved in water",
+            "A pure liquid",
+            "A gas in the air"
+          ],
+          "answer": 0,
+          "explain": "(aq) stands for aqueous, dissolved in water. A pure liquid is (l), and a gas is (g)."
+        },
+        {
+          "question": "What is the relative formula mass of magnesium carbonate, MgCO₃?",
+          "options": [
+            "84",
+            "52",
+            "100"
+          ],
+          "answer": 0,
+          "explain": "Mr = 24 + 12 + 3 × 16 = 24 + 12 + 48 = 84. The value 52 counts only one oxygen atom, and 100 is calcium carbonate, which has calcium (40) instead of magnesium (24)."
+        },
+        {
+          "question": "How many moles are there in 9 g of water, H₂O?",
+          "options": [
+            "0.5 mol",
+            "2 mol",
+            "162 mol"
+          ],
+          "answer": 0,
+          "explain": "The Mr of water is 18, so moles = 9 ÷ 18 = 0.5 mol. The value 2 mol divides the Mr by the mass, and 162 multiplies them."
+        },
+        {
+          "question": "A teacher heats 50 g of calcium carbonate until it all decomposes: CaCO₃ → CaO + CO₂. What mass of calcium oxide is left?",
+          "options": [
+            "28 g",
+            "22 g",
+            "56 g"
+          ],
+          "answer": 0,
+          "explain": "50 ÷ 100 = 0.5 mol of CaCO₃ gives 0.5 mol of CaO, and 0.5 × 56 = 28 g. The other 22 g leaves as carbon dioxide, and 28 + 22 = 50 g. The value 56 g is the mass of a whole mole."
+        },
+        {
+          "question": "In an open cup, a reaction mixture weighs less at the end than at the start. Which explanation fits the law of conservation of mass?",
+          "options": [
+            "A gas was made and escaped into the air",
+            "Some atoms were destroyed in the reaction",
+            "The products always weigh less than the reactants"
+          ],
+          "answer": 0,
+          "explain": "Atoms are never destroyed. The missing mass is a gas that left the open cup; if it were collected and weighed, the total would be the same as at the start."
+        },
+        {
+          "question": "A reaction profile has the reactants at 80 kJ, the top of the hump at 200 kJ and the products at 140 kJ (a made-up scale). What does it show?",
+          "options": [
+            "An endothermic reaction with an activation energy of 120 kJ",
+            "An exothermic reaction with an activation energy of 120 kJ",
+            "An endothermic reaction with an activation energy of 60 kJ"
+          ],
+          "answer": 0,
+          "explain": "The products (140 kJ) are higher than the reactants (80 kJ), so energy is taken in: endothermic, by 60 kJ. The activation energy is from the reactants to the top of the hump: 200 - 80 = 120 kJ. The value 60 kJ is the overall change."
+        },
+        {
+          "question": "Using the average bond energies H-H 436, O=O 498 and O-H 464 kJ/mol, what is the energy change for 2H₂ + O₂ → 2H₂O?",
+          "options": [
+            "-486 kJ/mol",
+            "+486 kJ/mol",
+            "-1856 kJ/mol"
+          ],
+          "answer": 0,
+          "explain": "Break 2 H-H and 1 O=O: 2 × 436 + 498 = 872 + 498 = 1370 kJ. Make 4 O-H (two in each water molecule): 4 × 464 = 1856 kJ. Change = 1370 - 1856 = -486 kJ/mol: negative, so exothermic. The value -1856 kJ/mol leaves out the energy needed to break the bonds."
+        },
+        {
+          "question": "In example results, 45 cm³ of gas is collected in the first 15 s of a reaction. What is the mean rate?",
+          "options": [
+            "3 cm³/s",
+            "0.33 cm³/s",
+            "675 cm³/s"
+          ],
+          "answer": 0,
+          "explain": "Mean rate = 45 ÷ 15 = 3 cm³/s. The value 0.33 divides the time by the volume, and 675 multiplies them."
+        },
+        {
+          "question": "Why does calcium carbonate powder react faster with an acid than one lump of calcium carbonate of the same mass?",
+          "options": [
+            "The powder has a larger surface area, so collisions are more frequent",
+            "The powder particles have more energy, so more collisions succeed",
+            "The powder has a lower activation energy than the lump"
+          ],
+          "answer": 0,
+          "explain": "Grinding the solid exposes far more surface, so more acid particles can collide with it each second. The energy of the particles and the activation energy stay the same."
+        },
+        {
+          "question": "Which statement about the Haber process, N₂ + 3H₂ ⇌ 2NH₃, is correct?",
+          "options": [
+            "The iron catalyst makes equilibrium arrive sooner, with the same amount of ammonia",
+            "The iron catalyst is used up, so new iron must be added to the factory all the time",
+            "At equilibrium both reactions stop, so no more ammonia forms after that"
+          ],
+          "answer": 0,
+          "explain": "A catalyst speeds up the forward and backward reactions equally, so equilibrium is reached sooner with the same amounts. It is not used up, and at equilibrium both reactions continue at the same rate."
+        }
+      ]
     },
     {
       "id": "sc-1517-c10",

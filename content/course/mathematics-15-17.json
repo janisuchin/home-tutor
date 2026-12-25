@@ -12604,54 +12604,70 @@
       "id": "ma-1517-c09",
       "n": 9,
       "title": "Coordinate geometry and vectors",
-      "bigIdea": "Coordinates turn geometry into algebra, so lengths, midpoints, parallel and perpendicular lines can be found by calculation, and vectors describe movement with a size and a direction.",
+      "bigIdea": "Coordinates turn geometry into algebra, so lengths, midpoints, parallel and perpendicular lines and circles can be found by calculation, and vectors describe a movement with a size and a direction.",
       "learn": [
         "Find the length and midpoint of a line segment from coordinates",
         "Find the equation of a line through two points",
-        "Use gradients to identify parallel and perpendicular lines",
-        "Recognise the equation of a circle centred at the origin",
-        "Add, subtract and scale column vectors",
-        "Use vectors to show that lines are parallel"
+        "Use gradients to identify and draw parallel and perpendicular lines",
+        "Write the equation of a circle centred at the origin or at (a, b)",
+        "Add, subtract and scale column vectors and find their magnitude",
+        "Use vectors to show that lines are parallel and points are collinear"
       ],
       "plan": [
         "Distance and midpoint",
         "Equations of lines",
-        "Parallel and perpendicular lines",
+        "Parallel and perpendicular lines, and circles",
         "Column vectors",
         "Vector geometry"
       ],
       "words": [
         {
           "word": "coordinate",
-          "meaning": ""
+          "meaning": "one of the two numbers (x, y) that give the position of a point on a grid: the distance across first, then the distance up"
         },
         {
           "word": "midpoint",
-          "meaning": ""
+          "meaning": "the point exactly halfway between the two ends of a line segment"
         },
         {
           "word": "gradient",
-          "meaning": ""
+          "meaning": "the steepness of a straight line: the change in y divided by the change in x between any two points on it"
+        },
+        {
+          "word": "parallel",
+          "meaning": "always the same distance apart and never meeting; parallel straight lines have the same gradient"
         },
         {
           "word": "perpendicular",
-          "meaning": ""
+          "meaning": "meeting at a right angle (90°); the gradients of two perpendicular lines multiply to give -1"
+        },
+        {
+          "word": "tangent",
+          "meaning": "a straight line that touches a circle at one point only; it is perpendicular to the radius at that point"
         },
         {
           "word": "vector",
-          "meaning": ""
-        },
-        {
-          "word": "magnitude",
-          "meaning": ""
+          "meaning": "a quantity with a size and a direction, such as a movement of 3 to the right and 2 up"
         },
         {
           "word": "column vector",
-          "meaning": ""
+          "meaning": "a vector written as two numbers in a column: the move across on top and the move up underneath"
+        },
+        {
+          "word": "magnitude",
+          "meaning": "the size, or length, of a vector, found with Pythagoras' theorem"
         },
         {
           "word": "scalar",
-          "meaning": ""
+          "meaning": "an ordinary number, with a size but no direction; multiplying a vector by a scalar changes its length but keeps it on the same line"
+        },
+        {
+          "word": "position vector",
+          "meaning": "the vector from the origin O to a point, such as OA for the point A"
+        },
+        {
+          "word": "collinear",
+          "meaning": "lying on the same straight line"
         }
       ],
       "boards": [
@@ -12696,8 +12712,1826 @@
         "ma-1214-c13"
       ],
       "steps": [],
-      "hardPart": "Children confuse the vector from A to B with the vector from B to A, and get the sign wrong for a perpendicular gradient.",
-      "teachTip": "Use a street grid map and give journeys as column vectors (3 blocks east, 2 north), then add two journeys together to see vector addition."
+      "hardPart": "Children put the run over the rise, or subtract in a different order on the top and the bottom, when they find a gradient; they forget to change the sign for a perpendicular gradient; and they confuse the vector from A to B with the vector from B to A (always end minus start).",
+      "teachTip": "Use a street grid map and give journeys as column vectors (3 blocks east, 2 north), then add two journeys together to see vector addition.",
+      "lessons": [
+        {
+          "id": "ma-1517-c09-l1",
+          "title": "Distance and midpoint",
+          "minutes": 40,
+          "goal": "By the end you can find the length and the midpoint of a line segment from the coordinates of its ends, with negative numbers too, and work back from a midpoint to a missing end.",
+          "hook": "A made-up delivery drone flies in straight lines over a town drawn on a grid where each square is 1 km. It leaves the depot at (1, 2) and flies to a school at (7, 10). How long is the flight, and where is the drone when it is exactly halfway? You can answer both questions without a ruler or a map, using only the four numbers in the coordinates. By the end of this lesson you will find that the flight is 10 km and the halfway point is (4, 6).",
+          "warmUp": {
+            "question": "A right-angled triangle has shorter sides of 5 cm and 12 cm. How long is the longest side?",
+            "options": [
+              "13 cm",
+              "17 cm",
+              "7 cm",
+              "60 cm"
+            ],
+            "answer": 0,
+            "explain": "By Pythagoras' theorem, the longest side squared is 5^2 + 12^2 = 25 + 144 = 169, and √169 = 13 cm. The value 17 cm adds the sides without squaring, and 7 cm subtracts them."
+          },
+          "pages": [
+            {
+              "heading": "Steps across and steps up",
+              "text": "In your 12-14 book you plotted points (x, y) in all four quadrants: x is the distance across from the origin and y is the distance up. Between two points A(x1, y1) and B(x2, y2) there are two steps: the change in x is x2 - x1, and the change in y is y2 - y1. When two points are on the same horizontal line, the length between them is just the change in x. From A(2, 1) to B(7, 1) the change in x is 7 - 2 = 5, so AB = 5 units. Negative numbers need care. From C(-3, 4) to D(5, 4) the change in x is 5 - (-3) = 5 + 3 = 8, so CD = 8 units. Count the squares to check: 3 squares from -3 to 0 and 5 more from 0 to 5. A step can be negative, because it can go left or down, but a length is never negative.",
+              "board": [
+                "A(x1, y1) to B(x2, y2):   change in x = x2 - x1      change in y = y2 - y1",
+                "A(2, 1) to B(7, 1):    7 - 2 = 5         AB = 5",
+                "C(-3, 4) to D(5, 4):   5 - (-3) = 8      CD = 8      (3 squares to 0, then 5 more)",
+                "a step can be negative (left or down); a length is never negative"
+              ],
+              "check": {
+                "question": "How long is the line segment from (-2, 3) to (6, 3)?",
+                "options": [
+                  "8 units",
+                  "4 units",
+                  "6 units",
+                  "9 units"
+                ],
+                "answer": 0,
+                "explain": "The two points are on the same horizontal line, so the length is the change in x: 6 - (-2) = 6 + 2 = 8 units. The value 4 comes from 6 - 2, which forgets that subtracting a negative number adds."
+              }
+            },
+            {
+              "heading": "The distance between two points",
+              "text": "When the two points are not level, draw a right-angled triangle: across from the first point, then up to the second. The line segment is the longest side, so Pythagoras' theorem gives its length. For the drone, from (1, 2) to (7, 10), the change in x is 7 - 1 = 6 and the change in y is 10 - 2 = 8. So the distance squared is 6^2 + 8^2 = 36 + 64 = 100, and the distance is √100 = 10 km. Written as a formula, the distance between (x1, y1) and (x2, y2) is d = √((x2 - x1)^2 + (y2 - y1)^2). Negative steps cause no trouble, because squaring makes them positive. From P(-1, 3) to Q(4, -9), the change in x is 4 - (-1) = 5 and the change in y is -9 - 3 = -12. Then d = √(5^2 + (-12)^2) = √(25 + 144) = √169 = 13. On a calculator, put brackets round a negative number before you square it: many calculators give -144 for -12^2 typed without brackets.",
+              "board": [
+                "d = √((x2 - x1)^2 + (y2 - y1)^2)          Pythagoras on the grid",
+                "(1, 2) to (7, 10):    6 across, 8 up    d = √(36 + 64) = √100 = 10",
+                "P(-1, 3) to Q(4, -9):   4 - (-1) = 5,   -9 - 3 = -12",
+                "d = √(25 + 144) = √169 = 13            (-12)^2 = 144: squaring makes it positive"
+              ],
+              "check": {
+                "question": "What is the distance between (2, 3) and (5, 7)?",
+                "options": [
+                  "5 units",
+                  "7 units",
+                  "25 units",
+                  "12 units"
+                ],
+                "answer": 0,
+                "explain": "The change in x is 5 - 2 = 3 and the change in y is 7 - 3 = 4, so d = √(9 + 16) = √25 = 5 units. The value 7 adds the steps without Pythagoras, and 25 forgets the square root."
+              }
+            },
+            {
+              "heading": "Exact answers with surds",
+              "text": "Many distances are not whole numbers. From A(1, 1) to B(4, 3), the steps are 3 and 2, so AB = √(9 + 4) = √13. This is an exact answer. As a decimal, √13 = 3.6055..., which is 3.61 to 3 significant figures. When a question says 'exact', leave the answer as a surd and simplify it as in chapter 1. From C(2, 1) to D(6, 5), the steps are 4 and 4, so CD = √(16 + 16) = √32. Since 32 = 16 × 2, √32 = √16 × √2 = 4√2, which is about 5.66. Before you take the square root, check that you have squared both steps and added them. A useful check: the distance is always longer than the larger step and shorter than the two steps added together. For CD, 4√2 = 5.66 is between 4 and 8, as it should be.",
+              "board": [
+                "A(1, 1) to B(4, 3):   √(3^2 + 2^2) = √13 = 3.61 (3 s.f.)       exact: √13",
+                "C(2, 1) to D(6, 5):   √(4^2 + 4^2) = √32 = √16 × √2 = 4√2 ≈ 5.66",
+                "check: larger step < distance < the two steps added        4 < 5.66 < 8"
+              ],
+              "check": {
+                "question": "What is the exact distance between (-1, 2) and (2, -4)?",
+                "options": [
+                  "3√5",
+                  "√13",
+                  "9",
+                  "√27"
+                ],
+                "answer": 0,
+                "explain": "The change in x is 2 - (-1) = 3 and the change in y is -4 - 2 = -6. So d = √(9 + 36) = √45, and √45 = √9 × √5 = 3√5. The value √13 uses a step of 2 instead of -6, and 9 adds the steps."
+              }
+            },
+            {
+              "heading": "The midpoint",
+              "text": "The midpoint of a line segment is the point exactly halfway between its ends. Halfway across is the mean of the two x-coordinates, and halfway up is the mean of the two y-coordinates. So the midpoint of (x1, y1) and (x2, y2) is ((x1 + x2) ÷ 2, (y1 + y2) ÷ 2). For the drone, from (1, 2) to (7, 10), the midpoint is ((1 + 7) ÷ 2, (2 + 10) ÷ 2) = (4, 6). With negative numbers it works the same way. The midpoint of P(-1, 3) and Q(4, -9) is ((-1 + 4) ÷ 2, (3 + (-9)) ÷ 2) = (3 ÷ 2, -6 ÷ 2) = (1.5, -3). Check it by steps: from P to the midpoint is 2.5 across and 6 down, and from the midpoint to Q is again 2.5 across and 6 down. A common slip is to halve the differences instead of the sums: that gives half the step, not the halfway point.",
+              "board": [
+                "midpoint M = ((x1 + x2) ÷ 2, (y1 + y2) ÷ 2)          the mean of the ends",
+                "(1, 2) and (7, 10):    M = (8 ÷ 2, 12 ÷ 2) = (4, 6)",
+                "P(-1, 3) and Q(4, -9):   M = (3 ÷ 2, -6 ÷ 2) = (1.5, -3)",
+                "check: P → M is 2.5 across, 6 down;   M → Q is 2.5 across, 6 down",
+                "add, then halve (not subtract, then halve)"
+              ],
+              "check": {
+                "question": "What is the midpoint of (2, -5) and (8, 1)?",
+                "options": [
+                  "(5, -2)",
+                  "(3, 3)",
+                  "(10, -4)",
+                  "(5, -3)"
+                ],
+                "answer": 0,
+                "explain": "Add and halve: (2 + 8) ÷ 2 = 5 and (-5 + 1) ÷ 2 = -4 ÷ 2 = -2, so the midpoint is (5, -2). The point (3, 3) halves the differences, and (10, -4) forgets to halve."
+              }
+            },
+            {
+              "heading": "Working back to a missing end",
+              "text": "Sometimes you know one end and the midpoint, and you need the other end. Think in steps. If M is the midpoint of AB, then the step from M to B is the same as the step from A to M. Take A(3, 1) and M(5, 4). From A to M is 2 across and 3 up. Take the same step again from M: B = (5 + 2, 4 + 3) = (7, 7). You can check with algebra: (3 + x) ÷ 2 = 5 gives 3 + x = 10, so x = 7, and (1 + y) ÷ 2 = 4 gives 1 + y = 8, so y = 7. With negatives, take A(-2, 3) and M(2, -1). From A to M is 2 - (-2) = 4 across and -1 - 3 = -4 up, which is 4 down. The same step again from M gives B = (2 + 4, -1 - 4) = (6, -5). Check: the midpoint of (-2, 3) and (6, -5) is (4 ÷ 2, -2 ÷ 2) = (2, -1).",
+              "board": [
+                "M is the midpoint of AB:   step A → M = step M → B",
+                "A(3, 1), M(5, 4):   step +2 across, +3 up    B = (5 + 2, 4 + 3) = (7, 7)",
+                "algebra:  (3 + x) ÷ 2 = 5 → x = 7        (1 + y) ÷ 2 = 4 → y = 7",
+                "A(-2, 3), M(2, -1):  step +4, -4    B = (6, -5)      check: M = (4 ÷ 2, -2 ÷ 2) = (2, -1)"
+              ],
+              "check": {
+                "question": "M(2, -1) is the midpoint of A(-4, 5) and B. Where is B?",
+                "options": [
+                  "(8, -7)",
+                  "(-1, 2)",
+                  "(6, -6)",
+                  "(-10, 11)"
+                ],
+                "answer": 0,
+                "explain": "From A to M is 2 - (-4) = 6 across and -1 - 5 = -6 up. The same step again from M gives B = (2 + 6, -1 - 6) = (8, -7). Check: ((-4 + 8) ÷ 2, (5 + (-7)) ÷ 2) = (2, -1). The point (-1, 2) is the midpoint of A and M, and (6, -6) is only the step."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Show that the triangle with corners A(1, 1), B(5, 4) and C(1, 7) is isosceles, and find its perimeter.",
+              "steps": [
+                "AB: the steps are 5 - 1 = 4 and 4 - 1 = 3, so AB = √(16 + 9) = √25 = 5.",
+                "BC: the steps are 1 - 5 = -4 and 7 - 4 = 3, so BC = √(16 + 9) = √25 = 5.",
+                "AC: A and C have the same x-coordinate, so AC is the change in y, 7 - 1 = 6.",
+                "AB = BC = 5, so two sides are equal and the triangle is isosceles.",
+                "Perimeter = 5 + 5 + 6 = 16 units."
+              ],
+              "answer": "AB = BC = 5, so it is isosceles; the perimeter is 16 units"
+            },
+            {
+              "problem": "Find the length and the midpoint of the line segment from P(-3, -2) to Q(5, 4).",
+              "steps": [
+                "Change in x = 5 - (-3) = 8. Change in y = 4 - (-2) = 6.",
+                "Length = √(8^2 + 6^2) = √(64 + 36) = √100 = 10.",
+                "Midpoint = ((-3 + 5) ÷ 2, (-2 + 4) ÷ 2) = (2 ÷ 2, 2 ÷ 2) = (1, 1).",
+                "Check the midpoint by steps: P to (1, 1) is 4 across and 3 up, and (1, 1) to Q is again 4 across and 3 up."
+              ],
+              "answer": "Length 10; midpoint (1, 1)"
+            },
+            {
+              "problem": "The point (k, 5) is 13 units from the point (2, 0). Find the two possible values of k.",
+              "steps": [
+                "The steps are k - 2 across and 5 - 0 = 5 up, so (k - 2)^2 + 5^2 = 13^2.",
+                "(k - 2)^2 + 25 = 169, so (k - 2)^2 = 144.",
+                "Take the square root, remembering both signs: k - 2 = 12 or k - 2 = -12.",
+                "So k = 14 or k = -10.",
+                "Check: from (2, 0) to (14, 5) the steps are 12 and 5, and √(144 + 25) = √169 = 13. From (2, 0) to (-10, 5) they are -12 and 5, which also give 13."
+              ],
+              "answer": "k = 14 or k = -10"
+            }
+          ],
+          "together": [
+            {
+              "question": "A is (0, -3) and B is (6, 5). What are the length of AB and its midpoint?",
+              "options": [
+                "Length 10, midpoint (3, 1)",
+                "Length 14, midpoint (3, 1)",
+                "Length 10, midpoint (3, 4)",
+                "Length 100, midpoint (6, 2)"
+              ],
+              "answer": 0,
+              "explain": "The steps are 6 - 0 = 6 and 5 - (-3) = 8, so AB = √(36 + 64) = √100 = 10. The midpoint is ((0 + 6) ÷ 2, (-3 + 5) ÷ 2) = (3, 1). The point (3, 4) is half of the step, not the halfway point, and 14 adds the steps without Pythagoras."
+            },
+            {
+              "question": "Why does it not matter whether you work out x2 - x1 or x1 - x2 when you find a distance?",
+              "options": [
+                "Squaring makes both results the same positive number",
+                "Distance is always measured from the origin",
+                "The larger x-coordinate always comes second",
+                "It does matter: you must subtract the smaller one"
+              ],
+              "answer": 0,
+              "explain": "The two results differ only in sign, such as 5 and -5, and both square to 25. So the distance comes out the same either way. For a gradient or a vector the order does matter, as later lessons show."
+            }
+          ],
+          "practice": [
+            {
+              "question": "How long is the line segment from (1, 4) to (9, 4)?",
+              "options": [
+                "8 units",
+                "10 units",
+                "13 units",
+                "5 units"
+              ],
+              "answer": 0,
+              "explain": "The points are level, so the length is the change in x: 9 - 1 = 8 units. The value 10 adds the x-coordinates instead of subtracting them."
+            },
+            {
+              "question": "What is the midpoint of (2, 6) and (10, 0)?",
+              "options": [
+                "(6, 3)",
+                "(4, -3)",
+                "(12, 6)",
+                "(6, -3)"
+              ],
+              "answer": 0,
+              "explain": "(2 + 10) ÷ 2 = 6 and (6 + 0) ÷ 2 = 3, so the midpoint is (6, 3). The point (4, -3) halves the differences, and (12, 6) forgets to halve."
+            },
+            {
+              "question": "What is the distance between (1, 2) and (4, 6)?",
+              "options": [
+                "5 units",
+                "7 units",
+                "25 units",
+                "√7 units"
+              ],
+              "answer": 0,
+              "explain": "The steps are 3 and 4, so d = √(9 + 16) = √25 = 5 units. The value 7 adds the steps, and 25 forgets the square root."
+            },
+            {
+              "question": "What is the distance between (-2, -1) and (4, 7)?",
+              "options": [
+                "10 units",
+                "√40 units",
+                "14 units",
+                "100 units"
+              ],
+              "answer": 0,
+              "explain": "The steps are 4 - (-2) = 6 and 7 - (-1) = 8, so d = √(36 + 64) = √100 = 10 units. The value √40 comes from steps of 2 and 6, which drop the negative signs."
+            },
+            {
+              "question": "What is the midpoint of (-5, 3) and (1, -7)?",
+              "options": [
+                "(-2, -2)",
+                "(3, -5)",
+                "(-4, -4)",
+                "(-2, 2)"
+              ],
+              "answer": 0,
+              "explain": "(-5 + 1) ÷ 2 = -4 ÷ 2 = -2 and (3 + (-7)) ÷ 2 = -4 ÷ 2 = -2, so the midpoint is (-2, -2). The point (3, -5) halves the differences, and (-4, -4) forgets to halve."
+            },
+            {
+              "question": "What is the distance between (3, -2) and (-1, 1)?",
+              "options": [
+                "5 units",
+                "√13 units",
+                "7 units",
+                "25 units"
+              ],
+              "answer": 0,
+              "explain": "The steps are -1 - 3 = -4 and 1 - (-2) = 3, so d = √(16 + 9) = √25 = 5 units. The value √13 uses a step of 2 across instead of -4."
+            },
+            {
+              "question": "What is the exact distance between (1, 2) and (3, 6)?",
+              "options": [
+                "2√5 units",
+                "6 units",
+                "√6 units",
+                "5√2 units"
+              ],
+              "answer": 0,
+              "explain": "The steps are 2 and 4, so d = √(4 + 16) = √20, and √20 = √4 × √5 = 2√5, about 4.47. The value 6 adds the steps, and √6 adds the steps without squaring them."
+            },
+            {
+              "question": "M(4, 1) is the midpoint of A(1, -3) and B. Where is B?",
+              "options": [
+                "(7, 5)",
+                "(2.5, -1)",
+                "(3, 4)",
+                "(-2, -7)"
+              ],
+              "answer": 0,
+              "explain": "From A to M is 3 across and 4 up. The same step again from M gives B = (4 + 3, 1 + 4) = (7, 5). Check: ((1 + 7) ÷ 2, (-3 + 5) ÷ 2) = (4, 1). The point (2.5, -1) is the midpoint of A and M, and (-2, -7) goes the wrong way from A."
+            },
+            {
+              "question": "The point (5, k) is 10 units from (-1, 2). What are the possible values of k?",
+              "options": [
+                "k = 10 or k = -6",
+                "k = 10 only",
+                "k = 8 or k = -8",
+                "k = 6 or k = -2"
+              ],
+              "answer": 0,
+              "explain": "The step across is 5 - (-1) = 6, so 6^2 + (k - 2)^2 = 100, which gives (k - 2)^2 = 64. Then k - 2 = 8 or k - 2 = -8, so k = 10 or k = -6. Forgetting the negative square root loses k = -6, and 8 and -8 are the values of k - 2, not of k."
+            }
+          ],
+          "remember": [
+            "Change in x = x2 - x1 and change in y = y2 - y1; keep the signs.",
+            "Distance = √((x2 - x1)^2 + (y2 - y1)^2): Pythagoras on the grid.",
+            "Midpoint = ((x1 + x2) ÷ 2, (y1 + y2) ÷ 2): add, then halve.",
+            "To find a missing end, take the step from the known end to the midpoint, then the same step again.",
+            "A length is never negative; leave an exact answer as a simplified surd."
+          ],
+          "activity": {
+            "title": "Check the formula with a ruler",
+            "materials": [
+              "squared paper with 1 cm squares",
+              "a ruler and a pencil",
+              "a calculator"
+            ],
+            "steps": [
+              "Draw x- and y-axes from -6 to 6 with 1 cm for each unit.",
+              "Plot A(-4, -2), B(5, 4) and C(5, -2). Join them to make a right-angled triangle.",
+              "Count the squares for AC and BC, then use Pythagoras to work out AB. (AC = 9, BC = 6, AB = √117, about 10.8 cm.)",
+              "Measure AB with the ruler and compare it with your answer.",
+              "Work out the midpoint of AB with the formula, mark it, and check with the ruler that it is halfway. (It is (0.5, 1).)",
+              "Choose two points of your own, work out the length and the midpoint, then check both with the ruler."
+            ]
+          },
+          "tutor": {
+            "prepare": "Squared paper, a ruler and a calculator. Read the pages first (10 minutes).",
+            "steps": [
+              "Ask the warm-up question. Say: today Pythagoras works on a grid, with no ruler.",
+              "Show: the hook. Ask: how far across and how far up does the drone go?",
+              "Do: the steps between (-3, 4) and (5, 4), counting the squares through zero.",
+              "Show: the right-angled triangle for the drone, then the formula, one line at a time.",
+              "Do: the activity, and compare the ruler with the calculation.",
+              "Show: the midpoint as the mean of the ends. Ask: why do we add and halve, not subtract and halve?",
+              "Do: work back to a missing end by taking the same step twice.",
+              "Work through the examples and the together questions, then the practice alone."
+            ],
+            "mistakes": [
+              "Subtracting a negative wrongly, such as 5 - (-3) = 2: subtracting a negative number adds, so it is 8.",
+              "Adding the steps instead of using Pythagoras: square each step, add, then take the square root.",
+              "Forgetting the square root at the end, and giving 25 instead of 5.",
+              "Halving the differences instead of the sums for a midpoint: that gives half the step, not the halfway point.",
+              "Typing -12^2 without brackets: many calculators then give -144."
+            ],
+            "ifStuck": "Draw the two points on squared paper and the right-angled triangle between them. Count the squares across and up, write them on the triangle's sides, and only then use Pythagoras. For a midpoint, put a finger on each end and move both fingers towards each other one square at a time until they meet.",
+            "stretch": "Find the point on the y-axis that is the same distance from A(2, 0) and B(6, 4). (Call it (0, k). Then 2^2 + k^2 = 6^2 + (k - 4)^2, so 4 + k^2 = 36 + k^2 - 8k + 16, which gives 8k = 48 and k = 6. Check: (0, 6) is √40 from A and √40 from B.)"
+          }
+        },
+        {
+          "id": "ma-1517-c09-l2",
+          "title": "Equations of lines",
+          "minutes": 45,
+          "goal": "By the end you can find the gradient of a line through two points, write its equation as y = mx + c, read the gradient from an equation in another form, and test whether a point lies on a line.",
+          "hook": "A made-up ramp for a building entrance rises 1 m for every 12 m it goes across. A computer that draws the plans does not store a picture of the ramp: it stores an equation such as y = x ÷ 12, and from that it can find the height at any point. Two points are enough to fix a straight line, so from any two points you can find its equation and then answer questions about every other point on it.",
+          "warmUp": {
+            "question": "In the equation y = 3x - 5, what is the gradient of the line?",
+            "options": [
+              "3",
+              "-5",
+              "5",
+              "-3"
+            ],
+            "answer": 0,
+            "explain": "In y = mx + c the gradient is m, the number multiplying x, so here it is 3. The -5 is c, where the line crosses the y-axis."
+          },
+          "pages": [
+            {
+              "heading": "The gradient from two points",
+              "text": "In your 12-14 book you found the gradient of a line by counting squares, and in chapter 6 you used it as a rate. Here is the method with coordinates only. The gradient m is the change in y divided by the change in x, often said as rise over run: m = (y2 - y1) ÷ (x2 - x1). Through A(1, 3) and B(5, 11), m = (11 - 3) ÷ (5 - 1) = 8 ÷ 4 = 2. So for every 1 across, the line goes up 2. Two things go wrong often. First, the change in y goes on top: run over rise gives 4 ÷ 8 = 0.5, which is wrong. Second, subtract in the same order on the top and the bottom: if you start with B on top, start with B on the bottom too. With negatives, through C(-2, 5) and D(4, -1), m = (-1 - 5) ÷ (4 - (-2)) = -6 ÷ 6 = -1.",
+              "board": [
+                "m = (y2 - y1) ÷ (x2 - x1)        change in y over change in x (rise over run)",
+                "A(1, 3), B(5, 11):    m = (11 - 3) ÷ (5 - 1) = 8 ÷ 4 = 2",
+                "C(-2, 5), D(4, -1):   m = (-1 - 5) ÷ (4 - (-2)) = -6 ÷ 6 = -1",
+                "y on top;   the same order on the top and the bottom"
+              ],
+              "check": {
+                "question": "What is the gradient of the line through (2, 1) and (6, 9)?",
+                "options": [
+                  "2",
+                  "1/2",
+                  "-2",
+                  "8"
+                ],
+                "answer": 0,
+                "explain": "m = (9 - 1) ÷ (6 - 2) = 8 ÷ 4 = 2. The value 1/2 is run over rise, the wrong way up, and 8 is only the change in y."
+              }
+            },
+            {
+              "heading": "Up, down, flat and straight up",
+              "text": "Read a line from left to right, as you read a page. A line that goes uphill has a positive gradient, and a line that goes downhill has a negative gradient. The bigger the size of the gradient, ignoring its sign, the steeper the line: y = -4x is steeper than y = 3x, because 4 is bigger than 3. A horizontal line, such as the line through (-3, 4) and (5, 4), has a change in y of 0, so its gradient is 0 ÷ 8 = 0. Every point on it has y = 4, so its equation is y = 4. A vertical line, such as the line through (2, -1) and (2, 6), has a change in x of 0. We cannot divide by 0, so the gradient of a vertical line is not defined. Every point on it has x = 2, so its equation is x = 2. Do not mix these up: y = 4 is flat and x = 2 is vertical.",
+              "board": [
+                "uphill (left to right): m > 0        downhill: m < 0",
+                "steeper = bigger size of m:   y = -4x is steeper than y = 3x",
+                "horizontal: y = 4, gradient 0          vertical: x = 2, gradient not defined (÷ 0)"
+              ],
+              "check": {
+                "question": "What is the gradient of the line through (-3, 4) and (5, 4)?",
+                "options": [
+                  "0",
+                  "Not defined",
+                  "4",
+                  "1"
+                ],
+                "answer": 0,
+                "explain": "The change in y is 4 - 4 = 0 and the change in x is 8, so m = 0 ÷ 8 = 0. The line is horizontal, y = 4. A vertical line is the one whose gradient is not defined."
+              }
+            },
+            {
+              "heading": "y = mx + c from two points",
+              "text": "In y = mx + c, m is the gradient and c is the y-intercept, the y-value where the line crosses the y-axis. To find the equation of a line through two points, use four steps. First, find m. Second, put m and one of the points into y = mx + c. Third, solve for c. Fourth, check with the other point. Through (1, 3) and (5, 11), m = 2, as on page 1. Put in (1, 3): 3 = 2 × 1 + c, so c = 1, and the line is y = 2x + 1. Check with (5, 11): 2 × 5 + 1 = 11, which is right. Through (-2, 5) and (4, -1), m = -1. Put in (-2, 5): 5 = -1 × (-2) + c = 2 + c, so c = 3, and the line is y = -x + 3. Check with (4, -1): -4 + 3 = -1, which is right. The check takes ten seconds and catches most slips.",
+              "board": [
+                "y = mx + c:   m = gradient,   c = y-intercept",
+                "find m  →  put in one point  →  solve for c  →  check with the other point",
+                "(1, 3), (5, 11):    m = 2;   3 = 2 + c → c = 1;   y = 2x + 1;   check 10 + 1 = 11 ✓",
+                "(-2, 5), (4, -1):   m = -1;   5 = 2 + c → c = 3;   y = -x + 3;   check -4 + 3 = -1 ✓"
+              ],
+              "check": {
+                "question": "A line has gradient 3 and passes through (2, 7). What is its equation?",
+                "options": [
+                  "y = 3x + 1",
+                  "y = 3x + 7",
+                  "y = 3x - 1",
+                  "y = 7x + 3"
+                ],
+                "answer": 0,
+                "explain": "Put the point into y = 3x + c: 7 = 3 × 2 + c = 6 + c, so c = 1 and the line is y = 3x + 1. Check: 3 × 2 + 1 = 7. The equation y = 3x + 7 uses the y-value of the point as c, which works only when x = 0."
+              }
+            },
+            {
+              "heading": "Lines written another way",
+              "text": "Lines are often written as ax + by = c, such as 2x + 3y = 12. To read the gradient, rearrange to y = ... first, as in chapter 7 of your 12-14 book. Take 2x away from both sides: 3y = -2x + 12. Divide every term by 3: y = -2/3 x + 4. So the gradient is -2/3 and the line crosses the y-axis at 4. The gradient is not 2 and not 3: always rearrange first. There is also a quick form for a line with gradient m through a point (x1, y1): y - y1 = m(x - x1). For gradient 5 through (4, -2): y - (-2) = 5(x - 4), so y + 2 = 5x - 20, which gives y = 5x - 22. Check: 5 × 4 - 22 = 20 - 22 = -2, which is right. Both forms describe the same line; y = mx + c is the easiest one for reading the gradient and the intercept.",
+              "board": [
+                "2x + 3y = 12  →  3y = -2x + 12  →  y = -2/3 x + 4        m = -2/3,  c = 4",
+                "rearrange to y = ... before you read the gradient",
+                "y - y1 = m(x - x1):   m = 5 through (4, -2):   y + 2 = 5(x - 4)  →  y = 5x - 22",
+                "check: 5 × 4 - 22 = -2 ✓"
+              ],
+              "check": {
+                "question": "What is the gradient of the line 4x + 2y = 10?",
+                "options": [
+                  "-2",
+                  "4",
+                  "2",
+                  "5"
+                ],
+                "answer": 0,
+                "explain": "Rearrange: 2y = -4x + 10, so y = -2x + 5 and the gradient is -2. The value 4 reads the number in front of x before rearranging, and 5 is the y-intercept."
+              }
+            },
+            {
+              "heading": "On the line, and where two lines meet",
+              "text": "A point lies on a line when its coordinates make the equation true. Is (3, 8) on y = 2x + 1? Put in x = 3: 2 × 3 + 1 = 7, not 8, so it is not on the line. Is (-1, -1) on it? 2 × (-1) + 1 = -1, so it is. Where two lines meet, the point lies on both, so both equations are true at once. This is a pair of simultaneous equations, as in chapter 4. For y = 2x + 1 and y = -x + 7, the two y-values are equal at the meeting point, so 2x + 1 = -x + 7. Add x to both sides: 3x + 1 = 7, so 3x = 6 and x = 2. Then y = 2 × 2 + 1 = 5, and the other line agrees: -2 + 7 = 5. The lines meet at (2, 5). A line crosses the x-axis where y = 0: for y = 2x + 1, 0 = 2x + 1 gives x = -0.5, so it crosses at (-0.5, 0).",
+              "board": [
+                "on the line?  put in x:   y = 2x + 1 at x = 3 gives 7, so (3, 8) is not on it;  (-1, -1) is",
+                "meet:  y = 2x + 1 and y = -x + 7   →   2x + 1 = -x + 7   →   3x = 6,  x = 2",
+                "y = 2 × 2 + 1 = 5;   check -2 + 7 = 5 ✓     meet at (2, 5)",
+                "crosses the x-axis where y = 0:   0 = 2x + 1  →  (-0.5, 0)"
+              ],
+              "check": {
+                "question": "Where do the lines y = 3x - 2 and y = x + 4 meet?",
+                "options": [
+                  "(3, 7)",
+                  "(1, 5)",
+                  "(-3, 1)",
+                  "(7, 3)"
+                ],
+                "answer": 0,
+                "explain": "3x - 2 = x + 4 gives 2x = 6, so x = 3. Then y = 3 + 4 = 7, and the other line agrees: 3 × 3 - 2 = 7. The point (7, 3) has the coordinates the wrong way round."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Find the equation of the line through (-1, 7) and (3, -5).",
+              "steps": [
+                "m = (-5 - 7) ÷ (3 - (-1)) = -12 ÷ 4 = -3.",
+                "Put (-1, 7) into y = -3x + c: 7 = -3 × (-1) + c = 3 + c, so c = 4.",
+                "The line is y = -3x + 4.",
+                "Check with (3, -5): -3 × 3 + 4 = -9 + 4 = -5, which is right."
+              ],
+              "answer": "y = -3x + 4"
+            },
+            {
+              "problem": "The line L has equation 3x - 4y = 8. Find its gradient, its y-intercept and where it crosses the x-axis.",
+              "steps": [
+                "Take 3x from both sides: -4y = -3x + 8.",
+                "Divide every term by -4: y = 3/4 x - 2.",
+                "So the gradient is 3/4 and the y-intercept is -2.",
+                "On the x-axis y = 0, so 3x - 0 = 8 and x = 8/3, which is about 2.67.",
+                "Check: at x = 8/3, y = 3/4 × 8/3 - 2 = 2 - 2 = 0."
+              ],
+              "answer": "Gradient 3/4, y-intercept -2, crosses the x-axis at (8/3, 0)"
+            },
+            {
+              "problem": "In a made-up experiment, a spring is 14 cm long with a 2 kg mass hanging from it and 20 cm long with 5 kg. The graph of length L against mass M is a straight line. Find its equation, explain what c means, and find the length with 8 kg.",
+              "steps": [
+                "Gradient = (20 - 14) ÷ (5 - 2) = 6 ÷ 3 = 2 cm per kg.",
+                "Put in (2, 14): 14 = 2 × 2 + c, so c = 10.",
+                "L = 2M + 10. Check with (5, 20): 2 × 5 + 10 = 20, which is right.",
+                "c = 10 is the length with no mass hanging: the spring's own length, 10 cm.",
+                "With 8 kg: L = 2 × 8 + 10 = 26 cm, if the spring keeps stretching in the same way."
+              ],
+              "answer": "L = 2M + 10; the spring is 10 cm long with no mass; 26 cm with 8 kg"
+            }
+          ],
+          "together": [
+            {
+              "question": "What is the equation of the line through (0, -4) and (2, 2)?",
+              "options": [
+                "y = 3x - 4",
+                "y = 1/3 x - 4",
+                "y = 3x + 2",
+                "y = -3x - 4"
+              ],
+              "answer": 0,
+              "explain": "m = (2 - (-4)) ÷ (2 - 0) = 6 ÷ 2 = 3. The line passes through (0, -4), so it crosses the y-axis at -4 and c = -4. So y = 3x - 4. Check: 3 × 2 - 4 = 2. The equation y = 1/3 x - 4 has the run over the rise."
+            },
+            {
+              "question": "Which of these lines is the steepest?",
+              "options": [
+                "y = -4x + 1",
+                "y = 3x + 10",
+                "y = 0.5x - 6",
+                "y = 2x"
+              ],
+              "answer": 0,
+              "explain": "Steepness depends on the size of the gradient, ignoring the sign. The sizes are 4, 3, 0.5 and 2, so y = -4x + 1 is the steepest. Its minus sign only tells you it goes downhill. The 10 in y = 3x + 10 moves the line up but does not make it steeper."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What is the gradient of the line through (0, 1) and (3, 7)?",
+              "options": [
+                "2",
+                "1/2",
+                "3",
+                "6"
+              ],
+              "answer": 0,
+              "explain": "m = (7 - 1) ÷ (3 - 0) = 6 ÷ 3 = 2. The value 1/2 is run over rise, and 6 is only the change in y."
+            },
+            {
+              "question": "What is the gradient of the line through (1, 8) and (5, 0)?",
+              "options": [
+                "-2",
+                "2",
+                "-1/2",
+                "8"
+              ],
+              "answer": 0,
+              "explain": "m = (0 - 8) ÷ (5 - 1) = -8 ÷ 4 = -2. The line goes downhill from left to right, so the gradient is negative. The value -1/2 is run over rise."
+            },
+            {
+              "question": "For the line y = 5 - 2x, what are the gradient and the y-intercept?",
+              "options": [
+                "Gradient -2, y-intercept 5",
+                "Gradient 5, y-intercept -2",
+                "Gradient 2, y-intercept 5",
+                "Gradient -2, y-intercept -5"
+              ],
+              "answer": 0,
+              "explain": "Write it in the usual order: y = -2x + 5. The number multiplying x is the gradient, -2, and the number on its own is the y-intercept, 5. The order of the terms does not matter; the sign belongs to the number after it."
+            },
+            {
+              "question": "A line has gradient 4 and passes through (1, 3). What is its equation?",
+              "options": [
+                "y = 4x - 1",
+                "y = 4x + 3",
+                "y = 4x + 1",
+                "y = 3x + 4"
+              ],
+              "answer": 0,
+              "explain": "3 = 4 × 1 + c, so c = 3 - 4 = -1 and the line is y = 4x - 1. Check: 4 × 1 - 1 = 3. The equation y = 4x + 3 uses the point's y-value as c."
+            },
+            {
+              "question": "What is the equation of the line through (-2, 1) and (2, 9)?",
+              "options": [
+                "y = 2x + 5",
+                "y = 2x + 1",
+                "y = 0.5x + 2",
+                "y = 2x - 3"
+              ],
+              "answer": 0,
+              "explain": "m = (9 - 1) ÷ (2 - (-2)) = 8 ÷ 4 = 2. Put in (-2, 1): 1 = 2 × (-2) + c = -4 + c, so c = 5. Check with (2, 9): 4 + 5 = 9. The equation y = 2x - 3 comes from 1 = 4 + c, a sign slip with the -2."
+            },
+            {
+              "question": "What is the gradient of the line 6x + 3y = 9?",
+              "options": [
+                "-2",
+                "6",
+                "2",
+                "3"
+              ],
+              "answer": 0,
+              "explain": "Rearrange: 3y = -6x + 9, so y = -2x + 3 and the gradient is -2. The value 6 is read before rearranging, and 3 is the y-intercept."
+            },
+            {
+              "question": "Which point lies on the line y = -2x + 3?",
+              "options": [
+                "(4, -5)",
+                "(-4, -5)",
+                "(2, 1)",
+                "(0, -3)"
+              ],
+              "answer": 0,
+              "explain": "At x = 4: -2 × 4 + 3 = -8 + 3 = -5, so (4, -5) is on the line. At x = -4 the line gives 11, at x = 2 it gives -1, and at x = 0 it gives 3, so the other points are not on it."
+            },
+            {
+              "question": "Where do the lines y = 2x - 1 and y = 8 - x meet?",
+              "options": [
+                "(3, 5)",
+                "(5, 3)",
+                "(7/3, 11/3)",
+                "(9, 17)"
+              ],
+              "answer": 0,
+              "explain": "2x - 1 = 8 - x. Add x to both sides and add 1: 3x = 9, so x = 3, and y = 2 × 3 - 1 = 5. Check: 8 - 3 = 5. The point (7/3, 11/3) comes from 3x = 7, which moves the 1 to the wrong side without changing its sign."
+            },
+            {
+              "question": "Where does the line y = 3x - 6 cross the x-axis?",
+              "options": [
+                "(2, 0)",
+                "(0, -6)",
+                "(-2, 0)",
+                "(6, 0)"
+              ],
+              "answer": 0,
+              "explain": "On the x-axis y = 0, so 0 = 3x - 6, 3x = 6 and x = 2. The point (0, -6) is where the line crosses the y-axis instead."
+            }
+          ],
+          "remember": [
+            "Gradient m = (y2 - y1) ÷ (x2 - x1): the change in y on top, the same order on the top and the bottom.",
+            "Uphill from left to right is positive, downhill is negative; y = k is flat and x = k is vertical.",
+            "In y = mx + c, m is the gradient and c is where the line crosses the y-axis.",
+            "Through two points: find m, put in one point to find c, then check with the other point.",
+            "Rearrange ax + by = c to y = ... before reading the gradient.",
+            "Two lines meet where both equations are true: set the y-values equal."
+          ],
+          "activity": {
+            "title": "Lines from your own points",
+            "materials": [
+              "squared paper",
+              "a ruler and a pencil",
+              "a calculator"
+            ],
+            "steps": [
+              "Draw axes from -6 to 6. Choose two points with whole-number coordinates, not on the same horizontal or vertical line, and plot them.",
+              "Find the gradient and the equation of the line through them, and check the equation with the second point.",
+              "Use your equation to work out the y-value at x = 0 and at one more x-value. Plot these two new points.",
+              "Lay the ruler along your first two points. Do the new points sit on the same straight line? If not, look for a slip in your working.",
+              "Swap with a partner: give them only your two points and see if they find the same equation."
+            ]
+          },
+          "tutor": {
+            "prepare": "Squared paper, a ruler and a calculator. Read the pages first (10 minutes).",
+            "steps": [
+              "Ask the warm-up question. Say: today we find the equation from the points, the other way round.",
+              "Show: the hook. Ask: why are two points enough to fix a straight line?",
+              "Do: the gradient through (1, 3) and (5, 11). Ask: what goes wrong if we put 4 on top?",
+              "Show: lines that go uphill, downhill, flat and straight up. Ask: what is the equation of a vertical line through (2, 0)?",
+              "Do: the four steps for y = mx + c, and always the check with the second point.",
+              "Show: rearranging 2x + 3y = 12. Ask: why is the gradient not 2 or 3?",
+              "Do: the activity, then find where two of your lines meet.",
+              "Work through the examples and the together questions, then the practice alone."
+            ],
+            "mistakes": [
+              "Putting the run over the rise: the change in y always goes on top.",
+              "Subtracting in a different order on the top and the bottom, which flips the sign of the gradient.",
+              "Reading the gradient of 2x + 3y = 12 as 2: rearrange to y = ... first.",
+              "Using the y-value of a point as c: c is the y-value only where x = 0.",
+              "Mixing up y = 4 (flat) and x = 4 (vertical)."
+            ],
+            "ifStuck": "Plot the two points on squared paper, draw the step across and the step up between them as a small right-angled triangle, and write the two numbers on it. The gradient is the up number divided by the across number, with a minus sign if the line goes down.",
+            "stretch": "Show that (1, 2), (3, 8) and (6, 17) all lie on one straight line, and find its equation. (The gradient from (1, 2) to (3, 8) is 6 ÷ 2 = 3, and from (3, 8) to (6, 17) it is 9 ÷ 3 = 3. The same gradient through the shared point (3, 8) means one straight line: y = 3x - 1. Check: 3 × 6 - 1 = 17.)"
+          }
+        },
+        {
+          "id": "ma-1517-c09-l3",
+          "title": "Parallel and perpendicular lines, and circles",
+          "minutes": 45,
+          "goal": "By the end you can tell from their gradients whether two lines are parallel or perpendicular, find the equation of a parallel or perpendicular line through a point, and write and read the equation of a circle centred at the origin or at (a, b).",
+          "hook": "A map program draws a new road that must meet an old road at a right angle, and a robot arm must swing round a fixed point at a fixed distance. Both jobs are done with the ideas of this lesson. One short rule about gradients gives every right angle, and the distance formula from lesson 1 gives the equation of every circle.",
+          "warmUp": {
+            "question": "What is the gradient of the line through (1, 2) and (3, 8)?",
+            "options": [
+              "3",
+              "1/3",
+              "6",
+              "-3"
+            ],
+            "answer": 0,
+            "explain": "m = (8 - 2) ÷ (3 - 1) = 6 ÷ 2 = 3. The value 1/3 is run over rise, and 6 is only the change in y."
+          },
+          "pages": [
+            {
+              "heading": "Parallel lines have the same gradient",
+              "text": "Parallel lines go in the same direction, so they are equally steep: parallel lines have the same gradient. The lines y = 2x + 1 and y = 2x - 3 are parallel, because both have gradient 2; they cross the y-axis at different places, 1 and -3, so they never meet. To find the line parallel to y = 3x - 4 through the point (2, 1), keep the gradient 3 and find a new c. Put in the point: 1 = 3 × 2 + c = 6 + c, so c = -5, and the line is y = 3x - 5. Check: 3 × 2 - 5 = 1, which is right. If a line is written in another form, rearrange it first. The line 6x + 2y = 7 rearranges to y = -3x + 3.5, so it is parallel to y = -3x, even though the 6 and the 2 make it look different.",
+              "board": [
+                "parallel lines: equal gradients        y = 2x + 1 and y = 2x - 3 never meet",
+                "parallel to y = 3x - 4 through (2, 1):   1 = 6 + c  →  c = -5    y = 3x - 5",
+                "6x + 2y = 7  →  y = -3x + 3.5   (gradient -3)"
+              ],
+              "check": {
+                "question": "Which line is parallel to y = -2x + 5?",
+                "options": [
+                  "y = -2x - 1",
+                  "y = 2x + 5",
+                  "y = 0.5x + 5",
+                  "y = 5x - 2"
+                ],
+                "answer": 0,
+                "explain": "Parallel lines have the same gradient, -2, so y = -2x - 1 is parallel. The line y = 2x + 5 has the same c but gradient 2, so it slopes the other way."
+              }
+            },
+            {
+              "heading": "Perpendicular lines: m1 × m2 = -1",
+              "text": "Perpendicular lines meet at a right angle. Think of a step along a line with gradient 2/3: 3 across and 2 up. Turn that step through 90° and it becomes 2 back and 3 up, which is a change in x of -2 and a change in y of 3. So the new gradient is 3 ÷ (-2) = -3/2. Notice that (2/3) × (-3/2) = -6/6 = -1. This is true for every pair of perpendicular lines that are not horizontal and vertical: their gradients multiply to give -1. So to find a perpendicular gradient, flip the fraction upside down and change its sign. This is called the negative reciprocal. For a gradient of 4, which is 4/1, the perpendicular gradient is -1/4. For -1/2 it is 2. For 1 it is -1. The rule does not work for horizontal and vertical lines, because a vertical line has no gradient; they are still perpendicular.",
+              "board": [
+                "step on gradient 2/3:  3 across, 2 up     turned 90°:  2 back, 3 up   →   gradient 3 ÷ (-2) = -3/2",
+                "perpendicular:  m1 × m2 = -1          (2/3) × (-3/2) = -1",
+                "negative reciprocal: flip it and change its sign",
+                "4 → -1/4          -1/2 → 2          1 → -1          (flat and vertical: no rule, still perpendicular)"
+              ],
+              "check": {
+                "question": "What is the gradient of a line perpendicular to y = 5x + 2?",
+                "options": [
+                  "-1/5",
+                  "1/5",
+                  "-5",
+                  "5"
+                ],
+                "answer": 0,
+                "explain": "Flip 5, which is 5/1, to get 1/5, and change its sign: -1/5. Check: 5 × (-1/5) = -1. The value 1/5 flips but forgets to change the sign, and -5 changes the sign but forgets to flip."
+              }
+            },
+            {
+              "heading": "The equation of a perpendicular line",
+              "text": "To find the line perpendicular to y = 2x + 3 through (4, 1), first find the new gradient: the negative reciprocal of 2 is -1/2. Then find c as before. Put in the point: 1 = -1/2 × 4 + c = -2 + c, so c = 3, and the line is y = -1/2 x + 3. Check the point: -1/2 × 4 + 3 = -2 + 3 = 1, which is right. Check the gradients: 2 × (-1/2) = -1, so the lines are perpendicular. To test whether two given lines are perpendicular, get both into the form y = mx + c and multiply the gradients. Take y = 3x + 1 and x + 3y = 6. The second rearranges to 3y = -x + 6, so y = -1/3 x + 2. Then 3 × (-1/3) = -1, so the lines are perpendicular. But y = 4x - 1 and y = -4x + 2 are not, because 4 × (-4) = -16, not -1.",
+              "board": [
+                "perpendicular to y = 2x + 3 through (4, 1):   m = -1/2",
+                "1 = -1/2 × 4 + c = -2 + c  →  c = 3          y = -1/2 x + 3",
+                "check:  2 × (-1/2) = -1 ✓",
+                "test:  y = 3x + 1 and x + 3y = 6 → y = -1/3 x + 2:   3 × (-1/3) = -1  perpendicular",
+                "y = 4x - 1 and y = -4x + 2:   4 × (-4) = -16   not perpendicular"
+              ],
+              "check": {
+                "question": "Which line is perpendicular to y = 4x - 1?",
+                "options": [
+                  "y = -0.25x + 2",
+                  "y = -4x + 2",
+                  "y = 0.25x + 2",
+                  "y = 4x + 2"
+                ],
+                "answer": 0,
+                "explain": "The perpendicular gradient is the negative reciprocal of 4, which is -1/4 = -0.25, and 4 × (-0.25) = -1. The line y = -4x + 2 only changes the sign, and y = 4x + 2 is parallel."
+              }
+            },
+            {
+              "heading": "The perpendicular bisector",
+              "text": "The perpendicular bisector of a line segment AB is the line that cuts AB in half at a right angle. Every point on it is the same distance from A as from B. It passes through the midpoint of AB, and its gradient is the negative reciprocal of the gradient of AB. Take A(1, 2) and B(7, 6). The midpoint is (8 ÷ 2, 8 ÷ 2) = (4, 4). The gradient of AB is (6 - 2) ÷ (7 - 1) = 4/6 = 2/3, so the perpendicular gradient is -3/2. Put in the midpoint: 4 = -3/2 × 4 + c = -6 + c, so c = 10, and the perpendicular bisector is y = -3/2 x + 10. Now test the promise. At x = 2 the line gives y = -3 + 10 = 7, so (2, 7) is on it. Its distance from A is √(1^2 + 5^2) = √26, and from B it is √((-5)^2 + 1^2) = √26. The same, as promised.",
+              "board": [
+                "perpendicular bisector of AB: through the midpoint, gradient = negative reciprocal of AB's",
+                "A(1, 2), B(7, 6):   midpoint (4, 4);   gradient AB = 4/6 = 2/3   →   -3/2",
+                "4 = -3/2 × 4 + c = -6 + c  →  c = 10            y = -3/2 x + 10",
+                "test (2, 7):   to A √(1 + 25) = √26,   to B √(25 + 1) = √26  ✓  equal distances"
+              ],
+              "check": {
+                "question": "Which point lies on the perpendicular bisector of A(0, 0) and B(4, 0)?",
+                "options": [
+                  "(2, 5)",
+                  "(4, 2)",
+                  "(0, 2)",
+                  "(5, 2)"
+                ],
+                "answer": 0,
+                "explain": "AB is horizontal with midpoint (2, 0), so its perpendicular bisector is the vertical line x = 2, and (2, 5) is on it. Check: (2, 5) is √(4 + 25) = √29 from both A and B. The point (4, 2) is right above B, so it is closer to B."
+              }
+            },
+            {
+              "heading": "Circles centred at the origin and at (a, b)",
+              "text": "In chapter 4 you met the circle x^2 + y^2 = r^2, with centre (0, 0) and radius r. The distance formula explains it and gives every other circle too. A circle is every point at the same distance r from its centre. If the centre is (a, b) and (x, y) is any point on the circle, the distance formula gives √((x - a)^2 + (y - b)^2) = r. Square both sides: (x - a)^2 + (y - b)^2 = r^2. For the centre (2, -3) and radius 5, this is (x - 2)^2 + (y - (-3))^2 = 25, which is written (x - 2)^2 + (y + 3)^2 = 25. Watch the signs: + 3 in the bracket means the centre has y = -3. Reading back, (x + 1)^2 + (y - 4)^2 = 9 has centre (-1, 4) and radius √9 = 3, not 9. To test a point, put it in: for (5, 1), (5 - 2)^2 + (1 + 3)^2 = 9 + 16 = 25, so it is on the first circle.",
+              "board": [
+                "centre (a, b), radius r:   (x - a)^2 + (y - b)^2 = r^2          centre (0, 0):  x^2 + y^2 = r^2",
+                "centre (2, -3), r = 5:   (x - 2)^2 + (y + 3)^2 = 25",
+                "(x + 1)^2 + (y - 4)^2 = 9:   centre (-1, 4),  r = √9 = 3   (signs change; r is the square root)",
+                "(5, 1):   3^2 + 4^2 = 25  ✓  on the circle"
+              ],
+              "check": {
+                "question": "What are the centre and radius of the circle (x - 3)^2 + (y + 5)^2 = 16?",
+                "options": [
+                  "Centre (3, -5), radius 4",
+                  "Centre (-3, 5), radius 4",
+                  "Centre (3, -5), radius 16",
+                  "Centre (3, 5), radius 4"
+                ],
+                "answer": 0,
+                "explain": "Compare with (x - a)^2 + (y - b)^2 = r^2: a = 3, and y + 5 = y - (-5), so b = -5. The radius is √16 = 4. Radius 16 forgets the square root, and (-3, 5) changes both signs the wrong way."
+              }
+            },
+            {
+              "heading": "A tangent to a circle",
+              "text": "A tangent is a straight line that touches a circle at one point only. A tangent is always perpendicular to the radius at the point where it touches, so you can find its equation with this lesson's gradient rule. Take the circle x^2 + y^2 = 25 and the point (3, 4), which is on it because 9 + 16 = 25. The radius goes from the centre (0, 0) to (3, 4), so its gradient is 4/3. The tangent's gradient is the negative reciprocal, -3/4. Put in the point: 4 = -3/4 × 3 + c = -9/4 + c, so c = 4 + 9/4 = 25/4. The tangent is y = -3/4 x + 25/4. Multiply every term by 4 to clear the fractions: 4y = -3x + 25, which is 3x + 4y = 25. Check: 3 × 3 + 4 × 4 = 9 + 16 = 25, which is right. For a circle centred at (a, b), find the radius's gradient from (a, b) to the point instead.",
+              "board": [
+                "tangent ⊥ radius at the point where it touches",
+                "x^2 + y^2 = 25 at (3, 4):   radius gradient 4/3   →   tangent gradient -3/4",
+                "4 = -3/4 × 3 + c  →  c = 25/4           y = -3/4 x + 25/4,  or  3x + 4y = 25",
+                "check: 9 + 16 = 25 ✓"
+              ],
+              "check": {
+                "question": "What is the gradient of the tangent to x^2 + y^2 = 10 at the point (1, 3)?",
+                "options": [
+                  "-1/3",
+                  "3",
+                  "1/3",
+                  "-3"
+                ],
+                "answer": 0,
+                "explain": "The radius from (0, 0) to (1, 3) has gradient 3 ÷ 1 = 3, so the tangent has the negative reciprocal, -1/3. The value 3 is the radius's own gradient, not the tangent's."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Find the equation of the line through (-2, 5) that is perpendicular to 2x - 5y = 10.",
+              "steps": [
+                "Rearrange the given line: -5y = -2x + 10, so y = 2/5 x - 2. Its gradient is 2/5.",
+                "The perpendicular gradient is the negative reciprocal: -5/2.",
+                "Put in (-2, 5): 5 = -5/2 × (-2) + c = 5 + c, so c = 0.",
+                "The line is y = -5/2 x. Check: 2/5 × (-5/2) = -1, and -5/2 × (-2) = 5."
+              ],
+              "answer": "y = -5/2 x (which can be written 5x + 2y = 0)"
+            },
+            {
+              "problem": "Show that the triangle A(1, 1), B(4, 3), C(2, 6) has a right angle at B, and find its area.",
+              "steps": [
+                "Gradient of AB = (3 - 1) ÷ (4 - 1) = 2/3.",
+                "Gradient of BC = (6 - 3) ÷ (2 - 4) = 3 ÷ (-2) = -3/2.",
+                "(2/3) × (-3/2) = -1, so AB is perpendicular to BC and the angle at B is 90°.",
+                "AB = √(3^2 + 2^2) = √13 and BC = √((-2)^2 + 3^2) = √13.",
+                "Area = 1/2 × base × height = 1/2 × √13 × √13 = 13 ÷ 2 = 6.5 square units.",
+                "Check with Pythagoras: AC = √(1^2 + 5^2) = √26, and 13 + 13 = 26, which is right."
+              ],
+              "answer": "AB and BC are perpendicular, so the angle at B is 90°; the area is 6.5 square units"
+            },
+            {
+              "problem": "P(-1, 2) and Q(5, 10) are the ends of a diameter of a circle. Find the equation of the circle.",
+              "steps": [
+                "The centre is the midpoint of the diameter: ((-1 + 5) ÷ 2, (2 + 10) ÷ 2) = (2, 6).",
+                "PQ = √(6^2 + 8^2) = √100 = 10, so the radius is 10 ÷ 2 = 5.",
+                "The circle is (x - 2)^2 + (y - 6)^2 = 25.",
+                "Check with P: (-1 - 2)^2 + (2 - 6)^2 = 9 + 16 = 25, which is right."
+              ],
+              "answer": "(x - 2)^2 + (y - 6)^2 = 25"
+            }
+          ],
+          "together": [
+            {
+              "question": "What is the equation of the line perpendicular to y = 3x + 2 that passes through (6, 1)?",
+              "options": [
+                "y = -1/3 x + 3",
+                "y = 3x - 17",
+                "y = -1/3 x + 1",
+                "y = 1/3 x - 1"
+              ],
+              "answer": 0,
+              "explain": "The perpendicular gradient is -1/3. Put in (6, 1): 1 = -1/3 × 6 + c = -2 + c, so c = 3. Check: -2 + 3 = 1. The line y = 3x - 17 also passes through (6, 1) but is parallel, and y = 1/3 x - 1 forgets to change the sign."
+            },
+            {
+              "question": "What is the equation of the circle with centre (-2, 1) and radius 3?",
+              "options": [
+                "(x + 2)^2 + (y - 1)^2 = 9",
+                "(x - 2)^2 + (y + 1)^2 = 9",
+                "(x + 2)^2 + (y - 1)^2 = 3",
+                "(x + 2)^2 + (y - 1)^2 = 6"
+              ],
+              "answer": 0,
+              "explain": "(x - a)^2 + (y - b)^2 = r^2 with a = -2, b = 1 and r = 3: x - (-2) = x + 2, and r^2 = 9. The right side is the radius squared, so it is not 3 or 6."
+            }
+          ],
+          "practice": [
+            {
+              "question": "Which line is parallel to y = 4x - 3?",
+              "options": [
+                "y = 4x + 7",
+                "y = -4x - 3",
+                "y = 3x + 4",
+                "y = -0.25x + 1"
+              ],
+              "answer": 0,
+              "explain": "Parallel lines have the same gradient, 4, so y = 4x + 7 is parallel. The line y = -0.25x + 1 is perpendicular to it instead."
+            },
+            {
+              "question": "A line has gradient 2/3. What is the gradient of a line perpendicular to it?",
+              "options": [
+                "-3/2",
+                "3/2",
+                "-2/3",
+                "2/3"
+              ],
+              "answer": 0,
+              "explain": "Flip 2/3 to 3/2 and change the sign: -3/2. Check: (2/3) × (-3/2) = -1. The value 3/2 forgets to change the sign."
+            },
+            {
+              "question": "A line has gradient -4. What is the gradient of a line perpendicular to it?",
+              "options": [
+                "1/4",
+                "-1/4",
+                "4",
+                "-4"
+              ],
+              "answer": 0,
+              "explain": "Flip -4 to -1/4 and change the sign: 1/4. Check: -4 × 1/4 = -1. The value -1/4 flips but forgets to change the sign."
+            },
+            {
+              "question": "What is the equation of the line parallel to y = -2x + 1 through (3, 4)?",
+              "options": [
+                "y = -2x + 10",
+                "y = -2x + 4",
+                "y = 0.5x + 2.5",
+                "y = -2x - 2"
+              ],
+              "answer": 0,
+              "explain": "Keep the gradient -2. Put in (3, 4): 4 = -6 + c, so c = 10. Check: -2 × 3 + 10 = 4. The line y = 0.5x + 2.5 passes through (3, 4) but is perpendicular, and y = -2x - 2 comes from a sign slip with the 6."
+            },
+            {
+              "question": "Which pair of lines is perpendicular?",
+              "options": [
+                "y = 2x + 3 and 2y + x = 4",
+                "y = 2x + 3 and y = -2x + 3",
+                "y = 2x + 3 and 2y = x + 4",
+                "y = 2x + 3 and y = 2x - 5"
+              ],
+              "answer": 0,
+              "explain": "2y + x = 4 rearranges to y = -0.5x + 2, and 2 × (-0.5) = -1. The line 2y = x + 4 has gradient 0.5, and 2 × 0.5 = 1, not -1, so it is not perpendicular."
+            },
+            {
+              "question": "What are the centre and radius of the circle x^2 + y^2 = 49?",
+              "options": [
+                "Centre (0, 0), radius 7",
+                "Centre (0, 0), radius 49",
+                "Centre (7, 7), radius 7",
+                "Centre (0, 0), radius 24.5"
+              ],
+              "answer": 0,
+              "explain": "x^2 + y^2 = r^2 has centre (0, 0), and r^2 = 49 gives r = 7. Radius 49 forgets the square root, and 24.5 halves instead."
+            },
+            {
+              "question": "What is the equation of the circle with centre (4, -1) and radius 6?",
+              "options": [
+                "(x - 4)^2 + (y + 1)^2 = 36",
+                "(x + 4)^2 + (y - 1)^2 = 36",
+                "(x - 4)^2 + (y + 1)^2 = 6",
+                "(x - 4)^2 + (y - 1)^2 = 36"
+              ],
+              "answer": 0,
+              "explain": "Put a = 4, b = -1 and r = 6 into (x - a)^2 + (y - b)^2 = r^2: y - (-1) = y + 1 and 6^2 = 36. The right side is r squared, not r."
+            },
+            {
+              "question": "Which point lies on the circle (x - 4)^2 + (y - 3)^2 = 25?",
+              "options": [
+                "(1, 7)",
+                "(4, 3)",
+                "(9, 8)",
+                "(1, 3)"
+              ],
+              "answer": 0,
+              "explain": "For (1, 7): (1 - 4)^2 + (7 - 3)^2 = 9 + 16 = 25, so it is on the circle. The point (4, 3) is the centre, (9, 8) gives 25 + 25 = 50, and (1, 3) gives 9 + 0 = 9."
+            },
+            {
+              "question": "What is the perpendicular bisector of A(2, 1) and B(6, 5)?",
+              "options": [
+                "y = -x + 7",
+                "y = x - 1",
+                "y = -x + 3",
+                "y = -x + 11"
+              ],
+              "answer": 0,
+              "explain": "The midpoint is (4, 3). The gradient of AB is 4 ÷ 4 = 1, so the perpendicular gradient is -1. Then 3 = -4 + c gives c = 7. Check: -4 + 7 = 3. The line y = x - 1 is the line AB itself, and y = -x + 11 has the right gradient but goes through B instead of the midpoint."
+            },
+            {
+              "question": "What is the equation of the tangent to x^2 + y^2 = 20 at the point (2, 4)?",
+              "options": [
+                "y = -0.5x + 5",
+                "y = 2x",
+                "y = 0.5x + 3",
+                "y = -2x + 8"
+              ],
+              "answer": 0,
+              "explain": "The radius from (0, 0) to (2, 4) has gradient 2, so the tangent's gradient is -1/2 = -0.5. Then 4 = -1 + c gives c = 5. Check: (2, 4) is on the circle, because 4 + 16 = 20. The line y = 2x is the radius itself."
+            }
+          ],
+          "remember": [
+            "Parallel lines have equal gradients.",
+            "Perpendicular lines: m1 × m2 = -1. Flip the gradient and change its sign.",
+            "A perpendicular bisector goes through the midpoint, with the negative reciprocal gradient.",
+            "A circle with centre (a, b) and radius r is (x - a)^2 + (y - b)^2 = r^2; with centre (0, 0) it is x^2 + y^2 = r^2.",
+            "Watch the signs: (x + 2)^2 means a = -2, and the right side is r^2, not r.",
+            "A tangent is perpendicular to the radius at the point where it touches."
+          ],
+          "activity": {
+            "title": "Right angles and a circle on squared paper",
+            "materials": [
+              "squared paper with 1 cm squares",
+              "a ruler, a pencil and a pair of compasses",
+              "a set square, or the corner of a sheet of paper, to check right angles"
+            ],
+            "steps": [
+              "Draw axes from -6 to 8. Draw the line through (0, 0) and (3, 2). What is its gradient?",
+              "From (0, 0), count 2 squares back and 3 squares up and draw the line through (0, 0) and (-2, 3). Check with the set square or the paper corner that the two lines meet at a right angle.",
+              "Work out the gradient of the second line and multiply the two gradients. You should get -1.",
+              "Set the compasses to 5 cm. Put the point on (2, 1) and draw a circle.",
+              "Check that (5, 5), (6, 4), (-1, -3) and (7, 1) are on your circle, then check each one in (x - 2)^2 + (y - 1)^2 = 25.",
+              "Draw the radius to (5, 5) and the tangent there with the set square. Work out the tangent's equation and check it on your drawing."
+            ],
+            "safety": "The point of the compasses is sharp: keep it pointing down at the paper, and keep the compasses away from young children."
+          },
+          "tutor": {
+            "prepare": "Squared paper, a ruler, compasses and a set square or a sheet of paper with a square corner. Read the pages first (10 minutes).",
+            "steps": [
+              "Ask the warm-up question. Say: today the gradient tells us about parallel lines and right angles.",
+              "Show: two parallel lines. Ask: what is the same about their equations, and what is different?",
+              "Do: the first part of the activity, turning the step 3 across and 2 up through 90°.",
+              "Show: the rule m1 × m2 = -1 and the negative reciprocal. Ask: what is perpendicular to a gradient of 1?",
+              "Do: the perpendicular line through (4, 1), with both checks.",
+              "Show: the perpendicular bisector and test a point on it with the distance formula.",
+              "Do: the circle part of the activity. Ask: why is it r^2 on the right, not r?",
+              "Show: the tangent at (3, 4). Work through the examples and the together questions, then the practice alone."
+            ],
+            "mistakes": [
+              "Changing the sign but not flipping, or flipping but not changing the sign: the perpendicular to 4 is -1/4, not -4 or 1/4.",
+              "Reading the gradient of x + 3y = 6 as 1: rearrange to y = ... first.",
+              "Getting the signs of the centre wrong: (x + 1)^2 means the centre has x = -1.",
+              "Giving r^2 as the radius: for (x + 1)^2 + (y - 4)^2 = 9 the radius is 3, not 9.",
+              "Using the radius's gradient for the tangent: the tangent is perpendicular to it."
+            ],
+            "ifStuck": "Hold a pencil along a line and a second pencil across it at a right angle. Turn the paper so the first pencil is uphill: the second one is then downhill, which is why the sign changes. Then count the squares of each step to see that the two numbers swap places.",
+            "stretch": "Find the equation of the circle through A(0, 0), B(8, 0) and C(0, 6). (The centre is the same distance from all three, so it is on the perpendicular bisectors of AB and AC: x = 4 and y = 3. The centre is (4, 3) and the radius is √(16 + 9) = 5, so the circle is (x - 4)^2 + (y - 3)^2 = 25. Check B: 16 + 9 = 25.)"
+          }
+        },
+        {
+          "id": "ma-1517-c09-l4",
+          "title": "Column vectors",
+          "minutes": 40,
+          "goal": "By the end you can write a movement as a column vector, find the vector from one point to another, add, subtract and scale vectors, and find the magnitude of a vector.",
+          "hook": "In a made-up city of square blocks, a delivery rider goes 3 blocks east and 2 blocks north, then 1 block east and 4 blocks north. Where does the rider end up, compared with the start? Altogether it is 4 blocks east and 6 blocks north, and the straight-line distance back to the start is √(16 + 36) = √52, about 7.2 blocks, though the rider rode 10 blocks along the streets. A movement with a size and a direction is called a vector, and vectors are used for journeys, winds, forces and the moves of characters in computer games.",
+          "warmUp": {
+            "question": "A point moves from (2, 3) to (6, 1). How far across and how far up does it move?",
+            "options": [
+              "4 to the right and 2 down",
+              "4 to the right and 2 up",
+              "4 to the left and 2 up",
+              "8 to the right and 4 up"
+            ],
+            "answer": 0,
+            "explain": "Across: 6 - 2 = 4, which is 4 to the right. Up: 1 - 3 = -2, which means 2 down. Always take the end minus the start. Adding the coordinates gives 8 and 4, which is not the movement."
+          },
+          "pages": [
+            {
+              "heading": "A vector is a movement",
+              "text": "A vector has a size and a direction. The simplest example is a movement on a grid, like the translations in your 12-14 book. A column vector writes the movement as two numbers in a column: the move across on top and the move up underneath. Right and up are positive; left and down are negative. So 3 to the right and 2 up has 3 on top and 2 underneath, and 4 to the left and 1 down has -4 on top and -1 underneath. A column does not fit on one line of this screen, so here we write the same vector as ⟨3, 2⟩: the first number is the top of the column and the second is the bottom. Some books, in the United States for example, write vectors this way too. A vector can have a letter name, such as a. In print the letter is bold; by hand you underline it. A vector has no fixed place: ⟨3, 2⟩ is the same move wherever it starts.",
+              "board": [
+                "  ( 3 )      3 across (to the right)               ( -4 )      4 to the left",
+                "  ( 2 )      2 up                                  ( -1 )      1 down",
+                "on one line on this screen:   ⟨3, 2⟩   and   ⟨-4, -1⟩        top number first",
+                "right and up are +,   left and down are -          by hand, write a vector's letter underlined: a"
+              ],
+              "check": {
+                "question": "Which column vector means 4 to the left and 1 up?",
+                "options": [
+                  "⟨-4, 1⟩",
+                  "⟨4, -1⟩",
+                  "⟨1, -4⟩",
+                  "⟨-1, 4⟩"
+                ],
+                "answer": 0,
+                "explain": "The move across goes on top: 4 to the left is -4. The move up goes underneath: 1 up is 1. So the vector is ⟨-4, 1⟩. The vector ⟨4, -1⟩ is 4 to the right and 1 down, the opposite move."
+              }
+            },
+            {
+              "heading": "The vector from one point to another",
+              "text": "The vector from point A to point B is written AB, with a small arrow over the letters in books. It is the move that takes you from A to B, so it is the end minus the start: AB = ⟨xB - xA, yB - yA⟩. From A(1, 5) to B(4, 2), the move is 4 - 1 = 3 across and 2 - 5 = -3 up, so AB = ⟨3, -3⟩. The vector from B back to A is the opposite move: BA = ⟨1 - 4, 5 - 2⟩ = ⟨-3, 3⟩. Every number has changed sign, so BA = -AB. This is the most common slip with vectors. The order of the letters is the order of the journey: AB starts at A and ends at B. A vector is not a point. The point B is at (4, 2), but the vector AB is ⟨3, -3⟩, and a different pair of points, such as (0, 0) and (3, -3), gives the same vector.",
+              "board": [
+                "AB = end - start = ⟨xB - xA, yB - yA⟩",
+                "A(1, 5) to B(4, 2):    AB = ⟨4 - 1, 2 - 5⟩ = ⟨3, -3⟩",
+                "BA = ⟨1 - 4, 5 - 2⟩ = ⟨-3, 3⟩ = -AB          the opposite journey",
+                "a point is a place;  a vector is a move"
+              ],
+              "check": {
+                "question": "P is (-2, 1) and Q is (3, 4). What is the vector PQ?",
+                "options": [
+                  "⟨5, 3⟩",
+                  "⟨-5, -3⟩",
+                  "⟨1, 5⟩",
+                  "⟨3, 4⟩"
+                ],
+                "answer": 0,
+                "explain": "End minus start: 3 - (-2) = 5 and 4 - 1 = 3, so PQ = ⟨5, 3⟩. The vector ⟨-5, -3⟩ is QP, the journey the other way, and ⟨1, 5⟩ adds the coordinates."
+              }
+            },
+            {
+              "heading": "Adding and subtracting vectors",
+              "text": "To add two vectors, add the tops and add the bottoms. For the rider in the hook, a = ⟨3, 2⟩ and b = ⟨1, 4⟩, so a + b = ⟨3 + 1, 2 + 4⟩ = ⟨4, 6⟩. On a drawing, put the start of b at the end of a; then a + b goes straight from the start of a to the end of b. It is one move that does the same as the two moves together, and it is called the resultant. The order does not matter: b + a is also ⟨4, 6⟩. To subtract, subtract the tops and the bottoms: a - b = ⟨3 - 1, 2 - 4⟩ = ⟨2, -2⟩. Subtracting b is the same as adding -b, the move b done backwards: a + (-b) = ⟨3, 2⟩ + ⟨-1, -4⟩ = ⟨2, -2⟩. Take care with negative numbers: ⟨2, -5⟩ - ⟨-3, 1⟩ = ⟨2 + 3, -5 - 1⟩ = ⟨5, -6⟩.",
+              "board": [
+                "a = ⟨3, 2⟩,  b = ⟨1, 4⟩:      a + b = ⟨3 + 1, 2 + 4⟩ = ⟨4, 6⟩       (the resultant)",
+                "draw: b starts where a ends;  a + b goes from the start of a to the end of b",
+                "a - b = ⟨3 - 1, 2 - 4⟩ = ⟨2, -2⟩   =   a + (-b)",
+                "⟨2, -5⟩ - ⟨-3, 1⟩ = ⟨2 + 3, -5 - 1⟩ = ⟨5, -6⟩"
+              ],
+              "check": {
+                "question": "a = ⟨2, -5⟩ and b = ⟨-3, 1⟩. What is a + b?",
+                "options": [
+                  "⟨-1, -4⟩",
+                  "⟨5, -6⟩",
+                  "⟨-6, -5⟩",
+                  "⟨-1, 4⟩"
+                ],
+                "answer": 0,
+                "explain": "Add the tops: 2 + (-3) = -1. Add the bottoms: -5 + 1 = -4. So a + b = ⟨-1, -4⟩. The vector ⟨5, -6⟩ is a - b, and ⟨-6, -5⟩ multiplies the tops instead of adding."
+              }
+            },
+            {
+              "heading": "Multiplying by a scalar",
+              "text": "An ordinary number such as 2, -1 or 1/2 is called a scalar: it has a size but no direction. To multiply a vector by a scalar, multiply both numbers. If a = ⟨3, 2⟩, then 2a = ⟨6, 4⟩: the same direction, twice as long. Then -a = ⟨-3, -2⟩: the same length, the opposite direction. And 1/2 a = ⟨1.5, 1⟩: half as long. So multiplying by a scalar keeps a vector on the same line. Two vectors are parallel when one is a scalar multiple of the other. For example ⟨6, -9⟩ = 3 × ⟨2, -3⟩, so these two are parallel, and the first is three times as long. But ⟨2, 3⟩ and ⟨4, 5⟩ are not parallel: doubling 2 gives 4, but doubling 3 gives 6, not 5. You can combine the rules. With a = ⟨3, 2⟩ and b = ⟨1, 4⟩, 2a - 3b = ⟨6, 4⟩ - ⟨3, 12⟩ = ⟨3, -8⟩.",
+              "board": [
+                "a = ⟨3, 2⟩:     2a = ⟨6, 4⟩  (twice as long)     -a = ⟨-3, -2⟩  (reversed)     1/2 a = ⟨1.5, 1⟩",
+                "parallel: one is a scalar multiple of the other      ⟨6, -9⟩ = 3 × ⟨2, -3⟩",
+                "⟨2, 3⟩ and ⟨4, 5⟩: × 2 gives ⟨4, 6⟩, not ⟨4, 5⟩   →   not parallel",
+                "2a - 3b = ⟨6, 4⟩ - ⟨3, 12⟩ = ⟨3, -8⟩"
+              ],
+              "check": {
+                "question": "a = ⟨4, -1⟩. What is 3a?",
+                "options": [
+                  "⟨12, -3⟩",
+                  "⟨7, 2⟩",
+                  "⟨12, -1⟩",
+                  "⟨12, 3⟩"
+                ],
+                "answer": 0,
+                "explain": "Multiply both numbers by 3: 3 × 4 = 12 and 3 × (-1) = -3, so 3a = ⟨12, -3⟩. The vector ⟨7, 2⟩ adds 3 instead of multiplying, and ⟨12, -1⟩ multiplies only the top."
+              }
+            },
+            {
+              "heading": "The magnitude of a vector",
+              "text": "The magnitude of a vector is its size: the length of the straight arrow. The vector ⟨x, y⟩ makes a right-angled triangle with sides x across and y up, so by Pythagoras its magnitude is √(x^2 + y^2). It is written with straight lines on each side: |a|. For ⟨3, 4⟩ the magnitude is √(9 + 16) = √25 = 5. For ⟨-5, 12⟩ it is √(25 + 144) = √169 = 13: the minus sign makes no difference, because squaring makes it positive. For ⟨4, -6⟩ it is √(16 + 36) = √52, which simplifies to 2√13, about 7.21. This is the same calculation as the distance between two points in lesson 1, because the magnitude of AB is the distance from A to B. Multiplying by a scalar multiplies the magnitude by the size of the scalar: |2 × ⟨3, 4⟩| = |⟨6, 8⟩| = 10 = 2 × 5.",
+              "board": [
+                "|⟨x, y⟩| = √(x^2 + y^2)            Pythagoras again",
+                "|⟨3, 4⟩| = √25 = 5          |⟨-5, 12⟩| = √169 = 13          |⟨4, -6⟩| = √52 = 2√13 ≈ 7.21",
+                "|AB| = the distance from A to B          |2a| = 2|a|:   |⟨6, 8⟩| = 10"
+              ],
+              "check": {
+                "question": "What is the magnitude of ⟨-6, 8⟩?",
+                "options": [
+                  "10",
+                  "2",
+                  "14",
+                  "100"
+                ],
+                "answer": 0,
+                "explain": "√((-6)^2 + 8^2) = √(36 + 64) = √100 = 10. The value 2 adds -6 and 8, and 100 forgets the square root."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "In a made-up street grid, a rider makes three journeys: a = ⟨3, 2⟩, then b = ⟨1, 4⟩, then c = ⟨-2, -1⟩, in blocks east and north. Find the resultant, the straight-line distance from the start, and the distance ridden along the streets.",
+              "steps": [
+                "Resultant = a + b + c = ⟨3 + 1 + (-2), 2 + 4 + (-1)⟩ = ⟨2, 5⟩.",
+                "Straight-line distance = |⟨2, 5⟩| = √(4 + 25) = √29, about 5.39 blocks.",
+                "Along the streets the rider covers every block: 3 + 2 = 5, then 1 + 4 = 5, then 2 + 1 = 3.",
+                "So the rider rides 5 + 5 + 3 = 13 blocks, but ends only about 5.39 blocks from the start in a straight line."
+              ],
+              "answer": "⟨2, 5⟩; about 5.39 blocks in a straight line; 13 blocks along the streets"
+            },
+            {
+              "problem": "a = ⟨2, -1⟩ and b = ⟨-3, 4⟩. Find 3a + 2b and its magnitude.",
+              "steps": [
+                "3a = ⟨6, -3⟩ and 2b = ⟨-6, 8⟩.",
+                "3a + 2b = ⟨6 + (-6), -3 + 8⟩ = ⟨0, 5⟩.",
+                "Magnitude = √(0^2 + 5^2) = √25 = 5.",
+                "The answer ⟨0, 5⟩ means no move across and 5 up, so a length of 5 makes sense."
+              ],
+              "answer": "3a + 2b = ⟨0, 5⟩, with magnitude 5"
+            },
+            {
+              "problem": "A made-up drone flies north at 8 m/s compared with the air, while a wind carries the air east at 6 m/s. As vectors in metres per second (east, north), these are ⟨0, 8⟩ and ⟨6, 0⟩. Find the drone's resultant velocity and its speed.",
+              "steps": [
+                "Resultant velocity = ⟨0, 8⟩ + ⟨6, 0⟩ = ⟨6, 8⟩.",
+                "Speed = magnitude = √(6^2 + 8^2) = √(36 + 64) = √100 = 10 m/s.",
+                "The drone moves faster than 8 m/s, but not 6 + 8 = 14 m/s, because the two velocities are at right angles."
+              ],
+              "answer": "⟨6, 8⟩, a speed of 10 m/s"
+            },
+            {
+              "problem": "Find p and q if 2 × ⟨p, 3⟩ + ⟨1, q⟩ = ⟨7, 2⟩.",
+              "steps": [
+                "The left side is ⟨2p + 1, 6 + q⟩.",
+                "Tops: 2p + 1 = 7, so 2p = 6 and p = 3.",
+                "Bottoms: 6 + q = 2, so q = -4.",
+                "Check: 2 × ⟨3, 3⟩ + ⟨1, -4⟩ = ⟨6, 6⟩ + ⟨1, -4⟩ = ⟨7, 2⟩, which is right."
+              ],
+              "answer": "p = 3 and q = -4"
+            }
+          ],
+          "together": [
+            {
+              "question": "A is (3, -1) and B is (-1, 2). What is the vector BA?",
+              "options": [
+                "⟨4, -3⟩",
+                "⟨-4, 3⟩",
+                "⟨2, 1⟩",
+                "⟨4, 3⟩"
+              ],
+              "answer": 0,
+              "explain": "BA starts at B and ends at A, so it is A minus B: 3 - (-1) = 4 and -1 - 2 = -3, giving ⟨4, -3⟩. The vector ⟨-4, 3⟩ is AB, the journey the other way. Either way the magnitude is √(16 + 9) = 5."
+            },
+            {
+              "question": "Which vector is parallel to ⟨2, -3⟩?",
+              "options": [
+                "⟨-4, 6⟩",
+                "⟨3, -2⟩",
+                "⟨4, 6⟩",
+                "⟨2, 3⟩"
+              ],
+              "answer": 0,
+              "explain": "⟨-4, 6⟩ = -2 × ⟨2, -3⟩, so it is a scalar multiple: parallel, twice as long and pointing the opposite way. For ⟨4, 6⟩, the top doubles but the bottom changes from -3 to 6, which is -2 times, so it is not parallel."
+            }
+          ],
+          "practice": [
+            {
+              "question": "Which column vector means 5 to the right and 2 down?",
+              "options": [
+                "⟨5, -2⟩",
+                "⟨-5, 2⟩",
+                "⟨2, -5⟩",
+                "⟨5, 2⟩"
+              ],
+              "answer": 0,
+              "explain": "The move across goes first: 5 to the right is 5. The move up goes second: 2 down is -2. So the vector is ⟨5, -2⟩. The vector ⟨2, -5⟩ has the numbers in the wrong places."
+            },
+            {
+              "question": "A is (1, 1) and B is (4, 6). What is the vector AB?",
+              "options": [
+                "⟨3, 5⟩",
+                "⟨-3, -5⟩",
+                "⟨5, 7⟩",
+                "⟨4, 6⟩"
+              ],
+              "answer": 0,
+              "explain": "End minus start: 4 - 1 = 3 and 6 - 1 = 5, so AB = ⟨3, 5⟩. The vector ⟨-3, -5⟩ is BA, and ⟨4, 6⟩ is only where B is, not the move from A."
+            },
+            {
+              "question": "a = ⟨4, 1⟩ and b = ⟨-2, 3⟩. What is a + b?",
+              "options": [
+                "⟨2, 4⟩",
+                "⟨6, -2⟩",
+                "⟨-8, 3⟩",
+                "⟨2, -2⟩"
+              ],
+              "answer": 0,
+              "explain": "4 + (-2) = 2 and 1 + 3 = 4, so a + b = ⟨2, 4⟩. The vector ⟨6, -2⟩ is a - b, and ⟨-8, 3⟩ multiplies instead of adding."
+            },
+            {
+              "question": "a = ⟨4, 1⟩ and b = ⟨-2, 3⟩. What is a - b?",
+              "options": [
+                "⟨6, -2⟩",
+                "⟨2, 4⟩",
+                "⟨-6, 2⟩",
+                "⟨6, 4⟩"
+              ],
+              "answer": 0,
+              "explain": "4 - (-2) = 6 and 1 - 3 = -2, so a - b = ⟨6, -2⟩. The vector ⟨-6, 2⟩ is b - a, which is the opposite."
+            },
+            {
+              "question": "a = ⟨-3, 5⟩. What is -2a?",
+              "options": [
+                "⟨6, -10⟩",
+                "⟨-6, 10⟩",
+                "⟨-5, 3⟩",
+                "⟨6, 10⟩"
+              ],
+              "answer": 0,
+              "explain": "-2 × (-3) = 6 and -2 × 5 = -10, so -2a = ⟨6, -10⟩. The vector ⟨-6, 10⟩ is 2a, and ⟨6, 10⟩ changes only one of the signs."
+            },
+            {
+              "question": "What is the magnitude of ⟨5, -12⟩?",
+              "options": [
+                "13",
+                "7",
+                "17",
+                "√119"
+              ],
+              "answer": 0,
+              "explain": "√(5^2 + (-12)^2) = √(25 + 144) = √169 = 13. The value 17 adds the sizes 5 and 12, and √119 subtracts the squares instead of adding them."
+            },
+            {
+              "question": "a = ⟨1, -2⟩ and b = ⟨2, 1⟩. What is 2a + 3b?",
+              "options": [
+                "⟨8, -1⟩",
+                "⟨3, -1⟩",
+                "⟨8, 7⟩",
+                "⟨5, -1⟩"
+              ],
+              "answer": 0,
+              "explain": "2a = ⟨2, -4⟩ and 3b = ⟨6, 3⟩, so 2a + 3b = ⟨8, -1⟩. The vector ⟨3, -1⟩ is a + b, without the scalars, and ⟨8, 7⟩ loses the minus sign of -4."
+            },
+            {
+              "question": "P is (-2, 3) and Q is (4, -5). What is the magnitude of PQ?",
+              "options": [
+                "10",
+                "14",
+                "√40",
+                "2"
+              ],
+              "answer": 0,
+              "explain": "PQ = ⟨4 - (-2), -5 - 3⟩ = ⟨6, -8⟩, and its magnitude is √(36 + 64) = √100 = 10. The value 14 adds the sizes 6 and 8, and √40 comes from -5 + 3 = -2 instead of -8 up, which gives √(36 + 4)."
+            },
+            {
+              "question": "2 × ⟨p, 3⟩ + ⟨1, q⟩ = ⟨9, -1⟩. What are p and q?",
+              "options": [
+                "p = 4, q = -7",
+                "p = 5, q = 5",
+                "p = 4.5, q = -4",
+                "p = 4, q = 7"
+              ],
+              "answer": 0,
+              "explain": "The left side is ⟨2p + 1, 6 + q⟩. Then 2p + 1 = 9 gives p = 4, and 6 + q = -1 gives q = -7. Check: ⟨8, 6⟩ + ⟨1, -7⟩ = ⟨9, -1⟩. The pair p = 4.5, q = -4 forgets the 1 on the top and the doubling on the bottom."
+            }
+          ],
+          "remember": [
+            "A column vector is a move: across on top (right +, left -) and up underneath (down -). On this screen it is written ⟨across, up⟩.",
+            "AB = end - start, and BA = -AB.",
+            "To add or subtract vectors, add or subtract the tops, then the bottoms.",
+            "A scalar multiplies both numbers: the vector stays on the same line; a negative scalar reverses it.",
+            "Parallel vectors: one is a scalar multiple of the other.",
+            "Magnitude: |⟨x, y⟩| = √(x^2 + y^2)."
+          ],
+          "activity": {
+            "title": "Journeys on a street grid",
+            "materials": [
+              "squared paper",
+              "two coloured pencils and a ruler",
+              "a calculator"
+            ],
+            "steps": [
+              "Draw a made-up town on squared paper: each square is one block. Mark Home at a corner near the bottom left and five places of your own, such as a school, a playground, a library, a market and a friend's house.",
+              "Write the vector from Home to each place, as ⟨blocks east, blocks north⟩.",
+              "Plan a trip Home → school → library → Home. Write each part as a vector and add the three vectors. What do you get, and why?",
+              "Plan a trip with two stops. Add its vectors and draw the resultant from Home in the second colour. Check that it ends where the trip ends.",
+              "Find the straight-line distance from Home to the farthest place with Pythagoras, and the distance along the streets. Which is longer, and by how much?",
+              "Give a partner three vectors without saying where they lead, and see if they reach the right place."
+            ]
+          },
+          "tutor": {
+            "prepare": "Squared paper, two colours and a ruler. A real street map of a town with a grid of streets is a nice extra but not needed. Read the pages first (10 minutes).",
+            "steps": [
+              "Ask the warm-up question. Say: today a move like this gets its own name and its own way of writing.",
+              "Show: the hook. Ask: why is the straight-line distance shorter than the ride?",
+              "Show: a column vector on the board, then the one-line form ⟨3, 2⟩ used on this screen. Ask: what does ⟨-4, -1⟩ mean?",
+              "Do: AB and BA for A(1, 5) and B(4, 2). Ask: what is the same and what is different?",
+              "Do: add and subtract vectors, by numbers and by drawing one arrow after the other.",
+              "Show: 2a, -a and 1/2 a as arrows. Ask: which of these are parallel to a?",
+              "Do: the magnitudes, and the activity.",
+              "Work through the examples and the together questions, then the practice alone."
+            ],
+            "mistakes": [
+              "Taking start minus end, which gives BA when the question asks for AB: always end minus start.",
+              "Putting the move up on top: the move across goes on top (first on this screen).",
+              "Multiplying only one number by the scalar: multiply both.",
+              "Adding the sizes for a magnitude, such as 6 + 8 = 14: use Pythagoras, √(36 + 64) = 10.",
+              "Treating a vector as a point: ⟨3, 2⟩ is a move, and it can start anywhere."
+            ],
+            "ifStuck": "Move a counter on squared paper or on a board-game grid. Call one direction east and one north, and move it ⟨3, 2⟩ and then ⟨1, 4⟩, counting squares. Then make the single move ⟨4, 6⟩ from the same start and see that the counter arrives at the same place.",
+            "stretch": "The vector ⟨5, y⟩ has magnitude 13. What can y be? (25 + y^2 = 169, so y^2 = 144 and y = 12 or y = -12.) Then find a vector of magnitude 1 in the direction of ⟨3, 4⟩. (Divide by its magnitude 5: ⟨0.6, 0.8⟩, and √(0.36 + 0.64) = 1.)"
+          }
+        },
+        {
+          "id": "ma-1517-c09-l5",
+          "title": "Vector geometry",
+          "minutes": 45,
+          "goal": "By the end you can write a route in a shape with vectors, find the position vector of a midpoint or of a point that divides a line in a ratio, and use vectors to show that lines are parallel or that points are collinear.",
+          "hook": "A drawing program on a computer does not store pictures of lines. It stores points as position vectors, and it finds every edge by subtracting. To check whether two edges of a shape are parallel, it only asks one question: is one vector a number times the other? In this lesson you use the same idea to prove facts about shapes for every triangle and every parallelogram at once, not only for one drawing.",
+          "warmUp": {
+            "question": "a = ⟨2, 3⟩. What is 3a?",
+            "options": [
+              "⟨6, 9⟩",
+              "⟨5, 6⟩",
+              "⟨6, 3⟩",
+              "⟨2, 9⟩"
+            ],
+            "answer": 0,
+            "explain": "Multiply both numbers by 3: ⟨6, 9⟩. The vector ⟨5, 6⟩ adds 3 to each number instead of multiplying."
+          },
+          "pages": [
+            {
+              "heading": "Routes in a shape",
+              "text": "In vector geometry the vectors often have letter names instead of numbers. O is the origin, and we write OA = a and OB = b. To find the vector AB, find a route from A to B through vectors you know: A to O and then O to B. A to O is the journey OA backwards, so AO = -a. Then AB = AO + OB = -a + b, which is usually written b - a. This matches lesson 4: end minus start. Now take a parallelogram OABC, with OA = a and OC = c. Opposite sides of a parallelogram are equal and parallel, so they are the same vector: AB = OC = c and CB = OA = a. The diagonal OB = OA + AB = a + c, and the other diagonal is AC = AO + OC = -a + c = c - a. You can go any way round, as long as every part of the route is a vector you know.",
+              "board": [
+                "OA = a,  OB = b:      AB = AO + OB = -a + b = b - a          (end - start)",
+                "parallelogram OABC,  OA = a,  OC = c:",
+                "AB = OC = c          CB = OA = a          (opposite sides: the same vector)",
+                "OB = a + c           AC = -a + c = c - a"
+              ],
+              "check": {
+                "question": "OA = a and OB = b. What is the vector BA?",
+                "options": [
+                  "a - b",
+                  "b - a",
+                  "a + b",
+                  "-a - b"
+                ],
+                "answer": 0,
+                "explain": "Go from B to O and then from O to A: BA = BO + OA = -b + a = a - b. The vector b - a is AB, the journey the other way."
+              }
+            },
+            {
+              "heading": "Position vectors and midpoints",
+              "text": "The position vector of a point A is the vector OA from the origin to A. If A is the point (2, 6), its position vector is a = ⟨2, 6⟩: the same two numbers, now read as a move from O. Position vectors let you find midpoints with vectors. If M is the midpoint of AB, go from O to A and then half of the way along AB: OM = a + 1/2(b - a) = a + 1/2 b - 1/2 a = 1/2 a + 1/2 b. So OM = 1/2(a + b), which is the mean of the two position vectors, just as the midpoint in lesson 1 was the mean of the coordinates. With numbers, if a = ⟨2, 6⟩ and b = ⟨8, 2⟩, then OM = 1/2 ⟨10, 8⟩ = ⟨5, 4⟩, so M is the point (5, 4). Check by the midpoint formula: ((2 + 8) ÷ 2, (6 + 2) ÷ 2) = (5, 4).",
+              "board": [
+                "position vector of A:  OA = a        A(2, 6)  ↔  a = ⟨2, 6⟩",
+                "midpoint M of AB:   OM = a + 1/2(b - a) = 1/2 a + 1/2 b = 1/2(a + b)",
+                "a = ⟨2, 6⟩, b = ⟨8, 2⟩:    OM = 1/2 ⟨10, 8⟩ = ⟨5, 4⟩      M is (5, 4)"
+              ],
+              "check": {
+                "question": "a = ⟨-4, 2⟩ and b = ⟨6, 8⟩ are the position vectors of A and B. What is the position vector of the midpoint of AB?",
+                "options": [
+                  "⟨1, 5⟩",
+                  "⟨5, 3⟩",
+                  "⟨2, 10⟩",
+                  "⟨10, 6⟩"
+                ],
+                "answer": 0,
+                "explain": "OM = 1/2(a + b) = 1/2 ⟨2, 10⟩ = ⟨1, 5⟩. The vector ⟨5, 3⟩ is half of AB, the step to the midpoint, not its position, and ⟨2, 10⟩ forgets to halve."
+              }
+            },
+            {
+              "heading": "Dividing a line in a ratio",
+              "text": "A point P on AB with AP : PB = 1 : 2 is not the midpoint. The line is split into 1 + 2 = 3 equal parts, and AP is 1 of them, so AP = 1/3 AB. In general, if AP : PB = m : n, then AP = m/(m + n) of AB. Then OP = OA + AP = a + 1/3(b - a) = a + 1/3 b - 1/3 a = 2/3 a + 1/3 b. With numbers, take A(1, 2) and B(10, 8). AB = ⟨9, 6⟩, so AP = 1/3 ⟨9, 6⟩ = ⟨3, 2⟩, and P = (1 + 3, 2 + 2) = (4, 4). Check: PB = ⟨6, 4⟩, which is twice AP, so AP : PB = 1 : 2 as it should be. A common slip is to use 1/2 for a ratio of 1 : 2. The 2 in the ratio is a part, not the whole: always add the parts first.",
+              "board": [
+                "AP : PB = m : n   →   AP = m/(m + n) × AB             1 : 2  →  AP = 1/3 AB  (3 parts in all)",
+                "OP = a + 1/3(b - a) = 2/3 a + 1/3 b",
+                "A(1, 2), B(10, 8):   AB = ⟨9, 6⟩,   AP = ⟨3, 2⟩,   P = (4, 4)",
+                "check: PB = ⟨6, 4⟩ = 2 × AP  ✓"
+              ],
+              "check": {
+                "question": "P is on AB with AP : PB = 3 : 1, and AB = ⟨8, -4⟩. What is AP?",
+                "options": [
+                  "⟨6, -3⟩",
+                  "⟨2, -1⟩",
+                  "⟨24, -12⟩",
+                  "⟨8/3, -4/3⟩"
+                ],
+                "answer": 0,
+                "explain": "There are 3 + 1 = 4 parts, and AP is 3 of them: AP = 3/4 × ⟨8, -4⟩ = ⟨6, -3⟩. The vector ⟨2, -1⟩ is PB, the 1 part, and ⟨8/3, -4/3⟩ uses 1/3 without adding the parts."
+              }
+            },
+            {
+              "heading": "Showing that lines are parallel",
+              "text": "Two vectors are parallel when one is a scalar multiple of the other. With letters, look for a number you can take out as a factor. If PQ = 2a + 4b and RS = a + 2b, then PQ = 2(a + 2b) = 2 RS. So PQ is parallel to RS, and it is twice as long. If the scalar is negative, the lines are still parallel, but the vectors point in opposite directions: ⟨3, -6⟩ = -3 × ⟨-1, 2⟩. To show that two vectors are not parallel, show that no single number works for both parts. For 2a + 3b and 4a + 5b, the a part doubles, but doubling 3b gives 6b, not 5b, so they are not parallel. In a proof, write the reason in words at the end, for example: PQ = 2 RS, so PQ is parallel to RS and twice as long.",
+              "board": [
+                "parallel  ↔  one vector = a number × the other",
+                "PQ = 2a + 4b = 2(a + 2b) = 2 RS      →   PQ ∥ RS,  twice as long",
+                "⟨3, -6⟩ = -3 × ⟨-1, 2⟩        parallel, opposite directions",
+                "2a + 3b and 4a + 5b:   × 2 gives 4a + 6b, not 4a + 5b   →   not parallel"
+              ],
+              "check": {
+                "question": "Which vector is parallel to 3a - b?",
+                "options": [
+                  "6a - 2b",
+                  "3a + b",
+                  "a - 3b",
+                  "6a - b"
+                ],
+                "answer": 0,
+                "explain": "6a - 2b = 2(3a - b), a scalar multiple, so it is parallel. In 6a - b only the a part has doubled, so no single number works for both parts."
+              }
+            },
+            {
+              "heading": "Showing that points are collinear",
+              "text": "Points are collinear when they lie on one straight line. To show that A, B and C are collinear, show two things: AB and BC are parallel (one is a multiple of the other), and they share a point, B. Parallel alone is not enough, because two parallel lines can be side by side; sharing B means they are parts of the same line. Take OA = a, OB = b and OC = 3b - 2a. Then AB = b - a, and BC = OC - OB = 3b - 2a - b = 2b - 2a = 2(b - a) = 2 AB. So BC is parallel to AB, they share B, and A, B and C are collinear, with BC twice as long as AB. With numbers, take A(1, 2), B(3, 5) and C(7, 11): AB = ⟨2, 3⟩ and BC = ⟨4, 6⟩ = 2 AB, so these three points are collinear too, and AB : BC = 1 : 2.",
+              "board": [
+                "collinear: AB = k × BC  and  they share the point B",
+                "OA = a,  OB = b,  OC = 3b - 2a:     AB = b - a",
+                "BC = (3b - 2a) - b = 2b - 2a = 2(b - a) = 2 AB    →  parallel + shared B  →  collinear",
+                "A(1, 2), B(3, 5), C(7, 11):   AB = ⟨2, 3⟩,  BC = ⟨4, 6⟩ = 2 AB      AB : BC = 1 : 2"
+              ],
+              "check": {
+                "question": "A is (0, 1) and B is (2, 4). Which point C makes A, B and C collinear?",
+                "options": [
+                  "(6, 10)",
+                  "(6, 9)",
+                  "(4, 6)",
+                  "(3, 7)"
+                ],
+                "answer": 0,
+                "explain": "AB = ⟨2, 3⟩. For C(6, 10), BC = ⟨4, 6⟩ = 2 AB, and the two share B, so the points are collinear. For (6, 9), BC = ⟨4, 5⟩, and for (4, 6), BC = ⟨2, 2⟩: neither is a multiple of ⟨2, 3⟩."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "In triangle OAB, OA = a and OB = b. M is the midpoint of OA and N is the midpoint of OB. Show that MN is parallel to AB and half as long.",
+              "steps": [
+                "OM = 1/2 a and ON = 1/2 b.",
+                "MN = MO + ON = -1/2 a + 1/2 b = 1/2(b - a).",
+                "AB = b - a.",
+                "So MN = 1/2 AB: MN is parallel to AB and half as long.",
+                "This proves the fact for every triangle, because a and b can be any two vectors."
+              ],
+              "answer": "MN = 1/2(b - a) = 1/2 AB, so MN is parallel to AB and half its length"
+            },
+            {
+              "problem": "OABC is a parallelogram with OA = a and OC = c. M is the midpoint of AB. Find OM and CM in terms of a and c.",
+              "steps": [
+                "AB is opposite OC, so AB = c and AM = 1/2 c.",
+                "OM = OA + AM = a + 1/2 c.",
+                "CM = CO + OM = -c + a + 1/2 c = a - 1/2 c.",
+                "Check by another route: CM = CB + BM = a + (-1/2 c) = a - 1/2 c, the same."
+              ],
+              "answer": "OM = a + 1/2 c and CM = a - 1/2 c"
+            },
+            {
+              "problem": "A is (-3, 1) and B is (7, 6). Find the point P on AB with AP : PB = 2 : 3.",
+              "steps": [
+                "AB = ⟨7 - (-3), 6 - 1⟩ = ⟨10, 5⟩.",
+                "There are 2 + 3 = 5 parts, so AP = 2/5 AB = 2/5 × ⟨10, 5⟩ = ⟨4, 2⟩.",
+                "P = (-3 + 4, 1 + 2) = (1, 3).",
+                "Check: PB = ⟨7 - 1, 6 - 3⟩ = ⟨6, 3⟩, and AP : PB = ⟨4, 2⟩ : ⟨6, 3⟩ = 2 : 3, which is right."
+              ],
+              "answer": "P is (1, 3)"
+            }
+          ],
+          "together": [
+            {
+              "question": "OA = a and OB = b. C is on AB with AC : CB = 1 : 3. What is OC?",
+              "options": [
+                "3/4 a + 1/4 b",
+                "1/4 a + 3/4 b",
+                "2/3 a + 1/3 b",
+                "1/2 a + 1/2 b"
+              ],
+              "answer": 0,
+              "explain": "There are 1 + 3 = 4 parts, so AC = 1/4(b - a). Then OC = a + 1/4 b - 1/4 a = 3/4 a + 1/4 b. C is close to A, so it has more a in it. The vector 1/4 a + 3/4 b is the point with AC : CB = 3 : 1, close to B."
+            },
+            {
+              "question": "Is PQ = 4a - 6b parallel to RS = -2a + 3b?",
+              "options": [
+                "Yes: PQ = -2 × RS",
+                "No: the signs are different",
+                "Yes: PQ = 2 × RS",
+                "No: 4 and -2 are not equal"
+              ],
+              "answer": 0,
+              "explain": "-2 × (-2a + 3b) = 4a - 6b, so PQ = -2 RS. A negative scalar still means parallel: PQ is twice as long and points the opposite way. The scalar 2 gives -4a + 6b, which is not PQ."
+            }
+          ],
+          "practice": [
+            {
+              "question": "OP = p and OQ = q. What is the vector QP?",
+              "options": [
+                "p - q",
+                "q - p",
+                "p + q",
+                "-p - q"
+              ],
+              "answer": 0,
+              "explain": "QP = QO + OP = -q + p = p - q: the end, P, minus the start, Q. The vector q - p is PQ, the journey the other way."
+            },
+            {
+              "question": "a = ⟨2, 4⟩ and b = ⟨6, -2⟩ are the position vectors of A and B. What is the position vector of the midpoint of AB?",
+              "options": [
+                "⟨4, 1⟩",
+                "⟨2, -3⟩",
+                "⟨8, 2⟩",
+                "⟨4, 3⟩"
+              ],
+              "answer": 0,
+              "explain": "1/2(a + b) = 1/2 ⟨8, 2⟩ = ⟨4, 1⟩. The vector ⟨2, -3⟩ is half of AB, the step from A, and ⟨8, 2⟩ forgets to halve."
+            },
+            {
+              "question": "Which vector is parallel to ⟨3, -1⟩?",
+              "options": [
+                "⟨-6, 2⟩",
+                "⟨1, -3⟩",
+                "⟨6, 2⟩",
+                "⟨-3, -1⟩"
+              ],
+              "answer": 0,
+              "explain": "⟨-6, 2⟩ = -2 × ⟨3, -1⟩, so it is parallel and points the other way. In ⟨6, 2⟩ the top is 2 times but the bottom is -2 times, so it is not parallel."
+            },
+            {
+              "question": "A is (2, 1) and B is (8, 10). P is on AB with AP : PB = 1 : 2. Where is P?",
+              "options": [
+                "(4, 4)",
+                "(5, 5.5)",
+                "(6, 7)",
+                "(2, 3)"
+              ],
+              "answer": 0,
+              "explain": "AB = ⟨6, 9⟩ and there are 3 parts, so AP = 1/3 ⟨6, 9⟩ = ⟨2, 3⟩ and P = (2 + 2, 1 + 3) = (4, 4). The point (5, 5.5) is the midpoint, and (6, 7) is two thirds of the way."
+            },
+            {
+              "question": "OA = a and OB = b. M is the midpoint of AB. What is OM?",
+              "options": [
+                "1/2 a + 1/2 b",
+                "1/2 b - 1/2 a",
+                "a + b",
+                "a + 1/2 b"
+              ],
+              "answer": 0,
+              "explain": "OM = a + 1/2(b - a) = 1/2 a + 1/2 b. The vector 1/2 b - 1/2 a is AM, the step from A to M, not the position of M."
+            },
+            {
+              "question": "OABC is a parallelogram with OA = a and OC = c. What is the vector AC?",
+              "options": [
+                "c - a",
+                "a - c",
+                "a + c",
+                "2a - c"
+              ],
+              "answer": 0,
+              "explain": "AC = AO + OC = -a + c = c - a. The vector a + c is the other diagonal, OB, and a - c is CA."
+            },
+            {
+              "question": "Which pair of vectors shows that A, B and C are collinear?",
+              "options": [
+                "AB = 2a + b and BC = 6a + 3b",
+                "AB = 2a + b and BC = a + 2b",
+                "AB = 2a + b and BC = 2a - b",
+                "AB = 2a + b and BC = 4a + b"
+              ],
+              "answer": 0,
+              "explain": "6a + 3b = 3(2a + b) = 3 AB, so BC is parallel to AB, and they share B, so A, B and C are on one line. In 4a + b only the a part has doubled, so it is not a multiple of AB."
+            },
+            {
+              "question": "A(1, -2), B(4, 2) and C(10, 10) are collinear. What is the ratio AB : BC?",
+              "options": [
+                "1 : 2",
+                "2 : 1",
+                "1 : 3",
+                "3 : 4"
+              ],
+              "answer": 0,
+              "explain": "AB = ⟨3, 4⟩ and BC = ⟨6, 8⟩ = 2 AB, so BC is twice as long as AB and AB : BC = 1 : 2. The ratio 3 : 4 compares the two numbers inside AB, not the two lengths."
+            },
+            {
+              "question": "OA = a and OB = b. P is on AB with AP : PB = 2 : 1. What is OP?",
+              "options": [
+                "1/3 a + 2/3 b",
+                "2/3 a + 1/3 b",
+                "a + 2/3 b",
+                "1/2 a + 1/2 b"
+              ],
+              "answer": 0,
+              "explain": "AP = 2/3(b - a), so OP = a + 2/3 b - 2/3 a = 1/3 a + 2/3 b. P is closer to B, so it has more b in it. The vector a + 2/3 b forgets the -2/3 a."
+            }
+          ],
+          "remember": [
+            "Go the way you know: AB = AO + OB = -a + b = b - a.",
+            "Opposite sides of a parallelogram are the same vector.",
+            "Midpoint M of AB: OM = 1/2(a + b).",
+            "AP : PB = m : n means AP = m/(m + n) of AB: add the parts first.",
+            "Parallel: one vector is a scalar multiple of the other. Collinear: parallel and sharing a point."
+          ],
+          "activity": {
+            "title": "Test the midpoint fact on your own triangle",
+            "materials": [
+              "squared paper",
+              "a ruler and a pencil",
+              "a calculator"
+            ],
+            "steps": [
+              "Draw axes and mark O at the origin. Choose two points A and B with whole-number coordinates and draw triangle OAB.",
+              "Write a = OA and b = OB as column vectors.",
+              "Work out the midpoints M of OA and N of OB, and mark them.",
+              "Work out MN and AB as column vectors. Is MN = 1/2 AB?",
+              "Measure MN and AB with the ruler and check that MN is half as long. Check that they look parallel.",
+              "Compare with a partner who chose a different triangle. Example 1 explains why everybody gets the same result."
+            ]
+          },
+          "tutor": {
+            "prepare": "Squared paper, a ruler and a calculator. Read the pages first (10 minutes).",
+            "steps": [
+              "Ask the warm-up question. Say: today the vectors have letters, so one answer works for every shape.",
+              "Show: AB = b - a by the route A to O to B. Ask: why is AO equal to -a?",
+              "Do: the parallelogram on the board. Ask: which sides are the same vector?",
+              "Show: the midpoint with vectors, and compare it with the midpoint formula of lesson 1.",
+              "Do: the point with AP : PB = 1 : 2. Ask: why is it 1/3 and not 1/2?",
+              "Show: parallel and collinear. Ask: why is parallel alone not enough to show collinear?",
+              "Do: the activity, then work through the examples and the together questions, then the practice alone."
+            ],
+            "mistakes": [
+              "Writing AB = a - b: it is b - a, the end minus the start.",
+              "Using 1/2 for a ratio of 1 : 2: add the parts first, so AP = 1/3 AB.",
+              "Forgetting to subtract the a part: a + 1/3(b - a) is 2/3 a + 1/3 b, not a + 1/3 b.",
+              "Saying two vectors are not parallel because the scalar is negative: a negative multiple is still parallel.",
+              "Claiming points are collinear from parallel vectors alone, without a shared point."
+            ],
+            "ifStuck": "Put numbers in. Choose a = ⟨4, 0⟩ and b = ⟨0, 4⟩, draw them on squared paper, and work out the vectors with numbers. Then look at the letter answer and check that it gives the same numbers.",
+            "stretch": "Use vectors to show that the diagonals of any parallelogram cut each other in half. (In parallelogram OABC with OA = a and OC = c, the midpoint of OB has position vector 1/2(a + c). The midpoint of AC has position vector a + 1/2(c - a) = 1/2 a + 1/2 c, which is the same. So both diagonals pass through the same midpoint.)"
+          }
+        }
+      ],
+      "test": [
+        {
+          "question": "What is the distance between (-3, 2) and (5, -4)?",
+          "options": [
+            "10 units",
+            "√40 units",
+            "14 units",
+            "100 units"
+          ],
+          "answer": 0,
+          "explain": "The steps are 5 - (-3) = 8 and -4 - 2 = -6, so d = √(64 + 36) = √100 = 10 units. The value √40 uses 5 - 3 = 2 across, and 14 adds the steps without Pythagoras."
+        },
+        {
+          "question": "What is the midpoint of (-6, 5) and (2, -1)?",
+          "options": [
+            "(-2, 2)",
+            "(4, -3)",
+            "(-4, 4)",
+            "(2, -2)"
+          ],
+          "answer": 0,
+          "explain": "(-6 + 2) ÷ 2 = -2 and (5 + (-1)) ÷ 2 = 2, so the midpoint is (-2, 2). The point (4, -3) halves the differences, and (-4, 4) forgets to halve."
+        },
+        {
+          "question": "M(3, 0) is the midpoint of A(-1, 4) and B. Where is B?",
+          "options": [
+            "(7, -4)",
+            "(1, 2)",
+            "(4, -4)",
+            "(-5, 8)"
+          ],
+          "answer": 0,
+          "explain": "From A to M is 4 across and -4 up. The same step again from M gives B = (3 + 4, 0 - 4) = (7, -4). Check: ((-1 + 7) ÷ 2, (4 + (-4)) ÷ 2) = (3, 0). The point (1, 2) is the midpoint of A and M, and (4, -4) is only the step."
+        },
+        {
+          "question": "What is the gradient of the line through (-2, 7) and (4, -2)?",
+          "options": [
+            "-3/2",
+            "-2/3",
+            "3/2",
+            "5/2"
+          ],
+          "answer": 0,
+          "explain": "m = (-2 - 7) ÷ (4 - (-2)) = -9 ÷ 6 = -3/2. The value -2/3 is run over rise, and 3/2 loses the minus sign, though the line goes downhill."
+        },
+        {
+          "question": "What is the equation of the line through (1, -1) and (3, 5)?",
+          "options": [
+            "y = 3x - 4",
+            "y = 3x - 1",
+            "y = 1/3 x - 4/3",
+            "y = 3x + 2"
+          ],
+          "answer": 0,
+          "explain": "m = (5 - (-1)) ÷ (3 - 1) = 6 ÷ 2 = 3. Put in (1, -1): -1 = 3 + c, so c = -4. Check with (3, 5): 9 - 4 = 5. The line y = 1/3 x - 4/3 uses run over rise, and y = 3x - 1 uses the point's y-value as c."
+        },
+        {
+          "question": "What is the gradient of the line 5x - 2y = 6?",
+          "options": [
+            "5/2",
+            "5",
+            "-5/2",
+            "-3"
+          ],
+          "answer": 0,
+          "explain": "Rearrange: -2y = -5x + 6, then divide every term by -2: y = 5/2 x - 3. The gradient is 5/2. The value -5/2 forgets that dividing -5x by -2 gives a positive number, and -3 is the y-intercept."
+        },
+        {
+          "question": "What is the equation of the line perpendicular to y = -1/2 x + 3 that passes through (2, 1)?",
+          "options": [
+            "y = 2x - 3",
+            "y = -2x + 5",
+            "y = -1/2 x + 2",
+            "y = 2x + 1"
+          ],
+          "answer": 0,
+          "explain": "The negative reciprocal of -1/2 is 2. Put in (2, 1): 1 = 4 + c, so c = -3. Check: 2 × (-1/2) = -1 and 2 × 2 - 3 = 1. The line y = -1/2 x + 2 passes through (2, 1) but is parallel, and y = -2x + 5 flips without changing the sign."
+        },
+        {
+          "question": "What are the centre and radius of the circle (x + 4)^2 + (y - 1)^2 = 36?",
+          "options": [
+            "Centre (-4, 1), radius 6",
+            "Centre (4, -1), radius 6",
+            "Centre (-4, 1), radius 36",
+            "Centre (4, 1), radius 6"
+          ],
+          "answer": 0,
+          "explain": "x + 4 = x - (-4), so a = -4, and y - 1 gives b = 1. The radius is √36 = 6. Radius 36 forgets the square root, and (4, -1) has both signs the wrong way."
+        },
+        {
+          "question": "a = ⟨3, -2⟩ and b = ⟨-1, 5⟩. What is 2a - b?",
+          "options": [
+            "⟨7, -9⟩",
+            "⟨5, 1⟩",
+            "⟨4, -7⟩",
+            "⟨7, 1⟩"
+          ],
+          "answer": 0,
+          "explain": "2a = ⟨6, -4⟩. Then 2a - b = ⟨6 - (-1), -4 - 5⟩ = ⟨7, -9⟩. The vector ⟨5, 1⟩ is 2a + b, and ⟨4, -7⟩ is a - b, without the 2."
+        },
+        {
+          "question": "What is the magnitude of the vector ⟨-8, 15⟩?",
+          "options": [
+            "17",
+            "7",
+            "23",
+            "√161"
+          ],
+          "answer": 0,
+          "explain": "√((-8)^2 + 15^2) = √(64 + 225) = √289 = 17. The value 7 adds -8 and 15, 23 adds their sizes, and √161 subtracts the squares."
+        },
+        {
+          "question": "Which vector is parallel to 2a - 5b?",
+          "options": [
+            "-4a + 10b",
+            "5a - 2b",
+            "2a + 5b",
+            "4a - 5b"
+          ],
+          "answer": 0,
+          "explain": "-4a + 10b = -2(2a - 5b), a scalar multiple, so it is parallel and points the opposite way. In 4a - 5b only the a part has doubled, so it is not parallel."
+        },
+        {
+          "question": "OA = a and OB = b. P is on AB with AP : PB = 3 : 2. What is OP?",
+          "options": [
+            "2/5 a + 3/5 b",
+            "3/5 a + 2/5 b",
+            "a + 3/5 b",
+            "1/3 a + 2/3 b"
+          ],
+          "answer": 0,
+          "explain": "There are 3 + 2 = 5 parts, so AP = 3/5(b - a). Then OP = a + 3/5 b - 3/5 a = 2/5 a + 3/5 b. P is closer to B, so it has more b in it. The vector a + 3/5 b forgets to subtract 3/5 a."
+        }
+      ]
     },
     {
       "id": "ma-1517-c10",
