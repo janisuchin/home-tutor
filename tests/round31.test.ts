@@ -141,3 +141,74 @@ describe('round 31: eleven English chapters (D-204, D-205)', () => {
     expect(has('sc-1517-c09', /average bond energ/i)).toBeGreaterThanOrEqual(2);
   });
 });
+
+/** Chapter 8 of every book, translated into Hindi and Gujarati in round 31 (D-206). */
+const R31_C08 = [
+  'ma-35-c08', 'ma-68-c08', 'ma-911-c08', 'ma-1214-c08', 'ma-1517-c08',
+  'sc-35-c08', 'sc-68-c08', 'sc-911-c08', 'sc-1214-c08', 'sc-1517-c08',
+  'hi-35-c08', 'hi-68-c08', 'hi-911-c08', 'hi-1214-c08', 'hi-1517-c08',
+  'ge-35-c08', 'ge-68-c08', 'ge-911-c08', 'ge-1214-c08', 'ge-1517-c08',
+];
+
+describe('round 31: chapter 8 of every book in Hindi and Gujarati (D-206)', () => {
+  it('reads in full in both languages', () => {
+    expect(R31_C08).toHaveLength(20);
+    for (const id of R31_C08) expect(isWritten(chapter(id)), id).toBe(true);
+    for (const lang of ['hi', 'gu'] as const) for (const id of R31_C08) expect(fullIn(lang, id), `${lang} ${id}`).toBe(true);
+  });
+});
+
+describe('round 31: words and English slips settled with chapter 8 (D-207)', () => {
+  it('write relative atomic mass in Hindi as आपेक्षिक, as NCERT does, in science 15-17 chapters 8 and 9', () => {
+    const t = text('hi', 'science-15-17').chapters;
+    for (const id of ['sc-1517-c08', 'sc-1517-c09']) {
+      expect(JSON.stringify(t[id]), id).toMatch(/आपेक्षिक/);
+      expect(JSON.stringify(t[id]), id).not.toMatch(/सापेक्ष (परमाणु )?द्रव्यमान/);
+    }
+  });
+
+  it('call the United States संयुक्त राज्य अमेरिका in Hindi history 6-8 chapter 8, as chapters 6 and 7 do', () => {
+    const c = JSON.stringify(text('hi', 'history-6-8').chapters['hi-68-c08']);
+    expect(c).toMatch(/संयुक्त राज्य अमेरिका/);
+    expect(c).not.toMatch(/उत्तरी अमेरिका में अमेरिका/);
+  });
+
+  it('write a coin landing heads as છાપ in Gujarati maths 15-17 chapter 8, tails કાંટો', () => {
+    expect(JSON.stringify(text('gu', 'mathematics-15-17').chapters['ma-1517-c08'])).toMatch(/છાપ/);
+  });
+
+  it('keep the English exact: a liquid can hardly be squashed, and only Plutarch wrote long after Sparta', () => {
+    expect(has('sc-911-c08', /cannot be squashed/)).toBe(0);
+    expect(has('sc-911-c08', /hardly be squashed/)).toBeGreaterThanOrEqual(1);
+    expect(has('hi-911-c08', /Xenophon, Aristotle and Plutarch, who wrote long after/)).toBe(0);
+  });
+});
+
+describe('round 31: the Holocaust chapter tells the student in every lesson that either of them can stop (D-199, D-207)', () => {
+  it('has the line in the tutor steps of all four lessons, in English, Hindi and Gujarati', () => {
+    const c = chapter('hi-1517-c08');
+    expect(c.lessons).toHaveLength(4);
+    for (const l of c.lessons!) expect(l.tutor.steps.join(' '), l.id).toMatch(/either of you can stop at any time to talk/);
+    const hi = text('hi', 'history-15-17').chapters['hi-1517-c08'] as { lessons: { tutor: { steps: string[] } }[] };
+    for (const l of hi.lessons) expect(l.tutor.steps.join(' ')).toMatch(/आप दोनों/);
+    const gu = text('gu', 'history-15-17').chapters['hi-1517-c08'] as { lessons: { tutor: { steps: string[] } }[] };
+    for (const l of gu.lessons) expect(l.tutor.steps.join(' ')).toMatch(/તમે બંને/);
+  });
+});
+
+describe('round 31: chapter 8 checks that do not give the answer by the key word (D-200, D-207)', () => {
+  it('ask about pro- and anti-natalist policies and heliocentric with the English word, in Hindi and Gujarati', () => {
+    for (const lang of ['hi', 'gu'] as const) {
+      const ge = JSON.stringify(text(lang, 'geography-15-17').chapters['ge-1517-c08']);
+      expect(ge, lang).toMatch(/pro-natalist/);
+      expect(ge, lang).toMatch(/anti-natalist/);
+      expect(JSON.stringify(text(lang, 'history-12-14').chapters['hi-1214-c08']), lang).toMatch(/heliocentric/);
+    }
+  });
+
+  it('write the mid-2000s as a decade without reading as a century, and the Gujarati salt as ક્ષાર beside fresh water', () => {
+    expect(JSON.stringify(text('hi', 'geography-15-17').chapters['ge-1517-c08'])).toMatch(/2000 वाले दशक/);
+    expect(JSON.stringify(text('gu', 'geography-15-17').chapters['ge-1517-c08'])).toMatch(/2000વાળા દાયકા/);
+    expect(JSON.stringify(text('gu', 'geography-9-11').chapters['ge-911-c08'])).toMatch(/ક્ષાર/);
+  });
+});

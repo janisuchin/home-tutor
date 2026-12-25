@@ -1160,3 +1160,57 @@ Please check, as a reviewer (Gujarati):
       succession અનુક્રમણ, spring tide ઉધાન ભરતી, sediment cell કાંપ એકમ, boulder clay / till બોલ્ડર ક્લે / ટિલ,
       atoll એટોલ, embryo dunes ભ્રૂણ ઢૂવા, fringing and barrier reef તટીય / અવરોધક પરવાળાનો ખડક, rock armour
       ખડક-કવચ, gabions ગેબિયન, and the four Shoreline Management Plan policies.
+
+### Round 31: chapter 8 of every book, and the contents of the eleven new chapters
+
+Round 31 translated chapter 8 of every book in both languages (D-206) and the contents of the eleven new English
+chapters (history chapter 9, geography 6-17 chapter 9, maths and science 15-17 chapter 9, D-204). Every file was
+drafted by one helper and rechecked by another, who worked every question again (notes in
+`docs/research/course-checks/notes-r31-tr-*.md` and `notes-r31-toc-*.md`). English slips the translators and rechecks
+found were fixed in the English first (D-207). Done:
+
+- [x] Checks where a key word shows its own answer now ask with the English word, glossed once on the page:
+      heliocentric (history 12-14), pro-natalist and anti-natalist (geography 15-17), immigrant and emigrant
+      (Gujarati geography 15-17), tested.
+- [x] No question gives its answer away by grammar: seven verbs or plurals that fitted only one option reworded
+      (Hindi geography 3-11, Gujarati science and geography 6-8).
+- [x] The Holocaust chapter exactly as strong as the English in both languages (deported by train, crowded into
+      the ghetto, local people who collaborated with the Nazis, no one acts out victims' lives), with one stop line,
+      both of you, in all four lessons, tested; the UDHR articles in the official Hindi and Gujarati wording.
+- [x] One word each: Hindi relative आपेक्षिक in science 15-17 (NCERT), the United States संयुक्त राज्य अमेरिका in
+      history 6-8, at random संयोग से, dry season सूखे की ऋतु; Gujarati heads છાપ and tails કાંટો, at random
+      નસીબથી, salt as a substance ક્ષાર so that મીઠું (તાજું) પાણી is only fresh water, homes મકાન, tribes કબીલા;
+      a million million हज़ार अरब / હજાર અબજ (D-178); the mid-2000s 2000 वाले दशक / 2000વાળા દાયકા, tested.
+
+Please check, as a reviewer (Hindi):
+
+- [ ] maths and science: triads त्रिक; personal allowance निजी छूट; gross pay; reserve संचित कोष; collision theory
+      संघट्ट; reaction profile (a coined term); noble gases उत्कृष्ट गैसें; tough चीमड़; lone pair एकाकी जोड़ा (NCERT
+      may write एकाकी युग्म); plum-pudding प्लम-पुडिंग मॉडल; shielding परिरक्षण.
+- [ ] history: Socrates, Plato, Aristotle सुकरात, प्लेटो, अरस्तू; tyrant टायरेंट (the lesson says it did not mean
+      cruel); rhetoric आलंकारिक कला (वक्तृत्व कला may be more usual); सभी विश्वासियों का याजकपद; concentration camp
+      यातना शिविर (or बंदी शिविर); spiritual resistance आत्मिक प्रतिरोध; intentionalists and functionalists
+      इरादावादी / प्रकार्यवादी; covenants प्रसंविदाएँ; the UDHR preamble phrase a common standard of achievement,
+      translated faithfully because the official Hindi drops standard, the word the lesson teaches.
+- [ ] geography: Juma जोमो (D-172); wind towers पवन मीनार; the gloss (जैसे वनस्पति घी) for solid white cooking fat;
+      snow and ice both बर्फ़; absolute water scarcity पानी की घोर कमी; grey water ग्रे वॉटर (धूसर जल); mulch पलवार;
+      wadis वादियाँ (सूखी घाटियाँ); remittances धन-प्रेषण (the RBI writes विप्रेषण); population momentum जनसंख्या
+      संवेग; demographic dividend जनसांख्यिकीय लाभांश; non-refoulement नॉन-रिफ़ाउलमेंट; the slogans दो पर रुको and
+      देर से, लंबे अंतर पर, कम.
+
+Please check, as a reviewer (Gujarati):
+
+- [ ] maths and science: decimals read with પૂર્ણાંક; personal allowance; equilibrium સંતુલન (the sense of balance);
+      rate દર (also a burrow); triads ત્રિપુટી; shielding આવરણ; lone pair અબંધકારક જોડ (or એકાકી જોડ); lattice જાળું
+      (GSEB writes લેટિસ); reactivity પ્રતિક્રિયાશીલતા in chapter 8 and સક્રિયતા શ્રેણી in chapter 10; the letter
+      readings in brackets on formula options.
+- [ ] history: the adapted street names of history 3-5; the Ahmedabad clue; tens of thousands હજારો ને હજારો; caste
+      જ્ઞાતિ; tyrant ટાયરન્ટ; jury પંચ; workshops કાર્યશાળાઓ; Counter-Reformation પ્રતિ-ધર્મસુધારણા (a coined term);
+      the church words યાજકપદ, પ્રભુભોજન, ધર્મપ્રાંત, પંચાણું મુદ્દા; ellipse ઉપવલય; vanishing point લોપબિંદુ; Ulugh Beg
+      (the house glossary refuses the bare બેગ, read as બૅગ); concentration camp યાતના છાવણી; intentionalists
+      ઇરાદાવાદીઓ and functionalists કાર્યવાદીઓ; covenants કરારો; convention and treaty both સંધિ; range ગાળો; Warsaw
+      Pact કરાર; legion લીજન.
+- [ ] geography: fresh water મીઠું (તાજું) પાણી, the key word, while the class book often writes તાજું; Sámi સામી
+      લોકો (also a boy's name and the word for opposite); fog and mist both ધુમ્મસ; the USGS wording; absolute water
+      scarcity પાણીની અતિશય અછત; millets બાજરી-જુવાર જેવાં જાડાં ધાન્ય; population momentum વસ્તીની ગતિ; remittances
+      રેમિટન્સ; the slogans મોડું, લાંબું, ઓછું and બે પર અટકો.
