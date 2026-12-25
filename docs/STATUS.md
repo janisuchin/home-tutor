@@ -20,6 +20,21 @@ Rounds 1 to 29 are summarised below.
   read-aloud order (D-201), the rest is content (the class books and their Hindi and Gujarati files), tests
   and docs. Then:
   `E2E_BASE_URL=https://home-tutor.german-journey.workers.dev E2E_UNLOCKED_URL=https://home-tutor-unlocked.german-journey.workers.dev npx playwright test`.
+- **Round 30 is live on both editions** (deployed from the PC on 2026-12-21, 19:51-19:53 UTC, main
+  4fb0d41; no migration, No migrations to apply on both). Health (the right edition on each), the
+  classroom WebSocket, the live service worker (d0618c7e98 normal, 75d8b9c541 review: changed this round,
+  because the read-aloud order is app code) and the split class books (the new history 15-17 chapter 8 and
+  maths 12-14 chapter 9 parts, the Hindi history 12-14 and Gujarati history 12-14 and geography 15-17
+  chapter 7 parts, each the same size as the build) were checked on both; CI green on the branch and on
+  main. The first live e2e run (2026-12-21) broke halfway when the PC ran out of memory (every test from
+  the passkey test on failed in 0 ms) and left one example.org test account; it was deleted with the app's
+  own delete route (only e2e-shaped example.org addresses from the run ledger). The second run on
+  2026-12-25 with 2 workers: **239 passed and 2 skipped** (11.8 min, no retries, 0 failed), all 8 round 30
+  tests and the no-leftovers check among them; the two skips are the round 27 and round 28 tests of a
+  chapter marked In English, which skip by design. Databases after: normal edition 0 accounts, 0 records,
+  0 tutor notes (both runs' 19 rate-limit rows deleted, 29 older harmless test rows remain); review edition
+  unchanged (the owner's account: 1 session, 34 records, 1 passkey; 0 tutor notes; 8 rate-limit rows, left
+  alone).
 - **Round 29 was live on both editions** (deployed from the PC on 2026-12-19, 07:30-07:32 UTC, main
   53e46f5; no migration). Health (the right edition on each), the classroom WebSocket, the live service
   worker (571b78e8cb normal, 8b990fdf2a review: unchanged, because the precached files did not change) and
