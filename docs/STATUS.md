@@ -18,6 +18,18 @@ rechecks found were fixed in the English first. Rounds 1 to 31 are summarised be
   (0001 to 0005 exist), **no Durable Object change** and **no app code change**: content (the class books
   and their Hindi and Gujarati files), tests and docs. Then:
   `E2E_BASE_URL=https://home-tutor.german-journey.workers.dev E2E_UNLOCKED_URL=https://home-tutor-unlocked.german-journey.workers.dev npx playwright test`.
+- **Round 32 is live on both editions** (deployed from the PC on 2026-12-25, 15:14-15:17 UTC, main
+  bd40b97; no migration, No migrations to apply on both). Health (the right edition on each), the live
+  service worker (d0618c7e98 normal, 75d8b9c541 review: unchanged, because the precached files did not
+  change) and the split class books (the new geography 15-17 chapter 9 part in English and Gujarati, the
+  Hindi history 15-17 and science 9-11 chapter 9 parts, each the same size as the build) were checked on
+  both; CI green on the branch and on main. Live e2e from the PC with 2 workers: **248 passed and 3
+  skipped in the first full run** (11.8 min, no retries, 0 failed), all 5 round 32 tests and the
+  no-leftovers check among them; the three skips are the round 27, 28 and 29 tests of a chapter in
+  English, which skip by design now that those chapters are translated. Databases after: normal edition 0
+  accounts, 0 records, 0 tutor notes (this run's 9 rate-limit rows deleted, 29 older harmless test rows
+  remain); review edition unchanged (the owner's account: 1 session, 34 records, 1 passkey; 0 tutor notes;
+  8 rate-limit rows, left alone).
 - **Round 31 was live on both editions** (deployed from the PC on 2026-12-25, 06:19-06:21 UTC, main
   8fd3678; no migration, No migrations to apply on both). Health (the right edition on each), the
   classroom WebSocket, the live service worker (d0618c7e98 normal, 75d8b9c541 review: unchanged, because the
