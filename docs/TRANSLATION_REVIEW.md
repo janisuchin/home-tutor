@@ -1261,3 +1261,52 @@ Please check, as a reviewer (Gujarati):
       with the Gujarati word in chapters 8 and 9; a leftover); tailings ખાણનો કાદવ-કચરો; threshold population
       થ્રેશોલ્ડ વસ્તી; security of tenure કબજાની સલામતી; પિતરાઈ સગું for a cousin; મેડેલિન, કુરિતિબા; fact file
       હકીકત-ફાઇલ (geography 15-17 chapter 3 writes માહિતી-ફાઇલ).
+
+### Round 33: chapter 10 of twelve books, and the contents of the twelve new chapters
+
+Round 33 translated chapter 10 of the history and geography books for ages 6 to 17 and of maths and science 6-8
+and 9-11 in both languages (12 per language, D-215) and the contents of the twelve new English chapters (history
+and geography 6-17 chapter 11, maths and science 12-17 chapter 10, D-213). Every file was drafted by one helper
+and rechecked by another, who worked every question again (notes in `docs/research/course-checks/notes-r33-*.md`).
+English slips the translators and rechecks found were fixed in the English first (D-216). Done:
+
+- [x] One decade rule for the whole app (D-212): N के दशक / Nના દાયકા, and only a decade ending in 00 is
+      N वाले दशक / Nવાળા દાયકા; Gujarati Cuba ક્યૂબા and Yangtze યાંગ્ત્સે everywhere.
+- [x] Checks where a word shows its own answer now ask with the English word, glossed once on the page (D-206):
+      exothermic and run-off (Gujarati), the Sino-Soviet split (Hindi); rhombus (maths 9-11, both languages);
+      prashasti (Hindi history 9-11); mountain range, dormant, extinct, focus and magnitude (geography 9-11, both
+      languages), with crater, fault, seismometer and core in Gujarati; asylum seeker, rural-urban migration and
+      brain drain (geography 12-14, both languages), remittances and emigrant / immigrant as each language needs;
+      decolonisation, reparations and Commonwealth (history 12-17, both languages), satyagraha in Gujarati.
+- [x] One word each: the Hindi and Gujarati adult singular in the safety lines (कोई बड़ा, D-211; મોટી વ્યક્તિ);
+      Hindi size साइज़ beside shape आकार; the Gujarati bar magnet ગજિયું ચુંબક (GSEB); Gujarati about લગભગ in
+      history 9-11 (D-195); SlaveVoyages in Latin letters as chapter 9; Hindi नकलों (the glossary refuses नक़लों);
+      Canada's territories टेरिटरी / ટેરિટરીઓ as geography 9-11 chapter 5; the USGS as geography 12-14 writes it;
+      the official Hindi and Gujarati UDHR Article 4 wording; reason and contrast with two senses each.
+
+Please check, as a reviewer (Hindi):
+
+- [ ] maths and science: समचतुर्भुज with rhombus (रॉम्बस) in the English-word checks; मान रखने की विधि
+      (substitution); चुंबक, आकर्षण and प्रतिकर्षण lines; साइज़ for size; the triangle names समबाहु /
+      समद्विबाहु / विषमबाहु where side lengths are given.
+- [ ] history: धान in a heading for rice in the fields; फ़ाशियान (फ़ाहियान); आहत सिक्के (punch-marked coins);
+      लीया (Leah); दादी की बहन for Great-aunt Ruth (the English gives no side); मरूनों की नैनी; इंडेंचर so the
+      girmitiya question does not answer itself; satyagraha asked with सत्याग्रह (Gujarati asks with the English
+      word); लिंगाजाती, माक्स हावेलार, मुल्तातुली; one million एक मिलियन, nine million नौ मिलियन.
+- [ ] geography: अधिकेंद्र kept in Hindi; the volcano parts मैग्मा कक्ष, मुख्य निकास, बगल का निकास, शंकु
+      (coined); चलायमान जनसंख्या (floating population); मूल इलाका, मंज़िल, मेज़बान इलाका; मानव विकास रिपोर्ट
+      beside report names in Latin letters; Fairtrade in Latin letters with उचित व्यापार for the idea; लिङ (Ling).
+
+Please check, as a reviewer (Gujarati):
+
+- [ ] maths and science: rhombus (રૉમ્બસ) in the English-word checks; ગજિયું ચુંબક written neuter (GSEB writes
+      ગજિયો ચુંબક); પ્રતિવર્તી kept for reversible; વાસણ for the container of salty water; અમે in the conclusion
+      opener; અટકવાની જગ્યા for a bus stop.
+- [ ] history: નાતાલ પ્રાંત (Natal, so it never reads as Christmas); કરોડો for many tens of millions; કેટલાય લાખ;
+      વિસ્થાપિત for displaced; the new names (Muslim League, Jallianwala Bagh, Mountbatten, Radcliffe, Sukarno,
+      Hatta, Nkrumah, Kenyatta, Fanon, Subaltern Studies; listed in the notes); the race જાતિ of UDHR Article 2
+      in history 15-17 chapter 8 (the official text).
+- [ ] geography: કેન્દ્ર for core with કોર in the English-word check; ઘાના ... પાનું 40, B2 index lines; આદે (Ade);
+      the UDHR Article 14 line in geography 12-14 chapter 10 (a faithful rendering, not yet compared with the
+      official Gujarati text); આશ્રય માગનાર as an answer where the question gives the facts; લીના (Ling);
+      ટ્રિલિયન; કેટલાય સો મિલિયન.
