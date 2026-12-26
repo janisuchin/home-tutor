@@ -272,3 +272,14 @@ describe('round 33: words settled with chapter 10 (D-216)', () => {
     expect(courseText('gu-science-6-8.json')).toMatch(/ગજિયું ચુંબક/);
   });
 });
+
+describe('round 33: chapter 10 of twelve books in Hindi and Gujarati (D-215)', () => {
+  it('reads in full in both languages: history and geography 6-17, maths and science 6-11', () => {
+    const R33_C10 = [
+      'hi-68-c10', 'hi-911-c10', 'hi-1214-c10', 'hi-1517-c10',
+      'ge-68-c10', 'ge-911-c10', 'ge-1214-c10', 'ge-1517-c10',
+      'ma-68-c10', 'ma-911-c10', 'sc-68-c10', 'sc-911-c10',
+    ];
+    for (const lang of ['hi', 'gu'] as const) for (const id of R33_C10) expect(fullIn(lang, id), `${lang} ${id}`).toBe(true);
+  });
+});
