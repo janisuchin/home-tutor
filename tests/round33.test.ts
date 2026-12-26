@@ -14,7 +14,7 @@ const read = <T>(p: string): T => JSON.parse(readFileSync(join(root, p), 'utf8')
 const courseText = (f: string) => readFileSync(join(root, 'content', 'i18n', 'course', f), 'utf8');
 const i18nFiles = readdirSync(join(root, 'content', 'i18n', 'course')).filter((f) => f.endsWith('.json'));
 type Q = { question: string; options: string[] };
-type L = { pages: { text: string; check?: Q }[]; warmUp?: Q; practice: Q[] };
+type L = { pages: { text: string; check?: Q }[]; warmUp?: Q; practice: Q[]; together: Q[] };
 const lessons = (lang: string, key: string, id: string) =>
   (read<{ chapters: Record<string, { lessons: L[] }> }>(`content/i18n/course/${lang}-${key}.json`).chapters[id]).lessons;
 
@@ -234,5 +234,41 @@ describe('round 33: twelve English chapters (D-213, D-214)', () => {
       }
     }
     expect(has('sc-1517-c10', /made by the adult/i)).toBeGreaterThanOrEqual(1);
+  });
+});
+
+describe('round 33: English slips fixed with chapter 10 (D-216)', () => {
+  it('ask which container of salty water dries first, place Dhauli in old Kalinga, let the tutor cook the egg and drop about before more than one in six', () => {
+    expect(has('sc-911-c10', /Which (dish|saucer) of salty water/)).toBe(0);
+    expect(has('sc-911-c10', /Which container of salty water/)).toBe(2);
+    expect(has('hi-911-c10', /near Kalinga/)).toBe(0);
+    expect(has('hi-911-c10', /Dhauli in Odisha, in the old land of Kalinga/)).toBe(1);
+    expect(has('ge-911-c10', /that your grown-up has cooked/)).toBe(0);
+    expect(has('ge-911-c10', /that you have cooked and cooled/)).toBe(1);
+    expect(has('sc-1517-c10', /every other acid reaction/i)).toBeGreaterThanOrEqual(1);
+    expect(has('ge-1517-c10', /about more than one person/)).toBe(0);
+    expect(has('hi-1214-c10', /Which country received the largest number/)).toBe(0);
+    expect(has('hi-1214-c10', /Where were the largest number of enslaved Africans taken/)).toBe(1);
+    expect(has('ge-1517-c10', /more than one person in every six/)).toBe(2);
+  });
+});
+
+describe('round 33: words settled with chapter 10 (D-216)', () => {
+  it('ask about magnitude and the rhombus with the English word, glossed once on the page (D-206)', () => {
+    for (const lang of ['hi', 'gu'] as const) {
+      const ge = lessons(lang, 'geography-9-11', 'ge-911-c10');
+      expect(ge[3].practice.some((q) => /magnitude/.test(q.question)), `${lang} magnitude`).toBe(true);
+      expect(ge[3].pages.some((p) => /magnitude\)/.test(p.text)), `${lang} magnitude gloss`).toBe(true);
+      const ma = lessons(lang, 'mathematics-9-11', 'ma-911-c10');
+      expect(ma[4].together[0].options[0], `${lang} rhombus`).toMatch(/^rhombus \(/);
+    }
+  });
+
+  it('write the Hindi bar magnet and the house forms without a nukta, and the glossary refuses नक़लों', () => {
+    const g = read<{ hi: { spellings: Record<string, string> } }>('content/house-glossary.json');
+    expect(g.hi.spellings['नक़लों']).toBe('नकलों');
+    expect(courseText('hi-history-9-11.json')).not.toMatch(/नक़लों/);
+    expect(courseText('gu-science-6-8.json')).not.toMatch(/પટ્ટી ચુંબક/);
+    expect(courseText('gu-science-6-8.json')).toMatch(/ગજિયું ચુંબક/);
   });
 });
