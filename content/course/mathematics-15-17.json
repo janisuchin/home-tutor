@@ -14539,11 +14539,11 @@
       "title": "Right-angled trigonometry",
       "bigIdea": "Right-angled triangles with the same angles always have sides in the same ratios, so sine, cosine and tangent let us find unknown sides and angles.",
       "learn": [
-        "Label the opposite, adjacent and hypotenuse from a given angle",
-        "Use sine, cosine and tangent to find a missing side",
+        "Label the opposite, adjacent and hypotenuse from a given angle, and explain why the ratios depend only on the angle",
+        "Use sine, cosine and tangent to find a missing side, and say how the answer is rounded",
         "Use the inverse functions to find a missing angle",
         "Solve problems with angles of elevation and depression",
-        "Recall exact values of sin, cos and tan for 30°, 45° and 60°"
+        "Recall and use the exact values of sin, cos and tan for 30°, 45° and 60°"
       ],
       "plan": [
         "Similar triangles and the trig ratios",
@@ -14554,36 +14554,48 @@
       ],
       "words": [
         {
-          "word": "sine",
-          "meaning": ""
-        },
-        {
-          "word": "cosine",
-          "meaning": ""
-        },
-        {
-          "word": "tangent",
-          "meaning": ""
+          "word": "hypotenuse",
+          "meaning": "the longest side of a right-angled triangle, opposite the right angle"
         },
         {
           "word": "opposite",
-          "meaning": ""
+          "meaning": "the side across the triangle from the angle you are using; it does not touch that angle"
         },
         {
           "word": "adjacent",
-          "meaning": ""
+          "meaning": "the side next to the angle you are using that is not the hypotenuse"
         },
         {
-          "word": "hypotenuse",
-          "meaning": ""
+          "word": "sine",
+          "meaning": "for an angle in a right-angled triangle, the opposite side divided by the hypotenuse; written sin"
+        },
+        {
+          "word": "cosine",
+          "meaning": "for an angle in a right-angled triangle, the adjacent side divided by the hypotenuse; written cos"
+        },
+        {
+          "word": "tangent",
+          "meaning": "for an angle in a right-angled triangle, the opposite side divided by the adjacent side; written tan"
+        },
+        {
+          "word": "inverse function",
+          "meaning": "sin⁻¹, cos⁻¹ or tan⁻¹ on a calculator: it turns a ratio back into the angle that has it"
         },
         {
           "word": "angle of elevation",
-          "meaning": ""
+          "meaning": "the angle you look up through, measured from the horizontal, to see something higher than you"
         },
         {
           "word": "angle of depression",
-          "meaning": ""
+          "meaning": "the angle you look down through, measured from the horizontal, to see something lower than you"
+        },
+        {
+          "word": "exact value",
+          "meaning": "a value written exactly, as a fraction or with a square root such as √3/2, instead of as a rounded decimal"
+        },
+        {
+          "word": "clinometer",
+          "meaning": "a simple tool for measuring an angle of elevation, which can be made from a protractor, a straw and a weighted string"
         }
       ],
       "boards": [
@@ -14626,8 +14638,1792 @@
         "mf-trig-ratios",
         "mf-trig-heights-angles"
       ],
-      "hardPart": "Children pick the wrong ratio because they label the sides from the wrong angle, and leave the calculator set to radians.",
-      "teachTip": "Make a clinometer from a protractor, a straw and a weighted string, measure the angle to the top of a tree, pace out the distance and use tan to find its height."
+      "hardPart": "Children pick the wrong ratio because they label the sides from the wrong angle, round in the middle of a calculation, and leave the calculator set to radians.",
+      "teachTip": "Make a clinometer from a protractor, a straw and a weighted string, measure the angle up to the top of a tree while standing on the ground, pace out the distance and use tan to find its height.",
+      "lessons": [
+        {
+          "id": "ma-1517-c10-l1",
+          "title": "Similar triangles and the trig ratios",
+          "minutes": 45,
+          "goal": "By the end you can label the hypotenuse, opposite and adjacent sides from a given angle, explain why the ratios of the sides depend only on the angle, and work out sine, cosine and tangent with a calculator set to degrees.",
+          "hook": "How tall is a tree, a flagpole or a tall building? You cannot reach the top with a tape measure. But you can stand on the ground, measure how far away you are, and measure the angle you look up through to see the top. Surveyors, builders and map makers find heights and distances in this way, using trigonometry: the maths of the sides and angles of triangles. It all rests on one fact about right-angled triangles, which this lesson explains.",
+          "warmUp": {
+            "question": "A right-angled triangle has shorter sides 6 cm and 8 cm. How long is its longest side?",
+            "options": [
+              "10 cm",
+              "14 cm",
+              "48 cm",
+              "100 cm"
+            ],
+            "answer": 0,
+            "explain": "By Pythagoras' theorem, the longest side squared is 6^2 + 8^2 = 36 + 64 = 100, so the side is √100 = 10 cm. The value 100 forgets the square root, and 14 just adds the two sides."
+          },
+          "pages": [
+            {
+              "heading": "Naming the sides from an angle",
+              "text": "In a right-angled triangle, the longest side is always opposite the right angle. It is called the hypotenuse, and it never changes. The other two sides get their names from the angle you are working with, which this chapter often calls θ (theta, a Greek letter that many books use for an angle). The opposite side is across the triangle from θ: it does not touch θ at all. The adjacent side is next to θ: it is one of the two arms of θ, the one that is not the hypotenuse. Here is a triangle ABC with the right angle at C. For the angle at A, the hypotenuse is AB, the opposite side is BC and the adjacent side is AC. Now use the angle at B instead: the hypotenuse is still AB, but the opposite side is now AC and the adjacent side is BC. So always mark the angle first, then name the sides from it.",
+              "board": [
+                "hypotenuse: the longest side, opposite the right angle (it never changes)",
+                "opposite: across from θ, does not touch θ          adjacent: next to θ, not the hypotenuse",
+                "triangle ABC, right angle at C:",
+                "angle A:   hyp AB,   opp BC,   adj AC",
+                "angle B:   hyp AB,   opp AC,   adj BC      (opposite and adjacent swap)"
+              ],
+              "check": {
+                "question": "In triangle PQR the right angle is at Q. Which side is opposite the angle at P?",
+                "options": [
+                  "QR",
+                  "PQ",
+                  "PR",
+                  "None of them"
+                ],
+                "answer": 0,
+                "explain": "The side opposite P is the one that does not touch P, which is QR. PR is opposite the right angle, so it is the hypotenuse, and PQ is next to P, so it is the adjacent side."
+              }
+            },
+            {
+              "heading": "Same angles, same ratios",
+              "text": "Draw a right-angled triangle with sides 3, 4 and 5 cm, and call θ the angle opposite the 3 cm side. Now enlarge it by scale factor 2: the sides become 6, 8 and 10 cm. In your 12-14 book you saw that an enlargement keeps every angle the same, so the two triangles are similar and θ is the same size in both. Look at the opposite side divided by the hypotenuse: 3 ÷ 5 = 0.6 in the small triangle and 6 ÷ 10 = 0.6 in the big one. The ratio did not change, because both sides were multiplied by the same scale factor. The same happens for every enlargement and for every pair of sides. So in any right-angled triangle with this angle θ, however big or small, the opposite side is 0.6 of the hypotenuse. The ratio depends only on the angle. That is the key idea of trigonometry: if you know an angle, you know the ratios of the sides.",
+              "board": [
+                "triangle 1: 3, 4, 5        triangle 2 (× 2): 6, 8, 10        same angles: similar",
+                "opp ÷ hyp:   3 ÷ 5 = 0.6        6 ÷ 10 = 0.6",
+                "adj ÷ hyp:   4 ÷ 5 = 0.8        8 ÷ 10 = 0.8",
+                "the same angle always gives the same ratios, whatever the size of the triangle"
+              ],
+              "check": {
+                "question": "A right-angled triangle has opposite side 3 cm and hypotenuse 5 cm for an angle θ. A larger triangle with the same angles has hypotenuse 15 cm. How long is its opposite side?",
+                "options": [
+                  "9 cm",
+                  "13 cm",
+                  "15 cm",
+                  "5 cm"
+                ],
+                "answer": 0,
+                "explain": "The scale factor is 15 ÷ 5 = 3, so the opposite side is 3 × 3 = 9 cm. The ratio agrees: 9 ÷ 15 = 0.6, the same as 3 ÷ 5. The value 13 cm adds 10 to each side, but an enlargement multiplies."
+              }
+            },
+            {
+              "heading": "Sine, cosine and tangent",
+              "text": "The three ratios have names. The sine of θ, written sin θ, is the opposite side divided by the hypotenuse. The cosine of θ, written cos θ, is the adjacent side divided by the hypotenuse. The tangent of θ, written tan θ, is the opposite side divided by the adjacent side. In the 3, 4, 5 triangle, for the angle θ opposite the 3 cm side, sin θ = 3/5 = 0.6, cos θ = 4/5 = 0.8 and tan θ = 3/4 = 0.75. For the other acute angle, call it φ (phi), the 4 cm side is opposite and the 3 cm side is adjacent, so sin φ = 0.8, cos φ = 0.6 and tan φ = 4/3, about 1.33. Because the hypotenuse is the longest side, the sine and the cosine of an acute angle are always between 0 and 1. The tangent can be any positive number: it is bigger than 1 when the opposite side is longer than the adjacent side.",
+              "board": [
+                "sin θ = opposite ÷ hypotenuse",
+                "cos θ = adjacent ÷ hypotenuse",
+                "tan θ = opposite ÷ adjacent",
+                "3, 4, 5 triangle, θ opposite 3:   sin θ = 0.6,   cos θ = 0.8,   tan θ = 0.75",
+                "other angle φ:   sin φ = 0.8,   cos φ = 0.6,   tan φ = 4/3 ≈ 1.33",
+                "acute angles:  sin and cos are between 0 and 1;  tan can be bigger than 1"
+              ],
+              "check": {
+                "question": "A right-angled triangle has sides 5, 12 and 13 cm. For the angle θ opposite the 5 cm side, what is tan θ?",
+                "options": [
+                  "5/12",
+                  "12/5",
+                  "5/13",
+                  "12/13"
+                ],
+                "answer": 0,
+                "explain": "The hypotenuse is 13, the opposite side is 5 and the adjacent side is 12, so tan θ = opposite ÷ adjacent = 5/12. The fraction 5/13 is sin θ, and 12/13 is cos θ."
+              }
+            },
+            {
+              "heading": "Choosing a ratio, and a memory aid",
+              "text": "To use trigonometry, first label the three sides from the angle. Then look at the two sides in the question: the one you know and the one you want, or the two you know. Choose the ratio that uses exactly those two. Opposite and hypotenuse: sine. Adjacent and hypotenuse: cosine. Opposite and adjacent: tangent. Many English-speaking students remember this with the made-up word SOH CAH TOA. It is made of English letters: S = O ÷ H, C = A ÷ H and T = O ÷ A, where O, A and H are the first letters of opposite, adjacent and hypotenuse. The letters only work in English, so if you learn in another language, remember the three pairs themselves, or make your own aid from the first letters of the words in your language. What matters is the pairs, not the letters.",
+              "board": [
+                "label the sides  →  which two sides?  →  choose the ratio",
+                "opposite and hypotenuse: sin          adjacent and hypotenuse: cos",
+                "opposite and adjacent: tan",
+                "an English memory aid:   SOH  CAH  TOA",
+                "S = O ÷ H      C = A ÷ H      T = O ÷ A     (O, A, H: opposite, adjacent, hypotenuse)"
+              ],
+              "check": {
+                "question": "You know the side adjacent to θ and you want the side opposite θ. Which ratio do you use?",
+                "options": [
+                  "tan θ",
+                  "sin θ",
+                  "cos θ"
+                ],
+                "answer": 0,
+                "explain": "The tangent is the ratio that uses the opposite and the adjacent sides together: tan θ = opposite ÷ adjacent. The sine needs the hypotenuse and the opposite side, and the cosine needs the hypotenuse and the adjacent side."
+              }
+            },
+            {
+              "heading": "Your calculator: degrees, and rounding",
+              "text": "A calculator knows the sine, cosine and tangent of every angle. In this chapter all angles are in degrees, but many calculators can also work in other units, such as radians, which you will meet later. Many calculators have a DEG mode for degrees, and many show a small D or DEG on the screen when it is on. Before you start, test it: sin 30° should give exactly 0.5. If it gives -0.988..., the calculator is in radians, and you must change the mode (look in its settings or its guide, because the keys differ between models). On many calculators you press sin, then type the angle; on some you type the angle first. Values such as sin 40° = 0.642787... go on for ever, so you must round. Keep the full value in the calculator while you work, round only the final answer, and always say how you rounded, for example 0.643 to 3 significant figures, or 0.6428 to 4 decimal places.",
+              "board": [
+                "set the calculator to degrees (many show DEG or D)",
+                "test:  sin 30° = 0.5 ✓        -0.988... means radians: change the mode",
+                "sin 40° = 0.642787...  ≈ 0.643 (3 s.f.)",
+                "cos 40° = 0.766044...  ≈ 0.766 (3 s.f.)        tan 40° = 0.839099...  ≈ 0.839 (3 s.f.)",
+                "keep the full value; round only at the end, and say how you rounded"
+              ],
+              "check": {
+                "question": "A calculator gives sin 30° = -0.988. What is the most likely reason?",
+                "options": [
+                  "It is set to radians, not degrees",
+                  "The sine of 30° really is -0.988",
+                  "The angle must be typed as 0.30",
+                  "Sine only works for angles above 45°"
+                ],
+                "answer": 0,
+                "explain": "sin 30° is exactly 0.5, and the sine of an acute angle is never negative. A value of -0.988 is the sine of 30 radians, so the calculator is in radian mode. Change it to degrees and try again."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Triangle XYZ has a right angle at Y, with XY = 7 cm, YZ = 24 cm and XZ = 25 cm. Find sin X, cos X and tan X.",
+              "steps": [
+                "Check that the triangle is right-angled: 7^2 + 24^2 = 49 + 576 = 625 = 25^2.",
+                "XZ is opposite the right angle, so it is the hypotenuse, 25 cm.",
+                "For the angle at X: YZ does not touch X, so it is the opposite side, 24 cm; XY is the adjacent side, 7 cm.",
+                "sin X = 24/25 = 0.96 and cos X = 7/25 = 0.28.",
+                "tan X = 24/7 = 3.428..., which is 3.43 to 3 significant figures. Check: 0.96 ÷ 0.28 = 3.428..., the same."
+              ],
+              "answer": "sin X = 0.96, cos X = 0.28, tan X = 24/7 ≈ 3.43 (3 s.f.)"
+            },
+            {
+              "problem": "In a made-up example, at the same moment of a sunny day, a 1 m stick standing straight up casts a shadow 0.6 m long, and a tower casts a shadow 18 m long on flat ground. How tall is the tower?",
+              "steps": [
+                "The Sun's rays come in at the same angle to both, so the stick and its shadow, and the tower and its shadow, make two similar right-angled triangles.",
+                "In both, height ÷ shadow is the tangent of the same angle: 1 ÷ 0.6 = 1.666...",
+                "So the tower's height is 18 × (1 ÷ 0.6) = 18 ÷ 0.6 = 30 m.",
+                "Check with the scale factor: 18 ÷ 0.6 = 30, so the tower's triangle is 30 times the stick's, and 30 × 1 m = 30 m."
+              ],
+              "answer": "30 m"
+            },
+            {
+              "problem": "Use a calculator set to degrees to find sin 40°, cos 40° and tan 40° to 3 significant figures, and check that tan 40° = sin 40° ÷ cos 40°.",
+              "steps": [
+                "Test the mode first: sin 30° gives 0.5, so the calculator is in degrees.",
+                "sin 40° = 0.642787... ≈ 0.643 and cos 40° = 0.766044... ≈ 0.766 (3 s.f.).",
+                "tan 40° = 0.839099... ≈ 0.839 (3 s.f.).",
+                "sin 40° ÷ cos 40° = 0.642787... ÷ 0.766044... = 0.839099..., the same as tan 40°.",
+                "This always works, because (opposite ÷ hypotenuse) ÷ (adjacent ÷ hypotenuse) = opposite ÷ adjacent."
+              ],
+              "answer": "sin 40° ≈ 0.643, cos 40° ≈ 0.766, tan 40° ≈ 0.839 (3 s.f.); sin ÷ cos = tan"
+            }
+          ],
+          "together": [
+            {
+              "question": "Triangle ABC has a right angle at C, with AC = 12 cm, BC = 5 cm and AB = 13 cm. What is cos A?",
+              "options": [
+                "12/13",
+                "5/13",
+                "5/12",
+                "13/12"
+              ],
+              "answer": 0,
+              "explain": "The hypotenuse is AB = 13. For the angle at A, the adjacent side is AC = 12 (it touches A) and the opposite side is BC = 5. So cos A = adjacent ÷ hypotenuse = 12/13. The fraction 5/13 is sin A."
+            },
+            {
+              "question": "Which statement about sin θ is true for every acute angle θ in a right-angled triangle?",
+              "options": [
+                "It is between 0 and 1, because the hypotenuse is the longest side",
+                "It can be any positive number, like the tangent",
+                "It is always exactly 0.5",
+                "It is always bigger than 1, because it divides by a side"
+              ],
+              "answer": 0,
+              "explain": "sin θ = opposite ÷ hypotenuse, and the hypotenuse is always longer than the opposite side, so the answer is less than 1 (and more than 0). Only the tangent can be bigger than 1."
+            }
+          ],
+          "practice": [
+            {
+              "question": "Which side of a right-angled triangle is the hypotenuse?",
+              "options": [
+                "The side opposite the right angle",
+                "The side next to the marked angle",
+                "The shortest side",
+                "The side opposite the marked angle"
+              ],
+              "answer": 0,
+              "explain": "The hypotenuse is always opposite the right angle, and it is the longest side. It does not depend on which other angle you use."
+            },
+            {
+              "question": "Triangle PQR has a right angle at R. Which side is adjacent to the angle at P?",
+              "options": [
+                "PR",
+                "QR",
+                "PQ"
+              ],
+              "answer": 0,
+              "explain": "The hypotenuse is PQ, opposite the right angle. The two arms of the angle at P are PQ and PR, and the one that is not the hypotenuse is PR. QR does not touch P, so it is the opposite side."
+            },
+            {
+              "question": "In the same triangle PQR, with the right angle at R, which side is opposite the angle at Q?",
+              "options": [
+                "PR",
+                "QR",
+                "PQ"
+              ],
+              "answer": 0,
+              "explain": "PR does not touch Q, so it is opposite Q. QR is adjacent to Q, and PQ is the hypotenuse. Notice that PR was the adjacent side for the angle at P: the names swap with the angle."
+            },
+            {
+              "question": "A right-angled triangle has sides 6, 8 and 10 cm. For the angle θ opposite the 6 cm side, what is sin θ?",
+              "options": [
+                "0.6",
+                "0.8",
+                "0.75",
+                "1.25"
+              ],
+              "answer": 0,
+              "explain": "sin θ = opposite ÷ hypotenuse = 6 ÷ 10 = 0.6. The value 0.8 is cos θ, 8 ÷ 10, and 0.75 is tan θ, 6 ÷ 8."
+            },
+            {
+              "question": "In the same 6, 8, 10 triangle, what is tan θ?",
+              "options": [
+                "0.75",
+                "1.33",
+                "0.6",
+                "0.8"
+              ],
+              "answer": 0,
+              "explain": "tan θ = opposite ÷ adjacent = 6 ÷ 8 = 0.75. The value 1.33 (to 3 s.f.) is 8 ÷ 6, adjacent over opposite, which is the tangent of the other acute angle."
+            },
+            {
+              "question": "A right-angled triangle has sides 8, 15 and 17 cm. For the angle θ opposite the 8 cm side, what is cos θ?",
+              "options": [
+                "15/17",
+                "8/17",
+                "8/15",
+                "17/15"
+              ],
+              "answer": 0,
+              "explain": "The hypotenuse is 17 and the adjacent side is 15, so cos θ = 15/17. The fraction 8/17 is sin θ, and 8/15 is tan θ."
+            },
+            {
+              "question": "You know the hypotenuse and you want the side adjacent to θ. Which ratio do you use?",
+              "options": [
+                "cos θ",
+                "sin θ",
+                "tan θ"
+              ],
+              "answer": 0,
+              "explain": "The cosine uses the adjacent side and the hypotenuse: cos θ = adjacent ÷ hypotenuse."
+            },
+            {
+              "question": "With a calculator set to degrees, what is tan 40° to 3 significant figures?",
+              "options": [
+                "0.839",
+                "0.643",
+                "0.766",
+                "-1.12"
+              ],
+              "answer": 0,
+              "explain": "tan 40° = 0.839099..., which is 0.839 to 3 significant figures. The value 0.643 is sin 40°, 0.766 is cos 40°, and -1.12 is what a calculator in radian mode gives."
+            },
+            {
+              "question": "A right-angled triangle has sin θ = 0.6 and a hypotenuse of 20 cm. How long is the side opposite θ?",
+              "options": [
+                "12 cm",
+                "33.3 cm",
+                "16 cm",
+                "0.03 cm"
+              ],
+              "answer": 0,
+              "explain": "sin θ = opposite ÷ hypotenuse, so the opposite side is 0.6 of the hypotenuse: 0.6 × 20 = 12 cm. The value 33.3 cm divides 20 by 0.6 instead of multiplying, and 16 cm is the adjacent side (0.8 × 20)."
+            }
+          ],
+          "remember": [
+            "The hypotenuse is opposite the right angle; the opposite and adjacent sides are named from the angle you use.",
+            "Similar right-angled triangles have the same ratios of sides, so each ratio depends only on the angle.",
+            "sin θ = opposite ÷ hypotenuse, cos θ = adjacent ÷ hypotenuse, tan θ = opposite ÷ adjacent.",
+            "Choose the ratio that uses the two sides in the question (SOH CAH TOA is an English memory aid for this).",
+            "Set the calculator to degrees and test it: sin 30° = 0.5.",
+            "Keep the full value until the end, then round and say how (for example, to 3 significant figures)."
+          ],
+          "activity": {
+            "title": "Same angle, same ratio",
+            "materials": [
+              "plain paper",
+              "a ruler, a protractor and a pencil",
+              "a calculator"
+            ],
+            "steps": [
+              "Draw a horizontal line 4 cm long. At its left end, use the protractor to draw an angle of 35° going up.",
+              "At the right end of the 4 cm line, draw a line straight up at 90° until it meets the sloping line. You now have a right-angled triangle with a 35° angle.",
+              "Draw two more right-angled triangles with a 35° angle, with bottom lines of 7 cm and 10 cm.",
+              "In each triangle, measure the opposite side and the hypotenuse to the nearest millimetre, and work out opposite ÷ hypotenuse.",
+              "Compare your three answers with sin 35° on the calculator (0.574 to 3 significant figures). How close are they, and why are they not exactly the same?"
+            ]
+          },
+          "tutor": {
+            "prepare": "A ruler, a protractor and a calculator. Set the calculator to degrees and test it with sin 30° = 0.5 before the lesson. Read the five pages (10 minutes).",
+            "steps": [
+              "Ask the warm-up question. Read the hook and ask: how could you find the height of a tree without climbing it? (Measure on the ground and use an angle.)",
+              "Show: draw a right-angled triangle, mark one acute angle, and label the hypotenuse, opposite and adjacent. Then mark the other acute angle and label again. Ask: which names swapped?",
+              "Do: draw the 3, 4, 5 triangle and the 6, 8, 10 triangle. Work out opposite ÷ hypotenuse in both. Ask: why is it the same? (Both sides were doubled.)",
+              "Show: write sin, cos and tan as ratios, and work them out for the 3, 4, 5 triangle.",
+              "Say: SOH CAH TOA is an English memory aid; what matters is which two sides go with which ratio. If the child learns in another language, help them make their own aid.",
+              "Do: test the calculator with sin 30°, then find sin 40°, cos 40° and tan 40° and round them to 3 significant figures together.",
+              "Work through the examples and the together questions, then let the child do the practice alone."
+            ],
+            "mistakes": [
+              "Naming the opposite and adjacent sides from the wrong angle. Mark the angle first, every time.",
+              "Calling the hypotenuse the adjacent side because it also touches the angle. The hypotenuse is always opposite the right angle.",
+              "Turning a ratio upside down, such as adjacent ÷ opposite for tan.",
+              "Leaving the calculator in radians, so sin 30° gives -0.988.",
+              "Rounding in the middle of a calculation, so the final answer is slightly wrong."
+            ],
+            "ifStuck": "Cut a right-angled triangle from card yourself (the adult does the cutting) and write H on the longest side. Put a finger on the marked angle: the side the finger does not touch is O, and the last side is A.",
+            "stretch": "For the 3, 4, 5 triangle, work out (sin θ)^2 + (cos θ)^2. Try it for the 5, 12, 13 triangle too. What do you notice, and why? (Both give 1: 0.36 + 0.64 = 1, and 25/169 + 144/169 = 1. It is Pythagoras' theorem divided through by the hypotenuse squared.)"
+          }
+        },
+        {
+          "id": "ma-1517-c10-l2",
+          "title": "Finding a missing side",
+          "minutes": 45,
+          "goal": "By the end you can choose the right ratio, write an equation such as sin 35° = x/12, solve it whether the unknown is on the top or the bottom, round the answer and say how, and check it a second way.",
+          "hook": "A made-up ramp for a building entrance is 6 m long and slopes at 5° to the ground. How high is the doorway step it reaches? You cannot easily measure straight up from the middle of a slope, but you know one side and one angle of a right-angled triangle. Trigonometry turns those two facts into the missing height in one line: 6 × sin 5° is about 0.523 m. This lesson shows how to do it for any side.",
+          "warmUp": {
+            "question": "If x ÷ 4 = 0.5, what is x?",
+            "options": [
+              "2",
+              "8",
+              "0.125",
+              "4.5"
+            ],
+            "answer": 0,
+            "explain": "Multiply both sides by 4: x = 0.5 × 4 = 2. Check: 2 ÷ 4 = 0.5. The value 8 divides 4 by 0.5 instead."
+          },
+          "pages": [
+            {
+              "heading": "Three steps: label, choose, write",
+              "text": "Every missing-side question uses the same three steps. First, label the sides from the given angle: hypotenuse, opposite, adjacent. Second, look at the side you know and the side you want, and choose the ratio that uses both of them: sine for opposite and hypotenuse, cosine for adjacent and hypotenuse, tangent for opposite and adjacent. Ignore the third side. Third, write the ratio as an equation with the numbers in it. For example, in a right-angled triangle with an angle of 35°, a hypotenuse of 12 cm and an unknown opposite side x, the two sides are the opposite and the hypotenuse, so use sine: sin 35° = x/12. If instead you know the adjacent side, 8 cm, next to a 50° angle and want the opposite side x, use tangent: tan 50° = x/8. Writing the equation before you press any keys keeps the working clear, and it makes it easy to see whether x is on the top or the bottom of the fraction.",
+              "board": [
+                "1. label the sides from the angle      2. which two sides?  choose the ratio      3. write the equation",
+                "35°,  hyp 12,  opp x:      opp and hyp  →  sin 35° = x/12",
+                "50°,  adj 8,  opp x:       opp and adj  →  tan 50° = x/8",
+                "ignore the side you do not know and do not want"
+              ],
+              "check": {
+                "question": "A right-angled triangle has an angle of 32°, a hypotenuse of 9 cm and an unknown side x adjacent to the 32° angle. Which equation is right?",
+                "options": [
+                  "cos 32° = x/9",
+                  "sin 32° = x/9",
+                  "tan 32° = x/9",
+                  "cos 32° = 9/x"
+                ],
+                "answer": 0,
+                "explain": "The two sides are the adjacent side and the hypotenuse, so use cosine: cos 32° = adjacent ÷ hypotenuse = x/9. The equation cos 32° = 9/x has the hypotenuse on the top, the wrong way up."
+              }
+            },
+            {
+              "heading": "When the unknown is on the top: multiply",
+              "text": "If x is on the top of the fraction, multiply both sides by the number underneath. From sin 35° = x/12, multiply both sides by 12: x = 12 × sin 35°. With the calculator in degrees, 12 × sin 35° = 6.88292..., so x = 6.88 cm to 3 significant figures. From tan 50° = x/8, multiply by 8: x = 8 × tan 50° = 9.53403..., so x = 9.53 cm to 3 significant figures. Ask whether each answer makes sense. In the first triangle the opposite side, 6.88 cm, is shorter than the hypotenuse, 12 cm, as it must be. In the second, tan 50° is more than 1, so the opposite side should be longer than the adjacent side, and 9.53 cm is longer than 8 cm. A quick sense check like this catches a wrong ratio or a calculator in the wrong mode.",
+              "board": [
+                "sin 35° = x/12   →   x = 12 × sin 35° = 6.88292...   ≈ 6.88 cm (3 s.f.)",
+                "tan 50° = x/8    →   x = 8 × tan 50° = 9.53403...    ≈ 9.53 cm (3 s.f.)",
+                "x on the top: multiply",
+                "sense check:  opp < hyp ✓;    tan 50° > 1, so opp > adj ✓"
+              ],
+              "check": {
+                "question": "A right-angled triangle has a hypotenuse of 10 cm and an angle of 25°. How long is the side adjacent to the 25° angle, to 3 significant figures?",
+                "options": [
+                  "9.06 cm",
+                  "4.23 cm",
+                  "11.0 cm",
+                  "0.906 cm"
+                ],
+                "answer": 0,
+                "explain": "cos 25° = x/10, so x = 10 × cos 25° = 9.06307..., which is 9.06 cm to 3 s.f. The value 4.23 cm uses sine, which gives the opposite side, and 11.0 cm divides by cos 25° instead of multiplying."
+              }
+            },
+            {
+              "heading": "When the unknown is on the bottom: divide",
+              "text": "Sometimes the unknown is the side underneath. In a triangle with an angle of 28°, an opposite side of 7 cm and an unknown hypotenuse x, the equation is sin 28° = 7/x. Multiply both sides by x: x × sin 28° = 7. Then divide both sides by sin 28°: x = 7 ÷ sin 28° = 14.91038..., so x = 14.9 cm to 3 significant figures. A common slip is to multiply, 7 × sin 28° = 3.29, but that cannot be right, because the hypotenuse must be the longest side and 3.29 is less than 7. So when the unknown is on the bottom, the rule is: divide the number you know by the ratio. In a triangle with an angle of 62° and an adjacent side of 15 cm, cos 62° = 15/x, so x = 15 ÷ cos 62° = 31.95082..., which is 32.0 cm to 3 significant figures. The 0 after the point is kept, to show that the answer is given to 3 significant figures.",
+              "board": [
+                "sin 28° = 7/x   →   x × sin 28° = 7   →   x = 7 ÷ sin 28° = 14.91038...   ≈ 14.9 cm (3 s.f.)",
+                "NOT 7 × sin 28° = 3.29:  the hypotenuse cannot be shorter than 7",
+                "x on the bottom: divide the number you know by the ratio",
+                "cos 62° = 15/x   →   x = 15 ÷ cos 62° = 31.95082...   ≈ 32.0 cm (3 s.f.)"
+              ],
+              "check": {
+                "question": "A right-angled triangle has an angle of 20° and an opposite side of 4 cm. How long is the adjacent side, to 3 significant figures?",
+                "options": [
+                  "11.0 cm",
+                  "1.46 cm",
+                  "11.7 cm",
+                  "4.26 cm"
+                ],
+                "answer": 0,
+                "explain": "tan 20° = 4/x, so x = 4 ÷ tan 20° = 10.98991..., which is 11.0 cm to 3 s.f. The value 1.46 cm multiplies by tan 20° instead of dividing, and 11.7 cm is the hypotenuse, 4 ÷ sin 20°."
+              }
+            },
+            {
+              "heading": "Rounding, and checking a second way",
+              "text": "Always say how you rounded. Lengths in this chapter are given to 3 significant figures unless a question asks for something else, such as 1 decimal place or the nearest centimetre. Round only at the very end: if you round sin 40° to 0.64 and then multiply by 20, you get 12.8 instead of 12.9. Then check the answer a second way, so that every value is worked out twice. One way is Pythagoras' theorem, from your 12-14 book. In a triangle with hypotenuse 20 cm and an angle of 40°, the opposite side is 20 × sin 40° = 12.85575... and the adjacent side is 20 × cos 40° = 15.32089... Check: 12.85575...^2 + 15.32089...^2 = 400.0, which is 20^2. Another way is to use the other acute angle, 90° - 40° = 50°: the side opposite 50° is 20 × sin 50° = 15.32089..., the same as the adjacent side for 40°. Finally, remember that no side can be longer than the hypotenuse.",
+              "board": [
+                "lengths to 3 s.f. unless told otherwise;   round only at the end",
+                "20 × 0.64 = 12.8  ✗ (rounded too early)        20 × sin 40° = 12.85575... ≈ 12.9 ✓",
+                "check with Pythagoras:  12.85575...^2 + 15.32089...^2 = 400.0 = 20^2 ✓",
+                "check with the other angle:  90° - 40° = 50°;   20 × sin 50° = 15.32089... ✓",
+                "no side is longer than the hypotenuse"
+              ],
+              "check": {
+                "question": "In a right-angled triangle the hypotenuse is 9 cm. A student works out that the side opposite one of the angles is 11.2 cm. What can you say?",
+                "options": [
+                  "There is a slip: no side can be longer than the hypotenuse",
+                  "The answer is fine, because the angle could be large",
+                  "The answer is fine if it is rounded to 11 cm",
+                  "The hypotenuse must really be 11.2 cm"
+                ],
+                "answer": 0,
+                "explain": "The hypotenuse is always the longest side, so a side of 11.2 cm is impossible when the hypotenuse is 9 cm. The student probably divided by the sine instead of multiplying."
+              }
+            },
+            {
+              "heading": "Real problems: draw the triangle first",
+              "text": "In a real problem, draw a sketch first and mark the right angle, the angle you know and the sides. Then the three steps work as before. Take the ramp in the hook: the ramp is the hypotenuse, 6 m, the angle with the ground is 5°, and the height is opposite the angle. So sin 5° = h/6 and h = 6 × sin 5° = 0.52293..., which is 0.523 m to 3 significant figures, or about 52 cm. In a made-up example, a kite string is 30 m long, held tight and straight, at 50° to the horizontal. The height of the kite above the hand is opposite the 50° angle, and the string is the hypotenuse: h = 30 × sin 50° = 22.98133..., which is 23.0 m to 3 significant figures. The distance along the ground to the point straight under the kite is the adjacent side: 30 × cos 50° = 19.28363..., about 19.3 m. Check with Pythagoras: 22.98...^2 + 19.28...^2 = 900 = 30^2.",
+              "board": [
+                "sketch:  mark the right angle, the known angle and the sides",
+                "ramp:  hyp 6 m,  5°,  height opposite:   h = 6 × sin 5° = 0.52293... ≈ 0.523 m (3 s.f.)",
+                "kite:  string 30 m at 50°:   h = 30 × sin 50° = 22.98133... ≈ 23.0 m (3 s.f.)",
+                "along the ground:  30 × cos 50° = 19.28363... ≈ 19.3 m (3 s.f.)",
+                "check:  22.98...^2 + 19.28...^2 = 900 = 30^2 ✓"
+              ],
+              "check": {
+                "question": "In a made-up example, a straight path up a hill is 250 m long and rises at 12° to the horizontal. How much height does it gain, to 3 significant figures?",
+                "options": [
+                  "52.0 m",
+                  "245 m",
+                  "53.1 m",
+                  "1200 m"
+                ],
+                "answer": 0,
+                "explain": "The path is the hypotenuse and the height is opposite the 12° angle, so h = 250 × sin 12° = 51.97792..., which is 52.0 m to 3 s.f. The value 245 m (3 s.f.) uses cosine, which gives the distance across, and 53.1 m uses tangent, which would treat 250 m as the distance across."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A right-angled triangle has an angle of 52° and a hypotenuse of 14 cm. Find the side x opposite the 52° angle, to 3 significant figures, and check it.",
+              "steps": [
+                "Opposite and hypotenuse: use sine. sin 52° = x/14.",
+                "x is on the top, so multiply: x = 14 × sin 52° = 11.03215...",
+                "So x = 11.0 cm to 3 significant figures.",
+                "Check: the adjacent side is 14 × cos 52° = 8.61926..., and 11.03215...^2 + 8.61926...^2 = 196.0 = 14^2."
+              ],
+              "answer": "x = 11.0 cm (3 s.f.)"
+            },
+            {
+              "problem": "A right-angled triangle has an angle of 65° and the side opposite it is 8 cm. Find the hypotenuse, to 3 significant figures.",
+              "steps": [
+                "Opposite and hypotenuse: use sine. sin 65° = 8/x.",
+                "x is on the bottom, so divide: x = 8 ÷ sin 65° = 8.82702...",
+                "So the hypotenuse is 8.83 cm to 3 significant figures.",
+                "Sense check: it is longer than 8 cm, as the hypotenuse must be. It is only a little longer because 65° is a big angle, so the opposite side is nearly as long as the hypotenuse."
+              ],
+              "answer": "8.83 cm (3 s.f.)"
+            },
+            {
+              "problem": "In a made-up example, a tent pole stands straight up and is 2.5 m tall. A rope runs from the top of the pole to a peg in the ground and makes an angle of 55° with the ground. How far is the peg from the foot of the pole, and how long is the rope? Give both to 3 significant figures.",
+              "steps": [
+                "Sketch: the pole is the side opposite the 55° angle at the peg, the ground is the adjacent side, and the rope is the hypotenuse.",
+                "Distance: opposite and adjacent, so tan 55° = 2.5/d and d = 2.5 ÷ tan 55° = 1.75052..., which is 1.75 m.",
+                "Rope: opposite and hypotenuse, so sin 55° = 2.5/r and r = 2.5 ÷ sin 55° = 3.05194..., which is 3.05 m.",
+                "Check with Pythagoras, using the full values: 1.75052...^2 + 2.5^2 = 3.0643 + 6.25 = 9.3143, and 3.05194...^2 = 9.3143. They agree."
+              ],
+              "answer": "The peg is 1.75 m from the pole and the rope is 3.05 m long (3 s.f.)"
+            }
+          ],
+          "together": [
+            {
+              "question": "A right-angled triangle has an angle of 18° and an adjacent side of 13 cm. How long is the hypotenuse, to 3 significant figures?",
+              "options": [
+                "13.7 cm",
+                "12.4 cm",
+                "4.02 cm",
+                "42.1 cm"
+              ],
+              "answer": 0,
+              "explain": "cos 18° = 13/x, so x = 13 ÷ cos 18° = 13.66901..., which is 13.7 cm to 3 s.f. It is a little longer than 13 cm, as it should be. The value 12.4 cm multiplies by cos 18° and is shorter than the adjacent side, which is impossible for a hypotenuse."
+            },
+            {
+              "question": "A right-angled triangle has a hypotenuse of 9 cm and an angle of 32°. Which calculation gives the side x adjacent to the 32° angle?",
+              "options": [
+                "x = 9 × cos 32°",
+                "x = 9 ÷ cos 32°",
+                "x = 9 × sin 32°",
+                "x = 9 × tan 32°"
+              ],
+              "answer": 0,
+              "explain": "cos 32° = x/9, and x is on the top, so multiply: x = 9 × cos 32° = 7.63 cm to 3 s.f. Dividing would give more than 9 cm, longer than the hypotenuse, and 9 × sin 32° gives the opposite side."
+            }
+          ],
+          "practice": [
+            {
+              "question": "A right-angled triangle has a hypotenuse of 15 cm and an angle of 30°. How long is the side opposite the 30° angle?",
+              "options": [
+                "7.5 cm",
+                "13.0 cm",
+                "30 cm",
+                "8.66 cm"
+              ],
+              "answer": 0,
+              "explain": "sin 30° = x/15, so x = 15 × sin 30° = 15 × 0.5 = 7.5 cm exactly. The value 13.0 cm (3 s.f.) is the adjacent side, 15 × cos 30°, and 30 cm divides by sin 30°."
+            },
+            {
+              "question": "A right-angled triangle has an angle of 55° and an adjacent side of 10 cm. How long is the opposite side, to 3 significant figures?",
+              "options": [
+                "14.3 cm",
+                "7.00 cm",
+                "8.19 cm",
+                "17.4 cm"
+              ],
+              "answer": 0,
+              "explain": "tan 55° = x/10, so x = 10 × tan 55° = 14.28148..., which is 14.3 cm. The value 7.00 cm divides by tan 55°, and 17.4 cm is the hypotenuse, 10 ÷ cos 55°."
+            },
+            {
+              "question": "A right-angled triangle has a hypotenuse of 20 cm and an angle of 40°. How long is the side adjacent to the 40° angle, to 3 significant figures?",
+              "options": [
+                "15.3 cm",
+                "12.9 cm",
+                "26.1 cm",
+                "16.8 cm"
+              ],
+              "answer": 0,
+              "explain": "cos 40° = x/20, so x = 20 × cos 40° = 15.32089..., which is 15.3 cm. The value 12.9 cm is the opposite side, 20 × sin 40°, and 26.1 cm divides by cos 40° and is longer than the hypotenuse."
+            },
+            {
+              "question": "A right-angled triangle has an angle of 30° and the side opposite it is 5 cm. How long is the hypotenuse?",
+              "options": [
+                "10 cm",
+                "2.5 cm",
+                "5.77 cm",
+                "8.66 cm"
+              ],
+              "answer": 0,
+              "explain": "sin 30° = 5/x, so x = 5 ÷ sin 30° = 5 ÷ 0.5 = 10 cm exactly. The value 2.5 cm multiplies by sin 30° and is shorter than the 5 cm side, which is impossible for a hypotenuse."
+            },
+            {
+              "question": "A right-angled triangle has an angle of 60° and the side opposite it is 12 cm. How long is the adjacent side, to 3 significant figures?",
+              "options": [
+                "6.93 cm",
+                "20.8 cm",
+                "13.9 cm",
+                "24 cm"
+              ],
+              "answer": 0,
+              "explain": "tan 60° = 12/x, so x = 12 ÷ tan 60° = 6.92820..., which is 6.93 cm. The value 20.8 cm multiplies by tan 60°, and 13.9 cm is the hypotenuse, 12 ÷ sin 60°."
+            },
+            {
+              "question": "A calculator shows 31.95082 cm. What is this to 3 significant figures?",
+              "options": [
+                "32.0 cm",
+                "31.9 cm",
+                "31.95 cm",
+                "30.0 cm"
+              ],
+              "answer": 0,
+              "explain": "The first three significant figures are 3, 1 and 9, and the next digit is 5, so the 9 rounds up. That makes 31.9 become 32.0, and the 0 is kept to show 3 significant figures. The value 31.95 cm has 4 significant figures."
+            },
+            {
+              "question": "In a right-angled triangle the hypotenuse is 8 cm. Which of these cannot be the length of one of the other sides?",
+              "options": [
+                "9.2 cm",
+                "7.9 cm",
+                "0.5 cm",
+                "4 cm"
+              ],
+              "answer": 0,
+              "explain": "The hypotenuse is the longest side, so every other side is shorter than 8 cm. A side of 9.2 cm is impossible; the other three lengths are all possible."
+            },
+            {
+              "question": "In a made-up example, a kite string 30 m long, held tight and straight, makes 50° with the horizontal. How high is the kite above the hand holding the string, to 3 significant figures?",
+              "options": [
+                "23.0 m",
+                "19.3 m",
+                "35.8 m",
+                "39.2 m"
+              ],
+              "answer": 0,
+              "explain": "The string is the hypotenuse and the height is opposite the 50° angle, so h = 30 × sin 50° = 22.98133..., which is 23.0 m. The value 19.3 m uses cosine (the distance along the ground), and 39.2 m divides by sin 50° and is longer than the string."
+            },
+            {
+              "question": "In a made-up example, a straight slide is 4 m long and makes 35° with the ground. How far is the bottom of the slide from the point straight under its top, to 3 significant figures?",
+              "options": [
+                "3.28 m",
+                "2.29 m",
+                "4.88 m",
+                "2.80 m"
+              ],
+              "answer": 0,
+              "explain": "The slide is the hypotenuse and the distance along the ground is adjacent to the 35° angle, so d = 4 × cos 35° = 3.27660..., which is 3.28 m. The value 2.29 m (3 s.f.) is the height, 4 × sin 35°, and 4.88 m divides by cos 35° and is longer than the slide."
+            }
+          ],
+          "remember": [
+            "Label the sides, choose the ratio that uses the two sides in the question, and write the equation before you calculate.",
+            "x on the top: multiply (x = 12 × sin 35°). x on the bottom: divide (x = 7 ÷ sin 28°).",
+            "Round only at the end, and say how you rounded (lengths to 3 significant figures unless told otherwise).",
+            "Check a second way: Pythagoras, or the other acute angle.",
+            "No side can be longer than the hypotenuse."
+          ],
+          "activity": {
+            "title": "Predict, then measure",
+            "materials": [
+              "plain paper",
+              "a ruler, a protractor and a pencil",
+              "a calculator set to degrees"
+            ],
+            "steps": [
+              "Draw a horizontal line about 12 cm long. At its left end, draw an angle of 40° with the protractor, and mark a point on the sloping line exactly 10 cm from the corner.",
+              "From that point, draw a line straight down at 90° to the horizontal line. You have a right-angled triangle with a hypotenuse of 10 cm and an angle of 40°.",
+              "Before measuring, predict the two other sides with sine and cosine, to 3 significant figures.",
+              "Measure both sides to the nearest millimetre and compare them with your predictions.",
+              "Repeat with an angle of 65° and a hypotenuse of 8 cm. Why are the measured and predicted values a little different?"
+            ]
+          },
+          "tutor": {
+            "prepare": "A calculator set to degrees (test it with sin 30° = 0.5), a ruler, a protractor and paper. Read the five pages and work out the page checks yourself (15 minutes).",
+            "steps": [
+              "Ask the warm-up question. Say: the same move, multiply both sides, is what we use when x is on the top of a ratio.",
+              "Show: the three steps on page 1 with the 35° triangle. Ask: which two sides are in the question? (Opposite and hypotenuse.) So which ratio? (Sine.)",
+              "Do: solve sin 35° = x/12 and tan 50° = x/8 together, then do the sense checks.",
+              "Show: sin 28° = 7/x. Ask: is 7 × sin 28° = 3.29 possible for a hypotenuse? (No: it is shorter than 7.) Then divide.",
+              "Do: check one answer with Pythagoras and one with the other angle, so that every value is worked out twice.",
+              "Do: sketch the ramp and the kite problems before any calculation.",
+              "Work through the examples and the together questions, then let the child do the practice alone."
+            ],
+            "mistakes": [
+              "Multiplying when x is on the bottom. The answer for a hypotenuse then comes out too short.",
+              "Choosing the ratio before labelling the sides, or labelling from the wrong angle.",
+              "Rounding sin 40° to 0.64 before multiplying, so the final answer is slightly out.",
+              "Not saying how the answer was rounded, or dropping the 0 in 32.0 cm.",
+              "Forgetting to check the calculator is in degrees."
+            ],
+            "ifStuck": "Cover the third side with a finger, so only the two sides in the question are left, and say their names aloud. Then match the pair to its ratio, and write the equation with x in it before touching the calculator.",
+            "stretch": "A rectangle has a diagonal of 10 cm, which makes an angle of 25° with the longer side. Find the area of the rectangle to 3 significant figures. (Longer side 10 × cos 25° = 9.06307..., shorter side 10 × sin 25° = 4.22618..., area 9.06307... × 4.22618... = 38.30222..., about 38.3 cm².)"
+          }
+        },
+        {
+          "id": "ma-1517-c10-l3",
+          "title": "Finding a missing angle",
+          "minutes": 45,
+          "goal": "By the end you can use sin⁻¹, cos⁻¹ and tan⁻¹ to find an angle from two sides, give it to 1 decimal place, check it a second way, and find the angle a straight line makes with the x-axis from its gradient.",
+          "hook": "In a made-up plan, a ramp must rise 1.2 m and there is room for it to run 8 m across. How steep will it be? Builders, road engineers and people who set up solar panels often know two lengths and need the angle, the opposite of the last lesson. Your calculator can run sine, cosine and tangent backwards: give it a ratio and it gives you the angle. Here that is about 8.5°.",
+          "warmUp": {
+            "question": "For which angle is sin θ = 0.5?",
+            "options": [
+              "30°",
+              "60°",
+              "45°",
+              "0.5°"
+            ],
+            "answer": 0,
+            "explain": "In lesson 1 you tested your calculator with sin 30° = 0.5, so θ = 30°. The angle 60° has cos 60° = 0.5, not sin."
+          },
+          "pages": [
+            {
+              "heading": "Working backwards: the inverse functions",
+              "text": "Sine takes an angle and gives a ratio: sin 36.9° is about 0.6. Often we need the opposite: we know the ratio and want the angle. The inverse sine, written sin⁻¹, does this: sin⁻¹(0.6) means 'the angle whose sine is 0.6'. On many calculators you press SHIFT or 2nd and then sin to get sin⁻¹. With the calculator in degrees, sin⁻¹(0.6) = 36.86989...°, which is 36.9° to 1 decimal place. That is the angle θ in the 3, 4, 5 triangle of lesson 1, where sin θ = 3/5 = 0.6. In the same way, cos⁻¹ turns a cosine back into an angle and tan⁻¹ turns a tangent back into an angle: cos⁻¹(0.8) = 36.9° and tan⁻¹(0.75) = 36.9° too, as they should for the same triangle. Take care with the small ⁻¹. Here it does not mean 1 divided by sin. It is the name of the backwards function.",
+              "board": [
+                "sin 36.9° ≈ 0.6          sin⁻¹(0.6) = 36.86989...° ≈ 36.9° (1 d.p.)",
+                "sin⁻¹: 'the angle whose sine is'      (on many calculators: SHIFT or 2nd, then sin)",
+                "3, 4, 5 triangle:  sin⁻¹(0.6) = cos⁻¹(0.8) = tan⁻¹(0.75) ≈ 36.9°",
+                "sin⁻¹ does NOT mean 1 ÷ sin"
+              ],
+              "check": {
+                "question": "With a calculator in degrees, what is cos⁻¹(0.5)?",
+                "options": [
+                  "60°",
+                  "30°",
+                  "2°",
+                  "45°"
+                ],
+                "answer": 0,
+                "explain": "cos 60° = 0.5, so cos⁻¹(0.5) = 60°. The value 30° is sin⁻¹(0.5), and 2° comes from reading ⁻¹ as 1 ÷ 0.5, which is not what it means."
+              }
+            },
+            {
+              "heading": "Finding an angle from two sides",
+              "text": "The method has the same first steps as for a side. Label the sides from the angle you want, look at the two sides you know, and choose the ratio that uses them. Write the ratio as a fraction, then use the inverse function. In a right-angled triangle with an opposite side of 4 cm and a hypotenuse of 9 cm, use sine: sin θ = 4/9, so θ = sin⁻¹(4 ÷ 9) = 26.38779...°, which is 26.4° to 1 decimal place. With an opposite side of 7 cm and an adjacent side of 4 cm, use tangent: tan θ = 7/4, so θ = tan⁻¹(7 ÷ 4) = 60.25511...°, which is 60.3° to 1 decimal place. Type the whole fraction inside the brackets, or work out the division first and keep the full value. In this chapter, angles are given to 1 decimal place unless a question asks for something else.",
+              "board": [
+                "label  →  which two sides?  →  ratio as a fraction  →  inverse function",
+                "opp 4, hyp 9:    sin θ = 4/9    →   θ = sin⁻¹(4 ÷ 9) = 26.38779...° ≈ 26.4° (1 d.p.)",
+                "opp 7, adj 4:    tan θ = 7/4    →   θ = tan⁻¹(7 ÷ 4) = 60.25511...° ≈ 60.3° (1 d.p.)",
+                "angles to 1 decimal place unless told otherwise"
+              ],
+              "check": {
+                "question": "A right-angled triangle has a hypotenuse of 10 cm and the side adjacent to θ is 6 cm. What is θ to 1 decimal place?",
+                "options": [
+                  "53.1°",
+                  "36.9°",
+                  "31.0°",
+                  "0.6°"
+                ],
+                "answer": 0,
+                "explain": "Adjacent and hypotenuse: cos θ = 6/10 = 0.6, so θ = cos⁻¹(0.6) = 53.13010...°, which is 53.1°. The value 36.9° is sin⁻¹(0.6), which would treat 6 cm as the opposite side."
+              }
+            },
+            {
+              "heading": "Checking the angle a second way",
+              "text": "Work every angle out twice. The quickest check uses the other acute angle: the three angles of a triangle add up to 180°, and the right angle takes 90°, so the two acute angles add up to 90°. In the triangle with opposite 4 cm and hypotenuse 9 cm, θ = 26.4°, so the other angle is 90° - 26.4° = 63.6°. A second check uses a different ratio. Find the third side with Pythagoras: √(9^2 - 4^2) = √(81 - 16) = √65 = 8.06225... cm. Then cos θ = 8.06225... ÷ 9, and cos⁻¹ of that is 26.38779...°, the same angle as before. Also ask whether the size makes sense: the longer the opposite side compared with the adjacent side, the bigger the angle. When the opposite and adjacent sides are equal, tan θ = 1 and θ = 45°. So with an opposite side of 7 cm and an adjacent side of 4 cm, the angle must be more than 45°, and 60.3° is.",
+              "board": [
+                "the two acute angles add up to 90°:    90° - 26.4° = 63.6°",
+                "third side:  √(9^2 - 4^2) = √65 = 8.06225... cm",
+                "cos⁻¹(8.06225... ÷ 9) = 26.38779...° ✓  (the same angle)",
+                "opp = adj  →  tan θ = 1  →  θ = 45°",
+                "opp 7 > adj 4  →  θ > 45°:   60.3° ✓"
+              ],
+              "check": {
+                "question": "One acute angle of a right-angled triangle is 33.7°. What is the other acute angle?",
+                "options": [
+                  "56.3°",
+                  "146.3°",
+                  "66.3°",
+                  "33.7°"
+                ],
+                "answer": 0,
+                "explain": "The two acute angles add up to 90°, so the other is 90° - 33.7° = 56.3°. The value 146.3° takes 33.7° from 180° and forgets the right angle."
+              }
+            },
+            {
+              "heading": "When the calculator says error",
+              "text": "Sometimes sin⁻¹ or cos⁻¹ gives an error on the calculator, such as Math ERROR on many models. For example, sin⁻¹(9 ÷ 5) gives an error. The reason is that the sine and the cosine of an angle in a right-angled triangle are always less than 1, because the hypotenuse is the longest side. A ratio of 9 ÷ 5 = 1.8 is impossible, so the error tells you the sides are labelled wrongly: the 9 cm side cannot be opposite an angle if the hypotenuse is only 5 cm. Go back and find the hypotenuse again: it is the side opposite the right angle. The tangent is different: tan⁻¹ works for any number, because the opposite side can be longer or shorter than the adjacent side. If the calculator gives an angle of more than 90° or a negative angle for a problem with a right-angled triangle, check that it is in degrees and that the fraction was typed the right way up.",
+              "board": [
+                "sin⁻¹(9 ÷ 5) = error:   9 ÷ 5 = 1.8 > 1 is impossible for sin or cos",
+                "an error means: the hypotenuse is wrong; it is opposite the right angle",
+                "sin and cos of an acute angle: between 0 and 1",
+                "tan⁻¹ works for any positive number",
+                "angle > 90° or negative?  check DEG mode and the fraction"
+              ],
+              "check": {
+                "question": "A student types sin⁻¹(9 ÷ 5) for a right-angled triangle with sides of 5 cm and 9 cm, and the calculator shows an error. Why?",
+                "options": [
+                  "The ratio is more than 1: a side is mislabelled",
+                  "The calculator must be in radian mode",
+                  "sin⁻¹ only works for whole numbers",
+                  "The angle in the triangle is exactly 90°"
+                ],
+                "answer": 0,
+                "explain": "The sine of an angle in a right-angled triangle is opposite ÷ hypotenuse, which is always less than 1. A ratio of 1.8 means a side has been called the hypotenuse when it is not the longest side. Degrees is the right mode for this chapter, and radians would not remove the error."
+              }
+            },
+            {
+              "heading": "The gradient of a line is a tangent",
+              "text": "In chapter 9 you found the gradient of a straight line as the change in y divided by the change in x. Draw the step under a line that goes uphill: the 'up' is opposite the angle θ that the line makes with the x-axis, and the 'across' is adjacent to it. So the gradient is opposite ÷ adjacent, which is tan θ. This gives a neat rule: a line with gradient m makes an angle of tan⁻¹(m) with the x-axis. The line y = 2x + 1 has gradient 2, so it makes tan⁻¹(2) = 63.43494...° with the x-axis, which is 63.4° to 1 decimal place. The y-intercept does not change the angle: y = 2x - 5 is parallel and makes the same angle. A ramp that rises 1 m for every 12 m across has a gradient of 1/12, so its angle is tan⁻¹(1 ÷ 12) = 4.76364...°, about 4.8° to 1 decimal place. A gradient of 1 gives exactly 45°.",
+              "board": [
+                "gradient m = up ÷ across = opposite ÷ adjacent = tan θ",
+                "angle with the x-axis:   θ = tan⁻¹(m)",
+                "y = 2x + 1:   θ = tan⁻¹(2) = 63.43494...° ≈ 63.4° (1 d.p.)     (y = 2x - 5: the same angle)",
+                "ramp 1 up for 12 across:   tan⁻¹(1 ÷ 12) = 4.76364...° ≈ 4.8°",
+                "gradient 1  →  45°"
+              ],
+              "check": {
+                "question": "What angle does the line y = 0.5x - 3 make with the x-axis, to 1 decimal place?",
+                "options": [
+                  "26.6°",
+                  "63.4°",
+                  "30.0°",
+                  "0.5°"
+                ],
+                "answer": 0,
+                "explain": "The gradient is 0.5, so θ = tan⁻¹(0.5) = 26.56505...°, which is 26.6°. The value 30.0° is sin⁻¹(0.5), and 63.4° is tan⁻¹(2), the angle for a gradient of 2."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A right-angled triangle has an opposite side of 3 cm and a hypotenuse of 8 cm. Find θ to 1 decimal place, and check it a second way.",
+              "steps": [
+                "Opposite and hypotenuse: sin θ = 3/8.",
+                "θ = sin⁻¹(3 ÷ 8) = 22.02431...°, which is 22.0° to 1 decimal place.",
+                "Third side by Pythagoras: √(8^2 - 3^2) = √(64 - 9) = √55 = 7.41619... cm.",
+                "Check with tangent: tan⁻¹(3 ÷ 7.41619...) = 22.02431...°, the same angle."
+              ],
+              "answer": "θ = 22.0° (1 d.p.)"
+            },
+            {
+              "problem": "A right-angled triangle has an adjacent side of 5 cm and a hypotenuse of 8 cm. Find both acute angles to 1 decimal place.",
+              "steps": [
+                "Adjacent and hypotenuse: cos θ = 5/8, so θ = cos⁻¹(5 ÷ 8) = 51.31781...°, which is 51.3°.",
+                "For the other acute angle, the 5 cm side is now opposite, so its sine is 5/8.",
+                "sin⁻¹(5 ÷ 8) = 38.68218...°, which is 38.7°.",
+                "Check: 51.31781... + 38.68218... = 90.0, and the rounded angles also add up to 51.3 + 38.7 = 90.0."
+              ],
+              "answer": "51.3° and 38.7° (1 d.p.)"
+            },
+            {
+              "problem": "In the hook, a made-up ramp rises 1.2 m over 8 m across. Find its angle with the ground to 1 decimal place, and its length to 3 significant figures.",
+              "steps": [
+                "The rise is opposite the angle and the 8 m across is adjacent, so tan θ = 1.2/8 = 0.15.",
+                "θ = tan⁻¹(0.15) = 8.53076...°, which is 8.5° to 1 decimal place.",
+                "Length of the ramp (the hypotenuse) by Pythagoras: √(8^2 + 1.2^2) = √(64 + 1.44) = √65.44 = 8.08950... m, which is 8.09 m.",
+                "Check with sine: sin⁻¹(1.2 ÷ 8.08950...) = 8.53076...°, the same angle."
+              ],
+              "answer": "8.5° (1 d.p.); the ramp is 8.09 m long (3 s.f.)"
+            }
+          ],
+          "together": [
+            {
+              "question": "A right-angled triangle has an opposite side of 5 cm and an adjacent side of 12 cm. What is θ to 1 decimal place?",
+              "options": [
+                "22.6°",
+                "67.4°",
+                "24.6°",
+                "0.4°"
+              ],
+              "answer": 0,
+              "explain": "Opposite and adjacent: tan θ = 5/12, so θ = tan⁻¹(5 ÷ 12) = 22.61986...°, which is 22.6°. The value 67.4° is the other acute angle, and 24.6° uses sin⁻¹, which would wrongly treat 12 cm as the hypotenuse."
+            },
+            {
+              "question": "In a made-up example, a straight path climbs 12 m over 30 m across. What angle does it make with the horizontal, to 1 decimal place?",
+              "options": [
+                "21.8°",
+                "23.6°",
+                "68.2°",
+                "66.4°"
+              ],
+              "answer": 0,
+              "explain": "The climb is opposite the angle and the 30 m across is adjacent, so θ = tan⁻¹(12 ÷ 30) = 21.80140...°, which is 21.8°. The value 23.6° uses sin⁻¹, which would wrongly treat the 30 m across as the length of the path."
+            }
+          ],
+          "practice": [
+            {
+              "question": "If sin θ = 0.8, what is θ to 1 decimal place?",
+              "options": [
+                "53.1°",
+                "36.9°",
+                "38.7°",
+                "0.8°"
+              ],
+              "answer": 0,
+              "explain": "θ = sin⁻¹(0.8) = 53.13010...°, which is 53.1°. The value 36.9° is cos⁻¹(0.8), and 38.7° is tan⁻¹(0.8)."
+            },
+            {
+              "question": "If tan θ = 1, what is θ?",
+              "options": [
+                "45°",
+                "90°",
+                "1°",
+                "60°"
+              ],
+              "answer": 0,
+              "explain": "tan θ = 1 means the opposite and adjacent sides are equal, so the triangle is half of a square and θ = 45° exactly."
+            },
+            {
+              "question": "A right-angled triangle has an opposite side of 2 cm and a hypotenuse of 3 cm. What is θ to 1 decimal place?",
+              "options": [
+                "41.8°",
+                "48.2°",
+                "33.7°",
+                "56.3°"
+              ],
+              "answer": 0,
+              "explain": "sin θ = 2/3, so θ = sin⁻¹(2 ÷ 3) = 41.81031...°, which is 41.8°. The value 48.2° uses cos⁻¹, and 33.7° uses tan⁻¹, which would treat 3 cm as the adjacent side."
+            },
+            {
+              "question": "A right-angled triangle has an adjacent side of 5 cm and a hypotenuse of 13 cm. What is θ to 1 decimal place?",
+              "options": [
+                "67.4°",
+                "22.6°",
+                "21.0°",
+                "0.4°"
+              ],
+              "answer": 0,
+              "explain": "cos θ = 5/13, so θ = cos⁻¹(5 ÷ 13) = 67.38013...°, which is 67.4°. The value 22.6° uses sin⁻¹, which gives the other acute angle."
+            },
+            {
+              "question": "A right-angled triangle has an opposite side of 9 cm and an adjacent side of 7 cm. What is θ to 1 decimal place?",
+              "options": [
+                "52.1°",
+                "37.9°",
+                "38.9°",
+                "1.3°"
+              ],
+              "answer": 0,
+              "explain": "tan θ = 9/7, so θ = tan⁻¹(9 ÷ 7) = 52.12501...°, which is 52.1°. The opposite side is longer than the adjacent side, so the angle must be more than 45°. The value 37.9° has the fraction upside down, and 38.9° uses cos⁻¹(7 ÷ 9), which would treat 9 cm as the hypotenuse."
+            },
+            {
+              "question": "One acute angle of a right-angled triangle is 22.6°. What is the other acute angle?",
+              "options": [
+                "67.4°",
+                "157.4°",
+                "77.4°",
+                "22.6°"
+              ],
+              "answer": 0,
+              "explain": "The two acute angles add up to 90°, so the other is 90° - 22.6° = 67.4°. The value 157.4° takes 22.6° from 180° and forgets the right angle."
+            },
+            {
+              "question": "What angle does the line y = 3x make with the x-axis, to 1 decimal place?",
+              "options": [
+                "71.6°",
+                "18.4°",
+                "3.0°",
+                "60.0°"
+              ],
+              "answer": 0,
+              "explain": "The gradient is 3, so θ = tan⁻¹(3) = 71.56505...°, which is 71.6°. The value 18.4° is tan⁻¹(1/3), the gradient turned upside down."
+            },
+            {
+              "question": "If cos θ = 0.35, what is θ to 1 decimal place?",
+              "options": [
+                "69.5°",
+                "20.5°",
+                "19.3°",
+                "0.4°"
+              ],
+              "answer": 0,
+              "explain": "θ = cos⁻¹(0.35) = 69.51268...°, which is 69.5°. The value 20.5° is sin⁻¹(0.35), and 19.3° is tan⁻¹(0.35)."
+            },
+            {
+              "question": "Which of these gives an error on a calculator in degrees?",
+              "options": [
+                "cos⁻¹(1.4)",
+                "tan⁻¹(1.4)",
+                "sin⁻¹(0.4)",
+                "tan⁻¹(14)"
+              ],
+              "answer": 0,
+              "explain": "The cosine of an angle is never more than 1, so cos⁻¹(1.4) has no answer and gives an error. tan⁻¹ works for any number, and sin⁻¹(0.4) is about 23.6°."
+            }
+          ],
+          "remember": [
+            "sin⁻¹, cos⁻¹ and tan⁻¹ turn a ratio back into an angle; the ⁻¹ does not mean 1 ÷.",
+            "Label the sides, choose the ratio from the two sides you know, then use the inverse function.",
+            "Give angles to 1 decimal place unless told otherwise, and say so.",
+            "Check twice: the acute angles add up to 90°, or use another ratio with the third side.",
+            "An error from sin⁻¹ or cos⁻¹ means the hypotenuse is labelled wrongly.",
+            "A line with gradient m makes an angle of tan⁻¹(m) with the x-axis."
+          ],
+          "activity": {
+            "title": "Ramps: calculate, then measure",
+            "materials": [
+              "a stiff, flat book or a tray to be the ramp",
+              "a pile of other books",
+              "a ruler and a protractor",
+              "a calculator set to degrees"
+            ],
+            "steps": [
+              "Rest one end of the ramp on a low pile of books and the other end on the table.",
+              "Measure the height of the top end above the table and the distance across the table to the point straight under it.",
+              "Use tan⁻¹ to work out the angle of the ramp to 1 decimal place.",
+              "Hold the protractor against the side of the ramp, with its straight edge on the table, and read the angle. How close is it to your calculation?",
+              "Change the height of the pile and repeat. Then find the height that would give an angle of 10°, and test it."
+            ],
+            "safety": "Build the pile low, on a steady table, and keep fingers and toes clear in case the books slide."
+          },
+          "tutor": {
+            "prepare": "A calculator set to degrees, a ruler, a protractor and a few books. Find where sin⁻¹, cos⁻¹ and tan⁻¹ are on your calculator (often SHIFT or 2nd). Read the five pages (10 minutes).",
+            "steps": [
+              "Ask the warm-up question. Say: today we run the ratios backwards, from sides to an angle.",
+              "Show: sin⁻¹(0.6) on the calculator. Say: it means the angle whose sine is 0.6, not 1 ÷ sin.",
+              "Do: find θ from opposite 4 and hypotenuse 9, then from opposite 7 and adjacent 4, together.",
+              "Do: check the first angle twice, with 90° minus the angle and with Pythagoras and cosine.",
+              "Show: type sin⁻¹(9 ÷ 5) and see the error. Ask: why is it impossible? (A ratio of more than 1 means the hypotenuse is not the longest side.)",
+              "Show: draw y = 2x + 1 with a step under it. Ask: which side is opposite the angle with the x-axis? Then find tan⁻¹(2).",
+              "Work through the examples and the together questions, then let the child do the practice alone."
+            ],
+            "mistakes": [
+              "Pressing sin instead of sin⁻¹, and getting a small decimal instead of an angle.",
+              "Reading sin⁻¹ as 1 ÷ sin.",
+              "Typing sin⁻¹ 4 ÷ 9 without brackets: on many calculators this works out sin⁻¹(4) first and gives an error, or divides the wrong thing.",
+              "Turning the fraction upside down for tan, so a steep angle comes out small.",
+              "Taking the other acute angle from 180° instead of 90°."
+            ],
+            "ifStuck": "Write the ratio as a fraction first, such as sin θ = 4/9, and say aloud: 'the angle whose sine is four ninths'. Only then press SHIFT and sin, and type the fraction in brackets.",
+            "stretch": "A rectangle is 7 cm long and 4 cm wide. Find the angle between a diagonal and the longer side, to 1 decimal place. (tan θ = 4/7, so θ = tan⁻¹(4 ÷ 7) = 29.74488...°, about 29.7°. The angle with the shorter side is 90° - 29.7° = 60.3°.)"
+          }
+        },
+        {
+          "id": "ma-1517-c10-l4",
+          "title": "Heights and distances: elevation and depression",
+          "minutes": 50,
+          "goal": "By the end you can draw the right-angled triangle for an angle of elevation or depression, find a height, a distance or an angle with it, add an eye height where needed, and give the answer to a sensible accuracy.",
+          "hook": "Long before there were lasers and satellites, surveyors found the heights of hills and towers from the ground below, with only a measured distance and an angle. You can do the same in a park: stand on the ground at a measured distance from a tree, measure the angle you look up through to see its top, and one line with tan gives the height. Nobody climbs anything, and the tree stays untouched.",
+          "warmUp": {
+            "question": "Which ratio uses the opposite side and the adjacent side?",
+            "options": [
+              "tan",
+              "sin",
+              "cos"
+            ],
+            "answer": 0,
+            "explain": "tan θ = opposite ÷ adjacent. In this lesson the height is usually the opposite side and the distance along the ground is the adjacent side, so tan is used a lot."
+          },
+          "pages": [
+            {
+              "heading": "The angle of elevation",
+              "text": "Stand on level ground and look up at the top of a tree. Imagine a horizontal line from your eye towards the tree. The angle between that horizontal line and your line of sight up to the top is the angle of elevation. It makes a right-angled triangle: the horizontal distance from your eye to the tree is the adjacent side, and the height of the top above your eye is the opposite side. So the height above your eye is the distance × tan(the angle of elevation). Then add the height of your eye above the ground. In a made-up example, you stand 20 m from a tree, the angle of elevation is 35°, and your eye is 1.5 m above the ground. Height above the eye = 20 × tan 35° = 14.00415... m. Height of the tree = 14.00415... + 1.5 = 15.50415... m, which is 15.5 m to 3 significant figures. Measure from the ground only: never climb, and never look at the Sun.",
+              "board": [
+                "angle of elevation:  from the horizontal UP to the line of sight",
+                "distance along the ground = adjacent;   height above the eye = opposite",
+                "height above the eye = distance × tan(elevation)",
+                "20 m,  35°,  eye 1.5 m:   20 × tan 35° = 14.00415...;   + 1.5 = 15.50415... ≈ 15.5 m (3 s.f.)",
+                "measure from the ground: never climb;  never look at the Sun"
+              ],
+              "check": {
+                "question": "With a clinometer held at ground level, 15 m from a flagpole, the angle of elevation of its top is 40°. How tall is the flagpole, to 3 significant figures?",
+                "options": [
+                  "12.6 m",
+                  "9.64 m",
+                  "17.9 m",
+                  "11.5 m"
+                ],
+                "answer": 0,
+                "explain": "Height = 15 × tan 40° = 12.58649... m, which is 12.6 m. The value 17.9 m divides by tan 40° instead of multiplying, and 9.64 m uses sine, which would treat 15 m as the sloping line of sight."
+              }
+            },
+            {
+              "heading": "The angle of depression",
+              "text": "Now look down from a high place, such as a window high in a building, at a car parked on the ground. The angle between the horizontal line from your eye and your line of sight down to the car is the angle of depression. It is always measured down from the horizontal, never from the wall. The horizontal line at the window and the ground are parallel, so the line of sight crosses two parallel lines. In your 12-14 book you saw that alternate angles between parallel lines are equal. So the angle of depression from the window equals the angle of elevation from the car up to the window. This means you can put the angle at the bottom of the triangle and work as before. In a made-up example, the window is 30 m above the ground and the angle of depression of the car is 25°. The height is opposite the 25° angle at the car and the distance along the ground is adjacent, so the distance = 30 ÷ tan 25° = 64.33521... m, which is 64.3 m to 3 significant figures.",
+              "board": [
+                "angle of depression:  from the horizontal DOWN to the line of sight",
+                "horizontal at the eye ∥ ground   →   alternate angles are equal",
+                "angle of depression from the window = angle of elevation from the car",
+                "window 30 m up,  depression 25°:   tan 25° = 30 ÷ d",
+                "d = 30 ÷ tan 25° = 64.33521... ≈ 64.3 m (3 s.f.)"
+              ],
+              "check": {
+                "question": "From the top of a made-up building 50 m tall, the angle of depression of a bench on level ground is 28°. What is the angle of elevation of the top of the building from the bench?",
+                "options": [
+                  "28°",
+                  "62°",
+                  "152°",
+                  "56°"
+                ],
+                "answer": 0,
+                "explain": "The horizontal line at the top and the ground are parallel, so the angle of depression and the angle of elevation are alternate angles, and they are equal: 28°. The value 62° is 90° - 28°, the angle between the line of sight and the wall of the building."
+              }
+            },
+            {
+              "heading": "Measuring an angle of elevation: the clinometer",
+              "text": "A clinometer measures an angle of elevation, and you can make one. Tape a drinking straw along the straight edge of a protractor. Tape a piece of string to the centre point of the straight edge, and tie a small weight, such as an eraser, to its other end so that it hangs below the curve. When the straw is level, the string hangs straight down across the 90° mark. Now look through the straw at the top of a tree. The string still hangs straight down, but it now crosses a different number. The angle of elevation is how far the string has moved from 90°: a reading of 58° or of 122° both mean an angle of elevation of 32°. A partner reads the string, because you are looking through the straw. Only ever aim the straw at the top of the tree or building. Never look at the Sun, through the straw or without it, because it can harm your eyes. Stand on the ground, and measure only with the adult.",
+              "board": [
+                "straw along the straight edge;  string with a small weight from the centre",
+                "straw level  →  string on 90°",
+                "angle of elevation = how far the string is from 90°",
+                "reading 58°  →  90° - 58° = 32°;      reading 122°  →  122° - 90° = 32°",
+                "aim only at the top of the tree;  NEVER look at the Sun"
+              ],
+              "check": {
+                "question": "Looking through the straw of a home-made clinometer at the top of a tree, the string crosses the 58° mark. What is the angle of elevation?",
+                "options": [
+                  "32°",
+                  "58°",
+                  "148°",
+                  "122°"
+                ],
+                "answer": 0,
+                "explain": "When the straw is level the string is on 90°, so the angle of elevation is how far it has moved: 90° - 58° = 32°. Reading the 58° straight off the protractor is the usual slip."
+              }
+            },
+            {
+              "heading": "Two-step problems",
+              "text": "Some problems need two triangles. In a made-up example, you stand 40 m from the foot of a tower that has an aerial on top, with the clinometer at ground level. The angle of elevation of the top of the tower is 30°, and the angle of elevation of the top of the aerial is 50°. Both triangles share the same adjacent side, 40 m. Height of the top of the aerial = 40 × tan 50° = 47.67014... m. Height of the top of the tower = 40 × tan 30° = 23.09401... m. The aerial is the difference: 47.67014... - 23.09401... = 24.57613... m, which is 24.6 m to 3 significant figures. Use the full values and round only at the end. Subtracting rounded heights, 47.7 - 23.1, also gives 24.6 here, but with other numbers early rounding can change the last figure. A sketch with both lines of sight, both angles and the shared side makes the plan clear before any calculation.",
+              "board": [
+                "two lines of sight from one point;   shared adjacent side 40 m",
+                "top of the aerial:  40 × tan 50° = 47.67014... m",
+                "top of the tower:   40 × tan 30° = 23.09401... m",
+                "aerial = 47.67014... - 23.09401... = 24.57613... ≈ 24.6 m (3 s.f.)",
+                "sketch first;  full values until the end"
+              ],
+              "check": {
+                "question": "With a clinometer at ground level, 25 m from the foot of a made-up building, the angle of elevation of its top is 32°. How tall is the building, to 3 significant figures?",
+                "options": [
+                  "15.6 m",
+                  "13.2 m",
+                  "40.0 m",
+                  "21.2 m"
+                ],
+                "answer": 0,
+                "explain": "Height = 25 × tan 32° = 15.62173... m, which is 15.6 m. The value 40.0 m divides by tan 32° instead of multiplying, and 13.2 m uses sine instead of tangent."
+              }
+            },
+            {
+              "heading": "A sensible accuracy",
+              "text": "Real measurements are never exact. If you pace out a distance, it may be a metre out, and a home-made clinometer may be a degree or two out. See what that does to the tree from page 1. With 35°, the height was 15.5 m. With 34°, it is 20 × tan 34° + 1.5 = 14.99017... m, about 15.0 m, and with 36°, it is 20 × tan 36° + 1.5 = 16.03085... m, about 16.0 m. So a one-degree slip changes the answer by about half a metre. In chapter 1 you met bounds: an answer cannot be more accurate than the measurements it comes from. A good final answer for the tree is 'about 15.5 m to 3 significant figures, or about 15 to 16 m allowing for the measurements'. Always state the rounding you used, and give a real-life answer to a sensible accuracy rather than every digit on the calculator. Measuring from two different distances and comparing the heights is a good way to check your work twice.",
+              "board": [
+                "34°:  20 × tan 34° + 1.5 = 14.99017... ≈ 15.0 m",
+                "35°:  15.50415... ≈ 15.5 m          36°:  20 × tan 36° + 1.5 = 16.03085... ≈ 16.0 m",
+                "1° out  →  about 0.5 m out",
+                "answer to a sensible accuracy, and say how you rounded",
+                "check twice: measure again from a different distance"
+              ],
+              "check": {
+                "question": "From a made-up lighthouse, an observer's eye is 80 m above the sea. The angle of depression of a boat is 12°. How far is the boat from the foot of the lighthouse, to 3 significant figures?",
+                "options": [
+                  "376 m",
+                  "17.0 m",
+                  "385 m",
+                  "81.8 m"
+                ],
+                "answer": 0,
+                "explain": "The angle of elevation from the boat is also 12°, so tan 12° = 80 ÷ d and d = 80 ÷ tan 12° = 376.37041... m, which is 376 m. The value 17.0 m multiplies by tan 12° instead of dividing, and 385 m is the line of sight, 80 ÷ sin 12°."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "In a made-up example, Amara stands 20 m from a tree on level ground. With a clinometer at her eye, 1.5 m above the ground, the angle of elevation of the top is 35°. Find the height of the tree and check it.",
+              "steps": [
+                "Sketch: the horizontal from her eye to the tree is the adjacent side, 20 m; the height above her eye is the opposite side.",
+                "Height above the eye = 20 × tan 35° = 14.00415... m.",
+                "Add the eye height: 14.00415... + 1.5 = 15.50415... m, which is 15.5 m to 3 significant figures.",
+                "Check by working back: tan⁻¹(14.00415... ÷ 20) = 35.0°, the angle she measured."
+              ],
+              "answer": "15.5 m (3 s.f.)"
+            },
+            {
+              "problem": "In a made-up example, from a window 30 m above level ground, the angle of depression of a parked car is 25°. How far is the car from the foot of the building?",
+              "steps": [
+                "The angle of depression at the window equals the angle of elevation at the car (alternate angles), so put 25° at the car.",
+                "At the car, the height 30 m is opposite and the distance d is adjacent: tan 25° = 30 ÷ d.",
+                "d is on the bottom, so divide: d = 30 ÷ tan 25° = 64.33521... m, which is 64.3 m to 3 significant figures.",
+                "Check by working back: tan⁻¹(30 ÷ 64.33521...) = 25.0°."
+              ],
+              "answer": "64.3 m (3 s.f.)"
+            },
+            {
+              "problem": "In a made-up example, you stand 60 m from the foot of a tower 45 m tall, with a clinometer at ground level. What angle of elevation should the clinometer show?",
+              "steps": [
+                "The height 45 m is opposite the angle and the distance 60 m is adjacent: tan θ = 45/60 = 0.75.",
+                "θ = tan⁻¹(0.75) = 36.86989...°, which is 36.9° to 1 decimal place.",
+                "Check with the other angle: at the top of the tower the angle is 90° - 36.9° = 53.1°, and tan⁻¹(60 ÷ 45) = 53.13010...°, which agrees.",
+                "On the clinometer the string would cross about 53.1° or 126.9°, both 36.9° away from 90°."
+              ],
+              "answer": "36.9° (1 d.p.)"
+            }
+          ],
+          "together": [
+            {
+              "question": "With a clinometer at ground level, 12 m from a made-up tree, the angle of elevation of the top is 60°. How tall is the tree, to 3 significant figures?",
+              "options": [
+                "20.8 m",
+                "6.93 m",
+                "10.4 m",
+                "24.0 m"
+              ],
+              "answer": 0,
+              "explain": "Height = 12 × tan 60° = 20.78460... m, which is 20.8 m. An angle bigger than 45° means the height is more than the distance, so 6.93 m (which divides by tan 60°) cannot be right."
+            },
+            {
+              "question": "In a made-up example, a drone hovers 18.5 m above level ground, and a child stands 25 m across from the point straight under it. What is the angle of elevation of the drone from the child's feet, to 1 decimal place?",
+              "options": [
+                "36.5°",
+                "53.5°",
+                "47.7°",
+                "42.3°"
+              ],
+              "answer": 0,
+              "explain": "tan θ = 18.5 ÷ 25 = 0.74, so θ = tan⁻¹(0.74) = 36.50144...°, which is 36.5°. The value 53.5° is the other acute angle, at the drone, and 47.7° uses sin⁻¹, which would treat 25 m as the line of sight."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What is an angle of elevation?",
+              "options": [
+                "The angle from the horizontal up to the line of sight",
+                "The angle from the vertical up to the line of sight",
+                "The angle from the horizontal down to the line of sight",
+                "The angle at the top of the object you look at"
+              ],
+              "answer": 0,
+              "explain": "An angle of elevation is measured from the horizontal, upwards, to the line you look along. Measured downwards from the horizontal, it is an angle of depression."
+            },
+            {
+              "question": "With a clinometer at ground level, 50 m from the foot of a made-up tower, the angle of elevation of the top is 28°. How tall is the tower, to 3 significant figures?",
+              "options": [
+                "26.6 m",
+                "23.5 m",
+                "94.0 m",
+                "44.1 m"
+              ],
+              "answer": 0,
+              "explain": "Height = 50 × tan 28° = 26.58547... m, which is 26.6 m. The value 94.0 m divides by tan 28°, and 23.5 m uses sine."
+            },
+            {
+              "question": "In a made-up example, Kenji's eye is 1.6 m above the ground. He stands 30 m from a building, and the angle of elevation of its top is 40°. How tall is the building, to 3 significant figures?",
+              "options": [
+                "26.8 m",
+                "25.2 m",
+                "23.6 m",
+                "37.4 m"
+              ],
+              "answer": 0,
+              "explain": "Height above the eye = 30 × tan 40° = 25.17298... m; add 1.6 m to get 26.77298... m, which is 26.8 m. The value 25.2 m forgets the eye height, and 23.6 m takes it away instead of adding it."
+            },
+            {
+              "question": "From a made-up lighthouse, the angle of depression of a boat is 12°. What is the angle of elevation of the lighthouse window from the boat?",
+              "options": [
+                "12°",
+                "78°",
+                "168°",
+                "24°"
+              ],
+              "answer": 0,
+              "explain": "The horizontal at the window is parallel to the sea, so the angle of depression and the angle of elevation are alternate angles and are equal: 12°. The value 78° is 90° - 12°."
+            },
+            {
+              "question": "In a made-up example, with the distance and eye height of page 1 (20 m and 1.5 m) but an angle of elevation of 34°, how tall is the tree, to 3 significant figures?",
+              "options": [
+                "15.0 m",
+                "15.5 m",
+                "13.5 m",
+                "31.2 m"
+              ],
+              "answer": 0,
+              "explain": "20 × tan 34° = 13.49017... m, and 13.49017... + 1.5 = 14.99017... m, which is 15.0 m. The value 13.5 m forgets the eye height, and 15.5 m is the answer for 35°."
+            },
+            {
+              "question": "A made-up tower is 45 m tall. From a point on level ground 60 m from its foot, what is the angle of elevation of the top, to 1 decimal place?",
+              "options": [
+                "36.9°",
+                "53.1°",
+                "48.6°",
+                "41.4°"
+              ],
+              "answer": 0,
+              "explain": "tan θ = 45/60 = 0.75, so θ = tan⁻¹(0.75) = 36.86989...°, which is 36.9°. The value 53.1° has the fraction upside down, and 48.6° uses sin⁻¹."
+            },
+            {
+              "question": "In a made-up example, 25 m from a building with a clinometer at ground level, the angle of elevation of a window is 32° and of the top of the building is 45°. How far is the window below the top, to 3 significant figures?",
+              "options": [
+                "9.38 m",
+                "25.0 m",
+                "15.6 m",
+                "13.0 m"
+              ],
+              "answer": 0,
+              "explain": "Top: 25 × tan 45° = 25 m. Window: 25 × tan 32° = 15.62173... m. Difference: 25 - 15.62173... = 9.37826... m, which is 9.38 m. The values 25.0 m and 15.6 m are the two heights, not the gap between them."
+            },
+            {
+              "question": "When you use a clinometer outdoors, which of these must you never do?",
+              "options": [
+                "Look at the Sun, through the straw or without it",
+                "Stand on level ground to take the reading",
+                "Pace out the distance to the foot of the tree",
+                "Ask a partner to read the string for you"
+              ],
+              "answer": 0,
+              "explain": "Looking at the Sun can harm your eyes, so the straw is only ever aimed at the top of the tree or building. The other three are good ways to take a careful measurement."
+            }
+          ],
+          "remember": [
+            "Angles of elevation and of depression are both measured from the horizontal: up for elevation, down for depression.",
+            "The angle of depression from A to B equals the angle of elevation from B to A (alternate angles).",
+            "Height above the eye = distance × tan(angle of elevation); then add the eye height.",
+            "Sketch first, use full values until the end, and say how you rounded.",
+            "Measure from the ground only: never climb, and never look at the Sun."
+          ],
+          "activity": {
+            "title": "How tall is that tree?",
+            "materials": [
+              "a protractor, a drinking straw and sticky tape",
+              "about 20 cm of string and a small weight, such as an eraser",
+              "a tape measure, or a pace you have measured",
+              "a calculator set to degrees, paper and a pencil"
+            ],
+            "steps": [
+              "Make the clinometer: tape the straw along the straight edge of the protractor, tape the string to the centre point of the straight edge, and tie the weight to the end of the string.",
+              "Check it indoors: hold the straw level and see that the string hangs across the 90° mark.",
+              "With the adult, choose a tree or a building on open, level ground well away from any road. Stand on the ground, some distance from it.",
+              "Look through the straw at the very top of the tree, never towards the Sun, while your partner reads where the string crosses the protractor. Work out the angle of elevation from 90°.",
+              "Measure the distance from your feet to the foot of the tree, and the height of your eye above the ground.",
+              "Work out the height of the tree. Then move to a different distance, measure again, and compare the two heights."
+            ],
+            "safety": "Go outdoors only with the adult, and stay well away from roads and traffic. Stand on the ground: never climb a tree, a wall or anything else to measure. Never look at the Sun, through the straw or without it, because it can harm your eyes. Keep the small weight away from young children."
+          },
+          "tutor": {
+            "prepare": "For the activity: a protractor, a straw, tape, string, an eraser, a tape measure and a calculator in degrees. Choose a tree or building on open, level ground away from roads, and check where the Sun is so the child faces away from it. Read the five pages (15 minutes).",
+            "steps": [
+              "Say first: we only measure from the ground, we never climb, and we never look at the Sun.",
+              "Ask the warm-up question. Read the hook.",
+              "Show: sketch the tree, the horizontal from the eye and the line of sight. Mark the angle of elevation, the adjacent side and the opposite side.",
+              "Do: work out the tree from page 1 together, including the eye height.",
+              "Show: sketch the window and the car. Ask: why is the angle at the car also 25°? (Alternate angles between parallel lines.)",
+              "Do: make the clinometer together and check that the string hangs on 90° when the straw is level.",
+              "Do: the activity outdoors, staying with the child the whole time, away from roads, and facing away from the Sun.",
+              "Work through the examples and the together questions, then let the child do the practice alone."
+            ],
+            "mistakes": [
+              "Measuring the angle of depression from the vertical wall instead of from the horizontal.",
+              "Forgetting to add the eye height, or taking it away.",
+              "Reading the clinometer number directly instead of finding how far it is from 90°.",
+              "Dividing by tan when the height is on the top of the fraction, or multiplying when the distance is on the bottom.",
+              "Giving a real-life answer to many decimal places when the measurements were rough."
+            ],
+            "ifStuck": "Act it out indoors. Choose something tall in the room, such as a cupboard or a door, stand back from it, point your arm from your eye to its top, and ask the adult to hold a ruler level from your eye. The angle between your arm and the ruler is the angle of elevation; draw the triangle on paper from what you see.",
+            "stretch": "In a made-up example, from point A on level ground the angle of elevation of the top of a tower is 30°. You walk 20 m straight towards the tower to point B, where the angle is 45°. How tall is the tower? (From B the height h equals the distance d, because tan 45° = 1. From A, h = (d + 20) × tan 30°. So d = (d + 20) × 0.57735..., which gives d = 20 ÷ (√3 - 1) = 27.32050... m. The tower is about 27.3 m tall. Check: 47.32050... × tan 30° = 27.32050... m.)"
+          }
+        },
+        {
+          "id": "ma-1517-c10-l5",
+          "title": "Exact values",
+          "minutes": 45,
+          "goal": "By the end you can work out the exact values of sin, cos and tan for 30°, 45° and 60° from two special triangles, and use them to give exact answers with surds, without a calculator.",
+          "hook": "A calculator says that sin 60° = 0.8660254..., and the digits never end, so any decimal you write down is rounded. Yet there is a way to write sin 60° exactly, with nothing left out: √3/2. Engineers, scientists and examiners often want answers like this, with no rounding at all. Two simple shapes, half of a square and half of an equilateral triangle, give the exact values for the angles 30°, 45° and 60°, and you can rebuild them any time from a quick sketch.",
+          "warmUp": {
+            "question": "What is √8 in its simplest surd form?",
+            "options": [
+              "2√2",
+              "4√2",
+              "4",
+              "2"
+            ],
+            "answer": 0,
+            "explain": "8 = 4 × 2, so √8 = √4 × √2 = 2√2, as in chapter 1. Check: (2√2)^2 = 4 × 2 = 8."
+          },
+          "pages": [
+            {
+              "heading": "Half a square: 45°",
+              "text": "Draw a square with sides of 1 unit and cut it along a diagonal. Each half is a right-angled triangle with two sides of 1 and two angles of 45°, because the diagonal cuts each 90° corner in half. By Pythagoras, the hypotenuse is √(1^2 + 1^2) = √2. Now read the ratios for 45°. The opposite side is 1, the adjacent side is 1 and the hypotenuse is √2. So sin 45° = 1/√2 and cos 45° = 1/√2. In chapter 1 you learnt to rationalise the denominator: multiply the top and the bottom by √2 to get 1/√2 = √2/2. So sin 45° = cos 45° = √2/2. The tangent is 1 ÷ 1, so tan 45° = 1 exactly. Check with a calculator: √2/2 = 0.70710... and sin 45° = 0.70710..., the same. Because the triangle is the same shape whatever its size, these values hold for every right-angled triangle with a 45° angle.",
+              "board": [
+                "half of a square with side 1:   angles 45°, 45°, 90°;   hypotenuse √(1 + 1) = √2",
+                "sin 45° = 1/√2 = √2/2          cos 45° = 1/√2 = √2/2          tan 45° = 1/1 = 1",
+                "rationalise:  1/√2 × √2/√2 = √2/2",
+                "check:  √2/2 = 0.70710... = sin 45° ✓"
+              ],
+              "check": {
+                "question": "What is the exact value of tan 45°?",
+                "options": [
+                  "1",
+                  "√2/2",
+                  "√2",
+                  "1/2"
+                ],
+                "answer": 0,
+                "explain": "In half of a square, the opposite and adjacent sides are both 1, so tan 45° = 1 ÷ 1 = 1. The value √2/2 is sin 45° and cos 45°."
+              }
+            },
+            {
+              "heading": "Half an equilateral triangle: 30° and 60°",
+              "text": "Draw an equilateral triangle with sides of 2 units. All its angles are 60°. Draw a line from the top corner straight down to the middle of the bottom side. It cuts the triangle into two right-angled triangles. In each one, the hypotenuse is 2, the bottom side is half of 2, which is 1, the angle at the bottom is still 60°, and the angle at the top is half of 60°, which is 30°. By Pythagoras, the height is √(2^2 - 1^2) = √3. For 60°, the opposite side is √3 and the adjacent side is 1: sin 60° = √3/2, cos 60° = 1/2 and tan 60° = √3/1 = √3. For 30°, at the top, the opposite side is now 1 and the adjacent side is √3: sin 30° = 1/2, cos 30° = √3/2 and tan 30° = 1/√3, which rationalises to √3/3. Check two with a calculator: √3/2 = 0.86602... = sin 60°, and √3/3 = 0.57735... = tan 30°.",
+              "board": [
+                "equilateral, side 2, cut in half:   hyp 2,   bottom 1,   height √(4 - 1) = √3",
+                "60°:   sin 60° = √3/2     cos 60° = 1/2      tan 60° = √3",
+                "30°:   sin 30° = 1/2      cos 30° = √3/2     tan 30° = 1/√3 = √3/3",
+                "check:  √3/2 = 0.86602... = sin 60° ✓      √3/3 = 0.57735... = tan 30° ✓"
+              ],
+              "check": {
+                "question": "What is the exact value of cos 30°?",
+                "options": [
+                  "√3/2",
+                  "1/2",
+                  "√3",
+                  "√2/2"
+                ],
+                "answer": 0,
+                "explain": "In half of the equilateral triangle, the 30° angle is at the top. Its adjacent side is the height, √3, and the hypotenuse is 2, so cos 30° = √3/2. The value 1/2 is cos 60°."
+              }
+            },
+            {
+              "heading": "The table, and its patterns",
+              "text": "Put the values in a table. For sine: sin 30° = 1/2, sin 45° = √2/2 and sin 60° = √3/2. Since 1 = √1, these are √1/2, √2/2 and √3/2: the number under the root goes 1, 2, 3. Cosine is the same list backwards: cos 30° = √3/2, cos 45° = √2/2 and cos 60° = 1/2. That is because 30° and 60° are the two acute angles of the same triangle, so the side opposite one is adjacent to the other: sin θ = cos(90° - θ). Tangent is sine divided by cosine: tan 30° = √3/3, tan 45° = 1 and tan 60° = √3. Two more values come from very thin and very tall triangles: sin 0° = 0, cos 0° = 1 and tan 0° = 0, and sin 90° = 1, cos 90° = 0, while tan 90° is not defined, like the gradient of a vertical line in chapter 9. If you forget the table, sketch the two half-shapes and read it again.",
+              "board": [
+                "θ        30°       45°       60°",
+                "sin θ    1/2       √2/2      √3/2      (√1/2, √2/2, √3/2)",
+                "cos θ    √3/2      √2/2      1/2       (the sine row backwards)",
+                "tan θ    √3/3      1         √3",
+                "sin θ = cos(90° - θ):   sin 30° = cos 60°,   sin 60° = cos 30°",
+                "0°:  sin 0, cos 1, tan 0          90°:  sin 1, cos 0, tan not defined"
+              ],
+              "check": {
+                "question": "Which of these is equal to sin 60°?",
+                "options": [
+                  "cos 30°",
+                  "cos 60°",
+                  "tan 60°",
+                  "sin 30°"
+                ],
+                "answer": 0,
+                "explain": "sin θ = cos(90° - θ), so sin 60° = cos 30°, and both are √3/2. The values cos 60° and sin 30° are both 1/2, and tan 60° is √3."
+              }
+            },
+            {
+              "heading": "Exact answers in triangles",
+              "text": "When a triangle has a 30°, 45° or 60° angle, you can give the missing side exactly. With a hypotenuse of 10 cm and an angle of 30°, the opposite side is 10 × sin 30° = 10 × 1/2 = 5 cm, with no rounding at all. With an adjacent side of 6 cm next to a 60° angle, the opposite side is 6 × tan 60° = 6√3 cm. As a decimal that is about 10.4 cm to 3 significant figures, but 6√3 cm is the exact answer. With an opposite side of 4 cm and an angle of 45°, the hypotenuse is 4 ÷ sin 45° = 4 ÷ (1/√2) = 4√2 cm, about 5.66 cm. It works for angles too: a right-angled triangle with an opposite side of 5√3 and an adjacent side of 5 has tan θ = 5√3 ÷ 5 = √3, and the table says that tan 60° = √3, so θ = 60° exactly. When a question says 'exact', leave the surd in the answer and do not round.",
+              "board": [
+                "hyp 10,  30°:   opp = 10 × sin 30° = 10 × 1/2 = 5 cm   (exact)",
+                "adj 6,  60°:    opp = 6 × tan 60° = 6√3 cm   ≈ 10.4 cm (3 s.f.)",
+                "opp 4,  45°:    hyp = 4 ÷ (1/√2) = 4√2 cm   ≈ 5.66 cm (3 s.f.)",
+                "opp 5√3,  adj 5:   tan θ = √3   →   θ = 60° exactly",
+                "'exact' means: keep the surd, do not round"
+              ],
+              "check": {
+                "question": "A right-angled triangle has an adjacent side of 8 cm next to a 30° angle. What is the exact length of the opposite side?",
+                "options": [
+                  "8√3/3 cm",
+                  "8√3 cm",
+                  "4 cm",
+                  "4√3 cm"
+                ],
+                "answer": 0,
+                "explain": "Opposite = 8 × tan 30° = 8 × √3/3 = 8√3/3 cm, about 4.62 cm. The value 8√3 cm uses tan 60° instead, and 4√3 cm is 8 × cos 30°, which is the adjacent side of a triangle whose hypotenuse is 8 cm."
+              }
+            },
+            {
+              "heading": "Working without a calculator",
+              "text": "Exact values let you work some expressions out by hand. For example, sin 30° + cos 60° = 1/2 + 1/2 = 1. (sin 45°)^2 = (√2/2)^2 = 2/4 = 1/2. tan 30° × tan 60° = √3/3 × √3 = 3/3 = 1. You can also check a pattern: (sin 30°)^2 + (cos 30°)^2 = 1/4 + 3/4 = 1, which is Pythagoras' theorem in the half-triangle divided by the hypotenuse squared. Exact values help with lines too. In chapter 9 you met the line y = x: its gradient is 1 = tan 45°, so it makes 45° with the x-axis. The line y = √3 x has gradient √3 = tan 60°, so it makes 60°. And they help with heights. With a clinometer at ground level 10 m from a tree, an angle of elevation of 60° gives a height of 10 × tan 60° = 10√3 m, about 17.3 m to 3 significant figures. Work each one twice: once exactly, and once with a calculator to check the decimal.",
+              "board": [
+                "sin 30° + cos 60° = 1/2 + 1/2 = 1",
+                "(sin 45°)^2 = (√2/2)^2 = 2/4 = 1/2          tan 30° × tan 60° = √3/3 × √3 = 1",
+                "(sin 30°)^2 + (cos 30°)^2 = 1/4 + 3/4 = 1",
+                "y = x: gradient 1 = tan 45°  →  45°          y = √3 x: gradient √3  →  60°",
+                "tree: 10 × tan 60° = 10√3 m ≈ 17.3 m (3 s.f.)"
+              ],
+              "check": {
+                "question": "What is the exact value of (cos 30°)^2?",
+                "options": [
+                  "3/4",
+                  "√3/4",
+                  "3/2",
+                  "1/4"
+                ],
+                "answer": 0,
+                "explain": "(√3/2)^2 = (√3 × √3) ÷ (2 × 2) = 3/4. The value √3/4 squares only the bottom, and 1/4 is (cos 60°)^2."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A right-angled triangle has a hypotenuse of 12 cm and an angle of 60°. Find the exact lengths of the other two sides, and check them with Pythagoras.",
+              "steps": [
+                "Adjacent side = 12 × cos 60° = 12 × 1/2 = 6 cm.",
+                "Opposite side = 12 × sin 60° = 12 × √3/2 = 6√3 cm.",
+                "Check: 6^2 + (6√3)^2 = 36 + 36 × 3 = 36 + 108 = 144 = 12^2.",
+                "As decimals, 6√3 is about 10.4 cm (3 s.f.), but the exact answer is 6√3 cm."
+              ],
+              "answer": "6 cm and 6√3 cm"
+            },
+            {
+              "problem": "Show that tan 30° = √3/3, and check it with a calculator.",
+              "steps": [
+                "In half of an equilateral triangle with side 2, the 30° angle has opposite side 1 and adjacent side √3.",
+                "So tan 30° = 1/√3.",
+                "Rationalise: multiply the top and the bottom by √3 to get √3/(√3 × √3) = √3/3.",
+                "Check: √3 ÷ 3 = 0.57735..., and a calculator in degrees gives tan 30° = 0.57735..., the same."
+              ],
+              "answer": "tan 30° = 1/√3 = √3/3 ≈ 0.577 (3 s.f.)"
+            },
+            {
+              "problem": "Without a calculator, find the exact value of sin 60° × cos 30° + sin 30° × cos 60°.",
+              "steps": [
+                "sin 60° × cos 30° = √3/2 × √3/2 = 3/4.",
+                "sin 30° × cos 60° = 1/2 × 1/2 = 1/4.",
+                "Add: 3/4 + 1/4 = 1.",
+                "Check with a calculator: 0.86602... × 0.86602... + 0.5 × 0.5 = 0.75 + 0.25 = 1."
+              ],
+              "answer": "1"
+            },
+            {
+              "problem": "A right-angled triangle has shorter sides of 3 cm and 3√3 cm. Find the angle opposite the 3√3 cm side exactly, and the hypotenuse.",
+              "steps": [
+                "For the angle θ opposite 3√3, the adjacent side is 3, so tan θ = 3√3 ÷ 3 = √3.",
+                "From the table, tan 60° = √3, so θ = 60° exactly.",
+                "Hypotenuse: √(3^2 + (3√3)^2) = √(9 + 27) = √36 = 6 cm.",
+                "Check: sin θ = 3√3 ÷ 6 = √3/2, which is sin 60°."
+              ],
+              "answer": "θ = 60°; the hypotenuse is 6 cm"
+            }
+          ],
+          "together": [
+            {
+              "question": "What is the exact value of sin 45° × cos 45°?",
+              "options": [
+                "1/2",
+                "1",
+                "√2/2",
+                "2"
+              ],
+              "answer": 0,
+              "explain": "√2/2 × √2/2 = (√2 × √2) ÷ 4 = 2/4 = 1/2. Check with a calculator: 0.70710... × 0.70710... = 0.5."
+            },
+            {
+              "question": "A right-angled triangle has an angle of 30°, and the side opposite it is 7 cm. What is the exact length of the hypotenuse?",
+              "options": [
+                "14 cm",
+                "3.5 cm",
+                "7√3 cm",
+                "14√3/3 cm"
+              ],
+              "answer": 0,
+              "explain": "sin 30° = 7/h, so h = 7 ÷ (1/2) = 14 cm. The value 3.5 cm multiplies by 1/2 instead of dividing, and 14√3/3 cm divides by cos 30°, which would treat 7 cm as the adjacent side."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What is the exact value of sin 30°?",
+              "options": [
+                "1/2",
+                "√3/2",
+                "√2/2",
+                "√3"
+              ],
+              "answer": 0,
+              "explain": "In half of the equilateral triangle, the 30° angle has opposite side 1 and hypotenuse 2, so sin 30° = 1/2. The value √3/2 is cos 30°."
+            },
+            {
+              "question": "What is the exact value of tan 60°?",
+              "options": [
+                "√3",
+                "√3/3",
+                "1/2",
+                "√3/2"
+              ],
+              "answer": 0,
+              "explain": "For 60°, the opposite side is √3 and the adjacent side is 1, so tan 60° = √3. The value √3/3 is tan 30°."
+            },
+            {
+              "question": "What is the exact value of cos 45°?",
+              "options": [
+                "√2/2",
+                "1/2",
+                "√3/2",
+                "√2"
+              ],
+              "answer": 0,
+              "explain": "In half of a square, cos 45° = 1/√2, which rationalises to √2/2. The value √2 is the hypotenuse of that triangle, not a ratio."
+            },
+            {
+              "question": "Which pair of values is equal?",
+              "options": [
+                "sin 30° and cos 60°",
+                "sin 30° and cos 30°",
+                "tan 30° and tan 60°",
+                "sin 45° and tan 45°"
+              ],
+              "answer": 0,
+              "explain": "sin 30° = cos 60° = 1/2, because sin θ = cos(90° - θ). The other pairs differ: 1/2 and √3/2, √3/3 and √3, √2/2 and 1."
+            },
+            {
+              "question": "A right-angled triangle has a hypotenuse of 20 cm and an angle of 30°. What is the exact length of the side adjacent to the 30° angle?",
+              "options": [
+                "10√3 cm",
+                "10 cm",
+                "20√3/3 cm",
+                "40√3/3 cm"
+              ],
+              "answer": 0,
+              "explain": "Adjacent = 20 × cos 30° = 20 × √3/2 = 10√3 cm, about 17.3 cm. The value 10 cm is the opposite side, 20 × sin 30°."
+            },
+            {
+              "question": "A right-angled triangle has an angle of 45°, and the side adjacent to it is 5 cm. What is the length of the opposite side?",
+              "options": [
+                "5 cm",
+                "5√2 cm",
+                "5√2/2 cm",
+                "10 cm"
+              ],
+              "answer": 0,
+              "explain": "Opposite = 5 × tan 45° = 5 × 1 = 5 cm. A 45° right-angled triangle is half of a square, so its two shorter sides are equal. The value 5√2 cm is the hypotenuse."
+            },
+            {
+              "question": "What is the exact value of (sin 60°)^2 + (cos 60°)^2?",
+              "options": [
+                "1",
+                "3/4",
+                "1/2",
+                "(√3 + 1)/2"
+              ],
+              "answer": 0,
+              "explain": "(√3/2)^2 + (1/2)^2 = 3/4 + 1/4 = 1. The value (√3 + 1)/2 adds sin 60° and cos 60° without squaring them."
+            },
+            {
+              "question": "A right-angled triangle has shorter sides of 4 cm and 4√3 cm. What is the angle opposite the 4√3 cm side?",
+              "options": [
+                "60°",
+                "30°",
+                "45°",
+                "75°"
+              ],
+              "answer": 0,
+              "explain": "tan θ = 4√3 ÷ 4 = √3, and tan 60° = √3, so θ = 60°. The other acute angle, opposite the 4 cm side, is 30°."
+            },
+            {
+              "question": "With a clinometer at ground level, 9 m from a made-up wall, the angle of elevation of its top is 30°. What is the exact height of the wall?",
+              "options": [
+                "3√3 m",
+                "9√3 m",
+                "4.5 m",
+                "3 m"
+              ],
+              "answer": 0,
+              "explain": "Height = 9 × tan 30° = 9 × √3/3 = 3√3 m, about 5.20 m (3 s.f.). The value 9√3 m uses tan 60°, and 4.5 m uses sin 30°."
+            }
+          ],
+          "remember": [
+            "Half of a square (sides 1, 1, √2) gives 45°: sin 45° = cos 45° = √2/2, tan 45° = 1.",
+            "Half of an equilateral triangle (sides 1, √3, 2) gives 30° and 60°.",
+            "sin 30° = 1/2, sin 45° = √2/2, sin 60° = √3/2; the cosines are the same list backwards.",
+            "tan 30° = √3/3, tan 45° = 1, tan 60° = √3.",
+            "sin θ = cos(90° - θ).",
+            "'Exact' means keep the surd; check the decimal with a calculator."
+          ],
+          "activity": {
+            "title": "Build the table from two shapes",
+            "materials": [
+              "squared paper and plain paper",
+              "a ruler, a protractor and a pencil",
+              "a calculator set to degrees"
+            ],
+            "steps": [
+              "Draw a square with sides of 5 cm and draw one diagonal. Measure the diagonal and compare it with 5√2, about 7.07 cm.",
+              "Use the protractor and ruler to draw an equilateral triangle with sides of 8 cm. Draw the line from the top corner to the middle of the bottom side, and measure it. Compare it with 4√3, about 6.93 cm.",
+              "From your two drawings, write the sides of each half-shape, and from them write the table of sin, cos and tan for 30°, 45° and 60° as fractions with surds.",
+              "Check every value in your table with the calculator, to 3 significant figures.",
+              "Cover the table and rebuild it from memory by sketching the two half-shapes. Time yourself."
+            ]
+          },
+          "tutor": {
+            "prepare": "Squared paper, a ruler, a protractor and a calculator in degrees. Read the five pages and fill in the table yourself from the two half-shapes (10 minutes).",
+            "steps": [
+              "Ask the warm-up question. Say: today the surds of chapter 1 come back.",
+              "Show: half of a square with side 1. Ask: how long is the hypotenuse? (√2.) Then read sin, cos and tan of 45°.",
+              "Show: half of an equilateral triangle with side 2. Ask: why is the bottom 1 and the height √3?",
+              "Do: read the six values for 30° and 60° from the half-triangle together, and rationalise 1/√3.",
+              "Do: fill in the table, then find the patterns: the sine row goes √1/2, √2/2, √3/2, and the cosine row is the same backwards.",
+              "Do: find the exact sides on page 4 together, and check each with a calculator.",
+              "Work through the examples and the together questions, then let the child do the practice alone."
+            ],
+            "mistakes": [
+              "Mixing up sin 30° and sin 60°. Sketch the half-triangle: the shortest side, 1, is opposite the smallest angle, 30°.",
+              "Writing tan 30° as √3. That is tan 60°; tan 30° is the smaller one, √3/3.",
+              "Squaring only part of a fraction: (√3/2)^2 is 3/4, not √3/4 or 3/2.",
+              "Rounding when the question asks for an exact answer.",
+              "Thinking the values only work for triangles of side 1 or 2. They work at any size, because the ratios depend only on the angle."
+            ],
+            "ifStuck": "Do not try to memorise the table. Draw the two half-shapes small in the corner of the page, write the sides on them (1, 1, √2 and 1, √3, 2), and read off the ratio needed with the usual opposite, adjacent and hypotenuse.",
+            "stretch": "Find the exact value of tan 60° - tan 30°, and write it as a single surd. (√3 - √3/3 = 3√3/3 - √3/3 = 2√3/3. Check: 1.73205... - 0.57735... = 1.15470..., and 2√3/3 = 1.15470....)"
+          }
+        }
+      ],
+      "test": [
+        {
+          "question": "Triangle LMN has a right angle at M. Which side is adjacent to the angle at L?",
+          "options": [
+            "LM",
+            "MN",
+            "LN"
+          ],
+          "answer": 0,
+          "explain": "LN is opposite the right angle, so it is the hypotenuse. The two arms of the angle at L are LM and LN, and the one that is not the hypotenuse is LM. MN does not touch L, so it is the opposite side."
+        },
+        {
+          "question": "A right-angled triangle has sides 7, 24 and 25 cm. For the angle θ opposite the 7 cm side, what is sin θ?",
+          "options": [
+            "7/25",
+            "24/25",
+            "7/24",
+            "25/7"
+          ],
+          "answer": 0,
+          "explain": "sin θ = opposite ÷ hypotenuse = 7/25 = 0.28. The fraction 24/25 is cos θ, and 7/24 is tan θ."
+        },
+        {
+          "question": "A calculator gives cos 60° = -0.952. What should you do?",
+          "options": [
+            "Set the calculator to degrees, then retry",
+            "Use -0.952 in the calculation",
+            "Type the angle as 0.60 instead",
+            "Press the inverse key before cos"
+          ],
+          "answer": 0,
+          "explain": "cos 60° is exactly 0.5, and the cosine of an acute angle is never negative. The value -0.952 is the cosine of 60 radians, so the calculator is in the wrong mode. Many calculators have a DEG mode for degrees."
+        },
+        {
+          "question": "A right-angled triangle has a hypotenuse of 16 cm and an angle of 38°. How long is the side opposite the 38° angle, to 3 significant figures?",
+          "options": [
+            "9.85 cm",
+            "12.6 cm",
+            "26.0 cm",
+            "12.5 cm"
+          ],
+          "answer": 0,
+          "explain": "sin 38° = x/16, so x = 16 × sin 38° = 9.85058... cm, which is 9.85 cm. The value 12.6 cm (3 s.f.) uses cosine, which gives the adjacent side, and 26.0 cm divides by sin 38° and is longer than the hypotenuse."
+        },
+        {
+          "question": "A right-angled triangle has an angle of 41°, and the side opposite it is 9 cm. How long is the hypotenuse, to 3 significant figures?",
+          "options": [
+            "13.7 cm",
+            "5.90 cm",
+            "11.9 cm",
+            "10.4 cm"
+          ],
+          "answer": 0,
+          "explain": "sin 41° = 9/h, so h = 9 ÷ sin 41° = 13.71827... cm, which is 13.7 cm. The value 5.90 cm multiplies by sin 41° and is shorter than the 9 cm side, which is impossible for a hypotenuse."
+        },
+        {
+          "question": "A right-angled triangle has an angle of 27°, and the side adjacent to it is 11 cm. How long is the opposite side, to 3 significant figures?",
+          "options": [
+            "5.60 cm",
+            "21.6 cm",
+            "4.99 cm",
+            "12.3 cm"
+          ],
+          "answer": 0,
+          "explain": "tan 27° = x/11, so x = 11 × tan 27° = 5.60477... cm, which is 5.60 cm, with the 0 kept to show 3 significant figures. The value 21.6 cm divides by tan 27° instead of multiplying, and 12.3 cm is the hypotenuse, 11 ÷ cos 27°."
+        },
+        {
+          "question": "A right-angled triangle has an opposite side of 6 cm and an adjacent side of 11 cm. What is θ to 1 decimal place?",
+          "options": [
+            "28.6°",
+            "61.4°",
+            "33.1°",
+            "56.9°"
+          ],
+          "answer": 0,
+          "explain": "tan θ = 6/11, so θ = tan⁻¹(6 ÷ 11) = 28.61045...°, which is 28.6°. Check: the other angle is 90° - 28.6° = 61.4°, and the opposite side is shorter than the adjacent side, so θ must be less than 45°. The value 33.1° uses sin⁻¹."
+        },
+        {
+          "question": "A right-angled triangle has an adjacent side of 7 cm and a hypotenuse of 12 cm. What is θ to 1 decimal place?",
+          "options": [
+            "54.3°",
+            "35.7°",
+            "30.3°",
+            "0.6°"
+          ],
+          "answer": 0,
+          "explain": "Adjacent and hypotenuse: cos θ = 7/12, so θ = cos⁻¹(7 ÷ 12) = 54.31466...°, which is 54.3° to 1 decimal place. The value 35.7° uses sin⁻¹, which gives the other acute angle, and 30.3° uses tan⁻¹, which would treat 12 cm as the adjacent side."
+        },
+        {
+          "question": "In a made-up example, Lucía stands 35 m from a tree on level ground. Her eye is 1.5 m above the ground, and the angle of elevation of the top of the tree is 23°. How tall is the tree, to 3 significant figures?",
+          "options": [
+            "16.4 m",
+            "14.9 m",
+            "15.2 m",
+            "84.0 m"
+          ],
+          "answer": 0,
+          "explain": "Height above the eye = 35 × tan 23° = 14.85661... m; add 1.5 m to get 16.35661... m, which is 16.4 m. The value 14.9 m forgets the eye height, and 84.0 m divides by tan 23° instead of multiplying."
+        },
+        {
+          "question": "In a made-up example, from a balcony 18 m above level ground, the angle of depression of a bench is 35°. How far is the bench from the foot of the building, to 3 significant figures?",
+          "options": [
+            "25.7 m",
+            "12.6 m",
+            "31.4 m",
+            "22.0 m"
+          ],
+          "answer": 0,
+          "explain": "The angle of elevation from the bench is also 35° (alternate angles), so tan 35° = 18 ÷ d and d = 18 ÷ tan 35° = 25.70666... m, which is 25.7 m. The value 12.6 m multiplies by tan 35° instead, and 31.4 m is the line of sight, 18 ÷ sin 35°."
+        },
+        {
+          "question": "Without a calculator, what is the exact value of cos 30° × tan 60°?",
+          "options": [
+            "3/2",
+            "√3/2",
+            "3",
+            "√3/4"
+          ],
+          "answer": 0,
+          "explain": "cos 30° = √3/2 and tan 60° = √3, so the product is √3 × √3 ÷ 2 = 3/2. Check: 0.86602... × 1.73205... = 1.5."
+        },
+        {
+          "question": "A right-angled triangle has a hypotenuse of 8 cm and an angle of 45°. What is the exact length of the side opposite the 45° angle?",
+          "options": [
+            "4√2 cm",
+            "8√2 cm",
+            "4 cm",
+            "2√2 cm"
+          ],
+          "answer": 0,
+          "explain": "Opposite = 8 × sin 45° = 8 × √2/2 = 4√2 cm, about 5.66 cm (3 s.f.). The value 8√2 cm divides by sin 45° and is longer than the hypotenuse, and 4 cm uses 1/2 as if the angle were 30°."
+        }
+      ]
     },
     {
       "id": "ma-1517-c11",

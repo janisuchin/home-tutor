@@ -13309,14 +13309,14 @@
       "id": "sc-1517-c10",
       "n": 10,
       "title": "Acids, metals and electrolysis",
-      "bigIdea": "Acids and bases react to make salts, metals can be ranked by reactivity and extracted from their ores, and electricity can split compounds apart in electrolysis.",
+      "bigIdea": "Acids and bases react to make salts, metals can be ranked by how easily they lose electrons and extracted from their ores, and electricity can split ionic compounds apart in electrolysis.",
       "learn": [
         "Explain acids and alkalis using hydrogen and hydroxide ions and the pH scale",
-        "Write equations for reactions of acids with metals, bases and carbonates",
-        "Describe how to make a pure, dry soluble salt",
-        "Use the reactivity series to explain displacement and how metals are extracted",
-        "Describe oxidation and reduction as gain and loss of oxygen",
-        "Explain the electrolysis of molten and dissolved compounds"
+        "Write equations for the reactions of acids with metals, bases and carbonates",
+        "Describe how a pure, dry soluble salt is made, including by titration",
+        "Use the reactivity series to explain displacement and how metals are extracted from their ores",
+        "Describe oxidation and reduction as the gain and loss of oxygen and of electrons",
+        "Explain the electrolysis of molten and dissolved ionic compounds, including the extraction of aluminium"
       ],
       "plan": [
         "Acids, alkalis and pH",
@@ -13328,43 +13328,59 @@
       "words": [
         {
           "word": "hydrogen ion",
-          "meaning": ""
+          "meaning": "H⁺: the ion that every acid releases when it dissolves in water; the more hydrogen ions, the lower the pH"
+        },
+        {
+          "word": "pH",
+          "meaning": "a scale from 0 to 14 that shows how acidic or alkaline a solution is: below 7 acidic, 7 neutral, above 7 alkaline"
+        },
+        {
+          "word": "strong acid",
+          "meaning": "an acid that ionises completely in water, so all of its molecules release hydrogen ions, such as hydrochloric acid"
         },
         {
           "word": "neutralisation",
-          "meaning": ""
+          "meaning": "the reaction of an acid with a base, in which hydrogen ions and hydroxide ions (or oxide ions) make water, and a salt forms"
         },
         {
           "word": "salt",
-          "meaning": ""
+          "meaning": "in chemistry, a compound made when the hydrogen of an acid is replaced by a metal or by ammonium, such as sodium chloride or copper sulfate"
         },
         {
           "word": "titration",
-          "meaning": ""
+          "meaning": "a method that finds exactly how much of one solution reacts with a measured amount of another, by adding it drop by drop until an indicator changes colour"
         },
         {
           "word": "reactivity series",
-          "meaning": ""
+          "meaning": "a list of metals, with carbon and hydrogen for comparison, in order of how easily they react and form positive ions"
         },
         {
           "word": "displacement",
-          "meaning": ""
+          "meaning": "a reaction in which a more reactive element takes the place of a less reactive one in a compound"
         },
         {
           "word": "ore",
-          "meaning": ""
+          "meaning": "a rock that contains enough of a metal or a metal compound to make extracting the metal worthwhile"
         },
         {
           "word": "oxidation",
-          "meaning": ""
+          "meaning": "the gain of oxygen by a substance, or the loss of electrons"
         },
         {
           "word": "reduction",
-          "meaning": ""
+          "meaning": "the loss of oxygen by a substance, or the gain of electrons"
         },
         {
           "word": "electrolysis",
-          "meaning": ""
+          "meaning": "splitting an ionic compound, molten or dissolved in water, into simpler substances by passing an electric current through it"
+        },
+        {
+          "word": "electrolyte",
+          "meaning": "the molten or dissolved ionic compound in electrolysis; its ions are free to move, so it conducts electricity"
+        },
+        {
+          "word": "electrode",
+          "meaning": "a rod that carries the current into or out of the electrolyte: the positive one is the anode and the negative one is the cathode"
         }
       ],
       "boards": [
@@ -13401,8 +13417,1677 @@
       "steps": [
         "sf-reactions"
       ],
-      "hardPart": "Students treat the reactivity series as a list to memorise rather than a pattern explained by how easily metals lose electrons.",
-      "teachTip": "Electrolyse a strong baking-soda solution with two pencil leads and a 9-volt battery in a well-aired room with an adult present to see gas bubbles at each electrode, and clean a dull copper coin in vinegar and salt."
+      "hardPart": "Students treat the reactivity series as a list to memorise rather than a pattern explained by how easily metals lose electrons, and they mix up which electrode attracts which ions.",
+      "teachTip": "The adult makes red cabbage indicator by pouring hot water over chopped red cabbage, letting it cool and straining it; the student adds drops of vinegar, bicarbonate of soda solution and water to small cups of it, then neutralises vinegar with bicarbonate solution a spoon at a time in an open cup. Electrolysis and every other acid reaction are teacher's demonstrations or videos only.",
+      "lessons": [
+        {
+          "id": "sc-1517-c10-l1",
+          "title": "Acids, alkalis and pH",
+          "minutes": 45,
+          "goal": "By the end you can explain acids and alkalis using hydrogen and hydroxide ions, use the pH scale and indicators, tell strong from weak and concentrated from dilute, and write the ionic equation for neutralisation.",
+          "hook": "Farmers test their soil before they plant, because many crops grow best in soil that is only slightly acidic. Water works test the water they send to homes, and many swimming pools are checked several times a day. All of them measure one number, the pH. In science 12-14 chapter 11 you met acids and alkalis; now you will see what makes a substance an acid or an alkali, down at the level of its ions.",
+          "warmUp": {
+            "question": "In chapter 8 you met ions. What is an ion?",
+            "options": [
+              "An atom or group of atoms with a charge, because it has lost or gained electrons",
+              "An atom that has gained or lost protons, so it is a new element",
+              "A molecule with no charge, made of two atoms of one element"
+            ],
+            "answer": 0,
+            "explain": "An ion has a charge because its numbers of protons and electrons are no longer equal. Losing electrons gives a positive ion and gaining electrons gives a negative ion. The number of protons does not change."
+          },
+          "pages": [
+            {
+              "heading": "Acids release hydrogen ions",
+              "text": "What do all acids have in common? When an acid dissolves in water, its molecules split up into ions, and one of those ions is always the hydrogen ion, H⁺. This splitting is called ionisation. Hydrochloric acid is hydrogen chloride gas dissolved in water: HCl(aq) → H⁺(aq) + Cl⁻(aq). Nitric acid gives HNO₃(aq) → H⁺(aq) + NO₃⁻(aq). Sulfuric acid gives two hydrogen ions for each sulfate ion: H₂SO₄(aq) → 2H⁺(aq) + SO₄²⁻(aq). It is the hydrogen ions that give every acid its typical properties: a pH below 7, turning blue litmus red, and reacting with metals, bases and carbonates. Some acids are found in everyday things. Vinegar contains ethanoic acid, citrus fruits contain citric acid, and fizzy drinks contain carbonic acid, made when carbon dioxide dissolves in water. These are weak acids, which you will meet on page 4. Many acids taste sour, but in science we never taste anything: strong acids such as hydrochloric, sulfuric and nitric acid harm skin and eyes, and they are used only by a teacher in a laboratory. The only acid you use yourself in this book is vinegar, a weak acid that is mostly water, and only in an open cup with the adult.",
+              "board": [
+                "ACID: releases hydrogen ions, H⁺(aq), when it dissolves in water (ionisation)",
+                "HCl(aq) → H⁺(aq) + Cl⁻(aq)",
+                "HNO₃(aq) → H⁺(aq) + NO₃⁻(aq)",
+                "H₂SO₄(aq) → 2H⁺(aq) + SO₄²⁻(aq)",
+                "H⁺ ions give: pH below 7, blue litmus → red, reactions with metals, bases, carbonates",
+                "Everyday weak acids: ethanoic (vinegar), citric (citrus fruit), carbonic (fizzy drinks)"
+              ],
+              "check": {
+                "question": "Which ion do all acids release when they dissolve in water?",
+                "options": [
+                  "H⁺",
+                  "OH⁻",
+                  "Cl⁻"
+                ],
+                "answer": 0,
+                "explain": "Every acid releases hydrogen ions, H⁺, in water. Cl⁻ comes only from hydrochloric acid, and OH⁻ is the ion of alkalis."
+              }
+            },
+            {
+              "heading": "Bases and alkalis",
+              "text": "A base is any substance that reacts with an acid and neutralises it. Metal oxides, metal hydroxides and metal carbonates are bases: copper oxide, sodium hydroxide and calcium carbonate are all bases. An alkali is a base that dissolves in water. When an alkali dissolves, it releases hydroxide ions, OH⁻: NaOH(aq) → Na⁺(aq) + OH⁻(aq). So every alkali is a base, but not every base is an alkali. Copper oxide is a base, because it neutralises acids, but it does not dissolve in water, so it is not an alkali. Common alkalis are sodium hydroxide, potassium hydroxide, calcium hydroxide (whose solution is limewater) and ammonia solution. Their solutions have a pH above 7 and turn red litmus blue. Many people think alkalis are gentle and acids are the dangerous ones, but strong alkalis are just as harmful to skin and eyes as strong acids. Drain cleaners and oven cleaners contain strong alkalis, and no cleaning product is ever used for an experiment. Bicarbonate of soda, sodium hydrogencarbonate, is a mild base: its solution is only weakly alkaline, so it is the one used in this book's activities.",
+              "board": [
+                "BASE: any substance that neutralises an acid (metal oxides, hydroxides, carbonates)",
+                "ALKALI: a base that DISSOLVES in water and releases hydroxide ions, OH⁻(aq)",
+                "NaOH(aq) → Na⁺(aq) + OH⁻(aq)",
+                "Every alkali is a base; not every base is an alkali (copper oxide: a base, insoluble)",
+                "Alkalis: pH above 7, red litmus → blue",
+                "Strong alkalis harm skin and eyes as much as strong acids: never use cleaning products"
+              ],
+              "check": {
+                "question": "Copper oxide neutralises acids but does not dissolve in water. What is it?",
+                "options": [
+                  "A base but not an alkali",
+                  "An alkali but not a base",
+                  "An acid, because it reacts with acids"
+                ],
+                "answer": 0,
+                "explain": "A base neutralises an acid. An alkali is a base that dissolves in water. Copper oxide does not dissolve, so it is a base but not an alkali."
+              }
+            },
+            {
+              "heading": "The pH scale and indicators",
+              "text": "The pH scale measures how acidic or alkaline a solution is. It usually runs from 0 to 14. A pH below 7 is acidic, exactly 7 is neutral, and above 7 is alkaline. The further from 7, the stronger the effect: pH 1 is very acidic and pH 13 very alkaline. Pure water is neutral, pH 7 at 25 °C. An indicator is a dye that changes colour with pH. Litmus has two colours only: red in acid and blue in alkali. Universal indicator is a mixture of dyes with a different colour for each part of the scale: red for strong acids (about pH 0 to 3), orange and yellow for weaker acids (about 4 to 6), green for neutral (7), blue for weak alkalis (about 8 to 11) and purple for strong alkalis (about 12 to 14). A pH meter or probe gives the number directly, which is more precise than judging a colour by eye. Some plants contain natural indicators. Red cabbage juice is red or pink in acids, purple when it is neutral, and blue or green in alkalis. Example values, which vary from bottle to bottle: vinegar about pH 3, bicarbonate of soda solution about pH 8.",
+              "board": [
+                "pH 0 ——— 7 ——— 14:   acidic below 7,  neutral = 7,  alkaline above 7",
+                "Universal indicator: red (0-3), orange/yellow (4-6), green (7), blue (8-11), purple (12-14)",
+                "Litmus: red in acid, blue in alkali",
+                "pH meter or probe: gives the number, more precise than a colour",
+                "Red cabbage: red/pink (acid), purple (neutral), blue/green (alkali)",
+                "Example values: vinegar about pH 3;  bicarbonate of soda solution about pH 8"
+              ],
+              "check": {
+                "question": "A few drops of universal indicator turn a solution blue. What is its pH most likely to be?",
+                "options": [
+                  "About 9",
+                  "About 4",
+                  "Exactly 7"
+                ],
+                "answer": 0,
+                "explain": "Blue means a weak alkali, about pH 8 to 11. pH 4 would be orange or yellow, and pH 7 would be green."
+              }
+            },
+            {
+              "heading": "Strong and weak, concentrated and dilute",
+              "text": "Two pairs of words describe acids, and they mean different things. Strong and weak tell you how completely an acid ionises. A strong acid, such as hydrochloric, nitric or sulfuric acid, ionises completely in water: every molecule releases its hydrogen ions. A weak acid, such as ethanoic, citric or carbonic acid, ionises only partly: in ethanoic acid, only a small fraction of the molecules release a hydrogen ion at any moment, and the rest stay as molecules. This is a reversible reaction, as in chapter 9: CH₃COOH(aq) ⇌ H⁺(aq) + CH₃COO⁻(aq). Concentrated and dilute tell you how much acid is dissolved in a given volume of water. So a dilute strong acid and a concentrated weak acid are both possible. At the same concentration, a strong acid has more hydrogen ions than a weak acid, so its pH is lower. The pH scale is not a simple count: each step of 1 down the scale means ten times as many hydrogen ions in the same volume. A solution of pH 2 has 10 times the hydrogen ion concentration of pH 3, and 10 × 10 = 100 times that of pH 4.",
+              "board": [
+                "STRONG acid: ionises COMPLETELY (hydrochloric, nitric, sulfuric)",
+                "WEAK acid: ionises only PARTLY (ethanoic, citric, carbonic):  CH₃COOH ⇌ H⁺ + CH₃COO⁻",
+                "CONCENTRATED / DILUTE: how much acid is dissolved in a given volume",
+                "Same concentration: strong acid → more H⁺ → lower pH",
+                "1 step down in pH = 10 times the H⁺ concentration",
+                "pH 2 vs pH 4: 10 × 10 = 100 times the H⁺ concentration"
+              ],
+              "check": {
+                "question": "Solution A has pH 3 and solution B has pH 5. How do their hydrogen ion concentrations compare?",
+                "options": [
+                  "A has 100 times the hydrogen ion concentration of B",
+                  "A has 2 times the hydrogen ion concentration of B",
+                  "B has 100 times the hydrogen ion concentration of A"
+                ],
+                "answer": 0,
+                "explain": "A is 2 steps lower on the pH scale, and each step is a factor of 10, so A has 10 × 10 = 100 times the hydrogen ion concentration of B."
+              }
+            },
+            {
+              "heading": "Neutralisation: what the ions do",
+              "text": "When an acid reacts with an alkali, the hydrogen ions from the acid join with the hydroxide ions from the alkali to make water: H⁺(aq) + OH⁻(aq) → H₂O(l). This is the ionic equation for every neutralisation between an acid and an alkali. The other ions, such as Na⁺ and Cl⁻ when hydrochloric acid reacts with sodium hydroxide, do not change: they stay dissolved in the water, and they are called spectator ions. If the water is evaporated, they come together as the salt, sodium chloride. The full equation is HCl(aq) + NaOH(aq) → NaCl(aq) + H₂O(l). Neutralisation is exothermic: it gives out energy, so the mixture gets warmer. A teacher can show the pH changing with a pH probe in dilute hydrochloric acid while adding sodium hydroxide solution a little at a time. The pH starts at about 1, rises slowly, then jumps sharply through 7 when the acid and alkali are exactly balanced, and ends at about 12 or 13 as more alkali is added. Acids and alkalis of this strength harm skin and eyes, so this is a teacher's demonstration only, with safety glasses.",
+              "board": [
+                "Acid + alkali: H⁺(aq) + OH⁻(aq) → H₂O(l)   (the ionic equation for every one)",
+                "HCl(aq) + NaOH(aq) → NaCl(aq) + H₂O(l)",
+                "Na⁺ and Cl⁻ do not change: SPECTATOR ions (they form the salt when the water evaporates)",
+                "Neutralisation is exothermic",
+                "Teacher's demonstration with a pH probe: about 1 → sharp jump through 7 → about 12-13"
+              ],
+              "check": {
+                "question": "Potassium hydroxide solution neutralises nitric acid. Which is the ionic equation?",
+                "options": [
+                  "H⁺(aq) + OH⁻(aq) → H₂O(l)",
+                  "K⁺(aq) + NO₃⁻(aq) → KNO₃(aq)",
+                  "H⁺(aq) + NO₃⁻(aq) → HNO₃(aq)"
+                ],
+                "answer": 0,
+                "explain": "In every neutralisation of an acid by an alkali, hydrogen ions and hydroxide ions make water. K⁺ and NO₃⁻ are spectator ions: they do not change."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Describe each solution as strongly acidic, weakly acidic, neutral, weakly alkaline or strongly alkaline: P pH 1, Q pH 5, R pH 7, S pH 9, T pH 13.",
+              "steps": [
+                "Below 7 is acidic: the further below, the more acidic.",
+                "P (pH 1) is strongly acidic; Q (pH 5) is weakly acidic.",
+                "R (pH 7) is neutral.",
+                "Above 7 is alkaline: S (pH 9) is weakly alkaline and T (pH 13) strongly alkaline."
+              ],
+              "answer": "P strongly acidic, Q weakly acidic, R neutral, S weakly alkaline, T strongly alkaline."
+            },
+            {
+              "problem": "Write equations to show what happens when nitric acid, HNO₃, and potassium hydroxide, KOH, each dissolve in water. Say which is the acid and which the alkali.",
+              "steps": [
+                "An acid releases hydrogen ions: HNO₃(aq) → H⁺(aq) + NO₃⁻(aq).",
+                "An alkali releases hydroxide ions: KOH(aq) → K⁺(aq) + OH⁻(aq).",
+                "Check the charges: on each right-hand side, one positive and one negative ion, so the total charge is zero, as on the left."
+              ],
+              "answer": "HNO₃(aq) → H⁺(aq) + NO₃⁻(aq) (the acid); KOH(aq) → K⁺(aq) + OH⁻(aq) (the alkali)."
+            },
+            {
+              "problem": "Example results: a teacher dilutes an acid of pH 1 with water until its pH is 3. By what factor has the hydrogen ion concentration fallen?",
+              "steps": [
+                "The pH has risen by 3 − 1 = 2 steps.",
+                "Each step up the scale means one tenth of the hydrogen ion concentration.",
+                "Two steps: 10 × 10 = 100, so the concentration has fallen to one hundredth."
+              ],
+              "answer": "By a factor of 100: the hydrogen ion concentration is now one hundredth of what it was."
+            }
+          ],
+          "together": [
+            {
+              "question": "Kofi says: 'Ethanoic acid is weak, so a concentrated solution of it must have a higher pH than a dilute solution of it.' What is the best reply?",
+              "options": [
+                "No: more acid in the same volume gives more hydrogen ions, so the concentrated one has the lower pH",
+                "Yes: a weak acid releases fewer hydrogen ions when there is more of it in the water",
+                "No: a weak acid ionises so little that its pH stays the same at any concentration"
+              ],
+              "answer": 0,
+              "explain": "Weak means it ionises only partly. Concentrated means there is more of it in the same volume, so even though only a fraction ionises, there are more hydrogen ions in all, and the pH is lower."
+            },
+            {
+              "question": "Which statement about bases and alkalis is correct?",
+              "options": [
+                "Every alkali is a base, but some bases do not dissolve in water",
+                "Every base is an alkali, because all bases dissolve in water",
+                "Bases and alkalis are opposites, so they react with each other"
+              ],
+              "answer": 0,
+              "explain": "An alkali is a base that dissolves in water. Bases such as copper oxide neutralise acids but are insoluble, so they are not alkalis. Bases react with acids, not with alkalis."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What is the pH of a neutral solution at 25 °C?",
+              "options": [
+                "7",
+                "0",
+                "14"
+              ],
+              "answer": 0,
+              "explain": "On the pH scale, 7 is neutral, below 7 is acidic and above 7 is alkaline."
+            },
+            {
+              "question": "Which ion do alkalis release when they dissolve in water?",
+              "options": [
+                "OH⁻",
+                "H⁺",
+                "Na⁺"
+              ],
+              "answer": 0,
+              "explain": "Alkalis release hydroxide ions, OH⁻. Na⁺ comes only from sodium compounds, and H⁺ is the ion of acids."
+            },
+            {
+              "question": "What colour is universal indicator in a strong acid?",
+              "options": [
+                "Red",
+                "Green",
+                "Purple"
+              ],
+              "answer": 0,
+              "explain": "Universal indicator is red at about pH 0 to 3, green at pH 7 and purple in strong alkalis."
+            },
+            {
+              "question": "Which of these is a weak acid?",
+              "options": [
+                "Ethanoic acid",
+                "Hydrochloric acid",
+                "Sulfuric acid"
+              ],
+              "answer": 0,
+              "explain": "Ethanoic acid, the acid in vinegar, ionises only partly in water. Hydrochloric and sulfuric acid ionise completely, so they are strong."
+            },
+            {
+              "question": "What does 'dilute' mean when it describes an acid?",
+              "options": [
+                "There is only a little acid dissolved in a given volume of water",
+                "The acid ionises only partly, so it releases few hydrogen ions",
+                "The acid has been fully neutralised and its pH is now 7"
+              ],
+              "answer": 0,
+              "explain": "Dilute and concentrated describe how much acid is in a given volume. How completely it ionises is described by weak and strong."
+            },
+            {
+              "question": "Why is sulfuric acid able to release two hydrogen ions for each molecule?",
+              "options": [
+                "Its formula, H₂SO₄, has two hydrogen atoms that can each be released as H⁺",
+                "It reacts with water to make extra hydrogen atoms",
+                "Each sulfate ion holds two extra protons in its nucleus"
+              ],
+              "answer": 0,
+              "explain": "H₂SO₄(aq) → 2H⁺(aq) + SO₄²⁻(aq). The two hydrogen atoms in the formula become two hydrogen ions."
+            },
+            {
+              "question": "A solution of pH 4 is compared with one of pH 6. How many times greater is the hydrogen ion concentration at pH 4?",
+              "options": [
+                "100 times",
+                "2 times",
+                "20 times"
+              ],
+              "answer": 0,
+              "explain": "The difference is 2 pH steps, and each step is a factor of 10, so 10 × 10 = 100."
+            },
+            {
+              "question": "In HCl(aq) + NaOH(aq) → NaCl(aq) + H₂O(l), which are the spectator ions?",
+              "options": [
+                "Na⁺ and Cl⁻",
+                "H⁺ and OH⁻",
+                "H⁺ and Cl⁻"
+              ],
+              "answer": 0,
+              "explain": "H⁺ and OH⁻ react to make water. Na⁺ and Cl⁻ stay unchanged in the solution, so they are spectator ions."
+            }
+          ],
+          "remember": [
+            "Acids release H⁺(aq) ions in water; alkalis release OH⁻(aq) ions.",
+            "A base neutralises an acid; an alkali is a base that dissolves in water.",
+            "pH below 7 is acidic, 7 is neutral, above 7 is alkaline; each step of 1 is a factor of 10 in H⁺ concentration.",
+            "Strong acids ionise completely, weak acids only partly; concentrated and dilute describe how much is dissolved.",
+            "Neutralisation of an acid by an alkali: H⁺(aq) + OH⁻(aq) → H₂O(l)."
+          ],
+          "activity": {
+            "title": "A red cabbage indicator",
+            "materials": [
+              "red cabbage indicator, made by the adult beforehand: the adult chops a few leaves of red cabbage, pours hot water over them in a heatproof jug, lets it cool completely, then strains it",
+              "4 small clear plastic cups, on a tray, labelled 1 to 4",
+              "a little white vinegar, cold tap water, and bicarbonate of soda solution made by the adult (1 level teaspoon stirred into a cup of cold water)",
+              "3 clean teaspoons or droppers, one for each liquid",
+              "a cloth, glasses or safety glasses if you have them, and paper and coloured pencils"
+            ],
+            "steps": [
+              "The adult pours the cooled indicator into the 4 cups, to the same depth in each. Cup 1 stays as it is, to compare the others with.",
+              "Add 10 drops of vinegar to cup 2, 10 drops of bicarbonate of soda solution to cup 3 and 10 drops of tap water to cup 4. Use a different spoon or dropper for each liquid.",
+              "Swirl each cup gently, and colour in what you see. Example results: cup 2 pink, cup 3 blue-green, cup 4 still purple; yours may differ, and tap water varies from place to place.",
+              "Using page 3, write which liquid is acidic, which is alkaline and which is about neutral, and estimate a pH for each.",
+              "Now add bicarbonate of soda solution to cup 2 a few drops at a time, swirling after each, until it turns purple again. Explain what has happened using the word neutralisation. Keep your face back if it fizzes."
+            ],
+            "safety": "In science we never taste anything, so do not taste the cabbage juice, the vinegar, the bicarbonate of soda solution or the mixtures. Only the adult chops the cabbage and handles the hot water and the jug; the juice must be completely cool before you use it. Use only vinegar, bicarbonate of soda solution and water: never cleaning products, bleach or anything from the bathroom. Use open plastic cups on a tray, never a bottle or anything with a lid. Keep your face back and wear glasses if you have them; if anything splashes into the eyes, rinse with plenty of clean water and tell the adult. Cabbage juice stains clothes and surfaces. Pour everything down the sink with running water and wipe up spills."
+          },
+          "tutor": {
+            "prepare": "Before the lesson, make the red cabbage indicator: chop a few leaves, pour hot water over them in a heatproof jug, let it cool completely and strain it. Make a bicarbonate of soda solution (1 level teaspoon in a cup of cold water). Have 4 small plastic cups, vinegar, water, spoons or droppers and a tray ready. Read the pages first (10 minutes).",
+            "steps": [
+              "Ask the warm-up question, then read the hook. Ask: Why might a farmer want to know the pH of the soil?",
+              "Read page 1. Do: write HCl, HNO₃ and H₂SO₄ and ask the student to write what each gives in water.",
+              "Read page 2. Ask: Why is copper oxide a base but not an alkali?",
+              "Read page 3, then do the activity together. You make and pour the indicator; stay beside the student the whole time.",
+              "Read page 4. Ask: Can an acid be weak and concentrated at the same time? (Yes: weak is about ionising, concentrated is about the amount.)",
+              "Read page 5. Ask: In the activity, which ions did the bicarbonate of soda neutralise?",
+              "Work through the examples and the together questions, then let the student do the practice alone."
+            ],
+            "mistakes": [
+              "Mixing up strong and concentrated: strong means it ionises completely; concentrated means a lot is dissolved.",
+              "Thinking a pH change of 2 means twice as many hydrogen ions: it means 10 × 10 = 100 times.",
+              "Thinking every base is an alkali: only soluble bases are alkalis.",
+              "Thinking alkalis are safe: strong alkalis harm skin and eyes as much as strong acids.",
+              "Writing the spectator ions in the ionic equation for neutralisation: it is just H⁺ + OH⁻ → H₂O."
+            ],
+            "ifStuck": "Draw the pH scale as a long line from 0 to 14 with 7 in the middle. Mark vinegar, water and bicarbonate of soda solution on it from the activity. Then say: left of 7, more H⁺; right of 7, more OH⁻; at 7, they balance.",
+            "stretch": "Ask: Two acid solutions have the same concentration. A has pH 1 and B has pH 3. Which is the strong acid, and roughly how many times more hydrogen ions does it release in the same volume? (A, about 100 times as many.)"
+          }
+        },
+        {
+          "id": "sc-1517-c10-l2",
+          "title": "Making salts",
+          "minutes": 45,
+          "goal": "By the end you can name the salt made by an acid, write balanced equations for acids with metals, bases and carbonates, and describe how a pure, dry soluble salt is made, including by titration.",
+          "hook": "Salts are everywhere in daily life. Farmers spread fertilisers such as ammonium nitrate and potassium sulfate on fields, plasterboard in walls is made of calcium sulfate, and copper sulfate is used in some sprays for farm crops. Each one can be made by reacting an acid with the right base or metal. Chemists in a factory need the salt pure and dry, so the method matters as much as the reaction.",
+          "warmUp": {
+            "question": "In lesson 1 you saw that an acid and an alkali make water. What is the other product of neutralisation?",
+            "options": [
+              "A salt",
+              "Hydrogen",
+              "Oxygen"
+            ],
+            "answer": 0,
+            "explain": "acid + alkali → salt + water. The spectator ions from the acid and the alkali make up the salt."
+          },
+          "pages": [
+            {
+              "heading": "Naming salts",
+              "text": "In chemistry, a salt is a compound made when the hydrogen of an acid is replaced by a metal, or by ammonium, NH₄⁺. Common salt, sodium chloride, is only one of thousands. The name of a salt has two parts. The first part comes from the metal (or ammonium), and the second part comes from the acid. Hydrochloric acid, HCl, makes salts called chlorides. Sulfuric acid, H₂SO₄, makes sulfates. Nitric acid, HNO₃, makes nitrates. Ethanoic acid, the acid in vinegar, makes ethanoates. So magnesium and hydrochloric acid make magnesium chloride; copper oxide and sulfuric acid make copper sulfate; and sodium hydroxide and nitric acid make sodium nitrate. To write the formula of a salt, use the charges of its ions, as you learned in chapter 8: the charges must cancel to zero. Chloride is Cl⁻, sulfate SO₄²⁻ and nitrate NO₃⁻. Magnesium ions are Mg²⁺, so magnesium chloride is MgCl₂, magnesium sulfate is MgSO₄ and magnesium nitrate is Mg(NO₃)₂, with a bracket because two whole nitrate ions are needed.",
+              "board": [
+                "SALT = the hydrogen of an acid replaced by a metal (or ammonium, NH₄⁺)",
+                "Name: METAL first + a name from the ACID",
+                "hydrochloric acid → chlorides (Cl⁻)    sulfuric acid → sulfates (SO₄²⁻)",
+                "nitric acid → nitrates (NO₃⁻)          ethanoic acid → ethanoates",
+                "Mg²⁺:  MgCl₂,  MgSO₄,  Mg(NO₃)₂   (charges cancel to zero)"
+              ],
+              "check": {
+                "question": "Which salt is made when zinc oxide reacts with nitric acid?",
+                "options": [
+                  "Zinc nitrate",
+                  "Zinc sulfate",
+                  "Zinc chloride"
+                ],
+                "answer": 0,
+                "explain": "The metal gives the first part of the name, zinc, and nitric acid gives the second part, nitrate."
+              }
+            },
+            {
+              "heading": "Acids and metals",
+              "text": "Many metals react with dilute acids to make a salt and hydrogen: metal + acid → salt + hydrogen. Magnesium fizzes quickly in dilute hydrochloric acid: Mg(s) + 2HCl(aq) → MgCl₂(aq) + H₂(g). Zinc reacts steadily with dilute sulfuric acid: Zn(s) + H₂SO₄(aq) → ZnSO₄(aq) + H₂(g). Iron reacts slowly, and copper, silver and gold do not react at all, because they are less reactive than hydrogen, as lesson 3 will explain. Count the atoms in the magnesium equation: on the left 1 Mg, 2 H and 2 Cl; on the right 1 Mg and 2 Cl in MgCl₂, and 2 H in H₂. The hydrogen gas is tested by a teacher with a lighted splint, which burns it with a squeaky pop. Very reactive metals, such as sodium and potassium, react with acids so violently that they are never put into acids, even in a school laboratory. These reactions use acids and give off a gas that burns, so they are teacher's demonstrations only, or videos from a school, university or science museum. In ionic terms, the metal atoms lose electrons and become positive ions, and the hydrogen ions gain electrons and become hydrogen gas.",
+              "board": [
+                "metal + acid → salt + hydrogen",
+                "Mg(s) + 2HCl(aq) → MgCl₂(aq) + H₂(g)      Mg 1|1  H 2|2  Cl 2|2 ✓",
+                "Zn(s) + H₂SO₄(aq) → ZnSO₄(aq) + H₂(g)",
+                "Magnesium fast > zinc steady > iron slow > copper, silver, gold: no reaction",
+                "Test for hydrogen: a lighted splint → squeaky pop (teacher only)",
+                "Never: sodium or potassium in acid, even in a laboratory"
+              ],
+              "check": {
+                "question": "What are the products when zinc reacts with dilute hydrochloric acid?",
+                "options": [
+                  "Zinc chloride and hydrogen",
+                  "Zinc chloride and water",
+                  "Zinc oxide and hydrogen"
+                ],
+                "answer": 0,
+                "explain": "metal + acid → salt + hydrogen. Hydrochloric acid makes chlorides, so the salt is zinc chloride: Zn + 2HCl → ZnCl₂ + H₂."
+              }
+            },
+            {
+              "heading": "Acids with bases and carbonates",
+              "text": "Acids react with bases, which are metal oxides and metal hydroxides, to make a salt and water: acid + base → salt + water. With an oxide: CuO(s) + H₂SO₄(aq) → CuSO₄(aq) + H₂O(l); the black copper oxide disappears and the solution turns blue. With a hydroxide: Ca(OH)₂(aq) + 2HCl(aq) → CaCl₂(aq) + 2H₂O(l). Acids react with carbonates to make a salt, water and carbon dioxide: acid + carbonate → salt + water + carbon dioxide. Marble chips are calcium carbonate: CaCO₃(s) + 2HCl(aq) → CaCl₂(aq) + H₂O(l) + CO₂(g). The fizzing gas turns limewater milky. Sodium carbonate gives Na₂CO₃(aq) + 2HCl(aq) → 2NaCl(aq) + H₂O(l) + CO₂(g). Hydrogencarbonates react in the same way, and this is the reaction you see when bicarbonate of soda fizzes in vinegar: NaHCO₃(s) + CH₃COOH(aq) → CH₃COONa(aq) + H₂O(l) + CO₂(g), making the salt sodium ethanoate. That is the only acid reaction in this book you do yourself, because vinegar is a weak and dilute acid and bicarbonate of soda is a mild base; all the others are teacher's demonstrations only.",
+              "board": [
+                "acid + base (metal oxide or hydroxide) → salt + water",
+                "CuO(s) + H₂SO₄(aq) → CuSO₄(aq) + H₂O(l)      Ca(OH)₂ + 2HCl → CaCl₂ + 2H₂O",
+                "acid + carbonate → salt + water + carbon dioxide",
+                "CaCO₃(s) + 2HCl(aq) → CaCl₂(aq) + H₂O(l) + CO₂(g)",
+                "NaHCO₃ + CH₃COOH → CH₃COONa + H₂O + CO₂   (bicarbonate of soda + vinegar → sodium ethanoate)",
+                "Vinegar + bicarbonate of soda in an open cup: the only one you do. All others: teacher only."
+              ],
+              "check": {
+                "question": "Which products are made when sodium carbonate reacts with sulfuric acid?",
+                "options": [
+                  "Sodium sulfate, water and carbon dioxide",
+                  "Sodium sulfate, hydrogen and carbon dioxide",
+                  "Sodium oxide, water and sulfur dioxide"
+                ],
+                "answer": 0,
+                "explain": "acid + carbonate → salt + water + carbon dioxide. Sulfuric acid makes sulfates, and no hydrogen is made: Na₂CO₃ + H₂SO₄ → Na₂SO₄ + H₂O + CO₂."
+              }
+            },
+            {
+              "heading": "A pure, dry salt from an insoluble base",
+              "text": "To make a pure, dry sample of a soluble salt such as copper sulfate, chemists use an insoluble base, here copper oxide, and follow these stages. This is a teacher's demonstration, because it uses sulfuric acid and heating. First, the teacher warms some dilute sulfuric acid gently. Second, black copper oxide powder is added a little at a time, stirring, until some stays undissolved at the bottom. This means the base is in excess: all the acid has reacted, so no acid is left in the product. Third, the mixture is filtered to remove the extra copper oxide; the filtrate is a blue solution of copper sulfate. Fourth, the solution is heated gently in an evaporating basin to drive off some of the water, until it is saturated, the crystallisation point you met in chapter 9 of the 12-14 book. Fifth, it is left to cool slowly, and blue crystals of copper sulfate form. Last, the crystals are filtered off and dried between pieces of filter paper. The same method works with a metal or a carbonate in place of the oxide, as long as it is insoluble, so that the extra can be filtered off.",
+              "board": [
+                "Pure, dry copper sulfate (teacher's demonstration):",
+                "warm dilute sulfuric acid gently",
+                "add copper oxide until some stays undissolved → base in EXCESS, no acid left",
+                "filter off the extra copper oxide → blue copper sulfate solution",
+                "evaporate some water → saturated → cool slowly → crystals",
+                "filter off the crystals → dry them between filter papers"
+              ],
+              "check": {
+                "question": "Why is copper oxide added until some stays undissolved?",
+                "options": [
+                  "So that all the acid reacts and none is left in the salt",
+                  "So that the solution becomes more acidic",
+                  "So that the crystals form faster when it cools"
+                ],
+                "answer": 0,
+                "explain": "Adding the base in excess makes sure every bit of acid reacts. The extra solid is easy to remove by filtering, so the salt solution is pure."
+              }
+            },
+            {
+              "heading": "Titration: when the base dissolves",
+              "text": "If the base is an alkali, such as sodium hydroxide, the excess method does not work: extra alkali dissolves too, so it cannot be filtered off. Instead, chemists find the exact volume of acid that neutralises a measured volume of alkali. This is a titration, and it is done by a teacher or a trained person in a laboratory. A pipette measures exactly 25.0 cm³ of the alkali into a conical flask, and a few drops of an indicator are added. Universal indicator is not used, because its colour changes gradually; a single indicator with one sharp colour change is used, such as phenolphthalein, which is pink in alkali and colourless in acid. Acid is added from a burette, a long tube with a tap and a scale, slowly and with swirling, then drop by drop near the end. The end point is reached when the colour just changes. The burette reading at the start is taken from the reading at the end to give the titre, the volume of acid used. The titration is repeated until two titres are concordant, within 0.10 cm³ of each other, and their mean is used. To make the salt, the same volumes are mixed without the indicator, and the solution is crystallised.",
+              "board": [
+                "TITRATION: for an alkali (the extra would dissolve, so it cannot be filtered off)",
+                "pipette: exactly 25.0 cm³ of alkali → conical flask + a few drops of indicator",
+                "burette: add acid slowly, then drop by drop, swirling → END POINT (colour just changes)",
+                "titre = final reading − first reading",
+                "Repeat until two titres are CONCORDANT (within 0.10 cm³); use their MEAN",
+                "Then mix the same volumes with no indicator → crystallise the salt"
+              ],
+              "check": {
+                "question": "Why is the excess-base method not used to make sodium chloride from sodium hydroxide?",
+                "options": [
+                  "Sodium hydroxide dissolves, so any extra cannot be filtered off",
+                  "Sodium hydroxide does not react with hydrochloric acid",
+                  "Sodium chloride does not form crystals when it is cooled"
+                ],
+                "answer": 0,
+                "explain": "Extra insoluble base can be filtered off, but extra alkali stays dissolved and would make the salt impure. A titration finds the exact amounts instead."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Write the word equation and the balanced symbol equation for zinc reacting with hydrochloric acid.",
+              "steps": [
+                "metal + acid → salt + hydrogen; hydrochloric acid makes chlorides.",
+                "Word equation: zinc + hydrochloric acid → zinc chloride + hydrogen.",
+                "Zinc ions are Zn²⁺ and chloride ions Cl⁻, so zinc chloride is ZnCl₂.",
+                "Zn + HCl → ZnCl₂ + H₂ has 2 Cl on the right, so put 2 in front of HCl: Zn + 2HCl → ZnCl₂ + H₂.",
+                "Check: Zn 1 = 1, H 2 = 2, Cl 2 = 2."
+              ],
+              "answer": "zinc + hydrochloric acid → zinc chloride + hydrogen; Zn(s) + 2HCl(aq) → ZnCl₂(aq) + H₂(g)"
+            },
+            {
+              "problem": "A teacher wants to make pure, dry crystals of magnesium sulfate. Choose an acid and a second reactant, write the equation, and explain how the teacher will remove the extra second reactant.",
+              "steps": [
+                "Sulfates come from sulfuric acid.",
+                "Magnesium oxide is an insoluble base, so it can be added in excess and filtered off.",
+                "MgO(s) + H₂SO₄(aq) → MgSO₄(aq) + H₂O(l). Check: Mg 1 = 1, S 1 = 1, H 2 = 2, O 5 = 5.",
+                "Add magnesium oxide until some stays undissolved, then filter off the extra, evaporate some water, and cool to crystallise."
+              ],
+              "answer": "Sulfuric acid and magnesium oxide (magnesium carbonate would also work): MgO + H₂SO₄ → MgSO₄ + H₂O; the extra oxide is filtered off."
+            },
+            {
+              "problem": "Example results: in a teacher's titration, the rough titre was 21.6 cm³. The next three titres were 21.15 cm³, 21.45 cm³ and 21.05 cm³. Which titres are concordant, and what is the mean titre?",
+              "steps": [
+                "The rough titre is only a guide and is not used in the mean.",
+                "Compare the others: 21.15 and 21.05 differ by 0.10 cm³, so they are concordant. 21.45 differs from both by more than 0.10 cm³.",
+                "Mean = (21.15 + 21.05) ÷ 2 = 42.20 ÷ 2 = 21.10 cm³."
+              ],
+              "answer": "21.15 cm³ and 21.05 cm³ are concordant; the mean titre is 21.10 cm³."
+            }
+          ],
+          "together": [
+            {
+              "question": "Which pair of reactants would NOT be a good choice for making copper sulfate crystals?",
+              "options": [
+                "Copper metal and dilute sulfuric acid",
+                "Copper oxide and dilute sulfuric acid",
+                "Copper carbonate and dilute sulfuric acid"
+              ],
+              "answer": 0,
+              "explain": "Copper is less reactive than hydrogen, so it does not react with dilute acids. Copper oxide and copper carbonate are insoluble bases that react with the acid and can be added in excess."
+            },
+            {
+              "question": "Write the balanced equation for calcium carbonate reacting with nitric acid. Which is correct?",
+              "options": [
+                "CaCO₃ + 2HNO₃ → Ca(NO₃)₂ + H₂O + CO₂",
+                "CaCO₃ + HNO₃ → CaNO₃ + H₂O + CO₂",
+                "CaCO₃ + 2HNO₃ → Ca(NO₃)₂ + H₂"
+              ],
+              "answer": 0,
+              "explain": "Ca²⁺ needs two NO₃⁻ ions, so calcium nitrate is Ca(NO₃)₂, and two HNO₃ are needed. A carbonate gives water and carbon dioxide, not hydrogen. Check: Ca 1, C 1, H 2, N 2, O 9 on each side."
+            }
+          ],
+          "practice": [
+            {
+              "question": "Which acid makes salts called sulfates?",
+              "options": [
+                "Sulfuric acid",
+                "Hydrochloric acid",
+                "Nitric acid"
+              ],
+              "answer": 0,
+              "explain": "Sulfuric acid, H₂SO₄, makes sulfates. Hydrochloric acid makes chlorides and nitric acid makes nitrates."
+            },
+            {
+              "question": "What are the products of an acid reacting with a metal oxide?",
+              "options": [
+                "A salt and water",
+                "A salt and hydrogen",
+                "A salt, water and carbon dioxide"
+              ],
+              "answer": 0,
+              "explain": "A metal oxide is a base: acid + base → salt + water. Hydrogen comes from metals, and carbon dioxide from carbonates."
+            },
+            {
+              "question": "What is the formula of magnesium chloride?",
+              "options": [
+                "MgCl₂",
+                "MgCl",
+                "Mg₂Cl"
+              ],
+              "answer": 0,
+              "explain": "Mg²⁺ has a charge of 2+, and each Cl⁻ has 1−, so two chloride ions are needed to cancel the charge."
+            },
+            {
+              "question": "A gas from an acid reaction turns limewater milky. What did the acid react with?",
+              "options": [
+                "A carbonate",
+                "A metal",
+                "A metal hydroxide"
+              ],
+              "answer": 0,
+              "explain": "Limewater turning milky shows carbon dioxide, which only the carbonate reaction makes. A metal gives hydrogen, and a hydroxide gives only a salt and water."
+            },
+            {
+              "question": "In making copper sulfate crystals, what is removed by filtering after the reaction?",
+              "options": [
+                "The extra copper oxide that did not react",
+                "The copper sulfate that has dissolved",
+                "The water made in the reaction"
+              ],
+              "answer": 0,
+              "explain": "The copper oxide was added in excess, so some is left over as a solid. Filtering removes it; the copper sulfate is dissolved and passes through."
+            },
+            {
+              "question": "Why is a single indicator such as phenolphthalein used in a titration instead of universal indicator?",
+              "options": [
+                "It changes colour sharply at one point, so the end point is clear",
+                "It is the only indicator that works in acids",
+                "It reacts with the alkali and makes the salt purer"
+              ],
+              "answer": 0,
+              "explain": "Universal indicator changes colour gradually through many shades, so it is hard to see the exact end point. A single indicator changes sharply."
+            },
+            {
+              "question": "Balance: Al + HCl → AlCl₃ + H₂. Which is correct?",
+              "options": [
+                "2Al + 6HCl → 2AlCl₃ + 3H₂",
+                "Al + 3HCl → AlCl₃ + H₂",
+                "2Al + 3HCl → 2AlCl₃ + 3H₂"
+              ],
+              "answer": 0,
+              "explain": "Left: 2 Al, 6 H, 6 Cl. Right: 2 Al, 2 × 3 = 6 Cl, 3 × 2 = 6 H. The others leave the hydrogen or the chlorine unbalanced."
+            },
+            {
+              "question": "Example results: titres of 18.40, 18.10, 18.30 and 18.80 cm³ (no rough titre). Which mean titre should be used?",
+              "options": [
+                "18.35 cm³, the mean of 18.40 and 18.30",
+                "18.40 cm³, the mean of all four titres",
+                "18.25 cm³, the mean of 18.40 and 18.10"
+              ],
+              "answer": 0,
+              "explain": "Only 18.40 and 18.30 are within 0.10 cm³ of each other. Their mean is 36.70 ÷ 2 = 18.35 cm³. 18.10 and 18.80 are not concordant with them, so they are left out."
+            }
+          ],
+          "remember": [
+            "Hydrochloric acid makes chlorides, sulfuric acid sulfates, nitric acid nitrates.",
+            "metal + acid → salt + hydrogen;  acid + base → salt + water;  acid + carbonate → salt + water + carbon dioxide.",
+            "With an insoluble base: add it in excess, filter, evaporate to crystallisation point, cool, filter and dry the crystals.",
+            "With an alkali: titrate to find the exact volumes, then mix them without indicator and crystallise.",
+            "Concordant titres are within 0.10 cm³; use their mean.",
+            "Every acid reaction except vinegar with bicarbonate of soda is a teacher's demonstration only."
+          ],
+          "activity": {
+            "title": "Neutralise vinegar a spoon at a time",
+            "materials": [
+              "red cabbage indicator, made by the adult as in lesson 1 and completely cool",
+              "3 wide plastic cups with no lids, on a tray",
+              "white vinegar and a tablespoon to measure it",
+              "bicarbonate of soda solution made by the adult (2 level teaspoons stirred into 2 cups of cold water)",
+              "a teaspoon for adding the solution and a spoon for stirring",
+              "a cloth, glasses or safety glasses if you have them, and paper and a pencil for a table"
+            ],
+            "steps": [
+              "With the adult beside you, put 1 tablespoon of vinegar and 2 tablespoons of cabbage indicator into a cup. Note its colour.",
+              "Add bicarbonate of soda solution one level teaspoon at a time, stirring gently after each and counting the spoons. Keep your face back while it fizzes.",
+              "Stop as soon as the colour turns from pink to purple and stays purple after stirring. This is your end point. Write down the number of teaspoons.",
+              "Repeat with the second and third cups, measuring in the same way. Example results: 7, 8 and 7 teaspoons; yours may differ.",
+              "Decide which results agree closely, like concordant titres, and find their mean. Then write the word equation: sodium hydrogencarbonate + ethanoic acid → sodium ethanoate + water + carbon dioxide, and name the salt.",
+              "Say why a teacher's burette, which measures to 0.05 cm³, gives a better result than a teaspoon."
+            ],
+            "safety": "In science we never taste anything, so do not taste the indicator, the vinegar, the bicarbonate of soda solution or the mixtures, and do not try to dry out the salt. Only the adult handles the hot water when making the indicator, and it must be completely cool before use. Use only vinegar, bicarbonate of soda solution and water: never cleaning products, bleach or anything from the bathroom. Use only open, wide cups on a tray, never a bottle, a jar with a lid or a balloon, because the gas must escape. Keep your face back and wear glasses if you have them; if anything splashes into the eyes, rinse with plenty of clean water and tell the adult. Pour everything down the sink with running water and wipe up spills."
+          },
+          "tutor": {
+            "prepare": "Red cabbage indicator made as in lesson 1 and completely cool; bicarbonate of soda solution (2 level teaspoons in 2 cups of cold water); 3 wide plastic cups, vinegar, a tablespoon, teaspoons, a tray and a cloth. Read the pages first (10 minutes).",
+            "steps": [
+              "Ask the warm-up question, then read the hook. Ask: Which salts can you name already?",
+              "Read page 1. Do: give three pairs (copper oxide and nitric acid, zinc and hydrochloric acid, sodium hydroxide and sulfuric acid) and ask for each salt's name.",
+              "Read page 2. Ask: Why does copper not react with dilute acid? Why is sodium never put in acid?",
+              "Read page 3. Do: write the three general equations on paper and keep them in view for the practice.",
+              "Read page 4. Ask: Why is the copper oxide added in excess? What would be wrong if it were not?",
+              "Read page 5, then do the activity together as a kitchen version of a titration. Stay beside the student the whole time.",
+              "Work through the examples and the together questions, then let the student do the practice alone."
+            ],
+            "mistakes": [
+              "Giving hydrogen as a product of an acid with a base or a carbonate: only metals give hydrogen.",
+              "Forgetting carbon dioxide in the carbonate reaction.",
+              "Writing salt formulae without cancelling the charges: magnesium nitrate is Mg(NO₃)₂, not MgNO₃.",
+              "Thinking the excess base is added to speed things up: it is added so that no acid is left in the salt.",
+              "Including the rough titre or a titre that does not agree in the mean."
+            ],
+            "ifStuck": "Make three cards, one for each general equation, and for each reaction ask: is the second reactant a metal, a base or a carbonate? Pick the card, then fill in the salt's name from the acid.",
+            "stretch": "Ask: Example results: 25.0 cm³ of sodium hydroxide solution needs a mean titre of 20.0 cm³ of hydrochloric acid containing 0.100 mol of HCl in every 1000 cm³. How many moles of HCl were used, and how many moles of NaOH were in the flask? (20.0 ÷ 1000 × 0.100 = 0.00200 mol of HCl. HCl + NaOH → NaCl + H₂O is 1 : 1, so also 0.00200 mol of NaOH.)"
+          }
+        },
+        {
+          "id": "sc-1517-c10-l3",
+          "title": "The reactivity series and displacement",
+          "minutes": 45,
+          "goal": "By the end you can explain the reactivity series by how easily metals lose electrons, use evidence from water, acids and displacement to order metals, and write ionic equations and half equations for displacement reactions.",
+          "hook": "On some railways, rails are joined by a reaction so hot that it makes molten iron: aluminium powder takes the oxygen from iron oxide. In a school laboratory, a strip of zinc dipped in blue copper sulfate solution grows a brown coat of copper in a few minutes. Both are displacement reactions, and both happen for the same reason: one element holds on to its electrons less tightly than the other.",
+          "warmUp": {
+            "question": "In chapter 8 you saw that group 1 metals get more reactive down the group. Why does potassium lose its outer electron more easily than sodium?",
+            "options": [
+              "Its outer electron is further from the nucleus, so it is held less strongly",
+              "It has fewer protons, so its nucleus pulls the electron less",
+              "Its outer shell is full, so the electron is pushed out"
+            ],
+            "answer": 0,
+            "explain": "Potassium has one more shell than sodium, so its outer electron is further from the nucleus and more shielded by the inner electrons. It is attracted less strongly and is lost more easily."
+          },
+          "pages": [
+            {
+              "heading": "The reactivity series, with carbon and hydrogen",
+              "text": "In the 12-14 book you met the reactivity series, a list of metals in order of how strongly they react. Chemists also place two non-metals, carbon and hydrogen, in the list, because they help to predict two important things: which metals can be extracted using carbon (lesson 4) and which metals react with dilute acids. Here is the series, most reactive first: potassium, sodium, lithium, calcium, magnesium, aluminium, carbon, zinc, iron, hydrogen, copper, silver, gold. Metals above hydrogen react with dilute acids to give hydrogen gas; metals below hydrogen, such as copper, silver and gold, do not. Metals below carbon can be extracted from their oxides by heating with carbon; metals above carbon cannot. The series is not a list to learn by heart and forget. Every place in it comes from experiments and is explained by one idea, how easily a metal's atoms lose their outer electrons, which is the subject of page 2. Once you understand that idea, you can predict reactions you have never seen.",
+              "board": [
+                "potassium K  >  sodium Na  >  lithium Li  >  calcium Ca  >  magnesium Mg  >  aluminium Al",
+                ">  CARBON C  >  zinc Zn  >  iron Fe  >  HYDROGEN H  >  copper Cu  >  silver Ag  >  gold Au",
+                "Above hydrogen: react with dilute acids → hydrogen.   Below hydrogen: no reaction.",
+                "Below carbon: extracted by heating the oxide with carbon (lesson 4)",
+                "Above carbon: extracted by electrolysis (lesson 5)"
+              ],
+              "check": {
+                "question": "Using the series, which metal will NOT react with dilute hydrochloric acid?",
+                "options": [
+                  "Silver",
+                  "Zinc",
+                  "Iron"
+                ],
+                "answer": 0,
+                "explain": "Silver is below hydrogen in the reactivity series, so it cannot release hydrogen from an acid. Zinc and iron are above hydrogen."
+              }
+            },
+            {
+              "heading": "Why: losing electrons",
+              "text": "When metals react, their atoms lose their outer electrons and become positive ions. Sodium forms Na⁺, magnesium Mg²⁺ and aluminium Al³⁺, as you saw in chapter 8. The reactivity of a metal is a measure of how easily its atoms lose those electrons. The easier it is, the more reactive the metal. Potassium is at the top because its single outer electron is far from the nucleus and shielded by inner shells, so it is lost very easily. Gold is at the bottom because its atoms hold on to their electrons very strongly. So the reactivity series is really a list of how easily each metal forms positive ions. Losing electrons is a kind of oxidation. You already know oxidation as gaining oxygen; chemists use the word more widely, for any loss of electrons. When magnesium burns in oxygen, each magnesium atom loses two electrons to become Mg²⁺, and each oxygen atom gains two electrons to become O²⁻. Gaining electrons is called reduction. You will use both meanings of oxidation and reduction in lesson 4.",
+              "board": [
+                "Metals react by LOSING outer electrons → POSITIVE ions:  Na → Na⁺,  Mg → Mg²⁺,  Al → Al³⁺",
+                "Reactivity = how EASILY a metal's atoms lose electrons",
+                "Top (potassium): outer electron far from the nucleus, lost very easily",
+                "Bottom (gold): electrons held very strongly",
+                "OXIDATION = loss of electrons;   REDUCTION = gain of electrons"
+              ],
+              "check": {
+                "question": "Why is magnesium more reactive than copper?",
+                "options": [
+                  "Magnesium atoms lose their outer electrons more easily than copper atoms",
+                  "Magnesium atoms gain electrons more easily than copper atoms",
+                  "Magnesium atoms have more protons than copper atoms"
+                ],
+                "answer": 0,
+                "explain": "Reactivity depends on how easily a metal forms positive ions by losing electrons. Magnesium does this more easily, so it is higher in the series. Copper actually has more protons (29) than magnesium (12)."
+              }
+            },
+            {
+              "heading": "Evidence from water and acids",
+              "text": "The order of the series comes from experiments, which are teacher's demonstrations or videos from a school, university or science museum, because they use very reactive metals, acids or steam. Potassium, sodium and lithium react with cold water, giving a metal hydroxide and hydrogen: 2Na(s) + 2H₂O(l) → 2NaOH(aq) + H₂(g). Potassium reacts most violently, then sodium, then lithium. Calcium reacts steadily with cold water: Ca(s) + 2H₂O(l) → Ca(OH)₂(aq) + H₂(g). Magnesium reacts only very slowly with cold water, but quickly when it is heated in steam, giving magnesium oxide instead of the hydroxide: Mg(s) + H₂O(g) → MgO(s) + H₂(g). Zinc and iron react with steam, but more slowly. Copper does not react with water or steam. With dilute acids, the speed of fizzing gives the same order for the middle of the series: magnesium fast, zinc steady, iron slow, copper not at all. Aluminium seems slow at first, because its surface is covered by a thin, tough layer of aluminium oxide; once this is removed, aluminium reacts faster than zinc. A fair comparison uses pieces of the same size and the same acid at the same concentration and temperature.",
+              "board": [
+                "Cold water: 2Na + 2H₂O → 2NaOH + H₂   (K most violent > Na > Li)",
+                "Ca + 2H₂O → Ca(OH)₂ + H₂   (steady)",
+                "Magnesium: very slow in cold water;  in steam: Mg + H₂O → MgO + H₂",
+                "Zinc, iron: react with steam, more slowly.  Copper: no reaction",
+                "Dilute acid: Mg fast > Zn steady > Fe slow > Cu none",
+                "Aluminium: an oxide layer slows it at first.  Teacher's demonstrations or videos only."
+              ],
+              "check": {
+                "question": "Magnesium reacts with steam to make magnesium oxide and hydrogen. Which is the balanced equation?",
+                "options": [
+                  "Mg + H₂O → MgO + H₂",
+                  "Mg + 2H₂O → Mg(OH)₂ + H₂O",
+                  "2Mg + H₂O → 2MgO + H₂"
+                ],
+                "answer": 0,
+                "explain": "Mg + H₂O → MgO + H₂ has 1 Mg, 2 H and 1 O on each side. With steam, magnesium makes the oxide, not the hydroxide."
+              }
+            },
+            {
+              "heading": "Displacement: electrons on the move",
+              "text": "A more reactive metal displaces a less reactive metal from a solution of its compound. When a teacher puts magnesium ribbon into blue copper sulfate solution, the ribbon gets a brown coat of copper, the blue colour fades, and the mixture gets warm: Mg(s) + CuSO₄(aq) → MgSO₄(aq) + Cu(s). Look at what the ions do. The sulfate ions, SO₄²⁻, are the same before and after: they are spectator ions. So the ionic equation leaves them out: Mg(s) + Cu²⁺(aq) → Mg²⁺(aq) + Cu(s). Magnesium atoms have lost electrons and copper ions have gained them. Two half equations show each change on its own: Mg → Mg²⁺ + 2e⁻ (oxidation, a loss of electrons) and Cu²⁺ + 2e⁻ → Cu (reduction, a gain of electrons). The two happen together, so a displacement is a redox reaction, short for reduction and oxidation. Many English-speaking students remember this with the letters OIL RIG: Oxidation Is Loss, Reduction Is Gain, of electrons. These are English initials; in any language, the idea to remember is that losing electrons is oxidation and gaining them is reduction. The more reactive metal is always the one that is oxidised.",
+              "board": [
+                "Mg(s) + CuSO₄(aq) → MgSO₄(aq) + Cu(s)    (SO₄²⁻ is a spectator ion)",
+                "Ionic equation: Mg(s) + Cu²⁺(aq) → Mg²⁺(aq) + Cu(s)",
+                "Half equations:  Mg → Mg²⁺ + 2e⁻   OXIDATION (loss of electrons)",
+                "                 Cu²⁺ + 2e⁻ → Cu   REDUCTION (gain of electrons)",
+                "REDOX = reduction and oxidation together",
+                "OIL RIG (English initials): Oxidation Is Loss, Reduction Is Gain of electrons"
+              ],
+              "check": {
+                "question": "In Zn(s) + Cu²⁺(aq) → Zn²⁺(aq) + Cu(s), which species is oxidised?",
+                "options": [
+                  "Zinc atoms, because they lose electrons",
+                  "Copper ions, because they lose electrons",
+                  "Zinc atoms, because they gain electrons"
+                ],
+                "answer": 0,
+                "explain": "Zn → Zn²⁺ + 2e⁻: zinc loses two electrons, so it is oxidised. Copper ions gain the two electrons, so they are reduced."
+              }
+            },
+            {
+              "heading": "Ordering metals from displacement results",
+              "text": "Displacement results can put metals in order without any water or acid. A teacher puts small pieces of several metals into solutions of the other metals' compounds, for example in the dips of a spotting tile, and records a tick where a coating appears or a colour changes, and a cross where nothing happens. The metal that displaces the most others is the most reactive. A metal never displaces itself, so those squares are left empty. Here are example results, not real measurements. Magnesium displaced zinc, iron and copper. Zinc displaced iron and copper. Iron displaced only copper. Copper displaced none. So the order is magnesium, zinc, iron, copper. Displacement reactions are exothermic, and this gives a second method. The teacher adds the same mass of each metal powder to the same volume of copper sulfate solution in a foam cup and measures the temperature rise. Example results: magnesium +12 °C, zinc +6 °C, iron +3 °C, copper 0 °C. The further apart two metals are in the series, the more energy is given out and the bigger the rise. The same idea works for non-metals: in chapter 8 you saw chlorine displace bromide and iodide ions, because chlorine is the more reactive halogen.",
+              "board": [
+                "Example results (tick = displacement, cross = no reaction):",
+                "magnesium: displaces Zn, Fe, Cu  ✓✓✓      zinc: displaces Fe, Cu  ✓✓",
+                "iron: displaces Cu  ✓                      copper: displaces none",
+                "→ order: magnesium > zinc > iron > copper",
+                "Temperature rise in copper sulfate (example): Mg +12 °C, Zn +6 °C, Fe +3 °C, Cu 0 °C",
+                "Further apart in the series → more energy → bigger temperature rise"
+              ],
+              "check": {
+                "question": "Example results: metal W displaces X and Y; X displaces Y only; Y displaces neither. What is the order, most reactive first?",
+                "options": [
+                  "W, X, Y",
+                  "Y, X, W",
+                  "X, W, Y"
+                ],
+                "answer": 0,
+                "explain": "W displaces both others, so it is the most reactive. X displaces only Y, so it is in the middle. Y displaces neither, so it is the least reactive."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A teacher drops a small piece of each of three metals into cold water. Metal A fizzes and moves about on the surface. Metal B gives a few bubbles slowly. Metal C does nothing, even in steam. Put them in order and suggest which metals they could be.",
+              "steps": [
+                "The faster the reaction with water, the more reactive the metal.",
+                "A reacts strongly with cold water, so it is near the top, such as sodium or lithium.",
+                "B reacts slowly with cold water, so it is lower, such as calcium or magnesium; the bubbles are slow, so magnesium fits best.",
+                "C does not react even with steam, so it is very low, such as copper."
+              ],
+              "answer": "A, B, C (for example sodium, magnesium, copper)."
+            },
+            {
+              "problem": "Write the full equation, the ionic equation and the two half equations for zinc reacting with copper sulfate solution, and say which is oxidised and which is reduced.",
+              "steps": [
+                "Full equation: Zn(s) + CuSO₄(aq) → ZnSO₄(aq) + Cu(s).",
+                "SO₄²⁻ is a spectator ion, so the ionic equation is Zn(s) + Cu²⁺(aq) → Zn²⁺(aq) + Cu(s).",
+                "Zinc loses two electrons: Zn → Zn²⁺ + 2e⁻, so zinc is oxidised.",
+                "Copper ions gain two electrons: Cu²⁺ + 2e⁻ → Cu, so copper ions are reduced."
+              ],
+              "answer": "Zn + Cu²⁺ → Zn²⁺ + Cu; zinc is oxidised (Zn → Zn²⁺ + 2e⁻) and copper ions are reduced (Cu²⁺ + 2e⁻ → Cu)."
+            },
+            {
+              "problem": "Copper wire is put into colourless silver nitrate solution by a teacher. Silver crystals grow on the wire and the solution turns blue. Write the balanced full equation and the ionic equation. (Silver ions are Ag⁺, copper ions Cu²⁺, nitrate NO₃⁻.)",
+              "steps": [
+                "Copper is above silver, so it displaces it; the blue colour shows Cu²⁺ ions forming.",
+                "Copper nitrate is Cu(NO₃)₂, so two silver nitrates are needed: Cu(s) + 2AgNO₃(aq) → Cu(NO₃)₂(aq) + 2Ag(s).",
+                "Leave out the spectator nitrate ions: Cu(s) + 2Ag⁺(aq) → Cu²⁺(aq) + 2Ag(s).",
+                "Check the charges: left 2 × (1+) = 2+, right 2+. One copper atom loses 2 electrons, and 2 silver ions gain 1 each."
+              ],
+              "answer": "Cu + 2AgNO₃ → Cu(NO₃)₂ + 2Ag; ionic: Cu + 2Ag⁺ → Cu²⁺ + 2Ag."
+            }
+          ],
+          "together": [
+            {
+              "question": "Iron is put into zinc sulfate solution. What happens, and why?",
+              "options": [
+                "Nothing, because iron is less reactive than zinc",
+                "Zinc is displaced, because iron is more reactive than zinc",
+                "Hydrogen is given off, because iron is above hydrogen"
+              ],
+              "answer": 0,
+              "explain": "Iron is below zinc in the reactivity series, so it cannot take zinc's place. Iron loses electrons less easily than zinc does."
+            },
+            {
+              "question": "Example results: in copper sulfate solution, metal P gives a temperature rise of 9 °C and metal Q gives 4 °C, in the same conditions. What can you conclude?",
+              "options": [
+                "P is more reactive than Q",
+                "Q is more reactive than P",
+                "P and Q are both less reactive than copper"
+              ],
+              "answer": 0,
+              "explain": "Both displaced copper, so both are above it. The bigger temperature rise shows that P is further above copper than Q, so P is more reactive."
+            }
+          ],
+          "practice": [
+            {
+              "question": "Where is carbon placed in the reactivity series?",
+              "options": [
+                "Between aluminium and zinc",
+                "Between iron and copper",
+                "Above potassium"
+              ],
+              "answer": 0,
+              "explain": "Carbon is placed between aluminium and zinc. Hydrogen is the one between iron and copper."
+            },
+            {
+              "question": "What happens to a metal atom when it reacts?",
+              "options": [
+                "It loses electrons and becomes a positive ion",
+                "It gains electrons and becomes a negative ion",
+                "It loses protons and becomes a new element"
+              ],
+              "answer": 0,
+              "explain": "Metals react by losing their outer electrons, forming positive ions such as Mg²⁺. The number of protons never changes in a reaction."
+            },
+            {
+              "question": "What is reduction, in terms of electrons?",
+              "options": [
+                "The gain of electrons",
+                "The loss of electrons",
+                "The sharing of electrons"
+              ],
+              "answer": 0,
+              "explain": "Reduction is gain of electrons and oxidation is loss. They always happen together in a redox reaction."
+            },
+            {
+              "question": "Which mixture will react?",
+              "options": [
+                "Zinc and iron sulfate solution",
+                "Copper and zinc sulfate solution",
+                "Silver and copper sulfate solution"
+              ],
+              "answer": 0,
+              "explain": "Zinc is above iron, so it displaces it. Copper is below zinc and silver is below copper, so those do not react."
+            },
+            {
+              "question": "Calcium reacts with cold water. What are the products?",
+              "options": [
+                "Calcium hydroxide and hydrogen",
+                "Calcium oxide and oxygen",
+                "Calcium hydroxide and oxygen"
+              ],
+              "answer": 0,
+              "explain": "Ca + 2H₂O → Ca(OH)₂ + H₂. Reactive metals with cold water give the metal hydroxide and hydrogen."
+            },
+            {
+              "question": "Which is the correct half equation for iron atoms forming Fe²⁺ ions?",
+              "options": [
+                "Fe → Fe²⁺ + 2e⁻",
+                "Fe + 2e⁻ → Fe²⁺",
+                "Fe²⁺ → Fe + 2e⁻"
+              ],
+              "answer": 0,
+              "explain": "An iron atom loses two electrons to become Fe²⁺, so the electrons appear on the right. Check the charges: left 0, right 2+ and 2−, total 0."
+            },
+            {
+              "question": "In Mg + CuSO₄ → MgSO₄ + Cu, why is the sulfate ion left out of the ionic equation?",
+              "options": [
+                "It does not change during the reaction: it is a spectator ion",
+                "It is destroyed in the reaction, so it cannot be written",
+                "It turns into copper, so it is shown as Cu"
+              ],
+              "answer": 0,
+              "explain": "The sulfate ions are in solution before and after, unchanged. An ionic equation shows only the particles that change."
+            },
+            {
+              "question": "Example results: metal R displaces copper and iron but not zinc. Between which two metals does R belong?",
+              "options": [
+                "Between zinc and iron",
+                "Between iron and copper",
+                "Above zinc"
+              ],
+              "answer": 0,
+              "explain": "R is more reactive than iron and copper, because it displaces them, but less reactive than zinc, which it cannot displace."
+            }
+          ],
+          "remember": [
+            "Reactivity series: K, Na, Li, Ca, Mg, Al, (C), Zn, Fe, (H), Cu, Ag, Au.",
+            "Reactivity is how easily a metal's atoms lose electrons to form positive ions.",
+            "Metals above hydrogen react with dilute acids; reactive metals react with water to give a hydroxide and hydrogen.",
+            "A more reactive metal displaces a less reactive one: Mg + Cu²⁺ → Mg²⁺ + Cu.",
+            "Oxidation is loss of electrons, reduction is gain; the more reactive metal is oxidised."
+          ],
+          "activity": {
+            "title": "Solve the displacement grid",
+            "materials": [
+              "paper, a ruler and a pencil",
+              "the example results below, or your own copy of them"
+            ],
+            "steps": [
+              "Draw a grid with 4 rows for the metals A, B, C and D and 4 columns for solutions of their compounds, A²⁺, B²⁺, C²⁺ and D²⁺. Shade the 4 squares where a metal meets its own ions.",
+              "Fill in these example results: metal A reacts with B²⁺ and D²⁺ but not C²⁺. Metal B reacts with none. Metal C reacts with A²⁺, B²⁺ and D²⁺. Metal D reacts with B²⁺ only.",
+              "Count the ticks in each row, and use them to put the four metals in order of reactivity, most reactive first.",
+              "Check your order: for every tick, the metal must be above the ion's metal; for every cross, it must be below.",
+              "Write the ionic equation and the two half equations for metal C with B²⁺ ions, and say which is oxidised and which is reduced.",
+              "Predict: if a fifth metal E reacts with D²⁺ and B²⁺ but not with A²⁺, where does E go?"
+            ],
+            "safety": "In science we never taste anything. This activity is on paper only: the displacement reactions are done only by a teacher in a laboratory, because the metal compounds are harmful. Never try them at home with coins, batteries or chemicals."
+          },
+          "tutor": {
+            "prepare": "Paper, a ruler and a pencil for the grid. Read the pages first (10 minutes). The answers to the activity: C, A, D, B; C + B²⁺ → C²⁺ + B, with C → C²⁺ + 2e⁻ (oxidation) and B²⁺ + 2e⁻ → B (reduction); E goes between A and D.",
+            "steps": [
+              "Ask the warm-up question, then read the hook. Ask: Which metal in the hook gives up its electrons more easily?",
+              "Read page 1. Ask: Why do chemists put carbon and hydrogen in a list of metals?",
+              "Read page 2. Say: The whole series comes from one idea. Ask: What is that idea?",
+              "Read page 3. Say: These reactions are teacher's demonstrations or videos only; we read about them or watch one from a school or science museum.",
+              "Read page 4. Do: write the two half equations for magnesium and copper ions on paper, and circle the electrons.",
+              "Read page 5, then do the activity together.",
+              "Work through the examples and the together questions, then let the student do the practice alone."
+            ],
+            "mistakes": [
+              "Learning the series without the reason: link every place to how easily the metal loses electrons.",
+              "Thinking a less reactive metal can displace a more reactive one.",
+              "Writing the electrons on the wrong side of a half equation: in oxidation they are lost, so they are on the right.",
+              "Leaving spectator ions in an ionic equation.",
+              "Mixing up the two meanings of oxidation: gain of oxygen and loss of electrons are both oxidation."
+            ],
+            "ifStuck": "Treat electrons like a ball in a game. The more reactive metal is the player who always lets go of the ball; the ion of the less reactive metal catches it. Whoever lets go is oxidised; whoever catches is reduced. Act out Mg + Cu²⁺ with two coins as the two electrons. Keep coins away from children under 5.",
+            "stretch": "Ask: Chlorine displaces iodine from potassium iodide solution: Cl₂ + 2I⁻ → 2Cl⁻ + I₂. Which is oxidised and which is reduced? (Iodide ions lose electrons, 2I⁻ → I₂ + 2e⁻, so they are oxidised; chlorine gains electrons, Cl₂ + 2e⁻ → 2Cl⁻, so it is reduced.)"
+          }
+        },
+        {
+          "id": "sc-1517-c10-l4",
+          "title": "Extracting metals and redox",
+          "minutes": 45,
+          "goal": "By the end you can explain how the method of extracting a metal depends on its place in the reactivity series, describe reduction with carbon and the blast furnace, and identify oxidation and reduction by oxygen and by electrons.",
+          "hook": "Almost every metal object around you, from a steel spoon to the copper in a phone charger, began as rock dug out of the ground. Only a few metals, such as gold, are found as the metal itself. For all the others, chemists have to pull the metal out of a compound, and the way they do it depends on one thing you already know: how reactive the metal is.",
+          "warmUp": {
+            "question": "In lesson 3 you placed carbon in the reactivity series. Which metal is BELOW carbon?",
+            "options": [
+              "Iron",
+              "Aluminium",
+              "Magnesium"
+            ],
+            "answer": 0,
+            "explain": "Carbon sits between aluminium and zinc, so zinc, iron and copper are below it. Aluminium and magnesium are above it."
+          },
+          "pages": [
+            {
+              "heading": "Ores",
+              "text": "Most metals are found in the Earth's crust as compounds, joined to oxygen, sulfur or other elements in minerals. A rock that contains enough of a metal or a metal compound to make extracting the metal worthwhile is called an ore. Haematite is an important iron ore, rich in iron(III) oxide, Fe₂O₃. Bauxite is the main ore of aluminium, rich in aluminium oxide, Al₂O₃. Some copper ores contain copper compounds with sulfur and iron. Whether a rock counts as an ore depends on how much metal it contains and on the price of the metal: a rock with only a little copper can become an ore if copper prices rise or a cheaper method is found. Gold, silver and sometimes copper are so unreactive that they can be found as the metal itself, called native metal, in rocks and river gravels. Getting a metal from its ore usually has several stages: mining the ore, concentrating it by removing much of the waste rock, extracting the metal by a chemical reaction, and then purifying it. The chemical stage is always a reduction, because the metal in a compound is present as positive ions that must gain electrons.",
+              "board": [
+                "ORE: a rock with enough metal or metal compound to make extraction worthwhile",
+                "Haematite: iron(III) oxide, Fe₂O₃      Bauxite: aluminium oxide, Al₂O₃",
+                "Native metals (found as the metal): gold, silver, sometimes copper",
+                "Stages: mine → concentrate → extract (a chemical reaction) → purify",
+                "Whether a rock is an ore depends on how much metal it holds AND on the metal's price"
+              ],
+              "check": {
+                "question": "Why can gold be found as the metal in rocks, while iron is found as compounds?",
+                "options": [
+                  "Gold is very unreactive, so it does not join with other elements",
+                  "Gold is more reactive than iron, so it pushes other elements away",
+                  "Gold has a higher melting point, so it stays solid in the ground"
+                ],
+                "answer": 0,
+                "explain": "Gold is near the bottom of the reactivity series, so it stays as the metal. Iron is more reactive and is found joined to oxygen and other elements."
+              }
+            },
+            {
+              "heading": "The method depends on reactivity",
+              "text": "The reactivity series tells chemists which method to use. Metals that are less reactive than carbon can be extracted by heating their oxides with carbon. Carbon takes the oxygen away from the metal, which is a displacement, like those in lesson 3. Zinc, iron, tin, lead and copper can be extracted in this way, and carbon is cheap, because it comes from coal as coke. Metals that are more reactive than carbon, such as potassium, sodium, calcium, magnesium and aluminium, hold on to the oxygen or other elements too strongly: carbon cannot take them away. These metals are extracted by electrolysis of a molten compound, which you will study in lesson 5. Electrolysis needs a large amount of electrical energy, which makes these metals more costly to extract. The very unreactive metals at the bottom, such as gold and silver, may need no chemical reaction at all, because they are found native. Before electrolysis was developed in the 1800s, people could not extract the most reactive metals; that is why iron and copper were used for thousands of years before anyone had seen a piece of aluminium.",
+              "board": [
+                "ABOVE carbon (K, Na, Ca, Mg, Al) → ELECTROLYSIS of a molten compound (lesson 5)",
+                "BELOW carbon (Zn, Fe, Sn, Pb, Cu) → heat the oxide with CARBON",
+                "VERY UNREACTIVE (Ag, Au) → often found NATIVE",
+                "Electrolysis uses a lot of electrical energy → more costly",
+                "Iron and copper were used for thousands of years before aluminium could be extracted"
+              ],
+              "check": {
+                "question": "Why can magnesium NOT be extracted by heating magnesium oxide with carbon?",
+                "options": [
+                  "Magnesium is more reactive than carbon, so carbon cannot take its oxygen",
+                  "Magnesium is less reactive than carbon, so the reaction is too slow",
+                  "Magnesium oxide does not contain any oxygen to remove"
+                ],
+                "answer": 0,
+                "explain": "Carbon can only remove oxygen from metals below it in the reactivity series. Magnesium is above carbon, so it is extracted by electrolysis instead."
+              }
+            },
+            {
+              "heading": "Reduction with carbon",
+              "text": "When copper oxide is heated strongly with carbon powder, the black powder slowly turns into brown copper, and carbon dioxide is given off: 2CuO(s) + C(s) → 2Cu(s) + CO₂(g). This needs strong heating, so it is a teacher's demonstration only. Look at the oxygen. Copper oxide loses its oxygen: this is reduction, the loss of oxygen. Carbon gains oxygen: this is oxidation, the gain of oxygen. Reduction and oxidation happen together, so this is a redox reaction. Carbon is called the reducing agent, because it causes the copper oxide to be reduced, and in doing so it is itself oxidised. Zinc oxide can be reduced in the same way, but it needs a higher temperature: ZnO(s) + C(s) → Zn(g) + CO(g), with the zinc made as a vapour that is then cooled. Carbon monoxide can also be the reducing agent, as in the blast furnace on page 4. Count the atoms in the copper equation: on the left 2 Cu, 2 O and 1 C; on the right 2 Cu, and 1 C and 2 O in CO₂.",
+              "board": [
+                "2CuO(s) + C(s) → 2Cu(s) + CO₂(g)      Cu 2|2  O 2|2  C 1|1 ✓  (teacher's demonstration)",
+                "copper oxide LOSES oxygen → REDUCED;   carbon GAINS oxygen → OXIDISED",
+                "Oxidation = gain of oxygen;  reduction = loss of oxygen;  together = REDOX",
+                "Carbon is the REDUCING AGENT (it reduces the oxide and is itself oxidised)",
+                "ZnO + C → Zn + CO   (higher temperature; zinc made as a vapour)"
+              ],
+              "check": {
+                "question": "In 2CuO + C → 2Cu + CO₂, which substance is reduced?",
+                "options": [
+                  "Copper oxide, because it loses oxygen",
+                  "Carbon, because it gains oxygen",
+                  "Copper, because it gains oxygen"
+                ],
+                "answer": 0,
+                "explain": "Reduction is the loss of oxygen. Copper oxide loses its oxygen to become copper. Carbon gains the oxygen, so it is oxidised."
+              }
+            },
+            {
+              "heading": "Iron from the blast furnace",
+              "text": "Most of the world's iron is made in blast furnaces, tall towers that run day and night. Iron ore (haematite), coke (almost pure carbon) and limestone are fed in at the top, and very hot air is blown in near the bottom. First, the coke burns in the hot air, giving out a great deal of heat: C + O₂ → CO₂. Second, the carbon dioxide reacts with more hot coke to make carbon monoxide: CO₂ + C → 2CO. Third, the carbon monoxide reduces the iron oxide to iron: Fe₂O₃ + 3CO → 2Fe + 3CO₂. It is so hot that the iron is molten, and it runs down to the bottom, where it is tapped off. The limestone removes impurities, mainly sand (silicon dioxide). It breaks down in the heat, CaCO₃ → CaO + CO₂, and the calcium oxide reacts with the sand to make calcium silicate, called slag: CaO + SiO₂ → CaSiO₃. The molten slag floats on the iron and is tapped off separately; it is used in road building and cement. The iron from the furnace contains carbon and is brittle, so most of it is made into steel by removing much of the carbon.",
+              "board": [
+                "Fed in: iron ore (Fe₂O₃), coke (C), limestone (CaCO₃);  hot air blown in",
+                "C + O₂ → CO₂   (very exothermic: heats the furnace)",
+                "CO₂ + C → 2CO",
+                "Fe₂O₃ + 3CO → 2Fe + 3CO₂   Fe 2|2  O 6|6  C 3|3 ✓   (iron oxide is REDUCED)",
+                "CaCO₃ → CaO + CO₂;   CaO + SiO₂ → CaSiO₃ (slag)",
+                "Molten iron sinks; molten slag floats; most iron is made into steel"
+              ],
+              "check": {
+                "question": "What is the job of the carbon monoxide in the blast furnace?",
+                "options": [
+                  "It reduces iron oxide to iron by taking its oxygen",
+                  "It removes sand from the iron ore as slag",
+                  "It burns to heat the furnace and makes no other product"
+                ],
+                "answer": 0,
+                "explain": "Fe₂O₃ + 3CO → 2Fe + 3CO₂. Carbon monoxide is the reducing agent: it takes the oxygen and becomes carbon dioxide. The limestone removes the sand."
+              }
+            },
+            {
+              "heading": "Redox with electrons, and recycling",
+              "text": "Oxidation and reduction also have meanings in terms of electrons, from lesson 3: oxidation is loss of electrons and reduction is gain. The two meanings agree. In iron(III) oxide the iron is present as Fe³⁺ ions. To become iron atoms, each ion must gain three electrons: Fe³⁺ + 3e⁻ → Fe. Gaining electrons is reduction, and losing oxygen is reduction, so both meanings say that the iron oxide is reduced. Every extraction of a metal from its compound is therefore a reduction of the metal ions. Extraction uses energy, ores and land, and it makes waste rock and carbon dioxide, so recycling metals matters. Melting down and reusing scrap metal saves ore and much of the energy. For aluminium, the saving is very large: the International Aluminium Institute, an industry body, says that recycled aluminium needs only about 5% of the energy used to make new metal from bauxite, a saving of about 95%. Scrap must be collected and sorted, which also costs money and energy, so recycling is not free, but for most metals it uses far less energy than extraction. Some low-grade copper ores are now treated with bacteria or with plants that take up copper compounds, methods called bioleaching and phytomining.",
+              "board": [
+                "Oxidation: GAIN of oxygen  OR  LOSS of electrons",
+                "Reduction: LOSS of oxygen  OR  GAIN of electrons",
+                "Fe³⁺ + 3e⁻ → Fe   (iron ions gain electrons → reduced)",
+                "Every extraction of a metal from its compound = REDUCTION of the metal ions",
+                "Recycling saves ore and energy (aluminium: about 95% of the energy, International Aluminium Institute)",
+                "Low-grade copper ores: bioleaching (bacteria), phytomining (plants)"
+              ],
+              "check": {
+                "question": "Zinc oxide contains Zn²⁺ ions. Which half equation shows these ions being reduced to zinc?",
+                "options": [
+                  "Zn²⁺ + 2e⁻ → Zn",
+                  "Zn → Zn²⁺ + 2e⁻",
+                  "Zn²⁺ → Zn + 2e⁻"
+                ],
+                "answer": 0,
+                "explain": "Reduction is gain of electrons, so the electrons are on the left. Check the charges: 2+ and 2− make 0 on the left, and Zn has 0 on the right."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Choose a method of extraction for each metal and give a reason: sodium, zinc, gold, copper.",
+              "steps": [
+                "Find each metal in the series and compare it with carbon.",
+                "Sodium is above carbon: electrolysis of molten sodium chloride.",
+                "Zinc and copper are below carbon: heat the oxide with carbon.",
+                "Gold is very unreactive: it is found native, so it only needs to be separated from the rock."
+              ],
+              "answer": "Sodium: electrolysis. Zinc and copper: reduction with carbon. Gold: found native."
+            },
+            {
+              "problem": "Lead(II) oxide is heated with carbon: PbO + C → Pb + CO. Which substance is oxidised, which is reduced, and which is the reducing agent? Check that the equation is balanced.",
+              "steps": [
+                "Lead oxide loses its oxygen, so it is reduced.",
+                "Carbon gains oxygen to become carbon monoxide, so it is oxidised.",
+                "Carbon causes the reduction, so carbon is the reducing agent.",
+                "Count: left 1 Pb, 1 O, 1 C; right 1 Pb, and 1 C and 1 O in CO."
+              ],
+              "answer": "Lead oxide is reduced, carbon is oxidised and is the reducing agent; the equation is balanced."
+            },
+            {
+              "problem": "Iron(III) oxide can also be reduced by carbon itself. Balance Fe₂O₃ + C → Fe + CO₂.",
+              "steps": [
+                "Oxygen: 3 on the left, 2 on the right. The lowest number both 3 and 2 go into is 6, so use 2Fe₂O₃ and 3CO₂.",
+                "2Fe₂O₃ + C → Fe + 3CO₂. Now there are 4 Fe on the left, so use 4Fe.",
+                "There are 3 C on the right, so use 3C: 2Fe₂O₃ + 3C → 4Fe + 3CO₂.",
+                "Check: Fe 4 = 4, O 6 = 6, C 3 = 3."
+              ],
+              "answer": "2Fe₂O₃ + 3C → 4Fe + 3CO₂"
+            }
+          ],
+          "together": [
+            {
+              "question": "Aluminium was a rare and costly metal until the late 1800s, even though bauxite is common. What is the best explanation?",
+              "options": [
+                "Aluminium is above carbon, so it could only be extracted by electrolysis, which came later",
+                "Aluminium is below carbon, but bauxite was too deep underground to mine",
+                "Aluminium is found native, but only in a few rivers"
+              ],
+              "answer": 0,
+              "explain": "Carbon cannot reduce aluminium oxide, because aluminium is more reactive than carbon. Aluminium became cheap only after an electrolysis method was developed in 1886, as lesson 5 explains."
+            },
+            {
+              "question": "In the blast furnace, which equation shows the step in which the iron is produced?",
+              "options": [
+                "Fe₂O₃ + 3CO → 2Fe + 3CO₂",
+                "CaO + SiO₂ → CaSiO₃",
+                "CO₂ + C → 2CO"
+              ],
+              "answer": 0,
+              "explain": "Carbon monoxide reduces the iron(III) oxide to iron. The other two equations make the carbon monoxide and remove the sand as slag."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What is an ore?",
+              "options": [
+                "A rock with enough metal or metal compound to make extraction worthwhile",
+                "Any rock in the Earth's crust that contains at least a trace of a metal",
+                "The pure metal that is left at the end of extraction"
+              ],
+              "answer": 0,
+              "explain": "An ore is the rock that is mined, and it must contain enough metal to be worth extracting. A trace is not enough, and the pure metal is the product of extraction, not the ore."
+            },
+            {
+              "question": "Which metal is extracted by heating its oxide with carbon?",
+              "options": [
+                "Iron",
+                "Aluminium",
+                "Sodium"
+              ],
+              "answer": 0,
+              "explain": "Iron is below carbon in the reactivity series, so carbon can remove its oxygen. Aluminium and sodium are above carbon and need electrolysis."
+            },
+            {
+              "question": "What is reduction, in terms of oxygen?",
+              "options": [
+                "The loss of oxygen",
+                "The gain of oxygen",
+                "The loss of carbon"
+              ],
+              "answer": 0,
+              "explain": "Reduction is the loss of oxygen (or the gain of electrons). The gain of oxygen is oxidation."
+            },
+            {
+              "question": "In 2CuO + C → 2Cu + CO₂, what is the reducing agent?",
+              "options": [
+                "Carbon",
+                "Copper oxide",
+                "Carbon dioxide"
+              ],
+              "answer": 0,
+              "explain": "Carbon takes the oxygen from copper oxide, causing it to be reduced, so carbon is the reducing agent. Carbon itself is oxidised."
+            },
+            {
+              "question": "What is the job of the limestone in the blast furnace?",
+              "options": [
+                "It removes sand impurities as slag",
+                "It reduces the iron oxide to iron",
+                "It is the main fuel that heats the furnace"
+              ],
+              "answer": 0,
+              "explain": "Limestone breaks down to calcium oxide, which reacts with sand to form calcium silicate slag. Carbon monoxide reduces the ore, and coke is the fuel."
+            },
+            {
+              "question": "Why is aluminium more costly to extract than iron?",
+              "options": [
+                "It needs electrolysis, which uses a lot of electrical energy",
+                "Its ore, bauxite, is much rarer in the crust than iron ore",
+                "It needs far more carbon than iron does in a blast furnace"
+              ],
+              "answer": 0,
+              "explain": "Aluminium is above carbon, so it must be extracted by electrolysis, which uses a great deal of electricity. Bauxite is in fact a common ore."
+            },
+            {
+              "question": "Which half equation shows reduction?",
+              "options": [
+                "Cu²⁺ + 2e⁻ → Cu",
+                "Mg → Mg²⁺ + 2e⁻",
+                "Fe → Fe³⁺ + 3e⁻"
+              ],
+              "answer": 0,
+              "explain": "Reduction is gain of electrons: the copper ion gains two electrons. The other two show atoms losing electrons, which is oxidation."
+            },
+            {
+              "question": "Balance: ZnO + C → Zn + CO₂. Which is correct?",
+              "options": [
+                "2ZnO + C → 2Zn + CO₂",
+                "ZnO + C → Zn + CO₂",
+                "ZnO + 2C → Zn + 2CO₂"
+              ],
+              "answer": 0,
+              "explain": "CO₂ has 2 oxygen atoms, so 2ZnO are needed, and then 2Zn. Check: Zn 2 = 2, O 2 = 2, C 1 = 1."
+            }
+          ],
+          "remember": [
+            "An ore has enough metal or metal compound to make extraction worthwhile; gold and silver can be found native.",
+            "Below carbon: heat the oxide with carbon. Above carbon: electrolysis of a molten compound.",
+            "Oxidation is gain of oxygen or loss of electrons; reduction is loss of oxygen or gain of electrons.",
+            "Blast furnace: C + O₂ → CO₂, CO₂ + C → 2CO, Fe₂O₃ + 3CO → 2Fe + 3CO₂; limestone removes sand as slag.",
+            "Every extraction reduces metal ions; recycling saves ore and energy."
+          ],
+          "activity": {
+            "title": "Plan the extraction",
+            "materials": [
+              "8 small cards and a pencil",
+              "a large sheet of paper with three columns: found native, reduction with carbon, electrolysis",
+              "the reactivity series from lesson 3"
+            ],
+            "steps": [
+              "Write one metal on each card: potassium, magnesium, aluminium, zinc, iron, lead, copper, gold.",
+              "Place each card in the column for the method you would use, and write one reason on the card.",
+              "For each card in the carbon column, write the equation for reducing its oxide with carbon to give carbon dioxide, and balance it. Start with zinc: 2ZnO + C → 2Zn + CO₂.",
+              "For each of those equations, underline the substance that is reduced and circle the reducing agent.",
+              "Draw a simple labelled flow chart of the blast furnace in words and arrows: what goes in, the three main reactions, and what comes out at the bottom.",
+              "Write two reasons why recycling iron and aluminium is worth the cost of collecting the scrap."
+            ],
+            "safety": "In science we never taste anything. This activity is on paper only: heating metal oxides with carbon needs strong heat and is done only by a teacher in a laboratory. Never heat anything or use a flame for this."
+          },
+          "tutor": {
+            "prepare": "Eight small cards, a pencil and a large sheet of paper with three columns (see the activity). Read the pages first (10 minutes). The answers to the activity: potassium, magnesium and aluminium by electrolysis; zinc, iron, lead and copper by carbon; gold native (copper is sometimes found native too).",
+            "steps": [
+              "Ask the warm-up question, then read the hook. Ask: Why would a very reactive metal never be found as the metal in nature?",
+              "Read page 1. Ask: Could a rock stop being an ore? (Yes, if the metal's price falls or a richer ore is found.)",
+              "Read page 2. Do: draw a line across the reactivity series just under aluminium, and label the two parts electrolysis and carbon.",
+              "Read page 3. Say: This is a teacher's demonstration, because it needs strong heat. Ask: Which substance loses oxygen?",
+              "Read page 4. Do: write the three main blast furnace equations on paper, and check each one by counting atoms.",
+              "Read page 5. Ask: Which two meanings of reduction do you know, and do they agree for iron oxide?",
+              "Do the activity together, then work through the examples and the together questions.",
+              "Let the student do the practice alone."
+            ],
+            "mistakes": [
+              "Thinking carbon can extract any metal: only metals below carbon in the series.",
+              "Calling carbon reduced because it is the reducing agent: the reducing agent is itself oxidised.",
+              "Mixing up the jobs in the blast furnace: coke is the fuel and makes carbon monoxide, carbon monoxide reduces the ore, limestone removes sand.",
+              "Forgetting that oxidation and reduction always happen together.",
+              "Thinking an ore is pure metal: it is a rock containing a compound of the metal."
+            ],
+            "ifStuck": "Use a table with two columns, gains and loses. For each substance in the equation, write what it gains or loses: oxygen or electrons. Then use the two rules: gaining oxygen or losing electrons is oxidation; losing oxygen or gaining electrons is reduction.",
+            "stretch": "Ask: Tin is extracted from tin(IV) oxide, SnO₂, by heating with carbon to give carbon dioxide. Write the balanced equation and the half equation for the tin ions. (SnO₂ + C → Sn + CO₂, already balanced: Sn 1, O 2, C 1. Sn⁴⁺ + 4e⁻ → Sn.)"
+          }
+        },
+        {
+          "id": "sc-1517-c10-l5",
+          "title": "Electrolysis",
+          "minutes": 45,
+          "goal": "By the end you can explain how electrolysis splits an ionic compound, predict the products at each electrode for molten and dissolved compounds, write half equations for them, and describe how aluminium is extracted.",
+          "hook": "In 1807 the chemist Humphry Davy passed electricity through molten potash and saw tiny beads of a shiny metal form, some of which burst into flame: he had made potassium, a metal nobody had seen before. Within days he made sodium in the same way, and in 1808 he made calcium and magnesium, also by electrolysis. Today electrolysis makes the aluminium in cans and aircraft, the chlorine used to treat much of the world's drinking water, and the pure copper in electrical wires.",
+          "warmUp": {
+            "question": "In chapter 8 you studied the properties of ionic compounds. When does solid sodium chloride conduct electricity?",
+            "options": [
+              "When it is molten or dissolved in water",
+              "Only when it is a solid crystal",
+              "Never, because it is made of ions"
+            ],
+            "answer": 0,
+            "explain": "In the solid, the ions are held in fixed places in the lattice. When it melts or dissolves, the ions are free to move and can carry a current."
+          },
+          "pages": [
+            {
+              "heading": "What happens in electrolysis",
+              "text": "Electrolysis uses electricity to split an ionic compound into simpler substances. The compound must be molten or dissolved in water, so that its ions are free to move; it is then called the electrolyte. Two electrodes, usually rods of graphite or platinum, which do not react, dip into the electrolyte and are connected to a direct current supply. The negative electrode is the cathode and the positive electrode is the anode. Opposite charges attract, so the positive ions, called cations, move to the cathode, and the negative ions, called anions, move to the anode. At the cathode, positive ions gain electrons: this is reduction. At the anode, negative ions lose electrons: this is oxidation. The electrons released at the anode travel through the wires and the power supply to the cathode, so the circuit is complete. Electrolysis needs high voltages or very hot molten salts in industry, and in a school it often makes harmful gases such as chlorine or bromine, so it is a teacher's demonstration only, or a video from a school, university or science museum. Never try it at home, even with a battery and salt water: salt water gives off chlorine, a harmful gas.",
+              "board": [
+                "ELECTROLYTE: a molten or dissolved ionic compound (ions free to move)",
+                "CATHODE = negative electrode ← positive ions (cations) move here → GAIN electrons → REDUCTION",
+                "ANODE = positive electrode ← negative ions (anions) move here → LOSE electrons → OXIDATION",
+                "Inert electrodes: graphite or platinum;  a direct current (d.c.) supply",
+                "Teacher's demonstration or video only. Never at home, even with a battery: salt water gives chlorine."
+              ],
+              "check": {
+                "question": "In electrolysis, which ions move towards the cathode?",
+                "options": [
+                  "Positive ions, because the cathode is negative",
+                  "Negative ions, because the cathode is negative",
+                  "Positive ions, because the cathode is positive"
+                ],
+                "answer": 0,
+                "explain": "The cathode is the negative electrode, so it attracts the positive ions (cations). There they gain electrons and are reduced."
+              }
+            },
+            {
+              "heading": "Electrolysing a molten compound",
+              "text": "When a molten ionic compound is electrolysed, the only ions present are the ones from the compound, so the products are its two elements: the metal at the cathode and the non-metal at the anode. Lead(II) bromide, PbBr₂, melts at a fairly low temperature, so it is the classic example. It contains Pb²⁺ and Br⁻ ions. At the cathode, lead ions gain electrons and silvery molten lead collects: Pb²⁺ + 2e⁻ → Pb. At the anode, bromide ions lose electrons and brown bromine vapour is given off: 2Br⁻ → Br₂ + 2e⁻. Lead compounds and bromine are toxic, so this is done by a teacher in a fume cupboard, and most students see it on a video. Notice that the two half equations each involve 2 electrons, so for every lead atom made, one bromine molecule is made. In industry, molten sodium chloride is electrolysed to make sodium metal and chlorine: at the cathode Na⁺ + e⁻ → Na, and at the anode 2Cl⁻ → Cl₂ + 2e⁻. The same method was used by Davy to make potassium and sodium for the first time.",
+              "board": [
+                "MOLTEN compound → metal at the CATHODE, non-metal at the ANODE",
+                "Lead bromide, PbBr₂ (Pb²⁺, Br⁻):",
+                "cathode: Pb²⁺ + 2e⁻ → Pb   (silvery molten lead)",
+                "anode:   2Br⁻ → Br₂ + 2e⁻  (brown bromine vapour)",
+                "Molten sodium chloride: cathode Na⁺ + e⁻ → Na;  anode 2Cl⁻ → Cl₂ + 2e⁻",
+                "Lead compounds and bromine are toxic: fume cupboard or video only"
+              ],
+              "check": {
+                "question": "Molten potassium iodide, KI, is electrolysed. What forms at the anode?",
+                "options": [
+                  "Iodine",
+                  "Potassium",
+                  "Hydrogen"
+                ],
+                "answer": 0,
+                "explain": "The negative iodide ions move to the positive anode and lose electrons: 2I⁻ → I₂ + 2e⁻. Potassium forms at the cathode. There is no water, so no hydrogen can form."
+              }
+            },
+            {
+              "heading": "Electrolysing a solution",
+              "text": "When an ionic compound is dissolved in water, the water adds a few hydrogen ions, H⁺, and hydroxide ions, OH⁻, of its own. So at each electrode two kinds of ion arrive, and only one of them reacts. At the cathode, hydrogen gas is given off, unless the metal is less reactive than hydrogen. Copper and silver are below hydrogen in the reactivity series, so they are deposited as the metal; for sodium, potassium, magnesium and the other metals above hydrogen, hydrogen forms instead: 2H⁺ + 2e⁻ → H₂. At the anode, oxygen is given off, unless the solution contains chloride, bromide or iodide ions, in which case the halogen forms: 2Cl⁻ → Cl₂ + 2e⁻. Oxygen comes from the hydroxide ions: 4OH⁻ → O₂ + 2H₂O + 4e⁻. Sulfate and nitrate ions are not discharged; they stay in the solution. Teachers test the gases. Hydrogen burns with a squeaky pop when a lighted splint is held near it. Oxygen relights a glowing splint. Chlorine bleaches damp blue litmus paper: it turns it red first, then white. All these tests are teacher's demonstrations only.",
+              "board": [
+                "In a SOLUTION, water adds H⁺ and OH⁻ ions",
+                "CATHODE: hydrogen, UNLESS the metal is less reactive than hydrogen (Cu, Ag → the metal)",
+                "2H⁺ + 2e⁻ → H₂             Cu²⁺ + 2e⁻ → Cu",
+                "ANODE: oxygen, UNLESS halide ions are present (Cl⁻, Br⁻, I⁻ → the halogen)",
+                "4OH⁻ → O₂ + 2H₂O + 4e⁻     2Cl⁻ → Cl₂ + 2e⁻",
+                "Tests (teacher only): H₂ squeaky pop;  O₂ relights a glowing splint;  Cl₂ bleaches damp litmus"
+              ],
+              "check": {
+                "question": "Copper chloride solution, CuCl₂(aq), is electrolysed with graphite electrodes. What forms at each electrode?",
+                "options": [
+                  "Copper at the cathode, chlorine at the anode",
+                  "Hydrogen at the cathode, chlorine at the anode",
+                  "Copper at the cathode, oxygen at the anode"
+                ],
+                "answer": 0,
+                "explain": "Copper is less reactive than hydrogen, so copper is deposited at the cathode. Chloride ions are present, so chlorine forms at the anode instead of oxygen."
+              }
+            },
+            {
+              "heading": "Brine and copper sulfate",
+              "text": "Two solutions are electrolysed in very large amounts. Brine is a strong solution of sodium chloride in water. At the cathode, hydrogen is given off, because sodium is more reactive than hydrogen. At the anode, chlorine is given off, because chloride ions are present. The sodium ions and the hydroxide ions are left behind, so the solution slowly becomes sodium hydroxide. One process therefore makes three useful products. Chlorine is used to treat drinking water and to make plastics such as PVC; sodium hydroxide is used to make soap, paper and many other chemicals; and the hydrogen can be used as a fuel or to make other chemicals. Copper sulfate solution electrolysed with graphite electrodes gives copper at the cathode, which becomes coated in brown copper, and oxygen at the anode, because sulfate ions are not discharged. As copper ions are removed, the blue colour of the solution fades. If the anode is made of copper instead of graphite, copper atoms of the anode dissolve as ions while copper is deposited on the cathode. This is how impure copper from extraction is purified for electrical wires, which need copper of very high purity.",
+              "board": [
+                "BRINE (NaCl solution): cathode → hydrogen;  anode → chlorine;  left behind → sodium hydroxide",
+                "Uses: chlorine (water treatment, PVC);  sodium hydroxide (soap, paper);  hydrogen (fuel)",
+                "Copper sulfate, graphite electrodes: cathode → copper;  anode → oxygen;  blue colour fades",
+                "Copper anode: Cu → Cu²⁺ + 2e⁻ at the anode, Cu²⁺ + 2e⁻ → Cu at the cathode",
+                "→ purifying copper for electrical wires"
+              ],
+              "check": {
+                "question": "Why is sodium hydroxide left in the solution when brine is electrolysed?",
+                "options": [
+                  "Hydrogen and chlorine leave as gases, leaving Na⁺ and OH⁻ ions behind",
+                  "Sodium is deposited at the cathode and then reacts to make hydroxide",
+                  "Chlorine reacts with the anode to make sodium hydroxide"
+                ],
+                "answer": 0,
+                "explain": "H⁺ ions are discharged at the cathode and Cl⁻ ions at the anode. The Na⁺ and OH⁻ ions are not discharged, so they remain as sodium hydroxide solution."
+              }
+            },
+            {
+              "heading": "Extracting aluminium",
+              "text": "Aluminium is above carbon in the reactivity series, so it is extracted by electrolysis. A method found in 1886 by Charles Martin Hall in the United States and Paul Héroult in France, working separately, is still used today. The aluminium oxide is purified from bauxite. Its melting point is over 2,000 °C, which would need far too much energy to reach, so it is dissolved in molten cryolite, another aluminium compound. The mixture can be electrolysed at about 950 °C, which saves a great deal of energy. Both electrodes are made of carbon (graphite). At the cathode, which lines the bottom of the cell, aluminium ions gain electrons: Al³⁺ + 3e⁻ → Al. Molten aluminium collects at the bottom and is tapped off. At the anode, oxide ions lose electrons: 2O²⁻ → O₂ + 4e⁻. At this temperature the oxygen reacts with the hot carbon anodes and makes carbon dioxide, C + O₂ → CO₂, so the anodes slowly burn away and must be replaced regularly. The overall reaction is 2Al₂O₃ → 4Al + 3O₂. The process uses a huge amount of electricity, so many aluminium plants are built where electricity is cheap, often near hydroelectric power stations.",
+              "board": [
+                "Hall (United States) and Héroult (France), 1886, working separately",
+                "Aluminium oxide melts above 2,000 °C → dissolve it in molten CRYOLITE → about 950 °C",
+                "cathode (carbon lining): Al³⁺ + 3e⁻ → Al   (molten aluminium tapped off)",
+                "anode (carbon blocks): 2O²⁻ → O₂ + 4e⁻;   C + O₂ → CO₂  → anodes burn away, replaced",
+                "Overall: 2Al₂O₃ → 4Al + 3O₂     Al 4|4  O 6|6 ✓",
+                "Huge electricity use → plants often near cheap (often hydroelectric) power"
+              ],
+              "check": {
+                "question": "Why must the carbon anodes be replaced regularly in aluminium extraction?",
+                "options": [
+                  "The oxygen made at the anodes reacts with the hot carbon to form carbon dioxide",
+                  "Aluminium is deposited on the anodes and blocks the current",
+                  "The cryolite dissolves the carbon anodes away"
+                ],
+                "answer": 0,
+                "explain": "Oxygen forms at the anode, and at about 950 °C it reacts with the carbon: C + O₂ → CO₂. The anodes are slowly used up. Aluminium forms at the cathode, not the anode."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Molten zinc chloride, ZnCl₂, is electrolysed with graphite electrodes. Name the product at each electrode and write the half equations.",
+              "steps": [
+                "Zinc chloride contains Zn²⁺ and Cl⁻ ions. It is molten, so there is no water.",
+                "Positive zinc ions move to the cathode and gain electrons: Zn²⁺ + 2e⁻ → Zn.",
+                "Negative chloride ions move to the anode and lose electrons: 2Cl⁻ → Cl₂ + 2e⁻.",
+                "Check: each half equation has 2 electrons, and the charges balance (2+ and 2− make 0 on the left of the first; 2− on the left and 0 + 2− on the right of the second)."
+              ],
+              "answer": "Zinc at the cathode (Zn²⁺ + 2e⁻ → Zn); chlorine at the anode (2Cl⁻ → Cl₂ + 2e⁻)."
+            },
+            {
+              "problem": "Predict the products at each electrode when these solutions are electrolysed with graphite electrodes: (a) potassium bromide; (b) sodium sulfate; (c) silver nitrate.",
+              "steps": [
+                "Cathode rule: hydrogen unless the metal is less reactive than hydrogen. Anode rule: oxygen unless a halide is present.",
+                "(a) Potassium is above hydrogen, so hydrogen at the cathode; bromide is a halide, so bromine at the anode.",
+                "(b) Sodium is above hydrogen, so hydrogen at the cathode; sulfate is not a halide, so oxygen at the anode.",
+                "(c) Silver is below hydrogen, so silver at the cathode; nitrate is not a halide, so oxygen at the anode."
+              ],
+              "answer": "(a) hydrogen and bromine; (b) hydrogen and oxygen; (c) silver and oxygen (cathode first in each)."
+            },
+            {
+              "problem": "In aluminium extraction, show that the half equations Al³⁺ + 3e⁻ → Al and 2O²⁻ → O₂ + 4e⁻ combine to give 2Al₂O₃ → 4Al + 3O₂.",
+              "steps": [
+                "The electrons gained at the cathode must equal the electrons lost at the anode. 3 and 4 both go into 12.",
+                "Multiply the cathode equation by 4: 4Al³⁺ + 12e⁻ → 4Al.",
+                "Multiply the anode equation by 3: 6O²⁻ → 3O₂ + 12e⁻.",
+                "4Al³⁺ and 6O²⁻ are the ions in 2Al₂O₃ (2 × 2 = 4 Al and 2 × 3 = 6 O), so the overall reaction is 2Al₂O₃ → 4Al + 3O₂."
+              ],
+              "answer": "Using 12 electrons each way: 4Al³⁺ + 6O²⁻ → 4Al + 3O₂, which is 2Al₂O₃ → 4Al + 3O₂."
+            }
+          ],
+          "together": [
+            {
+              "question": "Sodium chloride solution and molten sodium chloride are each electrolysed. Why is sodium metal made from the molten salt but not from the solution?",
+              "options": [
+                "In the solution, hydrogen from the water is discharged instead, because sodium is more reactive than hydrogen",
+                "In the solution, the sodium ions move to the anode instead of the cathode, so no sodium forms there",
+                "In the molten salt, the chloride ions gain electrons at the cathode and turn into sodium atoms"
+              ],
+              "answer": 0,
+              "explain": "In water, both Na⁺ and H⁺ arrive at the cathode. Hydrogen, being less reactive, is discharged and sodium stays as ions. In the molten salt only Na⁺ ions are present, so sodium is made."
+            },
+            {
+              "question": "Why is aluminium oxide dissolved in molten cryolite before electrolysis?",
+              "options": [
+                "It lowers the working temperature to about 950 °C, saving energy",
+                "It makes the aluminium more reactive, so it is released faster",
+                "It reacts with the oxygen so that no gas forms at the anode"
+              ],
+              "answer": 0,
+              "explain": "Aluminium oxide alone melts above 2,000 °C. Dissolved in cryolite, the electrolyte is liquid at about 950 °C, so much less energy is needed. Oxygen still forms at the anode."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What is the cathode?",
+              "options": [
+                "The negative electrode, where positive ions gain electrons",
+                "The positive electrode, where negative ions lose electrons",
+                "The liquid that conducts electricity between the electrodes"
+              ],
+              "answer": 0,
+              "explain": "The cathode is negative, so positive ions move to it and are reduced. The positive electrode is the anode, and the liquid is the electrolyte."
+            },
+            {
+              "question": "Why must an ionic compound be molten or dissolved for electrolysis?",
+              "options": [
+                "So that its ions are free to move to the electrodes",
+                "So that its electrons are free to move through the liquid",
+                "So that it reacts with the water or the air"
+              ],
+              "answer": 0,
+              "explain": "In a solid the ions are fixed in the lattice. Melting or dissolving frees them to move and carry the current. The current in the electrolyte is carried by ions, not by free electrons."
+            },
+            {
+              "question": "Molten lead bromide is electrolysed. What forms at the cathode?",
+              "options": [
+                "Lead",
+                "Bromine",
+                "Hydrogen"
+              ],
+              "answer": 0,
+              "explain": "Positive Pb²⁺ ions move to the negative cathode and gain electrons: Pb²⁺ + 2e⁻ → Pb. Bromine forms at the anode."
+            },
+            {
+              "question": "Which process happens at the anode?",
+              "options": [
+                "Oxidation: negative ions lose electrons",
+                "Reduction: positive ions gain electrons",
+                "Neutralisation: hydrogen ions make water"
+              ],
+              "answer": 0,
+              "explain": "Negative ions move to the positive anode and lose electrons, which is oxidation. Reduction happens at the cathode."
+            },
+            {
+              "question": "Sodium sulfate solution is electrolysed. Which gas forms at the anode?",
+              "options": [
+                "Oxygen",
+                "Sulfur dioxide",
+                "Chlorine"
+              ],
+              "answer": 0,
+              "explain": "There are no halide ions and sulfate ions are not discharged, so hydroxide ions lose electrons and oxygen is given off."
+            },
+            {
+              "question": "Which test shows that a gas is oxygen?",
+              "options": [
+                "It relights a glowing splint",
+                "It burns with a squeaky pop",
+                "It bleaches damp litmus paper"
+              ],
+              "answer": 0,
+              "explain": "Oxygen relights a glowing splint. A squeaky pop shows hydrogen, and bleaching damp litmus shows chlorine. A teacher does these tests."
+            },
+            {
+              "question": "Which is the correct half equation at the anode when brine is electrolysed?",
+              "options": [
+                "2Cl⁻ → Cl₂ + 2e⁻",
+                "Cl₂ + 2e⁻ → 2Cl⁻",
+                "Na⁺ + e⁻ → Na"
+              ],
+              "answer": 0,
+              "explain": "Chloride ions lose electrons at the anode, so the electrons are on the right. Sodium is not made from the solution: hydrogen forms at the cathode instead."
+            },
+            {
+              "question": "In aluminium extraction, how many electrons does each aluminium ion gain at the cathode?",
+              "options": [
+                "3",
+                "2",
+                "1"
+              ],
+              "answer": 0,
+              "explain": "Aluminium ions are Al³⁺, so each needs 3 electrons to become an atom: Al³⁺ + 3e⁻ → Al."
+            }
+          ],
+          "remember": [
+            "Electrolysis splits a molten or dissolved ionic compound using a direct current.",
+            "Positive ions go to the cathode (negative) and gain electrons: reduction. Negative ions go to the anode (positive) and lose electrons: oxidation.",
+            "Molten compounds give the metal at the cathode and the non-metal at the anode.",
+            "In solutions: hydrogen at the cathode unless the metal is below hydrogen; oxygen at the anode unless a halide is present.",
+            "Aluminium: aluminium oxide in molten cryolite at about 950 °C; Al³⁺ + 3e⁻ → Al; the carbon anodes burn away.",
+            "Electrolysis is a teacher's demonstration or video only; never at home, even with a battery."
+          ],
+          "activity": {
+            "title": "Predict the products",
+            "materials": [
+              "10 small cards and a pencil",
+              "a sheet of paper with a drawing of an electrolysis cell in words: a beaker, a cathode (−) on the left and an anode (+) on the right"
+            ],
+            "steps": [
+              "Write one electrolyte on each card: molten sodium chloride, molten lead bromide, molten zinc iodide, sodium chloride solution, copper sulfate solution, potassium nitrate solution, copper bromide solution, silver nitrate solution, magnesium chloride solution, molten aluminium oxide in cryolite.",
+              "For each card, list the ions present. For a solution, add H⁺ and OH⁻ from the water.",
+              "Use the rules on pages 2 and 3 to predict the product at the cathode and the product at the anode, and write them on the back of the card.",
+              "For four of the cards, write the two half equations, and check that the charges balance in each.",
+              "Sort the cards into two piles: those that give a metal at the cathode and those that give hydrogen. Explain the pattern using the reactivity series.",
+              "Check your answers with the adult using the pages, then mix the cards and test each other."
+            ],
+            "safety": "In science we never taste anything. This activity is on paper only. Electrolysis is only ever a teacher's demonstration or a video: never try it at home, not with a battery and never with mains electricity, because some solutions, such as salt water, give off harmful gases like chlorine."
+          },
+          "tutor": {
+            "prepare": "Ten small cards, a pencil and a sheet with an electrolysis cell drawn in words (see the activity). If you can, find a short video of the electrolysis of copper sulfate or brine from a school, university or science museum. Read the pages first (10 minutes).",
+            "steps": [
+              "Ask the warm-up question, then read the hook. Ask: Why do you think Davy needed electricity to make potassium?",
+              "Read page 1. Do: draw a cell with the cathode on the left and the anode on the right, and add arrows for where each kind of ion moves.",
+              "Say: Electrolysis is a teacher's demonstration or a video only; we never try it at home, not even with a battery.",
+              "Read page 2. Ask: Why does molten lead bromide give only lead and bromine?",
+              "Read page 3. Do: write the two rules, cathode and anode, at the top of a page, and test them on copper chloride solution.",
+              "Read page 4, and watch the video if you have one. Ask: What three products does the electrolysis of brine give?",
+              "Read page 5. Ask: Why is cryolite used, and why are the anodes replaced?",
+              "Do the activity together, then work through the examples and the together questions. Let the student do the practice alone."
+            ],
+            "mistakes": [
+              "Mixing up the electrodes: the cathode is negative and attracts positive ions; the anode is positive and attracts negative ions.",
+              "Thinking the metal always forms at the cathode in a solution: if the metal is above hydrogen, hydrogen forms instead.",
+              "Forgetting that a halide in solution gives the halogen at the anode, not oxygen.",
+              "Writing electrons on the wrong side: at the cathode they are gained (left side), at the anode they are lost (right side).",
+              "Thinking the carbon anodes in aluminium extraction dissolve in cryolite: they burn in the oxygen made at the anode."
+            ],
+            "ifStuck": "Write the ions on small paper squares, + ions in one colour and − ions in another. Put a − sign at one end of the table for the cathode and a + sign at the other end for the anode. Move each square to the end that attracts it, then decide which square at each end wins, using the two rules.",
+            "stretch": "Ask: Example results: in the electrolysis of copper sulfate solution with copper electrodes, the cathode gains 0.64 g. What happens to the mass of the anode, and why? (It loses about 0.64 g: copper atoms leave the anode as Cu²⁺ ions, Cu → Cu²⁺ + 2e⁻, as fast as copper ions are deposited on the cathode, Cu²⁺ + 2e⁻ → Cu.)"
+          }
+        }
+      ],
+      "test": [
+        {
+          "question": "A solution has a pH of 2. Which statement is correct?",
+          "options": [
+            "It is strongly acidic and contains many hydrogen ions",
+            "It is weakly alkaline and contains many hydroxide ions",
+            "It is neutral, because 2 is close to 0"
+          ],
+          "answer": 0,
+          "explain": "A pH well below 7 is strongly acidic. Acidic solutions have a high concentration of hydrogen ions, H⁺."
+        },
+        {
+          "question": "Solution X has pH 1 and solution Y has pH 4. How do their hydrogen ion concentrations compare?",
+          "options": [
+            "X has 1,000 times the concentration of Y",
+            "X has 3 times the concentration of Y",
+            "X has 30 times the concentration of Y"
+          ],
+          "answer": 0,
+          "explain": "The difference is 3 pH steps, and each step is a factor of 10: 10 × 10 × 10 = 1,000."
+        },
+        {
+          "question": "Which is the ionic equation for the neutralisation of any acid by any alkali?",
+          "options": [
+            "H⁺(aq) + OH⁻(aq) → H₂O(l)",
+            "Na⁺(aq) + Cl⁻(aq) → NaCl(aq)",
+            "2H⁺(aq) + 2e⁻ → H₂(g)"
+          ],
+          "answer": 0,
+          "explain": "Hydrogen ions from the acid join hydroxide ions from the alkali to make water. The other ions are spectator ions."
+        },
+        {
+          "question": "What are the products when magnesium carbonate reacts with hydrochloric acid?",
+          "options": [
+            "Magnesium chloride, water and carbon dioxide",
+            "Magnesium chloride and hydrogen",
+            "Magnesium oxide, water and chlorine"
+          ],
+          "answer": 0,
+          "explain": "acid + carbonate → salt + water + carbon dioxide. Hydrochloric acid makes chlorides: MgCO₃ + 2HCl → MgCl₂ + H₂O + CO₂."
+        },
+        {
+          "question": "When making pure, dry copper sulfate from copper oxide and sulfuric acid, why is the copper oxide added until some stays undissolved?",
+          "options": [
+            "So that all the acid is used up and none is left in the salt",
+            "So that the solution stays acidic while it crystallises",
+            "So that the copper sulfate crystals are larger"
+          ],
+          "answer": 0,
+          "explain": "With the base in excess, every bit of acid reacts. The extra solid copper oxide is then removed by filtering."
+        },
+        {
+          "question": "Example results: a teacher's titres are 24.30, 24.70 and 24.20 cm³. What is the mean of the concordant titres?",
+          "options": [
+            "24.25 cm³",
+            "24.40 cm³",
+            "24.50 cm³"
+          ],
+          "answer": 0,
+          "explain": "Only 24.30 and 24.20 are within 0.10 cm³ of each other. Their mean is 48.50 ÷ 2 = 24.25 cm³. The mean of all three, 24.40 cm³, wrongly includes 24.70, which does not agree."
+        },
+        {
+          "question": "Why is potassium more reactive than magnesium?",
+          "options": [
+            "Potassium atoms lose their outer electrons more easily",
+            "Potassium atoms gain electrons more easily",
+            "Potassium atoms have more protons in the nucleus"
+          ],
+          "answer": 0,
+          "explain": "Reactivity is how easily a metal forms positive ions by losing electrons. Potassium's single outer electron is far from the nucleus and is lost very easily."
+        },
+        {
+          "question": "In Zn(s) + Cu²⁺(aq) → Zn²⁺(aq) + Cu(s), what happens to the copper ions?",
+          "options": [
+            "They gain electrons and are reduced",
+            "They lose electrons and are oxidised",
+            "They gain electrons and are oxidised"
+          ],
+          "answer": 0,
+          "explain": "Cu²⁺ + 2e⁻ → Cu: the copper ions gain the electrons that zinc loses. Gain of electrons is reduction."
+        },
+        {
+          "question": "Which metal must be extracted by electrolysis rather than by heating its oxide with carbon?",
+          "options": [
+            "Aluminium",
+            "Iron",
+            "Zinc"
+          ],
+          "answer": 0,
+          "explain": "Aluminium is above carbon in the reactivity series, so carbon cannot remove its oxygen. Iron and zinc are below carbon."
+        },
+        {
+          "question": "In the blast furnace reaction Fe₂O₃ + 3CO → 2Fe + 3CO₂, which statement is correct?",
+          "options": [
+            "Iron(III) oxide is reduced and carbon monoxide is oxidised",
+            "Iron(III) oxide is oxidised and carbon monoxide is reduced",
+            "Both substances are reduced, because iron is made"
+          ],
+          "answer": 0,
+          "explain": "Iron(III) oxide loses oxygen, so it is reduced. Carbon monoxide gains oxygen to become carbon dioxide, so it is oxidised: it is the reducing agent."
+        },
+        {
+          "question": "Potassium chloride solution is electrolysed with graphite electrodes. What forms at the cathode and at the anode?",
+          "options": [
+            "Hydrogen at the cathode and chlorine at the anode",
+            "Potassium at the cathode and chlorine at the anode",
+            "Hydrogen at the cathode and oxygen at the anode"
+          ],
+          "answer": 0,
+          "explain": "Potassium is more reactive than hydrogen, so hydrogen forms at the cathode. Chloride ions are present, so chlorine forms at the anode."
+        },
+        {
+          "question": "In the extraction of aluminium, which half equation happens at the cathode?",
+          "options": [
+            "Al³⁺ + 3e⁻ → Al",
+            "2O²⁻ → O₂ + 4e⁻",
+            "Al → Al³⁺ + 3e⁻"
+          ],
+          "answer": 0,
+          "explain": "Positive aluminium ions move to the negative cathode and each gains 3 electrons. Oxide ions lose electrons at the anode."
+        }
+      ]
     },
     {
       "id": "sc-1517-c11",

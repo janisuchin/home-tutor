@@ -13563,11 +13563,11 @@
       "title": "Coordinates, straight-line graphs and simultaneous equations",
       "bigIdea": "Every straight line has a rule linking x and y, the gradient says how steep it is, and the point where two lines cross solves both equations at once.",
       "learn": [
-        "Plot points in all four quadrants and find midpoints",
+        "Plot and read points in all four quadrants and find the midpoint of two points",
         "Draw a straight line from a table of values",
-        "Find the gradient and y-intercept and use y = mx + c",
-        "Recognise direct proportion as a straight line through the origin",
-        "Solve a pair of simultaneous linear equations by graph and by elimination"
+        "Find the gradient and y-intercept of a line and use y = mx + c",
+        "Read and use real-life straight-line graphs, and recognise direct proportion as a straight line through the origin",
+        "Solve a pair of simultaneous linear equations by graph, by elimination and by substitution, and check the answer in both"
       ],
       "plan": [
         "Coordinates in four quadrants",
@@ -13578,36 +13578,48 @@
       ],
       "words": [
         {
-          "word": "coordinate",
-          "meaning": ""
+          "word": "coordinates",
+          "meaning": "the pair of numbers (x, y) that gives the exact place of a point on a grid: x across first, then y up or down"
         },
         {
-          "word": "quadrant",
-          "meaning": ""
-        },
-        {
-          "word": "gradient",
-          "meaning": ""
-        },
-        {
-          "word": "intercept",
-          "meaning": ""
-        },
-        {
-          "word": "linear",
-          "meaning": ""
+          "word": "axis",
+          "meaning": "one of the two number lines of a grid: the x-axis goes across and the y-axis goes up; the plural is axes"
         },
         {
           "word": "origin",
-          "meaning": ""
+          "meaning": "the point (0, 0), where the x-axis and the y-axis cross"
         },
         {
-          "word": "simultaneous",
-          "meaning": ""
+          "word": "quadrant",
+          "meaning": "one of the four quarters of the grid that the two axes make, usually numbered first to fourth anticlockwise from the top right"
+        },
+        {
+          "word": "midpoint",
+          "meaning": "the point exactly halfway between two points"
+        },
+        {
+          "word": "linear",
+          "meaning": "making a straight line when plotted: a linear equation such as y = 2x + 1 has no x^2 or other powers of x"
+        },
+        {
+          "word": "gradient",
+          "meaning": "how steep a line is: how many units it goes up for every 1 unit across; it is negative when the line goes down from left to right"
+        },
+        {
+          "word": "y-intercept",
+          "meaning": "the value of y where a line crosses the y-axis; in y = mx + c it is c"
+        },
+        {
+          "word": "simultaneous equations",
+          "meaning": "two equations that must both be true at the same time, for the same values of the letters"
         },
         {
           "word": "elimination",
-          "meaning": ""
+          "meaning": "solving simultaneous equations by adding or subtracting them so that one letter disappears"
+        },
+        {
+          "word": "substitution",
+          "meaning": "solving simultaneous equations by putting what one letter equals into the other equation"
         }
       ],
       "boards": [
@@ -13649,8 +13661,1824 @@
       "steps": [
         "mf-straight-line-graphs"
       ],
-      "hardPart": "Children work out the gradient as across over up, and mix up which number in y = mx + c gives the steepness.",
-      "teachTip": "Plot taxi fares (a fixed starting charge plus a price per km) on squared paper, so the intercept and the gradient both have real meanings."
+      "hardPart": "Children work out the gradient as across over up instead of up over across, mix up which number in y = mx + c gives the steepness, and plot (x, y) the wrong way round.",
+      "teachTip": "Plot made-up taxi fares (a fixed starting charge plus a price per km) on squared paper, so the intercept and the gradient both have real meanings.",
+      "lessons": [
+        {
+          "id": "ma-1214-c10-l1",
+          "title": "Coordinates in four quadrants",
+          "minutes": 40,
+          "goal": "By the end you can plot and read points in all four quadrants, name the lines x = k and y = k, and find the midpoint of two points.",
+          "hook": "On many city maps a museum is listed at a square such as C4: a letter across the bottom and a number up the side. A computer screen does the same with every dot of light, and a ship gives its position as so far east or west and so far north or south. Mathematicians use two numbers, one across and one up, and they let the numbers go below zero, so that every point on a flat grid, in any direction, has its own exact address.",
+          "warmUp": {
+            "question": "On a grid, how do you get from (0, 0) to the point (3, 5)?",
+            "options": [
+              "3 across to the right, then 5 up",
+              "5 across to the right, then 3 up",
+              "3 up, then 5 across to the right",
+              "8 across to the right"
+            ],
+            "answer": 0,
+            "explain": "The first number says how far across and the second says how far up, so (3, 5) is 3 to the right, then 5 up. Going 5 across and 3 up reaches a different point, (5, 3)."
+          },
+          "pages": [
+            {
+              "heading": "Axes, the origin and (x, y)",
+              "text": "A coordinate grid has two number lines that cross at zero. The line going across is the x-axis and the line going up is the y-axis; together they are the axes. The point where they cross is the origin, (0, 0). Every point has two coordinates written in brackets, (x, y): the x-coordinate first, then the y-coordinate. To plot (4, 2), start at the origin, go 4 to the right along the x-axis, then 2 up. The order matters: (2, 4) is a different point, 2 across and 4 up. A way to remember the order is 'along the floor first, then up the wall': across before up, and x comes before y in the alphabet too. A point on the x-axis has y = 0, such as (5, 0). A point on the y-axis has x = 0, such as (0, 3).",
+              "board": [
+                "x-axis: across        y-axis: up        origin: (0, 0)",
+                "(x, y):   across first, then up",
+                "(4, 2):   4 right, 2 up          (2, 4):   2 right, 4 up   (a different point)",
+                "on the x-axis: y = 0, e.g. (5, 0)        on the y-axis: x = 0, e.g. (0, 3)"
+              ],
+              "check": {
+                "question": "Where is the point (0, 6)?",
+                "options": [
+                  "On the y-axis, 6 above the origin",
+                  "On the x-axis, 6 to the right of the origin",
+                  "At the origin",
+                  "On the x-axis, 6 to the left of the origin"
+                ],
+                "answer": 0,
+                "explain": "The x-coordinate is 0, so you do not move across at all; then you go 6 up. That puts the point on the y-axis, 6 above the origin. The point 6 to the right on the x-axis is (6, 0)."
+              }
+            },
+            {
+              "heading": "Negative coordinates and the four quadrants",
+              "text": "The axes carry on past zero, just like the number line in chapter 1. To the left of the origin the x-values are negative, and below the origin the y-values are negative. To plot (-3, 2), go 3 to the left, then 2 up. To plot (2, -5), go 2 to the right, then 5 down. To plot (-4, -1), go 4 to the left, then 1 down. The two axes cut the grid into four quarters called quadrants. Many books number them anticlockwise, starting at the top right: in the first quadrant both coordinates are positive, in the second x is negative and y is positive, in the third both are negative, and in the fourth x is positive and y is negative. A point that lies on an axis, such as (0, -4) or (7, 0), is not in any quadrant. You can tell the quadrant from the signs alone, without plotting.",
+              "board": [
+                "left of the origin: x < 0          below the origin: y < 0",
+                "(-3, 2): 3 left, 2 up      (2, -5): 2 right, 5 down      (-4, -1): 4 left, 1 down",
+                "second (-, +)  |  first (+, +)",
+                "third  (-, -)  |  fourth (+, -)",
+                "a point on an axis is in no quadrant"
+              ],
+              "check": {
+                "question": "In which quadrant is the point (-2, -7)?",
+                "options": [
+                  "The third quadrant",
+                  "The second quadrant",
+                  "The fourth quadrant",
+                  "The first quadrant"
+                ],
+                "answer": 0,
+                "explain": "Both coordinates are negative: 2 to the left and 7 down. That is the bottom left quarter, the third quadrant."
+              }
+            },
+            {
+              "heading": "Plotting and reading points carefully",
+              "text": "Draw the axes with a ruler, and number the grid lines, not the spaces between them, with the same step all the way along each axis. Mark each point with a small cross where two grid lines meet, and write its letter beside it. To read a point, go straight down or up from it to the x-axis and read x, then straight across to the y-axis and read y. Coordinates help with shapes. Suppose A(1, 2), B(1, -3) and C(-4, -3) are three corners of a square. From A down to B is 2 - (-3) = 5 units, and from B left to C is 1 - (-4) = 5 units, so the sides are 5 long. The fourth corner D must be 5 units above C, at the same height as A: D is (-4, 2). Check: from D to A is -4 to 1, which is 5 units across.",
+              "board": [
+                "number the lines, not the spaces;   the same step all along each axis",
+                "read a point:  down or up to the x-axis for x,  across to the y-axis for y",
+                "square:  A(1, 2),  B(1, -3),  C(-4, -3)",
+                "AB = 2 - (-3) = 5 down;    BC = 1 - (-4) = 5 left",
+                "D is 5 above C:   D(-4, 2);   check DA = 5 across ✓"
+              ],
+              "check": {
+                "question": "A rectangle has corners at (-2, 3), (4, 3) and (4, -1). Where is the fourth corner?",
+                "options": [
+                  "(-2, -1)",
+                  "(-1, -2)",
+                  "(4, -2)",
+                  "(-2, 1)"
+                ],
+                "answer": 0,
+                "explain": "The fourth corner is below (-2, 3) and level with (4, -1), so its x is -2 and its y is -1: (-2, -1). The point (-1, -2) has the two numbers the wrong way round."
+              }
+            },
+            {
+              "heading": "Lines such as x = 3 and y = -1",
+              "text": "Plot (3, -2), (3, 0), (3, 1) and (3, 4). They all have x = 3, and they lie on one vertical line that crosses the x-axis at 3. That line is called x = 3, because x is 3 at every point on it, whatever y is. In the same way the points (-4, -1), (0, -1) and (5, -1) all have y = -1, and they lie on the horizontal line y = -1. The x-axis itself is the line y = 0, and the y-axis is the line x = 0. Children often mix these up, so think about it this way: the line x = 3 is made of all the points whose x is 3, and those points sit one above the other, so the line goes up and down. Two lines such as x = 3 and y = -1 cross at the one point that is on both, (3, -1).",
+              "board": [
+                "(3, -2), (3, 0), (3, 1), (3, 4):  all x = 3   →   vertical line x = 3",
+                "(-4, -1), (0, -1), (5, -1):  all y = -1   →   horizontal line y = -1",
+                "x-axis: y = 0          y-axis: x = 0",
+                "x = 3 and y = -1 cross at (3, -1)"
+              ],
+              "check": {
+                "question": "Which line passes through (5, -2) and (-1, -2)?",
+                "options": [
+                  "y = -2",
+                  "x = -2",
+                  "x = 5",
+                  "y = 5"
+                ],
+                "answer": 0,
+                "explain": "Both points have y = -2, so they lie on the horizontal line y = -2. The line x = -2 is vertical, and neither point has x = -2."
+              }
+            },
+            {
+              "heading": "The midpoint of two points",
+              "text": "The midpoint of two points is the point exactly halfway between them. Its x-coordinate is halfway between the two x-values, and its y-coordinate is halfway between the two y-values. Halfway between two numbers is their mean: add them and divide by 2. For A(2, 1) and B(8, 5): x = (2 + 8) ÷ 2 = 5 and y = (1 + 5) ÷ 2 = 3, so the midpoint is (5, 3). The same works with negative numbers. For C(-3, 4) and D(5, -2): x = (-3 + 5) ÷ 2 = 2 ÷ 2 = 1 and y = (4 + (-2)) ÷ 2 = 2 ÷ 2 = 1, so the midpoint M is (1, 1). Check by counting steps: from C to M is 4 right and 3 down, and from M to D is also 4 right and 3 down. The two halves are equal, so M really is in the middle.",
+              "board": [
+                "midpoint = ( (x1 + x2) ÷ 2 ,  (y1 + y2) ÷ 2 )",
+                "A(2, 1), B(8, 5):    ( (2 + 8) ÷ 2 , (1 + 5) ÷ 2 ) = (5, 3)",
+                "C(-3, 4), D(5, -2):  ( (-3 + 5) ÷ 2 , (4 - 2) ÷ 2 ) = (1, 1)",
+                "check:  C to M is 4 right, 3 down;   M to D is 4 right, 3 down ✓"
+              ],
+              "check": {
+                "question": "What is the midpoint of (-4, 6) and (2, 0)?",
+                "options": [
+                  "(-1, 3)",
+                  "(3, 3)",
+                  "(-2, 6)",
+                  "(-1, -3)"
+                ],
+                "answer": 0,
+                "explain": "x = (-4 + 2) ÷ 2 = -2 ÷ 2 = -1 and y = (6 + 0) ÷ 2 = 3, so the midpoint is (-1, 3). The point (3, 3) is half of the difference between the coordinates, not the middle; (-2, 6) adds the coordinates but forgets to divide by 2."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Say where each point is (which quadrant, or which axis): (-5, 2), (3, -4), (0, -6) and (-1, -1).",
+              "steps": [
+                "(-5, 2): x is negative and y is positive, so it is in the second quadrant (top left).",
+                "(3, -4): x is positive and y is negative, so it is in the fourth quadrant (bottom right).",
+                "(0, -6): x is 0, so it is on the y-axis, 6 below the origin, and in no quadrant.",
+                "(-1, -1): both are negative, so it is in the third quadrant (bottom left)."
+              ],
+              "answer": "Second quadrant, fourth quadrant, on the y-axis, third quadrant"
+            },
+            {
+              "problem": "A(-2, -1), B(3, -1) and C(3, 4) are three corners of a square ABCD. Find D, and the midpoint of the diagonal AC.",
+              "steps": [
+                "From A to B is 3 - (-2) = 5 to the right; from B to C is 4 - (-1) = 5 up. The sides are 5 long.",
+                "D is 5 above A and level with C, so D is (-2, 4). Check: from D to C is 5 to the right.",
+                "Midpoint of AC: x = (-2 + 3) ÷ 2 = 0.5 and y = (-1 + 4) ÷ 2 = 1.5.",
+                "Check with the other diagonal BD: x = (3 + (-2)) ÷ 2 = 0.5 and y = (-1 + 4) ÷ 2 = 1.5. The diagonals of a square cross at their midpoints, so this agrees."
+              ],
+              "answer": "D(-2, 4); the midpoint of AC is (0.5, 1.5)"
+            },
+            {
+              "problem": "M(3, -1) is the midpoint of A(1, 4) and B. Find B.",
+              "steps": [
+                "From A to M: x goes from 1 to 3, which is 2 to the right; y goes from 4 to -1, which is 5 down.",
+                "M is halfway, so B is the same step again from M: 2 to the right and 5 down.",
+                "B = (3 + 2, -1 - 5) = (5, -6).",
+                "Check: ((1 + 5) ÷ 2, (4 + (-6)) ÷ 2) = (3, -1), which is M."
+              ],
+              "answer": "B(5, -6)"
+            }
+          ],
+          "together": [
+            {
+              "question": "Start at (-2, 3). Move 5 to the right and 4 down. Where are you now?",
+              "options": [
+                "(3, -1)",
+                "(-7, 7)",
+                "(3, 7)",
+                "(-7, -1)"
+              ],
+              "answer": 0,
+              "explain": "Right adds to x: -2 + 5 = 3. Down takes away from y: 3 - 4 = -1. So you are at (3, -1). The point (-7, 7) moves the wrong way both times."
+            },
+            {
+              "question": "Which point is in the fourth quadrant?",
+              "options": [
+                "(6, -2)",
+                "(-6, 2)",
+                "(-6, -2)",
+                "(0, -2)"
+              ],
+              "answer": 0,
+              "explain": "The fourth quadrant is bottom right, where x is positive and y is negative, so (6, -2). The point (-6, 2) is in the second, (-6, -2) is in the third, and (0, -2) is on the y-axis, in no quadrant."
+            }
+          ],
+          "practice": [
+            {
+              "question": "Which point is 4 to the left of the origin and 3 up?",
+              "options": [
+                "(-4, 3)",
+                "(3, -4)",
+                "(4, -3)",
+                "(-3, 4)"
+              ],
+              "answer": 0,
+              "explain": "Left makes x negative, so x = -4, and up makes y positive, so y = 3: (-4, 3). The x-coordinate always comes first."
+            },
+            {
+              "question": "In which quadrant is the point (-7, 5)?",
+              "options": [
+                "The second quadrant",
+                "The first quadrant",
+                "The third quadrant",
+                "The fourth quadrant"
+              ],
+              "answer": 0,
+              "explain": "x is negative and y is positive: 7 to the left and 5 up, the top left quarter. That is the second quadrant."
+            },
+            {
+              "question": "Which of these points lies on the x-axis?",
+              "options": [
+                "(-8, 0)",
+                "(0, -8)",
+                "(-8, -8)",
+                "(8, 8)"
+              ],
+              "answer": 0,
+              "explain": "Every point on the x-axis has y = 0, so (-8, 0) is on it. The point (0, -8) has x = 0, so it is on the y-axis instead."
+            },
+            {
+              "question": "Which line passes through (-4, 1) and (-4, 6)?",
+              "options": [
+                "x = -4",
+                "y = -4",
+                "x = 1",
+                "y = 6"
+              ],
+              "answer": 0,
+              "explain": "Both points have x = -4, so they lie on the vertical line x = -4. The line y = -4 is horizontal and goes through neither point."
+            },
+            {
+              "question": "What is the midpoint of (2, 3) and (10, 7)?",
+              "options": [
+                "(6, 5)",
+                "(12, 10)",
+                "(4, 2)",
+                "(8, 4)"
+              ],
+              "answer": 0,
+              "explain": "x = (2 + 10) ÷ 2 = 6 and y = (3 + 7) ÷ 2 = 5, so the midpoint is (6, 5). (12, 10) forgets to divide by 2, and (8, 4) is the difference between the points, not the middle."
+            },
+            {
+              "question": "A rectangle has corners at (-3, 2), (5, 2) and (5, -4). Where is the fourth corner?",
+              "options": [
+                "(-3, -4)",
+                "(-4, -3)",
+                "(3, -4)",
+                "(-3, 5)"
+              ],
+              "answer": 0,
+              "explain": "The fourth corner is straight below (-3, 2) and level with (5, -4), so x = -3 and y = -4. The point (-4, -3) has the coordinates the wrong way round."
+            },
+            {
+              "question": "Start at (4, -1). Move 6 to the left and 3 up. Where are you now?",
+              "options": [
+                "(-2, 2)",
+                "(10, 2)",
+                "(-2, -4)",
+                "(2, -2)"
+              ],
+              "answer": 0,
+              "explain": "Left takes away from x: 4 - 6 = -2. Up adds to y: -1 + 3 = 2. So you are at (-2, 2). (10, 2) moves right instead of left, and (-2, -4) moves down instead of up."
+            },
+            {
+              "question": "What is the midpoint of (-6, -2) and (4, 8)?",
+              "options": [
+                "(-1, 3)",
+                "(5, 5)",
+                "(-2, 6)",
+                "(1, -3)"
+              ],
+              "answer": 0,
+              "explain": "x = (-6 + 4) ÷ 2 = -2 ÷ 2 = -1 and y = (-2 + 8) ÷ 2 = 6 ÷ 2 = 3, so the midpoint is (-1, 3). (5, 5) is half of the difference between the coordinates, and (-2, 6) forgets to divide by 2."
+            },
+            {
+              "question": "M(2, 0) is the midpoint of A(-1, 3) and B. Where is B?",
+              "options": [
+                "(5, -3)",
+                "(0.5, 1.5)",
+                "(-4, 6)",
+                "(3, -3)"
+              ],
+              "answer": 0,
+              "explain": "From A to M is 3 to the right and 3 down, so B is the same step again from M: (2 + 3, 0 - 3) = (5, -3). Check: ((-1 + 5) ÷ 2, (3 - 3) ÷ 2) = (2, 0). (0.5, 1.5) is the midpoint of A and M, and (-4, 6) steps back past A instead."
+            }
+          ],
+          "remember": [
+            "Coordinates are written (x, y): across first, then up or down. The origin is (0, 0).",
+            "Left of the origin x is negative; below the origin y is negative.",
+            "The axes make four quadrants; a point on an axis is in no quadrant.",
+            "x = k is a vertical line and y = k is a horizontal line. The x-axis is y = 0, the y-axis is x = 0.",
+            "The midpoint is ((x1 + x2) ÷ 2, (y1 + y2) ÷ 2): the mean of the x-values and the mean of the y-values."
+          ],
+          "activity": {
+            "title": "Find the hidden points",
+            "materials": [
+              "squared paper for each player",
+              "a ruler and a pencil for each player",
+              "a book to stand up as a screen"
+            ],
+            "steps": [
+              "Each player draws axes from -5 to 5 on both axes and numbers the grid lines.",
+              "Behind the screen, each player secretly marks three points with whole-number coordinates, using at least two different quadrants.",
+              "Take turns to call out a point, such as (-3, 2). The other player says 'found' if it is one of their points, or else says which quadrant it is in, or which axis it is on.",
+              "Mark every guess on a second grid, so you can use the clues. The first to find all three points wins.",
+              "At the end, each player finds the midpoint of two of their own points, and the other player checks it by counting the steps."
+            ]
+          },
+          "tutor": {
+            "prepare": "Squared paper, a ruler and a pencil. Read the five pages and work out the warm-up and the checks yourself (10 minutes).",
+            "steps": [
+              "Ask the warm-up question. Read the hook and ask where the child has seen a grid address, such as a map square or a seat number.",
+              "Show: draw the axes and plot (4, 2) and (2, 4). Say: across first, then up. They are different points.",
+              "Do: carry the axes past zero and plot (-3, 2), (2, -5) and (-4, -1) together. Ask: which way do you go for a negative x? (Left.) For a negative y? (Down.)",
+              "Show: shade the four quadrants and write the signs in each. Ask: where is (0, -4)? (On the y-axis, in no quadrant.)",
+              "Do: plot (3, -2), (3, 0) and (3, 4). Ask: what do they share? (x = 3.) Draw the line and name it x = 3.",
+              "Show: the midpoint of (2, 1) and (8, 5) on the grid, then with the formula. Check one with negatives by counting the steps on each half.",
+              "Work through the examples and the together questions, then let the child do the practice alone."
+            ],
+            "mistakes": [
+              "Plotting (x, y) the wrong way round, going up first. Say: across first, then up.",
+              "Numbering the spaces between grid lines instead of the lines themselves, so every point is half a square out.",
+              "Thinking x = 3 is a horizontal line because 3 is marked on the x-axis. The points on it all have x = 3, so they sit one above another.",
+              "Finding the midpoint by halving the difference, (8 - 2) ÷ 2 = 3, instead of halving the sum. Halfway between 2 and 8 is 5, not 3.",
+              "Dropping a minus sign when adding: (-3 + 5) ÷ 2 is 1, not 4."
+            ],
+            "ifStuck": "Go back to one number line. Mark -3 and 5 on it and find the middle by counting in from both ends. Then do the same for the y-values on a second line held upright.",
+            "stretch": "The midpoint of (a, 3) and (7, b) is (4, -1). Find a and b. (a = 1, because (1 + 7) ÷ 2 = 4; b = -5, because (3 + (-5)) ÷ 2 = -1.)"
+          }
+        },
+        {
+          "id": "ma-1214-c10-l2",
+          "title": "Tables of values and straight lines",
+          "minutes": 40,
+          "goal": "By the end you can make a table of values from an equation such as y = 2x + 1, plot the points, draw the straight line through them, and read values from the line.",
+          "hook": "Many apps and machines use a rule that links two amounts. In a made-up example, a water tank holds 5 litres and a tap adds 2 litres every minute, so after x minutes it holds y = 2x + 5 litres. Work out a few pairs, plot them on a grid and they line up perfectly in a straight line. Once the line is drawn, you can read the amount at any time, even at times you never worked out.",
+          "warmUp": {
+            "question": "If y = 2x + 1, what is y when x = 3?",
+            "options": [
+              "7",
+              "6",
+              "9",
+              "8"
+            ],
+            "answer": 0,
+            "explain": "Multiply first, then add: 2 × 3 = 6 and 6 + 1 = 7. Adding first, (3 + 1) × 2, gives 8, which breaks the order of operations from chapter 7."
+          },
+          "pages": [
+            {
+              "heading": "An equation links x and y",
+              "text": "An equation such as y = 2x + 1 is a rule that turns each x into a y: double x, then add 1. Each pair of numbers (x, y) that fits the rule is a point, and all those points together make the graph of the equation. To test a point, put its x into the rule and see whether you get its y. Is (3, 7) on the graph of y = 2x + 1? 2 × 3 + 1 = 7, so yes. Is (3, 6) on it? The rule gives 7, not 6, so no. Negative values of x work in the same way, with the rules for negative numbers from chapter 1. When x = -2, y = 2 × (-2) + 1 = -4 + 1 = -3, so (-2, -3) is on the graph. When x = 0, y = 2 × 0 + 1 = 1, so the graph passes through (0, 1).",
+              "board": [
+                "y = 2x + 1:   double x, then add 1",
+                "(3, 7):   2 × 3 + 1 = 7 ✓  on the graph          (3, 6):   the rule gives 7, not 6 ✗",
+                "x = -2:   y = 2 × (-2) + 1 = -4 + 1 = -3   →   (-2, -3)",
+                "x = 0:    y = 0 + 1 = 1   →   (0, 1)"
+              ],
+              "check": {
+                "question": "Which point lies on the graph of y = 3x - 2?",
+                "options": [
+                  "(2, 4)",
+                  "(4, 2)",
+                  "(2, 1)",
+                  "(0, 2)"
+                ],
+                "answer": 0,
+                "explain": "At x = 2: 3 × 2 - 2 = 6 - 2 = 4, so (2, 4) fits. The point (4, 2) has the numbers the wrong way round; at x = 4 the rule gives 10."
+              }
+            },
+            {
+              "heading": "Making a table of values",
+              "text": "A table of values keeps the working tidy. Choose a few x-values, usually whole numbers on both sides of zero, and work out y for each. For y = 2x + 1 with x from -2 to 3: when x = -2, y = -4 + 1 = -3; when x = -1, y = -2 + 1 = -1; when x = 0, y = 1; when x = 1, y = 3; when x = 2, y = 5; when x = 3, y = 7. Look along the bottom row: -3, -1, 1, 3, 5, 7. Each time x goes up by 1, y goes up by 2. This steady step is what makes the graph a straight line, and it is a quick check on your table: if one number breaks the pattern, work it out again. For a rule with a minus in front of x, such as y = 4 - x, take care with signs: when x = -3, y = 4 - (-3) = 4 + 3 = 7.",
+              "board": [
+                "y = 2x + 1",
+                "x  |  -2   -1    0    1    2    3",
+                "y  |  -3   -1    1    3    5    7",
+                "x up 1  →  y up 2 every time   (a steady step: a straight line)",
+                "y = 4 - x at x = -3:   4 - (-3) = 4 + 3 = 7"
+              ],
+              "check": {
+                "question": "For y = 4 - x, what is y when x = -3?",
+                "options": [
+                  "7",
+                  "1",
+                  "-7",
+                  "-1"
+                ],
+                "answer": 0,
+                "explain": "y = 4 - (-3) = 4 + 3 = 7. Taking away a negative number is the same as adding it. The value 1 comes from 4 - 3, which forgets that x is negative."
+              }
+            },
+            {
+              "heading": "Plotting the points and drawing the line",
+              "text": "Before you plot, look at the table to choose the axes. For y = 2x + 1 with x from -2 to 3, the y-values run from -3 to 7, so the y-axis must reach at least from -3 to 7. Plot each pair as a small cross. The points lie in a straight line: lay a ruler along them and draw one line through all of them, carrying it a little past the first and last points. If one point is not on the line, do not bend the line to reach it: work that y-value out again, because it is almost always a slip. Every point on the line fits the equation, not only the points in the table. At x = 1.5 the line passes through y = 4, and the rule agrees: 2 × 1.5 + 1 = 4. An equation whose graph is a straight line is called linear. Equations with x^2 make curves, which you will meet in your 15-17 book.",
+              "board": [
+                "y-values from -3 to 7   →   the y-axis must reach from -3 to 7",
+                "plot the crosses, then one ruled line through all of them, a little past the ends",
+                "a point off the line?   work that y again: do not bend the line",
+                "every point on the line fits:   x = 1.5,  y = 2 × 1.5 + 1 = 4",
+                "straight-line graph = linear equation"
+              ],
+              "check": {
+                "question": "A child plots (0, -3), (1, -1), (2, 2) and (3, 3) for y = 2x - 3, and one point is off the line. Which one?",
+                "options": [
+                  "(2, 2)",
+                  "(0, -3)",
+                  "(1, -1)",
+                  "(3, 3)"
+                ],
+                "answer": 0,
+                "explain": "At x = 2 the rule gives 2 × 2 - 3 = 1, so the point should be (2, 1), not (2, 2). The other three fit: -3, then 2 - 3 = -1, then 6 - 3 = 3."
+              }
+            },
+            {
+              "heading": "Lines through the origin, and lines that go down",
+              "text": "Some lines pass through the origin. For y = x the table gives (-2, -2), (0, 0) and (3, 3): the line climbs at the same rate across and up. For y = 3x it gives (-1, -3), (0, 0) and (2, 6), a steeper line through the origin. When the number in front of x is negative, the line goes down as you read from left to right. For y = -x the points are (-2, 2), (0, 0) and (2, -2). For y = 5 - 2x with x from 0 to 4, the y-values are 5, 3, 1, -1 and -3: each step to the right takes y down by 2. Read every graph from left to right, as you read a line of text. If the line goes uphill, y gets bigger as x gets bigger; if it goes downhill, y gets smaller as x gets bigger. A flat line, such as y = -1 from lesson 1, does neither.",
+              "board": [
+                "y = x:   (-2, -2), (0, 0), (3, 3)          y = 3x:   (-1, -3), (0, 0), (2, 6)   steeper",
+                "y = -x:  (-2, 2), (0, 0), (2, -2)   goes down",
+                "y = 5 - 2x:   x  0   1   2   3   4",
+                "              y  5   3   1  -1  -3     down 2 each step",
+                "read left to right:  number in front of x positive → uphill;  negative → downhill"
+              ],
+              "check": {
+                "question": "Which of these lines goes down from left to right?",
+                "options": [
+                  "y = 6 - 3x",
+                  "y = 3x - 6",
+                  "y = x + 6",
+                  "y = 6"
+                ],
+                "answer": 0,
+                "explain": "In y = 6 - 3x the number in front of x is -3, which is negative, so y falls by 3 for each step to the right. The line y = 6 is flat, and the other two go up."
+              }
+            },
+            {
+              "heading": "Reading from a graph, and the link to sequences",
+              "text": "A drawn line works both ways. To find y for a given x, go up or down from the x-value to the line, then across to the y-axis. To find x for a given y, go across from the y-value to the line, then down or up to the x-axis. On y = 2x + 1, going across from y = 6 meets the line above x = 2.5, and the rule agrees: 2 × 2.5 + 1 = 6. A value read from a drawing is only as good as the drawing, so check it with the rule when you can. Now think back to chapter 9. The sequence with nth term 3n + 2 is 5, 8, 11, 14, ... Plot each term against its position: (1, 5), (2, 8), (3, 11), (4, 14). These points lie on the line y = 3x + 2. That is why a sequence with a common difference is called linear: its terms sit on a straight line, and the common difference is how far the line climbs for each step across.",
+              "board": [
+                "y for a given x:   up to the line, across to the y-axis",
+                "x for a given y:   across to the line, down to the x-axis",
+                "y = 2x + 1:  y = 6  →  x = 2.5;    check 2 × 2.5 + 1 = 6 ✓",
+                "nth term 3n + 2:   (1, 5), (2, 8), (3, 11), (4, 14)   lie on y = 3x + 2",
+                "common difference 3 = the climb for each 1 across"
+              ],
+              "check": {
+                "question": "The nth term of a sequence is 4n - 1. If each term is plotted against its position, on which line do the points lie?",
+                "options": [
+                  "y = 4x - 1",
+                  "y = x - 4",
+                  "y = -x + 4",
+                  "y = 3x + 4"
+                ],
+                "answer": 0,
+                "explain": "The terms are 3, 7, 11, ..., giving the points (1, 3), (2, 7), (3, 11). Each fits y = 4x - 1, for example 4 × 2 - 1 = 7. The line climbs 4 for each step across, the common difference."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Make a table of values for y = 3x - 1 for x from -1 to 3, and describe how to draw the graph.",
+              "steps": [
+                "x = -1: 3 × (-1) - 1 = -3 - 1 = -4. x = 0: 0 - 1 = -1. x = 1: 3 - 1 = 2.",
+                "x = 2: 6 - 1 = 5. x = 3: 9 - 1 = 8.",
+                "Check the pattern: -4, -1, 2, 5, 8 goes up by 3 each time, so there is no slip.",
+                "The y-values run from -4 to 8, so draw the y-axis from -4 to 8 and the x-axis from -1 to 3.",
+                "Plot the five points and draw one ruled line through them."
+              ],
+              "answer": "x: -1, 0, 1, 2, 3 gives y: -4, -1, 2, 5, 8; a straight line going up 3 for each 1 across"
+            },
+            {
+              "problem": "Make a table of values for y = 6 - 2x for x from -1 to 4. Where does the line cross each axis?",
+              "steps": [
+                "x = -1: 6 - 2 × (-1) = 6 + 2 = 8. x = 0: 6 - 0 = 6. x = 1: 6 - 2 = 4.",
+                "x = 2: 6 - 4 = 2. x = 3: 6 - 6 = 0. x = 4: 6 - 8 = -2.",
+                "The y-values go down by 2 each time: the line goes downhill.",
+                "At x = 0, y = 6, so the line crosses the y-axis at (0, 6).",
+                "At x = 3, y = 0, so the line crosses the x-axis at (3, 0)."
+              ],
+              "answer": "y: 8, 6, 4, 2, 0, -2; it crosses the y-axis at (0, 6) and the x-axis at (3, 0)"
+            },
+            {
+              "problem": "On the graph of y = 2x + 1, find x when y = 9, and decide whether (-3, -5) is on the line.",
+              "steps": [
+                "From 9 on the y-axis, go across to the line, then down to the x-axis: it meets x = 4.",
+                "Check with the rule: 2 × 4 + 1 = 8 + 1 = 9, so x = 4 is right.",
+                "For (-3, -5), put x = -3 into the rule: 2 × (-3) + 1 = -6 + 1 = -5.",
+                "The rule gives -5, the same as the point's y, so (-3, -5) is on the line."
+              ],
+              "answer": "x = 4; yes, (-3, -5) is on the line"
+            }
+          ],
+          "together": [
+            {
+              "question": "In a table of values for y = x + 4, what goes under x = -6?",
+              "options": [
+                "-2",
+                "10",
+                "2",
+                "-10"
+              ],
+              "answer": 0,
+              "explain": "y = -6 + 4 = -2. Starting at -6 and going up 4 reaches -2. The value 10 forgets that x is negative, and -10 takes the 4 away instead of adding it."
+            },
+            {
+              "question": "A line passes through (0, 1), (1, 4) and (2, 7). What is its equation?",
+              "options": [
+                "y = 3x + 1",
+                "y = x + 3",
+                "y = 4x",
+                "y = 3x + 4"
+              ],
+              "answer": 0,
+              "explain": "Each step of 1 across adds 3 to y, and at x = 0, y = 1. So y = 3x + 1: check 3 × 2 + 1 = 7. The rule y = 4x fits (1, 4) but gives 8 at x = 2, so always test every point."
+            }
+          ],
+          "practice": [
+            {
+              "question": "If y = 5x + 2, what is y when x = 3?",
+              "options": [
+                "17",
+                "16",
+                "25",
+                "10"
+              ],
+              "answer": 0,
+              "explain": "5 × 3 = 15 and 15 + 2 = 17. The value 25 adds first, 5 × (3 + 2), which breaks the order of operations."
+            },
+            {
+              "question": "If y = 2x - 5, what is y when x = -1?",
+              "options": [
+                "-7",
+                "-3",
+                "7",
+                "-4"
+              ],
+              "answer": 0,
+              "explain": "2 × (-1) = -2, and -2 - 5 = -7. The value -3 comes from 2 - 5, which drops the minus sign of x."
+            },
+            {
+              "question": "Which point lies on the line y = x - 3?",
+              "options": [
+                "(5, 2)",
+                "(2, 5)",
+                "(3, 6)",
+                "(0, 3)"
+              ],
+              "answer": 0,
+              "explain": "At x = 5: 5 - 3 = 2, so (5, 2) fits. (2, 5) has the numbers the wrong way round, and at x = 0 the rule gives -3, not 3."
+            },
+            {
+              "question": "In a table of values for y = 10 - 3x, what goes under x = 4?",
+              "options": [
+                "-2",
+                "2",
+                "28",
+                "22"
+              ],
+              "answer": 0,
+              "explain": "3 × 4 = 12 and 10 - 12 = -2. The value 22 adds the 12 instead of taking it away, and 28 works out 10 - 3 first."
+            },
+            {
+              "question": "Which of these lines passes through the origin?",
+              "options": [
+                "y = 4x",
+                "y = x + 4",
+                "y = 4",
+                "x = 4"
+              ],
+              "answer": 0,
+              "explain": "At x = 0, y = 4 × 0 = 0, so y = 4x passes through (0, 0). The line y = x + 4 passes through (0, 4), y = 4 is flat and 4 above the origin, and x = 4 is vertical and 4 to the right."
+            },
+            {
+              "question": "Which of these lines goes up from left to right?",
+              "options": [
+                "y = 2x - 7",
+                "y = 7 - 2x",
+                "y = -2x",
+                "y = -7"
+              ],
+              "answer": 0,
+              "explain": "In y = 2x - 7 the number in front of x is +2, so y grows as x grows. The -7 only moves the line down. In y = 7 - 2x and y = -2x the number in front of x is negative, and y = -7 is flat."
+            },
+            {
+              "question": "A table for y = 3x + 2 shows x: -2, -1, 0, 1 and y: -4, -1, 2, 6. Which entry is wrong?",
+              "options": [
+                "x = 1: y should be 5",
+                "x = -2: y should be -8",
+                "x = -1: y should be 1",
+                "x = 0: y should be 3"
+              ],
+              "answer": 0,
+              "explain": "3 × 1 + 2 = 5, not 6. The others are right: 3 × (-2) + 2 = -4, 3 × (-1) + 2 = -1 and 0 + 2 = 2. The y-values should go up by 3 each time, and 2 to 6 breaks that pattern."
+            },
+            {
+              "question": "On the line y = 2x + 1, which value of x gives y = 15?",
+              "options": [
+                "7",
+                "31",
+                "8",
+                "6"
+              ],
+              "answer": 0,
+              "explain": "2x + 1 = 15 gives 2x = 14 and x = 7. Check: 2 × 7 + 1 = 15. The value 31 puts 15 in as x instead of y."
+            },
+            {
+              "question": "A table shows x: 0, 1, 2, 3 and y: -2, 3, 8, 13. Which equation fits every pair?",
+              "options": [
+                "y = 5x - 2",
+                "y = 5x + 3",
+                "y = 3x - 2",
+                "y = x + 5"
+              ],
+              "answer": 0,
+              "explain": "y goes up by 5 for each 1 across, and at x = 0, y = -2. So y = 5x - 2: check 5 × 3 - 2 = 13. The rule y = 3x - 2 fits (0, -2) but gives 1 at x = 1, not 3."
+            }
+          ],
+          "remember": [
+            "A point is on a graph when its x, put into the rule, gives its y.",
+            "Make a table of values for several x-values, including negative ones and zero.",
+            "In a linear table, y changes by the same step each time x goes up by 1: use the step to spot slips.",
+            "Plot the points and draw one ruled line through them; a point off the line means a slip to fix.",
+            "Read from left to right: the line goes uphill if the number in front of x is positive, downhill if it is negative."
+          ],
+          "activity": {
+            "title": "A family of lines",
+            "materials": [
+              "squared paper",
+              "a ruler and a pencil",
+              "three coloured pencils"
+            ],
+            "steps": [
+              "Draw axes with x from -3 to 3 and y from -9 to 10.",
+              "Make tables of values for y = x + 1, y = 2x + 1 and y = 3x + 1, using x = -3, 0 and 3.",
+              "Plot each line in a different colour and label it.",
+              "Look at where the three lines cross the y-axis. What do you notice, and why does it happen?",
+              "Which line is the steepest? Guess what y = 5x + 1 and y = -2x + 1 would look like, then draw them to check (draw the part of each line that fits on your axes)."
+            ]
+          },
+          "tutor": {
+            "prepare": "Squared paper, a ruler and coloured pencils. Read the five pages and make the table for y = 2x + 1 yourself before the lesson (10 minutes).",
+            "steps": [
+              "Ask the warm-up question. Read the hook and ask: how much is in the tank after 3 minutes? (2 × 3 + 5 = 11 litres.)",
+              "Show: the rule y = 2x + 1 and test (3, 7) and (3, 6). Say: a point is on the graph when the rule gives its y.",
+              "Do: fill in the table for x from -2 to 3 together. Ask: what step do you see along the y row? (Up 2 each time.)",
+              "Do: choose the axes from the table, plot the six points and draw the line with a ruler. Read off y at x = 1.5 and check it with the rule.",
+              "Show: the tables for y = x, y = 3x and y = -x. Ask: which way does each line go from left to right?",
+              "Show: plot the terms of 3n + 2 from chapter 9 against their positions. Say: this is why a sequence with a common difference is called linear.",
+              "Work through the examples and the together questions, then let the child do the practice alone."
+            ],
+            "mistakes": [
+              "Working out 2 × (-2) + 1 as 5 or -5: do the multiplication first, -4, then add 1 to get -3.",
+              "Bending the line to reach a wrong point. A linear graph is straight: recheck the point instead.",
+              "Choosing a y-axis that is too short, so some points will not fit. Look at the smallest and biggest y in the table first.",
+              "Joining the points dot to dot with short wobbly pieces instead of one ruled line.",
+              "Stopping the line exactly at the first and last points. It goes on past them."
+            ],
+            "ifStuck": "Make the table smaller: use only x = 0, 1 and 2, and say the rule aloud for each ('double 1 is 2, add 1 is 3'). Three points are enough to see a straight line, and the third one checks the other two.",
+            "stretch": "Draw y = 2x + 1 and y = 7 - x on the same axes. Which point is on both lines? (2, 5): 2 × 2 + 1 = 5 and 7 - 2 = 5. You will learn to find such points without drawing in lesson 5."
+          }
+        },
+        {
+          "id": "ma-1214-c10-l3",
+          "title": "Gradient and intercept: y = mx + c",
+          "minutes": 45,
+          "goal": "By the end you can find the gradient of a line by counting steps up and across, read the gradient and the y-intercept from y = mx + c, rearrange an equation into that form, and write the equation of a line from its graph.",
+          "hook": "Some road signs show how steep a hill is, for example 10%, which means the road rises about 10 m for every 100 m it goes across. Builders of ramps for wheelchairs and pushchairs use the same idea: so much up for so much across. In maths this number is the gradient. Once you know a line's gradient and where it crosses the y-axis, you know the whole line, and you can write it as one short equation.",
+          "warmUp": {
+            "question": "On the line y = 3x + 2, how much does y go up each time x goes up by 1?",
+            "options": [
+              "3",
+              "2",
+              "5",
+              "1"
+            ],
+            "answer": 0,
+            "explain": "A table gives x = 0, 1, 2 with y = 2, 5, 8: y goes up by 3 each time, the number multiplying x. The 2 is where the line starts on the y-axis, not the step."
+          },
+          "pages": [
+            {
+              "heading": "Gradient: up divided by across",
+              "text": "The gradient of a line tells you how steep it is: how many units it goes up for each 1 unit across. To find it, choose two points on the line and draw a step between them, first across and then up, like a staircase. The gradient is the distance up divided by the distance across. Take the line through (1, 2) and (4, 8). Across from x = 1 to x = 4 is 3 units, and up from y = 2 to y = 8 is 6 units. So the gradient is 6 ÷ 3 = 2: the line climbs 2 for every 1 across. On a straight line it does not matter which two points you choose; a bigger step gives the same answer. From (0, 0) to (1, 2), for example, it is 2 ÷ 1 = 2 again. Always put the 'up' on top. Across divided by up gives 3 ÷ 6 = 0.5, which is wrong.",
+              "board": [
+                "gradient = up ÷ across        (change in y ÷ change in x)",
+                "(1, 2) to (4, 8):   across 4 - 1 = 3,   up 8 - 2 = 6",
+                "gradient = 6 ÷ 3 = 2     (2 up for every 1 across)",
+                "up on top!     3 ÷ 6 = 0.5 is across over up: wrong"
+              ],
+              "check": {
+                "question": "What is the gradient of the line through (0, 1) and (2, 7)?",
+                "options": [
+                  "3",
+                  "1/3",
+                  "6",
+                  "2"
+                ],
+                "answer": 0,
+                "explain": "Across is 2 - 0 = 2 and up is 7 - 1 = 6, so the gradient is 6 ÷ 2 = 3. The value 1/3 is across divided by up, the wrong way round, and 6 is only the distance up."
+              }
+            },
+            {
+              "heading": "Negative, zero and fractional gradients",
+              "text": "Always step from left to right. If the line goes down as you step to the right, the 'up' is negative, so the gradient is negative. From (0, 5) to (2, 1) is 2 across, and y changes from 5 to 1, which is -4, so the gradient is -4 ÷ 2 = -2. A flat line such as y = 4 has no change in y at all, so its gradient is 0. A gradient can be a fraction: from (0, 0) to (4, 2) is 4 across and 2 up, so the gradient is 2 ÷ 4 = 1/2, a gentle slope. The bigger the size of the gradient, ignoring the sign, the steeper the line: a gradient of -3 is steeper than a gradient of 2, because 3 is bigger than 2, but it slopes the other way. A vertical line such as x = 3 has no 'across' at all, and we cannot divide by 0, so its gradient is not defined.",
+              "board": [
+                "step left to right:   going down means the 'up' is negative",
+                "(0, 5) to (2, 1):   across 2,  change in y = 1 - 5 = -4,   gradient -4 ÷ 2 = -2",
+                "flat (y = 4): gradient 0          (0, 0) to (4, 2): gradient 2 ÷ 4 = 1/2",
+                "steeper = bigger size:   -3 is steeper than 2",
+                "vertical (x = 3): no 'across', gradient not defined"
+              ],
+              "check": {
+                "question": "What is the gradient of the line through (-1, 6) and (3, -2)?",
+                "options": [
+                  "-2",
+                  "2",
+                  "-1/2",
+                  "-8"
+                ],
+                "answer": 0,
+                "explain": "Across is 3 - (-1) = 4, and the change in y is -2 - 6 = -8. The gradient is -8 ÷ 4 = -2: the line goes down 2 for each 1 across. The value -8 is only the change in y."
+              }
+            },
+            {
+              "heading": "y = mx + c",
+              "text": "In the activity of lesson 2, the lines y = x + 1, y = 2x + 1 and y = 3x + 1 all crossed the y-axis at 1, and the bigger the number in front of x, the steeper the line. This is true of every straight line written as y = mx + c. The number m, multiplying x, is the gradient. The number c, on its own, is the y-intercept: the line crosses the y-axis at (0, c), because when x = 0, y = c. For y = 3x - 4, m = 3 and c = -4. For y = -2x + 5, m = -2 and c = 5. If the terms are in another order, the sign stays with the number after it: y = 5 - x is the same as y = -x + 5, so m = -1 and c = 5. For y = 4x, c = 0, so the line passes through the origin; for y = 7, m = 0, so the line is flat. Lines with the same gradient are parallel: y = 2x + 1 and y = 2x - 3 never meet.",
+              "board": [
+                "y = mx + c:     m = gradient (the number multiplying x),   c = y-intercept, at (0, c)",
+                "y = 3x - 4:   m = 3, c = -4          y = -2x + 5:   m = -2, c = 5",
+                "y = 5 - x  =  y = -x + 5:   m = -1, c = 5     (the sign goes with the number after it)",
+                "y = 4x: c = 0, through the origin          y = 7: m = 0, flat",
+                "same m  →  parallel:   y = 2x + 1  and  y = 2x - 3"
+              ],
+              "check": {
+                "question": "For the line y = 7 - 4x, what are the gradient and the y-intercept?",
+                "options": [
+                  "Gradient -4, y-intercept 7",
+                  "Gradient 7, y-intercept -4",
+                  "Gradient 4, y-intercept 7",
+                  "Gradient -4, y-intercept -7"
+                ],
+                "answer": 0,
+                "explain": "Write it as y = -4x + 7. The number multiplying x is -4, the gradient, and the number on its own is 7, the y-intercept. The minus sign belongs to the 4x, not to the 7."
+              }
+            },
+            {
+              "heading": "Rearranging to y = mx + c",
+              "text": "You can read m and c only when the equation starts y = ... with y on its own. If it does not, rearrange it with the balance method from chapter 8, doing the same to both sides. For 2y = 6x + 4, divide every term by 2: y = 3x + 2, so m = 3 and c = 2. For y - 3x = 5, add 3x to both sides: y = 3x + 5. For x + y = 6, take x from both sides: y = -x + 6, so the gradient is -1. For 2x + y = 1, take 2x from both sides: y = -2x + 1. For 3x + 2y = 8, take 3x from both sides to get 2y = -3x + 8, then divide every term by 2: y = -1.5x + 4. Remember to divide every term, not only the first one. Reading the number in front of x before you rearrange is the most common slip: the gradient of 3x + 2y = 8 is -1.5, not 3.",
+              "board": [
+                "2y = 6x + 4      ÷ 2 every term   →   y = 3x + 2",
+                "y - 3x = 5       + 3x both sides   →   y = 3x + 5",
+                "x + y = 6        - x both sides     →   y = -x + 6",
+                "3x + 2y = 8  →  2y = -3x + 8  →  y = -1.5x + 4        m = -1.5,  c = 4",
+                "get y on its own FIRST, then read m and c"
+              ],
+              "check": {
+                "question": "What is the gradient of the line 2y = 8x - 6?",
+                "options": [
+                  "4",
+                  "8",
+                  "-3",
+                  "-6"
+                ],
+                "answer": 0,
+                "explain": "Divide every term by 2: y = 4x - 3, so the gradient is 4. The value 8 is read before dividing, and -3 is the y-intercept."
+              }
+            },
+            {
+              "heading": "Drawing from m and c, and finding the equation from a graph",
+              "text": "You can draw a line from its equation without a table. For y = 2x - 3, mark the y-intercept (0, -3). The gradient is 2, so step 1 right and 2 up to (1, -1), then again to (2, 1) and (3, 3). Rule the line through the points. For a negative gradient, step down: for y = -3x + 2, start at (0, 2), then go 1 right and 3 down to (1, -1) and (2, -4). For a fraction such as 3/4, step 4 right and 3 up. You can also go the other way, from a graph to its equation. Suppose a line crosses the y-axis at 4 and passes through (2, 0). Then c = 4. From (0, 4) to (2, 0) is 2 across and 4 down, so m = -4 ÷ 2 = -2, and the line is y = -2x + 4. Check with (2, 0): -2 × 2 + 4 = 0, which is right.",
+              "board": [
+                "draw y = 2x - 3:   start (0, -3);  1 right, 2 up:  (1, -1), (2, 1), (3, 3)",
+                "draw y = -3x + 2:  start (0, 2);   1 right, 3 down:  (1, -1), (2, -4)",
+                "gradient 3/4:   4 right, 3 up",
+                "graph → equation:   crosses at (0, 4), through (2, 0)",
+                "c = 4;   m = -4 ÷ 2 = -2;   y = -2x + 4;   check -4 + 4 = 0 ✓"
+              ],
+              "check": {
+                "question": "A line crosses the y-axis at (0, -1) and passes through (3, 5). What is its equation?",
+                "options": [
+                  "y = 2x - 1",
+                  "y = 0.5x - 1",
+                  "y = 3x - 1",
+                  "y = 2x + 5"
+                ],
+                "answer": 0,
+                "explain": "c = -1. From (0, -1) to (3, 5) is 3 across and 6 up, so m = 6 ÷ 3 = 2 and the line is y = 2x - 1. Check: 2 × 3 - 1 = 5. The line y = 0.5x - 1 divides across by up."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Find the gradient of the line through A(-2, -3) and B(2, 5), and then its equation.",
+              "steps": [
+                "Across: 2 - (-2) = 4. Up: 5 - (-3) = 8. Gradient m = 8 ÷ 4 = 2.",
+                "To find c, go from A to the y-axis: 2 steps right. Each step is 2 up, so y goes from -3 to -3 + 4 = 1.",
+                "So the line crosses the y-axis at (0, 1), and c = 1. The line is y = 2x + 1.",
+                "Check with B: 2 × 2 + 1 = 5, which is right. Check with A: 2 × (-2) + 1 = -3, which is right."
+              ],
+              "answer": "Gradient 2; y = 2x + 1"
+            },
+            {
+              "problem": "Which of these lines are parallel: y = 4x - 1, y = 1 + 4x, 2y = 4x + 6 and y - 4x = 9?",
+              "steps": [
+                "y = 4x - 1 has gradient 4.",
+                "y = 1 + 4x is y = 4x + 1, gradient 4.",
+                "2y = 4x + 6: divide every term by 2 to get y = 2x + 3, gradient 2.",
+                "y - 4x = 9: add 4x to both sides to get y = 4x + 9, gradient 4.",
+                "Parallel lines have the same gradient, so the three lines with gradient 4 are parallel."
+              ],
+              "answer": "y = 4x - 1, y = 1 + 4x and y - 4x = 9 are parallel; 2y = 4x + 6 is not"
+            },
+            {
+              "problem": "Describe how to draw y = -3x + 2 without a table, and check one point.",
+              "steps": [
+                "c = 2, so mark (0, 2) on the y-axis.",
+                "m = -3, so from (0, 2) step 1 right and 3 down to (1, -1), then again to (2, -4).",
+                "Rule the line through the three points. It goes downhill from left to right, as a negative gradient should.",
+                "Check (2, -4) with the equation: -3 × 2 + 2 = -6 + 2 = -4, which is right."
+              ],
+              "answer": "Start at (0, 2) and step 1 right, 3 down: (1, -1), (2, -4)"
+            }
+          ],
+          "together": [
+            {
+              "question": "What is the gradient of the line through (1, 1) and (5, 3)?",
+              "options": [
+                "1/2",
+                "2",
+                "4",
+                "-1/2"
+              ],
+              "answer": 0,
+              "explain": "Across is 5 - 1 = 4 and up is 3 - 1 = 2, so the gradient is 2 ÷ 4 = 1/2. The line climbs half a unit for each 1 across. The value 2 is across over up."
+            },
+            {
+              "question": "Which line is parallel to y = 3x - 2?",
+              "options": [
+                "y = 3x + 5",
+                "y = -3x - 2",
+                "y = 2x - 3",
+                "y = 5x - 2"
+              ],
+              "answer": 0,
+              "explain": "Parallel lines have the same gradient. y = 3x + 5 has gradient 3, like y = 3x - 2; only the y-intercept is different. The line y = -3x - 2 has gradient -3, so it slopes the other way."
+            }
+          ],
+          "practice": [
+            {
+              "question": "For the line y = 4x - 9, what are the gradient and the y-intercept?",
+              "options": [
+                "Gradient 4, y-intercept -9",
+                "Gradient -9, y-intercept 4",
+                "Gradient 4, y-intercept 9",
+                "Gradient -4, y-intercept -9"
+              ],
+              "answer": 0,
+              "explain": "In y = mx + c, m is the number multiplying x, 4, and c is the number on its own, -9. So the line crosses the y-axis at (0, -9)."
+            },
+            {
+              "question": "What is the gradient of the line through (0, 2) and (3, 14)?",
+              "options": [
+                "4",
+                "1/4",
+                "12",
+                "3"
+              ],
+              "answer": 0,
+              "explain": "Up is 14 - 2 = 12 and across is 3 - 0 = 3, so the gradient is 12 ÷ 3 = 4. The value 1/4 is across over up, and 12 is only the distance up."
+            },
+            {
+              "question": "What is the gradient of the line through (-2, 7) and (2, -1)?",
+              "options": [
+                "-2",
+                "2",
+                "-1/2",
+                "-8"
+              ],
+              "answer": 0,
+              "explain": "Across is 2 - (-2) = 4 and the change in y is -1 - 7 = -8, so the gradient is -8 ÷ 4 = -2. The line goes downhill, so the gradient must be negative."
+            },
+            {
+              "question": "Where does the line y = 6 - 5x cross the y-axis?",
+              "options": [
+                "(0, 6)",
+                "(0, -5)",
+                "(6, 0)",
+                "(0, 5)"
+              ],
+              "answer": 0,
+              "explain": "On the y-axis x = 0, so y = 6 - 0 = 6: the point (0, 6). The -5 is the gradient, and (6, 0) is on the x-axis, not the y-axis."
+            },
+            {
+              "question": "Which of these lines is the steepest?",
+              "options": [
+                "y = -5x + 1",
+                "y = 4x + 8",
+                "y = x + 20",
+                "y = 2x"
+              ],
+              "answer": 0,
+              "explain": "Steepness depends on the size of the gradient, ignoring the sign. The sizes are 5, 4, 1 and 2, so y = -5x + 1 is the steepest; its minus sign only says it goes downhill. The 20 in y = x + 20 moves the line up but does not make it steeper."
+            },
+            {
+              "question": "What is the gradient of the line y - 2x = 7?",
+              "options": [
+                "2",
+                "-2",
+                "7",
+                "-7"
+              ],
+              "answer": 0,
+              "explain": "Add 2x to both sides: y = 2x + 7, so the gradient is 2. The value -2 is read before rearranging, and 7 is the y-intercept."
+            },
+            {
+              "question": "What is the gradient of the line 3y = 6x + 12?",
+              "options": [
+                "2",
+                "6",
+                "4",
+                "12"
+              ],
+              "answer": 0,
+              "explain": "Divide every term by 3: y = 2x + 4, so the gradient is 2. The value 6 is read before dividing, and 4 is the y-intercept."
+            },
+            {
+              "question": "A line has gradient -2 and crosses the y-axis at 3. What is its equation?",
+              "options": [
+                "y = -2x + 3",
+                "y = 3x - 2",
+                "y = 2x + 3",
+                "y = -2x - 3"
+              ],
+              "answer": 0,
+              "explain": "In y = mx + c, m = -2 and c = 3, so y = -2x + 3. The line y = 3x - 2 swaps the gradient and the intercept."
+            },
+            {
+              "question": "A line passes through (0, 5) and (4, 3). What is its equation?",
+              "options": [
+                "y = -0.5x + 5",
+                "y = -2x + 5",
+                "y = 0.5x + 5",
+                "y = -0.5x + 3"
+              ],
+              "answer": 0,
+              "explain": "c = 5. From (0, 5) to (4, 3) is 4 across and 2 down, so m = -2 ÷ 4 = -0.5. Check: -0.5 × 4 + 5 = -2 + 5 = 3. The line y = -2x + 5 divides across by up."
+            }
+          ],
+          "remember": [
+            "Gradient = up ÷ across, stepping from left to right. Up goes on top.",
+            "Downhill lines have a negative gradient, flat lines 0; a vertical line's gradient is not defined.",
+            "In y = mx + c, m is the gradient and c is the y-intercept, where the line crosses the y-axis at (0, c).",
+            "Get y on its own first, dividing every term, before you read m and c.",
+            "Parallel lines have the same gradient.",
+            "To draw y = mx + c, start at (0, c) and step 1 right and m up (down if m is negative)."
+          ],
+          "activity": {
+            "title": "Book ramps",
+            "materials": [
+              "a stiff, flat book or a tray to be the ramp",
+              "a pile of other books",
+              "a ruler or tape measure",
+              "paper and a pencil"
+            ],
+            "steps": [
+              "Rest one end of the ramp on a small pile of books and the other end on the table.",
+              "Measure the height of the top end above the table ('up') and the distance along the table from the bottom end to straight under the top end ('across').",
+              "Work out the gradient, up ÷ across, and write it down with the measurements.",
+              "Add one more book to the pile and measure again. Did the gradient go up or down? Predict, then measure, the gradient with two more books.",
+              "Which ramp would be easiest to push a toy car up? Explain your answer using the gradients."
+            ],
+            "safety": "Build the pile low, on a steady table, and keep fingers and toes clear in case the books slide."
+          },
+          "tutor": {
+            "prepare": "Squared paper, a ruler, a pencil and a few books for the activity. Read the five pages and work out the checks yourself (10 minutes).",
+            "steps": [
+              "Ask the warm-up question. Read the hook and ask: does a bigger gradient mean a steeper or a gentler hill? (Steeper.)",
+              "Show: draw the line through (1, 2) and (4, 8) and a step between them. Say: up 6, across 3, gradient 6 ÷ 3 = 2. Up goes on top.",
+              "Do: find the gradient from (0, 5) to (2, 1) together. Ask: did the line go up or down? (Down, so the gradient is negative.)",
+              "Show: the three lines y = x + 1, y = 2x + 1 and y = 3x + 1 from lesson 2. Say: in y = mx + c, m is the gradient and c is where the line crosses the y-axis.",
+              "Do: rearrange x + y = 6 and 2y = 6x + 4 together. Ask: why must y be on its own first?",
+              "Do: draw y = 2x - 3 from (0, -3) by stepping 1 right and 2 up.",
+              "Work through the examples and the together questions, then let the child do the practice alone."
+            ],
+            "mistakes": [
+              "Dividing across by up. Say: up goes on top, as in 'up over across'.",
+              "Forgetting the minus sign for a line that goes down from left to right.",
+              "Taking the y-intercept as the gradient, or the other way round. The gradient is always the number multiplying x.",
+              "Reading the gradient before rearranging: in 2y = 6x + 4 the gradient is 3, not 6.",
+              "Dividing only the first term: 2y = 6x + 4 becomes y = 3x + 2, not y = 3x + 4."
+            ],
+            "ifStuck": "Go back to counting squares on the grid. Put a finger on one point, count the squares across to below the next point, then count the squares up, and say the two numbers aloud before dividing.",
+            "stretch": "A line has gradient 3 and passes through (2, 4). Find its equation. (Put the point into y = 3x + c: 4 = 6 + c, so c = -2, and the line is y = 3x - 2. Check: 3 × 2 - 2 = 4.)"
+          }
+        },
+        {
+          "id": "ma-1214-c10-l4",
+          "title": "Real-life straight-line graphs",
+          "minutes": 45,
+          "goal": "By the end you can explain what the gradient and the y-intercept mean in a real situation, recognise direct proportion as a straight line through the origin, and read conversion and distance-time graphs.",
+          "hook": "In a made-up town, a taxi charges {cur} 3 as soon as you get in and then {cur} 2 for every km. Before you travel, you can work out the fare for any distance, and a graph shows it at a glance. The {cur} 3 is where the line starts and the {cur} 2 per km is how steeply it climbs. Many prices, conversions and journeys follow straight-line rules like this, and the gradient and the intercept always have a meaning.",
+          "warmUp": {
+            "question": "A taxi charges {cur} 3 to start and {cur} 2 for each km. What does a 5 km ride cost?",
+            "options": [
+              "{cur} 13",
+              "{cur} 10",
+              "{cur} 25",
+              "{cur} 15"
+            ],
+            "answer": 0,
+            "explain": "5 km at {cur} 2 is {cur} 10, and the starting charge adds {cur} 3, so the fare is {cur} 13. The value {cur} 25 adds 3 and 2 first and then multiplies by 5."
+          },
+          "pages": [
+            {
+              "heading": "A starting charge and a rate",
+              "text": "Write the taxi rule as an equation. If the ride is d km and the fare is C, then C = 2d + 3. The table for d = 0 to 5 gives fares of 3, 5, 7, 9, 11 and 13. Plot d across and C up, and the points lie on a straight line. Compare with y = mx + c. The y-intercept, 3, is the fare for 0 km: the starting charge you pay before the car moves. The gradient, 2, is how much the fare goes up for each extra km: the price per km. So the gradient has units, here {cur} per km, which come from the units on the two axes: the units up divided by the units across. Whenever a real straight-line graph has a fixed starting amount and a steady rate, the intercept is the starting amount and the gradient is the rate.",
+              "board": [
+                "C = 2d + 3     (C = fare in {cur},  d = distance in km)",
+                "d  |  0   1   2   3   4   5",
+                "C  |  3   5   7   9  11  13",
+                "intercept 3 = starting charge (the fare for 0 km)",
+                "gradient 2 = {cur} 2 per km     (units: up ÷ across)"
+              ],
+              "check": {
+                "question": "A made-up gym charges C = 15m + 40, in {cur}, for m months. What does the 40 stand for?",
+                "options": [
+                  "A joining fee, paid once",
+                  "The fee for each month",
+                  "The cost after 15 months",
+                  "The number of months"
+                ],
+                "answer": 0,
+                "explain": "The 40 is the y-intercept: the cost when m = 0, before any months are paid for. So it is a fee paid once at the start. The fee for each month is the gradient, {cur} 15."
+              }
+            },
+            {
+              "heading": "Direct proportion: a line through the origin",
+              "text": "In chapter 4 you met direct proportion: when one amount doubles, the other doubles too. In a made-up shop, rice costs {cur} 3 per kg, so the cost is C = 3m for m kg. There is no starting charge, so the line passes through the origin: 0 kg costs nothing. Doubling the mass doubles the cost: 2 kg costs {cur} 6 and 4 kg costs {cur} 12. A graph shows direct proportion only when both things are true: it is a straight line, and it passes through (0, 0). The taxi line is straight, but it does not pass through the origin, so the fare is not in direct proportion to the distance. Test it: 5 km costs {cur} 13, but 10 km costs 2 × 10 + 3 = {cur} 23, not twice {cur} 13, which would be {cur} 26. Every direct proportion graph has an equation of the form y = mx, with c = 0.",
+              "board": [
+                "rice: C = 3m    (c = 0)   →   a straight line through (0, 0)",
+                "2 kg → {cur} 6,   4 kg → {cur} 12:   double the mass, double the cost",
+                "direct proportion = straight line AND through the origin:   y = mx",
+                "taxi: C = 2d + 3 is straight but starts at 3:   NOT direct proportion",
+                "5 km → {cur} 13,   10 km → {cur} 23  (not {cur} 26)"
+              ],
+              "check": {
+                "question": "Which of these rules shows direct proportion between x and y?",
+                "options": [
+                  "y = 6x",
+                  "y = 6x + 1",
+                  "y = 6",
+                  "y = 1 - 6x"
+                ],
+                "answer": 0,
+                "explain": "y = 6x is a straight line through the origin, so when x doubles, y doubles. The line y = 6x + 1 is straight but crosses the y-axis at 1, so at x = 1, y = 7, and at x = 2, y = 13, not 14."
+              }
+            },
+            {
+              "heading": "Conversion graphs",
+              "text": "A conversion graph changes one unit into another. One mile is about 1.609 km, so 5 miles is about 8 km. Kilometres and miles are in direct proportion, so the graph is a straight line through (0, 0) and (5, 8). To change 20 miles into km, go up from 20 on the miles axis to the line, then across: about 32 km. To change 40 km into miles, go the other way: about 25 miles. Not every conversion passes through the origin. Temperatures in degrees Fahrenheit (°F), still used in a few countries such as the United States, are found from degrees Celsius (°C) with F = 1.8C + 32. Water freezes at 0 °C, which is 32 °F, so the line crosses the F-axis at 32, and water boils at 100 °C (at sea level), which is 1.8 × 100 + 32 = 212 °F. The gradient, 1.8, says that each 1 °C is 1.8 °F.",
+              "board": [
+                "5 miles ≈ 8 km:   a line through (0, 0) and (5, 8)",
+                "20 miles ≈ 32 km;    40 km ≈ 25 miles",
+                "F = 1.8C + 32:   0 °C = 32 °F  (intercept 32),   100 °C = 212 °F",
+                "gradient 1.8:   each 1 °C is 1.8 °F",
+                "°F and °C: not direct proportion (the line starts at 32)"
+              ],
+              "check": {
+                "question": "Using F = 1.8C + 32, what is 20 °C in °F?",
+                "options": [
+                  "68 °F",
+                  "36 °F",
+                  "52 °F",
+                  "93.6 °F"
+                ],
+                "answer": 0,
+                "explain": "1.8 × 20 = 36 and 36 + 32 = 68, so 20 °C is 68 °F. The value 36 forgets to add 32, and 52 adds 20 and 32 without multiplying."
+              }
+            },
+            {
+              "heading": "Distance-time graphs: the gradient is a speed",
+              "text": "A distance-time graph shows a journey, with time across and distance from the start up. In chapter 6 you learnt that speed = distance ÷ time. On the graph, the distance is the 'up' and the time is the 'across', so the gradient of each straight piece is the speed. In a made-up ride, a cyclist goes from (0 h, 0 km) to (2 h, 30 km): the gradient is 30 ÷ 2 = 15, so the speed is 15 km/h. A steeper piece means a faster speed. A flat piece means the distance from the start is not changing: the cyclist has stopped. A piece that goes down means the distance from the start is getting smaller: the cyclist is coming back. Its gradient is negative, but the speed is the size of the gradient, so a piece from (3 h, 30 km) to (5 h, 0 km) has gradient -15 and a speed of 15 km/h back towards the start.",
+              "board": [
+                "distance up, time across:   gradient = distance ÷ time = speed",
+                "(0 h, 0 km) to (2 h, 30 km):   30 ÷ 2 = 15 km/h",
+                "steeper = faster;    flat = stopped",
+                "going down = coming back:   (3 h, 30 km) to (5 h, 0 km):  gradient -15,  speed 15 km/h"
+              ],
+              "check": {
+                "question": "A made-up graph of a train journey goes in a straight line from (0 h, 0 km) to (3 h, 180 km). What is the train's speed?",
+                "options": [
+                  "60 km/h",
+                  "540 km/h",
+                  "3 km/h",
+                  "180 km/h"
+                ],
+                "answer": 0,
+                "explain": "The gradient is 180 ÷ 3 = 60, so the speed is 60 km/h. The value 540 multiplies instead of dividing, and 180 km is only the distance."
+              }
+            },
+            {
+              "heading": "Comparing two plans: where the lines cross",
+              "text": "In the made-up town there are two taxi firms. Firm A charges C = 2d + 3 and Firm B charges C = 1.5d + 5. Make a table for both. At 0 km, A costs 3 and B costs 5. At 2 km, A costs 7 and B costs 8. At 4 km, both cost 11. At 6 km, A costs 15 and B costs 14. Draw both lines on the same axes: B starts higher but climbs more slowly, so the lines cross at (4, 11). For rides shorter than 4 km, Firm A is cheaper; for rides longer than 4 km, Firm B is cheaper; at exactly 4 km they cost the same, {cur} 11. You can find the crossing without drawing too: the fares are equal when 2d + 3 = 1.5d + 5. Take 1.5d from both sides: 0.5d + 3 = 5, so 0.5d = 2 and d = 4. Two equations that are true at the same time are the subject of lesson 5.",
+              "board": [
+                "A: C = 2d + 3          B: C = 1.5d + 5",
+                "d:   0    2    4    6",
+                "A:   3    7   11   15",
+                "B:   5    8   11   14        cross at (4, 11)",
+                "under 4 km: A cheaper;    over 4 km: B cheaper",
+                "2d + 3 = 1.5d + 5   →   0.5d = 2   →   d = 4"
+              ],
+              "check": {
+                "question": "Using the two firms above, which is cheaper for a 10 km ride?",
+                "options": [
+                  "Firm B: {cur} 20 against {cur} 23",
+                  "Firm A: {cur} 23 against {cur} 20",
+                  "Both cost the same, {cur} 11",
+                  "Firm A: {cur} 20 against {cur} 23"
+                ],
+                "answer": 0,
+                "explain": "A costs 2 × 10 + 3 = {cur} 23 and B costs 1.5 × 10 + 5 = {cur} 20, so B is cheaper. This fits the graph: past 4 km, B's line is below A's."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A made-up plumber charges a call-out fee and the same rate for every hour. A 2-hour job costs {cur} 70 and a 5-hour job costs {cur} 145. Find the rule, the call-out fee and the cost of a 3-hour job.",
+              "steps": [
+                "The cost is a straight line through (2, 70) and (5, 145). Gradient = (145 - 70) ÷ (5 - 2) = 75 ÷ 3 = 25, so {cur} 25 per hour.",
+                "Put (2, 70) into C = 25h + c: 70 = 50 + c, so c = 20. The call-out fee is {cur} 20.",
+                "The rule is C = 25h + 20. Check with 5 hours: 25 × 5 + 20 = 125 + 20 = 145, which is right.",
+                "For 3 hours: C = 25 × 3 + 20 = 75 + 20 = 95."
+              ],
+              "answer": "C = 25h + 20; call-out fee {cur} 20; a 3-hour job costs {cur} 95"
+            },
+            {
+              "problem": "Two made-up shops sell rice. Shop P: 2 kg for {cur} 6, 5 kg for {cur} 15, 8 kg for {cur} 24. Shop Q: 2 kg for {cur} 7, 5 kg for {cur} 13, 8 kg for {cur} 19. Which shop's price is in direct proportion to the mass?",
+              "steps": [
+                "Shop P: 6 ÷ 2 = 3, 15 ÷ 5 = 3 and 24 ÷ 8 = 3. The cost per kg is always 3, so C = 3m, a line through the origin.",
+                "Shop Q: the gradient is (13 - 7) ÷ (5 - 2) = 6 ÷ 3 = 2, and (19 - 13) ÷ (8 - 5) = 2 as well, so the points are on a straight line.",
+                "Put (2, 7) into C = 2m + c: 7 = 4 + c, so c = 3. Shop Q's rule is C = 2m + 3, which does not pass through the origin.",
+                "So only Shop P is in direct proportion. Shop Q works like a fixed charge of {cur} 3 plus {cur} 2 per kg."
+              ],
+              "answer": "Shop P (C = 3m); Shop Q is C = 2m + 3, straight but not through the origin"
+            },
+            {
+              "problem": "A made-up walk is shown on a distance-time graph: from (0 min, 0 km) to (20 min, 1.6 km), then flat to (30 min, 1.6 km), then down to (50 min, 0 km). Describe the walk and find the speeds in km/h.",
+              "steps": [
+                "First piece: 1.6 km in 20 minutes. 20 minutes is 1/3 of an hour, so the speed is 1.6 × 3 = 4.8 km/h.",
+                "Second piece: flat for 10 minutes, so the walker stopped for 10 minutes, 1.6 km from the start.",
+                "Third piece: from 1.6 km back to 0 km in 20 minutes, so the walker came back to the start, again at 1.6 × 3 = 4.8 km/h.",
+                "Check: the whole walk is 1.6 + 1.6 = 3.2 km in 40 minutes of walking, and 3.2 ÷ (2/3) = 4.8 km/h."
+              ],
+              "answer": "Out at 4.8 km/h, a 10-minute stop, then back to the start at 4.8 km/h"
+            }
+          ],
+          "together": [
+            {
+              "question": "In a made-up example, a tank holds V = 200 - 8t litres of water t minutes after a tap is opened to empty it. After how many minutes is it empty?",
+              "options": [
+                "25",
+                "192",
+                "1600",
+                "208"
+              ],
+              "answer": 0,
+              "explain": "The tank is empty when V = 0: 200 - 8t = 0, so 8t = 200 and t = 25. The gradient, -8, means the water goes down by 8 litres each minute, and 200 ÷ 8 = 25. The value 192 is the volume after 1 minute."
+            },
+            {
+              "question": "Using 5 miles ≈ 8 km, about how many miles is 40 km?",
+              "options": [
+                "25 miles",
+                "64 miles",
+                "45 miles",
+                "32 miles"
+              ],
+              "answer": 0,
+              "explain": "40 km is 5 lots of 8 km, so it is about 5 lots of 5 miles: 25 miles. The value 64 converts the wrong way, as if 40 were miles."
+            }
+          ],
+          "practice": [
+            {
+              "question": "A taxi fare is C = 2d + 3, in {cur}, for d km. What does an 8 km ride cost?",
+              "options": [
+                "{cur} 19",
+                "{cur} 16",
+                "{cur} 40",
+                "{cur} 24"
+              ],
+              "answer": 0,
+              "explain": "2 × 8 + 3 = 16 + 3 = 19. The value {cur} 16 forgets the starting charge, and {cur} 40 adds 2 and 3 first and then multiplies by 8."
+            },
+            {
+              "question": "In the taxi rule C = 2d + 3, what does the gradient 2 mean?",
+              "options": [
+                "The fare goes up {cur} 2 for each km",
+                "The starting charge is {cur} 2",
+                "A 2 km ride is free",
+                "The taxi goes 2 km per minute"
+              ],
+              "answer": 0,
+              "explain": "The gradient is the number multiplying d: each extra km adds {cur} 2 to the fare. The starting charge is the intercept, {cur} 3."
+            },
+            {
+              "question": "Which kind of graph shows that two amounts are in direct proportion?",
+              "options": [
+                "A straight line through (0, 0)",
+                "A straight line crossing the y-axis at 5",
+                "A curve through (0, 0)",
+                "A flat line"
+              ],
+              "answer": 0,
+              "explain": "Direct proportion needs both a straight line and a line through the origin, so that doubling one amount doubles the other. A line crossing the y-axis at 5 has a starting amount, so it is not direct proportion."
+            },
+            {
+              "question": "Using F = 1.8C + 32, what is 100 °C in °F?",
+              "options": [
+                "212 °F",
+                "180 °F",
+                "132 °F",
+                "237.6 °F"
+              ],
+              "answer": 0,
+              "explain": "1.8 × 100 = 180 and 180 + 32 = 212. The value 180 forgets to add 32, and 237.6 adds 32 before multiplying."
+            },
+            {
+              "question": "In a made-up ride, a cyclist goes 45 km in 3 hours at a steady speed. What is the gradient of the distance-time graph?",
+              "options": [
+                "15 km/h",
+                "135 km/h",
+                "48 km/h",
+                "3 km/h"
+              ],
+              "answer": 0,
+              "explain": "Gradient = distance ÷ time = 45 ÷ 3 = 15, which is the speed, 15 km/h. The value 135 multiplies instead of dividing."
+            },
+            {
+              "question": "What does a flat piece of a distance-time graph mean?",
+              "options": [
+                "The traveller has stopped for that time",
+                "The traveller is going at top speed",
+                "The traveller is coming back to the start",
+                "The traveller is going up a hill"
+              ],
+              "answer": 0,
+              "explain": "A flat piece has gradient 0: time goes on but the distance from the start does not change, so the speed is 0. Coming back is shown by a piece that goes down."
+            },
+            {
+              "question": "A made-up gym charges C = 15m + 40, in {cur}, for m months. What do 12 months cost?",
+              "options": [
+                "{cur} 220",
+                "{cur} 180",
+                "{cur} 660",
+                "{cur} 495"
+              ],
+              "answer": 0,
+              "explain": "15 × 12 = 180 and 180 + 40 = 220. The value {cur} 180 forgets the joining fee, and {cur} 660 adds 15 and 40 first and then multiplies by 12."
+            },
+            {
+              "question": "Two made-up printing plans: Plan A costs C = 0.1n + 5 and Plan B costs C = 0.15n, in {cur}, for n pages. For how many pages do they cost the same?",
+              "options": [
+                "100",
+                "50",
+                "20",
+                "1000"
+              ],
+              "answer": 0,
+              "explain": "0.1n + 5 = 0.15n. Take 0.1n from both sides: 5 = 0.05n, so n = 5 ÷ 0.05 = 100. Check: A costs 10 + 5 = 15 and B costs 15. The value 50 divides 5 by 0.1 instead of 0.05."
+            },
+            {
+              "question": "A made-up hire plan has a fixed charge and an hourly rate: 3 hours cost {cur} 50 and 7 hours cost {cur} 90. What is the fixed charge?",
+              "options": [
+                "{cur} 20",
+                "{cur} 10",
+                "{cur} 50",
+                "{cur} 30"
+              ],
+              "answer": 0,
+              "explain": "The hourly rate is (90 - 50) ÷ (7 - 3) = 40 ÷ 4 = {cur} 10. Then 50 = 10 × 3 + c, so c = 20. Check: 10 × 7 + 20 = 90. The value {cur} 10 is the hourly rate, not the fixed charge."
+            }
+          ],
+          "remember": [
+            "In a real straight-line graph, the intercept is the starting amount and the gradient is the rate.",
+            "The units of the gradient are the units up divided by the units across, such as {cur} per km.",
+            "Direct proportion is a straight line through the origin: y = mx.",
+            "On a distance-time graph the gradient is the speed; flat means stopped; going down means coming back.",
+            "Where two lines cross, both rules give the same value: there the two plans cost the same."
+          ],
+          "activity": {
+            "title": "Two taxi firms",
+            "materials": [
+              "squared paper",
+              "a ruler, a pencil and two coloured pencils",
+              "a calculator (optional)"
+            ],
+            "steps": [
+              "Invent two made-up taxi firms. Give one a small starting charge and a high price per km, and the other a bigger starting charge and a lower price per km.",
+              "Write the rule for each firm as C = ...d + ..., and make a table of fares for 0 to 10 km.",
+              "Draw both lines on the same axes, in two colours, with the distance across and the fare up.",
+              "Find where the lines cross. Below that distance, which firm is cheaper? Above it?",
+              "Check the crossing point by putting it into both rules. Then ask the adult to choose a distance and say which firm they should take."
+            ]
+          },
+          "tutor": {
+            "prepare": "Squared paper, a ruler and two colours. Read the five pages and work out the two taxi tables yourself (10 minutes). All prices in this lesson are made up.",
+            "steps": [
+              "Ask the warm-up question. Read the hook and ask: what would a ride of 0 km cost? ({cur} 3: the starting charge.)",
+              "Do: make the table for C = 2d + 3 and draw the line. Say: the intercept is the starting charge and the gradient is the price per km.",
+              "Show: the rice line C = 3m through the origin. Ask: is the taxi fare in direct proportion to the distance? (No: 10 km costs {cur} 23, not {cur} 26.)",
+              "Do: use 5 miles ≈ 8 km to change 20 miles into km and 40 km into miles.",
+              "Show: a distance-time graph with an outward piece, a flat piece and a return. Ask: what is happening in each piece?",
+              "Do: draw both taxi firms on one set of axes and find where they cross. Ask: which firm would you take for 2 km? For 10 km?",
+              "Work through the examples and the together questions, then let the child do the practice alone."
+            ],
+            "mistakes": [
+              "Saying a line is direct proportion just because it is straight. It must also pass through the origin.",
+              "Mixing up the intercept and the gradient in a story: the starting charge is the intercept, the price per km is the gradient.",
+              "Reading a distance-time graph as a picture of a hill. A line going down means coming back, not going downhill.",
+              "Forgetting the units of the gradient, or dividing the wrong way: {cur} per km is fare ÷ distance.",
+              "Reading a conversion graph from the wrong axis, so 40 km becomes 64 miles instead of 25."
+            ],
+            "ifStuck": "Make a table first, every time. Read the rule aloud in words ('{cur} 3 to start, then {cur} 2 for each km'), fill in three rows, and only then plot. The words make the meaning of each number clear.",
+            "stretch": "A third made-up firm charges {cur} 1 to start and {cur} 2.50 per km. Where does its line cross Firm A's line, C = 2d + 3? (2.5d + 1 = 2d + 3 gives 0.5d = 2, so d = 4 and C = 11. All three firms cost {cur} 11 for 4 km: check 1.5 × 4 + 5 = 11 for Firm B.)"
+          }
+        },
+        {
+          "id": "ma-1214-c10-l5",
+          "title": "Simultaneous equations",
+          "minutes": 50,
+          "goal": "By the end you can solve a pair of simultaneous linear equations by drawing graphs, by elimination and by substitution, check the answer in both equations, and use the method to solve a word problem.",
+          "hook": "In a made-up shop, 2 pens and 1 notebook cost {cur} 7, and 1 pen and 1 notebook cost {cur} 5. Neither fact alone tells you the price of a pen. But put them side by side: the first basket has exactly one more pen than the second, and it costs {cur} 2 more, so a pen costs {cur} 2 and a notebook {cur} 3. Two facts about two unknowns, used together, give both answers. This lesson turns that clever idea into methods that always work.",
+          "warmUp": {
+            "question": "If x + y = 10 and x = 4, what is y?",
+            "options": [
+              "6",
+              "14",
+              "40",
+              "2.5"
+            ],
+            "answer": 0,
+            "explain": "Put x = 4 into x + y = 10: 4 + y = 10, so y = 10 - 4 = 6. Check: 4 + 6 = 10."
+          },
+          "pages": [
+            {
+              "heading": "Two unknowns need two equations",
+              "text": "The equation x + y = 10 has many solutions: x = 1 and y = 9, x = 7 and y = 3, x = 2.5 and y = 7.5, and so on. All of them together make a straight line on a graph. One equation with two unknowns is not enough to find them. Now add a second fact: x - y = 4. This also has many solutions, such as (5, 1), (7, 3) and (10, 6), and they make a second line. Only one pair fits both equations: x = 7 and y = 3, because 7 + 3 = 10 and 7 - 3 = 4. Two equations that must be true at the same time are called simultaneous equations, and the pair that fits both is their solution. Always write the solution as both values, x = 7 and y = 3, or as the point (7, 3). Always check it in BOTH equations: a pair that fits only one of them is not the solution.",
+              "board": [
+                "x + y = 10:   (1, 9), (7, 3), (2.5, 7.5), ...   many pairs: a line",
+                "x - y = 4:    (5, 1), (7, 3), (10, 6), ...      many pairs: another line",
+                "only (7, 3) fits both:   7 + 3 = 10 ✓    7 - 3 = 4 ✓",
+                "simultaneous = both true at the same time;   check in BOTH"
+              ],
+              "check": {
+                "question": "Which pair fits both x + y = 10 and x - y = 2?",
+                "options": [
+                  "x = 6, y = 4",
+                  "x = 4, y = 6",
+                  "x = 8, y = 2",
+                  "x = 5, y = 5"
+                ],
+                "answer": 0,
+                "explain": "6 + 4 = 10 and 6 - 4 = 2, so x = 6 and y = 4 fits both. The other pairs all add to 10, but 4 - 6 = -2, 8 - 2 = 6 and 5 - 5 = 0, so each fits only the first equation."
+              }
+            },
+            {
+              "heading": "Solving by drawing graphs",
+              "text": "Each equation is a line, and the solution is the point on both lines: where they cross. Solve y = 2x - 1 and x + y = 5 by drawing. Write the second as y = 5 - x. Make a table for each: for y = 2x - 1, x = 0, 1, 2, 3 gives y = -1, 1, 3, 5; for y = 5 - x, the same x-values give y = 5, 4, 3, 2. Both tables have y = 3 at x = 2, so the lines cross at (2, 3). Check in both: 2 × 2 - 1 = 3 and 2 + 3 = 5. The graph method lets you see the answer, but it has a weakness: if the lines cross between grid lines, at x = 1.4 for example, you can only read the answer roughly. The methods on the next pages give exact answers. If the two lines are parallel, such as y = 2x + 1 and y = 2x - 3, they never cross, so there is no solution.",
+              "board": [
+                "y = 2x - 1:   x  0   1   2   3       y = 5 - x:   x  0   1   2   3",
+                "              y -1   1   3   5                    y  5   4   3   2",
+                "both have y = 3 at x = 2   →   the lines cross at (2, 3)",
+                "check:  2 × 2 - 1 = 3 ✓     2 + 3 = 5 ✓",
+                "graphs give a picture, but only a rough answer between grid lines",
+                "parallel lines (same gradient) never cross: no solution"
+              ],
+              "check": {
+                "question": "Where do the lines y = x + 2 and y = 8 - x cross?",
+                "options": [
+                  "(3, 5)",
+                  "(5, 3)",
+                  "(2, 4)",
+                  "(6, 2)"
+                ],
+                "answer": 0,
+                "explain": "At x = 3, the first line gives 3 + 2 = 5 and the second gives 8 - 3 = 5, so both pass through (3, 5). The point (2, 4) is on the first line only: the second gives 8 - 2 = 6."
+              }
+            },
+            {
+              "heading": "Elimination: add or subtract to remove a letter",
+              "text": "You can add or subtract two equations, left side with left side and right side with right side, and the result is still true. Choose to do it so that one letter disappears: it is eliminated. For x + y = 10 and x - y = 4, add them: x + x = 2x, y + (-y) = 0 and 10 + 4 = 14, so 2x = 14 and x = 7. Put x = 7 into either equation: 7 + y = 10, so y = 3. Check in the other: 7 - 3 = 4. For 3x + 2y = 16 and x + 2y = 8, both have +2y, so subtract the second from the first: 3x - x = 2x, 2y - 2y = 0 and 16 - 8 = 8, so 2x = 8 and x = 4. Then 4 + 2y = 8, so 2y = 4 and y = 2. Check: 3 × 4 + 2 × 2 = 12 + 4 = 16. When the matching terms have the same sign, subtract; when they have different signs, add.",
+              "board": [
+                "x + y = 10",
+                "x - y = 4        add:   2x = 14,  x = 7;   7 + y = 10,  y = 3;   check 7 - 3 = 4 ✓",
+                "3x + 2y = 16",
+                "x + 2y = 8       subtract:   2x = 8,  x = 4;   4 + 2y = 8,  y = 2",
+                "check:  12 + 4 = 16 ✓",
+                "same sign (+2y and +2y): subtract;   different signs (+y and -y): add"
+              ],
+              "check": {
+                "question": "Solve 2x + y = 11 and 2x - y = 5.",
+                "options": [
+                  "x = 4, y = 3",
+                  "x = 3, y = 4",
+                  "x = 4, y = -3",
+                  "x = 3, y = 5"
+                ],
+                "answer": 0,
+                "explain": "The y-terms have different signs, so add: 4x = 16 and x = 4. Then 8 + y = 11, so y = 3. Check: 8 - 3 = 5. The pair x = 3, y = 5 fits the first equation, 6 + 5 = 11, but not the second, 6 - 5 = 1."
+              }
+            },
+            {
+              "heading": "Making the numbers match first",
+              "text": "Sometimes no letter has the same number in front of it in both equations. Then multiply one equation, or both, so that one letter matches. Take 2x + 3y = 13 and x + y = 5. Multiply every term of the second equation by 2: 2x + 2y = 10. Now both have 2x, with the same sign, so subtract: (2x + 3y) - (2x + 2y) = y, and 13 - 10 = 3, so y = 3. Then x + 3 = 5, so x = 2. Check in the first: 2 × 2 + 3 × 3 = 4 + 9 = 13. Multiply EVERY term, including the number on the right: multiplying x + y = 5 by 2 gives 2x + 2y = 10, not 2x + 2y = 5. Sometimes you must multiply both equations. For 3x + 2y = 19 and 2x - 3y = 4, multiply the first by 3 and the second by 2: 9x + 6y = 57 and 4x - 6y = 8. Add: 13x = 65, so x = 5, and then 15 + 2y = 19 gives y = 2.",
+              "board": [
+                "2x + 3y = 13",
+                "x + y = 5    × 2   →   2x + 2y = 10      (every term, the 5 too)",
+                "subtract:   y = 3;    x + 3 = 5,  x = 2;    check 4 + 9 = 13 ✓",
+                "3x + 2y = 19  × 3  →  9x + 6y = 57",
+                "2x - 3y = 4   × 2  →  4x - 6y = 8      add:  13x = 65,  x = 5,  y = 2",
+                "check:  2 × 5 - 3 × 2 = 10 - 6 = 4 ✓"
+              ],
+              "check": {
+                "question": "Solve 3x + y = 11 and x + 2y = 7.",
+                "options": [
+                  "x = 3, y = 2",
+                  "x = 2, y = 3",
+                  "x = 5, y = -4",
+                  "x = 3, y = 1"
+                ],
+                "answer": 0,
+                "explain": "Multiply the first by 2: 6x + 2y = 22. Subtract x + 2y = 7: 5x = 15, so x = 3. Then 9 + y = 11, so y = 2. Check: 3 + 4 = 7. The pair x = 5, y = -4 fits the first equation, 15 - 4 = 11, but not the second, 5 - 8 = -3."
+              }
+            },
+            {
+              "heading": "Substitution: put one equation into the other",
+              "text": "When one equation already says what a letter equals, such as y = 2x + 1, you can put that expression in place of the letter in the other equation. This is substitution. Solve y = 2x + 1 and 3x + y = 16. Replace y in the second equation by (2x + 1): 3x + (2x + 1) = 16. Now there is only one letter: 5x + 1 = 16, so 5x = 15 and x = 3. Then y = 2 × 3 + 1 = 7. Check in the other equation: 3 × 3 + 7 = 9 + 7 = 16. If neither equation has a letter on its own, you can often make one. From x + 2y = 9, take 2y from both sides: x = 9 - 2y. Put it into 2x + 3y = 14: 2(9 - 2y) + 3y = 14. Expand the bracket: 18 - 4y + 3y = 14, so 18 - y = 14 and y = 4. Then x = 9 - 8 = 1. Check: 2 × 1 + 3 × 4 = 14. Use brackets when you substitute, so that every term is multiplied.",
+              "board": [
+                "y = 2x + 1   and   3x + y = 16",
+                "3x + (2x + 1) = 16   →   5x + 1 = 16   →   x = 3;    y = 2 × 3 + 1 = 7",
+                "check:  9 + 7 = 16 ✓",
+                "x + 2y = 9   →   x = 9 - 2y;     into  2x + 3y = 14:",
+                "2(9 - 2y) + 3y = 14   →   18 - y = 14   →   y = 4;   x = 9 - 8 = 1",
+                "use brackets when you substitute"
+              ],
+              "check": {
+                "question": "Solve y = x + 3 and 2x + y = 12.",
+                "options": [
+                  "x = 3, y = 6",
+                  "x = 6, y = 3",
+                  "x = 5, y = 2",
+                  "x = 4, y = 4"
+                ],
+                "answer": 0,
+                "explain": "Put y = x + 3 into the second: 2x + x + 3 = 12, so 3x = 9 and x = 3. Then y = 3 + 3 = 6. Check: 6 + 6 = 12. The pair x = 5, y = 2 fits 2x + y = 12, but 5 + 3 is 8, not 2."
+              }
+            },
+            {
+              "heading": "Word problems, and choosing a method",
+              "text": "To solve a word problem, first choose a letter for each unknown and say what it means. In the hook, let p be the price of a pen and n the price of a notebook, in {cur}. The two facts give 2p + n = 7 and p + n = 5. Subtract: p = 2, and then 2 + n = 5, so n = 3. Check in both: 4 + 3 = 7 and 2 + 3 = 5. Answer in words: a pen costs {cur} 2 and a notebook {cur} 3. In a made-up cinema, 3 adult tickets and 2 child tickets cost {cur} 36, and 1 adult and 2 child tickets cost {cur} 20. Then 3a + 2c = 36 and a + 2c = 20. Subtract: 2a = 16, so a = 8, and 8 + 2c = 20 gives c = 6. Check: 24 + 12 = 36. Which method? Elimination is quickest when a letter has matching numbers, substitution when a letter is already on its own, and a graph when you want to see the answer or compare two plans, as in lesson 4.",
+              "board": [
+                "name the letters:   p = price of a pen,  n = price of a notebook  (in {cur})",
+                "2p + n = 7,   p + n = 5   →   subtract:  p = 2;   n = 3;   check 4 + 3 = 7 ✓",
+                "tickets:  3a + 2c = 36,   a + 2c = 20   →   2a = 16,  a = 8;   c = 6",
+                "check:  3 × 8 + 2 × 6 = 24 + 12 = 36 ✓      answer in words",
+                "matching numbers → elimination;   a letter on its own → substitution;   to see it → graph"
+              ],
+              "check": {
+                "question": "Two numbers add up to 25, and their difference is 7. What are they?",
+                "options": [
+                  "16 and 9",
+                  "18 and 7",
+                  "15 and 10",
+                  "17 and 8"
+                ],
+                "answer": 0,
+                "explain": "x + y = 25 and x - y = 7. Add: 2x = 32, so x = 16 and y = 9. Check: 16 + 9 = 25 and 16 - 9 = 7. The pairs 18 and 7, 15 and 10, and 17 and 8 add to 25 too, but their differences are 11, 5 and 9."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Solve 4x + 3y = 25 and 2x + y = 11 by elimination.",
+              "steps": [
+                "Multiply the second equation by 2, every term: 4x + 2y = 22.",
+                "Both now have 4x with the same sign, so subtract: (4x + 3y) - (4x + 2y) = y and 25 - 22 = 3, so y = 3.",
+                "Put y = 3 into 2x + y = 11: 2x + 3 = 11, so 2x = 8 and x = 4.",
+                "Check in the first equation: 4 × 4 + 3 × 3 = 16 + 9 = 25, which is right."
+              ],
+              "answer": "x = 4, y = 3"
+            },
+            {
+              "problem": "Solve y = 3x - 5 and x + y = 7 by substitution, and say where the two lines cross.",
+              "steps": [
+                "Replace y in the second equation by (3x - 5): x + (3x - 5) = 7.",
+                "Collect the x terms: 4x - 5 = 7, so 4x = 12 and x = 3.",
+                "Then y = 3 × 3 - 5 = 9 - 5 = 4.",
+                "Check in the other equation: 3 + 4 = 7, which is right.",
+                "The solution is the point on both lines, so the lines cross at (3, 4)."
+              ],
+              "answer": "x = 3, y = 4; the lines cross at (3, 4)"
+            },
+            {
+              "problem": "In a made-up café, 2 teas and 3 cakes cost {cur} 13, and 4 teas and 1 cake cost {cur} 11. Find the price of a tea and of a cake.",
+              "steps": [
+                "Let t be the price of a tea and k the price of a cake, in {cur}. Then 2t + 3k = 13 and 4t + k = 11.",
+                "Multiply the first equation by 2: 4t + 6k = 26.",
+                "Subtract 4t + k = 11: 6k - k = 5k and 26 - 11 = 15, so 5k = 15 and k = 3.",
+                "Put k = 3 into 2t + 3k = 13: 2t + 9 = 13, so 2t = 4 and t = 2.",
+                "Check in the second equation: 4 × 2 + 3 = 8 + 3 = 11, which is right."
+              ],
+              "answer": "A tea costs {cur} 2 and a cake costs {cur} 3"
+            }
+          ],
+          "together": [
+            {
+              "question": "Solve x + y = 9 and x - y = 3.",
+              "options": [
+                "x = 6, y = 3",
+                "x = 3, y = 6",
+                "x = 12, y = -3",
+                "x = 6, y = -3"
+              ],
+              "answer": 0,
+              "explain": "Add the equations: 2x = 12, so x = 6. Then 6 + y = 9, so y = 3. Check: 6 - 3 = 3. The pair x = 3, y = 6 adds to 9, but 3 - 6 = -3, not 3."
+            },
+            {
+              "question": "A made-up farm has hens and goats: 10 animals with 28 legs in all. A hen has 2 legs and a goat has 4. How many goats are there?",
+              "options": [
+                "4",
+                "6",
+                "7",
+                "3"
+              ],
+              "answer": 0,
+              "explain": "Let h be the hens and g the goats: h + g = 10 and 2h + 4g = 28. Multiply the first by 2: 2h + 2g = 20. Subtract: 2g = 8, so g = 4 and h = 6. Check: 2 × 6 + 4 × 4 = 12 + 16 = 28. Six is the number of hens."
+            }
+          ],
+          "practice": [
+            {
+              "question": "Which pair fits both x + y = 8 and x - y = 2?",
+              "options": [
+                "x = 5, y = 3",
+                "x = 3, y = 5",
+                "x = 6, y = 2",
+                "x = 4, y = 4"
+              ],
+              "answer": 0,
+              "explain": "5 + 3 = 8 and 5 - 3 = 2, so it fits both. The other pairs all add to 8, but their differences are -2, 4 and 0."
+            },
+            {
+              "question": "Solve 3x + y = 14 and x - y = 2.",
+              "options": [
+                "x = 4, y = 2",
+                "x = 2, y = 4",
+                "x = 4, y = -2",
+                "x = 3, y = 5"
+              ],
+              "answer": 0,
+              "explain": "The y-terms have different signs, so add: 4x = 16 and x = 4. Then 4 - y = 2, so y = 2. Check: 12 + 2 = 14. The pair x = 3, y = 5 fits the first equation only: 3 - 5 = -2."
+            },
+            {
+              "question": "Solve 5x + 2y = 24 and 3x + 2y = 16.",
+              "options": [
+                "x = 4, y = 2",
+                "x = 2, y = 4",
+                "x = 2, y = 7",
+                "x = 8, y = -8"
+              ],
+              "answer": 0,
+              "explain": "Both have +2y, so subtract: 2x = 8 and x = 4. Then 20 + 2y = 24, so y = 2. Check: 12 + 4 = 16. The pair x = 2, y = 7 fits the first equation, 10 + 14 = 24, but gives 6 + 14 = 20 in the second."
+            },
+            {
+              "question": "Solve y = 2x and x + y = 12.",
+              "options": [
+                "x = 4, y = 8",
+                "x = 8, y = 4",
+                "x = 6, y = 6",
+                "x = 2, y = 4"
+              ],
+              "answer": 0,
+              "explain": "Substitute y = 2x: x + 2x = 12, so 3x = 12 and x = 4. Then y = 2 × 4 = 8. Check: 4 + 8 = 12. The pair x = 2, y = 4 fits y = 2x but adds to only 6."
+            },
+            {
+              "question": "Where do the lines y = x - 1 and y = 5 - x cross?",
+              "options": [
+                "(3, 2)",
+                "(2, 3)",
+                "(2, 1)",
+                "(6, 5)"
+              ],
+              "answer": 0,
+              "explain": "Set the y-values equal: x - 1 = 5 - x, so 2x = 6 and x = 3. Then y = 3 - 1 = 2, and the other line agrees: 5 - 3 = 2. The point (2, 1) is on the first line only."
+            },
+            {
+              "question": "How many solutions do y = 3x + 2 and y = 3x - 4 have?",
+              "options": [
+                "None: the lines are parallel",
+                "One: the point (0, 2)",
+                "One: the point (2, -4)",
+                "Two: (0, 2) and (0, -4)"
+              ],
+              "answer": 0,
+              "explain": "Both lines have gradient 3, so they are parallel and never cross. Algebra agrees: 3x + 2 = 3x - 4 would mean 2 = -4, which is never true."
+            },
+            {
+              "question": "Solve 2x + 3y = 12 and x + y = 5.",
+              "options": [
+                "x = 3, y = 2",
+                "x = 2, y = 3",
+                "x = 6, y = 0",
+                "x = 4, y = 1"
+              ],
+              "answer": 0,
+              "explain": "Multiply the second by 2: 2x + 2y = 10. Subtract from the first: y = 2. Then x + 2 = 5, so x = 3. Check: 6 + 6 = 12. The pair x = 6, y = 0 fits the first equation but adds to 6, not 5."
+            },
+            {
+              "question": "In a made-up museum, 3 adult tickets and 2 child tickets cost {cur} 31, and 1 adult and 1 child ticket cost {cur} 12. What does an adult ticket cost?",
+              "options": [
+                "{cur} 7",
+                "{cur} 5",
+                "{cur} 12",
+                "{cur} 6.20"
+              ],
+              "answer": 0,
+              "explain": "3a + 2c = 31 and a + c = 12. Multiply the second by 2: 2a + 2c = 24. Subtract: a = 7, so c = 5. Check: 21 + 10 = 31. {cur} 5 is the child ticket, and {cur} 6.20 shares {cur} 31 equally among 5 tickets."
+            },
+            {
+              "question": "Solve x = 2y + 1 and 3x - 4y = 7.",
+              "options": [
+                "x = 5, y = 2",
+                "x = 2, y = 5",
+                "x = 3, y = 1",
+                "x = 9, y = 5"
+              ],
+              "answer": 0,
+              "explain": "Substitute: 3(2y + 1) - 4y = 7, so 6y + 3 - 4y = 7, 2y = 4 and y = 2. Then x = 2 × 2 + 1 = 5. Check: 15 - 8 = 7. The pair x = 3, y = 1 fits x = 2y + 1 but gives 9 - 4 = 5 in the second equation."
+            }
+          ],
+          "remember": [
+            "Simultaneous equations are both true at once; the solution is one pair of values, a point on both lines.",
+            "By graph: draw both lines and read where they cross. Parallel lines never cross: no solution.",
+            "Elimination: make one letter match, then subtract (same signs) or add (different signs).",
+            "Multiply EVERY term of an equation, including the number on the right.",
+            "Substitution: put what one letter equals, in brackets, into the other equation.",
+            "Always check the answer in BOTH equations, and answer a word problem in words."
+          ],
+          "activity": {
+            "title": "Make your own shop puzzles",
+            "materials": [
+              "paper and a pencil",
+              "a calculator (optional)"
+            ],
+            "steps": [
+              "Secretly choose a price for two made-up items, such as a pencil at {cur} 3 and a ruler at {cur} 5.",
+              "Write two baskets with their totals, for example 2 pencils and 1 ruler cost {cur} 11, and 1 pencil and 3 rulers cost {cur} 18.",
+              "Give only the baskets and totals to the adult, who writes the two equations and solves them.",
+              "Swap: the adult makes a puzzle and you solve it. Check the answer in both baskets.",
+              "Make a harder puzzle where neither item has the same number in both baskets, so the solver must multiply first."
+            ]
+          },
+          "tutor": {
+            "prepare": "Paper and a pencil, and squared paper for page 2. Read the six pages and solve the page examples yourself first (15 minutes). This is a long lesson: it can be split after page 3.",
+            "steps": [
+              "Ask the warm-up question. Read the hook and ask: why does a pen cost {cur} 2? (The first basket has one more pen and costs {cur} 2 more.)",
+              "Show: list pairs for x + y = 10 and for x - y = 4. Ask: which pair is in both lists? (7 and 3.)",
+              "Do: draw y = 2x - 1 and y = 5 - x and find where they cross. Check (2, 3) in both equations.",
+              "Show: add x + y = 10 and x - y = 4. Say: the y's cancel. Then subtract 3x + 2y = 16 and x + 2y = 8.",
+              "Do: solve 2x + 3y = 13 and x + y = 5 by multiplying the second equation by 2. Ask: what happens to the 5? (It becomes 10.)",
+              "Show: substitute y = 2x + 1 into 3x + y = 16, with brackets.",
+              "Do: write the ticket problem as two equations together and solve it.",
+              "Work through the examples and the together questions, then let the child do the practice alone."
+            ],
+            "mistakes": [
+              "Finding x and stopping. The solution needs both values.",
+              "Multiplying only the letter terms: x + y = 5 times 2 is 2x + 2y = 10, not 2x + 2y = 5.",
+              "Subtracting when the signs are different (or adding when they are the same), so the letter does not disappear.",
+              "Sign slips when subtracting: (3x + 2y) - (x - 2y) is 2x + 4y, because taking away -2y adds 2y.",
+              "Checking in only the equation used to find the second letter. Always check in the other one.",
+              "Substituting without brackets: 2(9 - 2y) is 18 - 4y, not 18 - 2y."
+            ],
+            "ifStuck": "Go back to the shop baskets. Write each equation as a picture of a basket with its total, put the two baskets side by side, and ask what the difference between them is and what that difference costs.",
+            "stretch": "Solve 3x + 4y = 10 and 2x - 3y = 1. (Multiply the first by 2 and the second by 3: 6x + 8y = 20 and 6x - 9y = 3. Subtract: 17y = 17, so y = 1, and 3x + 4 = 10 gives x = 2. Check: 4 - 3 = 1.)"
+          }
+        }
+      ],
+      "test": [
+        {
+          "question": "In which quadrant is the point (4, -9)?",
+          "options": [
+            "The fourth quadrant",
+            "The first quadrant",
+            "The second quadrant",
+            "The third quadrant"
+          ],
+          "answer": 0,
+          "explain": "x is positive and y is negative: 4 to the right and 9 down, the bottom right quarter. That is the fourth quadrant."
+        },
+        {
+          "question": "What is the midpoint of (-5, 2) and (3, 8)?",
+          "options": [
+            "(-1, 5)",
+            "(4, 3)",
+            "(-2, 10)",
+            "(-1, 3)"
+          ],
+          "answer": 0,
+          "explain": "x = (-5 + 3) ÷ 2 = -2 ÷ 2 = -1 and y = (2 + 8) ÷ 2 = 5, so the midpoint is (-1, 5). (4, 3) is half of the difference between the coordinates, and (-2, 10) forgets to divide by 2."
+        },
+        {
+          "question": "For y = 7 - 2x, what is y when x = -2?",
+          "options": [
+            "11",
+            "3",
+            "-11",
+            "18"
+          ],
+          "answer": 0,
+          "explain": "2 × (-2) = -4, and 7 - (-4) = 7 + 4 = 11. The value 3 is 7 - 4, which forgets that x is negative."
+        },
+        {
+          "question": "Which point is NOT on the line y = 3x - 1?",
+          "options": [
+            "(2, 6)",
+            "(0, -1)",
+            "(1, 2)",
+            "(-1, -4)"
+          ],
+          "answer": 0,
+          "explain": "At x = 2 the rule gives 3 × 2 - 1 = 5, not 6, so (2, 6) is not on the line. The others fit: 0 - 1 = -1, 3 - 1 = 2 and -3 - 1 = -4."
+        },
+        {
+          "question": "What is the gradient of the line through (-3, 4) and (1, -8)?",
+          "options": [
+            "-3",
+            "3",
+            "-1/3",
+            "-12"
+          ],
+          "answer": 0,
+          "explain": "Across is 1 - (-3) = 4 and the change in y is -8 - 4 = -12, so the gradient is -12 ÷ 4 = -3. The value -1/3 divides across by up, and -12 is only the change in y."
+        },
+        {
+          "question": "What are the gradient and the y-intercept of the line 4x + 2y = 6?",
+          "options": [
+            "Gradient -2, y-intercept 3",
+            "Gradient 4, y-intercept 6",
+            "Gradient 2, y-intercept 3",
+            "Gradient -2, y-intercept 6"
+          ],
+          "answer": 0,
+          "explain": "Take 4x from both sides: 2y = -4x + 6. Divide every term by 2: y = -2x + 3. So the gradient is -2 and the y-intercept is 3. Reading 4 and 6 before rearranging is the usual slip."
+        },
+        {
+          "question": "Which line is parallel to y = 5x - 2 and crosses the y-axis at (0, 3)?",
+          "options": [
+            "y = 5x + 3",
+            "y = 3x - 2",
+            "y = -5x + 3",
+            "y = 3x + 5"
+          ],
+          "answer": 0,
+          "explain": "Parallel means the same gradient, 5, and crossing at (0, 3) means c = 3, so y = 5x + 3. The line y = -5x + 3 crosses at (0, 3) but slopes the other way."
+        },
+        {
+          "question": "A made-up delivery firm charges a fixed {cur} 6 for each order plus {cur} 4 for each parcel. Which rule gives the cost C, in {cur}, of an order of n parcels?",
+          "options": [
+            "C = 4n + 6",
+            "C = 6n + 4",
+            "C = 10n",
+            "C = 4(n + 6)"
+          ],
+          "answer": 0,
+          "explain": "The rate, {cur} 4 per parcel, is the gradient and multiplies n; the fixed {cur} 6 is the intercept. Check with 2 parcels: 8 + 6 = 14. The rule C = 6n + 4 swaps the two."
+        },
+        {
+          "question": "On a made-up distance-time graph, a bus goes in a straight line from (0 min, 0 km) to (30 min, 20 km). What is its speed?",
+          "options": [
+            "40 km/h",
+            "20 km/h",
+            "600 km/h",
+            "10 km/h"
+          ],
+          "answer": 0,
+          "explain": "30 minutes is half an hour, so the bus goes 20 km in 0.5 h: 20 ÷ 0.5 = 40 km/h. The value 20 km/h treats 30 minutes as a whole hour, and 600 multiplies instead of dividing."
+        },
+        {
+          "question": "Solve x + 3y = 11 and x + y = 5.",
+          "options": [
+            "x = 2, y = 3",
+            "x = 3, y = 2",
+            "x = -1, y = 4",
+            "x = 8, y = -3"
+          ],
+          "answer": 0,
+          "explain": "Both have +x, so subtract: 2y = 6 and y = 3. Then x + 3 = 5, so x = 2. Check: 2 + 9 = 11. The pair x = -1, y = 4 fits the first equation, -1 + 12 = 11, but adds to 3, not 5."
+        },
+        {
+          "question": "Solve y = 4x - 3 and 2x + y = 9.",
+          "options": [
+            "x = 2, y = 5",
+            "x = 5, y = 2",
+            "x = 3, y = 9",
+            "x = 1, y = 7"
+          ],
+          "answer": 0,
+          "explain": "Substitute: 2x + (4x - 3) = 9, so 6x = 12 and x = 2. Then y = 8 - 3 = 5. Check: 4 + 5 = 9. The pair x = 3, y = 9 fits y = 4x - 3, but 6 + 9 is 15, not 9."
+        },
+        {
+          "question": "In a made-up market, 4 apples and 2 bananas cost {cur} 10, and 1 apple and 2 bananas cost {cur} 4. What does one apple cost?",
+          "options": [
+            "{cur} 2",
+            "{cur} 1",
+            "{cur} 2.50",
+            "{cur} 3"
+          ],
+          "answer": 0,
+          "explain": "4a + 2b = 10 and a + 2b = 4. Subtract: 3a = 6, so a = 2, and then 2 + 2b = 4 gives b = 1. Check: 8 + 2 = 10. {cur} 1 is the price of a banana, and {cur} 2.50 shares {cur} 10 among only the 4 apples."
+        }
+      ]
     },
     {
       "id": "ma-1214-c11",
