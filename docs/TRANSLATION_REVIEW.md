@@ -1353,3 +1353,60 @@ Please check, as a reviewer (Gujarati):
 - [ ] geography: the Butler stages સહભાગિતા, વિકાસ, દૃઢીકરણ beside the contents' શોધખોળ, સ્થગિતતા, પડતી,
       નવજીવન; સમય-અંતર સંકોચન, સાધન-વહેંચણી, સ્થાન-મુક્ત, સંકેન્દ્રણના લાભ, પંચમ ક્ષેત્ર, ગળતર, વહનક્ષમતા;
       the family words નાની, માસી, માસીનો દીકરો (the English gives no side); કાંકરાનો રેતાળ કિનારો.
+
+### Round 35: chapter 11 of maths and science, chapter 12 of history and geography 6-11, and the contents of the twelve new chapters
+
+Round 35 translated chapter 11 of the maths and science books for ages 6 to 17 and chapter 12 of history and
+geography 6-8 and 9-11 in both languages (12 per language, D-227) and the contents of the twelve new English
+chapters (maths and science 6-17 chapter 12, history and geography 12-17 chapter 12, D-225). Every file was drafted
+by one helper and rechecked by another, who worked every question again (notes in
+`docs/research/course-checks/notes-r35-*.md`). Done:
+
+- [x] The round 34 follow-ups: Hindi alkali क्षार and base क्षारक, as NCERT (D-222, 102 class-book texts and 4
+      others; the glossary refuses घुलनशील क्षार); Gujarati weak in chemistry નિર્બળ, as GSEB (D-223, 42 texts;
+      everyday weak stays નબળો); the Gujarati UDHR Article 2 line stays a marked translation (D-224).
+- [x] Checks where a word shows its own answer now ask with the English word, glossed once on the page (D-206):
+      domesticate (Gujarati history 6-8); urban, rural, ford and paddy field (Gujarati geography 6-11); volume
+      (science 6-8, both languages); extension, lever, pivot and pulley (Gujarati science 9-11); transversal and
+      bisect (maths 12-14); corrosive and cracking (Gujarati science); in Gujarati maths 9-11 the unit options of
+      the volume check are symbols (સેમી³), because ઘન સેન્ટિમીટર shared its first word with ઘનફળ.
+- [x] One word each (D-228): Ling is लीना / લીના (D-172) in every file (the four Hindi geography 12-14 texts of round 34 that wrote लिङ now say लीना, so that round 34 item is settled); the worth of a gap on a scale is मान /
+      કિંમત, never a price; rug and carpet two words (दरी / कालीन; શેતરંજી / જાજમ); ramp रैंप / રૅમ્પ;
+      Hindi bond words आबंध, एकल आबंध, द्विआबंध as science 15-17 chapter 8 (the chapter 11 contents too); loud is
+      never written as high (Gujarati adds સૂર for pitch, and the contents' pitch line says અવાજનો સૂર); keep the
+      force meter level is parallel to the surface; the graph axes as science 9-11 chapter 1; formula options carry
+      a label only when every option of the set carries the same one (D-200); corresponding, capital (money) and
+      reflection (the image) have their senses in the glossary; the Benin Bronzes are કાંસાની કલાકૃતિઓ in the
+      Gujarati contents as in the lessons.
+
+Please check, as a reviewer (Hindi):
+
+- [ ] maths: बालिश्त (हथेली का फैलाव) for hand span; खाना without the nukta for a grid square; मान for the worth of
+      a gap; कालीन against दरी; कटान बिंदु (NCERT प्रतिच्छेद बिंदु); अंतः विकर्ण (space diagonal); the short
+      labels on formula-only board lines (साइन नियम:, दिया है:); numbers kept in the English order (100 ग्रा और
+      है, 200 के ऊपर).
+- [ ] science: खिंचाव for both extension and a pull; spring feminine; स्वर-तंतु (NCERT वाक्-तंतु given once);
+      तार वाले / थाप वाले / फूँक वाले (थाप is loose for shakers); स्थिर / गतिशील प्रावस्था, विलायक अग्र;
+      उत्प्रेरकी भंजन, संकलन बहुलकीकरण, वैश्विक मंदन, कणिकीय पदार्थ, मिलान-चिह्न तालिका; the सूत्र / समीकरण:
+      tags on formula options.
+- [ ] contents of the new chapters: बिखरी हुई (dissipated; NCERT ऊर्जा का क्षय); domestic system, urbanisation,
+      multilateral, hindsight, arable and desertification as written in history and geography 12-17 chapter 12.
+
+Please check, as a reviewer (Gujarati):
+
+- [ ] maths: લીના for Ling; જગ્યાની કિંમત for the worth of a gap; હાથનો વેંત, ડગલું, ત્રાજવું / પલ્લાં,
+      આલ્કોહોલવાળું થર્મોમીટર, ખાનાંવાળો કાગળ; દીવાલના તળિયાની પટ્ટી (skirting board), નાની ઓરડી (શેડ);
+      ઝારો (watering can) beside the name ઝારા; 3જું નિશાન; in 12-17: અંતઃવિકર્ણ (space diagonal), પૃષ્ઠ for a face
+      (maths 6-8 writes સપાટી), DEG સ્થિતિ, વિપરીતકોણ, સંલગ્ન અંતઃકોણ as the other name of સહ-અંતઃકોણ.
+- [ ] science: પ્રયત્ન for effort (some books આયાસ), ફેરવવાની અસર, ઊંજણ, ડ્રૅગ, સ્વરતંતુ, તારવાદ્યો /
+      તાલવાદ્યો / સુષિર વાદ્યો, પાનું (સ્પૅનર), ફીણિયું (વ્હિસ્ક), દેવળનો ઘંટ, ઉદાહરણરૂપ ચકાસણી; in 12-17:
+      ક્ષારણકારક (corrosive), અંકન (calibration), સમાનધર્મી શ્રેણી, યોગશીલ બહુલીકરણ, વૈશ્વિક ઝાંખપ, ધુમ્મસ-ધુમાડો
+      (smog), સફાઈની જલદ વસ્તુઓ, pH Nવાળું; lemons and limes both લીંબુ.
+- [ ] history: ધાતુકાર, લુપ્ત-મીણ ઢાળકામ, જેલિ; ચોસલાં for salt slabs; પરિઘ for the Great Enclosure's
+      distance round; about આશરે in 6-8 and લગભગ in 9-11.
+- [ ] geography: વહાણની ટુકડી (crew), નેસડો (hamlet), છીછરો ઘાટ (ford), પુલ-સ્થળ, સૂકું સ્થળ, નદીનો ગાળો /
+      વળાંક, સ્થિતિ / જગ્યા (situation, site), હજારો ને હજારો, ઊનનું નમદું, થોડાંક નક્કી કદ, કમ્બાઇન
+      હાર્વેસ્ટર, ચિત્તાગોંગ (ચટ્ટોગ્રામ), ગોદીના કામદારો; the name markers (સારા નામનું એક બાળક, વિયર for
+      Wear, અમદાવાદ (અહમદાબાદ)).
+- [ ] contents of the new chapters: વિખેરાયેલી (dissipated); બંધ માર્ગ (loop); water stress and desalination as
+      written in geography 12-17 chapter 12.
