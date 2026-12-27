@@ -1310,3 +1310,46 @@ Please check, as a reviewer (Gujarati):
       the UDHR Article 14 line in geography 12-14 chapter 10 (a faithful rendering, not yet compared with the
       official Gujarati text); આશ્રય માગનાર as an answer where the question gives the facts; લીના (Ling);
       ટ્રિલિયન; કેટલાય સો મિલિયન.
+
+### Round 34: chapter 11 and chapter 10 of twelve books, and the contents of the twelve new chapters
+
+Round 34 translated chapter 11 of the history and geography books for ages 6 to 17 and chapter 10 of maths and
+science 12-14 and 15-17 in both languages (12 per language, D-220) and the contents of the twelve new English
+chapters (maths and science 6-17 chapter 11, history and geography 6-11 chapter 12, D-218). Every file was drafted
+by one helper and rechecked by another, who worked every question again (notes in
+`docs/research/course-checks/notes-r34-*.md`). Done:
+
+- [x] The round 33 follow-ups (D-217): a million with no digit is एक मिलियन in Hindi (28 texts); Juma जुमा;
+      asylum seeker asked with the English word in geography 15-17 chapter 8; the stop-to-talk line reworded in
+      geography 15-17 chapter 10; the Hindi adult कोई बड़ा in science 12-14.
+- [x] Checks where a word shows its own answer now ask with the English word, glossed once on the page (D-206):
+      mortgage and rush hour (geography 12-14, both languages), terraced house (Gujarati); transnational
+      corporation, supply chain, leakage and carrying capacity (Gujarati geography 15-17); loyalists, suffrage,
+      segregation laws, Dalit and apartheid (history 12-17); oxidation, exothermic, endothermic and ore (science).
+- [x] One word each (D-221): Hindi solution विलयन in science 15-17 and घोल in science 12-14, as each book's
+      earlier chapters; titration अनुमापन / અનુમાપન; Hindi weak दुर्बल, Gujarati નબળો; Hindi ramp रैंप,
+      vertical and horizontal ऊर्ध्वाधर / क्षैतिज, known ज्ञात; Gujarati mean મધ્યક, scale વ્યાપ, made-up
+      કાલ્પનિક, technology ટેક્નોલૉજી, Bastille બેસ્ટાઇલ, bioleaching જૈવ નિક્ષાલન; the official Gujarati
+      Article 17 and લિંગ for sex in the rights lists; base and period with two senses each in the glossary.
+
+Please check, as a reviewer (Hindi):
+
+- [ ] maths and science: खड़ी दूरी / आड़ी दूरी (rise and run), इकाई बदलने वाले ग्राफ़, बच्चा-गाड़ी, समझ से जाँच,
+      घर आने का शुल्क; the short labels on symbol-only options (tan θ (टैन), भुजा PR); दर्शक आयन, धातुमल,
+      अपचायक, जैव निक्षालन, पादप खनन, वात्या भट्टी; alkali and base: the app writes घुलनशील क्षार / क्षार
+      where NCERT writes क्षार / क्षारक (open since round 34).
+- [ ] history and geography: 1900 वाली सदी in the rights chapter; mortgage, यानी गृह ऋण; राजमिस्त्री for builders;
+      बदहाल; लिङ (Ling); dates after their figures where the number order is kept.
+
+Please check, as a reviewer (Gujarati):
+
+- [ ] maths and science: ઊભી / આડી (the books' words), રૅમ્પ, કંપની for firm, ઘરે બોલાવવાની ફી, સમજણ-ચકાસણી,
+      કાચું ચિત્ર, the function labels on options (ટેન્જન્ટ, કોસાઇન); અપચયનકર્તા (or રિડક્શનકર્તા), પ્રેક્ષક
+      આયનો, ફ્યુમ કબાટ, હેલાઇડ / હૅલોજન, હૉલ / હેરૂ; ઉષ્માક્ષેપક / ઉષ્માશોષક; weak નબળો in science 15-17
+      (NCERT writes નિર્બળ; chapter 8 would change too).
+- [ ] history: the official Article 17 text now in history 15-17 chapter 11; the UDHR Article 2 line still a
+      faithful rendering (the official Gujarati text could not be read cleanly); સાલોં for salon; સફ્રેજિસ્ટ /
+      સફ્રેજેટ; કલર્ડ (Coloured); બેસ્ટાઇલ (gu.wikipedia; a GSEB book may write it otherwise).
+- [ ] geography: the Butler stages સહભાગિતા, વિકાસ, દૃઢીકરણ beside the contents' શોધખોળ, સ્થગિતતા, પડતી,
+      નવજીવન; સમય-અંતર સંકોચન, સાધન-વહેંચણી, સ્થાન-મુક્ત, સંકેન્દ્રણના લાભ, પંચમ ક્ષેત્ર, ગળતર, વહનક્ષમતા;
+      the family words નાની, માસી, માસીનો દીકરો (the English gives no side); કાંકરાનો રેતાળ કિનારો.
