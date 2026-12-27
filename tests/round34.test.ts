@@ -6,6 +6,7 @@ import { readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import type { CourseBook } from '../src/core/content-types';
+import { translateBook, type CourseBookText } from '../src/i18n/course-text';
 
 const root = join(__dirname, '..');
 const read = <T>(p: string): T => JSON.parse(readFileSync(join(root, p), 'utf8')) as T;
@@ -236,5 +237,24 @@ describe('round 34: twelve English chapters (D-218, D-219)', () => {
           expect(s, id).toMatch(/\bnot\b|never|neither|judge|fairly|says:|different|: say /i);
       for (const a of activities(id)) if (/outside|shop|market|walk to/i.test([...a.steps, a.safety ?? ''].join(' '))) expect(a.safety, a.id).toMatch(/only with your grown-up, holding hands near roads/);
     }
+  });
+});
+
+describe('round 34: chapter 11 of history and geography 6-17 and chapter 10 of maths and science 12-17 in Hindi and Gujarati (D-220, D-221)', () => {
+  const R34_TR = [
+    'hi-68-c11', 'hi-911-c11', 'hi-1214-c11', 'hi-1517-c11',
+    'ge-68-c11', 'ge-911-c11', 'ge-1214-c11', 'ge-1517-c11',
+    'ma-1214-c10', 'ma-1517-c10', 'sc-1214-c10', 'sc-1517-c10',
+  ];
+  const fullIn = (lang: string, id: string) =>
+    translateBook(books.get(keyOf(id))!, read<CourseBookText>(`content/i18n/course/${lang}-${keyOf(id)}.json`)).full.has(id);
+  it('reads in full in both languages', () => {
+    for (const lang of ['hi', 'gu'] as const) for (const id of R34_TR) expect(fullIn(lang, id), `${lang} ${id}`).toBe(true);
+  });
+  it('writes titration and solution the way each science book already does', () => {
+    const c1517 = JSON.stringify(text('hi', 'science-15-17').chapters['sc-1517-c10']);
+    expect(c1517).toMatch(/अनुमापन/);
+    expect(c1517).not.toMatch(/घोल(?![\u093e-\u094c])/u); // the noun; घोला, घोलो are the verb dissolve
+    expect(JSON.stringify(text('hi', 'science-12-14').chapters['sc-1214-c10'])).not.toMatch(/विलयन/);
   });
 });
