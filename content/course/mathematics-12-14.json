@@ -17216,13 +17216,15 @@
       "id": "ma-1214-c12",
       "n": 12,
       "title": "Transformations, congruence and similarity",
-      "bigIdea": "Reflections, rotations and translations keep a shape the same size, enlargements change the size but keep the shape, so shapes can be congruent or similar.",
+      "bigIdea": "Reflections, rotations and translations move a shape without changing its size or shape, so the image is congruent; an enlargement changes the size but keeps the shape, so the image is similar.",
       "learn": [
-        "Reflect, rotate and translate shapes on coordinate axes",
-        "Enlarge a shape by a scale factor from a centre",
-        "Decide whether two triangles are congruent using the congruence conditions",
-        "Recognise similar shapes and find missing lengths with a scale factor",
-        "Describe a single transformation fully"
+        "Reflect a shape in a mirror line such as x = 2, y = -1 or y = x",
+        "Rotate a shape about a centre by a given angle, clockwise or anticlockwise",
+        "Translate a shape by a vector such as 3 right and 2 down",
+        "Enlarge a shape from a centre by a whole-number or fraction scale factor",
+        "Describe a single transformation fully",
+        "Decide whether two triangles are congruent using SSS, SAS, ASA or RHS",
+        "Recognise similar shapes and find missing lengths with the scale factor"
       ],
       "plan": [
         "Reflections, rotations and translations",
@@ -17233,35 +17235,51 @@
       "words": [
         {
           "word": "transformation",
-          "meaning": ""
+          "meaning": "a way of moving or changing a shape, such as a reflection, a rotation, a translation or an enlargement"
+        },
+        {
+          "word": "object and image",
+          "meaning": "the object is the shape before a transformation; the image is the shape after it, often labelled with a dash, such as A'"
         },
         {
           "word": "reflection",
-          "meaning": ""
+          "meaning": "a flip in a mirror line; every point of the image is the same distance from the line as the object, on the other side"
         },
         {
           "word": "rotation",
-          "meaning": ""
+          "meaning": "a turn about a fixed point, the centre of rotation, by an angle, clockwise or anticlockwise"
         },
         {
           "word": "translation",
-          "meaning": ""
+          "meaning": "a slide; every point moves the same distance in the same direction, given by a vector"
+        },
+        {
+          "word": "vector",
+          "meaning": "a pair of numbers that gives a movement: the move across (right is positive) and the move up (up is positive)"
         },
         {
           "word": "enlargement",
-          "meaning": ""
+          "meaning": "a transformation that makes a shape bigger or smaller from a centre, multiplying every length by the same scale factor"
         },
         {
           "word": "scale factor",
-          "meaning": ""
+          "meaning": "the number every length is multiplied by in an enlargement; image length ÷ object length"
         },
         {
           "word": "congruent",
-          "meaning": ""
+          "meaning": "exactly the same shape and size; one shape fits exactly on top of the other, even if it has to be turned or flipped"
         },
         {
           "word": "similar",
-          "meaning": ""
+          "meaning": "the same shape but not always the same size; all the angles are equal and all the lengths are in the same ratio"
+        },
+        {
+          "word": "corresponding",
+          "meaning": "in the matching position in two shapes, such as the matching sides of two congruent triangles"
+        },
+        {
+          "word": "hypotenuse",
+          "meaning": "the longest side of a right-angled triangle, opposite the right angle"
         }
       ],
       "boards": [
@@ -17302,8 +17320,1371 @@
         "ma-1214-c11"
       ],
       "steps": [],
-      "hardPart": "Children add the same amount to every side when they enlarge a shape, instead of multiplying by the scale factor.",
-      "teachTip": "Enlarge a small drawing on squared paper with scale factor 2, and compare the same photo printed at two sizes to talk about similar shapes."
+      "hardPart": "Students add the same amount to every side when they enlarge a shape, instead of multiplying by the scale factor; they also forget the centre and the direction when they describe a rotation, and match the wrong sides of two triangles.",
+      "teachTip": "Enlarge a small drawing on squared paper with scale factor 2, use tracing paper to check rotations, and compare the same photo printed at two sizes, or a sheet of A4 paper folded in half, to talk about similar shapes.",
+      "lessons": [
+        {
+          "id": "ma-1214-c12-l1",
+          "title": "Reflections, rotations and translations",
+          "minutes": 45,
+          "goal": "By the end you can reflect a shape in lines such as x = 3, y = 1 and y = x, rotate it about a centre, translate it by a vector, and describe each of these transformations fully.",
+          "hook": "Tiles on a floor, the pattern on a rug and the shapes in a computer game are often one small shape copied again and again: flipped, turned or slid. Designers and game programmers describe each move with exact numbers, so a computer can repeat it. Today you learn the three moves that keep a shape exactly the same size, and how to describe each one fully.",
+          "warmUp": {
+            "question": "On a coordinate grid, which point is 3 to the right of the origin and 2 down?",
+            "options": [
+              "(3, -2)",
+              "(-2, 3)",
+              "(-3, 2)"
+            ],
+            "answer": 0,
+            "explain": "The x-coordinate comes first: 3 to the right is x = 3. Down is negative, so y = -2. The point is (3, -2), as in chapter 10."
+          },
+          "pages": [
+            {
+              "heading": "Object, image and the moves that keep size",
+              "text": "A transformation moves or changes a shape. The shape before is the object and the shape after is the image. If the object is triangle A, the image is often called A' (said A dash), and the corner P becomes P'. In this lesson we meet three transformations: a reflection (a flip), a rotation (a turn) and a translation (a slide). All three keep every length and every angle the same, so the image is exactly the same shape and size as the object: it is congruent to it. Only its position, and sometimes the way it faces, changes.",
+              "board": [
+                "object A  ->  image A'      corner P  ->  P'",
+                "reflection = flip      rotation = turn      translation = slide",
+                "all three keep lengths and angles  ->  image is CONGRUENT to the object"
+              ],
+              "check": {
+                "question": "Triangle A is rotated to give triangle A'. What is true?",
+                "options": [
+                  "A' has the same side lengths and angles as A",
+                  "A' has longer sides than A",
+                  "A' has the same angles but shorter sides"
+                ],
+                "answer": 0,
+                "explain": "A rotation only turns the shape, so every length and every angle stays the same: A and A' are congruent."
+              }
+            },
+            {
+              "heading": "Reflecting in lines x = a and y = b",
+              "text": "In a reflection, each point of the image is the same distance from the mirror line as the object point, on the other side, measured straight across at right angles to the line. The line x = 3 is the upright line through every point with x-coordinate 3. Reflect P(1, 4) in it: P is 3 - 1 = 2 to the left of the line, so P' is 2 to the right of it, at x = 3 + 2 = 5. The y-coordinate does not change: P' is (5, 4). The line y = 1 goes across through every point with y-coordinate 1. Reflect P(1, 4) in y = 1: P is 4 - 1 = 3 above the line, so P' is 3 below, at y = 1 - 3 = -2: P' is (1, -2).",
+              "board": [
+                "mirror line x = 3 (upright):   P(1, 4) is 2 left  ->  P'(5, 4)",
+                "mirror line y = 1 (across):    P(1, 4) is 3 above ->  P'(1, -2)",
+                "same distance, other side, at right angles to the line",
+                "check: the midpoint of P and P' lies on the mirror line"
+              ],
+              "check": {
+                "question": "Reflect the point (6, 2) in the line x = 4. What is the image?",
+                "options": [
+                  "(2, 2)",
+                  "(6, 6)",
+                  "(-6, 2)"
+                ],
+                "answer": 0,
+                "explain": "(6, 2) is 6 - 4 = 2 to the right of x = 4, so the image is 2 to the left, at x = 4 - 2 = 2. The y-coordinate stays 2: (2, 2). Check: the midpoint (4, 2) is on the line."
+              }
+            },
+            {
+              "heading": "Reflecting in the line y = x",
+              "text": "The line y = x goes through (0, 0), (1, 1), (2, 2) and every point whose two coordinates are equal. It slopes up at 45°, cutting the corner between the axes in half. When a point is reflected in y = x, its two coordinates swap places. The point (3, 1) goes to (1, 3). The point (-2, 5) goes to (5, -2). Check (3, 1) and (1, 3): the midpoint is (2, 2), which lies on y = x, and the line joining them slopes down at 45°, at right angles to the mirror line, as a reflection needs.",
+              "board": [
+                "y = x passes through (0, 0), (1, 1), (2, 2) ...",
+                "reflect in y = x:  (a, b)  ->  (b, a)   swap the coordinates",
+                "(3, 1) -> (1, 3)        (-2, 5) -> (5, -2)",
+                "check: midpoint of (3, 1) and (1, 3) is (2, 2), on y = x"
+              ],
+              "check": {
+                "question": "Reflect the point (4, -1) in the line y = x. What is the image?",
+                "options": [
+                  "(-1, 4)",
+                  "(-4, 1)",
+                  "(4, 1)"
+                ],
+                "answer": 0,
+                "explain": "Reflecting in y = x swaps the coordinates, so (4, -1) goes to (-1, 4). Check: the midpoint (1.5, 1.5) has equal coordinates, so it lies on y = x."
+              }
+            },
+            {
+              "heading": "Rotations: centre, angle and direction",
+              "text": "A rotation needs three facts: the centre (the point that stays still), the angle of turn, and the direction, clockwise (the way clock hands turn) or anticlockwise. A half turn, 180°, needs no direction. To rotate a shape, trace it with its centre, put a pencil point on the centre and turn the tracing paper. About the origin there are rules you can check against: 90° clockwise sends (x, y) to (y, -x), 90° anticlockwise sends (x, y) to (-y, x), and 180° sends (x, y) to (-x, -y). So (2, 1) goes to (1, -2) by 90° clockwise, to (-1, 2) by 90° anticlockwise and to (-2, -1) by 180°. About another centre, work with the move from the centre: rotate (4, 2) by 180° about (2, 1). The move from (2, 1) to (4, 2) is 2 right and 1 up. Turned half round it becomes 2 left and 1 down, so the image is (0, 0).",
+              "board": [
+                "rotation: CENTRE + ANGLE + DIRECTION (clockwise or anticlockwise)",
+                "about (0, 0):  90° clockwise (x, y) -> (y, -x)      (2, 1) -> (1, -2)",
+                "               90° anticlockwise (x, y) -> (-y, x)  (2, 1) -> (-1, 2)",
+                "               180° (x, y) -> (-x, -y)              (2, 1) -> (-2, -1)",
+                "180° about (2, 1): (4, 2) is 2 right, 1 up -> image 2 left, 1 down -> (0, 0)"
+              ],
+              "check": {
+                "question": "Rotate the point (3, 0) by 90° anticlockwise about the origin. Where does it go?",
+                "options": [
+                  "(0, 3)",
+                  "(0, -3)",
+                  "(-3, 0)"
+                ],
+                "answer": 0,
+                "explain": "(3, 0) is on the positive x-axis. A quarter turn anticlockwise takes it up to the positive y-axis: (0, 3). The rule (x, y) -> (-y, x) gives (0, 3) too."
+              }
+            },
+            {
+              "heading": "Translations and vectors",
+              "text": "In a translation every point slides the same distance in the same direction. We write the move as a vector: the move across and the move up. Right and up are positive; left and down are negative. Books write a vector as a column, with the move across on top and the move up underneath. A column does not fit on one line of this screen, so here we write it as ⟨3, -2⟩: the first number is the top of the column. ⟨3, -2⟩ means 3 right and 2 down. It sends P(1, 4) to (1 + 3, 4 - 2) = (4, 2). ⟨-5, 1⟩ means 5 left and 1 up, and it sends (2, 0) to (-3, 1). Add the top number to x and the bottom number to y.",
+              "board": [
+                "vector ⟨across, up⟩: right and up +, left and down -",
+                "⟨3, -2⟩ = 3 right, 2 down:   (1, 4) -> (4, 2)",
+                "⟨-5, 1⟩ = 5 left, 1 up:      (2, 0) -> (-3, 1)",
+                "image = (x + top, y + bottom)"
+              ],
+              "check": {
+                "question": "Which vector describes a translation of 4 left and 3 up?",
+                "options": [
+                  "⟨-4, 3⟩",
+                  "⟨4, -3⟩",
+                  "⟨3, -4⟩"
+                ],
+                "answer": 0,
+                "explain": "The move across comes first, and left is negative: -4. The move up comes second, and up is positive: 3. So the vector is ⟨-4, 3⟩."
+              }
+            },
+            {
+              "heading": "Describing a transformation fully",
+              "text": "When a question asks you to describe a single transformation fully, give its name and every fact that fixes it. For a reflection, give the equation of the mirror line, such as reflection in the line x = 3. For a rotation, give the centre, the angle and the direction, such as rotation 90° clockwise about (0, 0). For a translation, give the vector, such as translation by ⟨3, -2⟩. To find which it is, look at the image: if it faces the same way, it is a translation; if it is flipped over, a reflection; if it is turned, a rotation.",
+              "board": [
+                "reflection: name + mirror line            reflection in x = 3",
+                "rotation: name + centre + angle + direction   rotation 90° clockwise about (0, 0)",
+                "translation: name + vector                translation by ⟨3, -2⟩",
+                "same way -> translation    flipped -> reflection    turned -> rotation"
+              ],
+              "check": {
+                "question": "Which description of a rotation is complete?",
+                "options": [
+                  "Rotation 90° anticlockwise about (1, 2)",
+                  "Rotation 90° about (1, 2)",
+                  "Rotation anticlockwise about (1, 2)"
+                ],
+                "answer": 0,
+                "explain": "A rotation needs the centre, the angle and the direction. The other two leave out the direction or the angle."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Triangle T has corners (1, 1), (3, 1) and (1, 4). Reflect it in the line x = 4.",
+              "steps": [
+                "(1, 1) is 4 - 1 = 3 left of the line, so its image is 3 right of it: (7, 1).",
+                "(3, 1) is 1 left of the line, so its image is (5, 1). (1, 4) is 3 left, so its image is (7, 4).",
+                "Check each midpoint is on x = 4: (1 + 7) ÷ 2 = 4, (3 + 5) ÷ 2 = 4, (1 + 7) ÷ 2 = 4."
+              ],
+              "answer": "T' has corners (7, 1), (5, 1) and (7, 4)."
+            },
+            {
+              "problem": "Rotate the triangle with corners (1, 0), (3, 0) and (3, 2) by 90° clockwise about the origin.",
+              "steps": [
+                "Use the rule for 90° clockwise about (0, 0): (x, y) -> (y, -x).",
+                "(1, 0) -> (0, -1). (3, 0) -> (0, -3). (3, 2) -> (2, -3).",
+                "Check with tracing paper: the side along the x-axis turns to lie along the negative y-axis, and the triangle has turned a quarter turn the way clock hands go."
+              ],
+              "answer": "The image has corners (0, -1), (0, -3) and (2, -3)."
+            },
+            {
+              "problem": "Shape A has a corner at (2, 5) and shape B is the same shape, facing the same way, with the matching corner at (-1, 1). Describe fully the single transformation that maps A onto B.",
+              "steps": [
+                "B faces the same way as A and is the same size, so it is a translation.",
+                "Across: from 2 to -1 is -1 - 2 = -3, so 3 left. Up: from 5 to 1 is 1 - 5 = -4, so 4 down.",
+                "Check: (2 - 3, 5 - 4) = (-1, 1), the matching corner."
+              ],
+              "answer": "Translation by the vector ⟨-3, -4⟩ (3 left and 4 down)."
+            }
+          ],
+          "together": [
+            {
+              "question": "Reflect the point (2, 5) in the line y = 3. What is the image?",
+              "options": [
+                "(2, 1)",
+                "(4, 5)",
+                "(2, -5)"
+              ],
+              "answer": 0,
+              "explain": "(2, 5) is 5 - 3 = 2 above the line y = 3, so the image is 2 below it, at y = 3 - 2 = 1. The x-coordinate stays 2: (2, 1)."
+            },
+            {
+              "question": "The point (1, 3) is translated by ⟨4, -5⟩. Where does it go?",
+              "options": [
+                "(5, -2)",
+                "(-3, 8)",
+                "(5, 8)"
+              ],
+              "answer": 0,
+              "explain": "Add the top number to x and the bottom number to y: (1 + 4, 3 - 5) = (5, -2)."
+            }
+          ],
+          "practice": [
+            {
+              "question": "Which transformation is a slide, with every point moving the same distance in the same direction?",
+              "options": [
+                "a translation",
+                "a reflection",
+                "a rotation"
+              ],
+              "answer": 0,
+              "explain": "A translation slides a shape. A reflection flips it and a rotation turns it."
+            },
+            {
+              "question": "Reflect the point (0, 2) in the line x = 1. What is the image?",
+              "options": [
+                "(2, 2)",
+                "(0, 0)",
+                "(1, 2)"
+              ],
+              "answer": 0,
+              "explain": "(0, 2) is 1 left of x = 1, so the image is 1 right of it, at x = 2: (2, 2)."
+            },
+            {
+              "question": "Reflect the point (-3, 4) in the line y = x. What is the image?",
+              "options": [
+                "(4, -3)",
+                "(3, -4)",
+                "(-4, 3)"
+              ],
+              "answer": 0,
+              "explain": "Reflecting in y = x swaps the coordinates: (-3, 4) goes to (4, -3)."
+            },
+            {
+              "question": "The point (5, -1) is translated by ⟨-2, 6⟩. Where does it go?",
+              "options": [
+                "(3, 5)",
+                "(7, 5)",
+                "(3, -7)"
+              ],
+              "answer": 0,
+              "explain": "(5 - 2, -1 + 6) = (3, 5)."
+            },
+            {
+              "question": "Rotate the point (4, 1) by 180° about the origin. Where does it go?",
+              "options": [
+                "(-4, -1)",
+                "(1, -4)",
+                "(-1, 4)"
+              ],
+              "answer": 0,
+              "explain": "A half turn about (0, 0) changes the sign of both coordinates: (4, 1) goes to (-4, -1)."
+            },
+            {
+              "question": "Rotate the point (2, 3) by 90° clockwise about the origin. Where does it go?",
+              "options": [
+                "(3, -2)",
+                "(-3, 2)",
+                "(-2, -3)"
+              ],
+              "answer": 0,
+              "explain": "The rule for 90° clockwise is (x, y) -> (y, -x), so (2, 3) goes to (3, -2). (-3, 2) would be 90° anticlockwise."
+            },
+            {
+              "question": "Reflect the point (-1, -2) in the line y = 2. What is the image?",
+              "options": [
+                "(-1, 6)",
+                "(-1, 2)",
+                "(5, -2)"
+              ],
+              "answer": 0,
+              "explain": "(-1, -2) is 2 - (-2) = 4 below the line y = 2, so the image is 4 above it, at y = 2 + 4 = 6: (-1, 6)."
+            },
+            {
+              "question": "Rotate the point (5, 3) by 180° about the point (3, 3). Where does it go?",
+              "options": [
+                "(1, 3)",
+                "(-5, -3)",
+                "(3, 5)"
+              ],
+              "answer": 0,
+              "explain": "From the centre (3, 3) to (5, 3) is 2 right. Half a turn makes it 2 left of the centre: (1, 3). (-5, -3) would be a half turn about the origin."
+            },
+            {
+              "question": "Shape P and its image Q are the same size. Q is flipped over, and the mirror line is halfway between matching corners (1, 2) and (1, 8). Describe the transformation fully.",
+              "options": [
+                "Reflection in the line y = 5",
+                "Reflection in the line x = 5",
+                "Reflection in the line y = 6"
+              ],
+              "answer": 0,
+              "explain": "The matching corners differ only in y, so the mirror line goes across: y = (2 + 8) ÷ 2 = 5. The image is flipped, so it is a reflection in y = 5."
+            }
+          ],
+          "remember": [
+            "Reflections, rotations and translations keep lengths and angles: the image is congruent.",
+            "Reflection: same distance from the mirror line, on the other side, at right angles to it.",
+            "x = a is an upright line; y = b goes across; in y = x the coordinates swap.",
+            "Rotation: give the centre, the angle and the direction. About (0, 0), 180° sends (x, y) to (-x, -y).",
+            "Translation by ⟨a, b⟩: (x, y) goes to (x + a, y + b).",
+            "Describe fully: reflection + line, rotation + centre + angle + direction, translation + vector."
+          ],
+          "activity": {
+            "title": "Mirror, turn and slide",
+            "materials": [
+              "squared paper or graph paper",
+              "tracing paper",
+              "a ruler and a pencil",
+              "an unbreakable plastic or acrylic mirror, or a clean shiny spoon"
+            ],
+            "steps": [
+              "Draw axes from -6 to 6 on squared paper and draw a small L-shaped object with its corners on grid points.",
+              "Draw the mirror line x = 1. Reflect the L shape in it point by point, counting squares across to the line and the same number beyond it.",
+              "Stand the plastic mirror upright on the line x = 1 and look into it from the object's side. Does the reflection in the mirror sit on top of your drawn image?",
+              "Trace the object, hold a pencil point on the origin and turn the tracing paper a quarter turn clockwise. Mark the image and check two corners with the rule (x, y) -> (y, -x).",
+              "Translate the object by ⟨-4, -3⟩ and label the image. Swap papers with the adult and describe each other's three images fully."
+            ],
+            "safety": "Use only an unbreakable plastic or acrylic mirror, or a shiny spoon, never a glass mirror, which can break and cut. Hold the pencil point on the paper only, away from fingers."
+          },
+          "tutor": {
+            "prepare": "Squared paper, tracing paper, a ruler, a pencil and an unbreakable plastic or acrylic mirror (or a shiny spoon); no glass mirror. Read the pages yourself first (5 minutes).",
+            "steps": [
+              "Ask the warm-up question.",
+              "Say: object before, image after; the dash in A' means image.",
+              "Show: reflect P(1, 4) in x = 3 by counting squares to the line and beyond. Ask: what stays the same? (The y-coordinate.)",
+              "Ask: what happens to a point reflected in y = x? Try (3, 1) on squared paper, then say the swap rule.",
+              "Do: rotate a small triangle 90° clockwise about the origin with tracing paper, then check with the rule.",
+              "Show: the vector ⟨3, -2⟩ and how it moves every point 3 right and 2 down.",
+              "Ask: what must a full description of a rotation include? (Centre, angle, direction.)",
+              "Work through the examples and the together questions, then let the student do the practice alone.",
+              "Finish with the activity."
+            ],
+            "mistakes": [
+              "Reflecting in x = 3 by changing the y-coordinate: x = 3 is an upright line, so only x changes.",
+              "Measuring to the mirror line along a slant: measure straight across, at right angles to the line.",
+              "Giving a rotation without a direction or a centre: say all three facts every time.",
+              "Mixing up the order in a vector: across first, then up, with left and down negative.",
+              "Turning the wrong way: clockwise is the way clock hands go."
+            ],
+            "ifStuck": "Work with one point at a time instead of a whole shape, on squared paper, and count squares. When one point is right, do the other corners the same way.",
+            "stretch": "Ask: reflect (2, 1) in the x-axis and then reflect the image in the y-axis. Which single transformation does the same? (Rotation 180° about the origin: (2, 1) -> (2, -1) -> (-2, -1).)"
+          }
+        },
+        {
+          "id": "ma-1214-c12-l2",
+          "title": "Enlargements and scale factors",
+          "minutes": 45,
+          "goal": "By the end you can enlarge a shape by a whole-number or fraction scale factor from a centre, find a scale factor from two lengths, and describe an enlargement fully.",
+          "hook": "When you zoom in on a photo, everything in it grows, but a face still looks like the same face. A model car is a small copy of a real car. Both keep the shape and change the size, because every length is multiplied by the same number. That number is the scale factor. Today you learn to make and describe enlargements exactly.",
+          "warmUp": {
+            "question": "A recipe for 4 people uses 3 cups of rice. How many cups are needed for 8 people?",
+            "options": [
+              "6 cups",
+              "7 cups",
+              "12 cups"
+            ],
+            "answer": 0,
+            "explain": "8 people is twice 4 people, so double the rice: 2 × 3 = 6 cups. Adding 4 to the 3 to get 7 does not keep the amounts in proportion, as chapter 4 showed."
+          },
+          "pages": [
+            {
+              "heading": "Multiply every length",
+              "text": "An enlargement changes the size of a shape but keeps its shape. Every length is multiplied by the same number, the scale factor. A rectangle 2 cm by 3 cm enlarged by scale factor 3 becomes 6 cm by 9 cm, because 2 × 3 = 6 and 3 × 3 = 9. The angles do not change: a right angle stays a right angle. Here is the hard part: adding the same amount to every side does not keep the shape. Adding 4 cm to each side of the 2 by 3 rectangle gives 6 by 7, which is a different shape, much more like a square.",
+              "board": [
+                "enlargement: every length × scale factor      angles stay the same",
+                "2 cm by 3 cm, scale factor 3  ->  6 cm by 9 cm",
+                "NOT add:  2 + 4 = 6 and 3 + 4 = 7 gives 6 by 7, a different shape"
+              ],
+              "check": {
+                "question": "A triangle has sides 3 cm, 4 cm and 5 cm. It is enlarged by scale factor 2. What are the new sides?",
+                "options": [
+                  "6 cm, 8 cm and 10 cm",
+                  "5 cm, 6 cm and 7 cm",
+                  "6 cm, 4 cm and 5 cm"
+                ],
+                "answer": 0,
+                "explain": "Every length is multiplied by 2: 3 × 2 = 6, 4 × 2 = 8 and 5 × 2 = 10. Adding 2 to each side would change the shape."
+              }
+            },
+            {
+              "heading": "Finding the scale factor",
+              "text": "If you know a length on the object and the matching length on the image, divide to find the scale factor: scale factor = image length ÷ object length. A side of 4 cm becomes 10 cm, so the scale factor is 10 ÷ 4 = 2.5. Then every other length is multiplied by 2.5 too: a side of 6 cm becomes 6 × 2.5 = 15 cm. Always divide the image by the object, not the other way round. If the image is bigger, the scale factor is more than 1; if the image is smaller, it is less than 1.",
+              "board": [
+                "scale factor = image length ÷ object length",
+                "4 cm -> 10 cm:  10 ÷ 4 = 2.5",
+                "6 cm × 2.5 = 15 cm",
+                "image bigger -> more than 1      image smaller -> less than 1"
+              ],
+              "check": {
+                "question": "A side of 5 cm is enlarged to 20 cm. What is the scale factor?",
+                "options": [
+                  "4",
+                  "15",
+                  "0.25"
+                ],
+                "answer": 0,
+                "explain": "Scale factor = image ÷ object = 20 ÷ 5 = 4. 15 is the difference, and 0.25 divides the wrong way."
+              }
+            },
+            {
+              "heading": "Enlarging from a centre",
+              "text": "An enlargement on a grid also has a centre. Each image point is on the line from the centre through the object point, and it is scale factor times as far from the centre. With centre (0, 0) and scale factor 2, the point (1, 2) goes to (2, 4) and (3, 1) goes to (6, 2): multiply both coordinates by 2. With another centre, work with the move from the centre. Enlarge (2, 3) by scale factor 3 from centre (1, 1). The move from (1, 1) to (2, 3) is 1 right and 2 up. Times 3, it is 3 right and 6 up, so the image is (1 + 3, 1 + 6) = (4, 7).",
+              "board": [
+                "image is scale factor TIMES AS FAR from the centre, in the same direction",
+                "centre (0, 0), scale factor 2:  (1, 2) -> (2, 4)    (3, 1) -> (6, 2)",
+                "centre (1, 1), scale factor 3:  (2, 3) is 1 right, 2 up",
+                "  × 3 -> 3 right, 6 up  ->  (1 + 3, 1 + 6) = (4, 7)"
+              ],
+              "check": {
+                "question": "Enlarge the point (2, 5) by scale factor 3 from the origin. Where does it go?",
+                "options": [
+                  "(6, 15)",
+                  "(5, 8)",
+                  "(6, 5)"
+                ],
+                "answer": 0,
+                "explain": "From the origin, multiply both coordinates by 3: (2 × 3, 5 × 3) = (6, 15). Adding 3 to each would give (5, 8), which is wrong."
+              }
+            },
+            {
+              "heading": "Fraction scale factors",
+              "text": "A scale factor can be a fraction. A scale factor of 1/2 halves every length, so the image is smaller and closer to the centre. In maths it is still called an enlargement. From centre (0, 0), scale factor 1/2 sends (4, 6) to (2, 3). From centre (2, 0), enlarge (6, 4) by scale factor 1/2: the move from the centre is 4 right and 4 up; half of it is 2 right and 2 up, so the image is (2 + 2, 0 + 2) = (4, 2). A scale factor of 1 changes nothing: the image is congruent and in the same place.",
+              "board": [
+                "scale factor 1/2: every length halves, image closer to the centre",
+                "centre (0, 0):  (4, 6) -> (2, 3)",
+                "centre (2, 0):  (6, 4) is 4 right, 4 up  ->  half: 2 right, 2 up  ->  (4, 2)",
+                "scale factor 1: no change"
+              ],
+              "check": {
+                "question": "A rectangle 12 cm by 8 cm is enlarged by scale factor 1/4. What size is the image?",
+                "options": [
+                  "3 cm by 2 cm",
+                  "48 cm by 32 cm",
+                  "8 cm by 4 cm"
+                ],
+                "answer": 0,
+                "explain": "Multiply each length by 1/4, which is the same as dividing by 4: 12 ÷ 4 = 3 and 8 ÷ 4 = 2. Taking 4 away from each would give 8 by 4, a different shape."
+              }
+            },
+            {
+              "heading": "Finding the centre and describing fully",
+              "text": "To find the centre of an enlargement, draw straight lines through each pair of matching corners, object to image, and carry them on. The point where all the lines meet is the centre. Then find the scale factor from one pair of matching lengths. To describe an enlargement fully, give three things: the name, the scale factor and the centre, such as enlargement, scale factor 2, centre (1, 1). Check with one corner. Object (2, 2) is 1 right and 1 up from (1, 1); times 2 that is 2 right and 2 up, giving (3, 3), the matching image corner.",
+              "board": [
+                "centre: lines through matching corners meet at the centre",
+                "describe fully: ENLARGEMENT + SCALE FACTOR + CENTRE",
+                "enlargement, scale factor 2, centre (1, 1)",
+                "check: (2, 2) is 1 right, 1 up from (1, 1)  ->  × 2  ->  (3, 3)"
+              ],
+              "check": {
+                "question": "Which description of an enlargement is complete?",
+                "options": [
+                  "Enlargement, scale factor 3, centre (0, 2)",
+                  "Enlargement, scale factor 3",
+                  "Enlargement from centre (0, 2)"
+                ],
+                "answer": 0,
+                "explain": "An enlargement needs the scale factor and the centre. Each of the other two leaves one of them out."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Triangle A has corners (1, 1), (2, 1) and (1, 3). Enlarge it by scale factor 3 from the origin.",
+              "steps": [
+                "From the origin, multiply both coordinates by 3.",
+                "(1, 1) -> (3, 3). (2, 1) -> (6, 3). (1, 3) -> (3, 9).",
+                "Check a length: the bottom side was 2 - 1 = 1 long and is now 6 - 3 = 3 long, which is 3 times as long."
+              ],
+              "answer": "A' has corners (3, 3), (6, 3) and (3, 9)."
+            },
+            {
+              "problem": "Enlarge the triangle with corners (5, 1), (9, 1) and (5, 7) by scale factor 1/2 from centre (1, 1).",
+              "steps": [
+                "(5, 1) is 4 right of (1, 1). Half of that is 2 right: (3, 1).",
+                "(9, 1) is 8 right: half is 4 right, giving (5, 1). (5, 7) is 4 right and 6 up: half is 2 right and 3 up, giving (3, 4).",
+                "Check a length: the upright side was 7 - 1 = 6 and is now 4 - 1 = 3, half as long."
+              ],
+              "answer": "The image has corners (3, 1), (5, 1) and (3, 4)."
+            },
+            {
+              "problem": "Shape P has a corner at (2, 4) and its image Q has the matching corner at (5, 10). Another side of 3 units becomes 7.5 units. The centre is the origin. Describe the transformation fully.",
+              "steps": [
+                "Scale factor = image ÷ object = 7.5 ÷ 3 = 2.5.",
+                "Check with the corner from the origin: (2 × 2.5, 4 × 2.5) = (5, 10). It matches.",
+                "Write all three facts: name, scale factor and centre."
+              ],
+              "answer": "Enlargement, scale factor 2.5, centre (0, 0)."
+            }
+          ],
+          "together": [
+            {
+              "question": "A photo 10 cm wide and 15 cm tall is enlarged so that it is 25 cm wide. How tall is the enlarged photo?",
+              "options": [
+                "37.5 cm",
+                "30 cm",
+                "40 cm"
+              ],
+              "answer": 0,
+              "explain": "The scale factor is 25 ÷ 10 = 2.5, so the height is 15 × 2.5 = 37.5 cm. Adding 15 cm to the height, as to the width, would give 30 cm and stretch the photo."
+            },
+            {
+              "question": "Enlarge the point (4, 3) by scale factor 2 from centre (2, 1). Where does it go?",
+              "options": [
+                "(6, 5)",
+                "(8, 6)",
+                "(4, 2)"
+              ],
+              "answer": 0,
+              "explain": "From (2, 1) to (4, 3) is 2 right and 2 up. Twice that is 4 right and 4 up: (2 + 4, 1 + 4) = (6, 5). (8, 6) would be from the origin."
+            }
+          ],
+          "practice": [
+            {
+              "question": "A square with sides of 3 cm is enlarged by scale factor 4. What is the length of each new side?",
+              "options": [
+                "12 cm",
+                "7 cm",
+                "3 cm"
+              ],
+              "answer": 0,
+              "explain": "Every length is multiplied by 4: 3 × 4 = 12 cm."
+            },
+            {
+              "question": "What stays the same in an enlargement?",
+              "options": [
+                "the angles",
+                "the lengths",
+                "the perimeter"
+              ],
+              "answer": 0,
+              "explain": "Every length, and so the perimeter, is multiplied by the scale factor, but the angles stay the same."
+            },
+            {
+              "question": "A side of 6 cm becomes 9 cm in an enlargement. What is the scale factor?",
+              "options": [
+                "1.5",
+                "3",
+                "0.67"
+              ],
+              "answer": 0,
+              "explain": "Scale factor = image ÷ object = 9 ÷ 6 = 1.5. 3 is the difference, and 0.67 divides the wrong way."
+            },
+            {
+              "question": "Enlarge the point (3, -1) by scale factor 2 from the origin. Where does it go?",
+              "options": [
+                "(6, -2)",
+                "(5, 1)",
+                "(6, -1)"
+              ],
+              "answer": 0,
+              "explain": "Multiply both coordinates by 2: (3 × 2, -1 × 2) = (6, -2)."
+            },
+            {
+              "question": "Enlarge the point (8, 6) by scale factor 1/2 from the origin. Where does it go?",
+              "options": [
+                "(4, 3)",
+                "(16, 12)",
+                "(7.5, 5.5)"
+              ],
+              "answer": 0,
+              "explain": "Multiply both coordinates by 1/2, which halves them: (4, 3)."
+            },
+            {
+              "question": "Enlarge the point (3, 2) by scale factor 3 from centre (1, 0). Where does it go?",
+              "options": [
+                "(7, 6)",
+                "(9, 6)",
+                "(6, 5)"
+              ],
+              "answer": 0,
+              "explain": "From (1, 0) to (3, 2) is 2 right and 2 up. Times 3 is 6 right and 6 up: (1 + 6, 0 + 6) = (7, 6)."
+            },
+            {
+              "question": "A rectangle has a perimeter of 18 cm. It is enlarged by scale factor 3. What is the new perimeter?",
+              "options": [
+                "54 cm",
+                "21 cm",
+                "162 cm"
+              ],
+              "answer": 0,
+              "explain": "Every side is multiplied by 3, so the perimeter is too: 18 × 3 = 54 cm."
+            },
+            {
+              "question": "Tom enlarges a 2 cm by 5 cm rectangle by adding 3 cm to each side and gets 5 cm by 8 cm. What should he have done for scale factor 3?",
+              "options": [
+                "Multiplied: 6 cm by 15 cm",
+                "Added 6 cm: 8 cm by 11 cm",
+                "Nothing, 5 cm by 8 cm is right"
+              ],
+              "answer": 0,
+              "explain": "An enlargement multiplies every length: 2 × 3 = 6 and 5 × 3 = 15. Adding changes the shape."
+            },
+            {
+              "question": "The corner (6, 6) of a shape maps to (4, 3) in an enlargement from centre (2, 0). What is the scale factor?",
+              "options": [
+                "1/2",
+                "2",
+                "2/3"
+              ],
+              "answer": 0,
+              "explain": "From (2, 0), the object corner is 4 right and 6 up, and the image corner is 2 right and 3 up. Each move is halved, so the scale factor is 1/2."
+            }
+          ],
+          "remember": [
+            "An enlargement multiplies every length by the scale factor; the angles stay the same.",
+            "Scale factor = image length ÷ object length.",
+            "From the origin, multiply both coordinates by the scale factor.",
+            "From another centre, multiply the move from the centre, then add it to the centre.",
+            "A fraction scale factor makes the shape smaller and closer to the centre.",
+            "Describe fully: enlargement, scale factor, centre."
+          ],
+          "activity": {
+            "title": "Grow a picture",
+            "materials": [
+              "squared paper",
+              "a ruler and a pencil",
+              "coloured pencils"
+            ],
+            "steps": [
+              "Draw a simple picture made of straight lines, such as a house or a rocket, with its corners on grid points near the bottom left of the paper.",
+              "Mark a centre point, such as a corner of the grid, and label it C.",
+              "For each corner of the picture, count how far right and how far up it is from C. Double both numbers and mark the image corner.",
+              "Join the image corners in the same order. Measure two lengths on each picture and check that each image length is twice the object length.",
+              "Draw a ruler line from C through a corner of the object. Does it pass through the matching corner of the image? Try another corner.",
+              "Now make a third picture with scale factor 1/2 from the same centre."
+            ]
+          },
+          "tutor": {
+            "prepare": "Squared paper, a ruler, a pencil and coloured pencils. Read the pages yourself first (5 minutes).",
+            "steps": [
+              "Ask the warm-up question. Say: enlargement is proportion, so we multiply, not add.",
+              "Show: the 2 by 3 rectangle enlarged by 3, and the 6 by 7 rectangle you get by adding 4. Ask: which looks like the same shape?",
+              "Show: finding a scale factor, image ÷ object, with 4 cm and 10 cm.",
+              "Do: enlarge a small triangle by scale factor 2 from the origin on squared paper.",
+              "Show: enlarging from centre (1, 1) by working with the move from the centre.",
+              "Ask: what happens with scale factor 1/2? Where does the image go?",
+              "Show: lines through matching corners meet at the centre. Say the three facts of a full description.",
+              "Work through the examples and the together questions, then let the student do the practice alone.",
+              "Finish with the activity."
+            ],
+            "mistakes": [
+              "Adding the same amount to every side: an enlargement multiplies.",
+              "Dividing the object by the image for the scale factor: always image ÷ object.",
+              "Multiplying the coordinates when the centre is not the origin: multiply the move from the centre instead.",
+              "Leaving out the centre when describing an enlargement.",
+              "Thinking a fraction scale factor is not an enlargement: in maths it still is, and the image is smaller."
+            ],
+            "ifStuck": "Use the origin as the centre and scale factor 2 only, and one point at a time. When that is easy, move the centre to (1, 1).",
+            "stretch": "Ask: a 2 cm by 3 cm rectangle is enlarged by scale factor 3. How many times bigger is its area? (Area 6 cm² becomes 6 × 9 = 54 cm², 9 times bigger, because 3 × 3 = 9; your 15-17 book returns to this.)"
+          }
+        },
+        {
+          "id": "ma-1214-c12-l3",
+          "title": "Congruent triangles",
+          "minutes": 40,
+          "goal": "By the end you can match the corresponding sides and angles of congruent triangles, and decide whether two triangles are congruent using SSS, SAS, ASA or RHS, giving the condition as the reason.",
+          "hook": "Bridges, roofs and bicycle frames are full of triangles, because a triangle made of three fixed bars cannot change shape. Engineers can make two triangles exactly the same from only a few measurements. Which measurements are enough? Today you learn the four sets of facts that prove two triangles are congruent.",
+          "warmUp": {
+            "question": "Two angles of a triangle are 50° and 65°. What is the third angle?",
+            "options": [
+              "65°",
+              "115°",
+              "75°"
+            ],
+            "answer": 0,
+            "explain": "The angles of a triangle add up to 180°, as in chapter 11: 180 - 50 - 65 = 65°."
+          },
+          "pages": [
+            {
+              "heading": "Congruent shapes and matching parts",
+              "text": "Two shapes are congruent when they are exactly the same shape and size: one fits exactly on top of the other, even if it has to be turned or flipped first. In two congruent triangles, each side has a matching, or corresponding, side of the same length, and each angle has a corresponding angle of the same size. When we write triangle ABC is congruent to triangle PQR, the order of the letters shows the matching: A matches P, B matches Q and C matches R. So side AB matches PQ, BC matches QR and angle C equals angle R.",
+              "board": [
+                "congruent: same shape AND same size (it may be turned or flipped)",
+                "triangle ABC congruent to triangle PQR:  A <-> P,  B <-> Q,  C <-> R",
+                "AB = PQ    BC = QR    CA = RP",
+                "angle A = angle P    angle B = angle Q    angle C = angle R"
+              ],
+              "check": {
+                "question": "Triangle DEF is congruent to triangle XYZ. Which side is equal to EF?",
+                "options": [
+                  "YZ",
+                  "XY",
+                  "XZ"
+                ],
+                "answer": 0,
+                "explain": "The order of the letters gives the matching: E matches Y and F matches Z, so EF matches YZ."
+              }
+            },
+            {
+              "heading": "SSS: three sides",
+              "text": "You do not need to check all six parts. If the three sides of one triangle are equal to the three sides of another, the triangles are congruent. This condition is called SSS: side, side, side. Try it with three straws of 5 cm, 6 cm and 8 cm: however you join their ends, you get the same triangle, perhaps turned or flipped. Three sides fix the shape completely, so the angles must match too. This is why a triangle of three bars is rigid: it cannot change shape.",
+              "board": [
+                "SSS: three pairs of equal sides  ->  congruent",
+                "5 cm, 6 cm, 8 cm  and  8 cm, 5 cm, 6 cm  ->  congruent (SSS)",
+                "three sides fix the triangle, so the angles match too"
+              ],
+              "check": {
+                "question": "Triangle 1 has sides 4 cm, 7 cm and 9 cm. Triangle 2 has sides 9 cm, 4 cm and 7 cm. Are they congruent?",
+                "options": [
+                  "Yes, by SSS",
+                  "No, the sides are in a different order",
+                  "We cannot tell without the angles"
+                ],
+                "answer": 0,
+                "explain": "All three pairs of sides are equal, 4 and 4, 7 and 7, 9 and 9. The order they are listed in does not matter, so the triangles are congruent by SSS."
+              }
+            },
+            {
+              "heading": "SAS: two sides and the angle between them",
+              "text": "Two sides and the angle between them also fix a triangle. This is SAS: side, angle, side, with the angle in the middle. Picture two sticks of 6 cm and 8 cm joined at one end with a 40° angle between them: the gap between the free ends can only be one length, so the third side is fixed. The angle must be the included angle, the one between the two given sides. If the angle is not between them, two different triangles can sometimes be drawn with the same facts, so that is not a test for congruence.",
+              "board": [
+                "SAS: two sides and the INCLUDED angle (the angle between them)",
+                "AB = 6 cm, angle B = 40°, BC = 8 cm  ->  only one triangle",
+                "the angle must be BETWEEN the two sides",
+                "two sides and an angle NOT between them: not a test"
+              ],
+              "check": {
+                "question": "In triangle ABC, which angle is between the sides AB and BC?",
+                "options": [
+                  "angle B",
+                  "angle A",
+                  "angle C"
+                ],
+                "answer": 0,
+                "explain": "AB and BC share the corner B, so the angle between them is angle B. For SAS, the given angle must be that one."
+              }
+            },
+            {
+              "heading": "ASA: two angles and a side",
+              "text": "Two angles and the side between them fix a triangle too. This is ASA: angle, side, angle. Start with the side, then draw each angle at its two ends: the other two sides can meet at only one point. Because the angles of a triangle add up to 180°, two angles also give you the third. So two angles and any corresponding side are enough, as long as the side is in the matching position in both triangles (some books call this AAS). But three angles alone are not enough: a small and a large triangle can have the same three angles. Those triangles are similar, not congruent.",
+              "board": [
+                "ASA: two angles and the side between them  ->  congruent",
+                "two angles give the third (they add up to 180°)",
+                "two angles + a MATCHING side  ->  congruent (some books: AAS)",
+                "three angles only (AAA): NOT enough, the sizes can differ"
+              ],
+              "check": {
+                "question": "Two triangles both have angles of 30°, 60° and 90°. What can you say?",
+                "options": [
+                  "They may not be congruent: they could be different sizes",
+                  "They are congruent by ASA, because all the angles match",
+                  "They are congruent, because both have a right angle"
+                ],
+                "answer": 0,
+                "explain": "Equal angles fix the shape but not the size, so one triangle could be a larger copy of the other. You need at least one pair of matching sides as well."
+              }
+            },
+            {
+              "heading": "RHS: right angle, hypotenuse, side",
+              "text": "Right-angled triangles have one more test. The hypotenuse is the longest side, opposite the right angle. If two triangles both have a right angle, equal hypotenuses and one other pair of equal sides, they are congruent. This is RHS: right angle, hypotenuse, side. It works even though the right angle is not between the two sides, because in a right-angled triangle the two given sides fix the third side (in chapter 13 you will learn why, with Pythagoras' theorem). So the four conditions are SSS, SAS, ASA and RHS. When you use one, write it as your reason.",
+              "board": [
+                "RHS: Right angle + Hypotenuse + one other Side",
+                "hypotenuse = longest side, opposite the right angle",
+                "the four conditions:  SSS   SAS   ASA   RHS",
+                "write the condition as the reason"
+              ],
+              "check": {
+                "question": "Two right-angled triangles both have a hypotenuse of 13 cm and another side of 5 cm. Are they congruent?",
+                "options": [
+                  "Yes, by RHS",
+                  "No, the right angle is not between the sides",
+                  "Only if a third side is given"
+                ],
+                "answer": 0,
+                "explain": "Both have a right angle, equal hypotenuses and one other pair of equal sides, so they are congruent by RHS."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Triangle ABC has AB = 7 cm, angle B = 52° and BC = 9 cm. Triangle PQR has PQ = 7 cm, angle Q = 52° and QR = 9 cm. Are they congruent? Give the reason.",
+              "steps": [
+                "Two pairs of sides are equal: AB = PQ = 7 cm and BC = QR = 9 cm.",
+                "The angle between AB and BC is B, and the angle between PQ and QR is Q. Both are 52°, so the angle is the included angle in each.",
+                "Two sides and the included angle are equal."
+              ],
+              "answer": "Yes, congruent by SAS."
+            },
+            {
+              "problem": "Triangle DEF has angle D = 40°, angle E = 75° and DE = 6 cm. Triangle XYZ has angle X = 40°, angle Z = 65° and XY = 6 cm. Are they congruent?",
+              "steps": [
+                "Find the missing angles: angle F = 180 - 40 - 75 = 65°, and angle Y = 180 - 40 - 65 = 75°.",
+                "So angle D = angle X = 40° and angle E = angle Y = 75°, and the side between them is DE in one and XY in the other, both 6 cm.",
+                "Two angles and the side between them are equal."
+              ],
+              "answer": "Yes, congruent by ASA."
+            },
+            {
+              "problem": "Two triangles both have sides of 5 cm and 8 cm and an angle of 35°. In the first the 35° is between the two sides; in the second it is opposite the 5 cm side. Can you say they are congruent?",
+              "steps": [
+                "In the first triangle the facts are SAS.",
+                "In the second the angle is not between the two given sides, so the facts are not the same set, and two sides with an angle not between them is not a test.",
+                "Neither SSS, SAS, ASA nor RHS can be used to match them. (Worked out fully, the two triangles are in fact different.)"
+              ],
+              "answer": "No, you cannot say they are congruent from these facts."
+            }
+          ],
+          "together": [
+            {
+              "question": "Which set of facts is NOT enough to show two triangles are congruent?",
+              "options": [
+                "three pairs of equal angles",
+                "three pairs of equal sides",
+                "two angles and the side between them"
+              ],
+              "answer": 0,
+              "explain": "Three equal angles fix the shape but not the size, so the triangles may only be similar. SSS and ASA are both tests for congruence."
+            },
+            {
+              "question": "Triangle LMN is congruent to triangle RST. Angle M is 48° and RS is 10 cm. Which of these must be true?",
+              "options": [
+                "Angle S = 48° and LM = 10 cm",
+                "Angle T = 48° and MN = 10 cm",
+                "Angle R = 48° and LN = 10 cm"
+              ],
+              "answer": 0,
+              "explain": "The letters match in order: L with R, M with S, N with T. So angle M = angle S = 48°, and side LM matches RS, so LM = 10 cm."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What does congruent mean?",
+              "options": [
+                "Exactly the same shape and size",
+                "The same shape but a different size",
+                "The same area but any shape"
+              ],
+              "answer": 0,
+              "explain": "Congruent shapes fit exactly on top of each other: the same shape and the same size. The same shape at a different size is similar."
+            },
+            {
+              "question": "What do the letters SAS stand for?",
+              "options": [
+                "Side, angle, side, with the angle between the sides",
+                "Side, angle, side, with the angle anywhere",
+                "Same angles and sides"
+              ],
+              "answer": 0,
+              "explain": "SAS is two sides and the included angle, the angle between them. If the angle is elsewhere, it is not a test."
+            },
+            {
+              "question": "Two triangles have sides 3 cm, 5 cm, 6 cm and 5 cm, 6 cm, 3 cm. Which condition shows they are congruent?",
+              "options": [
+                "SSS",
+                "SAS",
+                "RHS"
+              ],
+              "answer": 0,
+              "explain": "All three pairs of sides are equal, so they are congruent by SSS. No angles are given, so SAS and RHS cannot be used."
+            },
+            {
+              "question": "Two right-angled triangles have hypotenuses of 10 cm and other sides of 6 cm. Which condition shows they are congruent?",
+              "options": [
+                "RHS",
+                "SSS",
+                "ASA"
+              ],
+              "answer": 0,
+              "explain": "A right angle, the hypotenuse and one other side are equal: RHS."
+            },
+            {
+              "question": "Triangle ABC is congruent to triangle KLM. Which angle equals angle C?",
+              "options": [
+                "angle M",
+                "angle K",
+                "angle L"
+              ],
+              "answer": 0,
+              "explain": "C is the third letter, so it matches the third letter, M."
+            },
+            {
+              "question": "Triangle 1 has angles 70° and 45° with a side of 8 cm between them. Triangle 2 has angles 70° and 45° with a side of 8 cm between them. Which condition shows they are congruent?",
+              "options": [
+                "ASA",
+                "SAS",
+                "SSS"
+              ],
+              "answer": 0,
+              "explain": "Two angles and the side between them are equal: ASA."
+            },
+            {
+              "question": "Triangle PQR has PQ = 4 cm, angle P = 90° and QR = 5 cm. Triangle XYZ has XY = 4 cm, angle X = 90° and YZ = 5 cm. Are they congruent?",
+              "options": [
+                "Yes, by RHS",
+                "Yes, by SAS",
+                "No, an angle is missing"
+              ],
+              "answer": 0,
+              "explain": "Both have a right angle at P and X. The side opposite the right angle is the hypotenuse: QR = YZ = 5 cm. One other side, PQ = XY = 4 cm. That is RHS. It is not SAS, because the right angle is not between the 4 cm and 5 cm sides."
+            },
+            {
+              "question": "Triangle 1 has angles 50°, 60° and a side of 7 cm opposite the 50° angle. Triangle 2 has angles 50°, 60° and a side of 7 cm opposite the 60° angle. Are they congruent?",
+              "options": [
+                "No, the 7 cm sides are not in matching positions",
+                "Yes, by ASA",
+                "Yes, by SSS"
+              ],
+              "answer": 0,
+              "explain": "The angles match, but the 7 cm side is opposite 50° in one and opposite 60° in the other. The sides must be in the matching position, so they are not congruent."
+            }
+          ],
+          "remember": [
+            "Congruent: exactly the same shape and size, perhaps turned or flipped.",
+            "The order of the letters shows the matching parts: ABC and PQR means A with P, B with Q, C with R.",
+            "SSS: three pairs of equal sides.",
+            "SAS: two sides and the angle between them.",
+            "ASA: two angles and a matching side (the third angle follows).",
+            "RHS: right angle, hypotenuse and one other side. Three angles alone are not enough."
+          ],
+          "activity": {
+            "title": "Can you draw a different one?",
+            "materials": [
+              "plain paper",
+              "a ruler, a protractor and a pencil",
+              "tracing paper"
+            ],
+            "steps": [
+              "The adult gives a set of facts: a side of 7 cm, a side of 5 cm and an angle of 40° between them.",
+              "The student and the adult each draw a triangle from those facts with the ruler and the protractor, without looking at each other's.",
+              "Trace one triangle and lay the tracing on the other. Turn or flip it if you need to. Do they match? Which condition did the facts give?",
+              "Now try two angles, 50° and 70°, and the side of 6 cm between them. Do the two drawings match again?",
+              "Finally, try three angles only, 50°, 60° and 70°, with no side given. Draw one small and one large triangle. Are they congruent? What are they instead?"
+            ]
+          },
+          "tutor": {
+            "prepare": "Plain paper, a ruler, a protractor, a pencil and tracing paper. Read the pages yourself first (5 minutes).",
+            "steps": [
+              "Ask the warm-up question.",
+              "Say: congruent means the same shape and size. Show that the order of the letters gives the matching parts.",
+              "Show: three strips or straws of fixed lengths make only one triangle. Say: SSS.",
+              "Show: two sides and the angle between them. Ask: why must the angle be between them?",
+              "Show: two angles and the side between them. Ask: what do the two angles tell us about the third?",
+              "Ask: are three equal angles enough? Draw a small and a large triangle with the same angles.",
+              "Show: RHS for right-angled triangles, and point out the hypotenuse.",
+              "Work through the examples and the together questions, then let the student do the practice alone.",
+              "Finish with the activity."
+            ],
+            "mistakes": [
+              "Using AAA as a test: equal angles give the same shape, not always the same size.",
+              "Using two sides and an angle that is not between them as SAS: check which corner the two sides share.",
+              "Matching the wrong sides: use the order of the letters, or match the side opposite each equal angle.",
+              "Forgetting to give the condition as the reason: write congruent by SAS (or SSS, ASA, RHS)."
+            ],
+            "ifStuck": "Draw both triangles, label the given facts on each in the same colour for matching parts, and then ask: which letters do the given facts make, S, A or both?",
+            "stretch": "Ask: a kite ABCD has AB = AD and CB = CD. Show that triangles ABC and ADC are congruent. (AB = AD, CB = CD and AC is shared, so SSS.)"
+          }
+        },
+        {
+          "id": "ma-1214-c12-l4",
+          "title": "Similar shapes and missing lengths",
+          "minutes": 45,
+          "goal": "By the end you can decide whether two shapes are similar, find the scale factor between them, and use it to find missing lengths, including in triangles with equal angles.",
+          "hook": "A phone shows a photo small, a printer prints it large, and a model maker builds a car small enough to hold. In each case the copy has the same shape as the original, only a different size: the shapes are similar. If you know one pair of matching lengths, you can find every other length. Today you learn how.",
+          "warmUp": {
+            "question": "A side of 4 cm is enlarged to 12 cm. What is the scale factor?",
+            "options": [
+              "3",
+              "8",
+              "1/3"
+            ],
+            "answer": 0,
+            "explain": "Scale factor = image ÷ object = 12 ÷ 4 = 3, as in lesson 2."
+          },
+          "pages": [
+            {
+              "heading": "What similar means",
+              "text": "Two shapes are similar when one is an enlargement of the other. Their matching angles are equal, and every pair of matching lengths is in the same ratio: each length of the larger shape is the same number of times the matching length of the smaller one. That number is the scale factor. Congruent shapes are a special case of similar shapes, with a scale factor of 1. Reflections, rotations and translations do not change whether shapes are similar, so a similar shape may also be turned or flipped.",
+              "board": [
+                "similar: same shape, maybe a different size",
+                "matching angles EQUAL      matching lengths × the same scale factor",
+                "congruent = similar with scale factor 1"
+              ],
+              "check": {
+                "question": "Shape B is an enlargement of shape A by scale factor 3. What is true?",
+                "options": [
+                  "A and B are similar",
+                  "A and B are congruent",
+                  "B has angles 3 times as big"
+                ],
+                "answer": 0,
+                "explain": "An enlargement keeps the shape, so A and B are similar. They are not congruent because B is bigger, and the angles stay the same."
+              }
+            },
+            {
+              "heading": "Are these rectangles similar?",
+              "text": "All rectangles have right angles, so for rectangles you only need to check the lengths. Divide each length of one rectangle by the matching length of the other. Rectangle A is 4 cm by 6 cm and rectangle B is 6 cm by 9 cm. Short sides: 6 ÷ 4 = 1.5. Long sides: 9 ÷ 6 = 1.5. Both give 1.5, so they are similar, with scale factor 1.5. Rectangle C is 6 cm by 8 cm. Short sides: 6 ÷ 4 = 1.5, but long sides: 8 ÷ 6 = 1.33... These are different, so A and C are not similar, even though both sides grew by 2 cm.",
+              "board": [
+                "A 4 by 6      B 6 by 9:   6 ÷ 4 = 1.5,   9 ÷ 6 = 1.5   ->  similar",
+                "A 4 by 6      C 6 by 8:   6 ÷ 4 = 1.5,   8 ÷ 6 = 1.33...   ->  NOT similar",
+                "short with short, long with long"
+              ],
+              "check": {
+                "question": "Are rectangles 3 cm by 5 cm and 9 cm by 15 cm similar?",
+                "options": [
+                  "Yes, the scale factor is 3",
+                  "No, the sides grew by different amounts",
+                  "Yes, the scale factor is 6"
+                ],
+                "answer": 0,
+                "explain": "9 ÷ 3 = 3 and 15 ÷ 5 = 3. Both pairs give 3, so they are similar with scale factor 3."
+              }
+            },
+            {
+              "heading": "Finding missing lengths",
+              "text": "To find a missing length in similar shapes, first find the scale factor from one pair of matching lengths that you know both of. Then multiply to go from the smaller shape to the larger, or divide to go from the larger to the smaller. Two similar rectangles: the small one is 4 cm by 6 cm and the large one is 10 cm wide. The scale factor is 10 ÷ 4 = 2.5, so the large one is 6 × 2.5 = 15 cm long. Going back: if a large shape has a side of 21 cm and the scale factor is 3, the matching small side is 21 ÷ 3 = 7 cm.",
+              "board": [
+                "step 1: scale factor from a pair you know      step 2: multiply or divide",
+                "small 4 by 6, large 10 wide:  10 ÷ 4 = 2.5,   6 × 2.5 = 15 cm",
+                "small -> large: × scale factor      large -> small: ÷ scale factor"
+              ],
+              "check": {
+                "question": "Two similar triangles have scale factor 4 from the small one to the large one. A side of the large triangle is 28 cm. How long is the matching side of the small one?",
+                "options": [
+                  "7 cm",
+                  "112 cm",
+                  "24 cm"
+                ],
+                "answer": 0,
+                "explain": "Going from large to small, divide by the scale factor: 28 ÷ 4 = 7 cm."
+              }
+            },
+            {
+              "heading": "Similar triangles",
+              "text": "For triangles, equal angles are enough to show they are similar. In fact two pairs of equal angles are enough, because the third angles must then be equal too. Then match the sides carefully: the matching sides are opposite the equal angles. Triangles ABC and DEF have angle A = angle D and angle B = angle E. AB = 4 cm, BC = 6 cm and DE = 10 cm. AB and DE match (both join the first two angles), so the scale factor is 10 ÷ 4 = 2.5. BC matches EF, so EF = 6 × 2.5 = 15 cm.",
+              "board": [
+                "triangles: equal angles  ->  similar (two pairs are enough)",
+                "matching sides are OPPOSITE the equal angles",
+                "angle A = angle D, angle B = angle E:  AB <-> DE,  BC <-> EF",
+                "10 ÷ 4 = 2.5      EF = 6 × 2.5 = 15 cm"
+              ],
+              "check": {
+                "question": "Two triangles have angles of 40° and 75°, and also 40° and 65°. Are they similar?",
+                "options": [
+                  "Yes, all three angles match",
+                  "No, only one angle matches",
+                  "We need the lengths to tell"
+                ],
+                "answer": 0,
+                "explain": "The third angle of the first is 180 - 40 - 75 = 65°, and of the second is 180 - 40 - 65 = 75°. Both have 40°, 65° and 75°, so they are similar."
+              }
+            },
+            {
+              "heading": "A triangle inside a triangle",
+              "text": "Here is a common picture. Triangle ABC has a point D on AB and a point E on AC, and the line DE is parallel to BC. The small triangle ADE and the large triangle ABC share angle A, and angle ADE equals angle ABC because they are corresponding angles on parallel lines (chapter 11). So the two triangles are similar. Here is the hard part: use the whole side AB for the large triangle, not just the piece DB. If AD = 3 cm, DB = 6 cm and DE = 4 cm, then AB = 3 + 6 = 9 cm, the scale factor is 9 ÷ 3 = 3 and BC = 4 × 3 = 12 cm.",
+              "board": [
+                "DE parallel to BC  ->  triangle ADE similar to triangle ABC",
+                "reasons: angle A shared;  angle ADE = angle ABC (corresponding angles)",
+                "AD = 3,  DB = 6  ->  AB = 9 (the WHOLE side)",
+                "scale factor 9 ÷ 3 = 3      BC = 4 × 3 = 12 cm"
+              ],
+              "check": {
+                "question": "In the same kind of picture, AD = 2 cm, DB = 6 cm and DE = 3 cm. How long is BC?",
+                "options": [
+                  "12 cm",
+                  "9 cm",
+                  "11 cm"
+                ],
+                "answer": 0,
+                "explain": "The whole side AB = 2 + 6 = 8 cm, so the scale factor is 8 ÷ 2 = 4, and BC = 3 × 4 = 12 cm. Using DB alone gives 6 ÷ 2 = 3 and the wrong answer 9 cm."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A model car is made with every length 1/20 of the real car. The model is 22 cm long. How long is the real car, in metres?",
+              "steps": [
+                "From the model to the real car, every length is multiplied by 20.",
+                "22 × 20 = 440 cm.",
+                "Change to metres: 440 ÷ 100 = 4.4 m. Check: 4.4 m ÷ 20 = 0.22 m = 22 cm."
+              ],
+              "answer": "4.4 m"
+            },
+            {
+              "problem": "Triangles PQR and XYZ are similar, with P matching X, Q matching Y and R matching Z. PQ = 8 cm, QR = 12 cm, XY = 6 cm and XZ = 7.5 cm. Find YZ and PR.",
+              "steps": [
+                "PQ and XY match, so the scale factor from PQR to XYZ is 6 ÷ 8 = 0.75.",
+                "YZ matches QR: YZ = 12 × 0.75 = 9 cm.",
+                "PR matches XZ: going from XYZ back to PQR, divide by 0.75: PR = 7.5 ÷ 0.75 = 10 cm. Check: 10 × 0.75 = 7.5."
+              ],
+              "answer": "YZ = 9 cm and PR = 10 cm"
+            },
+            {
+              "problem": "In triangle ABC, DE is parallel to BC, with D on AB and E on AC. AD = 4 cm, AB = 10 cm and AE = 5 cm. Find AC and EC.",
+              "steps": [
+                "Triangles ADE and ABC are similar (angle A shared, corresponding angles equal).",
+                "Scale factor from ADE to ABC: AB ÷ AD = 10 ÷ 4 = 2.5. So AC = 5 × 2.5 = 12.5 cm.",
+                "EC is the rest of AC: 12.5 - 5 = 7.5 cm. Check: 12.5 ÷ 5 = 2.5, the same scale factor."
+              ],
+              "answer": "AC = 12.5 cm and EC = 7.5 cm"
+            }
+          ],
+          "together": [
+            {
+              "question": "A photo 6 cm by 9 cm is printed larger so that it is 20 cm wide (the 6 cm side). How long is the other side?",
+              "options": [
+                "30 cm",
+                "23 cm",
+                "27 cm"
+              ],
+              "answer": 0,
+              "explain": "The scale factor is 20 ÷ 6 = 10/3, so the other side is 9 × 10/3 = 30 cm. Adding 14 cm, as to the width, gives 23 cm and stretches the photo."
+            },
+            {
+              "question": "Two similar triangles have matching sides of 5 cm and 15 cm. The smaller triangle has a perimeter of 18 cm. What is the perimeter of the larger one?",
+              "options": [
+                "54 cm",
+                "28 cm",
+                "6 cm"
+              ],
+              "answer": 0,
+              "explain": "The scale factor is 15 ÷ 5 = 3. Every side is multiplied by 3, so the perimeter is too: 18 × 3 = 54 cm."
+            }
+          ],
+          "practice": [
+            {
+              "question": "Which pair of shapes is always similar?",
+              "options": [
+                "any two squares",
+                "any two rectangles",
+                "any two triangles"
+              ],
+              "answer": 0,
+              "explain": "Every square has four right angles and four equal sides, so one square is always an enlargement of another. Two rectangles or two triangles can have different shapes."
+            },
+            {
+              "question": "Are rectangles 2 cm by 7 cm and 6 cm by 21 cm similar?",
+              "options": [
+                "Yes, scale factor 3",
+                "No, they are different sizes",
+                "Yes, scale factor 4"
+              ],
+              "answer": 0,
+              "explain": "6 ÷ 2 = 3 and 21 ÷ 7 = 3, so both pairs give 3: similar with scale factor 3."
+            },
+            {
+              "question": "Are rectangles 5 cm by 8 cm and 10 cm by 13 cm similar?",
+              "options": [
+                "No, 10 ÷ 5 = 2 but 13 ÷ 8 is not 2",
+                "Yes, both sides grew by 5 cm",
+                "Yes, the scale factor is 2"
+              ],
+              "answer": 0,
+              "explain": "The short sides give 10 ÷ 5 = 2, but the long sides give 13 ÷ 8 = 1.625. The ratios are different, so they are not similar."
+            },
+            {
+              "question": "Two similar shapes have scale factor 5. A length on the smaller shape is 3.2 cm. What is the matching length on the larger shape?",
+              "options": [
+                "16 cm",
+                "8.2 cm",
+                "0.64 cm"
+              ],
+              "answer": 0,
+              "explain": "From small to large, multiply: 3.2 × 5 = 16 cm."
+            },
+            {
+              "question": "A triangle has angles 30°, 70° and 80°. Which triangle must be similar to it?",
+              "options": [
+                "a triangle with angles 70° and 80°",
+                "a triangle with angles 30° and 60°",
+                "a triangle with sides 3, 7 and 8"
+              ],
+              "answer": 0,
+              "explain": "A triangle with angles 70° and 80° has a third angle of 180 - 70 - 80 = 30°, so all three angles match. Angles of 30° and 60° leave 90°, which does not match."
+            },
+            {
+              "question": "Triangles ABC and DEF are similar, with A matching D and B matching E. AB = 5 cm, DE = 15 cm and EF = 12 cm. How long is BC?",
+              "options": [
+                "4 cm",
+                "36 cm",
+                "2 cm"
+              ],
+              "answer": 0,
+              "explain": "The scale factor from ABC to DEF is 15 ÷ 5 = 3. BC matches EF, and going from the large to the small triangle, divide: 12 ÷ 3 = 4 cm."
+            },
+            {
+              "question": "In triangle ABC, DE is parallel to BC with D on AB. AD = 5 cm, DB = 5 cm and DE = 6 cm. How long is BC?",
+              "options": [
+                "12 cm",
+                "6 cm",
+                "11 cm"
+              ],
+              "answer": 0,
+              "explain": "The whole side AB = 5 + 5 = 10 cm, so the scale factor is 10 ÷ 5 = 2, and BC = 6 × 2 = 12 cm."
+            },
+            {
+              "question": "A map is similar to the land it shows, with every length 1/50,000 of the real length. Two towns are 6 cm apart on the map. How far apart are they really?",
+              "options": [
+                "3 km",
+                "30 km",
+                "300 m"
+              ],
+              "answer": 0,
+              "explain": "6 × 50,000 = 300,000 cm. 300,000 cm ÷ 100 = 3000 m, and 3000 m ÷ 1000 = 3 km."
+            },
+            {
+              "question": "Lucy says two triangles are similar because one has sides 3, 4 and 5 cm and the other has sides 5, 6 and 7 cm, each 2 cm longer. What is wrong?",
+              "options": [
+                "Similar shapes multiply lengths, and 5 ÷ 3, 6 ÷ 4 and 7 ÷ 5 are not equal",
+                "Nothing: every side grew by the same 2 cm, so the shape is kept",
+                "Nothing: two triangles with whole-number sides are always similar"
+              ],
+              "answer": 0,
+              "explain": "For similar shapes, every pair of matching sides has the same ratio. 5 ÷ 3 is about 1.67, 6 ÷ 4 = 1.5 and 7 ÷ 5 = 1.4, all different, so the triangles are not similar."
+            }
+          ],
+          "remember": [
+            "Similar shapes: matching angles equal, matching lengths in the same ratio.",
+            "Scale factor = a length on one shape ÷ the matching length on the other.",
+            "Small to large: multiply by the scale factor. Large to small: divide.",
+            "Two pairs of equal angles make two triangles similar.",
+            "Match the sides opposite the equal angles.",
+            "In a triangle inside a triangle, use the whole side, not a piece of it."
+          ],
+          "activity": {
+            "title": "Paper that keeps its shape",
+            "materials": [
+              "a sheet of A4 paper (or any paper from the same A series)",
+              "a ruler marked in millimetres",
+              "a pencil and a calculator"
+            ],
+            "steps": [
+              "Measure the short side and the long side of the A4 sheet in millimetres and write them down (A4 is made to be 210 mm by 297 mm).",
+              "Fold the sheet in half, bringing the two short sides together. Measure the new short and long sides (a half sheet is the A5 size, which is made to be 148 mm by 210 mm).",
+              "Divide long side by short side for each size. Are the answers almost the same? Then the two rectangles are similar.",
+              "Fold in half again and measure once more. Is the new rectangle similar too?",
+              "Now try a sheet of a different shape, such as a page of a notebook: fold it in half and check whether the half is similar to the whole.",
+              "Talk about why it is useful that A-series paper keeps its shape when it is halved (a page can be shrunk onto a half sheet without gaps)."
+            ]
+          },
+          "tutor": {
+            "prepare": "A sheet of A4 paper, a ruler in mm, a pencil, a calculator and squared paper. Read the pages yourself first (5 minutes).",
+            "steps": [
+              "Ask the warm-up question.",
+              "Say: similar means one shape is an enlargement of the other. Ask: are congruent shapes similar? (Yes, scale factor 1.)",
+              "Show: rectangles 4 by 6 and 6 by 9 are similar; 4 by 6 and 6 by 8 are not. Divide short by short and long by long.",
+              "Show: finding a missing length in two steps, scale factor first, then multiply or divide.",
+              "Show: two triangles with two pairs of equal angles. Mark the equal angles in the same colour and match the sides opposite them.",
+              "Show: the triangle inside a triangle. Ask: which length is the whole side AB?",
+              "Work through the examples and the together questions, then let the student do the practice alone.",
+              "Finish with the paper-folding activity."
+            ],
+            "mistakes": [
+              "Adding instead of multiplying: shapes whose sides all grow by 2 cm are not similar.",
+              "Dividing the wrong way: small to large multiplies, large to small divides.",
+              "Matching the wrong sides of triangles: match the sides opposite equal angles.",
+              "Using the piece DB instead of the whole side AB in a triangle inside a triangle.",
+              "Mixing units, such as a map length in cm and a real length in km: change units at the end."
+            ],
+            "ifStuck": "Write the two matching lengths in a small table, small shape on one row and large shape on the other, and find the scale factor first. Then fill in the table one length at a time.",
+            "stretch": "Ask: a lamp post 6 m tall is drawn on a plan 3 cm tall, and a tree on the same plan is 4.5 cm tall. How tall is the tree? (Scale factor 600 ÷ 3 = 200, so 4.5 × 200 = 900 cm = 9 m.)"
+          }
+        }
+      ],
+      "test": [
+        {
+          "question": "Reflect the point (5, 3) in the line x = 2. What is the image?",
+          "options": [
+            "(-1, 3)",
+            "(5, 1)",
+            "(-5, 3)"
+          ],
+          "answer": 0,
+          "explain": "(5, 3) is 5 - 2 = 3 to the right of x = 2, so the image is 3 to the left, at x = 2 - 3 = -1. The y-coordinate stays 3: (-1, 3). Check: the midpoint (2, 3) is on the line."
+        },
+        {
+          "question": "Reflect the point (-2, 6) in the line y = x. What is the image?",
+          "options": [
+            "(6, -2)",
+            "(2, -6)",
+            "(-6, 2)"
+          ],
+          "answer": 0,
+          "explain": "Reflecting in y = x swaps the coordinates: (-2, 6) goes to (6, -2)."
+        },
+        {
+          "question": "Rotate the point (1, 4) by 90° clockwise about the origin. Where does it go?",
+          "options": [
+            "(4, -1)",
+            "(-4, 1)",
+            "(-1, -4)"
+          ],
+          "answer": 0,
+          "explain": "The rule for 90° clockwise about (0, 0) is (x, y) -> (y, -x), so (1, 4) goes to (4, -1). (-4, 1) is the anticlockwise turn and (-1, -4) is the half turn."
+        },
+        {
+          "question": "The point (-3, 2) is translated 5 right and 4 down. Where does it go?",
+          "options": [
+            "(2, -2)",
+            "(-8, 6)",
+            "(2, 6)"
+          ],
+          "answer": 0,
+          "explain": "The vector is ⟨5, -4⟩: (-3 + 5, 2 - 4) = (2, -2)."
+        },
+        {
+          "question": "Shape A is turned a quarter turn the way clock hands go about the point (1, 1) to give shape B. Which is the full description?",
+          "options": [
+            "Rotation 90° clockwise about (1, 1)",
+            "Rotation 90° about (1, 1)",
+            "Rotation clockwise about (1, 1)"
+          ],
+          "answer": 0,
+          "explain": "A rotation needs the angle, the direction and the centre: 90°, clockwise, (1, 1)."
+        },
+        {
+          "question": "A triangle with sides 2 cm, 3 cm and 4 cm is enlarged by scale factor 2.5. What is the longest side of the image?",
+          "options": [
+            "10 cm",
+            "6.5 cm",
+            "8 cm"
+          ],
+          "answer": 0,
+          "explain": "Every length is multiplied by 2.5, so the longest side is 4 × 2.5 = 10 cm. Adding 2.5 would give 6.5 cm, which changes the shape."
+        },
+        {
+          "question": "Enlarge the point (5, 3) by scale factor 2 from centre (1, 1). Where does it go?",
+          "options": [
+            "(9, 5)",
+            "(10, 6)",
+            "(7, 5)"
+          ],
+          "answer": 0,
+          "explain": "From (1, 1) to (5, 3) is 4 right and 2 up. Twice that is 8 right and 4 up: (1 + 8, 1 + 4) = (9, 5). (10, 6) would be from the origin."
+        },
+        {
+          "question": "Enlarge the point (6, -4) by scale factor 1/2 from the origin. Where does it go?",
+          "options": [
+            "(3, -2)",
+            "(12, -8)",
+            "(5.5, -4.5)"
+          ],
+          "answer": 0,
+          "explain": "From the origin, multiply both coordinates by 1/2: (3, -2). The image is closer to the centre, as a fraction scale factor makes it."
+        },
+        {
+          "question": "Triangle 1 has sides 6 cm and 9 cm with an angle of 50° between them. Triangle 2 has sides 9 cm and 6 cm with an angle of 50° between them. Which condition shows they are congruent?",
+          "options": [
+            "SAS",
+            "SSS",
+            "RHS"
+          ],
+          "answer": 0,
+          "explain": "Two sides and the angle between them are equal, so they are congruent by SAS. The third sides are not given, so SSS cannot be used."
+        },
+        {
+          "question": "Which of these is NOT a test for congruent triangles?",
+          "options": [
+            "AAA (three pairs of equal angles)",
+            "ASA (two angles and the side between them)",
+            "RHS (right angle, hypotenuse and a side)"
+          ],
+          "answer": 0,
+          "explain": "Three equal angles give the same shape but not always the same size, so the triangles may only be similar. ASA and RHS are tests for congruence."
+        },
+        {
+          "question": "Two similar rectangles: the small one is 3 cm by 8 cm and the large one is 12 cm wide (the 3 cm side). How long is the large one?",
+          "options": [
+            "32 cm",
+            "17 cm",
+            "24 cm"
+          ],
+          "answer": 0,
+          "explain": "The scale factor is 12 ÷ 3 = 4, so the length is 8 × 4 = 32 cm. Adding 9 cm, as to the width, would give 17 cm."
+        },
+        {
+          "question": "In triangle ABC, DE is parallel to BC, with D on AB and E on AC. AD = 4 cm, DB = 2 cm and DE = 8 cm. How long is BC?",
+          "options": [
+            "12 cm",
+            "4 cm",
+            "10 cm"
+          ],
+          "answer": 0,
+          "explain": "Triangles ADE and ABC are similar. The whole side AB = 4 + 2 = 6 cm, so the scale factor is 6 ÷ 4 = 1.5, and BC = 8 × 1.5 = 12 cm."
+        }
+      ]
     },
     {
       "id": "ma-1214-c13",

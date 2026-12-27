@@ -15404,13 +15404,14 @@
       "id": "ma-911-c12",
       "n": 12,
       "title": "Percentages and money",
-      "bigIdea": "A percentage is a fraction out of 100, which makes it easy to compare parts and to work out discounts, tax and simple interest.",
+      "bigIdea": "A percentage is a number out of 100, so it can be written as a fraction or a decimal too, and it makes it easy to compare parts and to work out discounts, taxes and interest.",
       "learn": [
         "Explain percent as 'out of 100' using a hundred square",
-        "Convert between fractions, decimals and percentages",
-        "Find a percentage of an amount",
-        "Work out discounts, sales tax and one year of simple interest",
-        "Plan a simple budget and compare prices"
+        "Convert between fractions, decimals and percentages, such as 1/2 = 0.5 = 50%",
+        "Find a percentage of an amount, starting from 10% and building up",
+        "Work out a discount and a sale price, and add a sales tax",
+        "Find the simple interest for one year",
+        "Plan a made-up budget and compare prices"
       ],
       "plan": [
         "Percent means out of a hundred",
@@ -15422,35 +15423,43 @@
       "words": [
         {
           "word": "percent",
-          "meaning": ""
+          "meaning": "out of a hundred; 30 percent, written 30%, means 30 out of every 100"
         },
         {
           "word": "percentage",
-          "meaning": ""
+          "meaning": "an amount written as a number out of 100 with the sign %, such as 25%"
         },
         {
-          "word": "discount",
-          "meaning": ""
-        },
-        {
-          "word": "tax",
-          "meaning": ""
-        },
-        {
-          "word": "interest",
-          "meaning": ""
-        },
-        {
-          "word": "budget",
-          "meaning": ""
-        },
-        {
-          "word": "saving",
-          "meaning": ""
+          "word": "hundred square",
+          "meaning": "a square split into 10 rows of 10 small squares, 100 in all, used to show percentages"
         },
         {
           "word": "price",
-          "meaning": ""
+          "meaning": "how much money you must pay for something"
+        },
+        {
+          "word": "discount",
+          "meaning": "an amount taken off a price, often given as a percentage, such as 20% off"
+        },
+        {
+          "word": "sale price",
+          "meaning": "the new, lower price after a discount is taken off"
+        },
+        {
+          "word": "saving",
+          "meaning": "in a sale, how much less you pay than the full price; also money kept to use later"
+        },
+        {
+          "word": "tax",
+          "meaning": "money that people and shops pay to the government; a sales tax (in many countries called VAT) is added to the price of things you buy"
+        },
+        {
+          "word": "interest",
+          "meaning": "extra money a bank pays you for keeping your money with it, or that you pay when you borrow"
+        },
+        {
+          "word": "budget",
+          "meaning": "a plan for how much money there is and what it will be spent on"
         }
       ],
       "boards": [
@@ -15494,8 +15503,1635 @@
         "mf-percent-of-amount",
         "mf-budget"
       ],
-      "hardPart": "Children mix up 'percent of' and 'percent off', and think two 50% discounts in a row make an item free.",
-      "teachTip": "Shade a hundred square for each percentage, then use real shop flyers to work out sale prices and plan a party budget."
+      "hardPart": "Children mix up 'percent of' and 'percent off' (20% of {cur}50 is {cur}10, but 20% off {cur}50 leaves {cur}40), and think two 50% discounts in a row make an item free.",
+      "teachTip": "Shade a hundred square for each percentage, and make up a pretend shop flyer with prices and discounts to work out sale prices, then plan a budget for a made-up party.",
+      "lessons": [
+        {
+          "id": "ma-911-c12-l1",
+          "title": "Percent means out of a hundred",
+          "minutes": 30,
+          "goal": "By the end you can explain that a percentage is a number out of 100, show it on a hundred square, and find the percentage that is left from 100%.",
+          "hook": "A phone screen shows 80% for its battery. A shop sign says 20% off. A download bar says 45% done. The sign % is everywhere. It means 'out of 100', and it lets people compare parts quickly because everything is out of the same 100. Today you learn what a percentage really is, using a hundred square.",
+          "warmUp": {
+            "question": "What is 100 - 35?",
+            "options": [
+              "65",
+              "75",
+              "135"
+            ],
+            "answer": 0,
+            "explain": "Count up from 35 to 100: 5 to reach 40, then 60 to reach 100. 5 + 60 = 65."
+          },
+          "pages": [
+            {
+              "heading": "Out of 100",
+              "text": "The word percent comes from an old Latin phrase meaning 'for each hundred'. So 37 percent means 37 out of 100. We write it 37%. Picture a hundred square: a big square split into 10 rows of 10 small squares, 100 small squares in all. If 37 of the small squares are shaded, then 37 out of 100 are shaded: 37% of the square is shaded. As a fraction, that is 37/100.",
+              "board": [
+                "percent = out of 100        sign: %",
+                "hundred square: 10 rows of 10 = 100 small squares",
+                "37 shaded  ->  37 out of 100  =  37/100  =  37%"
+              ],
+              "check": {
+                "question": "On a hundred square, 52 small squares are shaded. What percentage is shaded?",
+                "options": [
+                  "52%",
+                  "48%",
+                  "5.2%"
+                ],
+                "answer": 0,
+                "explain": "52 out of 100 squares are shaded, and out of 100 is percent, so it is 52%. 48% is the part that is not shaded."
+              }
+            },
+            {
+              "heading": "The whole is 100%",
+              "text": "If every small square is shaded, then 100 out of 100 are shaded: that is 100%, the whole square. If none are shaded, it is 0%. The shaded part and the part not shaded always make the whole, so together they make 100%. If 37% is shaded, then 100 - 37 = 63% is not shaded. Check: 37 + 63 = 100. This idea is used all the time: if 80% of a battery is full, then 20% is empty.",
+              "board": [
+                "all shaded = 100%      none shaded = 0%",
+                "shaded + not shaded = 100%",
+                "37% shaded  ->  100 - 37 = 63% not shaded      check: 37 + 63 = 100"
+              ],
+              "check": {
+                "question": "In a class, 45% of the children walk to school. What percentage do not walk?",
+                "options": [
+                  "55%",
+                  "65%",
+                  "45%"
+                ],
+                "answer": 0,
+                "explain": "All the children are 100%, so 100 - 45 = 55% do not walk. Check: 45 + 55 = 100."
+              }
+            },
+            {
+              "heading": "Rows and columns: tens of percent",
+              "text": "Each row of the hundred square has 10 small squares, so one row is 10 out of 100: 10%. Two rows are 20%, three rows are 30%, and so on. Ten rows are the whole square, 100%. Half of the square is 5 rows, which is 50 squares: 50%. A quarter of the square is 25 small squares, because 100 ÷ 4 = 25: that is 25%. Seeing rows helps you guess a percentage quickly: a little more than 3 rows shaded is a little more than 30%.",
+              "board": [
+                "1 row = 10 squares = 10%        3 rows = 30%",
+                "half the square = 50 squares = 50%",
+                "a quarter of the square = 100 ÷ 4 = 25 squares = 25%"
+              ],
+              "check": {
+                "question": "On a hundred square, 7 whole rows are shaded. What percentage is that?",
+                "options": [
+                  "70%",
+                  "7%",
+                  "17%"
+                ],
+                "answer": 0,
+                "explain": "Each row is 10 squares, so 7 rows are 7 × 10 = 70 squares out of 100: 70%."
+              }
+            },
+            {
+              "heading": "Comparing with percentages",
+              "text": "Percentages are easy to compare because they are all out of the same 100. In a made-up survey, 38% of the children in a club chose football and 42% chose cricket. Since both are out of 100, cricket was chosen by more: 42 is more than 38. You can also find what is left: 38 + 42 = 80, so 100 - 80 = 20% chose something else. Remember that a percentage is always a part of a whole, so the whole must be clear.",
+              "board": [
+                "example survey:  football 38%   cricket 42%   other ?",
+                "42% > 38%  ->  cricket chosen by more",
+                "38 + 42 = 80     100 - 80 = 20%  ->  other 20%"
+              ],
+              "check": {
+                "question": "In an example survey, 25% chose red, 35% chose blue and the rest chose green. What percentage chose green?",
+                "options": [
+                  "40%",
+                  "60%",
+                  "50%"
+                ],
+                "answer": 0,
+                "explain": "Red and blue together are 25 + 35 = 60%, so green is 100 - 60 = 40%. Check: 25 + 35 + 40 = 100."
+              }
+            },
+            {
+              "heading": "Percentages of other wholes",
+              "text": "A whole does not have to have 100 parts. A strip split into 10 equal parts can show percentages too. The whole strip is still 100%, so each part is 100 ÷ 10 = 10%. If 3 parts are coloured, 30% is coloured. A strip of 4 equal parts has 25% in each part, because 100 ÷ 4 = 25, so 3 parts are 75%. A strip of 2 halves has 50% in each half. What matters is how much of the whole, not how many parts.",
+              "board": [
+                "the whole is always 100%",
+                "10 equal parts: each 100 ÷ 10 = 10%      3 parts = 30%",
+                "4 equal parts: each 25%      3 parts = 75%",
+                "2 equal parts: each 50%"
+              ],
+              "check": {
+                "question": "A strip is split into 5 equal parts and 1 part is coloured. What percentage is coloured?",
+                "options": [
+                  "20%",
+                  "5%",
+                  "50%"
+                ],
+                "answer": 0,
+                "explain": "The whole strip is 100%, and 100 ÷ 5 = 20, so each of the 5 parts is 20%."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A hundred square has 4 whole rows and 6 more small squares shaded. What percentage is shaded, and what percentage is not?",
+              "steps": [
+                "4 rows are 4 × 10 = 40 squares. Add the 6 more: 40 + 6 = 46 squares.",
+                "46 out of 100 squares are shaded, so 46% is shaded.",
+                "The rest is 100 - 46 = 54%. Check: 46 + 54 = 100."
+              ],
+              "answer": "46% shaded, 54% not shaded"
+            },
+            {
+              "problem": "A phone battery shows 65%. What percentage of the battery is used up?",
+              "steps": [
+                "A full battery is 100%.",
+                "The part used up and the part left make 100%.",
+                "100 - 65 = 35%. Check: 65 + 35 = 100."
+              ],
+              "answer": "35% is used up"
+            },
+            {
+              "problem": "In an example school garden, 30% of the beds grow beans, 45% grow tomatoes and the rest grow flowers. Which is grown in the most beds, and what percentage grow flowers?",
+              "steps": [
+                "Beans and tomatoes together: 30 + 45 = 75%.",
+                "Flowers: 100 - 75 = 25%.",
+                "Compare: 45% is more than 30% and more than 25%, so tomatoes are grown in the most beds. Check: 30 + 45 + 25 = 100."
+              ],
+              "answer": "Tomatoes are in the most beds, and 25% grow flowers."
+            }
+          ],
+          "together": [
+            {
+              "question": "What does 9% mean?",
+              "options": [
+                "9 out of every 100",
+                "9 out of every 10",
+                "100 out of every 9"
+              ],
+              "answer": 0,
+              "explain": "Percent means out of 100, so 9% means 9 out of every 100."
+            },
+            {
+              "question": "A strip of 10 equal parts has 6 parts coloured. What percentage is not coloured?",
+              "options": [
+                "40%",
+                "60%",
+                "4%"
+              ],
+              "answer": 0,
+              "explain": "Each part is 10%, so 6 coloured parts are 60%. The parts not coloured are 100 - 60 = 40%, which is the 4 parts left."
+            }
+          ],
+          "practice": [
+            {
+              "question": "On a hundred square, 23 small squares are shaded. What percentage is shaded?",
+              "options": [
+                "23%",
+                "77%",
+                "2.3%"
+              ],
+              "answer": 0,
+              "explain": "23 out of 100 squares are shaded, so 23% is shaded."
+            },
+            {
+              "question": "What percentage is the whole of something?",
+              "options": [
+                "100%",
+                "10%",
+                "1%"
+              ],
+              "answer": 0,
+              "explain": "The whole is 100 out of 100, which is 100%."
+            },
+            {
+              "question": "On a hundred square, 3 whole rows are shaded. What percentage is shaded?",
+              "options": [
+                "30%",
+                "3%",
+                "13%"
+              ],
+              "answer": 0,
+              "explain": "Each row is 10 squares, so 3 rows are 30 squares out of 100: 30%."
+            },
+            {
+              "question": "In a test, Hana got 88% of the marks. What percentage of the marks did she miss?",
+              "options": [
+                "12%",
+                "22%",
+                "88%"
+              ],
+              "answer": 0,
+              "explain": "All the marks are 100%, so she missed 100 - 88 = 12%. Check: 88 + 12 = 100."
+            },
+            {
+              "question": "A strip is split into 4 equal parts. What percentage is each part?",
+              "options": [
+                "25%",
+                "4%",
+                "40%"
+              ],
+              "answer": 0,
+              "explain": "The whole strip is 100%, and 100 ÷ 4 = 25, so each part is 25%."
+            },
+            {
+              "question": "Which is more: 47% or 74%?",
+              "options": [
+                "74%",
+                "47%",
+                "They are the same"
+              ],
+              "answer": 0,
+              "explain": "Both are out of 100, so compare the numbers: 74 is more than 47."
+            },
+            {
+              "question": "In an example survey, 15% of people chose walking, 50% chose cycling and the rest chose the bus. What percentage chose the bus?",
+              "options": [
+                "35%",
+                "65%",
+                "45%"
+              ],
+              "answer": 0,
+              "explain": "Walking and cycling make 15 + 50 = 65%, so the bus is 100 - 65 = 35%. Check: 15 + 50 + 35 = 100."
+            },
+            {
+              "question": "Dev says that 3 out of 10 squares on a strip is 3%. What is wrong?",
+              "options": [
+                "Each part is 10%, so it is 30%",
+                "Nothing, it is 3%",
+                "Each part is 1%, so it is 3%"
+              ],
+              "answer": 0,
+              "explain": "The strip has 10 parts, not 100. The whole is 100%, so each part is 100 ÷ 10 = 10%, and 3 parts are 30%."
+            }
+          ],
+          "remember": [
+            "Percent means out of 100: 37% = 37 out of 100 = 37/100.",
+            "The whole is 100%. Nothing is 0%.",
+            "The part and the rest make 100%: 37% and 63%.",
+            "On a hundred square one row is 10%, half is 50% and a quarter is 25%.",
+            "Any whole is 100%: if it has 10 equal parts, each part is 10%."
+          ],
+          "activity": {
+            "title": "Shade a hundred square",
+            "materials": [
+              "squared paper, or a hundred square drawn with a ruler (10 by 10)",
+              "coloured pencils",
+              "a pencil"
+            ],
+            "steps": [
+              "Draw three hundred squares of 10 by 10 small squares, or use three printed ones.",
+              "On the first, shade 50% in one colour. On the second, shade 25%. On the third, shade 10%.",
+              "Write under each square what percentage is shaded and what percentage is not shaded.",
+              "The adult says a percentage, such as 64%. The child shades it quickly using whole rows first (6 rows, then 4 more squares).",
+              "Make a pattern or a picture that uses exactly 40% red and 35% blue. What percentage is left white? (25%)"
+            ]
+          },
+          "tutor": {
+            "prepare": "Squared paper or printed hundred squares, coloured pencils and a ruler. Read the pages yourself first (5 minutes).",
+            "steps": [
+              "Ask the warm-up question.",
+              "Show: a hundred square. Count one row together: 10 squares. Ask: how many squares in the whole? (100.)",
+              "Say: percent means out of 100. Shade 37 squares and write 37/100 = 37%.",
+              "Ask: what percentage is not shaded? Write 37 + 63 = 100.",
+              "Show: shade 3 whole rows. Ask: what percentage? (30%.) Then shade half and a quarter.",
+              "Show: a strip of 10 parts and a strip of 4 parts. Ask: what is each part worth?",
+              "Work through the examples and the together questions, then let the child do the practice alone.",
+              "Finish with the activity."
+            ],
+            "mistakes": [
+              "Counting the parts instead of the percentage (3 parts of 10 = 3%): ask, what is the whole worth? Then share 100 between the parts.",
+              "Forgetting that the parts must make 100%: add them up to check.",
+              "Comparing only the ones digits (thinking 47% is more than 74% because 7 is more than 4): compare the tens first, as with any number.",
+              "Thinking a percentage is a number of things (50% of the class is 50 children): a percentage is a part of the whole, not a count."
+            ],
+            "ifStuck": "Use only whole rows of the hundred square first: 10%, 20%, 30% and so on. Then add single squares.",
+            "stretch": "Ask: in a strip of 20 equal parts, what percentage is each part? (5%, because 100 ÷ 20 = 5.)"
+          }
+        },
+        {
+          "id": "ma-911-c12-l2",
+          "title": "Fractions, decimals and percentages",
+          "minutes": 40,
+          "goal": "By the end you can change a percentage into a fraction and a decimal and back, know the key facts such as 1/4 = 0.25 = 25%, and use them to compare and order amounts.",
+          "hook": "One shop sign says 1/4 off, another says 30% off, and a third says the price is cut by 0.2 of the old price. Which cut is the biggest? Fractions, decimals and percentages are three ways of writing the same kind of number. When you can change one into another, you can compare them. Today you learn how.",
+          "warmUp": {
+            "question": "Which decimal is the same as 37 hundredths?",
+            "options": [
+              "0.37",
+              "3.7",
+              "0.037"
+            ],
+            "answer": 0,
+            "explain": "The first place after the decimal point is tenths and the second is hundredths, so 37 hundredths is 0.37, as in chapter 8."
+          },
+          "pages": [
+            {
+              "heading": "Percentages as fractions and decimals",
+              "text": "A percentage is a number of hundredths. 37% means 37 out of 100, so as a fraction it is 37/100, and as a decimal it is 0.37: 3 tenths and 7 hundredths. Take care with small percentages. 7% is 7 hundredths, which is 0.07, not 0.7. And 70% is 70 hundredths, which is 7 tenths: 0.70, the same as 0.7. To change a percentage into a decimal, divide by 100. To change a decimal into a percentage, multiply by 100.",
+              "board": [
+                "37%  =  37/100  =  0.37",
+                "7%  =  7/100  =  0.07        70%  =  70/100  =  0.7",
+                "percentage ÷ 100 -> decimal        decimal × 100 -> percentage"
+              ],
+              "check": {
+                "question": "Which decimal is the same as 9%?",
+                "options": [
+                  "0.09",
+                  "0.9",
+                  "9.0"
+                ],
+                "answer": 0,
+                "explain": "9% is 9 hundredths, so it is 0.09. 0.9 is 9 tenths, which is 90%."
+              }
+            },
+            {
+              "heading": "The key facts",
+              "text": "Some fractions are used so often that it helps to know them by heart. One half is 50 out of 100, so 1/2 = 0.5 = 50%. One quarter is half of a half: 1/4 = 0.25 = 25%. Three quarters is three of those: 3/4 = 0.75 = 75%. One tenth is 10 out of 100: 1/10 = 0.1 = 10%. One fifth is 20 out of 100, because 5 × 20 = 100: 1/5 = 0.2 = 20%. The whole is 1 = 1.0 = 100%.",
+              "board": [
+                "1/2   =  0.5   =  50%",
+                "1/4   =  0.25  =  25%        3/4  =  0.75  =  75%",
+                "1/10  =  0.1   =  10%        1/5  =  0.2   =  20%",
+                "1  =  100%"
+              ],
+              "check": {
+                "question": "Which is the same as 3/4?",
+                "options": [
+                  "75%",
+                  "34%",
+                  "0.34"
+                ],
+                "answer": 0,
+                "explain": "1/4 = 25%, so 3/4 = 3 × 25 = 75%. As a decimal it is 0.75, not 0.34."
+              }
+            },
+            {
+              "heading": "A fraction as a percentage",
+              "text": "To change a fraction into a percentage, make an equivalent fraction out of 100, as in chapter 6: multiply the top and the bottom by the same number. For 3/20, ask: 20 times what makes 100? 20 × 5 = 100, so multiply the top by 5 too: 3/20 = 15/100 = 15%. For 7/25, 25 × 4 = 100, so 7/25 = 28/100 = 28%. For 9/50, 50 × 2 = 100, so 9/50 = 18/100 = 18%. This works when the bottom number goes into 100 exactly.",
+              "board": [
+                "make the bottom number 100",
+                "3/20:  20 × 5 = 100  ->  3 × 5 = 15  ->  15/100 = 15%",
+                "7/25:  25 × 4 = 100  ->  7 × 4 = 28  ->  28%",
+                "9/50:  50 × 2 = 100  ->  9 × 2 = 18  ->  18%"
+              ],
+              "check": {
+                "question": "What is 2/5 as a percentage?",
+                "options": [
+                  "40%",
+                  "25%",
+                  "20%"
+                ],
+                "answer": 0,
+                "explain": "5 × 20 = 100, so multiply the top by 20 too: 2/5 = 40/100 = 40%. 20% is only 1/5."
+              }
+            },
+            {
+              "heading": "A percentage as a fraction",
+              "text": "To go the other way, write the percentage over 100 and then simplify, dividing the top and the bottom by the same number. 40% = 40/100. Both divide by 20: 40/100 = 2/5. 35% = 35/100, and both divide by 5: 7/20. 8% = 8/100, and both divide by 4: 2/25. Check each one by going back: 2/5 = 40/100, 7/20 = 35/100, 2/25 = 8/100. When the top and the bottom have no common factor left, the fraction is in its simplest form.",
+              "board": [
+                "write over 100, then simplify",
+                "40%  =  40/100  =  2/5     (÷ 20)",
+                "35%  =  35/100  =  7/20    (÷ 5)",
+                "8%   =  8/100   =  2/25    (÷ 4)"
+              ],
+              "check": {
+                "question": "What is 60% as a fraction in its simplest form?",
+                "options": [
+                  "3/5",
+                  "6/100",
+                  "1/6"
+                ],
+                "answer": 0,
+                "explain": "60% = 60/100. Divide the top and the bottom by 20: 3/5. Check: 3/5 = 60/100."
+              }
+            },
+            {
+              "heading": "Comparing and ordering",
+              "text": "To compare a fraction, a decimal and a percentage, change them all into the same form. Percentages are often the easiest. Put 0.45, 1/2 and 40% in order, smallest first. 0.45 = 45%. 1/2 = 50%. 40% stays 40%. So the order is 40%, 0.45, 1/2. Now the shop signs from the start: 1/4 off is 25% off, 30% off stays 30%, and 0.2 off is 20% off. The biggest cut is 30% off.",
+              "board": [
+                "change everything into percentages",
+                "0.45 = 45%      1/2 = 50%      40%",
+                "order:  40%,  0.45,  1/2",
+                "1/4 = 25%      30%      0.2 = 20%   ->  30% is the biggest"
+              ],
+              "check": {
+                "question": "Which is the biggest: 0.3, 1/4 or 28%?",
+                "options": [
+                  "0.3",
+                  "1/4",
+                  "28%"
+                ],
+                "answer": 0,
+                "explain": "Change them into percentages: 0.3 = 30%, 1/4 = 25% and 28%. 30% is the biggest, so 0.3 is the biggest."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Write 0.6 as a percentage and as a fraction in its simplest form.",
+              "steps": [
+                "Multiply the decimal by 100: 0.6 × 100 = 60, so 0.6 = 60%.",
+                "Write 60% over 100: 60/100.",
+                "Divide the top and the bottom by 20: 3/5. Check: 3/5 = 60/100 = 0.6."
+              ],
+              "answer": "0.6 = 60% = 3/5"
+            },
+            {
+              "problem": "Asha scored 17 out of 20 in a spelling test. What percentage did she score?",
+              "steps": [
+                "Write the score as a fraction: 17/20.",
+                "20 × 5 = 100, so multiply the top by 5 too: 17 × 5 = 85.",
+                "17/20 = 85/100 = 85%."
+              ],
+              "answer": "85%"
+            },
+            {
+              "problem": "Put 3/4, 0.7 and 72% in order, smallest first.",
+              "steps": [
+                "Change each into a percentage: 3/4 = 75%.",
+                "0.7 = 0.70 = 70%, and 72% stays 72%.",
+                "Order the percentages: 70%, 72%, 75%. So the order is 0.7, 72%, 3/4."
+              ],
+              "answer": "0.7, 72%, 3/4"
+            }
+          ],
+          "together": [
+            {
+              "question": "Which is the same as 1/5?",
+              "options": [
+                "20%",
+                "15%",
+                "50%"
+              ],
+              "answer": 0,
+              "explain": "5 × 20 = 100, so 1/5 = 20/100 = 20%. 50% is 1/2."
+            },
+            {
+              "question": "What is 25% as a decimal?",
+              "options": [
+                "0.25",
+                "2.5",
+                "0.025"
+              ],
+              "answer": 0,
+              "explain": "Divide by 100: 25% = 25/100 = 0.25. It is also 1/4."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What is 1/2 as a percentage?",
+              "options": [
+                "50%",
+                "12%",
+                "20%"
+              ],
+              "answer": 0,
+              "explain": "One half is 50 out of 100, so 1/2 = 50%."
+            },
+            {
+              "question": "What is 0.1 as a percentage?",
+              "options": [
+                "10%",
+                "1%",
+                "0.1%"
+              ],
+              "answer": 0,
+              "explain": "Multiply by 100: 0.1 × 100 = 10, so 0.1 = 10%. It is also 1/10."
+            },
+            {
+              "question": "What is 43% as a decimal?",
+              "options": [
+                "0.43",
+                "4.3",
+                "0.043"
+              ],
+              "answer": 0,
+              "explain": "43% is 43 hundredths, so it is 0.43."
+            },
+            {
+              "question": "What is 3/10 as a percentage?",
+              "options": [
+                "30%",
+                "3%",
+                "13%"
+              ],
+              "answer": 0,
+              "explain": "10 × 10 = 100, so multiply the top by 10 too: 3/10 = 30/100 = 30%."
+            },
+            {
+              "question": "What is 11/25 as a percentage?",
+              "options": [
+                "44%",
+                "36%",
+                "11%"
+              ],
+              "answer": 0,
+              "explain": "25 × 4 = 100, so multiply the top by 4 too: 11 × 4 = 44, and 11/25 = 44/100 = 44%."
+            },
+            {
+              "question": "What is 15% as a fraction in its simplest form?",
+              "options": [
+                "3/20",
+                "15/10",
+                "1/15"
+              ],
+              "answer": 0,
+              "explain": "15% = 15/100. Divide the top and the bottom by 5: 3/20. Check: 3/20 = 15/100."
+            },
+            {
+              "question": "Which is the smallest: 0.08, 1/10 or 9%?",
+              "options": [
+                "0.08",
+                "1/10",
+                "9%"
+              ],
+              "answer": 0,
+              "explain": "Change them into percentages: 0.08 = 8%, 1/10 = 10% and 9%. 8% is the smallest, so 0.08 is the smallest."
+            },
+            {
+              "question": "Ivan says 0.5% is the same as 1/2. What is wrong?",
+              "options": [
+                "1/2 is 50%, so 0.5% is much smaller",
+                "Nothing, they are the same",
+                "1/2 is 5%, so 0.5% is smaller"
+              ],
+              "answer": 0,
+              "explain": "1/2 = 0.5 = 50%. The decimal 0.5 is 50%. 0.5% is only half of one percent, far less than a half."
+            },
+            {
+              "question": "A club has 50 members and 13 of them play chess. What percentage play chess?",
+              "options": [
+                "26%",
+                "13%",
+                "37%"
+              ],
+              "answer": 0,
+              "explain": "13 out of 50 is 13/50. 50 × 2 = 100, so multiply the top by 2 too: 26/100 = 26%."
+            }
+          ],
+          "remember": [
+            "A percentage is hundredths: 37% = 37/100 = 0.37.",
+            "Percentage ÷ 100 gives a decimal. Decimal × 100 gives a percentage.",
+            "Know by heart: 1/2 = 0.5 = 50%, 1/4 = 0.25 = 25%, 3/4 = 0.75 = 75%, 1/10 = 0.1 = 10%, 1/5 = 0.2 = 20%.",
+            "Fraction to percentage: make the bottom number 100.",
+            "Percentage to fraction: write it over 100, then simplify.",
+            "To compare, change everything into the same form."
+          ],
+          "activity": {
+            "title": "Matching cards",
+            "materials": [
+              "15 small cards or pieces of paper",
+              "a pencil",
+              "squared paper for hundred squares (optional)"
+            ],
+            "steps": [
+              "The adult writes five sets of three cards that match: 1/2, 0.5 and 50%; 1/4, 0.25 and 25%; 3/4, 0.75 and 75%; 1/10, 0.1 and 10%; 1/5, 0.2 and 20%.",
+              "Mix the cards and lay them face down in rows.",
+              "Take turns to turn over three cards. If all three show the same amount, keep them. If not, turn them back over.",
+              "When a player keeps a set, they say why the three match, such as: 1/5 is 20 out of 100.",
+              "When all the cards are matched, put one card of each set in order from smallest to biggest."
+            ]
+          },
+          "tutor": {
+            "prepare": "Paper, a pencil, a few hundred squares and 15 small cards. Read the pages yourself first (5 minutes).",
+            "steps": [
+              "Ask the warm-up question.",
+              "Show: shade 37 squares of a hundred square. Write it three ways: 37/100, 0.37 and 37%.",
+              "Ask: how do we write 7%? Show 0.07 and why it is not 0.7.",
+              "Show: build the key facts table with the child, shading half, a quarter, three quarters, a tenth and a fifth of a hundred square.",
+              "Show: 3/20 as a percentage. Ask: 20 times what makes 100?",
+              "Show: 40% as a fraction, then simplify it to 2/5.",
+              "Do: order 0.45, 1/2 and 40% by changing them all into percentages.",
+              "Work through the examples and the together questions, then let the child do the practice alone.",
+              "Finish with the matching card game."
+            ],
+            "mistakes": [
+              "Writing 7% as 0.7: say, percent is hundredths, so the 7 goes in the hundredths place, 0.07.",
+              "Thinking 1/5 = 15% or 1/4 = 14% from the digits: make the bottom number 100 every time.",
+              "Multiplying only the bottom of a fraction by 5: what you do to the bottom you must do to the top.",
+              "Comparing a fraction and a decimal without changing them into the same form."
+            ],
+            "ifStuck": "Use the hundred square for every question. Shade the fraction or the decimal, then count the squares: that number is the percentage.",
+            "stretch": "Ask: what is 1/8 as a percentage? (Half of 1/4, so half of 25% = 12.5%, which is 0.125.)"
+          }
+        },
+        {
+          "id": "ma-911-c12-l3",
+          "title": "Finding a percentage of an amount",
+          "minutes": 40,
+          "goal": "By the end you can find 50%, 25%, 10%, 5% and 1% of an amount, build other percentages from them, and check that an answer is sensible.",
+          "hook": "A school trip has 240 places and 25% are for the youngest class. A box holds 80 pencils and 10% are red. How many places? How many pencils? To find a percentage of an amount, you do not need a calculator. You need a few easy pieces, 50%, 10% and 1%, that you can build almost any percentage from.",
+          "warmUp": {
+            "question": "What is 360 ÷ 10?",
+            "options": [
+              "36",
+              "3600",
+              "3.6"
+            ],
+            "answer": 0,
+            "explain": "Dividing by 10 moves every digit one place to the right: 360 ÷ 10 = 36."
+          },
+          "pages": [
+            {
+              "heading": "50%, 25% and 75%",
+              "text": "50% is 1/2, so 50% of an amount is half of it: divide by 2. 50% of 80 is 80 ÷ 2 = 40. 25% is 1/4, so 25% of an amount is a quarter: divide by 4, or halve and halve again. 25% of 80 is 80 ÷ 4 = 20. 75% is 3/4: three of those quarters. 75% of 80 is 3 × 20 = 60. Check: 25% and 75% make 100%, and 20 + 60 = 80, the whole amount.",
+              "board": [
+                "50% = 1/2  ->  ÷ 2        50% of 80 = 40",
+                "25% = 1/4  ->  ÷ 4        25% of 80 = 20",
+                "75% = 3/4  ->  3 × 25%    75% of 80 = 3 × 20 = 60",
+                "check: 20 + 60 = 80"
+              ],
+              "check": {
+                "question": "What is 25% of 240?",
+                "options": [
+                  "60",
+                  "120",
+                  "25"
+                ],
+                "answer": 0,
+                "explain": "25% is a quarter. Halve 240 to get 120, then halve again to get 60. 120 is 50%."
+              }
+            },
+            {
+              "heading": "10%: divide by 10",
+              "text": "10% is 1/10, so to find 10% of an amount, divide it by 10. 10% of 230 is 23. 10% of 80 is 8. 10% of 5 is 0.5. With money, 10% of {cur}45 is {cur}4.50, because 45 ÷ 10 = 4.5, and we write money with two decimal places. 10% is the most useful piece of all, because many other percentages can be built from it.",
+              "board": [
+                "10% = 1/10  ->  ÷ 10",
+                "10% of 230 = 23        10% of 80 = 8",
+                "10% of {cur}45 = {cur}4.50"
+              ],
+              "check": {
+                "question": "What is 10% of 670?",
+                "options": [
+                  "67",
+                  "6.7",
+                  "670"
+                ],
+                "answer": 0,
+                "explain": "10% means divide by 10: 670 ÷ 10 = 67."
+              }
+            },
+            {
+              "heading": "Building up from 10%",
+              "text": "Once you know 10%, you can build 20%, 30%, 40% and more. 20% is 2 lots of 10%, 30% is 3 lots, and so on. To find 30% of 70: first 10% of 70 = 7, then 30% = 3 × 7 = 21. To find 40% of 250: 10% is 25, so 40% is 4 × 25 = 100. You can also build down from 100%: 90% is 100% take away 10%. 90% of 60 is 60 - 6 = 54.",
+              "board": [
+                "30% of 70:  10% = 7  ->  30% = 3 × 7 = 21",
+                "40% of 250:  10% = 25  ->  40% = 4 × 25 = 100",
+                "90% of 60:  100% - 10%  =  60 - 6  =  54"
+              ],
+              "check": {
+                "question": "What is 20% of 45?",
+                "options": [
+                  "9",
+                  "4.5",
+                  "90"
+                ],
+                "answer": 0,
+                "explain": "10% of 45 is 4.5, so 20% is 2 × 4.5 = 9. Check: 20% is 1/5, and 45 ÷ 5 = 9."
+              }
+            },
+            {
+              "heading": "5%, 1% and mixing the pieces",
+              "text": "5% is half of 10%. 10% of 60 is 6, so 5% of 60 is 3. 1% is 1/100, so divide by 100: 1% of 300 is 3. Now mix the pieces. 15% is 10% + 5%: 15% of 60 is 6 + 3 = 9. 35% is 30% + 5%: 35% of 60 is 18 + 3 = 21. 12% is 10% + 1% + 1%: 12% of 300 is 30 + 3 + 3 = 36. Write each piece down before you add, so you do not lose track.",
+              "board": [
+                "5% = half of 10%        1% = ÷ 100",
+                "15% of 60  =  10% + 5%  =  6 + 3  =  9",
+                "35% of 60  =  30% + 5%  =  18 + 3  =  21",
+                "12% of 300  =  10% + 1% + 1%  =  30 + 3 + 3  =  36"
+              ],
+              "check": {
+                "question": "What is 15% of 80?",
+                "options": [
+                  "12",
+                  "8",
+                  "15"
+                ],
+                "answer": 0,
+                "explain": "10% of 80 is 8 and 5% is half of that, 4. So 15% is 8 + 4 = 12."
+              }
+            },
+            {
+              "heading": "Is the answer sensible?",
+              "text": "Before you trust an answer, check it with a quick estimate. 45% is a little less than 50%, so 45% of 200 must be a little less than half of 200, which is 100. Working: 10% is 20, 40% is 80, 5% is 10, so 45% is 90. That is a little less than 100, so it makes sense. Also remember that a percentage less than 100% always gives less than the whole amount. If 30% of 70 came out as 210, something went wrong: 210 is 3 × 70, not 3 × 7.",
+              "board": [
+                "estimate first:  45% is a little less than 50%",
+                "45% of 200:  40% = 80,  5% = 10  ->  90   (a little less than 100)",
+                "less than 100%  ->  less than the whole"
+              ],
+              "check": {
+                "question": "Ola works out 60% of 50 and gets 300. Why must that be wrong?",
+                "options": [
+                  "60% of 50 must be less than 50",
+                  "60% of 50 must be more than 300",
+                  "60% of 50 must be exactly 60"
+                ],
+                "answer": 0,
+                "explain": "60% is less than 100%, so the answer must be less than the whole 50. In fact 10% is 5 and 60% is 6 × 5 = 30."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A school trip has 240 places and 25% are for the youngest class. How many places is that?",
+              "steps": [
+                "25% is a quarter, so divide by 4, or halve twice.",
+                "240 ÷ 2 = 120, and 120 ÷ 2 = 60.",
+                "Check: 4 × 60 = 240."
+              ],
+              "answer": "60 places"
+            },
+            {
+              "problem": "Find 35% of {cur}140.",
+              "steps": [
+                "10% of 140 is 14, so 30% is 3 × 14 = 42.",
+                "5% is half of 10%: half of 14 is 7.",
+                "35% = 30% + 5% = 42 + 7 = 49. Check: 35% is a bit more than a third, and a third of 140 is about 47, so 49 makes sense."
+              ],
+              "answer": "{cur}49"
+            },
+            {
+              "problem": "A football ground has 8000 seats, and 95% were filled at one example match. How many seats were filled?",
+              "steps": [
+                "95% is 100% take away 5%.",
+                "10% of 8000 is 800, so 5% is 400.",
+                "95% = 8000 - 400 = 7600. Check: 7600 is a little less than 8000, as 95% should be."
+              ],
+              "answer": "7600 seats"
+            }
+          ],
+          "together": [
+            {
+              "question": "What is 75% of 120?",
+              "options": [
+                "90",
+                "60",
+                "75"
+              ],
+              "answer": 0,
+              "explain": "25% of 120 is 120 ÷ 4 = 30, so 75% is 3 × 30 = 90. Check: 30 + 90 = 120."
+            },
+            {
+              "question": "What is 5% of 260?",
+              "options": [
+                "13",
+                "26",
+                "52"
+              ],
+              "answer": 0,
+              "explain": "10% of 260 is 26, and 5% is half of that: 13."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What is 50% of 64?",
+              "options": [
+                "32",
+                "16",
+                "50"
+              ],
+              "answer": 0,
+              "explain": "50% is a half: 64 ÷ 2 = 32."
+            },
+            {
+              "question": "What is 10% of 90?",
+              "options": [
+                "9",
+                "0.9",
+                "900"
+              ],
+              "answer": 0,
+              "explain": "10% means divide by 10: 90 ÷ 10 = 9."
+            },
+            {
+              "question": "What is 1% of 500?",
+              "options": [
+                "5",
+                "50",
+                "0.5"
+              ],
+              "answer": 0,
+              "explain": "1% means divide by 100: 500 ÷ 100 = 5."
+            },
+            {
+              "question": "What is 30% of 120?",
+              "options": [
+                "36",
+                "40",
+                "12"
+              ],
+              "answer": 0,
+              "explain": "10% of 120 is 12, so 30% is 3 × 12 = 36."
+            },
+            {
+              "question": "What is 10% of {cur}35?",
+              "options": [
+                "{cur}3.50",
+                "{cur}0.35",
+                "{cur}35.10"
+              ],
+              "answer": 0,
+              "explain": "Divide by 10: 35 ÷ 10 = 3.5, and money is written with two decimal places, so {cur}3.50."
+            },
+            {
+              "question": "What is 15% of 200?",
+              "options": [
+                "30",
+                "15",
+                "20"
+              ],
+              "answer": 0,
+              "explain": "10% of 200 is 20 and 5% is 10, so 15% is 20 + 10 = 30."
+            },
+            {
+              "question": "A box has 80 pencils and 45% of them are blue. How many are blue?",
+              "options": [
+                "36",
+                "40",
+                "45"
+              ],
+              "answer": 0,
+              "explain": "10% of 80 is 8, so 40% is 32, and 5% is 4. 45% = 32 + 4 = 36. Check: a little less than half of 80, which is 40."
+            },
+            {
+              "question": "What is 90% of 70?",
+              "options": [
+                "63",
+                "7",
+                "77"
+              ],
+              "answer": 0,
+              "explain": "90% is 100% take away 10%. 10% of 70 is 7, so 90% is 70 - 7 = 63."
+            },
+            {
+              "question": "Which is bigger: 20% of 60 or 60% of 20?",
+              "options": [
+                "They are the same",
+                "20% of 60",
+                "60% of 20"
+              ],
+              "answer": 0,
+              "explain": "20% of 60: 10% is 6, so 20% is 12. 60% of 20: 10% is 2, so 60% is 12. They are both 12."
+            }
+          ],
+          "remember": [
+            "50%: divide by 2. 25%: divide by 4. 75%: three lots of 25%.",
+            "10%: divide by 10. Then 20%, 30% and more are lots of 10%.",
+            "5% is half of 10%. 1% is divide by 100.",
+            "Mix the pieces: 15% = 10% + 5%, 90% = 100% - 10%.",
+            "Estimate to check: less than 100% gives less than the whole."
+          ],
+          "activity": {
+            "title": "Percentage pieces",
+            "materials": [
+              "paper and a pencil",
+              "10 small cards"
+            ],
+            "steps": [
+              "On each card the adult writes an amount: 20, 40, 60, 80, 120, 200, 240, 300, 400 and 500.",
+              "Turn over a card. The child writes 50%, 25%, 10%, 5% and 1% of that amount in a row.",
+              "The adult says a percentage, such as 35% or 60%. The child builds it from the pieces in the row and says the answer.",
+              "Check together: is the answer less than the amount on the card? Is it about the right size?",
+              "Swap: the child gives the adult an amount and a percentage, and checks the adult's working."
+            ]
+          },
+          "tutor": {
+            "prepare": "Paper, a pencil and 10 small cards. Read the pages yourself first (5 minutes).",
+            "steps": [
+              "Ask the warm-up question.",
+              "Show: 50%, 25% and 75% of 80 by halving. Ask: do 25% and 75% make the whole?",
+              "Show: 10% of 230 by dividing by 10.",
+              "Do: build 30% of 70 together: 10% first, then 3 lots.",
+              "Show: 5% as half of 10%, and 1% as divide by 100.",
+              "Ask: how would you make 15%? 35%? 90%?",
+              "Show: estimate 45% of 200 before working it out.",
+              "Work through the examples and the together questions, then let the child do the practice alone.",
+              "Finish with the activity."
+            ],
+            "mistakes": [
+              "Dividing by the percentage (30% of 70 as 70 ÷ 30): say, find 10% first, then build up.",
+              "Multiplying instead of dividing for 10% (10% of 90 as 900): 10% is a tenth, so it is smaller than the amount.",
+              "Getting 5% by dividing by 5: 5% is half of 10%; dividing by 5 gives 20%.",
+              "Not checking the size: an answer bigger than the amount for less than 100% must be wrong."
+            ],
+            "ifStuck": "Use only 50%, 10% and 5% of round amounts, such as 100, 200 and 60. Write the pieces in a row every time before mixing them.",
+            "stretch": "Ask: 10% of a number is 14. What is the number, and what is 25% of it? (140, and 25% of 140 is 35.)"
+          }
+        },
+        {
+          "id": "ma-911-c12-l4",
+          "title": "Discounts, tax and interest",
+          "minutes": 45,
+          "goal": "By the end you can work out a discount and a sale price, explain the difference between percent of and percent off, add a sales tax to a price, and find one year of simple interest.",
+          "hook": "A made-up shop flyer says: 20% off all bicycles. Another says: prices plus a 10% sales tax. A bank pays 5% interest a year. These are the three places most people meet percentages with money. All the prices and rates in this lesson are made up, but the working is the same as in real life.",
+          "warmUp": {
+            "question": "What is 10% of {cur}80?",
+            "options": [
+              "{cur}8",
+              "{cur}10",
+              "{cur}0.80"
+            ],
+            "answer": 0,
+            "explain": "10% means divide by 10: 80 ÷ 10 = 8, so it is {cur}8."
+          },
+          "pages": [
+            {
+              "heading": "Discounts and sale prices",
+              "text": "A discount is an amount taken off a price. In a sale, a sign may say 20% off. That means the price goes down by 20% of the old price. A jacket costs {cur}50 and is 20% off. First find the discount: 10% of 50 is 5, so 20% is 10. The discount is {cur}10. Then take it away: 50 - 10 = 40. The sale price is {cur}40. The saving is the discount, {cur}10: it is how much less you pay than the full price.",
+              "board": [
+                "jacket {cur}50, 20% off",
+                "discount: 10% = 5,  20% = 10   ->  {cur}10",
+                "sale price: 50 - 10 = {cur}40      saving: {cur}10"
+              ],
+              "check": {
+                "question": "A game costs {cur}30 and is 10% off. What is the sale price?",
+                "options": [
+                  "{cur}27",
+                  "{cur}3",
+                  "{cur}20"
+                ],
+                "answer": 0,
+                "explain": "The discount is 10% of 30 = {cur}3, so the sale price is 30 - 3 = {cur}27. {cur}3 is the saving, not the price you pay."
+              }
+            },
+            {
+              "heading": "Percent of and percent off",
+              "text": "Here is the hard part. 20% OF {cur}50 is the part, {cur}10. 20% OFF {cur}50 is what you pay after the part is taken away, {cur}40. One small word changes the answer. There is a quick way for a sale price: if 20% is taken off, you pay the rest, 100% - 20% = 80%. 80% of 50: 10% is 5, so 80% is 8 × 5 = 40. That is the same sale price, {cur}40, found in one step.",
+              "board": [
+                "20% OF {cur}50  =  {cur}10   (the discount)",
+                "20% OFF {cur}50  =  50 - 10  =  {cur}40   (the sale price)",
+                "quick way: 20% off -> pay 80%:  80% of 50 = {cur}40"
+              ],
+              "check": {
+                "question": "A bag costs {cur}60. What do you pay if it is 25% off?",
+                "options": [
+                  "{cur}45",
+                  "{cur}15",
+                  "{cur}35"
+                ],
+                "answer": 0,
+                "explain": "25% of 60 is 60 ÷ 4 = 15, the discount. 25% off means you pay 60 - 15 = {cur}45, which is 75% of the price."
+              }
+            },
+            {
+              "heading": "Two discounts in a row",
+              "text": "Some people think that 50% off and then another 50% off makes a thing free, because 50% + 50% = 100%. Try it. A lamp costs {cur}80. After 50% off it costs 80 ÷ 2 = {cur}40. The second 50% is taken off the new price, {cur}40, not the old one: 40 ÷ 2 = {cur}20. You still pay {cur}20, which is a quarter of {cur}80. So the two discounts together take off {cur}60, which is 75%, not 100%. Each discount is a percentage of the price at that moment.",
+              "board": [
+                "lamp {cur}80",
+                "50% off:  80 ÷ 2 = {cur}40",
+                "another 50% off:  40 ÷ 2 = {cur}20   (NOT free)",
+                "taken off: 80 - 20 = {cur}60 = 75% of {cur}80"
+              ],
+              "check": {
+                "question": "A toy costs {cur}40. It is 50% off, and then 50% off the new price. What do you pay?",
+                "options": [
+                  "{cur}10",
+                  "{cur}0",
+                  "{cur}20"
+                ],
+                "answer": 0,
+                "explain": "50% off {cur}40 is {cur}20. Then 50% off {cur}20 is {cur}10. The second discount is taken from the new price, so the toy is not free."
+              }
+            },
+            {
+              "heading": "Adding a sales tax",
+              "text": "In many countries a tax is added to the price of things people buy. It may be called a sales tax, or VAT (value added tax), and the government uses it to pay for things such as roads and schools. The rate is set by each country and can change, so the rates in this book are only example rates. With an example rate of 10%, a radio at {cur}60 has a tax of 10% of 60 = {cur}6, so you pay 60 + 6 = {cur}66. With an example rate of 20%, a lamp at {cur}45 has a tax of {cur}9, so you pay {cur}54.",
+              "board": [
+                "sales tax (VAT): ADDED to the price      rates here are example rates",
+                "radio {cur}60, tax 10%:  6  ->  60 + 6 = {cur}66",
+                "lamp {cur}45, tax 20%:  10% = 4.5,  20% = 9  ->  45 + 9 = {cur}54"
+              ],
+              "check": {
+                "question": "A book costs {cur}20 before tax. With an example sales tax of 5%, what do you pay?",
+                "options": [
+                  "{cur}21",
+                  "{cur}19",
+                  "{cur}25"
+                ],
+                "answer": 0,
+                "explain": "10% of 20 is 2, so 5% is 1. The tax is {cur}1 and it is added: 20 + 1 = {cur}21. {cur}19 would be a discount, not a tax."
+              }
+            },
+            {
+              "heading": "Simple interest for one year",
+              "text": "When people keep money in a bank, the bank may pay them extra money for it. This extra money is called interest, and the bank gives the rate as a percentage for each year. In a made-up example, Leo keeps {cur}200 in a bank that pays 5% a year. After one year the interest is 5% of 200: 10% is 20, so 5% is 10. The interest is {cur}10, and Leo now has 200 + 10 = {cur}210. It works the other way when people borrow: then they pay interest to the lender.",
+              "board": [
+                "interest: extra money for keeping money in a bank (or paid when you borrow)",
+                "example: {cur}200 at 5% a year",
+                "interest for 1 year: 5% of 200 = {cur}10",
+                "after 1 year: 200 + 10 = {cur}210"
+              ],
+              "check": {
+                "question": "In a made-up example, {cur}300 is kept in a bank at 2% a year. How much interest is paid after one year?",
+                "options": [
+                  "{cur}6",
+                  "{cur}2",
+                  "{cur}60"
+                ],
+                "answer": 0,
+                "explain": "1% of 300 is 3, so 2% is 6. The interest for one year is {cur}6."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A bicycle costs {cur}240 and is 15% off. Find the discount and the sale price.",
+              "steps": [
+                "10% of 240 is 24, and 5% is half of that, 12.",
+                "The discount is 15% = 24 + 12 = {cur}36.",
+                "The sale price is 240 - 36 = {cur}204. Check with the quick way: you pay 85%, and 85% = 80% + 5% = 192 + 12 = 204."
+              ],
+              "answer": "Discount {cur}36, sale price {cur}204"
+            },
+            {
+              "problem": "A pair of shoes costs {cur}70 before tax. The example sales tax rate is 20%. What is the price with tax?",
+              "steps": [
+                "10% of 70 is 7, so 20% is 2 × 7 = 14.",
+                "The tax is added: 70 + 14 = 84.",
+                "Check: 20% is a fifth, and 70 ÷ 5 = 14."
+              ],
+              "answer": "{cur}84"
+            },
+            {
+              "problem": "In a made-up example, Mira borrows {cur}500 for one year at 6% simple interest. How much does she pay back?",
+              "steps": [
+                "1% of 500 is 5, so 6% is 6 × 5 = 30.",
+                "The interest for one year is {cur}30.",
+                "She pays back what she borrowed and the interest: 500 + 30 = {cur}530."
+              ],
+              "answer": "{cur}530"
+            }
+          ],
+          "together": [
+            {
+              "question": "A coat costs {cur}90 and is 30% off. What is the sale price?",
+              "options": [
+                "{cur}63",
+                "{cur}27",
+                "{cur}60"
+              ],
+              "answer": 0,
+              "explain": "10% of 90 is 9, so 30% is 27, the discount. The sale price is 90 - 27 = {cur}63. {cur}27 is 30% OF the price, not 30% OFF."
+            },
+            {
+              "question": "A shop adds an example sales tax of 10%. A chair costs {cur}35 before tax. What is the price with tax?",
+              "options": [
+                "{cur}38.50",
+                "{cur}31.50",
+                "{cur}45"
+              ],
+              "answer": 0,
+              "explain": "10% of 35 is 3.50, and the tax is added: 35 + 3.50 = {cur}38.50. {cur}31.50 would take the tax away."
+            }
+          ],
+          "practice": [
+            {
+              "question": "A cap costs {cur}20 and is 10% off. How much is the discount?",
+              "options": [
+                "{cur}2",
+                "{cur}18",
+                "{cur}10"
+              ],
+              "answer": 0,
+              "explain": "The discount is 10% of 20 = 20 ÷ 10 = {cur}2."
+            },
+            {
+              "question": "A book costs {cur}16 and is 50% off. What is the sale price?",
+              "options": [
+                "{cur}8",
+                "{cur}6",
+                "{cur}11"
+              ],
+              "answer": 0,
+              "explain": "50% off means you pay half: 16 ÷ 2 = {cur}8."
+            },
+            {
+              "question": "A watch costs {cur}80 and is 25% off. What is the sale price?",
+              "options": [
+                "{cur}60",
+                "{cur}20",
+                "{cur}55"
+              ],
+              "answer": 0,
+              "explain": "25% of 80 is 20, the discount. The sale price is 80 - 20 = {cur}60."
+            },
+            {
+              "question": "A desk costs {cur}150 before tax. The example sales tax rate is 10%. What is the price with tax?",
+              "options": [
+                "{cur}165",
+                "{cur}135",
+                "{cur}160"
+              ],
+              "answer": 0,
+              "explain": "10% of 150 is 15, and the tax is added: 150 + 15 = {cur}165."
+            },
+            {
+              "question": "In a made-up example, {cur}400 is kept in a bank at 3% a year. How much is there after one year?",
+              "options": [
+                "{cur}412",
+                "{cur}403",
+                "{cur}12"
+              ],
+              "answer": 0,
+              "explain": "1% of 400 is 4, so 3% is 12. The interest is {cur}12, and 400 + 12 = {cur}412."
+            },
+            {
+              "question": "A scarf costs {cur}40 and is 15% off. What is the sale price?",
+              "options": [
+                "{cur}34",
+                "{cur}6",
+                "{cur}25"
+              ],
+              "answer": 0,
+              "explain": "10% of 40 is 4 and 5% is 2, so the discount is 6. The sale price is 40 - 6 = {cur}34."
+            },
+            {
+              "question": "A radio costs {cur}50. Which is cheaper: 20% off, or {cur}12 off?",
+              "options": [
+                "{cur}12 off",
+                "20% off",
+                "They cost the same"
+              ],
+              "answer": 0,
+              "explain": "20% of 50 is 10, so 20% off gives {cur}40. {cur}12 off gives 50 - 12 = {cur}38, which is cheaper."
+            },
+            {
+              "question": "A tent costs {cur}120. It is 50% off, then another 50% off the new price. What do you pay?",
+              "options": [
+                "{cur}30",
+                "{cur}0",
+                "{cur}60"
+              ],
+              "answer": 0,
+              "explain": "50% off {cur}120 is {cur}60. Another 50% off {cur}60 is {cur}30. The second discount is taken from the new price."
+            },
+            {
+              "question": "Ella says: '30% off {cur}60 is {cur}18.' What has she worked out?",
+              "options": [
+                "The discount, not the sale price",
+                "The sale price",
+                "The tax on the price"
+              ],
+              "answer": 0,
+              "explain": "30% of 60 is 18: that is the discount, the part taken off. The sale price is 60 - 18 = {cur}42."
+            }
+          ],
+          "remember": [
+            "A discount is taken OFF: sale price = price - discount.",
+            "20% of {cur}50 is {cur}10. 20% off {cur}50 is {cur}40.",
+            "Two discounts in a row: the second is taken from the new price.",
+            "A sales tax (VAT) is ADDED: price with tax = price + tax. Rates here are example rates.",
+            "Simple interest for one year: find the percentage of the amount and add it on."
+          ],
+          "activity": {
+            "title": "Make a sale flyer",
+            "materials": [
+              "a sheet of paper",
+              "coloured pencils or felt-tip pens",
+              "a pencil for working"
+            ],
+            "steps": [
+              "The child draws a made-up shop flyer with six things for sale and a made-up price for each, such as a kite at {cur}40.",
+              "The adult chooses a discount for each thing: 10%, 20%, 25% or 50% off.",
+              "The child works out the discount and the sale price of each thing and writes the sale price in a bright colour.",
+              "Add a line at the bottom: an example sales tax of 10% is added at the till. Work out the price with tax for two of the things.",
+              "The adult checks one answer in a second way, for example with the quick way: 20% off means pay 80%."
+            ]
+          },
+          "tutor": {
+            "prepare": "Paper, pencils and coloured pens. All prices and rates in this lesson are made up or example rates, not real ones. Read the pages yourself first (5 minutes).",
+            "steps": [
+              "Ask the warm-up question.",
+              "Show: the jacket at {cur}50, 20% off. Find the discount first, then take it away.",
+              "Say: one small word makes a big difference. Write 20% OF 50 = 10 and 20% OFF 50 = 40 one under the other.",
+              "Show: the quick way, 20% off means pay 80%.",
+              "Ask: is 50% off and then 50% off free? Work it out with the lamp at {cur}80.",
+              "Show: a sales tax is added. Work out the radio at {cur}60 with a 10% example rate.",
+              "Show: simple interest for one year on {cur}200 at 5%.",
+              "Work through the examples and the together questions, then let the child do the practice alone.",
+              "Finish with the sale flyer."
+            ],
+            "mistakes": [
+              "Giving the discount as the sale price (30% off {cur}60 is {cur}18): ask, is that what you pay or what is taken off?",
+              "Taking the tax away instead of adding it: a tax makes the price go up.",
+              "Adding two discounts to get one (50% + 50% = 100%, so free): work out each step from the new price.",
+              "Adding the rate itself instead of the interest ({cur}200 at 5% gives {cur}205): find 5% of 200 first."
+            ],
+            "ifStuck": "Use only 10% and 50% with round prices such as {cur}20, {cur}40 and {cur}100. Always write two lines: the discount, then the sale price.",
+            "stretch": "Ask: a shirt costs {cur}50. Shop A takes 10% off and then adds a 10% example tax. Is the final price {cur}50? (No: 10% off gives {cur}45, and 10% of 45 is 4.50, so the final price is {cur}49.50.)"
+          }
+        },
+        {
+          "id": "ma-911-c12-l5",
+          "title": "Planning a budget",
+          "minutes": 45,
+          "goal": "By the end you can plan a budget for a made-up event, find the total cost and the money left, compare prices to find the better buy, and use percentages to share out a budget.",
+          "hook": "A made-up school art club has {cur}300 to spend on an end-of-year party. The members want games, decorations, prizes and drinks. Can they afford everything? What should they change if the plan costs too much? A budget answers these questions before any money is spent. Today you plan one.",
+          "warmUp": {
+            "question": "What is 300 - 245?",
+            "options": [
+              "55",
+              "65",
+              "145"
+            ],
+            "answer": 0,
+            "explain": "Count up from 245 to 300: 5 to reach 250, then 50 to reach 300. 5 + 50 = 55."
+          },
+          "pages": [
+            {
+              "heading": "What is a budget?",
+              "text": "A budget is a plan for money: how much there is to spend, and what it will be spent on. The art club has a budget of {cur}300. The members write a list of what they want, with a made-up price for each: games {cur}85, decorations {cur}60, prizes {cur}70 and drinks {cur}45. They add the prices to find the total cost: 85 + 60 + 70 + 45 = 260. The money left is the budget take away the total: 300 - 260 = {cur}40. Because the money left is not below zero, the plan fits.",
+              "board": [
+                "budget: {cur}300",
+                "games 85 + decorations 60 + prizes 70 + drinks 45 = {cur}260",
+                "money left = budget - total = 300 - 260 = {cur}40"
+              ],
+              "check": {
+                "question": "A club has a budget of {cur}150. It plans to spend {cur}65 and {cur}48. How much money is left?",
+                "options": [
+                  "{cur}37",
+                  "{cur}113",
+                  "{cur}47"
+                ],
+                "answer": 0,
+                "explain": "The total is 65 + 48 = 113, and the money left is 150 - 113 = {cur}37. {cur}113 is what is spent, not what is left."
+              }
+            },
+            {
+              "heading": "When the plan costs too much",
+              "text": "Now the club wants to add a music player to hire for {cur}55. The new total is 260 + 55 = 315. That is more than the budget of {cur}300, by 315 - 300 = {cur}15. The plan does not fit. The club must change something. It could choose cheaper prizes at {cur}50 instead of {cur}70, which saves {cur}20: the new total is 315 - 20 = {cur}295, and {cur}5 is left. A budget lets people try changes on paper before they spend anything.",
+              "board": [
+                "add music {cur}55:  260 + 55 = {cur}315   ->  {cur}15 over budget",
+                "cheaper prizes: 70 -> 50, saves {cur}20",
+                "new total: 315 - 20 = {cur}295   ->  {cur}5 left"
+              ],
+              "check": {
+                "question": "A trip plan costs {cur}520 and the budget is {cur}480. By how much is the plan over the budget?",
+                "options": [
+                  "{cur}40",
+                  "{cur}1000",
+                  "{cur}60"
+                ],
+                "answer": 0,
+                "explain": "The plan costs more than the budget by 520 - 480 = {cur}40. So {cur}40 must be cut from the plan."
+              }
+            },
+            {
+              "heading": "Comparing prices",
+              "text": "The same thing can be sold in different packs, so compare the price of one. Shop A sells balloons in packs of 6 for {cur}9. Shop B sells packs of 10 for {cur}12. In shop A one balloon costs 9 ÷ 6 = {cur}1.50. In shop B one balloon costs 12 ÷ 10 = {cur}1.20. Shop B is the better buy, because each balloon costs less. Another way: make the same number. 30 balloons are 5 packs from A, 5 × 9 = {cur}45, or 3 packs from B, 3 × 12 = {cur}36.",
+              "board": [
+                "A: 6 balloons for {cur}9    ->  9 ÷ 6 = {cur}1.50 each",
+                "B: 10 balloons for {cur}12  ->  12 ÷ 10 = {cur}1.20 each   (better buy)",
+                "check with 30 balloons:  A 5 × 9 = {cur}45    B 3 × 12 = {cur}36"
+              ],
+              "check": {
+                "question": "Pens come in packs of 4 for {cur}6 or packs of 5 for {cur}8. Which pack gives the cheaper pens?",
+                "options": [
+                  "the pack of 4",
+                  "the pack of 5",
+                  "both are the same"
+                ],
+                "answer": 0,
+                "explain": "In the pack of 4, one pen is 6 ÷ 4 = {cur}1.50. In the pack of 5, one pen is 8 ÷ 5 = {cur}1.60. So the pack of 4 gives the cheaper pens."
+              }
+            },
+            {
+              "heading": "Sharing a budget with percentages",
+              "text": "Sometimes a budget is shared out by percentages. A made-up sports club has {cur}400 for a fun day. It decides to spend 50% on hiring a field, 30% on equipment and 20% on prizes. First check that the parts make the whole: 50 + 30 + 20 = 100%. Then find each part. 50% of 400 is 200. 10% is 40, so 30% is 120 and 20% is 80. Check the money: 200 + 120 + 80 = 400, the whole budget.",
+              "board": [
+                "budget {cur}400:  field 50%, equipment 30%, prizes 20%",
+                "check: 50 + 30 + 20 = 100%",
+                "field 200    equipment 120    prizes 80",
+                "check: 200 + 120 + 80 = {cur}400"
+              ],
+              "check": {
+                "question": "A club spends 25% of a {cur}200 budget on paint. How much is that?",
+                "options": [
+                  "{cur}50",
+                  "{cur}25",
+                  "{cur}75"
+                ],
+                "answer": 0,
+                "explain": "25% is a quarter, and 200 ÷ 4 = 50, so {cur}50 is spent on paint."
+              }
+            },
+            {
+              "heading": "Discounts, tax and money kept back",
+              "text": "A good budget uses everything in this chapter. A made-up drama club plans a trip to a theatre with a budget of {cur}600. Tickets cost {cur}25 each for 20 people: 20 × 25 = {cur}500. The theatre gives groups 10% off, so the tickets cost 500 - 50 = {cur}450. A bus costs {cur}100 plus an example tax of 10%: 100 + 10 = {cur}110. The total is 450 + 110 = {cur}560, leaving {cur}40. Many planners keep some money back like this, in case something costs more than expected.",
+              "board": [
+                "tickets: 20 × 25 = {cur}500,  10% off  ->  500 - 50 = {cur}450",
+                "bus: {cur}100 + 10% example tax  ->  {cur}110",
+                "total: 450 + 110 = {cur}560      left: 600 - 560 = {cur}40"
+              ],
+              "check": {
+                "question": "Ten tickets cost {cur}30 each, with 20% off for the group. What do the tickets cost in all?",
+                "options": [
+                  "{cur}240",
+                  "{cur}60",
+                  "{cur}280"
+                ],
+                "answer": 0,
+                "explain": "10 × 30 = {cur}300. 20% of 300 is 60, so the tickets cost 300 - 60 = {cur}240."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A made-up chess club has a budget of {cur}250 for a tournament. It plans: boards {cur}96, prizes {cur}75 and snacks {cur}58. Does the plan fit, and how much is left?",
+              "steps": [
+                "Add the costs: 96 + 75 = 171, then 171 + 58 = 229.",
+                "Compare with the budget: 229 is less than 250, so the plan fits.",
+                "Money left: 250 - 229 = 21. Check: 229 + 21 = 250."
+              ],
+              "answer": "Yes, it fits, with {cur}21 left."
+            },
+            {
+              "problem": "Paper plates come in packs of 20 for {cur}5 or packs of 50 for {cur}11. Which is the better buy?",
+              "steps": [
+                "Make the same number: 100 plates.",
+                "Packs of 20: 5 packs, 5 × 5 = {cur}25. Packs of 50: 2 packs, 2 × 11 = {cur}22.",
+                "{cur}22 is less than {cur}25, so the packs of 50 are the better buy. Check: one plate costs 5 ÷ 20 = {cur}0.25 or 11 ÷ 50 = {cur}0.22."
+              ],
+              "answer": "The packs of 50 for {cur}11"
+            },
+            {
+              "problem": "A made-up music club shares a budget of {cur}800: 60% on instruments, 25% on a hall and the rest on printing. How much is each part?",
+              "steps": [
+                "The rest is 100 - 60 - 25 = 15%.",
+                "10% of 800 is 80. Instruments 60% = 6 × 80 = 480. Hall 25% = 800 ÷ 4 = 200. Printing 15% = 80 + 40 = 120.",
+                "Check: 480 + 200 + 120 = 800."
+              ],
+              "answer": "Instruments {cur}480, hall {cur}200, printing {cur}120"
+            }
+          ],
+          "together": [
+            {
+              "question": "A party budget is {cur}200. The plan costs {cur}75, {cur}64 and {cur}49. How much is left?",
+              "options": [
+                "{cur}12",
+                "{cur}188",
+                "{cur}22"
+              ],
+              "answer": 0,
+              "explain": "75 + 64 = 139, then 139 + 49 = 188. The money left is 200 - 188 = {cur}12. Check: 188 + 12 = 200."
+            },
+            {
+              "question": "Juice is {cur}2 for one bottle, or {cur}9 for a pack of 5 bottles. How much is saved on 5 bottles by buying the pack?",
+              "options": [
+                "{cur}1",
+                "{cur}7",
+                "{cur}10"
+              ],
+              "answer": 0,
+              "explain": "Five single bottles cost 5 × 2 = {cur}10. The pack costs {cur}9, so the saving is 10 - 9 = {cur}1."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What is a budget?",
+              "options": [
+                "A plan for how much money there is and what it will be spent on",
+                "The money taken off a price in a sale",
+                "The extra money a bank pays each year"
+              ],
+              "answer": 0,
+              "explain": "A budget is a plan for money. Money taken off a price is a discount, and extra money from a bank is interest."
+            },
+            {
+              "question": "A club's budget is {cur}100 and it spends {cur}63. How much is left?",
+              "options": [
+                "{cur}37",
+                "{cur}47",
+                "{cur}163"
+              ],
+              "answer": 0,
+              "explain": "100 - 63 = 37. Check: 63 + 37 = 100."
+            },
+            {
+              "question": "A plan costs {cur}45, {cur}38 and {cur}27. What is the total?",
+              "options": [
+                "{cur}110",
+                "{cur}100",
+                "{cur}83"
+              ],
+              "answer": 0,
+              "explain": "45 + 38 = 83, then 83 + 27 = 110."
+            },
+            {
+              "question": "A budget is {cur}250 and the plan costs {cur}275. What is true?",
+              "options": [
+                "The plan is {cur}25 over the budget",
+                "There is {cur}25 left",
+                "The plan fits exactly"
+              ],
+              "answer": 0,
+              "explain": "275 is more than 250, by 275 - 250 = 25. The plan is {cur}25 over the budget, so something must change."
+            },
+            {
+              "question": "Stickers are 8 for {cur}4 in one shop and 10 for {cur}6 in another. What is the cheapest price for one sticker?",
+              "options": [
+                "{cur}0.50",
+                "{cur}0.60",
+                "{cur}2"
+              ],
+              "answer": 0,
+              "explain": "4 ÷ 8 = {cur}0.50 each in the first shop, and 6 ÷ 10 = {cur}0.60 each in the second. The cheapest is {cur}0.50."
+            },
+            {
+              "question": "A club spends 30% of a {cur}500 budget on a bus. How much is that?",
+              "options": [
+                "{cur}150",
+                "{cur}30",
+                "{cur}350"
+              ],
+              "answer": 0,
+              "explain": "10% of 500 is 50, so 30% is 3 × 50 = {cur}150. {cur}350 is what is left for everything else."
+            },
+            {
+              "question": "A budget of {cur}600 is shared: 50% on food, 40% on games and the rest on prizes. How much is spent on prizes?",
+              "options": [
+                "{cur}60",
+                "{cur}10",
+                "{cur}240"
+              ],
+              "answer": 0,
+              "explain": "The rest is 100 - 50 - 40 = 10%, and 10% of 600 is {cur}60."
+            },
+            {
+              "question": "Twelve tickets cost {cur}10 each, and the group gets 25% off. What do the tickets cost in all?",
+              "options": [
+                "{cur}90",
+                "{cur}30",
+                "{cur}95"
+              ],
+              "answer": 0,
+              "explain": "12 × 10 = {cur}120. 25% of 120 is 120 ÷ 4 = 30, so the tickets cost 120 - 30 = {cur}90."
+            },
+            {
+              "question": "A party plan costs {cur}330 and the budget is {cur}300. Which change makes it fit?",
+              "options": [
+                "Swap {cur}80 decorations for {cur}45 ones",
+                "Swap {cur}60 prizes for {cur}40 ones",
+                "Swap {cur}50 games for {cur}35 ones"
+              ],
+              "answer": 0,
+              "explain": "The plan is {cur}30 over. The decorations swap saves 80 - 45 = 35, which is enough. The other swaps save only 20 and 15."
+            }
+          ],
+          "remember": [
+            "A budget is a plan: how much money there is and what it is for.",
+            "Total cost: add every price. Money left: budget - total.",
+            "If the total is more than the budget, change the plan before spending.",
+            "Compare prices by the price of one, or by making the same number.",
+            "To share a budget by percentages, check that the parts make 100%, and that the money adds back to the budget."
+          ],
+          "activity": {
+            "title": "Plan a made-up party",
+            "materials": [
+              "paper and a pencil",
+              "a made-up price list written by the adult (games, decorations, prizes, drinks, hire of a hall, at least eight things)"
+            ],
+            "steps": [
+              "The adult writes a made-up price list of at least eight things for a party for a made-up club, with two pack sizes for at least one thing.",
+              "The adult sets a made-up budget, such as {cur}300.",
+              "The child chooses what to buy, writes a list with the prices and finds the total cost and the money left.",
+              "If the plan is over the budget, the child changes it until it fits, and writes what was changed.",
+              "The adult adds a twist, such as 10% off the decorations or an example tax of 10% on the hall. The child works out the new total.",
+              "The child explains the final plan aloud: what it costs, how much is left and why that is the best choice."
+            ]
+          },
+          "tutor": {
+            "prepare": "Paper, a pencil and a made-up price list for a made-up club party. Every budget in this lesson is for a made-up club, trip or party, never for the family's own money. Read the pages yourself first (5 minutes).",
+            "steps": [
+              "Ask the warm-up question.",
+              "Show: the art club's list on page 1. Add the prices and find the money left.",
+              "Ask: what happens if we add the music player? Is it over the budget? By how much?",
+              "Do: choose a change together that makes the plan fit.",
+              "Show: the balloon packs. Find the price of one balloon in each pack.",
+              "Show: share {cur}400 by 50%, 30% and 20%, and check the parts add back to {cur}400.",
+              "Work through the examples and the together questions, then let the child do the practice alone.",
+              "Finish with the party plan in the activity."
+            ],
+            "mistakes": [
+              "Giving the total as the money left: ask, is this what we spend or what we keep?",
+              "Choosing the bigger pack because it is bigger: find the price of one first.",
+              "Sharing by percentages that do not make 100%: add the percentages before you start.",
+              "Forgetting to check the total after a change: add the list again."
+            ],
+            "ifStuck": "Use a list of only three things and a round budget such as {cur}100. Add the prices, then count up to the budget to find what is left.",
+            "stretch": "Ask: the drama club on page 5 could also take 22 people instead of 20, with the same discount and bus. Does the plan still fit the {cur}600 budget? (22 × 25 = 550, 10% off gives 495, plus 110 is 605: {cur}5 over.)"
+          }
+        }
+      ],
+      "test": [
+        {
+          "question": "On a hundred square, 6 whole rows and 3 more small squares are shaded. What percentage is not shaded?",
+          "options": [
+            "37%",
+            "63%",
+            "36%"
+          ],
+          "answer": 0,
+          "explain": "6 rows and 3 squares are 60 + 3 = 63 squares, so 63% is shaded and 100 - 63 = 37% is not. Check: 63 + 37 = 100."
+        },
+        {
+          "question": "In an example survey, 35% chose apples, 40% chose mangoes and the rest chose bananas. What percentage chose bananas?",
+          "options": [
+            "25%",
+            "75%",
+            "35%"
+          ],
+          "answer": 0,
+          "explain": "Apples and mangoes make 35 + 40 = 75%, so bananas are 100 - 75 = 25%."
+        },
+        {
+          "question": "Which is the same as 3/4?",
+          "options": [
+            "0.75 and 75%",
+            "0.34 and 34%",
+            "0.25 and 25%"
+          ],
+          "answer": 0,
+          "explain": "1/4 = 0.25 = 25%, so 3/4 is three of those: 0.75 = 75%."
+        },
+        {
+          "question": "What is 6% as a decimal?",
+          "options": [
+            "0.06",
+            "0.6",
+            "6.0"
+          ],
+          "answer": 0,
+          "explain": "6% is 6 hundredths, so it is 0.06. 0.6 is 60%."
+        },
+        {
+          "question": "What is 9/20 as a percentage?",
+          "options": [
+            "45%",
+            "29%",
+            "9%"
+          ],
+          "answer": 0,
+          "explain": "20 × 5 = 100, so multiply the top by 5 too: 9 × 5 = 45, and 9/20 = 45/100 = 45%."
+        },
+        {
+          "question": "Put 0.4, 3/10 and 35% in order, smallest first.",
+          "options": [
+            "3/10, 35%, 0.4",
+            "0.4, 35%, 3/10",
+            "35%, 3/10, 0.4"
+          ],
+          "answer": 0,
+          "explain": "Change them into percentages: 0.4 = 40%, 3/10 = 30% and 35%. The order is 30%, 35%, 40%."
+        },
+        {
+          "question": "What is 35% of 80?",
+          "options": [
+            "28",
+            "35",
+            "24"
+          ],
+          "answer": 0,
+          "explain": "10% of 80 is 8, so 30% is 24, and 5% is 4. 35% = 24 + 4 = 28."
+        },
+        {
+          "question": "What is 90% of 250?",
+          "options": [
+            "225",
+            "25",
+            "200"
+          ],
+          "answer": 0,
+          "explain": "10% of 250 is 25, and 90% is 100% take away 10%: 250 - 25 = 225."
+        },
+        {
+          "question": "A jacket costs {cur}80 and is 15% off. What is the sale price?",
+          "options": [
+            "{cur}68",
+            "{cur}12",
+            "{cur}65"
+          ],
+          "answer": 0,
+          "explain": "10% of 80 is 8 and 5% is 4, so the discount is 12. The sale price is 80 - 12 = {cur}68. {cur}12 is the discount."
+        },
+        {
+          "question": "A desk fan costs {cur}40 before tax. The example sales tax rate is 20%. What is the price with tax?",
+          "options": [
+            "{cur}48",
+            "{cur}32",
+            "{cur}60"
+          ],
+          "answer": 0,
+          "explain": "10% of 40 is 4, so 20% is 8. The tax is added: 40 + 8 = {cur}48."
+        },
+        {
+          "question": "In a made-up example, {cur}600 is kept in a bank at 4% simple interest a year. How much interest is paid after one year?",
+          "options": [
+            "{cur}24",
+            "{cur}4",
+            "{cur}240"
+          ],
+          "answer": 0,
+          "explain": "1% of 600 is 6, so 4% is 4 × 6 = {cur}24."
+        },
+        {
+          "question": "A made-up club has a budget of {cur}400. Its plan costs {cur}165, {cur}120 and {cur}88. How much is left?",
+          "options": [
+            "{cur}27",
+            "{cur}373",
+            "{cur}37"
+          ],
+          "answer": 0,
+          "explain": "165 + 120 = 285, then 285 + 88 = 373. The money left is 400 - 373 = {cur}27. Check: 373 + 27 = 400."
+        }
+      ]
     },
     {
       "id": "ma-911-c13",
