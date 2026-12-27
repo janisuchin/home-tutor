@@ -15484,14 +15484,14 @@
       "id": "ma-1214-c11",
       "n": 11,
       "title": "Angles, parallel lines, polygons and constructions",
-      "bigIdea": "Angle facts follow from straight lines and full turns, parallel lines create equal angles, and accurate drawings need only a ruler and compasses.",
+      "bigIdea": "Angle facts follow from straight lines and full turns, parallel lines create equal angles, every angle found needs a reason, and accurate drawings need only a ruler and compasses.",
       "learn": [
-        "Use vertically opposite, alternate and corresponding angles",
-        "Work out the interior and exterior angles of polygons",
+        "Use angles on a line, round a point and vertically opposite angles",
+        "Use corresponding, alternate and co-interior angles on parallel lines",
+        "Work out the angle sum and the interior and exterior angles of polygons",
         "Give a reason for each step when finding an angle",
-        "Construct triangles from given sides and angles",
-        "Bisect lines and angles with compasses",
-        "Draw and use bearings"
+        "Bisect a line and an angle, and construct a triangle from three sides, with ruler and compasses",
+        "Measure, draw and use three-figure bearings"
       ],
       "plan": [
         "Angles at parallel lines",
@@ -15503,35 +15503,59 @@
       "words": [
         {
           "word": "vertically opposite",
-          "meaning": ""
+          "meaning": "the angles across from each other where two straight lines cross; they are always equal"
         },
         {
-          "word": "alternate",
-          "meaning": ""
+          "word": "parallel",
+          "meaning": "always the same distance apart, so the lines never meet; marked with matching arrows"
+        },
+        {
+          "word": "transversal",
+          "meaning": "a line that crosses two or more other lines"
         },
         {
           "word": "corresponding",
-          "meaning": ""
+          "meaning": "in the same position at each crossing of a transversal; corresponding angles on parallel lines are equal"
         },
         {
-          "word": "interior angle",
-          "meaning": ""
+          "word": "alternate",
+          "meaning": "between two lines and on opposite sides of a transversal; alternate angles on parallel lines are equal"
         },
         {
-          "word": "exterior angle",
-          "meaning": ""
+          "word": "co-interior",
+          "meaning": "between two lines and on the same side of a transversal; co-interior angles on parallel lines add up to 180°"
         },
         {
           "word": "polygon",
-          "meaning": ""
+          "meaning": "a flat shape with straight sides, such as a triangle, a pentagon or a hexagon"
+        },
+        {
+          "word": "regular polygon",
+          "meaning": "a polygon with all its sides equal and all its angles equal"
+        },
+        {
+          "word": "interior angle",
+          "meaning": "an angle inside a polygon, at one of its corners"
+        },
+        {
+          "word": "exterior angle",
+          "meaning": "the angle between one side of a polygon and the next side made longer; it is the turn you make at that corner"
         },
         {
           "word": "bisect",
-          "meaning": ""
+          "meaning": "to cut into two equal parts"
+        },
+        {
+          "word": "perpendicular bisector",
+          "meaning": "the line that cuts a line segment into two equal halves at a right angle"
+        },
+        {
+          "word": "construct",
+          "meaning": "to draw accurately with a ruler and compasses, leaving the arcs to show the method"
         },
         {
           "word": "bearing",
-          "meaning": ""
+          "meaning": "a direction given as an angle measured clockwise from north, written with three figures, such as 045°"
         }
       ],
       "boards": [
@@ -15570,8 +15594,1623 @@
         "ma-911-c10"
       ],
       "steps": [],
-      "hardPart": "Children spot equal angles by eye instead of giving a reason, and confuse alternate angles with corresponding angles.",
-      "teachTip": "Draw a line across two lines of lined paper, cut out the angles and lay them on top of each other to show which match, using Z and F shapes as memory aids."
+      "hardPart": "Children spot equal angles by eye instead of giving a reason, confuse alternate angles with corresponding angles, and measure bearings anticlockwise or not from north.",
+      "teachTip": "Draw a line across two lines of lined paper and trace the angles with tracing paper to see which match; the letter shapes F, Z and C (English letters) can help, but always name the reason in words.",
+      "lessons": [
+        {
+          "id": "ma-1214-c11-l1",
+          "title": "Angles at parallel lines",
+          "minutes": 40,
+          "goal": "By the end you can use angles on a straight line, round a point and vertically opposite, and find angles on parallel lines with corresponding, alternate and co-interior angles.",
+          "hook": "Railway tracks, the lines on a page, the edges of a door and the rows of a car park are parallel. When a road or a path crosses parallel lines, it makes angles that repeat. Builders, map makers and engineers use these repeats to work out angles they cannot measure. Today you learn the three angle pairs that appear when one line crosses two parallel lines.",
+          "warmUp": {
+            "question": "Two angles lie on a straight line. One is 130°. What is the other?",
+            "options": [
+              "50°",
+              "230°",
+              "60°"
+            ],
+            "answer": 0,
+            "explain": "Angles on a straight line add up to 180°, so the other is 180 - 130 = 50°."
+          },
+          "pages": [
+            {
+              "heading": "The angle facts you already know",
+              "text": "In your 9-11 book you met three facts. Angles on a straight line add up to 180°. Angles round a point add up to 360°. Where two straight lines cross, the angles opposite each other are equal: they are vertically opposite angles. So if two lines cross and one angle is 70°, the angle opposite it is also 70°, and each of the two angles next to it is 180 - 70 = 110°. Check: 70 + 110 + 70 + 110 = 360°, a full turn round the point.",
+              "board": [
+                "angles on a straight line: add up to 180°",
+                "angles round a point: add up to 360°",
+                "vertically opposite angles: equal",
+                "lines cross, one angle 70°:  70°, 110°, 70°, 110°      check: 70 + 110 + 70 + 110 = 360"
+              ],
+              "check": {
+                "question": "Two straight lines cross and one of the angles is 35°. What is the angle vertically opposite it?",
+                "options": [
+                  "35°",
+                  "145°",
+                  "325°"
+                ],
+                "answer": 0,
+                "explain": "Vertically opposite angles are equal, so it is 35°. 145° is the angle next to it, on the straight line."
+              }
+            },
+            {
+              "heading": "Parallel lines and a transversal",
+              "text": "Parallel lines are always the same distance apart and never meet. On a diagram they are marked with matching arrows. A line that crosses them is called a transversal. Picture two parallel lines going across the page, a top line and a bottom line, and a transversal slanting up from the bottom left to the top right. At each crossing there are four angles: two above the parallel line and two below it, one on each side of the transversal. Because the parallel lines point the same way, the transversal crosses both at the same slant, so the four angles at the top crossing match the four at the bottom crossing.",
+              "board": [
+                "top line    ->------ top crossing ------->      (the arrows show the lines are parallel)",
+                "bottom line ->------ bottom crossing ---->",
+                "top crossing:  a b above the line,  c d below      bottom crossing:  e f above,  g h below",
+                "a, c, e, g are left of the transversal;  b, d, f, h are right of it"
+              ],
+              "check": {
+                "question": "What is a transversal?",
+                "options": [
+                  "A line that crosses two or more other lines",
+                  "A pair of lines that never meet",
+                  "An angle bigger than 180°"
+                ],
+                "answer": 0,
+                "explain": "A transversal is a line that crosses other lines, such as a road that crosses two railway tracks. Lines that never meet are parallel."
+              }
+            },
+            {
+              "heading": "Corresponding angles are equal",
+              "text": "Corresponding angles are in the same position at each crossing. In the picture, b is above the top line and to the right of the transversal; f is above the bottom line and to the right of the transversal. They are corresponding angles, and on parallel lines they are equal. The other corresponding pairs are a and e, c and g, and d and h. Some books call them F angles, because the lines round them make the shape of the English capital letter F. The letter is only a memory aid: in your working, write the reason in words, corresponding angles.",
+              "board": [
+                "corresponding angles: same position at each crossing -> EQUAL",
+                "pairs:  a and e,  b and f,  c and g,  d and h",
+                "b = 60°  ->  f = 60° (corresponding angles)",
+                "memory aid: the shape of the English letter F"
+              ],
+              "check": {
+                "question": "Two parallel lines are crossed by a transversal. An angle at the top crossing is 72°. What is the corresponding angle at the bottom crossing?",
+                "options": [
+                  "72°",
+                  "108°",
+                  "18°"
+                ],
+                "answer": 0,
+                "explain": "Corresponding angles on parallel lines are equal, so it is 72°. 108° would be the angle next to it on a straight line."
+              }
+            },
+            {
+              "heading": "Alternate angles are equal",
+              "text": "Alternate angles lie between the two parallel lines, on opposite sides of the transversal. In the picture, c is below the top line on the left of the transversal, and f is above the bottom line on the right of it. They are alternate angles, and on parallel lines they are equal. The other pair is d and e. Why? c and b are vertically opposite, so c = b, and b and f are corresponding, so b = f; that makes c = f. Some books call them Z angles, from the shape of the English letter Z, which can be back to front.",
+              "board": [
+                "alternate angles: between the parallel lines, opposite sides of the transversal -> EQUAL",
+                "pairs:  c and f,  d and e",
+                "why:  c = b (vertically opposite),  b = f (corresponding),  so c = f",
+                "memory aid: the shape of the English letter Z (or Z back to front)"
+              ],
+              "check": {
+                "question": "Two parallel lines are crossed by a transversal. An angle between the lines is 48°. What is the alternate angle to it?",
+                "options": [
+                  "48°",
+                  "132°",
+                  "42°"
+                ],
+                "answer": 0,
+                "explain": "Alternate angles on parallel lines are equal, so it is 48°."
+              }
+            },
+            {
+              "heading": "Co-interior angles add up to 180°",
+              "text": "Co-interior angles also lie between the parallel lines, but on the same side of the transversal. In the picture, d is below the top line on the right, and f is above the bottom line on the right. They are not equal: they add up to 180°. The other pair is c and e. Why? d and c lie on the top line, so d + c = 180°, and c = f (alternate angles), so d + f = 180°. Some books call them C angles or allied angles, from the shape of the English letter C. The facts also work backwards: if corresponding or alternate angles are equal, or co-interior angles add up to 180°, the two lines are parallel.",
+              "board": [
+                "co-interior angles: between the parallel lines, same side of the transversal -> ADD UP TO 180°",
+                "pairs:  d and f,  c and e",
+                "d = 115°  ->  f = 180 - 115 = 65° (co-interior angles)",
+                "memory aid: the shape of the English letter C"
+              ],
+              "check": {
+                "question": "Two parallel lines are crossed by a transversal. One co-interior angle is 115°. What is the other?",
+                "options": [
+                  "65°",
+                  "115°",
+                  "245°"
+                ],
+                "answer": 0,
+                "explain": "Co-interior angles on parallel lines add up to 180°, so the other is 180 - 115 = 65°. They are not equal: equal is for corresponding and alternate angles."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Two straight lines cross. One angle is 70°. Find the other three angles and give a reason for each.",
+              "steps": [
+                "The angle opposite is 70°: vertically opposite angles are equal.",
+                "Each angle next to it is 180 - 70 = 110°: angles on a straight line add up to 180°.",
+                "Check: 70 + 110 + 70 + 110 = 360°, angles round a point."
+              ],
+              "answer": "70°, 110° and 110°"
+            },
+            {
+              "problem": "In the picture of page 2, b = 60°. Find a, c, d, e, f, g and h, with reasons.",
+              "steps": [
+                "a = 180 - 60 = 120°: angles on a straight line.",
+                "c = 60°: vertically opposite to b. d = 120°: vertically opposite to a.",
+                "f = 60°, e = 120°, g = 60° and h = 120°: each is corresponding to b, a, c and d.",
+                "Check: c and f are alternate, both 60°; d and f are co-interior, 120 + 60 = 180°."
+              ],
+              "answer": "a, d, e and h are 120°; b, c, f and g are 60°"
+            },
+            {
+              "problem": "Two parallel lines are crossed by a transversal. One angle between the lines is 128°. Find the co-interior angle and the alternate angle to it.",
+              "steps": [
+                "Co-interior angles add up to 180°: 180 - 128 = 52°.",
+                "Alternate angles are equal: 128°.",
+                "Check: the alternate angle 128° and the co-interior angle 52° lie on the same straight line at the other crossing, and 128 + 52 = 180°."
+              ],
+              "answer": "Co-interior 52°, alternate 128°"
+            }
+          ],
+          "together": [
+            {
+              "question": "Three angles meet at a point: 120°, 150° and x. What is x?",
+              "options": [
+                "90°",
+                "270°",
+                "30°"
+              ],
+              "answer": 0,
+              "explain": "Angles round a point add up to 360°: 120 + 150 = 270, and 360 - 270 = 90°."
+            },
+            {
+              "question": "In the picture of page 2, e = 110°. What is d?",
+              "options": [
+                "110°",
+                "70°",
+                "250°"
+              ],
+              "answer": 0,
+              "explain": "d and e are alternate angles (between the parallel lines, opposite sides of the transversal), so they are equal: 110°."
+            }
+          ],
+          "practice": [
+            {
+              "question": "Angles on a straight line are 65° and x. What is x?",
+              "options": [
+                "115°",
+                "25°",
+                "295°"
+              ],
+              "answer": 0,
+              "explain": "Angles on a straight line add up to 180°: 180 - 65 = 115°."
+            },
+            {
+              "question": "Two straight lines cross and one angle is 140°. What is the angle vertically opposite it?",
+              "options": [
+                "140°",
+                "40°",
+                "220°"
+              ],
+              "answer": 0,
+              "explain": "Vertically opposite angles are equal: 140°."
+            },
+            {
+              "question": "Two parallel lines are crossed by a transversal. One angle is 55°. What is the corresponding angle?",
+              "options": [
+                "55°",
+                "125°",
+                "35°"
+              ],
+              "answer": 0,
+              "explain": "Corresponding angles on parallel lines are equal: 55°."
+            },
+            {
+              "question": "Which pair of angles on parallel lines add up to 180°?",
+              "options": [
+                "co-interior angles",
+                "alternate angles",
+                "corresponding angles"
+              ],
+              "answer": 0,
+              "explain": "Co-interior angles add up to 180°. Alternate and corresponding angles are equal."
+            },
+            {
+              "question": "Two parallel lines are crossed by a transversal. An angle between the lines is 37°. What is its co-interior angle?",
+              "options": [
+                "143°",
+                "37°",
+                "53°"
+              ],
+              "answer": 0,
+              "explain": "Co-interior angles add up to 180°: 180 - 37 = 143°. 53° would make 90°, not 180°."
+            },
+            {
+              "question": "In the picture of page 2, c = 75°. What is f?",
+              "options": [
+                "75°",
+                "105°",
+                "15°"
+              ],
+              "answer": 0,
+              "explain": "c and f are alternate angles: between the parallel lines, on opposite sides of the transversal. They are equal, so f = 75°."
+            },
+            {
+              "question": "In the picture of page 2, a = 132°. What is g?",
+              "options": [
+                "48°",
+                "132°",
+                "228°"
+              ],
+              "answer": 0,
+              "explain": "b = 180 - 132 = 48° (straight line), c = 48° (vertically opposite b), and g = 48° (corresponding to c)."
+            },
+            {
+              "question": "A transversal crosses two lines. Two co-interior angles are 98° and 84°. Are the lines parallel?",
+              "options": [
+                "No, because 98 + 84 = 182, not 180",
+                "Yes, because co-interior angles are always on parallel lines",
+                "Yes, because 98° and 84° are both near 90°"
+              ],
+              "answer": 0,
+              "explain": "On parallel lines co-interior angles add up to exactly 180°. Here they make 182°, so the lines are not parallel; they slowly meet on one side."
+            }
+          ],
+          "remember": [
+            "Straight line: 180°. Round a point: 360°. Vertically opposite angles are equal.",
+            "A transversal crosses parallel lines at the same slant, so the angles at each crossing match.",
+            "Corresponding angles are equal (same position at each crossing).",
+            "Alternate angles are equal (between the lines, opposite sides).",
+            "Co-interior angles add up to 180° (between the lines, same side).",
+            "F, Z and C are English letter shapes to help you remember; always write the reason in words."
+          ],
+          "activity": {
+            "title": "Trace and match",
+            "materials": [
+              "lined paper (its lines are parallel)",
+              "tracing paper or thin paper you can see through",
+              "a ruler, a pencil and a protractor",
+              "coloured pencils"
+            ],
+            "steps": [
+              "Draw a slanted line across two lines of the lined paper with a ruler. Label the eight angles a to h as on the board.",
+              "Trace the four angles at the top crossing onto tracing paper.",
+              "Slide the tracing paper down the transversal, without turning it, until it sits over the bottom crossing. Which angles match? Write down the corresponding pairs.",
+              "Colour the alternate pairs in one colour and the co-interior pairs in another.",
+              "Measure every angle with the protractor. Check that alternate angles are equal and co-interior angles add up to 180°.",
+              "Draw a second transversal at a steeper slant and check that the same facts hold."
+            ]
+          },
+          "tutor": {
+            "prepare": "Lined paper, tracing paper, a ruler, a pencil, a protractor and coloured pencils. Read the pages yourself first (5 minutes).",
+            "steps": [
+              "Ask the warm-up question.",
+              "Show: two crossing lines with one angle of 70°. Ask for the other three, with a reason each.",
+              "Show: draw two lines of the lined paper and a transversal. Label a to h the same way as page 2.",
+              "Do: trace the top crossing and slide the tracing down. Say: the matching angles are corresponding angles.",
+              "Ask: which angles are between the parallel lines? Which of those are on opposite sides of the transversal? (Alternate: c and f, d and e.)",
+              "Ask: which are on the same side? Measure them and add. (Co-interior: 180°.)",
+              "Say: the letter shapes are only aids; in working we write the reason in words.",
+              "Work through the examples and the together questions, then let the student do the practice alone.",
+              "Finish with the activity's steeper transversal."
+            ],
+            "mistakes": [
+              "Mixing up alternate and corresponding angles: ask, are both angles between the parallel lines? If yes, it may be alternate or co-interior; if one is outside, it may be corresponding.",
+              "Thinking co-interior angles are equal: measure a pair and add them.",
+              "Using the parallel-line facts when the lines are not parallel: look for the arrows first.",
+              "Writing only the letter shape (Z angle) as the reason: write alternate angles, or the full fact."
+            ],
+            "ifStuck": "Work at one crossing only first: find all four angles there with straight-line and vertically-opposite facts. Then copy the four values to the other crossing, because the crossings match.",
+            "stretch": "Ask: a transversal crosses two parallel lines and one angle is x. Write all eight angles in terms of x. (Four are x and four are 180 - x.)"
+          }
+        },
+        {
+          "id": "ma-1214-c11-l2",
+          "title": "Angles in polygons",
+          "minutes": 40,
+          "goal": "By the end you can prove that the angles of a triangle add up to 180°, use the exterior angle of a triangle, find the angle sum of any polygon, and work out the interior and exterior angles of regular polygons.",
+          "hook": "Floor tiles, honeycomb cells, the face of a football and the shape of many coins are polygons. A tile maker needs to know the angle at each corner, so the tiles fit with no gaps. Today you prove the triangle fact you have used since your 9-11 book, and then use it to find the angles of any polygon, however many sides it has.",
+          "warmUp": {
+            "question": "Two angles of a triangle are 50° and 60°. What is the third angle?",
+            "options": [
+              "70°",
+              "110°",
+              "250°"
+            ],
+            "answer": 0,
+            "explain": "The angles of a triangle add up to 180°: 50 + 60 = 110, and 180 - 110 = 70°."
+          },
+          "pages": [
+            {
+              "heading": "Why the angles of a triangle add up to 180°",
+              "text": "You have used this fact; now you can prove it with parallel lines. Draw a triangle with its base along the bottom. Through the top corner, draw a line parallel to the base. At the top corner there are now three angles on this straight line: the triangle's top angle in the middle, and one angle on each side. The angle on the left is alternate to the triangle's left base angle, so they are equal. The angle on the right is alternate to the right base angle, so they are equal. The three angles on the straight line add up to 180°, so the three angles of the triangle add up to 180° too.",
+              "board": [
+                "draw a line through the top corner, parallel to the base",
+                "left angle at the top = left base angle (alternate angles)",
+                "right angle at the top = right base angle (alternate angles)",
+                "the three angles at the top lie on a straight line: 180°  ->  triangle: 180°"
+              ],
+              "check": {
+                "question": "In the proof, why is the angle on the left at the top equal to the triangle's left base angle?",
+                "options": [
+                  "They are alternate angles between parallel lines",
+                  "They are vertically opposite angles",
+                  "They are co-interior angles"
+                ],
+                "answer": 0,
+                "explain": "The new line and the base are parallel, and the side of the triangle is a transversal. The two angles lie between the lines on opposite sides, so they are alternate angles, which are equal."
+              }
+            },
+            {
+              "heading": "The exterior angle of a triangle",
+              "text": "Make one side of a triangle longer, past a corner. The angle between that longer line and the next side is an exterior angle. It is equal to the two interior angles at the other two corners added together. Why? The exterior angle and the interior angle next to it lie on a straight line, so they add up to 180°; the three interior angles also add up to 180°; so the exterior angle must equal the other two. A triangle with angles of 40° and 75° has an exterior angle of 40 + 75 = 115° at the third corner. Check: the third interior angle is 180 - 115 = 65°, and 40 + 75 + 65 = 180°.",
+              "board": [
+                "exterior angle of a triangle = the two opposite interior angles added",
+                "40° and 75°  ->  exterior angle = 40 + 75 = 115°",
+                "check: interior angle there = 180 - 115 = 65°      40 + 75 + 65 = 180"
+              ],
+              "check": {
+                "question": "A triangle has interior angles of 35° and 80°. What is the exterior angle at the third corner?",
+                "options": [
+                  "115°",
+                  "65°",
+                  "245°"
+                ],
+                "answer": 0,
+                "explain": "The exterior angle equals the two opposite interior angles added: 35 + 80 = 115°. 65° is the interior angle at that corner."
+              }
+            },
+            {
+              "heading": "The angle sum of any polygon",
+              "text": "Choose one corner of a polygon and draw straight lines from it to every other corner it is not already joined to. This splits the polygon into triangles. A polygon with n sides always gives n - 2 triangles: a pentagon (5 sides) gives 3, a hexagon (6 sides) gives 4. The angles of the triangles make up the angles of the polygon, so the interior angles add up to (n - 2) x 180°. A quadrilateral: 2 x 180 = 360°, as your 9-11 book said. A pentagon: 3 x 180 = 540°. A hexagon: 4 x 180 = 720°.",
+              "board": [
+                "interior angle sum = (n - 2) x 180°      (n = number of sides)",
+                "triangle 3:  1 x 180 = 180°      quadrilateral 4:  2 x 180 = 360°",
+                "pentagon 5:  3 x 180 = 540°      hexagon 6:  4 x 180 = 720°",
+                "octagon 8:  6 x 180 = 1080°      decagon 10:  8 x 180 = 1440°"
+              ],
+              "check": {
+                "question": "What do the interior angles of a hexagon add up to?",
+                "options": [
+                  "720°",
+                  "1080°",
+                  "540°"
+                ],
+                "answer": 0,
+                "explain": "A hexagon has 6 sides, so it splits into 6 - 2 = 4 triangles: 4 x 180 = 720°. 1080° is 6 x 180, which uses too many triangles."
+              }
+            },
+            {
+              "heading": "Regular polygons: each interior angle",
+              "text": "In a regular polygon all the sides are equal and all the angles are equal. So to find one interior angle, find the angle sum and share it equally between the corners. A regular hexagon: 720 ÷ 6 = 120° at each corner. A regular pentagon: 540 ÷ 5 = 108°. A regular octagon: 1080 ÷ 8 = 135°. This is why regular hexagons fit together with no gaps, as in a honeycomb: three corners of 120° meet at a point, and 3 x 120 = 360°.",
+              "board": [
+                "each interior angle of a regular polygon = angle sum ÷ n",
+                "hexagon: 720 ÷ 6 = 120°      pentagon: 540 ÷ 5 = 108°      octagon: 1080 ÷ 8 = 135°",
+                "hexagons tile: 3 x 120 = 360° round a point"
+              ],
+              "check": {
+                "question": "What is each interior angle of a regular octagon?",
+                "options": [
+                  "135°",
+                  "45°",
+                  "1080°"
+                ],
+                "answer": 0,
+                "explain": "An octagon's angles add up to 6 x 180 = 1080°. Shared between 8 equal corners: 1080 ÷ 8 = 135°. 45° is the exterior angle."
+              }
+            },
+            {
+              "heading": "Exterior angles add up to 360°",
+              "text": "Imagine walking all the way round the edge of a polygon. At each corner you turn through the exterior angle. When you get back to the start, facing the same way, you have turned through one full turn: 360°. So the exterior angles of any polygon add up to 360°. In a regular polygon they are all equal, so each exterior angle is 360 ÷ n. At each corner, the interior and exterior angles lie on a straight line, so they add up to 180°. A regular hexagon: exterior 360 ÷ 6 = 60°, interior 180 - 60 = 120°, the same as before. This also works backwards: an exterior angle of 40° means 360 ÷ 40 = 9 sides.",
+              "board": [
+                "exterior angles of any polygon add up to 360° (one full turn)",
+                "regular polygon: exterior = 360 ÷ n      interior = 180 - exterior",
+                "hexagon: 360 ÷ 6 = 60°,  180 - 60 = 120°",
+                "exterior 40°  ->  n = 360 ÷ 40 = 9 sides"
+              ],
+              "check": {
+                "question": "Each exterior angle of a regular polygon is 30°. How many sides does it have?",
+                "options": [
+                  "12",
+                  "6",
+                  "150"
+                ],
+                "answer": 0,
+                "explain": "The exterior angles add up to 360°, so n = 360 ÷ 30 = 12 sides. 150° is each interior angle, 180 - 30."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A pentagon has angles of 100°, 110°, 95°, 120° and x. Find x.",
+              "steps": [
+                "The angle sum of a pentagon is (5 - 2) x 180 = 540°.",
+                "Add the known angles: 100 + 110 + 95 + 120 = 425°.",
+                "x = 540 - 425 = 115°.",
+                "Check: 425 + 115 = 540."
+              ],
+              "answer": "x = 115°"
+            },
+            {
+              "problem": "Find each interior angle of a regular decagon (10 sides) in two ways.",
+              "steps": [
+                "Way 1: the angle sum is (10 - 2) x 180 = 1440°, and 1440 ÷ 10 = 144°.",
+                "Way 2: each exterior angle is 360 ÷ 10 = 36°, and 180 - 36 = 144°.",
+                "Both ways agree."
+              ],
+              "answer": "144°"
+            },
+            {
+              "problem": "Each interior angle of a regular polygon is 140°. How many sides does it have?",
+              "steps": [
+                "The exterior angle is 180 - 140 = 40°.",
+                "The exterior angles add up to 360°, so n = 360 ÷ 40 = 9.",
+                "Check: (9 - 2) x 180 = 1260°, and 1260 ÷ 9 = 140°."
+              ],
+              "answer": "9 sides (a nonagon)"
+            }
+          ],
+          "together": [
+            {
+              "question": "What do the interior angles of an octagon add up to?",
+              "options": [
+                "1080°",
+                "1440°",
+                "900°"
+              ],
+              "answer": 0,
+              "explain": "An octagon has 8 sides: (8 - 2) x 180 = 6 x 180 = 1080°."
+            },
+            {
+              "question": "What is each exterior angle of a regular pentagon?",
+              "options": [
+                "72°",
+                "108°",
+                "36°"
+              ],
+              "answer": 0,
+              "explain": "Exterior angles add up to 360°: 360 ÷ 5 = 72°. 108° is each interior angle, 180 - 72."
+            }
+          ],
+          "practice": [
+            {
+              "question": "A triangle has interior angles of 62° and 45°. What is the third angle?",
+              "options": [
+                "73°",
+                "107°",
+                "253°"
+              ],
+              "answer": 0,
+              "explain": "62 + 45 = 107, and 180 - 107 = 73°."
+            },
+            {
+              "question": "A triangle has interior angles of 50° and 70°. What is the exterior angle at the third corner?",
+              "options": [
+                "120°",
+                "60°",
+                "240°"
+              ],
+              "answer": 0,
+              "explain": "The exterior angle equals the two opposite interior angles added: 50 + 70 = 120°."
+            },
+            {
+              "question": "What do the interior angles of a pentagon add up to?",
+              "options": [
+                "540°",
+                "900°",
+                "360°"
+              ],
+              "answer": 0,
+              "explain": "(5 - 2) x 180 = 3 x 180 = 540°."
+            },
+            {
+              "question": "A quadrilateral has angles of 85°, 95° and 110°. What is the fourth angle?",
+              "options": [
+                "70°",
+                "110°",
+                "290°"
+              ],
+              "answer": 0,
+              "explain": "A quadrilateral's angles add up to 360°: 85 + 95 + 110 = 290, and 360 - 290 = 70°."
+            },
+            {
+              "question": "What is each interior angle of a regular hexagon?",
+              "options": [
+                "120°",
+                "60°",
+                "720°"
+              ],
+              "answer": 0,
+              "explain": "720 ÷ 6 = 120°. 60° is each exterior angle, and 720° is the sum of all six."
+            },
+            {
+              "question": "What do the exterior angles of a regular 20-sided polygon add up to?",
+              "options": [
+                "360°",
+                "3240°",
+                "18°"
+              ],
+              "answer": 0,
+              "explain": "The exterior angles of any polygon add up to one full turn, 360°. Each one is 360 ÷ 20 = 18°."
+            },
+            {
+              "question": "Each exterior angle of a regular polygon is 24°. How many sides does it have?",
+              "options": [
+                "15",
+                "156",
+                "24"
+              ],
+              "answer": 0,
+              "explain": "n = 360 ÷ 24 = 15 sides. Check: 15 x 24 = 360."
+            },
+            {
+              "question": "Each interior angle of a regular polygon is 160°. How many sides does it have?",
+              "options": [
+                "18",
+                "20",
+                "9"
+              ],
+              "answer": 0,
+              "explain": "The exterior angle is 180 - 160 = 20°, so n = 360 ÷ 20 = 18 sides. Check: (18 - 2) x 180 = 2880°, and 2880 ÷ 18 = 160°."
+            }
+          ],
+          "remember": [
+            "A triangle's angles add up to 180°: prove it with a parallel line and alternate angles.",
+            "The exterior angle of a triangle = the two opposite interior angles added.",
+            "Interior angles of an n-sided polygon add up to (n - 2) x 180°.",
+            "Exterior angles of any polygon add up to 360°.",
+            "Regular polygon: exterior = 360 ÷ n, interior = 180 - exterior.",
+            "Number of sides = 360 ÷ exterior angle."
+          ],
+          "activity": {
+            "title": "Walk round a polygon",
+            "materials": [
+              "paper, a ruler and a protractor",
+              "a pencil"
+            ],
+            "steps": [
+              "Draw any pentagon with a ruler. Measure its five interior angles and add them. Is the total close to 540°?",
+              "From one corner, draw lines to the other corners to split it into triangles. Count them: are there 3?",
+              "Make each side of the pentagon longer past its corner, all going round the same way. Measure the five exterior angles and add them. Is the total close to 360°?",
+              "On the floor, walk the shape of a square with the adult: four steps, turn, four steps, turn. Count the turns: four quarter turns make 360°.",
+              "Draw a regular hexagon with the protractor: draw a side of 5 cm, measure an interior angle of 120° at its end, draw the next side of 5 cm, and carry on round. Does the sixth side end where you started?"
+            ],
+            "safety": "Walk the square only in a clear part of the room, away from stairs, furniture corners and anything on the floor."
+          },
+          "tutor": {
+            "prepare": "Paper, a ruler, a protractor and a pencil. Clear a space on the floor for walking a square. Read the pages yourself first (5 minutes).",
+            "steps": [
+              "Ask the warm-up question.",
+              "Show: draw a triangle and a line through its top corner parallel to the base. Ask: which angles are alternate? Write the proof together.",
+              "Show: make one side of a triangle longer and mark the exterior angle. Ask: why is it the sum of the two opposite angles?",
+              "Do: the student splits a pentagon and a hexagon into triangles from one corner and counts them.",
+              "Say: the angle sum is (n - 2) x 180°. Fill in a table for 3 to 10 sides together.",
+              "Do: walk the square on the floor. Say: one full turn, so the exterior angles add up to 360°.",
+              "Ask: what is each exterior angle of a regular hexagon? Each interior angle? Check both ways.",
+              "Work through the examples and the together questions, then let the student do the practice alone.",
+              "Finish with the activity."
+            ],
+            "mistakes": [
+              "Using n x 180 instead of (n - 2) x 180: count the triangles in a drawing again.",
+              "Dividing 360 by n and calling it the interior angle: 360 ÷ n is the exterior angle; take it from 180.",
+              "Thinking the exterior angle is the reflex angle outside the corner: it is the turn between one side made longer and the next side.",
+              "Using the regular-polygon rule for a polygon that is not regular: only a regular polygon has all angles equal."
+            ],
+            "ifStuck": "Start with the square: 4 sides, 2 triangles, 2 x 180 = 360°, each corner 90°, each turn 90°, and 90 + 90 = 180. Then go to the hexagon the same way.",
+            "stretch": "Ask: can a regular polygon have an interior angle of 130°? (The exterior angle would be 50°, and 360 ÷ 50 = 7.2, which is not a whole number of sides, so no.)"
+          }
+        },
+        {
+          "id": "ma-1214-c11-l3",
+          "title": "Explaining angle reasoning",
+          "minutes": 40,
+          "goal": "By the end you can find an angle in several steps, write a reason for every step, use algebra in angle problems, and show whether two lines are parallel.",
+          "hook": "A diagram in a book is not always drawn to scale, and two angles that look equal may not be. Mathematicians, engineers and surveyors do not trust their eyes alone: they give a reason for every step, so that anyone can check the answer. Today you learn to set out angle working the way a careful mathematician does, one step and one reason at a time.",
+          "warmUp": {
+            "question": "In the working a = 180 - 125 = 55°, which reason is correct?",
+            "options": [
+              "Angles on a straight line add up to 180°",
+              "Vertically opposite angles are equal",
+              "Angles round a point add up to 360°"
+            ],
+            "answer": 0,
+            "explain": "The working takes 125 from 180, which is the straight-line fact. Vertically opposite angles are simply equal, with nothing taken away, and angles round a point would start from 360."
+          },
+          "pages": [
+            {
+              "heading": "Why every step needs a reason",
+              "text": "Diagrams in questions often say not drawn accurately. You cannot measure them or guess from how they look. Instead, each angle you find needs two things: the calculation, and the fact that makes it true. Write the reasons in words, using the standard facts. A good line of working looks like this: x = 180 - 65 = 115° (angles on a straight line add up to 180°). If someone else can follow each line and agree with each reason, your answer is proved.",
+              "board": [
+                "each step:  calculation  +  reason in words",
+                "straight line 180° | round a point 360° | vertically opposite: equal",
+                "corresponding: equal | alternate: equal | co-interior: 180°",
+                "triangle 180° | quadrilateral 360° | isosceles: base angles equal | exterior angle of a triangle"
+              ],
+              "check": {
+                "question": "A diagram says not drawn accurately. Two angles look the same size. What should you do?",
+                "options": [
+                  "Use angle facts to find each angle, with reasons",
+                  "Assume they are equal because they look equal",
+                  "Measure them with a protractor and use those values"
+                ],
+                "answer": 0,
+                "explain": "A diagram that is not drawn accurately cannot be measured or trusted by eye. Only the angle facts, with reasons, prove what each angle is."
+              }
+            },
+            {
+              "heading": "A chain of reasons",
+              "text": "Many problems need two or three steps, each building on the last. Picture two parallel lines, a top line and a bottom line. A triangle has its top corner on the top line and its base on the bottom line. At the top corner, the top line makes an angle of 50° with the left side of the triangle and 60° with the right side. Step 1: the left base angle is 50°, alternate to the 50° at the top. Step 2: the right base angle is 60°, alternate to the 60°. Step 3: the top angle of the triangle is 180 - 50 - 60 = 70°, angles on a straight line at the top corner. Check: 50 + 60 + 70 = 180°, the angles of the triangle.",
+              "board": [
+                "left base angle = 50°      (alternate angles, parallel lines)",
+                "right base angle = 60°      (alternate angles, parallel lines)",
+                "top angle = 180 - 50 - 60 = 70°      (angles on a straight line)",
+                "check: 50 + 60 + 70 = 180°      (angles in a triangle)"
+              ],
+              "check": {
+                "question": "In the chain on this page, which fact gives the left base angle?",
+                "options": [
+                  "Alternate angles are equal",
+                  "Co-interior angles add up to 180°",
+                  "Angles round a point add up to 360°"
+                ],
+                "answer": 0,
+                "explain": "The base angle and the 50° angle at the top lie between the parallel lines, on opposite sides of the triangle's left side, which acts as a transversal. So they are alternate angles and equal."
+              }
+            },
+            {
+              "heading": "Using algebra",
+              "text": "Sometimes angles are given as expressions. Write an equation from the angle fact, solve it with the balance method from chapter 8, then find each angle. Two angles on a straight line are x and 2x: so x + 2x = 180, 3x = 180, x = 60. The angles are 60° and 120°. Co-interior angles are 3x + 10 and 2x + 20: so 3x + 10 + 2x + 20 = 180, 5x + 30 = 180, 5x = 150, x = 30. The angles are 3 x 30 + 10 = 100° and 2 x 30 + 20 = 80°. Check: 100 + 80 = 180°. Always finish by finding the angles, not just x.",
+              "board": [
+                "straight line:  x + 2x = 180      3x = 180      x = 60  ->  60° and 120°",
+                "co-interior:  (3x + 10) + (2x + 20) = 180      5x + 30 = 180      5x = 150      x = 30",
+                "angles: 3(30) + 10 = 100°  and  2(30) + 20 = 80°      check: 100 + 80 = 180"
+              ],
+              "check": {
+                "question": "Angles round a point are x, 2x, 3x and 4x. What is x?",
+                "options": [
+                  "36°",
+                  "18°",
+                  "90°"
+                ],
+                "answer": 0,
+                "explain": "x + 2x + 3x + 4x = 10x, and angles round a point add up to 360°, so 10x = 360 and x = 36°. 18° would come from using 180."
+              }
+            },
+            {
+              "heading": "Isosceles triangles in angle problems",
+              "text": "An isosceles triangle has two equal sides, marked with small dashes, and the two angles at the ends of the third side are equal: the base angles. If the top angle is 40°, the two base angles share 180 - 40 = 140°, so each is 140 ÷ 2 = 70°. If one base angle is 65°, the other is 65° too, and the top angle is 180 - 65 - 65 = 50°. In a longer problem, write the reason: base angles of an isosceles triangle are equal. Look for the dashes: if they are not there, you cannot assume the triangle is isosceles.",
+              "board": [
+                "isosceles: two equal sides (dashes) -> two equal base angles",
+                "top angle 40°:  (180 - 40) ÷ 2 = 70° each",
+                "base angle 65°:  other base angle 65°,  top = 180 - 65 - 65 = 50°"
+              ],
+              "check": {
+                "question": "An isosceles triangle has a top angle of 30°. What is each base angle?",
+                "options": [
+                  "75°",
+                  "150°",
+                  "30°"
+                ],
+                "answer": 0,
+                "explain": "The base angles share 180 - 30 = 150°, so each is 150 ÷ 2 = 75°. Check: 75 + 75 + 30 = 180."
+              }
+            },
+            {
+              "heading": "Proving lines are parallel",
+              "text": "The parallel-line facts also work backwards. If a transversal makes equal corresponding angles, or equal alternate angles, the two lines are parallel. If it makes co-interior angles that add up to exactly 180°, the lines are parallel. So to show two lines are parallel, find a pair of these angles and check. Alternate angles of 75° and 75°: parallel. Alternate angles of 75° and 76°: not parallel, even though the lines look parallel, because they will meet far away. Write the reason: the lines are parallel because alternate angles are equal.",
+              "board": [
+                "corresponding equal, or alternate equal, or co-interior add to 180  ->  the lines are parallel",
+                "alternate 75° and 75°: parallel",
+                "alternate 75° and 76°: NOT parallel (they meet far away)"
+              ],
+              "check": {
+                "question": "A transversal crosses two lines. The corresponding angles are 81° and 81°. What can you say?",
+                "options": [
+                  "The lines are parallel, because corresponding angles are equal",
+                  "The lines are not parallel, because 81 + 81 is not 180",
+                  "Nothing, without measuring the lines"
+                ],
+                "answer": 0,
+                "explain": "Equal corresponding angles prove the lines are parallel. The 180° check is for co-interior angles, not corresponding ones."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Two parallel lines are crossed by a transversal. At the top crossing, the angle above the line and to the right of the transversal is 65°. Find the angle below the bottom line and to the left of the transversal, with reasons.",
+              "steps": [
+                "At the bottom crossing, the angle above the line and to the right is 65°: corresponding angles are equal.",
+                "The angle below the bottom line and to the left is vertically opposite to it, so it is 65°: vertically opposite angles are equal.",
+                "Check another way: at the top crossing, the angle below the line on the left is 65° (vertically opposite), and it corresponds to the angle we want, so that is 65° too."
+              ],
+              "answer": "65°"
+            },
+            {
+              "problem": "Two co-interior angles are (3x + 10)° and (2x + 20)°. Find x and both angles.",
+              "steps": [
+                "Co-interior angles add up to 180°: 3x + 10 + 2x + 20 = 180.",
+                "Collect like terms: 5x + 30 = 180.",
+                "Take 30 from both sides: 5x = 150, so x = 30.",
+                "The angles are 3 x 30 + 10 = 100° and 2 x 30 + 20 = 80°. Check: 100 + 80 = 180."
+              ],
+              "answer": "x = 30; the angles are 100° and 80°"
+            },
+            {
+              "problem": "A triangle has its top corner on the upper of two parallel lines and its base on the lower line. At the top corner, the upper line makes 50° with the left side and 60° with the right side. Find all three angles of the triangle, with reasons.",
+              "steps": [
+                "Left base angle = 50°: alternate angles, parallel lines.",
+                "Right base angle = 60°: alternate angles, parallel lines.",
+                "Top angle = 180 - 50 - 60 = 70°: angles on a straight line.",
+                "Check: 50 + 60 + 70 = 180°, angles in a triangle."
+              ],
+              "answer": "50°, 60° and 70°"
+            }
+          ],
+          "together": [
+            {
+              "question": "Two angles on a straight line are x and 4x. What is the bigger angle?",
+              "options": [
+                "144°",
+                "36°",
+                "72°"
+              ],
+              "answer": 0,
+              "explain": "x + 4x = 5x = 180, so x = 36. The bigger angle is 4 x 36 = 144°. Check: 36 + 144 = 180."
+            },
+            {
+              "question": "An isosceles triangle has a base angle of 52°. What is its top angle?",
+              "options": [
+                "76°",
+                "128°",
+                "52°"
+              ],
+              "answer": 0,
+              "explain": "The other base angle is also 52°, so the top angle is 180 - 52 - 52 = 76°."
+            }
+          ],
+          "practice": [
+            {
+              "question": "In the working y = 360 - 100 - 140 = 120°, which reason fits?",
+              "options": [
+                "Angles round a point add up to 360°",
+                "Angles on a straight line add up to 180°",
+                "Angles in a triangle add up to 180°"
+              ],
+              "answer": 0,
+              "explain": "The working starts from 360, which is the fact for angles round a point."
+            },
+            {
+              "question": "Two vertically opposite angles are 2x and 70°. What is x?",
+              "options": [
+                "35°",
+                "55°",
+                "70°"
+              ],
+              "answer": 0,
+              "explain": "Vertically opposite angles are equal: 2x = 70, so x = 35°."
+            },
+            {
+              "question": "An isosceles triangle has a top angle of 80°. What is each base angle?",
+              "options": [
+                "50°",
+                "100°",
+                "80°"
+              ],
+              "answer": 0,
+              "explain": "(180 - 80) ÷ 2 = 100 ÷ 2 = 50°. Check: 50 + 50 + 80 = 180."
+            },
+            {
+              "question": "Two alternate angles on parallel lines are (x + 25)° and 70°. What is x?",
+              "options": [
+                "45°",
+                "95°",
+                "85°"
+              ],
+              "answer": 0,
+              "explain": "Alternate angles are equal: x + 25 = 70, so x = 45°. 85 would come from treating them as co-interior, x + 25 + 70 = 180."
+            },
+            {
+              "question": "Angles in a triangle are x, x + 20 and x + 40. What is the largest angle?",
+              "options": [
+                "80°",
+                "40°",
+                "60°"
+              ],
+              "answer": 0,
+              "explain": "x + x + 20 + x + 40 = 3x + 60 = 180, so 3x = 120 and x = 40. The angles are 40°, 60° and 80°, so the largest is 80°."
+            },
+            {
+              "question": "A transversal crosses two lines. Two alternate angles are 64° and 66°. Are the lines parallel?",
+              "options": [
+                "No, because alternate angles would be equal",
+                "Yes, because they are close",
+                "Yes, because 64 + 66 is less than 180"
+              ],
+              "answer": 0,
+              "explain": "On parallel lines alternate angles are exactly equal. 64° and 66° are not equal, so the lines are not parallel."
+            },
+            {
+              "question": "Two parallel lines are crossed by a transversal. One angle between the lines is 3x and its co-interior angle is 2x. What is x?",
+              "options": [
+                "36°",
+                "72°",
+                "18°"
+              ],
+              "answer": 0,
+              "explain": "Co-interior angles add up to 180°: 3x + 2x = 5x = 180, so x = 36°. The angles are 108° and 72°."
+            },
+            {
+              "question": "A triangle sits between two parallel lines with its top corner on the upper line. At the top corner, the upper line makes 45° with the left side and 70° with the right side. What is the top angle of the triangle?",
+              "options": [
+                "65°",
+                "115°",
+                "45°"
+              ],
+              "answer": 0,
+              "explain": "The three angles at the top corner lie on a straight line: 180 - 45 - 70 = 65°. Check: the base angles are 45° and 70° (alternate angles), and 45 + 70 + 65 = 180."
+            }
+          ],
+          "remember": [
+            "Never trust a diagram by eye: find each angle with a fact.",
+            "Every line of working has a calculation and a reason in words.",
+            "Chain the facts: each step can use the angle you found in the step before.",
+            "With algebra: write the equation from the fact, solve it, then find every angle.",
+            "Isosceles: the base angles are equal, but only if the equal sides are marked.",
+            "Equal corresponding or alternate angles, or co-interior angles that add up to 180°, prove that lines are parallel."
+          ],
+          "activity": {
+            "title": "Make an angle puzzle",
+            "materials": [
+              "paper, a ruler and a protractor",
+              "a pencil and a coloured pen"
+            ],
+            "steps": [
+              "Draw two parallel lines using the two edges of your ruler, then a transversal and a triangle between the lines, as on page 2.",
+              "Measure only one or two angles and write them on the drawing. Write not drawn accurately at the top.",
+              "On a separate sheet, find every other angle with a calculation and a reason, as on the board.",
+              "Swap with the adult: each solves the other's puzzle, writing a reason for every step.",
+              "Mark each other's reasons. Is each one a real angle fact? Measure the drawing to check the answers."
+            ]
+          },
+          "tutor": {
+            "prepare": "Paper, a ruler, a protractor, a pencil and a coloured pen. Read the pages yourself first (5 minutes).",
+            "steps": [
+              "Ask the warm-up question.",
+              "Say: a diagram that is not drawn accurately cannot be measured. Each step needs a calculation and a reason.",
+              "Show: copy the list of facts from the board onto a card the student can keep beside them.",
+              "Do: work the chain of page 2 together, the student saying each reason before writing it.",
+              "Show: an algebra problem. Write the equation from the fact, solve it, and find each angle.",
+              "Ask: what does the little dash on two sides of a triangle tell us? Work out the base angles for a top angle of 40°.",
+              "Ask: how could we prove two lines are parallel? Try a pair of alternate angles.",
+              "Work through the examples and the together questions, then let the student do the practice alone.",
+              "Finish with making an angle puzzle for each other."
+            ],
+            "mistakes": [
+              "Writing a reason that does not match the working (vertically opposite for a 180 - step): ask, which number did you start from, 180 or 360?",
+              "Stopping at x: re-read the question and find each angle it asks for.",
+              "Assuming a triangle is isosceles because it looks it: look for the dashes on the sides.",
+              "Using a parallel-line fact without the arrows: check the lines are marked parallel first."
+            ],
+            "ifStuck": "Write every angle fact on a separate small card. For each step, the student picks the card that fits, places it next to the working and copies the reason.",
+            "stretch": "Ask: prove that the angles of a quadrilateral add up to 360° using reasons only. (A diagonal splits it into two triangles; each has angles adding up to 180°; 2 x 180 = 360°.)"
+          }
+        },
+        {
+          "id": "ma-1214-c11-l4",
+          "title": "Constructions with ruler and compasses",
+          "minutes": 45,
+          "goal": "By the end you can construct a triangle from three sides, bisect a line at a right angle and bisect an angle, using only a ruler and compasses, and check each construction by measuring.",
+          "hook": "More than two thousand years ago, Greek geometers such as Euclid drew exact shapes with only a straight edge and compasses, and the same methods are still taught today. Architects, engineers and designers use the same ideas, now often inside drawing software. Today you learn three constructions that need no protractor at all, and you see why they work.",
+          "warmUp": {
+            "question": "Every point on a circle is the same distance from which point?",
+            "options": [
+              "the centre",
+              "the top of the circle",
+              "any point on the circle"
+            ],
+            "answer": 0,
+            "explain": "A circle is all the points at the same distance from its centre. That distance is the radius, and it is what compasses keep the same."
+          },
+          "pages": [
+            {
+              "heading": "The tools, and how to use them safely",
+              "text": "A construction uses a ruler as a straight edge, a sharp pencil and a pair of compasses. Compasses hold a fixed distance between the point and the pencil, so every arc they draw is the same distance from the point. That is the whole idea behind every construction. The compass point is sharp: only the adult uses it, or the student uses it with the adult watching. Keep the point pressed on the paper on a firm table, away from fingers and faces, never wave the compasses around, and the adult puts them away straight after. Leave all the arcs on your drawing: they show how it was made.",
+              "board": [
+                "tools: ruler (straight edge), sharp pencil, compasses",
+                "compasses keep the same distance: every arc is that distance from the point",
+                "SAFETY: the adult uses the point, or the student with the adult watching; point on the paper; put away after",
+                "leave the construction arcs on the drawing"
+              ],
+              "check": {
+                "question": "Why do we leave the arcs on a construction?",
+                "options": [
+                  "They show how the drawing was made",
+                  "They make the lines darker",
+                  "They measure the angles for us"
+                ],
+                "answer": 0,
+                "explain": "The arcs are the working of a construction. Anyone can see the method and check that it was done with compasses."
+              }
+            },
+            {
+              "heading": "A triangle from three sides",
+              "text": "To construct a triangle with sides of 7 cm, 5 cm and 6 cm: draw the longest side first, 7 cm, with the ruler, and label its ends A and B. Open the compasses to 5 cm on the ruler. With the point on A, draw an arc above the line. Open the compasses to 6 cm. With the point on B, draw an arc that crosses the first one. Call the crossing C. C is 5 cm from A and 6 cm from B, because it lies on both arcs. Join A to C and B to C. Check with the ruler: AC = 5 cm, BC = 6 cm. If the two shorter sides add up to less than the longest, such as 3, 4 and 8 cm, the arcs never meet, and no triangle can be made.",
+              "board": [
+                "draw AB = 7 cm",
+                "compasses 5 cm, point on A: arc      compasses 6 cm, point on B: arc",
+                "the arcs cross at C      join AC and BC",
+                "no triangle if the two short sides add up to less than the long one: 3 + 4 = 7 < 8"
+              ],
+              "check": {
+                "question": "Can a triangle be constructed with sides of 4 cm, 5 cm and 10 cm?",
+                "options": [
+                  "No, because 4 + 5 is less than 10",
+                  "Yes, any three lengths make a triangle",
+                  "Yes, if the 10 cm side is drawn first"
+                ],
+                "answer": 0,
+                "explain": "4 + 5 = 9, which is less than 10, so the two arcs never meet. The two shorter sides must add up to more than the longest side."
+              }
+            },
+            {
+              "heading": "Bisecting a line",
+              "text": "To bisect a line AB means to cut it into two equal halves. Open the compasses to more than half the length of AB. With the point on A, draw an arc above the line and an arc below it. Keep the compasses the same, put the point on B and draw two arcs that cross the first two. Join the two crossing points with a ruled line. This line cuts AB exactly in half and at a right angle, so it is called the perpendicular bisector. Why? Each crossing point is the same distance from A as from B, and so is every point on the line through them. For an 8 cm line, each half is 4 cm and the angle is 90°.",
+              "board": [
+                "compasses: more than half of AB",
+                "point on A: arcs above and below      point on B (same opening): arcs above and below",
+                "join the two crossings -> the perpendicular bisector",
+                "it cuts AB in half at 90°: 8 cm line -> 4 cm + 4 cm"
+              ],
+              "check": {
+                "question": "A line 9 cm long is bisected. How long is each half?",
+                "options": [
+                  "4.5 cm",
+                  "9 cm",
+                  "18 cm"
+                ],
+                "answer": 0,
+                "explain": "Bisect means cut into two equal parts: 9 ÷ 2 = 4.5 cm."
+              }
+            },
+            {
+              "heading": "Bisecting an angle",
+              "text": "To bisect an angle means to cut it into two equal angles. With the compass point on the corner of the angle (its vertex), draw an arc that crosses both arms. Put the point on one of those crossings and draw an arc in the middle of the angle. Keep the compasses the same, put the point on the other crossing and draw an arc that crosses the last one. Join the vertex to this crossing with a ruled line: it is the angle bisector. Check with a protractor: an angle of 70° is cut into two angles of 35°.",
+              "board": [
+                "point on the vertex: arc crossing both arms",
+                "point on each crossing (same opening): two arcs that meet inside the angle",
+                "join the vertex to where they meet -> the angle bisector",
+                "70° -> 35° + 35°"
+              ],
+              "check": {
+                "question": "An angle of 110° is bisected. What is each new angle?",
+                "options": [
+                  "55°",
+                  "110°",
+                  "70°"
+                ],
+                "answer": 0,
+                "explain": "Bisecting cuts the angle into two equal parts: 110 ÷ 2 = 55°."
+              }
+            },
+            {
+              "heading": "Checking, and making 60° and 30°",
+              "text": "Always check a construction with a ruler and a protractor. A careful drawing should be within about 1 or 2 mm and 1 or 2° of the true values. If not, check that the compasses did not slip and that the pencil was sharp. Constructions can also make exact angles. Construct an equilateral triangle by using the same length for all three sides, say 6 cm: every angle is 60°. Bisect one of those angles and you get 30°. Bisect a straight angle of 180°, and you get 90°: this is the same as the perpendicular bisector idea.",
+              "board": [
+                "check: lengths within about 1 or 2 mm, angles within about 1 or 2°",
+                "equilateral triangle, all sides 6 cm -> each angle 60°",
+                "bisect 60° -> 30°      bisect 180° -> 90°"
+              ],
+              "check": {
+                "question": "A triangle is constructed with all three sides 6 cm. What is each of its angles?",
+                "options": [
+                  "60°",
+                  "90°",
+                  "180°"
+                ],
+                "answer": 0,
+                "explain": "All sides equal makes an equilateral triangle, and its three equal angles share 180°: 180 ÷ 3 = 60°."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Construct a triangle with sides of 7 cm, 5 cm and 6 cm.",
+              "steps": [
+                "Check that a triangle is possible: 5 + 6 = 11, which is more than 7.",
+                "Draw AB = 7 cm with the ruler.",
+                "Compasses at 5 cm, point on A, draw an arc; compasses at 6 cm, point on B, draw an arc to cross it at C.",
+                "Join AC and BC, and leave the arcs.",
+                "Check with the ruler: AC = 5 cm and BC = 6 cm."
+              ],
+              "answer": "A triangle ABC with AB = 7 cm, AC = 5 cm and BC = 6 cm"
+            },
+            {
+              "problem": "Bisect a line AB that is 8 cm long, and say what you can measure to check.",
+              "steps": [
+                "Open the compasses to more than 4 cm, for example 5 cm.",
+                "Point on A: arcs above and below the line. Point on B, same opening: arcs above and below.",
+                "Join the two crossings with a ruled line; it crosses AB at M.",
+                "Check: AM = MB = 8 ÷ 2 = 4 cm, and the angle between the two lines is 90°."
+              ],
+              "answer": "The perpendicular bisector: AM = MB = 4 cm, at 90°"
+            },
+            {
+              "problem": "Bisect an angle of 80°, and say what each part should measure.",
+              "steps": [
+                "Point on the vertex: draw an arc crossing both arms.",
+                "From each crossing, with the same opening, draw two arcs that meet inside the angle.",
+                "Join the vertex to that meeting point.",
+                "Check with the protractor: 80 ÷ 2 = 40°, so each part is 40°."
+              ],
+              "answer": "Two angles of 40°"
+            }
+          ],
+          "together": [
+            {
+              "question": "To construct a triangle with sides 8 cm, 6 cm and 5 cm, which side is it best to draw first with the ruler?",
+              "options": [
+                "the 8 cm side",
+                "the 5 cm side",
+                "It must be the 6 cm side"
+              ],
+              "answer": 0,
+              "explain": "Drawing the longest side first, as the base, keeps the arcs inside the page and easy to see. The other two sides are then made with the compasses."
+            },
+            {
+              "question": "When you bisect a line, why must the compasses be opened to more than half its length?",
+              "options": [
+                "So the arcs from each end cross each other",
+                "So the line becomes longer",
+                "So the arcs make a right angle"
+              ],
+              "answer": 0,
+              "explain": "If the opening is less than half, the arcs from A and B do not reach each other, so there are no crossing points to join."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What do compasses keep the same as they draw an arc?",
+              "options": [
+                "The distance from the point",
+                "The angle at the point",
+                "The length of the ruler"
+              ],
+              "answer": 0,
+              "explain": "Compasses hold a fixed distance between the point and the pencil, so every point on the arc is that distance from the point."
+            },
+            {
+              "question": "What does bisect mean?",
+              "options": [
+                "Cut into two equal parts",
+                "Cut into two parts of any size",
+                "Make twice as big"
+              ],
+              "answer": 0,
+              "explain": "Bi means two, and to bisect is to cut into two equal parts."
+            },
+            {
+              "question": "Can a triangle be constructed with sides of 3 cm, 4 cm and 5 cm?",
+              "options": [
+                "Yes, because 3 + 4 is more than 5",
+                "No, because 3 + 4 is less than 5",
+                "No, because the sides are all different"
+              ],
+              "answer": 0,
+              "explain": "3 + 4 = 7, which is more than 5, so the arcs meet and a triangle can be made."
+            },
+            {
+              "question": "A line 12 cm long is bisected. How long is each half, and at what angle does the bisector cross it?",
+              "options": [
+                "6 cm, at 90°",
+                "6 cm, at 45°",
+                "12 cm, at 90°"
+              ],
+              "answer": 0,
+              "explain": "The perpendicular bisector cuts the line in half, 12 ÷ 2 = 6 cm, and crosses it at a right angle, 90°."
+            },
+            {
+              "question": "An angle of 64° is bisected. What is each new angle?",
+              "options": [
+                "32°",
+                "128°",
+                "116°"
+              ],
+              "answer": 0,
+              "explain": "64 ÷ 2 = 32°. Check: 32 + 32 = 64."
+            },
+            {
+              "question": "A point lies on the perpendicular bisector of a line AB. What do you know about it?",
+              "options": [
+                "It is the same distance from A as from B",
+                "It is on the line AB",
+                "It is nearer to A than to B"
+              ],
+              "answer": 0,
+              "explain": "Every point on the perpendicular bisector is the same distance from both ends of AB. That is why the construction works."
+            },
+            {
+              "question": "How can you make an angle of 30° with only a ruler and compasses?",
+              "options": [
+                "Construct an equilateral triangle and bisect one angle",
+                "Bisect a right angle made with the compasses",
+                "Draw a triangle with all three sides 3 cm long"
+              ],
+              "answer": 0,
+              "explain": "An equilateral triangle has angles of 60°, and bisecting 60° gives 30°. Bisecting a right angle gives 45°."
+            },
+            {
+              "question": "Zara constructs a triangle with sides 6 cm, 6 cm and 6 cm, then bisects one angle and bisects one of the new angles again. What is the smallest angle she has made?",
+              "options": [
+                "15°",
+                "30°",
+                "20°"
+              ],
+              "answer": 0,
+              "explain": "The triangle's angles are 60°. Bisecting gives 30°, and bisecting again gives 30 ÷ 2 = 15°."
+            }
+          ],
+          "remember": [
+            "Constructions use a ruler, a sharp pencil and compasses; leave the arcs.",
+            "The compass point is sharp: the adult uses it, or the student with the adult watching; then it is put away.",
+            "Triangle from three sides: draw the longest side, then two arcs from its ends.",
+            "The two shorter sides must add up to more than the longest, or no triangle is possible.",
+            "Perpendicular bisector: arcs from both ends with the same opening, then join the crossings.",
+            "Angle bisector: arc from the vertex, two arcs from the crossings, then join to the vertex."
+          ],
+          "activity": {
+            "title": "Three constructions",
+            "materials": [
+              "a pair of compasses with a pencil fitted",
+              "a ruler, a sharp pencil and a protractor",
+              "plain paper on a firm table"
+            ],
+            "steps": [
+              "Construct a triangle with sides of 8 cm, 6 cm and 5 cm. Leave the arcs, then measure the sides to check.",
+              "Choose one side of your triangle and construct its perpendicular bisector. Measure both halves and the right angle.",
+              "Choose one angle of your triangle. Measure it, then construct its bisector and measure both halves.",
+              "Construct an equilateral triangle with sides of 6 cm. Check that each angle is 60°.",
+              "Bisect one 60° angle to make 30°, and check it with the protractor.",
+              "Try sides of 3 cm, 4 cm and 8 cm, and say why the arcs never meet."
+            ],
+            "safety": "The compass point is sharp: only the adult uses it, or the student uses it with the adult watching. Keep the point pressed on the paper on a firm table, away from fingers and faces, never wave the compasses around, and the adult puts them away straight after the lesson."
+          },
+          "tutor": {
+            "prepare": "A pair of compasses with a pencil fitted, a ruler, a sharp pencil, a protractor and plain paper on a firm table. Read the pages yourself first (5 minutes). Keep the compasses with you until the construction starts.",
+            "steps": [
+              "Ask the warm-up question.",
+              "Say the safety rule first: you use the compass point, or the student uses it while you watch; the point stays on the paper; you put the compasses away after.",
+              "Show: open the compasses to 5 cm against the ruler and draw an arc. Say: every point on the arc is 5 cm from the point.",
+              "Do: construct the 7, 5, 6 triangle together, the student saying each step before doing it while you watch the compass point.",
+              "Show: bisect an 8 cm line. Ask: why must the opening be more than 4 cm?",
+              "Do: the student bisects an angle with you watching, then checks it with the protractor.",
+              "Ask: how can we make 60° with no protractor? And 30°?",
+              "Work through the examples and the together questions, then let the student do the practice alone.",
+              "Finish with the activity, still watching every use of the compass point, and put the compasses away straight after."
+            ],
+            "mistakes": [
+              "The compasses slipping open during a construction: hold them by the top handle only, and check the opening on the ruler again.",
+              "Rubbing out the arcs: say, the arcs are the working, like the steps of a sum.",
+              "Opening the compasses to less than half the line when bisecting: the arcs then do not cross; open wider and try again.",
+              "Using a protractor to make a constructed angle: a construction uses only a ruler and compasses; the protractor is for checking."
+            ],
+            "ifStuck": "Do one construction many times: the triangle from three sides. Say each step aloud: base, first arc, second arc, crossing, join. Then move to the bisectors.",
+            "stretch": "Ask: how could you construct an angle of 45° with no protractor? (Construct the perpendicular bisector of a line to get 90°, then bisect the right angle.)"
+          }
+        },
+        {
+          "id": "ma-1214-c11-l5",
+          "title": "Bearings",
+          "minutes": 40,
+          "goal": "By the end you can give a direction as a three-figure bearing, measure and draw bearings, find a back bearing, and use bearings on a scale drawing.",
+          "hook": "Sailors, pilots, hikers and rescue teams need to give directions that leave no doubt. Saying go north-east a bit is not exact enough. Instead they use bearings: an angle from north, measured clockwise, written with three figures. Today you learn to read and draw bearings, and you use the parallel-line facts from lesson 1 to find the bearing for the journey back.",
+          "warmUp": {
+            "question": "You face north and turn clockwise until you face east. How many degrees have you turned?",
+            "options": [
+              "90°",
+              "180°",
+              "270°"
+            ],
+            "answer": 0,
+            "explain": "From north to east clockwise is a quarter turn, which is 90°."
+          },
+          "pages": [
+            {
+              "heading": "What a bearing is",
+              "text": "A bearing is a direction given as an angle. It has three rules. It is measured from north. It is measured clockwise. It is written with three figures, so 45° is written 045° and 8° is written 008°. North is 000°, east is 090°, south is 180° and west is 270°. Halfway between the compass points: north-east is 045°, south-east is 135°, south-west is 225° and north-west is 315°. A bearing is always from 000° up to 360°, and 360° points the same way as 000°.",
+              "board": [
+                "1) from north   2) clockwise   3) three figures",
+                "N 000°      E 090°      S 180°      W 270°",
+                "NE 045°      SE 135°      SW 225°      NW 315°",
+                "45° -> 045°      8° -> 008°"
+              ],
+              "check": {
+                "question": "What is the bearing of due west?",
+                "options": [
+                  "270°",
+                  "090°",
+                  "180°"
+                ],
+                "answer": 0,
+                "explain": "From north, clockwise: east is 090°, south is 180° and west is 270°."
+              }
+            },
+            {
+              "heading": "Measuring a bearing",
+              "text": "The bearing of B from A tells you which way to face at A to look at B. Always start at the point after the word from. Draw a north line straight up from A. Put the centre of the protractor on A, with 0 on the north line, and measure the angle clockwise from north round to the line from A to B. If the angle is more than 180°, it is often easier to measure the smaller angle anticlockwise from north and take it from 360°: an anticlockwise angle of 70° means a bearing of 360 - 70 = 290°. Maps have north at the top. A magnetic compass points to magnetic north, which is close to the north on a map in many places; in this lesson we use map north.",
+              "board": [
+                "bearing of B FROM A: start at A, draw a north line at A",
+                "measure clockwise from north to the line AB",
+                "more than 180°: measure anticlockwise from north, then 360 - that angle",
+                "anticlockwise 70°  ->  360 - 70 = 290°"
+              ],
+              "check": {
+                "question": "From A, the line to B is 40° anticlockwise from north. What is the bearing of B from A?",
+                "options": [
+                  "320°",
+                  "040°",
+                  "220°"
+                ],
+                "answer": 0,
+                "explain": "Bearings are clockwise, so take the anticlockwise angle from 360: 360 - 40 = 320°. 040° would be 40° clockwise, on the other side of north."
+              }
+            },
+            {
+              "heading": "Drawing a bearing",
+              "text": "To draw a bearing of 130° from a point P, mark P and draw a north line up from it. Put the protractor's centre on P with 0 on the north line, count clockwise to 130 and make a small mark. Join P to the mark with a ruled line, and add an arrow. For a bearing more than 180°, such as 250°, use a full-circle protractor, or work out 360 - 250 = 110 and measure 110° anticlockwise from north. Check that the line points the right way: 130° is between east and south, and 250° is between south and west.",
+              "board": [
+                "130° from P:  north line at P, protractor centre on P, clockwise to 130, join",
+                "250°:  360 - 250 = 110°, so measure 110° anticlockwise from north",
+                "check the quarter:  090-180 between E and S      180-270 between S and W"
+              ],
+              "check": {
+                "question": "Between which two compass points does a bearing of 200° point?",
+                "options": [
+                  "South and west",
+                  "East and south",
+                  "West and north"
+                ],
+                "answer": 0,
+                "explain": "South is 180° and west is 270°, and 200° lies between them."
+              }
+            },
+            {
+              "heading": "Back bearings",
+              "text": "If you know the bearing of B from A, you can find the bearing of A from B: the way back. The north lines at A and at B are parallel, and the line AB is a transversal. Say the bearing of B from A is 060°. At B, draw north and south lines. The angle between the south line at B and the line BA is alternate to the 60° at A, so it is 60°. The bearing back is measured from north at B: 180° round to south, then 60° more, so 180 + 60 = 240°. The rule: add 180° if the bearing is less than 180°, take away 180° if it is more.",
+              "board": [
+                "north lines at A and B are parallel; AB is a transversal",
+                "B from A = 060°  ->  A from B = 060 + 180 = 240°  (alternate angles)",
+                "B from A = 250°  ->  A from B = 250 - 180 = 070°",
+                "the two bearings always differ by 180°"
+              ],
+              "check": {
+                "question": "The bearing of B from A is 110°. What is the bearing of A from B?",
+                "options": [
+                  "290°",
+                  "070°",
+                  "250°"
+                ],
+                "answer": 0,
+                "explain": "110° is less than 180°, so add 180°: 110 + 180 = 290°. The two bearings differ by 180°."
+              }
+            },
+            {
+              "heading": "Bearings on a scale drawing",
+              "text": "A scale drawing with bearings shows a journey. A boat leaves a harbour H and sails 5 km on a bearing of 070°. On paper, with a scale of 1 cm to 1 km, draw a north line at H, measure 070°, and draw a line 5 cm long: that is the first part of the journey. The boat then turns right through 90° and sails on. Turning right adds to the bearing, so its new bearing is 070 + 90 = 160°. Turning left takes away. If the answer goes past 360°, take away 360°; if it goes below 0°, add 360°. To read the real distance from a drawing, multiply by the scale: on a map of 1 cm to 2 km, a line of 4.5 cm stands for 4.5 x 2 = 9 km.",
+              "board": [
+                "scale 1 cm to 1 km:  5 km on 070°  ->  a 5 cm line at 070° from H",
+                "turn right (clockwise) through 90°:  070 + 90 = 160°      turn left: take away",
+                "past 360: take away 360 (300 + 90 = 390 -> 030°)      below 0: add 360 (070 - 90 = -20 -> 340°)",
+                "map 1 cm to 2 km:  4.5 cm  ->  4.5 x 2 = 9 km"
+              ],
+              "check": {
+                "question": "A walker heads on a bearing of 300° and turns right through 90°. What is the new bearing?",
+                "options": [
+                  "030°",
+                  "210°",
+                  "390°"
+                ],
+                "answer": 0,
+                "explain": "Turning right adds: 300 + 90 = 390°, which is past a full turn, so take away 360: 390 - 360 = 030°."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "B is due south-east of A. Write the bearing of B from A.",
+              "steps": [
+                "From north, clockwise: east is 090° and south is 180°.",
+                "South-east is halfway between them: (90 + 180) ÷ 2 = 135.",
+                "It already has three figures."
+              ],
+              "answer": "135°"
+            },
+            {
+              "problem": "From A, the line to C is 70° anticlockwise from north. What is the bearing of C from A?",
+              "steps": [
+                "Bearings are measured clockwise from north.",
+                "A full turn is 360°, so the clockwise angle is 360 - 70 = 290°.",
+                "Check: 290° is between west (270°) and north-west (315°): the line is 20° past west, turning towards north, because 290 - 270 = 20."
+              ],
+              "answer": "290°"
+            },
+            {
+              "problem": "The bearing of B from A is 060°. Find the bearing of A from B, with a reason.",
+              "steps": [
+                "The north lines at A and B are parallel, and AB is a transversal.",
+                "The angle at B between south and the line to A is 60°: alternate angles.",
+                "From north at B, clockwise to south is 180°, then 60° more: 180 + 60 = 240°.",
+                "Check: 240 - 060 = 180, so the two bearings differ by 180°."
+              ],
+              "answer": "240°"
+            }
+          ],
+          "together": [
+            {
+              "question": "Write a bearing of 9° in three figures.",
+              "options": [
+                "009°",
+                "900°",
+                "090°"
+              ],
+              "answer": 0,
+              "explain": "Three figures means adding zeros in front: 9° is written 009°. 090° is due east, a different direction."
+            },
+            {
+              "question": "The bearing of Q from P is 250°. What is the bearing of P from Q?",
+              "options": [
+                "070°",
+                "430°",
+                "110°"
+              ],
+              "answer": 0,
+              "explain": "250° is more than 180°, so take away 180°: 250 - 180 = 070°."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What is the bearing of due east?",
+              "options": [
+                "090°",
+                "270°",
+                "045°"
+              ],
+              "answer": 0,
+              "explain": "From north, a quarter turn clockwise reaches east: 090°."
+            },
+            {
+              "question": "What is the bearing of due south-west?",
+              "options": [
+                "225°",
+                "135°",
+                "315°"
+              ],
+              "answer": 0,
+              "explain": "South is 180° and west is 270°; halfway between is (180 + 270) ÷ 2 = 225°."
+            },
+            {
+              "question": "Write a bearing of 7° in three figures.",
+              "options": [
+                "007°",
+                "700°",
+                "070°"
+              ],
+              "answer": 0,
+              "explain": "Add zeros in front to make three figures: 007°."
+            },
+            {
+              "question": "From A, the line to B is 35° anticlockwise from north. What is the bearing of B from A?",
+              "options": [
+                "325°",
+                "035°",
+                "215°"
+              ],
+              "answer": 0,
+              "explain": "Bearings are clockwise from north: 360 - 35 = 325°."
+            },
+            {
+              "question": "The bearing of B from A is 035°. What is the bearing of A from B?",
+              "options": [
+                "215°",
+                "145°",
+                "325°"
+              ],
+              "answer": 0,
+              "explain": "035° is less than 180°, so add 180°: 35 + 180 = 215°."
+            },
+            {
+              "question": "The bearing of B from A is 300°. What is the bearing of A from B?",
+              "options": [
+                "120°",
+                "060°",
+                "480°"
+              ],
+              "answer": 0,
+              "explain": "300° is more than 180°, so take away 180°: 300 - 180 = 120°. Adding would give 480°, which is more than a full turn."
+            },
+            {
+              "question": "On a map with a scale of 1 cm to 4 km, a route is 3.5 cm long. How long is the real route?",
+              "options": [
+                "14 km",
+                "0.875 km",
+                "7.5 km"
+              ],
+              "answer": 0,
+              "explain": "Multiply by the scale: each 1 cm stands for 4 km, so 3.5 x 4 = 14 km. Dividing, 3.5 ÷ 4, makes the route shorter than the drawing, which cannot be right."
+            },
+            {
+              "question": "A boat sails on a bearing of 120° and then turns left through 90°. What is its new bearing?",
+              "options": [
+                "030°",
+                "210°",
+                "300°"
+              ],
+              "answer": 0,
+              "explain": "Turning left is anticlockwise, so take away: 120 - 90 = 030°. Turning right would give 120 + 90 = 210°, and 300° is the bearing straight back."
+            }
+          ],
+          "remember": [
+            "A bearing is measured from north, clockwise, with three figures.",
+            "N 000°, E 090°, S 180°, W 270°.",
+            "Bearing of B from A: start at A and draw the north line there.",
+            "Over 180°: measure anticlockwise from north and take it from 360.",
+            "Back bearing: add 180° if under 180°, take away 180° if over (north lines are parallel).",
+            "Turn right: add to the bearing. Turn left: take away. Keep the answer from 000° to 360°."
+          ],
+          "activity": {
+            "title": "A treasure map with bearings",
+            "materials": [
+              "plain or squared paper",
+              "a ruler, a pencil and a protractor (a full-circle one if you have it)"
+            ],
+            "steps": [
+              "Mark a start point S near the middle of the paper and draw a north arrow at the top of the page. Use a scale of 1 cm to 10 m.",
+              "Draw the first leg: 4 cm on a bearing of 050° from S. Mark the end A.",
+              "From A, draw a north line and then 3 cm on a bearing of 140°. Mark the end B.",
+              "From B, draw a north line and then 3 cm on a bearing of 260°. Mark the treasure T.",
+              "Measure the bearing and the distance of T from S, and change the distance into metres with the scale.",
+              "Work out the bearing of S from T as a back bearing, then check it by measuring at T.",
+              "Write your own three-leg treasure route for the adult to draw, and check their map."
+            ]
+          },
+          "tutor": {
+            "prepare": "Paper, a ruler, a pencil and a protractor (a full-circle one helps). Read the pages yourself first (5 minutes).",
+            "steps": [
+              "Ask the warm-up question.",
+              "Say the three rules: from north, clockwise, three figures. Write the eight compass points with their bearings.",
+              "Show: mark two points A and B. Draw the north line at A and measure the bearing of B from A together.",
+              "Ask: what if the angle is more than 180°? Measure anticlockwise and take it from 360 together.",
+              "Do: the student draws bearings of 130° and 250° from a point.",
+              "Show: draw north lines at A and B. Ask: which angle fact links them? (Alternate angles; the north lines are parallel.)",
+              "Do: find the back bearing of 060° and of 250°.",
+              "Work through the examples and the together questions, then let the student do the practice alone.",
+              "Finish with the treasure map."
+            ],
+            "mistakes": [
+              "Measuring anticlockwise, or from east: put 0 on the north line every time and count clockwise.",
+              "Starting at the wrong point: the bearing of B from A starts at A, the word after from.",
+              "Writing two figures (45° instead of 045°): always three figures.",
+              "Adding 180° to a bearing that is already over 180° (300 + 180 = 480): over 180°, take 180° away."
+            ],
+            "ifStuck": "Stand up in the room with a paper arrow pointing north. Face north, then turn clockwise slowly, saying 090 at east, 180 at south and 270 at west. Then point to a door or a window and estimate its bearing before measuring on a plan.",
+            "stretch": "Ask: a ship sails from P 4 km due east, then 3 km due south to Q. Draw it at 1 cm to 1 km. Measure PQ and the bearing of Q from P, then work out the bearing of P from Q. (PQ is 5 cm, so 5 km; Q from P is about 127°; P from Q is about 127 + 180 = 307°.)"
+          }
+        }
+      ],
+      "test": [
+        {
+          "question": "Two parallel lines are crossed by a transversal. One angle is 108°. What is the corresponding angle?",
+          "options": [
+            "108°",
+            "72°",
+            "252°"
+          ],
+          "answer": 0,
+          "explain": "Corresponding angles on parallel lines are equal, so it is 108°."
+        },
+        {
+          "question": "Two parallel lines are crossed by a transversal. An angle between the lines is 47°. What is its co-interior angle?",
+          "options": [
+            "133°",
+            "47°",
+            "43°"
+          ],
+          "answer": 0,
+          "explain": "Co-interior angles add up to 180°: 180 - 47 = 133°."
+        },
+        {
+          "question": "Two alternate angles on parallel lines are (x + 15)° and 80°. What is x?",
+          "options": [
+            "65°",
+            "85°",
+            "95°"
+          ],
+          "answer": 0,
+          "explain": "Alternate angles are equal: x + 15 = 80, so x = 65°. 85 would come from treating them as co-interior, x + 15 + 80 = 180."
+        },
+        {
+          "question": "What do the interior angles of a heptagon (7 sides) add up to?",
+          "options": [
+            "900°",
+            "1260°",
+            "720°"
+          ],
+          "answer": 0,
+          "explain": "(7 - 2) x 180 = 5 x 180 = 900°. 1260° is 7 x 180, which uses too many triangles."
+        },
+        {
+          "question": "What is each interior angle of a regular nonagon (9 sides)?",
+          "options": [
+            "140°",
+            "40°",
+            "1260°"
+          ],
+          "answer": 0,
+          "explain": "Each exterior angle is 360 ÷ 9 = 40°, so each interior angle is 180 - 40 = 140°. Check: (9 - 2) x 180 = 1260°, and 1260 ÷ 9 = 140°."
+        },
+        {
+          "question": "Each exterior angle of a regular polygon is 45°. How many sides does it have?",
+          "options": [
+            "8",
+            "135",
+            "4"
+          ],
+          "answer": 0,
+          "explain": "The exterior angles add up to 360°: 360 ÷ 45 = 8 sides. 135° is each interior angle."
+        },
+        {
+          "question": "A triangle has interior angles of 48° and 67°. What is the exterior angle at the third corner?",
+          "options": [
+            "115°",
+            "65°",
+            "245°"
+          ],
+          "answer": 0,
+          "explain": "The exterior angle equals the two opposite interior angles added: 48 + 67 = 115°. 65° is the interior angle at that corner."
+        },
+        {
+          "question": "The angles of a triangle are 2x, 3x and 4x. What is the largest angle?",
+          "options": [
+            "80°",
+            "20°",
+            "100°"
+          ],
+          "answer": 0,
+          "explain": "2x + 3x + 4x = 9x = 180, so x = 20. The angles are 40°, 60° and 80°, and the largest is 80°."
+        },
+        {
+          "question": "An isosceles triangle has a top angle of 36°. What is each base angle?",
+          "options": [
+            "72°",
+            "144°",
+            "36°"
+          ],
+          "answer": 0,
+          "explain": "The base angles share 180 - 36 = 144°, so each is 144 ÷ 2 = 72°. Check: 72 + 72 + 36 = 180."
+        },
+        {
+          "question": "Can a triangle be constructed with sides of 4 cm, 6 cm and 11 cm?",
+          "options": [
+            "No, because 4 + 6 is less than 11",
+            "Yes, any three lengths make a triangle",
+            "Yes, if the 11 cm side is drawn first"
+          ],
+          "answer": 0,
+          "explain": "4 + 6 = 10, which is less than 11, so the arcs from the ends of the 11 cm side never meet."
+        },
+        {
+          "question": "An angle of 126° is bisected with ruler and compasses. What is each new angle?",
+          "options": [
+            "63°",
+            "54°",
+            "252°"
+          ],
+          "answer": 0,
+          "explain": "Bisecting cuts it into two equal parts: 126 ÷ 2 = 63°. 54° is 180 - 126, which is not part of the angle."
+        },
+        {
+          "question": "The bearing of B from A is 155°. What is the bearing of A from B?",
+          "options": [
+            "335°",
+            "025°",
+            "205°"
+          ],
+          "answer": 0,
+          "explain": "155° is less than 180°, so add 180°: 155 + 180 = 335°. The two bearings differ by 180°."
+        }
+      ]
     },
     {
       "id": "ma-1214-c12",

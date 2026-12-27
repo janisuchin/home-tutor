@@ -16429,13 +16429,13 @@
       "id": "ma-1517-c11",
       "n": 11,
       "title": "Trigonometry for any triangle and trig graphs",
-      "bigIdea": "The sine rule, the cosine rule and ½ab sin C extend trigonometry to every triangle, and sine and cosine graphs repeat in waves.",
+      "bigIdea": "The sine rule, the cosine rule and ½ab sin C extend trigonometry from right-angled triangles to every triangle, and the graphs of sine, cosine and tangent repeat in a regular pattern, which lets us solve trig equations.",
       "learn": [
-        "Use the sine rule to find sides and angles",
-        "Use the cosine rule to find sides and angles",
+        "Use the sine rule to find sides and angles, and spot the ambiguous case that can give two answers",
+        "Use the cosine rule to find sides and angles, and choose the right rule for a problem",
         "Find the area of any triangle with ½ab sin C",
-        "Sketch the graphs of sine, cosine and tangent",
-        "Solve problems in 3D with trigonometry and Pythagoras"
+        "Describe the graphs of sine, cosine and tangent from 0° to 360°, and solve simple trig equations in that range",
+        "Solve problems in three dimensions with trigonometry and Pythagoras' theorem"
       ],
       "plan": [
         "The sine rule",
@@ -16447,35 +16447,43 @@
       "words": [
         {
           "word": "sine rule",
-          "meaning": ""
+          "meaning": "in any triangle, each side divided by the sine of the angle opposite it gives the same number: a/sin A = b/sin B = c/sin C"
         },
         {
           "word": "cosine rule",
-          "meaning": ""
+          "meaning": "in any triangle, a² = b² + c² - 2bc cos A; it links three sides and the angle between two of them"
         },
         {
           "word": "included angle",
-          "meaning": ""
+          "meaning": "the angle between two given sides, where the two sides meet"
         },
         {
           "word": "obtuse",
-          "meaning": ""
+          "meaning": "describes an angle bigger than 90° and smaller than 180°"
+        },
+        {
+          "word": "ambiguous case",
+          "meaning": "the sine rule question that can fit two different triangles, so an angle can have two possible values"
         },
         {
           "word": "periodic",
-          "meaning": ""
+          "meaning": "repeating the same pattern again and again at regular steps, as the sine graph repeats every 360°"
+        },
+        {
+          "word": "period",
+          "meaning": "the length of one full repeat of a periodic graph; 360° for sine and cosine, 180° for tangent"
         },
         {
           "word": "amplitude",
-          "meaning": ""
+          "meaning": "the height of a wave from its middle line up to its top; 1 for the graphs of sin x and cos x"
         },
         {
           "word": "bearing",
-          "meaning": ""
+          "meaning": "a direction given as an angle measured clockwise from north, written with three figures, such as 045°"
         },
         {
           "word": "three dimensions",
-          "meaning": ""
+          "meaning": "length, width and height together, as in a box or a room, instead of a flat drawing on paper; often written 3D"
         }
       ],
       "boards": [
@@ -16509,8 +16517,1822 @@
         "ma-1517-c10"
       ],
       "steps": [],
-      "hardPart": "Children use the sine rule when they need the cosine rule, and miss the second, obtuse answer the sine rule can give.",
-      "teachTip": "Peg out a triangle of string on the floor, measure two sides and the angle between them, and check the cosine rule against the measured third side."
+      "hardPart": "Children use the sine rule when they need the cosine rule, miss the second, obtuse answer the sine rule can give, and leave the calculator in radians.",
+      "teachTip": "Lay out a triangle of string on the floor with a book at each corner, measure two sides and the angle between them with a protractor, and check the cosine rule against the measured third side.",
+      "lessons": [
+        {
+          "id": "ma-1517-c11-l1",
+          "title": "The sine rule",
+          "minutes": 45,
+          "goal": "By the end you can label any triangle, explain why the sine rule works, use it to find a missing side or a missing angle, and check for a second answer in the ambiguous case.",
+          "hook": "In chapter 10 every triangle had a right angle. But a field, a roof, a sail or the triangle between three towns usually has none. Surveyors and map makers still find distances across such triangles without walking them: they measure one side and two angles, and work out the rest. The tool they use first is the sine rule, and it works in every triangle.",
+          "warmUp": {
+            "question": "A right-angled triangle has a hypotenuse of 10 cm and an angle of 30°. How long is the side opposite the 30° angle?",
+            "options": [
+              "5 cm",
+              "8.66 cm",
+              "20 cm",
+              "0.5 cm"
+            ],
+            "answer": 0,
+            "explain": "sin 30° = opposite ÷ hypotenuse, so the opposite side is 10 × sin 30° = 10 × 0.5 = 5 cm. The value 8.66 cm is 10 × cos 30°, the adjacent side, and 0.5 is only the sine itself."
+          },
+          "pages": [
+            {
+              "heading": "Naming the sides of any triangle",
+              "text": "From now on a triangle may have no right angle, so there is no hypotenuse. We need a new way to name the sides. Call the three corners A, B and C with capital letters; the angle at each corner has the same capital letter. Then name each side with a small letter: side a is the side opposite angle A, side b is opposite angle B, and side c is opposite angle C. So a side and the angle facing it always share a letter. This makes the rules in this chapter easy to write and easy to remember. If a triangle is called PQR, the sides are p, q and r in the same way: p is opposite P. Before any calculation, draw the triangle, mark what you know, and label it like this. A sketch does not need to be accurate, but the biggest angle should face the longest side, because in every triangle the longest side is opposite the biggest angle.",
+              "board": [
+                "corners and angles: A, B, C (capital letters)",
+                "sides: a opposite A,   b opposite B,   c opposite C   (small letters)",
+                "a side and the angle facing it share a letter",
+                "triangle PQR: p = QR,   q = PR,   r = PQ",
+                "the longest side is opposite the biggest angle"
+              ],
+              "check": {
+                "question": "In triangle PQR, which side is called q?",
+                "options": [
+                  "PR",
+                  "PQ",
+                  "QR",
+                  "None of them"
+                ],
+                "answer": 0,
+                "explain": "Side q is the side opposite the angle at Q, the side that does not touch Q. That side joins P and R, so q = PR. PQ is r and QR is p."
+              }
+            },
+            {
+              "heading": "Why the sine rule works",
+              "text": "Draw any triangle ABC with all its angles acute, and draw a line from C straight down to the side AB, meeting it at a right angle. Call the length of this line h, the height. It cuts the triangle into two right-angled triangles, and chapter 10 works in each one. In the left triangle the hypotenuse is b and h is opposite angle A, so h = b sin A. In the right triangle the hypotenuse is a and h is opposite angle B, so h = a sin B. Both are the same height, so a sin B = b sin A. Divide both sides by sin A × sin B and you get a/sin A = b/sin B. Drawing the height from a different corner shows that c/sin C is the same number too. This is the sine rule: in any triangle, each side divided by the sine of its opposite angle gives the same answer. The same rule holds when one angle is obtuse: the height then falls outside the triangle, and the proof uses sin x = sin (180° - x) from page 5.",
+              "board": [
+                "height h from C down to AB, at a right angle",
+                "left triangle:  h = b sin A          right triangle:  h = a sin B",
+                "so  a sin B = b sin A",
+                "divide by sin A sin B:   a/sin A = b/sin B",
+                "the sine rule:   a/sin A = b/sin B = c/sin C"
+              ],
+              "check": {
+                "question": "In the proof, why can we write a sin B = b sin A?",
+                "options": [
+                  "Both are the same height h",
+                  "Both are the hypotenuse",
+                  "The triangle has a right angle at C",
+                  "The two sides a and b are equal"
+                ],
+                "answer": 0,
+                "explain": "The height h was found two ways, once from each right-angled triangle: h = b sin A and h = a sin B. So the two expressions are equal. The big triangle need not have a right angle, and a and b need not be equal."
+              }
+            },
+            {
+              "heading": "Finding a missing side",
+              "text": "Use the sine rule to find a side when you know two angles and one side. Write only the two parts you need: the pair you know completely (a side and its opposite angle), and the pair with the side you want. For example, in triangle ABC, A = 40°, B = 65° and a = 8 cm. Find b. The known pair is a and A; the wanted pair is b and B. Write b/sin 65° = 8/sin 40°. Multiply both sides by sin 65°: b = 8 × sin 65° ÷ sin 40° = 11.2797... cm, which is 11.3 cm to 3 significant figures. Check that it makes sense: B is bigger than A, so b should be longer than a, and 11.3 is longer than 8. Your calculator must be in degrees: many calculators have a DEG mode, and sin 30° = 0.5 is a quick test, as in chapter 10. Keep the full value in the calculator and round only at the end. In this chapter lengths are given to 3 significant figures and angles to 1 decimal place, unless a question says otherwise.",
+              "board": [
+                "know two angles and a side → find another side",
+                "A = 40°,   B = 65°,   a = 8 cm,   find b",
+                "b/sin 65° = 8/sin 40°",
+                "b = 8 × sin 65° ÷ sin 40° = 11.2797... ≈ 11.3 cm (3 s.f.)",
+                "check: B > A, so b > a ✓",
+                "calculator in degrees (test: sin 30° = 0.5)"
+              ],
+              "check": {
+                "question": "In the same triangle, A = 40°, B = 65° and a = 8 cm. What is angle C?",
+                "options": [
+                  "75°",
+                  "105°",
+                  "25°",
+                  "65°"
+                ],
+                "answer": 0,
+                "explain": "The angles of a triangle add up to 180°, so C = 180° - 40° - 65° = 75°. The value 105° is 40° + 65°, the two angles added without taking them from 180°."
+              }
+            },
+            {
+              "heading": "Finding a missing angle",
+              "text": "To find an angle, it is easier to turn the sine rule upside down: sin A/a = sin B/b = sin C/c. You need two sides and the angle opposite one of them. For example, in triangle ABC, a = 9 cm, b = 6 cm and A = 70°. Find B. Write sin B/6 = sin 70°/9. Multiply both sides by 6: sin B = 6 × sin 70° ÷ 9 = 0.626462... Now use the inverse sine, as in chapter 10: B = sin⁻¹(0.626462...) = 38.7895...°, which is 38.8° to 1 decimal place. Then C = 180° - 70° - 38.7895...° = 71.2104...° = 71.2°. Check: b is shorter than a, so B should be smaller than A, and 38.8° is smaller than 70°. Use the full value of B, not 38.8, when you go on to find C or a third side, so that rounding errors do not build up.",
+              "board": [
+                "for an angle, turn it upside down:   sin A/a = sin B/b = sin C/c",
+                "a = 9 cm,   b = 6 cm,   A = 70°,   find B",
+                "sin B/6 = sin 70°/9   →   sin B = 6 × sin 70° ÷ 9 = 0.626462...",
+                "B = sin⁻¹(0.626462...) = 38.7895...° ≈ 38.8° (1 d.p.)",
+                "C = 180° - 70° - 38.7895...° = 71.2104...° ≈ 71.2°",
+                "check: b < a, so B < A ✓"
+              ],
+              "check": {
+                "question": "Why do we turn the sine rule upside down to find an angle?",
+                "options": [
+                  "So that the unknown sin B is on the top",
+                  "Because the rule is wrong the other way up",
+                  "So that the answer comes out in radians",
+                  "Because angles are always bigger than sides"
+                ],
+                "answer": 0,
+                "explain": "Both forms are true, but with sin B on the top of a fraction you only need to multiply to get it alone. With it on the bottom you would need an extra step."
+              }
+            },
+            {
+              "heading": "The ambiguous case: two possible answers",
+              "text": "There is a trap when the sine rule gives an angle. Your calculator's sin⁻¹ always gives an acute angle, but an obtuse angle has the same sine: sin 150° = sin 30° = 0.5. In general, sin x = sin (180° - x). So an angle found from its sine might be the calculator's answer, or 180° minus it. Example: A = 30°, a = 6 cm and b = 10 cm. Then sin B = 10 × sin 30° ÷ 6 = 0.8333..., so B = 56.4426...° or B = 180° - 56.4426...° = 123.5573...°. Test each: is the given angle plus the new angle less than 180°? 30° + 56.4° = 86.4° and 30° + 123.6° = 153.6°, both less than 180°, so both triangles exist. Picture it: side a is too short to reach straight, so it can swing in to meet the base line at two points. This can only happen when you know two sides and an angle that is not between them, and the known angle faces the shorter of the two sides. If it faces the longer side, there is one answer. If sin B comes out bigger than 1, there is no triangle at all.",
+              "board": [
+                "sin x = sin (180° - x):   sin 30° = sin 150° = 0.5",
+                "A = 30°,   a = 6,   b = 10:   sin B = 10 × sin 30° ÷ 6 = 0.8333...",
+                "B = 56.4426...° ≈ 56.4°   or   B = 180° - 56.4426...° ≈ 123.6°",
+                "test: 30 + 56.4 < 180 ✓      30 + 123.6 < 180 ✓   →   two triangles",
+                "known angle faces the longer given side → one answer only",
+                "sin B > 1 → no triangle"
+              ],
+              "check": {
+                "question": "The sine rule gives sin B = 0.5 in a triangle where A = 100°. What is B?",
+                "options": [
+                  "30° only",
+                  "150° only",
+                  "30° or 150°",
+                  "No triangle is possible"
+                ],
+                "answer": 0,
+                "explain": "The two angles with sine 0.5 are 30° and 150°. But 100° + 150° = 250°, more than 180°, so B = 150° cannot fit. Only B = 30° works, because 100° + 30° = 130° leaves 50° for C."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "In triangle XYZ, angle X = 48°, angle Y = 72° and side y = 12 cm. Find side x to 3 significant figures.",
+              "steps": [
+                "Draw and label the triangle: side x is opposite X, and side y is opposite Y.",
+                "The known pair is y = 12 and Y = 72°; the wanted pair is x and X = 48°.",
+                "Write x/sin 48° = 12/sin 72°.",
+                "Multiply both sides by sin 48°: x = 12 × sin 48° ÷ sin 72° = 9.3766... cm.",
+                "Check: X is smaller than Y, so x should be shorter than y, and 9.38 is shorter than 12."
+              ],
+              "answer": "x ≈ 9.38 cm (3 s.f.)"
+            },
+            {
+              "problem": "In triangle PQR, angle P = 38°, p = 11 cm and q = 8 cm. Find angle Q, and say whether there is a second answer.",
+              "steps": [
+                "Turn the rule upside down: sin Q/8 = sin 38°/11.",
+                "sin Q = 8 × sin 38° ÷ 11 = 0.447754...",
+                "Q = sin⁻¹(0.447754...) = 26.5996...°, which is 26.6° to 1 decimal place.",
+                "Test the other angle with the same sine: 180° - 26.6° = 153.4°. Then 38° + 153.4° = 191.4°, more than 180°, so it cannot fit.",
+                "This agrees with the rule: the known angle P faces the longer given side (p = 11 is longer than q = 8), so there is one answer."
+              ],
+              "answer": "Q ≈ 26.6° (1 d.p.), and there is no second answer"
+            },
+            {
+              "problem": "In triangle ABC, angle A = 40°, a = 7 cm and b = 9 cm. Find the two possible values of angle B, and the angle C that goes with each.",
+              "steps": [
+                "sin B/9 = sin 40°/7, so sin B = 9 × sin 40° ÷ 7 = 0.826441...",
+                "The calculator gives B = 55.7348...°, which is 55.7°.",
+                "The other angle with this sine is 180° - 55.7348...° = 124.2651...°, which is 124.3°.",
+                "Test: 40° + 55.7° = 95.7° and 40° + 124.3° = 164.3° are both less than 180°, so both triangles exist. The known angle A faces the shorter side, a = 7, as the rule says.",
+                "For B = 55.7°: C = 180° - 40° - 55.7348...° = 84.2651...°, which is 84.3°. For B = 124.3°: C = 180° - 40° - 124.2651...° = 15.7348...°, which is 15.7°."
+              ],
+              "answer": "B ≈ 55.7° with C ≈ 84.3°, or B ≈ 124.3° with C ≈ 15.7° (1 d.p.)"
+            }
+          ],
+          "together": [
+            {
+              "question": "In triangle ABC, A = 50°, B = 60° and a = 10 cm. What is b to 3 significant figures?",
+              "options": [
+                "11.3 cm",
+                "8.85 cm",
+                "12.0 cm",
+                "8.66 cm"
+              ],
+              "answer": 0,
+              "explain": "b/sin 60° = 10/sin 50°, so b = 10 × sin 60° ÷ sin 50° = 11.3051... ≈ 11.3 cm. The value 8.85 cm turns the fraction upside down (10 × sin 50° ÷ sin 60°). Check: B is bigger than A, so b must be longer than 10."
+            },
+            {
+              "question": "The sine rule gives sin B = 0.6 in a triangle where A = 25° and the side opposite A is the shorter given side. What are the possible values of B, to 1 decimal place?",
+              "options": [
+                "36.9° or 143.1°",
+                "36.9° only",
+                "143.1° only",
+                "53.1° or 126.9°"
+              ],
+              "answer": 0,
+              "explain": "sin⁻¹(0.6) = 36.8698...° ≈ 36.9°, and 180° - 36.8698...° = 143.1301...° ≈ 143.1°. Test: 25° + 143.1° = 168.1°, less than 180°, so both fit. The pair 53.1° and 126.9° comes from cos⁻¹(0.6), the wrong inverse."
+            }
+          ],
+          "practice": [
+            {
+              "question": "In triangle ABC, which side is opposite angle B?",
+              "options": [
+                "b, the side AC",
+                "a, the side BC",
+                "c, the side AB"
+              ],
+              "answer": 0,
+              "explain": "The side opposite an angle is named with the same small letter, and it is the side that does not touch that corner. The side that does not touch B joins A and C, so it is b = AC."
+            },
+            {
+              "question": "Which of these is the sine rule?",
+              "options": [
+                "a/sin A = b/sin B = c/sin C",
+                "a/sin B = b/sin C = c/sin A",
+                "a sin A = b sin B = c sin C",
+                "a + b + c = sin A + sin B + sin C"
+              ],
+              "answer": 0,
+              "explain": "Each side is divided by the sine of the angle opposite it, the angle with the same letter, and all three give the same number. The other forms mix the letters or multiply instead of dividing."
+            },
+            {
+              "question": "In triangle ABC, A = 35° and B = 85°. What is angle C?",
+              "options": [
+                "60°",
+                "120°",
+                "50°",
+                "70°"
+              ],
+              "answer": 0,
+              "explain": "C = 180° - 35° - 85° = 60°. You often need the third angle first, so that you have a complete pair (a side and its opposite angle)."
+            },
+            {
+              "question": "In triangle PQR, P = 55°, Q = 75° and p = 9 cm. Which line gives q?",
+              "options": [
+                "q = 9 × sin 75° ÷ sin 55°",
+                "q = 9 × sin 55° ÷ sin 75°",
+                "q = 9 ÷ (sin 55° × sin 75°)",
+                "q = 9 × sin 50° ÷ sin 55°"
+              ],
+              "answer": 0,
+              "explain": "q/sin 75° = 9/sin 55°. Multiply both sides by sin 75° to get q = 9 × sin 75° ÷ sin 55°. Q is bigger than P, so q comes out longer than 9, which is a good check."
+            },
+            {
+              "question": "In triangle ABC, a = 12 cm, b = 9 cm and A = 80°. What is angle B to 1 decimal place?",
+              "options": [
+                "47.6°",
+                "42.4°",
+                "52.4°",
+                "0.7°"
+              ],
+              "answer": 0,
+              "explain": "sin B = 9 × sin 80° ÷ 12 = 0.738606..., so B = sin⁻¹(0.738606...) = 47.6127...° ≈ 47.6°. The other angle with that sine, 132.4°, is impossible, because 80° + 132.4° is more than 180°. The value 0.7 is only the sine, and 42.4° is 90° minus the answer."
+            },
+            {
+              "question": "In a triangle, which side is the longest?",
+              "options": [
+                "The side opposite the biggest angle",
+                "The side next to the biggest angle",
+                "The side opposite the smallest angle",
+                "It cannot be known from the angles"
+              ],
+              "answer": 0,
+              "explain": "In every triangle the longest side faces the biggest angle, and the shortest side faces the smallest angle. This is a quick check on every sine rule answer."
+            },
+            {
+              "question": "Which two angles between 0° and 180° have a sine of 0.5?",
+              "options": [
+                "30° and 150°",
+                "30° and 60°",
+                "60° and 120°",
+                "30° and 330°"
+              ],
+              "answer": 0,
+              "explain": "sin 30° = 0.5, and sin (180° - 30°) = sin 150° = 0.5 too. The angles 60° and 120° both have a sine of about 0.866, and 330° is bigger than 180°, so it cannot be an angle of a triangle."
+            },
+            {
+              "question": "Working out sin B, a child gets 1.25. What does this tell you?",
+              "options": [
+                "No triangle fits the given values",
+                "B is 90°, the largest angle possible",
+                "B is an obtuse angle, more than 90°",
+                "B is 1.25°, a very small angle"
+              ],
+              "answer": 0,
+              "explain": "The sine of an angle is never more than 1, so no angle has a sine of 1.25. The given side is too short to reach the third side, so the triangle cannot be drawn. Many calculators show an error for sin⁻¹(1.25)."
+            },
+            {
+              "question": "In triangle ABC, A = 70° and the sine rule gives sin B = 0.5. How many triangles fit?",
+              "options": [
+                "One, with B = 30°",
+                "Two, with B = 30° or 150°",
+                "One, with B = 150°",
+                "None"
+              ],
+              "answer": 0,
+              "explain": "The angles with sine 0.5 are 30° and 150°. But 70° + 150° = 220°, more than 180°, so only B = 30° fits, and then C = 80°."
+            }
+          ],
+          "remember": [
+            "Label a triangle with side a opposite angle A, b opposite B and c opposite C.",
+            "The sine rule: a/sin A = b/sin B = c/sin C; turn it upside down to find an angle.",
+            "Use it when you know a side and its opposite angle, and one more side or angle.",
+            "sin x = sin (180° - x), so an angle found from its sine may have a second, obtuse answer: test it.",
+            "The longest side faces the biggest angle: use this to check every answer.",
+            "Calculator in degrees; lengths to 3 significant figures and angles to 1 decimal place, rounded only at the end."
+          ],
+          "activity": {
+            "title": "Draw it, measure it, check it",
+            "materials": [
+              "plain paper",
+              "a ruler, a protractor and a pencil",
+              "a calculator set to degrees"
+            ],
+            "steps": [
+              "Draw a line AB 10 cm long. At A draw an angle of 40° going up, and at B draw an angle of 60° going up, so that the two lines meet at C.",
+              "Measure the sides AC and BC to the nearest millimetre and write them down.",
+              "Work out angle C, then use the sine rule to work out AC and BC. (Side b = AC is opposite B, and side a = BC is opposite A.)",
+              "Compare your measured and your worked-out lengths. They should agree to within about 1 or 2 millimetres.",
+              "Now draw the ambiguous case: draw a line from A at 30° to the base line, mark C on it 10 cm from A, and with a ruler find the two places on the base line that are exactly 6 cm from C. Measure angle B at each place."
+            ]
+          },
+          "tutor": {
+            "prepare": "A ruler, a protractor, plain paper and a calculator. Set the calculator to degrees and test it with sin 30° = 0.5. Read the five pages (10 minutes).",
+            "steps": [
+              "Ask the warm-up question. Read the hook and ask: why can we not use SOH CAH TOA in a triangle with no right angle?",
+              "Show: draw a triangle, label the corners A, B and C, then label each side with the small letter of the angle it faces.",
+              "Show: draw the height from C and write h = b sin A and h = a sin B. Ask: why are these equal? Then divide to reach the sine rule.",
+              "Do: work the page 3 example together, writing only the two pairs needed. Ask the child to check that the longer side faces the bigger angle.",
+              "Do: work the page 4 example, turning the rule upside down to find the angle.",
+              "Show: on the calculator, find sin 30° and sin 150°. Ask: what does this mean for an angle found with sin⁻¹? Then work the ambiguous example and test both answers.",
+              "Work through the examples and the together questions, then let the child do the practice alone."
+            ],
+            "mistakes": [
+              "Pairing a side with an angle that is not opposite it. Say each pair aloud: a with A, b with B.",
+              "Turning the fraction upside down by accident, so a longer side comes out shorter. Check with the biggest-angle rule.",
+              "Forgetting the second, obtuse answer when finding an angle, or keeping it when it does not fit.",
+              "Rounding B before using it to find C, so the last answer is slightly wrong.",
+              "Leaving the calculator in radians, so every sine comes out wrong. Test it first: sin 30° must give 0.5."
+            ],
+            "ifStuck": "Cover everything except the two pairs on the board: the known side with its angle, and the wanted side with its angle. Write them as two fractions with an equals sign between, then ask only: what do I multiply by to get the unknown alone?",
+            "stretch": "Show that for any triangle with a right angle at C, the sine rule gives a = c sin A, which is the chapter 10 rule sin A = opposite ÷ hypotenuse. (sin 90° = 1, so a/sin A = c/1.)"
+          }
+        },
+        {
+          "id": "ma-1517-c11-l2",
+          "title": "The cosine rule",
+          "minutes": 45,
+          "goal": "By the end you can use the cosine rule to find a side from two sides and the angle between them, find any angle from three sides, and choose between the sine rule and the cosine rule.",
+          "hook": "Two paths leave a gate: one runs 7 m along a fence, the other 10 m across a garden, and the angle between them is 50°. How far apart are their ends? The sine rule cannot help, because you do not know any side together with the angle opposite it. Builders, navigators and map makers often meet this problem, and the cosine rule solves it. It is Pythagoras' theorem with a correction for a triangle that has no right angle.",
+          "warmUp": {
+            "question": "A right-angled triangle has shorter sides 5 cm and 12 cm. How long is the hypotenuse?",
+            "options": [
+              "13 cm",
+              "17 cm",
+              "169 cm",
+              "7 cm"
+            ],
+            "answer": 0,
+            "explain": "By Pythagoras' theorem, the hypotenuse squared is 5^2 + 12^2 = 25 + 144 = 169, so the hypotenuse is √169 = 13 cm. The value 169 forgets the square root, and 17 just adds the two sides."
+          },
+          "pages": [
+            {
+              "heading": "Pythagoras with a correction",
+              "text": "The cosine rule says that in any triangle ABC, a^2 = b^2 + c^2 - 2bc cos A. Look at what it uses: the two sides b and c, the angle A between them (the included angle), and the third side a, which faces that angle. Now try A = 90°. Then cos 90° = 0, the last part disappears, and the rule becomes a^2 = b^2 + c^2, which is Pythagoras' theorem. So the cosine rule is Pythagoras' theorem with a correction, 2bc cos A, for a triangle with no right angle. When A is acute, cos A is positive, so a^2 is less than b^2 + c^2: the side facing a sharp angle is shorter. When A is obtuse, cos A is negative, so subtracting it adds, and a is longer. The rule can be written for any angle by changing the letters: b^2 = a^2 + c^2 - 2ac cos B, and c^2 = a^2 + b^2 - 2ab cos C.",
+              "board": [
+                "the cosine rule:   a^2 = b^2 + c^2 - 2bc cos A",
+                "b and c are the two sides that meet at A;  a is the side facing A",
+                "A = 90°:  cos 90° = 0  →  a^2 = b^2 + c^2  (Pythagoras)",
+                "A acute: cos A > 0, a shorter;      A obtuse: cos A < 0, a longer",
+                "other angles:  b^2 = a^2 + c^2 - 2ac cos B,     c^2 = a^2 + b^2 - 2ab cos C"
+              ],
+              "check": {
+                "question": "In the cosine rule a^2 = b^2 + c^2 - 2bc cos A, which angle is A?",
+                "options": [
+                  "The angle between sides b and c",
+                  "The angle between sides a and b",
+                  "Always the biggest angle of the triangle",
+                  "Always a right angle"
+                ],
+                "answer": 0,
+                "explain": "A is the included angle: the angle where the two sides b and c meet. The side a faces it. A can be any size; when it is 90° the rule becomes Pythagoras' theorem."
+              }
+            },
+            {
+              "heading": "Where the rule comes from",
+              "text": "Here is the idea of the proof, for a triangle whose angles are all acute. Put A at the left end of side AB, which has length c. From C, draw the height h straight down to AB, meeting it at a point D. Let AD = x, so DB = c - x. In the left right-angled triangle ADC, the hypotenuse is b, so x = b cos A, and by Pythagoras h^2 = b^2 - x^2. In the right triangle DBC, Pythagoras gives a^2 = h^2 + (c - x)^2. Expand the bracket: (c - x)^2 = c^2 - 2cx + x^2. So a^2 = b^2 - x^2 + c^2 - 2cx + x^2 = b^2 + c^2 - 2cx. The x^2 parts cancel. Finally put x = b cos A: a^2 = b^2 + c^2 - 2bc cos A. Every step uses only Pythagoras and chapter 10's cosine, which is why the rule is safe to trust.",
+              "board": [
+                "height h from C to D on AB;   AD = x,   DB = c - x",
+                "left triangle:   x = b cos A,     h^2 = b^2 - x^2",
+                "right triangle:   a^2 = h^2 + (c - x)^2 = h^2 + c^2 - 2cx + x^2",
+                "a^2 = b^2 - x^2 + c^2 - 2cx + x^2 = b^2 + c^2 - 2cx",
+                "put x = b cos A:   a^2 = b^2 + c^2 - 2bc cos A"
+              ],
+              "check": {
+                "question": "In the proof, why does x equal b cos A?",
+                "options": [
+                  "In triangle ADC, x is the side adjacent to A and b is the hypotenuse",
+                  "In triangle ADC, x is the side opposite A and b is the hypotenuse",
+                  "x is half of side c, because D is the midpoint of AB",
+                  "x is the height of the triangle, drawn down from C"
+                ],
+                "answer": 0,
+                "explain": "In the right-angled triangle ADC, b = AC is the hypotenuse and x = AD is next to angle A. So cos A = x ÷ b, and multiplying by b gives x = b cos A."
+              }
+            },
+            {
+              "heading": "Finding a side",
+              "text": "Use the cosine rule to find a side when you know two sides and the included angle. Take the hook: b = 7 m, c = 10 m and A = 50°. Write a^2 = 7^2 + 10^2 - 2 × 7 × 10 × cos 50°. Work it in order. The squares: 49 + 100 = 149. The correction: 2 × 7 × 10 = 140, and 140 × cos 50° = 89.9902... Subtract: a^2 = 149 - 89.9902... = 59.0097... Then take the square root: a = 7.6817... m, which is 7.68 m to 3 significant figures. The most common slip is to work out 149 - 140 first and then multiply by cos 50°. That breaks the order of operations: the multiplication 140 × cos 50° must be done before the subtraction. On many calculators you can type the whole line in one go, and the calculator follows the right order; work it a second way in parts to check.",
+              "board": [
+                "know two sides and the included angle → find the third side",
+                "b = 7,   c = 10,   A = 50°",
+                "a^2 = 7^2 + 10^2 - 2 × 7 × 10 × cos 50°",
+                "     = 149 - 140 × cos 50° = 149 - 89.9902... = 59.0097...",
+                "a = √59.0097... = 7.6817... ≈ 7.68 m (3 s.f.)",
+                "not (149 - 140) × cos 50°: multiply before you subtract"
+              ],
+              "check": {
+                "question": "In a^2 = 149 - 140 × cos 50°, what should you work out first?",
+                "options": [
+                  "140 × cos 50°",
+                  "149 - 140",
+                  "√149",
+                  "149 × cos 50°"
+                ],
+                "answer": 0,
+                "explain": "Multiplication comes before subtraction, so 140 × cos 50° = 89.99... comes first. Then 149 - 89.99... = 59.01..., and the square root is about 7.68. Working out 149 - 140 first gives a wrong answer."
+              }
+            },
+            {
+              "heading": "Finding an angle",
+              "text": "When you know all three sides, rearrange the cosine rule to find an angle: cos A = (b^2 + c^2 - a^2) ÷ 2bc. The side on the minus is the one facing the angle you want. For example, a triangle has sides a = 8 cm, b = 5 cm and c = 7 cm. Find A, the angle facing the 8 cm side. cos A = (25 + 49 - 64) ÷ (2 × 5 × 7) = 10 ÷ 70 = 0.142857... So A = cos⁻¹(0.142857...) = 81.7867...°, which is 81.8° to 1 decimal place. For the angle B facing the 5 cm side, cos B = (64 + 49 - 25) ÷ (2 × 8 × 7) = 88 ÷ 112 = 0.785714..., so B = 38.2132...°, 38.2°. Then C = 180° - 81.7867...° - 38.2132...° = 60.0°. Here is the good news: cos⁻¹ gives the right angle even when it is obtuse. For sides 4, 6 and 9 cm, the angle facing 9 has cos = (16 + 36 - 81) ÷ 48 = -0.604166..., and cos⁻¹ gives 127.1689...°, 127.2°. A negative cosine means an obtuse angle, and there is no ambiguous case.",
+              "board": [
+                "know three sides → find an angle:   cos A = (b^2 + c^2 - a^2) ÷ 2bc",
+                "a = 8,  b = 5,  c = 7:   cos A = (25 + 49 - 64) ÷ 70 = 10 ÷ 70 = 0.142857...",
+                "A = cos⁻¹(0.142857...) = 81.7867...° ≈ 81.8° (1 d.p.)",
+                "sides 4, 6, 9: cos = (16 + 36 - 81) ÷ 48 = -0.604166...  →  127.1689...° ≈ 127.2°",
+                "cosine negative → angle obtuse;  cos⁻¹ gives one answer, no ambiguous case"
+              ],
+              "check": {
+                "question": "Working out an angle with the cosine rule, you get cos C = -0.3. What do you know about C?",
+                "options": [
+                  "C is obtuse",
+                  "C is acute",
+                  "No triangle fits",
+                  "C has two possible values"
+                ],
+                "answer": 0,
+                "explain": "Between 0° and 180°, the cosine is negative only for obtuse angles. cos⁻¹(-0.3) = 107.4576...°, about 107.5°, one answer only. Unlike the sine, the cosine never gives two angles of a triangle."
+              }
+            },
+            {
+              "heading": "Which rule? And bearings",
+              "text": "Before you start, look at what you know. If you know a side and the angle opposite it, plus one more side or angle, use the sine rule. If you know two sides and the angle between them, or all three sides, there is no complete pair, so use the cosine rule. Many problems need both: the cosine rule first to make a complete pair, then the sine rule. Navigators give directions as bearings. A bearing is an angle measured clockwise from north, written with three figures: north is 000°, east is 090°, south is 180° and west is 270°. A direction halfway between north and east is 045°. To use bearings in a triangle, draw a north line at every point where the direction changes, and use angles on a straight line and parallel north lines to find the angle inside the triangle. The worked examples show this step by step.",
+              "board": [
+                "know a side and its opposite angle (+ one more) → sine rule",
+                "know two sides and the included angle, or three sides → cosine rule",
+                "often: cosine rule first, then the sine rule",
+                "bearing: clockwise from north, three figures",
+                "north 000°    east 090°    south 180°    west 270°    north-east 045°",
+                "draw a north line at every turning point"
+              ],
+              "check": {
+                "question": "You know all three sides of a triangle and want an angle. Which rule do you use?",
+                "options": [
+                  "The cosine rule",
+                  "The sine rule",
+                  "SOH CAH TOA",
+                  "Pythagoras' theorem only"
+                ],
+                "answer": 0,
+                "explain": "With three sides you know no angle, so there is no complete side-and-angle pair for the sine rule. The cosine rule, rearranged, gives cos A = (b^2 + c^2 - a^2) ÷ 2bc. SOH CAH TOA and Pythagoras need a right angle."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Two sides of a triangle are 6 cm and 9 cm, and the angle between them is 120°. Find the third side.",
+              "steps": [
+                "Two sides and the included angle: use the cosine rule.",
+                "a^2 = 6^2 + 9^2 - 2 × 6 × 9 × cos 120° = 36 + 81 - 108 × cos 120°.",
+                "cos 120° = -0.5, so 108 × cos 120° = -54, and subtracting -54 adds 54.",
+                "a^2 = 117 + 54 = 171, so a = √171 = 13.0766... cm.",
+                "Check: the angle is obtuse, so the third side should be longer than either given side, and 13.1 is longer than 9."
+              ],
+              "answer": "13.1 cm (3 s.f.)"
+            },
+            {
+              "problem": "A triangle has sides 7 cm, 8 cm and 12 cm. Find its largest angle.",
+              "steps": [
+                "The largest angle faces the longest side, 12 cm. Put that side on the minus.",
+                "cos θ = (7^2 + 8^2 - 12^2) ÷ (2 × 7 × 8) = (49 + 64 - 144) ÷ 112 = -31 ÷ 112.",
+                "-31 ÷ 112 = -0.276785..., negative, so the angle is obtuse.",
+                "θ = cos⁻¹(-0.276785...) = 106.0684...°.",
+                "Check: 106.1° is less than 180°, and it is bigger than 90° as the negative cosine said."
+              ],
+              "answer": "106.1° (1 d.p.)"
+            },
+            {
+              "problem": "A boat sails 12 km from a harbour A on a bearing of 050° to a buoy B. It then turns and sails 9 km on a bearing of 130° to a rock C. How far is C from the harbour, and what is the bearing of C from A?",
+              "steps": [
+                "At B, draw a north line. The direction back to A is 050° + 180° = 230°, and the new direction is 130°. The angle ABC between them is 230° - 130° = 100°.",
+                "Two sides and the included angle: AC^2 = 12^2 + 9^2 - 2 × 12 × 9 × cos 100° = 225 - 216 × cos 100°.",
+                "cos 100° = -0.173648..., so 216 × cos 100° = -37.5080..., and AC^2 = 225 + 37.5080... = 262.5080...",
+                "AC = √262.5080... = 16.2020... km, which is 16.2 km.",
+                "Now there is a complete pair (AC with the 100° angle), so use the sine rule for the angle at A: sin A = 9 × sin 100° ÷ 16.2020... = 0.547044..., so A = 33.1644...°. Only the acute value fits, because B is already obtuse.",
+                "C is clockwise from the line AB, so its bearing from A is 050° + 33.1644...° = 083.1644...°, which is 083.2°."
+              ],
+              "answer": "About 16.2 km (3 s.f.), on a bearing of 083.2° (1 d.p.)"
+            }
+          ],
+          "together": [
+            {
+              "question": "Two sides of a triangle are 8 cm and 11 cm, with an angle of 40° between them. What is the third side, to 3 significant figures?",
+              "options": [
+                "7.08 cm",
+                "13.6 cm",
+                "50.2 cm",
+                "3.55 cm"
+              ],
+              "answer": 0,
+              "explain": "a^2 = 64 + 121 - 176 × cos 40° = 185 - 134.82... = 50.17..., so a = √50.17... = 7.0835... ≈ 7.08 cm. The value 50.2 forgets the square root, and 13.6 cm is Pythagoras alone, as if the angle were 90°."
+            },
+            {
+              "question": "In triangle ABC you know angle A, angle B and side c. Which rule do you use first to find side a?",
+              "options": [
+                "Find angle C from 180°, then use the sine rule",
+                "Use the cosine rule straight away, with side c and angle A",
+                "Use Pythagoras' theorem, with side c as the hypotenuse",
+                "No rule works, because only one side is known"
+              ],
+              "answer": 0,
+              "explain": "C = 180° - A - B, and then c with C is a complete pair, so a/sin A = c/sin C gives a. The cosine rule needs two sides, and Pythagoras needs a right angle."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What does the cosine rule become when angle A is 90°?",
+              "options": [
+                "Pythagoras' theorem, a^2 = b^2 + c^2",
+                "The sine rule",
+                "a = b + c",
+                "a^2 = b^2 - c^2"
+              ],
+              "answer": 0,
+              "explain": "cos 90° = 0, so the part 2bc cos A is 0, and a^2 = b^2 + c^2 is left. That is Pythagoras' theorem, with a as the hypotenuse."
+            },
+            {
+              "question": "A triangle has b = 5 cm, c = 8 cm and A = 60°. What is a?",
+              "options": [
+                "7 cm",
+                "9.43 cm",
+                "49 cm",
+                "13 cm"
+              ],
+              "answer": 0,
+              "explain": "cos 60° = 0.5, so a^2 = 25 + 64 - 2 × 5 × 8 × 0.5 = 89 - 40 = 49, and a = √49 = 7 cm exactly. The value 9.43 cm is √89, Pythagoras as if the angle were 90°, and 49 forgets the square root."
+            },
+            {
+              "question": "Which line is the cosine rule rearranged to find angle A?",
+              "options": [
+                "cos A = (b^2 + c^2 - a^2) ÷ 2bc",
+                "cos A = (a^2 + b^2 - c^2) ÷ 2ab",
+                "cos A = (b^2 + c^2 + a^2) ÷ 2bc",
+                "cos A = 2bc ÷ (b^2 + c^2 - a^2)"
+              ],
+              "answer": 0,
+              "explain": "Start from a^2 = b^2 + c^2 - 2bc cos A. Add 2bc cos A and take a^2 from both sides: 2bc cos A = b^2 + c^2 - a^2. Divide by 2bc. The side facing A, side a, is the one with the minus sign."
+            },
+            {
+              "question": "A triangle has sides 6 cm, 7 cm and 9 cm. What is its largest angle, to 1 decimal place?",
+              "options": [
+                "87.3°",
+                "92.7°",
+                "41.8°",
+                "2.7°"
+              ],
+              "answer": 0,
+              "explain": "The largest angle faces the 9 cm side: cos θ = (36 + 49 - 81) ÷ (2 × 6 × 7) = 4 ÷ 84 = 0.047619..., so θ = 87.2705...° ≈ 87.3°. It is just under 90°, because 6^2 + 7^2 = 85 is just more than 9^2 = 81."
+            },
+            {
+              "question": "The cosine rule gives cos A = -0.5. What is angle A?",
+              "options": [
+                "120°",
+                "60°",
+                "-60°",
+                "60° or 120°"
+              ],
+              "answer": 0,
+              "explain": "cos⁻¹(-0.5) = 120°. A negative cosine means an obtuse angle, and cos⁻¹ gives the one angle between 0° and 180°, so there is no second value. cos 60° = +0.5, not -0.5."
+            },
+            {
+              "question": "You know two angles of a triangle and one side. Which rule do you use?",
+              "options": [
+                "The sine rule, after finding the third angle if you need it",
+                "The cosine rule, after finding the third angle if you need it",
+                "Pythagoras' theorem, after finding the third angle",
+                "The area rule ½ab sin C, with the angles you know"
+              ],
+              "answer": 0,
+              "explain": "With two angles you can always find the third, so the known side has its opposite angle: a complete pair. The sine rule then gives the other sides. The cosine rule needs at least two sides."
+            },
+            {
+              "question": "Gita works out a^2 = 149 - 140 × cos 50° as (149 - 140) × cos 50°. Why is this wrong?",
+              "options": [
+                "She subtracted before multiplying",
+                "She should have added 140",
+                "cos 50° cannot be used in a triangle",
+                "She should have squared cos 50°"
+              ],
+              "answer": 0,
+              "explain": "Multiplication comes before subtraction, so 140 × cos 50° = 89.99... must be worked first. The right value is a^2 = 59.01..., a ≈ 7.68. Her way gives 9 × cos 50° = 5.79, and a ≈ 2.41, far too short."
+            },
+            {
+              "question": "What is the bearing of due west?",
+              "options": [
+                "270°",
+                "090°",
+                "180°",
+                "360°"
+              ],
+              "answer": 0,
+              "explain": "A bearing is measured clockwise from north: east is 090°, south is 180° and west is three quarters of a turn, 270°."
+            },
+            {
+              "question": "A walker goes 5 km on a bearing of 000° (north), then 5 km on a bearing of 090° (east). On what bearing must she walk to go straight back to the start?",
+              "options": [
+                "225°",
+                "045°",
+                "180°",
+                "270°"
+              ],
+              "answer": 0,
+              "explain": "She ends 5 km north and 5 km east of the start, so the start is 5 km south and 5 km west of her: exactly south-west. That is halfway between 180° and 270°, so 225°. The bearing 045° is the direction from the start to her, the opposite way."
+            }
+          ],
+          "remember": [
+            "The cosine rule: a^2 = b^2 + c^2 - 2bc cos A, where A is the angle between b and c.",
+            "When A = 90°, it becomes Pythagoras' theorem.",
+            "For an angle from three sides: cos A = (b^2 + c^2 - a^2) ÷ 2bc.",
+            "A negative cosine means an obtuse angle; cos⁻¹ gives it directly, with no second answer.",
+            "A complete side-and-angle pair → sine rule; two sides and the included angle, or three sides → cosine rule.",
+            "A bearing is measured clockwise from north, with three figures: east 090°, south 180°, west 270°."
+          ],
+          "activity": {
+            "title": "Check the cosine rule on the floor",
+            "materials": [
+              "a ball of string about 3 m long",
+              "three books to hold the corners",
+              "a tape measure or a metre ruler",
+              "a large protractor, or one drawn on card",
+              "a calculator set to degrees, paper and a pencil"
+            ],
+            "steps": [
+              "Clear a space on the floor indoors. Put one book down for corner A.",
+              "Lay the string from A in a straight line for 1.5 m and put the second book at its end, B.",
+              "Choose an angle at A, such as 50°. Use the protractor at A to lay a second straight line of string 1.2 m long at that angle, and put the third book at its end, C.",
+              "Use the cosine rule to work out the distance BC before you measure it.",
+              "Now measure BC with the tape measure. Compare the two: how close are they? Try again with an angle of 110° at A and see how much longer BC becomes."
+            ],
+            "safety": "Work indoors on a clear floor, and tidy the string away afterwards so that nobody trips over it. Keep the string away from young children's necks."
+          },
+          "tutor": {
+            "prepare": "A calculator set to degrees, a ruler and paper; for the activity, about 3 m of string, three books, a tape measure and a protractor. Read the five pages (10 minutes).",
+            "steps": [
+              "Ask the warm-up question. Read the hook and ask: why can the sine rule not find the distance between the ends of the two paths?",
+              "Show: write the cosine rule and cover the part 2bc cos A with your hand. Ask: what is left, and when is that true? (Pythagoras, when A = 90°.)",
+              "Show: walk through the proof on page 2 with a sketch, one line at a time. Ask the child to say why the x^2 parts cancel.",
+              "Do: work the page 3 example together, first in parts and then in one line on the calculator, and compare.",
+              "Do: work the page 4 example, then the 4, 6, 9 triangle. Ask: what does the negative cosine tell you?",
+              "Show: draw a compass rose and mark north 000°, east 090°, south 180° and west 270°. Then draw the boat problem with a north line at B.",
+              "Do: the floor activity. Ask the child to predict BC with the rule before measuring.",
+              "Work through the examples and the together questions, then let the child do the practice alone."
+            ],
+            "mistakes": [
+              "Working (b^2 + c^2 - 2bc) × cos A instead of multiplying first. Work it in parts to check.",
+              "Using the sine rule with no complete pair. Look for a side with its opposite angle first.",
+              "Putting the wrong side on the minus when finding an angle: it must be the side facing the angle.",
+              "Forgetting that subtracting a negative number adds, when the angle is obtuse.",
+              "Measuring a bearing anticlockwise, or from the wrong point. Draw the north line at the point you measure from."
+            ],
+            "ifStuck": "Write the three sides and three angles in a little table with a tick for each one you know. If a side and the angle opposite it are both ticked, use the sine rule; if not, use the cosine rule.",
+            "stretch": "Show that if a^2 is bigger than b^2 + c^2, then angle A must be obtuse. (From the rule, 2bc cos A = b^2 + c^2 - a^2 is negative, so cos A is negative.)"
+          }
+        },
+        {
+          "id": "ma-1517-c11-l3",
+          "title": "Area of any triangle",
+          "minutes": 45,
+          "goal": "By the end you can find the area of any triangle from two sides and the angle between them with ½ab sin C, work backwards from an area to a side or an angle, and use the rule with the sine and cosine rules.",
+          "hook": "A farmer wants to know the area of a three-sided field to buy the right amount of seed. Measuring the height of the field, at right angles to one side, means walking across crops. It is much easier to measure two edges and the angle between them at one corner. This lesson gives a rule for the area from just those three measurements.",
+          "warmUp": {
+            "question": "A triangle has a base of 10 cm and a height of 6 cm. What is its area?",
+            "options": [
+              "30 cm²",
+              "60 cm²",
+              "16 cm²",
+              "15 cm²"
+            ],
+            "answer": 0,
+            "explain": "The area of a triangle is half the base times the height: ½ × 10 × 6 = 30 cm². The value 60 cm² forgets the half; it is the area of the rectangle around the triangle."
+          },
+          "pages": [
+            {
+              "heading": "From half base × height to ½ab sin C",
+              "text": "You know that the area of a triangle is ½ × base × height, where the height is measured at right angles to the base. Often we do not know the height, but we do know two sides and the angle between them. Take triangle ABC, use side a = BC as the base, and draw the height h from A down to BC. This makes a right-angled triangle with hypotenuse b = AC and the angle C at its corner, so h = b sin C, as in chapter 10. Put this into the area: area = ½ × a × h = ½ × a × b sin C. So area = ½ab sin C. In words: half of one side, times another side, times the sine of the angle between them. The angle must be the included angle, the one where the two sides meet. With other letters it reads ½bc sin A or ½ac sin B: always two sides and the angle they make.",
+              "board": [
+                "area = ½ × base × height",
+                "base a = BC,   height h from A:   h = b sin C",
+                "area = ½ × a × b sin C",
+                "area = ½ab sin C       (also ½bc sin A,   ½ac sin B)",
+                "two sides and the angle BETWEEN them"
+              ],
+              "check": {
+                "question": "To use area = ½ab sin C, which angle do you need?",
+                "options": [
+                  "The angle between sides a and b",
+                  "The angle opposite side a",
+                  "Any angle of the triangle",
+                  "The largest angle of the triangle"
+                ],
+                "answer": 0,
+                "explain": "C is the angle where sides a and b meet, the included angle. In the proof, the height came from b sin C, which needs that angle. Another angle would need another pair of sides."
+              }
+            },
+            {
+              "heading": "Using the rule",
+              "text": "Here is the rule in use. A triangle has sides 7 cm and 9 cm with an angle of 50° between them. Area = ½ × 7 × 9 × sin 50° = 31.5 × 0.766044... = 24.1304... cm², which is 24.1 cm² to 3 significant figures. Work it a second way to check: the height from the end of the 9 cm side onto the 7 cm side is 9 × sin 50° = 6.8944... cm, and ½ × 7 × 6.8944... = 24.1304..., the same. Area is measured in square units, here square centimetres, written cm². If the sides are in metres, the area is in square metres, m². Do not forget the ½: without it you get 48.26..., the area of a parallelogram made of two copies of the triangle. Check too that the calculator is in degrees, because a calculator in radians gives a very different sine.",
+              "board": [
+                "sides 7 cm and 9 cm, angle between them 50°",
+                "area = ½ × 7 × 9 × sin 50° = 31.5 × 0.766044... = 24.1304...",
+                "≈ 24.1 cm² (3 s.f.)",
+                "check: height = 9 sin 50° = 6.8944...;  ½ × 7 × 6.8944... = 24.1304... ✓",
+                "forgetting the ½ gives 48.26..., a parallelogram"
+              ],
+              "check": {
+                "question": "A triangle has sides 6 cm and 10 cm with an angle of 30° between them. What is its area?",
+                "options": [
+                  "15 cm²",
+                  "30 cm²",
+                  "26.0 cm²",
+                  "7.5 cm²"
+                ],
+                "answer": 0,
+                "explain": "sin 30° = 0.5, so the area is ½ × 6 × 10 × 0.5 = 15 cm². The value 30 cm² forgets the ½, and 26.0 cm² uses cos 30° instead of sin 30°."
+              }
+            },
+            {
+              "heading": "Obtuse angles",
+              "text": "The rule works for an obtuse included angle too. A triangle has sides 12 cm and 15 cm with an angle of 130° between them. Area = ½ × 12 × 15 × sin 130° = 90 × 0.766044... = 68.9439... cm², which is 68.9 cm² to 3 significant figures. Notice that sin 130° = sin 50°, because sin x = sin (180° - x), as you saw in lesson 1. So a triangle with sides 12 and 15 and an angle of 50° between them has exactly the same area as one with an angle of 130°. You can see why. Picture the 12 cm side lying flat, and the 15 cm side leaning out from one end. Leaning at 50° or at 130°, the far end of the 15 cm side is the same height above the base line, so the height of the triangle, and its area, are the same. The biggest possible area comes at 90°, because sin 90° = 1 is the largest value a sine can take.",
+              "board": [
+                "sides 12 cm and 15 cm, angle 130°",
+                "area = ½ × 12 × 15 × sin 130° = 90 × 0.766044... = 68.9439... ≈ 68.9 cm² (3 s.f.)",
+                "sin 130° = sin 50°:  the same height, the same area",
+                "largest area when the angle is 90°  (sin 90° = 1)"
+              ],
+              "check": {
+                "question": "Two triangles have sides 8 cm and 5 cm. One has an angle of 40° between them, the other 140°. Which has the bigger area?",
+                "options": [
+                  "They have the same area",
+                  "The one with the 140° angle",
+                  "The one with the 40° angle",
+                  "It cannot be known without measuring"
+                ],
+                "answer": 0,
+                "explain": "sin 140° = sin (180° - 140°) = sin 40°, so ½ × 8 × 5 × sin 40° and ½ × 8 × 5 × sin 140° are equal. Both are about 12.9 cm²."
+              }
+            },
+            {
+              "heading": "Working backwards from an area",
+              "text": "If you know the area, you can work backwards to a side or an angle. Write the rule with what you know, then solve the equation. To find a side: a triangle has area 40 cm², one side 10 cm and an angle of 30° between that side and an unknown side a. Then 40 = ½ × a × 10 × sin 30° = 2.5a, so a = 40 ÷ 2.5 = 16 cm. To find an angle: a triangle has area 30 cm² and two sides of 8 cm and 10 cm. Then 30 = ½ × 8 × 10 × sin C = 40 sin C, so sin C = 30 ÷ 40 = 0.75. The calculator gives C = sin⁻¹(0.75) = 48.5903...°, which is 48.6°. But, as in lesson 1, 180° - 48.5903...° = 131.4096...° has the same sine. Both angles make a real triangle with these sides, so both are answers unless the question says the angle is acute or obtuse.",
+              "board": [
+                "find a side:   40 = ½ × a × 10 × sin 30° = 2.5a   →   a = 16 cm",
+                "find an angle:   30 = ½ × 8 × 10 × sin C = 40 sin C",
+                "sin C = 0.75   →   C = 48.5903...° ≈ 48.6°",
+                "or C = 180° - 48.5903...° = 131.4096...° ≈ 131.4°",
+                "two answers unless the question says acute or obtuse"
+              ],
+              "check": {
+                "question": "A triangle has area 24 cm², with sides 6 cm and 8 cm. What is the angle between those sides?",
+                "options": [
+                  "90°",
+                  "30°",
+                  "60°",
+                  "45°"
+                ],
+                "answer": 0,
+                "explain": "24 = ½ × 6 × 8 × sin C = 24 sin C, so sin C = 1 and C = 90°. This time there is only one answer, because 180° - 90° is 90° again. The triangle is right-angled."
+              }
+            },
+            {
+              "heading": "Putting the rules together",
+              "text": "Many problems need two rules. If you know three sides, first use the cosine rule to find one angle, then use ½ab sin C with the two sides that make that angle. For example, a triangle has sides 9 cm, 10 cm and 11 cm. The angle C facing the 11 cm side has cos C = (81 + 100 - 121) ÷ (2 × 9 × 10) = 60 ÷ 180 = 0.3333..., so C = 70.5287...°. The two sides that make C are 9 and 10, so the area is ½ × 9 × 10 × sin 70.5287...° = 42.4264... cm², 42.4 cm² to 3 significant figures. Keep the full angle in the calculator for the second step. Shapes with more sides can be cut into triangles. A regular hexagon with sides of 6 cm cuts into 6 equal triangles that meet at its centre, each with two 6 cm sides and an angle of 360° ÷ 6 = 60° between them; the worked examples finish this one.",
+              "board": [
+                "three sides → cosine rule for an angle → ½ab sin C",
+                "sides 9, 10, 11:   cos C = (81 + 100 - 121) ÷ 180 = 0.3333...   →   C = 70.5287...°",
+                "area = ½ × 9 × 10 × sin 70.5287...° = 42.4264... ≈ 42.4 cm² (3 s.f.)",
+                "keep the full angle for the second step",
+                "bigger shapes: cut them into triangles"
+              ],
+              "check": {
+                "question": "You know the three sides of a triangle and want its area. What do you do first?",
+                "options": [
+                  "Find one angle with the cosine rule",
+                  "Find one angle with the sine rule",
+                  "Multiply the three sides together",
+                  "Use SOH CAH TOA on the longest side"
+                ],
+                "answer": 0,
+                "explain": "The area rule needs two sides and the angle between them. With three sides and no angle, the cosine rule gives the angle. The sine rule cannot start, because there is no complete side-and-angle pair."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A triangle has sides 8 cm and 11 cm with an angle of 35° between them. Find its area.",
+              "steps": [
+                "Two sides and the included angle: use area = ½ab sin C.",
+                "Area = ½ × 8 × 11 × sin 35° = 44 × sin 35°.",
+                "sin 35° = 0.573576..., so the area is 44 × 0.573576... = 25.2373... cm².",
+                "Check the other way: the height onto the 8 cm side is 11 × sin 35° = 6.3093..., and ½ × 8 × 6.3093... = 25.2373..., the same."
+              ],
+              "answer": "25.2 cm² (3 s.f.)"
+            },
+            {
+              "problem": "Find the area of a regular hexagon with sides of 6 cm.",
+              "steps": [
+                "Join each corner to the centre. This cuts the hexagon into 6 equal triangles.",
+                "The angles at the centre make a full turn, so each is 360° ÷ 6 = 60°. In a regular hexagon the lines from the centre to the corners are as long as the sides, 6 cm.",
+                "Area of one triangle = ½ × 6 × 6 × sin 60° = 18 × 0.866025... = 15.5884... cm².",
+                "Area of the hexagon = 6 × 15.5884... = 93.5307... cm².",
+                "Check: each triangle is equilateral, so the exact area is 6 × 9√3 = 54√3, and 54 × 1.73205... = 93.53..., the same."
+              ],
+              "answer": "93.5 cm² (3 s.f.)"
+            },
+            {
+              "problem": "A triangular flower bed has area 30 m² and two edges of 8 m and 10 m. Find the possible angles between those two edges.",
+              "steps": [
+                "Write the rule: 30 = ½ × 8 × 10 × sin C = 40 sin C.",
+                "So sin C = 30 ÷ 40 = 0.75.",
+                "The calculator gives C = sin⁻¹(0.75) = 48.5903...°, which is 48.6°.",
+                "The angle 180° - 48.5903...° = 131.4096...° has the same sine, so it gives the same area.",
+                "Both make a triangle with these two edges, so both are possible."
+              ],
+              "answer": "48.6° or 131.4° (1 d.p.)"
+            }
+          ],
+          "together": [
+            {
+              "question": "A triangle has sides 12 cm and 7 cm with an angle of 28° between them. What is its area, to 3 significant figures?",
+              "options": [
+                "19.7 cm²",
+                "39.4 cm²",
+                "37.1 cm²",
+                "42.0 cm²"
+              ],
+              "answer": 0,
+              "explain": "Area = ½ × 12 × 7 × sin 28° = 42 × 0.469471... = 19.7178... ≈ 19.7 cm². The value 39.4 cm² forgets the ½, 37.1 cm² uses cos 28°, and 42.0 cm² leaves out the sine."
+            },
+            {
+              "question": "A triangle has sides 5 cm, 7 cm and 8 cm. The angle between the 5 cm and 8 cm sides is exactly 60°. What is the area, to 3 significant figures?",
+              "options": [
+                "17.3 cm²",
+                "15.2 cm²",
+                "34.6 cm²",
+                "20.0 cm²"
+              ],
+              "answer": 0,
+              "explain": "Use the two sides that make the 60° angle: ½ × 5 × 8 × sin 60° = 20 × 0.866025... = 17.3205... ≈ 17.3 cm². The value 15.2 cm² uses the 5 and 7 sides, which do not make that angle, and 34.6 cm² forgets the ½."
+            }
+          ],
+          "practice": [
+            {
+              "question": "Which of these is the rule for the area of any triangle?",
+              "options": [
+                "½ab sin C",
+                "ab sin C",
+                "½ab cos C",
+                "½abc"
+              ],
+              "answer": 0,
+              "explain": "Area = ½ab sin C, where C is the angle between sides a and b. It comes from ½ × base × height with the height b sin C."
+            },
+            {
+              "question": "A triangle has sides 5 cm and 9 cm with an angle of 70° between them. What is its area, to 3 significant figures?",
+              "options": [
+                "21.1 cm²",
+                "42.3 cm²",
+                "7.70 cm²",
+                "22.5 cm²"
+              ],
+              "answer": 0,
+              "explain": "½ × 5 × 9 × sin 70° = 22.5 × 0.939692... = 21.1430... ≈ 21.1 cm². The value 42.3 cm² forgets the ½, 7.70 cm² uses cos 70°, and 22.5 cm² leaves out the sine."
+            },
+            {
+              "question": "A triangle has sides 4 cm and 4 cm with a right angle between them. What is its area?",
+              "options": [
+                "8 cm²",
+                "16 cm²",
+                "4 cm²",
+                "6.93 cm²"
+              ],
+              "answer": 0,
+              "explain": "sin 90° = 1, so the area is ½ × 4 × 4 × 1 = 8 cm², the same as ½ × base × height for a right-angled triangle. The value 16 cm² forgets the ½."
+            },
+            {
+              "question": "A triangle has sides 10 cm and 12 cm with an angle of 150° between them. What is its area?",
+              "options": [
+                "30 cm²",
+                "60 cm²",
+                "52.0 cm²",
+                "-52.0 cm²"
+              ],
+              "answer": 0,
+              "explain": "sin 150° = sin 30° = 0.5, so the area is ½ × 10 × 12 × 0.5 = 30 cm². The value 52.0 cm² comes from cos 30°, and -52.0 cm² from cos 150°; an area can never be negative."
+            },
+            {
+              "question": "What is the area of an equilateral triangle with sides of 10 cm, to 3 significant figures?",
+              "options": [
+                "43.3 cm²",
+                "50.0 cm²",
+                "86.6 cm²",
+                "25.0 cm²"
+              ],
+              "answer": 0,
+              "explain": "Every angle of an equilateral triangle is 60°, so the area is ½ × 10 × 10 × sin 60° = 50 × 0.866025... = 43.3012... ≈ 43.3 cm². The value 86.6 cm² forgets the ½, and 25.0 cm² uses cos 60°."
+            },
+            {
+              "question": "A triangle has area 45 cm², one side 10 cm and an angle of 30° between that side and side a. How long is side a?",
+              "options": [
+                "18 cm",
+                "9 cm",
+                "4.5 cm",
+                "2.5 cm"
+              ],
+              "answer": 0,
+              "explain": "45 = ½ × a × 10 × sin 30° = 2.5a, so a = 45 ÷ 2.5 = 18 cm. Check: ½ × 18 × 10 × 0.5 = 45 ✓. The value 9 cm leaves out the ½ or the sine (each is 0.5 here), 4.5 cm only divides by 10, and 2.5 is the number in front of a."
+            },
+            {
+              "question": "A triangle has area 20 cm² and two sides of 8 cm and 10 cm. Which angles could be between them?",
+              "options": [
+                "30° or 150°",
+                "30° only",
+                "60° or 120°",
+                "90° only"
+              ],
+              "answer": 0,
+              "explain": "20 = ½ × 8 × 10 × sin C = 40 sin C, so sin C = 0.5. Both 30° and 150° have a sine of 0.5, and both make a triangle with these sides, so both are possible."
+            },
+            {
+              "question": "Why do a 50° angle and a 130° angle between the same two sides give the same area?",
+              "options": [
+                "sin 130° = sin 50°, so the height is the same",
+                "Every triangle with two sides the same has the same area",
+                "cos 130° = cos 50°",
+                "The calculator rounds them to the same value"
+              ],
+              "answer": 0,
+              "explain": "sin x = sin (180° - x), so sin 130° = sin 50°, and the leaning side reaches the same height either way. The cosines are not equal: cos 130° = -cos 50°."
+            },
+            {
+              "question": "A triangle has sides 9 cm, 10 cm and 11 cm. The angle between the 9 cm and 10 cm sides is 70.5287...°. What is the area, to 3 significant figures?",
+              "options": [
+                "42.4 cm²",
+                "84.9 cm²",
+                "15.0 cm²",
+                "45.0 cm²"
+              ],
+              "answer": 0,
+              "explain": "½ × 9 × 10 × sin 70.5287...° = 45 × 0.942809... = 42.4264... ≈ 42.4 cm². The value 84.9 cm² forgets the ½, 15.0 cm² uses the cosine (1/3), and 45.0 cm² leaves out the sine."
+            }
+          ],
+          "remember": [
+            "Area of any triangle = ½ab sin C, with C the angle between sides a and b.",
+            "It comes from ½ × base × height, with the height b sin C.",
+            "An angle and 180° minus it have the same sine, so they give the same area.",
+            "Working back to an angle from an area can give two answers, an acute one and an obtuse one.",
+            "With three sides, use the cosine rule for an angle first, then ½ab sin C.",
+            "Area is in square units, such as cm² or m², given to 3 significant figures."
+          ],
+          "activity": {
+            "title": "Two ways to the same area",
+            "materials": [
+              "squared paper or plain paper",
+              "a ruler, a protractor and a pencil",
+              "a calculator set to degrees"
+            ],
+            "steps": [
+              "Draw a line 8 cm long. At its left end draw a line 6 cm long at 55° to it, and join the ends to make a triangle.",
+              "Work out the area with ½ab sin C, using 8, 6 and 55°.",
+              "Now use the 8 cm side as the base. Draw the height from the top corner straight down to the base with the protractor's 90° mark, and measure it to the nearest millimetre.",
+              "Work out ½ × base × height with your measured height, and compare it with your first answer.",
+              "Draw a second triangle with the same two sides and an angle of 125° (that is 180° - 55°). Work out its area. What do you notice?"
+            ]
+          },
+          "tutor": {
+            "prepare": "Paper, a ruler, a protractor and a calculator set to degrees. Read the five pages (10 minutes).",
+            "steps": [
+              "Ask the warm-up question. Read the hook and ask: why is the height of a field hard to measure?",
+              "Show: draw a triangle, draw its height and write h = b sin C. Then put it into ½ × base × height.",
+              "Do: work the 7, 9 and 50° example together, then check it the second way with the height.",
+              "Show: draw a 50° and a 130° angle with the same leaning side, and point out that the far end is the same height. Ask: why?",
+              "Do: work backwards from an area of 30 cm², and ask the child to find both angles.",
+              "Do: the three-sides example, keeping the full angle in the calculator.",
+              "Work through the examples and the together questions, then let the child do the practice alone."
+            ],
+            "mistakes": [
+              "Forgetting the ½, which gives twice the area.",
+              "Using an angle that is not between the two sides.",
+              "Using cos instead of sin.",
+              "Missing the second, obtuse angle when working backwards from an area.",
+              "Writing the area in cm instead of cm²."
+            ],
+            "ifStuck": "Go back to ½ × base × height. Draw the height, find it with SOH CAH TOA in the small right-angled triangle, and then work the area. Then show that this was ½ab sin C all along.",
+            "stretch": "Two sides of a triangle are 8 cm and 10 cm. What is the largest area it can have, and what is the angle then? (40 cm², with a right angle, because sin C is at most 1.)"
+          }
+        },
+        {
+          "id": "ma-1517-c11-l4",
+          "title": "Trig graphs and waves",
+          "minutes": 50,
+          "goal": "By the end you can find the sine, cosine and tangent of any angle from 0° to 360°, describe their graphs in words and in a table of values, and solve simple trig equations such as sin x = 0.5 in that range.",
+          "hook": "Watch the air valve on a bicycle wheel as the wheel turns slowly. It goes up to the top, down to the bottom and up again, the same way every turn. The height of the sea at a harbour, the length of daylight through the year and the sound from a tuning fork all rise and fall in a regular pattern like this. The pattern is the graph of the sine. This lesson shows where it comes from.",
+          "warmUp": {
+            "question": "What is sin 30°?",
+            "options": [
+              "0.5",
+              "0.866",
+              "1",
+              "30"
+            ],
+            "answer": 0,
+            "explain": "sin 30° = 1/2 = 0.5 exactly, one of the exact values from chapter 10. The value 0.866 (to 3 s.f.) is sin 60°, which is √3/2."
+          },
+          "pages": [
+            {
+              "heading": "Sine and cosine of any angle",
+              "text": "Right-angled triangles only give angles up to 90°. To go further, picture a circle of radius 1 with its centre at the origin of a pair of axes. Start at the point (1, 0) on the positive x-axis and turn anticlockwise through an angle θ. Call the point you reach P. We define cos θ as the x-coordinate of P and sin θ as its y-coordinate. For angles between 0° and 90° this matches chapter 10: the hypotenuse is the radius, 1, so the adjacent side is cos θ and the opposite side is sin θ. Now keep turning. At 90° the point is at the top, (0, 1), so sin 90° = 1 and cos 90° = 0. At 180° it is at (-1, 0): sin 180° = 0 and cos 180° = -1. At 270° it is at the bottom, (0, -1): sin 270° = -1 and cos 270° = 0. At 360° it is back at the start. The tangent is defined as sin θ ÷ cos θ, the same as opposite ÷ adjacent.",
+              "board": [
+                "circle of radius 1, centre (0, 0); turn anticlockwise from (1, 0) through θ to P",
+                "cos θ = x-coordinate of P          sin θ = y-coordinate of P          tan θ = sin θ ÷ cos θ",
+                "θ:        0°      90°      180°      270°      360°",
+                "sin θ:    0       1        0         -1        0",
+                "cos θ:    1       0        -1        0         1"
+              ],
+              "check": {
+                "question": "What is cos 180°?",
+                "options": [
+                  "-1",
+                  "0",
+                  "1",
+                  "180"
+                ],
+                "answer": 0,
+                "explain": "After turning 180° from (1, 0), the point is at (-1, 0), on the other side of the circle. Its x-coordinate is -1, so cos 180° = -1. Its y-coordinate, 0, is sin 180°."
+              }
+            },
+            {
+              "heading": "The graph of y = sin x",
+              "text": "Make a table of values every 30° with a calculator in degrees, and plot y = sin x for x from 0° to 360°. Here is what the graph looks like. It starts at 0, rises through 0.5 at 30° to its top, 1, at 90°. Then it falls, symmetrically, through 0.5 at 150° to 0 at 180°. It keeps falling to its lowest point, -1, at 270°, and rises back to 0 at 360°. The shape is a smooth wave: one hill above the x-axis from 0° to 180°, and one valley below it from 180° to 360°. If you carried on past 360°, the same wave would repeat again and again, because the point on the circle goes round again. So the graph is periodic, with a period of 360°. The height from the middle line, y = 0, up to the top, y = 1, is the amplitude: 1. The graph of y = 3 sin x is the same wave stretched upwards, with an amplitude of 3. The hill is symmetric about 90°, which is why sin x = sin (180° - x).",
+              "board": [
+                "x:       0    30    60     90    120    150   180   210    240     270   300    330    360",
+                "sin x:   0    0.5   0.866  1     0.866  0.5   0     -0.5   -0.866  -1    -0.866 -0.5   0",
+                "a smooth wave: a hill from 0° to 180° (top 1 at 90°), a valley from 180° to 360° (bottom -1 at 270°)",
+                "periodic: repeats every 360° (the period)",
+                "amplitude 1;   y = 3 sin x has amplitude 3",
+                "symmetric about 90°:   sin x = sin (180° - x)"
+              ],
+              "check": {
+                "question": "Between 0° and 360°, where does y = sin x reach its lowest value?",
+                "options": [
+                  "At 270°, where y = -1",
+                  "At 180°, where y = -1",
+                  "At 360°, where y = 0",
+                  "At 0°, where y = 0"
+                ],
+                "answer": 0,
+                "explain": "The point on the circle is at the bottom, (0, -1), after a turn of 270°, so sin 270° = -1 is the lowest value. At 180° the sine is 0, not -1; it is the cosine that is -1 there."
+              }
+            },
+            {
+              "heading": "The graph of y = cos x",
+              "text": "The graph of y = cos x is the same wave shape as the sine graph, moved 90° to the left. It starts at its top, 1, at 0°. It falls through 0.5 at 60° and crosses the x-axis at 90°. It reaches its lowest point, -1, at 180°, then rises through 0 at 270° back to 1 at 360°. Like the sine graph it is periodic, with a period of 360°, and it has an amplitude of 1. Every sine and cosine value lies between -1 and 1, and never outside. The cosine graph has its own symmetry: it is a mirror image about the line x = 180°. So cos x = cos (360° - x): for example, cos 60° = cos 300° = 0.5. Compare the two graphs at the same angle. At 0° the sine is 0 and the cosine is 1; at 90° they swap. Between 0° and 90° both are positive; between 90° and 180° the sine is positive and the cosine is negative.",
+              "board": [
+                "x:       0    30     60    90    120    150     180   210     240    270   300   330    360",
+                "cos x:   1    0.866  0.5   0     -0.5   -0.866  -1    -0.866  -0.5   0     0.5   0.866  1",
+                "the sine wave moved 90° to the left: top 1 at 0° and 360°, bottom -1 at 180°",
+                "period 360°, amplitude 1;   every value between -1 and 1",
+                "mirror image about x = 180°:   cos x = cos (360° - x)"
+              ],
+              "check": {
+                "question": "Which angle between 0° and 360° has the same cosine as 60°?",
+                "options": [
+                  "300°",
+                  "120°",
+                  "240°",
+                  "30°"
+                ],
+                "answer": 0,
+                "explain": "cos x = cos (360° - x), so cos 300° = cos 60° = 0.5. The angles 120° and 240° both have a cosine of -0.5, and 30° has a cosine of about 0.866."
+              }
+            },
+            {
+              "heading": "The graph of y = tan x",
+              "text": "The tangent graph looks very different. tan x = sin x ÷ cos x, so it is 0 wherever sin x is 0: at 0°, 180° and 360°. At 45° it is 1, and as x gets close to 90° it grows larger and larger, because cos x gets close to 0 and dividing by a very small number gives a very big answer. At exactly 90°, cos x = 0 and tan x has no value at all. The graph never touches the vertical line x = 90°, but gets closer and closer to it: such a line is called an asymptote. Just past 90°, tan x is a very large negative number. It rises through -1 at 135° to 0 at 180°, then repeats exactly the same shape: 1 at 225°, no value at 270° (another asymptote), and 0 again at 360°. So the tangent graph is periodic with a period of 180°, not 360°. It has no top or bottom, so it has no amplitude. Many calculators show an error for tan 90°.",
+              "board": [
+                "x:       0    45    60      90       120     135   180   225   270      315   360",
+                "tan x:   0    1     1.732   none     -1.732  -1    0     1     none     -1    0",
+                "rises steeply towards the asymptote x = 90°, then comes up again from far below",
+                "asymptotes at x = 90° and x = 270°: the graph never touches them",
+                "period 180°;  no top or bottom, so no amplitude"
+              ],
+              "check": {
+                "question": "What is the period of the graph of y = tan x?",
+                "options": [
+                  "180°",
+                  "360°",
+                  "90°",
+                  "It has no period"
+                ],
+                "answer": 0,
+                "explain": "The tangent graph repeats the same shape every 180°: 0 at 0°, 180° and 360°, with asymptotes at 90° and 270°. The sine and cosine graphs are the ones with a period of 360°."
+              }
+            },
+            {
+              "heading": "Solving trig equations from 0° to 360°",
+              "text": "To solve an equation such as sin x = 0.5 for x from 0° to 360°, use the calculator for the first answer and the graph for the rest. sin⁻¹(0.5) = 30°. The sine graph is symmetric about 90°, so 180° - 30° = 150° is also an answer, and there are no more between 0° and 360°. For cosine, the second answer is 360° minus the first: cos x = 0.4 gives cos⁻¹(0.4) = 66.4218...° ≈ 66.4°, and 360° - 66.4218...° = 293.5781...° ≈ 293.6°. For tangent, add 180°: tan x = 1 gives 45° and 225°. Take care with negative values. On many calculators sin⁻¹ and tan⁻¹ of a negative number give a negative angle, outside our range. For sin x = -0.6 the calculator gives -36.8698...°; the valley of the graph is between 180° and 360°, and its two answers are 180° + 36.8698...° = 216.8698...° ≈ 216.9° and 360° - 36.8698...° = 323.1301...° ≈ 323.1°. Always sketch the graph and check each answer on the calculator.",
+              "board": [
+                "first answer from the calculator, the others from the graph",
+                "sin x = k:   x and 180° - x          sin x = 0.5   →   30°, 150°",
+                "cos x = k:   x and 360° - x          cos x = 0.4   →   66.4°, 293.6°",
+                "tan x = k:   x and x + 180°          tan x = 1     →   45°, 225°",
+                "sin x = -0.6:  calculator -36.8698...°  →  216.9° and 323.1°  (both in the valley)",
+                "check each answer on the calculator"
+              ],
+              "check": {
+                "question": "For 0° ≤ x ≤ 360°, what are the solutions of cos x = 0.5?",
+                "options": [
+                  "60° and 300°",
+                  "60° and 120°",
+                  "30° and 150°",
+                  "60° only"
+                ],
+                "answer": 0,
+                "explain": "cos⁻¹(0.5) = 60°, and the cosine graph's mirror symmetry gives 360° - 60° = 300°. Check: cos 300° = 0.5 ✓. The angle 120° has cos 120° = -0.5, and 30° and 150° solve sin x = 0.5."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Solve 2 sin x + 1 = 0 for 0° ≤ x ≤ 360°.",
+              "steps": [
+                "Get sin x alone: 2 sin x = -1, so sin x = -0.5.",
+                "The calculator gives sin⁻¹(-0.5) = -30°, which is outside the range.",
+                "The sine is negative in the valley of the graph, between 180° and 360°.",
+                "The two answers are 180° + 30° = 210° and 360° - 30° = 330°.",
+                "Check: sin 210° = -0.5 and sin 330° = -0.5, so 2 × (-0.5) + 1 = 0 both times."
+              ],
+              "answer": "x = 210° or x = 330°"
+            },
+            {
+              "problem": "Solve tan x = 2 for 0° ≤ x ≤ 360°, to 1 decimal place.",
+              "steps": [
+                "The calculator gives tan⁻¹(2) = 63.4349...°.",
+                "The tangent graph repeats every 180°, so the next answer is 63.4349...° + 180° = 243.4349...°.",
+                "Adding another 180° gives 423.4...°, which is more than 360°, so there are only two answers.",
+                "Rounded to 1 decimal place: 63.4° and 243.4°.",
+                "Check: tan 243.4349...° = 2 on the calculator."
+              ],
+              "answer": "x ≈ 63.4° or x ≈ 243.4° (1 d.p.)"
+            },
+            {
+              "problem": "Solve cos x = -0.8 for 0° ≤ x ≤ 360°, to 1 decimal place.",
+              "steps": [
+                "The calculator gives cos⁻¹(-0.8) = 143.1301...°. For a negative cosine many calculators give an angle between 90° and 180°, which is already in the range.",
+                "The cosine graph is a mirror image about 180°, so the other answer is 360° - 143.1301...° = 216.8698...°.",
+                "Rounded to 1 decimal place: 143.1° and 216.9°.",
+                "Check with the graph: the cosine is negative between 90° and 270°, and both answers are in that part."
+              ],
+              "answer": "x ≈ 143.1° or x ≈ 216.9° (1 d.p.)"
+            }
+          ],
+          "together": [
+            {
+              "question": "For 0° ≤ x ≤ 360°, what are the solutions of cos x = -0.5?",
+              "options": [
+                "120° and 240°",
+                "60° and 300°",
+                "120° and 300°",
+                "150° and 210°"
+              ],
+              "answer": 0,
+              "explain": "cos⁻¹(-0.5) = 120°, and 360° - 120° = 240°. Check: cos 240° = -0.5 ✓. The angles 60° and 300° solve cos x = +0.5, and 150° and 210° have a cosine of about -0.866."
+            },
+            {
+              "question": "Which sentence about the graphs of sin x and cos x from 0° to 360° is true?",
+              "options": [
+                "Both have period 360° and every value between -1 and 1",
+                "Both start at 0 when x = 0°",
+                "Both have asymptotes at 90° and 270°",
+                "Both have their top value at 90°"
+              ],
+              "answer": 0,
+              "explain": "Both waves repeat every 360° and stay between -1 and 1, with amplitude 1. But sin 0° = 0 while cos 0° = 1, the sine's top is at 90° while the cosine's is at 0° and 360°, and only the tangent has asymptotes."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What is sin 90°?",
+              "options": [
+                "1",
+                "0",
+                "-1",
+                "90"
+              ],
+              "answer": 0,
+              "explain": "After a quarter turn the point on the circle is at the top, (0, 1), so sin 90° = 1, the highest value the sine can have."
+            },
+            {
+              "question": "What is the period of the graph of y = sin x?",
+              "options": [
+                "360°",
+                "180°",
+                "90°",
+                "1"
+              ],
+              "answer": 0,
+              "explain": "The sine wave repeats every full turn, 360°. The value 1 is its amplitude, and 180° is the period of the tangent graph."
+            },
+            {
+              "question": "What is the amplitude of the graph of y = 3 sin x?",
+              "options": [
+                "3",
+                "1",
+                "360°",
+                "6"
+              ],
+              "answer": 0,
+              "explain": "The graph of y = 3 sin x is the sine wave stretched upwards: it goes from -3 to 3, so its height from the middle line to the top is 3. The value 6 is the whole height from bottom to top."
+            },
+            {
+              "question": "For which angles between 0° and 360° does tan x have no value?",
+              "options": [
+                "90° and 270°",
+                "0° and 180°",
+                "45° and 225°",
+                "180° and 360°"
+              ],
+              "answer": 0,
+              "explain": "tan x = sin x ÷ cos x, and cos x = 0 at 90° and 270°, so tan x would divide by 0. The graph has asymptotes there. At 0°, 180° and 360° tan x is 0."
+            },
+            {
+              "question": "For 0° ≤ x ≤ 360°, what are the solutions of sin x = 0.5?",
+              "options": [
+                "30° and 150°",
+                "30° and 330°",
+                "30° only",
+                "60° and 120°"
+              ],
+              "answer": 0,
+              "explain": "sin⁻¹(0.5) = 30°, and the sine graph is symmetric about 90°, so 180° - 30° = 150° is the other answer. The angle 330° has sin 330° = -0.5, and 60° and 120° have a sine of about 0.866."
+            },
+            {
+              "question": "For 0° ≤ x ≤ 360°, what are the solutions of tan x = 1?",
+              "options": [
+                "45° and 225°",
+                "45° and 135°",
+                "45° and 315°",
+                "45° only"
+              ],
+              "answer": 0,
+              "explain": "tan⁻¹(1) = 45°, and the tangent repeats every 180°, so 45° + 180° = 225° is the other answer. At 135° and 315° tan x = -1."
+            },
+            {
+              "question": "For 0° ≤ x ≤ 360°, what are the solutions of cos x = 0.4, to 1 decimal place?",
+              "options": [
+                "66.4° and 293.6°",
+                "66.4° and 113.6°",
+                "23.6° and 156.4°",
+                "66.4° and 246.4°"
+              ],
+              "answer": 0,
+              "explain": "cos⁻¹(0.4) = 66.4218...° ≈ 66.4°, and 360° - 66.4218...° = 293.5781...° ≈ 293.6°. The pair 66.4° and 113.6° uses the sine's rule (180° minus), and 23.6° and 156.4° solve sin x = 0.4."
+            },
+            {
+              "question": "For 0° ≤ x ≤ 360°, what are the solutions of sin x = -0.6, to 1 decimal place?",
+              "options": [
+                "216.9° and 323.1°",
+                "-36.9° and 216.9°",
+                "143.1° and 216.9°",
+                "36.9° and 143.1°"
+              ],
+              "answer": 0,
+              "explain": "The calculator gives -36.8698...°, outside the range. The sine is negative between 180° and 360°, so the answers are 180° + 36.8698...° ≈ 216.9° and 360° - 36.8698...° ≈ 323.1°. The pair 36.9° and 143.1° solves sin x = +0.6."
+            },
+            {
+              "question": "Solve 4 cos x = 2 for 0° ≤ x ≤ 360°.",
+              "options": [
+                "60° and 300°",
+                "30° and 150°",
+                "60° and 120°",
+                "No solutions, because 2 is more than 1"
+              ],
+              "answer": 0,
+              "explain": "Divide by 4: cos x = 0.5. Then cos⁻¹(0.5) = 60°, and 360° - 60° = 300°. Check: 4 × cos 300° = 4 × 0.5 = 2 ✓. The pair 30° and 150° solves sin x = 0.5."
+            }
+          ],
+          "remember": [
+            "On a circle of radius 1, cos θ is the x-coordinate and sin θ the y-coordinate of the point turned through θ.",
+            "The sine and cosine graphs are waves with period 360° and amplitude 1; every value is between -1 and 1.",
+            "The tangent graph has period 180° and asymptotes at 90° and 270°, where it has no value.",
+            "Second answers from 0° to 360°: sine x and 180° - x; cosine x and 360° - x; tangent x and x + 180°.",
+            "For a negative value, sketch the graph to see which parts of it lie below the x-axis.",
+            "Check every answer on the calculator, which must be in degrees."
+          ],
+          "activity": {
+            "title": "Plot the waves",
+            "materials": [
+              "squared or graph paper",
+              "a ruler and a pencil, with two coloured pencils",
+              "a calculator set to degrees"
+            ],
+            "steps": [
+              "Draw an x-axis from 0° to 360°, with 1 cm for every 30°, and a y-axis from -1 to 1, with 4 cm for every 1.",
+              "With the calculator, make a table of sin x and cos x for x = 0°, 30°, 60° and so on up to 360°, rounded to 2 decimal places.",
+              "Plot the sine values in one colour and join them with a smooth curve, not with straight lines. Plot the cosine values in the other colour.",
+              "Mark where each curve reaches its top and its bottom, and where it crosses the x-axis.",
+              "Draw the line y = 0.5 across the graph. Read off where it crosses each curve, and check that you get the solutions of sin x = 0.5 and cos x = 0.5."
+            ]
+          },
+          "tutor": {
+            "prepare": "Graph paper, a ruler, two coloured pencils and a calculator set to degrees. Read the five pages (10 minutes). If you can, have a bicycle wheel or any round lid to turn slowly for the hook.",
+            "steps": [
+              "Ask the warm-up question. Read the hook; turn a round lid slowly with a mark on its edge, and ask the child to describe how the mark's height changes.",
+              "Show: draw a circle of radius 1 on axes, turn a point through 90°, 180° and 270°, and read the coordinates. Write the table of sin and cos at those angles.",
+              "Do: fill in the sine table every 30° together with the calculator, and describe the wave: hill, valley, period, amplitude.",
+              "Do: fill in the cosine table and compare the two waves. Ask: where are they the same, and where do they swap?",
+              "Show: work out tan 80°, tan 89° and tan 89.9° on the calculator, and ask what happens near 90°.",
+              "Do: solve sin x = 0.5 and cos x = 0.4 together, each with a quick sketch of the graph, and check each answer on the calculator.",
+              "Do: the plotting activity, then work through the examples and the together questions, and let the child do the practice alone."
+            ],
+            "mistakes": [
+              "Giving only the calculator's answer and missing the second solution.",
+              "Using the sine's rule (180° minus) for a cosine equation.",
+              "Keeping a negative calculator angle such as -30°, which is outside 0° to 360°.",
+              "Joining the points with straight lines: the graphs are smooth curves.",
+              "Thinking tan x has a value at 90°, or that the tangent graph has a period of 360°."
+            ],
+            "ifStuck": "Sketch the graph, draw the horizontal line y = k across it, and count the crossings between 0° and 360°. Each crossing is one answer. The calculator gives one of them; the shape of the graph gives the others.",
+            "stretch": "How many solutions does sin x = 0.5 have for 0° ≤ x ≤ 720°, and what are they? (Four: 30°, 150°, 390° and 510°, because the graph repeats after 360°.)"
+          }
+        },
+        {
+          "id": "ma-1517-c11-l5",
+          "title": "Trigonometry in 3D",
+          "minutes": 45,
+          "goal": "By the end you can find a right-angled triangle inside a solid, use Pythagoras' theorem in three dimensions for the diagonal of a cuboid, find the angle between a line and a flat surface, and use the sine and cosine rules in a solid.",
+          "hook": "Will a 7 m pole fit inside a room that is 5 m long, 4 m wide and 3 m high? It will not lie flat on the floor, but it might fit from one bottom corner to the opposite top corner. Packers, architects and engineers answer questions like this every day. The trick is always the same: find a flat triangle inside the solid shape, and use the tools you already have.",
+          "warmUp": {
+            "question": "A rectangle is 8 cm long and 6 cm wide. How long is its diagonal?",
+            "options": [
+              "10 cm",
+              "14 cm",
+              "48 cm",
+              "100 cm"
+            ],
+            "answer": 0,
+            "explain": "The diagonal makes a right-angled triangle with two sides of the rectangle, so by Pythagoras it is √(8^2 + 6^2) = √(64 + 36) = √100 = 10 cm. The value 100 forgets the square root."
+          },
+          "pages": [
+            {
+              "heading": "Find a flat triangle inside the solid",
+              "text": "A solid shape has three dimensions: length, width and height. Our rules work on flat triangles, so every 3D problem starts by finding a triangle inside the solid that contains what you want. Draw the solid, then draw that triangle again on its own, flat, with its right angle marked if it has one. The most useful right angles in a solid are where an upright edge meets the floor: a vertical line is at right angles to every line on the flat base that it touches. In a cuboid, the edge going up from a corner is at right angles to the length, the width and the base diagonal at that corner. Label the corners of the solid with letters, such as ABCD for the base and EFGH for the top, so that you can name each triangle exactly. Work one triangle at a time: often you use one triangle to find a length, and then a second triangle to finish.",
+              "board": [
+                "3D problem → find a flat triangle inside the solid that holds what you want",
+                "draw that triangle again, flat, and mark the right angle",
+                "a vertical edge is at right angles to every line on the base that it touches",
+                "label the corners: base ABCD, top EFGH",
+                "one triangle at a time: find a length, then use it in the next triangle"
+              ],
+              "check": {
+                "question": "In a cuboid, the vertical edge AE goes up from corner A of the base ABCD. Which angle is a right angle?",
+                "options": [
+                  "The angle between AE and the base diagonal AC",
+                  "The angle between AE and the space diagonal AG",
+                  "The angle between AC and AB",
+                  "The angle between AG and the base diagonal AC"
+                ],
+                "answer": 0,
+                "explain": "AE is vertical and AC is a line on the base that AE touches at A, so they meet at a right angle. The angle between AG and AC is the slope of the space diagonal, which is not 90°."
+              }
+            },
+            {
+              "heading": "The diagonal of a cuboid",
+              "text": "Take a box 30 cm long, 20 cm wide and 12 cm high, with base ABCD and top EFGH, where E is above A, F above B, G above C and H above D. The space diagonal AG runs from a bottom corner to the opposite top corner, through the inside of the box. First, find the base diagonal AC, in the right-angled triangle ABC on the floor: AC^2 = 30^2 + 20^2 = 900 + 400 = 1300, so AC = √1300 = 36.0555... cm. Second, use triangle ACG, which stands upright: CG is the vertical edge of 12 cm, at right angles to AC. So AG^2 = AC^2 + CG^2 = 1300 + 144 = 1444, and AG = √1444 = 38 cm exactly. Notice that we never needed to round AC: AG^2 = 30^2 + 20^2 + 12^2. This gives Pythagoras' theorem in three dimensions: the diagonal d of a cuboid with length l, width w and height h has d^2 = l^2 + w^2 + h^2.",
+              "board": [
+                "box 30 × 20 × 12 cm;  base ABCD, top EFGH (G above C)",
+                "base diagonal:   AC^2 = 30^2 + 20^2 = 1300,   AC = 36.0555... cm",
+                "upright triangle ACG:   AG^2 = AC^2 + CG^2 = 1300 + 144 = 1444",
+                "AG = √1444 = 38 cm",
+                "Pythagoras in 3D:   d^2 = l^2 + w^2 + h^2"
+              ],
+              "check": {
+                "question": "A cube has edges of 10 cm. How long is its space diagonal, to 3 significant figures?",
+                "options": [
+                  "17.3 cm",
+                  "14.1 cm",
+                  "30.0 cm",
+                  "300 cm"
+                ],
+                "answer": 0,
+                "explain": "d^2 = 10^2 + 10^2 + 10^2 = 300, so d = √300 = 17.3205... ≈ 17.3 cm. The value 14.1 cm is √200, the diagonal of one face, and 300 forgets the square root."
+              }
+            },
+            {
+              "heading": "The angle between a line and a flat surface",
+              "text": "How steeply does the space diagonal AG rise from the floor of the box? The angle between a line and a flat surface, such as the base, is measured in the upright triangle made by the line, a vertical line from its top end down to the surface, and the line on the surface joining the two. For AG, that triangle is ACG again: G is the top end, C is the point straight below it on the base, and AC is on the base. The angle we want is at A, between AG and AC. In triangle ACG we know all three sides, so any ratio will do. tan θ = CG ÷ AC = 12 ÷ 36.0555... = 0.332820..., so θ = 18.4084...°, which is 18.4° to 1 decimal place. Check with a second ratio: sin θ = CG ÷ AG = 12 ÷ 38 = 0.315789..., and sin⁻¹ gives 18.4084...° again. The angle with the surface is never measured to just any line on it; always use the line straight below.",
+              "board": [
+                "angle between line AG and the base: use the point C straight below G",
+                "upright triangle ACG, right angle at C, angle θ at A",
+                "tan θ = CG ÷ AC = 12 ÷ 36.0555... = 0.332820...",
+                "θ = 18.4084...° ≈ 18.4° (1 d.p.)",
+                "check:  sin θ = 12 ÷ 38  →  18.4084...° ✓"
+              ],
+              "check": {
+                "question": "To find the angle between the line AG and the base of a box, which line on the base do you use?",
+                "options": [
+                  "The line from A to the point straight below G",
+                  "Any edge of the base that touches A",
+                  "The longest edge of the base",
+                  "The vertical edge below G"
+                ],
+                "answer": 0,
+                "explain": "The angle between a line and a surface is measured to the line on the surface that lies straight below it, here AC. An edge such as AB would give a bigger angle, which is not the slope of AG."
+              }
+            },
+            {
+              "heading": "A square-based pyramid",
+              "text": "A pyramid has a square base ABCD with sides of 10 cm, and its top point V is straight above the centre M of the base, at a height of 12 cm. How long is the sloping edge VA, and what angle does it make with the base? First, the base: the diagonal AC is √(10^2 + 10^2) = √200 = 14.1421... cm, and the centre M is halfway along it, so AM = 7.0710... cm (that is 5√2). Then the upright triangle VMA has its right angle at M. VA^2 = VM^2 + AM^2 = 144 + 50 = 194, so VA = √194 = 13.9283... cm, which is 13.9 cm to 3 significant figures. The angle between VA and the base is at A: tan θ = VM ÷ AM = 12 ÷ 7.0710... = 1.697056..., so θ = 59.4910...°, 59.5°. A different triangle gives the slope of a face: from M to the middle N of side AB is 5 cm, so tan φ = 12 ÷ 5 and φ = 67.3801...°, 67.4°. The face is steeper than the edge.",
+              "board": [
+                "square base 10 cm, top V above the centre M, height VM = 12 cm",
+                "AM = half of AC = ½ × √200 = 7.0710... cm (= 5√2)",
+                "VA^2 = 12^2 + AM^2 = 144 + 50 = 194,   VA = 13.9283... ≈ 13.9 cm",
+                "edge angle:  tan θ = 12 ÷ 7.0710...  →  θ = 59.4910...° ≈ 59.5°",
+                "face angle:  MN = 5 cm,  tan φ = 12 ÷ 5  →  φ = 67.3801...° ≈ 67.4°"
+              ],
+              "check": {
+                "question": "In this pyramid, why is AM half of the base diagonal AC?",
+                "options": [
+                  "The centre of a square is the midpoint of each diagonal",
+                  "AM is always 5 cm in any pyramid",
+                  "AC is the height of the pyramid",
+                  "M is one corner of the base"
+                ],
+                "answer": 0,
+                "explain": "The two diagonals of a square cross at its centre and cut each other in half, so M is the midpoint of AC and AM = ½ × 14.1421... = 7.0710... cm."
+              }
+            },
+            {
+              "heading": "Triangles in a solid with no right angle",
+              "text": "Some triangles inside a solid have no right angle. Then you need the rules from lessons 1 to 3. Back in the 30 × 20 × 12 box, join the corner A to two other corners: C, at the far end of the base diagonal, and F, at the top of the end face above AB. Triangle ACF cuts through the box and has no right angle. Find its three sides with Pythagoras, each in one face of the box. AC is the diagonal of the 30 × 20 base: AC^2 = 1300. AF is the diagonal of the 30 × 12 face: AF^2 = 900 + 144 = 1044. CF is the diagonal of the 20 × 12 face: CF^2 = 400 + 144 = 544. Now the cosine rule gives the angle at A: cos A = (1300 + 1044 - 544) ÷ (2 × √1300 × √1044) = 1800 ÷ 2329.97... = 0.772539..., so A = 39.4175...°, 39.4°. Using the squares directly kept every value exact until the last step. Then ½ × AC × AF × sin A would give the area of this slice.",
+              "board": [
+                "triangle ACF inside the 30 × 20 × 12 box: no right angle",
+                "AC^2 = 30^2 + 20^2 = 1300     AF^2 = 30^2 + 12^2 = 1044     CF^2 = 20^2 + 12^2 = 544",
+                "cos A = (1300 + 1044 - 544) ÷ (2 × √1300 × √1044) = 1800 ÷ 2329.97... = 0.772539...",
+                "A = 39.4175...° ≈ 39.4° (1 d.p.)",
+                "keep the squares exact until the last step"
+              ],
+              "check": {
+                "question": "You know the three sides of a triangle inside a solid, and it has no right angle. Which rule finds one of its angles?",
+                "options": [
+                  "The cosine rule",
+                  "The sine rule",
+                  "SOH CAH TOA",
+                  "Pythagoras' theorem in 3D"
+                ],
+                "answer": 0,
+                "explain": "Three sides and no angle: the cosine rule, rearranged, finds an angle. SOH CAH TOA needs a right angle, and the sine rule needs a side with its opposite angle."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A room is 5 m long, 4 m wide and 3 m high. Will a 7 m pole fit inside it, from one bottom corner to the opposite top corner?",
+              "steps": [
+                "The longest straight line inside a cuboid is its space diagonal.",
+                "d^2 = 5^2 + 4^2 + 3^2 = 25 + 16 + 9 = 50.",
+                "d = √50 = 7.0710... m, about 7.07 m.",
+                "Check in two steps: the floor diagonal is √(25 + 16) = √41 = 6.4031... m, and √(41 + 9) = √50 again.",
+                "7.07 m is longer than 7 m, so the pole fits, with about 7 cm to spare."
+              ],
+              "answer": "Yes: the diagonal is about 7.07 m (3 s.f.), longer than 7 m"
+            },
+            {
+              "problem": "In the same room, what angle does the space diagonal make with the floor?",
+              "steps": [
+                "The upright triangle has the floor diagonal √41 m along the floor, the 3 m height straight up at the far corner, and the space diagonal √50 m as its hypotenuse.",
+                "The angle θ is at the bottom corner, between the space diagonal and the floor diagonal.",
+                "sin θ = 3 ÷ √50 = 0.424264..., so θ = 25.1040...°.",
+                "Check with tan: tan θ = 3 ÷ √41 = 0.468521..., and tan⁻¹ gives 25.1040...° again."
+              ],
+              "answer": "25.1° (1 d.p.)"
+            },
+            {
+              "problem": "A square-based pyramid has a base 8 cm by 8 cm, and its top is 6 cm straight above the centre of the base. Find the length of a sloping edge and the angle it makes with the base.",
+              "steps": [
+                "The base diagonal is √(8^2 + 8^2) = √128 = 11.3137... cm, and half of it is 5.6568... cm (that is 4√2).",
+                "The upright triangle has the height 6 cm, the half-diagonal 5.6568... cm and the sloping edge as its hypotenuse.",
+                "Edge^2 = 6^2 + (4√2)^2 = 36 + 32 = 68, so the edge is √68 = 8.2462... cm.",
+                "tan θ = 6 ÷ 5.6568... = 1.060660..., so θ = 46.6861...°."
+              ],
+              "answer": "Edge ≈ 8.25 cm (3 s.f.), angle ≈ 46.7° (1 d.p.)"
+            }
+          ],
+          "together": [
+            {
+              "question": "A box is 12 cm long, 9 cm wide and 4 cm high. How long is its space diagonal, to 3 significant figures?",
+              "options": [
+                "15.5 cm",
+                "15.0 cm",
+                "25.0 cm",
+                "241 cm"
+              ],
+              "answer": 0,
+              "explain": "d^2 = 144 + 81 + 16 = 241, so d = √241 = 15.5241... ≈ 15.5 cm. The value 15.0 cm is only the base diagonal, √225, and 241 forgets the square root."
+            },
+            {
+              "question": "In the same 12 × 9 × 4 box, what angle does the space diagonal make with the base, to 1 decimal place?",
+              "options": [
+                "14.9°",
+                "75.1°",
+                "18.4°",
+                "15.0°"
+              ],
+              "answer": 0,
+              "explain": "In the upright triangle the height is 4 cm and the space diagonal is √241, so sin θ = 4 ÷ √241 = 0.257663... and θ = 14.9314...° ≈ 14.9°. Check: tan θ = 4 ÷ 15 gives 14.9314...° too. The value 75.1° is the angle with the vertical edge instead."
+            }
+          ],
+          "practice": [
+            {
+              "question": "Which formula gives the space diagonal d of a cuboid with length l, width w and height h?",
+              "options": [
+                "d^2 = l^2 + w^2 + h^2",
+                "d = l + w + h",
+                "d^2 = l^2 + w^2 - h^2",
+                "d = l × w × h"
+              ],
+              "answer": 0,
+              "explain": "Use Pythagoras twice: the base diagonal squared is l^2 + w^2, and then the space diagonal squared adds h^2. The product l × w × h is the volume."
+            },
+            {
+              "question": "A box is 8 cm long, 6 cm wide and 5 cm high. How long is its base diagonal?",
+              "options": [
+                "10 cm",
+                "11.2 cm",
+                "14 cm",
+                "7.81 cm"
+              ],
+              "answer": 0,
+              "explain": "The base is 8 by 6, so its diagonal is √(64 + 36) = √100 = 10 cm. The value 11.2 cm is the space diagonal, √125, and 7.81 cm is the diagonal of the 6 by 5 face."
+            },
+            {
+              "question": "The same box is 8 cm long, 6 cm wide and 5 cm high. How long is its space diagonal, to 3 significant figures?",
+              "options": [
+                "11.2 cm",
+                "10.0 cm",
+                "19.0 cm",
+                "125 cm"
+              ],
+              "answer": 0,
+              "explain": "d^2 = 64 + 36 + 25 = 125, so d = √125 = 11.1803... ≈ 11.2 cm. The value 19.0 cm just adds the edges, and 125 forgets the square root."
+            },
+            {
+              "question": "In the same 8 × 6 × 5 box, what angle does the space diagonal make with the base, to 1 decimal place?",
+              "options": [
+                "26.6°",
+                "63.4°",
+                "32.0°",
+                "0.5°"
+              ],
+              "answer": 0,
+              "explain": "The upright triangle has the base diagonal 10 cm along the floor and the height 5 cm, so tan θ = 5 ÷ 10 = 0.5 and θ = 26.5650...° ≈ 26.6°. The value 63.4° is the other angle of that triangle, and 0.5 is only the tangent."
+            },
+            {
+              "question": "A vertical pole stands on flat ground. Which angle is a right angle?",
+              "options": [
+                "The angle between the pole and any line on the ground from its foot",
+                "Only the angle between the pole and a line going north",
+                "The angle between the pole and a line to its top from far away",
+                "No angle, unless the ground slopes"
+              ],
+              "answer": 0,
+              "explain": "A vertical line is at right angles to every line on the flat ground that starts at its foot, whatever direction that line points. This is what gives the right angles in 3D problems."
+            },
+            {
+              "question": "A cube has edges of 10 cm. What angle does its space diagonal make with the base, to 1 decimal place?",
+              "options": [
+                "35.3°",
+                "45.0°",
+                "54.7°",
+                "30.0°"
+              ],
+              "answer": 0,
+              "explain": "The base diagonal is √200 = 14.1421... cm and the height is 10 cm, so tan θ = 10 ÷ 14.1421... = 0.707106... and θ = 35.2643...° ≈ 35.3°. The value 45.0° is the angle of a face diagonal with an edge, and 54.7° is the angle with the vertical edge."
+            },
+            {
+              "question": "A square-based pyramid has a base 10 cm by 10 cm and its top 12 cm above the centre. How far is it from the centre of the base to the middle of one side?",
+              "options": [
+                "5 cm",
+                "7.07 cm",
+                "10 cm",
+                "12 cm"
+              ],
+              "answer": 0,
+              "explain": "The middle of one side is half of the 10 cm width away from the centre, 5 cm. The value 7.07 cm is the distance from the centre to a corner, half of the diagonal."
+            },
+            {
+              "question": "In the same pyramid, what angle does a sloping face make with the base, to 1 decimal place?",
+              "options": [
+                "67.4°",
+                "59.5°",
+                "22.6°",
+                "50.2°"
+              ],
+              "answer": 0,
+              "explain": "Use the upright triangle from the centre to the middle of a side: tan φ = 12 ÷ 5 = 2.4, so φ = 67.3801...° ≈ 67.4°. The value 59.5° is the angle of a sloping edge, which uses the 7.07 cm half-diagonal, and 22.6° is tan⁻¹(5 ÷ 12), the angle at the top."
+            },
+            {
+              "question": "Inside a box, a triangle joins three corners and has no right angle. You know its three sides. How do you find its area?",
+              "options": [
+                "Find an angle with the cosine rule, then use ½ab sin C",
+                "Multiply the three sides and halve the answer",
+                "Use Pythagoras' theorem on the longest side",
+                "Use SOH CAH TOA with any two sides"
+              ],
+              "answer": 0,
+              "explain": "With three sides and no right angle, the cosine rule gives an angle, and the area rule ½ab sin C uses the two sides that make it. SOH CAH TOA and Pythagoras need a right angle."
+            }
+          ],
+          "remember": [
+            "Every 3D problem: find a flat triangle inside the solid and draw it on its own.",
+            "A vertical line is at right angles to every line on the flat base that it touches.",
+            "The space diagonal of a cuboid: d^2 = l^2 + w^2 + h^2.",
+            "The angle between a line and a surface uses the line on the surface straight below it.",
+            "Triangles in a solid with no right angle need the sine rule, the cosine rule or ½ab sin C.",
+            "Keep values exact, or in the calculator, until the last step."
+          ],
+          "activity": {
+            "title": "The diagonal of a shoebox",
+            "materials": [
+              "a shoebox or any cardboard box with a lid",
+              "a piece of string a little longer than the box, and sticky tape",
+              "a ruler or a tape measure, and a protractor",
+              "a calculator set to degrees, paper and a pencil"
+            ],
+            "safety": "No scissors or knives are needed: the string goes inside the box, so nothing is cut. Keep the string away from young children's necks, and tidy it away afterwards.",
+            "steps": [
+              "Measure the inside length, width and height of the box to the nearest half centimetre, and write them down.",
+              "Work out the base diagonal and the space diagonal with Pythagoras' theorem, and the angle the space diagonal makes with the base.",
+              "Tape one end of the string into a bottom corner inside the box. Stretch it tight to the opposite top corner, hold it there and mark the string.",
+              "Measure the string up to the mark and compare it with your worked-out space diagonal.",
+              "Hold a protractor against the side of the box, along the base diagonal, and estimate the angle the string makes with the base. Does it agree with your answer?"
+            ]
+          },
+          "tutor": {
+            "prepare": "A shoebox, string, sticky tape, a ruler and a calculator set to degrees. Read the five pages (10 minutes). Label the corners of a box with stickers (ABCD on the bottom, EFGH on the top) to show the letters.",
+            "steps": [
+              "Ask the warm-up question. Read the hook and ask: where is the longest straight line inside a room?",
+              "Show: on the labelled box, run a finger along an upright edge and along the base diagonal from the same corner, and ask the child to say why they meet at a right angle.",
+              "Do: work the 30 × 20 × 12 box diagonal in two steps, then show the one-line formula d^2 = l^2 + w^2 + h^2.",
+              "Show: hold a pencil from a bottom corner of the box towards the opposite top corner and ask: which line on the base is straight below it? Then find the angle.",
+              "Do: work the pyramid together, drawing each triangle flat beside the sketch of the solid.",
+              "Do: work triangle ACF, finding each side in one face of the box, then the angle with the cosine rule.",
+              "Do: the shoebox activity, then work through the examples and the together questions, and let the child do the practice alone."
+            ],
+            "mistakes": [
+              "Using the wrong line on the base for the angle with a surface: it must be the line straight below.",
+              "Adding the edges instead of their squares.",
+              "Using the base diagonal instead of half of it for a pyramid.",
+              "Rounding a length in the first triangle, so the angle in the second triangle is slightly wrong.",
+              "Assuming a triangle inside a solid has a right angle when it does not."
+            ],
+            "ifStuck": "Take one triangle at a time. Point to it on the box, then draw it flat on paper with only its three sides and its right angle, and ask: which two sides do I know?",
+            "stretch": "A cube has edges of 10 cm. What is the angle between two space diagonals that cross in the middle? (The diagonals cut each other in half, so the triangle from the centre to two bottom corners has sides √75, √75 and 10. The cosine rule gives cos θ = (75 + 75 - 100) ÷ 150 = 1/3, so θ = 70.5287...° ≈ 70.5°.)"
+          }
+        }
+      ],
+      "test": [
+        {
+          "question": "In triangle ABC, A = 45°, B = 70° and a = 10 cm. What is b, to 3 significant figures?",
+          "options": [
+            "13.3 cm",
+            "7.52 cm",
+            "10.0 cm",
+            "14.1 cm"
+          ],
+          "answer": 0,
+          "explain": "b/sin 70° = 10/sin 45°, so b = 10 × sin 70° ÷ sin 45° = 13.2892... ≈ 13.3 cm. The value 7.52 cm turns the fraction upside down. Check: B is bigger than A, so b must be longer than 10."
+        },
+        {
+          "question": "In triangle ABC, a = 10 cm, b = 7 cm and A = 65°. What is angle B, to 1 decimal place?",
+          "options": [
+            "39.4°",
+            "50.6°",
+            "140.6°",
+            "0.6°"
+          ],
+          "answer": 0,
+          "explain": "sin B = 7 × sin 65° ÷ 10 = 0.634415..., so B = 39.3766...° ≈ 39.4°. The other angle with that sine, 140.6°, cannot fit, because 65° + 140.6° is more than 180°. The value 0.6 is only the sine."
+        },
+        {
+          "question": "In triangle ABC, A = 35°, a = 5 cm and b = 8 cm. What are the possible values of angle B, to 1 decimal place?",
+          "options": [
+            "66.6° or 113.4°",
+            "66.6° only",
+            "113.4° only",
+            "No triangle fits"
+          ],
+          "answer": 0,
+          "explain": "sin B = 8 × sin 35° ÷ 5 = 0.917722..., so B = 66.5953...° ≈ 66.6°, or 180° - 66.5953...° = 113.4046...° ≈ 113.4°. Both fit, because 35° + 113.4° = 148.4° is less than 180°. This is the ambiguous case: the known angle faces the shorter given side."
+        },
+        {
+          "question": "Two sides of a triangle are 9 cm and 12 cm, with an angle of 40° between them. What is the third side, to 3 significant figures?",
+          "options": [
+            "7.72 cm",
+            "15.0 cm",
+            "59.5 cm",
+            "10.5 cm"
+          ],
+          "answer": 0,
+          "explain": "Cosine rule: a^2 = 81 + 144 - 216 × cos 40° = 225 - 165.46... = 59.53..., so a = 7.7158... ≈ 7.72 cm. The value 15.0 cm is Pythagoras alone, as if the angle were 90°, and 59.5 forgets the square root."
+        },
+        {
+          "question": "A triangle has sides 6 cm, 8 cm and 11 cm. What is its largest angle, to 1 decimal place?",
+          "options": [
+            "102.6°",
+            "77.4°",
+            "47.9°",
+            "29.6°"
+          ],
+          "answer": 0,
+          "explain": "The largest angle faces the 11 cm side: cos θ = (36 + 64 - 121) ÷ 96 = -21 ÷ 96 = -0.21875, so θ = 102.6356...° ≈ 102.6°. The cosine is negative, so the angle is obtuse, and cos⁻¹ gives it directly. The value 77.4° is 180° minus the answer."
+        },
+        {
+          "question": "Which rule do you use first to find a side, when you know two sides and the angle between them?",
+          "options": [
+            "The cosine rule",
+            "The sine rule",
+            "½ab sin C",
+            "sin x = sin (180° - x)"
+          ],
+          "answer": 0,
+          "explain": "Two sides and the included angle give no side with its opposite angle, so the sine rule cannot start. The cosine rule a^2 = b^2 + c^2 - 2bc cos A finds the third side straight away."
+        },
+        {
+          "question": "A triangle has sides 9 cm and 14 cm with an angle of 62° between them. What is its area, to 3 significant figures?",
+          "options": [
+            "55.6 cm²",
+            "111 cm²",
+            "29.6 cm²",
+            "63.0 cm²"
+          ],
+          "answer": 0,
+          "explain": "Area = ½ × 9 × 14 × sin 62° = 63 × 0.882947... = 55.6256... ≈ 55.6 cm². The value 111 cm² forgets the ½, 29.6 cm² uses cos 62°, and 63.0 cm² leaves out the sine."
+        },
+        {
+          "question": "For 0° ≤ x ≤ 360°, what are the solutions of sin x = 0.8, to 1 decimal place?",
+          "options": [
+            "53.1° and 126.9°",
+            "53.1° and 306.9°",
+            "36.9° and 323.1°",
+            "53.1° and 233.1°"
+          ],
+          "answer": 0,
+          "explain": "sin⁻¹(0.8) = 53.1301...° ≈ 53.1°, and the sine graph is symmetric about 90°, so 180° - 53.1301...° = 126.8698...° ≈ 126.9°. The pair with 306.9° uses the cosine's rule, and 233.1° adds 180°, the tangent's rule."
+        },
+        {
+          "question": "Which description fits the graph of y = cos x for x from 0° to 360°?",
+          "options": [
+            "It starts at 1, falls to -1 at 180°, and rises back to 1 at 360°",
+            "It starts at 0, rises to 1 at 90°, and falls to -1 at 270°",
+            "It starts at 0 and has asymptotes at 90° and 270°",
+            "It starts at 1 and falls steadily to -1 at 360°"
+          ],
+          "answer": 0,
+          "explain": "The cosine wave has its top, 1, at 0° and 360°, crosses 0 at 90° and 270°, and has its bottom, -1, at 180°. Starting at 0 and rising to 1 at 90° describes the sine graph, and asymptotes belong to the tangent graph."
+        },
+        {
+          "question": "For 0° ≤ x ≤ 360°, what are the solutions of tan x = -1?",
+          "options": [
+            "135° and 315°",
+            "45° and 225°",
+            "-45° and 135°",
+            "135° and 225°"
+          ],
+          "answer": 0,
+          "explain": "The calculator gives tan⁻¹(-1) = -45°, outside the range. The tangent repeats every 180°, so the answers in range are -45° + 180° = 135° and 135° + 180° = 315°. Check: tan 135° = -1 and tan 315° = -1. The angles 45° and 225° solve tan x = +1."
+        },
+        {
+          "question": "A box is 6 cm long, 4 cm wide and 3 cm high. How long is its space diagonal, to 3 significant figures?",
+          "options": [
+            "7.81 cm",
+            "7.21 cm",
+            "13.0 cm",
+            "61.0 cm"
+          ],
+          "answer": 0,
+          "explain": "d^2 = 36 + 16 + 9 = 61, so d = √61 = 7.8102... ≈ 7.81 cm. The value 7.21 cm is only the base diagonal, √52, 13.0 cm adds the edges, and 61.0 forgets the square root."
+        },
+        {
+          "question": "In the same 6 × 4 × 3 box, what angle does the space diagonal make with the base, to 1 decimal place?",
+          "options": [
+            "22.6°",
+            "67.4°",
+            "26.6°",
+            "36.9°"
+          ],
+          "answer": 0,
+          "explain": "In the upright triangle, the height is 3 cm and the space diagonal is √61, so sin θ = 3 ÷ √61 = 0.384111... and θ = 22.5885...° ≈ 22.6°. Check: tan θ = 3 ÷ √52 gives the same angle. The value 67.4° is the angle with the vertical edge."
+        }
+      ]
     },
     {
       "id": "ma-1517-c12",

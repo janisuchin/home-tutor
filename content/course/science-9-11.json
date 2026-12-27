@@ -14506,13 +14506,13 @@
       "id": "sc-911-c11",
       "n": 11,
       "title": "Forces: gravity, friction and simple machines",
-      "bigIdea": "Gravity pulls things towards the Earth, friction and air or water resistance slow moving things, and levers, pulleys and gears let a small force move a big load.",
+      "bigIdea": "Forces are pushes and pulls measured in newtons; gravity pulls things towards the Earth and gives them weight, friction and air or water resistance slow moving things, springs stretch more with bigger forces, and levers, pulleys and gears let a small force move a bigger load.",
       "learn": [
         "Explain that unsupported objects fall because of gravity",
         "Explain the difference between mass in kilograms and weight in newtons",
-        "Investigate friction, air resistance and water resistance",
-        "Measure forces with a force meter",
-        "Explain that springs stretch more with bigger forces",
+        "Investigate friction on different surfaces, and say when it is useful and when it is not",
+        "Explain air resistance and water resistance, and why streamlined shapes move more easily",
+        "Measure forces with a force meter, and explain that springs stretch more with bigger forces",
         "Show how levers, pulleys and gears make work easier"
       ],
       "plan": [
@@ -14524,40 +14524,56 @@
       ],
       "words": [
         {
-          "word": "gravity",
-          "meaning": ""
-        },
-        {
-          "word": "weight",
-          "meaning": ""
-        },
-        {
-          "word": "mass",
-          "meaning": ""
+          "word": "force",
+          "meaning": "a push or a pull; forces are measured in newtons"
         },
         {
           "word": "newton",
-          "meaning": ""
+          "meaning": "the unit for measuring forces, written N; a 100 g apple weighs about 1 N on Earth"
+        },
+        {
+          "word": "gravity",
+          "meaning": "the force that pulls things towards the Earth, and towards any other planet or moon"
+        },
+        {
+          "word": "mass",
+          "meaning": "how much matter, or stuff, something is made of, measured in grams and kilograms; it is the same everywhere"
+        },
+        {
+          "word": "weight",
+          "meaning": "the force of gravity pulling on something, measured in newtons; on Earth about 10 N for each kilogram"
         },
         {
           "word": "friction",
-          "meaning": ""
+          "meaning": "a force between two surfaces that rub or try to slide on each other; it acts against the movement"
         },
         {
           "word": "air resistance",
-          "meaning": ""
+          "meaning": "the friction from the air on something moving through it, which slows it down"
+        },
+        {
+          "word": "water resistance",
+          "meaning": "the friction from water on something moving through it, which slows it down"
+        },
+        {
+          "word": "streamlined",
+          "meaning": "shaped so that air or water flows smoothly round it, like a fish or a racing car, so it meets less resistance"
+        },
+        {
+          "word": "force meter",
+          "meaning": "a tool with a spring and a scale in newtons for measuring forces; also called a spring scale or a newton meter"
         },
         {
           "word": "lever",
-          "meaning": ""
+          "meaning": "a stiff bar that turns on a fixed point, the pivot, so that a small force can move a bigger load"
         },
         {
           "word": "pulley",
-          "meaning": ""
+          "meaning": "a wheel with a groove for a rope, used to change the direction of a pull or to lift a load more easily"
         },
         {
           "word": "gear",
-          "meaning": ""
+          "meaning": "a wheel with teeth round its edge that fit into the teeth of another gear, so that turning one turns the other"
         }
       ],
       "boards": [
@@ -14589,7 +14605,1641 @@
         "sf-gravity-friction"
       ],
       "hardPart": "Children think heavier objects always fall faster and that mass and weight are the same thing.",
-      "teachTip": "Drop a flat sheet of paper and a scrunched one from the same height, then balance a ruler on a pencil and move a small bag of coins along it to explore levers."
+      "teachTip": "Hold a flat sheet of paper and a scrunched one level with the table top and let them go together, then balance a ruler on a pencil and move a small bag of coins along it to explore levers. Everything stays at table height with the adult: nobody climbs, lifts anything heavy or drops anything from higher than the table.",
+      "lessons": [
+        {
+          "id": "sc-911-c11-l1",
+          "title": "Gravity and weight",
+          "minutes": 40,
+          "goal": "By the end you can measure a force in newtons, explain that unsupported objects fall because of gravity, tell mass in kilograms from weight in newtons, and work out a weight on Earth at about 10 N for each kilogram.",
+          "hook": "Let go of a pencil and it falls to the floor. Throw a ball up and it comes back down. Rain falls, rivers run downhill and the Moon goes round the Earth. One force is behind all of these. It also decides how heavy your school bag feels, and it would feel very different on the Moon. Today you meet gravity properly, and you learn to measure forces like a scientist.",
+          "warmUp": {
+            "question": "When you were younger you learned what a force is. Which answer is right?",
+            "options": [
+              "A push or a pull",
+              "A kind of material",
+              "A very fast speed"
+            ],
+            "answer": 0,
+            "explain": "A force is a push or a pull. You cannot see a force, but you can see what it does: it can start, stop, speed up, slow down, turn or squash things."
+          },
+          "pages": [
+            {
+              "heading": "Measuring forces in newtons",
+              "text": "A force is a push or a pull. Forces can start things moving, stop them, speed them up, slow them down, change their direction or change their shape. Scientists measure the size of a force in newtons, written N, named after the scientist Isaac Newton, who lived in England in the 1600s and 1700s. One newton is quite a small force: it is about the force you need to hold up a small apple of about 100 g. Holding up a 1 kg bag of rice needs about 10 N. Forces are measured with a force meter, also called a spring scale or a newton meter. It has a hook, a spring inside and a scale marked in newtons. In lesson 4 you find out how it works. We often draw a force as an arrow: the arrow points the way the force acts, and a longer arrow means a bigger force.",
+              "board": [
+                "force = a push or a pull, measured in NEWTONS (N)",
+                "a small apple (about 100 g): about 1 N to hold it up",
+                "a 1 kg bag of rice: about 10 N to hold it up",
+                "measured with a FORCE METER (spring scale, newton meter)",
+                "draw a force as an arrow: direction, and longer = bigger"
+              ],
+              "check": {
+                "question": "What is the unit for measuring forces?",
+                "options": [
+                  "The newton",
+                  "The kilogram",
+                  "The metre"
+                ],
+                "answer": 0,
+                "explain": "Forces are measured in newtons, written N. Kilograms measure mass, and metres measure length."
+              }
+            },
+            {
+              "heading": "Gravity pulls things down",
+              "text": "Gravity is a force that pulls things towards each other. Every object pulls on every other object, but the pull is only big enough to notice when one of them is huge, like a planet. The Earth's gravity pulls everything towards the centre of the Earth. That is why anything that is not held up, or supported, falls. A book on a table does not fall, because the table pushes up on it. Take the table away and gravity pulls the book down. Down always means towards the middle of the Earth, so people on the other side of the world are pulled down too, towards the same centre. Gravity also holds the Moon in its path round the Earth, and holds the Earth in its path round the Sun.",
+              "board": [
+                "gravity pulls things towards the centre of the Earth",
+                "unsupported objects fall; a table pushes up and supports a book",
+                "down = towards the middle of the Earth, everywhere on Earth",
+                "gravity keeps the Moon going round the Earth, and the Earth round the Sun"
+              ],
+              "check": {
+                "question": "A cup sits on a table and does not fall. Why not?",
+                "options": [
+                  "The table pushes up on it, so it is supported",
+                  "Gravity does not pull on cups",
+                  "Gravity only works outdoors"
+                ],
+                "answer": 0,
+                "explain": "Gravity pulls the cup down all the time, but the table pushes up on it with an equal force, so it stays still. Take the table away and the cup falls."
+              }
+            },
+            {
+              "heading": "Mass and weight are different",
+              "text": "In everyday talk people use weight to mean how heavy something is, and they say it in kilograms. Scientists use two different words. Mass is how much matter, or stuff, something is made of. It is measured in grams (g) and kilograms (kg), and it is the same wherever you take the object. Weight is the force of gravity pulling on the object. Because it is a force, it is measured in newtons. On Earth, gravity pulls with a force of about 10 newtons on every kilogram. This is a rounded school figure; a more exact value is about 9.8 N for each kilogram. So a 1 kg bag of rice weighs about 10 N, a 2 kg bag weighs about 20 N, and a 250 g packet (a quarter of a kilogram) weighs about 2.5 N. To work out a weight on Earth, multiply the mass in kilograms by 10.",
+              "board": [
+                "MASS: how much stuff; grams and kilograms; the same everywhere",
+                "WEIGHT: the pull of gravity; a force, in NEWTONS",
+                "on Earth: about 10 N for each kg (more exactly about 9.8 N)",
+                "weight on Earth (N) ≈ mass (kg) × 10",
+                "1 kg → about 10 N     2 kg → about 20 N     250 g = 0.25 kg → about 2.5 N"
+              ],
+              "check": {
+                "question": "A bag of flour has a mass of 3 kg. About how much does it weigh on Earth?",
+                "options": [
+                  "About 30 N",
+                  "About 3 N",
+                  "About 300 N"
+                ],
+                "answer": 0,
+                "explain": "On Earth each kilogram weighs about 10 N, so 3 kg × 10 = about 30 N. The value 3 N forgets to multiply by 10."
+              }
+            },
+            {
+              "heading": "Weight on the Moon",
+              "text": "The Moon is much smaller than the Earth, so its gravity is weaker. On the Moon, gravity pulls with only about 1.6 newtons on each kilogram, about one sixth of the pull on Earth. Imagine taking a 2 kg bag of rice to the Moon. Its mass stays 2 kg, because it is still made of exactly the same rice. But its weight changes. On Earth it weighs about 2 × 10 = 20 N. On the Moon it weighs about 2 × 1.6 = 3.2 N. It would feel much lighter to hold. This is why astronauts on the Moon could bounce along in big, slow jumps, even in their heavy space suits. On a bigger planet such as Jupiter, the pull would be much stronger and the same bag would weigh more than on Earth. Mass stays the same; weight depends on where you are.",
+              "board": [
+                "Moon: about 1.6 N for each kg (about one sixth of the Earth's pull)",
+                "2 kg bag of rice:   mass 2 kg on Earth AND on the Moon",
+                "weight on Earth ≈ 2 × 10 = 20 N          weight on the Moon ≈ 2 × 1.6 = 3.2 N",
+                "mass stays the same; weight depends on where you are"
+              ],
+              "check": {
+                "question": "An astronaut takes a 5 kg rock from the Moon back to Earth. What happens to its mass?",
+                "options": [
+                  "It stays 5 kg",
+                  "It gets bigger",
+                  "It gets smaller"
+                ],
+                "answer": 0,
+                "explain": "Mass is the amount of stuff in the rock, and the rock is still made of the same stuff, so its mass stays 5 kg. Its weight goes up on Earth, because the Earth's gravity is stronger."
+              }
+            },
+            {
+              "heading": "Do heavy things fall faster?",
+              "text": "Many people think heavy things always fall faster than light things. Try it with care: hold a tennis ball and a small ball of play dough level with the top of a table and let them go at the same moment onto a cushion. They land together. More than 400 years ago, the Italian scientist Galileo Galilei studied falling and rolling objects and showed that, without air to get in the way, heavy and light things fall at the same rate. Gravity pulls harder on a heavier object, but a heavier object also needs a bigger force to get it moving, and the two balance out. So why does a feather fall slowly? Because the air pushes up against it, as you will see in lesson 3. On the Moon there is no air. In 1971, the astronaut David Scott dropped a hammer and a feather together on the Moon, and they landed at the same moment.",
+              "board": [
+                "without air, heavy and light things fall at the same rate",
+                "a tennis ball and a ball of play dough from table height: they land together",
+                "Galileo Galilei (Italy) studied falling more than 400 years ago",
+                "a feather falls slowly because the AIR pushes against it",
+                "Moon, 1971: a hammer and a feather landed together (no air)"
+              ],
+              "check": {
+                "question": "On the Moon, a hammer and a feather are let go together. What happens?",
+                "options": [
+                  "They land at the same moment",
+                  "The hammer lands first",
+                  "The feather floats away"
+                ],
+                "answer": 0,
+                "explain": "The Moon has no air to push against the feather, so both fall at the same rate and land together. The astronaut David Scott showed this in 1971."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Work out the weight on Earth of each object, using about 10 N for each kilogram: a 4 kg bag of potatoes, a 500 g bag of pasta, a 50 g pencil case.",
+              "steps": [
+                "4 kg bag of potatoes: 4 × 10 = about 40 N.",
+                "500 g is half a kilogram, 0.5 kg, so the pasta weighs about 0.5 × 10 = 5 N.",
+                "50 g is 0.05 kg, so the pencil case weighs about 0.05 × 10 = 0.5 N.",
+                "Check: 100 g weighs about 1 N, so 500 g is five times that, 5 N, and 50 g is half of it, 0.5 N."
+              ],
+              "answer": "About 40 N, 5 N and 0.5 N."
+            },
+            {
+              "problem": "A toy robot has a mass of 3 kg. What are its mass and its weight on Earth and on the Moon? Use about 10 N for each kg on Earth and about 1.6 N for each kg on the Moon.",
+              "steps": [
+                "Mass is the same everywhere: 3 kg on Earth and 3 kg on the Moon.",
+                "Weight on Earth: 3 × 10 = about 30 N.",
+                "Weight on the Moon: 3 × 1.6 = about 4.8 N.",
+                "Check: 4.8 N is about one sixth of 30 N, since 30 ÷ 6 = 5."
+              ],
+              "answer": "Mass 3 kg in both places; weight about 30 N on Earth and about 4.8 N on the Moon."
+            },
+            {
+              "problem": "Kofi says: 'My 1 kg bag of sugar weighs 1 kg.' His aunt says: 'In science we say its mass is 1 kg and it weighs about 10 N.' Who is using the science words correctly?",
+              "steps": [
+                "Kilograms measure mass: the amount of sugar in the bag.",
+                "Weight is the force of gravity on the bag, so it is measured in newtons.",
+                "On Earth, 1 kg is pulled with a force of about 10 N."
+              ],
+              "answer": "His aunt: the mass is 1 kg and the weight is about 10 N. In everyday talk people often say weight for mass."
+            }
+          ],
+          "together": [
+            {
+              "question": "Which of these is a weight?",
+              "options": [
+                "20 N",
+                "20 kg",
+                "20 cm"
+              ],
+              "answer": 0,
+              "explain": "Weight is a force, so it is measured in newtons: 20 N. A value in kilograms is a mass, and centimetres measure length."
+            },
+            {
+              "question": "Why does a feather fall more slowly than a hammer on Earth?",
+              "options": [
+                "The air pushes up against the feather much more",
+                "Gravity does not pull on feathers",
+                "Light things are always pulled up a little"
+              ],
+              "answer": 0,
+              "explain": "Gravity pulls on both. The feather is light and spread out, so the air pushes against it a lot and slows it down. On the Moon, with no air, they land together."
+            }
+          ],
+          "practice": [
+            {
+              "question": "Why does a ball that is let go fall to the ground?",
+              "options": [
+                "Gravity pulls it towards the Earth",
+                "The air pushes it down",
+                "Balls always fall by themselves without a force"
+              ],
+              "answer": 0,
+              "explain": "Gravity is the force that pulls things towards the centre of the Earth. When nothing supports the ball, gravity pulls it down."
+            },
+            {
+              "question": "What is mass?",
+              "options": [
+                "How much matter, or stuff, something is made of",
+                "The force of gravity on something",
+                "How fast something falls"
+              ],
+              "answer": 0,
+              "explain": "Mass is the amount of stuff something is made of, measured in grams and kilograms. The force of gravity on it is its weight."
+            },
+            {
+              "question": "A school bag has a mass of 2 kg. About how much does it weigh on Earth?",
+              "options": [
+                "About 20 N",
+                "About 2 N",
+                "About 200 N"
+              ],
+              "answer": 0,
+              "explain": "On Earth each kilogram weighs about 10 N, so 2 kg × 10 = about 20 N."
+            },
+            {
+              "question": "A small apple has a mass of about 100 g. About how much does it weigh on Earth?",
+              "options": [
+                "About 1 N",
+                "About 10 N",
+                "About 100 N"
+              ],
+              "answer": 0,
+              "explain": "100 g is 0.1 kg, and 0.1 × 10 = 1, so the apple weighs about 1 N. That is why 1 N is often called about the weight of a small apple."
+            },
+            {
+              "question": "Which tool measures forces in newtons?",
+              "options": [
+                "A force meter",
+                "A thermometer",
+                "A measuring jug"
+              ],
+              "answer": 0,
+              "explain": "A force meter, also called a spring scale or a newton meter, measures forces in newtons. A thermometer measures temperature, and a jug measures volume."
+            },
+            {
+              "question": "A 6 kg box is taken to the Moon. What is its mass there?",
+              "options": [
+                "6 kg",
+                "1 kg",
+                "36 kg"
+              ],
+              "answer": 0,
+              "explain": "Mass is the amount of stuff, and that does not change on the Moon, so it is still 6 kg. Its weight would be about one sixth of its weight on Earth."
+            },
+            {
+              "question": "On the Moon gravity pulls with about 1.6 N on each kilogram. About how much does a 5 kg rock weigh there?",
+              "options": [
+                "About 8 N",
+                "About 50 N",
+                "About 5 N"
+              ],
+              "answer": 0,
+              "explain": "5 × 1.6 = 8, so the rock weighs about 8 N on the Moon. On Earth it would weigh about 5 × 10 = 50 N."
+            },
+            {
+              "question": "Lucas holds a tennis ball and a ball of play dough level with the table top and lets them go together. The play dough is heavier. What will he see?",
+              "options": [
+                "They land at about the same time",
+                "The play dough lands long before the tennis ball",
+                "The tennis ball stays in the air"
+              ],
+              "answer": 0,
+              "explain": "Heavy and light things fall at the same rate when the air does not slow one of them much. Both balls are small and round, so they land at about the same time."
+            }
+          ],
+          "remember": [
+            "Forces are measured in newtons (N) with a force meter.",
+            "Gravity pulls things towards the centre of the Earth, so unsupported things fall.",
+            "Mass is the amount of stuff, in grams and kilograms; it is the same everywhere.",
+            "Weight is the pull of gravity, a force in newtons; on Earth about 10 N for each kg.",
+            "On the Moon gravity is about one sixth as strong, so things weigh less but have the same mass.",
+            "Without air, heavy and light things fall at the same rate."
+          ],
+          "activity": {
+            "title": "Mass, weight and falling",
+            "materials": [
+              "kitchen scales",
+              "four small things to weigh, such as an apple, a pencil case, a 500 g packet of pasta and a book",
+              "a force meter (spring scale), if you have one",
+              "a tennis ball and a ball of play dough about the same size",
+              "two sheets of the same paper",
+              "a cushion",
+              "a table drawn on paper: Object | Mass (g) | Mass (kg) | Weight on Earth (N) | Weight on the Moon (N)"
+            ],
+            "steps": [
+              "Measure the mass of each small object on the kitchen scales and write it in grams and in kilograms.",
+              "Work out each weight on Earth (mass in kg × 10) and on the Moon (mass in kg × 1.6).",
+              "If you have a force meter, hang one light object from its hook in a small bag and read its weight in newtons. Is it close to your answer?",
+              "Put the cushion on the floor below the edge of the table. Hold the tennis ball and the play dough level with the table top, over the cushion, and let them go together. Which lands first?",
+              "Hold one flat sheet of paper and one scrunched into a ball level with the table top and let them go together. What happens, and why?"
+            ],
+            "safety": "Work at table height with the adult: never climb on a chair or a table, never lift anything heavy, and never drop anything from higher than the table top. Use only small, light objects, and let them fall onto the cushion, well away from feet. In science we never taste anything, and play dough is not for eating. Keep the floor clear so nobody trips."
+          },
+          "tutor": {
+            "prepare": "Kitchen scales, four small light objects, a force meter if you have one, a tennis ball, a ball of play dough, two sheets of paper, a cushion and the table drawn on paper. Read the pages yourself first (10 minutes).",
+            "steps": [
+              "Ask the warm-up question. Say: today we measure forces and meet gravity properly. We keep everything at table height: nobody climbs, lifts anything heavy or drops anything from higher than the table.",
+              "Read page 1. Hold a small apple on your open hand and say: that is a force of about 1 newton.",
+              "Read page 2. Ask: why does the book on the table not fall?",
+              "Read page 3. Weigh a packet on the kitchen scales together, then work out its weight in newtons.",
+              "Read page 4. Work out a 2 kg bag's weight on Earth and on the Moon together.",
+              "Read page 5. Ask the child to predict whether the tennis ball or the play dough will land first, then test it from table height onto the cushion.",
+              "Work through the examples aloud and do the together questions.",
+              "Do: the activity, then let the child do the practice alone."
+            ],
+            "mistakes": [
+              "Giving a weight in kilograms: weight is a force, in newtons; kilograms are for mass.",
+              "Thinking mass changes on the Moon: only the weight changes.",
+              "Thinking heavier things always fall faster: without much air resistance they fall together.",
+              "Forgetting to change grams into kilograms before multiplying by 10: 500 g is 0.5 kg, not 500 kg."
+            ],
+            "ifStuck": "Hold a 1 kg bag of sugar or rice (1 kg is light enough to hold easily) and say: its mass is 1 kg, the amount of stuff. What you feel pulling your hand down is its weight, about 10 newtons. Then hold a 500 g packet and ask: what is its mass, and about how much does it weigh?",
+            "stretch": "Ask: on Mars, gravity pulls with about 3.7 N on each kilogram. About how much would a 10 kg box weigh there, and how does that compare with Earth? (About 37 N on Mars against about 100 N on Earth, a bit more than a third.)"
+          }
+        },
+        {
+          "id": "sc-911-c11-l2",
+          "title": "Friction",
+          "minutes": 40,
+          "goal": "By the end you can explain what friction is, measure it on different surfaces with a force meter in a fair test, and say when friction is useful and when it is not, and how it can be reduced.",
+          "hook": "On a very icy path, feet slide about. A big box pushed across a thick carpet hardly moves. The same force is at work in both: it is too small on the ice and very big on the carpet. Without it you could not walk, hold a pencil or stop a bicycle. Today you measure this force, friction.",
+          "warmUp": {
+            "question": "In what unit do we measure a force?",
+            "options": [
+              "Newtons",
+              "Kilograms",
+              "Litres"
+            ],
+            "answer": 0,
+            "explain": "Forces are measured in newtons, written N, with a force meter, as you saw in lesson 1. Kilograms measure mass and litres measure volume."
+          },
+          "pages": [
+            {
+              "heading": "What is friction?",
+              "text": "Friction is a force between two surfaces that rub against each other, or that try to slide over each other. It always acts against the movement. Push a book across a table and let go: it slows down and stops, because friction between the book and the table acts backwards on it. Why does it happen? Even surfaces that feel smooth have tiny bumps and dips, far too small to see. When one surface slides over another, the bumps catch on each other and hold the movement back. Friction also stops things from starting to slide at all. A book lying on a gently sloping board can stay still, because friction holds it in place. Push harder, and the book starts to move once your push is bigger than the friction.",
+              "board": [
+                "friction = a force between two surfaces that rub or try to slide",
+                "it acts AGAINST the movement",
+                "tiny bumps on each surface catch on each other",
+                "friction can stop something from starting to slide"
+              ],
+              "check": {
+                "question": "You slide a toy car across the floor and let go. Which way does friction act on it?",
+                "options": [
+                  "Backwards, against the movement",
+                  "Forwards, the same way it moves",
+                  "Straight up, away from the floor"
+                ],
+                "answer": 0,
+                "explain": "Friction always acts against the movement, so it acts backwards on the car and slows it down until it stops."
+              }
+            },
+            {
+              "heading": "Rough and smooth surfaces",
+              "text": "The amount of friction depends on the two surfaces. Rough surfaces, such as carpet, a doormat, sandpaper or rubber, have bigger bumps that catch more, so they make more friction. Smooth surfaces, such as ice, polished wood, glass or a shiny tiled floor, make less friction. You can measure friction with a force meter. Tie a string round a shoe, hook the force meter to the string and pull it slowly and steadily across a surface, keeping the force meter level. Read the force in newtons while the shoe slides at a steady speed. A bigger reading means more friction. Pressing the surfaces together harder also makes more friction: a shoe with a book inside needs a bigger pull than an empty one.",
+              "board": [
+                "ROUGH surfaces (carpet, doormat, rubber) → MORE friction",
+                "SMOOTH surfaces (ice, polished wood, tiles) → LESS friction",
+                "measure it: pull a shoe slowly and steadily with a force meter",
+                "bigger reading in newtons = more friction",
+                "pressed together harder → more friction"
+              ],
+              "check": {
+                "question": "On which surface would a shoe be easiest to pull along?",
+                "options": [
+                  "A smooth, polished table",
+                  "A rough doormat",
+                  "A thick carpet"
+                ],
+                "answer": 0,
+                "explain": "A smooth, polished surface has the smallest bumps, so it makes the least friction and the shoe is easiest to pull. The doormat and the carpet are rough."
+              }
+            },
+            {
+              "heading": "When friction helps",
+              "text": "We often need friction. When you walk, your shoes push back on the ground, and friction stops them from sliding, so you move forward. That is why shoes and boots have grooved rubber soles, and why walking on ice is hard. Car and bicycle tyres have patterns of grooves to grip the road, especially when it is wet. Bicycle brakes work by friction: rubber pads press on the wheel and slow it down. Friction lets you hold a pencil or a cup without it slipping out of your hand, and it lets the pencil leave a mark on the paper. A knot in a rope or a shoelace holds because of friction. Even a nail stays in wood because friction grips it. In icy places, people spread grit or sand on paths to make more friction.",
+              "board": [
+                "friction HELPS us to:",
+                "walk (grooved soles grip the ground)",
+                "stop a bicycle (brake pads rub on the wheel)",
+                "grip the road (tyre grooves), hold a pencil, tie a knot",
+                "on icy paths, grit or sand adds friction"
+              ],
+              "check": {
+                "question": "Why do bicycle brakes slow the wheel down?",
+                "options": [
+                  "The rubber pads make friction when they press on the wheel",
+                  "The pads make the wheel lighter",
+                  "The pads push the wheel forwards"
+                ],
+                "answer": 0,
+                "explain": "The brake pads press against the turning wheel, and friction between them acts against the movement, so the wheel slows down."
+              }
+            },
+            {
+              "heading": "When friction gets in the way",
+              "text": "Sometimes friction is not useful. It wears things away: the soles of shoes, car tyres and the moving parts of machines all wear down slowly as they rub. It slows down things we want to keep moving, such as a bicycle chain or a sliding door. Rubbing also makes things warm, which is why the moving parts of an engine get warm. People have many ways to reduce friction. Oil or grease, called a lubricant, makes a thin slippery layer between surfaces, so we oil bicycle chains and squeaky door hinges. Wheels roll instead of sliding, so a suitcase with wheels is much easier to move than one without. Ball bearings are tiny metal balls inside wheels and machines that roll between the moving parts. A hovercraft floats on a layer of air, so it hardly touches the ground or the water at all.",
+              "board": [
+                "friction we do NOT want: wears out soles, tyres and machine parts",
+                "it slows a bicycle chain or a sliding door; rubbing makes parts warm",
+                "reduce it with: oil or grease (a LUBRICANT)",
+                "wheels and ball bearings: roll instead of slide",
+                "a hovercraft floats on a layer of air"
+              ],
+              "check": {
+                "question": "A door hinge squeaks and is hard to move. What would reduce the friction?",
+                "options": [
+                  "A drop of oil on the hinge",
+                  "Some sand in the hinge",
+                  "Pushing the door much harder"
+                ],
+                "answer": 0,
+                "explain": "Oil is a lubricant: it makes a slippery layer between the moving parts, so there is less friction. Sand would make more friction."
+              }
+            },
+            {
+              "heading": "A fair friction test",
+              "text": "To compare surfaces fairly, change only one thing: the surface. Keep everything else the same: the same shoe, with nothing added inside, the same string, the same force meter, pulled slowly and steadily in the same way. Measure each surface three times and work out the mean (add the three readings and divide by 3). Repeating helps, because one reading can be a little off. Here are some example results, made up to show the method. Table top: 1.0 N, 1.2 N and 1.1 N, mean 3.3 ÷ 3 = 1.1 N. Towel: 2.4 N, 2.6 N and 2.5 N, mean 7.5 ÷ 3 = 2.5 N. Doormat: 3.8 N, 4.0 N and 4.2 N, mean 12.0 ÷ 3 = 4.0 N. The doormat needed the biggest pull, so it made the most friction, and the table top made the least.",
+              "board": [
+                "change ONLY the surface: same shoe, same force meter, same steady pull",
+                "measure 3 times; mean = total ÷ 3",
+                "example results:  table 1.0, 1.2, 1.1 → mean 1.1 N",
+                "towel 2.4, 2.6, 2.5 → mean 2.5 N          doormat 3.8, 4.0, 4.2 → mean 4.0 N",
+                "most friction: doormat;   least: table top"
+              ],
+              "check": {
+                "question": "In a friction test, what should you change?",
+                "options": [
+                  "Only the surface",
+                  "The surface and the shoe",
+                  "The surface, the shoe and how fast you pull"
+                ],
+                "answer": 0,
+                "explain": "In a fair test you change only one thing, here the surface, and keep everything else the same. Then any difference in the readings is caused by the surface."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Ravi pulls a shoe across a wooden floor three times and reads 1.4 N, 1.6 N and 1.5 N. What is the mean?",
+              "steps": [
+                "Add the three readings: 1.4 + 1.6 + 1.5 = 4.5 N.",
+                "Divide by the number of readings: 4.5 ÷ 3 = 1.5 N.",
+                "Check: 1.5 sits between the smallest reading, 1.4, and the biggest, 1.6, as a mean should."
+              ],
+              "answer": "1.5 N"
+            },
+            {
+              "problem": "Say whether friction is useful or not useful each time: the brakes on a bicycle, a bicycle chain rubbing as it turns, the grip of a shoe on a path, the soles of shoes wearing thin.",
+              "steps": [
+                "Brakes: friction slows the wheel, which is what we want: useful.",
+                "The chain rubbing: friction slows the chain and wears it, so we oil it: not useful.",
+                "The shoe gripping the path: friction stops us slipping: useful.",
+                "Soles wearing thin: friction rubs the rubber away: not useful."
+              ],
+              "answer": "Useful, not useful, useful, not useful."
+            },
+            {
+              "problem": "Mo pulls an empty shoe across a towel and reads 2.0 N. He puts a book inside the shoe and pulls again. Predict the reading, and say whether this was a fair way to test the towel against another surface.",
+              "steps": [
+                "The book presses the shoe harder against the towel, so there is more friction.",
+                "So the reading will be bigger than 2.0 N.",
+                "If he compares surfaces, he must keep the shoe the same each time: empty, or with the same book, but not empty on one surface and full on another."
+              ],
+              "answer": "A bigger reading than 2.0 N; a fair test keeps what is in the shoe the same for every surface."
+            }
+          ],
+          "together": [
+            {
+              "question": "Why do football boots have studs and running shoes have grooved soles?",
+              "options": [
+                "To make more friction, so the feet do not slip",
+                "To make less friction, so the feet slide",
+                "To make the shoes heavier"
+              ],
+              "answer": 0,
+              "explain": "Studs and grooves grip the ground and make more friction, so the player's feet push against the ground without slipping."
+            },
+            {
+              "question": "Which of these reduces friction?",
+              "options": [
+                "Putting wheels on a heavy box",
+                "Putting a rubber mat under it",
+                "Pressing down on it while you push"
+              ],
+              "answer": 0,
+              "explain": "Wheels roll instead of sliding, so there is much less friction. A rubber mat and pressing down would both make more friction."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What is friction?",
+              "options": [
+                "A force between surfaces that rub or slide",
+                "A force that pulls things towards the Earth",
+                "A force that only magnets make"
+              ],
+              "answer": 0,
+              "explain": "Friction is a force between two surfaces that rub against each other or try to slide. The pull towards the Earth is gravity."
+            },
+            {
+              "question": "Which surface makes the most friction with a shoe?",
+              "options": [
+                "A rough doormat",
+                "A polished floor",
+                "Smooth ice"
+              ],
+              "answer": 0,
+              "explain": "A rough doormat has big bumps that catch on the shoe, so it makes the most friction. Polished floors and ice are smooth."
+            },
+            {
+              "question": "Why is walking on ice hard?",
+              "options": [
+                "There is very little friction, so the feet slip",
+                "There is too much friction, so the feet stick",
+                "Gravity is weaker on ice"
+              ],
+              "answer": 0,
+              "explain": "Ice is very smooth and slippery, so there is little friction between your shoes and the ground, and your feet can slide."
+            },
+            {
+              "question": "What is a lubricant?",
+              "options": [
+                "Oil or grease that reduces friction",
+                "A rough material that adds friction",
+                "A tool that measures friction"
+              ],
+              "answer": 0,
+              "explain": "A lubricant, such as oil or grease, makes a slippery layer between surfaces so they rub less. A force meter is the tool that measures friction."
+            },
+            {
+              "question": "Which of these is friction that is NOT useful?",
+              "options": [
+                "Car tyres slowly wearing away",
+                "Brakes slowing a bicycle",
+                "Shoes gripping a path"
+              ],
+              "answer": 0,
+              "explain": "Tyres wearing away is friction we do not want. Brakes and grip are friction we need."
+            },
+            {
+              "question": "Three readings on a rug are 3.1 N, 3.4 N and 3.1 N. What is the mean?",
+              "options": [
+                "3.2 N",
+                "3.1 N",
+                "9.6 N"
+              ],
+              "answer": 0,
+              "explain": "3.1 + 3.4 + 3.1 = 9.6, and 9.6 ÷ 3 = 3.2 N. The value 9.6 N is the total, before dividing by 3."
+            },
+            {
+              "question": "Why do people spread grit or sand on icy paths?",
+              "options": [
+                "To make more friction so people do not slip",
+                "To make the ice more slippery",
+                "To make the path heavier"
+              ],
+              "answer": 0,
+              "explain": "Grit and sand are rough, so they add friction between shoes and the path, and people are less likely to slip."
+            },
+            {
+              "question": "Hana tests three surfaces. She uses an empty shoe on the first two, but puts a book in the shoe for the third. Why is her test not fair?",
+              "options": [
+                "She changed two things: the surface and the shoe's load",
+                "She should have used three different shoes",
+                "She should have tested only one surface"
+              ],
+              "answer": 0,
+              "explain": "A fair test changes only one thing. The book presses the shoe down harder and adds friction, so she cannot tell if the third reading was bigger because of the surface or because of the book."
+            }
+          ],
+          "remember": [
+            "Friction is a force between surfaces that rub or slide; it acts against the movement.",
+            "Rough surfaces make more friction; smooth surfaces make less.",
+            "Friction helps us walk, grip, hold things and stop with brakes.",
+            "Friction we do not want wears things out and slows moving parts.",
+            "Lubricants (oil or grease), wheels and ball bearings reduce friction.",
+            "A fair friction test changes only the surface, and repeats each reading three times."
+          ],
+          "activity": {
+            "title": "The shoe drag test",
+            "materials": [
+              "a child's shoe or a slipper",
+              "about 50 cm of string",
+              "a force meter (spring scale) marked in newtons, or a thick elastic band and a ruler",
+              "three surfaces laid on the table: the bare table top, a towel and a doormat or a rough cloth",
+              "a table drawn on paper: Surface | Reading 1 | Reading 2 | Reading 3 | Mean"
+            ],
+            "steps": [
+              "Tie the string round the shoe and hook the force meter onto the other end. (With no force meter, tie the elastic band to the string and measure how long it stretches.)",
+              "Predict: on which surface will you need the biggest pull? Write your prediction.",
+              "Put the shoe on the bare table top. Pull the force meter slowly and steadily along the table, keeping it level, and read the force while the shoe slides. Do it three times.",
+              "Lay the towel on the table and do three readings. Then do the same with the doormat or rough cloth.",
+              "Work out the mean for each surface. Which surface made the most friction? Was your prediction right?"
+            ],
+            "safety": "Work at table height with the adult: never climb on anything, never lift anything heavy, and never drop anything from higher than the table top. Pull slowly and gently so the shoe does not fly off the table. If you use an elastic band, stretch it only a little and keep it away from faces and eyes, because it can snap."
+          },
+          "tutor": {
+            "prepare": "A shoe or slipper, string, a force meter (or a thick elastic band and a ruler), a towel, a doormat or rough cloth, and the table drawn on paper. Read the pages yourself first (10 minutes).",
+            "steps": [
+              "Ask the warm-up question. Say: today we measure friction. We work at the table: nobody climbs, lifts anything heavy or drops anything from higher than the table.",
+              "Read page 1. Push a book gently across the table and let go. Ask: what stopped it?",
+              "Read page 2. Rub a finger on the towel and on the bare table. Ask: which feels rougher, and which would make more friction?",
+              "Read page 3. Look at the soles of two shoes together and talk about the grooves.",
+              "Read page 4. Ask: where at home do we use oil or wheels to reduce friction?",
+              "Read page 5. Plan the fair test together: what will you change, and what will you keep the same?",
+              "Work through the examples aloud and do the together questions.",
+              "Do: the shoe drag test, then let the child do the practice alone."
+            ],
+            "mistakes": [
+              "Thinking friction only slows things down: it also lets us walk and grip.",
+              "Thinking smooth surfaces have no friction at all: they have less, but some.",
+              "Pulling with a jerk: read the force meter while the shoe slides slowly and steadily.",
+              "Changing the shoe or what is inside it between surfaces, so the test is not fair."
+            ],
+            "ifStuck": "Rub your two palms together lightly, then press them together harder and rub again. Ask: when was it harder to slide? Say: pressing harder makes more friction, and rough surfaces make more too.",
+            "stretch": "Ask: a car has to stop on a wet road. Why do its tyres have deep grooves? (The grooves let the water squeeze out from under the tyre, so the rubber can still touch the road and grip it with friction.)"
+          }
+        },
+        {
+          "id": "sc-911-c11-l3",
+          "title": "Air and water resistance",
+          "minutes": 40,
+          "goal": "By the end you can explain that air resistance and water resistance are kinds of friction that slow moving things down, explain why a bigger surface meets more resistance, and test which shape moves most easily through water.",
+          "hook": "Ride a bicycle into a strong wind and you have to push much harder on the pedals. Move an open hand slowly through a bowl of water and you feel the water pushing back. A parachute lets a person come down from a plane gently. In each case, the air or the water is pushing against something that moves through it. Today you find out how this push works, and how fish, birds and racing cars beat it.",
+          "warmUp": {
+            "question": "Friction always acts in which direction?",
+            "options": [
+              "Against the movement",
+              "The same way as the movement",
+              "Always straight down"
+            ],
+            "answer": 0,
+            "explain": "Friction acts against the movement and slows things down, as you saw in lesson 2. Today you meet the friction that comes from air and water."
+          },
+          "pages": [
+            {
+              "heading": "Air resistance",
+              "text": "Air is all around us, even though we cannot see it. When something moves through the air, it has to push the air out of its way, and the air pushes back against it. This push is called air resistance, or drag. It is a kind of friction, so it acts against the movement and slows things down. Try it. Hold a large sheet of card flat in front of you and walk steadily across the room: you feel the air pushing back. Now turn it so that its thin edge goes first, and walk the same way: it is much easier. The flat card has a big surface pushing into the air, so it meets more air resistance. The faster something moves, the more air resistance there is. That is why riding fast on a bicycle feels like riding into a wind.",
+              "board": [
+                "AIR RESISTANCE (drag) = the push of the air against something moving through it",
+                "a kind of friction: it acts against the movement",
+                "big flat surface → MORE air resistance (card held flat)",
+                "thin edge first → LESS air resistance (card edge-on)",
+                "faster → more air resistance"
+              ],
+              "check": {
+                "question": "You move a sheet of card across a room flat, then edge-on. When is it harder to move?",
+                "options": [
+                  "When it is flat, because a bigger surface meets more air",
+                  "When it is edge-on, because the edge is sharp",
+                  "It is the same both ways"
+                ],
+                "answer": 0,
+                "explain": "Held flat, the card pushes a lot of air out of its way, so the air pushes back hard. Edge-on, it pushes very little air, so there is less air resistance."
+              }
+            },
+            {
+              "heading": "Falling and parachutes",
+              "text": "Gravity pulls a falling thing down, and air resistance pushes up against it. Take two sheets of the same paper. Scrunch one into a tight ball and keep the other flat. Hold both level with the table top and let go together. The ball lands first. Gravity pulls on both sheets about the same, because they have the same mass. But the flat sheet has a big surface, so the air pushes up on it much more and slows it down. A parachute uses this. Its wide canopy catches a lot of air, so air resistance becomes very large and the parachute falls slowly and gently. Seeds of some plants, such as dandelions and sycamores, use air resistance too: their fluffy or winged shapes drift on the wind and carry the seeds far from the parent plant.",
+              "board": [
+                "falling: gravity pulls DOWN, air resistance pushes UP",
+                "same paper: ball lands first; the flat sheet floats down",
+                "the flat sheet has a big surface → more air resistance",
+                "parachute: a wide canopy → large air resistance → a slow, gentle fall",
+                "dandelion and sycamore seeds drift on the wind"
+              ],
+              "check": {
+                "question": "Why does a parachute fall slowly?",
+                "options": [
+                  "Its wide canopy makes a lot of air resistance",
+                  "Gravity does not pull on parachutes",
+                  "It is lighter than air"
+                ],
+                "answer": 0,
+                "explain": "Gravity still pulls the parachute down, but its wide canopy pushes into a lot of air, and the air resistance pushing up slows its fall."
+              }
+            },
+            {
+              "heading": "Water resistance",
+              "text": "Water pushes back on things that move through it, just as air does, but much more strongly, because water is much thicker than air. This push is called water resistance. You can feel it: move an open hand slowly through a bowl of water, palm first, and the water pushes back on your palm. Turn the hand so that its thin edge goes first, and it moves much more easily. A swimmer meets water resistance all the time. That is why swimmers stretch out their bodies in a long, thin shape and keep their heads down, so they push as little water out of the way as they can. A boat moving through water meets water resistance on its hull, the part under the water. Paddles and oars use water resistance in a helpful way: the flat blade pushes back on the water, the water pushes back on the blade, and the boat moves forward.",
+              "board": [
+                "WATER RESISTANCE = the push of water against something moving through it",
+                "water is much thicker than air → much more resistance",
+                "swimmers make a long, thin shape to meet less water",
+                "paddles and oars push back on the water → the boat moves forward"
+              ],
+              "check": {
+                "question": "Why is it harder to move your hand through water than through air?",
+                "options": [
+                  "Water is much thicker, so it pushes back much more",
+                  "Gravity is stronger in water",
+                  "Air pushes your hand along from behind"
+                ],
+                "answer": 0,
+                "explain": "Water is much thicker than air, so moving through it means pushing much more out of the way. Water resistance is much bigger than air resistance at the same speed."
+              }
+            },
+            {
+              "heading": "Streamlined shapes",
+              "text": "A streamlined shape lets air or water flow smoothly round it, so it meets less resistance. Streamlined shapes are usually smooth, rounded or pointed at the front, and they get thinner towards the back. Many animals that move fast have streamlined bodies. A fish is pointed at the front, smooth all over and thinner at the tail. A dolphin and a penguin are shaped like this too, so they glide through the water. A bird folds its wings back when it dives. People copy these shapes. Racing cars are low and smooth, aeroplanes have pointed noses and slim bodies, and some fast trains have long, pointed fronts. A boat's hull is narrow and pointed at the front. A shape like a box, with a big flat front, meets much more resistance and moves less easily.",
+              "board": [
+                "STREAMLINED: air or water flows smoothly round it → less resistance",
+                "smooth; rounded or pointed at the front; thinner at the back",
+                "nature: fish, dolphins, penguins, diving birds",
+                "people copy it: racing cars, aeroplanes, fast trains, boat hulls",
+                "a big flat front → much more resistance"
+              ],
+              "check": {
+                "question": "Which shape would move most easily through water?",
+                "options": [
+                  "A smooth shape, pointed at the front like a fish",
+                  "A box with a big flat front",
+                  "A flat sheet held face-on"
+                ],
+                "answer": 0,
+                "explain": "A smooth shape that is pointed at the front is streamlined: the water flows round it and it meets the least resistance. A flat front pushes against a lot of water."
+              }
+            },
+            {
+              "heading": "Testing shapes in water",
+              "text": "You can test which shape is most streamlined. Make three shapes from the same amount of play dough, so they have the same mass: a ball, a flat pancake and a long shape pointed at both ends, like a fish. The adult fills a tall clear plastic jug, or a plastic bottle with its top cut off, with water, on a tray on the table. Hold each shape just at the surface of the water and let it go, and time how long it takes to sink to the bottom. Do each shape three times. Here are some example results, made up to show the method: the pointed shape took about 1.2 seconds, the ball about 1.5 seconds and the pancake about 3.0 seconds. The pointed shape sank fastest, so it met the least water resistance. The pancake sank slowest, because its big flat surface met the most. Only the shape changed, so the test was fair.",
+              "board": [
+                "same amount of play dough → same mass; change only the SHAPE",
+                "let go at the surface; time the sink to the bottom; 3 times each",
+                "example results: pointed 1.2 s, ball 1.5 s, pancake 3.0 s",
+                "fastest = least water resistance = most streamlined",
+                "the pancake's big flat surface meets the most resistance"
+              ],
+              "check": {
+                "question": "Why must all three shapes use the same amount of play dough?",
+                "options": [
+                  "So that only the shape changes, and the test is fair",
+                  "So that they all look the same",
+                  "So that the water stays clean"
+                ],
+                "answer": 0,
+                "explain": "If one shape had more play dough, gravity would pull it harder and it might sink faster for that reason. With the same amount, only the shape changes."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Sort these into things that use a lot of air or water resistance and things that try to keep it small: a parachute, a racing car, a paddle, a fish, a dandelion seed, a diving penguin.",
+              "steps": [
+                "A parachute, a paddle and a dandelion seed use a lot of resistance: the parachute to fall slowly, the paddle to push the boat, the seed to drift on the wind.",
+                "A racing car, a fish and a diving penguin are streamlined to keep resistance small, so they move fast."
+              ],
+              "answer": "Use a lot: parachute, paddle, dandelion seed. Keep it small: racing car, fish, diving penguin."
+            },
+            {
+              "problem": "Asif makes two paper parachutes from the same paper and the same string, one with a canopy 20 cm across and one 10 cm across. He holds each level with the table top and lets it go. Which falls more slowly, and why?",
+              "steps": [
+                "Both have about the same mass, so gravity pulls them about the same.",
+                "The 20 cm canopy has a bigger surface, so it catches more air.",
+                "More air resistance pushes up on it, so it falls more slowly."
+              ],
+              "answer": "The 20 cm parachute, because its bigger canopy makes more air resistance."
+            },
+            {
+              "problem": "In an example test, three play dough shapes of the same mass sink through water in 2.0 s, 1.4 s and 2.6 s. Which is most streamlined?",
+              "steps": [
+                "The shape that meets the least water resistance sinks fastest.",
+                "The fastest time is 1.4 s.",
+                "So the shape that took 1.4 s is the most streamlined, and the one that took 2.6 s is the least."
+              ],
+              "answer": "The shape that sank in 1.4 s."
+            }
+          ],
+          "together": [
+            {
+              "question": "What is air resistance?",
+              "options": [
+                "The push of the air against something moving through it",
+                "The pull of gravity on the air",
+                "The weight of the air in a room"
+              ],
+              "answer": 0,
+              "explain": "Air resistance is a kind of friction: the air pushes back against anything moving through it and slows it down."
+            },
+            {
+              "question": "A cyclist bends low over the handlebars in a race. Why?",
+              "options": [
+                "A lower, smaller shape meets less air resistance",
+                "It makes gravity pull the bicycle along",
+                "It makes more friction with the road"
+              ],
+              "answer": 0,
+              "explain": "Bending low makes a smaller, more streamlined shape, so the cyclist pushes less air out of the way and meets less air resistance."
+            }
+          ],
+          "practice": [
+            {
+              "question": "Which way does air resistance act on a falling leaf?",
+              "options": [
+                "Up, against its fall",
+                "Down, the same way as gravity",
+                "Sideways only"
+              ],
+              "answer": 0,
+              "explain": "Air resistance acts against the movement. The leaf falls down, so the air pushes up on it and slows it."
+            },
+            {
+              "question": "A flat sheet of paper and a scrunched ball of the same paper are let go together. Which lands first?",
+              "options": [
+                "The scrunched ball",
+                "The flat sheet",
+                "They always land together"
+              ],
+              "answer": 0,
+              "explain": "The flat sheet has a big surface and meets much more air resistance, so it falls more slowly. The small ball meets little air resistance and lands first."
+            },
+            {
+              "question": "What is water resistance?",
+              "options": [
+                "The push of water against something moving through it",
+                "The weight of the water in a bowl",
+                "How much water something can hold"
+              ],
+              "answer": 0,
+              "explain": "Water resistance is the friction from water: it pushes back against anything moving through it and slows it down."
+            },
+            {
+              "question": "Which of these is streamlined?",
+              "options": [
+                "A fish",
+                "A cardboard box",
+                "An open umbrella"
+              ],
+              "answer": 0,
+              "explain": "A fish is smooth, pointed at the front and thinner at the tail, so water flows round it easily. A box and an open umbrella have big flat or curved surfaces that meet a lot of resistance."
+            },
+            {
+              "question": "Why do swimmers stretch out in a long, thin shape?",
+              "options": [
+                "To meet less water resistance",
+                "To make the water warmer",
+                "To float higher out of the water"
+              ],
+              "answer": 0,
+              "explain": "A long, thin shape is more streamlined, so the swimmer pushes less water out of the way and meets less water resistance."
+            },
+            {
+              "question": "How does a paddle help a canoe move forward?",
+              "options": [
+                "The blade pushes back on the water, and the water pushes the canoe forward",
+                "The paddle makes the water lighter",
+                "The paddle makes the canoe streamlined"
+              ],
+              "answer": 0,
+              "explain": "The flat blade meets a lot of water resistance. It pushes back on the water, and the water pushes back on it, so the canoe moves forward."
+            },
+            {
+              "question": "In an example test, a pointed shape sinks in 1.1 s and a flat shape of the same mass sinks in 2.9 s. What does this show?",
+              "options": [
+                "The pointed shape meets less water resistance",
+                "The flat shape has more mass",
+                "Gravity pulls harder on pointed shapes"
+              ],
+              "answer": 0,
+              "explain": "Both shapes have the same mass, so gravity pulls them the same. The pointed shape sank faster because it met less water resistance."
+            },
+            {
+              "question": "Grace makes two parachutes with canopies of the same size, one from thin paper and one from a heavy cloth. She wants a fair test of canopy size. What is wrong?",
+              "options": [
+                "She changed the material, not the canopy size",
+                "She should use bigger canopies",
+                "She should use a different colour of string"
+              ],
+              "answer": 0,
+              "explain": "To test canopy size fairly, she must keep the material the same and change only the size. Here the size is the same and the material changed, so she is testing material, not size."
+            }
+          ],
+          "remember": [
+            "Air resistance and water resistance are kinds of friction that act against movement.",
+            "A bigger surface pushes against more air or water, so it meets more resistance.",
+            "The faster something moves, the more resistance it meets.",
+            "Water resistance is much bigger than air resistance, because water is much thicker.",
+            "Parachutes and paddles use resistance; streamlined shapes keep it small.",
+            "Streamlined shapes are smooth, rounded or pointed at the front and thinner at the back."
+          ],
+          "activity": {
+            "title": "Which shape slips through water?",
+            "materials": [
+              "a tall clear plastic bottle or jug (not glass), with the top cut off by the adult if it is a bottle",
+              "water, poured by the adult",
+              "a tray and a towel",
+              "play dough, enough for three shapes the size of a large marble",
+              "kitchen scales, if you have them",
+              "a stopwatch or a phone timer",
+              "a long spoon to fish the shapes out",
+              "a large sheet of card",
+              "a table drawn on paper: Shape | Time 1 | Time 2 | Time 3"
+            ],
+            "steps": [
+              "Hold the sheet of card flat and walk slowly across the room, then turn it edge-on and walk again. When can you feel the air pushing back more?",
+              "Make three equal lumps of play dough (weigh them if you can). Shape one into a ball, one into a flat pancake and one into a long shape pointed at both ends.",
+              "Put the bottle on the tray on the table. The adult fills it with water to about 3 cm below the top.",
+              "Hold one shape just at the surface of the water and let it go while a partner starts the timer. Stop the timer when it touches the bottom. Fish it out with the spoon and do each shape three times.",
+              "Which shape sank fastest? Which met the most water resistance? Write your answer with a reason."
+            ],
+            "safety": "Work at table height with the adult: never climb on anything, never lift anything heavy, and never drop anything from higher than the table top. Use a plastic bottle or jug, not glass, and only the adult cuts the bottle or pours the water. Keep the bottle on the tray, wipe up spills at once so nobody slips, and walk slowly with the card, away from other people. In science we never taste anything, and play dough is not for eating."
+          },
+          "tutor": {
+            "prepare": "A tall clear plastic bottle or jug (cut the top off a bottle yourself beforehand), water, a tray, a towel, play dough, kitchen scales if you have them, a timer, a long spoon, a large sheet of card and the table drawn on paper. Read the pages yourself first (10 minutes).",
+            "steps": [
+              "Ask the warm-up question. Say: today we test air and water resistance. We keep everything at table height, and nobody climbs, lifts anything heavy or drops anything from higher than the table.",
+              "Read page 1. Walk with the card flat and then edge-on together. Ask: when did the air push back more?",
+              "Read page 2. Let a flat sheet and a scrunched sheet of paper go together from table height. Ask: why did the ball win?",
+              "Read page 3. Ask: why do swimmers make a long, thin shape?",
+              "Read page 4. Look at pictures in a book of fish, birds and fast vehicles and find the streamlined shapes.",
+              "Read page 5. Plan the water test together: what will change, and what will stay the same?",
+              "Work through the examples aloud and do the together questions.",
+              "Do: the water test, then let the child do the practice alone."
+            ],
+            "mistakes": [
+              "Thinking a flat sheet falls slowly because gravity pulls it less: gravity pulls both sheets the same; the air slows the flat one.",
+              "Thinking air resistance is not a real force because air cannot be seen: you can feel it on the card.",
+              "Making the play dough shapes from different amounts, so the test is not fair.",
+              "Starting or stopping the timer late: practise once before recording, and do three runs."
+            ],
+            "ifStuck": "Use only the card. Walk with it flat, then edge-on, then flat again. Ask the child to say each time whether the push from the air is big or small, and why.",
+            "stretch": "Ask: a skydiver falls faster and faster at first, then stops speeding up. Why? (As the speed grows, the air resistance grows too, until it pushes up as hard as gravity pulls down. Then the forces balance and the speed stays the same.)"
+          }
+        },
+        {
+          "id": "sc-911-c11-l4",
+          "title": "Springs and force meters",
+          "minutes": 40,
+          "goal": "By the end you can explain that a spring stretches more when a bigger force pulls it, work out a stretch from a pattern of results, and read a force meter's scale correctly.",
+          "hook": "Pull an elastic band gently and it stretches a little. Pull it harder and it stretches more. Let go and it springs back. Springs in beds, trampolines, pens and car wheels all use this. Scientists use it too: a spring is the secret inside the force meter you met in lesson 1. Today you find out how a stretch can measure a force.",
+          "warmUp": {
+            "question": "A 300 g bag of rice is about how heavy on Earth, using about 10 N for each kilogram?",
+            "options": [
+              "About 3 N",
+              "About 30 N",
+              "About 300 N"
+            ],
+            "answer": 0,
+            "explain": "300 g is 0.3 kg, and 0.3 × 10 = 3, so it weighs about 3 N. The value 300 N forgets to change grams into kilograms."
+          },
+          "pages": [
+            {
+              "heading": "Springs and stretchy things",
+              "text": "A spring is a coil of wire. Pull its ends apart and it stretches; push them together and it squashes. Let go, and it springs back to its first shape. Materials that do this are called elastic, like an elastic band or a rubber ball. When you stretch or squash a spring, it pulls or pushes back on your hand: the further you stretch it, the harder it pulls back. Springs are used in many places. A trampoline has springs round its edge that stretch when you land and push you back up. Some pens have a small spring that pushes the tip back in. Many beds and sofas have springs inside to make them soft. Cars and bicycles have springs near the wheels so that bumps in the road are not felt so much.",
+              "board": [
+                "a SPRING is a coil of wire: pull → it stretches; push → it squashes",
+                "let go → it springs back (it is ELASTIC)",
+                "the further you stretch it, the harder it pulls back",
+                "springs in trampolines, pens, beds and sofas, car and bicycle wheels"
+              ],
+              "check": {
+                "question": "What happens when you let go of a stretched spring?",
+                "options": [
+                  "It springs back to its first shape",
+                  "It stays stretched for ever",
+                  "It turns into a straight wire"
+                ],
+                "answer": 0,
+                "explain": "A spring is elastic: when the force is taken away, it goes back to its first shape, as long as it was not stretched too far."
+              }
+            },
+            {
+              "heading": "Bigger force, bigger stretch",
+              "text": "Hang a spring from a hook and pull it down with a force meter, or hang small weights from it. Measure its length each time. Here are some example results, made up to show the method. With no force, the spring is 5 cm long. With 1 N it is 7 cm, with 2 N it is 9 cm and with 3 N it is 11 cm. The extension is how much longer the spring has become: new length take away the first length. So the extensions are 0 cm, 2 cm, 4 cm and 6 cm. Look at the pattern: each extra newton stretches the spring by another 2 cm. When the force doubles, the extension doubles too. So a spring stretches more when a bigger force pulls it, in a steady pattern. You can use the pattern to predict: 4 N should give an extension of 4 × 2 = 8 cm, so a length of 5 + 8 = 13 cm.",
+              "board": [
+                "extension = new length - first length",
+                "example results:  force (N)       0     1     2     3",
+                "length (cm)       5     7     9     11",
+                "extension (cm)    0     2     4     6",
+                "each 1 N → 2 cm more;  double the force → double the extension",
+                "predict 4 N: extension 4 × 2 = 8 cm, length 5 + 8 = 13 cm"
+              ],
+              "check": {
+                "question": "A spring is 6 cm long with no force and 10 cm long when it is pulled. What is its extension?",
+                "options": [
+                  "4 cm",
+                  "10 cm",
+                  "16 cm"
+                ],
+                "answer": 0,
+                "explain": "Extension is the new length take away the first length: 10 - 6 = 4 cm. The value 10 cm is the whole length, not how much it grew, and 16 cm adds the two lengths."
+              }
+            },
+            {
+              "heading": "How a force meter works",
+              "text": "A force meter uses this pattern. Inside a tube there is a spring, with a hook at the bottom and a pointer fixed to the spring. When you pull the hook, or hang something from it, the spring stretches and the pointer moves down a scale marked in newtons. A bigger force stretches the spring more, so the pointer moves further and shows a bigger reading. Force meters come in different sizes: one with a weak spring may measure up to 10 N, and one with a strong spring may measure up to 50 N or more. To use one well: choose a meter big enough for the force; check that the pointer is on 0 before you start (many force meters have a small screw or slider to set it); hold it straight, in the same line as the pull; and read the scale with your eye level with the pointer.",
+              "board": [
+                "inside: a SPRING, a hook and a pointer; a scale in NEWTONS",
+                "bigger force → bigger stretch → the pointer moves further",
+                "choose a meter big enough (for example 0 to 10 N, or 0 to 50 N)",
+                "check the pointer is on 0 first",
+                "hold it in line with the pull; read with your eye level with the pointer"
+              ],
+              "check": {
+                "question": "Why does the pointer on a force meter move further for a bigger force?",
+                "options": [
+                  "The spring inside stretches more",
+                  "The scale gets longer",
+                  "The hook gets heavier"
+                ],
+                "answer": 0,
+                "explain": "A force meter has a spring inside. A bigger force stretches the spring more, so the pointer fixed to it moves further down the scale."
+              }
+            },
+            {
+              "heading": "Reading the scale",
+              "text": "The scale on a force meter has big marks with numbers and small marks between them. To read it, first work out what each small gap is worth. Suppose the big marks are at 0, 1, 2, 3 and so on, up to 10 N, and between each pair of big marks there are 5 small gaps. One newton is shared between 5 gaps, so each small gap is worth 1 ÷ 5 = 0.2 N. If the pointer is 2 small gaps past the 3, the reading is 3 + 2 × 0.2 = 3.4 N. On another meter the big marks might be every 1 N with 10 small gaps between them: then each gap is 0.1 N, and a pointer 7 gaps past the 2 reads 2.7 N. Always count the gaps, not the marks: there is one more mark than there are gaps. Write the unit, N, after every reading.",
+              "board": [
+                "first: what is one small gap worth?",
+                "big marks every 1 N, 5 small gaps between → each gap 1 ÷ 5 = 0.2 N",
+                "pointer 2 gaps past 3 → 3 + 2 × 0.2 = 3.4 N",
+                "10 gaps between each 1 N → each gap 0.1 N;  7 gaps past 2 → 2.7 N",
+                "count the GAPS, not the marks; write N after every reading"
+              ],
+              "check": {
+                "question": "A force meter has big marks every 1 N and 5 small gaps between them. The pointer is 4 small gaps past the 6. What is the reading?",
+                "options": [
+                  "6.8 N",
+                  "6.4 N",
+                  "10 N"
+                ],
+                "answer": 0,
+                "explain": "Each small gap is 1 ÷ 5 = 0.2 N, so 4 gaps are 4 × 0.2 = 0.8 N. The reading is 6 + 0.8 = 6.8 N. The value 6.4 N counts each gap as 0.1 N."
+              }
+            },
+            {
+              "heading": "Not too far",
+              "text": "A spring only keeps its steady pattern up to a point. If it is pulled much too hard, it stretches too far, and when you let go it does not go all the way back: it stays longer and loose. It is no longer a good spring, and its pattern of stretches is broken. Elastic bands are the same: pulled too far, they snap, and a snapping band can sting. That is why each force meter shows the biggest force it can measure, and why you should never hang more on it than that. In your results table, a spring stretched too far shows up as a stretch that suddenly grows much more than the pattern says. If you plot the results on a graph, with the force along the bottom and the extension up the side, the points of a good spring lie on a straight line from 0; a spring stretched too far bends away from the line.",
+              "board": [
+                "pulled too far → it does not spring back, and the pattern breaks",
+                "elastic bands can snap: stretch them only a little",
+                "never hang more on a force meter than it can measure",
+                "graph: force along the bottom, extension up the side",
+                "a good spring: a straight line from 0"
+              ],
+              "check": {
+                "question": "Why does a force meter say the biggest force it can measure?",
+                "options": [
+                  "A bigger force could stretch its spring too far and spoil it",
+                  "Bigger forces have no units",
+                  "The pointer cannot move at all for big forces"
+                ],
+                "answer": 0,
+                "explain": "If the spring is stretched too far, it does not spring back properly and the meter would give wrong readings after that. So never go past its biggest force."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "In an example test, a spring's lengths were 4 cm with no force, 7 cm with 1 N and 10 cm with 2 N. Work out each extension, find the pattern and predict the length with 3 N.",
+              "steps": [
+                "Extensions: 4 - 4 = 0 cm, 7 - 4 = 3 cm and 10 - 4 = 6 cm.",
+                "Each extra newton adds another 3 cm of extension.",
+                "With 3 N, the extension should be 3 × 3 = 9 cm.",
+                "The length should be 4 + 9 = 13 cm. Check: the lengths go 4, 7, 10, so the next is 13."
+              ],
+              "answer": "Extensions 0, 3 and 6 cm; 3 cm for each newton; about 13 cm long with 3 N."
+            },
+            {
+              "problem": "A force meter has big marks every 1 N from 0 to 5 N, with 10 small gaps between each pair. The pointer is 3 small gaps past the 4. What is the reading?",
+              "steps": [
+                "Each small gap is worth 1 ÷ 10 = 0.1 N.",
+                "Three gaps are 3 × 0.1 = 0.3 N.",
+                "The reading is 4 + 0.3 = 4.3 N."
+              ],
+              "answer": "4.3 N"
+            },
+            {
+              "problem": "Leo hangs a small bag on a force meter and reads 2.5 N. About what is its mass?",
+              "steps": [
+                "On Earth, each kilogram weighs about 10 N.",
+                "So the mass in kilograms is about the weight ÷ 10: 2.5 ÷ 10 = 0.25 kg.",
+                "0.25 kg is 250 g. Check: 250 g × 10 N per kg = 0.25 × 10 = 2.5 N."
+              ],
+              "answer": "About 0.25 kg, which is 250 g."
+            }
+          ],
+          "together": [
+            {
+              "question": "In an example test, each 1 N stretches a spring by 2 cm. What is its extension with 5 N?",
+              "options": [
+                "10 cm",
+                "7 cm",
+                "2.5 cm"
+              ],
+              "answer": 0,
+              "explain": "Each newton gives 2 cm, so 5 N gives 5 × 2 = 10 cm. The value 7 cm adds 5 and 2 instead of multiplying, and 2.5 cm divides."
+            },
+            {
+              "question": "Before you hang something on a force meter, what should you check?",
+              "options": [
+                "That the pointer is on 0",
+                "That the pointer is on 10",
+                "That the spring is stretched as far as it goes"
+              ],
+              "answer": 0,
+              "explain": "If the pointer does not start at 0, every reading will be wrong by the same amount. Many force meters have a small screw or slider to set it to 0."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What happens to a spring when a bigger force pulls it?",
+              "options": [
+                "It stretches more",
+                "It stretches less",
+                "It gets shorter"
+              ],
+              "answer": 0,
+              "explain": "A bigger force stretches a spring more. This is what a force meter uses to measure forces."
+            },
+            {
+              "question": "What is the extension of a spring?",
+              "options": [
+                "How much longer it has become",
+                "Its whole length when stretched",
+                "The force on it in newtons"
+              ],
+              "answer": 0,
+              "explain": "The extension is how much longer the spring has become: the new length take away the first length."
+            },
+            {
+              "question": "A spring is 8 cm long with no force and 13 cm long with a force on it. What is the extension?",
+              "options": [
+                "5 cm",
+                "13 cm",
+                "21 cm"
+              ],
+              "answer": 0,
+              "explain": "Extension = new length - first length = 13 - 8 = 5 cm. The value 13 cm is the whole length, and 21 cm adds the two lengths."
+            },
+            {
+              "question": "What is inside a force meter?",
+              "options": [
+                "A spring",
+                "A magnet",
+                "A small battery"
+              ],
+              "answer": 0,
+              "explain": "A force meter has a spring inside. The stretch of the spring moves a pointer along a scale in newtons."
+            },
+            {
+              "question": "A force meter has big marks every 1 N with 5 small gaps between them. What is each small gap worth?",
+              "options": [
+                "0.2 N",
+                "0.5 N",
+                "5 N"
+              ],
+              "answer": 0,
+              "explain": "One newton is shared between 5 gaps, so each gap is 1 ÷ 5 = 0.2 N."
+            },
+            {
+              "question": "On that force meter, the pointer is 3 small gaps past the 2. What is the reading?",
+              "options": [
+                "2.6 N",
+                "2.3 N",
+                "5 N"
+              ],
+              "answer": 0,
+              "explain": "Each gap is 0.2 N, so 3 gaps are 3 × 0.2 = 0.6 N, and the reading is 2 + 0.6 = 2.6 N. The value 2.3 N counts each gap as 0.1 N."
+            },
+            {
+              "question": "In an example test, a spring stretches 3 cm for every 1 N. What force gives an extension of 12 cm?",
+              "options": [
+                "4 N",
+                "36 N",
+                "9 N"
+              ],
+              "answer": 0,
+              "explain": "Each newton gives 3 cm, so 12 cm needs 12 ÷ 3 = 4 N. The value 36 multiplies instead of dividing, and 9 takes 3 from 12."
+            },
+            {
+              "question": "Kai pulls an elastic band much too far and lets go. It stays longer and loose. What has happened?",
+              "options": [
+                "It was stretched too far, so it no longer springs back properly",
+                "It became stronger, so it will stretch less next time",
+                "It gained mass while he pulled it"
+              ],
+              "answer": 0,
+              "explain": "Elastic things spring back only up to a point. Pulled too far, they stay stretched or snap, and their steady pattern of stretches is broken."
+            }
+          ],
+          "remember": [
+            "A spring stretches when it is pulled and springs back when it is let go.",
+            "Extension = new length - first length.",
+            "A bigger force gives a bigger extension, in a steady pattern: double the force, double the extension.",
+            "A force meter has a spring inside; its pointer shows the force in newtons.",
+            "Check the pointer is on 0, hold the meter in line with the pull, and count the gaps on the scale.",
+            "Never stretch a spring or a band too far: it may not spring back, or it may snap."
+          ],
+          "activity": {
+            "title": "Make an elastic band force meter",
+            "materials": [
+              "a thick elastic band",
+              "a pencil and two equal piles of books on the table, to hold the pencil level",
+              "a small paper cup with a string handle (the adult makes the two small holes)",
+              "about 10 coins that are all the same, or 10 marbles",
+              "a ruler",
+              "a force meter, if you have one",
+              "a table drawn on paper: Number of coins | Length of band (cm) | Extension (cm)"
+            ],
+            "steps": [
+              "Lay the pencil across the two piles of books near the edge of the table. Loop the elastic band over the pencil so that it hangs down, and hang the cup from the band.",
+              "Measure the length of the band with the ruler before you add anything. Write it down.",
+              "Add one coin to the cup. Measure the length of the band again, and work out the extension.",
+              "Keep adding one coin at a time, measuring each time, up to about 10 coins. Look for a pattern in the extensions.",
+              "If you have a force meter, hang the cup of coins on it to find its weight in newtons. Then use your table to predict the stretch for 12 coins, and test it."
+            ],
+            "safety": "Work at table height with the adult: never climb on anything, never lift anything heavy, and never drop anything from higher than the table top. Use only light things, such as coins or marbles, never heavy ones. Keep your face and eyes away from the stretched band, because it can snap. Keep the coins and marbles away from young children, who might put them in their mouths."
+          },
+          "tutor": {
+            "prepare": "A thick elastic band, a pencil, books, a small paper cup with a string handle (make the holes yourself), about 10 equal coins or marbles, a ruler, a force meter if you have one, and the table drawn on paper. Read the pages yourself first (10 minutes).",
+            "steps": [
+              "Ask the warm-up question. Say: today we measure stretches. Everything stays at table height: nobody climbs, lifts anything heavy or drops anything from higher than the table.",
+              "Read page 1. Squash and stretch a spring or an elastic band gently together. Ask: what does it do when you let go?",
+              "Read page 2. Work out the extensions in the example table together and find the pattern.",
+              "Read page 3. If you have a force meter, look at its spring, hook, pointer and scale, and set it to 0.",
+              "Read page 4. Draw a scale with 5 gaps between each newton and practise reading three pointer positions.",
+              "Read page 5. Ask: why should you never hang too much on a force meter?",
+              "Work through the examples aloud and do the together questions.",
+              "Do: the elastic band force meter, then let the child do the practice alone."
+            ],
+            "mistakes": [
+              "Writing the whole length instead of the extension: take away the first length.",
+              "Counting the marks instead of the gaps on a scale.",
+              "Reading the force meter from above or below instead of level with the pointer.",
+              "Forgetting the unit: write N after every force reading."
+            ],
+            "ifStuck": "Draw one newton on the board as a line with 5 equal gaps, and write 0.2, 0.4, 0.6, 0.8 under the small marks. Then ask the child to point to 0.6 and to say how many gaps it is.",
+            "stretch": "Ask: one spring stretches 2 cm for each newton, and another stretches 4 cm for each newton. Which would make a force meter for bigger forces, and why? (The 2 cm one: it is stiffer, so a bigger force is needed for the same stretch, and its scale can go higher in the same length of tube.)"
+          }
+        },
+        {
+          "id": "sc-911-c11-l5",
+          "title": "Levers, pulleys and gears",
+          "minutes": 40,
+          "goal": "By the end you can show how a lever, a pulley and a pair of gears each let a small force do a bigger job, and work out simple balances, pulls and turns.",
+          "hook": "How can a small child lift a bigger child on a seesaw? How do builders raise heavy loads to the top of a building, and how does a bicycle go fast when you pedal slowly? People have used simple machines such as levers, pulleys and gears for thousands of years to make work easier. Today you find out how they let a small force move a bigger load.",
+          "warmUp": {
+            "question": "About how much does a 2 kg bag weigh on Earth, using about 10 N for each kilogram?",
+            "options": [
+              "About 20 N",
+              "About 2 N",
+              "About 200 N"
+            ],
+            "answer": 0,
+            "explain": "2 kg × 10 = about 20 N, as you saw in lesson 1. Simple machines help us move loads like this with a smaller force."
+          },
+          "pages": [
+            {
+              "heading": "Levers",
+              "text": "A lever is a stiff bar that turns on a fixed point called the pivot. The thing you want to move is the load, and the force you put in is the effort. A seesaw is a lever: the pivot is in the middle, a person sits at each end, and each one's weight turns the bar. The big idea of a lever is this: the further from the pivot a force acts, the bigger its turning effect. So a small effort far from the pivot can balance or lift a big load close to the pivot. On a seesaw, a lighter child sitting far from the middle can balance a heavier child sitting closer to the middle. That is why it is easier to open a door by pushing near the handle, far from the hinges, than by pushing near the hinges.",
+              "board": [
+                "LEVER: a stiff bar that turns on a PIVOT",
+                "LOAD = what you move;   EFFORT = the force you put in",
+                "further from the pivot → bigger turning effect",
+                "small effort far from the pivot can lift a big load near it",
+                "seesaw: a lighter child far out balances a heavier child near the middle"
+              ],
+              "check": {
+                "question": "Why is a door easier to push open near its handle than near its hinges?",
+                "options": [
+                  "The handle is further from the pivot, so the push has a bigger turning effect",
+                  "The door is lighter near the handle",
+                  "There is no friction near the handle"
+                ],
+                "answer": 0,
+                "explain": "The hinges are the pivot. A push far from the pivot, near the handle, has a bigger turning effect, so a smaller push opens the door."
+              }
+            },
+            {
+              "heading": "Balancing a lever",
+              "text": "You can balance a lever with numbers. Balance a ruler on a pencil at its 15 cm mark, so the pencil is the pivot. Put 3 coins on the ruler 4 cm to the left of the pivot. Where must 2 coins go on the right to balance them? The rule for a balance is: the weight times the distance on one side equals the weight times the distance on the other side. On the left, 3 coins × 4 cm = 12. On the right, 2 coins × ? cm must also make 12, so the distance is 12 ÷ 2 = 6 cm. Put the 2 coins 6 cm to the right and the ruler balances. Fewer coins need to be further out. One coin would need to be 12 cm out, and 6 coins only 2 cm out. This is how a small effort lifts a big load: 20 N of load 10 cm from the pivot (20 × 10 = 200) is balanced by only 5 N of effort 40 cm from it (5 × 40 = 200).",
+              "board": [
+                "balance: weight × distance on the left = weight × distance on the right",
+                "3 coins × 4 cm = 12      2 coins × 6 cm = 12  ✓",
+                "1 coin × 12 cm = 12      6 coins × 2 cm = 12",
+                "load 20 N at 10 cm: 20 × 10 = 200;   effort 5 N at 40 cm: 5 × 40 = 200",
+                "less effort, further from the pivot"
+              ],
+              "check": {
+                "question": "4 coins sit 3 cm to the left of a pivot. How far to the right must 2 coins go to balance them?",
+                "options": [
+                  "6 cm",
+                  "3 cm",
+                  "12 cm"
+                ],
+                "answer": 0,
+                "explain": "4 coins × 3 cm = 12, so 2 coins × ? = 12, and ? = 12 ÷ 2 = 6 cm. The value 12 cm is the product itself, not a distance for 2 coins."
+              }
+            },
+            {
+              "heading": "Pulleys",
+              "text": "A pulley is a wheel with a groove round its edge for a rope. With one pulley fixed at the top, you pull the rope down and the load goes up. The force you need is about the same as the weight of the load, but pulling down is often easier than lifting up, because you can use your own weight. A flagpole, window blinds and the bucket in an old well work like this. With two pulleys, one fixed at the top and one that moves up with the load, the load hangs on two lengths of rope that share it. Then you need only about half the force, but you must pull twice as much rope: to lift the load 1 m you pull 2 m of rope. Cranes on building sites use many pulleys to lift very heavy loads with a smaller force. A machine never gives something for nothing: less force means pulling further.",
+              "board": [
+                "PULLEY: a wheel with a groove for a rope",
+                "one fixed pulley: pull DOWN → load goes UP (about the same force)",
+                "flagpole, window blinds, a bucket in a well",
+                "two pulleys: about HALF the force, but pull TWICE as much rope",
+                "less force → pull further; cranes use many pulleys"
+              ],
+              "check": {
+                "question": "With two pulleys, a load of 10 N needs a pull of about 5 N. What is the catch?",
+                "options": [
+                  "You must pull twice as much rope",
+                  "The load gets twice as heavy",
+                  "The rope must be twice as thick"
+                ],
+                "answer": 0,
+                "explain": "The two lengths of rope share the load, so the pull is about half, but to lift the load 1 m you must pull 2 m of rope. Less force always means moving further."
+              }
+            },
+            {
+              "heading": "Gears",
+              "text": "A gear is a wheel with teeth round its edge. When the teeth of two gears fit together, turning one gear turns the other. Two gears that touch turn in opposite directions: if one turns clockwise, the other turns anticlockwise. Gears of different sizes turn at different speeds. Suppose a small gear with 10 teeth turns a big gear with 30 teeth. Each time the small gear turns once, 10 teeth go past, which is only a third of the way round the big gear. So the small gear must turn 3 times for each turn of the big gear (30 ÷ 10 = 3). The big gear turns more slowly, but with a bigger turning force. The other way round, a big gear turning a small one makes the small one spin faster. Gears are found in clocks, hand whisks, cars and bicycles.",
+              "board": [
+                "GEAR: a wheel with teeth; the teeth fit together",
+                "two touching gears turn in OPPOSITE directions",
+                "small gear (10 teeth) turns a big gear (30 teeth): 30 ÷ 10 = 3",
+                "the small gear turns 3 times for each turn of the big gear",
+                "big gear turning a small one → the small one spins faster"
+              ],
+              "check": {
+                "question": "A gear with 12 teeth turns a gear with 24 teeth. How many times does the small gear turn for one turn of the big gear?",
+                "options": [
+                  "2 times",
+                  "12 times",
+                  "Half a turn"
+                ],
+                "answer": 0,
+                "explain": "The big gear has 24 teeth, and the small one moves 12 teeth on each turn, so it needs 24 ÷ 12 = 2 turns for each turn of the big gear."
+              }
+            },
+            {
+              "heading": "Simple machines all around",
+              "text": "Simple machines are everywhere. A spoon handle used to lift the lid of a tin is a lever: the rim of the tin is the pivot, and your small push on the long handle lifts the tight lid. A bottle opener and a long-handled spanner work the same way. A wheelbarrow is a lever too: the wheel is the pivot, the load sits near it, and your hands lift the handles far from it. A bicycle uses gears and a chain. The pedals turn a big toothed wheel at the front, and the chain carries the turn to a small toothed wheel at the back, so the back wheel turns several times for each turn of the pedals and the bicycle goes fast. Because a chain links them, the front and back wheels turn the same way. Many bicycles have several gears, so the rider can choose an easier gear for going uphill.",
+              "board": [
+                "levers: a spoon lifting a tin lid, a bottle opener, a spanner, a wheelbarrow",
+                "wheelbarrow: wheel = pivot, load near it, effort far from it",
+                "bicycle: pedals turn a big front wheel; the chain turns a small back wheel",
+                "the back wheel turns several times for each turn of the pedals",
+                "a chain → both wheels turn the SAME way"
+              ],
+              "check": {
+                "question": "On a wheelbarrow, where is the pivot?",
+                "options": [
+                  "At the wheel",
+                  "At the handles",
+                  "In the middle of the load"
+                ],
+                "answer": 0,
+                "explain": "The wheelbarrow turns on its wheel, so the wheel is the pivot. The load sits close to it, and your hands lift the handles far from it, so a small lift raises a big load."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A ruler balances on a pencil. Five coins sit 2 cm to the left of the pencil. Where must 1 coin go on the right to balance them?",
+              "steps": [
+                "Left side: 5 coins × 2 cm = 10.",
+                "Right side: 1 coin × ? cm must also make 10.",
+                "So the coin goes 10 ÷ 1 = 10 cm to the right of the pencil.",
+                "Check: 1 × 10 = 10 and 5 × 2 = 10, so the ruler balances."
+              ],
+              "answer": "10 cm to the right of the pivot."
+            },
+            {
+              "problem": "Femi uses a lever to lift a 30 N load placed 10 cm from the pivot. He pushes 60 cm from the pivot on the other side. About what effort does he need?",
+              "steps": [
+                "Load side: 30 N × 10 cm = 300.",
+                "Effort side: effort × 60 cm must also make 300.",
+                "Effort = 300 ÷ 60 = 5 N.",
+                "Check: 5 × 60 = 300. The effort is far from the pivot, so it is much smaller than the load."
+              ],
+              "answer": "About 5 N."
+            },
+            {
+              "problem": "Three gears are in a row, each touching the next. The first turns clockwise. Which way do the second and third turn?",
+              "steps": [
+                "Two touching gears turn in opposite directions.",
+                "The first turns clockwise, so the second turns anticlockwise.",
+                "The second turns anticlockwise, so the third turns clockwise, the same way as the first."
+              ],
+              "answer": "Second anticlockwise, third clockwise."
+            }
+          ],
+          "together": [
+            {
+              "question": "On a seesaw, a lighter child wants to balance a heavier child. Where should the lighter child sit?",
+              "options": [
+                "Further from the middle than the heavier child",
+                "Closer to the middle than the heavier child",
+                "Exactly on the middle"
+              ],
+              "answer": 0,
+              "explain": "The further from the pivot, the bigger the turning effect. Sitting further out, the lighter child can balance the heavier child sitting closer in."
+            },
+            {
+              "question": "A big gear with 40 teeth turns a small gear with 10 teeth. How many times does the small gear turn for each turn of the big one?",
+              "options": [
+                "4 times",
+                "10 times",
+                "A quarter of a turn"
+              ],
+              "answer": 0,
+              "explain": "Each turn of the big gear moves 40 teeth past, which is 40 ÷ 10 = 4 turns of the small gear. A big gear turning a small one makes it spin faster."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What is the fixed point that a lever turns on called?",
+              "options": [
+                "The pivot",
+                "The load",
+                "The effort"
+              ],
+              "answer": 0,
+              "explain": "A lever turns on its pivot. The load is what it moves, and the effort is the force you put in."
+            },
+            {
+              "question": "Where should you push on a lever to lift a load with the smallest effort?",
+              "options": [
+                "As far from the pivot as you can",
+                "Right next to the pivot",
+                "On top of the load"
+              ],
+              "answer": 0,
+              "explain": "A force far from the pivot has the biggest turning effect, so the effort can be small."
+            },
+            {
+              "question": "Two coins sit 6 cm to the left of a pivot. How far to the right must 3 coins go to balance them?",
+              "options": [
+                "4 cm",
+                "6 cm",
+                "9 cm"
+              ],
+              "answer": 0,
+              "explain": "2 coins × 6 cm = 12, so 3 coins × ? = 12, and ? = 12 ÷ 3 = 4 cm. More coins sit closer to the pivot."
+            },
+            {
+              "question": "What does a single fixed pulley at the top of a flagpole do?",
+              "options": [
+                "It lets you pull down to raise the flag up",
+                "It makes the flag half as heavy",
+                "It makes the rope longer"
+              ],
+              "answer": 0,
+              "explain": "A single fixed pulley changes the direction of the pull: you pull down and the flag goes up. The force needed is about the same as the flag's weight."
+            },
+            {
+              "question": "With two pulleys sharing the load, you lift a box 1 m. About how much rope do you pull?",
+              "options": [
+                "About 2 m",
+                "About 1 m",
+                "About half a metre"
+              ],
+              "answer": 0,
+              "explain": "With two lengths of rope sharing the load, you need about half the force, but you pull about twice as much rope: 2 m to lift the box 1 m."
+            },
+            {
+              "question": "Two gears touch. The first turns anticlockwise. Which way does the second turn?",
+              "options": [
+                "Clockwise",
+                "Anticlockwise",
+                "It does not turn"
+              ],
+              "answer": 0,
+              "explain": "Two touching gears always turn in opposite directions, so the second gear turns clockwise."
+            },
+            {
+              "question": "A gear with 15 teeth turns a gear with 45 teeth. How many times does the small gear turn for one turn of the big gear?",
+              "options": [
+                "3 times",
+                "15 times",
+                "30 times"
+              ],
+              "answer": 0,
+              "explain": "45 ÷ 15 = 3, so the small gear turns 3 times for each turn of the big gear. The value 30 is 45 - 15, a difference, not the number of turns."
+            },
+            {
+              "question": "Hana says: 'A pulley machine lets me lift a load with half the force and pull the same amount of rope.' What is wrong?",
+              "options": [
+                "With half the force she must pull about twice as much rope",
+                "Pulleys always need twice the force",
+                "Pulleys only work under water"
+              ],
+              "answer": 0,
+              "explain": "A machine never gives something for nothing. Two pulleys halve the force, but she must pull about twice as much rope to lift the load the same height."
+            }
+          ],
+          "remember": [
+            "Simple machines let a small force move a bigger load.",
+            "A lever turns on a pivot; the further from the pivot, the bigger the turning effect.",
+            "A lever balances when weight × distance is the same on both sides.",
+            "One fixed pulley changes the direction of a pull; two pulleys halve the force but double the rope pulled.",
+            "Touching gears turn in opposite directions; a small gear turning a big one turns more times.",
+            "Less force always means moving further."
+          ],
+          "activity": {
+            "title": "Balance, pull and turn",
+            "materials": [
+              "a 30 cm ruler and a round pencil",
+              "about 12 coins that are all the same",
+              "an empty cotton reel, a second pencil and about 1 m of string",
+              "a small paper cup with a string handle (the adult makes the two small holes)",
+              "a toy with gears, or two bottle tops and a pencil to draw gears on paper",
+              "a table drawn on paper: Left coins | Left distance (cm) | Right coins | Right distance (cm)"
+            ],
+            "steps": [
+              "Lay the round pencil on the table and balance the ruler on it at the 15 cm mark. Put 3 coins 4 cm to the left. Predict where 2 coins must go on the right, then test it.",
+              "Try more balances: 6 coins at 2 cm, 1 coin at 12 cm, 4 coins at 3 cm. Write each one in the table and check that coins × distance is the same on both sides.",
+              "The adult holds the second pencil through the cotton reel, level with the table top, so the reel can spin. Put the string over the reel and tie the cup to one end.",
+              "Put 3 coins in the cup. Pull the free end of the string gently downwards and watch the cup go up. Which way did you pull, and which way did the cup move?",
+              "If you have a toy with gears, count the teeth on two gears that touch, turn one slowly and count the turns of the other. Do they turn the same way or opposite ways?"
+            ],
+            "safety": "Work at table height with the adult: never climb on anything, never lift anything heavy, and never drop anything from higher than the table top. The adult holds the pulley at table height, and only a few light coins go in the cup. Keep the string away from necks, and keep the coins away from young children, who might put them in their mouths. Turn gears slowly and keep fingers away from where the teeth meet."
+          },
+          "tutor": {
+            "prepare": "A 30 cm ruler, a round pencil, about 12 equal coins, an empty cotton reel, a second pencil, string, a small paper cup with a string handle (make the holes yourself), a toy with gears if you have one, and the table drawn on paper. Read the pages yourself first (10 minutes).",
+            "steps": [
+              "Ask the warm-up question. Say: today we use simple machines. We work at the table: nobody climbs, lifts anything heavy or drops anything from higher than the table.",
+              "Read page 1. Open a door gently by pushing near the handle and then about halfway to the hinges, keeping fingers out of the gap by the hinges. Ask: which was easier, and why?",
+              "Read page 2. Balance the ruler on the pencil and test 3 coins at 4 cm against 2 coins at 6 cm together.",
+              "Read page 3. Hold the cotton-reel pulley at table height yourself, and let the child pull the string to raise the cup.",
+              "Read page 4. Draw two gears with 10 and 30 teeth, or use a toy, and count the turns together.",
+              "Read page 5. Look for levers and gears at home: a spoon, a bottle opener, a hand whisk, a bicycle.",
+              "Work through the examples aloud and do the together questions.",
+              "Do: the activity, then let the child do the practice alone."
+            ],
+            "mistakes": [
+              "Thinking a lever makes the load lighter: the load is the same; the effort is smaller because it acts further from the pivot.",
+              "Multiplying the coins by the distance on one side only: the balance needs the same product on both sides.",
+              "Thinking two pulleys give less force for free: you must pull twice as much rope.",
+              "Thinking two touching gears turn the same way: they turn in opposite directions; only a chain makes them turn the same way."
+            ],
+            "ifStuck": "Put 1 coin on each side of the balanced ruler at the same distance: it balances. Then move one coin out a little: that side goes down. Ask: what does moving further out do?",
+            "stretch": "Ask: a bicycle's front toothed wheel has 48 teeth and the back one has 16. How many times does the back wheel turn for each turn of the pedals? (48 ÷ 16 = 3 times.)"
+          }
+        }
+      ],
+      "test": [
+        {
+          "question": "Why does an apple that is let go fall to the ground?",
+          "options": [
+            "Gravity pulls it towards the centre of the Earth",
+            "The air pushes it down",
+            "Friction pulls it down"
+          ],
+          "answer": 0,
+          "explain": "Gravity pulls everything towards the centre of the Earth. When nothing supports the apple, gravity pulls it down."
+        },
+        {
+          "question": "A bag of potatoes has a mass of 5 kg. About how much does it weigh on Earth?",
+          "options": [
+            "About 50 N",
+            "About 5 N",
+            "About 5 kg"
+          ],
+          "answer": 0,
+          "explain": "On Earth each kilogram weighs about 10 N, so 5 kg × 10 = about 50 N. A weight is a force, so it is given in newtons, not kilograms."
+        },
+        {
+          "question": "A 4 kg box is taken to the Moon. Which sentence is right?",
+          "options": [
+            "Its mass is still 4 kg, but it weighs less",
+            "Its mass and its weight both stay the same",
+            "Its mass becomes smaller, but its weight stays the same"
+          ],
+          "answer": 0,
+          "explain": "Mass is the amount of stuff, so it stays 4 kg. The Moon's gravity is weaker, about one sixth of the Earth's, so the box weighs less there."
+        },
+        {
+          "question": "On which surface would a toy car roll furthest?",
+          "options": [
+            "A smooth wooden floor",
+            "A thick carpet",
+            "A rough doormat"
+          ],
+          "answer": 0,
+          "explain": "A smooth floor makes the least friction, so the car is slowed least and rolls furthest. Carpet and doormats are rough and make more friction."
+        },
+        {
+          "question": "Which of these is friction that is useful?",
+          "options": [
+            "Shoes gripping the ground when you walk",
+            "A bicycle chain wearing out",
+            "A door hinge squeaking"
+          ],
+          "answer": 0,
+          "explain": "The grip of shoes on the ground stops us from slipping, so we need it. A worn chain and a squeaky hinge are friction we want to reduce, with oil."
+        },
+        {
+          "question": "Why does a scrunched ball of paper fall faster than a flat sheet of the same paper?",
+          "options": [
+            "The flat sheet meets much more air resistance",
+            "Gravity pulls harder on the scrunched ball",
+            "The flat sheet has more mass"
+          ],
+          "answer": 0,
+          "explain": "Both have the same mass, so gravity pulls them the same. The flat sheet has a big surface, so the air pushes up on it much more and slows it down."
+        },
+        {
+          "question": "Which shape is the most streamlined?",
+          "options": [
+            "Smooth and pointed at the front, like a fish",
+            "A box with a flat front",
+            "A wide, open umbrella"
+          ],
+          "answer": 0,
+          "explain": "A smooth shape that is pointed at the front and thinner at the back lets air or water flow round it, so it meets the least resistance."
+        },
+        {
+          "question": "In an example test, a spring is 5 cm long with no force and stretches 2 cm for each newton. How long is it with 3 N?",
+          "options": [
+            "11 cm",
+            "6 cm",
+            "10 cm"
+          ],
+          "answer": 0,
+          "explain": "The extension is 3 × 2 = 6 cm, and the length is 5 + 6 = 11 cm. The value 6 cm is only the extension, and 10 cm multiplies 5 by 2."
+        },
+        {
+          "question": "A force meter has big marks every 1 N with 5 small gaps between them. The pointer is 3 small gaps past the 4. What is the reading?",
+          "options": [
+            "4.6 N",
+            "4.3 N",
+            "7 N"
+          ],
+          "answer": 0,
+          "explain": "Each small gap is 1 ÷ 5 = 0.2 N, so 3 gaps are 0.6 N, and the reading is 4 + 0.6 = 4.6 N. The value 4.3 N counts each gap as 0.1 N."
+        },
+        {
+          "question": "Three coins sit 4 cm to the left of a pivot. How far to the right must 6 coins go to balance them?",
+          "options": [
+            "2 cm",
+            "4 cm",
+            "8 cm"
+          ],
+          "answer": 0,
+          "explain": "3 coins × 4 cm = 12, so 6 coins × ? = 12, and ? = 12 ÷ 6 = 2 cm. More coins balance closer to the pivot."
+        }
+      ]
     },
     {
       "id": "sc-911-c12",

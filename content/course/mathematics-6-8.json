@@ -14036,12 +14036,13 @@
       "title": "Measuring length, mass, capacity and temperature",
       "bigIdea": "Standard units such as centimetres, kilograms and litres let everyone measure the same way, and the right tool and unit depend on what is being measured.",
       "learn": [
-        "Measure lengths in cm and m with a ruler or tape",
+        "Say why we measure with standard units and not with hands and feet",
+        "Measure lengths in cm and m with a ruler or tape, starting at 0",
         "Weigh in g and kg using scales",
         "Measure capacity in ml and l with jugs",
         "Read scales where not every mark is numbered",
-        "Read a thermometer in degrees Celsius",
-        "Measure the perimeter of simple shapes"
+        "Read a thermometer and a weather forecast in degrees Celsius",
+        "Find the perimeter of simple shapes"
       ],
       "plan": [
         "Why we need standard units",
@@ -14052,40 +14053,60 @@
       ],
       "words": [
         {
+          "word": "millimetre",
+          "meaning": "a very small unit of length, written mm; 10 millimetres make 1 centimetre"
+        },
+        {
           "word": "centimetre",
-          "meaning": ""
+          "meaning": "a small unit of length, written cm, about as wide as your little finger; 100 centimetres make 1 metre"
         },
         {
           "word": "metre",
-          "meaning": ""
+          "meaning": "a unit of length, written m, about one big step of a grown-up; 1 metre is 100 centimetres"
+        },
+        {
+          "word": "kilometre",
+          "meaning": "a unit for long distances, written km; 1 kilometre is 1000 metres"
+        },
+        {
+          "word": "mass",
+          "meaning": "how heavy something is, measured in grams and kilograms"
         },
         {
           "word": "gram",
-          "meaning": ""
+          "meaning": "a small unit of mass, written g; a small paper clip is about 1 gram"
         },
         {
           "word": "kilogram",
-          "meaning": ""
+          "meaning": "a unit of mass, written kg; 1 kilogram is 1000 grams, like a 1 kg bag of rice"
+        },
+        {
+          "word": "capacity",
+          "meaning": "how much a container can hold, measured in millilitres and litres"
         },
         {
           "word": "litre",
-          "meaning": ""
+          "meaning": "a unit of capacity, written l; 1 litre is 1000 millilitres"
         },
         {
           "word": "millilitre",
-          "meaning": ""
+          "meaning": "a small unit of capacity, written ml; a teaspoon holds about 5 millilitres"
         },
         {
           "word": "scale",
-          "meaning": ""
+          "meaning": "the marks and numbers on a ruler, a jug, a weighing scale or a thermometer that we read to measure"
         },
         {
           "word": "perimeter",
-          "meaning": ""
+          "meaning": "the distance all the way round the outside edge of a shape"
         },
         {
           "word": "temperature",
-          "meaning": ""
+          "meaning": "how hot or cold something is, such as the air or water, measured in degrees Celsius, written °C"
+        },
+        {
+          "word": "thermometer",
+          "meaning": "a tool for measuring temperature; it can be digital or have a thin line of red or blue liquid"
         }
       ],
       "boards": [
@@ -14128,8 +14149,1617 @@
         "mf-measure-units",
         "mf-perimeter"
       ],
-      "hardPart": "Children start measuring from the 1 on the ruler instead of 0, and misread scales whose marks go up in 2s or 5s.",
-      "teachTip": "Measure real things at home: heights on a door frame, flour on kitchen scales and water in a measuring jug, saying the unit every time."
+      "hardPart": "Children start measuring from the 1 on the ruler instead of 0, and misread scales whose marks go up in 2s, 5s or 10s.",
+      "teachTip": "Measure real things at home: a door frame with a tape measure, a bag of rice on kitchen scales and cold water in a measuring jug, guessing first and saying the unit every time.",
+      "lessons": [
+        {
+          "id": "ma-68-c11-l1",
+          "title": "Why we need standard units",
+          "minutes": 25,
+          "goal": "By the end you can say why everyone measures with the same units, name the units for length, mass and capacity, and make a sensible estimate before you measure.",
+          "hook": "Imagine ordering a new door and telling the builder: make it 10 of my hand spans tall. The builder's hands are a different size, so the door would not fit. People all over the world need to measure in the same way, so a metre in one country is exactly the same as a metre in another. Today you find out why, and you meet the units we use.",
+          "warmUp": {
+            "question": "Two pencils lie side by side with one end of each on the same line. How do you tell which is longer?",
+            "options": [
+              "Look at the other ends: the one that reaches further is longer",
+              "The one with the brighter colour is longer",
+              "The one that lies on the left is longer"
+            ],
+            "answer": 0,
+            "explain": "When both start at the same line, the one that reaches further at the other end is longer. Colour and side do not change length."
+          },
+          "pages": [
+            {
+              "heading": "Measuring with hands and feet",
+              "text": "Long ago, people measured with their bodies: a hand span, a foot, a step. This is quick, but it has a problem. Asha measures the kitchen table with her hand span and counts 8 spans. Her grown-up measures the same table and counts 5 spans. The table did not change. Their hands are different sizes. A bigger hand covers more of the table each time, so it needs fewer spans. So a hand span is not a fair way to tell someone else how long something is.",
+              "board": [
+                "Asha: 8 hand spans      Grown-up: 5 hand spans      the SAME table",
+                "Bigger hand -> fewer spans.   Smaller hand -> more spans.",
+                "Hands and feet are not all the same size."
+              ],
+              "check": {
+                "question": "Leo and his grown-up measure the same rug in footsteps. Leo counts 10 steps and the grown-up counts 6. Why are the numbers different?",
+                "options": [
+                  "Their feet are different sizes",
+                  "The rug changed size",
+                  "Leo walked more quickly"
+                ],
+                "answer": 0,
+                "explain": "The rug is the same, but the grown-up's feet are longer, so fewer steps cover it. Walking quickly does not change how many steps fit along the rug."
+              }
+            },
+            {
+              "heading": "Standard units",
+              "text": "A standard unit is a unit that everyone agrees on and that is always the same size. A centimetre on your ruler is the same as a centimetre on a ruler anywhere in the world. Most countries use the metric units: millimetres, centimetres, metres and kilometres for length; grams and kilograms for mass; millilitres and litres for capacity. In a few countries people also use other units, such as inches and pounds, which you meet in your 9-11 book. In this chapter we use the metric units.",
+              "board": [
+                "length:    mm   cm   m   km",
+                "mass:      g    kg",
+                "capacity:  ml   l",
+                "A standard unit is the same size everywhere."
+              ],
+              "check": {
+                "question": "Which of these is a standard unit of length?",
+                "options": [
+                  "the centimetre",
+                  "the hand span",
+                  "the footstep"
+                ],
+                "answer": 0,
+                "explain": "A centimetre is always the same size, wherever you are. A hand span and a footstep change from person to person."
+              }
+            },
+            {
+              "heading": "Three questions: how long, how heavy, how much",
+              "text": "We measure different things with different units. How long or how tall something is, is its length: we use mm, cm, m or km. How heavy it is, is its mass: we use g or kg. How much a container can hold, is its capacity: we use ml or l. A bucket has a height, a mass and a capacity, and each is measured in its own unit. You cannot say a bucket holds 5 metres of water, because metres measure length, not how much it holds.",
+              "board": [
+                "How long or tall?   length     ->  mm, cm, m, km",
+                "How heavy?          mass       ->  g, kg",
+                "How much it holds?  capacity   ->  ml, l"
+              ],
+              "check": {
+                "question": "Which unit tells how much water a bucket holds?",
+                "options": [
+                  "litres",
+                  "kilograms",
+                  "metres"
+                ],
+                "answer": 0,
+                "explain": "How much a container holds is its capacity, and capacity is measured in litres or millilitres."
+              }
+            },
+            {
+              "heading": "Choosing the best unit",
+              "text": "Small things get small units and big things get big units. The length of a pencil is a few centimetres. The length of a room is a few metres. The distance to another town is many kilometres. A rubber (an eraser) is a few grams and a bag of rice is a few kilograms. A spoonful of water is a few millilitres and a bucket of water is a few litres. If your number is very big or very tiny, you may have picked the wrong unit.",
+              "board": [
+                "pencil: cm      room: m      journey to another town: km",
+                "rubber: g      bag of rice: kg",
+                "spoonful: ml      bucket: l"
+              ],
+              "check": {
+                "question": "Which unit is best for the length of a school bus?",
+                "options": [
+                  "metres",
+                  "millimetres",
+                  "kilometres"
+                ],
+                "answer": 0,
+                "explain": "A bus is a few metres long. In millimetres the number would be huge, and a kilometre is far longer than any bus."
+              }
+            },
+            {
+              "heading": "Estimate, then measure",
+              "text": "To estimate means to make a sensible guess using something you already know. Keep some helpers in your head. Your little finger is about 1 cm wide. Many rulers are 30 cm long. A door is about 2 m tall. A bag of rice can be 1 kg. A carton of milk can hold 1 litre. A teaspoon holds about 5 ml. First estimate, then measure, then compare: was your guess close? The more you estimate, the closer your guesses get.",
+              "board": [
+                "little finger wide: about 1 cm      ruler: often 30 cm      door: about 2 m tall",
+                "bag of rice: 1 kg      carton: 1 l      teaspoon: about 5 ml",
+                "Estimate -> measure -> compare"
+              ],
+              "check": {
+                "question": "About how long is a new pencil?",
+                "options": [
+                  "about 18 cm",
+                  "about 18 m",
+                  "about 18 mm"
+                ],
+                "answer": 0,
+                "explain": "A new pencil is a bit shorter than a 30 cm ruler, so about 18 cm. 18 m is longer than a classroom, and 18 mm is shorter than your thumb."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Choose the best unit for each: the length of a book, the mass of a bag of potatoes, and the water in a bath.",
+              "steps": [
+                "The length of a book is a length, and a book is about as long as a ruler: centimetres.",
+                "How heavy a bag of potatoes is, is its mass, and it is a few kilograms: kilograms.",
+                "How much water a bath holds is its capacity, and it is a lot of water: litres."
+              ],
+              "answer": "cm for the book, kg for the potatoes, l for the bath"
+            },
+            {
+              "problem": "Ravi says his bed is about 2 cm long. Is that sensible?",
+              "steps": [
+                "2 cm is about two little fingers side by side.",
+                "A bed is longer than a grown-up lying down, a bit like a door lying on its side.",
+                "A door is about 2 m tall, so the bed is about 2 m long, not 2 cm."
+              ],
+              "answer": "No. Ravi used the wrong unit: the bed is about 2 m long."
+            },
+            {
+              "problem": "Mei measures a table and counts 8 hand spans. Kofi measures the same table and counts 10 hand spans. Who has the bigger hand span?",
+              "steps": [
+                "The table is the same, so the person who needs fewer spans has the bigger span.",
+                "8 is fewer than 10, so Mei needs fewer spans.",
+                "Check: a bigger hand covers more of the table each time, so it needs fewer spans."
+              ],
+              "answer": "Mei has the bigger hand span."
+            }
+          ],
+          "together": [
+            {
+              "question": "Which unit is best for the mass of a big bag of flour?",
+              "options": [
+                "kilograms",
+                "grams",
+                "litres"
+              ],
+              "answer": 0,
+              "explain": "A big bag of flour is a few kilograms. Grams would give a very big number, and litres measure capacity, not mass."
+            },
+            {
+              "question": "Why do builders measure in metres and not in their own footsteps?",
+              "options": [
+                "A metre is the same for everyone, but footsteps are not",
+                "Footsteps are too hard to count",
+                "Metres are always shorter than footsteps"
+              ],
+              "answer": 0,
+              "explain": "A metre is a standard unit, the same size everywhere, so everyone who reads the plan gets the same length. People's footsteps are different sizes."
+            }
+          ],
+          "practice": [
+            {
+              "question": "Which unit measures length?",
+              "options": [
+                "centimetre",
+                "kilogram",
+                "litre"
+              ],
+              "answer": 0,
+              "explain": "Centimetres measure length. Kilograms measure mass and litres measure capacity."
+            },
+            {
+              "question": "Which unit measures how heavy something is?",
+              "options": [
+                "gram",
+                "metre",
+                "millilitre"
+              ],
+              "answer": 0,
+              "explain": "How heavy something is, is its mass, and grams measure mass."
+            },
+            {
+              "question": "Which unit is best for how much juice a small cup holds?",
+              "options": [
+                "millilitres",
+                "kilometres",
+                "kilograms"
+              ],
+              "answer": 0,
+              "explain": "A small cup holds a little liquid, so we use millilitres, a small unit of capacity."
+            },
+            {
+              "question": "Which unit is best for the distance from one town to the next?",
+              "options": [
+                "kilometres",
+                "centimetres",
+                "grams"
+              ],
+              "answer": 0,
+              "explain": "Towns are far apart, so we use kilometres, the unit for long distances."
+            },
+            {
+              "question": "Zara and her grown-up measure the same table in hand spans. Who counts more spans?",
+              "options": [
+                "Zara, because her hand is smaller",
+                "The grown-up, because a grown-up's hand is bigger",
+                "They both count the same"
+              ],
+              "answer": 0,
+              "explain": "A smaller hand covers less of the table each time, so Zara needs more spans than her grown-up."
+            },
+            {
+              "question": "About how tall is a door?",
+              "options": [
+                "about 2 m",
+                "about 2 cm",
+                "about 2 km"
+              ],
+              "answer": 0,
+              "explain": "A door is a bit taller than a grown-up: about 2 metres."
+            },
+            {
+              "question": "About how much does a teaspoon hold?",
+              "options": [
+                "about 5 ml",
+                "about 5 l",
+                "about 5 kg"
+              ],
+              "answer": 0,
+              "explain": "A teaspoon holds only a little: about 5 millilitres. 5 litres would fill a bucket, and kilograms are for mass."
+            },
+            {
+              "question": "Sami says a rubber has a mass of about 20 kg. What is wrong?",
+              "options": [
+                "The unit: a rubber is about 20 g",
+                "Nothing: a rubber is about 20 kg",
+                "He should have said 20 litres"
+              ],
+              "answer": 0,
+              "explain": "20 kg is heavier than a big bag of rice. A rubber is light, so grams is the right unit: about 20 g."
+            }
+          ],
+          "remember": [
+            "Hands, feet and steps are different sizes, so they give different answers.",
+            "A standard unit is the same size everywhere, so everyone gets the same answer.",
+            "Length: mm, cm, m, km. Mass: g, kg. Capacity: ml, l.",
+            "Small things get small units and big things get big units.",
+            "Estimate first, then measure, then compare. Always say the unit."
+          ],
+          "activity": {
+            "title": "Spans against centimetres",
+            "materials": [
+              "a table or a bed to measure",
+              "a ruler or a tape measure marked in centimetres",
+              "paper and a pencil"
+            ],
+            "steps": [
+              "The child measures the table in hand spans and writes the number down.",
+              "The adult measures the same table in hand spans and writes the number down. Talk about why the numbers are different.",
+              "Both estimate the length of the table in centimetres and write the guesses down.",
+              "Measure the table with the tape measure, starting at 0, and write the length in cm.",
+              "Compare: whose guess was closer? Does the tape measure give the same answer for both of you?"
+            ],
+            "safety": "Stay on the floor while you measure: never climb on the table or a chair. If the tape measure is a metal one that rolls back in, let it go back slowly, because its edge can nip fingers."
+          },
+          "tutor": {
+            "prepare": "A ruler or a tape measure in centimetres, paper and a pencil, and a table or a bed to measure. Read the pages yourself first (5 minutes).",
+            "steps": [
+              "Ask the warm-up question.",
+              "Do: you and the child both measure the table in hand spans. Write both numbers down. Ask: why are they different?",
+              "Say: a standard unit is the same size for everyone. Show the centimetre marks on the ruler.",
+              "Show: write the three questions on paper: how long, how heavy, how much it holds. Put the units under each.",
+              "Ask: which unit would you use for a pencil, a room, a bag of rice, a bucket of water?",
+              "Show: the helpers. Put the child's little finger on the ruler: about 1 cm. Stand by a door: about 2 m.",
+              "Work through the examples and the together questions, then let the child do the practice alone.",
+              "Finish with the activity: estimate, then measure."
+            ],
+            "mistakes": [
+              "Mixing up the kinds of unit (a bucket holds 5 metres): ask, are we asking how long, how heavy or how much it holds?",
+              "Picking a unit that gives a silly number (a bed 2 cm long): use the helpers, a little finger is 1 cm and a door is 2 m.",
+              "Thinking a bigger hand gives a bigger number: try it, the bigger hand needs fewer spans.",
+              "Leaving out the unit (the table is 120): always say the unit, 120 cm."
+            ],
+            "ifStuck": "Use one kind of measure only: length. Find three things, one small (a crayon), one middle (a chair) and one big (a room), and decide together: cm or m?",
+            "stretch": "Ask: a table is 6 of your grown-up's hand spans long. Would it be more or fewer than 6 of your spans? (More, because your hand is smaller.)"
+          }
+        },
+        {
+          "id": "ma-68-c11-l2",
+          "title": "Length in cm and m, and perimeter",
+          "minutes": 30,
+          "goal": "By the end you can measure a length with a ruler starting at 0, change between mm, cm, m and km, and find the perimeter of a shape by adding its sides.",
+          "hook": "A family wants to put a ribbon all the way round the edge of a cake box, or a fence all the way round a vegetable bed. How much ribbon or fence do they need? First they must measure each side correctly, and then add the sides. Today you learn to use a ruler the right way and to find the distance round a shape.",
+          "warmUp": {
+            "question": "Which is longer: 1 metre or 1 centimetre?",
+            "options": [
+              "1 metre",
+              "1 centimetre",
+              "They are the same length"
+            ],
+            "answer": 0,
+            "explain": "A metre is about one big step of a grown-up. A centimetre is only about as wide as your little finger, so the metre is much longer."
+          },
+          "pages": [
+            {
+              "heading": "Using a ruler: start at 0",
+              "text": "Look closely at a ruler. The 0 mark is often a little way in from the end of the ruler, so do not just line up the edge. Put one end of the thing you measure exactly on the 0 mark. Then look where the other end reaches, and read the number there. A pencil from 0 to 7 is 7 cm long. If you start at 1 by mistake and the pencil ends at 8, it is still only 7 cm long: count the centimetre gaps, not the marks, or take away, 8 - 1 = 7.",
+              "board": [
+                "Put one end on 0, not on the edge and not on 1.",
+                "0 to 7  ->  7 cm",
+                "1 to 8  ->  8 - 1 = 7 cm  (count the gaps: 7)"
+              ],
+              "check": {
+                "question": "A crayon starts at 0 on the ruler and its other end is at 9. How long is it?",
+                "options": [
+                  "9 cm",
+                  "10 cm",
+                  "8 cm"
+                ],
+                "answer": 0,
+                "explain": "It starts at 0, so the length is the number where it ends: 9 cm."
+              }
+            },
+            {
+              "heading": "Centimetres and millimetres",
+              "text": "Between two centimetre marks on many rulers there are small marks. They split each centimetre into 10 equal parts called millimetres. So 1 cm = 10 mm. A millimetre is very small: about as thick as 10 sheets of paper pressed together. We use millimetres for small, careful measures, such as the width of a button. To change centimetres into millimetres, multiply by 10: 3 cm = 3 x 10 = 30 mm. A line of 4 cm and 5 mm is 40 + 5 = 45 mm.",
+              "board": [
+                "1 cm = 10 mm",
+                "3 cm = 3 x 10 = 30 mm",
+                "4 cm and 5 mm = 40 mm + 5 mm = 45 mm"
+              ],
+              "check": {
+                "question": "How many millimetres are in 3 cm?",
+                "options": [
+                  "30 mm",
+                  "3 mm",
+                  "300 mm"
+                ],
+                "answer": 0,
+                "explain": "Each centimetre is 10 mm, so 3 cm is 3 x 10 = 30 mm."
+              }
+            },
+            {
+              "heading": "Metres and kilometres",
+              "text": "For longer things we use metres. 100 cm make 1 metre, so a metre stick has 100 centimetre gaps. To change metres into centimetres, multiply by 100: 2 m = 200 cm, and 4 m = 400 cm. 1 m and 50 cm is 100 + 50 = 150 cm. To go back, count the hundreds: 500 cm is 5 hundreds, so 500 cm = 5 m. For long distances, such as the road to another town, we use kilometres. 1000 m make 1 km. A grown-up walks 1 km in about 10 to 15 minutes.",
+              "board": [
+                "1 m = 100 cm          2 m = 200 cm          1 m 50 cm = 150 cm",
+                "1 km = 1000 m",
+                "big unit -> small unit: multiply (x 10, x 100, x 1000)",
+                "500 cm = 5 hundreds of cm = 5 m"
+              ],
+              "check": {
+                "question": "How many centimetres are in 4 m?",
+                "options": [
+                  "400 cm",
+                  "40 cm",
+                  "4000 cm"
+                ],
+                "answer": 0,
+                "explain": "Each metre is 100 cm, so 4 m is 4 x 100 = 400 cm."
+              }
+            },
+            {
+              "heading": "Perimeter: all the way round",
+              "text": "The perimeter of a shape is the distance all the way round its outside edge. Imagine an ant walking round the edge of a card, starting at one corner and walking until it gets back to the same corner. The distance it walks is the perimeter. To find it, add the lengths of all the sides. A rectangle 6 cm long and 4 cm wide has four sides: 6 cm, 4 cm, 6 cm and 4 cm. Its perimeter is 6 + 4 + 6 + 4 = 20 cm.",
+              "board": [
+                "perimeter = the distance all the way round",
+                "add ALL the sides",
+                "rectangle 6 cm by 4 cm:  6 + 4 + 6 + 4 = 20 cm",
+                "square, sides 5 cm:  5 + 5 + 5 + 5 = 20 cm"
+              ],
+              "check": {
+                "question": "A square has sides of 5 cm. What is its perimeter?",
+                "options": [
+                  "20 cm",
+                  "10 cm",
+                  "25 cm"
+                ],
+                "answer": 0,
+                "explain": "A square has 4 equal sides. 5 + 5 + 5 + 5 = 20 cm."
+              }
+            },
+            {
+              "heading": "Measuring a perimeter",
+              "text": "To find the perimeter of a real shape, measure each side with a ruler, starting at 0, and write each length on a sketch. Put a small dot at the corner where you start, so you do not miss a side or count one twice. Then add all the lengths. A triangle with sides of 3 cm, 4 cm and 5 cm has a perimeter of 3 + 4 + 5 = 12 cm. Give the answer in the same unit as the sides.",
+              "board": [
+                "1) measure each side   2) write it on a sketch   3) add them all",
+                "triangle 3 cm, 4 cm, 5 cm:  3 + 4 + 5 = 12 cm",
+                "Mark the starting corner so no side is missed or counted twice."
+              ],
+              "check": {
+                "question": "A triangle has three sides of 6 cm each. What is its perimeter?",
+                "options": [
+                  "18 cm",
+                  "12 cm",
+                  "6 cm"
+                ],
+                "answer": 0,
+                "explain": "Add all three sides: 6 + 6 + 6 = 18 cm."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A ribbon lies along a ruler from the 2 mark to the 9 mark. How long is it?",
+              "steps": [
+                "The ribbon does not start at 0, so take away: 9 - 2 = 7.",
+                "Check by counting the centimetre gaps from 2 to 9: 3, 4, 5, 6, 7, 8, 9 is 7 gaps."
+              ],
+              "answer": "7 cm"
+            },
+            {
+              "problem": "Change 2 m and 35 cm into centimetres.",
+              "steps": [
+                "1 m = 100 cm, so 2 m = 200 cm.",
+                "Add the 35 cm: 200 + 35 = 235 cm.",
+                "Check: 235 cm is 2 hundreds of cm, which is 2 m, and 35 cm more."
+              ],
+              "answer": "235 cm"
+            },
+            {
+              "problem": "Find the perimeter of a rectangle 8 cm long and 3 cm wide.",
+              "steps": [
+                "A rectangle has two long sides and two short sides: 8 cm, 3 cm, 8 cm and 3 cm.",
+                "Add them: 8 + 3 + 8 + 3 = 22 cm.",
+                "Check another way: one long side and one short side make 8 + 3 = 11 cm, and there are two of each, so 11 + 11 = 22 cm."
+              ],
+              "answer": "22 cm"
+            }
+          ],
+          "together": [
+            {
+              "question": "A pencil starts at 0 on the ruler and ends at 12. How long is it?",
+              "options": [
+                "12 cm",
+                "13 cm",
+                "11 cm"
+              ],
+              "answer": 0,
+              "explain": "It starts at 0, so its length is the number where it ends: 12 cm."
+            },
+            {
+              "question": "What is the perimeter of a rectangle 5 cm long and 2 cm wide?",
+              "options": [
+                "14 cm",
+                "7 cm",
+                "10 cm"
+              ],
+              "answer": 0,
+              "explain": "Add all four sides: 5 + 2 + 5 + 2 = 14 cm. Adding just one long and one short side, 7 cm, goes only halfway round."
+            }
+          ],
+          "practice": [
+            {
+              "question": "How many centimetres make 1 metre?",
+              "options": [
+                "100",
+                "10",
+                "1000"
+              ],
+              "answer": 0,
+              "explain": "1 m = 100 cm. A metre stick has 100 centimetre gaps."
+            },
+            {
+              "question": "How many millimetres make 1 centimetre?",
+              "options": [
+                "10",
+                "100",
+                "1000"
+              ],
+              "answer": 0,
+              "explain": "Each centimetre is split into 10 small parts called millimetres: 1 cm = 10 mm."
+            },
+            {
+              "question": "A key lies on a ruler from the 1 mark to the 6 mark. How long is it?",
+              "options": [
+                "5 cm",
+                "6 cm",
+                "7 cm"
+              ],
+              "answer": 0,
+              "explain": "It starts at 1, not 0, so take away: 6 - 1 = 5 cm. Count the gaps to check: 5."
+            },
+            {
+              "question": "How many centimetres are in 5 m?",
+              "options": [
+                "500 cm",
+                "50 cm",
+                "5000 cm"
+              ],
+              "answer": 0,
+              "explain": "Each metre is 100 cm, so 5 m = 5 x 100 = 500 cm."
+            },
+            {
+              "question": "How many millimetres are in 7 cm?",
+              "options": [
+                "70 mm",
+                "7 mm",
+                "700 mm"
+              ],
+              "answer": 0,
+              "explain": "Each centimetre is 10 mm, so 7 cm = 7 x 10 = 70 mm."
+            },
+            {
+              "question": "A square has sides of 4 cm. What is its perimeter?",
+              "options": [
+                "16 cm",
+                "8 cm",
+                "12 cm"
+              ],
+              "answer": 0,
+              "explain": "A square has 4 equal sides: 4 + 4 + 4 + 4 = 16 cm."
+            },
+            {
+              "question": "A triangle has sides of 5 cm, 7 cm and 8 cm. What is its perimeter?",
+              "options": [
+                "20 cm",
+                "15 cm",
+                "12 cm"
+              ],
+              "answer": 0,
+              "explain": "Add all three sides: 5 + 7 = 12, and 12 + 8 = 20 cm."
+            },
+            {
+              "question": "A rug is 3 m long and 2 m wide. What is its perimeter?",
+              "options": [
+                "10 m",
+                "5 m",
+                "6 m"
+              ],
+              "answer": 0,
+              "explain": "Add all four sides: 3 + 2 + 3 + 2 = 10 m. 5 m is only one long side and one short side."
+            },
+            {
+              "question": "Which is longer: 150 cm or 1 m?",
+              "options": [
+                "150 cm",
+                "1 m",
+                "They are the same"
+              ],
+              "answer": 0,
+              "explain": "1 m = 100 cm, and 150 cm is more than 100 cm. So 150 cm, which is 1 m and 50 cm, is longer."
+            }
+          ],
+          "remember": [
+            "Put one end on 0. If you start somewhere else, take away or count the gaps.",
+            "1 cm = 10 mm, 1 m = 100 cm and 1 km = 1000 m.",
+            "To change a big unit into a small unit, multiply: 3 m = 300 cm.",
+            "Perimeter is the distance all the way round a shape.",
+            "To find a perimeter, add the lengths of ALL the sides, and give the unit."
+          ],
+          "activity": {
+            "title": "Round the edge",
+            "materials": [
+              "a ruler marked in cm and mm",
+              "a tape measure",
+              "a book, a box lid and a table",
+              "paper and a pencil"
+            ],
+            "steps": [
+              "Draw a quick sketch of the book. Estimate its perimeter and write the guess down.",
+              "Measure each side of the book with the ruler, starting at 0, and write each length on the sketch.",
+              "Add the sides to find the perimeter. Was your guess close?",
+              "Do the same for the box lid.",
+              "With the adult, measure the sides of the table with the tape measure and find its perimeter in centimetres.",
+              "Change one of your lengths into millimetres or into metres and centimetres."
+            ],
+            "safety": "Stay on the floor while you measure the table: never climb on it or on a chair. If the tape measure is a metal one that rolls back in, let it go back slowly, because its edge can nip fingers."
+          },
+          "tutor": {
+            "prepare": "A ruler with cm and mm, a tape measure, a book, a box lid, paper and a pencil. Read the pages yourself first (5 minutes).",
+            "steps": [
+              "Ask the warm-up question.",
+              "Show: point to the 0 mark on the ruler and where it is compared with the end. Measure a pencil from 0 together.",
+              "Ask: if the pencil starts at 1 and ends at 8, how long is it? Count the gaps together.",
+              "Show: the small marks between two centimetres. Count them: 10 millimetres.",
+              "Say: 100 cm make 1 m. Lay the tape measure out to 100 cm and stand beside it.",
+              "Show: walk a finger all the way round the edge of a book. Say: that distance is the perimeter.",
+              "Do: the child measures the four sides of the book and adds them.",
+              "Work through the examples and the together questions, then let the child do the practice alone.",
+              "Finish with the activity."
+            ],
+            "mistakes": [
+              "Starting at the end of the ruler or at 1: put a finger on 0 every time before measuring.",
+              "Counting the marks instead of the gaps when the length does not start at 0: count the jumps from mark to mark.",
+              "Adding only two sides of a rectangle: walk a finger round all four sides and count them.",
+              "Mixing units (adding 2 m and 30 cm as 32): change both to centimetres first, 200 + 30 = 230 cm."
+            ],
+            "ifStuck": "Use a strip of paper as long as the pencil. Lay it on the ruler with one end at 0 and read the other end. Then fold a strip round the edges of a small square card, side by side, and measure the whole strip to see the perimeter.",
+            "stretch": "Ask: a square has a perimeter of 24 cm. How long is each side? (24 ÷ 4 = 6 cm, because the 4 sides are equal.)"
+          }
+        },
+        {
+          "id": "ma-68-c11-l3",
+          "title": "Mass in g and kg",
+          "minutes": 30,
+          "goal": "By the end you can compare masses on a balance, weigh things in grams and kilograms on kitchen scales, and know that 1 kg = 1000 g.",
+          "hook": "At a market, a seller puts fruit on a scale and says: that is 1 kilogram. At home, someone weighs rice or flour before cooking. Everyone uses the same grams and kilograms, so a kilogram of rice in one shop is the same amount as a kilogram in another. Today you learn to weigh things and to read what the scale says.",
+          "warmUp": {
+            "question": "You hold a heavy book in one hand and a pencil in the other. Which hand is pulled down more?",
+            "options": [
+              "The hand with the book",
+              "The hand with the pencil",
+              "Both hands the same"
+            ],
+            "answer": 0,
+            "explain": "The book is heavier, so it pulls your hand down more. Heavier things pull down more."
+          },
+          "pages": [
+            {
+              "heading": "Heavier and lighter on a balance",
+              "text": "A balance has two pans. Put one thing in each pan. The side with the heavier thing goes down, and the side with the lighter thing goes up. If the two pans stay level, the two things have the same mass. Size does not tell you the mass: a big cushion can be lighter than a small stone. So we do not guess by looking. We hold the things, or we put them on a balance and see.",
+              "board": [
+                "heavier side goes DOWN      lighter side goes UP",
+                "pans level  ->  same mass",
+                "Big is not always heavy: weigh to check."
+              ],
+              "check": {
+                "question": "On a balance, the pan with a toy car goes down and the pan with a toy duck goes up. Which toy is heavier?",
+                "options": [
+                  "the toy car",
+                  "the toy duck",
+                  "They have the same mass"
+                ],
+                "answer": 0,
+                "explain": "The heavier side goes down. The toy car's pan went down, so the car is heavier."
+              }
+            },
+            {
+              "heading": "Grams and kilograms",
+              "text": "We measure mass in grams and kilograms. A gram is very light: a small paper clip is about 1 g. We use grams for light things, such as a pencil, a letter or a spoon. A kilogram is much heavier: 1 kg is 1000 g. A bag of rice, sugar or flour often has 1 kg written on it. We use kilograms for heavy things, such as a bag of potatoes or a suitcase. Half a kilogram is 500 g, because 500 + 500 = 1000.",
+              "board": [
+                "1 kg = 1000 g",
+                "half a kilogram = 500 g      (500 g + 500 g = 1000 g = 1 kg)",
+                "2 kg = 2000 g      3 kg = 3000 g",
+                "light things: g          heavy things: kg"
+              ],
+              "check": {
+                "question": "How many grams make 1 kilogram?",
+                "options": [
+                  "1000 g",
+                  "100 g",
+                  "10 g"
+                ],
+                "answer": 0,
+                "explain": "1 kg = 1000 g. Kilo means a thousand, just as 1 km = 1000 m."
+              }
+            },
+            {
+              "heading": "Weighing on kitchen scales",
+              "text": "Kitchen scales tell us the mass in numbers. A digital scale shows a number and a unit on a little screen, such as 250 g. Before you weigh, the screen should show 0. If you use a bowl, put the empty bowl on first: many digital scales have a button that sets them back to 0 with the bowl on, so the screen then shows only what you put in the bowl. A dial scale has a pointer that turns. Read the number that the pointer points to, and say the unit.",
+              "board": [
+                "digital scale: read the number and the unit on the screen",
+                "start at 0 (empty bowl on, press the zero button if there is one)",
+                "dial scale: read where the pointer points"
+              ],
+              "check": {
+                "question": "Before you put anything on a digital kitchen scale, what should the screen show?",
+                "options": [
+                  "0",
+                  "1000",
+                  "1"
+                ],
+                "answer": 0,
+                "explain": "A scale must start at 0, or the mass it shows will be wrong. Then it shows only what you put on it."
+              }
+            },
+            {
+              "heading": "Reading a dial between the numbers",
+              "text": "A dial scale does not have a number at every mark. Look at this dial: it shows 0, 200, 400, 600, 800 and 1000 g, with one mark halfway between each pair of numbers. From 200 to 400 is 200 g. The mark halfway between them is 100 g more than 200, so it shows 300 g. If the pointer stops on that mark, the mass is 300 g. In lesson 5 you learn to read any scale like this, step by step.",
+              "board": [
+                "0 ... 200 ... 400 ... 600 ... 800 ... 1000 g   (... = one mark halfway)",
+                "200 to 400 is 200 g, so halfway is 100 g more: 300 g",
+                "pointer on the mark between 600 and 800  ->  700 g"
+              ],
+              "check": {
+                "question": "On the dial, the pointer is on the mark halfway between 600 g and 800 g. What does it show?",
+                "options": [
+                  "700 g",
+                  "650 g",
+                  "610 g"
+                ],
+                "answer": 0,
+                "explain": "From 600 to 800 is 200 g. Halfway is 100 g more than 600, so the scale shows 700 g."
+              }
+            },
+            {
+              "heading": "Comparing and adding masses",
+              "text": "To compare two masses, they must be in the same unit. Which is heavier: 800 g or 1 kg? Change 1 kg into grams: 1000 g. 1000 g is more than 800 g, so 1 kg is heavier. You can also add masses: a bag of 600 g and a bag of 400 g together have a mass of 600 + 400 = 1000 g, which is 1 kg. To find how much more is needed to make 1 kg, take away from 1000: if you have 750 g, you need 1000 - 750 = 250 g more.",
+              "board": [
+                "800 g or 1 kg?   1 kg = 1000 g,  1000 > 800,  so 1 kg is heavier",
+                "600 g + 400 g = 1000 g = 1 kg",
+                "750 g -> 1 kg:   1000 - 750 = 250 g more"
+              ],
+              "check": {
+                "question": "Which is heavier: 900 g or 1 kg?",
+                "options": [
+                  "1 kg",
+                  "900 g",
+                  "They are the same"
+                ],
+                "answer": 0,
+                "explain": "1 kg = 1000 g, and 1000 g is more than 900 g, so 1 kg is heavier."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Which is heavier: a bag of 800 g or a bag of 1 kg?",
+              "steps": [
+                "Change to the same unit: 1 kg = 1000 g.",
+                "Compare: 1000 g is more than 800 g.",
+                "Check: 800 g needs 200 g more to reach 1000 g, so it is less than 1 kg."
+              ],
+              "answer": "The 1 kg bag is heavier."
+            },
+            {
+              "problem": "Juma buys a bag of apples of 600 g and a bag of onions of 400 g. What is the total mass?",
+              "steps": [
+                "Add the masses: 600 + 400 = 1000 g.",
+                "1000 g = 1 kg.",
+                "Check: 400 more than 600 makes 1000."
+              ],
+              "answer": "1000 g, which is 1 kg"
+            },
+            {
+              "problem": "A dial shows 0, 200, 400, 600, 800 and 1000 g, with one mark halfway between each pair. The pointer is on the mark between 400 and 600. What is the mass?",
+              "steps": [
+                "From 400 to 600 is 200 g.",
+                "Halfway is half of 200, which is 100 g, past 400.",
+                "400 + 100 = 500 g."
+              ],
+              "answer": "500 g"
+            }
+          ],
+          "together": [
+            {
+              "question": "How many grams are in 3 kg?",
+              "options": [
+                "3000 g",
+                "300 g",
+                "30 g"
+              ],
+              "answer": 0,
+              "explain": "Each kilogram is 1000 g, so 3 kg = 3 x 1000 = 3000 g."
+            },
+            {
+              "question": "On a balance, the left pan goes down and the right pan goes up. Which side holds the heavier thing?",
+              "options": [
+                "the left pan",
+                "the right pan",
+                "Both are the same"
+              ],
+              "answer": 0,
+              "explain": "The heavier side goes down. The left pan went down, so it holds the heavier thing."
+            }
+          ],
+          "practice": [
+            {
+              "question": "Which unit is best for the mass of a paper clip?",
+              "options": [
+                "grams",
+                "kilograms",
+                "litres"
+              ],
+              "answer": 0,
+              "explain": "A paper clip is very light, so we use grams. A small one is about 1 g."
+            },
+            {
+              "question": "Which unit is best for the mass of a bag of potatoes?",
+              "options": [
+                "kilograms",
+                "grams",
+                "millilitres"
+              ],
+              "answer": 0,
+              "explain": "A bag of potatoes is heavy, so we use kilograms."
+            },
+            {
+              "question": "On a balance the two pans stay level. What does that tell you?",
+              "options": [
+                "The two things have the same mass",
+                "The left thing is heavier",
+                "The two things are the same size"
+              ],
+              "answer": 0,
+              "explain": "Level pans mean the masses are the same. The things can still be different sizes."
+            },
+            {
+              "question": "How many grams are in half a kilogram?",
+              "options": [
+                "500 g",
+                "50 g",
+                "5 g"
+              ],
+              "answer": 0,
+              "explain": "1 kg = 1000 g, and half of 1000 is 500, so half a kilogram is 500 g."
+            },
+            {
+              "question": "A cushion is much bigger than an apple. Is it heavier?",
+              "options": [
+                "You cannot tell by size: weigh them to check",
+                "Yes, bigger things are always heavier",
+                "No, bigger things are always lighter"
+              ],
+              "answer": 0,
+              "explain": "Size does not tell you the mass. A big cushion can be lighter than a small stone, so we weigh to find out."
+            },
+            {
+              "question": "Two bags have masses of 300 g and 200 g. What is their total mass?",
+              "options": [
+                "500 g",
+                "100 g",
+                "50 g"
+              ],
+              "answer": 0,
+              "explain": "Add them: 300 + 200 = 500 g. 100 g is the difference between them, not the total."
+            },
+            {
+              "question": "Which is heavier: 700 g or 1 kg?",
+              "options": [
+                "1 kg",
+                "700 g",
+                "They are the same"
+              ],
+              "answer": 0,
+              "explain": "1 kg = 1000 g, and 1000 g is more than 700 g."
+            },
+            {
+              "question": "A scale shows 850 g. How many more grams are needed to make 1 kg?",
+              "options": [
+                "150 g",
+                "250 g",
+                "1850 g"
+              ],
+              "answer": 0,
+              "explain": "1 kg = 1000 g. Take away: 1000 - 850 = 150 g. Check: 850 + 150 = 1000."
+            }
+          ],
+          "remember": [
+            "On a balance the heavier side goes down; level pans mean the same mass.",
+            "Big is not always heavy: weigh to check.",
+            "Use grams for light things and kilograms for heavy things.",
+            "1 kg = 1000 g, and half a kilogram is 500 g.",
+            "A scale must show 0 before you weigh. Change to the same unit before you compare."
+          ],
+          "activity": {
+            "title": "Guess and weigh",
+            "materials": [
+              "kitchen scales (digital or dial), used with the adult's permission",
+              "4 or 5 small closed things, such as a closed packet of rice, a book, an apple, a shoe and a spoon",
+              "paper and a pencil"
+            ],
+            "steps": [
+              "Hold two of the things, one in each hand. Say which feels heavier.",
+              "Put the things in order from the one you think is lightest to the one you think is heaviest.",
+              "Write a guess for each mass in grams.",
+              "Check that the scale shows 0. Weigh each thing and write its real mass next to your guess.",
+              "Put the things in order again by their real masses. Did your order change?",
+              "Find two things whose masses add up to about 1 kg."
+            ],
+            "safety": "Use the kitchen scales with the adult's permission. Weigh only light things you can lift easily with one hand, and only closed packets: no glass jars, nothing heavy and nothing from a high shelf (the adult reaches it). Leave cleaning products alone."
+          },
+          "tutor": {
+            "prepare": "Kitchen scales, 4 or 5 small closed things from the cupboard (a closed packet with its mass printed on it is useful), paper and a pencil. Read the pages yourself first (5 minutes).",
+            "steps": [
+              "Ask the warm-up question.",
+              "Do: let the child hold two things, one in each hand, and say which is heavier. Then make a balance with your two hands: the heavier hand goes down.",
+              "Show: a packet with 1 kg or 500 g printed on it. Say: 1 kg is 1000 g.",
+              "Show: the scale at 0. Weigh a spoon in grams. Then weigh the packet and check it matches the label.",
+              "Ask: which is heavier, 800 g or 1 kg? Change 1 kg into 1000 g together.",
+              "Show: if your scale has a dial, point to the numbers and the marks between them. Ask: what does this middle mark show?",
+              "Work through the examples and the together questions, then let the child do the practice alone.",
+              "Finish with guess and weigh."
+            ],
+            "mistakes": [
+              "Thinking bigger means heavier: weigh a big light thing and a small heavy thing and compare.",
+              "Comparing 800 g and 1 kg by the numbers (800 is bigger than 1): change both to grams first.",
+              "Forgetting to start the scale at 0: check the screen or pointer before each weighing.",
+              "Reading a dial mark as the next number instead of the halfway amount: count what each gap is worth."
+            ],
+            "ifStuck": "Use a packet that says 1 kg and two packets that say 500 g, if you have them. Hold the 1 kg packet in one hand and the two 500 g packets in the other. Say: two halves of a kilogram make 1 kg, 500 + 500 = 1000 g.",
+            "stretch": "Ask: a bag of flour has a mass of 2 kg. A cook uses 500 g. How much is left? (2 kg = 2000 g, and 2000 - 500 = 1500 g, which is 1 kg and 500 g.)"
+          }
+        },
+        {
+          "id": "ma-68-c11-l4",
+          "title": "Capacity in ml and l",
+          "minutes": 30,
+          "goal": "By the end you can measure how much a container holds in millilitres and litres, read a measuring jug at eye level, and know that 1 l = 1000 ml.",
+          "hook": "Bottles of water and cartons of juice in a shop say 500 ml or 1 l on them. A cook measures water in a jug, and a family can check how many glasses one bottle will fill. Today you learn the units for how much a container holds, and how to read a measuring jug the right way.",
+          "warmUp": {
+            "question": "You fill a cup to the top with water and pour it all into a jug. The jug is not full. Which holds more?",
+            "options": [
+              "The jug",
+              "The cup",
+              "They hold the same"
+            ],
+            "answer": 0,
+            "explain": "All the water from the cup went into the jug and there is still room left, so the jug holds more."
+          },
+          "pages": [
+            {
+              "heading": "What capacity means",
+              "text": "The capacity of a container is how much it can hold when it is full. A bucket has a bigger capacity than a cup. To compare two containers, fill one to the top and pour it into the other. If it spills over, the first one holds more. If there is room left, the second one holds more. Be careful: a tall container does not always hold more. A tall thin glass can hold less than a short wide bowl. Pour to check.",
+              "board": [
+                "capacity = how much a container holds when full",
+                "pour A into B:  spills over -> A holds more;  room left -> B holds more",
+                "Tall is not always more: pour to check."
+              ],
+              "check": {
+                "question": "A tall thin glass and a short wide bowl are side by side. Which holds more?",
+                "options": [
+                  "You cannot tell by looking: pour to check",
+                  "The tall glass always holds more",
+                  "The wide bowl always holds more"
+                ],
+                "answer": 0,
+                "explain": "Height alone does not tell you the capacity, because the width matters too. Fill one and pour it into the other to find out."
+              }
+            },
+            {
+              "heading": "Millilitres and litres",
+              "text": "We measure capacity in millilitres and litres. A millilitre is a tiny amount: a teaspoon holds about 5 ml. A litre is much more: 1 l = 1000 ml. Many cartons of milk or juice hold 1 litre. A cup can hold about 200 to 250 ml, and a bucket can hold about 10 litres. Half a litre is 500 ml, because 500 + 500 = 1000. To change litres into millilitres, multiply by 1000: 2 l = 2000 ml.",
+              "board": [
+                "1 l = 1000 ml",
+                "half a litre = 500 ml      2 l = 2000 ml",
+                "teaspoon: about 5 ml      cup: about 200 to 250 ml      carton: 1 l      bucket: about 10 l",
+                "small amounts: ml          big amounts: l"
+              ],
+              "check": {
+                "question": "How many millilitres make 1 litre?",
+                "options": [
+                  "1000 ml",
+                  "100 ml",
+                  "10 ml"
+                ],
+                "answer": 0,
+                "explain": "1 l = 1000 ml, just as 1 kg = 1000 g. Half a litre is 500 ml, and two halves make 1000 ml."
+              }
+            },
+            {
+              "heading": "Reading a measuring jug",
+              "text": "A measuring jug has a scale on its side. Stand the jug on a flat table, not in your hand, because a tilted jug gives a wrong reading. Then bend down so that your eyes are level with the top of the water. Read the mark that the top of the water reaches. Many jugs have a number every 100 ml and a small mark halfway between: that small mark is 50 ml more. Water up to the small mark between 300 and 400 is 350 ml.",
+              "board": [
+                "jug on a flat table      eyes level with the top of the water",
+                "numbers every 100 ml, a small mark halfway = 50 ml more",
+                "top of the water on the small mark between 300 and 400  ->  350 ml"
+              ],
+              "check": {
+                "question": "Why do you bend down to read a measuring jug?",
+                "options": [
+                  "So your eyes are level with the top of the water",
+                  "So the water in the jug stops moving about",
+                  "So the jug holds a little more water"
+                ],
+                "answer": 0,
+                "explain": "Looking from above or below makes the water seem higher or lower than it is. With your eyes level with the top of the water, you read the right mark."
+              }
+            },
+            {
+              "heading": "How many cups fill a bottle?",
+              "text": "We can find how many small amounts fill a big container by counting on. A 1 litre bottle fills cups of 200 ml. Count on in 200s: 200, 400, 600, 800, 1000. That is 5 cups, and 1000 ml is 1 litre. So one bottle fills 5 cups. With cups of 250 ml, count on in 250s: 250, 500, 750, 1000. That is 4 cups. Smaller cups means more of them.",
+              "board": [
+                "1 l = 1000 ml in 200 ml cups:  200, 400, 600, 800, 1000  ->  5 cups",
+                "1 l = 1000 ml in 250 ml cups:  250, 500, 750, 1000  ->  4 cups",
+                "smaller cups -> more cups"
+              ],
+              "check": {
+                "question": "How many cups of 500 ml fill a 1 litre bottle?",
+                "options": [
+                  "2",
+                  "5",
+                  "500"
+                ],
+                "answer": 0,
+                "explain": "Count on in 500s: 500, 1000. That is 2 cups, because 500 + 500 = 1000 ml = 1 l."
+              }
+            },
+            {
+              "heading": "Comparing and adding capacities",
+              "text": "As with mass, change to the same unit before you compare. Which is more: 1 l or 800 ml? 1 l = 1000 ml, and 1000 is more than 800, so 1 l is more. You can add amounts: 300 ml and 700 ml make 1000 ml, which is 1 l. To find how much is left, take away: from 1 l of water, Kenji pours out 300 ml, so 1000 - 300 = 700 ml is left.",
+              "board": [
+                "1 l or 800 ml?   1 l = 1000 ml,  1000 > 800,  so 1 l is more",
+                "300 ml + 700 ml = 1000 ml = 1 l",
+                "1 l - 300 ml = 1000 - 300 = 700 ml left"
+              ],
+              "check": {
+                "question": "Which is more: 1 l or 600 ml?",
+                "options": [
+                  "1 l",
+                  "600 ml",
+                  "They are the same"
+                ],
+                "answer": 0,
+                "explain": "1 l = 1000 ml, and 1000 ml is more than 600 ml."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A jug has a number every 100 ml and a small mark halfway between. The top of the water is on the small mark between 600 and 700. How much water is in the jug?",
+              "steps": [
+                "From 600 to 700 is 100 ml.",
+                "The small mark is halfway, and half of 100 is 50.",
+                "600 + 50 = 650 ml."
+              ],
+              "answer": "650 ml"
+            },
+            {
+              "problem": "A 1 litre bottle of water is poured into cups that hold 200 ml each. How many cups can be filled?",
+              "steps": [
+                "Change to the same unit: 1 l = 1000 ml.",
+                "Count on in 200s: 200, 400, 600, 800, 1000.",
+                "That is 5 cups. Check: 5 x 200 = 1000."
+              ],
+              "answer": "5 cups"
+            },
+            {
+              "problem": "Kenji has a jug with 1 l of water. He pours 300 ml into a plant pot. How much water is left in the jug?",
+              "steps": [
+                "Change to the same unit: 1 l = 1000 ml.",
+                "Take away: 1000 - 300 = 700 ml.",
+                "Check: 700 + 300 = 1000 ml."
+              ],
+              "answer": "700 ml"
+            }
+          ],
+          "together": [
+            {
+              "question": "How many millilitres are in 2 l?",
+              "options": [
+                "2000 ml",
+                "200 ml",
+                "20 ml"
+              ],
+              "answer": 0,
+              "explain": "Each litre is 1000 ml, so 2 l = 2 x 1000 = 2000 ml."
+            },
+            {
+              "question": "A jug has water up to the 400 ml mark. You pour in 100 ml more. Where is the top of the water now?",
+              "options": [
+                "at 500 ml",
+                "at 410 ml",
+                "at 300 ml"
+              ],
+              "answer": 0,
+              "explain": "Adding water makes the amount bigger: 400 + 100 = 500 ml."
+            }
+          ],
+          "practice": [
+            {
+              "question": "Which unit is best for how much water a bath holds?",
+              "options": [
+                "litres",
+                "millilitres",
+                "kilograms"
+              ],
+              "answer": 0,
+              "explain": "A bath holds a lot of water, so we use litres, the bigger unit of capacity."
+            },
+            {
+              "question": "Which unit is best for a spoonful of water?",
+              "options": [
+                "millilitres",
+                "litres",
+                "metres"
+              ],
+              "answer": 0,
+              "explain": "A spoonful is a tiny amount of liquid, so we use millilitres. A teaspoon holds about 5 ml."
+            },
+            {
+              "question": "How many millilitres are in half a litre?",
+              "options": [
+                "500 ml",
+                "50 ml",
+                "5 ml"
+              ],
+              "answer": 0,
+              "explain": "1 l = 1000 ml, and half of 1000 is 500, so half a litre is 500 ml."
+            },
+            {
+              "question": "Which is more: 2 l or 1500 ml?",
+              "options": [
+                "2 l",
+                "1500 ml",
+                "They are the same"
+              ],
+              "answer": 0,
+              "explain": "2 l = 2000 ml, and 2000 ml is more than 1500 ml. Comparing the numbers 2 and 1500 alone would give the wrong answer."
+            },
+            {
+              "question": "Asha pours 300 ml of water and then 200 ml more into a jug. How much water is in the jug?",
+              "options": [
+                "500 ml",
+                "100 ml",
+                "320 ml"
+              ],
+              "answer": 0,
+              "explain": "Add the amounts: 300 + 200 = 500 ml."
+            },
+            {
+              "question": "A jug has a number every 100 ml and a small mark halfway between. The water is on the small mark between 200 and 300. How much water is there?",
+              "options": [
+                "250 ml",
+                "205 ml",
+                "300 ml"
+              ],
+              "answer": 0,
+              "explain": "The small mark is halfway between 200 and 300, so it is 50 ml more than 200: 250 ml."
+            },
+            {
+              "question": "A jug holds 1 l when full. It has 600 ml in it. How much more water fills it?",
+              "options": [
+                "400 ml",
+                "600 ml",
+                "1600 ml"
+              ],
+              "answer": 0,
+              "explain": "1 l = 1000 ml. Take away: 1000 - 600 = 400 ml. Check: 600 + 400 = 1000."
+            },
+            {
+              "question": "How many cups of 250 ml fill a 1 litre jug?",
+              "options": [
+                "4",
+                "5",
+                "3"
+              ],
+              "answer": 0,
+              "explain": "Count on in 250s: 250, 500, 750, 1000. That is 4 cups."
+            }
+          ],
+          "remember": [
+            "Capacity is how much a container holds when it is full.",
+            "Tall is not always more: pour to check.",
+            "1 l = 1000 ml, and half a litre is 500 ml.",
+            "Read a jug standing on a table, with your eyes level with the top of the water.",
+            "Change to the same unit before you compare, add or take away."
+          ],
+          "activity": {
+            "title": "Fill and pour",
+            "materials": [
+              "a plastic measuring jug",
+              "3 different plastic cups or containers",
+              "a teaspoon",
+              "an empty 500 ml or 1 litre plastic bottle",
+              "cold tap water",
+              "a tray or the sink, and a cloth"
+            ],
+            "steps": [
+              "Look at the cups and guess which holds the most. Put them in order.",
+              "Fill each cup to the top with cold water and pour it into the measuring jug. Read the jug at eye level and write the amount in ml.",
+              "Put the cups in order again by what they really hold. Was the tallest one the biggest?",
+              "Read the label on the bottle: does it say 500 ml or 1 l? Guess how many of your smallest cups it fills.",
+              "Fill the bottle and pour it into the cups, counting how many you fill.",
+              "Count how many teaspoons of water it takes to reach the first mark on the jug."
+            ],
+            "safety": "Use cold tap water only, and plastic cups, bottles and jugs, never glass. Work over the sink or a tray with the adult nearby, and wipe up spills at once so nobody slips."
+          },
+          "tutor": {
+            "prepare": "A plastic measuring jug, 3 different plastic cups, a teaspoon, an empty plastic bottle with its capacity on the label, a tray or the sink and a cloth. Read the pages yourself first (5 minutes).",
+            "steps": [
+              "Ask the warm-up question.",
+              "Show: fill a tall thin cup and pour it into a short wide one. Ask: which held more? Say: tall is not always more.",
+              "Say: we measure capacity in ml and l. Show the label of a 1 l carton or bottle: 1 l is 1000 ml.",
+              "Show: stand the jug on the table and bend down with the child so your eyes are level with the water. Read the mark together.",
+              "Ask: what is the small mark between 300 and 400 worth? (350 ml.)",
+              "Do: count on in 200s or 250s together to find how many cups fill 1 litre.",
+              "Work through the examples and the together questions, then let the child do the practice alone.",
+              "Finish with fill and pour, over the sink or a tray."
+            ],
+            "mistakes": [
+              "Reading the jug from above: bend down until the eyes are level with the top of the water.",
+              "Holding the jug in the hand while reading: stand it on a flat table.",
+              "Thinking a taller container always holds more: pour from one into the other to check.",
+              "Comparing 1 l and 800 ml by the numbers alone: change 1 l to 1000 ml first."
+            ],
+            "ifStuck": "Use only the 1 litre bottle and a 500 ml bottle or cup. Pour the small one into the big one twice: two halves of a litre make 1 litre, 500 + 500 = 1000 ml.",
+            "stretch": "Ask: a 2 litre bottle fills cups of 500 ml. How many cups? (2 l = 2000 ml; count on in 500s: 500, 1000, 1500, 2000, which is 4 cups.)"
+          }
+        },
+        {
+          "id": "ma-68-c11-l5",
+          "title": "Reading scales and thermometers",
+          "minutes": 35,
+          "goal": "By the end you can work out what each gap on a scale is worth when not every mark is numbered, and read temperatures in degrees Celsius on a thermometer and in a weather forecast.",
+          "hook": "Rulers, jugs, kitchen scales and thermometers all have scales, but most of them do not write a number at every mark. People who cook, build or check the weather read these scales every day. Today you learn one simple way to read any scale, and you use it to read the temperature of the air and of water.",
+          "warmUp": {
+            "question": "Count in 2s from 0: 0, 2, 4, 6. What comes next?",
+            "options": [
+              "8",
+              "7",
+              "10"
+            ],
+            "answer": 0,
+            "explain": "Counting in 2s adds 2 each time: 6 + 2 = 8."
+          },
+          "pages": [
+            {
+              "heading": "Not every mark has a number",
+              "text": "On many scales only some marks have numbers. To read the marks in between, first find what one gap is worth. Pick two numbered marks next to each other, such as 0 and 10. Count the gaps between them, not the marks: say there are 5 gaps. The difference is 10, shared into 5 equal gaps, so each gap is worth 2. Now count in 2s along the marks: 2, 4, 6, 8, 10. A pointer on the third mark after 0 shows 6.",
+              "board": [
+                "0 |  |  |  |  | 10        5 gaps between 0 and 10",
+                "10 shared into 5 equal gaps -> each gap is worth 2",
+                "count in 2s:  0, 2, 4, 6, 8, 10",
+                "3rd mark after 0  ->  6"
+              ],
+              "check": {
+                "question": "A scale has 0 and 10 with 5 equal gaps between them. What is each gap worth?",
+                "options": [
+                  "2",
+                  "5",
+                  "1"
+                ],
+                "answer": 0,
+                "explain": "10 is shared into 5 equal gaps, and 5 lots of 2 make 10, so each gap is worth 2. Count in 2s to check: 2, 4, 6, 8, 10."
+              }
+            },
+            {
+              "heading": "Gaps of 2, 5 and 10",
+              "text": "Scales often go up in 2s, 5s or 10s. Use your times tables. From 0 to 10 with 2 gaps: 2 lots of 5 make 10, so each gap is 5. From 0 to 100 with 10 gaps: 10 lots of 10 make 100, so each gap is 10. From 0 to 20 with 4 gaps: 4 lots of 5 make 20, so each gap is 5. Always count the gaps and check by counting along until you reach the next number.",
+              "board": [
+                "0 to 10,  2 gaps:   2 x 5 = 10    ->  each gap 5",
+                "0 to 100, 10 gaps:  10 x 10 = 100 ->  each gap 10",
+                "0 to 20,  4 gaps:   4 x 5 = 20    ->  each gap 5",
+                "Check: count along until you reach the next number."
+              ],
+              "check": {
+                "question": "A jug is numbered 0 and 100 ml with 10 equal gaps between them. What is each gap worth?",
+                "options": [
+                  "10 ml",
+                  "1 ml",
+                  "100 ml"
+                ],
+                "answer": 0,
+                "explain": "10 lots of 10 make 100, so each gap is 10 ml. Count in 10s to check: 10, 20, 30 ... 100."
+              }
+            },
+            {
+              "heading": "Temperature and degrees Celsius",
+              "text": "Temperature tells us how hot or cold something is, such as the air or a cup of water. We measure it in degrees Celsius, written °C. Pure water freezes into ice at 0 °C. A comfortable room is often about 20 °C. Water boils at about 100 °C, which is why only grown-ups handle hot water. A thermometer measures temperature. A digital one shows the number on a screen. Another kind, often called a spirit thermometer, has a thin tube with red or blue liquid: when it gets warmer, the liquid rises up the tube. Old thermometers with a silver liquid inside contain mercury: we never use one, and only the adult moves it.",
+              "board": [
+                "temperature: how hot or cold      unit: degrees Celsius, °C",
+                "water freezes: 0 °C      comfortable room: about 20 °C      water boils: about 100 °C",
+                "thermometer: digital, or red or blue liquid (warmer -> the liquid rises)",
+                "never a silver mercury thermometer"
+              ],
+              "check": {
+                "question": "At what temperature does pure water freeze into ice?",
+                "options": [
+                  "0 °C",
+                  "20 °C",
+                  "100 °C"
+                ],
+                "answer": 0,
+                "explain": "Pure water freezes at 0 °C. About 20 °C is a comfortable room, and about 100 °C is where water boils."
+              }
+            },
+            {
+              "heading": "Reading a thermometer",
+              "text": "A thermometer with red or blue liquid is read like any other scale. Look at the top of the liquid, with your eyes level with it. Find the numbered marks above and below it. Many room thermometers have a number every 10 °C and 5 gaps between the numbers, so each gap is 2 °C. If the top of the liquid is on the third mark above 20, count on in 2s: 22, 24, 26. The temperature is 26 °C. A digital thermometer is easier: read the number and the °C on the screen.",
+              "board": [
+                "30 |",
+                "   |  <- top of the liquid: 3rd mark above 20",
+                "20 |      numbers every 10 °C, 5 gaps -> each gap 2 °C",
+                "count on from 20 in 2s:  22, 24, 26  ->  26 °C"
+              ],
+              "check": {
+                "question": "A thermometer has a number every 10 °C and each gap is 2 °C. The liquid reaches the second mark above 10. What is the temperature?",
+                "options": [
+                  "14 °C",
+                  "12 °C",
+                  "20 °C"
+                ],
+                "answer": 0,
+                "explain": "Count on from 10 in 2s: the first mark is 12 and the second mark is 14, so it reads 14 °C."
+              }
+            },
+            {
+              "heading": "Temperatures in a weather forecast",
+              "text": "A weather forecast tells us how warm or cold the air will be. It often gives the highest temperature in the day and the lowest at night. Here is an example forecast: Monday 18 °C, Tuesday 23 °C. The bigger number is the warmer day, so Tuesday will be warmer. To find how much warmer, take away: 23 - 18 = 5, so Tuesday is 5 degrees warmer. Air and water can have different temperatures: one morning a cup of cold tap water might read 12 °C while the room air reads 21 °C.",
+              "board": [
+                "example forecast:   Monday 18 °C      Tuesday 23 °C",
+                "bigger number -> warmer:  Tuesday",
+                "how much warmer?  23 - 18 = 5 degrees      check: 18 + 5 = 23"
+              ],
+              "check": {
+                "question": "In an example forecast, one afternoon is 27 °C and that night is 19 °C. How many degrees colder is the night?",
+                "options": [
+                  "8 degrees",
+                  "46 degrees",
+                  "7 degrees"
+                ],
+                "answer": 0,
+                "explain": "Take away: 27 - 19 = 8. Check: 19 + 8 = 27. Adding them, 46, does not tell you the difference."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A scale has 0 and 10 with 5 equal gaps between them. The pointer is on the third mark after 0. What does it show?",
+              "steps": [
+                "Count the gaps between 0 and 10: 5.",
+                "5 lots of 2 make 10, so each gap is worth 2.",
+                "Count in 2s to the third mark: 2, 4, 6."
+              ],
+              "answer": "6"
+            },
+            {
+              "problem": "A thermometer is numbered 0, 10, 20, 30 and 40 °C, with 5 equal gaps between each pair of numbers. The top of the red liquid is on the second mark above 20. What is the temperature?",
+              "steps": [
+                "From 20 to 30 is 10 degrees, in 5 gaps.",
+                "5 lots of 2 make 10, so each gap is 2 °C.",
+                "Count on from 20 in 2s: 22, 24.",
+                "Check: 24 is between 20 and 30, nearer to 20, just as the liquid is."
+              ],
+              "answer": "24 °C"
+            },
+            {
+              "problem": "An example forecast says Wednesday 16 °C and Thursday 21 °C. Which day will be warmer, and by how many degrees?",
+              "steps": [
+                "The bigger number is warmer: 21 is more than 16, so Thursday.",
+                "Take away: 21 - 16 = 5.",
+                "Check: 16 + 5 = 21."
+              ],
+              "answer": "Thursday, by 5 degrees"
+            }
+          ],
+          "together": [
+            {
+              "question": "A scale has 0 and 20 with 10 equal gaps between them. What is each gap worth?",
+              "options": [
+                "2",
+                "10",
+                "5"
+              ],
+              "answer": 0,
+              "explain": "10 lots of 2 make 20, so each gap is worth 2. Count in 2s to check: 2, 4 ... 20."
+            },
+            {
+              "question": "A thermometer has a number every 10 °C and each gap is 2 °C. The liquid reaches the fourth mark above 10. What is the temperature?",
+              "options": [
+                "18 °C",
+                "14 °C",
+                "40 °C"
+              ],
+              "answer": 0,
+              "explain": "Count on from 10 in 2s: 12, 14, 16, 18. The fourth mark is 18 °C."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What is the unit we use for temperature in this book?",
+              "options": [
+                "degrees Celsius",
+                "kilograms",
+                "litres"
+              ],
+              "answer": 0,
+              "explain": "Temperature is measured in degrees Celsius, written °C."
+            },
+            {
+              "question": "A scale has 0 and 10 with 2 equal gaps between them. What is each gap worth?",
+              "options": [
+                "5",
+                "2",
+                "10"
+              ],
+              "answer": 0,
+              "explain": "2 lots of 5 make 10, so each gap is worth 5."
+            },
+            {
+              "question": "A scale has 0 and 20 with 4 equal gaps between them. What is each gap worth?",
+              "options": [
+                "5",
+                "4",
+                "10"
+              ],
+              "answer": 0,
+              "explain": "4 lots of 5 make 20, so each gap is worth 5. Count in 5s to check: 5, 10, 15, 20."
+            },
+            {
+              "question": "A kitchen scale has 0 and 100 g with 10 equal gaps between them. The pointer is on the seventh mark. What is the mass?",
+              "options": [
+                "70 g",
+                "7 g",
+                "17 g"
+              ],
+              "answer": 0,
+              "explain": "10 lots of 10 make 100, so each gap is 10 g. The seventh mark is 7 lots of 10: 70 g."
+            },
+            {
+              "question": "A cup of cold tap water reads 12 °C and the room air reads 21 °C. Which is warmer?",
+              "options": [
+                "the room air",
+                "the cold tap water",
+                "They are the same"
+              ],
+              "answer": 0,
+              "explain": "The bigger number is warmer. 21 °C is more than 12 °C, so the room air is warmer."
+            },
+            {
+              "question": "A thermometer has a number every 10 °C and each gap is 2 °C. The liquid reaches the third mark above 30. What is the temperature?",
+              "options": [
+                "36 °C",
+                "33 °C",
+                "39 °C"
+              ],
+              "answer": 0,
+              "explain": "Count on from 30 in 2s: 32, 34, 36. The third mark is 36 °C. Counting in 1s would give 33, but each gap is 2."
+            },
+            {
+              "question": "In an example forecast, Friday is 25 °C and Saturday is 19 °C. How many degrees warmer is Friday?",
+              "options": [
+                "6 degrees",
+                "44 degrees",
+                "4 degrees"
+              ],
+              "answer": 0,
+              "explain": "Take away: 25 - 19 = 6. Check: 19 + 6 = 25."
+            },
+            {
+              "question": "Which kind of thermometer do we never use?",
+              "options": [
+                "an old one with a silver liquid inside",
+                "a digital one that shows numbers",
+                "one with a thin line of red liquid"
+              ],
+              "answer": 0,
+              "explain": "A silver liquid means mercury, which we never use. Digital thermometers and those with red or blue liquid are the ones to use, and the adult handles any glass one."
+            }
+          ],
+          "remember": [
+            "When not every mark has a number, count the gaps between two numbers and share the difference.",
+            "Use your times tables: 5 gaps from 0 to 10 means each gap is 2.",
+            "Temperature is how hot or cold something is, measured in degrees Celsius, °C.",
+            "Water freezes at 0 °C; a comfortable room is often about 20 °C.",
+            "Read the top of the liquid with your eyes level with it. A bigger number means warmer.",
+            "Use a digital thermometer or one with red or blue liquid, never a silver mercury one."
+          ],
+          "activity": {
+            "title": "Air and water temperatures",
+            "materials": [
+              "a room or water thermometer: a digital one, or one with red or blue liquid (never an old silver mercury one)",
+              "2 plastic cups: one of cold tap water, and one of tap water left standing in the room for an hour",
+              "a weather forecast in a newspaper or on a screen, with the adult",
+              "paper and a pencil"
+            ],
+            "steps": [
+              "Read the thermometer in the room air. Write the temperature with °C.",
+              "The adult puts the thermometer in the cup of cold tap water and holds it there for a minute. Read it at eye level and write it down.",
+              "The adult moves it to the cup of water that stood in the room. Read it and write it down.",
+              "Which was warmest: the room air, the cold water or the water that stood in the room? Put them in order.",
+              "Look at today's weather forecast with the adult. Read the highest and lowest temperatures, and work out the difference by taking away."
+            ],
+            "safety": "Use only cold tap water and water that has stood in the room: no hot water. Use a digital thermometer or one with red or blue liquid, never an old silver mercury one; a liquid thermometer can be made of glass, so only the adult holds it and puts it away. Use plastic cups over the sink or a tray, and wipe up spills at once so nobody slips."
+          },
+          "tutor": {
+            "prepare": "A digital or red or blue liquid room or water thermometer (never a silver mercury one), 2 plastic cups (fill one with tap water an hour before the lesson and leave it in the room), a weather forecast to look at together, paper and a pencil. Read the pages yourself first (5 minutes).",
+            "steps": [
+              "Ask the warm-up question.",
+              "Show: draw a line with 0 and 10 at the ends and 4 marks between them. Ask: how many gaps are there? (5.) What is each gap worth?",
+              "Do: count along the marks together in 2s, then draw scales with 2 gaps and with 10 gaps and work out each one.",
+              "Say: temperature is how hot or cold. Show the thermometer. If it is a glass one, you hold it the whole time.",
+              "Show: read the room temperature together, eyes level with the top of the liquid. Count on from the number below.",
+              "Do: you hold the thermometer in the cold water cup, then in the room water cup, and the child reads it each time.",
+              "Ask: which is warmer, and by how many degrees? Take away to find out.",
+              "Work through the examples and the together questions, then let the child do the practice alone.",
+              "Finish by reading a weather forecast together."
+            ],
+            "mistakes": [
+              "Counting the marks instead of the gaps (0 and 10 with 4 marks between them is 6 marks but only 5 gaps): put a finger in each space and count the spaces.",
+              "Thinking every gap is worth 1: always work out the gap first, using two numbers next to each other.",
+              "Reading from above or below: bend down so the eyes are level with the top of the liquid.",
+              "Finding how much warmer by adding the two temperatures: take away the smaller from the bigger."
+            ],
+            "ifStuck": "Make a big scale on paper: write 0 and 10, mark 5 equal gaps, and walk two fingers along it in 2s, saying 2, 4, 6, 8, 10. Then cover one number and ask what the mark is.",
+            "stretch": "Ask: a thermometer is numbered every 10 °C with 2 gaps between the numbers. The liquid is on the mark between 20 and 30. What is the temperature? (Each gap is 5 °C, so 25 °C.)"
+          }
+        }
+      ],
+      "test": [
+        {
+          "question": "Why do we measure a table in centimetres and not in hand spans?",
+          "options": [
+            "Centimetres are the same size for everyone",
+            "Hand spans are too small to count",
+            "Centimetres are always bigger than hand spans"
+          ],
+          "answer": 0,
+          "explain": "A centimetre is a standard unit, the same size everywhere. Hand spans change from person to person, so they give different answers."
+        },
+        {
+          "question": "Which unit is best for how much water a watering can holds?",
+          "options": [
+            "litres",
+            "metres",
+            "grams"
+          ],
+          "answer": 0,
+          "explain": "How much a container holds is its capacity, measured in litres or millilitres. A watering can holds a few litres."
+        },
+        {
+          "question": "A pencil lies on a ruler from the 3 mark to the 11 mark. How long is it?",
+          "options": [
+            "8 cm",
+            "11 cm",
+            "14 cm"
+          ],
+          "answer": 0,
+          "explain": "It does not start at 0, so take away: 11 - 3 = 8 cm. Count the gaps from 3 to 11 to check: 8."
+        },
+        {
+          "question": "How many centimetres are in 6 m?",
+          "options": [
+            "600 cm",
+            "60 cm",
+            "6000 cm"
+          ],
+          "answer": 0,
+          "explain": "Each metre is 100 cm, so 6 m = 6 x 100 = 600 cm."
+        },
+        {
+          "question": "What is the perimeter of a rectangle 7 cm long and 4 cm wide?",
+          "options": [
+            "22 cm",
+            "11 cm",
+            "28 cm"
+          ],
+          "answer": 0,
+          "explain": "Add all four sides: 7 + 4 + 7 + 4 = 22 cm. 11 cm is only one long side and one short side."
+        },
+        {
+          "question": "Which is heavier: 1 kg or 950 g?",
+          "options": [
+            "1 kg",
+            "950 g",
+            "They are the same"
+          ],
+          "answer": 0,
+          "explain": "1 kg = 1000 g, and 1000 g is more than 950 g, so 1 kg is heavier."
+        },
+        {
+          "question": "Ling buys a bag of beans of 400 g and a bag of lentils of 350 g. What is the total mass?",
+          "options": [
+            "750 g",
+            "50 g",
+            "700 g"
+          ],
+          "answer": 0,
+          "explain": "Add the masses: 400 + 350 = 750 g. 50 g is the difference, not the total."
+        },
+        {
+          "question": "How many cups of 200 ml can be filled from a 1 litre bottle?",
+          "options": [
+            "5",
+            "2",
+            "10"
+          ],
+          "answer": 0,
+          "explain": "1 l = 1000 ml. Count on in 200s: 200, 400, 600, 800, 1000. That is 5 cups."
+        },
+        {
+          "question": "A jug has a number every 100 ml and a small mark halfway between. The water is on the small mark between 500 and 600. How much water is there?",
+          "options": [
+            "550 ml",
+            "505 ml",
+            "600 ml"
+          ],
+          "answer": 0,
+          "explain": "The small mark is halfway between 500 and 600, so it is 50 ml more than 500: 550 ml."
+        },
+        {
+          "question": "A scale has 0 and 50 with 5 equal gaps between them. What is each gap worth?",
+          "options": [
+            "10",
+            "5",
+            "50"
+          ],
+          "answer": 0,
+          "explain": "5 lots of 10 make 50, so each gap is worth 10. Count in 10s to check: 10, 20, 30, 40, 50."
+        },
+        {
+          "question": "A thermometer has a number every 10 °C and each gap is 2 °C. The liquid reaches the fourth mark above 20. What is the temperature?",
+          "options": [
+            "28 °C",
+            "24 °C",
+            "40 °C"
+          ],
+          "answer": 0,
+          "explain": "Count on from 20 in 2s: 22, 24, 26, 28. The fourth mark is 28 °C."
+        },
+        {
+          "question": "In an example forecast, the morning is 14 °C and the afternoon is 22 °C. How many degrees warmer is the afternoon?",
+          "options": [
+            "8 degrees",
+            "36 degrees",
+            "6 degrees"
+          ],
+          "answer": 0,
+          "explain": "Take away: 22 - 14 = 8. Check: 14 + 8 = 22."
+        }
+      ]
     },
     {
       "id": "ma-68-c12",

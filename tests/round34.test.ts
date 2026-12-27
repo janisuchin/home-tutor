@@ -91,3 +91,150 @@ describe('round 34: follow-ups of round 33 (D-217)', () => {
       if (key.startsWith('science-')) expect(JSON.stringify(text('hi', key)), key).not.toMatch(/बड़ा व्यक्ति|बड़े व्यक्ति/);
   });
 });
+
+const chapter = (id: string) => books.get(keyOf(id))!.chapters.find((c) => c.id === id)!;
+const strings = (o: unknown, out: string[] = []): string[] => {
+  if (typeof o === 'string') out.push(o);
+  else if (o && typeof o === 'object') for (const v of Object.values(o)) strings(v, out);
+  return out;
+};
+const has = (id: string, re: RegExp) => strings(chapter(id)).filter((s) => re.test(s)).length;
+const activities = (id: string) => chapter(id).lessons!.flatMap((l) => (l.activity ? [{ id: l.id, ...l.activity }] : []));
+/** Every option that is not the right one, in every question of a chapter. */
+const wrongOptions = (id: string) => {
+  const c = chapter(id);
+  const out = new Set<string>();
+  for (const q of [...c.test!, ...c.lessons!.flatMap((l) => [...l.practice, ...l.together, ...(l.warmUp ? [l.warmUp] : []), ...l.pages.flatMap((p) => (p.check ? [p.check] : []))])])
+    q.options.forEach((o, i) => i !== q.answer && out.add(o));
+  return out;
+};
+
+/** The chapters written in English in round 34: chapter 11 of maths and science 6-17, chapter 12 of history and geography 6-11. */
+const R34_ENGLISH = [
+  'ma-68-c11', 'ma-911-c11', 'ma-1214-c11', 'ma-1517-c11',
+  'sc-68-c11', 'sc-911-c11', 'sc-1214-c11', 'sc-1517-c11',
+  'hi-68-c12', 'hi-911-c12', 'ge-68-c12', 'ge-911-c12',
+];
+
+describe('round 34: twelve English chapters (D-218, D-219)', () => {
+  it('are written, their plan is their lesson titles, and each has a chapter test', () => {
+    expect(R34_ENGLISH).toHaveLength(12);
+    for (const id of R34_ENGLISH) {
+      const c = chapter(id);
+      expect(c.lessons?.length, id).toBeGreaterThanOrEqual(4);
+      expect(c.lessons!.map((l) => l.title), id).toEqual(c.plan);
+      expect(c.test!.length, id).toBeGreaterThanOrEqual(8);
+      for (const w of c.words) expect(w.meaning.trim(), `${id} ${w.word}`).not.toBe('');
+    }
+  });
+
+  it('have their contents in Hindi and Gujarati, every key word with its meaning', () => {
+    for (const lang of ['hi', 'gu'])
+      for (const id of R34_ENGLISH) {
+        const c = chapter(id);
+        const t = text(lang, keyOf(id)).chapters[id] as { title?: string; plan?: string[]; learn?: string[]; words?: { word: string; meaning: string }[] };
+        expect(t?.title, `${lang} ${id}`).toBeTruthy();
+        expect(t.plan?.length, `${lang} ${id}`).toBe(c.plan!.length);
+        expect(t.learn?.length, `${lang} ${id}`).toBe(c.learn.length);
+        expect(t.words?.length, `${lang} ${id}`).toBe(c.words.length);
+        for (const w of t.words!) expect(w.meaning?.trim(), `${lang} ${id} ${w.word}`).toBeTruthy();
+      }
+  });
+
+  it('keep health out: no hearing loss, body temperature, symptom, medicine, diet or illness in any new chapter', () => {
+    for (const id of R34_ENGLISH)
+      expect(JSON.stringify(chapter(id)), id).not.toMatch(/symptom|vaccin|medicine|\bcure\b|antacid|indigestion|nutrition|puberty|\bdiet\b|illness|hearing loss|deaf|body temperature|fever|poisoning/i);
+  });
+
+  it('never garble a text through a wrong encoding (round 34: one draft had Ã‡atalhÃ¶yÃ¼k)', () => {
+    for (const f of readdirSync(join(root, 'content', 'course')).filter((x) => x.endsWith('.json')))
+      expect(readFileSync(join(root, 'content', 'course', f), 'utf8'), f).not.toMatch(/Ã|Â|â€/);
+    for (const f of readdirSync(join(root, 'content', 'i18n', 'course')).filter((x) => x.endsWith('.json')))
+      expect(readFileSync(join(root, 'content', 'i18n', 'course', f), 'utf8'), f).not.toMatch(/Ã|Â|â€|à¤|àª/);
+  });
+
+  it('measure with a digital or spirit thermometer, never mercury, and no hot water for the child (maths 6-8 chapter 11)', () => {
+    for (const s of strings(chapter('ma-68-c11'))) if (/mercury/i.test(s)) expect(s).toMatch(/never|not|no /i);
+    expect(has('ma-68-c11', /digital/i)).toBeGreaterThanOrEqual(3);
+    for (const a of activities('ma-68-c11')) if (/thermometer|water/i.test([...a.steps, ...a.materials].join(' '))) expect(a.safety, a.id).toMatch(/cold|no hot water|never hot/i);
+  });
+
+  it('let only the adult, or the student with the adult watching, use the compass point (maths 12-14 chapter 11)', () => {
+    for (const a of activities('ma-1214-c11'))
+      if (/compass/i.test([...a.steps, ...a.materials].join(' '))) {
+        expect(a.safety, a.id).toMatch(/only the adult uses it, or the student uses it with the adult watching/);
+        expect(a.safety, a.id).toMatch(/puts? them away|put away|away after/i);
+      }
+    expect(has('ma-1214-c11', /English letter/i)).toBeGreaterThanOrEqual(1);
+  });
+
+  it('use many calculators in degree mode for the sine and cosine rules, and never climb or look at the Sun (maths 15-17 chapter 11)', () => {
+    expect(has('ma-1517-c11', /many calculators/i)).toBeGreaterThanOrEqual(1);
+    expect(has('ma-1517-c11', /DEG/)).toBeGreaterThanOrEqual(1);
+    expect(has('ma-1517-c11', /sine rule/i)).toBeGreaterThanOrEqual(10);
+    expect(has('ma-1517-c11', /cosine rule/i)).toBeGreaterThanOrEqual(10);
+    for (const a of activities('ma-1517-c11')) expect([...a.steps, ...a.materials].join(' '), a.id).not.toMatch(/climb|\bSun\b|outdoors/i);
+  });
+
+  it('put nothing in or near an ear and keep every sound at a comfortable volume (science 6-8 chapter 11)', () => {
+    for (const a of activities('sc-68-c11')) {
+      expect(a.safety, a.id).toBeTruthy();
+      if (/ear|sound|tap|pluck|cup/i.test(a.steps.join(' '))) expect(a.safety, a.id).toMatch(/ear|volume|gently|face/i);
+    }
+    expect(has('sc-68-c11', /comfortable/i)).toBeGreaterThanOrEqual(3);
+    for (const s of strings(chapter('sc-68-c11'))) expect(s).not.toMatch(/earbud|cotton bud|put (it|the \w+) in(to)? (your|the) ear/i);
+  });
+
+  it('work at table height with the adult, never climbing or lifting anything heavy (science 9-11 chapter 11)', () => {
+    for (const a of activities('sc-911-c11')) {
+      expect(a.safety, a.id).toMatch(/table height with the adult/);
+      expect(a.safety, a.id).toMatch(/never climb/);
+      expect(a.safety, a.id).toMatch(/never lift anything heavy/);
+    }
+    for (const s of strings(chapter('sc-911-c11'))) expect(s).not.toMatch(/swimming pool|\bpool\b/i);
+  });
+
+  it('never taste, let the adult make the red cabbage indicator, and never test strong cleaners (science 12-14 chapter 11)', () => {
+    for (const a of activities('sc-1214-c11')) {
+      expect(a.safety, a.id).toMatch(/^In science we never taste anything/);
+      for (const m of a.materials) expect(m, a.id).not.toMatch(/bleach|oven cleaner|drain cleaner|toilet cleaner|hydrochloric|sulfuric|sodium hydroxide/i);
+      if (/chop|hot water/i.test([...a.steps, ...a.materials].join(' '))) expect(a.safety, a.id).toMatch(/Only the adult chops the cabbage/);
+    }
+    expect(JSON.stringify(chapter('sc-1214-c11'))).not.toMatch(/bleach|oven cleaner|drain cleaner|toilet cleaner/i);
+    expect(has('sc-1214-c11', /demonstration/i)).toBeGreaterThanOrEqual(3);
+  });
+
+  it('light no flame and heat nothing, with dated and sourced climate figures (science 15-17 chapter 11)', () => {
+    for (const a of activities('sc-1517-c11')) {
+      expect(a.safety, a.id).toMatch(/In science we never taste anything/);
+      for (const s of [...a.steps, ...a.materials]) expect(s, a.id).not.toMatch(/candle|\bmatch(es)?\b|stove|burner|lighter|kettle|\bheat (it|the)/i);
+    }
+    for (const src of [/NOAA/, /IPCC/, /WMO/]) expect(has('sc-1517-c11', src), String(src)).toBeGreaterThanOrEqual(2);
+    expect(has('sc-1517-c11', /demonstration|video/i)).toBeGreaterThanOrEqual(5);
+  });
+
+  it('date the first villages as estimates and use no blade, sharp stone or sickle (history 6-8 chapter 12)', () => {
+    expect(has('hi-68-c12', /radiocarbon/i)).toBeGreaterThanOrEqual(3);
+    expect(has('hi-68-c12', /\babout [0-9,.]+ years/i)).toBeGreaterThanOrEqual(20);
+    expect(JSON.stringify(chapter('hi-68-c12'))).not.toMatch(/primitive|savage/i);
+    for (const a of activities('hi-68-c12')) for (const m of a.materials) expect(m, a.id).not.toMatch(/sickle|flint|blade|knife|sharp stone/i);
+  });
+
+  it('describe the kingdoms of Africa with respect, dated as about, and the Benin Bronzes plainly (history 9-11 chapter 12)', () => {
+    expect(JSON.stringify(chapter('hi-911-c12'))).not.toMatch(/primitive|savage|\btribes?\b|dark continent/i);
+    for (const k of [/Kush/, /Aksum/, /Mali/, /Great Zimbabwe/, /Benin/]) expect(has('hi-911-c12', k), String(k)).toBeGreaterThanOrEqual(3);
+    expect(has('hi-911-c12', /1897/)).toBeGreaterThanOrEqual(3);
+    expect(has('hi-911-c12', /British Museum/)).toBeGreaterThanOrEqual(2);
+    expect(has('hi-911-c12', /202[12]/)).toBeGreaterThanOrEqual(3);
+  });
+
+  it('judge no home, job, family or place, and go out only with the grown-up holding hands near roads (geography 6-11 chapter 12)', () => {
+    for (const id of ['ge-68-c12', 'ge-911-c12']) {
+      const wrong = wrongOptions(id);
+      for (const s of strings(chapter(id)))
+        if (/\b(better|worse|poor|backward|primitive|slum)\b/i.test(s) && !wrong.has(s) && !/rich farmland|better kept/i.test(s))
+          expect(s, id).toMatch(/\bnot\b|never|neither|judge|fairly|says:|different|: say /i);
+      for (const a of activities(id)) if (/outside|shop|market|walk to/i.test([...a.steps, a.safety ?? ''].join(' '))) expect(a.safety, a.id).toMatch(/only with your grown-up, holding hands near roads/);
+    }
+  });
+});

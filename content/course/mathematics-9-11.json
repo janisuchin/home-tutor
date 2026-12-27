@@ -13693,13 +13693,13 @@
       "id": "ma-911-c11",
       "n": 11,
       "title": "Perimeter, area and volume",
-      "bigIdea": "Perimeter is the distance round a shape, area is the space it covers in squares, and volume is the space a solid fills in cubes.",
+      "bigIdea": "Perimeter is the distance round a shape, area is the flat space it covers in squares, and volume is the space a solid fills in cubes.",
       "learn": [
         "Find the perimeter of rectangles and of shapes made from rectangles",
         "Find area by counting squares and by length x width",
-        "Find the area of triangles and parallelograms",
-        "Find the area of composite shapes",
-        "Find the volume of cubes and cuboids in cubic units",
+        "Find the area of shapes made from rectangles by splitting or taking away",
+        "Find the area of a right-angled triangle as half a rectangle, then of any triangle and of a parallelogram",
+        "Find the volume of cubes and cuboids by counting cubes and by length x width x height",
         "Show that shapes with the same area can have different perimeters"
       ],
       "plan": [
@@ -13712,39 +13712,51 @@
       "words": [
         {
           "word": "perimeter",
-          "meaning": ""
+          "meaning": "the distance all the way round the edge of a flat shape, measured in units of length such as cm or m"
         },
         {
           "word": "area",
-          "meaning": ""
+          "meaning": "the amount of flat surface a shape covers, measured in squares such as square centimetres"
         },
         {
           "word": "square centimetre",
-          "meaning": ""
+          "meaning": "the area of a square 1 cm long and 1 cm wide, written 1 cm²"
+        },
+        {
+          "word": "square metre",
+          "meaning": "the area of a square 1 m long and 1 m wide, written 1 m²; it is 10,000 square centimetres"
         },
         {
           "word": "length",
-          "meaning": ""
+          "meaning": "how long a shape is: often the longer side of a rectangle"
         },
         {
           "word": "width",
-          "meaning": ""
+          "meaning": "how wide a shape is: often the shorter side of a rectangle"
         },
         {
           "word": "composite",
-          "meaning": ""
+          "meaning": "made of two or more simple shapes joined together, such as an L shape made of two rectangles"
+        },
+        {
+          "word": "base",
+          "meaning": "the side of a triangle or a parallelogram that we measure the height from"
+        },
+        {
+          "word": "perpendicular height",
+          "meaning": "the height measured at a right angle to the base, straight up to the opposite corner or side, not along a slanted side"
         },
         {
           "word": "volume",
-          "meaning": ""
+          "meaning": "the amount of space a solid takes up, measured in cubes such as cubic centimetres"
         },
         {
           "word": "cubic centimetre",
-          "meaning": ""
+          "meaning": "the volume of a cube 1 cm long, 1 cm wide and 1 cm high, written 1 cm³; it holds 1 ml"
         },
         {
           "word": "cuboid",
-          "meaning": ""
+          "meaning": "a solid shaped like a box, with 6 rectangle faces, such as a brick or a cereal box"
         }
       ],
       "boards": [
@@ -13783,8 +13795,1610 @@
         "mf-area-rectangles",
         "mf-volume-prisms"
       ],
-      "hardPart": "Children mix up area and perimeter, and add the sides when they should multiply them.",
-      "teachTip": "Walk round the edge of a rug for perimeter, cover it with sheets of paper for area, and build a box shape from sugar cubes for volume."
+      "hardPart": "Children mix up area and perimeter, add the sides when they should multiply them, and use the slanted side instead of the perpendicular height for triangles and parallelograms.",
+      "teachTip": "Walk round the edge of a rug for perimeter, cover a book with sticky notes for area, and build a box shape from building cubes or dice for volume, saying cm, cm² or cm³ each time.",
+      "lessons": [
+        {
+          "id": "ma-911-c11-l1",
+          "title": "Perimeter: walking round the edge",
+          "minutes": 35,
+          "goal": "By the end you can find the perimeter of rectangles, squares and shapes made from rectangles, work out missing sides, and work backwards from a perimeter to a side.",
+          "hook": "A family wants to put a fence round a vegetable patch, a border of tape round a noticeboard, or lights round a window. Each time the question is the same: how far is it all the way round? That distance is the perimeter. In your 6-8 book you added the sides of simple shapes. Today you learn quick ways for rectangles and how to deal with shapes that have more corners.",
+          "warmUp": {
+            "question": "A rectangle is 6 cm long and 2 cm wide. What is its perimeter?",
+            "options": [
+              "16 cm",
+              "8 cm",
+              "12 cm"
+            ],
+            "answer": 0,
+            "explain": "Add all four sides: 6 + 2 + 6 + 2 = 16 cm. 8 cm is only one long and one short side."
+          },
+          "pages": [
+            {
+              "heading": "Perimeter is a distance",
+              "text": "The perimeter of a flat shape is the distance all the way round its edge. Imagine walking round the edge of a playground, starting at one corner and stopping when you get back to it: the distance you walk is the perimeter. Because it is a distance, it is measured in units of length: mm, cm, m or km. To find it, add the lengths of all the sides. A square with sides of 7 cm has a perimeter of 7 + 7 + 7 + 7 = 28 cm.",
+              "board": [
+                "perimeter = the distance all the way round the edge",
+                "units of length: mm, cm, m, km",
+                "square, sides 7 cm:  7 + 7 + 7 + 7 = 28 cm"
+              ],
+              "check": {
+                "question": "Which unit could a perimeter be measured in?",
+                "options": [
+                  "metres",
+                  "square metres",
+                  "litres"
+                ],
+                "answer": 0,
+                "explain": "A perimeter is a distance round the edge, so it is measured in units of length such as metres. Square metres measure area and litres measure capacity."
+              }
+            },
+            {
+              "heading": "Quick ways for rectangles and squares",
+              "text": "A rectangle has two equal long sides and two equal short sides. So instead of adding four numbers, add one length and one width, then double: perimeter = 2 x (length + width). For a rectangle 9 cm by 4 cm: 9 + 4 = 13, and 2 x 13 = 26 cm. A square has four equal sides, so perimeter = 4 x side. A square with sides of 7.5 cm has a perimeter of 4 x 7.5 = 30 cm. Check with the long way when you can: 9 + 4 + 9 + 4 = 26.",
+              "board": [
+                "rectangle:  P = 2 x (length + width)",
+                "9 cm by 4 cm:  2 x (9 + 4) = 2 x 13 = 26 cm      check: 9 + 4 + 9 + 4 = 26",
+                "square:  P = 4 x side      7.5 cm:  4 x 7.5 = 30 cm"
+              ],
+              "check": {
+                "question": "What is the perimeter of a rectangle 12 m long and 5 m wide?",
+                "options": [
+                  "34 m",
+                  "17 m",
+                  "60 m"
+                ],
+                "answer": 0,
+                "explain": "2 x (12 + 5) = 2 x 17 = 34 m. 17 m only goes halfway round, and 60 is 12 x 5, which is the area, not the perimeter."
+              }
+            },
+            {
+              "heading": "Shapes made of rectangles",
+              "text": "Many real shapes are made of rectangles joined together, such as an L-shaped room. Every corner is a right angle. To find the perimeter, go round the edge and add every side. Picture an L shape: the bottom is 10 cm, the right side goes up 3 cm, then a step goes 6 cm to the left, then up 5 cm, then the top goes 4 cm to the left, and the left side comes down 8 cm to the start. The perimeter is 10 + 3 + 6 + 5 + 4 + 8 = 36 cm. Count the sides as you add: this shape has 6.",
+              "board": [
+                "L shape, going round:  bottom 10, up 3, left 6, up 5, left 4, down 8",
+                "P = 10 + 3 + 6 + 5 + 4 + 8 = 36 cm      (6 sides)",
+                "Put a dot at the start corner so no side is missed."
+              ],
+              "check": {
+                "question": "An L shape has six sides of 5 cm, 2 cm, 3 cm, 4 cm, 2 cm and 6 cm. What is its perimeter?",
+                "options": [
+                  "22 cm",
+                  "20 cm",
+                  "11 cm"
+                ],
+                "answer": 0,
+                "explain": "Add all six sides: 5 + 2 + 3 + 4 + 2 + 6 = 22 cm."
+              }
+            },
+            {
+              "heading": "Finding missing sides",
+              "text": "A plan of an L shape often leaves two sides without numbers. Use this fact: in a shape made of rectangles, the sides going one way across add up to the full width, and the sides going up add up to the full height. In the L shape, the top (4 cm) and the step (6 cm) together match the bottom: 4 + 6 = 10 cm. The right side (3 cm) and the upper part (5 cm) together match the left side: 3 + 5 = 8 cm. So if the step were missing, it would be 10 - 4 = 6 cm.",
+              "board": [
+                "across:  top + step = bottom      4 + 6 = 10",
+                "up:  right side + upper part = left side      3 + 5 = 8",
+                "missing step = 10 - 4 = 6 cm",
+                "Check: the L has the same perimeter as a 10 by 8 rectangle: 2 x (10 + 8) = 36 cm"
+              ],
+              "check": {
+                "question": "An L shape has a bottom of 15 cm. Across the top there are two sides: 6 cm and a missing one. How long is the missing side?",
+                "options": [
+                  "9 cm",
+                  "21 cm",
+                  "6 cm"
+                ],
+                "answer": 0,
+                "explain": "The two top sides together match the bottom: 15 - 6 = 9 cm. Check: 6 + 9 = 15."
+              }
+            },
+            {
+              "heading": "Working backwards",
+              "text": "Sometimes you know the perimeter and need a side. A square has a perimeter of 36 cm. Its four sides are equal, so each side is 36 ÷ 4 = 9 cm. A rectangle has a perimeter of 30 cm and a length of 10 cm. The two lengths use 2 x 10 = 20 cm, which leaves 30 - 20 = 10 cm for the two widths, so each width is 10 ÷ 2 = 5 cm. Always check by going round: 10 + 5 + 10 + 5 = 30.",
+              "board": [
+                "square, P = 36 cm:  side = 36 ÷ 4 = 9 cm",
+                "rectangle, P = 30 cm, length 10 cm:",
+                "   two lengths: 2 x 10 = 20      left for two widths: 30 - 20 = 10      width = 10 ÷ 2 = 5 cm",
+                "check: 10 + 5 + 10 + 5 = 30"
+              ],
+              "check": {
+                "question": "A square has a perimeter of 48 cm. How long is each side?",
+                "options": [
+                  "12 cm",
+                  "24 cm",
+                  "16 cm"
+                ],
+                "answer": 0,
+                "explain": "A square has 4 equal sides, so each side is 48 ÷ 4 = 12 cm. Check: 4 x 12 = 48."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Find the perimeter of a rectangle 9 cm long and 4 cm wide.",
+              "steps": [
+                "Add one length and one width: 9 + 4 = 13 cm.",
+                "Double it, because there are two of each: 2 x 13 = 26 cm.",
+                "Check the long way: 9 + 4 + 9 + 4 = 26 cm."
+              ],
+              "answer": "26 cm"
+            },
+            {
+              "problem": "An L shape is drawn on a plan. Going round: the bottom is 12 m, the right side 4 m, the step 7 m, the upper part 6 m, the top 5 m, and the left side 10 m. Check the sides fit, then find the perimeter.",
+              "steps": [
+                "Across: top + step = 5 + 7 = 12 m, which matches the bottom.",
+                "Up: right side + upper part = 4 + 6 = 10 m, which matches the left side.",
+                "Add all six sides: 12 + 4 + 7 + 6 + 5 + 10 = 44 m.",
+                "Check: a 12 by 10 rectangle has 2 x (12 + 10) = 44 m, the same as the L."
+              ],
+              "answer": "44 m"
+            },
+            {
+              "problem": "A rectangle has a perimeter of 30 cm and a length of 10 cm. How wide is it?",
+              "steps": [
+                "The two lengths use 2 x 10 = 20 cm.",
+                "That leaves 30 - 20 = 10 cm for the two widths.",
+                "Each width is 10 ÷ 2 = 5 cm.",
+                "Check: 10 + 5 + 10 + 5 = 30 cm."
+              ],
+              "answer": "5 cm"
+            }
+          ],
+          "together": [
+            {
+              "question": "What is the perimeter of a square with sides of 8 cm?",
+              "options": [
+                "32 cm",
+                "16 cm",
+                "64 cm"
+              ],
+              "answer": 0,
+              "explain": "4 x 8 = 32 cm. 64 is 8 x 8, which is the area, not the perimeter."
+            },
+            {
+              "question": "An L shape has a bottom of 8 cm and a left side of 6 cm. Going round, its sides are 8, 2, 5, 4, 3 and 6 cm. What is its perimeter?",
+              "options": [
+                "28 cm",
+                "24 cm",
+                "48 cm"
+              ],
+              "answer": 0,
+              "explain": "Add all six sides: 8 + 2 + 5 + 4 + 3 + 6 = 28 cm. Check: an 8 by 6 rectangle has 2 x (8 + 6) = 28 cm too."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What is the perimeter of a square with sides of 6 cm?",
+              "options": [
+                "24 cm",
+                "36 cm",
+                "12 cm"
+              ],
+              "answer": 0,
+              "explain": "4 x 6 = 24 cm. 36 is 6 x 6, the area, not the perimeter."
+            },
+            {
+              "question": "What is the perimeter of a rectangle 8 m long and 3 m wide?",
+              "options": [
+                "22 m",
+                "11 m",
+                "24 m"
+              ],
+              "answer": 0,
+              "explain": "2 x (8 + 3) = 2 x 11 = 22 m."
+            },
+            {
+              "question": "What is the perimeter of a rectangle 2.5 cm long and 4 cm wide?",
+              "options": [
+                "13 cm",
+                "10 cm",
+                "6.5 cm"
+              ],
+              "answer": 0,
+              "explain": "2.5 + 4 = 6.5, and 2 x 6.5 = 13 cm. Check: 2.5 + 4 + 2.5 + 4 = 13."
+            },
+            {
+              "question": "A square has a perimeter of 60 cm. How long is each side?",
+              "options": [
+                "15 cm",
+                "30 cm",
+                "20 cm"
+              ],
+              "answer": 0,
+              "explain": "A square has 4 equal sides, so each side is 60 ÷ 4 = 15 cm. Check: 4 x 15 = 60. 30 cm is half the perimeter, which is two sides."
+            },
+            {
+              "question": "A rectangle has a perimeter of 40 cm and a length of 12 cm. How wide is it?",
+              "options": [
+                "8 cm",
+                "28 cm",
+                "16 cm"
+              ],
+              "answer": 0,
+              "explain": "The two lengths use 2 x 12 = 24 cm, leaving 40 - 24 = 16 cm for the two widths, so each width is 16 ÷ 2 = 8 cm. Check: 12 + 8 + 12 + 8 = 40."
+            },
+            {
+              "question": "An L shape has a left side of 11 cm. On the right there are two upright sides: 4 cm and a missing one. How long is the missing side?",
+              "options": [
+                "7 cm",
+                "15 cm",
+                "4 cm"
+              ],
+              "answer": 0,
+              "explain": "The two upright sides on the right together match the left side: 11 - 4 = 7 cm. Check: 4 + 7 = 11."
+            },
+            {
+              "question": "An L shape has sides of 9, 2, 5, 4, 4 and 6 cm going round. What is its perimeter?",
+              "options": [
+                "30 cm",
+                "26 cm",
+                "54 cm"
+              ],
+              "answer": 0,
+              "explain": "Add all six sides: 9 + 2 + 5 + 4 + 4 + 6 = 30 cm. Check: it fits in a 9 by 6 rectangle, and 2 x (9 + 6) = 30 cm."
+            },
+            {
+              "question": "A garden is a rectangle 15 m long and 9 m wide. A fence goes all the way round except for a gate 1 m wide. How much fence is needed?",
+              "options": [
+                "47 m",
+                "48 m",
+                "135 m"
+              ],
+              "answer": 0,
+              "explain": "The perimeter is 2 x (15 + 9) = 2 x 24 = 48 m. The gate takes 1 m, so the fence is 48 - 1 = 47 m."
+            }
+          ],
+          "remember": [
+            "Perimeter is the distance all the way round, in units of length: mm, cm, m or km.",
+            "Rectangle: P = 2 x (length + width). Square: P = 4 x side.",
+            "For a shape made of rectangles, add every side; mark the start so none is missed.",
+            "Missing sides: the sides one way across add up to the full width; the sides going up add up to the full height.",
+            "Work backwards with ÷ and take away, then check by going round."
+          ],
+          "activity": {
+            "title": "Measure round the room",
+            "materials": [
+              "a tape measure",
+              "a ruler",
+              "a book, a table or a rug",
+              "paper and a pencil"
+            ],
+            "steps": [
+              "Estimate the perimeter of the book in cm, then measure its length and width and work it out with 2 x (length + width).",
+              "Do the same for the table or rug with the tape measure.",
+              "With the adult, measure the sides of the room along the floor and draw a quick plan with each length written on it.",
+              "Work out the perimeter of the room. If the room has more than four corners, check that the sides fit, as on the board.",
+              "Take away the width of the door: how much skirting board or border would go round the room?"
+            ],
+            "safety": "Measure along the floor: never climb on furniture or reach up high. If the tape measure is a metal one that rolls back in, let it go back slowly, because its edge can nip fingers."
+          },
+          "tutor": {
+            "prepare": "A tape measure, a ruler, paper and a pencil, and a book and a table or rug to measure. Read the pages yourself first (5 minutes).",
+            "steps": [
+              "Ask the warm-up question.",
+              "Show: walk a finger round the edge of a book. Say: the distance round is the perimeter, so it is in cm.",
+              "Show: write P = 2 x (length + width) and work out 9 by 4 both ways, the quick way and the long way.",
+              "Do: draw the L shape from page 3 with its six sides. The child adds them, saying each side as they touch it.",
+              "Ask: which two sides make up the bottom? Which two make up the left side? Cover one number and let the child find it.",
+              "Show: work backwards from a square with a perimeter of 36 cm.",
+              "Work through the examples and the together questions, then let the child do the practice alone.",
+              "Finish with measuring round the room."
+            ],
+            "mistakes": [
+              "Adding only two sides of a rectangle (9 + 4 = 13 cm): say, the edge has four sides, so double it.",
+              "Multiplying length by width (9 x 4 = 36 cm): that is the area, not the distance round; walk a finger round to see.",
+              "Missing a side of an L shape (adding only the numbers written): count the sides first, then check every side has a number.",
+              "Writing the wrong unit (cm² for a perimeter): a perimeter is a length, so cm or m."
+            ],
+            "ifStuck": "Make a rectangle from string on a table, mark its corners, then lay the string out straight and measure it: the whole string is the perimeter. Then try the quick way and see that it gives the same number.",
+            "stretch": "Ask: a rectangle has a perimeter of 24 cm and its sides are whole numbers of cm. List all the possible rectangles. (1 by 11, 2 by 10, 3 by 9, 4 by 8, 5 by 7 and 6 by 6, because length + width must be 12.)"
+          }
+        },
+        {
+          "id": "ma-911-c11-l2",
+          "title": "Area: covering with squares",
+          "minutes": 30,
+          "goal": "By the end you can find the area of a shape by counting squares, including half squares, write it in square centimetres or square metres, and show that shapes with the same area can have different perimeters.",
+          "hook": "How much carpet covers a floor? How much paper wraps the top of a box? How much paint covers a wall? These questions are not about the edge but about the whole flat surface inside it. That is area. Today you measure area the way people first did: by covering a shape with equal squares and counting them.",
+          "warmUp": {
+            "question": "A tray holds 3 rows of cups with 5 cups in each row. How many cups are there?",
+            "options": [
+              "15",
+              "8",
+              "35"
+            ],
+            "answer": 0,
+            "explain": "3 rows of 5 is 3 x 5 = 15 cups. Adding 3 + 5 = 8 counts only one row and one column."
+          },
+          "pages": [
+            {
+              "heading": "What area means",
+              "text": "The area of a flat shape is the amount of surface it covers. Perimeter is about the edge; area is about everything inside the edge. To measure area, we cover the shape with equal squares, with no gaps and no overlaps, and count the squares. Squares fit together with no gaps, which is why we use them. A shape that is covered by 12 squares has an area of 12 squares. If the squares were bigger, the count would be smaller, so we need a standard square.",
+              "board": [
+                "perimeter: the distance round the EDGE",
+                "area: the surface INSIDE the edge",
+                "cover with equal squares: no gaps, no overlaps, then count"
+              ],
+              "check": {
+                "question": "What does the area of a shape tell you?",
+                "options": [
+                  "How much flat surface it covers",
+                  "How far it is round the edge",
+                  "How much it can hold"
+                ],
+                "answer": 0,
+                "explain": "Area is the surface inside the edge. The distance round the edge is the perimeter, and how much a container holds is its capacity."
+              }
+            },
+            {
+              "heading": "Square centimetres and square metres",
+              "text": "The standard square for small shapes is a square 1 cm long and 1 cm wide. Its area is 1 square centimetre, written 1 cm². The small 2 means square: it does not mean times 2. Squared paper with 1 cm squares makes counting easy. A shape that covers 12 of these squares has an area of 12 cm². For big areas, such as a floor or a playground, we use a square 1 m long and 1 m wide: 1 square metre, written 1 m². For very big areas, such as a farm or a country, people use bigger units such as square kilometres, km².",
+              "board": [
+                "1 cm²: a square 1 cm by 1 cm      (say: one square centimetre)",
+                "1 m²: a square 1 m by 1 m      (say: one square metre)",
+                "covers 12 squares of 1 cm  ->  area 12 cm²",
+                "The small 2 means square, not times 2."
+              ],
+              "check": {
+                "question": "Which unit is best for the area of a classroom floor?",
+                "options": [
+                  "square metres",
+                  "square centimetres",
+                  "metres"
+                ],
+                "answer": 0,
+                "explain": "A floor is big, so we use square metres, m². Square centimetres would give a huge number, and metres measure length, not area."
+              }
+            },
+            {
+              "heading": "Counting half squares",
+              "text": "When a shape has a slanted edge, some squares are cut in half. Two half squares make one whole square. So count the whole squares first, then count the half squares and halve that number. A shape with 10 whole squares and 4 half squares has an area of 10 + 2 = 12 cm². For a curved edge, such as a leaf drawn on squared paper, we estimate: count a square if more than half of it is inside the shape, and leave it out if less than half is inside.",
+              "board": [
+                "2 half squares = 1 whole square",
+                "10 whole + 4 halves:  10 + (4 ÷ 2) = 10 + 2 = 12 cm²",
+                "curved edge: more than half inside -> count it;  less than half -> leave it"
+              ],
+              "check": {
+                "question": "A shape on 1 cm squared paper covers 7 whole squares and 4 half squares. What is its area?",
+                "options": [
+                  "9 cm²",
+                  "11 cm²",
+                  "7 cm²"
+                ],
+                "answer": 0,
+                "explain": "4 half squares make 2 whole squares, so the area is 7 + 2 = 9 cm². Counting the halves as wholes would give 11, which is too many."
+              }
+            },
+            {
+              "heading": "Rows and columns",
+              "text": "Counting every square one by one is slow. A rectangle on squared paper is an array: rows of squares, all the same length. A rectangle 5 squares long and 3 squares wide has 3 rows of 5 squares. That is 3 x 5 = 15 squares, so its area is 15 cm². You could also count 5 columns of 3: 5 x 3 = 15. This is the start of the rule you use in the next lesson: the area of a rectangle is length x width.",
+              "board": [
+                "[][][][][]",
+                "[][][][][]      3 rows of 5 squares",
+                "[][][][][]",
+                "3 x 5 = 15 squares  ->  15 cm²      (5 columns of 3: 5 x 3 = 15)"
+              ],
+              "check": {
+                "question": "A rectangle on 1 cm squared paper is 6 squares long and 2 squares wide. What is its area?",
+                "options": [
+                  "12 cm²",
+                  "8 cm²",
+                  "16 cm²"
+                ],
+                "answer": 0,
+                "explain": "2 rows of 6 squares is 2 x 6 = 12 squares, so 12 cm². 16 is the perimeter in cm, and 8 is just 6 + 2."
+              }
+            },
+            {
+              "heading": "Same area, different perimeter",
+              "text": "Take 12 square tiles and make rectangles with all of them. You can make a long one, 12 by 1, a middle one, 6 by 2, or a fat one, 4 by 3. Every one has an area of 12 squares, because it uses the same 12 tiles. But the perimeters are different: 2 x (12 + 1) = 26, 2 x (6 + 2) = 16 and 2 x (4 + 3) = 14. So area and perimeter are different things: knowing one does not tell you the other. The closer the rectangle is to a square, the shorter its perimeter.",
+              "board": [
+                "12 tiles:   12 by 1      6 by 2      4 by 3",
+                "area:       12           12          12",
+                "perimeter:  2 x 13 = 26  2 x 8 = 16  2 x 7 = 14",
+                "Same area, different perimeters."
+              ],
+              "check": {
+                "question": "A rectangle 8 cm by 1 cm and a rectangle 4 cm by 2 cm are drawn on squared paper. Which is true?",
+                "options": [
+                  "Same area, different perimeters",
+                  "Same perimeter, different areas",
+                  "Same area and same perimeter"
+                ],
+                "answer": 0,
+                "explain": "Both cover 8 squares: 8 x 1 = 8 and 4 x 2 = 8 cm². Their perimeters are 2 x 9 = 18 cm and 2 x 6 = 12 cm, which are different."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A shape on 1 cm squared paper covers 8 whole squares and 6 half squares. What is its area?",
+              "steps": [
+                "Count the whole squares: 8.",
+                "6 half squares make 6 ÷ 2 = 3 whole squares.",
+                "Add: 8 + 3 = 11 cm²."
+              ],
+              "answer": "11 cm²"
+            },
+            {
+              "problem": "A rectangle on 1 cm squared paper is 4 squares long and 3 squares wide. Find its area two ways.",
+              "steps": [
+                "Count in rows: 4 + 4 + 4 = 12 squares.",
+                "Multiply: 3 rows of 4 is 3 x 4 = 12 squares.",
+                "Each square is 1 cm², so the area is 12 cm²."
+              ],
+              "answer": "12 cm²"
+            },
+            {
+              "problem": "Compare a rectangle 6 cm by 2 cm with a rectangle 4 cm by 3 cm.",
+              "steps": [
+                "Areas: 6 x 2 = 12 cm² and 4 x 3 = 12 cm². The same.",
+                "Perimeters: 2 x (6 + 2) = 16 cm and 2 x (4 + 3) = 14 cm. Different.",
+                "Check by drawing both on squared paper and counting the squares and the edges."
+              ],
+              "answer": "Both have an area of 12 cm², but the perimeters are 16 cm and 14 cm."
+            }
+          ],
+          "together": [
+            {
+              "question": "A shape covers 9 whole squares and 2 half squares of 1 cm. What is its area?",
+              "options": [
+                "10 cm²",
+                "11 cm²",
+                "9 cm²"
+              ],
+              "answer": 0,
+              "explain": "2 half squares make 1 whole square, so 9 + 1 = 10 cm²."
+            },
+            {
+              "question": "What does 1 cm² mean?",
+              "options": [
+                "The area of a square 1 cm long and 1 cm wide",
+                "A line that is exactly 1 cm long",
+                "Two small squares, each 1 cm long"
+              ],
+              "answer": 0,
+              "explain": "1 cm² is one square centimetre: the area of a square with sides of 1 cm. The small 2 means square, not two of something."
+            }
+          ],
+          "practice": [
+            {
+              "question": "A shape covers 15 whole squares of 1 cm. What is its area?",
+              "options": [
+                "15 cm²",
+                "15 cm",
+                "30 cm²"
+              ],
+              "answer": 0,
+              "explain": "Each square is 1 cm², so 15 squares is 15 cm². Area is written in square units, not cm."
+            },
+            {
+              "question": "What is measured in square centimetres?",
+              "options": [
+                "area",
+                "perimeter",
+                "capacity"
+              ],
+              "answer": 0,
+              "explain": "Square centimetres count squares that cover a surface, so they measure area."
+            },
+            {
+              "question": "A shape covers 12 whole squares and 6 half squares of 1 cm. What is its area?",
+              "options": [
+                "15 cm²",
+                "18 cm²",
+                "12 cm²"
+              ],
+              "answer": 0,
+              "explain": "6 half squares make 3 whole squares, so 12 + 3 = 15 cm²."
+            },
+            {
+              "question": "A rectangle on 1 cm squared paper is 7 squares long and 3 squares wide. What is its area?",
+              "options": [
+                "21 cm²",
+                "10 cm²",
+                "20 cm²"
+              ],
+              "answer": 0,
+              "explain": "3 rows of 7 is 3 x 7 = 21 squares, so 21 cm². 20 cm is its perimeter, 2 x (7 + 3)."
+            },
+            {
+              "question": "Which unit is best for the area of a page of a book?",
+              "options": [
+                "square centimetres",
+                "square metres",
+                "centimetres"
+              ],
+              "answer": 0,
+              "explain": "A page is small, so square centimetres suit it. Centimetres measure length, not area."
+            },
+            {
+              "question": "A leaf is drawn on squared paper. On its curved edge, a square is only a little bit inside the leaf. Do you count it when you estimate the area?",
+              "options": [
+                "No, because less than half of it is inside",
+                "Yes, every square that is touched counts",
+                "Yes, it counts as two squares"
+              ],
+              "answer": 0,
+              "explain": "When we estimate a curved shape, we count a square if more than half is inside and leave it out if less than half is inside."
+            },
+            {
+              "question": "Using 16 square tiles, Omar makes a rectangle 8 by 2 and Asha makes a square 4 by 4. Which is true?",
+              "options": [
+                "Same area, but Omar's perimeter is longer",
+                "Same area and same perimeter",
+                "Asha's shape has the bigger area"
+              ],
+              "answer": 0,
+              "explain": "Both use 16 tiles, so both areas are 16 squares. Perimeters: 2 x (8 + 2) = 20 and 4 x 4 = 16, so Omar's is longer."
+            },
+            {
+              "question": "A rectangle is made from 24 squares in 3 equal rows. How many squares are in each row?",
+              "options": [
+                "8",
+                "21",
+                "12"
+              ],
+              "answer": 0,
+              "explain": "3 rows of the same length make 24, so each row has 24 ÷ 3 = 8 squares. Check: 3 x 8 = 24."
+            }
+          ],
+          "remember": [
+            "Area is the flat surface a shape covers; perimeter is the distance round its edge.",
+            "Measure area in squares: cm² for small shapes, m² for big ones. The small 2 means square.",
+            "Two half squares make one whole square.",
+            "On a curved edge: more than half inside counts, less than half does not.",
+            "A rectangle of squares is rows x squares in a row.",
+            "Shapes with the same area can have different perimeters."
+          ],
+          "activity": {
+            "title": "Cover it",
+            "materials": [
+              "1 cm squared paper (or a 1 cm grid the adult draws with a ruler)",
+              "a pad of sticky notes",
+              "a book, and a coin or a jar lid to draw round",
+              "coloured pencils"
+            ],
+            "steps": [
+              "Cover the front of the book with sticky notes, with no gaps and no overlaps. How many notes cover it? That is its area in sticky notes.",
+              "Draw round the coin or the lid on the squared paper. Estimate its area in cm²: count the squares that are more than half inside.",
+              "Draw every rectangle you can make from 12 squares on the squared paper. Write the area and the perimeter of each.",
+              "Do the same for 18 squares. Which rectangle has the shortest perimeter?",
+              "Draw your own shape with a slanted edge and count its whole and half squares."
+            ]
+          },
+          "tutor": {
+            "prepare": "1 cm squared paper, a pad of sticky notes, a book, a coin or a jar lid to draw round and coloured pencils. Read the pages yourself first (5 minutes).",
+            "steps": [
+              "Ask the warm-up question.",
+              "Show: run a finger round the edge of the book and say perimeter; then rub a hand over its whole cover and say area.",
+              "Do: cover the book with sticky notes and count them together. Ask: why must there be no gaps and no overlaps?",
+              "Say: a square 1 cm by 1 cm is 1 square centimetre, 1 cm². Show one square on the squared paper.",
+              "Show: draw a shape with half squares. Count the wholes, then pair up the halves.",
+              "Ask: a rectangle has 3 rows of 5 squares. How can we find the area without counting every square?",
+              "Do: make the 12-tile rectangles and work out each perimeter together.",
+              "Work through the examples and the together questions, then let the child do the practice alone.",
+              "Finish with cover it."
+            ],
+            "mistakes": [
+              "Counting the squares round the edge instead of all the squares inside: shade each square as it is counted.",
+              "Counting half squares as whole squares: pair the halves up and count each pair as one.",
+              "Writing cm for an area: say, we counted squares, so the unit is cm².",
+              "Thinking the same area means the same perimeter: build the 12 by 1 and 4 by 3 rectangles and walk round each."
+            ],
+            "ifStuck": "Use real square tiles or paper squares cut by the adult. Cover a small rectangle drawn on paper with them, count them, then lift them off and count the rows.",
+            "stretch": "Ask: with 36 square tiles, which rectangle has the shortest perimeter, and which has the longest? (6 by 6 has 24, the shortest; 36 by 1 has 2 x 37 = 74, the longest.)"
+          }
+        },
+        {
+          "id": "ma-911-c11-l3",
+          "title": "Area of rectangles and composite shapes",
+          "minutes": 35,
+          "goal": "By the end you can find the area of a rectangle with length x width, find a missing side from the area, and find the area of a composite shape by splitting it into rectangles or by taking away.",
+          "hook": "Before buying carpet, tiles or grass seed, people measure a floor or a garden and work out its area. Rooms and gardens are often L-shaped or have a part cut out. Counting squares one by one is far too slow for a real room, so today you learn the rule that does the counting for you, and how to use it on any shape made of rectangles.",
+          "warmUp": {
+            "question": "What is 7 x 8?",
+            "options": [
+              "56",
+              "54",
+              "15"
+            ],
+            "answer": 0,
+            "explain": "7 x 8 = 56. You will multiply like this to find areas today."
+          },
+          "pages": [
+            {
+              "heading": "Length x width",
+              "text": "In the last lesson a rectangle 5 squares long and 3 squares wide had 3 rows of 5 squares: 15 squares. The length tells how many squares fit in a row, and the width tells how many rows there are. So the area of a rectangle is length x width. A rectangle 7 cm by 4 cm has an area of 7 x 4 = 28 cm². A square has equal sides, so its area is side x side: a square with sides of 6 cm has an area of 6 x 6 = 36 cm². The unit is cm², because we are still counting squares.",
+              "board": [
+                "area of a rectangle = length x width",
+                "7 cm by 4 cm:  7 x 4 = 28 cm²",
+                "area of a square = side x side      6 cm:  6 x 6 = 36 cm²",
+                "length in cm x width in cm -> area in cm²"
+              ],
+              "check": {
+                "question": "What is the area of a rectangle 9 cm long and 5 cm wide?",
+                "options": [
+                  "45 cm²",
+                  "28 cm²",
+                  "14 cm²"
+                ],
+                "answer": 0,
+                "explain": "Area = length x width = 9 x 5 = 45 cm². 28 is the perimeter, 2 x (9 + 5), and 14 is just 9 + 5."
+              }
+            },
+            {
+              "heading": "Same units first",
+              "text": "The length and the width must be in the same unit before you multiply. A rug is 2 m long and 50 cm wide. Change 50 cm into metres: 0.5 m. Then 2 x 0.5 = 1 m². Be careful when you change square units. A square metre is 100 cm by 100 cm, so it holds 100 x 100 = 10,000 square centimetres, not 100. That is why we change the lengths first and then multiply, rather than changing an area.",
+              "board": [
+                "2 m by 50 cm:  50 cm = 0.5 m      2 x 0.5 = 1 m²",
+                "1 m² = 100 cm x 100 cm = 10,000 cm²      (not 100 cm²)",
+                "Change the lengths to the same unit first, then multiply."
+              ],
+              "check": {
+                "question": "How many square centimetres are in 1 square metre?",
+                "options": [
+                  "10,000 cm²",
+                  "100 cm²",
+                  "1,000 cm²"
+                ],
+                "answer": 0,
+                "explain": "A square metre is 100 cm long and 100 cm wide, so it holds 100 x 100 = 10,000 squares of 1 cm²."
+              }
+            },
+            {
+              "heading": "Finding a missing side",
+              "text": "If you know the area and one side of a rectangle, divide to find the other side. A rectangle has an area of 40 cm² and a length of 8 cm. Which number times 8 makes 40? 40 ÷ 8 = 5, so the width is 5 cm. Check by multiplying back: 8 x 5 = 40. A square has an area of 49 cm². Which number times itself makes 49? 7 x 7 = 49, so each side is 7 cm.",
+              "board": [
+                "area 40 cm², length 8 cm:  width = 40 ÷ 8 = 5 cm      check: 8 x 5 = 40",
+                "square, area 49 cm²:  7 x 7 = 49, so side = 7 cm"
+              ],
+              "check": {
+                "question": "A rectangle has an area of 36 cm² and a width of 4 cm. How long is it?",
+                "options": [
+                  "9 cm",
+                  "32 cm",
+                  "144 cm"
+                ],
+                "answer": 0,
+                "explain": "36 ÷ 4 = 9 cm. Check: 9 x 4 = 36."
+              }
+            },
+            {
+              "heading": "Composite shapes: split into rectangles",
+              "text": "A composite shape is made of simple shapes joined together. Take the L shape from lesson 1: bottom 10 cm, right side 3 cm, step 6 cm, upper part 5 cm, top 4 cm, left side 8 cm. Draw a line across it to split it into two rectangles. The bottom rectangle is 10 cm by 3 cm: 10 x 3 = 30 cm². The top rectangle is 4 cm by 5 cm: 4 x 5 = 20 cm². The total area is 30 + 20 = 50 cm². Check by splitting the other way, with a line going up: 4 x 8 = 32 and 6 x 3 = 18, and 32 + 18 = 50 cm².",
+              "board": [
+                "L shape: bottom 10, right 3, step 6, up 5, top 4, left 8 (cm)",
+                "split across:  10 x 3 = 30      4 x 5 = 20      30 + 20 = 50 cm²",
+                "split up:      4 x 8 = 32       6 x 3 = 18      32 + 18 = 50 cm²",
+                "Both ways give the same area."
+              ],
+              "check": {
+                "question": "A composite shape is split into two rectangles, one 6 cm by 2 cm and one 3 cm by 4 cm. What is its area?",
+                "options": [
+                  "24 cm²",
+                  "15 cm²",
+                  "20 cm²"
+                ],
+                "answer": 0,
+                "explain": "6 x 2 = 12 cm² and 3 x 4 = 12 cm². Together 12 + 12 = 24 cm²."
+              }
+            },
+            {
+              "heading": "Composite shapes: take away",
+              "text": "Sometimes it is quicker to find a big rectangle and take away the part that is missing. The L shape fits inside a rectangle 10 cm by 8 cm, which has an area of 10 x 8 = 80 cm². The missing corner is 6 cm by 5 cm, which is 6 x 5 = 30 cm². So the L shape is 80 - 30 = 50 cm², the same as before. Taking away also works for a hole: a garden 12 m by 9 m with a square pond 3 m by 3 m has 108 - 9 = 99 m² of grass.",
+              "board": [
+                "L shape:  big rectangle 10 x 8 = 80      missing corner 6 x 5 = 30      80 - 30 = 50 cm²",
+                "garden 12 m by 9 m:  12 x 9 = 108 m²      pond 3 x 3 = 9 m²",
+                "grass = 108 - 9 = 99 m²"
+              ],
+              "check": {
+                "question": "A lawn is 10 m by 6 m. A flower bed 2 m by 3 m is cut out of it. What area of lawn is left?",
+                "options": [
+                  "54 m²",
+                  "60 m²",
+                  "66 m²"
+                ],
+                "answer": 0,
+                "explain": "The whole lawn is 10 x 6 = 60 m². The flower bed is 2 x 3 = 6 m². Take it away: 60 - 6 = 54 m²."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Find the area of a rectangle 7 cm long and 4 cm wide.",
+              "steps": [
+                "Area = length x width.",
+                "7 x 4 = 28.",
+                "Check: 4 rows of 7 squares is 7 + 7 + 7 + 7 = 28 squares."
+              ],
+              "answer": "28 cm²"
+            },
+            {
+              "problem": "An L shape has, going round, a bottom of 12 m, a right side of 4 m, a step of 7 m, an upper part of 6 m, a top of 5 m and a left side of 10 m. Find its area.",
+              "steps": [
+                "Split across: the bottom rectangle is 12 by 4, so 12 x 4 = 48 m².",
+                "The top rectangle is 5 by 6, so 5 x 6 = 30 m².",
+                "Add: 48 + 30 = 78 m².",
+                "Check by taking away: the big rectangle is 12 x 10 = 120 m², the missing corner is 7 x 6 = 42 m², and 120 - 42 = 78 m²."
+              ],
+              "answer": "78 m²"
+            },
+            {
+              "problem": "A garden is 12 m by 9 m with a square pond 3 m by 3 m in it. What area is grass?",
+              "steps": [
+                "The whole garden: 12 x 9 = 108 m².",
+                "The pond: 3 x 3 = 9 m².",
+                "Take away: 108 - 9 = 99 m².",
+                "Check: 99 + 9 = 108."
+              ],
+              "answer": "99 m²"
+            }
+          ],
+          "together": [
+            {
+              "question": "A square has sides of 8 m. What is its area?",
+              "options": [
+                "64 m²",
+                "32 m²",
+                "16 m²"
+              ],
+              "answer": 0,
+              "explain": "Area = side x side = 8 x 8 = 64 m². 32 m is its perimeter."
+            },
+            {
+              "question": "A rug is 3 m long and 50 cm wide. What is its area?",
+              "options": [
+                "1.5 m²",
+                "150 m²",
+                "15 m²"
+              ],
+              "answer": 0,
+              "explain": "Change to the same unit: 50 cm = 0.5 m. Then 3 x 0.5 = 1.5 m²."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What is the area of a rectangle 6 cm long and 3 cm wide?",
+              "options": [
+                "18 cm²",
+                "9 cm²",
+                "18 cm"
+              ],
+              "answer": 0,
+              "explain": "6 x 3 = 18, and an area is in square units: 18 cm²."
+            },
+            {
+              "question": "What is the area of a square with sides of 5 m?",
+              "options": [
+                "25 m²",
+                "20 m²",
+                "10 m²"
+              ],
+              "answer": 0,
+              "explain": "5 x 5 = 25 m². 20 m is the perimeter, 4 x 5."
+            },
+            {
+              "question": "A rectangle has an area of 42 cm² and a length of 7 cm. How wide is it?",
+              "options": [
+                "6 cm",
+                "35 cm",
+                "14 cm"
+              ],
+              "answer": 0,
+              "explain": "42 ÷ 7 = 6 cm. Check: 7 x 6 = 42."
+            },
+            {
+              "question": "What is the area of a rectangle 3.5 cm long and 2 cm wide?",
+              "options": [
+                "7 cm²",
+                "11 cm²",
+                "5.5 cm²"
+              ],
+              "answer": 0,
+              "explain": "3.5 x 2 = 7 cm². 11 is the perimeter, 2 x (3.5 + 2), and 5.5 is just 3.5 + 2."
+            },
+            {
+              "question": "An L shape fits in a rectangle 9 cm by 6 cm, with a corner 5 cm by 4 cm missing. What is its area?",
+              "options": [
+                "34 cm²",
+                "54 cm²",
+                "30 cm²"
+              ],
+              "answer": 0,
+              "explain": "The big rectangle is 9 x 6 = 54 cm² and the missing corner is 5 x 4 = 20 cm², so 54 - 20 = 34 cm²."
+            },
+            {
+              "question": "A shape is split into two rectangles: 8 m by 2 m and 4 m by 3 m. What is its area?",
+              "options": [
+                "28 m²",
+                "17 m²",
+                "24 m²"
+              ],
+              "answer": 0,
+              "explain": "8 x 2 = 16 m² and 4 x 3 = 12 m². Add them: 16 + 12 = 28 m²."
+            },
+            {
+              "question": "A square has an area of 81 cm². How long is each side?",
+              "options": [
+                "9 cm",
+                "40.5 cm",
+                "20.25 cm"
+              ],
+              "answer": 0,
+              "explain": "Which number times itself makes 81? 9 x 9 = 81, so each side is 9 cm."
+            },
+            {
+              "question": "A floor 5 m by 4 m is covered with square tiles of 1 m². Each tile costs {cur} 12. What do the tiles cost?",
+              "options": [
+                "{cur} 240",
+                "{cur} 216",
+                "{cur} 108"
+              ],
+              "answer": 0,
+              "explain": "The area is 5 x 4 = 20 m², so 20 tiles are needed. 20 x 12 = {cur} 240. Using the perimeter, 18 m, would give 216 instead."
+            }
+          ],
+          "remember": [
+            "Area of a rectangle = length x width. Area of a square = side x side.",
+            "Use the same unit for both sides; the answer is in square units, cm² or m².",
+            "1 m² = 100 cm x 100 cm = 10,000 cm².",
+            "Missing side = area ÷ the side you know. Check by multiplying back.",
+            "Composite shape: split into rectangles and add, or take a part away from a big rectangle.",
+            "Check a composite area by finding it a second way."
+          ],
+          "activity": {
+            "title": "Plan a floor",
+            "materials": [
+              "a tape measure",
+              "1 cm squared paper",
+              "a pencil and a ruler"
+            ],
+            "steps": [
+              "With the adult, measure the length and width of a room, or of a table top or a rug, to the nearest 10 cm.",
+              "Work out its area. Write the answer in m² if you measured in metres, or cm² if you measured in centimetres.",
+              "Draw a plan on squared paper with 1 square for every 50 cm, or every 1 m for a big room.",
+              "Mark a part where there will be no carpet, such as under a cupboard or a bed. Find the area of that part.",
+              "Take it away to find how much carpet the rest of the floor needs.",
+              "Check by splitting the carpet part into rectangles and adding."
+            ],
+            "safety": "Measure along the floor: never climb on furniture, and do not move heavy furniture to measure under it. If the tape measure is a metal one that rolls back in, let it go back slowly, because its edge can nip fingers."
+          },
+          "tutor": {
+            "prepare": "A tape measure, 1 cm squared paper, a pencil and a ruler. Read the pages yourself first (5 minutes).",
+            "steps": [
+              "Ask the warm-up question.",
+              "Show: draw a rectangle 5 by 3 on squared paper. Ask: how many rows and how many in each row? Write area = length x width.",
+              "Say: a square metre is 100 cm by 100 cm. Ask: how many square centimetres is that? Work out 100 x 100 together.",
+              "Do: the child finds a missing side from an area of 40 cm² and a length of 8 cm, and checks by multiplying back.",
+              "Show: draw the L shape from page 4 and split it with a line across. Work out each part and add.",
+              "Ask: can we split it a different way? Try a line going up and check the total is the same.",
+              "Show: the take-away way with the big rectangle and the missing corner.",
+              "Work through the examples and the together questions, then let the child do the practice alone.",
+              "Finish with plan a floor."
+            ],
+            "mistakes": [
+              "Adding the sides instead of multiplying (7 + 4 = 11): say, area counts the squares in every row, so multiply.",
+              "Multiplying two different units (3 m x 50 cm = 150): change both to the same unit first.",
+              "Thinking 1 m² = 100 cm²: draw a metre square and show there are 100 rows of 100 small squares.",
+              "In an L shape, using the full length for both rectangles, so a part is counted twice: shade each rectangle a different colour."
+            ],
+            "ifStuck": "Go back to squared paper: draw the composite shape on 1 cm squares, colour the two rectangles, and count the squares in each to check the multiplication.",
+            "stretch": "Ask: a path 1 m wide goes all the way round the inside edge of a garden 10 m by 8 m. What is the area of the path? (The whole garden is 80 m²; the part inside the path is 8 m by 6 m = 48 m²; the path is 80 - 48 = 32 m².)"
+          }
+        },
+        {
+          "id": "ma-911-c11-l4",
+          "title": "Area of triangles and parallelograms",
+          "minutes": 35,
+          "goal": "By the end you can find the area of a right-angled triangle as half a rectangle, the area of any triangle with 1/2 x base x perpendicular height, and the area of a parallelogram with base x perpendicular height.",
+          "hook": "Roofs, sails, flags and garden beds are often triangles, and ramps and floor tiles can be parallelograms. To paint a triangular wall or cut cloth for a sail, someone has to know the area. You already know the area of a rectangle. Today you see that a triangle is half of a rectangle, and that a parallelogram can be turned into a rectangle, so you can find their areas too.",
+          "warmUp": {
+            "question": "What is half of 24?",
+            "options": [
+              "12",
+              "48",
+              "6"
+            ],
+            "answer": 0,
+            "explain": "Half of 24 is 24 ÷ 2 = 12. You will halve rectangle areas today."
+          },
+          "pages": [
+            {
+              "heading": "A right-angled triangle is half a rectangle",
+              "text": "Draw a rectangle 6 cm by 4 cm and draw a straight line from one corner to the opposite corner. This line is called a diagonal. It cuts the rectangle into two right-angled triangles that are exactly the same: if you cut one out, it fits on top of the other. The rectangle has an area of 6 x 4 = 24 cm², so each triangle has half of it: 24 ÷ 2 = 12 cm². For a right-angled triangle, the two sides that meet at the right angle are its base and its height. Area = 1/2 x base x height.",
+              "board": [
+                "rectangle 6 by 4 = 24 cm²      a diagonal makes 2 equal triangles",
+                "each right-angled triangle = 24 ÷ 2 = 12 cm²",
+                "area = 1/2 x base x height      1/2 x 6 x 4 = 12 cm²"
+              ],
+              "check": {
+                "question": "A right-angled triangle has sides of 8 cm and 3 cm meeting at the right angle. What is its area?",
+                "options": [
+                  "12 cm²",
+                  "24 cm²",
+                  "11 cm²"
+                ],
+                "answer": 0,
+                "explain": "It is half of an 8 by 3 rectangle: 8 x 3 = 24, and half of 24 is 12 cm². 24 cm² is the whole rectangle."
+              }
+            },
+            {
+              "heading": "Any triangle: base and perpendicular height",
+              "text": "Every triangle has the same rule: area = 1/2 x base x perpendicular height. The base is the side we choose to stand the triangle on. The perpendicular height is the distance straight up from the base to the opposite corner, measured at a right angle to the base. Why does it work? The height line splits the triangle into two right-angled triangles, and each one is half of a rectangle. Together the two rectangles make one rectangle, base by height, so the triangle is half of it. A triangle with a base of 10 cm and a height of 6 cm has an area of 1/2 x 10 x 6 = 30 cm².",
+              "board": [
+                "area of a triangle = 1/2 x base x perpendicular height",
+                "the height is at a RIGHT ANGLE to the base, up to the opposite corner",
+                "base 10 cm, height 6 cm:  1/2 x 10 x 6 = 1/2 x 60 = 30 cm²"
+              ],
+              "check": {
+                "question": "A triangle has a base of 10 cm and a perpendicular height of 7 cm. What is its area?",
+                "options": [
+                  "35 cm²",
+                  "70 cm²",
+                  "17 cm²"
+                ],
+                "answer": 0,
+                "explain": "1/2 x 10 x 7 = 1/2 x 70 = 35 cm². 70 cm² is the whole rectangle around it, so it must be halved."
+              }
+            },
+            {
+              "heading": "Parallelograms",
+              "text": "A parallelogram has two pairs of parallel sides, and it leans over. Draw a parallelogram with a base of 8 cm and a perpendicular height of 5 cm on paper. Draw the height line at one end, so it cuts off a right-angled triangle. Cut that triangle off and slide it to the other end: it fits exactly, and the parallelogram becomes a rectangle 8 cm by 5 cm. Nothing was added or lost, so the area is the same: 8 x 5 = 40 cm². Area of a parallelogram = base x perpendicular height.",
+              "board": [
+                "cut the triangle off one end, slide it to the other end -> a rectangle",
+                "area of a parallelogram = base x perpendicular height",
+                "base 8 cm, height 5 cm:  8 x 5 = 40 cm²"
+              ],
+              "check": {
+                "question": "A parallelogram has a base of 6 cm and a perpendicular height of 4 cm. What is its area?",
+                "options": [
+                  "24 cm²",
+                  "12 cm²",
+                  "20 cm²"
+                ],
+                "answer": 0,
+                "explain": "Area = base x perpendicular height = 6 x 4 = 24 cm². No halving: a parallelogram can be turned into a whole rectangle."
+              }
+            },
+            {
+              "heading": "Use the height, not the slanted side",
+              "text": "The most common mistake is to use a slanted side as the height. A parallelogram with a base of 8 cm, a slanted side of 6 cm and a perpendicular height of 5 cm has an area of 8 x 5 = 40 cm², not 8 x 6 = 48 cm². The slanted side is longer than the height, because it leans. The height always meets the base at a right angle; on a plan it is often drawn as a dotted line with a small square at the corner. In some triangles the height falls outside the triangle: it then meets the base line, made longer, at a right angle, and the rule is the same.",
+              "board": [
+                "base 8, slanted side 6, height 5:  area = 8 x 5 = 40 cm²   (NOT 8 x 6)",
+                "the height meets the base at a right angle (a small square marks it)",
+                "the slanted side is longer than the height"
+              ],
+              "check": {
+                "question": "A parallelogram has a base of 10 cm, slanted sides of 7 cm and a perpendicular height of 6 cm. What is its area?",
+                "options": [
+                  "60 cm²",
+                  "70 cm²",
+                  "34 cm²"
+                ],
+                "answer": 0,
+                "explain": "Use the perpendicular height, not the slanted side: 10 x 6 = 60 cm². 70 uses the slanted side, and 34 cm is the perimeter."
+              }
+            },
+            {
+              "heading": "Shapes made of rectangles and triangles",
+              "text": "Many shapes are a rectangle with a triangle on top, like the end wall of a house with a pointed roof. Split the shape into its parts, find each area and add. A wall is a rectangle 8 m wide and 5 m high, with a triangle on top that has a base of 8 m and a height of 3 m. The rectangle is 8 x 5 = 40 m². The triangle is 1/2 x 8 x 3 = 12 m². The whole wall is 40 + 12 = 52 m².",
+              "board": [
+                "house end wall = rectangle + triangle",
+                "rectangle: 8 x 5 = 40 m²      triangle: 1/2 x 8 x 3 = 12 m²",
+                "total: 40 + 12 = 52 m²"
+              ],
+              "check": {
+                "question": "A shape is a square 6 cm by 6 cm with a triangle on top that has a base of 6 cm and a height of 4 cm. What is its area?",
+                "options": [
+                  "48 cm²",
+                  "60 cm²",
+                  "40 cm²"
+                ],
+                "answer": 0,
+                "explain": "Square: 6 x 6 = 36 cm². Triangle: 1/2 x 6 x 4 = 12 cm². Total: 36 + 12 = 48 cm². 60 forgets to halve the triangle."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A right-angled triangle has sides of 6 cm and 4 cm meeting at the right angle. Find its area.",
+              "steps": [
+                "The triangle is half of a rectangle 6 cm by 4 cm.",
+                "The rectangle is 6 x 4 = 24 cm².",
+                "Half of it: 24 ÷ 2 = 12 cm². With the rule: 1/2 x 6 x 4 = 12 cm²."
+              ],
+              "answer": "12 cm²"
+            },
+            {
+              "problem": "A parallelogram has a base of 9 cm, slanted sides of 5 cm and a perpendicular height of 4 cm. Find its area.",
+              "steps": [
+                "Area of a parallelogram = base x perpendicular height.",
+                "Use the height, 4 cm, not the slanted side, 5 cm.",
+                "9 x 4 = 36 cm².",
+                "Check: the slanted side gives 9 x 5 = 45, which is too big, because the slanted side is longer than the height."
+              ],
+              "answer": "36 cm²"
+            },
+            {
+              "problem": "The end wall of a shed is a rectangle 8 m wide and 5 m high with a triangle on top that has a base of 8 m and a height of 3 m. Find its area.",
+              "steps": [
+                "Rectangle: 8 x 5 = 40 m².",
+                "Triangle: 1/2 x 8 x 3 = 1/2 x 24 = 12 m².",
+                "Add: 40 + 12 = 52 m²."
+              ],
+              "answer": "52 m²"
+            }
+          ],
+          "together": [
+            {
+              "question": "A triangle has a base of 12 cm and a perpendicular height of 5 cm. What is its area?",
+              "options": [
+                "30 cm²",
+                "60 cm²",
+                "17 cm²"
+              ],
+              "answer": 0,
+              "explain": "1/2 x 12 x 5 = 1/2 x 60 = 30 cm²."
+            },
+            {
+              "question": "A parallelogram has a base of 7 cm and a perpendicular height of 3 cm. What is its area?",
+              "options": [
+                "21 cm²",
+                "10.5 cm²",
+                "20 cm²"
+              ],
+              "answer": 0,
+              "explain": "Base x perpendicular height = 7 x 3 = 21 cm². Halving is only for triangles."
+            }
+          ],
+          "practice": [
+            {
+              "question": "A rectangle 10 cm by 4 cm is cut along a diagonal into two equal triangles. What is the area of each triangle?",
+              "options": [
+                "20 cm²",
+                "40 cm²",
+                "14 cm²"
+              ],
+              "answer": 0,
+              "explain": "The rectangle is 10 x 4 = 40 cm², and each triangle is half of it: 20 cm²."
+            },
+            {
+              "question": "A triangle has a base of 9 cm and a perpendicular height of 4 cm. What is its area?",
+              "options": [
+                "18 cm²",
+                "36 cm²",
+                "13 cm²"
+              ],
+              "answer": 0,
+              "explain": "1/2 x 9 x 4 = 1/2 x 36 = 18 cm²."
+            },
+            {
+              "question": "A parallelogram has a base of 12 m and a perpendicular height of 5 m. What is its area?",
+              "options": [
+                "60 m²",
+                "30 m²",
+                "34 m²"
+              ],
+              "answer": 0,
+              "explain": "Base x perpendicular height = 12 x 5 = 60 m²."
+            },
+            {
+              "question": "What is the perpendicular height of a triangle?",
+              "options": [
+                "The distance straight up from the base, at a right angle to it",
+                "The length of the longest side of the triangle",
+                "The length of one of the slanted sides"
+              ],
+              "answer": 0,
+              "explain": "The perpendicular height is measured straight up from the base, at a right angle to it, to the opposite corner."
+            },
+            {
+              "question": "A right-angled triangle has sides of 5 cm and 8 cm meeting at the right angle. What is its area?",
+              "options": [
+                "20 cm²",
+                "40 cm²",
+                "13 cm²"
+              ],
+              "answer": 0,
+              "explain": "1/2 x 5 x 8 = 1/2 x 40 = 20 cm²."
+            },
+            {
+              "question": "A parallelogram has a base of 5 cm, slanted sides of 4 cm and a perpendicular height of 3 cm. What is its area?",
+              "options": [
+                "15 cm²",
+                "20 cm²",
+                "18 cm²"
+              ],
+              "answer": 0,
+              "explain": "Use the perpendicular height: 5 x 3 = 15 cm². 20 uses the slanted side, and 18 cm is the perimeter, 2 x (5 + 4)."
+            },
+            {
+              "question": "A triangle has an area of 20 cm² and a base of 8 cm. What is its perpendicular height?",
+              "options": [
+                "5 cm",
+                "2.5 cm",
+                "12 cm"
+              ],
+              "answer": 0,
+              "explain": "1/2 x 8 x height = 20, so 4 x height = 20, and the height is 20 ÷ 4 = 5 cm. Check: 1/2 x 8 x 5 = 20."
+            },
+            {
+              "question": "A sail is a triangle with a base of 3 m and a perpendicular height of 5 m. Cloth costs {cur} 8 for each m². What does the cloth for the sail cost?",
+              "options": [
+                "{cur} 60",
+                "{cur} 120",
+                "{cur} 64"
+              ],
+              "answer": 0,
+              "explain": "The area is 1/2 x 3 x 5 = 7.5 m². 7.5 x 8 = {cur} 60. Forgetting to halve gives 15 m² and {cur} 120."
+            }
+          ],
+          "remember": [
+            "A diagonal cuts a rectangle into two equal right-angled triangles, so each is half.",
+            "Area of a triangle = 1/2 x base x perpendicular height.",
+            "Area of a parallelogram = base x perpendicular height (it slides into a rectangle).",
+            "The height meets the base at a right angle. Never use a slanted side as the height.",
+            "Split a shape into rectangles and triangles, find each area and add."
+          ],
+          "activity": {
+            "title": "Cut and slide",
+            "materials": [
+              "1 cm squared paper",
+              "a ruler and a pencil",
+              "child-safe scissors used only by the adult, or by the child with the adult watching",
+              "glue or sticky tape"
+            ],
+            "steps": [
+              "Draw a rectangle 6 cm by 4 cm on squared paper and a diagonal across it. Count the squares in one triangle, pairing the half squares. Is it 12?",
+              "Draw a parallelogram with a base of 8 cm and a perpendicular height of 5 cm, leaning over by 2 squares. Draw the height line at one end with a dotted line.",
+              "The adult cuts out the parallelogram and then cuts along the dotted height line.",
+              "Slide the triangle to the other end and stick it on. Check that you now have a rectangle 8 cm by 5 cm.",
+              "Count its squares: is the area 40 cm²?",
+              "Draw a triangle with a base of 6 cm and a height of 4 cm, with its top corner not above either end. Draw a rectangle round it and show that the triangle is half of it."
+            ],
+            "safety": "Only the adult cuts, or the child cuts with child-safe scissors while the adult watches; keep fingers away from the blades and put the scissors away straight after."
+          },
+          "tutor": {
+            "prepare": "1 cm squared paper, a ruler, a pencil, child-safe scissors (you cut, or watch the child cut) and glue or tape. Read the pages yourself first (5 minutes).",
+            "steps": [
+              "Ask the warm-up question.",
+              "Show: draw a 6 by 4 rectangle and its diagonal. Ask: are the two triangles the same? How much of the rectangle is one triangle?",
+              "Say: area of a triangle = 1/2 x base x perpendicular height. Point to the base and draw the height with a dotted line and a small square.",
+              "Ask: why is the height not the slanted side? Lay a ruler along both and compare their lengths.",
+              "Do: the parallelogram cut and slide from the activity. Ask: did the area change when we moved the triangle?",
+              "Show: the house wall, a rectangle and a triangle. The child finds each part and adds.",
+              "Work through the examples and the together questions, then let the child do the practice alone.",
+              "Finish by drawing the triangle inside a rectangle from the last activity step."
+            ],
+            "mistakes": [
+              "Forgetting the 1/2 for a triangle: draw the rectangle round it and show the triangle is only half.",
+              "Halving a parallelogram: cut and slide to show it is a whole rectangle.",
+              "Using a slanted side instead of the perpendicular height: look for the right angle with the base.",
+              "Writing cm instead of cm²: an area always counts squares."
+            ],
+            "ifStuck": "Stay with right-angled triangles on squared paper: draw the rectangle first, colour half of it along the diagonal, and count the coloured squares.",
+            "stretch": "Ask: a triangle and a parallelogram have the same base, 10 cm, and the same perpendicular height, 6 cm. How do their areas compare? (The triangle is 30 cm² and the parallelogram is 60 cm², so the triangle is half.)"
+          }
+        },
+        {
+          "id": "ma-911-c11-l5",
+          "title": "Volume: building with cubes",
+          "minutes": 35,
+          "goal": "By the end you can find the volume of a cuboid by counting cubes in layers and by length x width x height, write it in cubic centimetres, and link cm³ to millilitres and litres.",
+          "hook": "How much sand fills a sandpit, how many boxes fit in a van, how much water a fish tank holds? Each question is about the space inside a solid shape. That space is its volume. Area covers a flat surface with squares; volume fills a solid with cubes. Today you build cuboids from cubes and find a quick rule for their volume.",
+          "warmUp": {
+            "question": "A rectangle is 5 cm long and 3 cm wide. What is its area?",
+            "options": [
+              "15 cm²",
+              "16 cm²",
+              "8 cm²"
+            ],
+            "answer": 0,
+            "explain": "Area = length x width = 5 x 3 = 15 cm². 16 cm is its perimeter."
+          },
+          "pages": [
+            {
+              "heading": "What volume means",
+              "text": "The volume of a solid is the amount of space it takes up. To measure it, we fill the space with equal cubes, with no gaps, and count them. The standard cube for small things is 1 cm long, 1 cm wide and 1 cm high. Its volume is 1 cubic centimetre, written 1 cm³. The small 3 means cubic: three directions, length, width and height. A cube of 1 cm³ would hold 1 ml of water. Compare: cm for length, cm² for area and cm³ for volume.",
+              "board": [
+                "volume = the space a solid takes up, filled with cubes",
+                "1 cm³: a cube 1 cm by 1 cm by 1 cm      (say: one cubic centimetre)",
+                "length: cm      area: cm²      volume: cm³",
+                "1 cm³ holds 1 ml"
+              ],
+              "check": {
+                "question": "Which unit measures volume?",
+                "options": [
+                  "cubic centimetres",
+                  "square centimetres",
+                  "centimetres"
+                ],
+                "answer": 0,
+                "explain": "Volume counts cubes, so its unit is cubic centimetres, cm³. Square centimetres measure area and centimetres measure length."
+              }
+            },
+            {
+              "heading": "Counting cubes in layers",
+              "text": "Build a cuboid from 1 cm cubes: 4 cubes long, 3 cubes wide and 2 cubes high. Do not count every cube one by one. Look at the bottom layer first: it is 4 by 3, which is 4 x 3 = 12 cubes. There are 2 layers like it, so the cuboid has 12 x 2 = 24 cubes. Its volume is 24 cm³. Remember that cubes in the middle or at the back are hidden but still count: counting only the cubes you can see gives too few.",
+              "board": [
+                "cuboid: 4 long, 3 wide, 2 high",
+                "bottom layer: 4 x 3 = 12 cubes",
+                "2 layers: 12 x 2 = 24 cubes  ->  24 cm³",
+                "Hidden cubes count too."
+              ],
+              "check": {
+                "question": "A cuboid has 2 layers of cubes with 6 cubes in each layer. What is its volume in cubes?",
+                "options": [
+                  "12",
+                  "8",
+                  "6"
+                ],
+                "answer": 0,
+                "explain": "2 layers of 6 is 2 x 6 = 12 cubes. 8 is 6 + 2, which does not count the cubes in each layer."
+              }
+            },
+            {
+              "heading": "Length x width x height",
+              "text": "The layer idea gives a rule. Length x width tells how many cubes are in one layer, and the height tells how many layers there are. So the volume of a cuboid is length x width x height. A box 5 cm long, 3 cm wide and 4 cm high has a volume of 5 x 3 x 4. Multiply two of them first: 5 x 3 = 15, then 15 x 4 = 60 cm³. The order does not matter: 3 x 4 = 12 and 12 x 5 = 60 as well. Use the same unit for all three lengths.",
+              "board": [
+                "volume of a cuboid = length x width x height",
+                "5 cm by 3 cm by 4 cm:  5 x 3 = 15      15 x 4 = 60 cm³",
+                "check another order:  3 x 4 = 12      12 x 5 = 60 cm³"
+              ],
+              "check": {
+                "question": "What is the volume of a cuboid 5 cm long, 2 cm wide and 3 cm high?",
+                "options": [
+                  "30 cm³",
+                  "10 cm³",
+                  "60 cm³"
+                ],
+                "answer": 0,
+                "explain": "5 x 2 = 10 and 10 x 3 = 30 cm³. 10 is only one layer, and 60 doubles the answer by mistake."
+              }
+            },
+            {
+              "heading": "Cubes and big volumes",
+              "text": "A cube has the same length, width and height, so its volume is side x side x side. A cube with sides of 3 cm has a volume of 3 x 3 x 3 = 9 x 3 = 27 cm³. A cube with sides of 2 cm is 2 x 2 x 2 = 8 cm³, not 6 cm³. For big things, such as a room or a garden shed, we use cubic metres, m³: a cube 1 m long, 1 m wide and 1 m high. A cubic metre holds 1000 litres of water.",
+              "board": [
+                "volume of a cube = side x side x side",
+                "3 cm:  3 x 3 x 3 = 27 cm³      2 cm:  2 x 2 x 2 = 8 cm³",
+                "1 m³: a cube 1 m by 1 m by 1 m      holds 1000 litres"
+              ],
+              "check": {
+                "question": "What is the volume of a cube with sides of 5 cm?",
+                "options": [
+                  "125 cm³",
+                  "25 cm³",
+                  "15 cm³"
+                ],
+                "answer": 0,
+                "explain": "5 x 5 = 25 and 25 x 5 = 125 cm³. 25 is only one layer, and 15 adds three sides instead of multiplying."
+              }
+            },
+            {
+              "heading": "Volume and capacity",
+              "text": "Because 1 cm³ holds 1 ml, we can turn the volume of a container into how much it holds. A box 10 cm by 10 cm by 10 cm has a volume of 10 x 10 x 10 = 1000 cm³. It holds 1000 ml, which is 1 litre. A fish tank 30 cm long, 20 cm wide and 20 cm high has a volume of 30 x 20 x 20. 30 x 20 = 600, and 600 x 20 = 12,000 cm³. It holds 12,000 ml, which is 12 litres when full to the top.",
+              "board": [
+                "1 cm³ holds 1 ml      1000 cm³ holds 1000 ml = 1 litre",
+                "10 x 10 x 10 = 1000 cm³ = 1 litre",
+                "tank 30 by 20 by 20 cm:  30 x 20 = 600      600 x 20 = 12,000 cm³ = 12 litres"
+              ],
+              "check": {
+                "question": "A container has a volume of 1000 cm³. How much water does it hold when full?",
+                "options": [
+                  "1 litre",
+                  "1 ml",
+                  "100 litres"
+                ],
+                "answer": 0,
+                "explain": "1 cm³ holds 1 ml, so 1000 cm³ holds 1000 ml, which is 1 litre."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A cuboid is built from 1 cm cubes: 4 cubes long, 3 cubes wide and 2 cubes high. Find its volume.",
+              "steps": [
+                "The bottom layer is 4 x 3 = 12 cubes.",
+                "There are 2 layers: 12 x 2 = 24 cubes.",
+                "Each cube is 1 cm³, so the volume is 24 cm³. Check with the rule: 4 x 3 x 2 = 24."
+              ],
+              "answer": "24 cm³"
+            },
+            {
+              "problem": "Find the volume of a box 6 cm long, 5 cm wide and 4 cm high.",
+              "steps": [
+                "Volume = length x width x height.",
+                "6 x 5 = 30, and 30 x 4 = 120.",
+                "Check another order: 5 x 4 = 20, and 20 x 6 = 120."
+              ],
+              "answer": "120 cm³"
+            },
+            {
+              "problem": "A fish tank is 30 cm long, 20 cm wide and 20 cm high. How many litres does it hold when full to the top?",
+              "steps": [
+                "Volume = 30 x 20 x 20.",
+                "30 x 20 = 600, and 600 x 20 = 12,000 cm³.",
+                "1 cm³ holds 1 ml, so it holds 12,000 ml.",
+                "1000 ml = 1 litre, so 12,000 ml = 12,000 ÷ 1000 = 12 litres."
+              ],
+              "answer": "12 litres"
+            }
+          ],
+          "together": [
+            {
+              "question": "What is the volume of a cube with sides of 4 cm?",
+              "options": [
+                "64 cm³",
+                "16 cm³",
+                "12 cm³"
+              ],
+              "answer": 0,
+              "explain": "4 x 4 = 16 and 16 x 4 = 64 cm³. 16 is one layer only."
+            },
+            {
+              "question": "What is the volume of a box 10 cm long, 2 cm wide and 3 cm high?",
+              "options": [
+                "60 cm³",
+                "15 cm³",
+                "30 cm³"
+              ],
+              "answer": 0,
+              "explain": "10 x 2 = 20 and 20 x 3 = 60 cm³."
+            }
+          ],
+          "practice": [
+            {
+              "question": "Which unit is used for volume?",
+              "options": [
+                "cm³",
+                "cm²",
+                "cm"
+              ],
+              "answer": 0,
+              "explain": "Volume counts cubes, so it is in cubic units such as cm³."
+            },
+            {
+              "question": "A cuboid is built from 1 cm cubes in 3 layers, with 5 cubes in each layer. What is its volume?",
+              "options": [
+                "15 cm³",
+                "8 cm³",
+                "35 cm³"
+              ],
+              "answer": 0,
+              "explain": "3 layers of 5 is 3 x 5 = 15 cubes. Each cube is 1 cm³, so the volume is 15 cm³. 8 is 3 + 5, which adds instead of multiplying."
+            },
+            {
+              "question": "What is the volume of a cube with sides of 2 cm?",
+              "options": [
+                "8 cm³",
+                "6 cm³",
+                "4 cm³"
+              ],
+              "answer": 0,
+              "explain": "2 x 2 x 2 = 8 cm³. 6 adds the sides, and 4 is only one layer."
+            },
+            {
+              "question": "What is the volume of a box 8 cm long, 5 cm wide and 2 cm high?",
+              "options": [
+                "80 cm³",
+                "15 cm³",
+                "40 cm³"
+              ],
+              "answer": 0,
+              "explain": "8 x 5 = 40, and 40 x 2 = 80 cm³. 40 is only the bottom layer."
+            },
+            {
+              "question": "What is the volume of a cube with sides of 3 cm?",
+              "options": [
+                "27 cm³",
+                "9 cm³",
+                "18 cm³"
+              ],
+              "answer": 0,
+              "explain": "3 x 3 = 9, and 9 x 3 = 27 cm³."
+            },
+            {
+              "question": "A cuboid has a bottom layer of 12 cubes and a volume of 48 cubes. How many layers does it have?",
+              "options": [
+                "4",
+                "36",
+                "60"
+              ],
+              "answer": 0,
+              "explain": "Each layer has 12 cubes, so the number of layers is 48 ÷ 12 = 4. Check: 12 x 4 = 48."
+            },
+            {
+              "question": "How much water does a container of 1000 cm³ hold when full?",
+              "options": [
+                "1 litre",
+                "10 litres",
+                "1 ml"
+              ],
+              "answer": 0,
+              "explain": "1 cm³ holds 1 ml, so 1000 cm³ holds 1000 ml = 1 litre."
+            },
+            {
+              "question": "A tank is 50 cm long, 20 cm wide and 10 cm high. How many litres does it hold when full?",
+              "options": [
+                "10 litres",
+                "100 litres",
+                "1 litre"
+              ],
+              "answer": 0,
+              "explain": "50 x 20 = 1000, and 1000 x 10 = 10,000 cm³, which is 10,000 ml. 10,000 ÷ 1000 = 10 litres."
+            }
+          ],
+          "remember": [
+            "Volume is the space a solid takes up, counted in cubes: cm³ or m³.",
+            "Count in layers: cubes in one layer x the number of layers. Hidden cubes count.",
+            "Volume of a cuboid = length x width x height. Volume of a cube = side x side x side.",
+            "Length in cm, area in cm², volume in cm³.",
+            "1 cm³ holds 1 ml, so 1000 cm³ holds 1 litre."
+          ],
+          "activity": {
+            "title": "Build and measure cuboids",
+            "materials": [
+              "about 30 building cubes or dice that are all the same size",
+              "a small cardboard box",
+              "a ruler",
+              "paper and a pencil"
+            ],
+            "steps": [
+              "Build a cuboid 3 cubes long, 2 cubes wide and 2 cubes high. Count the cubes in the bottom layer, then the layers. Write the volume in cubes.",
+              "Build as many different cuboids as you can from exactly 12 cubes. Write each one as length x width x height.",
+              "Measure the length, width and height of the cardboard box in cm, to the nearest cm.",
+              "Work out its volume in cm³ and how many ml it could hold.",
+              "Estimate how many of your cubes would fill the box, then check by filling the bottom layer and counting the layers that would fit."
+            ],
+            "safety": "Building cubes and dice are small: keep them away from younger children, who could put them in their mouths, and count them all back into their box at the end."
+          },
+          "tutor": {
+            "prepare": "About 30 building cubes or dice of the same size, a small cardboard box, a ruler, paper and a pencil. Read the pages yourself first (5 minutes).",
+            "steps": [
+              "Ask the warm-up question.",
+              "Say: area fills a flat shape with squares; volume fills a solid with cubes. Hold up one cube.",
+              "Do: build the 4 by 3 by 2 cuboid together. Ask: how many in the bottom layer? How many layers?",
+              "Show: write volume = length x width x height. Work out 5 x 3 x 4 two ways.",
+              "Ask: what is the volume of a cube with sides of 2 cm? Build it with 8 cubes to check.",
+              "Show: 1 cm³ holds 1 ml, and 1000 cm³ is 1 litre. Work out the fish tank together.",
+              "Work through the examples and the together questions, then let the child do the practice alone.",
+              "Finish with build and measure cuboids, then count all the cubes back into their box."
+            ],
+            "mistakes": [
+              "Counting only the cubes you can see: take the cuboid apart layer by layer to show the hidden ones.",
+              "Adding the three lengths (5 + 3 + 4): say, volume counts cubes in every layer, so multiply.",
+              "Thinking a 2 cm cube is 6 cm³ (2 + 2 + 2) or 4 cm³ (one layer): build it and count 8 cubes.",
+              "Writing cm² for a volume: lengths in cm multiply three times, so the unit is cm³."
+            ],
+            "ifStuck": "Build one layer only, count it, then add a second layer and a third, saying 12, 24, 36 as each layer goes on. Then write the multiplication.",
+            "stretch": "Ask: a box holds 2 litres when full. Its base is 20 cm by 10 cm. How high is it? (2 litres = 2000 cm³; the base is 200 cm²; 2000 ÷ 200 = 10 cm.)"
+          }
+        }
+      ],
+      "test": [
+        {
+          "question": "What is the perimeter of a rectangle 11 cm long and 4 cm wide?",
+          "options": [
+            "30 cm",
+            "44 cm",
+            "15 cm"
+          ],
+          "answer": 0,
+          "explain": "2 x (11 + 4) = 2 x 15 = 30 cm. 44 is 11 x 4, the area, and 15 cm goes only halfway round."
+        },
+        {
+          "question": "A rectangle has a perimeter of 26 m and a length of 8 m. How wide is it?",
+          "options": [
+            "5 m",
+            "18 m",
+            "10 m"
+          ],
+          "answer": 0,
+          "explain": "The two lengths use 2 x 8 = 16 m, leaving 26 - 16 = 10 m for the two widths, so each is 10 ÷ 2 = 5 m. Check: 8 + 5 + 8 + 5 = 26."
+        },
+        {
+          "question": "An L shape has sides of 7, 3, 4, 2, 3 and 5 cm going round. What is its perimeter?",
+          "options": [
+            "24 cm",
+            "20 cm",
+            "35 cm"
+          ],
+          "answer": 0,
+          "explain": "Add all six sides: 7 + 3 + 4 + 2 + 3 + 5 = 24 cm. Check: it fits in a 7 by 5 rectangle, and 2 x (7 + 5) = 24 cm."
+        },
+        {
+          "question": "A shape on 1 cm squared paper covers 11 whole squares and 6 half squares. What is its area?",
+          "options": [
+            "14 cm²",
+            "17 cm²",
+            "11 cm²"
+          ],
+          "answer": 0,
+          "explain": "6 half squares make 3 whole squares, so the area is 11 + 3 = 14 cm²."
+        },
+        {
+          "question": "A rectangle 9 cm by 2 cm and a rectangle 6 cm by 3 cm are compared. Which is true?",
+          "options": [
+            "Same area, different perimeters",
+            "Same perimeter, different areas",
+            "Different areas and different perimeters"
+          ],
+          "answer": 0,
+          "explain": "Areas: 9 x 2 = 18 and 6 x 3 = 18 cm², the same. Perimeters: 2 x 11 = 22 and 2 x 9 = 18 cm, different."
+        },
+        {
+          "question": "What is the area of a rectangle 12 cm long and 7 cm wide?",
+          "options": [
+            "84 cm²",
+            "38 cm²",
+            "19 cm²"
+          ],
+          "answer": 0,
+          "explain": "Area = length x width = 12 x 7 = 84 cm². 38 is the perimeter in cm, and 19 is just 12 + 7."
+        },
+        {
+          "question": "An L-shaped room fits in a rectangle 10 m by 7 m, with a corner 4 m by 3 m missing. What is its floor area?",
+          "options": [
+            "58 m²",
+            "70 m²",
+            "34 m²"
+          ],
+          "answer": 0,
+          "explain": "The big rectangle is 10 x 7 = 70 m² and the missing corner is 4 x 3 = 12 m², so 70 - 12 = 58 m²."
+        },
+        {
+          "question": "A triangle has a base of 14 cm and a perpendicular height of 5 cm. What is its area?",
+          "options": [
+            "35 cm²",
+            "70 cm²",
+            "19 cm²"
+          ],
+          "answer": 0,
+          "explain": "1/2 x 14 x 5 = 1/2 x 70 = 35 cm². 70 forgets the half."
+        },
+        {
+          "question": "A parallelogram has a base of 9 m, slanted sides of 6 m and a perpendicular height of 4 m. What is its area?",
+          "options": [
+            "36 m²",
+            "54 m²",
+            "30 m²"
+          ],
+          "answer": 0,
+          "explain": "Use the perpendicular height, not the slanted side: 9 x 4 = 36 m². 54 uses the slanted side, and 30 m is the perimeter."
+        },
+        {
+          "question": "What is the volume of a cuboid 6 cm long, 4 cm wide and 3 cm high?",
+          "options": [
+            "72 cm³",
+            "13 cm³",
+            "24 cm³"
+          ],
+          "answer": 0,
+          "explain": "6 x 4 = 24 cubes in the bottom layer, and 3 layers make 24 x 3 = 72 cm³."
+        },
+        {
+          "question": "What is the volume of a cube with sides of 10 cm?",
+          "options": [
+            "1000 cm³",
+            "100 cm³",
+            "30 cm³"
+          ],
+          "answer": 0,
+          "explain": "10 x 10 x 10 = 1000 cm³. 100 is only one layer, and 30 adds the sides."
+        },
+        {
+          "question": "A tank is 40 cm long, 25 cm wide and 20 cm high. How many litres does it hold when full?",
+          "options": [
+            "20 litres",
+            "200 litres",
+            "2 litres"
+          ],
+          "answer": 0,
+          "explain": "40 x 25 = 1000, and 1000 x 20 = 20,000 cm³, which holds 20,000 ml. 20,000 ÷ 1000 = 20 litres."
+        }
+      ]
     },
     {
       "id": "ma-911-c12",
