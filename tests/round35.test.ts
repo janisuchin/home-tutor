@@ -190,3 +190,29 @@ describe('round 35: twelve English chapters (D-225, D-226)', () => {
     expect(has('ge-1517-c12', /FAO/)).toBeGreaterThanOrEqual(1);
   });
 });
+
+describe('round 35: chapter 11 of maths and science 6-17 and chapter 12 of history and geography 6-11 in Hindi and Gujarati (D-227, D-228)', () => {
+  const R35_TR = [
+    'ma-68-c11', 'ma-911-c11', 'ma-1214-c11', 'ma-1517-c11',
+    'sc-68-c11', 'sc-911-c11', 'sc-1214-c11', 'sc-1517-c11',
+    'hi-68-c12', 'hi-911-c12', 'ge-68-c12', 'ge-911-c12',
+  ];
+  const fullIn = (lang: string, id: string) =>
+    translateBook(books.get(keyOf(id))!, read<CourseBookText>(`content/i18n/course/${lang}-${keyOf(id)}.json`)).full.has(id);
+  it('reads in full in both languages', () => {
+    for (const lang of ['hi', 'gu'] as const) for (const id of R35_TR) expect(fullIn(lang, id), `${lang} ${id}`).toBe(true);
+  });
+  it('writes Ling as लीना / લીના, as the maths books always have (D-172)', () => {
+    const files = readdirSync(join(root, 'content/i18n/course')).filter((f) => /^(hi|gu)-/.test(f));
+    for (const f of files) expect(readFileSync(join(root, 'content/i18n/course', f), 'utf8'), f).not.toMatch(/लिङ|લિન્ગ/u);
+  });
+  it('writes the bond words of science 15-17 the way chapter 8 does', () => {
+    const c11 = JSON.stringify(text('hi', 'science-15-17').chapters['sc-1517-c11']);
+    expect(c11).toMatch(/आबंध/);
+    expect(c11).not.toMatch(/एकल बंध|द्विबंध/u);
+  });
+  it('keeps solution as each Hindi science book writes it', () => {
+    expect(JSON.stringify(text('hi', 'science-12-14').chapters['sc-1214-c11'])).not.toMatch(/विलयन/);
+    expect(JSON.stringify(text('hi', 'science-15-17').chapters['sc-1517-c11'])).not.toMatch(/घोल(?![\u093e-\u094c])/u);
+  });
+});
