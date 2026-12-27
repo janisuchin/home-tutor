@@ -18338,14 +18338,14 @@
       "id": "ma-1517-c12",
       "n": 12,
       "title": "Geometry and proof: congruence, similarity and circle theorems",
-      "bigIdea": "Geometry facts can be proved step by step from simpler facts, and circles hide angle rules that are always true.",
+      "bigIdea": "Geometry facts can be proved step by step from simpler facts, with a reason for every step; similar shapes scale lengths by k, areas by k² and volumes by k³, and circles hide angle rules that are always true.",
       "learn": [
-        "Prove triangles congruent using SSS, SAS, ASA and RHS",
-        "Use similar triangles, including area and volume scale factors",
-        "Use the circle theorems for angles at the centre, in a semicircle, in the same segment and in cyclic quadrilaterals",
-        "Use the properties of tangents to circles",
+        "Prove triangles congruent using SSS, SAS, ASA and RHS, with a reason on every line",
+        "Use similar triangles to find missing lengths, and use the area factor k² and the volume factor k³",
+        "Use the circle theorems for the angle at the centre, the angle in a semicircle and angles in the same segment",
+        "Use the theorems for cyclic quadrilaterals and tangents, including the alternate segment theorem",
         "Write a clear geometric proof with a reason for each step",
-        "Tell a statement apart from its converse"
+        "Tell a statement apart from its converse, and explain why a converse needs its own proof"
       ],
       "plan": [
         "Congruence proofs",
@@ -18357,39 +18357,51 @@
       "words": [
         {
           "word": "congruent",
-          "meaning": ""
+          "meaning": "exactly the same shape and the same size; one shape would fit exactly on top of the other"
         },
         {
           "word": "similar",
-          "meaning": ""
+          "meaning": "the same shape but not always the same size; the angles are equal and every length is multiplied by the same number"
+        },
+        {
+          "word": "scale factor",
+          "meaning": "the number k that every length is multiplied by to go from one similar shape to the other"
         },
         {
           "word": "proof",
-          "meaning": ""
+          "meaning": "a chain of statements, each with a reason, that shows a fact is true in every case, not only in one drawing"
         },
         {
           "word": "theorem",
-          "meaning": ""
+          "meaning": "a fact in mathematics that has been proved, such as the fact that the angle in a semicircle is 90°"
         },
         {
           "word": "converse",
-          "meaning": ""
-        },
-        {
-          "word": "tangent",
-          "meaning": ""
+          "meaning": "the statement you get by swapping the 'if' part and the 'then' part of another statement"
         },
         {
           "word": "chord",
-          "meaning": ""
+          "meaning": "a straight line that joins two points on a circle; a diameter is the longest chord"
         },
         {
-          "word": "cyclic quadrilateral",
-          "meaning": ""
+          "word": "arc",
+          "meaning": "a part of the curved edge of a circle between two points"
         },
         {
           "word": "segment",
-          "meaning": ""
+          "meaning": "the part of a circle cut off by a chord, between the chord and the arc"
+        },
+        {
+          "word": "tangent",
+          "meaning": "a straight line that touches a circle at one point only and does not cut into it"
+        },
+        {
+          "word": "cyclic quadrilateral",
+          "meaning": "a four-sided shape whose four corners all lie on the same circle"
+        },
+        {
+          "word": "subtend",
+          "meaning": "an arc or chord subtends an angle at a point when lines from its two ends meet at that point; we also say the angle stands on the arc"
         }
       ],
       "boards": [
@@ -18429,8 +18441,1820 @@
         "ma-1214-c12"
       ],
       "steps": [],
-      "hardPart": "Children say two angles are equal without naming the theorem, and miss which angles stand on the same arc.",
-      "teachTip": "Draw a circle round a plate, mark points on it and measure the angles with a protractor until the child spots the rule, then prove it together."
+      "hardPart": "Children say two angles are equal without naming the theorem, miss which angles stand on the same arc, and use k instead of k² or k³ for areas and volumes.",
+      "teachTip": "Draw round a plate to make a circle, mark points on it and measure the angles with a protractor until the child spots the rule, then prove it together, saying a reason aloud for every line.",
+      "lessons": [
+        {
+          "id": "ma-1517-c12-l1",
+          "title": "Congruence proofs",
+          "minutes": 45,
+          "goal": "By the end you can choose the right condition (SSS, SAS, ASA or RHS) to show two triangles are congruent, set out the proof with a reason on every line, and use the result to prove that other sides or angles are equal.",
+          "hook": "When a bridge, a roof or a bicycle frame is built from triangles, the builder needs every triangle of one design to be exactly the same. Measuring every side and every angle of every triangle would take a long time. Mathematicians found that three well-chosen facts are enough to fix a triangle completely. Today you use those facts to prove, not just measure, that two triangles are the same, and then you use that to prove new facts.",
+          "warmUp": {
+            "question": "Two lines cross. One of the four angles is 65°. What is the angle vertically opposite it?",
+            "options": [
+              "65°",
+              "115°",
+              "25°",
+              "130°"
+            ],
+            "answer": 0,
+            "explain": "Vertically opposite angles are equal, as you learned in chapter 11 of the 12 to 14 book, so the angle opposite is also 65°. The value 115° is the angle next to it, on the same straight line (180° - 65°)."
+          },
+          "pages": [
+            {
+              "heading": "Congruent triangles: the four conditions",
+              "text": "Two triangles are congruent when they are exactly the same shape and size: all three sides and all three angles match. You met the four conditions in the 12 to 14 book. You do not need all six facts: any one of these sets is enough. SSS: the three sides of one triangle equal the three sides of the other. SAS: two sides and the angle between them are equal. ASA: two angles and a side in the same position are equal (if two angles match, the third angles match too, so the side can be any matching side; some books call this AAS). RHS: both triangles have a right angle, the hypotenuses are equal, and one other side is equal. Two sets are NOT enough. AAA: three equal angles give the same shape but maybe a different size (similar, not congruent). SSA: two sides and an angle that is not between them can give two different triangles, as in the ambiguous case of chapter 11.",
+              "board": [
+                "SSS: three sides equal",
+                "SAS: two sides and the angle BETWEEN them",
+                "ASA (or AAS): two angles and a matching side",
+                "RHS: right angle, hypotenuse, one other side",
+                "NOT enough: AAA (same shape, maybe not same size) and SSA (can give two triangles)"
+              ],
+              "check": {
+                "question": "Two triangles have sides 5 cm and 8 cm with an angle of 40° between them. What can you say?",
+                "options": [
+                  "They are congruent, by SAS",
+                  "They are congruent, by SSS",
+                  "They are only similar, by AAA",
+                  "Nothing, because SSA is not enough"
+                ],
+                "answer": 0,
+                "explain": "Two sides and the angle between them are equal, which is SAS, so the triangles are congruent. It would be SSA only if the angle were not between the two sides."
+              }
+            },
+            {
+              "heading": "Matching the corners in the right order",
+              "text": "When we write that triangle ABC and triangle DEF are congruent, the order of the letters is part of the statement. It says that A matches D, B matches E and C matches F. Then side AB matches side DE, side BC matches EF, and side CA matches FD; angle A matches angle D, and so on. So before you write the statement, find which corners match. A good way is to look for the corner where the equal angle is, or the corner between two marked sides, and write those letters first. If the order is wrong, the statement is wrong, even when the triangles really are congruent. On a sketch, mark equal sides with the same number of small dashes and equal angles with the same number of small arcs, so the matching parts are easy to see.",
+              "board": [
+                "triangle ABC and triangle DEF congruent means:",
+                "A ↔ D,   B ↔ E,   C ↔ F",
+                "AB = DE,   BC = EF,   CA = FD",
+                "write matching corners in the same order",
+                "sketch: equal sides with dashes, equal angles with arcs"
+              ],
+              "check": {
+                "question": "Triangles PQR and XYZ are congruent, in that order. Which side is equal to QR?",
+                "options": [
+                  "YZ",
+                  "XY",
+                  "XZ"
+                ],
+                "answer": 0,
+                "explain": "Q matches Y and R matches Z, because they are in the same places in the two names. So the side QR matches the side YZ."
+              }
+            },
+            {
+              "heading": "Setting out a proof",
+              "text": "A congruence proof has three parts. First, name the two triangles you will use. Second, list three equal parts, one on each line, and give a reason for each one: 'given' (told in the question), 'common' (a side shared by both triangles), or a fact you already know, such as 'vertically opposite angles are equal'. Third, write the conclusion with the condition: 'so the triangles are congruent (SSS)'. Example: in the kite ABCD, AB = AD and CB = CD. Prove that triangles ABC and ADC are congruent. AB = AD (given). CB = CD (given). AC = AC (common side). So triangles ABC and ADC are congruent (SSS). Notice the order: A matches A, B matches D, C matches C. Every line has a reason. A line without a reason is not yet a proof, even if it is true.",
+              "board": [
+                "kite ABCD:   AB = AD,   CB = CD",
+                "triangles ABC and ADC:",
+                "AB = AD          (given)",
+                "CB = CD          (given)",
+                "AC = AC          (common side)",
+                "so the triangles are congruent   (SSS)"
+              ],
+              "check": {
+                "question": "In the kite proof, what reason do we give for AC = AC?",
+                "options": [
+                  "It is a side common to both triangles",
+                  "It was given in the question",
+                  "It is the longest side of the kite",
+                  "It is opposite equal angles"
+                ],
+                "answer": 0,
+                "explain": "The diagonal AC is a side of triangle ABC and also a side of triangle ADC, so it is the same length in both. The reason is 'common side'."
+              }
+            },
+            {
+              "heading": "Using congruence to prove more",
+              "text": "Once two triangles are proved congruent, every matching side and angle is equal, including the ones you were not told about. This is how congruence proves new facts. In the kite, triangles ABC and ADC are congruent, and A matches A, C matches C. So angle BAC = angle DAC, because they are matching angles of congruent triangles. This proves that the diagonal AC cuts the angle at A into two equal halves: it bisects angle A. It also proves angle ABC = angle ADC. Write the reason in full: 'matching angles of congruent triangles' (some books say 'corresponding parts of congruent triangles'). Here is another proof. Lines AB and DC are parallel, and AD and BC cross at M, the midpoint of AD. AM = DM (M is the midpoint, given). Angle AMB = angle DMC (vertically opposite). Angle MAB = angle MDC (alternate angles, AB parallel to DC). So triangles AMB and DMC are congruent (ASA), and therefore MB = MC: M is the midpoint of BC too.",
+              "board": [
+                "after congruence: matching sides and angles are equal",
+                "kite: angle BAC = angle DAC   (matching angles of congruent triangles)",
+                "AB parallel to DC, AD and BC cross at M, AM = DM:",
+                "AM = DM (given),   angle AMB = angle DMC (vertically opposite)",
+                "angle MAB = angle MDC (alternate angles, AB parallel to DC)",
+                "congruent (ASA), so MB = MC"
+              ],
+              "check": {
+                "question": "In the second proof, why is angle MAB equal to angle MDC?",
+                "options": [
+                  "They are alternate angles between parallel lines",
+                  "They are vertically opposite angles",
+                  "They are angles on a straight line",
+                  "They are the base angles of one triangle"
+                ],
+                "answer": 0,
+                "explain": "AB and DC are parallel, and AD crosses both of them. The angles MAB and MDC sit on opposite sides of AD, between the parallel lines, so they are alternate angles, which are equal."
+              }
+            },
+            {
+              "heading": "Proofs with RHS: the isosceles triangle",
+              "text": "RHS is useful whenever a line meets another at a right angle. Triangle ABC is isosceles with AB = AC. A line is drawn from A to meet BC at D, at a right angle. Prove that D is the midpoint of BC. Use triangles ABD and ACD. Angle ADB = angle ADC = 90° (given: AD meets BC at a right angle). AB = AC (given; in each triangle this side is the hypotenuse, because it is opposite the right angle). AD = AD (common side). So triangles ABD and ACD are congruent (RHS). Therefore BD = CD (matching sides of congruent triangles), so D is the midpoint of BC. The same congruence also gives angle ABD = angle ACD, which proves that the base angles of an isosceles triangle are equal. Always check that the side you call H really is opposite the right angle.",
+              "board": [
+                "isosceles: AB = AC,   AD meets BC at 90°",
+                "angle ADB = angle ADC = 90°    (given)",
+                "AB = AC                    (given; the hypotenuse of each triangle)",
+                "AD = AD                    (common side)",
+                "congruent (RHS),   so BD = CD    (matching sides)",
+                "and angle ABD = angle ACD: base angles of an isosceles triangle are equal"
+              ],
+              "check": {
+                "question": "In this proof, which side is the hypotenuse of triangle ABD?",
+                "options": [
+                  "AB",
+                  "AD",
+                  "BD",
+                  "BC"
+                ],
+                "answer": 0,
+                "explain": "The hypotenuse is the side opposite the right angle. The right angle is at D, and the side opposite D in triangle ABD is AB."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "ABCD is a parallelogram (AB is parallel to DC, and AD is parallel to BC). The diagonal AC is drawn. Prove that triangles ABC and CDA are congruent, and so that AB = CD.",
+              "steps": [
+                "Name the triangles: ABC and CDA. Then A matches C, B matches D and C matches A.",
+                "Angle BAC = angle DCA (alternate angles, AB parallel to DC).",
+                "AC = CA (common side).",
+                "Angle BCA = angle DAC (alternate angles, BC parallel to AD).",
+                "Two angles and the side between them match, so triangles ABC and CDA are congruent (ASA).",
+                "AB and CD are matching sides, so AB = CD (matching sides of congruent triangles)."
+              ],
+              "answer": "Congruent by ASA, so AB = CD: opposite sides of a parallelogram are equal"
+            },
+            {
+              "problem": "M is the midpoint of AB, and a line through M meets AB at a right angle (the perpendicular bisector of AB). P is any point on this line. Prove that PA = PB.",
+              "steps": [
+                "Use triangles PMA and PMB.",
+                "AM = BM (M is the midpoint of AB, given).",
+                "Angle PMA = angle PMB = 90° (the line meets AB at a right angle, given).",
+                "PM = PM (common side).",
+                "Two sides and the angle between them match, so the triangles are congruent (SAS).",
+                "PA and PB are matching sides, so PA = PB (matching sides of congruent triangles)."
+              ],
+              "answer": "Congruent by SAS, so PA = PB: every point on the perpendicular bisector is the same distance from A and B"
+            },
+            {
+              "problem": "Mei is told that two triangles both have sides of 7 cm and 5 cm, and both have an angle of 40° opposite the 5 cm side. She says they must be congruent. Is she right?",
+              "steps": [
+                "Find where the 40° angle is: it is opposite the 5 cm side, so it is not between the 7 cm and 5 cm sides.",
+                "So this is SSA (two sides and an angle not between them), which is not one of the four conditions.",
+                "Test it as in chapter 11: draw the 7 cm side from the 40° corner. The height from its far end down to the base line is 7 × sin 40° = 4.4995... cm. The 5 cm side is longer than this height but shorter than 7 cm, so it can meet the base line at two points.",
+                "So two different triangles fit the facts, and the triangles need not be congruent."
+              ],
+              "answer": "No: this is SSA, and two different triangles fit, so they need not be congruent"
+            }
+          ],
+          "together": [
+            {
+              "question": "In triangles ABC and DEF, AB = DE, angle B = angle E and BC = EF. Which condition shows they are congruent?",
+              "options": [
+                "SAS, because angle B is between AB and BC",
+                "ASA, because there are two angles and a side",
+                "SSS, because all three sides are known",
+                "RHS, because one angle is given"
+              ],
+              "answer": 0,
+              "explain": "Angle B is where sides AB and BC meet, so it is the angle between them. Two sides and the angle between them is SAS. Only one angle is given, so it cannot be ASA, and the third sides are not given, so it is not SSS."
+            },
+            {
+              "question": "O is the centre of a circle, and A and B are points on the circle. M is the midpoint of the chord AB. Which line of a proof that triangles OMA and OMB are congruent is correct?",
+              "options": [
+                "OA = OB, because both are radii of the circle",
+                "OA = OB, because they are alternate angles",
+                "OA = OB, because OM is a common side",
+                "OA = OB, because the triangles are congruent"
+              ],
+              "answer": 0,
+              "explain": "OA and OB both go from the centre to the circle, so they are radii and equal. The full proof is OA = OB (radii), AM = BM (M is the midpoint), OM = OM (common), so congruent (SSS). The reason cannot be that the triangles are congruent, because that is what we are trying to prove."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What does congruent mean?",
+              "options": [
+                "The same shape and the same size",
+                "The same shape but a different size",
+                "The same area but a different shape",
+                "The same perimeter but a different shape"
+              ],
+              "answer": 0,
+              "explain": "Congruent shapes are exactly the same shape and size, so one fits exactly on the other. Same shape with a different size is similar."
+            },
+            {
+              "question": "Which of these is NOT enough to prove two triangles congruent?",
+              "options": [
+                "Three equal angles (AAA)",
+                "Three equal sides (SSS)",
+                "Two sides and the angle between them (SAS)",
+                "A right angle, the hypotenuse and a side (RHS)"
+              ],
+              "answer": 0,
+              "explain": "Three equal angles fix the shape but not the size: a small and a large equilateral triangle both have three 60° angles. The other three are true conditions for congruence."
+            },
+            {
+              "question": "Triangles KLM and RST are congruent, in that order. Which angle is equal to angle M?",
+              "options": [
+                "Angle T",
+                "Angle R",
+                "Angle S",
+                "Angle K"
+              ],
+              "answer": 0,
+              "explain": "M is the last letter of KLM and T is the last letter of RST, so M matches T and angle M = angle T."
+            },
+            {
+              "question": "In a proof, a side belongs to both triangles. What reason do you write for it being equal in both?",
+              "options": [
+                "Common side",
+                "Given",
+                "Vertically opposite",
+                "Alternate sides"
+              ],
+              "answer": 0,
+              "explain": "A side shared by both triangles is the same line, so it has the same length in each. The reason is 'common side'."
+            },
+            {
+              "question": "Two right-angled triangles both have a hypotenuse of 13 cm and one other side of 5 cm. Are they congruent?",
+              "options": [
+                "Yes, by RHS",
+                "Yes, by SSS",
+                "No, the angles are not known",
+                "No, two sides are never enough"
+              ],
+              "answer": 0,
+              "explain": "A right angle, an equal hypotenuse and one other equal side is the RHS condition, so the triangles are congruent. (By Pythagoras' theorem the third sides are both 12 cm.)"
+            },
+            {
+              "question": "AB and CD are parallel, and the lines AD and BC cross at X. Which pair of angles is equal because they are vertically opposite?",
+              "options": [
+                "Angle AXB and angle DXC",
+                "Angle XAB and angle XDC",
+                "Angle XBA and angle XCD",
+                "Angle AXB and angle AXC"
+              ],
+              "answer": 0,
+              "explain": "Angles AXB and DXC are the two angles facing each other across the point X where the lines cross, so they are vertically opposite. Angles XAB and XDC, and XBA and XCD, are alternate angles. Angles AXB and AXC lie on a straight line, so they add to 180°."
+            },
+            {
+              "question": "In triangles ABC and PQR, angle A = angle P = 50°, angle B = angle Q = 60°, and AC = PR = 7 cm. Are they congruent?",
+              "options": [
+                "Yes: two angles and a matching side (ASA, or AAS)",
+                "No: the 7 cm side is not between the two angles",
+                "No: three angles are needed, and only two are given",
+                "Yes: but only by SSS, after finding the other sides"
+              ],
+              "answer": 0,
+              "explain": "If two angles match, the third angles match too (both are 70°). AC and PR are matching sides (each is opposite the 60° angle), so the triangles are congruent by ASA, which some books call AAS."
+            },
+            {
+              "question": "Rahul writes a proof: 'AB = DE (given). BC = EF (given). Angle A = angle D (given). So the triangles are congruent (SAS).' What is wrong?",
+              "options": [
+                "Angle A is not between AB and BC, so this is SSA",
+                "Nothing is wrong: the proof is complete",
+                "He needed a reason for each of the given lines",
+                "He should have written SSS instead of SAS"
+              ],
+              "answer": 0,
+              "explain": "The angle between AB and BC is angle B, not angle A. Angle A is not between the two given sides, so the facts are SSA, which is not enough. The proof would work with angle B = angle E."
+            },
+            {
+              "question": "In an isosceles triangle ABC with AB = AC, the line AD meets BC at a right angle. Which fact does the RHS proof give?",
+              "options": [
+                "BD = CD, so D is the midpoint of BC",
+                "AD = BD, so the triangle is right-angled",
+                "AB = BC, so the triangle is equilateral",
+                "Angle BAC = 90°, so A is a right angle"
+              ],
+              "answer": 0,
+              "explain": "Triangles ABD and ACD are congruent by RHS (right angles at D, AB = AC, AD common). BD and CD are matching sides, so BD = CD and D is the midpoint of BC. Nothing in the proof makes AB equal to BC or angle A a right angle."
+            }
+          ],
+          "remember": [
+            "Congruent: the same shape and the same size.",
+            "Four conditions: SSS, SAS (the angle between the sides), ASA (or AAS) and RHS.",
+            "AAA and SSA are not enough.",
+            "Write the two triangles with matching corners in the same order.",
+            "Every line of a proof has a reason: given, common side, or a known fact.",
+            "After congruence, matching sides and angles are equal: use this to prove new facts."
+          ],
+          "activity": {
+            "title": "Which facts fix a triangle?",
+            "materials": [
+              "plain paper and tracing paper",
+              "a ruler, a protractor and a pencil",
+              "a partner, or the adult, to draw at the same time"
+            ],
+            "steps": [
+              "SAS: each of you draws a line 8 cm long, an angle of 50° at one end, and a second line 6 cm long along the arm of the angle. Join the ends to make a triangle.",
+              "Trace one triangle and lay it on the other. Do they fit exactly? (They should, because SAS fixes the triangle.)",
+              "AAA: each of you draws a triangle with angles of 50°, 60° and 70°, but with a different length for the first side. Compare them: same shape, different size.",
+              "SSA: draw a line from A at 40° to the base line, and mark C on it 7 cm from A. With the ruler, find the two places on the base line that are exactly 5 cm from C, and draw both triangles.",
+              "Write one sentence for each test: does it fix the triangle or not?"
+            ]
+          },
+          "tutor": {
+            "prepare": "Plain paper, tracing paper, a ruler, a protractor and a pencil for each of you. Read the five pages (10 minutes). Look back at chapter 11 of the 12 to 14 book if you need to remind yourself of alternate and vertically opposite angles.",
+            "steps": [
+              "Ask the warm-up question, then ask: what are alternate angles, and when are they equal?",
+              "Read page 1. Ask the child to say each condition in words and to say why AAA and SSA are not enough.",
+              "Read page 2. Write two congruent triangles with matching letters in different orders, and ask which sides match.",
+              "Read page 3. Write the kite proof together on two columns, statement on the left and reason on the right.",
+              "Read page 4. Ask: now that the triangles are congruent, what else must be equal? Then do the parallel-lines proof together.",
+              "Read page 5. Ask the child to point to the right angle and to the hypotenuse before writing RHS.",
+              "Work through the examples and the together questions, then do the activity, then let the child do the practice alone."
+            ],
+            "mistakes": [
+              "Writing SAS when the angle is not between the two sides: that is SSA, which is not enough.",
+              "Writing the triangles with corners in the wrong order, so the matching parts are wrong.",
+              "Leaving a line without a reason, or writing 'it looks equal' as a reason.",
+              "Using the fact you are trying to prove as a reason in the proof.",
+              "Calling any side the hypotenuse in RHS: it must be opposite the right angle."
+            ],
+            "ifStuck": "Draw the two triangles side by side and colour each pair of equal parts the same colour. Count the coloured parts and ask: are they three sides, two sides and the angle between, two angles and a side, or a right angle with two sides? That tells you the condition.",
+            "stretch": "Prove that the diagonals of a parallelogram cut each other in half. (Hint: use the two triangles that meet where the diagonals cross, alternate angles and the fact from example 1 that AB = CD; they are congruent by ASA.)"
+          }
+        },
+        {
+          "id": "ma-1517-c12-l2",
+          "title": "Similarity: lengths, areas and volumes",
+          "minutes": 45,
+          "goal": "By the end you can show that two triangles are similar, find the scale factor k and use it to find missing lengths, and use k² for areas and k³ for volumes, forwards and backwards.",
+          "hook": "A model of a building, a photo printed larger, a small and a large bottle of the same design: each pair is the same shape at a different size. If a model is half as tall as another, does it need half as much paint, or half as much clay? The answer is no to both, and today you find out exactly how many times as much, using one number called the scale factor.",
+          "warmUp": {
+            "question": "A rectangle 4 cm by 3 cm is enlarged with scale factor 2. What are its new sides?",
+            "options": [
+              "8 cm by 6 cm",
+              "6 cm by 5 cm",
+              "16 cm by 9 cm",
+              "8 cm by 3 cm"
+            ],
+            "answer": 0,
+            "explain": "An enlargement with scale factor 2 multiplies every length by 2: 4 × 2 = 8 cm and 3 × 2 = 6 cm. Adding 2 to each side, or doubling only one side, would change the shape."
+          },
+          "pages": [
+            {
+              "heading": "Similar shapes and the scale factor",
+              "text": "Two shapes are similar when one is an enlargement of the other: the matching angles are equal, and every length is multiplied by the same number, the scale factor k. To find k, divide a length on the new shape by the matching length on the old one. If k is more than 1 the new shape is bigger, and if k is between 0 and 1 it is smaller. For triangles there are three tests, like the congruence tests. AA: two angles of one triangle equal two angles of the other (then the third angles are equal too). SSS in the same ratio: the three pairs of matching sides all give the same k. SAS in the same ratio: two pairs of sides give the same k, and the angles between them are equal. Be careful with other shapes: all squares are similar, but two rectangles are only similar if their sides are in the same ratio.",
+              "board": [
+                "similar: equal angles, every length × k",
+                "k = new length ÷ matching old length",
+                "triangles: AA,   or SSS in the same ratio,   or SAS in the same ratio",
+                "all squares are similar; two rectangles only if length ÷ width is the same"
+              ],
+              "check": {
+                "question": "Triangle A has angles 40°, 60° and 80°. Triangle B has angles 40° and 80°. Are they similar?",
+                "options": [
+                  "Yes: the third angle of B is 60°, so all angles match",
+                  "No: the sides of the triangles are not given",
+                  "Only if the two triangles are the same size",
+                  "No: one angle of triangle B is not known"
+                ],
+                "answer": 0,
+                "explain": "The third angle of B is 180° - 40° - 80° = 60°. So all three angles match, and two matching angles (AA) are enough to prove the triangles similar. Their sizes may differ."
+              }
+            },
+            {
+              "heading": "Finding missing lengths",
+              "text": "A common picture: triangle ABC, with D on AB and E on AC, and the line DE parallel to BC. Then triangles ADE and ABC are similar (AA): angle A is in both, and angle ADE = angle ABC because they are corresponding angles on parallel lines. Draw the two triangles separately so you can see which sides match: AD matches AB, AE matches AC, and DE matches BC. Use whole sides, not pieces. Example: AD = 4 cm, AB = 10 cm and DE = 6 cm. Then k = AB ÷ AD = 10 ÷ 4 = 2.5, so BC = 6 × 2.5 = 15 cm. If AE = 5 cm, then AC = 5 × 2.5 = 12.5 cm, and the piece EC = 12.5 - 5 = 7.5 cm. The most common slip is to use DB (the piece, 6 cm) instead of AB (the whole side, 10 cm).",
+              "board": [
+                "DE parallel to BC   →   triangles ADE and ABC similar (AA)",
+                "AD ↔ AB,   AE ↔ AC,   DE ↔ BC   (whole sides!)",
+                "AD = 4,   AB = 10,   DE = 6:   k = 10 ÷ 4 = 2.5",
+                "BC = 6 × 2.5 = 15 cm",
+                "AE = 5:   AC = 5 × 2.5 = 12.5 cm,   EC = 12.5 - 5 = 7.5 cm"
+              ],
+              "check": {
+                "question": "In the same picture, AD = 3 cm, DB = 6 cm and DE = 4 cm. What is BC?",
+                "options": [
+                  "12 cm",
+                  "8 cm",
+                  "6 cm",
+                  "13 cm"
+                ],
+                "answer": 0,
+                "explain": "The whole side is AB = 3 + 6 = 9 cm, so k = 9 ÷ 3 = 3 and BC = 4 × 3 = 12 cm. Using the piece DB gives 6 ÷ 3 = 2 and 8 cm, which is wrong."
+              }
+            },
+            {
+              "heading": "Areas grow by k²",
+              "text": "If every length is multiplied by k, an area is multiplied by k × k = k². Here is why. Take a rectangle 2 cm by 3 cm, with area 6 cm². Enlarge it with scale factor 3: it becomes 6 cm by 9 cm, with area 54 cm². The area went from 6 to 54, which is 9 times as much, and 9 = 3². Both the length and the width were multiplied by 3, so the area was multiplied by 3 twice. The same is true for any shape, curved or straight, and for the surface area of a solid: every area grows by k². So a photo printed twice as long and twice as wide needs 2² = 4 times as much paper, not 2 times. With k = 1/2, an area becomes 1/4 of what it was.",
+              "board": [
+                "lengths × k   →   areas × k²",
+                "2 cm by 3 cm: area 6 cm²",
+                "× 3:   6 cm by 9 cm: area 54 cm²",
+                "54 ÷ 6 = 9 = 3²",
+                "surface areas of solids also × k²"
+              ],
+              "check": {
+                "question": "Two similar triangles have scale factor 4. The small one has area 3 cm². What is the area of the large one?",
+                "options": [
+                  "48 cm²",
+                  "12 cm²",
+                  "192 cm²",
+                  "24 cm²"
+                ],
+                "answer": 0,
+                "explain": "Areas are multiplied by k² = 4² = 16, so the large area is 3 × 16 = 48 cm². Multiplying by 4 only (12 cm²) is the most common mistake."
+              }
+            },
+            {
+              "heading": "Volumes grow by k³",
+              "text": "A volume has three lengths multiplied together, length × width × height, so if every length is multiplied by k, the volume is multiplied by k × k × k = k³. Take a cuboid 1 cm by 2 cm by 3 cm, with volume 6 cm³. Enlarge it with scale factor 2: it becomes 2 cm by 4 cm by 6 cm, with volume 48 cm³. That is 8 times as much, and 8 = 2³. This works for any solid: a cone, a sphere or a bottle. Because mass depends on volume, two similar solid objects made of the same material have masses in the ratio k³ too. A model statue 3 times as tall as another, in the same metal, has 3³ = 27 times the mass. So lengths go × k, areas go × k² and volumes and masses go × k³.",
+              "board": [
+                "lengths × k   →   volumes × k³",
+                "1 by 2 by 3: volume 6 cm³",
+                "× 2:   2 by 4 by 6: volume 48 cm³,   48 ÷ 6 = 8 = 2³",
+                "same material: masses × k³ too",
+                "length × k,   area × k²,   volume × k³"
+              ],
+              "check": {
+                "question": "Two similar jugs have heights 10 cm and 15 cm. The small jug holds 400 ml. How much does the large jug hold?",
+                "options": [
+                  "1350 ml",
+                  "600 ml",
+                  "900 ml",
+                  "1200 ml"
+                ],
+                "answer": 0,
+                "explain": "k = 15 ÷ 10 = 1.5, and k³ = 1.5 × 1.5 × 1.5 = 3.375. So the large jug holds 400 × 3.375 = 1350 ml. The value 600 ml uses k and 900 ml uses k²."
+              }
+            },
+            {
+              "heading": "Working backwards from areas or volumes",
+              "text": "Sometimes you know the areas or the volumes and need the lengths. Then go backwards. Area factor = k², so k = the square root of the area factor. Volume factor = k³, so k = the cube root of the volume factor. Example: two similar bottles have surface areas of 180 cm² and 405 cm². The area factor is 405 ÷ 180 = 2.25, so k = √2.25 = 1.5. Now the volume factor is k³ = 1.5³ = 3.375. If the small bottle holds 200 ml, the large one holds 200 × 3.375 = 675 ml. Always find k first, then build up to the factor you need. Never use the area factor for a volume, or the volume factor for a length. Check each step: 1.5 × 1.5 = 2.25 and 2.25 × 1.5 = 3.375.",
+              "board": [
+                "area factor = k²   →   k = √(area factor)",
+                "volume factor = k³   →   k = ∛(volume factor)",
+                "areas 180 and 405:   405 ÷ 180 = 2.25,   k = √2.25 = 1.5",
+                "volume factor = 1.5³ = 3.375",
+                "200 ml × 3.375 = 675 ml",
+                "always go through k"
+              ],
+              "check": {
+                "question": "Two similar shapes have areas 25 cm² and 100 cm². What is the scale factor of the lengths?",
+                "options": [
+                  "2",
+                  "4",
+                  "√2",
+                  "8"
+                ],
+                "answer": 0,
+                "explain": "The area factor is 100 ÷ 25 = 4. Areas grow by k², so k² = 4 and k = √4 = 2. The value 4 is the area factor, not the length factor."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "In triangle ABC, D is on AB and E is on AC, with DE parallel to BC. AD = 6 cm, DB = 3 cm and DE = 8 cm. Find BC.",
+              "steps": [
+                "Triangles ADE and ABC are similar (AA): angle A is common, and angle ADE = angle ABC (corresponding angles, DE parallel to BC).",
+                "Use whole sides: AB = AD + DB = 6 + 3 = 9 cm.",
+                "k = AB ÷ AD = 9 ÷ 6 = 1.5.",
+                "BC = DE × k = 8 × 1.5 = 12 cm.",
+                "Check: BC is longer than DE, as it should be, because ABC is the larger triangle."
+              ],
+              "answer": "BC = 12 cm"
+            },
+            {
+              "problem": "Two similar triangles have areas 20 cm² and 45 cm². The shortest side of the smaller triangle is 4 cm. Find the shortest side of the larger triangle.",
+              "steps": [
+                "Area factor = 45 ÷ 20 = 2.25.",
+                "k² = 2.25, so k = √2.25 = 1.5.",
+                "Shortest side of the larger triangle = 4 × 1.5 = 6 cm.",
+                "Check forwards: k² = 1.5² = 2.25, and 20 × 2.25 = 45 ✓."
+              ],
+              "answer": "6 cm"
+            },
+            {
+              "problem": "Two similar cones have heights 8 cm and 12 cm. The small cone has a volume of 64 cm³ and a curved surface area of 40 cm². Find the volume and the curved surface area of the large cone.",
+              "steps": [
+                "k = 12 ÷ 8 = 1.5.",
+                "Area factor k² = 1.5² = 2.25, so the large curved surface area = 40 × 2.25 = 90 cm².",
+                "Volume factor k³ = 1.5³ = 3.375, so the large volume = 64 × 3.375 = 216 cm³.",
+                "Check: 64 × 3 = 192 and 64 × 0.375 = 24, so 64 × 3.375 = 192 + 24 = 216 ✓."
+              ],
+              "answer": "Volume 216 cm³; curved surface area 90 cm²"
+            }
+          ],
+          "together": [
+            {
+              "question": "Two similar rectangles have scale factor 4. The small one has area 5 cm². What is the area of the large one?",
+              "options": [
+                "80 cm²",
+                "20 cm²",
+                "320 cm²",
+                "40 cm²"
+              ],
+              "answer": 0,
+              "explain": "Areas grow by k² = 4² = 16, so the large area is 5 × 16 = 80 cm². The value 20 cm² uses k instead of k², and 320 cm² uses k³."
+            },
+            {
+              "question": "Two similar solid statues are made of the same metal. Their heights are 10 cm and 30 cm, and the small one has a mass of 200 g. What is the mass of the large one?",
+              "options": [
+                "5.4 kg",
+                "1.8 kg",
+                "600 g",
+                "2.4 kg"
+              ],
+              "answer": 0,
+              "explain": "k = 30 ÷ 10 = 3, and mass grows like volume, by k³ = 27. So the mass is 200 × 27 = 5400 g = 5.4 kg. The value 600 g uses k and 1.8 kg uses k²."
+            }
+          ],
+          "practice": [
+            {
+              "question": "Which pair of shapes is always similar?",
+              "options": [
+                "Two squares",
+                "Two rectangles",
+                "Two isosceles triangles",
+                "Two rhombuses"
+              ],
+              "answer": 0,
+              "explain": "Every square has four right angles and four equal sides, so any square is an enlargement of any other. Two rectangles, isosceles triangles or rhombuses can have different proportions or angles."
+            },
+            {
+              "question": "A triangle with sides 3 cm, 4 cm and 5 cm is enlarged with scale factor 2. What are the new sides?",
+              "options": [
+                "6 cm, 8 cm and 10 cm",
+                "5 cm, 6 cm and 7 cm",
+                "9 cm, 16 cm and 25 cm",
+                "6 cm, 4 cm and 5 cm"
+              ],
+              "answer": 0,
+              "explain": "Every length is multiplied by 2: 3 × 2 = 6, 4 × 2 = 8 and 5 × 2 = 10. Adding 2 or squaring the lengths does not give a similar triangle."
+            },
+            {
+              "question": "A side of 6 cm matches a side of 15 cm on a similar shape. What is the scale factor from the small shape to the large one?",
+              "options": [
+                "2.5",
+                "9",
+                "0.4",
+                "90"
+              ],
+              "answer": 0,
+              "explain": "k = new length ÷ old length = 15 ÷ 6 = 2.5. The value 0.4 is the scale factor the other way, from large to small (6 ÷ 15)."
+            },
+            {
+              "question": "DE is parallel to BC in triangle ABC, with D on AB and E on AC. AD = 3 cm, AB = 12 cm and DE = 2 cm. What is BC?",
+              "options": [
+                "8 cm",
+                "6 cm",
+                "11 cm",
+                "4 cm"
+              ],
+              "answer": 0,
+              "explain": "Triangles ADE and ABC are similar, with k = 12 ÷ 3 = 4. So BC = 2 × 4 = 8 cm."
+            },
+            {
+              "question": "Two similar shapes have a length scale factor of 3. What is the area scale factor?",
+              "options": [
+                "9",
+                "3",
+                "6",
+                "27"
+              ],
+              "answer": 0,
+              "explain": "Areas grow by k² = 3² = 9. The value 27 is k³, the factor for volumes."
+            },
+            {
+              "question": "A small cube has a volume of 5 cm³. A similar cube has sides twice as long. What is its volume?",
+              "options": [
+                "40 cm³",
+                "10 cm³",
+                "20 cm³",
+                "25 cm³"
+              ],
+              "answer": 0,
+              "explain": "Volumes grow by k³ = 2³ = 8, so the volume is 5 × 8 = 40 cm³. Doubling (10) or using k² (20) is not right for a volume."
+            },
+            {
+              "question": "Two similar shapes have areas in the ratio 4 : 49. What is the ratio of their lengths?",
+              "options": [
+                "2 : 7",
+                "4 : 49",
+                "16 : 2401",
+                "1 : 12"
+              ],
+              "answer": 0,
+              "explain": "The length factor is the square root of the area factor: √4 = 2 and √49 = 7, so the lengths are in the ratio 2 : 7."
+            },
+            {
+              "question": "Two similar boxes have volumes of 54 cm³ and 250 cm³. The small box is 9 cm tall. How tall is the large box?",
+              "options": [
+                "15 cm",
+                "41.7 cm",
+                "13.5 cm",
+                "25 cm"
+              ],
+              "answer": 0,
+              "explain": "Volume factor = 250 ÷ 54 = 125/27, so k = ∛(125/27) = 5/3. The height is 9 × 5/3 = 15 cm. Check: (5/3)³ = 125/27, and 54 × 125/27 = 250 ✓. The value 41.7 cm uses the volume factor as if it were k."
+            },
+            {
+              "question": "Two similar models have lengths in the ratio 1 : 2. The small model needs 30 ml of paint to cover it. How much paint does the large model need?",
+              "options": [
+                "120 ml",
+                "60 ml",
+                "240 ml",
+                "90 ml"
+              ],
+              "answer": 0,
+              "explain": "Paint covers a surface, so it grows like an area, by k² = 2² = 4. The large model needs 30 × 4 = 120 ml. The value 240 ml would be for a volume, k³ = 8."
+            }
+          ],
+          "remember": [
+            "Similar: equal angles, and every length multiplied by the same scale factor k.",
+            "Triangles are similar by AA, by three sides in the same ratio, or by SAS in the same ratio.",
+            "Match whole sides, not pieces of sides.",
+            "Lengths × k, areas × k², volumes (and masses of the same material) × k³.",
+            "To go backwards, find k first: a square root from areas, a cube root from volumes."
+          ],
+          "activity": {
+            "title": "Count the squares and the cubes",
+            "materials": [
+              "squared paper, a ruler and a pencil",
+              "27 small building blocks or dice of the same size",
+              "a table drawn on paper: k | length | area | volume"
+            ],
+            "steps": [
+              "On squared paper, draw a rectangle 2 squares by 1 square. Count its area in squares.",
+              "Draw it again with scale factor 2 (4 by 2) and with scale factor 3 (6 by 3). Count the squares each time and write the areas in the table.",
+              "Build a cube from 1 block, then a cube with sides 2 blocks long, then a cube with sides 3 blocks long. Count the blocks each time.",
+              "Fill in the table: k = 1, 2, 3; areas 2, 8, 18; volumes 1, 8, 27. Divide each area and volume by the first one.",
+              "Write down the pattern you see, and say it aloud: areas × k², volumes × k³."
+            ],
+            "safety": "Keep the small blocks or dice away from young children, who could put them in their mouths, and put them away after the lesson."
+          },
+          "tutor": {
+            "prepare": "Squared paper, a ruler, a pencil and 27 small blocks or dice. Read the five pages (10 minutes). Practise the board example with the cuboid so you can do it without notes.",
+            "steps": [
+              "Ask the warm-up question. Then ask: is a 4 by 3 rectangle similar to a 6 by 5 rectangle? (No: 4 ÷ 3 is not equal to 6 ÷ 5.)",
+              "Read page 1. Ask the child to name the three tests for similar triangles and compare them with the congruence tests from lesson 1.",
+              "Read page 2. Draw triangle ADE and triangle ABC separately, side by side, and label the matching sides.",
+              "Read page 3. Draw the 2 by 3 rectangle and its enlargement on squared paper and count the squares together.",
+              "Read page 4. Build a 2-block cube from 8 blocks and ask: how many blocks for a 3-block cube?",
+              "Read page 5. Ask the child to explain why we always find k first.",
+              "Work through the examples and the together questions, then do the activity, then let the child do the practice alone."
+            ],
+            "mistakes": [
+              "Using a piece of a side (DB) instead of the whole side (AB).",
+              "Using k for an area or a volume instead of k² or k³.",
+              "Using the area factor as if it were k, without taking the square root.",
+              "Dividing the wrong way, so that k comes out less than 1 for an enlargement.",
+              "Thinking that any two rectangles, or any two isosceles triangles, are similar."
+            ],
+            "ifStuck": "Go back to the squared paper. Draw a 1 by 1 square, then a 2 by 2 and a 3 by 3, and count the small squares inside each: 1, 4, 9. Ask: what do you notice about these numbers and the lengths 1, 2, 3?",
+            "stretch": "A small model car is a 1 : 20 copy of a real car. The real car's roof has an area of about 2 m². What is the area of the model's roof in cm²? (k = 1/20, area factor 1/400; 2 m² = 20 000 cm², and 20 000 ÷ 400 = 50 cm².)"
+          }
+        },
+        {
+          "id": "ma-1517-c12-l3",
+          "title": "Angles in circles",
+          "minutes": 45,
+          "goal": "By the end you can name the parts of a circle, use the theorems for the angle at the centre, the angle in a semicircle and angles in the same segment, and give the name of the theorem as the reason for each step.",
+          "hook": "Draw any circle and mark two points on it, A and B. Now choose any point on the far side of the circle and measure the angle between the lines to A and to B. Choose another point on the same side and measure again: the angle is the same. It is the same for every point on that side of the circle, and that is not luck. The Elements of Euclid, written in Greek about 300 BCE, already set out proofs of facts like this, and today you prove them too, using nothing more than isosceles triangles.",
+          "warmUp": {
+            "question": "In triangle ABC, angle A = 70° and angle B = 50°. What is the exterior angle at C (the angle between BC and AC extended beyond C)?",
+            "options": [
+              "120°",
+              "60°",
+              "110°",
+              "130°"
+            ],
+            "answer": 0,
+            "explain": "The exterior angle of a triangle equals the two interior opposite angles added together: 70° + 50° = 120°. The interior angle at C is 60°, and 60° + 120° = 180° on the straight line."
+          },
+          "pages": [
+            {
+              "heading": "The parts of a circle",
+              "text": "Call the centre of the circle O. A radius joins O to the circle, and every radius of one circle has the same length. A chord is a straight line joining two points on the circle; a diameter is a chord through O. An arc is part of the curved edge. A chord cuts the circle into two segments: the smaller one is the minor segment, and the larger one is the major segment. Now take an arc AB. The angle AOB, at the centre, is the angle the arc subtends at the centre. If P is a point on the rest of the circle, the angle APB is the angle the arc subtends at the circumference. We also say both angles stand on the arc AB. One fact makes almost every proof in this lesson work: any triangle with two radii as sides, such as triangle OAP, is isosceles, so its two base angles are equal.",
+              "board": [
+                "radius: O to the circle (all radii equal)",
+                "chord: joins two points on the circle; diameter: a chord through O",
+                "arc: part of the edge;   segment: cut off by a chord (minor and major)",
+                "angle AOB: at the centre;   angle APB: at the circumference (P on the circle)",
+                "both stand on (are subtended by) the arc AB",
+                "two radii in a triangle → isosceles → equal base angles"
+              ],
+              "check": {
+                "question": "O is the centre and OA and OB are radii. Angle AOB = 80°. What is angle OAB?",
+                "options": [
+                  "50°",
+                  "80°",
+                  "40°",
+                  "100°"
+                ],
+                "answer": 0,
+                "explain": "OA = OB (radii), so triangle OAB is isosceles and angles OAB and OBA are equal. They share 180° - 80° = 100°, so each is 50°."
+              }
+            },
+            {
+              "heading": "The angle at the centre is twice the angle at the circumference",
+              "text": "Theorem: the angle an arc subtends at the centre is twice the angle it subtends at any point on the rest of the circle. Proof: let A, B and P be on the circle, with O inside angle APB. Join P to O and carry the line on to a point Q beyond O. OA = OP (radii), so triangle OAP is isosceles: call each base angle x. The exterior angle AOQ of this triangle equals x + x = 2x (exterior angle of a triangle). In the same way OB = OP (radii), the base angles of triangle OBP are each y, and angle BOQ = 2y. So angle AOB = 2x + 2y = 2(x + y), and angle APB = x + y. That proves angle AOB = 2 × angle APB. (When O is outside angle APB, the same idea works with a subtraction.) Example: if angle APB = 35°, then angle AOB = 70°.",
+              "board": [
+                "angle at centre = 2 × angle at circumference (same arc)",
+                "OA = OP (radii) → base angles x, x;   angle AOQ = 2x (exterior angle)",
+                "OB = OP (radii) → base angles y, y;   angle BOQ = 2y",
+                "angle AOB = 2x + 2y = 2(x + y) = 2 × angle APB",
+                "angle APB = 35°   →   angle AOB = 70°"
+              ],
+              "check": {
+                "question": "Arc AB subtends an angle of 130° at the centre O. What angle does it subtend at a point P on the major arc?",
+                "options": [
+                  "65°",
+                  "130°",
+                  "260°",
+                  "50°"
+                ],
+                "answer": 0,
+                "explain": "The angle at the circumference is half the angle at the centre: 130° ÷ 2 = 65°. Doubling (260°) goes the wrong way."
+              }
+            },
+            {
+              "heading": "The angle in a semicircle is 90°",
+              "text": "If AB is a diameter, the angle at the centre AOB is a straight line, 180°. By the theorem on page 2, the angle at any point C on the circle is half of 180°, which is 90°. So: the angle in a semicircle is a right angle. This fact is often called Thales' theorem, after a Greek thinker of about 600 BCE, though we do not know exactly who first proved it. Whenever a triangle has a diameter as one side and its third corner on the circle, look for the right angle at that corner. Example: AB is a diameter, C is on the circle and angle CAB = 28°. Angle ACB = 90° (angle in a semicircle), so angle ABC = 180° - 90° - 28° = 62° (angles in a triangle). Then Pythagoras' theorem and trigonometry from chapter 10 can be used too.",
+              "board": [
+                "AB a diameter:   angle AOB = 180°",
+                "angle ACB = 180° ÷ 2 = 90°    (angle in a semicircle)",
+                "angle CAB = 28°:   angle ABC = 180° - 90° - 28° = 62°",
+                "diameter as a side + third corner on the circle → right angle there"
+              ],
+              "check": {
+                "question": "AB is a diameter and C is on the circle. Angle ABC = 55°. What is angle CAB?",
+                "options": [
+                  "35°",
+                  "55°",
+                  "45°",
+                  "125°"
+                ],
+                "answer": 0,
+                "explain": "Angle ACB = 90° (angle in a semicircle). The angles of triangle ABC add to 180°, so angle CAB = 180° - 90° - 55° = 35°."
+              }
+            },
+            {
+              "heading": "Angles in the same segment are equal",
+              "text": "Take a chord AB, and two points P and Q on the circle on the same side of AB (in the same segment). Both angles APB and AQB stand on the same arc AB, so both are half of the same angle at the centre. So they are equal: angles in the same segment are equal. This works for any number of points: every point on the major arc sees AB at the same angle. In a sketch you often see this as a 'bow tie': four points A, B, P and Q on a circle, with the chords AQ and BP crossing. The angles at P and Q, at the two outer corners, are equal. Be careful: P and Q must be on the same side of the chord. If P is on one side and Q on the other, the angles are not equal; they add to 180°, as lesson 4 shows. Example: angle APB = 40°, and Q is on the same arc as P, so angle AQB = 40° (angles in the same segment).",
+              "board": [
+                "P and Q on the same side of chord AB:",
+                "angle APB = angle AQB    (angles in the same segment)",
+                "both are half of angle AOB",
+                "bow tie: chords AQ and BP cross; the angles at P and Q are equal",
+                "opposite sides of the chord: NOT equal (they add to 180°, lesson 4)"
+              ],
+              "check": {
+                "question": "A, B, P and Q are on a circle, with P and Q on the same side of the chord AB. Angle AQB = 52°. What is angle APB?",
+                "options": [
+                  "52°",
+                  "104°",
+                  "26°",
+                  "128°"
+                ],
+                "answer": 0,
+                "explain": "P and Q are in the same segment and both angles stand on the arc AB, so angle APB = angle AQB = 52°. The value 104° is the angle at the centre."
+              }
+            },
+            {
+              "heading": "Find the arc, then give the reason",
+              "text": "Most mistakes come from looking at the wrong arc. Before you use a theorem, trace with your finger the two lines that make the angle, and follow them to the circle: the arc between those two ends is the arc the angle stands on. Then look for another angle that stands on the same arc. Write a reason on every line, using the theorem's name. Example: O is the centre, A, B and C are on the circle, C is on the major arc, and angle OAB = 25°. Find angle ACB. Angle OBA = 25° (triangle OAB is isosceles, OA = OB, radii). Angle AOB = 180° - 25° - 25° = 130° (angles in a triangle). Angle ACB = 130° ÷ 2 = 65° (angle at the centre is twice the angle at the circumference). A trap: if C were on the minor arc instead, angle ACB would stand on the major arc, whose angle at the centre is the reflex angle 360° - 130° = 230°, so angle ACB would be 115°.",
+              "board": [
+                "trace the two lines of the angle to the circle: that is its arc",
+                "OA = OB (radii):   angle OBA = angle OAB = 25°",
+                "angle AOB = 180° - 25° - 25° = 130°    (angles in a triangle)",
+                "angle ACB = 130° ÷ 2 = 65°    (angle at centre = 2 × angle at circumference)",
+                "C on the minor arc: reflex angle AOB = 230°, so angle ACB = 115°"
+              ],
+              "check": {
+                "question": "In the example, why is angle OBA equal to angle OAB?",
+                "options": [
+                  "OA and OB are radii, so triangle OAB is isosceles",
+                  "They are angles in the same segment of the circle",
+                  "They are alternate angles on two parallel lines",
+                  "They both stand on the same arc of the circle"
+                ],
+                "answer": 0,
+                "explain": "OA and OB are both radii, so they are equal and triangle OAB is isosceles. The base angles of an isosceles triangle are equal. The angles at A and B are not at the circumference standing on one arc, so the same-segment theorem does not apply here."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "O is the centre of a circle, and A and B are on the circle with angle AOB = 110°. P is on the major arc and Q is on the minor arc. Find angles APB and AQB.",
+              "steps": [
+                "Angle APB stands on the minor arc AB, whose angle at the centre is 110°.",
+                "Angle APB = 110° ÷ 2 = 55° (angle at the centre is twice the angle at the circumference).",
+                "Angle AQB stands on the major arc AB. Its angle at the centre is the reflex angle 360° - 110° = 250° (angles at a point).",
+                "Angle AQB = 250° ÷ 2 = 125° (angle at the centre is twice the angle at the circumference).",
+                "Check: 55° + 125° = 180°. Lesson 4 shows why: APBQ is a cyclic quadrilateral."
+              ],
+              "answer": "Angle APB = 55° and angle AQB = 125°"
+            },
+            {
+              "problem": "AB is a diameter of a circle and C is on the circle. AC = 6 cm and BC = 8 cm. Find the radius of the circle.",
+              "steps": [
+                "Angle ACB = 90° (angle in a semicircle).",
+                "So AB is the hypotenuse of a right-angled triangle: AB² = 6² + 8² = 36 + 64 = 100 (Pythagoras' theorem).",
+                "AB = √100 = 10 cm.",
+                "AB is a diameter, so the radius is 10 ÷ 2 = 5 cm."
+              ],
+              "answer": "The radius is 5 cm"
+            },
+            {
+              "problem": "A, B, C and D lie on a circle in that order. The chords AC and BD cross at X. Angle BAC = 32° and angle ABD = 47°. Find angles BDC, ACD and AXB.",
+              "steps": [
+                "Angles BAC and BDC both stand on the arc BC, from the same side, so angle BDC = 32° (angles in the same segment).",
+                "Angles ABD and ACD both stand on the arc AD, so angle ACD = 47° (angles in the same segment).",
+                "In triangle ABX, angle XAB = 32° and angle XBA = 47°, so angle AXB = 180° - 32° - 47° = 101° (angles in a triangle).",
+                "Check in triangle DCX: angle XDC = 32° and angle XCD = 47°, so angle DXC = 101°, which is vertically opposite angle AXB, as it must be."
+              ],
+              "answer": "Angle BDC = 32°, angle ACD = 47°, angle AXB = 101°"
+            }
+          ],
+          "together": [
+            {
+              "question": "An arc subtends 48° at a point on the circumference. What angle does it subtend at the centre?",
+              "options": [
+                "96°",
+                "24°",
+                "48°",
+                "132°"
+              ],
+              "answer": 0,
+              "explain": "The angle at the centre is twice the angle at the circumference: 2 × 48° = 96°. Halving (24°) goes the wrong way."
+            },
+            {
+              "question": "AB is a diameter, C is on the circle, and angle CAB = 35°. What is angle ABC, and what is the reason for the right angle?",
+              "options": [
+                "55°, because angle ACB = 90° (angle in a semicircle)",
+                "35°, because the angles are in the same segment",
+                "55°, because the angle at the centre is 90°",
+                "70°, because the angle at the centre is doubled"
+              ],
+              "answer": 0,
+              "explain": "AB is a diameter, so angle ACB = 90° (angle in a semicircle). Then angle ABC = 180° - 90° - 35° = 55° (angles in a triangle). The angle at the centre on a diameter is 180°, not 90°."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What is a chord?",
+              "options": [
+                "A straight line joining two points on a circle",
+                "A line from the centre to the circle",
+                "A part of the curved edge of a circle",
+                "A line that touches the circle at one point"
+              ],
+              "answer": 0,
+              "explain": "A chord joins two points on the circle. A line from the centre to the circle is a radius, part of the edge is an arc, and a line touching at one point is a tangent."
+            },
+            {
+              "question": "The angle at the centre is 140°. What is the angle at the circumference standing on the same arc, on the far side of the circle?",
+              "options": [
+                "70°",
+                "280°",
+                "140°",
+                "40°"
+              ],
+              "answer": 0,
+              "explain": "The angle at the circumference is half the angle at the centre on the same arc: 140° ÷ 2 = 70°."
+            },
+            {
+              "question": "An angle at the circumference is 52°. What is the angle at the centre standing on the same arc?",
+              "options": [
+                "104°",
+                "26°",
+                "128°",
+                "52°"
+              ],
+              "answer": 0,
+              "explain": "The angle at the centre is twice the angle at the circumference: 2 × 52° = 104°."
+            },
+            {
+              "question": "AB is a diameter of a circle and C is any other point on the circle. What is angle ACB?",
+              "options": [
+                "90°",
+                "180°",
+                "60°",
+                "It depends on where C is"
+              ],
+              "answer": 0,
+              "explain": "The angle in a semicircle is always 90°, wherever C is on the circle. The angle at the centre on a diameter is 180°, and half of that is 90°."
+            },
+            {
+              "question": "AB is a diameter, C is on the circle and angle CBA = 41°. What is angle CAB?",
+              "options": [
+                "49°",
+                "41°",
+                "59°",
+                "139°"
+              ],
+              "answer": 0,
+              "explain": "Angle ACB = 90° (angle in a semicircle), so angle CAB = 180° - 90° - 41° = 49° (angles in a triangle)."
+            },
+            {
+              "question": "P and Q are on the same side of the chord AB, and angle APB = 37°. What is angle AQB?",
+              "options": [
+                "37°",
+                "74°",
+                "143°",
+                "53°"
+              ],
+              "answer": 0,
+              "explain": "Angles in the same segment are equal, so angle AQB = 37°. The value 143° would be for a point on the other side of the chord."
+            },
+            {
+              "question": "O is the centre, and the chord AB has angle AOB = 100°. What is angle OAB?",
+              "options": [
+                "40°",
+                "50°",
+                "80°",
+                "100°"
+              ],
+              "answer": 0,
+              "explain": "OA = OB (radii), so triangle OAB is isosceles. Its base angles share 180° - 100° = 80°, so angle OAB = 40°."
+            },
+            {
+              "question": "O is the centre, A, B and C are on the circle with C on the major arc, and angle OAB = 30°. What is angle ACB?",
+              "options": [
+                "60°",
+                "120°",
+                "30°",
+                "75°"
+              ],
+              "answer": 0,
+              "explain": "Angle OBA = 30° (isosceles triangle, OA = OB, radii), so angle AOB = 180° - 30° - 30° = 120°. Then angle ACB = 120° ÷ 2 = 60° (angle at the centre is twice the angle at the circumference)."
+            },
+            {
+              "question": "O is the centre and angle AOB = 120°. Q is on the MINOR arc AB. What is angle AQB?",
+              "options": [
+                "120°",
+                "60°",
+                "240°",
+                "100°"
+              ],
+              "answer": 0,
+              "explain": "Angle AQB stands on the major arc, whose angle at the centre is the reflex angle 360° - 120° = 240°. Half of 240° is 120°. The value 60° is the angle for a point on the major arc."
+            }
+          ],
+          "remember": [
+            "Two radii make an isosceles triangle: look for it first.",
+            "The angle at the centre is twice the angle at the circumference standing on the same arc.",
+            "The angle in a semicircle is 90°.",
+            "Angles in the same segment (same side of the chord, same arc) are equal.",
+            "Trace the lines of each angle to the circle to find the arc it stands on.",
+            "Every line of working needs the name of the theorem as its reason."
+          ],
+          "activity": {
+            "title": "Plate circles: find the rule, then the centre",
+            "materials": [
+              "a dinner plate or a large round lid",
+              "plain paper, a pencil and a ruler",
+              "a protractor",
+              "a sheet of paper with square corners (any printer paper)"
+            ],
+            "steps": [
+              "Draw round the plate to make a circle. Mark two points A and B on it, about a third of the way round from each other.",
+              "Mark three points P, Q and R on the larger part of the circle. Join each to A and to B, and measure angles APB, AQB and ARB. What do you notice?",
+              "To find the centre, lay the square corner of a sheet of paper on the circle so that the corner touches the circle. Mark where its two edges cross the circle, and join those two marks: that line is a diameter. (This uses the converse of the angle in a semicircle theorem, which lesson 5 explains.)",
+              "Do it again with the corner in another place. The two diameters cross at the centre O.",
+              "Join O to A and to B and measure angle AOB. Compare it with your angles at P, Q and R."
+            ],
+            "safety": "Use a plastic plate or a lid if you have one. If the plate is china or glass, keep it flat on the table while you draw round it, and the adult puts it away after. No compasses are needed."
+          },
+          "tutor": {
+            "prepare": "A plate, plain paper, a pencil, a ruler, a protractor and a sheet of printer paper. Read the five pages (10 minutes) and try the page 2 proof yourself once.",
+            "steps": [
+              "Ask the warm-up question. Remind the child of the exterior angle fact: it is the key to the page 2 proof.",
+              "Read page 1. Draw a circle and ask the child to point to a radius, a chord, an arc and a segment.",
+              "Do the first two steps of the activity now, so the child sees the same-segment rule in their own measurements before the proof.",
+              "Read page 2. Write the proof line by line; ask the child to give each reason before you write it.",
+              "Read page 3. Ask: why is the angle in a semicircle a special case of page 2?",
+              "Read page 4. Draw a bow tie and mark the two equal angles.",
+              "Read page 5. Ask the child to trace each angle's lines to the circle before using any theorem.",
+              "Work through the examples and the together questions, finish the activity, then let the child do the practice alone."
+            ],
+            "mistakes": [
+              "Halving when they should double, or doubling when they should halve, between the centre and the circumference.",
+              "Using two angles that stand on different arcs as if they were in the same segment.",
+              "Using the same-segment rule for points on opposite sides of a chord.",
+              "Forgetting the reflex angle at the centre when the point is on the minor arc.",
+              "Giving 'they look equal' as a reason instead of the theorem's name."
+            ],
+            "ifStuck": "Colour the arc AB on the drawing. Then colour every angle whose two lines end exactly at A and B. Every coloured angle at the circumference on the same side is equal, and the one at the centre is twice as big.",
+            "stretch": "Prove that the angle in a semicircle is 90° without page 2: join the centre O to C, mark the two isosceles triangles OAC and OBC with base angles x and y, and use the angles of triangle ABC to show x + y = 90°."
+          }
+        },
+        {
+          "id": "ma-1517-c12-l4",
+          "title": "Tangents and cyclic quadrilaterals",
+          "minutes": 45,
+          "goal": "By the end you can use the facts that opposite angles of a cyclic quadrilateral add to 180°, that a tangent meets the radius at 90°, that two tangents from a point are equal, and the alternate segment theorem, with the reason on every line.",
+          "hook": "A wheel on a straight road touches the road at one point only, and the spoke to that point stands straight up from the road. A belt round two wheels leaves each wheel along a straight line that just touches it. These are tangents, and they meet the circle in very exact ways. Today you learn four more circle theorems, and you see that each one can be proved from the facts of lesson 3 and lesson 1.",
+          "warmUp": {
+            "question": "O is the centre of a circle and angle AOB = 140°. P is on the major arc. What is angle APB?",
+            "options": [
+              "70°",
+              "140°",
+              "110°",
+              "280°"
+            ],
+            "answer": 0,
+            "explain": "The angle at the circumference is half the angle at the centre standing on the same arc: 140° ÷ 2 = 70° (lesson 3)."
+          },
+          "pages": [
+            {
+              "heading": "Opposite angles of a cyclic quadrilateral add to 180°",
+              "text": "A cyclic quadrilateral has all four corners on one circle. Theorem: its opposite angles add to 180°. Proof: let ABCD be cyclic with centre O. Angle A stands on the arc BCD, and angle C stands on the arc BAD. The two arcs together make the whole circle, so their angles at the centre add to 360° (angles at a point). Each angle at the circumference is half its angle at the centre (angle at the centre is twice the angle at the circumference). So angle A + angle C = half of 360° = 180°. In the same way, angle B + angle D = 180°. Example: if angle A = 75°, then angle C = 105°. A result follows: the exterior angle of a cyclic quadrilateral equals the interior opposite angle. If angle B = 100°, then angle D = 80°, and the exterior angle at D (on the straight line, beside angle D) is 180° - 80° = 100°, the same as angle B.",
+              "board": [
+                "ABCD cyclic:   angle A + angle C = 180°,   angle B + angle D = 180°",
+                "proof: the centre angles of arcs BCD and BAD add to 360°; each angle at A and C is half",
+                "angle A = 75°   →   angle C = 105°",
+                "exterior angle = interior opposite angle",
+                "angle B = 100°   →   angle D = 80°   →   exterior angle at D = 100°"
+              ],
+              "check": {
+                "question": "ABCD is a cyclic quadrilateral with angle B = 118°. What is angle D?",
+                "options": [
+                  "62°",
+                  "118°",
+                  "242°",
+                  "72°"
+                ],
+                "answer": 0,
+                "explain": "B and D are opposite corners, so they add to 180°: angle D = 180° - 118° = 62° (opposite angles of a cyclic quadrilateral)."
+              }
+            },
+            {
+              "heading": "A tangent meets the radius at 90°",
+              "text": "A tangent is a straight line that touches the circle at exactly one point, called the point of contact, and does not cut into the circle. Theorem: a tangent is perpendicular to the radius at the point of contact. Here is why. Let the tangent touch the circle at T. Every other point on the tangent line is outside the circle, so it is further from O than T is. So OT is the shortest line from O to the tangent, and the shortest line from a point to a straight line always meets it at a right angle. So angle OTP = 90° for any point P on the tangent. This gives right-angled triangles, so Pythagoras' theorem and trigonometry from chapter 10 can be used. Example: the radius is OT = 5 cm, and P is on the tangent with PT = 12 cm. Then OP² = 5² + 12² = 25 + 144 = 169, so OP = 13 cm.",
+              "board": [
+                "tangent: touches the circle at ONE point (point of contact T)",
+                "angle between tangent and radius OT = 90°",
+                "why: OT is the shortest line from O to the tangent",
+                "OT = 5,   PT = 12:   OP² = 25 + 144 = 169,   OP = 13 cm"
+              ],
+              "check": {
+                "question": "A tangent touches a circle of radius 8 cm at T. P is on the tangent and OP = 17 cm. What is PT?",
+                "options": [
+                  "15 cm",
+                  "9 cm",
+                  "25 cm",
+                  "18.8 cm"
+                ],
+                "answer": 0,
+                "explain": "Angle OTP = 90° (tangent meets radius), so PT² = OP² - OT² = 289 - 64 = 225 and PT = 15 cm. The value 18.8 cm comes from adding the squares instead of subtracting."
+              }
+            },
+            {
+              "heading": "Two tangents from a point are equal",
+              "text": "From a point P outside a circle you can draw exactly two tangents, touching the circle at A and B. Theorem: the two tangents are the same length, PA = PB. The proof uses RHS from lesson 1. Join O to A, B and P, and use triangles OAP and OBP. Angle OAP = angle OBP = 90° (a tangent meets the radius at 90°). OP = OP (common side, the hypotenuse of each triangle). OA = OB (radii). So triangles OAP and OBP are congruent (RHS). Therefore PA = PB (matching sides), and also angle APO = angle BPO, so OP cuts angle APB in half. The shape OAPB, with two right angles, is often called a kite. Example: if angle APB = 50°, the angles of OAPB add to 360°, so angle AOB = 360° - 90° - 90° - 50° = 130°.",
+              "board": [
+                "tangents from P touch at A and B:   PA = PB",
+                "angle OAP = angle OBP = 90°   (tangent meets radius)",
+                "OP = OP (common hypotenuse),   OA = OB (radii)",
+                "congruent (RHS)   →   PA = PB,   and OP bisects angle APB",
+                "angle APB = 50°:   angle AOB = 360° - 90° - 90° - 50° = 130°"
+              ],
+              "check": {
+                "question": "In the proof that PA = PB, which condition shows the triangles are congruent?",
+                "options": [
+                  "RHS",
+                  "SSS",
+                  "ASA",
+                  "AAA"
+                ],
+                "answer": 0,
+                "explain": "Each triangle has a right angle at the point of contact, the same hypotenuse OP, and an equal side (the radii OA and OB). That is RHS."
+              }
+            },
+            {
+              "heading": "The alternate segment theorem",
+              "text": "Let a tangent touch the circle at A, and let AB be a chord. The chord makes an angle with the tangent. Theorem: the angle between a tangent and a chord equals the angle that the chord subtends in the alternate segment, the segment on the other side of the chord. So if T is on the tangent and C is a point on the circle on the other side of AB from T, then angle TAB = angle ACB. Proof: call angle TAB x. Draw the diameter AD. Angle DAT = 90° (tangent meets radius), so angle DAB = 90° - x. Angle ABD = 90° (angle in a semicircle), so in triangle ABD, angle ADB = 180° - 90° - (90° - x) = x. Angles ADB and ACB stand on the same arc AB from the same side, so angle ACB = angle ADB = x (angles in the same segment). Example: if the angle between the tangent and the chord is 64°, the angle in the alternate segment is 64°.",
+              "board": [
+                "tangent at A,   chord AB,   T on the tangent",
+                "C on the circle on the OTHER side of AB from T",
+                "angle TAB = angle ACB    (alternate segment theorem)",
+                "proof: diameter AD; angle DAB = 90° - x; angle ABD = 90°; so angle ADB = x",
+                "angle ACB = angle ADB = x    (same segment)"
+              ],
+              "check": {
+                "question": "A tangent at A makes an angle of 72° with the chord AB. C is on the circle in the alternate segment. What is angle ACB?",
+                "options": [
+                  "72°",
+                  "18°",
+                  "108°",
+                  "36°"
+                ],
+                "answer": 0,
+                "explain": "The angle between a tangent and a chord equals the angle in the alternate segment, so angle ACB = 72°. The value 18° is 90° - 72°, and 108° is 180° - 72°."
+              }
+            },
+            {
+              "heading": "Two routes to one answer",
+              "text": "Many circle problems can be solved in more than one way, and getting the same answer twice is a very good check. Tangents from P touch a circle at A and B, and angle APB = 50°. C is a point on the major arc. Find angle ACB. Route 1: PA = PB (tangents from a point are equal), so triangle PAB is isosceles, and angle PAB = (180° - 50°) ÷ 2 = 65° (base angles of an isosceles triangle). Angle PAB is between the tangent PA and the chord AB, so angle ACB = 65° (alternate segment theorem). Route 2: angle AOB = 360° - 90° - 90° - 50° = 130° (tangents meet radii at 90°; angles in a quadrilateral), so angle ACB = 130° ÷ 2 = 65° (angle at the centre is twice the angle at the circumference). Both routes give 65°. When you have time, try a second route to check.",
+              "board": [
+                "tangents from P,   angle APB = 50°,   C on the major arc",
+                "route 1: PA = PB → angle PAB = (180 - 50) ÷ 2 = 65°",
+                "          angle ACB = 65°    (alternate segment)",
+                "route 2: angle AOB = 360 - 90 - 90 - 50 = 130°",
+                "          angle ACB = 130 ÷ 2 = 65°    (centre = 2 × circumference)",
+                "same answer twice ✓"
+              ],
+              "check": {
+                "question": "Tangents from P touch a circle at A and B, and angle APB = 70°. What is angle PAB?",
+                "options": [
+                  "55°",
+                  "70°",
+                  "110°",
+                  "35°"
+                ],
+                "answer": 0,
+                "explain": "PA = PB (tangents from a point), so triangle PAB is isosceles and its base angles share 180° - 70° = 110°. So angle PAB = 55°."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "ABCD is a cyclic quadrilateral. Angle A = (2x + 10)° and angle C = (3x - 5)°. Find x and the size of each angle.",
+              "steps": [
+                "A and C are opposite angles, so (2x + 10) + (3x - 5) = 180 (opposite angles of a cyclic quadrilateral).",
+                "Collect terms: 5x + 5 = 180, so 5x = 175 and x = 35.",
+                "Angle A = 2 × 35 + 10 = 80°.",
+                "Angle C = 3 × 35 - 5 = 100°.",
+                "Check: 80° + 100° = 180° ✓."
+              ],
+              "answer": "x = 35, angle A = 80°, angle C = 100°"
+            },
+            {
+              "problem": "A tangent touches a circle with centre O at T. The radius is 7 cm, and P is on the tangent with OP = 25 cm. Find PT and angle TOP.",
+              "steps": [
+                "Angle OTP = 90° (a tangent meets the radius at 90°).",
+                "PT² = OP² - OT² = 625 - 49 = 576 (Pythagoras' theorem), so PT = √576 = 24 cm.",
+                "In the right-angled triangle, tan (angle TOP) = opposite ÷ adjacent = PT ÷ OT = 24 ÷ 7.",
+                "Angle TOP = tan⁻¹(24 ÷ 7) = 73.7397...° ≈ 73.7° (calculator in degrees).",
+                "Check: angle OPT = 90° - 73.7397...° = 16.2602...°, and tan 16.2602...° = 0.2916... = 7 ÷ 24 ✓."
+              ],
+              "answer": "PT = 24 cm and angle TOP ≈ 73.7° (1 d.p.)"
+            },
+            {
+              "problem": "A tangent touches a circle at A. S and T are points on the tangent, on opposite sides of A. B and C are on the circle, with B on the same side as T and C on the same side as S. Angle TAB = 70° and angle SAC = 45°. Find angles ACB, ABC and BAC.",
+              "steps": [
+                "Angle TAB is between the tangent and the chord AB, and C is in the alternate segment, so angle ACB = 70° (alternate segment theorem).",
+                "Angle SAC is between the tangent and the chord AC, and B is in the alternate segment, so angle ABC = 45° (alternate segment theorem).",
+                "S, A and T are on a straight line, so angle BAC = 180° - 70° - 45° = 65° (angles on a straight line).",
+                "Check: in triangle ABC, 65° + 70° + 45° = 180° ✓."
+              ],
+              "answer": "Angle ACB = 70°, angle ABC = 45°, angle BAC = 65°"
+            }
+          ],
+          "together": [
+            {
+              "question": "ABCD is a cyclic quadrilateral with angle B = 112°. What is angle D, and what is the reason?",
+              "options": [
+                "68°, because opposite angles of a cyclic quadrilateral add to 180°",
+                "112°, because opposite angles of a cyclic quadrilateral are equal",
+                "56°, because the angle at the circumference is half the angle at B",
+                "248°, because the angles at a point add to 360°"
+              ],
+              "answer": 0,
+              "explain": "B and D are opposite corners of a cyclic quadrilateral, so they add to 180°: angle D = 180° - 112° = 68°. Opposite angles are equal in a parallelogram, not in every cyclic quadrilateral."
+            },
+            {
+              "question": "Tangents from P touch a circle at A and B. PA = 9 cm and angle APB = 60°. How long is the chord AB?",
+              "options": [
+                "9 cm",
+                "4.5 cm",
+                "18 cm",
+                "12.7 cm"
+              ],
+              "answer": 0,
+              "explain": "PB = PA = 9 cm (tangents from a point are equal), so triangle PAB is isosceles with a 60° angle between the equal sides. Its base angles are each (180° - 60°) ÷ 2 = 60°, so it is equilateral and AB = 9 cm."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What do the opposite angles of a cyclic quadrilateral add up to?",
+              "options": [
+                "180°",
+                "360°",
+                "90°",
+                "They are equal, not a fixed total"
+              ],
+              "answer": 0,
+              "explain": "Opposite angles of a cyclic quadrilateral add to 180°. All four angles together add to 360°, as in any quadrilateral."
+            },
+            {
+              "question": "ABCD is cyclic and angle A = 84°. What is angle C?",
+              "options": [
+                "96°",
+                "84°",
+                "276°",
+                "42°"
+              ],
+              "answer": 0,
+              "explain": "A and C are opposite, so angle C = 180° - 84° = 96°."
+            },
+            {
+              "question": "What is the angle between a tangent and the radius at the point of contact?",
+              "options": [
+                "90°",
+                "180°",
+                "45°",
+                "It depends on the size of the circle"
+              ],
+              "answer": 0,
+              "explain": "A tangent always meets the radius at the point of contact at a right angle, 90°, for every circle."
+            },
+            {
+              "question": "A tangent touches a circle at T. The radius is 6 cm and P is on the tangent with PT = 8 cm. What is OP?",
+              "options": [
+                "10 cm",
+                "14 cm",
+                "5.3 cm",
+                "48 cm"
+              ],
+              "answer": 0,
+              "explain": "Angle OTP = 90°, so OP² = 6² + 8² = 36 + 64 = 100 and OP = 10 cm (Pythagoras' theorem). Adding the lengths (14 cm) is not right."
+            },
+            {
+              "question": "Two tangents from P touch a circle at A and B. PA = 11 cm. What is PB?",
+              "options": [
+                "11 cm",
+                "22 cm",
+                "5.5 cm",
+                "It cannot be found"
+              ],
+              "answer": 0,
+              "explain": "Tangents from the same point to a circle are equal, so PB = PA = 11 cm."
+            },
+            {
+              "question": "Two tangents from P touch a circle with centre O at A and B, and angle APB = 40°. What is angle AOB?",
+              "options": [
+                "140°",
+                "40°",
+                "80°",
+                "320°"
+              ],
+              "answer": 0,
+              "explain": "Angles OAP and OBP are each 90°, and the angles of the quadrilateral OAPB add to 360°, so angle AOB = 360° - 90° - 90° - 40° = 140°."
+            },
+            {
+              "question": "A tangent at A makes an angle of 58° with the chord AB. What is the angle subtended by AB at a point C in the alternate segment?",
+              "options": [
+                "58°",
+                "32°",
+                "116°",
+                "122°"
+              ],
+              "answer": 0,
+              "explain": "By the alternate segment theorem, the angle in the alternate segment equals the angle between the tangent and the chord: 58°."
+            },
+            {
+              "question": "ABCD is cyclic with angle ABC = 100°. The side CD is extended beyond D to a point E. What is the exterior angle ADE?",
+              "options": [
+                "100°",
+                "80°",
+                "260°",
+                "50°"
+              ],
+              "answer": 0,
+              "explain": "Angle ADC = 180° - 100° = 80° (opposite angles of a cyclic quadrilateral), so angle ADE = 180° - 80° = 100° (angles on a straight line). The exterior angle equals the interior opposite angle, B."
+            },
+            {
+              "question": "Tangents from P touch a circle at A and B, with angle APB = 50°. C is on the major arc. What is angle ACB?",
+              "options": [
+                "65°",
+                "50°",
+                "130°",
+                "25°"
+              ],
+              "answer": 0,
+              "explain": "PA = PB, so angle PAB = (180° - 50°) ÷ 2 = 65°. By the alternate segment theorem, angle ACB = angle PAB = 65°. The value 130° is angle AOB, the angle at the centre."
+            }
+          ],
+          "remember": [
+            "Opposite angles of a cyclic quadrilateral add to 180°; an exterior angle equals the interior opposite angle.",
+            "A tangent meets the radius at the point of contact at 90°.",
+            "Two tangents from one point are equal (proof by RHS).",
+            "The angle between a tangent and a chord equals the angle in the alternate segment.",
+            "Look for right angles, isosceles triangles and kites, then try a second route to check."
+          ],
+          "activity": {
+            "title": "Plate circles: tangents and four-corner shapes",
+            "materials": [
+              "a dinner plate or a large round lid",
+              "plain paper, a pencil and a ruler",
+              "a protractor",
+              "a sheet of printer paper with square corners"
+            ],
+            "steps": [
+              "Draw round the plate and find the centre O with the square corner of a sheet of paper, as in lesson 3.",
+              "Mark four points A, B, C and D round the circle and join them to make a cyclic quadrilateral. Measure all four angles and add the opposite pairs.",
+              "Mark a point T on the circle. Lay the ruler so that it just touches the circle at T and draw the tangent. Join O to T and measure the angle between the radius and the tangent.",
+              "Mark a point P outside the circle. Lay the ruler from P so that it just touches the circle on one side, then on the other side, and draw both tangents. Measure the two lengths from P to the points of contact.",
+              "Draw a chord from T and measure the angle between it and the tangent. Mark a point in the alternate segment, measure the angle there and compare."
+            ],
+            "safety": "Use a plastic plate or a lid if you have one. If the plate is china or glass, keep it flat on the table while you draw round it, and the adult puts it away after. No compasses are needed."
+          },
+          "tutor": {
+            "prepare": "A plate, plain paper, a pencil, a ruler, a protractor and a sheet of printer paper. Read the five pages (10 minutes) and work the alternate segment proof once yourself.",
+            "steps": [
+              "Ask the warm-up question to bring back the centre and circumference theorem from lesson 3.",
+              "Read page 1. Draw a cyclic quadrilateral, shade the two arcs that angles A and C stand on, and show they make the whole circle.",
+              "Read page 2. Lay a ruler on a plate drawing at one point and ask: what angle does it make with the radius?",
+              "Read page 3. Write the RHS proof together in two columns, statement and reason.",
+              "Read page 4. Ask the child to point to the alternate segment before using the theorem: it is on the other side of the chord from the angle.",
+              "Read page 5. Solve the problem by both routes and compare the answers.",
+              "Work through the examples and the together questions, do the activity, then let the child do the practice alone."
+            ],
+            "mistakes": [
+              "Saying opposite angles of a cyclic quadrilateral are equal: they add to 180°.",
+              "Forgetting the right angle between the tangent and the radius when finding a length.",
+              "Adding the squares instead of subtracting when the hypotenuse is OP.",
+              "Using the alternate segment theorem with a point on the wrong side of the chord.",
+              "Using the cyclic quadrilateral rule for a quadrilateral whose four corners are not all on the circle."
+            ],
+            "ifStuck": "Ask three questions in order: is there a tangent? (draw the radius to the point of contact and mark 90°); are there two radii or two tangents from one point? (mark the isosceles triangle); are there four points on the circle? (look for opposite angles adding to 180°).",
+            "stretch": "Prove that the exterior angle of a cyclic quadrilateral equals the interior opposite angle, writing a reason on every line. (Exterior angle at D = 180° - angle ADC (angles on a straight line), and angle ADC = 180° - angle ABC (cyclic quadrilateral), so the exterior angle = angle ABC.)"
+          }
+        },
+        {
+          "id": "ma-1517-c12-l5",
+          "title": "Writing proofs and converses",
+          "minutes": 45,
+          "goal": "By the end you can set out a proof with 'given', 'to prove' and a reason on every line, write the converse of a statement, show a false converse with a counter-example, and explain why a true converse still needs its own proof.",
+          "hook": "Measure the angle in a semicircle on ten drawings and you get 90° ten times, or perhaps 89° and 91°. That is good evidence, but it is not certain: the eleventh drawing might be different, and no drawing is perfect. A proof is different. It shows that a fact is true for every circle that could ever be drawn. Mathematicians all over the world, from ancient Greece, India and China to today, have built geometry this way. Today you learn to write proofs that another person can check line by line, and to turn a statement round to make its converse.",
+          "warmUp": {
+            "question": "In triangle OAC, OA = OC and angle OAC = 35°. What is angle AOC?",
+            "options": [
+              "110°",
+              "35°",
+              "145°",
+              "70°"
+            ],
+            "answer": 0,
+            "explain": "OA = OC, so the triangle is isosceles and angle OCA = 35° too. Then angle AOC = 180° - 35° - 35° = 110°."
+          },
+          "pages": [
+            {
+              "heading": "What a proof is",
+              "text": "A proof starts from facts you are given and facts already proved, and moves one small step at a time to the result. Each step is a statement with a reason. Set it out in four parts. Given: what the question tells you. To prove: the result you must reach. Proof: the steps, one on each line, each with its reason. Conclusion: the result, written out in words. Measuring is useful for finding a rule, as you did with the plate circles, but it cannot prove the rule: a measurement is only for one drawing, and drawings are never perfect. A proof is for every case at once, because it never uses the numbers of one drawing. When you use letters such as x and y for unknown angles, the proof works for every value they could take. Another reader must be able to check every line without asking you anything.",
+              "board": [
+                "Given:       what you are told",
+                "To prove:    the result",
+                "Proof:       statement          (reason)   one step per line",
+                "Conclusion:  the result in words",
+                "measuring finds a rule; only a proof shows it is ALWAYS true"
+              ],
+              "check": {
+                "question": "Meera measures the angle in a semicircle on five drawings and gets 90° each time. What has she shown?",
+                "options": [
+                  "Good evidence, but not a proof for every circle",
+                  "A complete proof for every circle",
+                  "That the rule is false for large circles",
+                  "Nothing at all, because measuring is useless"
+                ],
+                "answer": 0,
+                "explain": "Five measurements are good evidence and help find the rule, but they cover only five drawings. A proof must work for every circle, so it uses reasons, not measurements."
+              }
+            },
+            {
+              "heading": "Reasons you may use",
+              "text": "A reason must be a fact that was given or has already been proved. Use the full, proper name of each fact. These are the reasons used in this chapter and in chapter 11 of the 12 to 14 book. Lines: angles on a straight line add to 180°; angles at a point add to 360°; vertically opposite angles are equal. Parallel lines: alternate angles are equal; corresponding angles are equal; co-interior angles add to 180°. Triangles: angles in a triangle add to 180°; the exterior angle equals the two interior opposite angles; base angles of an isosceles triangle are equal; the congruence conditions SSS, SAS, ASA and RHS. Circles: radii are equal; and the seven circle theorems of lessons 3 and 4. Three things are never reasons: 'it looks like it', 'I measured it', and the result you are trying to prove.",
+              "board": [
+                "lines: straight line 180°;   point 360°;   vertically opposite equal",
+                "parallel: alternate equal;   corresponding equal;   co-interior 180°",
+                "triangles: 180°;   exterior angle;   isosceles base angles;   SSS SAS ASA RHS",
+                "circles: radii equal;   centre = 2 × circumference;   semicircle 90°;   same segment",
+                "         cyclic quadrilateral 180°;   tangent ⊥ radius;   equal tangents;   alternate segment",
+                "NEVER a reason: 'it looks like it',   'I measured it',   the result itself"
+              ],
+              "check": {
+                "question": "Which of these is NOT an acceptable reason in a proof?",
+                "options": [
+                  "The angle looks like a right angle",
+                  "Angles on a straight line add to 180°",
+                  "Base angles of an isosceles triangle are equal",
+                  "Angles in the same segment are equal"
+                ],
+                "answer": 0,
+                "explain": "A drawing can look right and still be wrong, so 'it looks like it' is never a reason. The other three are proved facts with proper names."
+              }
+            },
+            {
+              "heading": "A proof with letters: the angle in a semicircle",
+              "text": "Here is a second proof that the angle in a semicircle is 90°, using only isosceles triangles. Given: AB is a diameter of a circle with centre O, and C is on the circle. To prove: angle ACB = 90°. Proof: join O to C. OA = OC (radii), so angle OCA = angle OAC; call each one x (base angles of an isosceles triangle). OB = OC (radii), so angle OCB = angle OBC; call each one y (base angles of an isosceles triangle). Angle ACB = x + y, because OC splits it into two parts. In triangle ABC, the angles are x, y and x + y, so x + y + (x + y) = 180° (angles in a triangle). So 2x + 2y = 180°, and x + y = 90°. Conclusion: angle ACB = 90°, so the angle in a semicircle is a right angle. Notice that the proof never says what x is: it works for every position of C.",
+              "board": [
+                "Given: AB a diameter, centre O, C on the circle.   To prove: angle ACB = 90°",
+                "OA = OC (radii)   →   angle OCA = angle OAC = x   (isosceles)",
+                "OB = OC (radii)   →   angle OCB = angle OBC = y   (isosceles)",
+                "triangle ABC:   x + y + (x + y) = 180°   (angles in a triangle)",
+                "2x + 2y = 180°   →   x + y = 90°",
+                "so angle ACB = x + y = 90°"
+              ],
+              "check": {
+                "question": "In this proof, why is angle ACB equal to x + y?",
+                "options": [
+                  "The line OC splits angle ACB into the angles x and y",
+                  "The angles of every isosceles triangle add to x + y",
+                  "The angle at the centre is twice x + y",
+                  "Angles x and y are in the same segment"
+                ],
+                "answer": 0,
+                "explain": "The angle at C is made of two parts, angle OCA = x and angle OCB = y, because the line OC runs between them. So the whole angle is x + y."
+              }
+            },
+            {
+              "heading": "Statements and their converses",
+              "text": "Many facts have the form 'if P, then Q'. The converse swaps the two parts: 'if Q, then P'. A converse is a new statement, and it may be true or false. Example 1: 'If a shape is a square, then it has four right angles' is true. Its converse, 'If a shape has four right angles, then it is a square', is false: a rectangle 3 cm by 5 cm has four right angles but is not a square. One example that breaks a statement is called a counter-example, and one counter-example is enough to show a statement is false. Example 2: 'If a triangle has a right angle at C, then a² + b² = c²' (where c is the side opposite C) is Pythagoras' theorem. Its converse, 'If a² + b² = c², then the triangle has a right angle at C', is also true, but it has its own, different proof, which this chapter does not give. When a statement and its converse are both true, we can join them with 'if and only if'.",
+              "board": [
+                "statement:  if P, then Q          converse:  if Q, then P",
+                "square → four right angles ✓      four right angles → square ✗ (a 3 by 5 rectangle)",
+                "a counter-example: ONE case that breaks the statement",
+                "Pythagoras ✓, and its converse ✓ (with its own proof)",
+                "both true → 'P if and only if Q'"
+              ],
+              "check": {
+                "question": "What is the converse of 'If a triangle is equilateral, then all its angles are 60°'?",
+                "options": [
+                  "If all the angles of a triangle are 60°, then it is equilateral",
+                  "If a triangle is not equilateral, then its angles are not 60°",
+                  "If a triangle is equilateral, then all its sides are equal",
+                  "If all the angles of a triangle are 60°, then it is isosceles only"
+                ],
+                "answer": 0,
+                "explain": "The converse swaps the 'if' part and the 'then' part: the 'then' part, all angles 60°, becomes the 'if' part. This converse happens to be true as well."
+              }
+            },
+            {
+              "heading": "Why a converse needs its own proof",
+              "text": "A proof of 'if P, then Q' starts from P and reaches Q. It does not show that Q leads back to P, because some steps only work in one direction. So even when a converse is true, it needs its own proof. Many circle theorems have true converses that are very useful. The converse of the cyclic quadrilateral theorem: if the opposite angles of a quadrilateral add to 180°, then its four corners lie on one circle. This gives a test: a quadrilateral with angles 85°, 95°, 95° and 85°, in order round the shape, is cyclic, because 85° + 95° = 180° for both opposite pairs. A rhombus with angles 60°, 120°, 60° and 120° is not cyclic, because 60° + 60° = 120°. The converse of the semicircle theorem: if angle ACB = 90°, then C lies on the circle with diameter AB. Both converses are true, but this chapter does not prove them: their proofs need a separate argument, found in more advanced books. We may still use them as tests, with the reason 'converse of the cyclic quadrilateral theorem'. One converse you can prove yourself: the chord converse in the stretch and the activity of this lesson, by SSS.",
+              "board": [
+                "a proof goes from P to Q; it does not show Q → P",
+                "converse of the cyclic theorem: opposite angles add to 180° → cyclic",
+                "85°, 95°, 95°, 85° in order: 85 + 95 = 180 for both pairs → cyclic",
+                "60°, 120°, 60°, 120°: 60 + 60 = 120 → NOT cyclic",
+                "converse of the semicircle theorem: angle ACB = 90° → C on the circle with diameter AB",
+                "both converses are true, but not proved in this chapter; the chord converse IS proved here (SSS)"
+              ],
+              "check": {
+                "question": "A quadrilateral has angles 70°, 110°, 70° and 110°, in order round the shape. Is it cyclic?",
+                "options": [
+                  "No, because 70° + 70° = 140°, not 180°",
+                  "Yes, because all four angles add to 360°",
+                  "Yes, because 70° + 110° = 180°",
+                  "No, because it has no right angle"
+                ],
+                "answer": 0,
+                "explain": "Going round the shape, each angle is opposite the angle two steps on: 70° is opposite 70°, and 110° is opposite 110°. Then 70° + 70° = 140° and 110° + 110° = 220°. They do not add to 180°, so it is not cyclic. Every quadrilateral has angles adding to 360°, and 70° + 110° are neighbouring angles, not opposite ones."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Given: O is the centre of a circle, AB is a chord, and M is the point on AB where a line from O meets AB at a right angle. To prove: AM = BM.",
+              "steps": [
+                "Join O to A and to B, and use triangles OMA and OMB.",
+                "Angle OMA = angle OMB = 90° (given: OM meets AB at a right angle).",
+                "OA = OB (radii); in each triangle this side is opposite the right angle, so it is the hypotenuse.",
+                "OM = OM (common side).",
+                "So triangles OMA and OMB are congruent (RHS).",
+                "Therefore AM = BM (matching sides of congruent triangles). Conclusion: the perpendicular from the centre to a chord cuts the chord in half."
+              ],
+              "answer": "Proved by RHS: AM = BM"
+            },
+            {
+              "problem": "Write the converse of 'If a quadrilateral is a rhombus, then its diagonals cross at right angles.' Is the converse true?",
+              "steps": [
+                "The statement has the form 'if P, then Q', with P: it is a rhombus, and Q: its diagonals cross at right angles.",
+                "The converse is 'if Q, then P': If the diagonals of a quadrilateral cross at right angles, then it is a rhombus.",
+                "Look for a counter-example: a kite with two short sides of 3 cm and two long sides of 5 cm has diagonals that cross at right angles.",
+                "That kite is not a rhombus, because its four sides are not all equal.",
+                "One counter-example is enough, so the converse is false."
+              ],
+              "answer": "Converse: if the diagonals cross at right angles, then it is a rhombus. It is false: a kite is a counter-example"
+            },
+            {
+              "problem": "Quadrilateral PQRS has angle P = (3x)°, angle Q = 100°, angle R = (x + 40)° and angle S = 80°, going round in order. Find x and decide whether PQRS is cyclic.",
+              "steps": [
+                "The angles of any quadrilateral add to 360°: 3x + 100 + (x + 40) + 80 = 360.",
+                "So 4x + 220 = 360, 4x = 140 and x = 35.",
+                "Angle P = 3 × 35 = 105° and angle R = 35 + 40 = 75°.",
+                "Test the opposite pairs: P + R = 105° + 75° = 180° and Q + S = 100° + 80° = 180°.",
+                "Both opposite pairs add to 180°, so PQRS is cyclic (converse of the cyclic quadrilateral theorem)."
+              ],
+              "answer": "x = 35, and PQRS is cyclic"
+            }
+          ],
+          "together": [
+            {
+              "question": "Which is the converse of 'If x = 3, then x² = 9', and is it true?",
+              "options": [
+                "If x² = 9, then x = 3; false, because x = -3 also works",
+                "If x² = 9, then x = 3; true, because 3² = 9",
+                "If x is not 3, then x² is not 9; true for every x",
+                "If x = 9, then x² = 3; false, because 9² = 81"
+              ],
+              "answer": 0,
+              "explain": "The converse swaps the two parts: if x² = 9, then x = 3. It is false, because (-3)² = 9 too, so x = -3 is a counter-example. The original statement is true, but its converse is not."
+            },
+            {
+              "question": "In the proof that the perpendicular from the centre bisects a chord, which line needs the reason 'radii'?",
+              "options": [
+                "OA = OB",
+                "OM = OM",
+                "Angle OMA = angle OMB",
+                "AM = BM"
+              ],
+              "answer": 0,
+              "explain": "OA and OB both join the centre to the circle, so they are radii and equal. OM = OM is a common side, the right angles are given, and AM = BM is the conclusion."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What is a theorem?",
+              "options": [
+                "A fact that has been proved",
+                "A guess that has not been tested",
+                "A fact found only by measuring",
+                "A shape drawn with compasses"
+              ],
+              "answer": 0,
+              "explain": "A theorem is a fact that has been proved, so it is true in every case. A guess that has not yet been proved is sometimes called a conjecture."
+            },
+            {
+              "question": "What does a counter-example do?",
+              "options": [
+                "It shows that a statement is false",
+                "It proves that a statement is true",
+                "It turns a statement into its converse",
+                "It gives a reason for one line of a proof"
+              ],
+              "answer": 0,
+              "explain": "A counter-example is one case where the statement does not hold. One counter-example is enough to show that a statement is false."
+            },
+            {
+              "question": "Which is a counter-example to 'Every quadrilateral with four equal sides is a square'?",
+              "options": [
+                "A rhombus with angles 60°, 120°, 60° and 120°",
+                "A square with sides of 4 cm",
+                "A rectangle 3 cm by 5 cm",
+                "A triangle with three equal sides"
+              ],
+              "answer": 0,
+              "explain": "This rhombus has four equal sides but no right angles, so it is not a square. The square agrees with the statement, the rectangle does not have four equal sides, and a triangle is not a quadrilateral."
+            },
+            {
+              "question": "The statement 'If a quadrilateral is a square, then its diagonals are equal' is true. Is its converse true?",
+              "options": [
+                "No: a rectangle that is not a square has equal diagonals",
+                "Yes: a true statement always has a true converse",
+                "Yes: only squares have diagonals of equal length",
+                "No: the diagonals of a square are not equal"
+              ],
+              "answer": 0,
+              "explain": "The converse is 'if the diagonals are equal, then it is a square'. A 3 cm by 5 cm rectangle has equal diagonals but is not a square, so it is a counter-example. A true statement can have a false converse."
+            },
+            {
+              "question": "A quadrilateral has angles 70°, 120°, 110° and 60°, in order round the shape. Is it cyclic?",
+              "options": [
+                "Yes: both opposite pairs add to 180°",
+                "No: the angles are all different",
+                "No: no two neighbouring angles add to 180°",
+                "Yes: but only because the angles add to 360°"
+              ],
+              "answer": 0,
+              "explain": "The opposite pairs are 70° + 110° = 180° and 120° + 60° = 180°. Both add to 180°, so by the converse of the cyclic quadrilateral theorem it is cyclic."
+            },
+            {
+              "question": "In the letter proof of the angle in a semicircle, why is angle OAC equal to angle OCA?",
+              "options": [
+                "OA = OC, because both are radii",
+                "They are in the same segment",
+                "AB is a diameter of the circle",
+                "They are alternate angles"
+              ],
+              "answer": 0,
+              "explain": "OA and OC are radii, so triangle OAC is isosceles and its base angles OAC and OCA are equal."
+            },
+            {
+              "question": "Which statement is true in both directions, so that 'if and only if' can be used?",
+              "options": [
+                "A triangle has two equal sides if and only if it has two equal angles",
+                "A quadrilateral is a square if and only if it has four equal sides",
+                "A number is even if and only if it is a multiple of 4",
+                "A triangle is right-angled if and only if it is isosceles"
+              ],
+              "answer": 0,
+              "explain": "Two equal sides give equal base angles, and two equal angles give two equal sides: both directions are true. A rhombus, the number 6 and a 3, 4, 5 triangle break the other three."
+            },
+            {
+              "question": "A proof says: 'Angle ACB = 90° because it looks like a right angle.' How should it be fixed?",
+              "options": [
+                "Give a theorem as the reason, such as 'angle in a semicircle' if AB is a diameter",
+                "Measure the angle with a protractor and write the measurement as the reason",
+                "Draw the diagram more carefully, so that the angle looks exactly right",
+                "Leave the reason out, because 90° is a well-known angle"
+              ],
+              "answer": 0,
+              "explain": "Every line of a proof needs a proved fact as its reason. If AB is a diameter and C is on the circle, the reason is 'angle in a semicircle'. Measuring and careful drawing are evidence, not proof."
+            },
+            {
+              "question": "Why does a true converse still need its own proof?",
+              "options": [
+                "The proof of the statement goes from P to Q, and its steps may not work from Q back to P",
+                "A converse is always false, so it must be checked by measuring many drawings",
+                "The proof of the statement is enough for the converse, so it needs no new proof",
+                "Converses are only true for circles, so they need a circle in their proof"
+              ],
+              "answer": 0,
+              "explain": "A proof starts from what is given and reaches the result. Turning the statement round changes what is given, so the old steps may not work backwards, and a new proof is needed. Some converses are true and some are false."
+            }
+          ],
+          "remember": [
+            "Set out a proof: given, to prove, proof (statement and reason on every line), conclusion.",
+            "Measuring finds a rule; only a proof shows it is always true.",
+            "Reasons are given facts or proved facts with their proper names; never 'it looks like it'.",
+            "The converse of 'if P, then Q' is 'if Q, then P'; it may be true or false.",
+            "One counter-example shows a statement is false.",
+            "A true converse still needs its own proof; both true means 'if and only if'."
+          ],
+          "activity": {
+            "title": "Proof cards",
+            "materials": [
+              "eight small cards or pieces of paper",
+              "a pencil",
+              "a plate, paper and a ruler for the drawing"
+            ],
+            "steps": [
+              "Draw round the plate, mark the centre O and a chord AB, and draw the line from O that meets AB at a right angle at M.",
+              "On eight cards, write the eight lines of the proof that AM = BM: given, to prove, the four statements with their reasons, the congruence line and the conclusion.",
+              "The adult shuffles the cards. Put them back in an order that works, and read the proof aloud with every reason.",
+              "Now write the converse on a new card: the line from the centre to the midpoint of a chord meets it at a right angle. Is it true?",
+              "Try to prove the converse with SSS (OA = OB, AM = BM, OM common), and write its cards too."
+            ],
+            "safety": "Use a plastic plate or a lid if you have one. If the plate is china or glass, keep it flat on the table while you draw round it, and the adult puts it away after. No compasses are needed."
+          },
+          "tutor": {
+            "prepare": "Eight small cards, a pencil, a plate, paper and a ruler. Read the five pages (10 minutes). Write the board list of reasons on a large sheet and keep it in view for the rest of the chapter.",
+            "steps": [
+              "Ask the warm-up question. Then ask: is measuring the same as proving? Listen, then read page 1.",
+              "Read page 2. Put the list of reasons where the child can see it, and ask them to say three reasons from memory.",
+              "Read page 3. Write the proof together. Ask the child to give the reason before you write each line.",
+              "Read page 4. Say a statement aloud and ask the child to say its converse; then look for a counter-example together.",
+              "Read page 5. Test the two quadrilaterals on the board for being cyclic.",
+              "Work through the examples and the together questions, do the activity, then let the child do the practice alone."
+            ],
+            "mistakes": [
+              "Writing the opposite of a statement ('if not P, then not Q') instead of its converse.",
+              "Thinking a true statement must have a true converse.",
+              "Using a measurement, or 'it looks like it', as a reason.",
+              "Using the result to be proved as one of the reasons.",
+              "Testing neighbouring angles instead of opposite angles for a cyclic quadrilateral."
+            ],
+            "ifStuck": "Write the statement in two boxes: the 'if' box and the 'then' box. To make the converse, swap the two boxes and read it again. To test it, try to draw a shape that fits the new 'if' box but not the new 'then' box.",
+            "stretch": "Prove the converse of the chord theorem: if M is the midpoint of the chord AB and O is the centre, then OM meets AB at a right angle. (Triangles OMA and OMB are congruent by SSS, so angle OMA = angle OMB; they are on a straight line, so each is 90°.)"
+          }
+        }
+      ],
+      "test": [
+        {
+          "question": "Which set of facts is NOT enough to prove two triangles congruent?",
+          "options": [
+            "Two sides and an angle that is not between them (SSA)",
+            "Two sides and the angle between them (SAS)",
+            "Three pairs of equal sides (SSS)",
+            "A right angle, the hypotenuse and one side (RHS)"
+          ],
+          "answer": 0,
+          "explain": "Two sides and an angle that is not between them can fit two different triangles, so SSA is not a congruence condition. SAS, SSS and RHS each fix the triangle."
+        },
+        {
+          "question": "In a kite ABCD, AB = AD and CB = CD. Which reason proves triangles ABC and ADC congruent?",
+          "options": [
+            "SSS, because AC is a common side",
+            "SAS, because angle A is between AB and AD",
+            "RHS, because a kite has a right angle",
+            "AAA, because the kite has equal angles"
+          ],
+          "answer": 0,
+          "explain": "AB = AD (given), CB = CD (given) and AC = AC (common side): three pairs of equal sides, so the triangles are congruent by SSS."
+        },
+        {
+          "question": "In triangle ABC, DE is parallel to BC, with D on AB and E on AC. AD = 5 cm, DB = 10 cm and DE = 4 cm. What is BC?",
+          "options": [
+            "12 cm",
+            "8 cm",
+            "20 cm",
+            "14 cm"
+          ],
+          "answer": 0,
+          "explain": "Triangles ADE and ABC are similar. The whole side AB = 5 + 10 = 15 cm, so k = 15 ÷ 5 = 3 and BC = 4 × 3 = 12 cm. Using the piece DB gives k = 2 and 8 cm, which is wrong."
+        },
+        {
+          "question": "Two similar bottles have heights 12 cm and 18 cm. The small bottle holds 320 ml. How much does the large bottle hold?",
+          "options": [
+            "1080 ml",
+            "480 ml",
+            "720 ml",
+            "960 ml"
+          ],
+          "answer": 0,
+          "explain": "k = 18 ÷ 12 = 1.5 and k³ = 3.375, so the large bottle holds 320 × 3.375 = 1080 ml. The value 480 ml uses k and 720 ml uses k²."
+        },
+        {
+          "question": "Two similar shapes have areas of 18 cm² and 50 cm². What is the scale factor of their lengths?",
+          "options": [
+            "5/3",
+            "25/9",
+            "9/25",
+            "3/5"
+          ],
+          "answer": 0,
+          "explain": "The area factor is 50 ÷ 18 = 25/9, so k = √(25/9) = 5/3. Check: (5/3)² = 25/9, and 18 × 25/9 = 50 ✓. The value 3/5 is the factor from large to small."
+        },
+        {
+          "question": "O is the centre, A, B and C are on the circle with C on the major arc, and angle AOB = 124°. What is angle ACB?",
+          "options": [
+            "62°",
+            "124°",
+            "248°",
+            "56°"
+          ],
+          "answer": 0,
+          "explain": "The angle at the circumference is half the angle at the centre on the same arc: 124° ÷ 2 = 62°."
+        },
+        {
+          "question": "AB is a diameter of a circle and C is on the circle. Angle CAB = 23°. What is angle CBA?",
+          "options": [
+            "67°",
+            "23°",
+            "77°",
+            "157°"
+          ],
+          "answer": 0,
+          "explain": "Angle ACB = 90° (angle in a semicircle), so angle CBA = 180° - 90° - 23° = 67° (angles in a triangle)."
+        },
+        {
+          "question": "A, B, C and D lie on a circle in that order, and the chords AC and BD cross. Angle ADB = 44°. What is angle ACB, and why?",
+          "options": [
+            "44°, because angles in the same segment are equal",
+            "88°, because the angle at the centre is twice as big",
+            "136°, because opposite angles add to 180°",
+            "46°, because the angle in a semicircle is 90°"
+          ],
+          "answer": 0,
+          "explain": "Angles ADB and ACB both stand on the arc AB, from the same side of the chord AB, so they are equal: 44° (angles in the same segment)."
+        },
+        {
+          "question": "ABCD is a cyclic quadrilateral with angle C = 73°. What is angle A?",
+          "options": [
+            "107°",
+            "73°",
+            "146°",
+            "17°"
+          ],
+          "answer": 0,
+          "explain": "A and C are opposite angles of a cyclic quadrilateral, so they add to 180°: angle A = 180° - 73° = 107°."
+        },
+        {
+          "question": "Tangents from P touch a circle with centre O at A and B. Angle APB = 64°. What is angle AOB?",
+          "options": [
+            "116°",
+            "64°",
+            "128°",
+            "32°"
+          ],
+          "answer": 0,
+          "explain": "Angles OAP and OBP are 90° (a tangent meets the radius at 90°), and the angles of quadrilateral OAPB add to 360°: angle AOB = 360° - 90° - 90° - 64° = 116°."
+        },
+        {
+          "question": "A tangent at A makes an angle of 49° with the chord AB. C is on the circle in the alternate segment. What is angle ACB?",
+          "options": [
+            "49°",
+            "41°",
+            "98°",
+            "131°"
+          ],
+          "answer": 0,
+          "explain": "By the alternate segment theorem, the angle between a tangent and a chord equals the angle in the alternate segment, so angle ACB = 49°."
+        },
+        {
+          "question": "Which is the converse of 'If a triangle is isosceles, then two of its angles are equal'?",
+          "options": [
+            "If two angles of a triangle are equal, then it is isosceles",
+            "If a triangle is not isosceles, then no two angles are equal",
+            "If a triangle is isosceles, then two of its sides are equal",
+            "If two sides of a triangle are equal, then it is isosceles"
+          ],
+          "answer": 0,
+          "explain": "The converse swaps the two parts: the 'then' part, two equal angles, becomes the 'if' part. This converse is true, and it is proved separately (for example with ASA)."
+        }
+      ]
     },
     {
       "id": "ma-1517-c13",

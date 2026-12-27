@@ -16245,14 +16245,14 @@
       "id": "sc-911-c12",
       "n": 12,
       "title": "Electricity and electromagnets",
-      "bigIdea": "Electricity flows only around a complete circuit; the number of cells and components changes how bright a bulb is, and a current flowing in a coil of wire makes a magnet.",
+      "bigIdea": "Electricity flows only around a complete circuit; the number of cells and bulbs changes how bright a bulb is, and a current flowing in a coil of wire makes a magnet. We use only small cells, never the mains.",
       "learn": [
-        "Build a series circuit with a cell, wires, a bulb and a switch",
-        "Draw circuits using standard symbols",
-        "Sort materials into electrical conductors and insulators",
-        "Predict how adding cells or bulbs changes brightness",
-        "Make an electromagnet and test what makes it stronger",
-        "Use mains electricity safely"
+        "Build a series circuit with a cell, wires, a bulb and a switch, and explain why it must be a complete loop",
+        "Draw circuits using standard symbols, and read a circuit diagram",
+        "Test materials with a circuit and sort them into electrical conductors and insulators",
+        "Predict how adding cells or bulbs in series changes how bright a bulb is",
+        "Make an electromagnet and test how more turns or more cells make it stronger",
+        "Explain why we only ever use cells of 1.5 to 9 volts, and never the mains"
       ],
       "plan": [
         "Complete circuits",
@@ -16264,39 +16264,51 @@
       "words": [
         {
           "word": "circuit",
-          "meaning": ""
+          "meaning": "a complete loop that electricity can flow around, from one end of a cell, through wires and parts, and back to the other end"
+        },
+        {
+          "word": "current",
+          "meaning": "the flow of electricity around a circuit"
         },
         {
           "word": "cell",
-          "meaning": ""
+          "meaning": "a small store of electricity with a positive (+) end and a negative (-) end; an AA cell gives 1.5 volts"
         },
         {
           "word": "battery",
-          "meaning": ""
+          "meaning": "two or more cells joined together; in everyday talk people often call a single cell a battery too"
+        },
+        {
+          "word": "volt",
+          "meaning": "the unit that shows how hard a cell pushes the current round a circuit, written V; one AA cell is 1.5 V"
         },
         {
           "word": "bulb",
-          "meaning": ""
+          "meaning": "a small lamp that lights up when a current flows through its thin wire"
         },
         {
           "word": "switch",
-          "meaning": ""
+          "meaning": "a part that opens or closes a gap in a circuit, to turn it off or on"
         },
         {
           "word": "conductor",
-          "meaning": ""
+          "meaning": "a material that lets electricity flow through it easily, such as copper, iron or aluminium"
         },
         {
           "word": "insulator",
-          "meaning": ""
+          "meaning": "a material that does not let electricity flow through it, such as plastic, rubber, wood or glass"
         },
         {
           "word": "symbol",
-          "meaning": ""
+          "meaning": "a simple drawing that stands for a part of a circuit, used the same way in many countries"
+        },
+        {
+          "word": "series circuit",
+          "meaning": "a circuit with all its parts joined one after another in a single loop"
         },
         {
           "word": "electromagnet",
-          "meaning": ""
+          "meaning": "a magnet made by a current flowing in a coil of wire, often wound round iron; it can be switched on and off"
         }
       ],
       "boards": [
@@ -16327,8 +16339,1633 @@
       "steps": [
         "sf-circuits"
       ],
-      "hardPart": "Children think a bulb needs only one wire from the battery and that the first bulb uses up the current.",
-      "teachTip": "Build circuits with AA batteries in a holder, small bulbs or LEDs and crocodile clips (or salty play dough), and wrap insulated wire round an iron nail to pick up paperclips; never use the mains."
+      "hardPart": "Children think a bulb needs only one wire from the battery, and that the first bulb in a circuit uses up the current so the next one gets less.",
+      "teachTip": "Build circuits with AA cells in a holder, small bulbs in holders and crocodile-clip wires, and wrap insulated wire round a large iron nail to pick up paper clips. The adult checks every circuit, and we never use the mains, a socket, a plug or a charger.",
+      "lessons": [
+        {
+          "id": "sc-911-c12-l1",
+          "title": "Complete circuits",
+          "minutes": 40,
+          "goal": "By the end you can name the parts of a simple circuit, build a complete circuit that lights a bulb, explain why a gap stops it working, use a switch, and say the safety rules for electricity.",
+          "hook": "Press a switch and a torch lights up. Turn on a toy car's switch and its motor whirs. Inside each one, electricity is flowing round a path of wires. If the path has a gap anywhere, even a tiny one, nothing happens. Today you build that path yourself with a small cell, wires and a bulb, and you find out what every circuit needs. First, you learn the rules that keep everyone safe.",
+          "warmUp": {
+            "question": "Which of these is a material that a magnet attracts?",
+            "options": [
+              "Iron",
+              "Plastic",
+              "Wood"
+            ],
+            "answer": 0,
+            "explain": "Magnets attract iron and steel, as you found in chapter 10 of the 6 to 8 book. Plastic and wood are not magnetic. You will need this in lesson 5."
+          },
+          "pages": [
+            {
+              "heading": "Safety first: small cells only",
+              "text": "Electricity is very useful, but it can be dangerous. The electricity from the sockets in the walls of a home is called the mains. It is very strong, about 100 to 240 volts depending on the country, and it is very dangerous. So in this chapter we NEVER use the mains: never a socket, a plug, a charger or anything that plugs into the wall. We use only cells, also called batteries, of 1.5 to 9 volts, such as AA cells. These are weak enough to be safe to work with. We never take anything apart: never open a cell, a toy or a device. We never use rechargeable phone or laptop batteries. And we never join the two ends of a cell with just a wire and nothing else, because the wire and the cell get hot. The adult checks every circuit before it is switched on.",
+              "board": [
+                "the mains (sockets in the wall) is very dangerous: NEVER use it",
+                "never a socket, a plug, a charger or anything that plugs into the wall",
+                "only cells (batteries) of 1.5 to 9 volts, such as AA cells",
+                "never open a cell, a toy or a device; no phone or laptop batteries",
+                "never join the two ends of a cell with just a wire",
+                "the adult checks every circuit"
+              ],
+              "check": {
+                "question": "Which of these may we use in our circuits?",
+                "options": [
+                  "An AA cell of 1.5 volts",
+                  "A phone charger plugged into the wall",
+                  "A battery taken out of a laptop"
+                ],
+                "answer": 0,
+                "explain": "We use only cells of 1.5 to 9 volts, such as an AA cell. We never use anything that plugs into the wall, and never a phone or laptop battery."
+              }
+            },
+            {
+              "heading": "The parts of a circuit",
+              "text": "A simple circuit has a few parts. The cell is the store of electricity. It has two ends, called terminals: the positive end, marked +, usually has a small bump, and the negative end, marked -, is flat. A battery is two or more cells joined together, though in everyday talk people often call one cell a battery. Wires carry the electricity. Crocodile clips on the ends of the wires make it easy to join things. A bulb lights up when electricity flows through the very thin wire inside it. An LED (light-emitting diode) is a small light that uses very little electricity. A switch lets you turn the circuit on and off. Cells, bulbs and wires are held in holders, so that they are easy to connect and stay still.",
+              "board": [
+                "cell: a store of electricity; + end (bump) and - end (flat)",
+                "battery: two or more cells joined",
+                "wires (with crocodile clips) carry the electricity",
+                "bulb or LED: lights up",
+                "switch: turns the circuit on and off"
+              ],
+              "check": {
+                "question": "What is a battery, in science?",
+                "options": [
+                  "Two or more cells joined together",
+                  "A wire with a clip on each end",
+                  "A small light that uses little electricity"
+                ],
+                "answer": 0,
+                "explain": "In science a battery is two or more cells joined together. In everyday talk people often call one cell a battery too."
+              }
+            },
+            {
+              "heading": "A complete loop",
+              "text": "Electricity only flows round a complete circuit: a loop with no gaps. The flow of electricity is called the current. It goes from one end of the cell, along a wire, through the bulb, along another wire, and back to the other end of the cell. So a bulb needs two wires: one going to it and one coming back. Many people think one wire from the cell is enough, but with one wire there is no loop, and the bulb stays dark. The inside of a bulb is a loop too: the current goes in at one contact, through the thin wire, and out at the other. If the loop is broken anywhere, by a loose clip or a gap, the current stops everywhere at once.",
+              "board": [
+                "current = the flow of electricity",
+                "it flows only round a COMPLETE loop: no gaps",
+                "cell + → wire → bulb → wire → cell -",
+                "a bulb needs TWO connections: in and out",
+                "one gap anywhere → the current stops everywhere"
+              ],
+              "check": {
+                "question": "Leo joins one wire from a cell to a bulb. Why does the bulb not light?",
+                "options": [
+                  "There is no complete loop back to the cell",
+                  "The wire is too long",
+                  "One wire gives too much electricity"
+                ],
+                "answer": 0,
+                "explain": "The current needs a complete loop: from the cell, through the bulb, and back to the other end of the cell. With one wire there is no way back, so no current flows."
+              }
+            },
+            {
+              "heading": "Switches",
+              "text": "A switch is a way of making or breaking the loop on purpose. When a switch is open, there is a gap in the circuit, so no current flows and the bulb is off. When the switch is closed, the gap is joined, the loop is complete, and the bulb lights. A simple switch can be made from a paper clip and two drawing pins on a piece of thick card, set up by the adult: the clip touches both pins to close the circuit, and swings away to open it. The light switch on a wall works the same way inside, but it is part of the mains, so we only use it to switch lights on and off, never to take it apart or to test.",
+              "board": [
+                "switch OPEN → a gap → no current → OFF",
+                "switch CLOSED → no gap → current flows → ON",
+                "a paper-clip switch: the clip touches both pins = closed",
+                "wall switches are mains: only press them, never open them"
+              ],
+              "check": {
+                "question": "A switch is open. What happens in the circuit?",
+                "options": [
+                  "There is a gap, so no current flows",
+                  "The current flows faster",
+                  "Only half the circuit works"
+                ],
+                "answer": 0,
+                "explain": "An open switch makes a gap in the loop. With a gap anywhere, no current flows, so everything in the circuit is off."
+              }
+            },
+            {
+              "heading": "When a circuit does not work",
+              "text": "If your circuit does not work, check it step by step, like an electrician. First, follow the loop with your finger from the + end of the cell, round the circuit, to the - end. Is every clip firmly on? Is there a gap? Is the switch closed? Second, check the cell: it may be flat, with its store used up. Try another cell. Third, check the bulb: it may be loose in its holder, or broken. Fourth, an LED works only one way round: its longer leg must be joined towards the + end of the cell. An LED also needs more push than one AA cell gives, so use it with two AA cells (3 V) and an LED in a holder made for 3 V, which the adult checks. Never fix a circuit while it is switched on: open the switch, then look. If a wire or the cell ever feels warm, open the switch straight away and tell the adult.",
+              "board": [
+                "follow the loop with your finger: + → round → -",
+                "clips firm? any gap? switch closed?",
+                "cell flat? try another cell",
+                "bulb loose or broken? LED the right way round (long leg to +)?",
+                "switch off before you fix it; warm wire → switch off, tell the adult"
+              ],
+              "check": {
+                "question": "A circuit has every clip firmly on and the switch closed, but the bulb stays dark. What should you check next?",
+                "options": [
+                  "Whether the cell is flat or the bulb is broken",
+                  "Whether the wires are the same colour",
+                  "Whether the room is too bright"
+                ],
+                "answer": 0,
+                "explain": "If the loop is complete, the cell may be used up or the bulb may be broken or loose. Try another cell, then another bulb. The colour of the wires does not matter."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Mo has an AA cell in a holder, two wires with crocodile clips and a bulb in a holder. Explain how to join them so the bulb lights.",
+              "steps": [
+                "Clip one wire to the + end of the cell holder and to one side of the bulb holder.",
+                "Clip the second wire to the other side of the bulb holder and to the - end of the cell holder.",
+                "Now there is a complete loop: cell, wire, bulb, wire, back to the cell. The adult checks it, and the bulb lights."
+              ],
+              "answer": "Two wires: one from each end of the cell to each side of the bulb, making a complete loop."
+            },
+            {
+              "problem": "Grace builds a circuit with a cell, a bulb and a switch. The bulb lights only when she presses the two parts of the switch together with her finger. What does this tell her?",
+              "steps": [
+                "When she presses, the switch is closed: the gap is joined and the loop is complete.",
+                "When she lets go, the switch opens again and makes a gap.",
+                "A gap anywhere stops the current, so the bulb goes out. Her circuit is working as it should."
+              ],
+              "answer": "The switch makes and breaks the loop: closed means on, open means off."
+            },
+            {
+              "problem": "Sam's circuit with two AA cells, a switch and an LED in a holder made for 3 V does not light. All the clips are on and the switch is closed. Give two things he should check.",
+              "steps": [
+                "Open the switch before touching anything.",
+                "Check that the LED is the right way round: its longer leg must go towards the + end of the cell. If not, turn it round.",
+                "Check that the cells are not flat: try other cells. Then close the switch again."
+              ],
+              "answer": "The LED's direction (long leg to +) and whether the cells are flat."
+            }
+          ],
+          "together": [
+            {
+              "question": "What does a bulb need to light up?",
+              "options": [
+                "A complete loop, with a wire to it and a wire back to the cell",
+                "One wire from the + end of the cell only",
+                "A cell put right next to it, with no wires"
+              ],
+              "answer": 0,
+              "explain": "Current flows only round a complete loop, so the bulb needs a path to it from the cell and a path back to the cell's other end."
+            },
+            {
+              "question": "Why do we never use the mains for our experiments?",
+              "options": [
+                "It is very strong and very dangerous",
+                "It is too weak to light a bulb",
+                "It only works at night"
+              ],
+              "answer": 0,
+              "explain": "The mains is about 100 to 240 volts, depending on the country, and very dangerous. We only use cells of 1.5 to 9 volts, which are safe to work with."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What is the flow of electricity round a circuit called?",
+              "options": [
+                "The current",
+                "The switch",
+                "The terminal"
+              ],
+              "answer": 0,
+              "explain": "The current is the flow of electricity. A switch turns it on and off, and a terminal is one end of a cell."
+            },
+            {
+              "question": "Which part stores the electricity in a simple circuit?",
+              "options": [
+                "The cell",
+                "The bulb",
+                "The switch"
+              ],
+              "answer": 0,
+              "explain": "The cell is the store of electricity. The bulb uses it to make light, and the switch turns the circuit on and off."
+            },
+            {
+              "question": "How is the + end of an AA cell usually different from the - end?",
+              "options": [
+                "It has a small bump",
+                "It is completely flat",
+                "It has a hole in it"
+              ],
+              "answer": 0,
+              "explain": "The + end of an AA cell usually has a small bump, and the - end is flat."
+            },
+            {
+              "question": "A circuit has a gap in one wire. What happens?",
+              "options": [
+                "No current flows anywhere in the circuit",
+                "The current flows only up to the gap",
+                "The bulb lights more dimly"
+              ],
+              "answer": 0,
+              "explain": "A gap breaks the loop, and current flows only round a complete loop, so the current stops everywhere at once."
+            },
+            {
+              "question": "When a switch is closed, what happens?",
+              "options": [
+                "The loop is complete and the current flows",
+                "There is a gap and the current stops",
+                "The cell is disconnected from the circuit"
+              ],
+              "answer": 0,
+              "explain": "A closed switch joins the gap, so the loop is complete and current flows. An open switch makes a gap."
+            },
+            {
+              "question": "Which of these is a safety rule for our circuits?",
+              "options": [
+                "Never join the two ends of a cell with just a wire",
+                "Always test circuits with a wall socket",
+                "Open a cell to see what is inside"
+              ],
+              "answer": 0,
+              "explain": "A wire on its own across a cell gets hot and uses up the cell, so we never do it. We never use sockets, and we never open cells."
+            },
+            {
+              "question": "A circuit has two AA cells. An LED made for 3 V does not light, but a bulb in the same place does. What is the most likely reason?",
+              "options": [
+                "The LED is the wrong way round",
+                "The wires are too short for an LED",
+                "The LED needs no electricity at all"
+              ],
+              "answer": 0,
+              "explain": "An LED works only one way round, with its longer leg towards the + end of the cell. A bulb works either way round."
+            },
+            {
+              "question": "Kwame's circuit stops working, and the wire feels warm. What should he do first?",
+              "options": [
+                "Open the switch and tell the adult",
+                "Add another cell to make it work",
+                "Hold the warm wire to check it"
+              ],
+              "answer": 0,
+              "explain": "A warm wire can mean something is wrong, such as a wire across the cell. He opens the switch straight away and tells the adult, who checks the circuit."
+            }
+          ],
+          "remember": [
+            "Never use the mains: no sockets, plugs, chargers or anything that plugs into the wall.",
+            "Use only cells of 1.5 to 9 volts; never open them, and never use phone or laptop batteries.",
+            "Current flows only round a complete loop with no gaps.",
+            "A bulb needs two connections: one wire in and one wire back.",
+            "An open switch makes a gap (off); a closed switch completes the loop (on).",
+            "If it does not work: switch off, then check the loop, the cell and the bulb."
+          ],
+          "activity": {
+            "title": "Light the bulb",
+            "materials": [
+              "two AA cells (1.5 V each), each in a cell holder",
+              "a small bulb (for example 2.5 V) in a bulb holder",
+              "three wires with crocodile clips",
+              "a simple switch, or a paper-clip switch the adult makes on thick card",
+              "paper and a pencil"
+            ],
+            "steps": [
+              "Look at a cell. Find the + end with its bump and the - end, which is flat.",
+              "Join one wire from the cell holder to the bulb holder. Does the bulb light? Draw what you did.",
+              "Add a second wire from the other side of the bulb holder back to the other end of the cell holder. The adult checks the circuit. Does the bulb light now?",
+              "Open one crocodile clip. What happens? Join it again.",
+              "Put the switch into the loop with the third wire. The adult checks it again. Open and close the switch and watch the bulb."
+            ],
+            "safety": "Use only AA cells of 1.5 volts in holders: never the mains, never a socket, a plug, a charger or anything that plugs into the wall. Never open a cell or take anything apart, and never use a phone or laptop battery. The adult checks every circuit before it is switched on. Never clip a wire straight from one end of a cell to the other: it gets hot. If anything feels warm, open the switch and tell the adult. The adult makes the paper-clip switch with the drawing pins. Small batteries must be kept away from small children, and the adult puts the cells away after the lesson."
+          },
+          "tutor": {
+            "prepare": "Two AA cells in holders, a small bulb in a holder (a 2.5 V bulb works well with one or two AA cells; a 3.5 V bulb glows only faintly with one cell), three crocodile-clip wires and a switch. If you make a paper-clip switch, push two drawing pins into thick card yourself before the lesson. Check that the cells work. Read the pages yourself first (10 minutes).",
+            "steps": [
+              "Ask the warm-up question. Then read page 1 together, and say the safety rules: only small cells, never the mains, nothing taken apart, and you check every circuit.",
+              "Read page 2. Pass each part to the child and ask them to name it.",
+              "Read page 3. Ask the child to predict: will one wire be enough? Then try it in the activity.",
+              "Read page 4. Show the switch open and closed, and ask: where is the gap?",
+              "Read page 5. Take one clip off while the child is not looking, and ask them to find the fault by following the loop.",
+              "Work through the examples aloud and do the together questions.",
+              "Do: the activity, checking every circuit before it is switched on, then let the child do the practice alone.",
+              "Put the cells away yourself at the end, out of reach of small children."
+            ],
+            "mistakes": [
+              "Thinking one wire from the cell is enough: the current needs a loop back.",
+              "Thinking the current stops only at the gap: a gap stops it everywhere.",
+              "Mixing up open and closed: an open switch is OFF.",
+              "Fixing a circuit with the switch closed: always switch off first.",
+              "Calling the mains safe because a light switch is safe to press: the mains itself is never used in experiments."
+            ],
+            "ifStuck": "Lay the parts on a sheet of paper and draw a big circle round them in pencil. Say: the electricity must go all the way round this circle and back to where it started. Then place the wires on the circle, one gap at a time, until the loop is complete.",
+            "stretch": "Ask: a torch has a cell, a bulb, a switch and metal strips inside instead of wires. Why are the metal strips needed? (They make the complete loop from the cell through the switch and the bulb and back. Do not open a torch to look: just think it through.)"
+          }
+        },
+        {
+          "id": "sc-911-c12-l2",
+          "title": "Circuit symbols",
+          "minutes": 40,
+          "goal": "By the end you can draw the standard symbols for a wire, a cell, a battery, a bulb, a switch, an LED and a motor, draw a circuit diagram with a ruler, and read a diagram to say whether a bulb will light.",
+          "hook": "Drawing a real circuit, with every clip, holder and twist of wire, takes a long time, and the next person may not understand your picture. So scientists and electricians all over the world use the same simple symbols. With a few lines and circles you can show any circuit, and someone in another country can build it from your drawing. Today you learn the symbols, and you draw and read circuit diagrams.",
+          "warmUp": {
+            "question": "What does a circuit need for the current to flow?",
+            "options": [
+              "A complete loop with no gaps",
+              "A wire from one end of the cell only",
+              "An open switch"
+            ],
+            "answer": 0,
+            "explain": "Current flows only round a complete loop, as you found in lesson 1. A single wire or an open switch leaves a gap."
+          },
+          "pages": [
+            {
+              "heading": "Why we use symbols",
+              "text": "A circuit diagram is a drawing of a circuit that uses symbols instead of pictures. Each part has its own symbol, a simple drawing that is quick to make and easy to read. The symbols in this lesson are the standard ones taught in schools in many countries, so a diagram drawn in one country can be read in another. A few countries draw one or two symbols a little differently, but the idea is the same everywhere. A diagram shows how the parts are joined, not exactly where they are or how long the wires are. So a long, curly wire and a short, straight one are drawn the same way: as a straight line. What matters is which parts are joined to which, and whether the loop is complete.",
+              "board": [
+                "circuit diagram = a drawing of a circuit with SYMBOLS",
+                "standard symbols, used in schools in many countries",
+                "a diagram shows how parts are JOINED,",
+                "not where they are or how long the wires are"
+              ],
+              "check": {
+                "question": "What does a circuit diagram show?",
+                "options": [
+                  "How the parts of a circuit are joined",
+                  "The exact length of every wire",
+                  "The colour of every part"
+                ],
+                "answer": 0,
+                "explain": "A circuit diagram shows which parts are joined to which, using symbols. It does not show lengths or colours."
+              }
+            },
+            {
+              "heading": "Wires, cells and batteries",
+              "text": "A wire is drawn as a straight line. A cell is drawn as two short lines side by side, across the wire, with a small gap between them: one line is long and thin, and the other is short and thick. The long line is the positive (+) end, and the short line is the negative (-) end. You can remember it like this: the long line is like a plus sign that has lost its cross piece. A battery of two or more cells is drawn as two or more cell symbols in a row, all facing the same way, long line next to short line. Some diagrams write the voltage next to the cell, such as 1.5 V, or 3 V for a battery of two cells.",
+              "board": [
+                "wire: ———————   (a straight line)",
+                "cell: two lines across the wire: a LONG thin line (+) and a SHORT thick line (-)",
+                "battery: two or more cell symbols in a row, all facing the same way",
+                "write the voltage beside it: 1.5 V,   3 V"
+              ],
+              "check": {
+                "question": "In the symbol for a cell, which line is the positive (+) end?",
+                "options": [
+                  "The long, thin line",
+                  "The short, thick line",
+                  "The wire on either side"
+                ],
+                "answer": 0,
+                "explain": "The long, thin line is the + end of the cell, and the short, thick line is the - end."
+              }
+            },
+            {
+              "heading": "Bulbs, switches, LEDs and motors",
+              "text": "A bulb, also called a lamp, is drawn as a small circle with a cross inside it, like the letter X in a ring, on the wire. A switch is drawn as a gap in the wire with a small circle at each side. When the switch is open, a short line goes from one circle and points up at a slant, like an open gate, so there is a gap. When the switch is closed, the line lies flat across the gap, joining the two circles. An LED is drawn as a triangle pointing at a short straight line, inside a circle, with two small arrows pointing out to show the light. The triangle points the way the current flows, from + to -. A motor is drawn as a circle with a capital M inside it.",
+              "board": [
+                "bulb (lamp): ——(X)——   a circle with a cross",
+                "switch open: ——o/  o——   (a gap, like an open gate)",
+                "switch closed: ——o——o——   (no gap)",
+                "LED: a triangle pointing at a line, in a circle, with two arrows out",
+                "motor: ——(M)——"
+              ],
+              "check": {
+                "question": "How is a bulb drawn in a circuit diagram?",
+                "options": [
+                  "A circle with a cross inside",
+                  "A circle with a capital M inside",
+                  "Two short lines of different lengths"
+                ],
+                "answer": 0,
+                "explain": "A bulb is a circle with a cross inside. A circle with an M is a motor, and two lines of different lengths are a cell."
+              }
+            },
+            {
+              "heading": "Drawing a circuit diagram",
+              "text": "Draw circuit diagrams neatly, with a ruler and a pencil. Draw the wires as straight lines with square corners, so the whole circuit looks like a rectangle. Put each symbol on a line, so that the wire goes into one side of it and out of the other. Leave no gaps in the wires: the only gap allowed is in an open switch. A good order is this. First draw the cell on the left side of the rectangle. Then draw the other parts, such as the switch and the bulb, on the top and the right side. Then join everything with straight lines, back to the cell. Finally, follow the loop with your finger from the long line of the cell all the way round to the short line, to check that it is complete.",
+              "board": [
+                "use a ruler: straight lines, square corners (a rectangle)",
+                "each symbol sits ON a line: in one side, out the other",
+                "no gaps, except in an open switch",
+                "cell on the left, other parts round the rectangle",
+                "check: follow the loop from the long line round to the short line"
+              ],
+              "check": {
+                "question": "Where may a gap appear in a circuit diagram?",
+                "options": [
+                  "Only in an open switch",
+                  "Anywhere the wire is long",
+                  "Next to every bulb"
+                ],
+                "answer": 0,
+                "explain": "A gap stops the current, so the only gap drawn on purpose is an open switch. Every other wire joins up with no gaps."
+              }
+            },
+            {
+              "heading": "Reading a diagram: will the bulb light?",
+              "text": "You can tell whether a bulb will light just by reading the diagram. Ask three questions. One: is there a cell or a battery? Without one, nothing pushes the current. Two: is the loop complete? Follow it with your finger: every line must join up, from one end of the cell, through every part, back to the other end. Three: are all the switches closed? An open switch is a gap. If the answer to all three is yes, the current flows and the bulb lights. For example, a diagram shows a cell, a closed switch and a bulb in one loop: the bulb lights. If the same switch is drawn open, like an open gate, the bulb does not light. And if a wire is drawn stopping short of the bulb, the bulb does not light either.",
+              "board": [
+                "will it light? ask three questions:",
+                "a cell or battery?   a complete loop?   all switches closed?",
+                "yes, yes, yes → the current flows → the bulb lights",
+                "an open switch or a broken line → no light"
+              ],
+              "check": {
+                "question": "A diagram shows a cell, a bulb and an open switch in one loop. Will the bulb light?",
+                "options": [
+                  "No, because the open switch makes a gap",
+                  "Yes, because there is a cell",
+                  "Yes, but only very dimly"
+                ],
+                "answer": 0,
+                "explain": "An open switch is a gap in the loop, so no current flows and the bulb stays dark, even though there is a cell."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Describe the circuit diagram for one cell, a switch and a bulb joined in a loop.",
+              "steps": [
+                "Draw a rectangle of straight lines with a ruler.",
+                "On the left side, draw the cell: a long thin line and a short thick line across the wire.",
+                "On the top side, draw the switch: two small circles with a line between them. On the right side, draw the bulb: a circle with a cross inside.",
+                "Check that every line joins up, so the loop is complete."
+              ],
+              "answer": "A rectangle with a cell on the left, a switch on the top and a bulb on the right, all joined by straight lines."
+            },
+            {
+              "problem": "A diagram shows two cells, a closed switch and a motor in one loop. The second cell is drawn the same way round as the first. Will the motor turn?",
+              "steps": [
+                "Is there a cell or a battery? Yes: two cells, facing the same way, make a battery.",
+                "Is the loop complete? Follow it: yes, every line joins up.",
+                "Are all switches closed? Yes."
+              ],
+              "answer": "Yes: all three answers are yes, so the current flows and the motor turns."
+            },
+            {
+              "problem": "Ella's diagram shows a cell and a bulb, but one line stops a little before the bulb and does not touch it. What does this mean, and how should it be fixed?",
+              "steps": [
+                "A line that does not reach the bulb is a gap in the wire.",
+                "A gap anywhere means the loop is not complete, so no current flows and the bulb does not light.",
+                "If she wants the bulb to light, she joins the line to the bulb symbol, so the wire goes in one side and out of the other."
+              ],
+              "answer": "It shows a gap, so the bulb would not light; she should join the line to the bulb."
+            }
+          ],
+          "together": [
+            {
+              "question": "What is the symbol for a closed switch?",
+              "options": [
+                "A line lying flat across the gap between two small circles",
+                "A line pointing up at a slant, like an open gate",
+                "A circle with a cross inside it"
+              ],
+              "answer": 0,
+              "explain": "When a switch is closed, its line lies flat across the gap and joins the two circles. A slanting line is an open switch, and a circle with a cross is a bulb."
+            },
+            {
+              "question": "A diagram has a battery, a closed switch and a bulb, and every line joins up. Will the bulb light?",
+              "options": [
+                "Yes: there is a battery, a complete loop and a closed switch",
+                "No: a diagram with a battery always has a gap",
+                "No: a bulb needs two switches to light"
+              ],
+              "answer": 0,
+              "explain": "All three questions have the answer yes: there is something to push the current, the loop is complete, and the switch is closed. So the bulb lights."
+            }
+          ],
+          "practice": [
+            {
+              "question": "How is a wire drawn in a circuit diagram?",
+              "options": [
+                "As a straight line",
+                "As a wavy line",
+                "As a dotted line"
+              ],
+              "answer": 0,
+              "explain": "A wire is drawn as a straight line, however long or curly the real wire is."
+            },
+            {
+              "question": "Which symbol is a cell?",
+              "options": [
+                "A long thin line and a short thick line, side by side",
+                "A circle with a cross inside",
+                "A circle with a capital M inside"
+              ],
+              "answer": 0,
+              "explain": "A cell is two short lines across the wire: a long thin line (+) and a short thick line (-)."
+            },
+            {
+              "question": "What does a circle with a capital M inside stand for?",
+              "options": [
+                "A motor",
+                "A bulb",
+                "A cell"
+              ],
+              "answer": 0,
+              "explain": "A circle with an M inside is a motor. A bulb has a cross inside the circle."
+            },
+            {
+              "question": "How do you show a battery of three cells?",
+              "options": [
+                "Three cell symbols in a row, all facing the same way",
+                "One circle with the number 3 inside it",
+                "Three bulbs side by side"
+              ],
+              "answer": 0,
+              "explain": "A battery is drawn as cell symbols in a row, one for each cell, all facing the same way."
+            },
+            {
+              "question": "Why do we draw circuit diagrams with a ruler and square corners?",
+              "options": [
+                "To make them neat, clear and easy to check",
+                "Because real wires are always straight",
+                "Because the current cannot go round curves"
+              ],
+              "answer": 0,
+              "explain": "Straight lines and square corners make a diagram neat and easy to follow. Real wires can bend, and the current flows round bends too."
+            },
+            {
+              "question": "Which part has a symbol with a triangle pointing at a line and two small arrows pointing out?",
+              "options": [
+                "An LED",
+                "A switch",
+                "A motor"
+              ],
+              "answer": 0,
+              "explain": "That is the symbol for an LED. The arrows show the light coming out, and the triangle points the way the current flows."
+            },
+            {
+              "question": "A diagram shows a cell and a bulb in a loop, with no switch. Every line joins up. Will the bulb light?",
+              "options": [
+                "Yes, the loop is complete",
+                "No, every circuit must have a switch",
+                "No, the cell has no switch to start it"
+              ],
+              "answer": 0,
+              "explain": "A switch is useful, but it is not needed for a circuit to work. With a cell and a complete loop, the current flows and the bulb lights."
+            },
+            {
+              "question": "Lucas draws a diagram with a cell, a bulb and a switch drawn like an open gate. He says the bulb will light. Is he right?",
+              "options": [
+                "No: the open switch is a gap, so no current flows",
+                "Yes: the cell pushes the current across the gap",
+                "Yes: the switch only changes how bright it is"
+              ],
+              "answer": 0,
+              "explain": "A switch drawn like an open gate is open, and an open switch makes a gap in the loop. No current can flow, so the bulb stays dark."
+            }
+          ],
+          "remember": [
+            "A circuit diagram uses standard symbols to show how parts are joined.",
+            "Wire: a straight line. Cell: a long thin line (+) and a short thick line (-).",
+            "Bulb: a circle with a cross. Motor: a circle with M. LED: a triangle and a line with two arrows out.",
+            "Switch open: a slanting line, like an open gate (a gap). Switch closed: a flat line (no gap).",
+            "Draw with a ruler, in a rectangle; the only gap is an open switch.",
+            "Will it light? A cell, a complete loop and all switches closed."
+          ],
+          "activity": {
+            "title": "Build it from the diagram",
+            "materials": [
+              "paper, a pencil and a ruler",
+              "two AA cells (1.5 V each), each in a cell holder",
+              "a small bulb (for example 2.5 V) in a bulb holder",
+              "a switch",
+              "four wires with crocodile clips"
+            ],
+            "steps": [
+              "Draw the symbol for each part on a small square of paper: a cell, a bulb, an open switch, a closed switch and a motor. Mix them up and ask the adult to point to each one while you name it.",
+              "With a ruler, draw a circuit diagram of one cell, a switch and a bulb in a loop.",
+              "Build the real circuit from your diagram. The adult checks it before you close the switch.",
+              "Close and open the switch. Does the real circuit do what your diagram says it should?",
+              "Now the adult draws a diagram of a different circuit, such as two cells, a switch and a bulb. Build it from the diagram, and the adult checks it again before you close the switch."
+            ],
+            "safety": "Use only AA cells of 1.5 volts in holders: never the mains, never a socket, a plug, a charger or anything that plugs into the wall. Never open a cell or take anything apart. The adult checks every circuit before the switch is closed. Never clip a wire straight from one end of a cell to the other: it gets hot. If anything feels warm, open the switch and tell the adult. The adult puts the cells away after the lesson."
+          },
+          "tutor": {
+            "prepare": "Paper, a pencil, a ruler, two AA cells in holders, a small bulb in a holder, a switch and four crocodile-clip wires. Draw the symbols for a cell, a bulb, an open switch, a closed switch, an LED and a motor on a large sheet to keep in view. Read the pages yourself first (10 minutes).",
+            "steps": [
+              "Ask the warm-up question. Remind the child of the safety rules: only small cells, never the mains, and you check every circuit.",
+              "Read page 1. Show a real circuit and its diagram side by side, and ask: what is the same and what is different?",
+              "Read page 2. Draw the cell symbol and ask the child to point to the + end.",
+              "Read page 3. Draw each symbol and ask the child to copy it and say its name.",
+              "Read page 4. Draw a diagram together with a ruler, cell first, then the other parts.",
+              "Read page 5. Draw three diagrams (switch closed, switch open, a broken line) and ask: will the bulb light?",
+              "Work through the examples aloud and do the together questions.",
+              "Do: the activity, checking every real circuit before the switch is closed, then let the child do the practice alone. Put the cells away yourself afterwards."
+            ],
+            "mistakes": [
+              "Drawing the cell lines the same length, so the + and - ends cannot be told apart.",
+              "Leaving a small gap where two lines should meet.",
+              "Drawing an open switch when they mean a closed one.",
+              "Drawing a picture of the bulb instead of its symbol.",
+              "Thinking the diagram must show where the parts really are on the table."
+            ],
+            "ifStuck": "Build the real circuit first, then lay paper symbols on top of each real part: a cell symbol on the cell, a bulb symbol on the bulb. Then copy the symbols onto a sheet in the same order and join them with ruler lines.",
+            "stretch": "Ask: draw the diagram of a circuit with two switches and one bulb in a single loop. Which switches must be closed for the bulb to light? (Both: if either one is open, there is a gap and the loop is broken.)"
+          }
+        },
+        {
+          "id": "sc-911-c12-l3",
+          "title": "Conductors and insulators",
+          "minutes": 40,
+          "goal": "By the end you can build a tester circuit, use it to sort materials into electrical conductors and insulators in a fair test, and explain why wires and plugs use both kinds of material.",
+          "hook": "Look at a wire on a cell holder or a toy: it is coloured plastic on the outside, but inside there is shiny metal. Why two materials? Because electricity flows easily through some materials and hardly at all through others. Today you build a tester from a circuit with a gap, and you use it to find out which everyday materials let electricity through.",
+          "warmUp": {
+            "question": "A circuit has a gap. What happens to the current?",
+            "options": [
+              "It stops everywhere",
+              "It flows only on one side",
+              "It flows faster"
+            ],
+            "answer": 0,
+            "explain": "Current flows only round a complete loop, so a gap anywhere stops it everywhere, as you learned in lesson 1."
+          },
+          "pages": [
+            {
+              "heading": "Conductors and insulators",
+              "text": "A material that lets electricity flow through it easily is called an electrical conductor. All metals are conductors: copper, iron, steel, aluminium and brass all let a current through. That is why wires are made of metal, usually copper. A material that does not let electricity flow through it is called an electrical insulator. Plastic, rubber, wood, glass, paper, cloth and dry air are insulators. If you put a conductor into the gap in a circuit, the loop is complete and the current flows. If you put an insulator into the gap, the loop is still broken, and no current flows. This gives us a simple way to test any material.",
+              "board": [
+                "CONDUCTOR: lets electricity flow easily",
+                "all metals: copper, iron, steel, aluminium, brass",
+                "INSULATOR: does not let electricity flow",
+                "plastic, rubber, wood, glass, paper, cloth, dry air",
+                "conductor in the gap → loop complete;   insulator → still broken"
+              ],
+              "check": {
+                "question": "Which of these is an electrical conductor?",
+                "options": [
+                  "Copper",
+                  "Rubber",
+                  "Wood"
+                ],
+                "answer": 0,
+                "explain": "Copper is a metal, and all metals conduct electricity. Rubber and wood are insulators."
+              }
+            },
+            {
+              "heading": "Inside a wire",
+              "text": "Most wires are made of two materials. In the middle there is copper, a metal that conducts electricity very well, so the current flows easily along it. Round the outside there is a coat of plastic, an insulator. The plastic keeps the current inside the copper, on its path. It also stops two wires from touching and making a short cut for the current that misses out the bulb. And it means you can hold a wire without touching the metal. The cables of everything that plugs into the wall are made the same way, with copper inside and plastic or rubber outside. If you ever see a damaged cable with metal showing, never touch it: tell an adult at once.",
+              "board": [
+                "inside: COPPER (a conductor) carries the current",
+                "outside: PLASTIC (an insulator) keeps the current in",
+                "the plastic stops wires touching and making a short cut",
+                "damaged cable with metal showing → never touch, tell an adult"
+              ],
+              "check": {
+                "question": "Why is a wire covered in plastic?",
+                "options": [
+                  "Plastic is an insulator, so it keeps the current inside the copper",
+                  "Plastic is a conductor, so it helps the current flow faster",
+                  "Plastic makes the wire heavier, so it stays still"
+                ],
+                "answer": 0,
+                "explain": "Plastic does not let electricity through. It keeps the current in the copper, stops wires touching, and lets us hold the wire."
+              }
+            },
+            {
+              "heading": "Building a tester",
+              "text": "To test materials, build a circuit with a cell, a bulb and three wires, and leave a gap between the ends of two of the wires. These two free crocodile clips are the test ends. Before you test, touch the two clips together: the bulb lights, which shows the circuit works. Then hold the object you are testing and clip or touch both test ends onto it, a little way apart. If the bulb lights, the current has flowed through the object, so it is a conductor. If the bulb stays dark, the object is an insulator. To make it a fair test, use the same cell, bulb and wires for every object, and touch the clips to it in the same way each time. Predict each result before you test it.",
+              "board": [
+                "cell + bulb + 3 wires, with a GAP between two free clips",
+                "check first: touch the clips together → the bulb lights",
+                "put the object in the gap:",
+                "bulb lights → CONDUCTOR;   bulb dark → INSULATOR",
+                "fair test: same cell, bulb, wires; change only the object"
+              ],
+              "check": {
+                "question": "Why do you touch the two test clips together before you start?",
+                "options": [
+                  "To check that the tester circuit works",
+                  "To make the cell stronger",
+                  "To find out if the clips are insulators"
+                ],
+                "answer": 0,
+                "explain": "If the bulb lights when the clips touch, you know the cell, bulb and wires work. Then a dark bulb in a test really means the object is an insulator."
+              }
+            },
+            {
+              "heading": "Results and surprises",
+              "text": "Here are Hana's example results, made up to show the kind of thing you may find. Steel spoon: bulb lit, conductor. Plastic spoon: dark, insulator. Kitchen foil: lit, conductor. A coin: lit, conductor. Wooden lolly stick: dark, insulator. Rubber eraser: dark, insulator. Steel paper clip: lit, conductor. Cotton cloth: dark, insulator. Every metal object was a conductor. A few results can surprise you. Some coins and painted metal objects have a coat of paint or plastic: touch the clips where the bare metal shows. The grey 'lead' in a pencil is not metal at all: it is graphite, a form of carbon, and it conducts a little. Play dough made with salt conducts too, which is why some people use it to build circuits.",
+              "board": [
+                "example results (made up):",
+                "lit (conductors): steel spoon, foil, coin, steel paper clip",
+                "dark (insulators): plastic spoon, lolly stick, eraser, cloth",
+                "every metal conducts; touch bare metal, not paint",
+                "surprises: pencil graphite and salty play dough conduct a little"
+              ],
+              "check": {
+                "question": "In Hana's example results, what did all the conductors have in common?",
+                "options": [
+                  "They were all made of metal",
+                  "They were all soft and bendy",
+                  "They were all made of plastic"
+                ],
+                "answer": 0,
+                "explain": "The steel spoon, foil, coin and paper clip are all metal, and all metals conduct electricity."
+              }
+            },
+            {
+              "heading": "Insulators keep us safe",
+              "text": "Insulators are just as useful as conductors, because they keep electricity where it should be. The cases of plugs, sockets, light switches and phone chargers are made of plastic, so the metal parts that carry the current are covered. Electricians use screwdrivers and pliers with plastic or rubber handles. Water is a different case. Pure water is a poor conductor, but tap water, rainwater and wet skin have things dissolved in them and conduct well enough to be very dangerous with the mains. So we never touch a switch, a plug or anything that plugs into the wall with wet hands, and we never use electrical things near water. Our experiments use only small cells, so they are safe, but these rules matter in every home.",
+              "board": [
+                "plastic cases on plugs, sockets, switches and chargers",
+                "plastic or rubber handles on electricians' tools",
+                "tap water and wet hands conduct: DANGEROUS with the mains",
+                "never touch a switch or plug with wet hands",
+                "keep electrical things away from water"
+              ],
+              "check": {
+                "question": "Why do electricians' screwdrivers have plastic or rubber handles?",
+                "options": [
+                  "Plastic and rubber are insulators",
+                  "Plastic and rubber are good conductors",
+                  "Plastic and rubber make the tool lighter"
+                ],
+                "answer": 0,
+                "explain": "Plastic and rubber do not let electricity through, so the handle keeps the current away from the electrician's hand."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Femi tests a steel key, a plastic ruler and a sheet of paper with the tester. Predict the results and explain them.",
+              "steps": [
+                "The steel key is metal, and all metals are conductors, so the bulb lights.",
+                "The plastic ruler is plastic, an insulator, so the bulb stays dark.",
+                "Paper is an insulator too, so the bulb stays dark."
+              ],
+              "answer": "The key lights the bulb (conductor); the ruler and the paper do not (insulators)."
+            },
+            {
+              "problem": "Rosa tests a painted metal tin. With the clips on the paint, the bulb stays dark. With the clips on the bare, unpainted metal of the rim, it lights. Explain.",
+              "steps": [
+                "The paint is an insulator, so with the clips on the paint the current cannot reach the metal.",
+                "The bare, unpainted rim is a conductor, so with the clips there the loop is complete.",
+                "So the tin is made of a conductor, but its painted surface insulates it."
+              ],
+              "answer": "The metal conducts, but the paint is an insulator; test where bare metal shows."
+            },
+            {
+              "problem": "Asif wants a material to cover the handle of a tool that is used with electricity. He can choose steel, rubber or aluminium. Which should he choose, and why?",
+              "steps": [
+                "The handle must stop electricity reaching the hand, so it must be an insulator.",
+                "Steel and aluminium are metals, so they are conductors.",
+                "Rubber is an insulator."
+              ],
+              "answer": "Rubber, because it is an insulator."
+            }
+          ],
+          "together": [
+            {
+              "question": "You put an object in the gap of the tester and the bulb lights. What is the object?",
+              "options": [
+                "A conductor",
+                "An insulator",
+                "A cell"
+              ],
+              "answer": 0,
+              "explain": "The bulb lights only if current flows through the object and completes the loop, so the object is a conductor."
+            },
+            {
+              "question": "Why must we never touch a plug with wet hands?",
+              "options": [
+                "Water on the skin conducts, which is dangerous with the mains",
+                "Water makes plastic become a conductor",
+                "Wet hands make the plug too slippery to hold"
+              ],
+              "answer": 0,
+              "explain": "Tap water and wet skin conduct electricity, so wet hands near the mains are very dangerous. Dry hands only, and keep electrical things away from water."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What does an electrical insulator do?",
+              "options": [
+                "It does not let electricity flow through it",
+                "It lets electricity flow through it easily",
+                "It stores electricity, like a cell"
+              ],
+              "answer": 0,
+              "explain": "An insulator does not let electricity flow through it. A conductor lets it flow easily, and a cell stores it."
+            },
+            {
+              "question": "Which group are all conductors?",
+              "options": [
+                "Copper, iron and aluminium",
+                "Plastic, wood and glass",
+                "Rubber, paper and cloth"
+              ],
+              "answer": 0,
+              "explain": "Copper, iron and aluminium are metals, and all metals conduct electricity. The other materials are insulators."
+            },
+            {
+              "question": "Which material is an insulator?",
+              "options": [
+                "A plastic spoon",
+                "A steel spoon",
+                "Kitchen foil"
+              ],
+              "answer": 0,
+              "explain": "Plastic is an insulator. Steel and the aluminium in kitchen foil are metals, so they conduct."
+            },
+            {
+              "question": "What is in the middle of most wires?",
+              "options": [
+                "Copper, a conductor",
+                "Plastic, an insulator",
+                "Wood, an insulator"
+              ],
+              "answer": 0,
+              "explain": "The middle of a wire is usually copper, which conducts the current. The plastic coat outside is an insulator."
+            },
+            {
+              "question": "The bulb in the tester stays dark when you test a lolly stick. What does it tell you?",
+              "options": [
+                "Wood is an insulator",
+                "Wood is a conductor",
+                "The lolly stick is too short"
+              ],
+              "answer": 0,
+              "explain": "No current flowed through the wood, so the loop stayed broken. Wood is an insulator."
+            },
+            {
+              "question": "To make the conductor test fair, what must stay the same?",
+              "options": [
+                "The cell, the bulb and the wires",
+                "The object you are testing",
+                "Nothing needs to stay the same"
+              ],
+              "answer": 0,
+              "explain": "In a fair test you change only the object and keep the same cell, bulb and wires, so only the material decides the result."
+            },
+            {
+              "question": "Which of these is a surprise conductor that is not a metal?",
+              "options": [
+                "The graphite 'lead' in a pencil",
+                "A rubber eraser",
+                "A cotton cloth"
+              ],
+              "answer": 0,
+              "explain": "Graphite is a form of carbon, not a metal, but it conducts a little. Rubber and cotton are insulators."
+            },
+            {
+              "question": "Ben sees a cable with its plastic cracked and the metal showing. What should he do?",
+              "options": [
+                "Not touch it, and tell an adult at once",
+                "Wrap it in foil to cover the metal",
+                "Test it with his circuit tester"
+              ],
+              "answer": 0,
+              "explain": "A damaged cable can be very dangerous if it is part of the mains. He must not touch it, and must tell an adult. Foil is a conductor, so it would not help."
+            }
+          ],
+          "remember": [
+            "Conductors let electricity flow: all metals, such as copper, iron, steel and aluminium.",
+            "Insulators do not: plastic, rubber, wood, glass, paper, cloth and dry air.",
+            "A wire has copper inside and an insulating plastic coat outside.",
+            "Test a material in the gap of a circuit: lit bulb = conductor, dark bulb = insulator.",
+            "Insulators keep us safe; water and wet hands never go near the mains."
+          ],
+          "activity": {
+            "title": "Conductor or insulator?",
+            "materials": [
+              "one AA cell (1.5 V) in a cell holder",
+              "a small bulb (for example 2.5 V) in a bulb holder",
+              "three wires with crocodile clips",
+              "things to test: a steel spoon, a plastic spoon, kitchen foil, a coin, a wooden lolly stick, a rubber eraser, a steel paper clip and a piece of cotton cloth",
+              "a table drawn on paper: Object | Material | My prediction | Lit or dark? | Conductor or insulator?"
+            ],
+            "steps": [
+              "Build the tester: join the cell, the bulb and three wires in a loop, but leave two free crocodile clips with a gap between them. The adult checks the circuit.",
+              "Touch the two free clips together for a moment. The bulb should light. Then pull them apart.",
+              "Write your prediction for each object in the table.",
+              "Clip both free ends onto one object at a time, a little way apart. Is the bulb lit or dark? Write it down.",
+              "Sort the objects into conductors and insulators. Which material made every conductor?"
+            ],
+            "safety": "Use only an AA cell of 1.5 volts in a holder: never the mains, never a socket, a plug, a charger or anything that plugs into the wall. Never open a cell or take anything apart, and never use water in this test. The adult checks the circuit first. Touch the two free clips together only for a moment to check the tester, and never clip a wire straight from one end of the cell to the other: it gets hot. If anything feels warm, take a clip off and tell the adult. Keep coins and paper clips away from small children, and the adult puts the cell away after the lesson."
+          },
+          "tutor": {
+            "prepare": "An AA cell in a holder, a small bulb in a holder, three crocodile-clip wires, the eight test objects and the table drawn on paper. Check that the coin has bare metal showing somewhere. Read the pages yourself first (10 minutes).",
+            "steps": [
+              "Ask the warm-up question. Remind the child of the safety rules: only small cells, never the mains, and you check every circuit.",
+              "Read page 1. Ask the child to sort the test objects into two piles by prediction before testing anything.",
+              "Read page 2. Look at the end of a crocodile-clip wire and point to the copper inside and the plastic outside.",
+              "Read page 3. Build the tester together and check it by touching the clips together for a moment.",
+              "Read page 4. Compare Hana's example results with the child's predictions.",
+              "Read page 5. Ask: which parts of the plugs and switches you can see in this room are made of plastic? Only look, from where you sit: nobody touches a socket, a plug or a switch for this.",
+              "Work through the examples aloud and do the together questions.",
+              "Do: the activity, then let the child do the practice alone. Put the cell away yourself afterwards."
+            ],
+            "mistakes": [
+              "Thinking all shiny things conduct: shiny plastic does not.",
+              "Thinking some metals do not conduct: all metals conduct, but paint on them may not.",
+              "Holding the test clips together for a long time: only for a moment.",
+              "Changing the cell or the bulb halfway through the test.",
+              "Thinking water is safe near the mains because pure water conducts poorly."
+            ],
+            "ifStuck": "Test just two things: a steel spoon and a plastic spoon. Ask after each test: did the loop become complete? Then say: metal completes the loop, so it is a conductor; plastic keeps the gap, so it is an insulator.",
+            "stretch": "Ask: is air a conductor or an insulator? How do you know from your circuits? (An insulator: when the test clips are apart, only air is in the gap, and the bulb stays dark. An open switch works the same way.)"
+          }
+        },
+        {
+          "id": "sc-911-c12-l4",
+          "title": "More cells, more bulbs",
+          "minutes": 40,
+          "goal": "By the end you can explain that the current is the same all round a series circuit, predict that more cells make a bulb brighter and more bulbs make each bulb dimmer, and test your predictions fairly.",
+          "hook": "A torch with fresh cells shines brightly. Join two bulbs in a loop with one cell and both glow more dimly. Does the first bulb use up the electricity, so the second gets less? Many people think so, but it is not true. Today you find out what really happens when you add cells and bulbs to a series circuit, and you learn to predict the brightness before you switch on.",
+          "warmUp": {
+            "question": "What is the voltage of one AA cell?",
+            "options": [
+              "1.5 volts",
+              "9 volts",
+              "230 volts"
+            ],
+            "answer": 0,
+            "explain": "One AA cell gives 1.5 volts. The mains in many homes is over 100 volts, which is why we never use it."
+          },
+          "pages": [
+            {
+              "heading": "A series circuit: one loop",
+              "text": "A series circuit has all its parts joined one after another in a single loop, like beads on a string. There is only one path for the current, so the current is the same all the way round: the same amount flows through the cell, through every wire and through every bulb. The first bulb does not use up the current. The same current that goes into a bulb comes out of the other side. What a bulb uses is the energy that the current carries from the cell: the bulb changes it into light, and some heat. So two bulbs in one loop are always equally bright if they are the same kind of bulb. In this chapter every circuit is a series circuit. You meet circuits with more than one path in a later book.",
+              "board": [
+                "SERIES circuit = all parts in ONE loop, one after another",
+                "the current is the SAME all the way round",
+                "a bulb does NOT use up the current",
+                "it changes the energy the current carries into light (and some heat)",
+                "two bulbs of the same kind in one loop are equally bright"
+              ],
+              "check": {
+                "question": "In a series circuit with two bulbs of the same kind, which bulb is brighter?",
+                "options": [
+                  "Neither: they are equally bright",
+                  "The bulb nearer the + end of the cell",
+                  "The bulb nearer the - end of the cell"
+                ],
+                "answer": 0,
+                "explain": "The current is the same all the way round a series circuit, and the bulbs do not use it up, so two bulbs of the same kind are equally bright."
+              }
+            },
+            {
+              "heading": "More cells: a brighter bulb",
+              "text": "Adding cells to a series circuit makes a bulb brighter. Join the cells in a row, each one facing the same way: the + end of one touches the - end of the next. Their voltages add up. One AA cell gives 1.5 V; two give 1.5 + 1.5 = 3 V; three give 4.5 V. A bigger voltage pushes a bigger current round the circuit, so the bulb glows more brightly. But be careful. Every bulb is marked with the voltage it is made for, such as 2.5 V or 3.5 V. If the battery's voltage is much bigger than that, the thin wire inside the bulb can break, and the bulb stops working for good, so we choose a bulb marked with about the same voltage as the battery, or more. And if one cell is turned the wrong way round, its push works against the other, and the bulb is dim or does not light at all.",
+              "board": [
+                "cells in a row, all facing the same way: + to -",
+                "voltages add:  1.5 V,   1.5 + 1.5 = 3 V,   4.5 V",
+                "more cells → bigger push → BRIGHTER bulb",
+                "use a bulb marked with about the battery's voltage, or more",
+                "one cell turned round → it pushes against the other"
+              ],
+              "check": {
+                "question": "What is the voltage of a battery of two AA cells joined the same way round?",
+                "options": [
+                  "3 V",
+                  "1.5 V",
+                  "15 V"
+                ],
+                "answer": 0,
+                "explain": "The voltages of cells in a row add up: 1.5 V + 1.5 V = 3 V."
+              }
+            },
+            {
+              "heading": "More bulbs: dimmer bulbs",
+              "text": "Now keep one cell and add bulbs. With one bulb, it glows at its normal brightness. With two bulbs of the same kind in series, both glow more dimly, and they are equally dim. With three bulbs, all three are dimmer still. Why? The bulbs make it harder for the current to flow, and each extra bulb makes it harder again. The cell can only push so hard, so a smaller current flows all the way round, through every bulb. A smaller current means less light from each bulb. Remember that it is not the first bulb using up the current: the current is smaller everywhere in the loop, so every bulb is equally dim.",
+              "board": [
+                "1 cell + 1 bulb → normal brightness",
+                "1 cell + 2 bulbs → both dimmer (equally)",
+                "1 cell + 3 bulbs → all dimmer still",
+                "more bulbs → harder to push → smaller current everywhere"
+              ],
+              "check": {
+                "question": "One cell lights one bulb. A second bulb of the same kind is added in series. What happens?",
+                "options": [
+                  "Both bulbs glow more dimly",
+                  "Both bulbs glow more brightly",
+                  "The first bulb stays bright and the second is dim"
+                ],
+                "answer": 0,
+                "explain": "Adding a bulb makes it harder for the current to flow, so a smaller current goes all the way round, and both bulbs are equally dimmer."
+              }
+            },
+            {
+              "heading": "Predicting the brightness",
+              "text": "You can predict the brightness before you build a circuit by comparing the number of cells with the number of bulbs, using cells and bulbs of the same kinds. More cells than before, with the same bulbs, gives brighter bulbs. More bulbs than before, with the same cells, gives dimmer bulbs. If you add one cell and one bulb together, the two changes roughly balance: two cells with two bulbs give about the same brightness as one cell with one bulb. Scientists write predictions down first, then test them. Record brightness in words that anyone can use: off, dim, normal or bright. Compare each circuit with the same one cell and one bulb, called the control.",
+              "board": [
+                "same bulbs, more cells → BRIGHTER",
+                "same cells, more bulbs → DIMMER",
+                "2 cells + 2 bulbs ≈ 1 cell + 1 bulb",
+                "record: off,   dim,   normal,   bright",
+                "compare with the control: 1 cell + 1 bulb"
+              ],
+              "check": {
+                "question": "Which circuit gives about the same brightness as one cell with one bulb?",
+                "options": [
+                  "Two cells with two bulbs",
+                  "Two cells with one bulb",
+                  "One cell with two bulbs"
+                ],
+                "answer": 0,
+                "explain": "Adding a cell makes the bulbs brighter and adding a bulb makes them dimmer, so adding one of each roughly balances, and the brightness is about normal."
+              }
+            },
+            {
+              "heading": "One bulb out, all out",
+              "text": "In a series circuit there is only one path. So if one bulb is taken out of its holder, or its thin wire breaks, there is a gap in the loop, and the current stops everywhere. Every other bulb goes out too. Some old strings of decorative lights were made like this: if one bulb broke, the whole string went dark, and people had to test the bulbs one by one to find the broken one. Here are Kai's example results, made up to show the patterns of this lesson. One cell, one bulb: normal. Two cells, one bulb: bright. One cell, two bulbs: both dim. Two cells, two bulbs: both normal. Two cells, two bulbs, one bulb taken out: both off.",
+              "board": [
+                "series: one path → one bulb out = ALL out",
+                "example results (made up):",
+                "1 cell, 1 bulb: normal      2 cells, 1 bulb: bright",
+                "1 cell, 2 bulbs: both dim      2 cells, 2 bulbs: both normal",
+                "one bulb taken out: both off"
+              ],
+              "check": {
+                "question": "In a series circuit with three bulbs, one bulb is unscrewed from its holder. What happens to the other two?",
+                "options": [
+                  "They both go out",
+                  "They both get brighter",
+                  "They stay exactly the same"
+                ],
+                "answer": 0,
+                "explain": "Taking out one bulb makes a gap in the only path, so the current stops everywhere and every bulb goes out."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Predict the brightness of the bulbs in three circuits, using the same kind of cell and bulb: A is one cell and one bulb; B is two cells and one bulb; C is one cell and two bulbs.",
+              "steps": [
+                "Circuit A is the control: the bulb is at normal brightness.",
+                "Circuit B has more cells with the same one bulb, so the bulb is brighter than in A.",
+                "Circuit C has more bulbs with the same one cell, so both bulbs are dimmer than in A, and equally dim."
+              ],
+              "answer": "A normal, B brighter, C dimmer (both bulbs equally dim)."
+            },
+            {
+              "problem": "Zara has three AA cells in a row and wants a bulb for them. She has a bulb marked 1.5 V and a bulb marked 4.5 V. Which should she use?",
+              "steps": [
+                "Work out the battery's voltage: 1.5 + 1.5 + 1.5 = 4.5 V.",
+                "The 1.5 V bulb is made for much less than 4.5 V, so its thin wire could break.",
+                "The 4.5 V bulb is made for the same voltage as the battery."
+              ],
+              "answer": "The 4.5 V bulb, because it matches the battery's 4.5 V."
+            },
+            {
+              "problem": "Raj puts two AA cells in a holder, but one is turned the wrong way round. The bulb does not light. Explain why, and how to fix it.",
+              "steps": [
+                "Cells only add up when they face the same way, + to -.",
+                "A cell turned the wrong way round pushes against the other one, so the two pushes cancel out: 1.5 V - 1.5 V = 0 V.",
+                "With no push, no current flows. Raj opens the switch, turns the cell round so both face the same way, and the adult checks it."
+              ],
+              "answer": "The cells push against each other; turn one round so both face the same way."
+            }
+          ],
+          "together": [
+            {
+              "question": "Does the first bulb in a series circuit use up some of the current?",
+              "options": [
+                "No: the current is the same all the way round",
+                "Yes: the second bulb gets less current",
+                "Yes: the current gets used up by the last bulb"
+              ],
+              "answer": 0,
+              "explain": "The same current that goes into a bulb comes out of it. The bulb uses the energy the current carries, not the current itself, so the current is the same all round the loop."
+            },
+            {
+              "question": "Mei's circuit has one cell and one bulb. She wants the bulb brighter. What should she do?",
+              "options": [
+                "Add another cell, facing the same way",
+                "Add another bulb in the loop",
+                "Use a longer wire"
+              ],
+              "answer": 0,
+              "explain": "More cells facing the same way give a bigger voltage, which pushes a bigger current and makes the bulb brighter. Another bulb would make it dimmer."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What is a series circuit?",
+              "options": [
+                "A circuit with all its parts in one loop",
+                "A circuit with no cell",
+                "A circuit with a gap in it"
+              ],
+              "answer": 0,
+              "explain": "A series circuit has all its parts joined one after another in a single loop, so the current has only one path."
+            },
+            {
+              "question": "What is the voltage of three AA cells joined in a row, the same way round?",
+              "options": [
+                "4.5 V",
+                "3 V",
+                "1.5 V"
+              ],
+              "answer": 0,
+              "explain": "The voltages add up: 1.5 + 1.5 + 1.5 = 4.5 V."
+            },
+            {
+              "question": "What happens to a bulb when you add a second cell, facing the same way?",
+              "options": [
+                "It gets brighter",
+                "It gets dimmer",
+                "It goes out"
+              ],
+              "answer": 0,
+              "explain": "Two cells give a bigger voltage, which pushes a bigger current, so the bulb gets brighter."
+            },
+            {
+              "question": "One cell lights three bulbs of the same kind in series. How do the bulbs compare?",
+              "options": [
+                "They are equally dim",
+                "The first is brightest and the last is dimmest",
+                "Only the first one lights"
+              ],
+              "answer": 0,
+              "explain": "The current is the same all the way round, so all three bulbs are equally bright. With three bulbs and one cell, that brightness is dim."
+            },
+            {
+              "question": "Why might a bulb marked 1.5 V stop working with a 9 V battery?",
+              "options": [
+                "The voltage is far too big, and its thin wire can break",
+                "The voltage is too small to light it",
+                "A 9 V battery cannot be used in a circuit"
+              ],
+              "answer": 0,
+              "explain": "9 V is far more than the 1.5 V the bulb is made for, so the big current can break its thin wire. Choose a bulb marked with about the battery's voltage."
+            },
+            {
+              "question": "In a series circuit, one bulb breaks. What happens to the others?",
+              "options": [
+                "They all go out",
+                "They get brighter",
+                "They are not affected"
+              ],
+              "answer": 0,
+              "explain": "A broken bulb makes a gap in the only path, so the current stops everywhere and all the bulbs go out."
+            },
+            {
+              "question": "Which circuit has the brightest bulbs, if all the cells and bulbs are of the same kinds?",
+              "options": [
+                "Two cells and one bulb",
+                "One cell and one bulb",
+                "One cell and two bulbs"
+              ],
+              "answer": 0,
+              "explain": "Two cells give the biggest push, and one bulb makes it easiest for the current to flow, so this circuit has the brightest bulb."
+            },
+            {
+              "question": "Tariq says: 'The bulb nearest the cell is brighter, because it gets the electricity first.' What would you tell him?",
+              "options": [
+                "In series the current is the same everywhere, so same bulbs are equally bright",
+                "He is right: the first bulb uses most of the current",
+                "He is right, but only when there are three or more bulbs"
+              ],
+              "answer": 0,
+              "explain": "The current is the same all round a series circuit, and bulbs do not use it up. So bulbs of the same kind in one loop are equally bright."
+            }
+          ],
+          "remember": [
+            "A series circuit has one loop; the current is the same all the way round.",
+            "Bulbs do not use up the current; they change its energy into light.",
+            "Cells in a row, the same way round, add their voltages: 1.5 V each.",
+            "More cells → brighter bulbs; more bulbs → dimmer bulbs.",
+            "Choose a bulb marked with about the battery's voltage.",
+            "In series, one bulb out means all out."
+          ],
+          "activity": {
+            "title": "Brighter or dimmer?",
+            "materials": [
+              "two AA cells (1.5 V each), in a holder for two cells",
+              "two small bulbs of the same kind, marked 2.5 V, in bulb holders",
+              "five wires with crocodile clips",
+              "a switch",
+              "a table drawn on paper: Cells | Bulbs | My prediction | Brightness (off, dim, normal, bright)"
+            ],
+            "steps": [
+              "Build the control: one cell, one bulb and the switch in a loop. The adult checks it. Close the switch and look at the brightness. Call it normal.",
+              "Write your predictions in the table for: two cells and one bulb; one cell and two bulbs; two cells and two bulbs.",
+              "Open the switch. Change the circuit to the first one in your table. The adult checks it. Close the switch, look, write the brightness, then open the switch.",
+              "Do the same for the other two circuits. With one cell and two bulbs each bulb glows only very faintly and may look off in a bright room, so close the curtains a little to see it.",
+              "With two cells and two bulbs lit, open the switch, take one bulb out of its holder, then close the switch. What happens? Were your predictions right?"
+            ],
+            "safety": "Use only AA cells of 1.5 volts, no more than two at a time: never the mains, never a socket, a plug, a charger or anything that plugs into the wall. Never open a cell or take anything apart, and never use a phone or laptop battery. The adult checks every circuit before the switch is closed. Always open the switch before changing the circuit. Never clip a wire straight from one end of a cell to the other: it gets hot. Bulbs can get warm when lit, so touch them only after they have been off for a minute. The adult puts the cells away after the lesson."
+          },
+          "tutor": {
+            "prepare": "Two AA cells in a two-cell holder, two small bulbs of the same kind marked 2.5 V in holders, five crocodile-clip wires, a switch and the table drawn on paper. Check that both bulbs light. Read the pages yourself first (10 minutes).",
+            "steps": [
+              "Ask the warm-up question. Remind the child of the safety rules: only small cells, never the mains, switch off before changing anything, and you check every circuit.",
+              "Read page 1. Ask: do you think the first bulb uses up the current? Listen, then explain that the current is the same all round.",
+              "Read page 2. Add up the voltages of one, two and three cells together.",
+              "Read page 3. Ask: why does adding a bulb make both bulbs dimmer?",
+              "Read page 4. Ask the child to write predictions in the table before any circuit is built.",
+              "Read page 5. Ask: why do all the bulbs go out when one is taken out?",
+              "Work through the examples aloud and do the together questions.",
+              "Do: the activity, checking every circuit before the switch is closed, then let the child do the practice alone. Put the cells away yourself afterwards."
+            ],
+            "mistakes": [
+              "Thinking the first bulb uses up the current, so later bulbs get less.",
+              "Putting cells the wrong way round, so they push against each other.",
+              "Comparing brightness without a control circuit to compare with.",
+              "Changing the circuit with the switch closed: always open it first.",
+              "Using a bulb made for a much smaller voltage than the battery."
+            ],
+            "ifStuck": "Use a loop of string as the circuit and pass it hand over hand round a circle of chairs or cushions. Say: the string moves at the same speed everywhere in the loop, like the current; it is never used up. If you make the string harder to pull, it moves more slowly everywhere, not only at one place.",
+            "stretch": "Ask: a circuit has three cells and three bulbs of the same kind. Predict the brightness, and explain. (About normal: three cells give three times the push, and three bulbs make it three times as hard for the current to flow, so the two changes roughly balance.)"
+          }
+        },
+        {
+          "id": "sc-911-c12-l5",
+          "title": "Making an electromagnet",
+          "minutes": 40,
+          "goal": "By the end you can explain that a current in a wire makes a magnetic effect, make an electromagnet from a coil of insulated wire, an iron core and a cell, and test fairly how more turns or more cells make it stronger.",
+          "hook": "In some scrapyards a crane lifts a whole pile of old steel without any hook or claw. The steel jumps up and sticks to a big round plate. Then the driver presses a switch and the steel drops exactly where it is wanted. The plate is a magnet that can be switched on and off, made with electricity. Today you make a small one yourself, with a nail, some wire and a cell, and find out how to make it stronger.",
+          "warmUp": {
+            "question": "What do the north pole of one magnet and the north pole of another magnet do when you bring them together?",
+            "options": [
+              "They repel (push apart)",
+              "They attract (pull together)",
+              "Nothing happens"
+            ],
+            "answer": 0,
+            "explain": "Like poles repel and unlike poles attract, as you found in chapter 10 of the 6 to 8 book. North and north are like poles, so they push apart."
+          },
+          "pages": [
+            {
+              "heading": "Electricity makes magnetism",
+              "text": "In 1820 a Danish scientist, Hans Christian Ørsted, noticed something surprising. When he switched on a current in a wire, a compass needle lying near the wire moved. When he switched the current off, the needle swung back. He had found that a current flowing in a wire makes a magnetic effect around the wire. With one straight wire the effect is weak. But if the wire is wound into a coil, with many turns side by side, the effects of all the turns add together, and the coil acts like a bar magnet, with a north pole at one end and a south pole at the other. This kind of magnet, made by a current, is called an electromagnet. It works only while the current flows.",
+              "board": [
+                "1820: Hans Christian Ørsted (Denmark): a current moved a compass needle",
+                "a current in a wire → a magnetic effect round the wire",
+                "wind the wire into a COIL → a much stronger effect",
+                "a coil with a current acts like a bar magnet: N and S poles",
+                "ELECTROMAGNET = a magnet made by a current; it works only while the current flows"
+              ],
+              "check": {
+                "question": "What did Ørsted notice in 1820?",
+                "options": [
+                  "A current in a wire moved a compass needle",
+                  "A magnet could light a bulb",
+                  "A compass needle stops working in the dark"
+                ],
+                "answer": 0,
+                "explain": "Ørsted saw a compass needle move when a current flowed in a nearby wire. This showed that electricity can make a magnetic effect."
+              }
+            },
+            {
+              "heading": "Making an electromagnet",
+              "text": "To make an electromagnet you need a large iron nail or an iron bolt, about 2 metres of thin insulated wire (wire with a plastic coat), a cell in a holder and a switch. Leave about 20 cm of wire free at one end, then wind the wire tightly round the nail, turn after turn in the same direction, all along the nail, and leave about 20 cm free at the other end. The adult removes the plastic from the last 2 cm of each end, so the copper can touch the clips. Join the two ends to the cell and the switch in a loop, and the adult checks it. Close the switch, hold the point of the nail near some steel paper clips, and they jump up and stick to it. Open the switch and most of them drop off. The iron inside the coil, called the core, makes the electromagnet much stronger than the coil alone.",
+              "board": [
+                "a large iron nail or bolt + about 2 m of insulated wire + a cell + a switch",
+                "wind the wire tightly round the nail, all turns the same way",
+                "the adult strips the last 2 cm of each end",
+                "switch CLOSED → it picks up steel paper clips",
+                "switch OPEN → most clips drop off",
+                "the iron CORE makes it much stronger"
+              ],
+              "check": {
+                "question": "Why does the wire need a plastic coat?",
+                "options": [
+                  "So the current goes round every turn instead of jumping across",
+                  "So the wire is a nicer colour",
+                  "So the nail does not get magnetic"
+                ],
+                "answer": 0,
+                "explain": "The turns touch each other and the nail. The plastic is an insulator, so the current cannot take a short cut across them: it must flow round every turn, and that is what makes the magnetism."
+              }
+            },
+            {
+              "heading": "More turns, a stronger magnet",
+              "text": "What makes an electromagnet stronger? One idea: more turns of wire. Test it fairly. Use the same nail, the same cell, the same switch and the same kind of steel paper clips each time. Change only the number of turns. Count the turns as you wind: 10 turns, then 20, then 30. Each time, close the switch for a few seconds, dip the point of the nail into a dish of paper clips, lift it out, and count how many clips it holds. Then open the switch. Do each test three times and work out the mean (add the three counts and divide by 3), as you learned in chapter 1. Here are Lucas's example results, made up to show the pattern. 10 turns: a mean of 2 clips. 20 turns: 5 clips. 30 turns: 8 clips. More turns made a stronger electromagnet.",
+              "board": [
+                "fair test: same nail, same cell, same clips; change only the number of turns",
+                "switch on for a few seconds, dip, lift, count, switch off",
+                "repeat three times and find the mean",
+                "example results (made up): 10 turns → 2 clips,   20 → 5,   30 → 8",
+                "more turns → STRONGER"
+              ],
+              "check": {
+                "question": "In a fair test of the number of turns, what do you change?",
+                "options": [
+                  "Only the number of turns",
+                  "The nail, the cell and the clips",
+                  "Everything, so you get more results"
+                ],
+                "answer": 0,
+                "explain": "In a fair test you change only one thing, here the number of turns, and keep everything else the same, so you know what made the difference."
+              }
+            },
+            {
+              "heading": "More cells, a stronger magnet",
+              "text": "A second idea: a bigger current. Keep the same nail with the same number of turns, and use two cells in a row instead of one, both facing the same way. Two cells give 3 V instead of 1.5 V, so a bigger current flows, and the electromagnet picks up more clips. Lucas's example results, made up: 20 turns with one cell, a mean of 5 clips; 20 turns with two cells, 9 clips. But there are limits. We only ever use cells of 1.5 to 9 volts, never the mains. A coil of wire on its own lets a large current flow, almost like joining the two ends of the cell with just a wire, so the coil and the cell get warm. So we close the switch for only a few seconds at a time, then open it. This also stops the cells running flat quickly.",
+              "board": [
+                "more cells (same way round) → bigger current → STRONGER",
+                "example results (made up), 20 turns: 1 cell → 5 clips,   2 cells → 9 clips",
+                "only cells of 1.5 to 9 volts, never the mains",
+                "the coil and the cell get WARM: switch on for a few seconds only"
+              ],
+              "check": {
+                "question": "Why do we close the switch for only a few seconds at a time?",
+                "options": [
+                  "The coil and the cell get warm if the current flows for long",
+                  "The paper clips get heavier after a few seconds",
+                  "The nail stops being made of iron"
+                ],
+                "answer": 0,
+                "explain": "A coil lets a large current flow, so the wire and the cell warm up and the cell runs flat. A few seconds at a time keeps it safe and saves the cell."
+              }
+            },
+            {
+              "heading": "Electromagnets at work",
+              "text": "The great thing about an electromagnet is that it can be switched on and off, and its strength can be changed. That is why it is used in so many machines. Cranes in some scrapyards use huge electromagnets to lift steel and iron and drop them in the right place, which also separates them from other metals, such as aluminium, that magnets do not attract. Some door locks are held shut by an electromagnet until a button or a card switches it off. Electric bells, loudspeakers and electric motors all have electromagnets inside. Like a bar magnet, an electromagnet has a north pole and a south pole. Turn the cell round, so the current flows the other way, and the two poles swap ends. You can check this with a compass held near one end of the nail.",
+              "board": [
+                "switch it on and off; change its strength",
+                "scrapyard cranes lift steel and iron, and leave aluminium behind",
+                "door locks, electric bells, loudspeakers, electric motors",
+                "it has N and S poles, like a bar magnet",
+                "turn the cell round → the poles swap ends (test with a compass)"
+              ],
+              "check": {
+                "question": "Why can a scrapyard crane use an electromagnet to drop steel exactly where it is wanted?",
+                "options": [
+                  "The electromagnet can be switched off",
+                  "Steel is not magnetic",
+                  "The electromagnet is made of aluminium"
+                ],
+                "answer": 0,
+                "explain": "When the driver switches the current off, the electromagnet stops being a magnet, so the steel drops. An ordinary magnet cannot be switched off."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Amira's electromagnet holds 6 paper clips. She opens the switch and most of the clips fall off. Explain why.",
+              "steps": [
+                "An electromagnet is a magnet only while a current flows in its coil.",
+                "Opening the switch makes a gap, so the current stops.",
+                "With no current, the coil stops being a magnet, so most of the clips fall. A few may stay for a moment, because the iron keeps a little magnetism."
+              ],
+              "answer": "Opening the switch stops the current, and without a current the electromagnet is not a magnet."
+            },
+            {
+              "problem": "Leo wants to test whether a longer nail makes a stronger electromagnet. Plan a fair test.",
+              "steps": [
+                "Change only one thing: the length of the nail. Use a short iron nail and a long iron nail.",
+                "Keep the same number of turns (for example 20), the same wire, the same cell, the same switch and the same kind of paper clips.",
+                "Close the switch for a few seconds, count how many clips each nail lifts, then open it. Repeat three times and compare the means."
+              ],
+              "answer": "Change only the nail's length; keep the turns, the wire, the cell and the clips the same; repeat and compare means."
+            },
+            {
+              "problem": "Lucas counts clips three times for 30 turns with one cell: 7, 8 and 9 (example results, made up). What is the mean, and what does it show next to his other results (10 turns, 2 clips; 20 turns, 5 clips)?",
+              "steps": [
+                "Add the three counts: 7 + 8 + 9 = 24.",
+                "Divide by 3: 24 ÷ 3 = 8 clips.",
+                "Compare: 2 clips for 10 turns, 5 for 20 and 8 for 30. Each time the turns went up, the number of clips went up."
+              ],
+              "answer": "A mean of 8 clips; more turns made a stronger electromagnet."
+            }
+          ],
+          "together": [
+            {
+              "question": "What is an electromagnet?",
+              "options": [
+                "A magnet made by a current flowing in a coil of wire",
+                "A magnet that makes its own electricity",
+                "A cell that is also a magnet"
+              ],
+              "answer": 0,
+              "explain": "An electromagnet is made by a current flowing in a coil of wire, often round an iron core. It is a magnet only while the current flows."
+            },
+            {
+              "question": "Which two changes make an electromagnet stronger?",
+              "options": [
+                "More turns of wire, and more cells",
+                "Fewer turns of wire, and fewer cells",
+                "A plastic core instead of an iron one, and a longer switch"
+              ],
+              "answer": 0,
+              "explain": "More turns add more magnetic effect, and more cells give a bigger current. An iron core helps too; a plastic one would not."
+            }
+          ],
+          "practice": [
+            {
+              "question": "When does an electromagnet work as a magnet?",
+              "options": [
+                "Only while a current flows in its coil",
+                "All the time, like a bar magnet",
+                "Only when it is cold"
+              ],
+              "answer": 0,
+              "explain": "An electromagnet is a magnet only while a current flows. Switch the current off, and it stops being a magnet."
+            },
+            {
+              "question": "What is the iron nail inside the coil called?",
+              "options": [
+                "The core",
+                "The cell",
+                "The terminal"
+              ],
+              "answer": 0,
+              "explain": "The iron inside the coil is called the core. It makes the electromagnet much stronger."
+            },
+            {
+              "question": "Which material makes the best core for an electromagnet?",
+              "options": [
+                "Iron",
+                "Wood",
+                "Plastic"
+              ],
+              "answer": 0,
+              "explain": "Iron is a magnetic material, so an iron core makes the electromagnet much stronger. Wood and plastic are not magnetic."
+            },
+            {
+              "question": "What does an electromagnet pick up?",
+              "options": [
+                "Things made of iron or steel",
+                "Things made of plastic",
+                "Things made of paper"
+              ],
+              "answer": 0,
+              "explain": "Like other magnets, an electromagnet attracts iron and steel, such as steel paper clips. It does not attract plastic or paper."
+            },
+            {
+              "question": "In example results, 10 turns held 2 clips and 30 turns held 8 clips. What do they show?",
+              "options": [
+                "More turns make a stronger electromagnet",
+                "More turns make a weaker electromagnet",
+                "The number of turns makes no difference"
+              ],
+              "answer": 0,
+              "explain": "When the number of turns went up, the number of clips went up, so more turns made the electromagnet stronger."
+            },
+            {
+              "question": "Why must the wire for an electromagnet be insulated?",
+              "options": [
+                "So the current flows round every turn instead of taking a short cut",
+                "So the wire stays cold for a long time",
+                "So the nail does not become magnetic"
+              ],
+              "answer": 0,
+              "explain": "The turns touch each other and the nail. The insulation stops the current jumping across, so it flows round every turn and makes the magnetism."
+            },
+            {
+              "question": "Which of these is a safety rule for making an electromagnet?",
+              "options": [
+                "Close the switch for only a few seconds at a time",
+                "Use the mains to make it as strong as possible",
+                "Leave the switch closed all day"
+              ],
+              "answer": 0,
+              "explain": "The coil and the cell get warm, so we close the switch for only a few seconds at a time. We never use the mains."
+            },
+            {
+              "question": "Kofi turns the cell round in his electromagnet circuit. What changes?",
+              "options": [
+                "The north and south poles swap ends",
+                "It stops working for good",
+                "It picks up plastic as well as steel"
+              ],
+              "answer": 0,
+              "explain": "Turning the cell round makes the current flow the other way round the coil, so the poles swap ends. It still picks up steel, not plastic."
+            }
+          ],
+          "remember": [
+            "A current in a wire makes a magnetic effect (Ørsted, 1820).",
+            "An electromagnet is a coil of insulated wire, usually round an iron core, with a current flowing.",
+            "It is a magnet only while the current flows: it can be switched on and off.",
+            "More turns and more cells make it stronger; test one change at a time.",
+            "Close the switch only for a few seconds: the coil gets warm. Only cells of 1.5 to 9 volts, never the mains.",
+            "Used in scrapyard cranes, door locks, bells, loudspeakers and motors."
+          ],
+          "activity": {
+            "title": "Make an electromagnet",
+            "materials": [
+              "a large iron bolt, or a large iron nail (about 8 to 10 cm long)",
+              "about 2 m of thin plastic-coated wire, with the last 2 cm of each end stripped by the adult",
+              "two AA cells (1.5 V each), in a holder for two cells, and a holder for one cell",
+              "a switch and two wires with crocodile clips",
+              "a small dish of steel paper clips",
+              "a table drawn on paper: Turns | Cells | Clips: try 1, try 2, try 3 | Mean"
+            ],
+            "steps": [
+              "Leave about 20 cm of wire free, then wind 10 turns tightly round the bolt, all in the same direction. Count them aloud.",
+              "Join the wire ends, one cell in its holder and the switch in a loop. The adult checks the circuit.",
+              "Close the switch, dip the end of the bolt into the paper clips, lift it, and open the switch after a few seconds. Count the clips that were lifted. Do it three times.",
+              "Wind on 10 more turns (20 in all) and test again, then 30. Write every count in the table and work out each mean.",
+              "Now keep 30 turns and use the two cells in their holder. The adult checks the circuit again. Test three times and compare."
+            ],
+            "safety": "Use only AA cells of 1.5 volts, no more than two: never the mains, never a socket, a plug, a charger or anything that plugs into the wall. Never open a cell or take anything apart, and never use a phone or laptop battery. The adult strips the wire ends and checks every circuit. Close the switch for only a few seconds at a time, because the coil and the cell get warm; if anything feels hot, open the switch and tell the adult. If you use a nail, hold it by its flat head, because the point is sharp. Keep paper clips away from small children, and the adult puts the cells away after the lesson."
+          },
+          "tutor": {
+            "prepare": "A large iron bolt or nail, about 2 m of thin plastic-coated wire, a one-cell and a two-cell holder with two AA cells, a switch, two crocodile-clip wires, a dish of steel paper clips and the table drawn on paper. Strip the last 2 cm of plastic from each end of the long wire yourself before the lesson. Read the pages yourself first (10 minutes).",
+            "steps": [
+              "Ask the warm-up question. Remind the child of the safety rules: only small cells, never the mains, the switch closed for a few seconds only, and you check every circuit.",
+              "Read page 1. If you have a compass, hold it near a wire in a circuit and close the switch for a moment: does the needle move?",
+              "Read page 2. Wind the first 10 turns together, counting aloud.",
+              "Read page 3. Ask the child to say what stays the same and what changes in the test.",
+              "Read page 4. Ask: why only a few seconds at a time?",
+              "Read page 5. Talk about where electromagnets are used, and why being able to switch them off is useful.",
+              "Work through the examples aloud and do the together questions.",
+              "Do: the activity, checking every circuit and timing each test, then let the child do the practice alone. Put the cells away yourself afterwards."
+            ],
+            "mistakes": [
+              "Winding some turns one way and some the other way, so their effects cancel.",
+              "Using bare wire, so the current takes a short cut and there is no magnet.",
+              "Leaving the switch closed for a long time, so the coil gets warm and the cell runs flat.",
+              "Changing the turns and the cells at the same time, so the test is not fair.",
+              "Thinking the electromagnet stays a magnet after the switch is opened."
+            ],
+            "ifStuck": "Test only two coils: 10 turns and 30 turns, with the same cell. Count the clips each lifts. Ask: which lifted more? Then say: more turns, stronger electromagnet.",
+            "stretch": "Ask: how could you test whether the electromagnet has a north and a south pole? (Hold a compass near one end of the bolt with the switch closed for a few seconds, then near the other end: the needle points differently. Turn the cell round and test again: the poles swap.)"
+          }
+        }
+      ],
+      "test": [
+        {
+          "question": "Which of these may we use for our circuits?",
+          "options": [
+            "AA cells of 1.5 volts",
+            "A socket in the wall",
+            "A phone charger"
+          ],
+          "answer": 0,
+          "explain": "We use only cells of 1.5 to 9 volts, such as AA cells. We never use the mains, a socket, a plug, a charger or anything that plugs into the wall."
+        },
+        {
+          "question": "Why does a bulb need two wires to light?",
+          "options": [
+            "The current needs a complete loop, to the bulb and back",
+            "One wire carries light and the other carries heat",
+            "Two wires make the bulb twice as bright"
+          ],
+          "answer": 0,
+          "explain": "Current flows only round a complete loop: from the cell, through the bulb and back to the cell's other end. One wire leaves a gap."
+        },
+        {
+          "question": "What does an open switch do?",
+          "options": [
+            "It makes a gap, so no current flows",
+            "It makes the bulb brighter",
+            "It joins the circuit, so current flows"
+          ],
+          "answer": 0,
+          "explain": "An open switch makes a gap in the loop, so no current flows and the circuit is off."
+        },
+        {
+          "question": "Which symbol stands for a bulb?",
+          "options": [
+            "A circle with a cross inside",
+            "A long thin line and a short thick line",
+            "A circle with a capital M inside"
+          ],
+          "answer": 0,
+          "explain": "A bulb is a circle with a cross inside. Two lines of different lengths are a cell, and a circle with an M is a motor."
+        },
+        {
+          "question": "In the symbol for a cell, what does the long, thin line show?",
+          "options": [
+            "The positive (+) end",
+            "The negative (-) end",
+            "The switch"
+          ],
+          "answer": 0,
+          "explain": "The long, thin line is the + end of the cell, and the short, thick line is the - end."
+        },
+        {
+          "question": "Which material is an electrical conductor?",
+          "options": [
+            "Aluminium foil",
+            "A rubber band",
+            "A wooden spoon"
+          ],
+          "answer": 0,
+          "explain": "Aluminium is a metal, and all metals conduct electricity. Rubber and wood are insulators."
+        },
+        {
+          "question": "Why is the copper in a wire covered with plastic?",
+          "options": [
+            "Plastic is an insulator, so it keeps the current in the wire",
+            "Plastic is a conductor, so it carries extra current",
+            "Plastic makes the copper turn into a magnet"
+          ],
+          "answer": 0,
+          "explain": "Plastic does not let electricity through, so it keeps the current in the copper, stops wires touching and lets us hold the wire safely."
+        },
+        {
+          "question": "One cell lights two bulbs of the same kind in series. A second cell is added, the same way round. What happens?",
+          "options": [
+            "Both bulbs get brighter",
+            "Both bulbs get dimmer",
+            "Only the first bulb gets brighter"
+          ],
+          "answer": 0,
+          "explain": "Two cells push a bigger current round the loop. The current is the same everywhere in a series circuit, so both bulbs get equally brighter."
+        },
+        {
+          "question": "How can you make an electromagnet pick up more paper clips?",
+          "options": [
+            "Wind more turns of wire round the nail",
+            "Use a plastic rod instead of an iron nail",
+            "Open the switch while lifting the clips"
+          ],
+          "answer": 0,
+          "explain": "More turns make the electromagnet stronger, and so do more cells. A plastic core would make it weaker, and an open switch stops it working."
+        },
+        {
+          "question": "Why do we close the switch of an electromagnet for only a few seconds at a time?",
+          "options": [
+            "The coil and the cell get warm",
+            "The paper clips become too heavy",
+            "The magnetism needs time to cool down"
+          ],
+          "answer": 0,
+          "explain": "A coil of wire lets a large current flow, so the coil and the cell warm up and the cell runs flat. A few seconds at a time keeps it safe."
+        }
+      ]
     },
     {
       "id": "sc-911-c13",

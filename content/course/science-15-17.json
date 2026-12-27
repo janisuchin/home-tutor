@@ -16864,14 +16864,14 @@
       "id": "sc-1517-c12",
       "n": 12,
       "title": "Energy and energy resources",
-      "bigIdea": "Energy is stored and transferred in measurable amounts; it is conserved but some is always spread out as waste, heating depends on specific heat capacity and latent heat, and the world's energy resources differ in reliability, cost and impact.",
+      "bigIdea": "Energy is stored and transferred in measurable amounts; it is conserved, but some is always dissipated as waste; heating depends on specific heat capacity and latent heat; and the world's energy resources differ in reliability, cost and impact on the environment.",
       "learn": [
-        "Calculate kinetic, gravitational potential and elastic energy",
-        "Calculate work done and power",
-        "Calculate efficiency and suggest how to reduce wasted energy",
-        "Use specific heat capacity and latent heat to explain heating and changes of state",
-        "Calculate density and explain gas pressure with the particle model",
-        "Compare renewable and non-renewable energy resources"
+        "Calculate kinetic, gravitational potential and elastic potential energy, and use conservation of energy",
+        "Calculate work done and power, and use the watt and the kilowatt-hour",
+        "Calculate efficiency and explain how insulation and lubrication reduce wasted energy",
+        "Use specific heat capacity (E = m c ΔT) and specific latent heat (E = m L) with given data",
+        "Calculate density (ρ = m ÷ V) and explain internal energy and gas pressure with the particle model",
+        "Compare renewable and non-renewable energy resources fairly, using dated figures for the world's electricity"
       ],
       "plan": [
         "Energy stores and calculations",
@@ -16882,44 +16882,60 @@
       ],
       "words": [
         {
+          "word": "energy store",
+          "meaning": "a way in which energy is held, such as the kinetic, gravitational potential, elastic, thermal, chemical or nuclear store"
+        },
+        {
           "word": "kinetic energy",
-          "meaning": ""
+          "meaning": "the energy an object has because it is moving: kinetic energy = ½ × mass × speed²"
         },
         {
           "word": "gravitational potential energy",
-          "meaning": ""
+          "meaning": "the energy an object has because of its height in a gravitational field: energy = mass × g × height"
+        },
+        {
+          "word": "elastic potential energy",
+          "meaning": "the energy stored in a stretched or squashed spring or other elastic object: energy = ½ × spring constant × extension²"
+        },
+        {
+          "word": "conservation of energy",
+          "meaning": "the law that energy cannot be created or destroyed, only transferred from one store to another"
         },
         {
           "word": "work done",
-          "meaning": ""
+          "meaning": "the energy transferred when a force moves an object: work done = force × distance moved along the line of the force"
         },
         {
           "word": "power",
-          "meaning": ""
+          "meaning": "how quickly energy is transferred: power = energy transferred ÷ time"
         },
         {
           "word": "watt",
-          "meaning": ""
+          "meaning": "the unit of power, written W: 1 watt is 1 joule of energy transferred each second"
         },
         {
           "word": "efficiency",
-          "meaning": ""
+          "meaning": "the share of the energy put in that ends up as useful output: efficiency = useful output ÷ total input"
         },
         {
           "word": "dissipated",
-          "meaning": ""
+          "meaning": "spread out into the surroundings, usually as thermal energy, so that it is no longer useful"
         },
         {
           "word": "specific heat capacity",
-          "meaning": ""
+          "meaning": "the energy needed to raise the temperature of 1 kg of a substance by 1 °C, in J/kg °C"
         },
         {
-          "word": "latent heat",
-          "meaning": ""
+          "word": "specific latent heat",
+          "meaning": "the energy needed to change the state of 1 kg of a substance without changing its temperature, in J/kg"
         },
         {
           "word": "density",
-          "meaning": ""
+          "meaning": "the mass of each unit of volume of a material: density = mass ÷ volume, in kg/m³ or g/cm³"
+        },
+        {
+          "word": "renewable",
+          "meaning": "describes an energy resource that is replaced by nature as fast as we use it, such as wind, sunlight or flowing water"
         }
       ],
       "boards": [
@@ -16957,8 +16973,1668 @@
         "sf-energy",
         "sf-power"
       ],
-      "hardPart": "Students mix up energy and power and forget to convert grams to kilograms or minutes to seconds in calculations.",
-      "teachTip": "Time the student running up a flight of stairs, measure the height and use their weight to calculate their power in watts, then compare the energy labels on household appliances."
+      "hardPart": "Students mix up energy and power, square the wrong quantity in ½ m v², and forget to change grams to kilograms, minutes to seconds or kilojoules to joules; many also think that energy is used up, when it is only transferred and spread out.",
+      "teachTip": "Lift a closed 1 kg bag of rice from the table top up 50 centimetres, once slowly and once quickly, time each lift and work out the energy and the power in watts; then read, without switching anything on, the power ratings on the labels of a few household appliances and compare them. Nothing is heated and no flame is lit: heating experiments are a teacher's demonstration described in the lesson, or a video.",
+      "lessons": [
+        {
+          "id": "sc-1517-c12-l1",
+          "title": "Energy stores and calculations",
+          "minutes": 45,
+          "goal": "By the end you can calculate the energy in the kinetic, gravitational potential and elastic potential stores, and use conservation of energy to work out the speed of a falling object.",
+          "hook": "Engineers who design roller coasters, lifts, car brakes and hydroelectric dams all need numbers, not just words: how much energy is in a moving train, or in water held high behind a dam? In science 12-14 you named energy stores and saw that energy is never created or destroyed. In this lesson you will calculate the energy in three of those stores and use conservation of energy to predict how fast something will move.",
+          "warmUp": {
+            "question": "In science 12-14 you met conservation of energy. What does it say?",
+            "options": [
+              "Energy cannot be created or destroyed, only transferred between stores",
+              "Energy is used up a little more every time something moves",
+              "Energy can be created by machines, but never destroyed"
+            ],
+            "answer": 0,
+            "explain": "The total energy stays the same. It moves from store to store, and some is spread out into the surroundings, but none is made or destroyed."
+          },
+          "pages": [
+            {
+              "heading": "Stores, transfers and the joule",
+              "text": "Energy is measured in joules (J); 1 kilojoule (kJ) is 1,000 J and 1 megajoule (MJ) is 1,000,000 J. Scientists describe energy as being held in stores: the kinetic store of a moving object, the gravitational potential store of a raised object, the elastic potential store of a stretched spring, the thermal store of a warm object, the chemical store of a fuel or a battery, the nuclear store of an atom's nucleus, and the magnetic and electrostatic stores. Energy moves between stores in four main ways: mechanically, when a force moves something; electrically, when a current flows; by heating; and by radiation, such as light. Sound waves also carry energy away. A system is the object or group of objects you are studying. In a closed system, where no energy enters or leaves, the total energy stays exactly the same: this is conservation of energy. When a wind-up toy runs, energy moves from the elastic store of its spring to the kinetic store of the toy, and then, as friction slows it, to the thermal store of the toy and the air. None is lost; it is spread out.",
+              "board": [
+                "joule (J) · 1 kJ = 1,000 J · 1 MJ = 1,000,000 J",
+                "STORES: kinetic · gravitational potential · elastic potential · thermal · chemical · nuclear · magnetic · electrostatic",
+                "TRANSFERS: mechanically (a force) · electrically · by heating · by radiation",
+                "closed system: total energy stays the same (CONSERVATION)",
+                "wind-up toy: elastic → kinetic → thermal (toy and air)"
+              ],
+              "check": {
+                "question": "A wind-up toy runs across the floor and stops. Where has the energy from its spring gone in the end?",
+                "options": [
+                  "Into the thermal store of the toy and its surroundings",
+                  "It has been destroyed by friction",
+                  "Back into the elastic store of the spring"
+                ],
+                "answer": 0,
+                "explain": "Friction transfers the energy to the thermal store of the toy, the floor and the air. Energy is never destroyed; it is spread out."
+              }
+            },
+            {
+              "heading": "Kinetic energy",
+              "text": "Every moving object has energy in its kinetic store. The amount depends on the mass and on the speed: kinetic energy = ½ × mass × speed², written E = ½ m v². The mass must be in kilograms and the speed in metres per second; the energy is then in joules. Notice that only the speed is squared. A car with a mass of 1,200 kg moving at 15 m/s has E = ½ × 1,200 × 15² = ½ × 1,200 × 225 = 135,000 J, or 135 kJ. Because the speed is squared, doubling the speed makes the kinetic energy four times as big: at 30 m/s the same car has ½ × 1,200 × 900 = 540,000 J. This is why the braking distance of a car grows so much with speed: the brakes must transfer four times the energy when the speed doubles. Doubling the mass, on the other hand, only doubles the energy. To find a speed from a kinetic energy, turn the equation round: v² = 2E ÷ m, and then take the square root.",
+              "board": [
+                "KINETIC ENERGY = ½ × mass × speed²   E = ½ m v²   (kg, m/s → J)",
+                "only the SPEED is squared",
+                "car 1,200 kg at 15 m/s: ½ × 1,200 × 225 = 135,000 J = 135 kJ",
+                "at 30 m/s: ½ × 1,200 × 900 = 540,000 J → double the speed, FOUR times the energy",
+                "double the mass → double the energy",
+                "speed from energy: v² = 2E ÷ m, then the square root"
+              ],
+              "check": {
+                "question": "A 2 kg ball moves at 3 m/s. How much kinetic energy does it have?",
+                "options": [
+                  "9 J",
+                  "3 J",
+                  "18 J"
+                ],
+                "answer": 0,
+                "explain": "E = ½ × 2 × 3² = ½ × 2 × 9 = 9 J. Forgetting the half gives 18 J, and forgetting to square the speed gives 3 J."
+              }
+            },
+            {
+              "heading": "Gravitational potential energy",
+              "text": "When you lift an object, you do work against gravity, and energy goes into its gravitational potential store. The energy gained depends on the mass, the gravitational field strength and the height it rises: gravitational potential energy = mass × gravitational field strength × height, written E = m g h. On Earth, g is about 9.8 N/kg; some questions round it to 10 N/kg, and the question will tell you which to use. The mass is in kilograms and the height in metres. A 2.0 kg box lifted onto a shelf 1.5 m higher gains E = 2.0 × 9.8 × 1.5 = 29.4 J. The height in the equation is the change in height, not the height above the ground: the same box moved from a 1.5 m shelf to a 2.0 m shelf gains only 2.0 × 9.8 × 0.5 = 9.8 J. When an object falls, energy goes from its gravitational potential store to its kinetic store. Hydroelectric power stations use this: water held high behind a dam has a large gravitational potential store, which becomes kinetic energy as it flows down to turn turbines.",
+              "board": [
+                "GRAVITATIONAL POTENTIAL ENERGY = mass × g × height   E = m g h",
+                "g about 9.8 N/kg on Earth (sometimes rounded to 10) · kg, N/kg, m → J",
+                "2.0 kg box up 1.5 m: 2.0 × 9.8 × 1.5 = 29.4 J",
+                "h = the CHANGE in height: from 1.5 m to 2.0 m → 2.0 × 9.8 × 0.5 = 9.8 J",
+                "falling: gravitational potential store → kinetic store",
+                "hydroelectric dam: water held high → kinetic energy → turbines"
+              ],
+              "check": {
+                "question": "A 5 kg bag is lifted 2 m. Using g = 9.8 N/kg, how much energy goes into its gravitational potential store?",
+                "options": [
+                  "98 J",
+                  "10 J",
+                  "49 J"
+                ],
+                "answer": 0,
+                "explain": "E = m g h = 5 × 9.8 × 2 = 98 J."
+              }
+            },
+            {
+              "heading": "Elastic potential energy",
+              "text": "In science 12-14 you saw that a spring obeys Hooke's law, F = k × e, up to its limit of proportionality. A stretched or squashed spring holds energy in its elastic potential store. The energy is elastic potential energy = ½ × spring constant × extension², written E = ½ k e². The spring constant is in newtons per metre and the extension must be in metres; the energy is in joules. Again only one quantity is squared: the extension. A spring with k = 200 N/m stretched by 0.10 m stores ½ × 200 × 0.10² = ½ × 200 × 0.01 = 1.0 J. Stretched twice as far, to 0.20 m, it stores ½ × 200 × 0.04 = 4.0 J: four times as much. The equation works only up to the limit of proportionality; beyond it the spring does not obey Hooke's law, and part of the work done in stretching it bends the metal for good instead of being stored. Springs and elastic stores are used in clocks, toys, car suspensions and the strings of a bow. A stretched band can snap and fly, so keep any stretched band pointed away from faces and eyes.",
+              "board": [
+                "ELASTIC POTENTIAL ENERGY = ½ × spring constant × extension²   E = ½ k e²",
+                "k in N/m · e in METRES → E in J",
+                "k = 200 N/m, e = 0.10 m: ½ × 200 × 0.01 = 1.0 J",
+                "e = 0.20 m: ½ × 200 × 0.04 = 4.0 J → double the extension, four times the energy",
+                "only up to the limit of proportionality",
+                "stretched bands: point them away from faces and eyes"
+              ],
+              "check": {
+                "question": "A spring with a spring constant of 400 N/m is stretched by 0.05 m. How much energy does it store?",
+                "options": [
+                  "0.5 J",
+                  "10 J",
+                  "1.0 J"
+                ],
+                "answer": 0,
+                "explain": "E = ½ k e² = ½ × 400 × 0.05² = ½ × 400 × 0.0025 = 0.5 J. Forgetting to square the extension gives 10 J, and forgetting the half gives 1.0 J."
+              }
+            },
+            {
+              "heading": "Falling, swinging and conservation",
+              "text": "Conservation of energy lets you predict motion. When an object falls and air resistance is small enough to ignore, all the energy that leaves the gravitational potential store goes into the kinetic store, so m g h = ½ m v². The mass is on both sides, so it cancels: v² = 2 g h, and v = √(2 g h). An object dropped from 1.8 m therefore reaches about √(2 × 9.8 × 1.8) = √35.28 ≈ 5.9 m/s, whatever its mass. In real life, some energy is dissipated by air resistance, so the real speed is a little less. The same idea explains a swinging pendulum: at the top of each swing the energy is all in the gravitational potential store, at the bottom it is mostly kinetic, and each swing is a little lower than the one before because some energy is dissipated into the thermal store of the air and the pivot. A bouncing ball is similar: each bounce is lower, because at every impact some energy is transferred by heating and as sound. Energy is not used up; it spreads out and becomes less useful.",
+              "board": [
+                "falling, air resistance ignored: loss of m g h = gain of ½ m v²",
+                "v² = 2 g h → v = √(2 g h) · the mass cancels",
+                "dropped 1.8 m: v = √(2 × 9.8 × 1.8) = √35.28 ≈ 5.9 m/s",
+                "real life: some energy dissipated by air resistance → a little slower",
+                "pendulum: top = gravitational potential · bottom = kinetic · each swing a little lower",
+                "bouncing ball: each bounce lower (heating and sound at each impact)"
+              ],
+              "check": {
+                "question": "Why does each bounce of a dropped ball reach a little lower than the one before?",
+                "options": [
+                  "At each impact some energy is dissipated by heating and as sound",
+                  "Energy is destroyed each time the ball hits the floor",
+                  "The ball's mass becomes smaller after each bounce"
+                ],
+                "answer": 0,
+                "explain": "Energy is conserved, but at each bounce some is transferred to the thermal store of the ball, the floor and the air, and some as sound, so less is left for the next rise."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A bus with a mass of 12,000 kg slows from 10 m/s to 5 m/s. How much energy leaves its kinetic store?",
+              "steps": [
+                "Kinetic energy at 10 m/s: ½ × 12,000 × 10² = 6,000 × 100 = 600,000 J.",
+                "Kinetic energy at 5 m/s: ½ × 12,000 × 5² = 6,000 × 25 = 150,000 J.",
+                "Energy that leaves: 600,000 − 150,000 = 450,000 J = 450 kJ.",
+                "Check: halving the speed leaves a quarter of the energy, and 600,000 ÷ 4 = 150,000 J, as found."
+              ],
+              "answer": "450,000 J (450 kJ), mostly transferred to the thermal store of the brakes."
+            },
+            {
+              "problem": "In a worked example, a ball of mass 0.20 kg falls from a high shelf 1.8 m above the floor. Using g = 9.8 N/kg and ignoring air resistance, find the energy it loses from its gravitational potential store and its speed just before it lands.",
+              "steps": [
+                "Gravitational potential energy lost: E = m g h = 0.20 × 9.8 × 1.8 = 3.528 J, about 3.5 J.",
+                "All of it goes into the kinetic store: ½ × 0.20 × v² = 3.528, so 0.10 × v² = 3.528.",
+                "v² = 3.528 ÷ 0.10 = 35.28, so v = √35.28 ≈ 5.94 m/s, about 5.9 m/s to two significant figures.",
+                "Check with v = √(2 g h) = √(2 × 9.8 × 1.8) = √35.28: the same."
+              ],
+              "answer": "About 3.5 J, and a speed of about 5.9 m/s (a little less in real life, because of air resistance)."
+            },
+            {
+              "problem": "A toy launcher has a spring with k = 250 N/m, squashed by 0.04 m. It launches a 0.010 kg ball straight up. Ignoring air resistance, how high can the ball rise? Use g = 10 N/kg.",
+              "steps": [
+                "Energy in the elastic store: E = ½ × 250 × 0.04² = ½ × 250 × 0.0016 = 0.2 J.",
+                "At the top, all of it is in the gravitational potential store: m g h = 0.2 J.",
+                "h = 0.2 ÷ (0.010 × 10) = 0.2 ÷ 0.1 = 2 m.",
+                "Check: 0.010 × 10 × 2 = 0.2 J, which equals the elastic energy."
+              ],
+              "answer": "Up to 2 m in theory; less in real life, because some energy is dissipated."
+            }
+          ],
+          "together": [
+            {
+              "question": "A 0.5 kg ball has 16 J of kinetic energy. How fast is it moving?",
+              "options": [
+                "8 m/s",
+                "64 m/s",
+                "4 m/s"
+              ],
+              "answer": 0,
+              "explain": "v² = 2E ÷ m = 2 × 16 ÷ 0.5 = 64, so v = √64 = 8 m/s. Forgetting the square root gives 64."
+            },
+            {
+              "question": "A lorry and a car travel at the same speed. The lorry has 10 times the mass. How does its kinetic energy compare with the car's?",
+              "options": [
+                "10 times as much",
+                "100 times as much",
+                "The same, because the speed is the same"
+              ],
+              "answer": 0,
+              "explain": "In E = ½ m v², the mass is not squared, so 10 times the mass at the same speed gives 10 times the energy. Only a change of speed is squared."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What is the unit of energy?",
+              "options": [
+                "The joule (J)",
+                "The watt (W)",
+                "The newton (N)"
+              ],
+              "answer": 0,
+              "explain": "Energy is measured in joules. Watts measure power, and newtons measure force."
+            },
+            {
+              "question": "Which equation gives kinetic energy?",
+              "options": [
+                "E = ½ m v²",
+                "E = m g h",
+                "E = ½ k e²"
+              ],
+              "answer": 0,
+              "explain": "Kinetic energy is ½ × mass × speed². The other two give gravitational potential and elastic potential energy."
+            },
+            {
+              "question": "The speed of a cyclist doubles. What happens to the kinetic energy?",
+              "options": [
+                "It becomes four times as big",
+                "It doubles",
+                "It stays the same"
+              ],
+              "answer": 0,
+              "explain": "The speed is squared, so 2 × the speed gives 2² = 4 times the kinetic energy."
+            },
+            {
+              "question": "A 3 kg box rises 4 m. Using g = 9.8 N/kg, how much gravitational potential energy does it gain?",
+              "options": [
+                "117.6 J",
+                "12 J",
+                "39.2 J"
+              ],
+              "answer": 0,
+              "explain": "E = m g h = 3 × 9.8 × 4 = 117.6 J."
+            },
+            {
+              "question": "A spring with k = 200 N/m is stretched by 0.10 m. How much elastic potential energy does it store?",
+              "options": [
+                "1.0 J",
+                "10 J",
+                "2.0 J"
+              ],
+              "answer": 0,
+              "explain": "E = ½ k e² = ½ × 200 × 0.10² = ½ × 200 × 0.01 = 1.0 J."
+            },
+            {
+              "question": "A lift of mass 1,000 kg rises 20 m. Using g = 9.8 N/kg, what is its gain in gravitational potential energy?",
+              "options": [
+                "196,000 J",
+                "20,000 J",
+                "9,800 J"
+              ],
+              "answer": 0,
+              "explain": "E = 1,000 × 9.8 × 20 = 196,000 J, which is 196 kJ."
+            },
+            {
+              "question": "A stone is dropped from 5.0 m. Using g = 10 N/kg and ignoring air resistance, what is its speed just before it lands?",
+              "options": [
+                "10 m/s",
+                "100 m/s",
+                "50 m/s"
+              ],
+              "answer": 0,
+              "explain": "v = √(2 g h) = √(2 × 10 × 5.0) = √100 = 10 m/s. Forgetting the square root gives 100."
+            },
+            {
+              "question": "Sipho says: 'A pendulum swings lower and lower because its energy is used up.' What is the best reply?",
+              "options": [
+                "The energy is not used up: some is dissipated into the thermal store of the air and the pivot at each swing",
+                "He is right: energy is destroyed a little at every single swing",
+                "The pendulum's mass gets smaller, so it has less energy each swing"
+              ],
+              "answer": 0,
+              "explain": "Energy is conserved. Air resistance and friction at the pivot transfer some energy by heating, so less is left in the useful stores and each swing is lower."
+            }
+          ],
+          "remember": [
+            "Energy is measured in joules; it is transferred between stores, never created or destroyed.",
+            "Kinetic energy: E = ½ m v² (only the speed is squared; double the speed, four times the energy).",
+            "Gravitational potential energy: E = m g h, with h the change in height.",
+            "Elastic potential energy: E = ½ k e², up to the limit of proportionality.",
+            "For a fall with no air resistance: m g h = ½ m v², so v = √(2 g h).",
+            "In real systems some energy is always dissipated, usually as thermal energy."
+          ],
+          "activity": {
+            "title": "Where does the bounce go?",
+            "materials": [
+              "a tennis ball or another bouncy ball",
+              "kitchen scales",
+              "a metre ruler or tape measure, held upright against a wall beside the table",
+              "a phone that can film in slow motion, if you have one, and paper and a pencil"
+            ],
+            "steps": [
+              "Find the mass of the ball on the kitchen scales and change it to kilograms.",
+              "Stand beside the table. Hold the ball with its bottom level with the table top, beside the upright ruler, and let it go from rest. Never stand on anything or drop it from higher than the table top.",
+              "Watch, or film, the highest point of the first bounce against the ruler. Do it three times and find the mean bounce height.",
+              "Work out the gravitational potential energy at the start (m × 9.8 × drop height) and at the top of the bounce (m × 9.8 × bounce height).",
+              "Work out the percentage of the energy kept: bounce energy ÷ starting energy × 100. Check your sums twice.",
+              "Explain, using the words dissipated, thermal store and sound, where the rest of the energy went."
+            ],
+            "safety": "Work at table height with the adult: never climb or stand on a chair or a table to drop the ball, and never drop anything from higher than the table top. Keep the floor clear so nobody trips, and drop the ball well away from anything that could break. No flame is lit and nothing is heated in this lesson."
+          },
+          "tutor": {
+            "prepare": "A bouncy ball, kitchen scales, a metre ruler and, if you have one, a phone that films in slow motion. Read the pages and the examples first (10 minutes). Have a calculator ready: this lesson has many squares and square roots.",
+            "steps": [
+              "Ask the warm-up question. Say: Today we turn energy words into energy numbers.",
+              "Read the hook and page 1. Ask the student to name the stores and the four ways of transfer.",
+              "Read page 2. Ask: what is the kinetic energy of the car at 15 m/s and at 30 m/s? Why is it four times as much?",
+              "Read page 3. Ask: why is h the change in height, not the height above the ground?",
+              "Read page 4. Ask: which quantity is squared in each energy equation?",
+              "Read page 5. Work out √(2 × 9.8 × 1.8) together on the calculator.",
+              "Work through the three examples and the together questions.",
+              "Do the activity together, then let the student do the practice alone."
+            ],
+            "mistakes": [
+              "Squaring the whole of ½ m v instead of only the speed.",
+              "Forgetting the half in ½ m v² or ½ k e².",
+              "Using the height above the ground instead of the change in height.",
+              "Forgetting to change grams to kilograms or centimetres to metres.",
+              "Saying energy is used up: it is transferred and dissipated."
+            ],
+            "ifStuck": "Work one sum slowly in three lines: write the equation, put in the numbers with units, then calculate. For ½ × 2 × 3², work out 3² = 9 first, then ½ × 2 × 9 = 9 J.",
+            "stretch": "Ask: a roller-coaster car starts at rest at the top of a 20 m slope. Ignoring friction and using g = 10 N/kg, how fast is it at the bottom? Why does the answer not depend on its mass? (v = √(2 × 10 × 20) = 20 m/s; the mass cancels from m g h = ½ m v².)"
+          }
+        },
+        {
+          "id": "sc-1517-c12-l2",
+          "title": "Work and power",
+          "minutes": 45,
+          "goal": "By the end you can calculate work done as force × distance, calculate power in watts, use E = P × t, and change between joules and kilowatt-hours.",
+          "hook": "Two cranes can lift the same load to the same height, but one finishes the job in half the time. Both transfer the same energy, so what is the difference? Engineers choose motors, engines and electric kettles by their power, and electricity meters count energy in kilowatt-hours. In this lesson you will separate two words that people often mix up: energy, which is how much, and power, which is how fast.",
+          "warmUp": {
+            "question": "From lesson 1: a 2 kg box is lifted 3 m. Using g = 10 N/kg, how much energy goes into its gravitational potential store?",
+            "options": [
+              "60 J",
+              "6 J",
+              "15 J"
+            ],
+            "answer": 0,
+            "explain": "E = m g h = 2 × 10 × 3 = 60 J. In this lesson you will see that this is also the work done in lifting it."
+          },
+          "pages": [
+            {
+              "heading": "Work done",
+              "text": "In everyday speech, work means a job. In physics, work is done when a force moves an object, and the work done is the energy transferred by the force. To calculate it, multiply the force by the distance moved along the line of the force: work done = force × distance, written W = F × s. With the force in newtons and the distance in metres, the work is in joules, so 1 joule is the work done when a force of 1 N moves something 1 m. Pushing a box with a steady force of 30 N for 4 m does 30 × 4 = 120 J of work, and transfers 120 J of energy. The distance must be along the line of the force. If there is no movement, there is no work done, however hard you push: pushing on a wall that does not move transfers no energy to the wall. And carrying a bag across a level room at a steady height does almost no work against gravity, because the bag does not move up or down, the way the force holding it up acts.",
+              "board": [
+                "WORK DONE = energy transferred by a force",
+                "WORK DONE = FORCE × DISTANCE (along the line of the force)   W = F × s",
+                "N × m = joule (J) · 1 J = 1 N moving 1 m",
+                "box: 30 N for 4 m → 30 × 4 = 120 J",
+                "no movement → no work done (pushing a wall)",
+                "carrying a bag level at a steady height: almost no work against gravity"
+              ],
+              "check": {
+                "question": "A force of 50 N pulls a sledge 3 m along the line of the force. How much work is done?",
+                "options": [
+                  "150 J",
+                  "16.7 J",
+                  "53 J"
+                ],
+                "answer": 0,
+                "explain": "W = F × s = 50 × 3 = 150 J."
+              }
+            },
+            {
+              "heading": "Work against gravity and friction",
+              "text": "When you lift an object at a steady speed, you push up with a force equal to its weight, m g. Moving it up a height h, you do work m g × h, which is exactly the energy gained by its gravitational potential store from lesson 1. So W = F × s and E = m g h are two views of the same transfer. When a force moves something against friction, the work done does not go into a useful store: it goes into the thermal store of the surfaces and the surroundings. Rub your hands together quickly and they feel warmer; the brakes of a bicycle warm up as they slow it down. A car's brakes do work against the motion: the force of the brakes multiplied by the braking distance equals the kinetic energy that the car loses. This gives an important result. If the speed doubles, the kinetic energy is four times as big, so with the same braking force the braking distance is about four times as long. That is one reason why speed limits near schools are kept low.",
+              "board": [
+                "lifting at a steady speed: force = weight = m g · work = m g × h = gain in gravitational potential energy",
+                "work against FRICTION → thermal store of the surfaces and surroundings",
+                "rubbing hands · warm bicycle brakes",
+                "braking: braking force × braking distance = kinetic energy lost",
+                "double the speed → 4 × kinetic energy → about 4 × braking distance (same braking force)"
+              ],
+              "check": {
+                "question": "A car's speed doubles. With the same braking force, about how much longer is its braking distance?",
+                "options": [
+                  "About four times as long",
+                  "About twice as long",
+                  "About the same"
+                ],
+                "answer": 0,
+                "explain": "Double the speed gives four times the kinetic energy. The brakes must do four times the work, so with the same force they need about four times the distance."
+              }
+            },
+            {
+              "heading": "Power: how fast energy is transferred",
+              "text": "Power is the rate at which energy is transferred, or the rate at which work is done: power = energy transferred ÷ time, written P = E ÷ t, or power = work done ÷ time. With the energy in joules and the time in seconds, the power is in watts (W), named after the Scottish engineer James Watt, who improved the steam engine in the 1700s. 1 watt is 1 joule every second. Larger powers are given in kilowatts (1 kW = 1,000 W) and megawatts (1 MW = 1,000,000 W). If two cranes each lift a load and do 60,000 J of work, the one that takes 20 s has a power of 60,000 ÷ 20 = 3,000 W, and the one that takes 30 s has 60,000 ÷ 30 = 2,000 W. Both transfer the same energy; the first does it faster. The labels on electrical appliances give their power. For example, a small LED lamp might be rated at about 5 to 10 W, while an electric kettle might be about 2,000 to 3,000 W, because heating water quickly needs energy transferred very fast. Always read the rating from the label, because models differ.",
+              "board": [
+                "POWER = ENERGY TRANSFERRED ÷ TIME   P = E ÷ t   (also work done ÷ time)",
+                "J and s → WATTS (W) · 1 W = 1 J every second (after James Watt, 1700s)",
+                "1 kW = 1,000 W · 1 MW = 1,000,000 W",
+                "cranes, 60,000 J each: 20 s → 3,000 W · 30 s → 2,000 W",
+                "labels, for example: LED lamp about 5-10 W · kettle about 2,000-3,000 W (read the label)"
+              ],
+              "check": {
+                "question": "A motor does 600 J of work in 20 s. What is its power?",
+                "options": [
+                  "30 W",
+                  "12,000 W",
+                  "580 W"
+                ],
+                "answer": 0,
+                "explain": "P = E ÷ t = 600 ÷ 20 = 30 W."
+              }
+            },
+            {
+              "heading": "Energy from power and time: the kilowatt-hour",
+              "text": "Turn the power equation round and you get energy transferred = power × time, E = P × t. A 10 W lamp that is on for 1 hour (3,600 s) transfers 10 × 3,600 = 36,000 J. A 2,000 W kettle that runs for 3 minutes (180 s) transfers 2,000 × 180 = 360,000 J. Joules quickly become huge numbers for household electricity, so electricity companies use a bigger unit, the kilowatt-hour (kWh). One kilowatt-hour is the energy transferred by a 1 kW appliance in 1 hour: 1 kWh = 1,000 W × 3,600 s = 3,600,000 J, or 3.6 MJ. To find the energy in kWh, use the power in kilowatts and the time in hours. The kettle above uses 2 kW for 3 minutes, which is 3 ÷ 60 = 0.05 h, so the energy is 2 × 0.05 = 0.1 kWh. Check: 0.1 × 3,600,000 = 360,000 J, the same answer. Electricity meters count kilowatt-hours, and the price is given per kWh. With a made-up price of {cur} 10 for each kWh, the kettle's 0.1 kWh would cost 0.1 × 10 = {cur} 1.",
+              "board": [
+                "ENERGY = POWER × TIME   E = P × t",
+                "10 W lamp for 1 h: 10 × 3,600 = 36,000 J · 2,000 W kettle for 180 s: 360,000 J",
+                "1 kWh = 1,000 W × 3,600 s = 3,600,000 J = 3.6 MJ",
+                "kWh: power in kW × time in HOURS",
+                "kettle: 2 kW × 0.05 h = 0.1 kWh = 360,000 J ✓",
+                "made-up price {cur} 10 per kWh → 0.1 × 10 = {cur} 1"
+              ],
+              "check": {
+                "question": "How many joules are there in 1 kilowatt-hour?",
+                "options": [
+                  "3,600,000 J",
+                  "1,000 J",
+                  "3,600 J"
+                ],
+                "answer": 0,
+                "explain": "1 kWh = 1,000 W × 3,600 s = 3,600,000 J. 1,000 J is one kilojoule, and 3,600 J is what a 1 W appliance transfers in an hour."
+              }
+            },
+            {
+              "heading": "Energy or power?",
+              "text": "Energy and power are linked, but they are not the same. Energy tells you how much has been transferred; power tells you how fast. A useful picture is filling a tank of water: the energy is like the amount of water in the tank, and the power is like how fast the water flows in. A tap running slowly for a long time can put in as much water as a fast tap for a short time. In the same way, a 1,000 W heater on for 2 hours and a 2,000 W heater on for 1 hour transfer exactly the same energy, 2 kWh. When you choose a machine, both matter. A small electric motor and a large one may lift the same load to the same height, doing the same work, but the more powerful motor does it in less time. People can measure their own lifting power in a simple way: lift a light object through a known height and time the lift. Lifting a 1 kg bag 0.5 m takes 1 × 9.8 × 0.5 = 4.9 J; in 1 s that is 4.9 W, and in 0.5 s it is 9.8 W. The faster lift has twice the power, but the same energy.",
+              "board": [
+                "ENERGY: how much (J, kWh) · POWER: how fast (W, kW)",
+                "a tank of water: energy = the water in the tank · power = how fast it flows in",
+                "1,000 W for 2 h = 2 kWh · 2,000 W for 1 h = 2 kWh (same energy)",
+                "a more powerful motor: the same work in less time",
+                "1 kg bag up 0.5 m: 1 × 9.8 × 0.5 = 4.9 J · in 1 s → 4.9 W · in 0.5 s → 9.8 W"
+              ],
+              "check": {
+                "question": "A 1,000 W heater runs for 2 hours, and a 2,000 W heater runs for 1 hour. Which transfers more energy?",
+                "options": [
+                  "Neither: both transfer 2 kWh",
+                  "The 2,000 W heater, because it is more powerful",
+                  "The 1,000 W heater, because it runs for longer"
+                ],
+                "answer": 0,
+                "explain": "E = P × t: 1 kW × 2 h = 2 kWh, and 2 kW × 1 h = 2 kWh. The same energy, transferred at different rates."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "An electric motor lifts a 200 N load through 3.0 m in 4.0 s. Find the work done and the power.",
+              "steps": [
+                "Work done = force × distance = 200 × 3.0 = 600 J.",
+                "Power = work done ÷ time = 600 ÷ 4.0 = 150 W.",
+                "Check: 150 W for 4.0 s gives 150 × 4.0 = 600 J."
+              ],
+              "answer": "600 J of work, at a power of 150 W."
+            },
+            {
+              "problem": "A 2.0 kW kettle runs for 3 minutes. Find the energy transferred in joules and in kilowatt-hours.",
+              "steps": [
+                "In joules: change to watts and seconds: 2,000 W × (3 × 60) s = 2,000 × 180 = 360,000 J.",
+                "In kWh: change to kilowatts and hours: 3 minutes = 3 ÷ 60 = 0.05 h, so E = 2.0 × 0.05 = 0.1 kWh.",
+                "Check: 0.1 kWh × 3,600,000 J per kWh = 360,000 J, which matches."
+              ],
+              "answer": "360,000 J (360 kJ), which is 0.1 kWh."
+            },
+            {
+              "problem": "Two cranes each lift a load weighing 5,000 N through 12 m. Crane A takes 30 s and crane B takes 20 s. Compare the work done and the power.",
+              "steps": [
+                "Work done by each = 5,000 × 12 = 60,000 J: the same.",
+                "Power of A = 60,000 ÷ 30 = 2,000 W = 2 kW.",
+                "Power of B = 60,000 ÷ 20 = 3,000 W = 3 kW.",
+                "B transfers the same energy in less time, so B is more powerful."
+              ],
+              "answer": "The same work, 60,000 J; crane A 2 kW and crane B 3 kW."
+            }
+          ],
+          "together": [
+            {
+              "question": "A 500 W motor does 30,000 J of work. How long does it take?",
+              "options": [
+                "60 s",
+                "15,000,000 s",
+                "0.017 s"
+              ],
+              "answer": 0,
+              "explain": "t = E ÷ P = 30,000 ÷ 500 = 60 s. Check: 500 W × 60 s = 30,000 J."
+            }
+          ],
+          "practice": [
+            {
+              "question": "A 40 N force pushes a trolley 5 m. How much work is done?",
+              "options": [
+                "200 J",
+                "8 J",
+                "45 J"
+              ],
+              "answer": 0,
+              "explain": "W = F × s = 40 × 5 = 200 J."
+            },
+            {
+              "question": "What is the unit of power?",
+              "options": [
+                "The watt (W)",
+                "The joule (J)",
+                "The kilowatt-hour (kWh)"
+              ],
+              "answer": 0,
+              "explain": "Power is measured in watts. Joules and kilowatt-hours are units of energy."
+            },
+            {
+              "question": "What does a power of 1 watt mean?",
+              "options": [
+                "1 joule of energy is transferred every second",
+                "1 newton of force acts for 1 second",
+                "1 joule of energy is transferred every hour"
+              ],
+              "answer": 0,
+              "explain": "1 W = 1 J/s: one joule transferred each second."
+            },
+            {
+              "question": "Rania pushes hard against a wall for 10 seconds, and the wall does not move. How much work does she do on the wall?",
+              "options": [
+                "None, because the wall does not move",
+                "A lot, because she pushes hard",
+                "10 J, one joule for each second"
+              ],
+              "answer": 0,
+              "explain": "Work done = force × distance, and the distance is zero, so no work is done on the wall."
+            },
+            {
+              "question": "A 10 W LED lamp is on for 2 hours. How much energy does it transfer in joules?",
+              "options": [
+                "72,000 J",
+                "20 J",
+                "1,200 J"
+              ],
+              "answer": 0,
+              "explain": "E = P × t = 10 × (2 × 3,600) = 10 × 7,200 = 72,000 J. Using hours instead of seconds gives 20, and using minutes gives 1,200."
+            },
+            {
+              "question": "A 1.5 kW heater runs for 4 hours. How much energy does it transfer in kWh?",
+              "options": [
+                "6 kWh",
+                "0.375 kWh",
+                "5.5 kWh"
+              ],
+              "answer": 0,
+              "explain": "E = P × t = 1.5 kW × 4 h = 6 kWh."
+            },
+            {
+              "question": "Two students lift the same box onto the same shelf. Lin takes 2 s and Tom takes 4 s. Which is true?",
+              "options": [
+                "They do the same work, but Lin's power is twice Tom's",
+                "Lin does twice as much work as Tom",
+                "Tom's power is bigger because he takes longer"
+              ],
+              "answer": 0,
+              "explain": "The same box to the same height means the same work, m g h. Lin does it in half the time, so her power is twice as big."
+            },
+            {
+              "question": "A machine lifts a 1,200 N load 5 m in 20 s. What is its power?",
+              "options": [
+                "300 W",
+                "6,000 W",
+                "120,000 W"
+              ],
+              "answer": 0,
+              "explain": "Work = 1,200 × 5 = 6,000 J. Power = 6,000 ÷ 20 = 300 W."
+            }
+          ],
+          "remember": [
+            "Work done = force × distance (along the line of the force); it is the energy transferred, in joules.",
+            "Work done against friction goes to the thermal store of the surfaces and surroundings.",
+            "Power = energy transferred ÷ time; 1 watt = 1 joule per second.",
+            "Energy = power × time; in kWh, use kilowatts and hours.",
+            "1 kWh = 3,600,000 J.",
+            "Energy is how much; power is how fast."
+          ],
+          "activity": {
+            "title": "Measure your lifting power",
+            "materials": [
+              "a closed 1 kg bag of rice or flour (not heavier)",
+              "a ruler or tape measure, held upright on the table",
+              "a stopwatch or a phone timer, and a helper",
+              "paper, a pencil and a calculator",
+              "the power labels on a few household appliances, which the adult shows you while they are switched off, unplugged and cold"
+            ],
+            "steps": [
+              "Rest the closed bag on the table top beside the upright ruler. Stand steadily on the floor; never stand on anything.",
+              "Lift the bag with both hands straight up by 50 cm, slowly, while the helper times the lift. Put it gently back on the table.",
+              "Repeat the lift quickly, but carefully, and time it again. Do each kind of lift three times and find the mean times.",
+              "Work out the energy for one lift: 1 × 9.8 × 0.5 = 4.9 J. Then work out the power for the slow lift and the quick lift: 4.9 ÷ mean time.",
+              "Look at the appliance labels the adult shows you and find each power rating in W or kW. Do not switch anything on, plug anything in or open anything.",
+              "Compare the power of your quick lift with the power of a 10 W lamp: which is bigger, and about how many times?"
+            ],
+            "safety": "Use only a closed bag of up to 1 kg, lift it from the table top no more than 50 cm, and stand on the floor: never climb or stand on anything. Read appliance labels only when the adult shows them, with the appliance switched off, unplugged and cold; do not plug in, switch on or open any appliance. No flame is lit and nothing is heated in this lesson."
+          },
+          "tutor": {
+            "prepare": "A closed 1 kg bag of rice or flour, a ruler, a timer and a calculator. Before the lesson, choose two or three appliances, switch them off and unplug them, and let any that heat up cool completely; you will show the student their labels. Read the pages and the examples first (10 minutes).",
+            "steps": [
+              "Ask the warm-up question. Say: Today we separate energy, how much, from power, how fast.",
+              "Read the hook and page 1. Ask: is any work done when you push a wall that does not move?",
+              "Read page 2. Ask: why does a car need about four times the braking distance at twice the speed?",
+              "Read page 3. Work the crane sums together. Ask: which crane is more powerful, and why?",
+              "Read page 4. Work the kettle sum both in joules and in kWh, and check that they agree.",
+              "Read page 5. Ask the student to explain the tank of water picture in their own words.",
+              "Work through the three examples and the together question.",
+              "Do the activity together, then let the student do the practice alone."
+            ],
+            "mistakes": [
+              "Mixing up energy and power: energy is in joules or kWh; power is in watts.",
+              "Using minutes or hours with watts to get joules: use seconds.",
+              "Using watts and seconds to get kWh: use kilowatts and hours.",
+              "Thinking that pushing hard always does work: there must be movement along the force.",
+              "Thinking a more powerful machine always transfers more energy: it transfers energy faster."
+            ],
+            "ifStuck": "Write the three equations in a column: W = F × s, P = E ÷ t, E = P × t. For each question, ask: what am I given, and what do I want? Pick the equation that links them, and write the units beside every number.",
+            "stretch": "Ask: a lift motor of 6 kW raises a 900 kg lift through 20 m. Using g = 10 N/kg, what is the least time it can take? Why will the real time be longer? (Work = 900 × 10 × 20 = 180,000 J; t = 180,000 ÷ 6,000 = 30 s. Some energy is dissipated by friction and heating in the motor, so it takes longer.)"
+          }
+        },
+        {
+          "id": "sc-1517-c12-l3",
+          "title": "Efficiency and insulation",
+          "minutes": 45,
+          "goal": "By the end you can calculate efficiency as a decimal and a percentage, use it to find a useful output, and explain how lubrication and insulation reduce the energy that is dissipated.",
+          "hook": "No machine turns all the energy put into it into the job we want. A car engine, a phone charger and a light bulb all warm up, and that warmth is energy we did not want. Engineers measure how good a machine is at its job with one number: its efficiency. Better efficiency means less fuel burned and lower bills, and buildings that keep warm in winter or cool in summer save energy too. In this lesson you will calculate efficiency and see how wasted energy can be reduced.",
+          "warmUp": {
+            "question": "From lesson 1: when a machine runs, where does most of the energy it wastes usually end up?",
+            "options": [
+              "In the thermal store of the machine and its surroundings",
+              "Destroyed inside the machine",
+              "Back in the fuel or the battery it came from"
+            ],
+            "answer": 0,
+            "explain": "Wasted energy is usually dissipated by heating: it spreads out into the thermal store of the machine, the air and nearby objects. It is not destroyed."
+          },
+          "pages": [
+            {
+              "heading": "Useful and wasted energy",
+              "text": "Every device takes in energy and transfers it to other stores. The part that goes where we want it is the useful output; the rest is wasted, and it is usually dissipated into the thermal store of the surroundings, where it spreads out and can no longer do anything useful. In an electric motor, the useful output is the kinetic energy of the turning parts or the work done lifting a load; energy is wasted heating the wires and the moving parts, and as sound. In a filament lamp, the useful output is light; most of the input is wasted by heating the lamp and the air. In an electric kettle, the useful output is the energy in the thermal store of the water; some is wasted heating the kettle itself and the air around it. Engineers show these transfers with a Sankey diagram, a wide arrow that splits into branches. The width of each branch is in proportion to the energy: the useful branch carries on, and the wasted branch bends away. By conservation of energy, the useful output and the wasted energy always add up to the total input.",
+              "board": [
+                "TOTAL INPUT = USEFUL OUTPUT + WASTED ENERGY (conservation)",
+                "wasted energy is DISSIPATED, usually into the thermal store of the surroundings",
+                "motor: useful kinetic energy · wasted heating and sound",
+                "filament lamp: useful light · wasted heating (most of it)",
+                "kettle: useful thermal store of the water · wasted heating the kettle and the air",
+                "SANKEY DIAGRAM: arrow width in proportion to the energy · useful branch on, wasted branch bends away"
+              ],
+              "check": {
+                "question": "A motor takes in 500 J and gives a useful output of 350 J. How much energy is wasted?",
+                "options": [
+                  "150 J",
+                  "850 J",
+                  "350 J"
+                ],
+                "answer": 0,
+                "explain": "Total input = useful output + wasted energy, so wasted energy = 500 − 350 = 150 J."
+              }
+            },
+            {
+              "heading": "Calculating efficiency",
+              "text": "Efficiency compares the useful output with the total input: efficiency = useful output ÷ total input. Both must be in the same unit, both in joules or both in watts, because the equation works with power too: efficiency = useful power output ÷ total power input. The answer is a decimal, which you can change to a percentage by multiplying by 100. The motor that takes in 500 J and gives 350 J of useful output has an efficiency of 350 ÷ 500 = 0.7, or 70%. No device can have an efficiency greater than 1, or 100%, because by conservation of energy it cannot give out more energy than it takes in. In fact every real device wastes some energy, so real efficiencies are always less than 100%. Large electric motors and transformers can be very efficient, well over 90%, while a filament lamp that gives out 3 J of light for every 60 J of electrical energy has an efficiency of only 3 ÷ 60 = 0.05, or 5% (example figures). Efficiency has no unit, because it is one energy divided by another.",
+              "board": [
+                "EFFICIENCY = USEFUL OUTPUT ÷ TOTAL INPUT (energy or power, same units)",
+                "decimal × 100 → percentage · no unit",
+                "motor: 350 ÷ 500 = 0.7 = 70%",
+                "always less than 1 (100%): no device gives out more than it takes in",
+                "filament lamp (example figures): 3 J of light from 60 J → 3 ÷ 60 = 0.05 = 5%"
+              ],
+              "check": {
+                "question": "A lamp takes in 20 J of electrical energy and gives out 5 J as light. What is its efficiency?",
+                "options": [
+                  "25%",
+                  "400%",
+                  "75%"
+                ],
+                "answer": 0,
+                "explain": "Efficiency = 5 ÷ 20 = 0.25, which is 25%. The 75% is the share that is wasted."
+              }
+            },
+            {
+              "heading": "Using efficiency",
+              "text": "The efficiency equation can be turned round. If you know the efficiency and the input, the useful output = efficiency × total input; if you know the efficiency and the useful output you need, the total input = useful output ÷ efficiency. Use the efficiency as a decimal in these sums: 80% is 0.80. A motor with an efficiency of 0.80 that takes in 1,000 J gives a useful output of 0.80 × 1,000 = 800 J, and wastes 200 J. Suppose a pump must do 3,000 J of useful work and its efficiency is 0.60. It needs an input of 3,000 ÷ 0.60 = 5,000 J. Check: 0.60 × 5,000 = 3,000 J. These sums explain why efficiency matters for the world. A power station that turns more of its fuel's energy into electricity needs less fuel for the same output, and a lamp or a motor with a higher efficiency needs less electricity for the same job. Comparing two devices that do the same job, the more efficient one wastes less, though it may cost more to buy, so people weigh both.",
+              "board": [
+                "USEFUL OUTPUT = EFFICIENCY × TOTAL INPUT",
+                "TOTAL INPUT = USEFUL OUTPUT ÷ EFFICIENCY",
+                "use a decimal: 80% = 0.80",
+                "motor 0.80 × 1,000 J = 800 J useful · 200 J wasted",
+                "pump: 3,000 J useful at 0.60 → 3,000 ÷ 0.60 = 5,000 J input · check 0.60 × 5,000 = 3,000 ✓",
+                "higher efficiency → less fuel or electricity for the same job"
+              ],
+              "check": {
+                "question": "A motor has an efficiency of 75%. It takes in 2,000 J. What is its useful output?",
+                "options": [
+                  "1,500 J",
+                  "2,667 J",
+                  "500 J"
+                ],
+                "answer": 0,
+                "explain": "Useful output = 0.75 × 2,000 = 1,500 J. The other 500 J is wasted."
+              }
+            },
+            {
+              "heading": "Reducing wasted energy",
+              "text": "Engineers reduce wasted energy in several ways. Friction between moving parts dissipates energy by heating, so they lubricate the parts with oil or grease, use smooth bearings and keep parts clean. Air resistance wastes energy in vehicles, so cars, trains and aeroplanes are given streamlined shapes. Loose parts that rattle waste energy as sound, so they are tightened. Electrical wires waste energy by heating, so power cables are made thick and from metals with a low resistance. Heating is one of the biggest wastes, and here insulation helps. In science 12-14 you met conduction, convection and radiation. Materials such as metals have a high thermal conductivity: energy passes through them quickly by conduction. Materials such as wool, foam, wood and still air have a low thermal conductivity and pass energy slowly; they are good insulators. For a wall, the energy lost each second is smaller when the wall is thicker and when it is made of a material with a lower thermal conductivity. Stopping air from moving also matters, because moving air carries energy away by convection.",
+              "board": [
+                "FRICTION → lubricate (oil, grease), smooth bearings",
+                "AIR RESISTANCE → streamlined shapes · rattling parts (SOUND) → tighten",
+                "wires heating → thick cables, low resistance",
+                "THERMAL CONDUCTIVITY: high (metals) → fast conduction · low (wool, foam, wood, still air) → insulators",
+                "less energy lost through a wall: THICKER wall · LOWER thermal conductivity",
+                "stop air moving → less convection"
+              ],
+              "check": {
+                "question": "Why are the moving parts of a machine lubricated with oil?",
+                "options": [
+                  "To reduce friction, so less energy is dissipated by heating",
+                  "To give the machine more energy from the oil",
+                  "To make the parts heavier, so they turn more steadily"
+                ],
+                "answer": 0,
+                "explain": "Oil lets the surfaces slide more easily, so less work is done against friction and less energy is wasted heating the parts."
+              }
+            },
+            {
+              "heading": "Insulating buildings",
+              "text": "Buildings exchange energy with the air outside. In a cold climate, energy flows out of a warm building, and the heating must replace it; in a hot climate, energy flows in, and keeping the building cool takes energy. Insulation slows both flows. Loft or roof insulation is a thick layer of fibre or foam that traps air, which is a poor conductor, and stops it moving, so convection is reduced too. Cavity wall insulation fills the gap between the two layers of an outer wall with foam or fibre for the same reason. Double glazing has two panes of glass with a gap of dry air or another gas between them, which slows conduction. Draught excluders stop cold air coming in under doors, and thick curtains trap a layer of still air by the window. Light-coloured roofs and walls reflect more of the Sun's radiation, which helps to keep buildings cooler in hot places. Builders in many countries have used thick walls of earth or stone for centuries to keep rooms cool by day and warm at night. You can compare insulating materials safely without heating anything: wrap ice cubes in different materials and time how long each takes to melt.",
+              "board": [
+                "insulation slows energy flow OUT (cold climates) and IN (hot climates)",
+                "loft or roof insulation: thick fibre or foam traps still AIR → less conduction and convection",
+                "cavity wall insulation: foam or fibre fills the wall gap",
+                "double glazing: two panes, a gap of dry air or gas · draught excluders · thick curtains",
+                "light-coloured roofs reflect radiation → cooler · thick earth or stone walls",
+                "safe test: ice cubes in different wrappings, time the melting (nothing heated)"
+              ],
+              "check": {
+                "question": "Why does loft insulation reduce the energy lost through a roof?",
+                "options": [
+                  "It traps air, a poor conductor, and stops it moving, so conduction and convection are slowed",
+                  "It is made of metal, which reflects all the energy back into the rooms below",
+                  "It produces energy of its own to warm the rooms below it"
+                ],
+                "answer": 0,
+                "explain": "Loft insulation is full of trapped, still air. Air conducts energy poorly, and because it cannot move, little energy is carried away by convection."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A kettle has an input power of 2,000 W. Its useful output power, heating the water, is 1,700 W (example figures). Find its efficiency and the power wasted.",
+              "steps": [
+                "Efficiency = useful power output ÷ total power input = 1,700 ÷ 2,000 = 0.85.",
+                "As a percentage: 0.85 × 100 = 85%.",
+                "Wasted power = 2,000 − 1,700 = 300 W, which heats the kettle and the air.",
+                "Check: 1,700 + 300 = 2,000 W, the total input."
+              ],
+              "answer": "Efficiency 0.85 (85%); 300 W is wasted."
+            },
+            {
+              "problem": "An electric motor with an efficiency of 0.60 must lift a 150 N load through 4.0 m. How much electrical energy must it take in?",
+              "steps": [
+                "Useful output = work done lifting = 150 × 4.0 = 600 J.",
+                "Total input = useful output ÷ efficiency = 600 ÷ 0.60 = 1,000 J.",
+                "Wasted energy = 1,000 − 600 = 400 J.",
+                "Check: 0.60 × 1,000 = 600 J of useful work."
+              ],
+              "answer": "1,000 J of electrical energy, of which 400 J is wasted."
+            },
+            {
+              "problem": "Example results of an ice-cube test: four equal ice cubes on saucers, one bare, one wrapped in foil, one in newspaper and one in a wool sock. Times to melt fully: bare 40 min, foil 55 min, newspaper 75 min, wool 95 min. What do they show, and was it a fair test?",
+              "steps": [
+                "The longer an ice cube takes to melt, the more slowly energy reached it from the room, so the better its wrapping insulates.",
+                "Order from best to worst insulator: wool (95 min), newspaper (75 min), foil (55 min), bare (40 min).",
+                "Wool traps a lot of still air, a poor conductor, which explains why it did best.",
+                "Fair test: the cubes must be the same size, start at the same time, sit in the same place and be wrapped in the same thickness; one test each is weak, so repeat it."
+              ],
+              "answer": "Wool insulated best and foil least of the three wrappings, in these example results. It is fair only if everything except the wrapping was kept the same, and repeats would make it more reliable."
+            }
+          ],
+          "together": [
+            {
+              "question": "An advert says a machine is 120% efficient. What is wrong with this?",
+              "options": [
+                "It would give out more energy than it takes in, which breaks conservation of energy",
+                "Nothing: very good machines can be more than 100% efficient",
+                "Efficiency is measured in joules, not as a percentage"
+              ],
+              "answer": 0,
+              "explain": "Efficiency is useful output ÷ total input. Above 100% means more output than input, which is impossible because energy cannot be created."
+            }
+          ],
+          "practice": [
+            {
+              "question": "Which equation gives efficiency?",
+              "options": [
+                "useful output ÷ total input",
+                "total input ÷ useful output",
+                "useful output × total input"
+              ],
+              "answer": 0,
+              "explain": "Efficiency compares the useful output with the total input, so you divide the useful output by the total input."
+            },
+            {
+              "question": "A motor takes in 400 J and gives 300 J of useful kinetic energy. What is its efficiency?",
+              "options": [
+                "75%",
+                "133%",
+                "25%"
+              ],
+              "answer": 0,
+              "explain": "Efficiency = 300 ÷ 400 = 0.75, which is 75%."
+            },
+            {
+              "question": "What does dissipated energy mean?",
+              "options": [
+                "Energy that has spread out into the surroundings and is no longer useful",
+                "Energy that has been destroyed for ever",
+                "Energy that is stored ready to use again"
+              ],
+              "answer": 0,
+              "explain": "Dissipated energy has spread out, usually as thermal energy in the surroundings. It still exists, but it can no longer do useful work."
+            },
+            {
+              "question": "A machine with an efficiency of 0.80 takes in 1,000 J. What is its useful output?",
+              "options": [
+                "800 J",
+                "1,250 J",
+                "200 J"
+              ],
+              "answer": 0,
+              "explain": "Useful output = 0.80 × 1,000 = 800 J. The other 200 J is wasted."
+            },
+            {
+              "question": "A lift motor takes in 1,200 W of electrical power and gives 900 W of useful power lifting a load. What is its efficiency?",
+              "options": [
+                "75%",
+                "133%",
+                "30%"
+              ],
+              "answer": 0,
+              "explain": "Efficiency = 900 ÷ 1,200 = 0.75, or 75%. The equation works with power as well as with energy."
+            },
+            {
+              "question": "Which material would make the best insulator for a wall?",
+              "options": [
+                "A foam with many tiny bubbles of trapped air",
+                "A sheet of copper",
+                "A sheet of aluminium"
+              ],
+              "answer": 0,
+              "explain": "Trapped still air has a very low thermal conductivity. Copper and aluminium are metals with a high thermal conductivity."
+            },
+            {
+              "question": "A pump must give 2,400 J of useful output, and its efficiency is 0.40. How much energy must it take in?",
+              "options": [
+                "6,000 J",
+                "960 J",
+                "2,800 J"
+              ],
+              "answer": 0,
+              "explain": "Total input = useful output ÷ efficiency = 2,400 ÷ 0.40 = 6,000 J. Check: 0.40 × 6,000 = 2,400 J."
+            },
+            {
+              "question": "Two walls are made of the same material. Wall A is twice as thick as wall B. Which statement is true?",
+              "options": [
+                "Less energy passes through wall A each second",
+                "More energy passes through wall A each second",
+                "The same energy passes through both each second"
+              ],
+              "answer": 0,
+              "explain": "A thicker wall of the same material slows conduction, so less energy is transferred through it each second."
+            }
+          ],
+          "remember": [
+            "Total input = useful output + wasted energy; wasted energy is dissipated, usually as thermal energy.",
+            "Efficiency = useful output ÷ total input (energy or power); multiply by 100 for a percentage.",
+            "No device can be more than 100% efficient; real devices are always less.",
+            "Useful output = efficiency × total input; total input = useful output ÷ efficiency.",
+            "Lubrication, streamlining and tightening parts reduce wasted energy.",
+            "Insulators have a low thermal conductivity; trapped still air slows conduction and convection."
+          ],
+          "activity": {
+            "title": "Which wrapping keeps ice longest?",
+            "materials": [
+              "four ice cubes of the same size, taken out of the freezer by the adult",
+              "four small saucers or plastic lids on a tray",
+              "kitchen foil, a sheet of newspaper and a clean wool sock or scarf",
+              "a clock or a phone timer, a cloth, and paper and a pencil"
+            ],
+            "steps": [
+              "Predict which wrapping will keep its ice cube frozen longest, and give a reason.",
+              "The adult puts one ice cube on each saucer on the tray. Leave one bare, and wrap the others quickly, one in foil, one in newspaper and one in the wool, each in about the same thickness.",
+              "Write down the start time. Keep all four saucers together on the tray, in the same place, out of direct sunlight.",
+              "Every 10 minutes, gently open each wrapping just enough to look, note whether any ice is left, and close it again.",
+              "Write down the time when each ice cube has melted fully. Put the results in a table, in order from slowest to fastest.",
+              "Explain the order using the words conduction, thermal conductivity and trapped air, and say how you kept the test fair."
+            ],
+            "safety": "No flame is lit, nothing is heated and no hot water is used: this test uses only ice and the warmth of the room. The adult takes the ice out of the freezer; do not hold ice for a long time, and in science we never taste anything, so never put the ice in your mouth. Keep the saucers on the tray and wipe up meltwater at once so nobody slips."
+          },
+          "tutor": {
+            "prepare": "Four ice cubes of the same size (you take them from the freezer), four saucers on a tray, kitchen foil, newspaper, a clean wool sock or scarf, and a timer. Start the ice test early in the lesson, because it takes about an hour; read the pages while you wait. Read the pages and the examples first (10 minutes).",
+            "steps": [
+              "Ask the warm-up question. Say: Today we measure how good a device is at its job.",
+              "Read the hook and start the ice-cube activity, so it can run during the lesson.",
+              "Read page 1. Ask the student to describe a Sankey diagram for a filament lamp in words.",
+              "Read page 2. Ask: why can no device be more than 100% efficient?",
+              "Read page 3. Work the pump sum together and check it.",
+              "Read page 4. Ask for three ways to reduce wasted energy in a bicycle.",
+              "Read page 5. Ask: how does loft insulation work, and how does a light-coloured roof help in a hot place?",
+              "Work through the three examples and the together question, check the ice cubes, then let the student do the practice alone."
+            ],
+            "mistakes": [
+              "Dividing the input by the output, which gives a number bigger than 1.",
+              "Mixing units: both parts of the efficiency sum must be in joules, or both in watts.",
+              "Using 80 instead of 0.80 in the sums.",
+              "Thinking wasted energy is destroyed: it is dissipated into the surroundings.",
+              "Thinking insulation makes heat: it only slows the transfer of energy."
+            ],
+            "ifStuck": "Use money as a picture, with made-up amounts: if you put in {cur} 100 and {cur} 70 does the job you want, 70 out of 100 is useful, so the efficiency is 70 ÷ 100 = 0.7, or 70%. Then use the same steps with joules.",
+            "stretch": "Ask: a power station's generator is 0.90 efficient and its turbine is 0.40 efficient. What is the efficiency of the two together? (0.40 × 0.90 = 0.36, or 36%: the efficiencies of stages in a row multiply.)"
+          }
+        },
+        {
+          "id": "sc-1517-c12-l4",
+          "title": "Specific heat capacity, latent heat and density",
+          "minutes": 50,
+          "goal": "By the end you can use E = m c ΔT and E = m L with given data, calculate density with ρ = m ÷ V, and explain internal energy and gas pressure with the particle model.",
+          "hook": "On a sunny day the sand on a beach can feel very warm while the sea still feels cool, and in many coastal towns the winters are milder than inland. Engineers who design car radiators, cooking pots and the cooling systems of power stations, and scientists who study the oceans and the weather, all need to know how much energy it takes to warm a material or to melt or boil it. In this lesson you will calculate those energies from data, and you will use the particle model from science 12-14 to explain what is happening inside.",
+          "warmUp": {
+            "question": "In science 12-14 you met heating curves. While ice is melting, what happens to its temperature?",
+            "options": [
+              "It stays the same until all the ice has melted",
+              "It rises steadily all the time",
+              "It falls, because the ice is taking in energy"
+            ],
+            "answer": 0,
+            "explain": "During a change of state the temperature stays the same: the energy goes into separating the particles, not into making them move faster. This lesson calls that energy latent heat."
+          },
+          "pages": [
+            {
+              "heading": "Specific heat capacity",
+              "text": "Different materials need different amounts of energy to warm up. The specific heat capacity of a material is the energy needed to raise the temperature of 1 kg of it by 1 °C. Its unit is joules per kilogram per degree Celsius, J/kg °C. Water has an unusually high specific heat capacity, about 4,200 J/kg °C (more exactly about 4,180): it takes about 4,200 J to warm 1 kg of water by 1 °C. Many metals need much less, for example about 900 J/kg °C for aluminium, about 450 J/kg °C for iron and about 390 J/kg °C for copper. So the same energy warms 1 kg of copper more than ten times as much as 1 kg of water. This explains the beach. On a sunny day, the sand and the sea take in similar amounts of energy from the Sun, but water's specific heat capacity is much higher, so the sea warms much less; at night it also cools more slowly. Large bodies of water therefore keep nearby land milder. Water's high specific heat capacity also makes it good for carrying energy in heating systems and in the cooling systems of engines and power stations.",
+              "board": [
+                "SPECIFIC HEAT CAPACITY (c): energy to warm 1 kg by 1 °C · unit J/kg °C",
+                "about: water 4,200 (4,180) · aluminium 900 · iron 450 · copper 390",
+                "the same energy warms 1 kg of copper more than 10 times as much as 1 kg of water",
+                "beach: sand warms quickly · the sea warms slowly and cools slowly → milder coasts",
+                "water carries energy in heating and cooling systems"
+              ],
+              "check": {
+                "question": "Why does the sea stay cooler than the sand on a sunny day?",
+                "options": [
+                  "Water has a much higher specific heat capacity, so the same energy warms it less",
+                  "Water has a much lower specific heat capacity, so it cannot take in energy",
+                  "Sunlight cannot reach water, so the sea takes in no energy"
+                ],
+                "answer": 0,
+                "explain": "Water needs about 4,200 J to warm each kilogram by 1 °C, far more than sand, so the same energy gives the sea a much smaller rise in temperature."
+              }
+            },
+            {
+              "heading": "Calculating with E = m c ΔT",
+              "text": "The energy needed to change the temperature of a material is change in thermal energy = mass × specific heat capacity × temperature change, written E = m c ΔT. The symbol Δ (the Greek letter delta) means change in, so ΔT is the rise or fall in temperature: from 20 °C to 50 °C, ΔT is 30 °C. To warm 2 kg of water by 30 °C needs E = 2 × 4,200 × 30 = 252,000 J. The equation can be rearranged to find any of its parts, for example ΔT = E ÷ (m × c), or c = E ÷ (m × ΔT). Specific heat capacity can be measured in a school laboratory, and this is a teacher's demonstration that you read about or watch on a video, never something done at home. The teacher puts an electric heater into a hole in a 1 kg aluminium block, with a thermometer in a second hole, wraps the block in insulation and measures the energy supplied with a joulemeter. In example results, 18,000 J raises the block by 20 °C, so c = 18,000 ÷ (1 × 20) = 900 J/kg °C. Real results are often a little too high, because some energy is dissipated into the air instead of warming the block.",
+              "board": [
+                "E = m × c × ΔT   (J = kg × J/kg °C × °C)",
+                "Δ (delta) = change in · 20 °C → 50 °C: ΔT = 30 °C",
+                "2 kg of water by 30 °C: 2 × 4,200 × 30 = 252,000 J",
+                "ΔT = E ÷ (m × c) · c = E ÷ (m × ΔT)",
+                "TEACHER'S DEMONSTRATION or video only: heater in a 1 kg aluminium block, thermometer, joulemeter",
+                "example results: 18,000 J, rise 20 °C → c = 18,000 ÷ (1 × 20) = 900 J/kg °C"
+              ],
+              "check": {
+                "question": "How much energy is needed to warm 1 kg of water by 5 °C? (c = 4,200 J/kg °C)",
+                "options": [
+                  "21,000 J",
+                  "840 J",
+                  "4,205 J"
+                ],
+                "answer": 0,
+                "explain": "E = m c ΔT = 1 × 4,200 × 5 = 21,000 J."
+              }
+            },
+            {
+              "heading": "Specific latent heat",
+              "text": "In science 12-14 you saw that a heating curve has flat parts: while a substance melts or boils, its temperature stays the same, even though energy is still going in. That energy is used to break the forces between the particles and pull them further apart, not to make them move faster. The energy needed to change the state of 1 kg of a substance without changing its temperature is its specific latent heat, L, in joules per kilogram (J/kg). The energy for any mass is E = m × L. There are two kinds. The specific latent heat of fusion is for melting or freezing: for water it is about 334,000 J/kg. The specific latent heat of vaporisation is for boiling or condensing: for water it is about 2,260,000 J/kg, almost seven times as much, because the particles must be pulled completely apart to form a gas. When a substance freezes or condenses, the same energy is given out again. To melt 0.5 kg of ice at 0 °C needs 0.5 × 334,000 = 167,000 J, while the water stays at 0 °C. This is why ice packs keep a cool box cold for a long time: melting takes in a lot of energy.",
+              "board": [
+                "change of state: temperature stays the same · energy breaks the forces between particles",
+                "SPECIFIC LATENT HEAT (L): energy to change the state of 1 kg, no change of temperature · J/kg",
+                "E = m × L",
+                "water: FUSION (melting, freezing) about 334,000 J/kg · VAPORISATION (boiling, condensing) about 2,260,000 J/kg",
+                "freezing and condensing give the same energy out again",
+                "0.5 kg of ice at 0 °C: 0.5 × 334,000 = 167,000 J"
+              ],
+              "check": {
+                "question": "How much energy is needed to melt 0.1 kg of ice at 0 °C? (L = 334,000 J/kg)",
+                "options": [
+                  "33,400 J",
+                  "3,340,000 J",
+                  "334,000 J"
+                ],
+                "answer": 0,
+                "explain": "E = m × L = 0.1 × 334,000 = 33,400 J."
+              }
+            },
+            {
+              "heading": "Density",
+              "text": "In science 12-14 you met density as how much mass is packed into each unit of volume. Now you can use it in calculations. Density = mass ÷ volume, written ρ = m ÷ V, where ρ is the Greek letter rho. With the mass in kilograms and the volume in cubic metres, the density is in kilograms per cubic metre (kg/m³); with grams and cubic centimetres, it is in grams per cubic centimetre (g/cm³). 1 g/cm³ is the same as 1,000 kg/m³. Water has a density of about 1,000 kg/m³ (1 g/cm³), aluminium about 2,700 kg/m³, iron about 7,900 kg/m³ and air at room temperature only about 1.2 kg/m³. An object that is less dense than water floats in it, and one that is denser sinks. To measure the density of a regular block, measure its length, width and height to find its volume, and weigh it on scales. For an object with an irregular shape, such as a stone, find its volume by lowering it gently into a measuring jug of water and reading how much the water level rises: the rise is the volume of the stone.",
+              "board": [
+                "DENSITY = MASS ÷ VOLUME   ρ = m ÷ V",
+                "kg and m³ → kg/m³ · g and cm³ → g/cm³ · 1 g/cm³ = 1,000 kg/m³",
+                "about: water 1,000 · aluminium 2,700 · iron 7,900 · air 1.2 kg/m³",
+                "less dense than water → floats · denser → sinks",
+                "regular block: volume = length × width × height",
+                "irregular object: lower it into water · the RISE in level = its volume"
+              ],
+              "check": {
+                "question": "A block has a mass of 600 g and a volume of 200 cm³. What is its density?",
+                "options": [
+                  "3 g/cm³",
+                  "120,000 g/cm³",
+                  "0.33 g/cm³"
+                ],
+                "answer": 0,
+                "explain": "ρ = m ÷ V = 600 ÷ 200 = 3 g/cm³, which is 3,000 kg/m³."
+              }
+            },
+            {
+              "heading": "Particles, internal energy and gas pressure",
+              "text": "The particle model ties this lesson together. The particles of any substance have energy in two forms: kinetic energy, because they move or vibrate, and potential energy, because of the forces between them. The total of these energies for all the particles is the internal energy of the substance. Heating a substance raises its internal energy in one of two ways. Either the particles move faster, so the temperature rises, which is what E = m c ΔT measures; or the forces between the particles are overcome and the state changes at a steady temperature, which is what E = m L measures. Density follows from the arrangement of particles: in a gas they are far apart, so a gas has a much lower density than the same substance as a solid or a liquid. The particles of a gas move fast in all directions and keep hitting the walls of their container; each collision pushes on the wall, and together these pushes make the gas pressure. If a gas in a sealed container is warmed, its particles move faster, so they hit the walls more often and harder, and the pressure rises. That is why pressurised cans carry a warning never to warm them or leave them in the sun.",
+              "board": [
+                "INTERNAL ENERGY = total kinetic + potential energy of all the particles",
+                "heating → faster particles (temperature rises: E = m c ΔT)",
+                "heating → forces between particles overcome (change of state: E = m L)",
+                "gas: particles far apart → LOW density",
+                "GAS PRESSURE: particles hitting the walls",
+                "sealed gas warmed → faster particles → more frequent, harder hits → HIGHER pressure (warnings on cans)"
+              ],
+              "check": {
+                "question": "A sealed container of gas is warmed. Why does the pressure inside rise?",
+                "options": [
+                  "The particles move faster, so they hit the walls more often and harder",
+                  "The particles grow bigger, so they fill more of the container",
+                  "More particles are made when the gas is warmed"
+                ],
+                "answer": 0,
+                "explain": "Warming gives the particles more kinetic energy. Faster particles collide with the walls more often and with more force, so the pressure rises. The particles do not grow and no new ones are made."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "How much energy is needed to warm 0.5 kg of water from 20 °C to 80 °C? How long would a 2,000 W heater take to supply it, if no energy were wasted? (c = 4,200 J/kg °C)",
+              "steps": [
+                "Temperature change: ΔT = 80 − 20 = 60 °C.",
+                "E = m c ΔT = 0.5 × 4,200 × 60 = 126,000 J.",
+                "Time = energy ÷ power = 126,000 ÷ 2,000 = 63 s.",
+                "Check: 2,000 W × 63 s = 126,000 J. A real heater takes a little longer, because some energy is dissipated."
+              ],
+              "answer": "126,000 J (126 kJ), which would take about 63 s at 2,000 W with no waste."
+            },
+            {
+              "problem": "How much energy is needed to turn 2.0 kg of ice at 0 °C into water at 10 °C? (L of fusion = 334,000 J/kg; c of water = 4,200 J/kg °C)",
+              "steps": [
+                "Melting at 0 °C: E = m L = 2.0 × 334,000 = 668,000 J.",
+                "Warming the water from 0 °C to 10 °C: E = m c ΔT = 2.0 × 4,200 × 10 = 84,000 J.",
+                "Total = 668,000 + 84,000 = 752,000 J.",
+                "Notice that melting takes about eight times as much energy as the 10 °C rise."
+              ],
+              "answer": "752,000 J (752 kJ) in all."
+            },
+            {
+              "problem": "A stone has a mass of 270 g. Lowered into a measuring jug of water, it raises the level from 400 cm³ to 500 cm³. Find its density in g/cm³ and kg/m³. Does it float?",
+              "steps": [
+                "Volume = rise in level = 500 − 400 = 100 cm³.",
+                "Density = m ÷ V = 270 ÷ 100 = 2.7 g/cm³.",
+                "In kg/m³: 2.7 × 1,000 = 2,700 kg/m³.",
+                "2.7 g/cm³ is more than water's 1 g/cm³, so the stone sinks."
+              ],
+              "answer": "2.7 g/cm³ = 2,700 kg/m³; it sinks, because it is denser than water."
+            }
+          ],
+          "together": [
+            {
+              "question": "In the teacher's demonstration, 18,000 J raises the temperature of a 1 kg aluminium block by 20 °C. What specific heat capacity does this give?",
+              "options": [
+                "900 J/kg °C",
+                "360,000 J/kg °C",
+                "18,020 J/kg °C"
+              ],
+              "answer": 0,
+              "explain": "c = E ÷ (m × ΔT) = 18,000 ÷ (1 × 20) = 900 J/kg °C. Multiplying instead of dividing gives 360,000, far too big."
+            },
+            {
+              "question": "Why does a real measurement of specific heat capacity often come out a little too high?",
+              "options": [
+                "Some energy is dissipated into the air, so less warms the block than the joulemeter shows",
+                "The block gains mass as it warms, so the equation gives too big an answer",
+                "The thermometer always shows a bigger rise than the true rise in temperature"
+              ],
+              "answer": 0,
+              "explain": "The joulemeter counts all the energy supplied, but part of it warms the air. The block's temperature rises less than it should, so c = E ÷ (m × ΔT) comes out too big."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What is the specific heat capacity of a material?",
+              "options": [
+                "The energy needed to raise the temperature of 1 kg of it by 1 °C",
+                "The energy needed to melt 1 kg of it",
+                "The temperature at which 1 kg of it boils"
+              ],
+              "answer": 0,
+              "explain": "Specific heat capacity is the energy for 1 kg and 1 °C. The energy to melt 1 kg is the specific latent heat of fusion."
+            },
+            {
+              "question": "How much energy warms 3 kg of water by 10 °C? (c = 4,200 J/kg °C)",
+              "options": [
+                "126,000 J",
+                "12,600 J",
+                "4,213 J"
+              ],
+              "answer": 0,
+              "explain": "E = m c ΔT = 3 × 4,200 × 10 = 126,000 J."
+            },
+            {
+              "question": "8,400 J is given to 0.5 kg of water. What is its rise in temperature? (c = 4,200 J/kg °C)",
+              "options": [
+                "4 °C",
+                "16 °C",
+                "1 °C"
+              ],
+              "answer": 0,
+              "explain": "ΔT = E ÷ (m × c) = 8,400 ÷ (0.5 × 4,200) = 8,400 ÷ 2,100 = 4 °C."
+            },
+            {
+              "question": "What happens to the temperature of water while it is boiling?",
+              "options": [
+                "It stays the same, because the energy separates the particles",
+                "It rises steadily, because the energy speeds up the particles",
+                "It falls, because the particles lose energy as they escape"
+              ],
+              "answer": 0,
+              "explain": "During a change of state the energy goes into overcoming the forces between particles, so the temperature stays the same until the change is complete."
+            },
+            {
+              "question": "How much energy is needed to boil away 0.2 kg of water that is already at its boiling point? (L of vaporisation = 2,260,000 J/kg)",
+              "options": [
+                "452,000 J",
+                "11,300,000 J",
+                "2,260,000 J"
+              ],
+              "answer": 0,
+              "explain": "E = m × L = 0.2 × 2,260,000 = 452,000 J."
+            },
+            {
+              "question": "What is 2.7 g/cm³ in kg/m³?",
+              "options": [
+                "2,700 kg/m³",
+                "0.0027 kg/m³",
+                "27 kg/m³"
+              ],
+              "answer": 0,
+              "explain": "1 g/cm³ = 1,000 kg/m³, so 2.7 g/cm³ = 2.7 × 1,000 = 2,700 kg/m³."
+            },
+            {
+              "question": "A block of wood is 10 cm × 5 cm × 4 cm and has a mass of 120 g. What is its density, and does it float in water?",
+              "options": [
+                "0.6 g/cm³; it floats",
+                "1.67 g/cm³; it sinks",
+                "24,000 g/cm³; it sinks"
+              ],
+              "answer": 0,
+              "explain": "Volume = 10 × 5 × 4 = 200 cm³. Density = 120 ÷ 200 = 0.6 g/cm³, less than water's 1 g/cm³, so it floats."
+            },
+            {
+              "question": "What is the internal energy of a substance?",
+              "options": [
+                "The total kinetic and potential energy of all its particles",
+                "Only the kinetic energy of the substance as a whole object",
+                "The energy needed to raise its temperature by 1 °C"
+              ],
+              "answer": 0,
+              "explain": "Internal energy is the energy of all the particles together: their kinetic energy from moving and their potential energy from the forces between them."
+            }
+          ],
+          "remember": [
+            "E = m c ΔT: specific heat capacity is the energy to warm 1 kg by 1 °C; water's is high, about 4,200 J/kg °C.",
+            "E = m L: specific latent heat is the energy to change the state of 1 kg with no change of temperature.",
+            "For water, L of fusion is about 334,000 J/kg and L of vaporisation about 2,260,000 J/kg.",
+            "Density ρ = m ÷ V; 1 g/cm³ = 1,000 kg/m³; less dense than water floats.",
+            "Internal energy is the total kinetic and potential energy of the particles.",
+            "Warming a sealed gas makes its particles hit the walls more often and harder, so the pressure rises.",
+            "Heating experiments are a teacher's demonstration or a video, never done at home."
+          ],
+          "activity": {
+            "title": "Density detective",
+            "materials": [
+              "kitchen scales",
+              "a plastic measuring jug with millilitre marks, half full of cold tap water, on a tray",
+              "three or four small objects that fit in the jug, such as a clean stone, a large plastic building brick, a wooden block and a metal key",
+              "a ruler, a cloth, and paper, a pencil and a calculator"
+            ],
+            "steps": [
+              "Draw a table with columns for the object, the mass (g), the starting water level (cm³), the new level (cm³), the volume (cm³) and the density (g/cm³). One millilitre is the same volume as one cubic centimetre.",
+              "Weigh each object on the kitchen scales and write down its mass in grams.",
+              "Read the water level in the jug with your eye level with the water. Lower one object gently into the water with your fingers or on a thread until it is just covered, and read the new level.",
+              "For an object that floats, such as the wooden block, measure its length, width and height with the ruler instead, and multiply them to find its volume.",
+              "Work out each density with ρ = m ÷ V, check each sum twice, and say which objects should float in water and which should sink.",
+              "Change one density to kg/m³ by multiplying by 1,000."
+            ],
+            "safety": "Use cold tap water only, in a plastic jug, never glass, and keep it on the tray; wipe up spills at once so nobody slips. No flame is lit and nothing is heated: heating experiments are a teacher's demonstration or a video. Lower objects gently so nothing splashes. Keep small objects such as stones, bricks and keys away from young children, who might put them in their mouths."
+          },
+          "tutor": {
+            "prepare": "Kitchen scales, a plastic measuring jug half full of cold water on a tray, a cloth, a ruler and three or four small objects (a clean stone, a plastic brick, a wooden block, a key). Find a short video of a school specific heat capacity experiment if you would like to show one. Read the pages and the examples first (10 minutes). Nothing is heated in this lesson.",
+            "steps": [
+              "Ask the warm-up question. Say: Today we calculate the energy needed to warm, melt and boil things, and we work out densities.",
+              "Read the hook and page 1. Ask: why does the sea stay cooler than the sand?",
+              "Read page 2. Work the 252,000 J sum together. Say clearly: the heater experiment is a teacher's demonstration or a video, never done at home.",
+              "Read page 3. Ask: why is the latent heat of vaporisation so much bigger than the latent heat of fusion?",
+              "Read page 4. Ask: how could you find the volume of a stone?",
+              "Read page 5. Ask the student to explain gas pressure and the warning on pressurised cans in their own words.",
+              "Work through the three examples and the together questions.",
+              "Do the density activity together, then let the student do the practice alone."
+            ],
+            "mistakes": [
+              "Using the final temperature instead of the temperature change ΔT.",
+              "Forgetting to change grams to kilograms in E = m c ΔT and E = m L.",
+              "Thinking the temperature rises during melting or boiling: it stays the same.",
+              "Mixing up the latent heat of fusion and of vaporisation.",
+              "Mixing g/cm³ and kg/m³: 1 g/cm³ = 1,000 kg/m³."
+            ],
+            "ifStuck": "Build the equation in words first: energy = how much stuff × how hard it is to warm × how much warmer. Then put the numbers under each word, with units, and multiply.",
+            "stretch": "Ask: 0.2 kg of water at 100 °C turns into steam and gives out its latent heat when it condenses again. How much energy is given out, and how much 20 °C water could that energy warm to 30 °C? (0.2 × 2,260,000 = 452,000 J; m = 452,000 ÷ (4,200 × 10) = about 10.8 kg.)"
+          }
+        },
+        {
+          "id": "sc-1517-c12-l5",
+          "title": "Energy resources for the world",
+          "minutes": 50,
+          "goal": "By the end you can describe how the main energy resources are used to generate electricity, state their advantages and disadvantages fairly, and use dated figures to describe the world's electricity mix.",
+          "hook": "Every country must answer the same question: where will our electricity come from, this year and in thirty years? The answer affects prices, jobs, the air and the climate, and different countries with different rivers, winds, sunshine and fuels make different choices. Engineers, planners and governments weigh many things at once. In this lesson you will meet each of the world's main energy resources, see what is good and what is difficult about each one, and read dated figures for the world as a whole.",
+          "warmUp": {
+            "question": "In science 15-17 chapter 11 you met fossil fuels. Which gas, made when they burn, is the main cause of the rise in the greenhouse effect?",
+            "options": [
+              "Carbon dioxide",
+              "Oxygen",
+              "Nitrogen"
+            ],
+            "answer": 0,
+            "explain": "Burning coal, oil and gas makes carbon dioxide, which traps energy in the atmosphere. Oxygen is used up in burning, and nitrogen mostly passes through unchanged."
+          },
+          "pages": [
+            {
+              "heading": "Renewable and non-renewable resources",
+              "text": "An energy resource is anything we can use to transfer energy for electricity, transport or heating. Non-renewable resources are being used up much faster than nature can replace them, so one day they will become scarce. They are the fossil fuels coal, oil and natural gas, made over millions of years from the remains of ancient living things, and nuclear fuels such as uranium. Renewable resources are replaced by nature as fast as we use them: wind, sunlight, flowing water in rivers, the tides, waves, the heat inside the Earth, and biofuels made from plants that can be grown again. Fossil fuels still supply most of the world's energy: the Energy Institute's Statistical Review of World Energy estimated that in 2023 they supplied about 81 per cent of the world's primary energy, roughly four fifths, including fuel for transport and heating as well as for electricity. Most power stations, whatever their resource, work in a similar way. A turbine is turned, either by steam made from boiling water, or directly by wind or moving water, and the turbine turns a generator, which transfers the energy electrically.",
+              "board": [
+                "NON-RENEWABLE: used up faster than replaced · coal · oil · natural gas · nuclear fuel (uranium)",
+                "RENEWABLE: replaced by nature · wind · sunlight · rivers · tides · waves · the Earth's heat · biofuels",
+                "fossil fuels: about 81% of the world's primary energy in 2023 (Energy Institute Statistical Review)",
+                "most power stations: something turns a TURBINE → the turbine turns a GENERATOR",
+                "steam (fuels, nuclear, geothermal) · or wind and moving water directly"
+              ],
+              "check": {
+                "question": "Which of these is a renewable energy resource?",
+                "options": [
+                  "The tides",
+                  "Natural gas",
+                  "Uranium"
+                ],
+                "answer": 0,
+                "explain": "The tides come back twice a day, pulled by the Moon, so they are renewable. Natural gas and uranium are being used up faster than they form."
+              }
+            },
+            {
+              "heading": "Fossil fuels and nuclear power",
+              "text": "In a fossil fuel power station, coal, oil or gas is burned, and the energy from its chemical store boils water to make steam that turns the turbines. Fossil fuels have real advantages: power stations can be turned up or down when needed, whatever the weather; they produce a lot of electricity from one site; and the mines, pipes and power stations already exist. Their main disadvantages are that burning them releases carbon dioxide, the main cause of climate change, and other gases such as sulfur dioxide, which can cause acid rain; and that they are non-renewable. A nuclear power station uses the energy released when the nuclei of uranium atoms split, a process called fission, to make steam. It gives a steady output, releases almost no carbon dioxide while it runs and needs only a small mass of fuel. Its disadvantages are that the used fuel stays radioactive for thousands of years and must be stored safely, and that stations are expensive and slow to build. Views differ. Rare but serious accidents, at Chernobyl in 1986 and Fukushima in 2011, led some countries to close their stations, as Germany did with its last three in April 2023, while others, including China and India, are building more because nuclear power is steady and low in carbon.",
+              "board": [
+                "FOSSIL: burn fuel → steam → turbine · on demand · large output · plants already built",
+                "but: carbon dioxide (climate change) · sulfur dioxide (acid rain) · non-renewable",
+                "NUCLEAR: uranium nuclei split (FISSION) → steam · steady · almost no CO₂ while running · little fuel",
+                "but: radioactive waste stored for thousands of years · costly and slow to build",
+                "views differ: Germany closed its last 3 stations (April 2023) · China and India building more"
+              ],
+              "check": {
+                "question": "Which is an advantage of a nuclear power station?",
+                "options": [
+                  "It gives a steady output and releases almost no carbon dioxide while it runs",
+                  "Its used fuel stops being radioactive within a few weeks",
+                  "It is quick and cheap to build, usually in about one year"
+                ],
+                "answer": 0,
+                "explain": "Nuclear stations are steady and low in carbon. Their used fuel stays radioactive for thousands of years, and they are expensive and slow to build."
+              }
+            },
+            {
+              "heading": "Wind and solar power",
+              "text": "A wind turbine transfers energy from the kinetic store of the moving air: the wind turns the blades, which turn a generator. Wind farms can be built on land or out at sea, where winds are often stronger and steadier. Wind power needs no fuel and releases no carbon dioxide while it runs. Its main disadvantage is that it is not reliable on its own: when the wind is too light, or in a very strong storm when turbines are stopped for safety, little electricity is made. Some people also object to the look and sound of turbines near their homes, and turbines must be placed with care for birds. Solar cells, also called photovoltaic cells, transfer energy from sunlight directly to an electric current, with no moving parts; they can go on the roofs of buildings or in large solar farms. Solar water heaters on roofs warm water directly. Solar power releases no carbon dioxide while it runs, and the price of solar panels fell steeply during the 2010s. But it makes nothing at night and less on cloudy days and in winter. For both wind and solar, electricity grids need other resources or storage, such as large batteries, ready for the times when the weather does not help.",
+              "board": [
+                "WIND: kinetic store of the air → blades → generator · on land or at sea (often stronger winds)",
+                "no fuel · no CO₂ while running · but varies with the wind · views on look and sound · care for birds",
+                "SOLAR CELLS (photovoltaic): sunlight → electric current · no moving parts · roofs or solar farms",
+                "solar water heaters warm water directly · panel prices fell steeply in the 2010s",
+                "but: nothing at night · less on cloudy days and in winter",
+                "both need back-up resources or STORAGE (large batteries)"
+              ],
+              "check": {
+                "question": "What is the main disadvantage of wind and solar power for an electricity grid?",
+                "options": [
+                  "Their output changes with the weather, so back-up or storage is needed",
+                  "They release large amounts of carbon dioxide while they run",
+                  "They are non-renewable and will soon run out"
+                ],
+                "answer": 0,
+                "explain": "Wind and sunlight are renewable and release no carbon dioxide while making electricity, but they are not always available, so grids need other resources or storage."
+              }
+            },
+            {
+              "heading": "Water, the Earth's heat and biofuels",
+              "text": "Hydroelectric power uses water held high behind a dam: as it flows down through pipes, its gravitational potential energy becomes kinetic energy that turns turbines. Hydro is reliable and can be switched on within minutes when demand rises, and it is the largest renewable source of electricity in the world. But building a large dam floods a valley, which can mean that people must move to new homes and that river life changes; only some places have suitable rivers and valleys. Tidal power stations trap the water of high and low tides behind a barrier; the tides are completely predictable, but few coasts are suitable. One of the first, at La Rance in France, opened in 1966. Geothermal power uses hot rocks underground to make steam. It is steady, but only possible where hot rock is near the surface, as in Iceland, where it heats most homes, and in Kenya, which gets a large share of its electricity this way. Biofuels are made from plants or animal waste: wood, crops and the ethanol that Brazil makes from sugar cane for cars. As the plants grow they take in carbon dioxide, which balances some of what is released when they burn, but growing fuel crops uses land that could grow food or keep forests.",
+              "board": [
+                "HYDRO: water high behind a dam → down through turbines · reliable · switched on within minutes",
+                "the largest renewable source of electricity · but valleys flooded, people moved, river life changed",
+                "TIDAL: tides trapped behind a barrier · predictable · few suitable coasts (La Rance, France, 1966)",
+                "GEOTHERMAL: hot rocks → steam · steady · only some places (Iceland, Kenya)",
+                "BIOFUELS: wood, crops, ethanol from sugar cane (Brazil) · plants take in CO₂ as they grow · but use land"
+              ],
+              "check": {
+                "question": "What is one advantage of tidal power over wind power?",
+                "options": [
+                  "The tides are completely predictable, so engineers know when power will be made",
+                  "Tidal power can be built on any coast in the world",
+                  "Tidal power stations work even where there is no sea at all"
+                ],
+                "answer": 0,
+                "explain": "The tides rise and fall on a timetable set by the Moon, so the output can be predicted years ahead. But only a few coasts have suitable tides and shapes."
+              }
+            },
+            {
+              "heading": "The world's electricity today",
+              "text": "The research group Ember collects electricity data from around the world. In its Global Electricity Review 2025, it estimated the sources of the world's electricity in 2024 as about 59 per cent from fossil fuels (coal about 34 per cent, the largest single source, and gas about 22 per cent), about 9 per cent from nuclear power, and about 32 per cent from renewables: hydro about 14 per cent, wind about 8 per cent, solar about 7 per cent and bioenergy and other renewables about 3 per cent. Renewables had been about 30 per cent in 2023, so their share is growing, with solar growing fastest. Together, renewables and nuclear, the low-carbon sources, made just over 40 per cent. Ember's next review, published in 2026, estimated that in 2025 renewables (about 34 per cent) passed coal (about 33 per cent) for the first time, though coal was still the largest single source. Each country's mix is different, because each has different resources. Choosing a mix means weighing several things at once: how reliable each resource is, its cost to build and to run, its effect on the air, the climate and the land, and what the country already has. Most energy planners expect a mix of resources, with storage and links between grids, rather than one single answer.",
+              "board": [
+                "world electricity, 2024 (Ember, Global Electricity Review 2025), all about:",
+                "fossil fuels 59% (coal 34% · gas 22%) · nuclear 9%",
+                "renewables 32%: hydro 14% · wind 8% · solar 7% · bioenergy and others 3%",
+                "renewables about 30% in 2023 → growing; solar fastest · low-carbon just over 40%",
+                "choosing a mix: reliability · cost · air, climate and land · what a country already has",
+                "usually a MIX, with storage and links between grids"
+              ],
+              "check": {
+                "question": "According to Ember, which single source made the largest share of the world's electricity in 2024?",
+                "options": [
+                  "Coal",
+                  "Solar power",
+                  "Nuclear power"
+                ],
+                "answer": 0,
+                "explain": "Ember estimated coal at about 34 per cent in 2024, more than any other single source. Solar was about 7 per cent and nuclear about 9 per cent."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A source: Ember's Global Electricity Review 2025 gives the world's electricity in 2024 as about 59% fossil fuels, 9% nuclear and 32% renewables. Check that the shares make sense, find the low-carbon share, and say what the source can and cannot tell you.",
+              "steps": [
+                "Add the shares: 59 + 9 + 32 = 100%, so they cover all the electricity (each is rounded).",
+                "Low-carbon sources are nuclear and renewables: 9 + 32 = 41%, which matches Ember's 'just over 40 per cent'.",
+                "The source is a dated estimate by a named research group that collects data from many countries, so it is useful for the world as a whole.",
+                "It cannot tell you any one country's mix, and it covers only electricity, not fuel for transport and heating, where fossil fuels have a bigger share."
+              ],
+              "answer": "The shares add to 100%; low-carbon sources made about 41%. It is a good dated world estimate for electricity, but not for one country or for all energy."
+            },
+            {
+              "problem": "A wind turbine has a maximum power of 3 MW. Over a year it produces, on average, 30% of its maximum (example figures). How much energy does it produce in a year, in MWh? (1 year = 8,760 hours)",
+              "steps": [
+                "Average power = 0.30 × 3 MW = 0.9 MW.",
+                "Energy = power × time = 0.9 MW × 8,760 h = 7,884 MWh.",
+                "Rounded: about 7,900 MWh, which is about 7.9 million kWh.",
+                "Check: at full power all year it would make 3 × 8,760 = 26,280 MWh, and 30% of 26,280 is 7,884 MWh."
+              ],
+              "answer": "About 7,900 MWh a year (7,884 MWh), because the wind does not blow at full strength all the time."
+            },
+            {
+              "problem": "An imaginary island has strong steady winds, a steep valley with a river, and no coal, oil or gas of its own. Its electricity now comes from oil brought in by ship. Suggest a mix of resources and weigh it fairly.",
+              "steps": [
+                "Strong winds: wind turbines could make much of the electricity, with no fuel to buy, but output varies with the wind.",
+                "The valley and river: a hydro dam could give steady power that is switched on when the wind drops; but it would flood land, so the island's people must be asked and their views heard.",
+                "Solar cells on roofs could add power on sunny days; batteries could store some for the evening.",
+                "Keeping some oil power as a back-up gives reliability, but it costs money to ship and releases carbon dioxide.",
+                "Judge: no single resource is perfect; a mix of wind and hydro, with solar, storage and a small back-up, balances reliability, cost and the environment."
+              ],
+              "answer": "A mix of wind and hydro, helped by solar and storage, with a little oil as back-up, weighing reliability, cost, land and the views of the island's people."
+            }
+          ],
+          "together": [
+            {
+              "question": "Why do many electricity grids keep hydro or gas power stations ready even when they have many wind turbines?",
+              "options": [
+                "Hydro and gas can be turned up quickly when the wind drops",
+                "Wind turbines cannot work at all without gas burning beside them",
+                "Hydro and gas always make electricity more cheaply than wind"
+              ],
+              "answer": 0,
+              "explain": "Wind varies, but people need electricity all the time. Resources that can be switched on quickly, such as hydro, gas or storage, fill the gaps."
+            },
+            {
+              "question": "A student says: 'Biofuels are perfect because they add no carbon dioxide at all.' What is the fairest reply?",
+              "options": [
+                "Growing plants take in some carbon dioxide, but farming the crops releases some too, and they use land",
+                "Biofuels release more carbon dioxide than coal, so they have no advantages",
+                "Biofuels are made from fossil fuels, so they are not renewable at all"
+              ],
+              "answer": 0,
+              "explain": "Biofuels are renewable and partly balance their own emissions, but farming, processing and land use matter, so they are not perfect."
+            }
+          ],
+          "practice": [
+            {
+              "question": "Which of these is a non-renewable energy resource?",
+              "options": [
+                "Coal",
+                "Wind",
+                "Sunlight"
+              ],
+              "answer": 0,
+              "explain": "Coal took millions of years to form and is being used much faster than it forms. Wind and sunlight are renewed by nature."
+            },
+            {
+              "question": "In most power stations, what turns the generator?",
+              "options": [
+                "A turbine, turned by steam, wind or moving water",
+                "A solar cell, turned by sunlight",
+                "A battery, turned by an electric current"
+              ],
+              "answer": 0,
+              "explain": "Steam, wind or moving water turns a turbine, which turns the generator. Solar cells are different: they have no moving parts."
+            },
+            {
+              "question": "Which is the main disadvantage of burning fossil fuels for electricity?",
+              "options": [
+                "It releases carbon dioxide, which causes climate change",
+                "It cannot be turned up when demand rises",
+                "It only works when the Sun is shining"
+              ],
+              "answer": 0,
+              "explain": "Fossil fuel stations can be turned up when needed, day or night, but they release carbon dioxide and other gases."
+            },
+            {
+              "question": "What is nuclear fission?",
+              "options": [
+                "The splitting of the nuclei of atoms such as uranium, releasing energy",
+                "The burning of uranium in oxygen to make carbon dioxide",
+                "The joining of water molecules to make steam"
+              ],
+              "answer": 0,
+              "explain": "In fission, a large nucleus such as uranium splits, releasing energy that is used to make steam. Nothing is burned."
+            },
+            {
+              "question": "Why can solar cells not be the only source of electricity for a grid without storage?",
+              "options": [
+                "They make no electricity at night",
+                "They release too much carbon dioxide",
+                "They run out of sunlight after a few years"
+              ],
+              "answer": 0,
+              "explain": "Solar cells need light, so at night they make nothing; storage or other resources must cover those hours."
+            },
+            {
+              "question": "What is a disadvantage of a large hydroelectric dam?",
+              "options": [
+                "It floods a valley, so people may have to move and river life changes",
+                "It cannot be switched on quickly when demand rises",
+                "It releases a lot of carbon dioxide while it runs"
+              ],
+              "answer": 0,
+              "explain": "Hydro is reliable, quick to switch on and low in carbon, but the lake behind a dam covers land that people and wildlife used."
+            },
+            {
+              "question": "Where can geothermal power be used?",
+              "options": [
+                "Only where hot rocks are close enough to the surface, as in Iceland and Kenya",
+                "Anywhere in the world, at the same cost",
+                "Only out at sea, where the waves are strong"
+              ],
+              "answer": 0,
+              "explain": "Geothermal power needs hot rocks near the surface, which is true only in some places, such as Iceland and Kenya."
+            },
+            {
+              "question": "According to Ember, about what share of the world's electricity came from renewables in 2024?",
+              "options": [
+                "About 32 per cent",
+                "About 9 per cent",
+                "About 81 per cent"
+              ],
+              "answer": 0,
+              "explain": "Ember's Global Electricity Review 2025 put renewables at about 32 per cent in 2024. About 9 per cent was nuclear, and about 81 per cent is the fossil share of all primary energy in 2023, not of electricity."
+            }
+          ],
+          "remember": [
+            "Non-renewable: coal, oil, gas and nuclear fuel. Renewable: wind, solar, hydro, tidal, wave, geothermal and biofuels.",
+            "Most power stations use a turbine to turn a generator; solar cells make a current directly.",
+            "Fossil fuels are reliable on demand but release carbon dioxide; nuclear is steady and low in carbon but leaves long-lived waste and is costly to build.",
+            "Wind and solar need no fuel but vary with the weather; hydro and tidal are reliable or predictable but need the right places.",
+            "World electricity in 2024 (Ember): about 59% fossil fuels, 9% nuclear and 32% renewables; coal was the largest single source.",
+            "Every resource has advantages and disadvantages; most countries use a mix."
+          ],
+          "activity": {
+            "title": "Plan the electricity for an imaginary island",
+            "materials": [
+              "a large sheet of paper and coloured pencils",
+              "a ruler and a pencil",
+              "the remember box and the board notes of this lesson"
+            ],
+            "steps": [
+              "Draw an imaginary island on the paper. Give it a windy hill, a sunny plain, a river in a valley, a coast with a big tide and a town. Give it a made-up name.",
+              "Draw a table with a row for each resource: coal, gas, nuclear, wind, solar, hydro, tidal, geothermal and biofuel. Add columns: can the island use it, advantages, disadvantages.",
+              "Fill in the table, using only facts from this lesson. Write 'not on this island' for any resource the island does not have.",
+              "Choose a mix for the island, giving each resource you choose a made-up percentage. Check that your percentages add up to 100.",
+              "Mark on your map where each power station or farm would go, and write one sentence on how the island will keep the lights on when the wind is calm at night.",
+              "Write two sentences on who might disagree with your plan, and why, and how you would listen to them."
+            ],
+            "safety": "This is a paper and pencil activity: there is nothing to build, no flame is lit, nothing is heated and no equipment is used."
+          },
+          "tutor": {
+            "prepare": "A large sheet of paper, coloured pencils and a ruler. Read the pages and the examples first (10 minutes). Some families and communities feel strongly about nuclear power, wind farms or dams; give each side's reasons calmly, as the lesson does, without choosing for the student.",
+            "steps": [
+              "Ask the warm-up question. Say: Today we look at where the world's electricity comes from and how to weigh the choices fairly.",
+              "Read the hook and page 1. Ask: what is the difference between renewable and non-renewable?",
+              "Read page 2. Ask the student to give one advantage and one disadvantage each of fossil fuels and of nuclear power, and to say why people disagree about nuclear power.",
+              "Read page 3. Ask: what happens to wind and solar power on a calm night, and what can fill the gap?",
+              "Read page 4. Ask: which resources need special places?",
+              "Read page 5 slowly. Ask the student to read each figure aloud with its year and its source, and to add up the three main shares.",
+              "Work through the three examples and the together questions.",
+              "Do the island activity together, then let the student do the practice alone."
+            ],
+            "mistakes": [
+              "Thinking renewable means free of every effect on the environment: dams flood land and biofuels use land.",
+              "Thinking nuclear power stations burn uranium: they use fission and release almost no carbon dioxide while running.",
+              "Giving energy figures without a year and a source.",
+              "Mixing up shares of electricity with shares of all energy: fossil fuels are a bigger share of all energy than of electricity.",
+              "Thinking one resource is perfect: each has advantages and disadvantages."
+            ],
+            "ifStuck": "Make two columns, renewable and non-renewable, and sort the nine resources together. Then, for each one, ask just two questions: does it work all the time, and does it release carbon dioxide while it runs?",
+            "stretch": "Ask: Ember's figures show that the share of renewables in the world's electricity grew from about 30 per cent in 2023 to about 32 per cent in 2024, yet the electricity made from fossil fuels also grew a little. How can both be true? (The world used more electricity in 2024, so the total grew; renewables grew faster, so their share rose, while fossil electricity rose slightly but became a smaller share.)"
+          }
+        }
+      ],
+      "test": [
+        {
+          "question": "A 1,500 kg car moves at 20 m/s. How much kinetic energy does it have?",
+          "options": [
+            "300,000 J",
+            "30,000 J",
+            "600,000 J"
+          ],
+          "answer": 0,
+          "explain": "E = ½ m v² = ½ × 1,500 × 20² = 750 × 400 = 300,000 J. Forgetting the half gives 600,000 J, and forgetting to square the speed gives 30,000 J."
+        },
+        {
+          "question": "A 4 kg box is lifted 2.5 m. Using g = 9.8 N/kg, how much gravitational potential energy does it gain?",
+          "options": [
+            "98 J",
+            "10 J",
+            "24.5 J"
+          ],
+          "answer": 0,
+          "explain": "E = m g h = 4 × 9.8 × 2.5 = 98 J."
+        },
+        {
+          "question": "A stone falls 20 m. Using g = 10 N/kg and ignoring air resistance, how fast is it moving just before it lands?",
+          "options": [
+            "20 m/s",
+            "400 m/s",
+            "200 m/s"
+          ],
+          "answer": 0,
+          "explain": "v = √(2 g h) = √(2 × 10 × 20) = √400 = 20 m/s."
+        },
+        {
+          "question": "A force of 250 N pushes a cart 8 m in 10 s. What is the power?",
+          "options": [
+            "200 W",
+            "2,000 W",
+            "20,000 W"
+          ],
+          "answer": 0,
+          "explain": "Work = 250 × 8 = 2,000 J. Power = 2,000 ÷ 10 = 200 W. The 2,000 is the work in joules, not the power."
+        },
+        {
+          "question": "A 3 kW heater runs for 2 hours. How much energy does it transfer?",
+          "options": [
+            "6 kWh, which is 21,600,000 J",
+            "6 kWh, which is 6,000 J",
+            "1.5 kWh, which is 5,400,000 J"
+          ],
+          "answer": 0,
+          "explain": "E = P × t = 3 kW × 2 h = 6 kWh, and 6 × 3,600,000 = 21,600,000 J."
+        },
+        {
+          "question": "A motor takes in 800 J of electrical energy and gives 600 J of useful kinetic energy. What is its efficiency?",
+          "options": [
+            "75%",
+            "133%",
+            "25%"
+          ],
+          "answer": 0,
+          "explain": "Efficiency = useful output ÷ total input = 600 ÷ 800 = 0.75, or 75%."
+        },
+        {
+          "question": "Why does cavity wall insulation reduce the energy lost from a building?",
+          "options": [
+            "It fills the gap with a material full of trapped air, which slows conduction and convection",
+            "It is made of metal, which conducts the energy back into the rooms",
+            "It produces its own energy to replace what is lost"
+          ],
+          "answer": 0,
+          "explain": "Trapped still air has a low thermal conductivity and cannot move to carry energy away by convection, so less energy passes through the wall."
+        },
+        {
+          "question": "How much energy is needed to warm 2 kg of water by 15 °C? (c = 4,200 J/kg °C)",
+          "options": [
+            "126,000 J",
+            "8,415 J",
+            "63,000 J"
+          ],
+          "answer": 0,
+          "explain": "E = m c ΔT = 2 × 4,200 × 15 = 126,000 J. Using 1 kg instead of 2 kg gives 63,000 J."
+        },
+        {
+          "question": "How much energy is needed to melt 0.3 kg of ice at 0 °C? (L of fusion = 334,000 J/kg)",
+          "options": [
+            "100,200 J",
+            "1,113,333 J",
+            "334,300 J"
+          ],
+          "answer": 0,
+          "explain": "E = m × L = 0.3 × 334,000 = 100,200 J. The temperature stays at 0 °C while the ice melts."
+        },
+        {
+          "question": "A metal cube has sides of 2 cm and a mass of 72 g. What is its density?",
+          "options": [
+            "9 g/cm³",
+            "36 g/cm³",
+            "18 g/cm³"
+          ],
+          "answer": 0,
+          "explain": "Volume = 2 × 2 × 2 = 8 cm³. Density = 72 ÷ 8 = 9 g/cm³. Using an area of 2 × 2 = 4 instead of the volume gives 18."
+        },
+        {
+          "question": "Which statement about nuclear power is fair?",
+          "options": [
+            "It is steady and low in carbon, but its waste must be stored for thousands of years",
+            "It has no disadvantages, so every country is now building more stations",
+            "It releases more carbon dioxide than coal while it runs, so it has no advantages"
+          ],
+          "answer": 0,
+          "explain": "Nuclear power has both advantages and disadvantages, and countries have chosen differently: Germany closed its last stations in 2023, while China and India are building more."
+        },
+        {
+          "question": "According to Ember's Global Electricity Review 2025, about what share of the world's electricity came from fossil fuels in 2024?",
+          "options": [
+            "About 59 per cent",
+            "About 32 per cent",
+            "About 9 per cent"
+          ],
+          "answer": 0,
+          "explain": "Ember estimated about 59 per cent from fossil fuels, about 32 per cent from renewables and about 9 per cent from nuclear power in 2024."
+        }
+      ]
     },
     {
       "id": "sc-1517-c13",

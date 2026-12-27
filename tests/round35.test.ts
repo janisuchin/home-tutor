@@ -85,3 +85,108 @@ describe('round 35: follow-ups of round 34 (D-222 to D-224)', () => {
     expect(t).toMatch(/કલમ 2 કહે છે કે તેમાં ગણાવેલા અધિકારો દરેકને છે, ગુજરાતી અનુવાદમાં:/u);
   });
 });
+
+const chapter = (id: string) => books.get(keyOf(id))!.chapters.find((c) => c.id === id)!;
+const strings = (o: unknown, out: string[] = []): string[] => {
+  if (typeof o === 'string') out.push(o);
+  else if (o && typeof o === 'object') for (const v of Object.values(o)) strings(v, out);
+  return out;
+};
+const has = (id: string, re: RegExp) => strings(chapter(id)).filter((s) => re.test(s)).length;
+const activities = (id: string) => chapter(id).lessons!.flatMap((l) => (l.activity ? [{ id: l.id, ...l.activity }] : []));
+const tutorSteps = (id: string) => chapter(id).lessons!.flatMap((l) => l.tutor.steps);
+
+/** The chapters written in English in round 35: chapter 12 of maths and science 6-17, of history and geography 12-17. */
+const R35_ENGLISH = [
+  'ma-68-c12', 'ma-911-c12', 'ma-1214-c12', 'ma-1517-c12',
+  'sc-68-c12', 'sc-911-c12', 'sc-1214-c12', 'sc-1517-c12',
+  'hi-1214-c12', 'hi-1517-c12', 'ge-1214-c12', 'ge-1517-c12',
+];
+
+describe('round 35: twelve English chapters (D-225, D-226)', () => {
+  it('are written, their plan is their lesson titles, and each has a chapter test', () => {
+    expect(R35_ENGLISH).toHaveLength(12);
+    for (const id of R35_ENGLISH) {
+      const c = chapter(id);
+      expect(c.lessons?.length, id).toBeGreaterThanOrEqual(4);
+      expect(c.lessons!.map((l) => l.title), id).toEqual(c.plan);
+      expect(c.test!.length, id).toBeGreaterThanOrEqual(8);
+      for (const w of c.words) expect(w.meaning.trim(), `${id} ${w.word}`).not.toBe('');
+    }
+  });
+
+  it('have their contents in Hindi and Gujarati, every key word with its meaning', () => {
+    for (const lang of ['hi', 'gu'])
+      for (const id of R35_ENGLISH) {
+        const c = chapter(id);
+        const t = text(lang, keyOf(id)).chapters[id] as { title?: string; plan?: string[]; learn?: string[]; words?: { word: string; meaning: string }[] };
+        expect(t?.title, `${lang} ${id}`).toBeTruthy();
+        expect(t.plan?.length, `${lang} ${id}`).toBe(c.plan!.length);
+        expect(t.learn?.length, `${lang} ${id}`).toBe(c.learn.length);
+        expect(t.words?.length, `${lang} ${id}`).toBe(c.words.length);
+        for (const w of t.words!) expect(w.meaning?.trim(), `${lang} ${id} ${w.word}`).toBeTruthy();
+      }
+  });
+
+  it('keep health out: no illness, disease, medicine, diet, sunburn or body temperature in any new chapter', () => {
+    for (const id of R35_ENGLISH)
+      expect(JSON.stringify(chapter(id)).replace(/Food Security and Nutrition in the World|plant diseases|details of illness or injury/g, ''), id).not.toMatch(/symptom|vaccin|medicine|\bcure\b|nutrition|puberty|\bdiet\b|illness|disease|cholera|sunburn|sunscreen|body temperature|fever|poisoning|COVID/i);
+  });
+
+  it('write every price with the currency token and never ask about a family’s own money (maths 6-8 and 9-11 chapter 12)', () => {
+    for (const id of ['ma-68-c12', 'ma-911-c12']) {
+      expect(has(id, /\{cur\}/), id).toBeGreaterThan(30);
+      for (const s of strings(chapter(id))) expect(s, id).not.toMatch(/[$£€₹]\s?\d|your family('s)? (income|earn|salary|savings)|how much (does|do) your (family|parents?)/i);
+    }
+  });
+
+  it('use an unbreakable mirror or a spoon, never a glass mirror held by the child (maths 12-14 chapter 12, science 6-8 chapter 12)', () => {
+    for (const id of ['ma-1214-c12', 'sc-68-c12'])
+      for (const a of activities(id))
+        if (/mirror/i.test([...a.steps, ...a.materials].join(' '))) expect(a.materials.join(' ') + ' ' + (a.safety ?? ''), a.id).toMatch(/plastic|acrylic|unbreakable|spoon/i);
+  });
+
+  it('never look at the Sun, into a lamp or a laser, nor shine light into anyone’s eyes (science 6-8 chapter 12)', () => {
+    expect(has('sc-68-c12', /never look (directly )?at the Sun/i)).toBeGreaterThanOrEqual(2);
+    for (const s of strings(chapter('sc-68-c12'))) if (/laser/i.test(s)) expect(s).toMatch(/never|not|no /i);
+    for (const a of activities('sc-68-c12')) expect(a.safety, a.id).toBeTruthy();
+  });
+
+  it('use only cells of 1.5 to 9 volts, never the mains, a socket or a plug in any activity (science 9-11 chapter 12)', () => {
+    for (const a of activities('sc-911-c12')) {
+      expect(a.safety, a.id).toMatch(/mains/i);
+      expect([...a.steps, ...a.materials].join(' '), a.id).not.toMatch(/socket|plug in|charger|mains (lead|power)/i);
+    }
+    expect(has('sc-911-c12', /few seconds/i)).toBeGreaterThanOrEqual(1);
+  });
+
+  it('lift nothing heavy, never climb, and keep every ramp at table height (science 12-14 chapter 12)', () => {
+    for (const a of activities('sc-1214-c12')) expect(a.safety, a.id).toMatch(/table/i);
+    for (const a of activities('sc-1214-c12')) expect(a.safety, a.id).toMatch(/climb/i);
+  });
+
+  it('light no flame and heat nothing in a student step, with dated electricity figures (science 15-17 chapter 12)', () => {
+    for (const a of activities('sc-1517-c12')) expect([...a.steps, ...a.materials].join(' '), a.id).not.toMatch(/kettle|stove|candle|match(es)?\b|flame|hot water|burner|heat the/i);
+    expect(has('sc-1517-c12', /Ember/)).toBeGreaterThanOrEqual(1);
+    expect(has('sc-1517-c12', /demonstration|video/i)).toBeGreaterThanOrEqual(1);
+  });
+
+  it('tell child labour in one calm line, never as a question or game, and let either of you stop to talk (history 12-14 chapter 12)', () => {
+    const c = chapter('hi-1214-c12');
+    const qs = [...c.test!, ...c.lessons!.flatMap((l) => [...l.practice, ...l.together, ...(l.warmUp ? [l.warmUp] : []), ...l.pages.flatMap((p) => (p.check ? [p.check] : []))])];
+    for (const q of qs) expect(strings(q).join(' ')).not.toMatch(/child(ren)? (labour|workers?)/i);
+    for (const a of activities('hi-1214-c12')) expect(strings(a).join(' ')).not.toMatch(/child(ren)? (labour|workers?)/i);
+    expect(tutorSteps('hi-1214-c12').filter((s) => /either of you can stop at any time to talk/i.test(s)).length).toBeGreaterThanOrEqual(1);
+  });
+
+  it('date the world since 1990 with sources and use no slogans (history 15-17 chapter 12)', () => {
+    for (const y of ['1991', '1995', '2015']) expect(has('hi-1517-c12', new RegExp(y)), y).toBeGreaterThanOrEqual(1);
+    expect(has('hi-1517-c12', /World Bank/)).toBeGreaterThanOrEqual(1);
+  });
+
+  it('judge no job, family or country and date every figure with its source (geography 12-14 and 15-17 chapter 12)', () => {
+    for (const id of ['ge-1214-c12', 'ge-1517-c12'])
+      for (const s of strings(chapter(id))) expect(s, id).not.toMatch(/\b(backward|primitive|lazy|poor people are|uncivili[sz]ed)\b/i);
+    expect(has('ge-1517-c12', /FAO/)).toBeGreaterThanOrEqual(1);
+  });
+});

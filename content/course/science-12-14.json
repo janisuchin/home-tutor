@@ -16929,14 +16929,14 @@
       "id": "sc-1214-c12",
       "n": 12,
       "title": "Forces, motion and pressure",
-      "bigIdea": "Speed is distance divided by time; balanced forces keep motion steady and unbalanced forces change it, and pressure depends on force and area in solids, liquids and gases.",
+      "bigIdea": "Speed is distance divided by time; balanced forces keep motion steady and unbalanced forces change it; weight is the pull of gravity on a mass; springs stretch and levers turn in predictable ways; and pressure depends on force and area in solids, liquids and gases.",
       "learn": [
-        "Calculate speed and read distance-time graphs",
-        "Draw force arrows and find the resultant of balanced and unbalanced forces",
-        "Explain the difference between mass and weight and calculate weight",
-        "Investigate how a spring stretches with force (Hooke's law) and how turning forces balance",
+        "Calculate speed, distance and time, and read distance-time graphs",
+        "Draw force arrows and find the resultant force when forces are balanced or unbalanced",
+        "Explain the difference between mass and weight and calculate weight with W = m × g",
+        "Describe how a spring stretches with force (Hooke's law) and calculate moments for balanced levers",
         "Calculate pressure as force divided by area",
-        "Explain why pressure increases with depth in liquids and how upthrust makes things float"
+        "Explain why pressure in a liquid increases with depth, how upthrust makes things float, and what causes gas pressure"
       ],
       "plan": [
         "Speed and distance-time graphs",
@@ -16948,43 +16948,55 @@
       "words": [
         {
           "word": "speed",
-          "meaning": ""
+          "meaning": "how far something travels in each unit of time: speed = distance ÷ time, measured for example in metres per second (m/s)"
+        },
+        {
+          "word": "average speed",
+          "meaning": "the total distance of a journey divided by the total time it took, including any stops"
         },
         {
           "word": "distance-time graph",
-          "meaning": ""
+          "meaning": "a graph with time along the bottom and distance up the side; its slope shows the speed"
         },
         {
           "word": "resultant force",
-          "meaning": ""
+          "meaning": "the single force that has the same effect as all the forces acting on an object added together"
         },
         {
           "word": "balanced",
-          "meaning": ""
+          "meaning": "describes forces that cancel each other out, so the resultant force is zero and the motion does not change"
         },
         {
           "word": "unbalanced",
-          "meaning": ""
+          "meaning": "describes forces that do not cancel out, so there is a resultant force that changes the speed or the direction of the motion"
         },
         {
           "word": "weight",
-          "meaning": ""
+          "meaning": "the force of gravity pulling on a mass, measured in newtons (N); weight = mass × gravitational field strength"
+        },
+        {
+          "word": "gravitational field strength",
+          "meaning": "the pull of gravity on each kilogram, in newtons per kilogram (N/kg): about 10 N/kg on Earth and about 1.6 N/kg on the Moon"
         },
         {
           "word": "Hooke's law",
-          "meaning": ""
+          "meaning": "the extension of a spring is proportional to the force stretching it, as long as it is not stretched past its limit"
         },
         {
           "word": "moment",
-          "meaning": ""
+          "meaning": "the turning effect of a force: moment = force × distance from the pivot, measured in newton metres (N m)"
         },
         {
           "word": "pressure",
-          "meaning": ""
+          "meaning": "how much force acts on each unit of area: pressure = force ÷ area"
+        },
+        {
+          "word": "pascal",
+          "meaning": "the unit of pressure, written Pa: 1 pascal is a force of 1 newton on each square metre (1 N/m²)"
         },
         {
           "word": "upthrust",
-          "meaning": ""
+          "meaning": "the upward push of a liquid or a gas on an object in it"
         }
       ],
       "boards": [
@@ -17020,8 +17032,1650 @@
       "steps": [
         "sf-speed"
       ],
-      "hardPart": "Students think a moving object needs a constant force to keep moving and that heavy things always sink.",
-      "teachTip": "Time a toy car rolling one metre down a ramp to calculate speed, hang coins in a bag from a rubber band beside a ruler to plot the stretch, and poke holes at three heights in a water bottle to see pressure grow with depth."
+      "hardPart": "Many students think that a moving object needs a force to keep it moving, although with balanced forces it keeps moving at a steady speed; many also mix up mass and weight, forget to change grams to kilograms or minutes to seconds, and think that heavy things always sink.",
+      "teachTip": "At table height, time a toy car rolling 50 centimetres along the table from a low ramp of books to calculate its speed; hang coins in a small bag from a rubber band beside a ruler, with the band pointed away from faces, to plot the stretch; and, over a sink, watch water spurt from three holes at different heights that the adult has made in a plastic bottle, to see pressure grow with depth.",
+      "lessons": [
+        {
+          "id": "sc-1214-c12-l1",
+          "title": "Speed and distance-time graphs",
+          "minutes": 40,
+          "goal": "By the end you can calculate speed, distance and time, change between km/h and m/s, work out an average speed, and read a distance-time graph.",
+          "hook": "A bus timetable, a running race, a delivery van's route and a train's journey all depend on one question: how fast? Engineers who plan roads, coaches who train runners and pilots who plan a flight all use the same simple equation for speed. In science 9-11 you measured forces in newtons and saw friction slow things down; in this chapter you will see how forces change motion, starting with how we measure motion itself.",
+          "warmUp": {
+            "question": "A walker covers 2 kilometres in 1 hour, and a cyclist covers 2 kilometres in 10 minutes. Who is faster?",
+            "options": [
+              "The cyclist, because they cover the same distance in less time",
+              "The walker, because they keep going for longer",
+              "Neither: they travel the same distance, so they have the same speed"
+            ],
+            "answer": 0,
+            "explain": "Both go 2 kilometres, but the cyclist takes only 10 minutes, so the cyclist is faster. Speed compares distance with the time taken."
+          },
+          "pages": [
+            {
+              "heading": "What speed tells us",
+              "text": "Speed tells you how far something travels in each unit of time. To find it, divide the distance by the time: speed = distance ÷ time. If the distance is in metres and the time is in seconds, the speed is in metres per second, written m/s. A runner who covers 100 metres in 20 seconds has a speed of 100 ÷ 20 = 5 m/s: on average, 5 metres every second. For long journeys we often use kilometres and hours, so the speed is in kilometres per hour, km/h. Road signs in many countries use km/h, and some use miles per hour. Here are some typical speeds, all rounded: a person walking about 1.5 m/s, a cyclist about 5 m/s, a car on a town road about 14 m/s (about 50 km/h), and sound in air about 340 m/s. Light is far faster: about 300,000 kilometres every second. Always write the unit with a speed: the number 5 on its own does not tell anyone how fast.",
+              "board": [
+                "SPEED = DISTANCE ÷ TIME",
+                "metres and seconds → metres per second (m/s) · kilometres and hours → km/h",
+                "100 m in 20 s → 100 ÷ 20 = 5 m/s",
+                "about: walking 1.5 m/s · cycling 5 m/s · town car 14 m/s (50 km/h) · sound in air 340 m/s",
+                "always write the unit"
+              ],
+              "check": {
+                "question": "A runner covers 400 metres in 80 seconds. What is the runner's speed?",
+                "options": [
+                  "5 m/s",
+                  "0.2 m/s",
+                  "32,000 m/s"
+                ],
+                "answer": 0,
+                "explain": "Speed = distance ÷ time = 400 ÷ 80 = 5 m/s. Dividing the time by the distance, or multiplying them, gives a number that is not a speed."
+              }
+            },
+            {
+              "heading": "Finding the distance or the time",
+              "text": "The same equation can be turned round. If you know the speed and the time, distance = speed × time. If you know the distance and the speed, time = distance ÷ speed. A simple way to remember all three is a triangle: write distance at the top, and speed and time side by side at the bottom. Cover the one you want to find. Covering distance leaves speed beside time, so you multiply. Covering speed leaves distance over time, so you divide, and covering time leaves distance over speed. For example, a train moving at a steady 25 m/s for 60 seconds travels 25 × 60 = 1,500 metres. A walker at 1.5 m/s takes 600 ÷ 1.5 = 400 seconds to walk 600 metres, which is 6 minutes and 40 seconds. Before you multiply or divide, check that the units match: metres with m/s and seconds, or kilometres with km/h and hours. Mixing minutes with m/s is a very common slip.",
+              "board": [
+                "triangle: DISTANCE on top · SPEED and TIME below",
+                "distance = speed × time · time = distance ÷ speed · speed = distance ÷ time",
+                "train: 25 m/s for 60 s → 25 × 60 = 1,500 m",
+                "walker: 600 m at 1.5 m/s → 600 ÷ 1.5 = 400 s = 6 min 40 s",
+                "units must match: m, m/s, s  or  km, km/h, h"
+              ],
+              "check": {
+                "question": "A bus moves at a steady 15 m/s for 20 seconds. How far does it travel?",
+                "options": [
+                  "300 m",
+                  "0.75 m",
+                  "35 m"
+                ],
+                "answer": 0,
+                "explain": "Distance = speed × time = 15 × 20 = 300 metres. Adding or dividing the two numbers does not give a distance."
+              }
+            },
+            {
+              "heading": "Changing the units",
+              "text": "Sometimes you need to change a speed from km/h to m/s, or back. One kilometre is 1,000 metres, and one hour is 60 × 60 = 3,600 seconds. So 36 km/h means 36,000 metres in 3,600 seconds, which is 36,000 ÷ 3,600 = 10 m/s. Every km/h is 1,000 ÷ 3,600 of a metre per second, which is the same as dividing by 3.6. So, to change km/h to m/s, divide by 3.6; to change m/s to km/h, multiply by 3.6. For example, 72 km/h ÷ 3.6 = 20 m/s, and 5 m/s × 3.6 = 18 km/h. The same care is needed with time. A time in minutes must be changed to seconds, by multiplying by 60, before you use it with metres per second: 2 minutes is 120 seconds. A time in minutes must be changed to hours, by dividing by 60, before you use it with km/h: 30 minutes is 0.5 hours and 45 minutes is 0.75 hours.",
+              "board": [
+                "1 km = 1,000 m · 1 h = 60 × 60 = 3,600 s",
+                "36 km/h = 36,000 m ÷ 3,600 s = 10 m/s",
+                "km/h → m/s: ÷ 3.6 · m/s → km/h: × 3.6",
+                "72 km/h ÷ 3.6 = 20 m/s · 5 m/s × 3.6 = 18 km/h",
+                "minutes → seconds: × 60 · minutes → hours: ÷ 60 (30 min = 0.5 h, 45 min = 0.75 h)"
+              ],
+              "check": {
+                "question": "What is 54 km/h in m/s?",
+                "options": [
+                  "15 m/s",
+                  "194.4 m/s",
+                  "0.9 m/s"
+                ],
+                "answer": 0,
+                "explain": "To change km/h to m/s, divide by 3.6: 54 ÷ 3.6 = 15 m/s. Multiplying by 3.6 goes the wrong way, and dividing by 60 treats an hour as 60 seconds."
+              }
+            },
+            {
+              "heading": "Average speed",
+              "text": "On most journeys the speed keeps changing. A bus speeds up, slows down and stops to let people on and off. The speed at one moment, which a speedometer shows, is called the instantaneous speed. For the whole journey we use the average speed: average speed = total distance ÷ total time, and the total time includes every stop. Suppose a bus travels 12 kilometres in 30 minutes, including its stops. Its average speed is 12 ÷ 0.5 = 24 km/h. At some moments it went faster than 24 km/h, and at the stops its speed was zero, but on average it covered 24 kilometres for each hour. Average speed is useful for planning: if the bus keeps the same average speed, a 36-kilometre route would take 36 ÷ 24 = 1.5 hours. A common mistake is to find the average of the speeds of the separate parts of a journey. That only works when each part takes the same time, so always use the total distance and the total time.",
+              "board": [
+                "instantaneous speed: the speed at one moment (a speedometer)",
+                "AVERAGE SPEED = TOTAL DISTANCE ÷ TOTAL TIME (stops included)",
+                "bus: 12 km in 30 min = 0.5 h → 12 ÷ 0.5 = 24 km/h",
+                "same average speed for 36 km → 36 ÷ 24 = 1.5 h",
+                "do not just average the speeds of the parts: use the totals"
+              ],
+              "check": {
+                "question": "A train travels 150 kilometres in 3 hours, including two stops. What is its average speed?",
+                "options": [
+                  "50 km/h",
+                  "450 km/h",
+                  "75 km/h"
+                ],
+                "answer": 0,
+                "explain": "Average speed = total distance ÷ total time = 150 ÷ 3 = 50 km/h. The stops are already inside the 3 hours."
+              }
+            },
+            {
+              "heading": "Distance-time graphs",
+              "text": "A distance-time graph shows a journey as a picture. Time goes along the bottom, on the horizontal axis, and the distance from the start goes up the side, on the vertical axis. Imagine three kinds of line. A flat, horizontal line means the distance is not changing: the object has stopped. A straight sloping line means the object covers the same distance every second: it is moving at a steady speed. A steeper straight line means more distance in each second, so a faster speed. A line that curves and gets steeper shows an object speeding up, and one that curves and gets flatter shows it slowing down. You can work out a steady speed from the graph. Pick two points on a straight part of the line, find how much the distance went up and how much time went by, and divide: speed = rise in distance ÷ time taken. This is the slope, or gradient, of the line. For example, if the line rises from 0 to 150 metres between 0 and 100 seconds, the speed is 150 ÷ 100 = 1.5 m/s.",
+              "board": [
+                "across: TIME (s) · up: DISTANCE from the start (m)",
+                "flat line → stopped · straight sloping line → steady speed",
+                "steeper straight line → faster",
+                "curve getting steeper → speeding up · curve getting flatter → slowing down",
+                "speed = rise in distance ÷ time taken = the gradient (slope)",
+                "0 to 150 m between 0 and 100 s → 150 ÷ 100 = 1.5 m/s"
+              ],
+              "check": {
+                "question": "On a distance-time graph, part of the line is flat and horizontal. What was the object doing during that time?",
+                "options": [
+                  "It was not moving",
+                  "It was moving at a high steady speed",
+                  "It was speeding up"
+                ],
+                "answer": 0,
+                "explain": "A flat line means the distance from the start stays the same while time goes on, so the object has stopped. A steady speed gives a sloping straight line."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "In a test at the table, a toy car rolls 50 centimetres along the table in 1.25 seconds (example results). What is its average speed in m/s?",
+              "steps": [
+                "Change the distance to metres: 50 cm = 0.50 m.",
+                "Use speed = distance ÷ time: 0.50 ÷ 1.25.",
+                "0.50 ÷ 1.25 = 0.4, so the speed is 0.4 m/s.",
+                "Check: 0.4 × 1.25 = 0.50 m, which is the distance we started with."
+              ],
+              "answer": "0.4 m/s (40 centimetres every second)."
+            },
+            {
+              "problem": "A cyclist rides 15 kilometres in 45 minutes. Find the average speed in km/h and in m/s.",
+              "steps": [
+                "Change the time to hours: 45 minutes = 45 ÷ 60 = 0.75 h.",
+                "Speed = 15 ÷ 0.75 = 20 km/h.",
+                "Change to m/s by dividing by 3.6: 20 ÷ 3.6 = 5.555..., which is about 5.6 m/s to one decimal place.",
+                "Check another way: 15,000 m ÷ (45 × 60) s = 15,000 ÷ 2,700 = 5.555... m/s."
+              ],
+              "answer": "20 km/h, which is about 5.6 m/s."
+            },
+            {
+              "problem": "Priya's journey to a friend's house is shown on a distance-time graph. From 0 to 100 s the line rises steadily from 0 to 150 m. From 100 s to 160 s the line is flat at 150 m. From 160 s to 200 s the line rises steadily from 150 m to 250 m. Describe each part and find the speeds and the average speed.",
+              "steps": [
+                "Part 1: rise 150 − 0 = 150 m in 100 − 0 = 100 s, so speed = 150 ÷ 100 = 1.5 m/s: a steady walk.",
+                "Part 2: the line is flat, so she stopped for 160 − 100 = 60 s.",
+                "Part 3: rise 250 − 150 = 100 m in 200 − 160 = 40 s, so speed = 100 ÷ 40 = 2.5 m/s: faster, because the line is steeper.",
+                "Average speed = total distance ÷ total time = 250 ÷ 200 = 1.25 m/s."
+              ],
+              "answer": "She walked at 1.5 m/s, stopped for 60 s, then went faster at 2.5 m/s. Her average speed was 1.25 m/s."
+            }
+          ],
+          "together": [
+            {
+              "question": "A snail crawls 6 centimetres in 1 minute. What is its speed in centimetres per second?",
+              "options": [
+                "0.1 cm/s",
+                "6 cm/s",
+                "360 cm/s"
+              ],
+              "answer": 0,
+              "explain": "First change 1 minute to 60 seconds. Then speed = 6 ÷ 60 = 0.1 cm/s. Using 1 as the time would give 6 centimetres per minute, not per second."
+            },
+            {
+              "question": "Two straight lines start at the same point on a distance-time graph. Line A is steeper than line B. What does this tell you?",
+              "options": [
+                "A is moving faster than B, because it covers more distance each second",
+                "A is moving slower than B, because a steep line means it is struggling",
+                "A and B are moving at the same speed, because both lines are straight"
+              ],
+              "answer": 0,
+              "explain": "The slope of a distance-time graph is the speed. A steeper line rises further in the same time, so A covers more distance each second."
+            }
+          ],
+          "practice": [
+            {
+              "question": "Which equation gives speed?",
+              "options": [
+                "speed = distance ÷ time",
+                "speed = time ÷ distance",
+                "speed = distance × time"
+              ],
+              "answer": 0,
+              "explain": "Speed is how far something goes in each unit of time, so you divide the distance by the time."
+            },
+            {
+              "question": "A dog runs 200 metres in 40 seconds. What is its average speed?",
+              "options": [
+                "5 m/s",
+                "8,000 m/s",
+                "0.2 m/s"
+              ],
+              "answer": 0,
+              "explain": "Speed = 200 ÷ 40 = 5 m/s."
+            },
+            {
+              "question": "What does a speed of 3 m/s mean?",
+              "options": [
+                "The object travels 3 metres every second",
+                "The object travels 1 metre every 3 seconds",
+                "The object travels 3 metres in total"
+              ],
+              "answer": 0,
+              "explain": "m/s means metres per second, so 3 m/s is 3 metres in each second."
+            },
+            {
+              "question": "On a distance-time graph, which line shows the fastest steady speed?",
+              "options": [
+                "The steepest straight line",
+                "A flat horizontal line",
+                "The longest flat line"
+              ],
+              "answer": 0,
+              "explain": "A steeper straight line rises more in each second, so it shows a faster steady speed. A flat line shows that the object has stopped."
+            },
+            {
+              "question": "A scooter moves at a steady 3 m/s for 50 seconds. How far does it go?",
+              "options": [
+                "150 m",
+                "53 m",
+                "16.7 m"
+              ],
+              "answer": 0,
+              "explain": "Distance = speed × time = 3 × 50 = 150 metres."
+            },
+            {
+              "question": "How long does it take to walk 900 metres at 1.5 m/s?",
+              "options": [
+                "600 seconds (10 minutes)",
+                "1,350 seconds (22.5 minutes)",
+                "60 seconds (1 minute)"
+              ],
+              "answer": 0,
+              "explain": "Time = distance ÷ speed = 900 ÷ 1.5 = 600 seconds, and 600 ÷ 60 = 10 minutes."
+            },
+            {
+              "question": "A train moves at 90 km/h. What is this in m/s?",
+              "options": [
+                "25 m/s",
+                "324 m/s",
+                "1.5 m/s"
+              ],
+              "answer": 0,
+              "explain": "To change km/h to m/s, divide by 3.6: 90 ÷ 3.6 = 25 m/s. Check: 25 × 3.6 = 90."
+            },
+            {
+              "question": "A van drives 30 km in 30 minutes, stops for 15 minutes, then drives 15 km in 15 minutes. What is its average speed for the whole trip?",
+              "options": [
+                "45 km/h",
+                "60 km/h",
+                "30 km/h"
+              ],
+              "answer": 0,
+              "explain": "Total distance = 30 + 15 = 45 km. Total time = 30 + 15 + 15 = 60 minutes = 1 hour. Average speed = 45 ÷ 1 = 45 km/h. Leaving out the stop gives 45 km in 45 minutes, which is 60 km/h, but stops count."
+            }
+          ],
+          "remember": [
+            "Speed = distance ÷ time; distance = speed × time; time = distance ÷ speed.",
+            "Units must match: metres, seconds and m/s, or kilometres, hours and km/h.",
+            "To change km/h to m/s, divide by 3.6; to change m/s to km/h, multiply by 3.6.",
+            "Average speed = total distance ÷ total time, with every stop included.",
+            "On a distance-time graph, a flat line means stopped, a straight sloping line means a steady speed, and steeper means faster.",
+            "The gradient of a distance-time graph is the speed."
+          ],
+          "activity": {
+            "title": "Time a toy car",
+            "materials": [
+              "a toy car that rolls easily",
+              "a stiff board or a large hardback book for the ramp, and two or three books to rest it on",
+              "a ruler or tape measure, and two strips of masking tape",
+              "a stopwatch or a phone timer",
+              "a cushion or a folded towel, and a pencil and paper"
+            ],
+            "steps": [
+              "The adult sets up the ramp on the table top: one end of the board rests on two books, and the other end touches the table, so the car will roll off the ramp and along the table.",
+              "Put one strip of tape on the table at the bottom of the ramp as the start line, and another strip 50 centimetres further along as the finish line. The adult puts the cushion well beyond the finish line, so the car cannot roll off the table.",
+              "Let the car go from the top of the ramp without pushing it. Start the timer as the front of the car crosses the start line and stop it as it crosses the finish line.",
+              "Do it three times and find the mean time. Draw a results table with the times in seconds.",
+              "Work out the speed between the lines: 0.50 m ÷ mean time. Check your answer by multiplying the speed by the time.",
+              "The adult adds one more book under the ramp. Predict whether the car will be faster, then test it three times and compare."
+            ],
+            "safety": "Work at table height with the adult: never climb or stand on a chair or a table, never lift anything heavy, and never drop anything from higher than the table top. The adult sets up the ramp on the table and puts the cushion at the end so the car cannot fall off. If you use a rubber band for anything, keep it pointed away from faces and eyes. Keep the floor clear so nobody trips."
+          },
+          "tutor": {
+            "prepare": "Find a toy car, a stiff board or a large hardback book, two or three books, a ruler, masking tape, a timer and a cushion. Set up the ramp on the table yourself before the lesson and roll the car once to check that it stays on the table. Read the pages and the examples first (10 minutes).",
+            "steps": [
+              "Ask the warm-up question. Say: Today we learn to measure how fast, so we can compare any two journeys.",
+              "Read the hook and page 1. Ask: what is the speed of a runner who covers 400 metres in 80 seconds? Make sure the student writes the unit.",
+              "Read page 2. Draw the triangle on paper. Ask the student to cover each letter in turn and say the equation it gives.",
+              "Read page 3. Do: change 36 km/h to m/s slowly together, writing 36,000 m and 3,600 s, before using the short way of dividing by 3.6.",
+              "Read page 4. Ask: why must the stops be counted in the total time?",
+              "Read page 5. Do: sketch the three kinds of line together (flat, sloping, steeper) and label them.",
+              "Work through the three examples and the together questions. In example 3, ask the student to sketch the graph from the words before working the speeds.",
+              "Do the activity together, then let the student do the practice alone."
+            ],
+            "mistakes": [
+              "Dividing the time by the distance: speed is distance ÷ time.",
+              "Mixing units, for example using minutes with m/s: change minutes to seconds first.",
+              "Multiplying by 3.6 to change km/h to m/s: divide by 3.6, because a speed in m/s is always the smaller number.",
+              "Averaging the speeds of the parts of a journey instead of dividing the total distance by the total time.",
+              "Thinking a flat line on a distance-time graph means a steady speed: it means stopped."
+            ],
+            "ifStuck": "Use whole numbers first: 10 metres in 2 seconds is 5 metres each second. Walk it out together in the room, counting steps and seconds aloud, then write the same thing as 10 ÷ 2 = 5 m/s.",
+            "stretch": "Ask: a car goes 20 km at 40 km/h and then 20 km at 60 km/h. Is its average speed 50 km/h? (No. The first part takes 0.5 h and the second about 0.33 h, so the average is 40 km ÷ about 0.83 h, which is 48 km/h. It spends longer at the slower speed.)"
+          }
+        },
+        {
+          "id": "sc-1214-c12-l2",
+          "title": "Balanced and unbalanced forces",
+          "minutes": 40,
+          "goal": "By the end you can draw a force diagram, find the resultant force on an object, and explain what balanced and unbalanced forces do to its motion.",
+          "hook": "A bicycle, a ship, an aeroplane and a lift all start, move and stop because of forces. Engineers who design brakes, lifts and bridges must know exactly what each force will do. Many people think that anything moving needs a force pushing it all the time. In this lesson you will see why that idea, which seems so natural, is not quite right, and what really keeps things moving.",
+          "warmUp": {
+            "question": "In science 9-11 you met friction. Which way does friction act on a shoe that is pulled across the floor?",
+            "options": [
+              "Against the movement, opposite to the pull",
+              "In the same direction as the pull",
+              "Straight up, away from the floor"
+            ],
+            "answer": 0,
+            "explain": "Friction always acts against the movement, or against the way something is trying to slide."
+          },
+          "pages": [
+            {
+              "heading": "Forces as arrows",
+              "text": "A force is a push or a pull, measured in newtons (N). In science 9-11 you drew forces as arrows. Scientists use the same idea in a force diagram: draw the object as a simple box or dot, and draw an arrow for each force, starting at the object. The arrow points the way the force acts, a longer arrow means a bigger force, and each arrow is labelled with the name of the force and its size. Some forces need the objects to touch: these are contact forces. They include friction, air resistance and water resistance (together called drag), the support force from a surface pushing up (also called the normal contact force), the tension in a rope or string, the thrust of an engine, and upthrust from a liquid or a gas. Other forces act across a gap: these are non-contact forces. Gravity, the pull of a magnet and the push or pull between electric charges all act without touching. A book lying on a table has two forces on it: its weight pulling down and the support force of the table pushing up.",
+              "board": [
+                "FORCE DIAGRAM: object as a box · one arrow per force, starting at the object",
+                "arrow direction = direction of the force · longer arrow = bigger force · label name and size",
+                "CONTACT: friction · drag (air and water resistance) · support (normal contact) · tension · thrust · upthrust",
+                "NON-CONTACT: gravity (weight) · magnetic · electrostatic",
+                "book on a table: weight DOWN · support force UP"
+              ],
+              "check": {
+                "question": "Which of these is a non-contact force?",
+                "options": [
+                  "Gravity",
+                  "Friction",
+                  "Air resistance"
+                ],
+                "answer": 0,
+                "explain": "Gravity pulls across a gap, even through empty space, so it is a non-contact force. Friction and air resistance act only where surfaces or air touch the object."
+              }
+            },
+            {
+              "heading": "The resultant force",
+              "text": "Most objects have more than one force acting on them. The resultant force is the single force that has the same effect as all of them together. When forces act along the same line, finding the resultant is simple. If two forces act in the same direction, add them: a 30 N push and a 20 N push to the right give a resultant of 50 N to the right. If two forces act in opposite directions, take the smaller from the bigger: the resultant acts in the direction of the bigger force. In a tug of war, if one team pulls left with 300 N and the other pulls right with 250 N, the resultant is 300 − 250 = 50 N to the left, and the rope moves to the left. A box pushed forward with 20 N while friction acts backward with 5 N has a resultant of 20 − 5 = 15 N forward. Always give a resultant with its size and its direction: 15 N on its own does not say which way the box will go.",
+              "board": [
+                "RESULTANT FORCE: one force with the same effect as all the forces together",
+                "same direction → ADD: 30 N right + 20 N right = 50 N right",
+                "opposite directions → SUBTRACT, direction of the bigger: 300 N left, 250 N right → 50 N left",
+                "box: 20 N forward, friction 5 N back → 15 N forward",
+                "always give size AND direction"
+              ],
+              "check": {
+                "question": "A trolley is pushed with 40 N to the right, and friction acts with 10 N to the left. What is the resultant force?",
+                "options": [
+                  "30 N to the right",
+                  "50 N to the right",
+                  "30 N to the left"
+                ],
+                "answer": 0,
+                "explain": "The forces act in opposite directions, so subtract: 40 − 10 = 30 N, in the direction of the bigger force, which is to the right."
+              }
+            },
+            {
+              "heading": "Balanced forces",
+              "text": "When the forces on an object cancel out, so that the resultant force is zero, the forces are balanced. Balanced forces do not change the motion. If the object is still, it stays still: the book on the table has a weight of perhaps 10 N down and a support force of 10 N up, so it does not move. If the object is already moving, it keeps moving at the same speed in the same straight line. Isaac Newton set out this idea in a book published in 1687, and it is called Newton's first law of motion. It surprises many people, because on Earth a moving thing seems to need a push to keep going. That is because friction and air resistance act against almost every motion here. A car at a steady speed on a straight road needs its engine force only to balance the friction and the air resistance, not to keep it moving. Far out in space there is almost no friction or air, and space probes such as the two Voyager probes, launched in 1977, are still travelling away from the Sun without using engines to push them forward.",
+              "board": [
+                "BALANCED: resultant force = 0 → the motion does NOT change",
+                "still → stays still · moving → same speed, same straight line",
+                "Newton's first law of motion (Isaac Newton, book published 1687)",
+                "on Earth: friction and air resistance act against motion",
+                "steady car: engine force BALANCES friction + air resistance",
+                "space: Voyager probes (launched 1977) still travelling without pushing"
+              ],
+              "check": {
+                "question": "A car moves along a straight road at a steady 20 m/s. What can you say about the forces on it?",
+                "options": [
+                  "They are balanced: the forward force equals the friction and air resistance",
+                  "The forward force is bigger, because the car is moving",
+                  "There are no forces at all on the car"
+                ],
+                "answer": 0,
+                "explain": "Its speed and direction are not changing, so the resultant force is zero. The engine's forward force just balances the forces acting against the motion."
+              }
+            },
+            {
+              "heading": "Unbalanced forces change motion",
+              "text": "When the forces do not cancel out, they are unbalanced, and there is a resultant force. An unbalanced force always changes the motion of the object. If the resultant force acts in the direction the object is moving, the object speeds up. If it acts against the motion, the object slows down, as when the brakes of a bicycle press on its wheels. If it acts at an angle to the motion, the object changes direction: a ball whirled gently on a string goes round in a circle because the string keeps pulling it towards the middle. Scientists call any change of speed or direction an acceleration, even slowing down. Two more ideas help. A bigger resultant force gives a bigger change: a hard kick changes a ball's speed more than a gentle tap. And the same force changes the motion of a heavy object less than a light one: the same push makes an empty trolley speed up much more than a full one. In science 15-17 you will write this as an equation.",
+              "board": [
+                "UNBALANCED: there is a resultant force → the motion CHANGES",
+                "resultant in the direction of motion → speeds up",
+                "resultant against the motion → slows down (brakes)",
+                "resultant at an angle → changes direction (ball on a string)",
+                "any change of speed or direction = ACCELERATION",
+                "bigger force → bigger change · heavier object → smaller change for the same force"
+              ],
+              "check": {
+                "question": "A cyclist stops pedalling on a flat road. Friction and air resistance still act backwards. What happens?",
+                "options": [
+                  "The bicycle slows down, because the resultant force acts against the motion",
+                  "The bicycle keeps the same speed for ever, because nothing pushes it",
+                  "The bicycle speeds up, because the forces are balanced"
+                ],
+                "answer": 0,
+                "explain": "With no forward force, the backward forces are unbalanced, so the resultant acts against the motion and the bicycle slows down."
+              }
+            },
+            {
+              "heading": "Forces on a journey",
+              "text": "Follow the forces on a cyclist on a flat road. At the start the cyclist pushes hard on the pedals. The forward force is bigger than the friction and air resistance, so the resultant acts forwards and the bicycle speeds up. Air resistance grows as the speed grows. After a while the air resistance and friction together become as big as the forward force: the forces are balanced and the cyclist rides at a steady top speed. To go faster, the cyclist must push harder, or crouch down to make the air resistance smaller. When the cyclist stops pedalling, the forces become unbalanced again and the bicycle slows. Something similar happens to a falling raindrop. Its weight pulls it down, and air resistance pushes up. As it speeds up, the air resistance grows until it equals the weight. Then the forces are balanced and the raindrop falls at a steady speed, called its terminal velocity. A parachute works in the same way: its wide canopy gives a large air resistance, so the balance is reached at a slow, gentle speed.",
+              "board": [
+                "cyclist starts: forward force > friction + air resistance → speeds up",
+                "faster → more air resistance → forces balance → steady top speed",
+                "stops pedalling → unbalanced → slows down",
+                "falling raindrop: weight DOWN · air resistance UP, growing with speed",
+                "air resistance = weight → balanced → steady speed: TERMINAL VELOCITY",
+                "parachute: big canopy → balance at a slow speed"
+              ],
+              "check": {
+                "question": "Why does a falling raindrop stop speeding up and fall at a steady speed?",
+                "options": [
+                  "The air resistance grows until it equals the raindrop's weight",
+                  "Gravity stops pulling on the raindrop after a few seconds",
+                  "The raindrop's weight grows until it equals the air resistance"
+                ],
+                "answer": 0,
+                "explain": "Air resistance grows with speed. When it equals the weight, the forces are balanced and the speed stops changing. The weight stays the same all the way down."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A car's engine gives a forward force of 2,000 N. Friction and air resistance together give 1,500 N backwards. Find the resultant force and say what happens to the car.",
+              "steps": [
+                "The forces are in opposite directions, so subtract: 2,000 − 1,500 = 500 N.",
+                "The bigger force is forwards, so the resultant is 500 N forwards.",
+                "The resultant acts in the direction of motion, so the car speeds up."
+              ],
+              "answer": "A resultant of 500 N forwards: the car speeds up."
+            },
+            {
+              "problem": "An aeroplane flies level. Its engines give a thrust of 50,000 N forwards and the air gives a drag of 50,000 N backwards. The lift of the wings is 600,000 N upwards and its weight is 600,000 N downwards. Describe its motion. Then the pilot raises the thrust to 60,000 N. What happens?",
+              "steps": [
+                "Forwards and backwards: 50,000 − 50,000 = 0 N. Up and down: 600,000 − 600,000 = 0 N.",
+                "The resultant is zero, so the forces are balanced: the plane flies level at a steady speed.",
+                "With more thrust: 60,000 − 50,000 = 10,000 N forwards, so the forces are unbalanced.",
+                "The resultant acts in the direction of motion, so the plane speeds up (until the drag grows to balance the thrust again)."
+              ],
+              "answer": "At first, balanced: level flight at a steady speed. With 60,000 N of thrust, a resultant of 10,000 N forwards makes it speed up."
+            },
+            {
+              "problem": "A box is pushed across a floor with 25 N. It moves at a steady speed. How big is the friction on it? Then the push stops. What happens?",
+              "steps": [
+                "A steady speed in a straight line means the forces are balanced, with a resultant of zero.",
+                "So the friction backwards must equal the push forwards: 25 N.",
+                "When the push stops, only friction acts along the floor, so the resultant is 25 N backwards.",
+                "A resultant against the motion makes the box slow down, and it stops."
+              ],
+              "answer": "The friction is 25 N. When the push stops, the box slows down and stops."
+            }
+          ],
+          "together": [
+            {
+              "question": "Ama says: 'A hockey puck hit across the ice keeps sliding because a force keeps pushing it forwards.' What is the best reply?",
+              "options": [
+                "Nothing pushes it after the hit; the ice gives so little friction that it slows down only slowly",
+                "She is right: a moving object always needs a forward force to keep it moving at all",
+                "The puck keeps sliding because its weight pushes it forwards across the smooth ice"
+              ],
+              "answer": 0,
+              "explain": "After the stick leaves it, there is no forward force. The ice gives very little friction, so the puck keeps moving for a long way and only slowly slows down, as Newton's first law says."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What is the unit of force?",
+              "options": [
+                "The newton (N)",
+                "The kilogram (kg)",
+                "The metre per second (m/s)"
+              ],
+              "answer": 0,
+              "explain": "Forces are measured in newtons. Kilograms measure mass, and metres per second measure speed."
+            },
+            {
+              "question": "A 10 N force pulls to the right and a 4 N force pulls to the left. What is the resultant force?",
+              "options": [
+                "6 N to the right",
+                "14 N to the right",
+                "6 N to the left"
+              ],
+              "answer": 0,
+              "explain": "Opposite directions, so subtract: 10 − 4 = 6 N, in the direction of the bigger force, to the right."
+            },
+            {
+              "question": "What is the resultant force when the forces on an object are balanced?",
+              "options": [
+                "Zero",
+                "The biggest of the forces",
+                "All the forces added together, ignoring direction"
+              ],
+              "answer": 0,
+              "explain": "Balanced forces cancel out, so the resultant force is zero."
+            },
+            {
+              "question": "A cup on a table has a weight of 3 N. What is the support force of the table on it?",
+              "options": [
+                "3 N upwards",
+                "3 N downwards",
+                "6 N upwards"
+              ],
+              "answer": 0,
+              "explain": "The cup is still, so the forces are balanced: the table pushes up with the same 3 N that gravity pulls down."
+            },
+            {
+              "question": "A train is moving with balanced forces on it. What is it doing?",
+              "options": [
+                "Moving at a steady speed in a straight line",
+                "Slowing down gradually until it stops",
+                "Speeding up gradually all the time"
+              ],
+              "answer": 0,
+              "explain": "Balanced forces do not change the motion, so a moving train keeps the same speed and direction."
+            },
+            {
+              "question": "A cyclist pedals with a forward force of 150 N, and friction and air resistance together are 100 N. What happens?",
+              "options": [
+                "The cyclist speeds up, with a resultant of 50 N forwards",
+                "The cyclist moves at a steady speed, because both forces are there",
+                "The cyclist slows down, with a resultant of 250 N backwards"
+              ],
+              "answer": 0,
+              "explain": "150 − 100 = 50 N forwards. The resultant acts in the direction of motion, so the cyclist speeds up."
+            },
+            {
+              "question": "Which of these is an acceleration in science?",
+              "options": [
+                "All of speeding up, slowing down and turning a corner",
+                "Only speeding up in a straight line",
+                "Only moving very fast"
+              ],
+              "answer": 0,
+              "explain": "Any change of speed or direction is an acceleration, so slowing down and turning count too."
+            },
+            {
+              "question": "A parachutist falls at a steady speed. Her weight is 700 N. How big is the air resistance on her?",
+              "options": [
+                "700 N",
+                "0 N",
+                "1,400 N"
+              ],
+              "answer": 0,
+              "explain": "A steady speed means the forces are balanced, so the air resistance up equals the weight down: 700 N."
+            }
+          ],
+          "remember": [
+            "A force diagram shows each force as a labelled arrow; a longer arrow means a bigger force.",
+            "The resultant force: add forces in the same direction; subtract forces in opposite directions.",
+            "Balanced forces (resultant zero): a still object stays still, and a moving object keeps a steady speed in a straight line.",
+            "Unbalanced forces change the motion: speeding up, slowing down or changing direction.",
+            "On Earth, a moving object needs a driving force only to balance friction and air resistance.",
+            "When air resistance grows to equal the weight, a falling object reaches a steady speed: its terminal velocity."
+          ],
+          "activity": {
+            "title": "Push, slide and stop",
+            "materials": [
+              "a light paperback book",
+              "a smooth table top and a towel spread flat on part of the table",
+              "a toy car",
+              "paper and a pencil for force diagrams"
+            ],
+            "steps": [
+              "Lay the book still on the table. Draw a force diagram for it: weight down, support force up. Are the forces balanced?",
+              "Push the book gently with one finger so that it slides slowly at a steady speed. Draw the forces along the table: your push forwards, friction backwards. Which is bigger?",
+              "Stop pushing in the middle of a slide. Watch what happens, and draw the force diagram just after your finger leaves the book.",
+              "Push the book from both sides with one finger each, equally hard, so it does not move. Draw these forces.",
+              "Give the toy car the same gentle push on the smooth table and then on the towel. Where does it go further? Explain using the word friction and the idea of an unbalanced force."
+            ],
+            "safety": "Work at table height with the adult: never climb or stand on a chair or a table, never lift anything heavy, and never drop anything from higher than the table top. Push gently, so nothing slides off the table. If you use a rubber band for anything, keep it pointed away from faces and eyes. Keep the floor clear so nobody trips."
+          },
+          "tutor": {
+            "prepare": "A light paperback book, a toy car and a towel. Read the pages and the examples first (10 minutes). Think about the hockey puck question before the lesson: it is the hardest idea today.",
+            "steps": [
+              "Ask the warm-up question. Say: Friction acts against motion. Today we see what happens when forces cancel out and when they do not.",
+              "Read the hook and page 1. Ask the student to draw a force diagram of a book on a table, with labels.",
+              "Read page 2. Ask: in a tug of war, 300 N left and 250 N right, which way does the rope move, and with what resultant?",
+              "Read page 3. Ask: if the forces on a moving car are balanced, does it stop? (No: it keeps a steady speed.) Spend time here.",
+              "Read page 4. Ask for one example each of speeding up, slowing down and changing direction.",
+              "Read page 5. Ask the student to tell the story of the cyclist in their own words, saying when the forces are balanced.",
+              "Work through the three examples and the together question.",
+              "Do the activity together, then let the student do the practice alone."
+            ],
+            "mistakes": [
+              "Thinking a moving object needs an unbalanced forward force to keep moving: balanced forces keep a steady speed.",
+              "Thinking that balanced forces mean the object must be still: it may be still or moving steadily.",
+              "Adding forces that act in opposite directions instead of subtracting them.",
+              "Giving a resultant force without its direction.",
+              "Thinking a falling object's weight changes as it speeds up: the air resistance changes, not the weight."
+            ],
+            "ifStuck": "Play a gentle pushing game with a light book: push it from both sides equally (balanced, still), then push harder from one side (unbalanced, it moves). Say each time: the forces are balanced, or the forces are unbalanced, and which way the resultant points.",
+            "stretch": "Ask: a lift moves upwards at a steady speed. Is the pull of its cable bigger than, equal to, or smaller than its weight? (Equal: a steady speed in a straight line means balanced forces, even when moving up.)"
+          }
+        },
+        {
+          "id": "sc-1214-c12-l3",
+          "title": "Mass, weight and gravity",
+          "minutes": 40,
+          "goal": "By the end you can explain the difference between mass and weight, calculate weight with W = m × g on the Earth, the Moon and Mars, and explain why astronauts float in a space station.",
+          "hook": "An astronaut who stands on the Moon has exactly the same mass as on Earth, yet can jump much higher and carry a heavy pack easily. Engineers who send robot rovers to Mars must plan for a pull of gravity much weaker than on Earth, and lift engineers and bridge builders must know the weight of everything they carry. In this lesson you will see why your mass stays the same everywhere, but your weight does not.",
+          "warmUp": {
+            "question": "In science 9-11 you learned that a 1 kg bag of rice needs a force of about 10 N to hold it up on Earth. About what force holds up a 2 kg bag?",
+            "options": [
+              "About 20 N",
+              "About 2 N",
+              "About 12 N"
+            ],
+            "answer": 0,
+            "explain": "Each kilogram needs about 10 N on Earth, so 2 kg needs about 2 × 10 = 20 N."
+          },
+          "pages": [
+            {
+              "heading": "Mass and weight are different",
+              "text": "In everyday talk people say weight when they mean mass, but in science the two words mean different things. Mass is the amount of matter in an object: how much stuff it is made of. It is measured in kilograms (kg) or grams (g), and it is the same wherever the object is, on Earth, on the Moon or in space, because the object is made of the same amount of matter. Mass is measured with a balance, which compares the object with known masses. Weight is a force: it is the pull of gravity on the object's mass. Like every force it is measured in newtons (N), with a force meter. Weight depends on where the object is, because the pull of gravity is not the same everywhere. So when someone says a bag of rice weighs 2 kilograms, a scientist would say that its mass is 2 kilograms and its weight on Earth is about 20 newtons. This lesson shows how to work out that weight.",
+              "board": [
+                "MASS: the amount of matter · kilograms (kg) or grams (g) · a BALANCE · the SAME everywhere",
+                "WEIGHT: the pull of gravity on a mass · a FORCE · newtons (N) · a FORCE METER",
+                "weight depends on WHERE the object is",
+                "a bag of rice: mass 2 kg everywhere · weight on Earth about 20 N"
+              ],
+              "check": {
+                "question": "Which of these is measured in newtons?",
+                "options": [
+                  "Weight",
+                  "Mass",
+                  "The amount of matter in an object"
+                ],
+                "answer": 0,
+                "explain": "Weight is a force, so it is measured in newtons. Mass, the amount of matter, is measured in kilograms."
+              }
+            },
+            {
+              "heading": "Weight = mass × gravitational field strength",
+              "text": "The pull of gravity on each kilogram is called the gravitational field strength, written g and measured in newtons per kilogram (N/kg). On the surface of the Earth, g is about 9.8 N/kg. In school we often round it to 10 N/kg, which makes the sums easier; the question will usually tell you which value to use. To find a weight, multiply the mass by g: weight = mass × gravitational field strength, or W = m × g. The mass must be in kilograms. A 2 kg bag of rice has a weight of 2 × 10 = 20 N, or more exactly 2 × 9.8 = 19.6 N. A 250 g pencil case must first be changed to kilograms: 250 ÷ 1,000 = 0.25 kg, so its weight is 0.25 × 10 = 2.5 N. The equation can also be turned round: mass = weight ÷ g. A box that weighs 45 N on Earth has a mass of 45 ÷ 10 = 4.5 kg. Forgetting to change grams to kilograms gives answers 1,000 times too big.",
+              "board": [
+                "g = gravitational field strength (N/kg) · Earth: about 9.8 N/kg, rounded to 10 N/kg",
+                "WEIGHT = MASS × g   W = m × g   (mass in kg!)",
+                "2 kg → 2 × 10 = 20 N (more exactly 2 × 9.8 = 19.6 N)",
+                "250 g = 0.25 kg → 0.25 × 10 = 2.5 N",
+                "mass = weight ÷ g: 45 N → 45 ÷ 10 = 4.5 kg"
+              ],
+              "check": {
+                "question": "Using g = 10 N/kg, what is the weight of a 3 kg bag of potatoes on Earth?",
+                "options": [
+                  "30 N",
+                  "3 N",
+                  "0.3 N"
+                ],
+                "answer": 0,
+                "explain": "W = m × g = 3 × 10 = 30 N."
+              }
+            },
+            {
+              "heading": "Gravity on other worlds",
+              "text": "Gravity is a pull between any two masses. Everyday objects pull on each other too, but the pull is far too small to notice. Only something as huge as a moon, a planet or a star pulls strongly enough to matter. The gravitational field strength at the surface depends on how much mass the world has and on its size. The Moon has much less mass than the Earth, and its g is only about 1.6 N/kg, about one sixth of the Earth's. On Mars, g is about 3.7 N/kg. On the giant planet Jupiter, at the level of its cloud tops, it is about 25 N/kg. Take a person with a mass of 60 kg. On Earth, with g = 10 N/kg, their weight is 60 × 10 = 600 N. On the Moon it is 60 × 1.6 = 96 N, and on Mars it is 60 × 3.7 = 222 N. Their mass stays 60 kg in all three places, because they are made of the same amount of matter. That is why astronauts on the Moon could bounce along so easily.",
+              "board": [
+                "gravity: a pull between ANY two masses · only huge masses pull strongly",
+                "g about: Earth 10 N/kg (9.8) · Moon 1.6 N/kg (about 1/6) · Mars 3.7 N/kg · Jupiter cloud tops 25 N/kg",
+                "a 60 kg person: Earth 60 × 10 = 600 N · Moon 60 × 1.6 = 96 N · Mars 60 × 3.7 = 222 N",
+                "the mass stays 60 kg everywhere"
+              ],
+              "check": {
+                "question": "A rock has a mass of 5 kg. What is its weight on the Moon, where g is about 1.6 N/kg?",
+                "options": [
+                  "8 N",
+                  "50 N",
+                  "3.1 N"
+                ],
+                "answer": 0,
+                "explain": "W = m × g = 5 × 1.6 = 8 N. Its mass is still 5 kg; only its weight is smaller than on Earth."
+              }
+            },
+            {
+              "heading": "Why do astronauts float?",
+              "text": "Gravity gets weaker as you move further from a planet, but it does not stop suddenly. The International Space Station goes round the Earth about 400 kilometres up. At that height g is still about 8.7 N/kg, almost nine tenths of its value on the ground. So why do astronauts inside float? The station and everyone in it are falling towards the Earth all the time, pulled by gravity. But they are also moving sideways very fast, about 7.7 kilometres every second, so as they fall, the curved surface of the Earth falls away beneath them, and they keep going round instead of coming down. Because the astronauts, the station and everything inside fall together at the same rate, nothing presses on the floor, and they float. This is called being in orbit. Far from the Earth, gravity does become very weak, but it never quite reaches zero: the Sun's gravity holds the Earth and the other planets in their orbits, about 150 million kilometres away.",
+              "board": [
+                "gravity gets WEAKER further away, but never stops",
+                "International Space Station: about 400 km up · g still about 8.7 N/kg (nearly 9/10)",
+                "astronauts float because they and the station FALL TOGETHER round the Earth",
+                "moving sideways about 7.7 km every second → the Earth's surface curves away below them",
+                "ORBIT: falling round and round · the Sun's gravity holds the Earth about 150 million km away"
+              ],
+              "check": {
+                "question": "Why do astronauts float inside the International Space Station?",
+                "options": [
+                  "They and the station are falling round the Earth together, so nothing presses on the floor",
+                  "There is no gravity at all at the height of the station",
+                  "Their mass becomes zero once they leave the Earth"
+                ],
+                "answer": 0,
+                "explain": "At that height gravity is still nearly nine tenths as strong as on the ground. The astronauts float because everything in the station falls together in orbit, and their mass never changes."
+              }
+            },
+            {
+              "heading": "Falling, and what scales really measure",
+              "text": "In science 9-11 you saw that without air, a hammer and a feather fall together, as astronauts showed on the Moon in 1971. On Earth, where the air resistance is small compared with the weight, a falling object speeds up by about 10 m/s in every second it falls: after 1 second it moves at about 10 m/s, after 2 seconds at about 20 m/s. So g is also the acceleration of a falling object, and 1 N/kg is the same as 1 metre per second, every second. A heavy object has more weight, but it also has more mass to speed up, so the two cancel out and all objects fall with the same acceleration. Kitchen scales and bathroom scales show kilograms, but most of them really measure a force: how hard the object pushes down on them. They divide that force by the Earth's g to show a mass. If you took bathroom scales to the Moon, they would show a number about six times smaller, even though your mass would not have changed at all. A balance that compares masses would give the same answer on the Moon as on Earth.",
+              "board": [
+                "no air: hammer and feather fall together (Moon, 1971)",
+                "falling with little air resistance: about 10 m/s faster every second",
+                "g is also the ACCELERATION of a falling object: 1 N/kg = 1 m/s every second",
+                "more weight, but more mass to speed up → the same acceleration",
+                "most scales measure a FORCE and divide by the Earth's g to show kg",
+                "on the Moon: bathroom scales show about 1/6 · a balance shows the same mass"
+              ],
+              "check": {
+                "question": "A pair of bathroom scales shows 60 kg on Earth. About what would the same scales show for the same person on the Moon?",
+                "options": [
+                  "About 10 kg, because the scales measure the weaker push and divide by the Earth's g",
+                  "60 kg, because the person's mass is the same",
+                  "About 360 kg, because the Moon's pull is six times stronger"
+                ],
+                "answer": 0,
+                "explain": "The scales measure the push of the person's weight, which is about one sixth on the Moon, so they show about 60 ÷ 6 = 10 kg, although the person's true mass is still 60 kg."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A bag of flour has a mass of 500 g. What is its weight on Earth, first with g = 10 N/kg and then with g = 9.8 N/kg?",
+              "steps": [
+                "Change grams to kilograms: 500 ÷ 1,000 = 0.5 kg.",
+                "With g = 10 N/kg: W = 0.5 × 10 = 5 N.",
+                "With g = 9.8 N/kg: W = 0.5 × 9.8 = 4.9 N.",
+                "Check: 4.9 N is a little less than 5 N, as expected, because 9.8 is a little less than 10."
+              ],
+              "answer": "5 N with g = 10 N/kg, or 4.9 N with g = 9.8 N/kg."
+            },
+            {
+              "problem": "An astronaut and her spacesuit together have a mass of 150 kg. Find their total weight on Earth (g = 10 N/kg) and on the Moon (g = 1.6 N/kg), and compare.",
+              "steps": [
+                "On Earth: W = 150 × 10 = 1,500 N.",
+                "On the Moon: W = 150 × 1.6 = 240 N.",
+                "Compare: 1,500 ÷ 240 = 6.25, so the weight on the Moon is about one sixth of the weight on Earth.",
+                "The mass is 150 kg in both places."
+              ],
+              "answer": "1,500 N on Earth and 240 N on the Moon, about one sixth as much; the mass stays 150 kg."
+            },
+            {
+              "problem": "A robot rover has a weight of 3,700 N on Mars, where g is about 3.7 N/kg. What is its mass, and what would it weigh on Earth (g = 10 N/kg)?",
+              "steps": [
+                "Turn the equation round: mass = weight ÷ g = 3,700 ÷ 3.7 = 1,000 kg.",
+                "Its mass is the same on Earth: 1,000 kg.",
+                "Weight on Earth: W = 1,000 × 10 = 10,000 N.",
+                "Check: 1,000 × 3.7 = 3,700 N on Mars, as given."
+              ],
+              "answer": "Its mass is 1,000 kg, and it would weigh 10,000 N on Earth."
+            }
+          ],
+          "together": [
+            {
+              "question": "A box weighs 45 N on Earth. Using g = 10 N/kg, what is its mass?",
+              "options": [
+                "4.5 kg",
+                "450 kg",
+                "45 kg"
+              ],
+              "answer": 0,
+              "explain": "Mass = weight ÷ g = 45 ÷ 10 = 4.5 kg. Multiplying instead of dividing gives 450, which is far too big for a box that weighs 45 N."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What is the unit of mass?",
+              "options": [
+                "The kilogram (kg)",
+                "The newton (N)",
+                "The newton per kilogram (N/kg)"
+              ],
+              "answer": 0,
+              "explain": "Mass is measured in kilograms or grams. Newtons measure forces such as weight, and N/kg measures gravitational field strength."
+            },
+            {
+              "question": "Which statement is true?",
+              "options": [
+                "Weight is a force that depends on where you are; mass stays the same",
+                "Mass is a force that depends on where you are; weight stays the same",
+                "Mass and weight are two words for exactly the same thing"
+              ],
+              "answer": 0,
+              "explain": "Weight is the pull of gravity, which is different on the Earth and the Moon. Mass is the amount of matter, which does not change."
+            },
+            {
+              "question": "Using g = 10 N/kg, what does a 7 kg suitcase weigh on Earth?",
+              "options": [
+                "70 N",
+                "7 N",
+                "0.7 N"
+              ],
+              "answer": 0,
+              "explain": "W = m × g = 7 × 10 = 70 N."
+            },
+            {
+              "question": "What is the value of g on Earth, rounded for school sums?",
+              "options": [
+                "About 10 N/kg",
+                "About 1.6 N/kg",
+                "About 100 N/kg"
+              ],
+              "answer": 0,
+              "explain": "On Earth g is about 9.8 N/kg, which is rounded to 10 N/kg. About 1.6 N/kg is the Moon's value."
+            },
+            {
+              "question": "A child has a mass of 40 kg on Earth. What is the child's mass on the Moon?",
+              "options": [
+                "40 kg",
+                "About 6.7 kg",
+                "64 kg"
+              ],
+              "answer": 0,
+              "explain": "Mass is the amount of matter, which is the same everywhere, so it is still 40 kg. Only the weight is smaller on the Moon."
+            },
+            {
+              "question": "What would the same 40 kg child weigh on the Moon, where g is about 1.6 N/kg?",
+              "options": [
+                "64 N",
+                "400 N",
+                "25 N"
+              ],
+              "answer": 0,
+              "explain": "W = m × g = 40 × 1.6 = 64 N. On Earth the child would weigh 40 × 10 = 400 N."
+            },
+            {
+              "question": "Using g = 10 N/kg, what is the weight of an 800 g pumpkin?",
+              "options": [
+                "8 N",
+                "8,000 N",
+                "80 N"
+              ],
+              "answer": 0,
+              "explain": "First change 800 g to 0.8 kg. Then W = 0.8 × 10 = 8 N. Using 800 without changing it gives 8,000 N, which is 1,000 times too big."
+            },
+            {
+              "question": "Lena says: 'There is no gravity in space, so astronauts in the space station float.' What is the best reply?",
+              "options": [
+                "Gravity is still strong there; they float because they fall round the Earth together with the station",
+                "She is right: gravity stops completely as soon as you leave the air",
+                "They float because the air inside the station pushes them up"
+              ],
+              "answer": 0,
+              "explain": "At about 400 km up, g is still about 8.7 N/kg. The astronauts and the station are in orbit, falling together, so nothing presses on the floor."
+            }
+          ],
+          "remember": [
+            "Mass is the amount of matter, in kilograms; it is the same everywhere.",
+            "Weight is the pull of gravity on a mass; it is a force, in newtons, and it depends on where you are.",
+            "Weight = mass × gravitational field strength: W = m × g, with the mass in kilograms.",
+            "g is about 9.8 N/kg on Earth (10 N/kg for school sums), about 1.6 N/kg on the Moon and about 3.7 N/kg on Mars.",
+            "Astronauts in orbit float because they fall round the Earth together with their station, not because gravity has gone.",
+            "Without air resistance, all objects fall with the same acceleration."
+          ],
+          "activity": {
+            "title": "From grams to newtons",
+            "materials": [
+              "kitchen scales",
+              "five light, closed objects from home, such as a pencil case, a shoe, a book, a closed packet of rice of up to 1 kg and an empty mug made of plastic",
+              "a force meter (newton meter) if you have one",
+              "paper, a pencil and a calculator"
+            ],
+            "steps": [
+              "Draw a table with six columns: object, mass in grams, mass in kilograms, weight on Earth (N), weight on the Moon (N), weight on Mars (N).",
+              "Put each object on the kitchen scales on the table and write down its mass in grams.",
+              "Change each mass to kilograms by dividing by 1,000.",
+              "Work out each weight: multiply the mass in kilograms by 10 for the Earth, by 1.6 for the Moon and by 3.7 for Mars. Check each sum twice.",
+              "If you have a force meter, hang the pencil case from it gently and read its weight in newtons. Compare it with your calculated weight on Earth.",
+              "Write two sentences: which column would be the same on the Moon, and which columns change?"
+            ],
+            "safety": "Work at table height with the adult: never climb or stand on a chair or a table, never lift anything heavy, and never drop anything from higher than the table top. Use only light objects of up to 1 kg and keep every packet closed. If you use a rubber band for anything, keep it pointed away from faces and eyes."
+          },
+          "tutor": {
+            "prepare": "Kitchen scales, five light closed objects of up to 1 kg, a calculator and, if you have one, a force meter. Read the pages and the examples first (10 minutes).",
+            "steps": [
+              "Ask the warm-up question. Say: Today we learn why your mass stays the same on the Moon, but your weight does not.",
+              "Read the hook and page 1. Ask: what is the difference between mass and weight? Which is a force?",
+              "Read page 2. Write W = m × g on paper. Ask: what is the weight of a 250 g pencil case? Watch for the change to kilograms.",
+              "Read page 3. Ask: what would a 50 kg robot weigh on the Earth, the Moon and Mars? (500 N, 80 N and 185 N.) Use objects and made-up masses, not anyone's own body.",
+              "Read page 4. Ask: is there gravity in the space station? Why do the astronauts float?",
+              "Read page 5. Ask: what would bathroom scales show on the Moon, and why?",
+              "Work through the three examples and the together question.",
+              "Do the activity together, then let the student do the practice alone."
+            ],
+            "mistakes": [
+              "Saying weight in kilograms: weight is a force, in newtons; mass is in kilograms.",
+              "Forgetting to change grams to kilograms before multiplying by g.",
+              "Thinking the mass changes on the Moon: only the weight changes.",
+              "Thinking there is no gravity in space or in the space station.",
+              "Thinking heavy objects fall faster: without air resistance, all objects fall with the same acceleration."
+            ],
+            "ifStuck": "Use one object, such as a 1 kg packet of rice. Say: its mass is 1 kg everywhere. On Earth gravity pulls each kilogram with about 10 N, so its weight is 10 N. On the Moon it pulls each kilogram with about 1.6 N, so its weight is 1.6 N. Then try 2 kg.",
+            "stretch": "Ask: a spring balance and a pan balance both show 1 kg for a bag of sugar on Earth. On the Moon, which one still shows 1 kg, and why? (The pan balance: it compares the bag with known masses, and gravity pulls both sides less by the same amount. The spring balance measures the weaker pull and shows about one sixth.)"
+          }
+        },
+        {
+          "id": "sc-1214-c12-l4",
+          "title": "Stretching and turning forces",
+          "minutes": 45,
+          "goal": "By the end you can use Hooke's law to predict how far a spring stretches, explain the limit of proportionality, calculate a moment, and use the principle of moments to balance a lever.",
+          "hook": "A bed, a car's wheels, a trampoline and a set of kitchen scales all use springs, and a door, a spanner, a pair of pliers and a see-saw all use turning forces. Engineers who design these must know exactly how far a spring will stretch and how much turning a force will give. More than 300 years ago an English scientist found a simple rule for springs, and the rule for levers is far older. In this lesson you will use both.",
+          "warmUp": {
+            "question": "In science 9-11 you hung weights on a spring. A spring is 5 cm long with nothing on it and 9 cm long with a load. What is its extension?",
+            "options": [
+              "4 cm",
+              "14 cm",
+              "9 cm"
+            ],
+            "answer": 0,
+            "explain": "Extension = new length − first length = 9 − 5 = 4 cm. The extension is how much longer the spring has become."
+          },
+          "pages": [
+            {
+              "heading": "Forces that change shape",
+              "text": "Forces can change the shape of an object as well as its motion. They can stretch it, squash it, bend it or twist it. To change the shape of something still, you need more than one force: to stretch a spring you pull both ends apart, and a spring hanging from a hook is pulled down by the load and held up by the hook. Some materials go back to their first shape when the forces are taken away. This is called elastic deformation: a spring, a rubber band and a diving board behave like this when they are not stretched or bent too far. Other materials stay in their new shape. This is called plastic deformation, or inelastic deformation: play dough, a lump of clay and a bent paper clip stay changed. A spring that is stretched too far also stays longer than it was: it has been deformed plastically and will not go back. Engineers choose materials that stay elastic for the forces they will meet, so that bridges and springs return to their shape every time.",
+              "board": [
+                "forces can STRETCH · SQUASH · BEND · TWIST",
+                "changing the shape of something still needs MORE THAN ONE force",
+                "ELASTIC deformation: goes back to its first shape (a spring, a rubber band, not too far)",
+                "PLASTIC (inelastic) deformation: stays changed (play dough, clay, a bent paper clip)",
+                "a spring stretched too far stays longer"
+              ],
+              "check": {
+                "question": "A paper clip is bent open and stays bent when you let go. What kind of deformation is this?",
+                "options": [
+                  "Plastic deformation",
+                  "Elastic deformation",
+                  "No deformation at all"
+                ],
+                "answer": 0,
+                "explain": "It does not go back to its first shape, so it has been deformed plastically. Elastic deformation goes back when the forces are taken away."
+              }
+            },
+            {
+              "heading": "Hooke's law",
+              "text": "In 1678 the English scientist Robert Hooke described a simple rule for springs. The extension is how much longer the spring becomes: extension = new length − original length. Hooke's law says that the extension of a spring is proportional to the force stretching it. Proportional means that if the force doubles, the extension doubles; if the force is three times as big, the extension is three times as big. So if a spring stretches 2 cm for a force of 1 N, it stretches 4 cm for 2 N and 6 cm for 3 N. Scientists write Hooke's law as an equation: force = spring constant × extension, or F = k × e. The spring constant k tells you how stiff the spring is. It is measured in newtons per metre (N/m): a spring with k = 50 N/m needs 50 N to stretch it 1 metre. A stiff spring has a big spring constant and stretches only a little; a soft spring has a small one and stretches a lot. Remember to change the extension to metres when k is in N/m.",
+              "board": [
+                "EXTENSION = new length − original length",
+                "HOOKE'S LAW (Robert Hooke, 1678): extension is PROPORTIONAL to force",
+                "double the force → double the extension · 1 N → 2 cm · 2 N → 4 cm · 3 N → 6 cm",
+                "FORCE = SPRING CONSTANT × EXTENSION   F = k × e",
+                "k in N/m: k = 50 N/m → 50 N stretches it 1 m · stiff spring → big k",
+                "extension in METRES when k is in N/m"
+              ],
+              "check": {
+                "question": "A spring stretches 3 cm when a 1 N force pulls it. If it obeys Hooke's law, how far does it stretch for 4 N?",
+                "options": [
+                  "12 cm",
+                  "7 cm",
+                  "0.75 cm"
+                ],
+                "answer": 0,
+                "explain": "The extension is proportional to the force: 4 times the force gives 4 times the extension, 4 × 3 = 12 cm."
+              }
+            },
+            {
+              "heading": "The limit of proportionality",
+              "text": "Hooke's law works only up to a point. Plot a graph with the force along the bottom and the extension up the side. For a spring, the first part is a straight line that starts at zero: the extension is proportional to the force. The point where the line stops being straight is called the limit of proportionality. Beyond it, the spring stretches more for each extra newton than before, and the line curves upwards. A little further, the spring passes its elastic limit: when the force is taken away, it no longer goes back to its first length, because it has been deformed plastically. This is why you must never hang more on a spring or a force meter than it is made for. Not every material obeys Hooke's law, even at first. A rubber band does not give a straight line: its graph curves from the start, although it is still elastic and goes back when you let go, as long as it is not stretched too far. Rubber bands can also snap, so they must be pointed away from faces and eyes.",
+              "board": [
+                "graph: FORCE along the bottom · EXTENSION up the side",
+                "spring: STRAIGHT line from zero → extension proportional to force",
+                "LIMIT OF PROPORTIONALITY: where the line stops being straight",
+                "beyond the ELASTIC LIMIT: the spring does not go back (plastic)",
+                "a rubber band: curved from the start, but elastic (not too far)",
+                "never overload a spring · rubber bands can snap: point them away from faces and eyes"
+              ],
+              "check": {
+                "question": "What happens to a spring that is stretched past its elastic limit?",
+                "options": [
+                  "It stays longer than before when the force is taken away",
+                  "It goes back to exactly its first length",
+                  "It becomes stiffer and stretches less than before"
+                ],
+                "answer": 0,
+                "explain": "Past the elastic limit the spring is deformed plastically, so it no longer returns to its original length."
+              }
+            },
+            {
+              "heading": "Moments: the turning effect of a force",
+              "text": "A force can make an object turn about a fixed point, called the pivot. The turning effect of a force is called its moment. In science 9-11 you saw that a force further from the pivot has a bigger turning effect. Now you can calculate it: moment = force × distance from the pivot. The distance is measured from the pivot to the line of the force, at right angles to it. If the force is in newtons and the distance in metres, the moment is in newton metres (N m); if the distance is in centimetres, it is in newton centimetres (N cm). A force of 20 N on the end of a spanner 0.25 m long gives a moment of 20 × 0.25 = 5 N m. With a spanner twice as long, the same 20 N gives 20 × 0.5 = 10 N m. This is why a long spanner loosens a tight nut more easily, and why a door handle is put far from the hinges: the same force gives a bigger moment. A moment can turn things clockwise, the way the hands of a clock go round, or anticlockwise, the other way.",
+              "board": [
+                "PIVOT: the point an object turns about",
+                "MOMENT = FORCE × DISTANCE from the pivot (at right angles to the force)",
+                "units: N and m → N m · N and cm → N cm",
+                "spanner 0.25 m: 20 × 0.25 = 5 N m · spanner 0.5 m: 20 × 0.5 = 10 N m",
+                "further from the pivot → bigger moment (door handles far from the hinges)",
+                "CLOCKWISE (like clock hands) · ANTICLOCKWISE (the other way)"
+              ],
+              "check": {
+                "question": "A force of 30 N pushes on a lever 0.5 m from its pivot. What is the moment?",
+                "options": [
+                  "15 N m",
+                  "60 N m",
+                  "30.5 N m"
+                ],
+                "answer": 0,
+                "explain": "Moment = force × distance = 30 × 0.5 = 15 N m."
+              }
+            },
+            {
+              "heading": "Balancing moments",
+              "text": "When a lever is balanced and not turning, the turning effects on the two sides cancel out. This is the principle of moments: for an object in balance, the total clockwise moment about the pivot equals the total anticlockwise moment. Think of a see-saw in a playground, described here and not tried. Kofi, with a weight of 400 N, sits 1.5 m from the pivot on one side. His moment is 400 × 1.5 = 600 N m. Mei, with a weight of 600 N, sits on the other side. Where must she sit to balance? Her moment must also be 600 N m, so 600 × distance = 600, and the distance = 600 ÷ 600 = 1 m. The heavier person sits nearer the pivot. You can test the principle with a ruler balanced on a pencil and identical coins. Three coins 8 cm to the left of the pivot give 3 × 8 = 24 coin centimetres; four coins 6 cm to the right give 4 × 6 = 24 coin centimetres, so the ruler balances. If you add a coin to one side, that side turns down.",
+              "board": [
+                "PRINCIPLE OF MOMENTS: in balance, total CLOCKWISE moment = total ANTICLOCKWISE moment",
+                "see-saw: Kofi 400 N at 1.5 m → 400 × 1.5 = 600 N m",
+                "Mei 600 N: 600 × d = 600 → d = 600 ÷ 600 = 1 m",
+                "heavier → nearer the pivot",
+                "ruler on a pencil: 3 coins × 8 cm = 24 · 4 coins × 6 cm = 24 → balanced"
+              ],
+              "check": {
+                "question": "A ruler balances on a pencil with 2 identical coins 9 cm to the left of the pivot. Where must 3 identical coins go on the right to balance it?",
+                "options": [
+                  "6 cm to the right",
+                  "9 cm to the right",
+                  "13.5 cm to the right"
+                ],
+                "answer": 0,
+                "explain": "Left: 2 × 9 = 18. Right: 3 × distance = 18, so the distance = 18 ÷ 3 = 6 cm."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A spring is 10.0 cm long. With a 2 N load it is 14.0 cm long. It obeys Hooke's law. Find its extension for 2 N, predict its length with 5 N, and find its spring constant in N/m.",
+              "steps": [
+                "Extension for 2 N = 14.0 − 10.0 = 4.0 cm, so 2.0 cm for each newton.",
+                "For 5 N: extension = 5 × 2.0 = 10.0 cm, so the length = 10.0 + 10.0 = 20.0 cm (if it stays below its limit).",
+                "Spring constant: change 4.0 cm to 0.04 m, then k = F ÷ e = 2 ÷ 0.04 = 50 N/m.",
+                "Check with F = k × e: 50 × 0.10 = 5 N for a 10 cm extension, as predicted."
+              ],
+              "answer": "Extension 4.0 cm for 2 N; length 20.0 cm for 5 N; spring constant 50 N/m."
+            },
+            {
+              "problem": "Example results for a spring: force 0, 1, 2, 3, 4, 5 N; extension 0, 1.5, 3.0, 4.5, 6.0, 8.5 cm. Where does it stop obeying Hooke's law?",
+              "steps": [
+                "Look at each extra newton: from 0 to 4 N the extension grows by 1.5 cm each time.",
+                "If the pattern went on, 5 N would give 6.0 + 1.5 = 7.5 cm.",
+                "The result is 8.5 cm, which is more than 7.5 cm, so the line has started to curve.",
+                "So the limit of proportionality was passed somewhere between 4 N and 5 N."
+              ],
+              "answer": "It obeys Hooke's law up to 4 N; the limit of proportionality lies between 4 N and 5 N."
+            },
+            {
+              "problem": "A plank see-saw has its pivot in the middle. A box weighing 150 N sits 2 m to the left of the pivot. Where must a box weighing 250 N go on the right to balance it? Then check.",
+              "steps": [
+                "Anticlockwise moment (left side) = 150 × 2 = 300 N m.",
+                "In balance, the clockwise moment must also be 300 N m: 250 × d = 300.",
+                "d = 300 ÷ 250 = 1.2 m.",
+                "Check: 250 × 1.2 = 300 N m, which equals 150 × 2 = 300 N m."
+              ],
+              "answer": "1.2 m to the right of the pivot; the heavier box sits nearer the pivot."
+            }
+          ],
+          "together": [
+            {
+              "question": "A ruler balances on a pencil. Three identical coins are 8 cm to the left of the pivot. How far to the right must four identical coins go?",
+              "options": [
+                "6 cm",
+                "8 cm",
+                "10.7 cm"
+              ],
+              "answer": 0,
+              "explain": "Left: 3 × 8 = 24. Right: 4 × distance = 24, so the distance = 24 ÷ 4 = 6 cm. More coins sit nearer the pivot."
+            },
+            {
+              "question": "Why is it easier to open a door by pushing near the handle than near the hinges?",
+              "options": [
+                "The handle is far from the pivot, so the same force gives a bigger moment",
+                "The handle is near the pivot, so the force is spread out less",
+                "The hinges give less friction when you push near the handle"
+              ],
+              "answer": 0,
+              "explain": "The hinges are the pivot. Moment = force × distance, so pushing far from the hinges gives a bigger turning effect for the same push."
+            }
+          ],
+          "practice": [
+            {
+              "question": "A spring is 8 cm long. With a load it is 12 cm long. What is its extension?",
+              "options": [
+                "4 cm",
+                "20 cm",
+                "12 cm"
+              ],
+              "answer": 0,
+              "explain": "Extension = new length − original length = 12 − 8 = 4 cm."
+            },
+            {
+              "question": "A spring obeys Hooke's law. What happens to its extension if the force on it doubles?",
+              "options": [
+                "The extension doubles",
+                "The extension stays the same",
+                "The extension halves"
+              ],
+              "answer": 0,
+              "explain": "Hooke's law says the extension is proportional to the force, so twice the force gives twice the extension."
+            },
+            {
+              "question": "Which of these shows plastic deformation?",
+              "options": [
+                "A lump of clay that stays flat after being pressed",
+                "A rubber band that goes back after a small stretch",
+                "A spring that goes back after a small load is taken off"
+              ],
+              "answer": 0,
+              "explain": "Plastic deformation stays after the force is taken away, like pressed clay. The band and the spring went back, so they were elastic."
+            },
+            {
+              "question": "What is the limit of proportionality on a force-extension graph?",
+              "options": [
+                "The point where the straight line starts to curve",
+                "The point where the line starts at zero",
+                "The point where the spring is shortest"
+              ],
+              "answer": 0,
+              "explain": "Up to the limit of proportionality the graph is a straight line; beyond it the extension is no longer proportional to the force and the line curves."
+            },
+            {
+              "question": "A spring has a spring constant of 40 N/m. What force stretches it by 0.05 m?",
+              "options": [
+                "2 N",
+                "800 N",
+                "40.05 N"
+              ],
+              "answer": 0,
+              "explain": "F = k × e = 40 × 0.05 = 2 N."
+            },
+            {
+              "question": "A 20 N force acts 0.3 m from a pivot. What is its moment?",
+              "options": [
+                "6 N m",
+                "66.7 N m",
+                "20.3 N m"
+              ],
+              "answer": 0,
+              "explain": "Moment = force × distance = 20 × 0.3 = 6 N m."
+            },
+            {
+              "question": "Which spanner gives the biggest moment on a nut for the same 50 N push at its end?",
+              "options": [
+                "A spanner 30 cm long",
+                "A spanner 20 cm long",
+                "A spanner 10 cm long"
+              ],
+              "answer": 0,
+              "explain": "Moment = force × distance, so the longest spanner gives the biggest moment: 50 × 0.3 = 15 N m."
+            },
+            {
+              "question": "A see-saw is balanced. A 200 N load sits 2 m to the left of the pivot. Where does a 400 N load sit on the right?",
+              "options": [
+                "1 m from the pivot",
+                "4 m from the pivot",
+                "2 m from the pivot"
+              ],
+              "answer": 0,
+              "explain": "Left: 200 × 2 = 400 N m. Right: 400 × d = 400, so d = 1 m. The heavier load sits nearer the pivot."
+            }
+          ],
+          "remember": [
+            "Elastic deformation goes back when the forces are taken away; plastic deformation stays.",
+            "Extension = new length − original length.",
+            "Hooke's law: the extension of a spring is proportional to the force, up to the limit of proportionality; F = k × e.",
+            "Past the elastic limit, a spring does not go back to its first length.",
+            "Moment = force × distance from the pivot, in N m.",
+            "Principle of moments: in balance, total clockwise moment = total anticlockwise moment."
+          ],
+          "activity": {
+            "title": "Stretch and balance",
+            "materials": [
+              "a rubber band, a small clear plastic bag or a paper cup with a string handle, and a hook or a strong pencil taped firmly to the edge of the table",
+              "twenty identical coins",
+              "a 30 cm ruler held upright with tape, and a second 30 cm ruler",
+              "a round pencil",
+              "kitchen scales, paper and a pencil for a table and a graph"
+            ],
+            "steps": [
+              "The adult fixes the pencil firmly to the edge of the table top, sticking out, and hangs the rubber band from it with the bag hooked on below. The upright ruler stands beside it.",
+              "Measure the length of the band with the empty bag. Then add 2 coins at a time, gently, and measure the length after each addition, up to 12 coins. Keep your face back, level with the ruler but away from the band.",
+              "Find the mass of 10 coins on the kitchen scales, then the weight of one coin in newtons (mass in kg × 10).",
+              "Make a table of force and extension, and draw a graph with force along the bottom and extension up the side. Is it a straight line, as for a spring, or does it curve?",
+              "Now lay the second ruler across the round pencil on the table and find where it balances. Put 3 coins in a pile 8 cm to the left of the pivot, and find where a pile of 4 coins on the right balances it. Compare with 3 × 8 = 4 × distance."
+            ],
+            "safety": "Work at table height with the adult: never climb or stand on a chair or a table, never lift anything heavy, and never drop anything from higher than the table top. Always keep a stretched rubber band pointed away from faces and eyes, because it can snap, and keep your face back from it; use only light coins, never heavy objects. Keep the coins away from young children, who might put them in their mouths."
+          },
+          "tutor": {
+            "prepare": "A rubber band, a small plastic bag or paper cup with a string handle, a pencil and tape, twenty identical coins, two 30 cm rulers, a round pencil and kitchen scales. Fix the pencil to the table edge yourself and check that it holds the band firmly. Read the pages and the examples first (10 minutes).",
+            "steps": [
+              "Ask the warm-up question. Say: Today we find the rules for stretching and for turning.",
+              "Read the hook and page 1. Ask for one thing at home that deforms elastically and one that deforms plastically.",
+              "Read page 2. Ask: if a spring stretches 2 cm for 1 N, how far for 3 N? Then show F = k × e with the first example.",
+              "Read page 3. Ask: why must you never hang too much on a force meter? Remind the student to keep rubber bands pointed away from faces.",
+              "Read page 4. Ask: why is a door handle far from the hinges?",
+              "Read page 5. Work through the see-saw sum together, then the ruler and coins.",
+              "Work through the three examples and the together questions.",
+              "Do the activity together, watching the band at all times, then let the student do the practice alone."
+            ],
+            "mistakes": [
+              "Using the new length instead of the extension: extension = new length − original length.",
+              "Forgetting to change the extension to metres when the spring constant is in N/m.",
+              "Thinking every stretchy thing obeys Hooke's law: a rubber band's graph curves.",
+              "Forgetting that the distance for a moment is measured from the pivot.",
+              "Thinking that equal weights balance anywhere: the moments must be equal, so the distances matter."
+            ],
+            "ifStuck": "For Hooke's law, write a simple table together: 1 N → 2 cm, 2 N → 4 cm, 3 N → ?. For moments, balance the ruler with one coin on each side at the same distance, then move one coin and watch it tip.",
+            "stretch": "Ask: a ruler balances on a pencil with 2 coins at 10 cm on the left. On the right there is 1 coin at 6 cm. Where must a second coin go on the right to balance? (Left 2 × 10 = 20; right 1 × 6 = 6, so the second coin needs 20 − 6 = 14, at 14 cm.)"
+          }
+        },
+        {
+          "id": "sc-1214-c12-l5",
+          "title": "Pressure in solids, liquids and gases",
+          "minutes": 45,
+          "goal": "By the end you can calculate pressure as force divided by area, explain why the pressure in a liquid grows with depth, explain upthrust and floating, and describe the pressure of a gas and of the air around us.",
+          "hook": "A tractor has wide tyres so it does not sink into a muddy field, a dam is built much thicker at the bottom than at the top, and a huge steel ship floats while a small steel nail sinks. All three come from one idea: pressure. Engineers use it to design boots for snow, submarines for the deep sea and aeroplanes that fly where the air is thin. In this lesson you will see how pressure works in solids, in liquids and in gases.",
+          "warmUp": {
+            "question": "In chapter 7 you met gas pressure. What causes the pressure of a gas on the walls of its container?",
+            "options": [
+              "Gas particles hitting the walls",
+              "Gas particles sticking to the walls",
+              "The weight of the container pressing on the gas"
+            ],
+            "answer": 0,
+            "explain": "Gas particles move fast in all directions and keep hitting the walls. Each hit is a tiny push, and together they make the pressure."
+          },
+          "pages": [
+            {
+              "heading": "Force and area",
+              "text": "Push your thumb gently on a table, then press the same table with just a fingernail edge, just as gently: the nail edge pushes into a much smaller area. Pressure tells you how concentrated a force is: how much force acts on each piece of area. The same force on a small area gives a big pressure; on a large area it gives a small pressure. That is why a drawing pin has a wide flat head and a tiny point. Your thumb pushes on the wide head, spreading the force, so the pressure on your thumb is small; the same force at the tiny point gives a huge pressure, so the point goes into the board. A sharp knife works in the same way, which is why only the adult uses one. Spreading a force over a large area keeps the pressure low. Snowshoes stop a walker from sinking into soft snow, the wide tyres of a tractor stop it sinking into mud, and a camel's wide feet help it walk on soft sand. Workers who must cross soft mud lay down wide wooden boards to walk on, for the same reason.",
+              "board": [
+                "PRESSURE: how concentrated a force is · force on each piece of area",
+                "same force: SMALL area → BIG pressure · LARGE area → SMALL pressure",
+                "drawing pin: wide head (low pressure on the thumb) · tiny point (huge pressure on the board)",
+                "spread the force, keep the pressure low: snowshoes · wide tractor tyres · a camel's wide feet",
+                "only the adult uses a sharp knife"
+              ],
+              "check": {
+                "question": "Why do snowshoes stop a walker from sinking into soft snow?",
+                "options": [
+                  "They spread the walker's weight over a larger area, so the pressure is smaller",
+                  "They make the walker's weight smaller",
+                  "They give a smaller area, so the pressure is bigger"
+                ],
+                "answer": 0,
+                "explain": "The walker's weight stays the same, but spread over the large area of the snowshoes it gives a much lower pressure, so the snow is not pushed down as far."
+              }
+            },
+            {
+              "heading": "Calculating pressure",
+              "text": "To calculate pressure, divide the force by the area it acts on: pressure = force ÷ area, or p = F ÷ A. If the force is in newtons and the area is in square metres, the pressure is in newtons per square metre (N/m²). This unit is also called the pascal, written Pa, after the French scientist Blaise Pascal, who studied pressure in the 1600s. One pascal is a very small pressure, so large pressures are often given in kilopascals: 1 kPa = 1,000 Pa. For small areas, pressure is sometimes given in newtons per square centimetre (N/cm²). Take a box with a weight of 600 N. Lying on its large side, with an area of 0.2 m² on the floor, it presses with 600 ÷ 0.2 = 3,000 Pa. Standing on its small end, with an area of 0.05 m², it presses with 600 ÷ 0.05 = 12,000 Pa: four times the pressure, because the area is four times smaller. Be careful with areas: 1 m² is 100 cm × 100 cm, which is 10,000 cm², not 100 cm².",
+              "board": [
+                "PRESSURE = FORCE ÷ AREA   p = F ÷ A",
+                "N and m² → N/m² = PASCAL (Pa) · 1 kPa = 1,000 Pa · small areas: N/cm²",
+                "box 600 N on 0.2 m² → 600 ÷ 0.2 = 3,000 Pa",
+                "same box on 0.05 m² → 600 ÷ 0.05 = 12,000 Pa (4 times smaller area → 4 times the pressure)",
+                "1 m² = 100 cm × 100 cm = 10,000 cm²"
+              ],
+              "check": {
+                "question": "A crate with a weight of 500 N rests on an area of 2 m². What pressure does it put on the floor?",
+                "options": [
+                  "250 Pa",
+                  "1,000 Pa",
+                  "502 Pa"
+                ],
+                "answer": 0,
+                "explain": "p = F ÷ A = 500 ÷ 2 = 250 Pa. Multiplying instead of dividing gives 1,000, which would mean that a bigger area gives a bigger pressure."
+              }
+            },
+            {
+              "heading": "Pressure in liquids grows with depth",
+              "text": "A liquid presses on everything in it and on the walls and floor of its container. The deeper you go, the more liquid there is above you, and the weight of all that liquid pushes down. So the pressure in a liquid increases with depth. In water, each extra 10 metres of depth adds about 100,000 Pa, roughly as much again as the pressure of the air at sea level. The pressure at one depth pushes equally in all directions: sideways and upwards as well as down. You can see pressure grow with depth with a plastic bottle that has three small holes, one above the other: water spurts out of the lowest hole fastest, because the pressure is greatest there. This idea is used everywhere. A dam is built much thicker at the bottom than at the top, because the water presses hardest at the bottom. Submarines that go deep need very strong hulls. The pressure also depends on the liquid: seawater is denser than fresh water, so it gives a little more pressure at the same depth. In science 15-17 you will calculate the pressure from the depth.",
+              "board": [
+                "deeper → more liquid above → MORE PRESSURE",
+                "water: about 100,000 Pa more for every 10 m deeper",
+                "at one depth, pressure acts equally in ALL directions",
+                "bottle with 3 holes: the lowest jet spurts out fastest",
+                "dams thicker at the bottom · deep submarines need strong hulls",
+                "denser liquid (seawater) → a little more pressure at the same depth"
+              ],
+              "check": {
+                "question": "Why is a dam built much thicker at the bottom than at the top?",
+                "options": [
+                  "The pressure of the water is greatest at the bottom, where it is deepest",
+                  "The water at the top is heavier than the water at the bottom",
+                  "The pressure of the water is greatest at the top, near the air"
+                ],
+                "answer": 0,
+                "explain": "Pressure in a liquid increases with depth, so the bottom of the dam must hold back the biggest pressure."
+              }
+            },
+            {
+              "heading": "Upthrust and floating",
+              "text": "Because the pressure in a liquid grows with depth, the bottom of an object in water is pushed up harder than its top is pushed down. The difference is an upward force called upthrust. You can feel it when you push a ball under water and it pushes back up, and you can measure it: a stone that weighs 5 N on a force meter in air might read only 3 N when it hangs in water. The upthrust is 5 − 3 = 2 N. More than 2,000 years ago the Greek thinker Archimedes explained that the upthrust equals the weight of the liquid the object pushes aside. An object floats when the upthrust can equal its weight before it is fully under the water: the forces are then balanced. It sinks when its weight is bigger than the upthrust even when it is fully under. This is why heavy things do not always sink. A lump of steel sinks, but a steel ship is shaped like a huge hollow bowl, so it pushes aside a very large amount of water, and the weight of that water equals the weight of the ship. In chapter 7 you met the same idea in another way: an object floats in water if its density is less than the density of water.",
+              "board": [
+                "deeper → more pressure → the bottom is pushed UP harder than the top is pushed down",
+                "the difference = UPTHRUST (an upward force)",
+                "stone: 5 N in air · 3 N in water → upthrust = 5 − 3 = 2 N",
+                "Archimedes (more than 2,000 years ago): upthrust = weight of liquid pushed aside",
+                "FLOATS: upthrust = weight (balanced) · SINKS: weight > upthrust even fully under",
+                "steel ship: a hollow shape pushes aside a lot of water → floats"
+              ],
+              "check": {
+                "question": "A force meter reads 8 N when a stone hangs in air and 5 N when it hangs in water. What is the upthrust?",
+                "options": [
+                  "3 N",
+                  "13 N",
+                  "8 N"
+                ],
+                "answer": 0,
+                "explain": "The water pushes up with the difference: 8 − 5 = 3 N of upthrust."
+              }
+            },
+            {
+              "heading": "Gas pressure and the air around us",
+              "text": "In chapter 7 you saw that gas particles move fast and keep hitting the walls of their container; each hit is a tiny push, and together they make the gas pressure. More particles, a smaller space or a higher temperature all mean more hits, and so a higher pressure. The air around us is a gas too, and it presses on everything. At sea level the pressure of the air, called atmospheric pressure, is about 100,000 Pa, or about 100 kPa. That is a force of about 10 N on every square centimetre. We do not notice it because it pushes equally from every side, and the air and liquids inside things push back out. The higher you go, the less air there is above you, so the pressure is lower: on the top of the highest mountains it is only about one third of the pressure at sea level. Air pressure is useful. When you press a rubber sucker onto a smooth tile, you push out most of the air under it; the air outside then presses it firmly against the tile. When you drink through a straw, you lower the pressure inside the straw, and the air pressing on the drink pushes it up.",
+              "board": [
+                "GAS PRESSURE: particles hitting the walls (chapter 7)",
+                "more particles · smaller space · higher temperature → MORE pressure",
+                "ATMOSPHERIC PRESSURE at sea level: about 100,000 Pa = 100 kPa (about 10 N on each cm²)",
+                "pushes equally from every side",
+                "higher up → less air above → LOWER pressure (highest mountains: about 1/3)",
+                "a sucker on a tile · drinking through a straw: the outside air pushes"
+              ],
+              "check": {
+                "question": "Why is the air pressure lower at the top of a high mountain than at sea level?",
+                "options": [
+                  "There is less air above you pressing down",
+                  "The air up there is warmer, so its particles stop moving",
+                  "Gravity does not pull on the air at the top of a mountain"
+                ],
+                "answer": 0,
+                "explain": "Air pressure comes from the weight of the air above and its particles hitting things. Higher up there is less air above, so the pressure is lower."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A walker with a weight of 600 N stands in soft snow. In boots, the area touching the snow is 0.04 m². In snowshoes it is 0.2 m². Find the pressure each time.",
+              "steps": [
+                "In boots: p = F ÷ A = 600 ÷ 0.04 = 15,000 Pa.",
+                "In snowshoes: p = 600 ÷ 0.2 = 3,000 Pa.",
+                "Compare: 15,000 ÷ 3,000 = 5, so the snowshoes give one fifth of the pressure.",
+                "Check: 0.2 ÷ 0.04 = 5, so the area is five times bigger, as expected."
+              ],
+              "answer": "15,000 Pa in boots and 3,000 Pa in snowshoes: five times less pressure, so the walker sinks much less."
+            },
+            {
+              "problem": "A thumb pushes on a drawing pin with a force of 10 N. The head has an area of 1 cm², and the point has an area of 0.001 cm² (example figures). Find the pressure on the thumb and at the point, in N/cm².",
+              "steps": [
+                "On the thumb: p = 10 ÷ 1 = 10 N/cm².",
+                "At the point: p = 10 ÷ 0.001 = 10,000 N/cm².",
+                "The force is the same, but the point's area is 1,000 times smaller, so the pressure is 1,000 times bigger.",
+                "That is why the point goes into the board while the thumb is not hurt."
+              ],
+              "answer": "10 N/cm² on the thumb and 10,000 N/cm² at the point, 1,000 times more."
+            },
+            {
+              "problem": "A wooden block weighs 4 N. It floats in water. A stone weighs 6 N in air and 4.5 N when it hangs fully in water from a force meter. Find the upthrust on each and explain why one floats and one sinks.",
+              "steps": [
+                "The block floats, so the forces on it are balanced: upthrust = weight = 4 N.",
+                "The stone: upthrust = 6 − 4.5 = 1.5 N.",
+                "Even fully under water, the stone's upthrust (1.5 N) is less than its weight (6 N), so it sinks.",
+                "The block can push aside enough water to make the upthrust equal its weight before it is fully under, so it floats."
+              ],
+              "answer": "Block: 4 N of upthrust, balanced, so it floats. Stone: 1.5 N of upthrust, less than its 6 N weight, so it sinks."
+            }
+          ],
+          "together": [
+            {
+              "question": "Why does a steel ship float while a steel nail sinks?",
+              "options": [
+                "The ship's hollow shape pushes aside so much water that the upthrust equals its weight",
+                "Steel in a ship is a different, lighter kind of steel than in a nail",
+                "The ship is too big for gravity to pull it down into the water"
+              ],
+              "answer": 0,
+              "explain": "Upthrust equals the weight of water pushed aside. The hollow ship pushes aside a huge amount of water, so the upthrust can balance its weight. The small solid nail pushes aside very little."
+            }
+          ],
+          "practice": [
+            {
+              "question": "Which equation gives pressure?",
+              "options": [
+                "pressure = force ÷ area",
+                "pressure = area ÷ force",
+                "pressure = force × area"
+              ],
+              "answer": 0,
+              "explain": "Pressure is the force on each unit of area, so you divide the force by the area."
+            },
+            {
+              "question": "What is 1 pascal?",
+              "options": [
+                "A pressure of 1 newton on each square metre",
+                "A force of 1 newton on each kilogram",
+                "A pressure of 1 kilogram on each square centimetre"
+              ],
+              "answer": 0,
+              "explain": "1 Pa = 1 N/m², a force of 1 newton spread over 1 square metre."
+            },
+            {
+              "question": "A table with a weight of 400 N stands on four legs. The four legs together touch 0.01 m² of floor. What pressure do they put on the floor?",
+              "options": [
+                "40,000 Pa",
+                "4 Pa",
+                "4,000 Pa"
+              ],
+              "answer": 0,
+              "explain": "p = F ÷ A = 400 ÷ 0.01 = 40,000 Pa. Check: 40,000 × 0.01 = 400 N."
+            },
+            {
+              "question": "Why does a tractor have very wide tyres?",
+              "options": [
+                "To spread its weight over a large area so it does not sink into soft ground",
+                "To make its weight smaller so it can move faster",
+                "To give a bigger pressure so it grips the mud better"
+              ],
+              "answer": 0,
+              "explain": "A larger area gives a smaller pressure for the same weight, so the tractor sinks less into soft fields."
+            },
+            {
+              "question": "How does the pressure in water change as you go deeper?",
+              "options": [
+                "It increases, because there is more water above",
+                "It decreases, because the water is calmer",
+                "It stays the same at every depth"
+              ],
+              "answer": 0,
+              "explain": "The weight of the water above presses down, so the deeper you go, the greater the pressure."
+            },
+            {
+              "question": "A bottle full of water has three holes, one above the other. From which hole does the water spurt out fastest?",
+              "options": [
+                "The lowest hole",
+                "The highest hole",
+                "All three spurt out exactly as fast"
+              ],
+              "answer": 0,
+              "explain": "The lowest hole is deepest, where the pressure of the water is greatest, so the water is pushed out fastest there."
+            },
+            {
+              "question": "An object weighs 10 N in air and 7 N in water. What is the upthrust on it?",
+              "options": [
+                "3 N",
+                "17 N",
+                "7 N"
+              ],
+              "answer": 0,
+              "explain": "Upthrust = weight in air − reading in water = 10 − 7 = 3 N."
+            },
+            {
+              "question": "Arjun says: 'Heavy things always sink.' Which fact shows he is not right?",
+              "options": [
+                "A steel ship weighing thousands of tonnes floats",
+                "A small pebble sinks in a pond",
+                "A light feather floats on water"
+              ],
+              "answer": 0,
+              "explain": "Whether something floats depends on whether the upthrust can balance its weight, not only on how heavy it is. A huge ship floats because of its hollow shape."
+            }
+          ],
+          "remember": [
+            "Pressure = force ÷ area; the unit is the pascal (Pa), 1 Pa = 1 N/m².",
+            "The same force on a smaller area gives a bigger pressure; a larger area gives a smaller pressure.",
+            "Pressure in a liquid increases with depth and acts in all directions.",
+            "Upthrust is the upward push of a liquid; an object floats when the upthrust balances its weight.",
+            "Gas pressure comes from particles hitting surfaces; atmospheric pressure is about 100,000 Pa at sea level and lower higher up."
+          ],
+          "activity": {
+            "title": "Three holes in a bottle",
+            "materials": [
+              "an empty plastic drinks bottle (never glass), with its label taken off",
+              "a drawing pin or a thin nail, used only by the adult",
+              "a strip of sticky tape about 15 cm long and a marker pen",
+              "a jug of cold tap water, an upturned plastic bowl in the sink, and a cloth",
+              "a plastic cup and a piece of stiff card a little bigger than its top"
+            ],
+            "steps": [
+              "The adult makes three small holes in a straight line up the side of the bottle with the drawing pin, one near the bottom, one in the middle and one near the top, and then puts the pin away.",
+              "Cover all three holes with the strip of tape. Mark the holes low, middle and high with the marker on the bottle.",
+              "Stand the bottle on the upturned bowl in the sink, with the holes facing into the sink. The adult fills the bottle with cold water from the jug.",
+              "Predict which hole will spurt fastest. Then pull the tape off in one go and watch the three jets. Which one comes out fastest and hardest? Draw what you see.",
+              "Over the sink, the adult fills the plastic cup to the top with cold water, slides the card over it, holds the card and turns the cup upside down, then lets go of the card. Explain, using air pressure, why the card stays on.",
+              "Write two sentences about what the jets show about pressure and depth."
+            ],
+            "safety": "Work at table or sink height with the adult: never climb or stand on a chair, a table or a step, never lift anything heavy, and never drop anything from higher than the table top. Only the adult uses the drawing pin and puts it away straight after. Use a plastic bottle and a plastic cup, never glass, and cold water only. Do all the water work over the sink and wipe up spills at once so nobody slips. If you use a rubber band for anything, keep it pointed away from faces and eyes."
+          },
+          "tutor": {
+            "prepare": "An empty plastic bottle, a drawing pin, tape, a marker, a jug of cold water, a plastic bowl, a plastic cup and a piece of card. Make the three holes yourself before the lesson, over the sink, and put the pin away. Practise the card trick once over the sink. Read the pages and the examples first (10 minutes).",
+            "steps": [
+              "Ask the warm-up question. Say: Today we see how pressure works in solids, liquids and gases.",
+              "Read the hook and page 1. Ask: why does a drawing pin have a wide head and a sharp point?",
+              "Read page 2. Work through the box sum together. Ask: if the area is four times smaller, what happens to the pressure?",
+              "Read page 3. Ask the student to predict the activity before doing it: which hole will spurt fastest?",
+              "Read page 4. Ask: why do heavy ships float? Make sure the student uses the word upthrust.",
+              "Read page 5. Ask: why is it harder to drink through a straw with a hole in its side? (The pressure inside the straw cannot be lowered.)",
+              "Work through the three examples and the together question.",
+              "Do the activity together over the sink, then let the student do the practice alone."
+            ],
+            "mistakes": [
+              "Multiplying force by area instead of dividing.",
+              "Mixing cm² and m²: 1 m² is 10,000 cm², not 100 cm².",
+              "Thinking pressure in a liquid acts only downwards: it acts in all directions.",
+              "Thinking heavy things always sink: floating depends on upthrust balancing the weight.",
+              "Thinking a straw sucks the drink up: the air outside pushes it up when the pressure inside is lowered."
+            ],
+            "ifStuck": "Roll a ball of play dough flat. Press a coin onto it lying flat, then the same coin standing on its edge, with the same gentle push each time. Ask which makes the deeper mark and why: the force is the same, but the edge has a much smaller area, so the pressure is bigger.",
+            "stretch": "Ask: a diver goes 30 m deep in the sea. About how much more pressure is there than at the surface, and about how many times the pressure of the air at sea level is the total? (About 3 × 100,000 = 300,000 Pa more; with the air on top, the total is about 400,000 Pa, about four times atmospheric pressure.)"
+          }
+        }
+      ],
+      "test": [
+        {
+          "question": "A cyclist rides 1,200 metres in 4 minutes. What is the average speed in m/s?",
+          "options": [
+            "5 m/s",
+            "300 m/s",
+            "0.2 m/s"
+          ],
+          "answer": 0,
+          "explain": "Change 4 minutes to 4 × 60 = 240 seconds. Speed = 1,200 ÷ 240 = 5 m/s. Using 4 as the time gives 300, which is metres per minute, not per second."
+        },
+        {
+          "question": "What is 108 km/h in m/s?",
+          "options": [
+            "30 m/s",
+            "388.8 m/s",
+            "1.8 m/s"
+          ],
+          "answer": 0,
+          "explain": "To change km/h to m/s, divide by 3.6: 108 ÷ 3.6 = 30 m/s. Check: 30 × 3.6 = 108."
+        },
+        {
+          "question": "On a distance-time graph, a straight line rises from 0 m to 60 m between 0 s and 20 s. What does it show?",
+          "options": [
+            "A steady speed of 3 m/s",
+            "A steady speed of 1,200 m/s",
+            "An object that is not moving"
+          ],
+          "answer": 0,
+          "explain": "A straight sloping line means a steady speed. Its gradient is 60 ÷ 20 = 3 m/s."
+        },
+        {
+          "question": "A box is pulled with 50 N to the right while friction acts with 15 N to the left. What is the resultant force?",
+          "options": [
+            "35 N to the right",
+            "65 N to the right",
+            "35 N to the left"
+          ],
+          "answer": 0,
+          "explain": "Opposite directions, so subtract: 50 − 15 = 35 N, in the direction of the bigger force, to the right."
+        },
+        {
+          "question": "A ship moves across a calm sea at a steady speed in a straight line. What can you say about the forces on it?",
+          "options": [
+            "They are balanced: the resultant force is zero",
+            "The forward force is bigger than the drag, or it would stop",
+            "Only one force acts on it, the forward force of its engines"
+          ],
+          "answer": 0,
+          "explain": "A steady speed in a straight line means the motion is not changing, so the forces are balanced. The engines' force only balances the drag of the water and the air."
+        },
+        {
+          "question": "Using g = 10 N/kg, what is the weight of a 1.5 kg melon on Earth?",
+          "options": [
+            "15 N",
+            "1.5 N",
+            "150 N"
+          ],
+          "answer": 0,
+          "explain": "W = m × g = 1.5 × 10 = 15 N."
+        },
+        {
+          "question": "A robot has a mass of 20 kg. What is its mass and its weight on the Moon, where g is about 1.6 N/kg?",
+          "options": [
+            "Mass 20 kg, weight 32 N",
+            "Mass 3.2 kg, weight 32 N",
+            "Mass 20 kg, weight 200 N"
+          ],
+          "answer": 0,
+          "explain": "Mass is the same everywhere, 20 kg. Weight = 20 × 1.6 = 32 N. The 200 N would be its weight on Earth."
+        },
+        {
+          "question": "A spring obeys Hooke's law and stretches 2.5 cm for a 1 N force. What is its extension for 4 N?",
+          "options": [
+            "10 cm",
+            "6.5 cm",
+            "1.6 cm"
+          ],
+          "answer": 0,
+          "explain": "The extension is proportional to the force: 4 × 2.5 = 10 cm, as long as the spring stays below its limit of proportionality."
+        },
+        {
+          "question": "A see-saw balances with a 300 N load 2 m to the left of the pivot. How far to the right is a 500 N load?",
+          "options": [
+            "1.2 m",
+            "3.3 m",
+            "2 m"
+          ],
+          "answer": 0,
+          "explain": "Anticlockwise moment = 300 × 2 = 600 N m. Clockwise: 500 × d = 600, so d = 600 ÷ 500 = 1.2 m."
+        },
+        {
+          "question": "A block with a weight of 120 N rests on an area of 0.03 m². What pressure does it put on the floor?",
+          "options": [
+            "4,000 Pa",
+            "3.6 Pa",
+            "400 Pa"
+          ],
+          "answer": 0,
+          "explain": "p = F ÷ A = 120 ÷ 0.03 = 4,000 Pa. Check: 4,000 × 0.03 = 120 N."
+        },
+        {
+          "question": "Why does the pressure on a diver grow as the diver swims deeper?",
+          "options": [
+            "There is more water above pressing down",
+            "The water is colder and pushes harder near the bottom",
+            "The upthrust on the diver becomes zero"
+          ],
+          "answer": 0,
+          "explain": "Pressure in a liquid comes from the weight of the liquid above, so it increases with depth."
+        },
+        {
+          "question": "A force meter reads 9 N when an object hangs in air. When the object hangs fully under water, it reads 6 N. What happens when it is let go in water?",
+          "options": [
+            "It sinks, because the 3 N of upthrust is less than its 9 N weight",
+            "It floats, because the water pushes up on it",
+            "It floats, because its weight in water is only 6 N"
+          ],
+          "answer": 0,
+          "explain": "Upthrust = 9 − 6 = 3 N even when it is fully under. That is less than its weight of 9 N, so the forces are unbalanced and it sinks."
+        }
+      ]
     },
     {
       "id": "sc-1214-c13",
