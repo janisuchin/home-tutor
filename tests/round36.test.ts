@@ -180,3 +180,18 @@ describe('round 36: twelve English chapters (D-231, D-232)', () => {
     expect(has('ge-911-c13', /Ember|IEA/)).toBeGreaterThanOrEqual(1);
   });
 });
+
+describe('round 36: an English slip found by a translator (D-233)', () => {
+  it('name the right slip for 30,000 J in the kinetic energy test of science 15-17 chapter 12', () => {
+    const s = readFileSync(join(root, 'content/course/science-15-17.json'), 'utf8');
+    expect(s).not.toContain('forgetting to square the speed gives 30,000 J');
+    expect(s).toContain('forgetting both the half and the square gives 30,000 J');
+  });
+});
+
+describe('round 36: lesson 3 of history 15-17 chapter 12 teaches multilateral before lesson 4 asks it (D-233)', () => {
+  it('define the word on the last page of lesson 3', () => {
+    const s = readFileSync(join(root, 'content/course/history-15-17.json'), 'utf8');
+    expect(s).toContain('Bodies in which many countries decide together, such as the UN and the WTO, are called multilateral.');
+  });
+});
