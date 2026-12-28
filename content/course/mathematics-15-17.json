@@ -20260,53 +20260,62 @@
       "id": "ma-1517-c13",
       "n": 13,
       "title": "Measuring solids, arcs and sectors",
-      "bigIdea": "Arcs and sectors are fractions of a circle, and pyramids, cones and spheres have volume and surface-area formulas linked to prisms and cylinders.",
+      "bigIdea": "Arcs and sectors are fractions of a circle, and pyramids, cones and spheres have volume and surface-area formulas linked to prisms and cylinders; similar solids and frustums follow from the scale factor.",
       "learn": [
         "Find arc length and sector area as fractions of a circle",
         "Find the volume of pyramids, cones and spheres",
-        "Find the surface area of cones and spheres",
+        "Find the surface area of pyramids, cones and spheres",
         "Solve problems with composite solids",
-        "Use area and volume scale factors for similar solids"
+        "Use area and volume scale factors for similar solids, and find the volume of a frustum",
+        "Give answers in terms of π, or rounded to a stated accuracy with the units"
       ],
       "plan": [
         "Arcs and sectors",
         "Pyramids and cones",
         "Spheres",
         "Composite solids",
-        "Similar solids"
+        "Similar solids and frustums"
       ],
       "words": [
         {
           "word": "arc",
-          "meaning": ""
+          "meaning": "a part of the curved edge of a circle between two points"
         },
         {
           "word": "sector",
-          "meaning": ""
+          "meaning": "a slice of a circle between two radii and the arc that joins them, shaped like a slice of a round cake"
         },
         {
           "word": "pyramid",
-          "meaning": ""
+          "meaning": "a solid with a flat base that is a polygon and sloping triangle faces that meet at one point at the top"
+        },
+        {
+          "word": "apex",
+          "meaning": "the point at the top of a pyramid or a cone, where the sloping faces or the curved surface meet"
         },
         {
           "word": "cone",
-          "meaning": ""
-        },
-        {
-          "word": "sphere",
-          "meaning": ""
+          "meaning": "a solid with a flat circle as its base and a curved surface that narrows to one point, the apex"
         },
         {
           "word": "slant height",
-          "meaning": ""
+          "meaning": "the length along the sloping surface of a cone, from the apex down to the edge of the base; it is longer than the vertical height"
         },
         {
-          "word": "frustum",
-          "meaning": ""
+          "word": "sphere",
+          "meaning": "a perfectly round solid, like a ball, where every point on the surface is the same distance from the centre"
+        },
+        {
+          "word": "hemisphere",
+          "meaning": "half of a sphere, cut through its centre, with a flat circle on one side"
         },
         {
           "word": "composite solid",
-          "meaning": ""
+          "meaning": "a solid made by joining simpler solids together, or by taking one solid away from another"
+        },
+        {
+          "word": "frustum",
+          "meaning": "the part of a cone or pyramid that is left when the top is cut off by a cut parallel to the base, like a bucket shape"
         }
       ],
       "boards": [
@@ -20350,8 +20359,1827 @@
         "ma-1214-c14"
       ],
       "steps": [],
-      "hardPart": "Children forget the one third in the cone and pyramid formulas, and use the vertical height where the slant height is needed.",
-      "teachTip": "Fill a paper cone with rice and pour it into a cylinder with the same base and height; it takes three cones to fill it."
+      "hardPart": "Children forget the one third in the cone and pyramid formulas, use the vertical height where the slant height is needed (or the other way round), and count a hidden join as part of a surface area.",
+      "teachTip": "Fill a paper cone with rice and pour it into a paper cylinder with the same base and height; it takes three cones to fill it.",
+      "lessons": [
+        {
+          "id": "ma-1517-c13-l1",
+          "title": "Arcs and sectors",
+          "minutes": 45,
+          "goal": "By the end you can find the length of an arc, the area of a sector and the perimeter of a sector as a fraction of a whole circle, give the answer in terms of π or rounded, and work backwards to find an angle or a radius.",
+          "hook": "Cut a round cake or a round pizza into slices and every slice is a sector of a circle. A clock's minute hand sweeps out a sector every few minutes, and its tip travels along an arc. Fans, windscreen wipers and the curved part of a running track all use the same idea. You may already know how to find the distance round a whole circle and the area inside it; page 1 sets out both formulas again. Today you learn that a slice is simply a fraction of the whole: find the fraction, and the rest follows.",
+          "warmUp": {
+            "question": "A circle has a radius of 5 cm. What is its circumference, in terms of π?",
+            "options": [
+              "10π cm",
+              "25π cm",
+              "5π cm",
+              "100π cm"
+            ],
+            "answer": 0,
+            "explain": "The circumference is 2πr = 2 × π × 5 = 10π cm. The value 25π is the area, πr² = π × 5 × 5, which is measured in cm², not cm."
+          },
+          "pages": [
+            {
+              "heading": "Circles: the words and the two formulas",
+              "text": "Here are the parts of a circle you need. The radius r goes from the centre to the edge, and the diameter d = 2r goes right across through the centre. The circumference is the distance all the way round: C = 2πr, which is the same as πd. The area is the space inside: A = πr². An arc is a part of the curved edge between two points. A sector is the slice between two radii and the arc that joins them. The angle at the centre between the two radii is often called θ (the Greek letter theta). A small slice is the minor sector, with the minor arc; the rest of the circle is the major sector, with the major arc. A chord is a straight line joining two points on the circle, and a segment is the part cut off by a chord. Be careful: a sector has two straight sides (radii); a segment has one (a chord).",
+              "board": [
+                "circumference C = 2πr = πd          area A = πr²",
+                "arc: part of the curved edge",
+                "sector: a slice between two radii and an arc;  angle at the centre = θ",
+                "minor sector (the small slice) + major sector (the rest) = the whole circle",
+                "segment: cut off by a chord, not by two radii"
+              ],
+              "check": {
+                "question": "What is the difference between a sector and a segment?",
+                "options": [
+                  "A sector is cut off by two radii, a segment by a chord",
+                  "A sector is cut off by a chord, a segment by two radii",
+                  "A sector is always half a circle, a segment is smaller",
+                  "They are two names for the same part of a circle"
+                ],
+                "answer": 0,
+                "explain": "A sector is the slice between two radii and an arc, like a slice of cake. A segment is the part between a chord and an arc, so it has only one straight side."
+              }
+            },
+            {
+              "heading": "Arc length: a fraction of the circumference",
+              "text": "A whole circle has 360° at the centre. A sector with angle θ is the fraction θ/360 of the whole circle, so its arc is the same fraction of the circumference. Arc length = (θ/360) × 2πr. Example: a sector has radius 6 cm and angle 60°. The fraction is 60/360 = 1/6. The whole circumference is 2 × π × 6 = 12π cm. So the arc length is 1/6 × 12π = 2π cm. This is the exact answer, in terms of π. If the question asks for a decimal, use the π key on your calculator: 2π = 6.2831..., which is 6.28 cm to 2 decimal places. Always simplify the fraction first if you can, because it makes the working shorter: 90° is a quarter, 120° is a third, 45° is an eighth and 72° is a fifth.",
+              "board": [
+                "fraction of the circle = θ/360",
+                "arc length = (θ/360) × 2πr",
+                "r = 6 cm, θ = 60°:   60/360 = 1/6",
+                "circumference = 2 × π × 6 = 12π cm",
+                "arc = 1/6 × 12π = 2π cm = 6.28 cm (2 d.p.)",
+                "90° = 1/4,  120° = 1/3,  45° = 1/8,  72° = 1/5"
+              ],
+              "check": {
+                "question": "A sector has angle 90° and radius 4 cm. What is its arc length?",
+                "options": [
+                  "2π cm",
+                  "4π cm",
+                  "8π cm",
+                  "π cm"
+                ],
+                "answer": 0,
+                "explain": "90° is 90/360 = 1/4 of the circle. The circumference is 2 × π × 4 = 8π cm, and a quarter of 8π is 2π cm."
+              }
+            },
+            {
+              "heading": "Sector area: a fraction of the circle's area",
+              "text": "The same fraction works for area. A sector with angle θ has the fraction θ/360 of the whole circle's area. Sector area = (θ/360) × πr². Take the same sector, radius 6 cm and angle 60°. The whole circle has area π × 6² = 36π cm². The fraction is 1/6, so the sector area is 1/6 × 36π = 6π cm². As a decimal, 6π = 18.849..., which is 18.85 cm² to 2 decimal places. Notice the units: an arc is a length, in cm, and a sector is an area, in cm². A quick check: a sector of 60° is a small slice, so its area must be much less than the whole circle's 36π = 113.09... cm². Many students mix the two formulas, so say them aloud: the arc uses 2πr, the sector uses πr².",
+              "board": [
+                "sector area = (θ/360) × πr²",
+                "r = 6 cm, θ = 60°:   whole area = π × 6² = 36π cm²",
+                "sector = 1/6 × 36π = 6π cm² = 18.85 cm² (2 d.p.)",
+                "arc: 2πr, in cm          sector: πr², in cm²"
+              ],
+              "check": {
+                "question": "A sector has angle 120° and radius 3 cm. What is its area?",
+                "options": [
+                  "3π cm²",
+                  "2π cm²",
+                  "9π cm²",
+                  "6π cm²"
+                ],
+                "answer": 0,
+                "explain": "120° is 1/3 of the circle. The whole area is π × 3² = 9π cm², so the sector is 1/3 × 9π = 3π cm². The value 2π is the arc length (1/3 of 6π), in cm."
+              }
+            },
+            {
+              "heading": "The perimeter of a sector",
+              "text": "The perimeter is the distance all the way round the edge of a shape. A sector has three edges: the curved arc and two straight radii. So the perimeter of a sector = arc length + 2r. Students often forget the two radii. Example: a sector has radius 10 cm and angle 72°. The fraction is 72/360 = 1/5. The circumference is 2 × π × 10 = 20π cm, so the arc is 1/5 × 20π = 4π cm. The perimeter is 4π + 20 cm. In terms of π that is the exact answer, written 4π + 20 (we cannot add 4π and 20 into one term, just as we cannot add 4x and 20). As a decimal, 4π + 20 = 32.566..., which is 32.57 cm to 2 decimal places. The same sector has area 1/5 × π × 10² = 20π cm², which is 62.83 cm² to 2 decimal places.",
+              "board": [
+                "perimeter of a sector = arc + r + r = arc + 2r",
+                "r = 10 cm, θ = 72°:   72/360 = 1/5",
+                "arc = 1/5 × 20π = 4π cm",
+                "perimeter = 4π + 20 cm = 32.57 cm (2 d.p.)",
+                "area = 1/5 × 100π = 20π cm² = 62.83 cm² (2 d.p.)"
+              ],
+              "check": {
+                "question": "A sector has an arc of 5π cm and a radius of 9 cm. What is its exact perimeter?",
+                "options": [
+                  "5π + 18 cm",
+                  "5π + 9 cm",
+                  "5π cm",
+                  "23π cm"
+                ],
+                "answer": 0,
+                "explain": "The perimeter is the arc plus two radii: 5π + 9 + 9 = 5π + 18 cm. We cannot add 5π and 18 into one term, so 23π is wrong."
+              }
+            },
+            {
+              "heading": "Working backwards: finding the angle or the radius",
+              "text": "Sometimes you know the arc or the area and need the angle. Find what fraction of the whole circle you have, then multiply by 360°. Example: a sector of radius 9 cm has an arc of 5π cm. The circumference is 18π cm, so the fraction is 5π ÷ 18π = 5/18, and θ = 5/18 × 360 = 100°. Check: 100/360 × 18π = 5π. To find a radius, find the whole circle first. Example: a sector of 150° has area 15π cm². The fraction is 150/360 = 5/12, so 5/12 of the whole area is 15π, and the whole area is 15π ÷ 5/12 = 15π × 12/5 = 36π. So πr² = 36π, r² = 36 and r = 6 cm. In this chapter every angle is measured in degrees.",
+              "board": [
+                "angle: fraction = what you have ÷ the whole,  θ = fraction × 360°",
+                "arc 5π, r = 9:   5π ÷ 18π = 5/18,   θ = 5/18 × 360 = 100°",
+                "radius: sector 150° has area 15π:   150/360 = 5/12",
+                "whole area = 15π × 12/5 = 36π,   r² = 36,   r = 6 cm",
+                "check by putting your answer back in"
+              ],
+              "check": {
+                "question": "A sector of radius 12 cm has area 24π cm². What is its angle?",
+                "options": [
+                  "60°",
+                  "30°",
+                  "120°",
+                  "24°"
+                ],
+                "answer": 0,
+                "explain": "The whole circle has area π × 12² = 144π cm². The fraction is 24π ÷ 144π = 1/6, and 1/6 × 360° = 60°."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A fan-shaped piece of card is a sector with radius 15 cm and angle 120°. Find its arc length, its area and its perimeter, in terms of π and to 1 decimal place.",
+              "steps": [
+                "Fraction of the circle: 120/360 = 1/3.",
+                "Arc: the circumference is 2 × π × 15 = 30π cm, so the arc = 1/3 × 30π = 10π cm = 31.415... = 31.4 cm.",
+                "Area: the whole circle is π × 15² = 225π cm², so the sector = 1/3 × 225π = 75π cm² = 235.619... = 235.6 cm².",
+                "Perimeter: arc + 2r = 10π + 30 cm = 61.415... = 61.4 cm.",
+                "Check: the area must be less than the whole circle's 225π, and 75π is a third of it."
+              ],
+              "answer": "Arc 10π cm (31.4 cm); area 75π cm² (235.6 cm²); perimeter 10π + 30 cm (61.4 cm)"
+            },
+            {
+              "problem": "The minute hand of a clock is 9 cm long. It moves from the 12 to the 4. How far does its tip travel, and what area does the hand sweep? Give exact answers and answers to 2 decimal places.",
+              "steps": [
+                "From the 12 to the 4 is 20 minutes out of 60, so the angle is 20/60 × 360° = 120°, which is 1/3 of the circle.",
+                "Distance travelled by the tip = arc = 1/3 × 2 × π × 9 = 1/3 × 18π = 6π cm.",
+                "6π = 18.849..., which is 18.85 cm to 2 decimal places.",
+                "Area swept = 1/3 × π × 9² = 1/3 × 81π = 27π cm².",
+                "27π = 84.823..., which is 84.82 cm² to 2 decimal places."
+              ],
+              "answer": "The tip travels 6π cm (18.85 cm); the hand sweeps 27π cm² (84.82 cm²)"
+            },
+            {
+              "problem": "A sector of a circle of radius 8 cm has an area of 40 cm². Find the angle of the sector, to 1 decimal place.",
+              "steps": [
+                "Whole circle: π × 8² = 64π = 201.06... cm².",
+                "Fraction of the circle = 40 ÷ 64π = 0.19894...",
+                "θ = 0.19894... × 360 = 71.619...°.",
+                "To 1 decimal place, θ = 71.6°.",
+                "Check: 71.6/360 × 64π = 39.98..., which is about 40 cm² (the small difference comes from rounding the angle)."
+              ],
+              "answer": "θ = 71.6° (1 d.p.)"
+            }
+          ],
+          "together": [
+            {
+              "question": "A quarter circle (a sector of 90°) has radius 4 cm. What is its area?",
+              "options": [
+                "4π cm²",
+                "8π cm²",
+                "2π cm²",
+                "16π cm²"
+              ],
+              "answer": 0,
+              "explain": "The whole circle has area π × 4² = 16π cm², and a quarter of that is 4π cm². The value 2π is the arc length of the quarter circle, a length in cm."
+            },
+            {
+              "question": "A sector of radius 6 cm has an arc length of 3π cm. What is its angle?",
+              "options": [
+                "90°",
+                "45°",
+                "180°",
+                "60°"
+              ],
+              "answer": 0,
+              "explain": "The circumference is 2 × π × 6 = 12π cm. The fraction is 3π ÷ 12π = 1/4, and 1/4 × 360° = 90°."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What fraction of a whole circle is a sector with an angle of 90°?",
+              "options": [
+                "1/4",
+                "1/3",
+                "1/2",
+                "1/6"
+              ],
+              "answer": 0,
+              "explain": "A whole circle is 360°, and 90/360 = 1/4. So a 90° sector is a quarter of the circle."
+            },
+            {
+              "question": "A semicircle has radius 5 cm. What is the length of its curved edge?",
+              "options": [
+                "5π cm",
+                "10π cm",
+                "25π cm",
+                "2.5π cm"
+              ],
+              "answer": 0,
+              "explain": "A semicircle is half of a circle. The whole circumference is 2 × π × 5 = 10π cm, so the curved edge is half of it, 5π cm."
+            },
+            {
+              "question": "A sector has angle 45° and radius 8 cm. What is its area?",
+              "options": [
+                "8π cm²",
+                "2π cm²",
+                "16π cm²",
+                "64π cm²"
+              ],
+              "answer": 0,
+              "explain": "45° is 45/360 = 1/8 of the circle. The whole area is π × 8² = 64π cm², and 1/8 of 64π is 8π cm². The value 2π is the arc length, 1/8 of 16π."
+            },
+            {
+              "question": "An arc has an angle of 40° at the centre of a circle of radius 9 cm. How long is the arc?",
+              "options": [
+                "2π cm",
+                "9π cm",
+                "4π cm",
+                "π cm"
+              ],
+              "answer": 0,
+              "explain": "40/360 = 1/9. The circumference is 2 × π × 9 = 18π cm, and 1/9 of 18π is 2π cm."
+            },
+            {
+              "question": "A sector has radius 6 cm and angle 150°. What is its area?",
+              "options": [
+                "15π cm², about 47.12 cm²",
+                "5π cm², about 15.71 cm²",
+                "30π cm², about 94.25 cm²",
+                "7.5π cm², about 23.56 cm²"
+              ],
+              "answer": 0,
+              "explain": "150/360 = 5/12. The whole area is π × 6² = 36π cm², and 5/12 × 36π = 15π cm² = 47.12 cm² to 2 decimal places. The value 5π is the arc length, 5/12 of 12π."
+            },
+            {
+              "question": "A sector has radius 5 cm and angle 72°. What is its perimeter, to 2 decimal places?",
+              "options": [
+                "16.28 cm",
+                "6.28 cm",
+                "11.28 cm",
+                "31.42 cm"
+              ],
+              "answer": 0,
+              "explain": "72/360 = 1/5, so the arc is 1/5 × 10π = 2π cm. The perimeter is the arc plus two radii: 2π + 10 = 16.283..., which is 16.28 cm. The value 6.28 is the arc alone, and 11.28 adds only one radius."
+            },
+            {
+              "question": "A sector of radius 12 cm has an arc length of 4π cm. What is its angle?",
+              "options": [
+                "60°",
+                "30°",
+                "120°",
+                "40°"
+              ],
+              "answer": 0,
+              "explain": "The circumference is 2 × π × 12 = 24π cm. The fraction is 4π ÷ 24π = 1/6, and 1/6 × 360° = 60°."
+            },
+            {
+              "question": "A sector of 90° has area 25π cm². What is the radius of the circle?",
+              "options": [
+                "10 cm",
+                "5 cm",
+                "25 cm",
+                "20 cm"
+              ],
+              "answer": 0,
+              "explain": "The sector is a quarter of the circle, so the whole circle has area 4 × 25π = 100π cm². Then r² = 100 and r = 10 cm. The value 5 cm would come from forgetting that the sector is only a quarter."
+            },
+            {
+              "question": "A circle of radius 6 cm is cut into a minor sector of 80° and a major sector. What is the area of the major sector?",
+              "options": [
+                "28π cm²",
+                "8π cm²",
+                "36π cm²",
+                "20π cm²"
+              ],
+              "answer": 0,
+              "explain": "The major sector has angle 360° - 80° = 280°. Its area is 280/360 × 36π = 7/9 × 36π = 28π cm². The value 8π is the minor sector (80/360 × 36π), and 8π + 28π = 36π, the whole circle."
+            }
+          ],
+          "remember": [
+            "A sector with angle θ is the fraction θ/360 of the whole circle.",
+            "Arc length = (θ/360) × 2πr, a length in cm.",
+            "Sector area = (θ/360) × πr², an area in cm².",
+            "Perimeter of a sector = arc + 2r: do not forget the two radii.",
+            "To find an angle: fraction = what you have ÷ the whole, then × 360°.",
+            "Give the exact answer in terms of π, or round as the question asks, with the units."
+          ],
+          "activity": {
+            "title": "Measure an arc with string",
+            "materials": [
+              "a sheet of plain paper or thin card",
+              "a pair of compasses, a ruler, a protractor and a pencil",
+              "a piece of thin string or thread about 30 cm long",
+              "a calculator"
+            ],
+            "steps": [
+              "Draw a circle of radius 8 cm with the compasses, and mark the centre clearly.",
+              "With the protractor, draw two radii with an angle of 90° between them, so you have a quarter circle.",
+              "Lay the string carefully along the arc of the quarter circle, mark the string where the arc ends, and measure that length with the ruler.",
+              "Work out the arc length with the formula: 90/360 × 2 × π × 8 = 4π, which is 12.57 cm to 2 decimal places. How close was your string?",
+              "Draw a sector of 60° on the same circle, measure its arc with the string, and compare with the formula: 60/360 × 16π = 8π/3, which is 8.38 cm to 2 decimal places.",
+              "Write one sentence: why is a measured arc a little different from the formula?"
+            ],
+            "safety": "The compasses have a sharp point: the adult uses the point, or watches while you use it, and the compasses are put away straight after the circle is drawn. Work on a table."
+          },
+          "tutor": {
+            "prepare": "Paper, a pair of compasses, a ruler, a protractor, a pencil, a piece of thin string and a calculator with a π key. Read the five pages (10 minutes). If the circumference and the area of a circle are new or half-forgotten, spend extra time on page 1, which sets out both formulas and the words.",
+            "steps": [
+              "Ask the warm-up question. Then ask: what is the area of the same circle? (25π cm².) Say: today we take a slice of each.",
+              "Read page 1. Draw a circle and ask the child to point to an arc, a sector, a chord and a segment.",
+              "Read page 2. Ask: what fraction of the circle is 60°? 90°? 120°? 45°? Then do the arc example together.",
+              "Read page 3. Ask the child to say which formula belongs to the arc and which to the sector, and which units each has.",
+              "Read page 4. Ask the child to run a finger round the edge of a drawn sector and count the three edges.",
+              "Read page 5. Do the angle example, then ask the child to check it by putting 100° back into the arc formula.",
+              "Work through the three examples and the together questions, saying the fraction aloud each time.",
+              "Do the activity: you hold the compasses' point, or watch the child use it, then put the compasses away. Then let the child do the practice alone."
+            ],
+            "mistakes": [
+              "Using the area formula πr² for an arc, or 2πr for a sector.",
+              "Forgetting to add the two radii for the perimeter of a sector.",
+              "Adding a π term and a number into one term, such as 4π + 20 = 24π.",
+              "Dividing by 180 instead of 360 when finding the fraction.",
+              "Giving an arc in cm² or a sector in cm."
+            ],
+            "ifStuck": "Ask first: what fraction of the whole circle is this slice? Write the fraction down. Then find the whole thing (the whole circumference for an arc, the whole area for a sector) and take that fraction of it. Cut a paper circle into quarters or sixths to see the fractions.",
+            "stretch": "A whole turn is 2π radians. Show that, with the angle θ in radians, the arc length is rθ and the sector area is ½r²θ. (Hint: the fraction of the circle is θ/2π instead of θ/360.)"
+          }
+        },
+        {
+          "id": "ma-1517-c13-l2",
+          "title": "Pyramids and cones",
+          "minutes": 45,
+          "goal": "By the end you can find the volume of a pyramid and a cone with the one-third rule, find the slant height of a cone with Pythagoras' theorem, and find the curved and total surface area of a cone and the surface area of a pyramid.",
+          "hook": "The pyramids of Giza in Egypt, a funnel in a kitchen, a traffic cone and the paper cone of a party hat all narrow from a flat base to one point. Builders who order stone, factories that make cups and anyone who wraps a cone in paper need to know how much it holds and how much surface it has. A pyramid or a cone holds exactly one third of a prism or cylinder with the same base and height. Today you see why, and you learn to measure the sloping surface too.",
+          "warmUp": {
+            "question": "A cylinder has radius 3 cm and height 10 cm. What is its volume, in terms of π?",
+            "options": [
+              "90π cm³",
+              "30π cm³",
+              "60π cm³",
+              "900π cm³"
+            ],
+            "answer": 0,
+            "explain": "The volume of a cylinder is the area of the circle times the height: πr²h = π × 3² × 10 = 90π cm³. The value 60π is the curved surface area, 2πrh, in cm²."
+          },
+          "pages": [
+            {
+              "heading": "Prisms and cylinders: the starting point",
+              "text": "A prism has the same cross-section all the way along, so its volume is the area of the cross-section times the length: V = A × l. A cylinder is a prism with a circle as its cross-section, so V = πr²h. Example: a cylinder with radius 3 cm and height 10 cm has volume π × 9 × 10 = 90π cm³, which is 282.74 cm³ to 2 decimal places. The surface area of a cylinder has three parts: two circles, top and bottom, each πr², and the curved surface, which unrolls into a rectangle. The rectangle's width is the height h, and its length is the distance round the circle, 2πr, so its area is 2πrh. Total surface area = 2πr² + 2πrh. For the same cylinder: 2 × 9π + 2 × π × 3 × 10 = 18π + 60π = 78π cm², which is 245.04 cm². Everything in this lesson builds on these two formulas.",
+              "board": [
+                "prism: V = area of cross-section × length",
+                "cylinder: V = πr²h",
+                "r = 3, h = 10:   V = π × 9 × 10 = 90π cm³ = 282.74 cm³",
+                "curved surface unrolls to a rectangle: 2πr by h  →  2πrh",
+                "total surface area = 2πr² + 2πrh = 18π + 60π = 78π cm²"
+              ],
+              "check": {
+                "question": "The curved surface of a cylinder is unrolled into a rectangle. How long is the rectangle?",
+                "options": [
+                  "2πr, the distance round the circle",
+                  "πr², the area of the circle",
+                  "r, the radius of the circle",
+                  "2r, the diameter of the circle"
+                ],
+                "answer": 0,
+                "explain": "The curved surface wraps once round the circle, so when it is unrolled its length is the circumference, 2πr. Its width is the height h, so its area is 2πrh."
+              }
+            },
+            {
+              "heading": "Pyramids: one third of a prism",
+              "text": "A pyramid has a flat base, which can be a square, a rectangle, a triangle or any polygon, and triangle faces that slope up to one point, the apex. Its volume is one third of the prism with the same base and the same height: V = 1/3 × base area × h. Here h is the vertical height, measured straight up from the base to the apex, at a right angle to the base. Why one third? A cube can be cut into three equal pyramids, each with a face of the cube as its base and the height of the cube as its height. So each pyramid is one third of the cube. Example: a square-based pyramid has a base 6 cm by 6 cm and a height of 4 cm. Base area = 36 cm², so V = 1/3 × 36 × 4 = 48 cm³. A pyramid with a rectangle base 5 cm by 8 cm and height 9 cm has V = 1/3 × 40 × 9 = 120 cm³.",
+              "board": [
+                "pyramid: V = 1/3 × base area × vertical height",
+                "vertical height: straight up from the base to the apex, at 90° to the base",
+                "a cube cuts into 3 equal pyramids  →  each is 1/3",
+                "base 6 by 6, h = 4:   V = 1/3 × 36 × 4 = 48 cm³",
+                "base 5 by 8, h = 9:   V = 1/3 × 40 × 9 = 120 cm³"
+              ],
+              "check": {
+                "question": "A pyramid has a base area of 30 cm² and a vertical height of 7 cm. What is its volume?",
+                "options": [
+                  "70 cm³",
+                  "210 cm³",
+                  "105 cm³",
+                  "140 cm³"
+                ],
+                "answer": 0,
+                "explain": "V = 1/3 × base area × height = 1/3 × 30 × 7 = 70 cm³. The value 210 cm³ forgets the one third: it is the prism with the same base and height."
+              }
+            },
+            {
+              "heading": "Cones: one third of a cylinder",
+              "text": "A cone is like a pyramid with a circle for its base. In the same way, its volume is one third of the cylinder with the same base and the same vertical height: V = 1/3 × πr² × h, usually written V = 1/3 πr²h. You can see this at home: make a paper cone and a paper cylinder with the same base and the same height, fill the cone with dry rice and pour it into the cylinder. It takes three cones to fill the cylinder. Example: a cone has radius 3 cm and vertical height 4 cm. V = 1/3 × π × 3² × 4 = 1/3 × 36π = 12π cm³, which is 37.70 cm³ to 2 decimal places. The cylinder with the same base and height has volume 36π cm³, three times as much. Many exams print the cone formulas on the question paper or on a formula sheet, but not all of them do, so learn them.",
+              "board": [
+                "cone: V = 1/3 πr²h       (h = vertical height)",
+                "cone = 1/3 of the cylinder with the same base and height",
+                "r = 3, h = 4:   V = 1/3 × π × 9 × 4 = 12π cm³ = 37.70 cm³",
+                "cylinder r = 3, h = 4:   36π cm³ = 3 × 12π"
+              ],
+              "check": {
+                "question": "A cone and a cylinder have the same base and the same height. The cylinder holds 600 cm³. How much does the cone hold?",
+                "options": [
+                  "200 cm³",
+                  "300 cm³",
+                  "600 cm³",
+                  "1800 cm³"
+                ],
+                "answer": 0,
+                "explain": "A cone holds one third of the cylinder with the same base and height: 600 ÷ 3 = 200 cm³."
+              }
+            },
+            {
+              "heading": "Slant height and the curved surface of a cone",
+              "text": "A cone has two heights. The vertical height h goes straight down from the apex to the centre of the base. The slant height l goes along the sloping surface from the apex to the edge of the base. The radius, the vertical height and the slant height make a right-angled triangle, with l as the hypotenuse, so by Pythagoras' theorem l² = r² + h². For r = 3 and h = 4: l² = 9 + 16 = 25, so l = 5 cm. The curved surface area of a cone is πrl. Here is why. Cut the curved surface along a slant line and lay it flat: it is a sector of a circle with radius l, and its arc is the distance round the base, 2πr. The whole circle of radius l has circumference 2πl and area πl², so the sector is the fraction 2πr ÷ 2πl = r/l of it, and its area is r/l × πl² = πrl. For our cone: πrl = π × 3 × 5 = 15π cm². The total surface area adds the base circle: 15π + 9π = 24π cm² = 75.40 cm².",
+              "board": [
+                "slant height l:   l² = r² + h²   (Pythagoras; l is the hypotenuse)",
+                "r = 3, h = 4:   l² = 9 + 16 = 25,   l = 5 cm",
+                "curved surface area = πrl    (the cone opens into a sector of radius l)",
+                "total surface area = πrl + πr²",
+                "πrl = 15π,   πr² = 9π,   total = 24π cm² = 75.40 cm²",
+                "volume uses h;   curved surface uses l"
+              ],
+              "check": {
+                "question": "A cone has radius 8 cm and vertical height 6 cm. What is its slant height?",
+                "options": [
+                  "10 cm",
+                  "14 cm",
+                  "about 5.29 cm",
+                  "7 cm"
+                ],
+                "answer": 0,
+                "explain": "l² = r² + h² = 64 + 36 = 100, so l = 10 cm. The value 14 cm adds the lengths instead of their squares, and 5.29 cm subtracts the squares (√28)."
+              }
+            },
+            {
+              "heading": "The surface area of a pyramid",
+              "text": "A pyramid's surface is made of flat faces, so add their areas: the base plus every triangle. Each triangle's area is ½ × base × its own height, and the height of a triangle face is the slant height of that face, measured up the middle of the face, not the vertical height of the pyramid. Take the square-based pyramid with base 6 cm and vertical height 4 cm. From the centre of the base to the middle of one edge is 3 cm. The vertical height, this 3 cm and the slant height of the face make a right-angled triangle, so the slant height of the face is √(4² + 3²) = √25 = 5 cm. Each triangle has area ½ × 6 × 5 = 15 cm², the four triangles make 60 cm², and the base is 36 cm². Total surface area = 96 cm². Remember: for volume, use the vertical height; for the area of a sloping face, use the slant height.",
+              "board": [
+                "surface area of a pyramid = base + all the triangle faces",
+                "triangle face: ½ × base edge × slant height of the face",
+                "base 6 by 6, vertical height 4:   half the base = 3",
+                "slant height of a face = √(4² + 3²) = √25 = 5 cm",
+                "4 triangles: 4 × ½ × 6 × 5 = 60;   base 36;   total 96 cm²"
+              ],
+              "check": {
+                "question": "Which height do you use for the volume of a pyramid?",
+                "options": [
+                  "The vertical height, straight up from the base",
+                  "The slant height of one of the faces",
+                  "The length of one of the sloping edges",
+                  "The length of one edge of the base"
+                ],
+                "answer": 0,
+                "explain": "The volume formula 1/3 × base area × h uses the vertical height, at a right angle to the base. The slant height is used for the area of the sloping faces."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A cone has radius 5 cm and vertical height 12 cm. Find its volume, its curved surface area and its total surface area, in terms of π and to 2 decimal places.",
+              "steps": [
+                "Volume: V = 1/3 × π × 5² × 12 = 1/3 × 300π = 100π cm³ = 314.159... = 314.16 cm³.",
+                "Slant height: l² = 5² + 12² = 25 + 144 = 169, so l = 13 cm.",
+                "Curved surface area: πrl = π × 5 × 13 = 65π cm² = 204.203... = 204.20 cm².",
+                "Total surface area: 65π + π × 5² = 65π + 25π = 90π cm² = 282.743... = 282.74 cm².",
+                "Check: the volume used h = 12, and the curved surface used l = 13."
+              ],
+              "answer": "Volume 100π cm³ (314.16 cm³); curved surface 65π cm² (204.20 cm²); total 90π cm² (282.74 cm²)"
+            },
+            {
+              "problem": "A square-based pyramid has a base 10 cm by 10 cm. The slant height of each triangle face is 13 cm. Find its vertical height, its volume and its surface area.",
+              "steps": [
+                "From the centre of the base to the middle of an edge is half of 10, which is 5 cm.",
+                "The vertical height h, this 5 cm and the slant height 13 cm make a right-angled triangle with 13 as the hypotenuse: h² = 13² - 5² = 169 - 25 = 144, so h = 12 cm.",
+                "Volume: V = 1/3 × 100 × 12 = 400 cm³.",
+                "Each triangle face: ½ × 10 × 13 = 65 cm², and four faces make 260 cm².",
+                "Surface area = 260 + 100 (the base) = 360 cm²."
+              ],
+              "answer": "Height 12 cm; volume 400 cm³; surface area 360 cm²"
+            },
+            {
+              "problem": "A cone has radius 6 cm and volume 96π cm³. Find its vertical height and its curved surface area, in terms of π.",
+              "steps": [
+                "Write the formula: 1/3 × π × 6² × h = 96π.",
+                "1/3 × 36π = 12π, so 12πh = 96π.",
+                "Divide both sides by 12π: h = 8 cm.",
+                "Slant height: l² = 6² + 8² = 36 + 64 = 100, so l = 10 cm.",
+                "Curved surface area = π × 6 × 10 = 60π cm².",
+                "Check: 1/3 × π × 36 × 8 = 96π ✓."
+              ],
+              "answer": "Height 8 cm; curved surface area 60π cm²"
+            }
+          ],
+          "together": [
+            {
+              "question": "A square-based pyramid has a base 9 cm by 9 cm and a vertical height of 10 cm. What is its volume?",
+              "options": [
+                "270 cm³",
+                "810 cm³",
+                "405 cm³",
+                "30 cm³"
+              ],
+              "answer": 0,
+              "explain": "The base area is 9 × 9 = 81 cm², so V = 1/3 × 81 × 10 = 270 cm³. The value 810 cm³ is the prism without the one third, and 405 cm³ uses a half instead."
+            },
+            {
+              "question": "A cone has radius 4 cm and slant height 9 cm. What is its total surface area?",
+              "options": [
+                "52π cm²",
+                "36π cm²",
+                "16π cm²",
+                "68π cm²"
+              ],
+              "answer": 0,
+              "explain": "Curved surface = πrl = π × 4 × 9 = 36π cm², and the base = π × 4² = 16π cm². Total = 36π + 16π = 52π cm². The value 36π is the curved surface alone."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What is the formula for the volume of a pyramid?",
+              "options": [
+                "1/3 × base area × vertical height",
+                "base area × vertical height",
+                "½ × base area × vertical height",
+                "3 × base area × vertical height"
+              ],
+              "answer": 0,
+              "explain": "A pyramid holds one third of the prism with the same base and height, so V = 1/3 × base area × vertical height. Base area × height is the prism."
+            },
+            {
+              "question": "A cone and a cylinder have the same base and the same height. How does the cone's volume compare with the cylinder's?",
+              "options": [
+                "It is one third of it",
+                "It is one half of it",
+                "It is the same",
+                "It is two thirds of it"
+              ],
+              "answer": 0,
+              "explain": "A cone is one third of the cylinder with the same base and height, as the rice test shows: three cones fill the cylinder."
+            },
+            {
+              "question": "A square-based pyramid has a base 3 cm by 3 cm and a vertical height of 5 cm. What is its volume?",
+              "options": [
+                "15 cm³",
+                "45 cm³",
+                "22.5 cm³",
+                "5 cm³"
+              ],
+              "answer": 0,
+              "explain": "Base area = 3 × 3 = 9 cm², so V = 1/3 × 9 × 5 = 15 cm³. Forgetting the one third gives 45 cm³."
+            },
+            {
+              "question": "A cone has radius 2 cm and vertical height 9 cm. What is its volume, in terms of π?",
+              "options": [
+                "12π cm³",
+                "36π cm³",
+                "6π cm³",
+                "18π cm³"
+              ],
+              "answer": 0,
+              "explain": "V = 1/3 × π × 2² × 9 = 1/3 × 36π = 12π cm³. Without the one third it would be 36π cm³, the cylinder."
+            },
+            {
+              "question": "A cone has radius 9 cm and vertical height 12 cm. What is its slant height?",
+              "options": [
+                "15 cm",
+                "21 cm",
+                "about 7.94 cm",
+                "3 cm"
+              ],
+              "answer": 0,
+              "explain": "l² = 9² + 12² = 81 + 144 = 225, so l = 15 cm. Adding the lengths gives 21, and subtracting the squares gives √63, about 7.94."
+            },
+            {
+              "question": "A cone has radius 4 cm and slant height 7 cm. What is its curved surface area?",
+              "options": [
+                "28π cm²",
+                "16π cm²",
+                "44π cm²",
+                "56π cm²"
+              ],
+              "answer": 0,
+              "explain": "Curved surface area = πrl = π × 4 × 7 = 28π cm². The value 44π also adds the base, 16π, which gives the total surface area."
+            },
+            {
+              "question": "A cone has radius 6 cm and slant height 10 cm. What is its total surface area, in terms of π?",
+              "options": [
+                "96π cm²",
+                "60π cm²",
+                "120π cm²",
+                "72π cm²"
+              ],
+              "answer": 0,
+              "explain": "Curved surface = π × 6 × 10 = 60π cm², and the base = π × 6² = 36π cm². Total = 60π + 36π = 96π cm², which is 301.59 cm² to 2 decimal places."
+            },
+            {
+              "question": "A square-based pyramid has a base 8 cm by 8 cm and a vertical height of 3 cm. What is the slant height of each triangle face?",
+              "options": [
+                "5 cm",
+                "about 8.54 cm",
+                "11 cm",
+                "about 2.65 cm"
+              ],
+              "answer": 0,
+              "explain": "From the centre of the base to the middle of an edge is 4 cm. The slant height is the hypotenuse: √(3² + 4²) = √25 = 5 cm. Using the whole 8 cm edge gives √73, about 8.54 cm, which is too long."
+            },
+            {
+              "question": "A pyramid has a square base 10 cm by 10 cm and a volume of 200 cm³. What is its vertical height?",
+              "options": [
+                "6 cm",
+                "2 cm",
+                "18 cm",
+                "20 cm"
+              ],
+              "answer": 0,
+              "explain": "1/3 × 100 × h = 200, so 100h = 600 and h = 6 cm. Check: 1/3 × 100 × 6 = 200 ✓. The value 2 cm forgets the one third."
+            }
+          ],
+          "remember": [
+            "Pyramid: V = 1/3 × base area × vertical height.",
+            "Cone: V = 1/3 πr²h, one third of the cylinder with the same base and height.",
+            "Slant height of a cone: l² = r² + h².",
+            "Curved surface of a cone = πrl; total surface = πrl + πr².",
+            "Surface area of a pyramid = the base + all the triangle faces.",
+            "Volume uses the vertical height; sloping faces use the slant height."
+          ],
+          "activity": {
+            "title": "Three cones fill a cylinder",
+            "materials": [
+              "two sheets of thin card, sticky tape, a ruler and a pencil",
+              "a pair of scissors",
+              "a cup of dry rice or dry lentils",
+              "a large tray to work over"
+            ],
+            "steps": [
+              "Roll a strip of card into an open tube (a cylinder) with a diameter of about 6 cm and a height of about 8 cm, tape it, and tape a circle of card over one end as the base.",
+              "Make a cone from the other card: roll it into a cone with an open circle of the same size as the tube, and trim it so that its vertical height is the same as the tube's. Stand the cone next to the tube to check.",
+              "Over the tray, fill the cone with rice, level it with the ruler, and pour it into the tube.",
+              "Count how many full cones it takes to fill the tube. Is it close to three?",
+              "Measure your tube's radius and height, and work out the volume of the tube and the cone with the formulas. Do your counts agree?"
+            ],
+            "safety": "Cut the card carefully and keep the scissors pointing away from you; the adult stays nearby while you cut. Work over the tray, sweep up any spilled rice, and keep the rice and lentils away from small children. The rice is for measuring only, not for eating."
+          },
+          "tutor": {
+            "prepare": "Two sheets of thin card, sticky tape, scissors, a ruler, a cup of dry rice or lentils and a tray. A calculator with a π key. Read the five pages (10 minutes). Pages 4 and 5 use Pythagoras' theorem (in a right-angled triangle, the square on the longest side equals the sum of the squares on the other two sides); if the child needs a reminder, write it on the board before page 4.",
+            "steps": [
+              "Ask the warm-up question. Then ask: what is the volume of a prism? (Area of the cross-section × length.)",
+              "Read page 1. Peel the label off a tin or a bottle in your mind together: what shape is the label when it is flat?",
+              "Read page 2. Ask the child to explain why a pyramid is one third of a prism, using the three pyramids in a cube.",
+              "Read page 3. Say the cone formula together, and ask: why is it the cylinder formula with 1/3 in front?",
+              "Read page 4. Draw the right-angled triangle inside a cone (r, h and l) and ask the child to mark the hypotenuse.",
+              "Read page 5. Draw a pyramid and mark both heights in two colours: vertical height for volume, slant height for the faces.",
+              "Work through the examples and the together questions.",
+              "Do the activity, then let the child do the practice alone."
+            ],
+            "mistakes": [
+              "Forgetting the 1/3 in the cone or pyramid formula.",
+              "Using the slant height in the volume formula, or the vertical height in πrl.",
+              "Adding r and h to find l, instead of using Pythagoras' theorem.",
+              "Forgetting the base when the question asks for the total surface area.",
+              "Using the diameter as the radius."
+            ],
+            "ifStuck": "Draw the cone from the side as a triangle and mark r, h and l. Ask: which length goes straight up? That is h, for the volume. Which length runs along the slope? That is l, for the curved surface. Then write the formula and put the numbers in one at a time.",
+            "stretch": "A cone is made from a sector of a circle of radius 10 cm with an angle of 216°. Find the radius of the base of the cone and its vertical height. (Hint: the arc becomes the distance round the base: 216/360 × 20π = 12π = 2πr, so r = 6 cm, and h = √(10² - 6²) = 8 cm.)"
+          }
+        },
+        {
+          "id": "ma-1517-c13-l3",
+          "title": "Spheres",
+          "minutes": 45,
+          "goal": "By the end you can find the volume and surface area of a sphere and a hemisphere, give the answers in terms of π or rounded, and work backwards from a volume or a surface area to the radius.",
+          "hook": "Balls, bubbles, drops of water and many fruits are round, close to the shape of a sphere. A sphere has no flat faces and no edges, so you cannot unfold it into a net as you can a cube or a cylinder. More than 2,000 years ago, the Greek mathematician Archimedes, who lived in Syracuse (about 287 to 212 BCE by the usual estimates), found how its volume and surface area compare with a cylinder that fits round it. Today you use his results as two short formulas.",
+          "warmUp": {
+            "question": "What is 2³ + 3³?",
+            "options": [
+              "35",
+              "13",
+              "125",
+              "30"
+            ],
+            "answer": 0,
+            "explain": "2³ = 2 × 2 × 2 = 8 and 3³ = 3 × 3 × 3 = 27, so 8 + 27 = 35. Cubes like these appear in the sphere's volume formula. The value 13 squares the numbers instead (4 + 9)."
+          },
+          "pages": [
+            {
+              "heading": "What a sphere is",
+              "text": "A sphere is a perfectly round solid. Every point on its surface is the same distance from its centre, and that distance is the radius r. The diameter goes right through the centre, from one side to the other, and is 2r. If you cut a sphere through its centre you get two equal halves, called hemispheres. Each hemisphere has a curved surface and a flat circle with the same radius as the sphere. Many everyday things are close to spheres: a ball, a bubble, an orange. In mathematics we treat them as exact spheres, so our answers are models of the real thing. To measure the diameter of a ball, stand it on a table between two books with their covers upright and touching the ball, and measure the gap between the books. Always halve the diameter before you use a formula: every sphere formula uses the radius.",
+              "board": [
+                "sphere: every point on the surface is r from the centre",
+                "diameter = 2r   (always halve it: the formulas use r)",
+                "hemisphere: half a sphere, cut through the centre",
+                "a hemisphere has a curved surface + a flat circle of radius r",
+                "measure a ball: two upright books touching it, measure the gap"
+              ],
+              "check": {
+                "question": "A ball has a diameter of 14 cm. What radius do you use in the formulas?",
+                "options": [
+                  "7 cm",
+                  "14 cm",
+                  "28 cm",
+                  "3.5 cm"
+                ],
+                "answer": 0,
+                "explain": "The radius is half the diameter: 14 ÷ 2 = 7 cm. The sphere formulas all use the radius."
+              }
+            },
+            {
+              "heading": "The volume of a sphere",
+              "text": "The volume of a sphere is V = 4/3 πr³. Example: a sphere of radius 3 cm has volume 4/3 × π × 3³ = 4/3 × 27π = 36π cm³, which is 113.10 cm³ to 2 decimal places. Work in this order: cube the radius first (3³ = 27), then multiply by 4/3 (27 × 4 ÷ 3 = 36), and keep π to the end. Archimedes compared a sphere with the cylinder that fits exactly round it: the cylinder has the same radius r and a height of 2r. That cylinder has volume πr² × 2r = 2πr³, and the sphere's 4/3 πr³ is exactly two thirds of it. Later writers report that he asked for a sphere inside a cylinder to be carved on his tomb. Check with r = 3: the cylinder is 2π × 27 = 54π cm³, and two thirds of 54π is 36π ✓.",
+              "board": [
+                "sphere: V = 4/3 πr³",
+                "r = 3:   3³ = 27,   4/3 × 27 = 36,   V = 36π cm³ = 113.10 cm³",
+                "order: cube r, × 4/3, keep π to the end",
+                "cylinder round the sphere: radius r, height 2r,  V = 2πr³",
+                "sphere = 2/3 of that cylinder   (Archimedes)"
+              ],
+              "check": {
+                "question": "A sphere has radius 6 cm. What is its volume, in terms of π?",
+                "options": [
+                  "288π cm³",
+                  "144π cm³",
+                  "216π cm³",
+                  "48π cm³"
+                ],
+                "answer": 0,
+                "explain": "6³ = 216, and 4/3 × 216 = 288, so V = 288π cm³. The value 216π forgets the 4/3."
+              }
+            },
+            {
+              "heading": "The surface area of a sphere",
+              "text": "The surface area of a sphere is A = 4πr². That is exactly four times the area of a circle with the same radius, the circle you get when you cut the sphere through its centre. Example: a sphere of radius 5 cm has surface area 4 × π × 5² = 4 × 25π = 100π cm², which is 314.16 cm² to 2 decimal places. Archimedes also showed that this is two thirds of the whole surface of the cylinder that fits round the sphere: the cylinder's curved surface is 2πr × 2r = 4πr² and its two ends add 2πr², making 6πr², and 4πr² is two thirds of 6πr². Do not mix the two sphere formulas. The volume has r³ and the units are cm³. The surface area has r² and the units are cm². With r = 3, both happen to give 36π, but one is 36π cm³ and the other is 36π cm²: they measure different things.",
+              "board": [
+                "sphere: surface area A = 4πr²   (4 circles of radius r)",
+                "r = 5:   A = 4 × 25π = 100π cm² = 314.16 cm²",
+                "volume: r³, in cm³          surface area: r², in cm²",
+                "r = 3:   V = 36π cm³ and A = 36π cm²: same number, different things"
+              ],
+              "check": {
+                "question": "A sphere has radius 2 cm. What is its surface area?",
+                "options": [
+                  "16π cm²",
+                  "32/3 π cm²",
+                  "8π cm²",
+                  "4π cm²"
+                ],
+                "answer": 0,
+                "explain": "A = 4πr² = 4 × π × 2² = 16π cm². The value 32/3 π is the volume, 4/3 × π × 8, in cm³."
+              }
+            },
+            {
+              "heading": "Hemispheres",
+              "text": "A hemisphere is half a sphere, so its volume is half of 4/3 πr³: V = 2/3 πr³. Its curved surface is half of 4πr², which is 2πr². A solid hemisphere also has a flat circle, of area πr². So the total surface area of a solid hemisphere is 2πr² + πr² = 3πr². A bowl shaped like a hemisphere, open at the top, has only the curved surface, 2πr², on the outside. Always read the question to see which one it wants. Example: a solid hemisphere has radius 6 cm. Its volume is 2/3 × π × 6³ = 2/3 × 216π = 144π cm³, which is 452.39 cm³ to 2 decimal places. Its total surface area is 3 × π × 6² = 3 × 36π = 108π cm², which is 339.29 cm². A common slip is to halve the whole sphere's surface area and forget the flat circle.",
+              "board": [
+                "hemisphere: V = 2/3 πr³",
+                "curved surface = 2πr²;   flat circle = πr²",
+                "solid hemisphere: total surface = 3πr²     (open bowl: 2πr² outside)",
+                "r = 6:   V = 2/3 × 216π = 144π cm³ = 452.39 cm³",
+                "total surface = 3 × 36π = 108π cm² = 339.29 cm²"
+              ],
+              "check": {
+                "question": "A solid hemisphere has radius 5 cm. What is its total surface area?",
+                "options": [
+                  "75π cm²",
+                  "50π cm²",
+                  "100π cm²",
+                  "25π cm²"
+                ],
+                "answer": 0,
+                "explain": "Curved surface = 2πr² = 50π cm², and the flat circle = πr² = 25π cm². Total = 50π + 25π = 75π cm², which is 3πr². The value 50π forgets the flat circle."
+              }
+            },
+            {
+              "heading": "Working backwards to the radius",
+              "text": "If you know the volume, undo the formula step by step. Example: a sphere has volume 288π cm³. Then 4/3 πr³ = 288π. Divide both sides by π: 4/3 r³ = 288. Multiply by 3 and divide by 4: r³ = 216. Take the cube root: r = ∛216 = 6 cm. If you know the surface area, undo 4πr²: a sphere with surface area 196π cm² has 4r² = 196, so r² = 49 and r = 7 cm. Answers are not always whole numbers. A ball holds 500 cm³. Then 4/3 πr³ = 500, so r³ = 500 × 3 ÷ (4π) = 119.366..., and r = ∛119.366... = 4.923..., which is 4.92 cm to 2 decimal places. Keep the full calculator value until the last step, then round, and say how you rounded. Check: 4/3 × π × 4.923...³ = 500 ✓.",
+              "board": [
+                "from V: 4/3 πr³ = 288π  →  4/3 r³ = 288  →  r³ = 216  →  r = 6 cm",
+                "from A: 4πr² = 196π  →  r² = 49  →  r = 7 cm",
+                "V = 500 cm³:   r³ = 500 × 3 ÷ (4π) = 119.366...",
+                "r = ∛119.366... = 4.923... = 4.92 cm (2 d.p.)",
+                "keep the full value, round only at the end"
+              ],
+              "check": {
+                "question": "A sphere has volume 36π cm³. What is its radius?",
+                "options": [
+                  "3 cm",
+                  "9 cm",
+                  "27 cm",
+                  "6 cm"
+                ],
+                "answer": 0,
+                "explain": "4/3 r³ = 36, so r³ = 36 × 3 ÷ 4 = 27, and r = ∛27 = 3 cm. The value 27 is r³, not r."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A ball has a diameter of 22 cm. Treat it as a sphere and find its volume and its surface area, to 1 decimal place.",
+              "steps": [
+                "Radius = 22 ÷ 2 = 11 cm.",
+                "Volume: 11³ = 1331, so V = 4/3 × π × 1331 = 5575.279... cm³, which is 5575.3 cm³ to 1 decimal place.",
+                "Surface area: 11² = 121, so A = 4 × π × 121 = 484π = 1520.530... cm², which is 1520.5 cm² to 1 decimal place.",
+                "Check the size: the ball fits in a box 22 cm on each side, with volume 22³ = 10 648 cm³, and the sphere's volume is about half of that, which is sensible (a sphere fills about 0.52 of the box round it)."
+              ],
+              "answer": "Volume 5575.3 cm³; surface area 1520.5 cm² (1 d.p.)"
+            },
+            {
+              "problem": "A solid hemisphere has radius 4 cm. Find its volume and its total surface area, in terms of π and to 2 decimal places.",
+              "steps": [
+                "Volume: V = 2/3 × π × 4³ = 2/3 × 64π = 128π/3 cm³.",
+                "128π/3 = 134.041..., which is 134.04 cm³ to 2 decimal places.",
+                "Curved surface = 2π × 4² = 32π cm²; flat circle = π × 4² = 16π cm².",
+                "Total surface area = 32π + 16π = 48π cm² = 150.796..., which is 150.80 cm² to 2 decimal places."
+              ],
+              "answer": "Volume 128π/3 cm³ (134.04 cm³); total surface area 48π cm² (150.80 cm²)"
+            },
+            {
+              "problem": "A cylinder of modelling clay has radius 3 cm and height 8 cm. It is rolled into balls (spheres) of radius 1.5 cm, with no clay left over. How many balls are made?",
+              "steps": [
+                "Volume of the clay: π × 3² × 8 = 72π cm³.",
+                "Volume of one ball: 4/3 × π × 1.5³ = 4/3 × 3.375π = 4.5π cm³.",
+                "Number of balls = 72π ÷ 4.5π = 72 ÷ 4.5 = 16.",
+                "The π cancels, so there is no need to use a decimal for π.",
+                "Check: 16 × 4.5π = 72π ✓."
+              ],
+              "answer": "16 balls"
+            }
+          ],
+          "together": [
+            {
+              "question": "A sphere has radius 3 cm. What is its volume, in terms of π?",
+              "options": [
+                "36π cm³",
+                "12π cm³",
+                "108π cm³",
+                "27π cm³"
+              ],
+              "answer": 0,
+              "explain": "3³ = 27, and 4/3 × 27 = 36, so V = 36π cm³. The value 27π forgets the 4/3, and 108π multiplies by 4 without dividing by 3."
+            },
+            {
+              "question": "A sphere has a surface area of 64π cm². What is its radius?",
+              "options": [
+                "4 cm",
+                "8 cm",
+                "16 cm",
+                "2 cm"
+              ],
+              "answer": 0,
+              "explain": "4πr² = 64π, so r² = 16 and r = 4 cm. Check: 4 × π × 4² = 64π ✓. The value 16 is r², not r."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What is the formula for the surface area of a sphere?",
+              "options": [
+                "4πr²",
+                "4/3 πr³",
+                "πr²",
+                "2πr"
+              ],
+              "answer": 0,
+              "explain": "The surface area of a sphere is 4πr², four times the area of a circle with the same radius. The formula 4/3 πr³ is the volume."
+            },
+            {
+              "question": "A sphere has radius 2 cm. What is its volume, in terms of π?",
+              "options": [
+                "32/3 π cm³",
+                "16π cm³",
+                "8π cm³",
+                "32π cm³"
+              ],
+              "answer": 0,
+              "explain": "2³ = 8, and 4/3 × 8 = 32/3, so V = 32/3 π cm³, which is 33.51 cm³ to 2 decimal places. The value 16π is the surface area, in cm²."
+            },
+            {
+              "question": "A sphere has a diameter of 6 cm. What is its volume, in terms of π?",
+              "options": [
+                "36π cm³",
+                "288π cm³",
+                "12π cm³",
+                "9π cm³"
+              ],
+              "answer": 0,
+              "explain": "The radius is 6 ÷ 2 = 3 cm, so V = 4/3 × π × 27 = 36π cm³. Using the diameter as the radius gives 288π cm³, eight times too big."
+            },
+            {
+              "question": "A hemisphere has radius 3 cm. What is its volume, in terms of π?",
+              "options": [
+                "18π cm³",
+                "36π cm³",
+                "9π cm³",
+                "27π cm³"
+              ],
+              "answer": 0,
+              "explain": "A hemisphere is half a sphere: V = 2/3 × π × 27 = 18π cm³, half of the whole sphere's 36π cm³."
+            },
+            {
+              "question": "An open bowl is a hemisphere of radius 10 cm. What is the area of its curved outside surface?",
+              "options": [
+                "200π cm²",
+                "300π cm²",
+                "400π cm²",
+                "100π cm²"
+              ],
+              "answer": 0,
+              "explain": "The curved surface of a hemisphere is half of 4πr²: 2πr² = 2 × π × 100 = 200π cm². The bowl is open, so there is no flat circle to add; 300π would include it."
+            },
+            {
+              "question": "A sphere and a cylinder have the same radius, and the cylinder's height is the sphere's diameter. What fraction of the cylinder's volume is the sphere's?",
+              "options": [
+                "2/3",
+                "1/3",
+                "1/2",
+                "3/4"
+              ],
+              "answer": 0,
+              "explain": "The cylinder has volume πr² × 2r = 2πr³, and the sphere 4/3 πr³. Since 4/3 ÷ 2 = 2/3, the sphere is two thirds of the cylinder, as Archimedes showed."
+            },
+            {
+              "question": "A sphere has volume 972π cm³. What is its radius?",
+              "options": [
+                "9 cm",
+                "27 cm",
+                "729 cm",
+                "18 cm"
+              ],
+              "answer": 0,
+              "explain": "4/3 r³ = 972, so r³ = 972 × 3 ÷ 4 = 729, and r = ∛729 = 9 cm. Check: 9 × 9 × 9 = 729 ✓."
+            },
+            {
+              "question": "A sphere has radius 2.5 cm. What is its volume, to 1 decimal place?",
+              "options": [
+                "65.4 cm³",
+                "78.5 cm³",
+                "196.3 cm³",
+                "49.1 cm³"
+              ],
+              "answer": 0,
+              "explain": "2.5³ = 15.625, so V = 4/3 × π × 15.625 = 65.449..., which is 65.4 cm³. The value 78.5 is the surface area, 4π × 2.5² = 78.539..., in cm²."
+            },
+            {
+              "question": "A sphere has surface area 100 cm². What is its radius, to 2 decimal places?",
+              "options": [
+                "2.82 cm",
+                "5.64 cm",
+                "7.96 cm",
+                "2.88 cm"
+              ],
+              "answer": 0,
+              "explain": "4πr² = 100, so r² = 100 ÷ (4π) = 7.957..., and r = √7.957... = 2.820..., which is 2.82 cm. The value 7.96 is r², not r."
+            }
+          ],
+          "remember": [
+            "Every sphere formula uses the radius: halve the diameter first.",
+            "Sphere: V = 4/3 πr³ (cm³) and surface area = 4πr² (cm²).",
+            "Hemisphere: V = 2/3 πr³; curved surface 2πr²; solid hemisphere total 3πr².",
+            "A sphere is 2/3 of the cylinder that fits round it (Archimedes).",
+            "Work backwards: undo the formula, then take the cube root (from V) or the square root (from A)."
+          ],
+          "activity": {
+            "title": "Measure a ball",
+            "materials": [
+              "a ball, such as a tennis ball or any ball you have",
+              "two large books with hard covers",
+              "a ruler and a calculator",
+              "paper and a pencil"
+            ],
+            "steps": [
+              "Put the ball on the table. Stand a book upright on each side so that both covers touch the ball and are parallel to each other.",
+              "Take the ball out without moving the books, and measure the gap between the covers. This is the diameter.",
+              "Repeat two more times, turning the ball each time, and find the mean of your three diameters.",
+              "Halve the mean diameter to get the radius, and work out the ball's volume and surface area to 1 decimal place.",
+              "Check the size: the volume should be about half of the cube with the same side as the diameter (diameter × diameter × diameter)."
+            ]
+          },
+          "tutor": {
+            "prepare": "A ball, two hard-cover books, a ruler, a calculator with a π key and a cube root key, paper and a pencil. Read the five pages (10 minutes).",
+            "steps": [
+              "Ask the warm-up question. Then ask: what is a cube number, and what is a cube root? (∛27 = 3 because 3³ = 27.)",
+              "Read page 1. Hold up the ball and ask: where is the radius? Where is the diameter?",
+              "Read page 2. Work out the volume for r = 3 together in the order: cube, × 4/3, π last.",
+              "Read page 3. Ask the child to say the two formulas and their units aloud, and to explain why r = 3 gives 36π for both.",
+              "Read page 4. Draw a solid hemisphere and an open bowl, and ask: which one has a flat circle on its surface?",
+              "Read page 5. Do the 288π example together, saying each step aloud.",
+              "Work through the examples and the together questions.",
+              "Do the activity, then let the child do the practice alone."
+            ],
+            "mistakes": [
+              "Using the diameter instead of the radius.",
+              "Mixing the formulas: 4πr² for volume or 4/3 πr³ for area.",
+              "Forgetting the flat circle in the total surface area of a solid hemisphere.",
+              "Squaring instead of cubing the radius in the volume.",
+              "Rounding too early when working backwards to the radius."
+            ],
+            "ifStuck": "Write the two formulas side by side and colour the powers: r³ for volume (three lengths, cm³) and r² for area (two lengths, cm²). Then ask: is the question about how much it holds (volume) or how much covering it needs (surface area)?",
+            "stretch": "A sphere of radius r fits exactly inside a cube. What fraction of the cube's volume does the sphere fill? (The cube's side is 2r, so its volume is 8r³. The fraction is 4/3 πr³ ÷ 8r³ = π/6 = 0.5235..., about 52%.)"
+          }
+        },
+        {
+          "id": "ma-1517-c13-l4",
+          "title": "Composite solids",
+          "minutes": 45,
+          "goal": "By the end you can split a composite solid into prisms, cylinders, pyramids, cones and spheres, find its volume by adding or taking away, find its surface area without counting hidden faces, and change between cm³, m³ and litres.",
+          "hook": "Real objects are rarely one simple shape. A grain silo is a cylinder with a dome on top, a pencil is a cylinder with a cone at one end, a pipe is a cylinder with a cylinder taken out of the middle, and a spinning top is a cone joined to a hemisphere. Engineers, designers and builders find their volumes and surfaces by breaking them into shapes they already know. You now know all the shapes you need. Today you put them together.",
+          "warmUp": {
+            "question": "A cone has radius 3 cm and vertical height 4 cm. What is its volume, in terms of π?",
+            "options": [
+              "12π cm³",
+              "36π cm³",
+              "15π cm³",
+              "6π cm³"
+            ],
+            "answer": 0,
+            "explain": "V = 1/3 × π × 3² × 4 = 1/3 × 36π = 12π cm³, as in lesson 2. The value 36π forgets the one third, and 15π is the curved surface area, πrl, in cm²."
+          },
+          "pages": [
+            {
+              "heading": "Breaking a solid into parts",
+              "text": "A composite solid is made of simpler solids joined together, or of one solid with another taken out of it. To work with it, first sketch it and split it into parts you know: cuboids, prisms, cylinders, pyramids, cones, spheres and hemispheres. Label each part with its own measurements, because a length on the whole solid may belong to only one part. For example, a pencil 15 cm long whose sharpened tip is a cone 2 cm high has a cylinder part only 13 cm long. Then decide: are the parts added (joined) or taken away (removed)? For volume, add the volumes of the joined parts and take away the volumes of the removed parts. For surface area, think about the outside only, as if you were painting the solid: a face where two parts are joined is hidden inside, and is not painted.",
+              "board": [
+                "sketch, split into known solids, label each part",
+                "a length on the whole may belong to only one part",
+                "volume: add joined parts, take away removed parts",
+                "surface area: only the outside (what you could paint)",
+                "a join between two parts is hidden: do not count it"
+              ],
+              "check": {
+                "question": "A pencil is 15 cm long. Its sharpened tip is a cone 2 cm high. How long is the cylinder part?",
+                "options": [
+                  "13 cm",
+                  "15 cm",
+                  "17 cm",
+                  "11 cm"
+                ],
+                "answer": 0,
+                "explain": "The 15 cm is the whole pencil, and 2 cm of it is the cone, so the cylinder part is 15 - 2 = 13 cm long."
+              }
+            },
+            {
+              "heading": "Adding volumes: a spinning top",
+              "text": "A wooden spinning top is a cone joined to a hemisphere, with the flat circle of the hemisphere against the base of the cone. Both have radius 3 cm, and the cone's vertical height is 4 cm. Volume of the cone: 1/3 × π × 3² × 4 = 12π cm³. Volume of the hemisphere: 2/3 × π × 3³ = 2/3 × 27π = 18π cm³. Total volume = 12π + 18π = 30π cm³, which is 94.25 cm³ to 2 decimal places. Notice how keeping π makes the adding easy: 12π + 18π = 30π, just as 12x + 18x = 30x. Use a decimal only at the very end, if the question asks for one. When the parts have different radii or heights, write each one down clearly before you start.",
+              "board": [
+                "spinning top = cone + hemisphere, both r = 3 cm, cone h = 4 cm",
+                "cone: 1/3 × π × 9 × 4 = 12π cm³",
+                "hemisphere: 2/3 × π × 27 = 18π cm³",
+                "total = 12π + 18π = 30π cm³ = 94.25 cm³",
+                "keep π to add, use a decimal only at the end"
+              ],
+              "check": {
+                "question": "A cone of volume 20π cm³ sits on a cylinder of volume 45π cm³. What is the total volume?",
+                "options": [
+                  "65π cm³",
+                  "25π cm³",
+                  "900π cm³",
+                  "45π cm³"
+                ],
+                "answer": 0,
+                "explain": "The parts are joined, so add their volumes: 20π + 45π = 65π cm³."
+              }
+            },
+            {
+              "heading": "Surface area: leave out the hidden faces",
+              "text": "Take the same spinning top. Its outside has two parts: the curved surface of the cone and the curved surface of the hemisphere. The circle where they are joined is inside the top, so it is not part of the surface. Cone: the slant height is √(3² + 4²) = 5 cm, so the curved surface is π × 3 × 5 = 15π cm². Hemisphere: the curved surface is 2π × 3² = 18π cm². Total surface area = 15π + 18π = 33π cm², which is 103.67 cm² to 2 decimal places. If you added the cone's base (9π) or the hemisphere's flat circle (9π), you would be counting surfaces that nobody could paint. A good habit: list every face of the composite solid that you can touch from outside, and find the area of each one.",
+              "board": [
+                "outside of the top: curved cone + curved hemisphere",
+                "join (circle of radius 3) is hidden: not counted",
+                "cone: l = √(9 + 16) = 5,   πrl = 15π cm²",
+                "hemisphere curved: 2πr² = 18π cm²",
+                "total = 33π cm² = 103.67 cm²",
+                "list the faces you could touch from outside"
+              ],
+              "check": {
+                "question": "A cone sits on top of a cylinder with the same radius. The cylinder stands on the table. Which surfaces make up the outside?",
+                "options": [
+                  "The cone's curved surface, the cylinder's curved surface and the cylinder's base",
+                  "The cone's curved surface, the cone's base and the cylinder's curved surface",
+                  "Both curved surfaces, the cone's base and both of the cylinder's circles",
+                  "Only the two curved surfaces, because circles are never counted"
+                ],
+                "answer": 0,
+                "explain": "The cone's base and the cylinder's top circle are joined, so they are hidden. The outside is the cone's curved surface, the cylinder's curved surface and the cylinder's base circle."
+              }
+            },
+            {
+              "heading": "A silo: a cylinder with a dome",
+              "text": "Many grain silos and water tanks are shaped like a cylinder with a hemisphere on top. Take one with radius 2 m: the cylinder is 10 m tall and the dome is a hemisphere of radius 2 m. Cylinder: π × 2² × 10 = 40π m³. Hemisphere: 2/3 × π × 2³ = 16π/3 m³. Total = 40π + 16π/3. To add, write 40π as 120π/3: the total is 136π/3 m³, which is 142.42 m³ to 2 decimal places. Units matter in problems like this. A cube 1 m on each side is 100 cm by 100 cm by 100 cm, so 1 m³ = 1 000 000 cm³. One litre is 1000 cm³, so 1 m³ = 1000 litres. The silo holds 142.418... × 1000 = 142 418.9... litres, which is about 142 000 litres to the nearest thousand. Always say which unit your answer is in.",
+              "board": [
+                "silo = cylinder (r = 2 m, h = 10 m) + hemisphere (r = 2 m)",
+                "cylinder: π × 4 × 10 = 40π m³;   hemisphere: 2/3 × π × 8 = 16π/3 m³",
+                "total = 120π/3 + 16π/3 = 136π/3 m³ = 142.42 m³",
+                "1 litre = 1000 cm³;   1 m³ = 1 000 000 cm³ = 1000 litres",
+                "142.42 m³ = about 142 000 litres (nearest thousand)"
+              ],
+              "check": {
+                "question": "How many litres are in 2.5 m³?",
+                "options": [
+                  "2500 litres",
+                  "250 litres",
+                  "25 000 litres",
+                  "25 litres"
+                ],
+                "answer": 0,
+                "explain": "1 m³ = 1000 litres, so 2.5 m³ = 2.5 × 1000 = 2500 litres."
+              }
+            },
+            {
+              "heading": "Taking away: holes and hollows",
+              "text": "Some solids have a part removed. Then you take its volume away. Example: a cylinder of radius 5 cm and height 12 cm has a cone with the same base and height cut out of it. Cylinder: π × 25 × 12 = 300π cm³. Cone: 1/3 × 300π = 100π cm³. What is left = 300π - 100π = 200π cm³, which is 628.32 cm³. A pipe is a cylinder with a smaller cylinder taken out of the middle. A pipe 20 cm long has outer radius 5 cm and inner radius 4 cm. Its volume is π × 5² × 20 - π × 4² × 20 = π × (25 - 16) × 20 = 180π cm³, which is 565.49 cm³. Be careful: the answer is not π × (5 - 4)² × 20, because you must square each radius before you subtract. For the surface area of a solid with a hole, the inside of the hole is new surface that you must add.",
+              "board": [
+                "removed part: take its volume away",
+                "cylinder (r 5, h 12) - cone (same base and height) = 300π - 100π = 200π cm³",
+                "pipe: outer r = 5, inner r = 4, length 20",
+                "V = π × (5² - 4²) × 20 = π × 9 × 20 = 180π cm³ = 565.49 cm³",
+                "square each radius first:  NOT (5 - 4)²",
+                "a hole adds new inside surface"
+              ],
+              "check": {
+                "question": "A pipe 10 cm long has outer radius 3 cm and inner radius 2 cm. What is the volume of the material, in terms of π?",
+                "options": [
+                  "50π cm³",
+                  "10π cm³",
+                  "90π cm³",
+                  "130π cm³"
+                ],
+                "answer": 0,
+                "explain": "V = π × (3² - 2²) × 10 = π × (9 - 4) × 10 = 50π cm³. The value 10π comes from (3 - 2)², which subtracts before squaring."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A model rocket is a cylinder of radius 3 cm and height 10 cm, with a cone of radius 3 cm and vertical height 4 cm on top. Find its volume and its total surface area (it has a flat base), in terms of π and to 2 decimal places.",
+              "steps": [
+                "Cylinder volume: π × 3² × 10 = 90π cm³. Cone volume: 1/3 × π × 3² × 4 = 12π cm³.",
+                "Total volume = 90π + 12π = 102π cm³ = 320.442... = 320.44 cm³.",
+                "Outside surfaces: the cone's curved surface, the cylinder's curved surface and the base circle (the join is hidden).",
+                "Cone: l = √(3² + 4²) = 5 cm, so πrl = 15π cm². Cylinder curved: 2π × 3 × 10 = 60π cm². Base: π × 3² = 9π cm².",
+                "Total surface area = 15π + 60π + 9π = 84π cm² = 263.893... = 263.89 cm²."
+              ],
+              "answer": "Volume 102π cm³ (320.44 cm³); surface area 84π cm² (263.89 cm²)"
+            },
+            {
+              "problem": "A water trough is half a cylinder lying on its side: its cross-section is a semicircle of radius 0.3 m, and it is 2 m long. How many litres does it hold when full, to the nearest litre?",
+              "steps": [
+                "It is a prism: volume = area of the cross-section × length.",
+                "Area of the semicircle = ½ × π × 0.3² = ½ × π × 0.09 = 0.045π m².",
+                "Volume = 0.045π × 2 = 0.09π m³ = 0.282 743... m³.",
+                "1 m³ = 1000 litres, so the trough holds 0.282 743... × 1000 = 282.743... litres.",
+                "To the nearest litre: 283 litres."
+              ],
+              "answer": "283 litres (nearest litre)"
+            },
+            {
+              "problem": "A solid wooden cylinder has radius 6 cm and height 6 cm. A hemisphere of radius 6 cm is carved out of its top to make a bowl. Find the volume of wood that is left, in terms of π and to 2 decimal places.",
+              "steps": [
+                "Cylinder: π × 6² × 6 = 216π cm³.",
+                "Hemisphere removed: 2/3 × π × 6³ = 2/3 × 216π = 144π cm³.",
+                "The hemisphere's depth is its radius, 6 cm, which is the cylinder's height, so it just fits.",
+                "Wood left = 216π - 144π = 72π cm³ = 226.194... = 226.19 cm³.",
+                "Check: 72π is one third of 216π, which is sensible, because the hemisphere is 2/3 of the cylinder that fits round it."
+              ],
+              "answer": "72π cm³ (226.19 cm³)"
+            }
+          ],
+          "together": [
+            {
+              "question": "A cylinder of radius 3 cm and height 5 cm has a cone of radius 3 cm and vertical height 4 cm on top. What is the total volume, in terms of π?",
+              "options": [
+                "57π cm³",
+                "81π cm³",
+                "63π cm³",
+                "45π cm³"
+              ],
+              "answer": 0,
+              "explain": "Cylinder: π × 9 × 5 = 45π cm³. Cone: 1/3 × π × 9 × 4 = 12π cm³. Total = 57π cm³. Forgetting the one third gives 81π cm³."
+            },
+            {
+              "question": "A hemisphere sits on top of a cylinder with the same radius, and the cylinder stands on its base. Why is the circle where they meet not counted in the surface area?",
+              "options": [
+                "It is hidden inside the solid, so it is not on the outside",
+                "Circles are never counted in a surface area",
+                "It is already counted in the curved surface of the hemisphere",
+                "It is counted only if the radius is more than 1 cm"
+              ],
+              "answer": 0,
+              "explain": "The surface area is only the outside, the part you could paint. Where the hemisphere meets the cylinder, the two circles are pressed together inside the solid, so neither is on the outside."
+            }
+          ],
+          "practice": [
+            {
+              "question": "How do you find the volume of a solid made of two parts joined together?",
+              "options": [
+                "Add the volumes of the two parts",
+                "Multiply the volumes of the two parts",
+                "Take the smaller volume from the larger",
+                "Use the volume of the larger part only"
+              ],
+              "answer": 0,
+              "explain": "The solid fills the space of both parts, so its volume is the sum of their volumes."
+            },
+            {
+              "question": "A cube of side 4 cm has a cube of side 2 cm cut out of one corner. What volume is left?",
+              "options": [
+                "56 cm³",
+                "8 cm³",
+                "64 cm³",
+                "60 cm³"
+              ],
+              "answer": 0,
+              "explain": "The big cube is 4³ = 64 cm³ and the small cube is 2³ = 8 cm³. What is left = 64 - 8 = 56 cm³."
+            },
+            {
+              "question": "A cylinder of radius 2 cm and height 5 cm has a hemisphere of radius 2 cm on top. What is the total volume, in terms of π?",
+              "options": [
+                "76π/3 cm³",
+                "20π cm³",
+                "92π/3 cm³",
+                "28π cm³"
+              ],
+              "answer": 0,
+              "explain": "Cylinder: π × 4 × 5 = 20π = 60π/3 cm³. Hemisphere: 2/3 × π × 8 = 16π/3 cm³. Total = 76π/3 cm³, which is 79.59 cm³. The value 92π/3 adds a whole sphere instead of a hemisphere."
+            },
+            {
+              "question": "A cuboid 4 cm by 4 cm by 10 cm has a square-based pyramid on top, with base 4 cm by 4 cm and vertical height 6 cm. What is the total volume?",
+              "options": [
+                "192 cm³",
+                "256 cm³",
+                "208 cm³",
+                "160 cm³"
+              ],
+              "answer": 0,
+              "explain": "Cuboid: 4 × 4 × 10 = 160 cm³. Pyramid: 1/3 × 16 × 6 = 32 cm³. Total = 192 cm³. Forgetting the one third gives 160 + 96 = 256 cm³."
+            },
+            {
+              "question": "A cylinder of radius 3 cm and height 4 cm has a cone with the same base and height cut out of it. What volume is left, in terms of π?",
+              "options": [
+                "24π cm³",
+                "12π cm³",
+                "36π cm³",
+                "48π cm³"
+              ],
+              "answer": 0,
+              "explain": "Cylinder: π × 9 × 4 = 36π cm³. Cone: one third of it, 12π cm³. What is left = 36π - 12π = 24π cm³, two thirds of the cylinder."
+            },
+            {
+              "question": "A solid is a hemisphere of radius 3 cm on top of a cylinder of radius 3 cm and height 10 cm, standing on its flat base. What is its total surface area, in terms of π?",
+              "options": [
+                "87π cm²",
+                "96π cm²",
+                "78π cm²",
+                "105π cm²"
+              ],
+              "answer": 0,
+              "explain": "Hemisphere curved: 2π × 9 = 18π. Cylinder curved: 2π × 3 × 10 = 60π. Base: π × 9 = 9π. Total = 87π cm². The value 96π also counts the hidden circle where the parts meet."
+            },
+            {
+              "question": "A container holds 4500 cm³. How many litres is that?",
+              "options": [
+                "4.5 litres",
+                "45 litres",
+                "0.45 litres",
+                "450 litres"
+              ],
+              "answer": 0,
+              "explain": "1 litre = 1000 cm³, so 4500 cm³ = 4500 ÷ 1000 = 4.5 litres."
+            },
+            {
+              "question": "A pipe 8 cm long has outer radius 6 cm and inner radius 5 cm. What is the volume of the material, in terms of π?",
+              "options": [
+                "88π cm³",
+                "8π cm³",
+                "288π cm³",
+                "200π cm³"
+              ],
+              "answer": 0,
+              "explain": "V = π × (6² - 5²) × 8 = π × (36 - 25) × 8 = π × 11 × 8 = 88π cm³. The value 8π comes from (6 - 5)², which subtracts before squaring."
+            },
+            {
+              "question": "A cylindrical water tank has radius 0.5 m and height 1.2 m. About how many litres does it hold when full, to the nearest litre?",
+              "options": [
+                "942 litres",
+                "3770 litres",
+                "471 litres",
+                "9425 litres"
+              ],
+              "answer": 0,
+              "explain": "V = π × 0.5² × 1.2 = 0.3π m³ = 0.942 477... m³. Since 1 m³ = 1000 litres, that is 942.477... litres, or 942 litres to the nearest litre. The value 3770 uses the diameter, 1 m, as the radius."
+            }
+          ],
+          "remember": [
+            "Split a composite solid into solids you know, and label each part.",
+            "Volume: add the parts that are joined, take away the parts that are removed.",
+            "Surface area: only the outside; a join between parts is hidden and not counted.",
+            "A hole adds new inside surface.",
+            "For a pipe, square each radius first: π(R² - r²) × length.",
+            "1 litre = 1000 cm³ and 1 m³ = 1000 litres."
+          ],
+          "activity": {
+            "title": "Build and measure a rocket",
+            "materials": [
+              "a lump of play dough or modelling clay",
+              "a ruler and a calculator",
+              "paper and a pencil",
+              "a clean, flat table or a board to work on"
+            ],
+            "steps": [
+              "Roll the dough into a cylinder on the board, and press its ends flat. Aim for a radius of about 2 cm and a height of about 6 cm.",
+              "Shape a cone from more dough with the same radius, and press it onto the top of the cylinder to make a rocket.",
+              "Measure the radius, the height of the cylinder part and the vertical height of the cone part with the ruler. Write each one down.",
+              "Work out the volume of each part and the total volume, in terms of π and to 1 decimal place.",
+              "Work out the total surface area, listing every outside surface first. Which surface did you leave out, and why?"
+            ],
+            "safety": "Work on a clean table. Play dough and modelling clay are not for eating; wash your hands after the activity and keep small pieces away from small children."
+          },
+          "tutor": {
+            "prepare": "Play dough or modelling clay, a ruler, a calculator with a π key, paper and a pencil. Read the five pages (10 minutes). Have lessons 2 and 3 open for the cone, sphere and hemisphere formulas.",
+            "steps": [
+              "Ask the warm-up question. Then ask: what are the formulas for the volume of a cylinder and of a hemisphere?",
+              "Read page 1. Show a pencil, a bottle or a cup and ask: which simple solids could it be split into?",
+              "Read page 2. Write the cone and the hemisphere side by side, then add them.",
+              "Read page 3. Ask the child to imagine painting the spinning top: which surfaces get paint?",
+              "Read page 4. Ask: how many cm³ are in a litre, and how many litres in 1 m³? Write both on the board.",
+              "Read page 5. Do the pipe example, then ask why (5 - 4)² gives the wrong answer.",
+              "Work through the three examples and the together questions.",
+              "Do the activity, then let the child do the practice alone."
+            ],
+            "mistakes": [
+              "Counting the hidden join between two parts as surface area.",
+              "Using the whole length of the solid as the length of one part.",
+              "Subtracting the radii before squaring for a pipe: (R - r)² instead of R² - r².",
+              "Forgetting the one third for a cone or pyramid part.",
+              "Mixing units: m³, cm³ and litres in one sum."
+            ],
+            "ifStuck": "Draw the solid and colour each part a different colour. Write a small table: part, formula, numbers, answer. Then decide for each part: add or take away? For surface area, shade only the faces you could touch from outside.",
+            "stretch": "A solid toy is a cone of radius 3 cm on top of a hemisphere of radius 3 cm. Its total volume is 36π cm³. Find the vertical height of the cone. (Hint: the hemisphere is 18π, so the cone is 18π = 1/3 × π × 9 × h, and h = 6 cm.)"
+          }
+        },
+        {
+          "id": "ma-1517-c13-l5",
+          "title": "Similar solids and frustums",
+          "minutes": 45,
+          "goal": "By the end you can use the length, area and volume factors k, k² and k³ for similar solids, find a capacity, a mass or a length from them, and find the volume of a frustum as a large cone minus a small cone.",
+          "hook": "A shop sells the same jar in a small size and a large size. If the large jar is twice as tall, does it hold twice as much? A bucket, a lampshade and a flower pot are cones with the top cut off. Their volumes come from two similar cones: the whole cone and the small cone that was cut away. In chapter 12 you learned that lengths go × k, areas × k² and volumes × k³. Today you use those facts on solids, and they lead to the volume of a frustum.",
+          "warmUp": {
+            "question": "Two similar shapes have lengths in the ratio 1 : 3. What is the ratio of their areas?",
+            "options": [
+              "1 : 9",
+              "1 : 3",
+              "1 : 6",
+              "1 : 27"
+            ],
+            "answer": 0,
+            "explain": "Areas grow by k², as in chapter 12, lesson 2. With k = 3, k² = 9, so the areas are in the ratio 1 : 9. The ratio 1 : 27 is for volumes, k³."
+          },
+          "pages": [
+            {
+              "heading": "Lengths, areas and volumes of similar solids",
+              "text": "Two solids are similar when one is an enlargement of the other: every length is multiplied by the same scale factor k. Then every area, including the whole surface area and the area of any face, is multiplied by k², and every volume by k³. Example: two similar cylinders have heights 5 cm and 10 cm, so k = 10 ÷ 5 = 2. The large cylinder's radius is twice the small one's too. Its surface area is 2² = 4 times as big, and its volume is 2³ = 8 times as big. So a jar twice as tall as a similar jar holds 8 times as much, not 2 times. If you know two areas or two volumes, work back to k first: the area factor is k², so k is its square root; the volume factor is k³, so k is its cube root. Then build up to the factor you need.",
+              "board": [
+                "similar solids: lengths × k,   areas × k²,   volumes × k³",
+                "heights 5 and 10:   k = 2,   areas × 4,   volumes × 8",
+                "twice as tall (similar)  →  8 times the volume",
+                "k = √(area factor) = ∛(volume factor)",
+                "always find k first, then build up"
+              ],
+              "check": {
+                "question": "Two similar bottles: the large one is 3 times as tall as the small one. How many times as much does it hold?",
+                "options": [
+                  "27 times",
+                  "3 times",
+                  "9 times",
+                  "6 times"
+                ],
+                "answer": 0,
+                "explain": "Capacity is a volume, so it grows by k³ = 3³ = 27. The value 9 is the area factor, k²."
+              }
+            },
+            {
+              "heading": "When are two solids similar?",
+              "text": "Some solids are always similar to each other, because they have only one measurement that can change. All spheres are similar, all hemispheres are similar and all cubes are similar. Other solids are similar only if all their lengths are in the same ratio. Two cones are similar only when radius ÷ height is the same for both. Cone A has radius 3 cm and height 4 cm, and cone B has radius 6 cm and height 8 cm: both radius ÷ height = 0.75, so they are similar with k = 2. Cone C has radius 6 cm and height 10 cm: 6 ÷ 10 = 0.6, so C is not similar to A. The same is true for cylinders, cuboids and pyramids: check every pair of matching lengths. For the similar cones A and B, A has volume 1/3 × π × 9 × 4 = 12π cm³, so B has volume 12π × 2³ = 96π cm³. Check with the formula: 1/3 × π × 36 × 8 = 96π ✓.",
+              "board": [
+                "always similar: spheres, hemispheres, cubes",
+                "cones, cylinders, cuboids: similar only if every ratio matches",
+                "A: r 3, h 4 (3 ÷ 4 = 0.75);   B: r 6, h 8 (0.75)  →  similar, k = 2",
+                "C: r 6, h 10 (0.6)  →  not similar to A",
+                "V of A = 12π,  V of B = 12π × 8 = 96π cm³ ✓"
+              ],
+              "check": {
+                "question": "Which pair of solids is always similar?",
+                "options": [
+                  "Two spheres",
+                  "Two cylinders",
+                  "Two cones",
+                  "Two cuboids"
+                ],
+                "answer": 0,
+                "explain": "A sphere has only one measurement, its radius, so any sphere is an enlargement of any other. Cylinders, cones and cuboids are similar only when their lengths are in the same ratio."
+              }
+            },
+            {
+              "heading": "The frustum: a cone with its top cut off",
+              "text": "Cut a cone with a cut parallel to its base, and take away the small cone at the top. The part that is left is a frustum: it has a large circle at the bottom, a smaller circle at the top and a sloping curved side, like a bucket or a flower pot. The volume of the frustum = the volume of the whole cone - the volume of the small cone. The small cone is similar to the whole cone, because the cut is parallel to the base. Example: a cone has radius 6 cm and height 12 cm, and it is cut halfway up. The small cone has height 6 cm and, by similarity, radius 3 cm. Whole cone: 1/3 × π × 36 × 12 = 144π cm³. Small cone: 1/3 × π × 9 × 6 = 18π cm³. Frustum = 144π - 18π = 126π cm³, which is 395.84 cm³. Check with k: the small cone has k = 1/2, so its volume is 144π × 1/8 = 18π ✓. Cutting halfway up removes only one eighth of the volume.",
+              "board": [
+                "frustum = whole cone - small cone on top",
+                "cut parallel to the base  →  the small cone is similar",
+                "whole: r 6, h 12:   1/3 × π × 36 × 12 = 144π cm³",
+                "small: r 3, h 6:   1/3 × π × 9 × 6 = 18π cm³   (k = 1/2: 144π ÷ 8 ✓)",
+                "frustum = 144π - 18π = 126π cm³ = 395.84 cm³"
+              ],
+              "check": {
+                "question": "A cone of volume 80π cm³ is cut halfway up its height, parallel to the base. What is the volume of the small cone at the top?",
+                "options": [
+                  "10π cm³",
+                  "40π cm³",
+                  "20π cm³",
+                  "70π cm³"
+                ],
+                "answer": 0,
+                "explain": "The small cone is similar with k = 1/2, so its volume is 80π × (1/2)³ = 80π ÷ 8 = 10π cm³. The value 70π is the frustum that is left."
+              }
+            },
+            {
+              "heading": "A frustum when the whole cone is not given",
+              "text": "Often you are given only the frustum: its two radii and its height. Then find the missing small cone with similar triangles. Example: a frustum has bottom radius 6 cm, top radius 3 cm and height 4 cm. Let the small cone that was cut off have height x. The whole cone then has height x + 4. Matching lengths are in the same ratio, so height ÷ radius is the same for both cones: x ÷ 3 = (x + 4) ÷ 6. Multiply both sides by 6: 2x = x + 4, so x = 4 cm. The whole cone has radius 6 cm and height 8 cm. Whole cone: 1/3 × π × 36 × 8 = 96π cm³. Small cone: 1/3 × π × 9 × 4 = 12π cm³. Frustum = 96π - 12π = 84π cm³, which is 263.89 cm³ to 2 decimal places. Some books give a formula for a frustum, V = 1/3 πh(R² + Rr + r²), where R and r are the two radii: 1/3 × π × 4 × (36 + 18 + 9) = 84π ✓.",
+              "board": [
+                "frustum: R = 6, r = 3, height 4.   Small cone height x",
+                "x ÷ 3 = (x + 4) ÷ 6   →   2x = x + 4   →   x = 4 cm",
+                "whole cone: r 6, h 8:   96π cm³;   small cone: r 3, h 4:   12π cm³",
+                "frustum = 96π - 12π = 84π cm³ = 263.89 cm³",
+                "formula (some books): V = 1/3 πh(R² + Rr + r²) = 1/3 × π × 4 × 63 = 84π ✓"
+              ],
+              "check": {
+                "question": "A frustum has radii 4 cm and 8 cm and height 5 cm. What is the height of the whole cone it was cut from?",
+                "options": [
+                  "10 cm",
+                  "5 cm",
+                  "13 cm",
+                  "20 cm"
+                ],
+                "answer": 0,
+                "explain": "Let the small cone have height x: x ÷ 4 = (x + 5) ÷ 8, so 2x = x + 5 and x = 5 cm. The whole cone is 5 + 5 = 10 cm tall. (The top radius is half the bottom, so the cut is halfway up.)"
+              }
+            },
+            {
+              "heading": "Capacity, mass and paint",
+              "text": "The scale factors answer everyday questions. The capacity of a container is a volume, so it goes × k³. The mass of a solid object goes × k³ too, if both objects are made of the same material, because mass depends on volume. The amount of paint or wrapping an object needs depends on its surface area, so it goes × k². Example: two similar tins hold 250 cm³ and 2000 cm³. The volume factor is 2000 ÷ 250 = 8, so k = ∛8 = 2. If the small tin is 10 cm tall, the large one is 20 cm tall, and its label, an area, is 2² = 4 times as big. Another example: two similar metal statues have masses 2 kg and 54 kg. The volume factor is 54 ÷ 2 = 27, so k = ∛27 = 3. If the small statue is 20 cm tall, the large one is 60 cm tall, and painting it needs 3² = 9 times as much paint.",
+              "board": [
+                "capacity and mass (same material): × k³",
+                "paint, wrapping, labels (area): × k²",
+                "tins 250 and 2000 cm³:   8 = 2³,   k = 2,   height 10 → 20 cm,   label × 4",
+                "statues 2 kg and 54 kg:   27 = 3³,   k = 3,   20 cm → 60 cm,   paint × 9"
+              ],
+              "check": {
+                "question": "Two similar jugs hold 1 litre and 8 litres. The small jug is 15 cm tall. How tall is the large jug?",
+                "options": [
+                  "30 cm",
+                  "120 cm",
+                  "60 cm",
+                  "45 cm"
+                ],
+                "answer": 0,
+                "explain": "The volume factor is 8 ÷ 1 = 8, so k = ∛8 = 2, and the large jug is 15 × 2 = 30 cm tall. Multiplying the height by 8 would use the volume factor for a length."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Two spheres have radii 2 cm and 6 cm. The small sphere has surface area 16π cm² and volume 32π/3 cm³. Find the surface area and the volume of the large sphere.",
+              "steps": [
+                "All spheres are similar. k = 6 ÷ 2 = 3.",
+                "Area factor k² = 9: surface area = 16π × 9 = 144π cm².",
+                "Volume factor k³ = 27: volume = 32π/3 × 27 = 32π × 9 = 288π cm³.",
+                "Check with the formulas: 4 × π × 6² = 144π ✓ and 4/3 × π × 6³ = 4/3 × 216π = 288π ✓."
+              ],
+              "answer": "Surface area 144π cm²; volume 288π cm³"
+            },
+            {
+              "problem": "A bucket is a frustum. The top has radius 15 cm, the bottom has radius 10 cm, and the bucket is 20 cm deep. How many litres does it hold when full, to 2 decimal places?",
+              "steps": [
+                "Imagine the bucket upside down as part of a cone, with the small cone of radius 10 cm and height x cut off. The whole cone has radius 15 cm and height x + 20.",
+                "Similar cones: x ÷ 10 = (x + 20) ÷ 15. Multiply both sides by 30: 3x = 2x + 40, so x = 40 cm.",
+                "Whole cone: 1/3 × π × 15² × 60 = 1/3 × π × 225 × 60 = 4500π cm³.",
+                "Small cone: 1/3 × π × 10² × 40 = 4000π/3 cm³.",
+                "Bucket = 4500π - 4000π/3 = 13 500π/3 - 4000π/3 = 9500π/3 cm³ = 9948.376... cm³.",
+                "1000 cm³ = 1 litre, so the bucket holds 9.948... litres, which is 9.95 litres to 2 decimal places."
+              ],
+              "answer": "9.95 litres (2 d.p.)"
+            },
+            {
+              "problem": "Two similar statues are made of the same metal. The small one is 20 cm tall and has a mass of 2 kg. The large one has a mass of 54 kg. How tall is the large statue, and how many times as much paint does it need?",
+              "steps": [
+                "Same metal, so the mass factor is the volume factor: 54 ÷ 2 = 27.",
+                "k³ = 27, so k = ∛27 = 3.",
+                "Height of the large statue = 20 × 3 = 60 cm.",
+                "Paint covers the surface, an area, so the paint factor is k² = 3² = 9.",
+                "Check: 3 × 3 × 3 = 27 ✓."
+              ],
+              "answer": "60 cm tall; 9 times as much paint"
+            }
+          ],
+          "together": [
+            {
+              "question": "Two cones are similar, and the large one is 3 times as tall as the small one. The small cone has volume 10 cm³. What is the volume of the large cone?",
+              "options": [
+                "270 cm³",
+                "90 cm³",
+                "30 cm³",
+                "810 cm³"
+              ],
+              "answer": 0,
+              "explain": "k = 3, so the volume factor is k³ = 27, and 10 × 27 = 270 cm³. The value 90 cm³ uses the area factor, 9."
+            },
+            {
+              "question": "A cone has volume 81π cm³. A cut parallel to the base removes a small cone whose height is one third of the whole height. What is the volume of the frustum that is left?",
+              "options": [
+                "78π cm³",
+                "54π cm³",
+                "72π cm³",
+                "27π cm³"
+              ],
+              "answer": 0,
+              "explain": "The small cone has k = 1/3, so its volume is 81π × (1/3)³ = 81π ÷ 27 = 3π cm³. The frustum = 81π - 3π = 78π cm³. Using one third of the volume would give 81π - 27π = 54π, which is wrong."
+            }
+          ],
+          "practice": [
+            {
+              "question": "Every length of a solid is doubled. What happens to its volume?",
+              "options": [
+                "It is multiplied by 8",
+                "It is multiplied by 2",
+                "It is multiplied by 4",
+                "It is multiplied by 6"
+              ],
+              "answer": 0,
+              "explain": "Volumes grow by k³, and 2³ = 2 × 2 × 2 = 8. The surface area would be multiplied by 2² = 4."
+            },
+            {
+              "question": "Two similar solids have surface areas in the ratio 1 : 9. What is the ratio of their heights?",
+              "options": [
+                "1 : 3",
+                "1 : 9",
+                "1 : 81",
+                "1 : 4.5"
+              ],
+              "answer": 0,
+              "explain": "The area factor is k² = 9, so k = √9 = 3, and the heights are in the ratio 1 : 3."
+            },
+            {
+              "question": "Two similar cylinders have heights 4 cm and 12 cm. The small one has volume 20 cm³. What is the volume of the large one?",
+              "options": [
+                "540 cm³",
+                "60 cm³",
+                "180 cm³",
+                "1620 cm³"
+              ],
+              "answer": 0,
+              "explain": "k = 12 ÷ 4 = 3, so the volume factor is 3³ = 27, and 20 × 27 = 540 cm³."
+            },
+            {
+              "question": "Cone P has radius 2 cm and height 5 cm. Which cone is similar to P?",
+              "options": [
+                "Radius 6 cm and height 15 cm",
+                "Radius 4 cm and height 7 cm",
+                "Radius 6 cm and height 10 cm",
+                "Radius 2 cm and height 10 cm"
+              ],
+              "answer": 0,
+              "explain": "For P, radius ÷ height = 2 ÷ 5 = 0.4. For radius 6 cm and height 15 cm, 6 ÷ 15 = 0.4 too, so it is similar with k = 3. The others give 4/7, 0.6 and 0.2."
+            },
+            {
+              "question": "How do you find the volume of a frustum of a cone?",
+              "options": [
+                "The volume of the whole cone minus the volume of the small cone cut off",
+                "The volume of the whole cone minus half of its volume",
+                "The volume of the small cone plus the volume of the whole cone",
+                "The volume of a cylinder with the larger radius and the same height"
+              ],
+              "answer": 0,
+              "explain": "A frustum is what is left when the small cone at the top is taken away, so its volume is the whole cone minus the small cone."
+            },
+            {
+              "question": "A cone has radius 4 cm and height 6 cm. It is cut halfway up, parallel to the base. What is the volume of the frustum, in terms of π?",
+              "options": [
+                "28π cm³",
+                "16π cm³",
+                "24π cm³",
+                "30π cm³"
+              ],
+              "answer": 0,
+              "explain": "Whole cone: 1/3 × π × 16 × 6 = 32π cm³. The small cone has radius 2 and height 3: 1/3 × π × 4 × 3 = 4π cm³ (or 32π ÷ 8). Frustum = 32π - 4π = 28π cm³."
+            },
+            {
+              "question": "Two similar solids have volumes in the ratio 1 : 64. What is the ratio of their surface areas?",
+              "options": [
+                "1 : 16",
+                "1 : 8",
+                "1 : 4",
+                "1 : 32"
+              ],
+              "answer": 0,
+              "explain": "The volume factor is k³ = 64, so k = ∛64 = 4, and the area factor is k² = 16. Go through k: never use the volume factor for an area."
+            },
+            {
+              "question": "Two similar statues of the same metal are 10 cm and 30 cm tall. The small one has a mass of 400 g. What is the mass of the large one?",
+              "options": [
+                "10.8 kg",
+                "1.2 kg",
+                "3.6 kg",
+                "32.4 kg"
+              ],
+              "answer": 0,
+              "explain": "k = 30 ÷ 10 = 3, so the mass factor is 3³ = 27, and 400 × 27 = 10 800 g = 10.8 kg. The value 3.6 kg uses the area factor, 9."
+            },
+            {
+              "question": "A frustum has bottom radius 5 cm, top radius 3 cm and height 4 cm. What is its volume, in terms of π?",
+              "options": [
+                "196π/3 cm³",
+                "250π/3 cm³",
+                "18π cm³",
+                "100π/3 cm³"
+              ],
+              "answer": 0,
+              "explain": "Small cone height x: x ÷ 3 = (x + 4) ÷ 5, so 5x = 3x + 12 and x = 6 cm. Whole cone: 1/3 × π × 25 × 10 = 250π/3. Small cone: 1/3 × π × 9 × 6 = 18π = 54π/3. Frustum = 196π/3 cm³, which is 205.25 cm³. Check: 1/3 × π × 4 × (25 + 15 + 9) = 196π/3 ✓."
+            }
+          ],
+          "remember": [
+            "Similar solids: lengths × k, areas × k², volumes × k³.",
+            "Capacity and mass (same material) go × k³; paint and labels go × k².",
+            "Always find k first: k = √(area factor) = ∛(volume factor).",
+            "All spheres and all cubes are similar; cones only if radius ÷ height matches.",
+            "Frustum = whole cone - small cone; the small cone is similar to the whole.",
+            "Find the missing cone's height with similar triangles."
+          ],
+          "activity": {
+            "title": "Two similar cones",
+            "materials": [
+              "two sheets of thin card, sticky tape and a pencil",
+              "a pair of compasses, a ruler and a pair of scissors",
+              "a cup of dry rice or dry lentils and a large tray",
+              "a calculator"
+            ],
+            "steps": [
+              "With the compasses, draw a semicircle of radius 6 cm on one sheet and a semicircle of radius 12 cm on the other. Cut them out.",
+              "Roll each semicircle into a cone so that its two straight edges just meet, and tape them. Both cones have the same shape, so they are similar with k = 2.",
+              "Work out what the volume factor should be: k³ = 2³ = 8.",
+              "Over the tray, fill the small cone with rice, level it, and pour it into the large cone. Count how many small cones fill the large one.",
+              "Work out each cone's radius from its arc (a semicircle of radius 6 cm has an arc of 6π cm = 2πr, so r = 3 cm), then its height and its volume. Does the large one hold 8 times as much?"
+            ],
+            "safety": "The compasses have a sharp point: the adult uses the point, or watches while you use it, and the compasses are put away straight after. Cut the card carefully with the scissors pointing away from you, with the adult nearby. Work over the tray, sweep up any rice, and keep the rice away from small children; it is for measuring only, not for eating."
+          },
+          "tutor": {
+            "prepare": "Two sheets of thin card, sticky tape, a pair of compasses, a ruler, scissors, dry rice or lentils, a tray and a calculator with π, square root and cube root keys. Read the five pages (10 minutes). Look back at chapter 12, lesson 2, for the scale factors k, k² and k³.",
+            "steps": [
+              "Ask the warm-up question. Then ask: what happens to the volume when lengths are multiplied by 3? (× 27.)",
+              "Read page 1. Ask the child to say the three factors aloud: length k, area k², volume k³.",
+              "Read page 2. Ask: is every cone similar to every other cone? Why are all spheres similar?",
+              "Read page 3. Show a flower pot or a cup with sloping sides and say: this is a frustum. Where is the missing cone?",
+              "Read page 4. Draw the frustum and the missing small cone above it, mark x, and solve for x together.",
+              "Read page 5. Ask for each quantity: is this a length, an area or a volume? Then choose k, k² or k³.",
+              "Work through the three examples and the together questions.",
+              "Do the activity (you hold the compasses' point, or watch the child use it, then put them away), then let the child do the practice alone."
+            ],
+            "mistakes": [
+              "Using k for a volume or an area instead of k³ or k².",
+              "Using the volume factor straight for a length, without taking the cube root.",
+              "Thinking a frustum cut halfway up is half the cone's volume: the small cone is only one eighth.",
+              "Setting up the similar cones with the frustum's height instead of the whole cone's height.",
+              "Thinking any two cones are similar without checking radius ÷ height."
+            ],
+            "ifStuck": "Write three rows: length, area, volume, and beside them k, k², k³. Put the numbers you know in the right row, find k, then fill in the others. For a frustum, always draw the whole cone first, then the small cone, then take one from the other.",
+            "stretch": "The curved surface of a frustum is the curved surface of the whole cone minus that of the small cone. Find it for the frustum with radii 3 cm and 6 cm and height 4 cm. (The whole cone has r = 6, h = 8, l = 10, so πrl = 60π; the small cone has r = 3, h = 4, l = 5, so 15π; the frustum's curved surface is 45π cm², which is 141.37 cm².)"
+          }
+        }
+      ],
+      "test": [
+        {
+          "question": "A sector has radius 10 cm and angle 36°. What is its arc length?",
+          "options": [
+            "2π cm",
+            "10π cm",
+            "4π cm",
+            "π cm"
+          ],
+          "answer": 0,
+          "explain": "36/360 = 1/10. The circumference is 2 × π × 10 = 20π cm, and 1/10 of 20π is 2π cm. The value 10π is the sector's area in cm² (1/10 of 100π), not a length."
+        },
+        {
+          "question": "A sector has radius 3 cm and angle 120°. What is its area?",
+          "options": [
+            "3π cm²",
+            "2π cm²",
+            "9π cm²",
+            "6π cm²"
+          ],
+          "answer": 0,
+          "explain": "120/360 = 1/3, and the whole circle has area π × 3² = 9π cm², so the sector is 3π cm². The value 2π is the arc length, 1/3 of 6π."
+        },
+        {
+          "question": "A sector of a circle of radius 6 cm has area 9π cm². What is its angle?",
+          "options": [
+            "90°",
+            "45°",
+            "60°",
+            "135°"
+          ],
+          "answer": 0,
+          "explain": "The whole circle has area 36π cm². The fraction is 9π ÷ 36π = 1/4, and 1/4 × 360° = 90°."
+        },
+        {
+          "question": "A pyramid has a rectangle base 6 cm by 4 cm and a vertical height of 5 cm. What is its volume?",
+          "options": [
+            "40 cm³",
+            "120 cm³",
+            "60 cm³",
+            "80 cm³"
+          ],
+          "answer": 0,
+          "explain": "The base area is 6 × 4 = 24 cm², so V = 1/3 × 24 × 5 = 40 cm³. Forgetting the one third gives 120 cm³."
+        },
+        {
+          "question": "A cone has radius 6 cm and vertical height 8 cm. What is its curved surface area?",
+          "options": [
+            "60π cm²",
+            "48π cm²",
+            "96π cm²",
+            "36π cm²"
+          ],
+          "answer": 0,
+          "explain": "The slant height is √(6² + 8²) = √100 = 10 cm, so the curved surface is πrl = π × 6 × 10 = 60π cm². Using the vertical height gives 48π, and 96π adds the base."
+        },
+        {
+          "question": "A cone has radius 3 cm and vertical height 10 cm. What is its volume, in terms of π?",
+          "options": [
+            "30π cm³",
+            "90π cm³",
+            "10π cm³",
+            "60π cm³"
+          ],
+          "answer": 0,
+          "explain": "V = 1/3 × π × 3² × 10 = 1/3 × 90π = 30π cm³. The value 90π is the cylinder with the same base and height."
+        },
+        {
+          "question": "A sphere has radius 6 cm. What is its volume, in terms of π?",
+          "options": [
+            "288π cm³",
+            "144π cm³",
+            "864π cm³",
+            "48π cm³"
+          ],
+          "answer": 0,
+          "explain": "6³ = 216, and 4/3 × 216 = 288, so V = 288π cm³. The value 144π is the surface area, 4π × 36, in cm², or the volume of a hemisphere of radius 6 cm."
+        },
+        {
+          "question": "A solid hemisphere has radius 4 cm. What is its total surface area?",
+          "options": [
+            "48π cm²",
+            "32π cm²",
+            "64π cm²",
+            "16π cm²"
+          ],
+          "answer": 0,
+          "explain": "Curved surface = 2πr² = 32π cm², and the flat circle = πr² = 16π cm². Total = 48π cm², which is 3πr². The value 32π forgets the flat circle."
+        },
+        {
+          "question": "A toy is a cone of radius 3 cm and vertical height 4 cm, joined to a hemisphere of radius 3 cm. What is its volume, in terms of π?",
+          "options": [
+            "30π cm³",
+            "48π cm³",
+            "54π cm³",
+            "24π cm³"
+          ],
+          "answer": 0,
+          "explain": "Cone: 1/3 × π × 9 × 4 = 12π cm³. Hemisphere: 2/3 × π × 27 = 18π cm³. Total = 30π cm³. Using a whole sphere (36π) gives 48π, and forgetting the cone's one third gives 54π."
+        },
+        {
+          "question": "A pipe 10 cm long has outer radius 4 cm and inner radius 3 cm. What is the volume of the material, in terms of π?",
+          "options": [
+            "70π cm³",
+            "10π cm³",
+            "250π cm³",
+            "160π cm³"
+          ],
+          "answer": 0,
+          "explain": "V = π × (4² - 3²) × 10 = π × (16 - 9) × 10 = 70π cm³. The value 10π comes from (4 - 3)², and 160π is the outer cylinder without the hole."
+        },
+        {
+          "question": "Two similar vases have heights 5 cm and 15 cm. The small vase has a surface area of 30 cm². What is the surface area of the large vase?",
+          "options": [
+            "270 cm²",
+            "90 cm²",
+            "810 cm²",
+            "150 cm²"
+          ],
+          "answer": 0,
+          "explain": "k = 15 ÷ 5 = 3, so the area factor is 3² = 9, and 30 × 9 = 270 cm². The value 810 uses the volume factor, 27."
+        },
+        {
+          "question": "A cone has volume 64π cm³. A cut parallel to the base removes a small cone whose height is one quarter of the whole height. What is the volume of the frustum that is left?",
+          "options": [
+            "63π cm³",
+            "48π cm³",
+            "60π cm³",
+            "16π cm³"
+          ],
+          "answer": 0,
+          "explain": "The small cone is similar with k = 1/4, so its volume is 64π × (1/4)³ = 64π ÷ 64 = π cm³. The frustum = 64π - π = 63π cm³. Taking away a quarter of the volume would give 48π, which is wrong."
+        }
+      ]
     },
     {
       "id": "ma-1517-c14",
