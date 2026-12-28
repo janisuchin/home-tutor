@@ -22247,14 +22247,14 @@
       "id": "sc-1214-c15",
       "n": 15,
       "title": "Waves: sound and light",
-      "bigIdea": "Sound is a vibration that travels through materials as a wave; light is a wave that can travel through empty space, reflects, refracts through lenses and splits into colours.",
+      "bigIdea": "Sound is a vibration passed on by the particles of a material as a wave, so it cannot cross empty space; light is a wave that can cross empty space, travels in straight lines, reflects from mirrors, refracts through lenses and splits into the colours of a spectrum.",
       "learn": [
-        "Describe sound waves using amplitude and frequency",
-        "Explain echoes, the speed of sound and the range of human hearing",
-        "Draw ray diagrams for reflection in a plane mirror",
-        "Explain refraction and how convex lenses form images",
-        "Describe how the eye works",
-        "Explain colour: white light splits into a spectrum and objects absorb or reflect colours"
+        "Describe sound as a longitudinal wave passed on by particles, and link amplitude to loudness and frequency to pitch",
+        "Explain the speed of sound, echoes and the range of human hearing, and use distance = speed × time for echoes",
+        "Draw ray diagrams for reflection in a plane mirror, using the normal and the law of reflection",
+        "Explain refraction as a change of speed, and describe how convex and concave lenses change light and form images",
+        "Describe how light enters the eye through the cornea, pupil and lens to the retina",
+        "Explain colour: white light splits into a spectrum, and objects and filters reflect, absorb or let through colours"
       ],
       "plan": [
         "Sound waves",
@@ -22266,39 +22266,59 @@
       "words": [
         {
           "word": "wave",
-          "meaning": ""
+          "meaning": "a way of carrying energy from one place to another by a vibration that is passed on, without carrying the material itself along"
+        },
+        {
+          "word": "vibration",
+          "meaning": "a quick movement backwards and forwards, again and again"
         },
         {
           "word": "amplitude",
-          "meaning": ""
+          "meaning": "the size of a vibration: on a wave picture, the height from the middle line to the top of a wave; a bigger amplitude gives a louder sound"
         },
         {
           "word": "frequency",
-          "meaning": ""
+          "meaning": "the number of vibrations, or waves, each second, measured in hertz"
+        },
+        {
+          "word": "hertz",
+          "meaning": "the unit of frequency, written Hz: 1 Hz is one vibration each second"
         },
         {
           "word": "pitch",
-          "meaning": ""
+          "meaning": "how high or low a sound is; a higher frequency gives a higher pitch"
         },
         {
           "word": "echo",
-          "meaning": ""
+          "meaning": "a sound heard again after it has bounced back from a hard surface"
+        },
+        {
+          "word": "ultrasound",
+          "meaning": "sound with a frequency above about 20,000 Hz, too high for people to hear"
         },
         {
           "word": "reflection",
-          "meaning": ""
+          "meaning": "the bouncing back of light or sound from a surface"
+        },
+        {
+          "word": "normal",
+          "meaning": "a line drawn at right angles (90°) to a surface where a ray meets it; angles of rays are measured from it"
         },
         {
           "word": "refraction",
-          "meaning": ""
+          "meaning": "the change in direction of light as it passes from one material into another, because its speed changes"
         },
         {
           "word": "lens",
-          "meaning": ""
+          "meaning": "a curved piece of clear glass or plastic that bends light; a convex lens brings light together and a concave lens spreads it out"
+        },
+        {
+          "word": "focal point",
+          "meaning": "the point where a convex lens brings rays of light from far away together; its distance from the lens is the focal length"
         },
         {
           "word": "spectrum",
-          "meaning": ""
+          "meaning": "the band of colours that white light splits into: red, orange, yellow, green, blue, indigo and violet"
         }
       ],
       "boards": [
@@ -22335,8 +22355,1690 @@
       "steps": [
         "sf-waves"
       ],
-      "hardPart": "Students think sound can travel through empty space and that objects add colour to light rather than reflecting part of it.",
-      "teachTip": "Stretch a slinky along the floor to show waves, use a glass of water or a magnifying glass to project an image of a window onto paper, and look at coloured objects through coloured cellophane."
+      "hardPart": "Many students think sound can travel through empty space, as it does in films, when it needs particles to pass it on; and many think a coloured object adds colour to light, when it reflects only part of the white light that falls on it and absorbs the rest.",
+      "teachTip": "Stretch a slinky along the floor and push one end to show a sound-like wave. Look at a straw in a plastic cup of water to see refraction. Indoors, use a magnifying lens to show an image of a bright window on white paper, in a room where no sunlight comes in, and never hold a lens in sunlight. Never look at the Sun, not even through dark glasses, sunglasses, binoculars, a telescope, a camera or a phone, and never through a lens or in a mirror. Look at coloured objects through coloured cellophane over a phone torch.",
+      "lessons": [
+        {
+          "id": "sc-1214-c15-l1",
+          "title": "Sound waves",
+          "minutes": 40,
+          "goal": "By the end you can describe sound as a vibration passed on by particles, explain why sound needs a material to travel through, compare the speed of sound in solids, liquids and gases, and link amplitude to loudness and frequency to pitch.",
+          "hook": "A drummer hits a drum on a stage, and a moment later the whole audience hears it, even people at the back of the hall. Nothing visible travels from the drum to their ears, and the air in the hall does not rush towards them. Yet something carries the sound across. In the 6 to 8 book you learned that sounds come from vibrations. In this lesson you look at how the vibration travels, as a wave, and how scientists describe its loudness and its pitch with numbers.",
+          "warmUp": {
+            "question": "In the 6 to 8 book you learned where sounds come from. Which is right?",
+            "options": [
+              "Every sound comes from something vibrating",
+              "Sounds come only from things that are moving fast through the air",
+              "Sounds come from air being made warmer or cooler"
+            ],
+            "answer": 0,
+            "explain": "Every sound starts with a vibration: a drum skin, a guitar string, the vocal folds in your throat or a phone's speaker moving quickly backwards and forwards."
+          },
+          "pages": [
+            {
+              "heading": "Sound is a wave",
+              "text": "When a drum skin vibrates, it pushes on the air particles next to it, then pulls back, again and again. Each push squeezes the particles closer together, making a compression. Each pull leaves a space where the particles are more spread out, making a rarefaction. The particles push on their neighbours, which push on theirs, so the pattern of compressions and rarefactions travels outwards. This travelling pattern is a sound wave. A wave carries energy from one place to another without carrying the material along: each air particle only moves a tiny distance backwards and forwards around its own place, and passes the vibration on. In a sound wave the particles vibrate in the same direction as the wave travels. A wave like this is called a longitudinal wave. You can see one by pushing and pulling one end of a stretched slinky spring: bunched-up coils travel along it, but each coil stays near its own place.",
+              "board": [
+                "a vibrating object pushes and pulls on the air particles next to it",
+                "COMPRESSION: particles squeezed together · RAREFACTION: particles spread out",
+                "the pattern travels outwards = a SOUND WAVE",
+                "a WAVE carries ENERGY, not the material: each particle stays near its own place",
+                "particles vibrate ALONG the direction the wave travels = a LONGITUDINAL wave",
+                "model: push and pull one end of a slinky"
+              ],
+              "check": {
+                "question": "A sound travels across a room. What happens to the air particles?",
+                "options": [
+                  "Each vibrates backwards and forwards near its place and passes the vibration on",
+                  "They all travel across the room from the source to your ear",
+                  "They stay completely still while the sound moves past them"
+                ],
+                "answer": 0,
+                "explain": "A wave carries energy, not the material. Each particle moves only a little backwards and forwards and pushes on its neighbours, so the vibration travels, not the air."
+              }
+            },
+            {
+              "heading": "Sound needs a medium",
+              "text": "Sound can travel only through a material, which scientists call a medium: a solid, a liquid or a gas. It needs particles to pass the vibration on. In a vacuum, a space with no particles at all, there is nothing to vibrate, so sound cannot travel. Around 1660 the scientist Robert Boyle, in England, put a ticking watch inside a glass jar and pumped the air out. The ticking became fainter and fainter, though the watch kept going. Science teachers often repeat this with an electric bell in a sealed jar: you can see the hammer still hitting the bell, but you hear less and less as the air is pumped out, and the sound comes back when the air is let in again. Space is almost a vacuum, so there is no sound in space. Astronauts outside a space station talk by radio, and an explosion far away in space would make no sound we could hear. Light is different: it needs no medium, which is how sunlight crosses space to reach us.",
+              "board": [
+                "MEDIUM: the material a wave travels through · a solid, a liquid or a gas",
+                "sound needs PARTICLES to pass the vibration on",
+                "VACUUM: a space with no particles → NO sound",
+                "Boyle (about 1660): a watch in a jar · pump the air out · the ticking fades",
+                "space is almost a vacuum → no sound in space · astronauts use radio",
+                "LIGHT needs no medium: it crosses empty space"
+              ],
+              "check": {
+                "question": "Why can astronauts on a spacewalk not hear each other shout?",
+                "options": [
+                  "Space is almost a vacuum, so there are no particles to carry the sound",
+                  "The cold of space freezes sound waves before they can travel",
+                  "Sound travels too fast in space for the ear to catch it"
+                ],
+                "answer": 0,
+                "explain": "Sound needs a medium. Space has almost no particles, so the vibration cannot be passed on. Radio waves, like light, can cross empty space."
+              }
+            },
+            {
+              "heading": "The speed of sound",
+              "text": "Sound is fast, but nowhere near as fast as light. In air, sound travels at about 340 metres every second. The exact speed changes with the temperature of the air: it is a little slower in cold air and a little faster in warm air, so we always say about. In water sound travels at about 1,500 metres per second, and in steel at about 5,000 metres per second or more. In general, sound travels fastest in solids, slower in liquids and slowest in gases, because the particles in a solid are close together and strongly joined, so they pass the vibration on quickly. You can see the difference between sound and light in a thunderstorm. Lightning and thunder happen at the same moment, but you see the flash almost at once and hear the thunder later. Sound takes about 3 seconds to travel 1 kilometre in air, because 340 × 3 = 1,020 metres. So if you count the seconds between the flash and the thunder and divide by 3, you get roughly how many kilometres away the storm is.",
+              "board": [
+                "speed of sound: AIR about 340 m/s (changes with temperature) · WATER about 1,500 m/s · STEEL about 5,000 m/s or more",
+                "fastest in SOLIDS · slower in LIQUIDS · slowest in GASES",
+                "light is MUCH faster than sound",
+                "thunder: about 3 s per km in air (340 × 3 = 1,020 m)",
+                "seconds from flash to thunder ÷ 3 ≈ kilometres away"
+              ],
+              "check": {
+                "question": "In which material does sound travel fastest?",
+                "options": [
+                  "Steel",
+                  "Water",
+                  "Air"
+                ],
+                "answer": 0,
+                "explain": "Sound is fastest in solids, where the particles are close together and strongly joined: about 5,000 m/s or more in steel, about 1,500 m/s in water and about 340 m/s in air."
+              }
+            },
+            {
+              "heading": "Amplitude and loudness",
+              "text": "Scientists can show a sound as a picture. A microphone turns the sound into an electrical signal, and a machine called an oscilloscope, or an app on a computer or phone, draws it as a wavy line across a screen. The line goes up and down around a flat middle line. The amplitude is the height from the middle line to the top of a wave. It shows how big the vibrations are. A big vibration, such as a drum hit hard, makes a big amplitude, and the sound is loud. A small vibration, such as a drum tapped gently, makes a small amplitude, and the sound is quiet. A loud sound carries more energy than a quiet one. As a sound spreads out from its source, its energy spreads over a bigger and bigger area, so it gets quieter further away. Loudness is often measured in decibels, written dB. Be careful with words: a loud sound is a big-amplitude sound, not a high one. In science, high and low describe pitch. In every activity in this chapter we keep the volume low: every sound quiet and comfortable.",
+              "board": [
+                "a microphone + an OSCILLOSCOPE (or an app) draws a sound as a wavy line",
+                "AMPLITUDE: height from the middle line to the top of a wave",
+                "BIG amplitude → LOUD · small amplitude → QUIET",
+                "louder = more energy · quieter further from the source (the energy spreads out)",
+                "loudness is often measured in DECIBELS (dB)",
+                "say LOUD and QUIET for amplitude · HIGH and LOW are for PITCH"
+              ],
+              "check": {
+                "question": "Two traces of the same note are drawn on the same scale. Trace P has waves twice as tall as trace Q. What does this tell you?",
+                "options": [
+                  "P is louder than Q, because it has a bigger amplitude",
+                  "P has a higher pitch than Q, because its waves are taller",
+                  "P travels faster than Q, because it has more energy"
+                ],
+                "answer": 0,
+                "explain": "The height of the waves is the amplitude, which shows loudness. Pitch depends on how close together the waves are, and sound travels at the same speed in the same air whatever its loudness."
+              }
+            },
+            {
+              "heading": "Frequency and pitch",
+              "text": "The frequency of a sound is the number of vibrations, or waves, each second. It is measured in hertz, written Hz, after the German scientist Heinrich Hertz: 1 Hz means one vibration each second. A source that vibrates 440 times a second makes a sound with a frequency of 440 Hz; this is the note A that many orchestras tune to. Frequency gives the pitch of a sound. A high frequency, with fast vibrations, gives a high pitch, like a whistle or a small bird. A low frequency, with slow vibrations, gives a low pitch, like a big drum or a deep voice. On an oscilloscope trace, a high-frequency sound has many waves squeezed close together across the screen; a low-frequency sound has fewer waves, spread further apart. In the air itself, the distance from one compression to the next is called the wavelength. When the frequency goes up, the compressions are sent out more often and are closer together, so the wavelength gets shorter. Pitch and loudness are separate: a sound can be high and quiet, or low and loud.",
+              "board": [
+                "FREQUENCY: the number of vibrations (waves) each SECOND",
+                "unit: the HERTZ (Hz) · 1 Hz = 1 vibration each second · after Heinrich Hertz",
+                "HIGH frequency → HIGH pitch (whistle) · LOW frequency → LOW pitch (big drum)",
+                "on a trace: high frequency = waves CLOSE together · low frequency = waves SPREAD out",
+                "WAVELENGTH: in the air, the distance from one compression to the next",
+                "pitch and loudness are separate: high and quiet, or low and loud"
+              ],
+              "check": {
+                "question": "A guitar string vibrates 330 times each second. What is the frequency of its note?",
+                "options": [
+                  "330 Hz",
+                  "33 Hz",
+                  "3,300 Hz"
+                ],
+                "answer": 0,
+                "explain": "Frequency is the number of vibrations each second, in hertz: 330 vibrations each second is 330 Hz."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "On the same screen and the same scale, trace A shows 4 waves, each 2 squares tall. Trace B shows 8 waves, each 2 squares tall. Compare the two sounds.",
+              "steps": [
+                "Amplitude: both waves are 2 squares tall, so the two sounds are equally loud.",
+                "Frequency: B fits 8 waves where A fits 4, so B has twice as many waves each second.",
+                "Twice the frequency means a higher pitch.",
+                "In the air, a higher frequency also means the compressions are closer together: B has the shorter wavelength."
+              ],
+              "answer": "The same loudness; B has twice the frequency, so a higher pitch"
+            },
+            {
+              "problem": "A tuning fork vibrates at 256 Hz. How many vibrations does it make in half a second, and in 3 seconds?",
+              "steps": [
+                "256 Hz means 256 vibrations each second.",
+                "In half a second: 256 ÷ 2 = 128 vibrations.",
+                "In 3 seconds: 256 × 3 = 768 vibrations.",
+                "Check: 768 ÷ 3 = 256, the frequency again."
+              ],
+              "answer": "128 vibrations in half a second; 768 vibrations in 3 seconds"
+            },
+            {
+              "problem": "One evening Priya sees a flash of lightning and hears the thunder 4 seconds later. The speed of sound in the air is about 340 m/s. About how far away was the lightning?",
+              "steps": [
+                "The light arrives almost at once, so the 4 seconds is the time the sound took.",
+                "Distance = speed × time = 340 m/s × 4 s = 1,360 m.",
+                "1,360 m is about 1.4 km.",
+                "Check with the quick rule: 4 ÷ 3 ≈ 1.3 km, close to 1.4 km."
+              ],
+              "answer": "About 1,360 m, roughly 1.4 km away"
+            }
+          ],
+          "together": [
+            {
+              "question": "In a science-fiction film, a spaceship explodes with a huge bang heard by another ship far away in space. What is wrong with this?",
+              "options": [
+                "Sound cannot travel through the near-vacuum of space, so no bang would be heard",
+                "The bang would be heard, but only after many years",
+                "The bang would be heard, but much more quietly than on the Earth"
+              ],
+              "answer": 0,
+              "explain": "Sound needs particles to pass it on. Space is almost empty, so the other ship would see the light of the explosion but hear nothing."
+            },
+            {
+              "question": "Hana plays a note on a keyboard, then plays the same key harder. What changes?",
+              "options": [
+                "The amplitude: the note is louder but has the same pitch",
+                "The frequency: the note has a higher pitch but is equally loud",
+                "Both the pitch and the loudness go up together"
+              ],
+              "answer": 0,
+              "explain": "Pressing harder makes bigger vibrations, so a bigger amplitude and a louder sound. The same key gives the same frequency, so the pitch does not change."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What do we call the material a sound wave travels through?",
+              "options": [
+                "A medium",
+                "A vacuum",
+                "A spectrum"
+              ],
+              "answer": 0,
+              "explain": "A medium is the material a wave passes through: a solid, a liquid or a gas. A vacuum has no particles, and a spectrum is a band of colours."
+            },
+            {
+              "question": "In a sound wave, what is a compression?",
+              "options": [
+                "A place where the particles are squeezed close together",
+                "A place where the particles are spread out",
+                "A place where there are no particles at all"
+              ],
+              "answer": 0,
+              "explain": "A compression is where the particles are squeezed together. Where they are spread out is a rarefaction."
+            },
+            {
+              "question": "What is the unit of frequency?",
+              "options": [
+                "The hertz (Hz)",
+                "The metre per second (m/s)",
+                "The decibel (dB)"
+              ],
+              "answer": 0,
+              "explain": "Frequency is measured in hertz: 1 Hz is one vibration each second. Speed is in metres per second, and loudness is often given in decibels."
+            },
+            {
+              "question": "What does a bigger amplitude mean for a sound?",
+              "options": [
+                "The sound is louder",
+                "The sound has a higher pitch",
+                "The sound travels faster"
+              ],
+              "answer": 0,
+              "explain": "Amplitude is the size of the vibration. Bigger vibrations give a louder sound. Pitch depends on frequency."
+            },
+            {
+              "question": "Why can sound not travel through a vacuum?",
+              "options": [
+                "There are no particles to pass the vibration on",
+                "A vacuum is too cold for anything to vibrate",
+                "A vacuum reflects every sound straight back"
+              ],
+              "answer": 0,
+              "explain": "Sound is a vibration passed from particle to particle. A vacuum has no particles, so the vibration cannot travel."
+            },
+            {
+              "question": "A whistle makes a note of 2,000 Hz and a drum a note of 100 Hz. Which has the higher pitch?",
+              "options": [
+                "The whistle, because its frequency is higher",
+                "The drum, because it is bigger and louder",
+                "Both, because they are the same distance away"
+              ],
+              "answer": 0,
+              "explain": "Pitch depends on frequency. 2,000 Hz is a much higher frequency than 100 Hz, so the whistle has the higher pitch."
+            },
+            {
+              "question": "Thunder is heard 9 seconds after a flash of lightning. Using the rule of about 3 seconds for each kilometre, about how far away is the storm?",
+              "options": [
+                "About 3 km",
+                "About 9 km",
+                "About 27 km"
+              ],
+              "answer": 0,
+              "explain": "Sound takes about 3 seconds to travel 1 km in air, so 9 ÷ 3 = 3 km. Check: 340 × 9 = 3,060 m, about 3 km."
+            },
+            {
+              "question": "Arjun says: 'In a loud sound, the air rushes from the speaker to my ears faster.' What is the best answer?",
+              "options": [
+                "The air does not travel; a loud sound has bigger vibrations but the same speed",
+                "He is right: a louder sound pushes the air along faster",
+                "The air travels, but a loud sound moves it more slowly"
+              ],
+              "answer": 0,
+              "explain": "A wave carries energy, not the air. Each particle vibrates near its place. A loud sound has a bigger amplitude, but in the same air it travels at the same speed, about 340 m/s."
+            }
+          ],
+          "remember": [
+            "Sound is a longitudinal wave: particles vibrate along the direction the wave travels, in compressions and rarefactions.",
+            "A wave carries energy from place to place, not the material.",
+            "Sound needs a medium; it cannot travel through a vacuum, so there is no sound in space.",
+            "Sound in air travels at about 340 m/s (it changes with temperature); faster in liquids and fastest in solids.",
+            "Amplitude gives loudness: bigger amplitude, louder sound.",
+            "Frequency, in hertz (Hz), gives pitch: higher frequency, higher pitch.",
+            "Say loud and quiet for amplitude, high and low for pitch."
+          ],
+          "activity": {
+            "title": "Waves on a slinky and a ruler",
+            "materials": [
+              "a slinky spring (plastic or metal)",
+              "a smooth floor or a long table",
+              "a 30 cm ruler",
+              "paper and a pencil"
+            ],
+            "steps": [
+              "With a partner, stretch the slinky along the floor between you, to about 2 metres. Keep it lying on the floor.",
+              "One person pushes their end forward and pulls it back once, quickly. Watch a bunch of coils (a compression) travel along. Does each coil travel all the way, or stay near its place?",
+              "Now push and pull steadily, about twice a second, then about four times a second. What happens to the gaps between the compressions?",
+              "Hold the ruler flat on the edge of a table, with about 20 cm sticking out. Press the table end down firmly and gently flick the free end down a little. Watch it vibrate and listen.",
+              "Move the ruler so only 10 cm sticks out and flick it gently again. Is the vibration faster or slower? Is the pitch higher or lower?",
+              "Write two sentences: one about how the slinky shows a sound wave, and one about how the length of the ruler changes the pitch."
+            ],
+            "safety": "Keep the volume low and every sound quiet and comfortable, and never put anything in or near your ears. Keep the slinky on the floor or the table, and never let go of a stretched slinky, because it can spring back: walk your ends together to finish. Flick the ruler gently, keep its end away from faces and eyes, and keep the floor clear so nobody trips."
+          },
+          "tutor": {
+            "prepare": "A slinky spring, a 30 cm ruler and a clear floor or long table. Read the five pages and the examples (10 minutes). If you have a phone, you can find a free app that draws sound as a wavy line, but it is not needed. Keep every sound in this chapter quiet.",
+            "steps": [
+              "Ask the warm-up question. Say: in this chapter we keep every sound quiet and comfortable, and nobody puts anything in or near their ears.",
+              "Read the hook and page 1. Stretch the slinky along the floor with the student and push one end: ask what travels along and what stays.",
+              "Read page 2. Ask: why do astronauts use radio on a spacewalk? (No particles to carry sound in space.)",
+              "Read page 3. Ask the student to put air, water and steel in order of the speed of sound, and to explain the thunder rule with 340 × 3.",
+              "Read page 4. Draw two wavy lines, one tall and one short, with the same spacing. Ask which is louder, and why we do not say higher.",
+              "Read page 5. Draw two wavy lines of the same height, one with the waves close together. Ask which has the higher pitch.",
+              "Work through the three examples and the together questions.",
+              "Do the activity together, keeping the ruler flicks gentle, then let the student do the practice alone."
+            ],
+            "mistakes": [
+              "Thinking the air travels from the source to the ear: only the vibration travels.",
+              "Saying a loud sound is high: high and low describe pitch, not loudness.",
+              "Thinking sound can travel through space, as in films.",
+              "Thinking sound travels fastest in air, because air seems thin and light."
+            ],
+            "ifStuck": "Use a line of people or toys: each one taps the next on the shoulder. The tap travels to the end of the line, but nobody leaves their place. That is how a sound wave moves through air.",
+            "stretch": "Ask: a sound of 680 Hz travels in air at about 340 m/s. How long is each wave? (In one second 680 waves fill 340 m, so each is 340 ÷ 680 = 0.5 m long.)"
+          }
+        },
+        {
+          "id": "sc-1214-c15-l2",
+          "title": "Hearing and echoes",
+          "minutes": 40,
+          "goal": "By the end you can describe how the ear passes a sound on to the brain, give the range of human hearing in hertz, explain what an echo is, and use distance = speed × time, halved, to work out distances from echoes and sonar.",
+          "hook": "A bat flying in the dark can find a tiny moth by listening to the echoes of its own calls, and a ship can measure the depth of the sea under it in a moment, without dropping a rope. Both use the same idea: send out a sound, time how long the echo takes to come back, and work out the distance. In this lesson you learn how we hear, which sounds we cannot hear, and how to do the echo sums yourself.",
+          "warmUp": {
+            "question": "From lesson 1: about how fast does sound travel in air?",
+            "options": [
+              "About 340 metres each second",
+              "About 300,000 kilometres each second",
+              "About 34 metres each second"
+            ],
+            "answer": 0,
+            "explain": "Sound travels at about 340 m/s in air; the exact speed changes a little with the temperature. About 300,000 km each second is the speed of light."
+          },
+          "pages": [
+            {
+              "heading": "How the ear passes sound on",
+              "text": "Your ear is a receiver for sound waves. The outer ear, the part you can see, is shaped to collect sound and send it along a short tube, the ear canal. At the end of the tube is the eardrum, a thin, tight skin. When a sound wave arrives, the compressions and rarefactions push and pull on the eardrum and make it vibrate with the same frequency as the sound. Behind the eardrum, three of the smallest bones in the body pass the vibrations on into the inner ear. There, a curled tube filled with liquid, the cochlea, has many tiny hair cells that respond to the vibrations. They send messages along a nerve to the brain, and the brain makes sense of them as sounds: a voice, a song, a bird. Different parts of the cochlea respond to different frequencies, which is how we tell a high note from a low one. The parts of the ear are delicate and are not for touching: nothing ever goes in the ear.",
+              "board": [
+                "OUTER EAR collects the sound → EAR CANAL",
+                "EARDRUM: a thin skin that VIBRATES with the sound",
+                "3 tiny BONES pass the vibrations on",
+                "COCHLEA: a curled tube of liquid with tiny hair cells",
+                "a NERVE carries messages to the BRAIN",
+                "the ear is delicate: NOTHING ever goes in the ear"
+              ],
+              "check": {
+                "question": "What is the first part of the ear that vibrates when a sound wave arrives?",
+                "options": [
+                  "The eardrum",
+                  "The cochlea",
+                  "The nerve to the brain"
+                ],
+                "answer": 0,
+                "explain": "The sound travels along the ear canal to the eardrum, which vibrates. The tiny bones then pass the vibration to the cochlea, and the nerve carries messages to the brain."
+              }
+            },
+            {
+              "heading": "The range of hearing",
+              "text": "We cannot hear every frequency. Young people can usually hear sounds from about 20 Hz to about 20,000 Hz. This range is different from person to person and changes with age, so the figures are a guide, not exact limits. Sound with a frequency below about 20 Hz is called infrasound: it is too low for us to hear. Elephants use very low sounds, some of them infrasound, to keep in touch over long distances. Sound with a frequency above about 20,000 Hz is called ultrasound: it is too high for us to hear. Many animals hear sounds we cannot. Dogs can hear far above 20,000 Hz, up to about 45,000 Hz by a common estimate (studies differ), which is why a dog whistle seems silent to people but not to dogs. Many bats make calls far higher still. The sound is still a sound wave, made by vibrations and carried by particles, even when our ears cannot pick it up. Remember that 20,000 Hz can also be written as 20 kilohertz (kHz), because 1 kHz = 1,000 Hz.",
+              "board": [
+                "human hearing: about 20 Hz to about 20,000 Hz (young people; it varies)",
+                "INFRASOUND: below about 20 Hz · too low to hear · elephants use very low sounds",
+                "ULTRASOUND: above about 20,000 Hz · too high to hear",
+                "dogs: up to about 45,000 Hz · many bats: higher still",
+                "1 kilohertz (kHz) = 1,000 Hz · 20,000 Hz = 20 kHz"
+              ],
+              "check": {
+                "question": "A sound has a frequency of 30,000 Hz. What is it called?",
+                "options": [
+                  "Ultrasound, because it is above about 20,000 Hz",
+                  "Infrasound, because it is below about 20 Hz",
+                  "An echo, because it is too high to hear"
+                ],
+                "answer": 0,
+                "explain": "Sound above about 20,000 Hz, the top of human hearing, is ultrasound. 30,000 Hz is above that limit."
+              }
+            },
+            {
+              "heading": "Echoes",
+              "text": "Sound reflects, or bounces back, from surfaces, just as light does. An echo is a reflected sound that we hear separately, a moment after the first sound. Hard, smooth, flat surfaces such as walls, cliffs and the sides of buildings reflect sound well. Soft, uneven materials such as curtains, carpets, cushions and foam absorb much of the sound instead, turning its energy into a tiny amount of heat. In a small room the reflections come back so quickly that we do not hear them as separate echoes. In a large empty hall, a tunnel or between buildings, the reflections take long enough to arrive that we can hear them. Too many echoes make speech hard to follow, so the people who design concert halls, theatres and classrooms choose the shapes and materials of the walls carefully: some surfaces reflect sound towards the audience, and soft panels absorb the rest. An echo always travels twice the distance to the surface: there and back again. This is the key to every echo sum.",
+              "board": [
+                "ECHO: a REFLECTED sound heard separately, a moment later",
+                "HARD, smooth, flat surfaces REFLECT sound well: walls, cliffs, buildings",
+                "SOFT materials ABSORB sound: curtains, carpets, cushions, foam",
+                "small room: reflections too quick to hear apart · big empty hall: echoes",
+                "halls and classrooms are designed with reflecting and absorbing surfaces",
+                "an echo travels THERE AND BACK: twice the distance to the surface"
+              ],
+              "check": {
+                "question": "Why does an empty room echo more than the same room with curtains, a carpet and cushions?",
+                "options": [
+                  "Soft materials absorb sound, so less is reflected back",
+                  "Soft materials make sound travel more slowly",
+                  "Soft materials reflect sound more strongly than bare walls"
+                ],
+                "answer": 0,
+                "explain": "Hard, bare walls and floors reflect sound well. Curtains, carpets and cushions absorb much of it, so fewer and fainter reflections come back."
+              }
+            },
+            {
+              "heading": "Echo sums",
+              "text": "You can work out how far away a reflecting surface is by timing an echo. Speed, distance and time are linked: distance = speed × time. For an echo, the time you measure is for the sound to go to the surface and come back, so the sound travels twice the distance to the surface. So first work out the whole distance the sound travelled, then halve it. Distance to the surface = (speed × time) ÷ 2. For example, a person shouts towards a cliff and hears the echo 2 seconds later. Sound travels about 340 m/s in air. The total distance is 340 × 2 = 680 m, there and back. Halve it: the cliff is about 340 m away. Always check the units: speed in metres per second, time in seconds, distance in metres. The same sum also works the other way round. If you know the distance to a wall, you can time the echo to measure the speed of sound: speed = (2 × distance) ÷ time. A class with a teacher can do this outdoors in a big open space, well away from roads.",
+              "board": [
+                "distance = speed × time",
+                "an echo goes THERE AND BACK, so HALVE it:",
+                "distance to the surface = (speed × time) ÷ 2",
+                "echo from a cliff after 2 s: 340 × 2 = 680 m in all · ÷ 2 → about 340 m away",
+                "speed of sound = (2 × distance) ÷ time",
+                "units: m/s × s = m"
+              ],
+              "check": {
+                "question": "An echo from a wall is heard 1 second after a clap. The speed of sound is about 340 m/s. About how far away is the wall?",
+                "options": [
+                  "About 170 m",
+                  "About 340 m",
+                  "About 680 m"
+                ],
+                "answer": 0,
+                "explain": "In 1 second the sound travels 340 × 1 = 340 m, there and back. Halve it: the wall is about 170 m away."
+              }
+            },
+            {
+              "heading": "Ultrasound echoes: sonar and bats",
+              "text": "Ultrasound is very useful for measuring with echoes, because its short waves reflect well even from small objects. Ships use sonar, short for sound navigation and ranging. A device under the ship sends a pulse of ultrasound down through the water. The pulse reflects off the sea bed, or off a shoal of fish, and comes back up, where it is detected. A computer times the echo and works out the depth, using the speed of sound in sea water, about 1,500 m/s, and halving as before. By sending pulse after pulse as the ship moves, it draws a map of the sea bed. Bats do the same thing in the air, which scientists call echolocation. A bat makes short, very high calls, mostly ultrasound, and listens for the echoes. From how long each echo takes and which ear it reaches first, the bat can tell where a moth or a tree is, even in complete darkness. Dolphins and some whales use echolocation under water. Engineers also use ultrasound echoes to find hidden cracks inside metal parts.",
+              "board": [
+                "SONAR: a ship sends ULTRASOUND pulses down · they reflect off the sea bed",
+                "depth = (speed × time) ÷ 2 · speed in sea water about 1,500 m/s",
+                "pulse after pulse → a MAP of the sea bed",
+                "ECHOLOCATION: bats (in air) · dolphins and some whales (in water)",
+                "engineers: ultrasound echoes find hidden CRACKS inside metal"
+              ],
+              "check": {
+                "question": "Why does a ship's sonar use the speed of sound in water, about 1,500 m/s, and not in air?",
+                "options": [
+                  "The pulse travels through the sea water to the sea bed and back",
+                  "Sound travels at the same speed in water and air",
+                  "The pulse travels through the air above the ship"
+                ],
+                "answer": 0,
+                "explain": "The sonar pulse goes down through the water and back, so the sum must use the speed of sound in water, about 1,500 m/s, which is much faster than in air."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A ship's sonar pulse returns from the sea bed after 0.4 seconds. The speed of sound in sea water is about 1,500 m/s. How deep is the sea there?",
+              "steps": [
+                "Total distance there and back = speed × time = 1,500 × 0.4 = 600 m.",
+                "Halve it for the one-way distance: 600 ÷ 2 = 300 m.",
+                "Check: 300 m down and 300 m up is 600 m, and 600 ÷ 1,500 = 0.4 s, the time measured."
+              ],
+              "answer": "About 300 m deep"
+            },
+            {
+              "problem": "A class with their teacher stands 85 m from a large wall in an open field and hears the echo of a clap 0.5 seconds later. Work out the speed of sound from these example results.",
+              "steps": [
+                "The sound goes to the wall and back: 2 × 85 = 170 m.",
+                "Speed = distance ÷ time = 170 ÷ 0.5 = 340 m/s.",
+                "Check: 340 × 0.5 = 170 m there and back, half of which is 85 m."
+              ],
+              "answer": "About 340 m/s"
+            },
+            {
+              "problem": "Write 15 kHz in hertz, and say whether a young listener can usually hear it.",
+              "steps": [
+                "1 kHz = 1,000 Hz, so 15 kHz = 15 × 1,000 = 15,000 Hz.",
+                "The usual range of hearing for young people is about 20 Hz to about 20,000 Hz.",
+                "15,000 Hz is inside that range, so it is not ultrasound."
+              ],
+              "answer": "15,000 Hz; usually yes, it is inside the range of about 20 to 20,000 Hz"
+            }
+          ],
+          "together": [
+            {
+              "question": "A boy shouts in a canyon and hears the echo from the far wall 3 seconds later. The speed of sound is about 340 m/s. How far away is the wall?",
+              "options": [
+                "About 510 m",
+                "About 1,020 m",
+                "About 113 m"
+              ],
+              "answer": 0,
+              "explain": "Total distance = 340 × 3 = 1,020 m there and back. Halve it: the wall is about 510 m away."
+            },
+            {
+              "question": "Which sound can people usually not hear at all?",
+              "options": [
+                "A sound of 50,000 Hz",
+                "A sound of 5,000 Hz",
+                "A sound of 500 Hz"
+              ],
+              "answer": 0,
+              "explain": "People usually hear from about 20 Hz to about 20,000 Hz. 50,000 Hz is ultrasound, far above the range; 5,000 Hz and 500 Hz are inside it."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What is an echo?",
+              "options": [
+                "A sound that has reflected from a surface and is heard again",
+                "A sound that is too high for people to hear",
+                "A sound that has travelled through a vacuum"
+              ],
+              "answer": 0,
+              "explain": "An echo is a reflected sound heard separately, a moment after the first sound. Sound too high to hear is ultrasound."
+            },
+            {
+              "question": "Which part of the ear carries messages to the brain?",
+              "options": [
+                "A nerve from the cochlea",
+                "The ear canal",
+                "The outer ear"
+              ],
+              "answer": 0,
+              "explain": "The tiny hair cells in the cochlea respond to the vibrations and send messages along a nerve to the brain."
+            },
+            {
+              "question": "What is the usual range of hearing for young people?",
+              "options": [
+                "About 20 Hz to about 20,000 Hz",
+                "About 2 Hz to about 2,000 Hz",
+                "About 200 Hz to about 200,000 Hz"
+              ],
+              "answer": 0,
+              "explain": "Young people usually hear from about 20 Hz to about 20,000 Hz. The range varies from person to person and with age."
+            },
+            {
+              "question": "Which surface reflects sound best?",
+              "options": [
+                "A hard, smooth wall",
+                "A thick, soft curtain",
+                "A pile of cushions"
+              ],
+              "answer": 0,
+              "explain": "Hard, smooth, flat surfaces reflect sound well. Soft materials such as curtains and cushions absorb much of it."
+            },
+            {
+              "question": "Why do we halve the distance in an echo sum?",
+              "options": [
+                "The sound travels to the surface and back again, twice the distance",
+                "Sound slows down to half its speed after it reflects",
+                "Half the sound is absorbed by the surface"
+              ],
+              "answer": 0,
+              "explain": "The time measured is for the trip there and back, so speed × time gives twice the distance to the surface. Halving gives the one-way distance."
+            },
+            {
+              "question": "Convert 40 kHz into hertz.",
+              "options": [
+                "40,000 Hz",
+                "4,000 Hz",
+                "400 Hz"
+              ],
+              "answer": 0,
+              "explain": "1 kHz = 1,000 Hz, so 40 kHz = 40 × 1,000 = 40,000 Hz, which is ultrasound."
+            },
+            {
+              "question": "A sonar pulse comes back from the sea bed after 2 seconds. The speed of sound in sea water is about 1,500 m/s. How deep is the sea?",
+              "options": [
+                "About 1,500 m",
+                "About 3,000 m",
+                "About 750 m"
+              ],
+              "answer": 0,
+              "explain": "Total distance = 1,500 × 2 = 3,000 m there and back. Halve it: the sea is about 1,500 m deep."
+            },
+            {
+              "question": "A bat hears the echo from a moth after 0.01 seconds. Sound travels about 340 m/s in air. About how far away is the moth?",
+              "options": [
+                "About 1.7 m",
+                "About 3.4 m",
+                "About 17 m"
+              ],
+              "answer": 0,
+              "explain": "Total distance = 340 × 0.01 = 3.4 m there and back. Halve it: the moth is about 1.7 m away."
+            }
+          ],
+          "remember": [
+            "The eardrum vibrates with the sound; tiny bones pass it to the cochlea, and a nerve carries messages to the brain.",
+            "Young people usually hear from about 20 Hz to about 20,000 Hz; the range varies.",
+            "Below about 20 Hz is infrasound; above about 20,000 Hz is ultrasound.",
+            "An echo is a reflected sound; hard surfaces reflect sound and soft materials absorb it.",
+            "Distance to a surface = (speed × time) ÷ 2, because an echo goes there and back.",
+            "Sonar and echolocation use ultrasound echoes to find distances.",
+            "Keep sounds quiet and never put anything in or near your ears."
+          ],
+          "activity": {
+            "title": "Map the sea bed from sonar times",
+            "materials": [
+              "squared paper, a pencil and a ruler",
+              "a calculator, if you like",
+              "the example sonar times below"
+            ],
+            "steps": [
+              "A ship sails in a straight line and sends a sonar pulse every 100 m. These are example results, the echo times: 0 m: 0.04 s; 100 m: 0.06 s; 200 m: 0.10 s; 300 m: 0.16 s; 400 m: 0.12 s; 500 m: 0.08 s.",
+              "Make a table with three columns: distance along, echo time, depth.",
+              "Work out each depth with depth = (1,500 × time) ÷ 2, and write it in the table.",
+              "Draw axes: distance along from 0 to 500 m across the top, and depth from 0 to 150 m going down the page.",
+              "Plot each depth and join the points with a smooth line: this is the shape of the sea bed.",
+              "Where is the deepest point? Write one sentence about what the ship has found."
+            ],
+            "safety": "This is a paper and pencil activity at the table, with nothing that can hurt. If you test echoes for yourself, do it only with the grown-up, keep the volume low and every sound quiet and comfortable, and never put anything in or near your ears."
+          },
+          "tutor": {
+            "prepare": "Squared paper, a pencil, a ruler and a calculator. Read the five pages and the examples (10 minutes). Practise one echo sum yourself: 340 × 2 = 680, halved is 340 m.",
+            "steps": [
+              "Ask the warm-up question. Say: today we keep every sound quiet, and nobody puts anything in or near their ears.",
+              "Read the hook and page 1. Ask the student to name the parts a sound passes through, from the outer ear to the brain.",
+              "Read page 2. Call out frequencies (10 Hz, 440 Hz, 15,000 Hz, 30,000 Hz) and ask: can people usually hear it, and if not, is it infrasound or ultrasound?",
+              "Read page 3. Ask: which rooms in a home echo most, and why?",
+              "Read page 4. Draw a person and a cliff, with an arrow there and an arrow back. Ask: why do we halve?",
+              "Read page 5. Ask the student to explain sonar to you in three steps: send, reflect, time.",
+              "Work through the three examples and the together questions.",
+              "Do the sonar map together, then let the student do the practice alone."
+            ],
+            "mistakes": [
+              "Forgetting to halve in an echo sum.",
+              "Using the speed of sound in air for sonar under water.",
+              "Mixing up kilohertz and hertz: 1 kHz = 1,000 Hz.",
+              "Thinking ultrasound is not sound: it is a sound wave too high for people to hear."
+            ],
+            "ifStuck": "Write the three steps on the board: speed × time = there and back; ÷ 2 = one way; check the units. Do one sum together with easy numbers, such as 300 m/s and 2 s.",
+            "stretch": "Ask: the sonar on a ship can tell two echoes apart only if they come back at least 0.001 s apart. How far apart in depth must two objects be? (1,500 × 0.001 = 1.5 m there and back, so 0.75 m apart in depth.)"
+          }
+        },
+        {
+          "id": "sc-1214-c15-l3",
+          "title": "Reflection",
+          "minutes": 40,
+          "goal": "By the end you can describe light as a wave that travels in straight lines, state the law of reflection using the normal, draw a ray diagram for reflection in a plane mirror, describe the image in a plane mirror, and tell regular from diffuse reflection.",
+          "hook": "Every time you look in a mirror, light is following an exact rule, the same rule that lets a periscope see over a wall and lets engineers aim light along a path. In science 9-11 you met the rule and measured angles from the normal. In this lesson you draw careful ray diagrams, the way physicists do, and use them to find out exactly where the image in a mirror is, and why a sheet of white paper reflects light but shows no image at all.",
+          "warmUp": {
+            "question": "In science 9-11 you learned how we see an object that is not a light source. Which is right?",
+            "options": [
+              "Light from a source reflects off the object and enters our eyes",
+              "Light leaves our eyes and bounces back from the object",
+              "The object gives out its own light whenever we look at it"
+            ],
+            "answer": 0,
+            "explain": "We see most objects because light from a source, such as the Sun or a lamp, reflects off them and travels in straight lines into our eyes."
+          },
+          "pages": [
+            {
+              "heading": "Light: a very fast wave",
+              "text": "Light is a wave too, but a very different one from sound. It needs no medium: it can travel through empty space, which is how light from the Sun and the stars reaches us. It is also far faster than sound. In empty space light travels at about 300,000 kilometres every second; in air it is almost as fast. Sound in air manages only about 340 metres per second, so light is nearly a million times faster. Light travels in straight lines, which is why shadows have sharp edges and why you cannot see round a corner. In diagrams we show the path of light as a ray: a straight line with an arrow to show which way the light is going. A light source, such as a lamp or a screen, gives out its own light. Most objects are not sources; we see them because light reflects off them into our eyes. In every light activity in this chapter we use only a torch or a lamp, never a laser, and never the Sun: never look at the Sun, not even through dark glasses, sunglasses, binoculars, a telescope, a camera or a phone, and never through a lens or in a mirror.",
+              "board": [
+                "LIGHT needs no medium: it crosses empty space",
+                "about 300,000 km/s in space (almost the same in air) · nearly a MILLION times faster than sound",
+                "light travels in STRAIGHT LINES → sharp shadows",
+                "a RAY: a straight line with an ARROW showing the direction",
+                "we see objects by light REFLECTED into our eyes",
+                "a torch or a lamp only · NEVER a laser",
+                "NEVER look at the Sun, not even through dark glasses, sunglasses, binoculars, a telescope, a camera or a phone",
+                "and never through a lens or in a mirror"
+              ],
+              "check": {
+                "question": "Which shows that light travels in straight lines?",
+                "options": [
+                  "Shadows have sharp edges, and we cannot see round corners",
+                  "Light can travel through empty space from the Sun",
+                  "A white sheet of paper looks white in daylight"
+                ],
+                "answer": 0,
+                "explain": "If light bent round objects, shadows would be blurred and we could see round corners. Sharp shadows show that light travels in straight lines."
+              }
+            },
+            {
+              "heading": "The law of reflection",
+              "text": "When a ray of light hits a mirror, it bounces off in a direction we can predict. The ray going in is the incident ray, and the ray coming out is the reflected ray. To measure their directions we draw the normal: a line at right angles (90°) to the mirror, at the point where the ray hits it. We usually draw it as a dashed line. The angle between the incident ray and the normal is the angle of incidence, written i. The angle between the reflected ray and the normal is the angle of reflection, written r. The law of reflection says that the angle of incidence equals the angle of reflection: i = r. The incident ray, the normal and the reflected ray all lie in the same flat plane, like a drawing on a sheet of paper. Always measure from the normal, never from the mirror. If a ray makes 70° with the mirror's surface, its angle of incidence is 90° − 70° = 20°. A ray that travels straight along the normal, with i = 0°, reflects straight back along the normal.",
+              "board": [
+                "INCIDENT ray: goes in · REFLECTED ray: comes out",
+                "the NORMAL: a dashed line at 90° to the mirror where the ray hits",
+                "angle of INCIDENCE (i) and angle of REFLECTION (r): both measured from the NORMAL",
+                "LAW OF REFLECTION: i = r",
+                "incident ray, normal and reflected ray lie in ONE flat plane",
+                "70° to the mirror → i = 90° − 70° = 20°",
+                "along the normal (i = 0°) → straight back"
+              ],
+              "check": {
+                "question": "A ray makes an angle of 65° with the surface of a plane mirror. What is the angle of reflection?",
+                "options": [
+                  "25°",
+                  "65°",
+                  "130°"
+                ],
+                "answer": 0,
+                "explain": "Measure from the normal: i = 90° − 65° = 25°. By the law of reflection, r = i = 25°."
+              }
+            },
+            {
+              "heading": "Drawing a ray diagram",
+              "text": "A ray diagram must be neat and accurate, so use a sharp pencil, a ruler and a protractor. Here is how to draw the reflection of one ray in a plane mirror, which is a flat mirror. First, draw a straight line for the mirror, and shade short lines along one side to show its back. Second, mark the point where the ray will hit, and draw the normal there with the protractor, as a dashed line at 90° to the mirror. Third, measure the angle of incidence from the normal, for example 40°, and draw the incident ray coming in to the point, with an arrow pointing towards the mirror. Fourth, measure the same angle, 40°, on the other side of the normal, and draw the reflected ray going out, with an arrow pointing away from the mirror. Label i and r. Last, check: the two angles are equal, the rays are on opposite sides of the normal, and the arrows show the light going in and coming out. A diagram with two mirrors, as in a periscope, just repeats the steps at each mirror.",
+              "board": [
+                "draw the MIRROR as a line, with short shading on its back",
+                "draw the NORMAL (dashed, 90°) at the point where the ray hits",
+                "measure i from the normal · draw the INCIDENT ray with an arrow IN",
+                "measure r = i on the other side · draw the REFLECTED ray with an arrow OUT",
+                "label i and r · check: equal angles, opposite sides of the normal",
+                "a sharp pencil, a ruler and a protractor"
+              ],
+              "check": {
+                "question": "In a ray diagram, what should you draw first at the point where a ray hits the mirror?",
+                "options": [
+                  "The normal, at 90° to the mirror",
+                  "The reflected ray, at the same angle to the mirror",
+                  "A curved line showing where the light spreads"
+                ],
+                "answer": 0,
+                "explain": "Both angles are measured from the normal, so you draw the normal first, as a dashed line at 90° to the mirror at that point."
+              }
+            },
+            {
+              "heading": "The image in a plane mirror",
+              "text": "When you look in a plane mirror, you see an image that seems to be behind the glass. Ray diagrams show where it is. Light from a point on an object spreads out in many directions. Draw two rays from that point to the mirror, and reflect each with i = r. The reflected rays spread apart and enter the eye. The brain assumes light travels in straight lines, so it traces the reflected rays straight back. Draw these backward lines as dashed lines behind the mirror: they meet at the image. The image in a plane mirror is the same size as the object, upright (the right way up), and the same distance behind the mirror as the object is in front of it. It is also laterally inverted: left and right are swapped, so a word written on paper and held up to a mirror reads backwards. It is a virtual image, because the light does not really go to the place behind the mirror; you cannot catch this image on a screen. An image that light really reaches, and that can be caught on a screen, is a real image.",
+              "board": [
+                "draw 2 rays from the object · reflect each with i = r",
+                "trace the reflected rays BACK (dashed) → they meet at the IMAGE",
+                "PLANE MIRROR IMAGE: same SIZE · UPRIGHT · same DISTANCE behind as the object in front",
+                "LATERALLY INVERTED: left and right swapped",
+                "VIRTUAL: no light really goes there · cannot be caught on a screen",
+                "REAL image: light really reaches it · can be caught on a screen"
+              ],
+              "check": {
+                "question": "A cup stands 25 cm in front of a plane mirror. Where is its image?",
+                "options": [
+                  "25 cm behind the mirror",
+                  "50 cm behind the mirror",
+                  "On the surface of the mirror"
+                ],
+                "answer": 0,
+                "explain": "In a plane mirror the image is as far behind the mirror as the object is in front, so 25 cm behind. The cup and its image are 50 cm apart."
+              }
+            },
+            {
+              "heading": "Regular and diffuse reflection",
+              "text": "Why does a mirror show an image, but a sheet of white paper does not, even though the paper reflects nearly all the light that falls on it? The answer is in the surface. A mirror is very smooth. A set of parallel rays hitting it all meet the surface at the same angle, so they all reflect at the same angle and stay parallel. This is regular reflection, and it keeps the picture together, so we see an image. Paper looks smooth, but under a microscope its surface is rough and uneven, made of tiny fibres facing every way. Parallel rays hitting it meet tiny surfaces at many different angles. Each ray still obeys the law of reflection, i = r, at its own little bit of surface, but the rays go off in all directions. This is diffuse reflection, or scattering. It spreads the light out, so no image forms, but it lets us see the paper from anywhere in the room. Most objects reflect light in a diffuse way, which is why we can see them from every side. A calm lake gives regular reflection; a rippled one breaks the image up.",
+              "board": [
+                "REGULAR reflection: a SMOOTH surface · parallel rays stay parallel → an IMAGE",
+                "DIFFUSE reflection: a ROUGH surface · rays go off in all directions → no image",
+                "in diffuse reflection each ray still obeys i = r at its own bit of surface",
+                "diffuse reflection lets us see objects from everywhere in a room",
+                "a calm lake: regular · a rippled lake: the image breaks up"
+              ],
+              "check": {
+                "question": "Why does white paper not show an image, though it reflects most of the light?",
+                "options": [
+                  "Its rough surface reflects the rays in many directions",
+                  "It absorbs nearly all the light that falls on it",
+                  "It does not obey the law of reflection at all"
+                ],
+                "answer": 0,
+                "explain": "Paper's surface is rough, so parallel rays meet it at many angles and scatter in all directions: diffuse reflection. Each ray still obeys i = r."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A ray of light hits a plane mirror at an angle of 50° to the mirror's surface. Find the angle of incidence, the angle of reflection and the angle between the incident and reflected rays.",
+              "steps": [
+                "Measure from the normal: i = 90° − 50° = 40°.",
+                "By the law of reflection, r = i = 40°.",
+                "The angle between the two rays is i + r = 40° + 40° = 80°.",
+                "Check: the reflected ray also makes 50° with the mirror, on the other side, and 50° + 80° + 50° = 180°, a straight line along the mirror."
+              ],
+              "answer": "i = 40°, r = 40°, and 80° between the rays"
+            },
+            {
+              "problem": "Sofia stands 1.5 m in front of a plane mirror. She walks 0.5 m towards it. How far is she from her image now?",
+              "steps": [
+                "Her new distance from the mirror: 1.5 − 0.5 = 1.0 m.",
+                "Her image is the same distance behind the mirror: 1.0 m.",
+                "Distance from Sofia to her image: 1.0 + 1.0 = 2.0 m.",
+                "Check: before, it was 1.5 + 1.5 = 3.0 m, so walking 0.5 m closer brings the image 1.0 m closer."
+              ],
+              "answer": "2.0 m from her image"
+            },
+            {
+              "problem": "A simple periscope has two plane mirrors facing each other, each at 45° to the vertical tube. Light comes in level (horizontally) at the top. Describe its path.",
+              "steps": [
+                "At the top mirror, the level ray meets the mirror at 45° to its surface, so i = 90° − 45° = 45°.",
+                "It reflects with r = 45°, so it turns through 45° + 45° = 90° and travels straight down the tube.",
+                "At the bottom mirror the same happens: i = 45°, r = 45°, and the ray turns 90° again.",
+                "So it comes out level again, at the bottom, into the eye."
+              ],
+              "answer": "The light turns through 90° at each mirror: down the tube, then out level at the bottom"
+            }
+          ],
+          "together": [
+            {
+              "question": "Oliver holds up a card with the word STOP to a plane mirror. What does he see?",
+              "options": [
+                "The word reversed left to right, the same size and the right way up",
+                "The word upside down and smaller than the card",
+                "The word the right way round, but twice as far away as the card"
+              ],
+              "answer": 0,
+              "explain": "A plane mirror image is laterally inverted (left and right swapped), upright and the same size. It is as far behind the mirror as the card is in front."
+            },
+            {
+              "question": "A ray hits a mirror along the normal, at 0° to the normal. Where does it go?",
+              "options": [
+                "Straight back along the normal",
+                "Along the surface of the mirror",
+                "Through the mirror without reflecting"
+              ],
+              "answer": 0,
+              "explain": "If i = 0°, then r = 0°, so the ray reflects straight back the way it came, along the normal."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What is the normal in a ray diagram?",
+              "options": [
+                "A line at 90° to the mirror where the ray hits it",
+                "The mirror line itself, drawn with shading",
+                "The ray of light that comes in to the mirror"
+              ],
+              "answer": 0,
+              "explain": "The normal is a line drawn at right angles to the surface at the point where the ray hits. Angles are measured from it."
+            },
+            {
+              "question": "What does the law of reflection say?",
+              "options": [
+                "The angle of incidence equals the angle of reflection",
+                "The angle of incidence is twice the angle of reflection",
+                "The reflected ray always goes back along the incident ray"
+              ],
+              "answer": 0,
+              "explain": "The law of reflection is i = r, with both angles measured from the normal."
+            },
+            {
+              "question": "About how fast does light travel through empty space?",
+              "options": [
+                "About 300,000 km each second",
+                "About 340 m each second",
+                "About 1,500 m each second"
+              ],
+              "answer": 0,
+              "explain": "Light travels about 300,000 km every second in empty space. About 340 m/s is sound in air, and about 1,500 m/s is sound in water."
+            },
+            {
+              "question": "The angle of incidence is 35°. What is the angle of reflection?",
+              "options": [
+                "35°",
+                "55°",
+                "70°"
+              ],
+              "answer": 0,
+              "explain": "By the law of reflection, r = i = 35°. 55° is the angle to the mirror's surface, and 70° is the angle between the two rays."
+            },
+            {
+              "question": "Which word describes the image in a plane mirror?",
+              "options": [
+                "Virtual",
+                "Upside down",
+                "Smaller"
+              ],
+              "answer": 0,
+              "explain": "The image in a plane mirror is virtual: no light really goes behind the mirror, and it cannot be caught on a screen. It is upright and the same size."
+            },
+            {
+              "question": "A ray makes 20° with the surface of a mirror. What is the angle between the incident ray and the reflected ray?",
+              "options": [
+                "140°",
+                "40°",
+                "70°"
+              ],
+              "answer": 0,
+              "explain": "i = 90° − 20° = 70°, and r = 70°. The angle between the rays is 70° + 70° = 140°. Check: 20° + 140° + 20° = 180°."
+            },
+            {
+              "question": "A vase is 40 cm in front of a plane mirror. How far is the vase from its image?",
+              "options": [
+                "80 cm",
+                "40 cm",
+                "20 cm"
+              ],
+              "answer": 0,
+              "explain": "The image is 40 cm behind the mirror, and the vase is 40 cm in front, so they are 40 + 40 = 80 cm apart."
+            },
+            {
+              "question": "Ana says: 'A white wall reflects hardly any light, which is why I cannot see myself in it.' What is the best answer?",
+              "options": [
+                "The wall reflects a lot of light, but diffusely, in all directions, so no image forms",
+                "She is right: white walls absorb almost all the light that hits them",
+                "The wall reflects light, but it breaks the law of reflection"
+              ],
+              "answer": 0,
+              "explain": "A white wall reflects most of the light, which is why it looks bright. Its rough surface scatters the rays in all directions, so no image forms, though each ray still obeys i = r."
+            }
+          ],
+          "remember": [
+            "Light needs no medium, travels in straight lines, and is nearly a million times faster than sound.",
+            "Angles are measured from the normal, a line at 90° to the surface.",
+            "The law of reflection: the angle of incidence equals the angle of reflection (i = r).",
+            "A plane mirror image is the same size, upright, laterally inverted, virtual, and as far behind the mirror as the object is in front.",
+            "Smooth surfaces give regular reflection and an image; rough surfaces give diffuse reflection and no image.",
+            "Use plastic mirrors and a torch only, never a laser; never look at the Sun, not even through dark glasses, sunglasses, binoculars, a telescope, a camera or a phone, and never through a lens or in a mirror."
+          ],
+          "activity": {
+            "title": "Test the law of reflection",
+            "materials": [
+              "a small plastic or acrylic plane mirror, with a lump of sticky tack to stand it up",
+              "a torch, and a piece of card with a narrow slit (cut by the adult) taped over the front",
+              "white paper, a sharp pencil, a ruler and a protractor",
+              "a dim room"
+            ],
+            "steps": [
+              "Draw a straight line across the middle of the paper. Stand the mirror upright on the line, with its back along the line.",
+              "Mark a point in the middle of the line, and draw a dashed normal at 90° to the line with the protractor.",
+              "Lay the torch flat on the table and shine the thin beam along the paper to the point where the normal meets the mirror.",
+              "Mark the incoming and reflected beams with two dots each, then take the mirror away and join the dots with the ruler.",
+              "Measure the angle of incidence and the angle of reflection from the normal. Repeat for at least four different angles.",
+              "Put your results in a table. Do they agree with i = r? Give one reason why your two angles may differ by a degree or two."
+            ],
+            "safety": "Use only a plastic or acrylic mirror, never glass. The adult cuts the slit in the card. Use a torch only: never use a laser; we do not use lasers at all. Never look into the torch beam, and never shine the torch, or a reflection from the mirror, into anyone's eyes. Never look at the Sun, not even through dark glasses, sunglasses, binoculars, a telescope, a camera or a phone, and never through a lens or in a mirror. Keep the floor clear in the dim room."
+          },
+          "tutor": {
+            "prepare": "A plastic or acrylic mirror, sticky tack, a torch with a slit card (cut the slit yourself), paper, a sharp pencil, a ruler and a protractor. Read the five pages and the examples (10 minutes). We never use a laser in this chapter, only a torch.",
+            "steps": [
+              "Ask the warm-up question. Say: today we use a plastic mirror and a torch only, never a laser, and never the Sun: never look at the Sun, not even through dark glasses, sunglasses, binoculars, a telescope, a camera or a phone, and never through a lens or in a mirror.",
+              "Read the hook and page 1. Ask: how much faster is light than sound in air? (Nearly a million times.)",
+              "Read page 2. Draw a mirror and a ray at 30° to the surface. Ask the student to find i and r. (60° and 60°.)",
+              "Read page 3. Ask the student to draw one ray diagram for i = 40°, following the steps aloud.",
+              "Read page 4. Hold up a word written on paper to a mirror and ask the student to describe the image in four words: same size, upright, reversed, virtual.",
+              "Read page 5. Ask: why can we see a white wall from anywhere in the room?",
+              "Work through the three examples and the together questions.",
+              "Do the activity together, then let the student do the practice alone."
+            ],
+            "mistakes": [
+              "Measuring angles from the mirror instead of from the normal.",
+              "Forgetting the arrows on rays, or drawing them the wrong way.",
+              "Saying the image is on the surface of the mirror, not behind it.",
+              "Thinking rough surfaces do not obey the law of reflection."
+            ],
+            "ifStuck": "Bounce a soft ball gently off a wall at an angle, with the student watching: it comes off at the same angle on the other side. Then draw the normal as a line straight out from the wall.",
+            "stretch": "Ask: two plane mirrors are joined at 90°, like the corner of a box. A ray hits the first mirror at 30° to its surface. Draw it: in which direction does it leave the second mirror? (Exactly back the way it came, parallel to the incoming ray: a 90° corner turns any ray through 180°.)"
+          }
+        },
+        {
+          "id": "sc-1214-c15-l4",
+          "title": "Refraction and lenses",
+          "minutes": 45,
+          "goal": "By the end you can explain refraction as a change in the speed of light, say whether a ray bends towards or away from the normal, describe how convex and concave lenses change rays of light, and describe the images a convex lens forms.",
+          "hook": "A straw standing in a cup of water looks broken at the surface. A coin at the bottom of a cup seems to rise when water is poured in. A magnifying glass makes tiny print look big, and the lens in a phone camera makes a sharp picture of a whole street on a sensor smaller than a fingernail. All of these come from one thing: light changes direction when it crosses from one material into another. In this lesson you find out why, and how lenses put it to work.",
+          "warmUp": {
+            "question": "From lesson 3: from which line do we measure the angles of rays at a surface?",
+            "options": [
+              "The normal, a line at 90° to the surface",
+              "The surface itself, along the mirror or the water",
+              "A line drawn halfway between the two rays"
+            ],
+            "answer": 0,
+            "explain": "Angles of rays are always measured from the normal, the line at right angles to the surface where the ray meets it."
+          },
+          "pages": [
+            {
+              "heading": "Light changes speed",
+              "text": "Light travels at about 300,000 km/s in empty space and almost as fast in air. In other transparent materials it is slower: about 225,000 km/s in water and about 200,000 km/s in glass, though the exact speed depends on the type of glass. When light crosses the boundary between two materials, its speed changes, and this can make it change direction. This change of direction is called refraction. Think of a wheeled toy rolling at an angle off a smooth floor onto a carpet. One front wheel reaches the carpet first and slows down while the other wheel is still fast, so the toy swings round and changes direction. Light does the same at a boundary, when it arrives at an angle. If a ray meets the boundary straight on, along the normal, the whole of it slows at the same moment, so it changes speed but does not change direction. Refraction happens at the boundary itself; inside one material the light travels in a straight line again.",
+              "board": [
+                "speed of light: about 300,000 km/s in space (almost the same in air)",
+                "about 225,000 km/s in WATER · about 200,000 km/s in GLASS",
+                "REFRACTION: a change of DIRECTION at a boundary, because the SPEED changes",
+                "model: a toy rolling at an angle onto a carpet · one wheel slows first → it turns",
+                "along the normal: speed changes, but NO change of direction",
+                "it bends AT the boundary · straight lines inside each material"
+              ],
+              "check": {
+                "question": "Why does light refract when it passes from air into water at an angle?",
+                "options": [
+                  "It slows down as it enters the water",
+                  "It speeds up as it enters the water",
+                  "It reflects off the bottom of the water"
+                ],
+                "answer": 0,
+                "explain": "Light is slower in water (about 225,000 km/s) than in air, and the change of speed at the boundary changes its direction."
+              }
+            },
+            {
+              "heading": "Towards or away from the normal",
+              "text": "To describe refraction, draw the normal where the ray crosses the boundary, as you did for mirrors. When light passes into a material where it travels more slowly, such as from air into water or glass, it bends towards the normal: the angle in the water or glass is smaller than the angle in the air. When light passes into a material where it travels faster, such as from glass or water back into air, it bends away from the normal. A rectangular glass or plastic block shows both: the ray bends towards the normal as it enters and away from the normal as it leaves, so it comes out parallel to the way it went in, but shifted sideways. Refraction explains the bent straw. Light from the part of the straw under the water bends away from the normal as it leaves the water, and the brain traces it back in a straight line, so the straw seems to bend at the surface. For the same reason a pond or a pool looks shallower than it really is. Water is always deeper than it looks: go near it only with the grown-up.",
+              "board": [
+                "into a SLOWER material (air → water, air → glass): bends TOWARDS the normal",
+                "into a FASTER material (water → air, glass → air): bends AWAY from the normal",
+                "a glass block: in towards, out away → leaves PARALLEL to how it went in, shifted",
+                "the BENT STRAW: light bends away from the normal leaving the water",
+                "the brain traces rays back in straight lines → things look shallower",
+                "water is always DEEPER than it looks"
+              ],
+              "check": {
+                "question": "A ray passes from glass into air at an angle. Which way does it bend?",
+                "options": [
+                  "Away from the normal, because it speeds up",
+                  "Towards the normal, because it slows down",
+                  "It does not bend, because air is a gas"
+                ],
+                "answer": 0,
+                "explain": "Light travels faster in air than in glass. Passing into a faster material, it bends away from the normal."
+              }
+            },
+            {
+              "heading": "Convex lenses",
+              "text": "A lens is a curved piece of glass or clear plastic that refracts light at both of its surfaces. A convex lens is thicker in the middle than at the edges. It bends rays of light inwards, towards each other, so we call it a converging lens. Rays that arrive parallel to the line through the centre of the lens, the axis, are brought together at one point after the lens. This is the focal point, also called the principal focus. The distance from the centre of the lens to the focal point is the focal length. A fatter, more curved lens bends the light more strongly, so it has a shorter focal length. A ray that passes through the very centre of a thin lens goes straight on without bending. A convex lens can gather the light from the Sun into a tiny, very hot spot that can burn skin and set paper or dry leaves on fire. So a lens is never held in sunlight, and never left where sunlight can fall on it, such as a sunny windowsill. Never look at the Sun, not even through dark glasses, sunglasses, binoculars, a telescope, a camera or a phone, and never through a lens or in a mirror.",
+              "board": [
+                "CONVEX lens: THICKER in the middle · a CONVERGING lens",
+                "parallel rays → meet at the FOCAL POINT (principal focus)",
+                "FOCAL LENGTH: from the centre of the lens to the focal point",
+                "fatter lens → bends more → SHORTER focal length",
+                "a ray through the CENTRE goes straight on",
+                "NEVER hold a lens in sunlight: it can start a FIRE · never leave one on a sunny windowsill",
+                "NEVER look at the Sun, not even through dark glasses, sunglasses, binoculars, a telescope, a camera or a phone",
+                "and never through a lens or in a mirror"
+              ],
+              "check": {
+                "question": "What is the focal length of a convex lens?",
+                "options": [
+                  "The distance from the centre of the lens to its focal point",
+                  "The thickness of the lens in the middle",
+                  "The distance from the object to its image"
+                ],
+                "answer": 0,
+                "explain": "Parallel rays meet at the focal point after a convex lens. The focal length is the distance from the centre of the lens to that point."
+              }
+            },
+            {
+              "heading": "Images made by a convex lens",
+              "text": "A convex lens can make two kinds of image, depending on how far away the object is. When the object is further from the lens than the focal length, the rays from each point of it are brought together on the other side of the lens. They form a real image that you can catch on a screen, such as a sheet of white paper. This image is upside down. When the object is far away, like a window across a room, the image forms close to the focal point and is smaller than the object. This is how a camera and the eye work. Move the object closer to the lens, but still beyond the focal point, and the image moves further away and gets bigger; a projector works like this. When the object is closer to the lens than the focal length, the rays still spread out after the lens and never meet. Looking through the lens, the brain traces them back and sees a virtual image on the same side as the object. This image is upright and magnified, bigger than the object: this is how a magnifying glass works.",
+              "board": [
+                "object BEYOND the focal length → a REAL image · upside down · on a screen",
+                "a far object (a window) → the image near the focal point · SMALLER (cameras, the eye)",
+                "object closer, still beyond F → the image further away and BIGGER (projectors)",
+                "object INSIDE the focal length → a VIRTUAL image · upright · MAGNIFIED",
+                "a MAGNIFYING GLASS: the object inside the focal length"
+              ],
+              "check": {
+                "question": "Lucas uses a convex lens to show an image of a window on a sheet of paper. What is the image like?",
+                "options": [
+                  "Real, upside down and smaller than the window",
+                  "Virtual, upright and bigger than the window",
+                  "Real, upright and the same size as the window"
+                ],
+                "answer": 0,
+                "explain": "A distant object beyond the focal length gives a real image that can be caught on paper. It is upside down and smaller, near the focal point."
+              }
+            },
+            {
+              "heading": "Concave lenses",
+              "text": "A concave lens is thinner in the middle than at the edges, curving inwards like a cave. It bends rays of light outwards, away from each other, so we call it a diverging lens. Rays that arrive parallel to the axis spread out after the lens. If you trace the spreading rays backwards with dashed lines, they seem to come from one point on the same side as the light came in. This is the focal point of a concave lens, and its distance from the lens is again the focal length. Because the rays never really meet, a concave lens on its own always makes a virtual image: upright and smaller than the object, and you cannot catch it on a screen. You can see this by looking through the small viewer in some front doors, which uses lenses to show a small, upright, wide view of the space outside. In ray diagrams, a convex lens is often drawn as a vertical line with outward-pointing arrowheads at each end, and a concave lens as a line with inward-pointing arrowheads. Many instruments, such as telescopes, binoculars and cameras, use several lenses of both kinds together.",
+              "board": [
+                "CONCAVE lens: THINNER in the middle · a DIVERGING lens",
+                "parallel rays SPREAD OUT · traced back (dashed) they seem to come from the FOCAL POINT",
+                "a concave lens alone: always a VIRTUAL image · upright · SMALLER",
+                "diagram symbols: convex = a line with arrowheads pointing OUT · concave = arrowheads pointing IN",
+                "telescopes, binoculars and cameras combine several lenses"
+              ],
+              "check": {
+                "question": "What does a concave lens do to parallel rays of light?",
+                "options": [
+                  "Spreads them out, as if from a focal point behind the lens",
+                  "Brings them together at a focal point after the lens",
+                  "Sends them straight through without any change"
+                ],
+                "answer": 0,
+                "explain": "A concave lens is a diverging lens: it spreads parallel rays apart. Traced back, they seem to come from its focal point."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A ray of light passes from air into a glass block at 50° to the normal. Will the angle inside the glass be bigger or smaller than 50°, and why? What happens when it leaves the far side?",
+              "steps": [
+                "Light is slower in glass (about 200,000 km/s) than in air.",
+                "Passing into a slower material it bends towards the normal, so the angle in the glass is smaller than 50°.",
+                "Leaving the glass into air it speeds up again and bends away from the normal.",
+                "With parallel sides, it comes out at 50° again, parallel to the way it went in but shifted sideways."
+              ],
+              "answer": "Smaller than 50°; it leaves at 50°, parallel to the incoming ray"
+            },
+            {
+              "problem": "Indoors, away from any sunlight, Kwame holds a magnifying lens between a window on the other side of the room and a white card. The sharpest image of the window appears when the card is 12 cm from the lens. Estimate the focal length.",
+              "steps": [
+                "The window is far away compared with the lens, so the rays from it are nearly parallel.",
+                "Nearly parallel rays are brought together close to the focal point.",
+                "So the sharp image is close to the focal point, and the distance from lens to card is close to the focal length.",
+                "The image is real and upside down, as page 4 says."
+              ],
+              "answer": "About 12 cm"
+            },
+            {
+              "problem": "Light takes how long to travel 1 metre of glass, at about 200,000 km/s, compared with 1 metre of air at about 300,000 km/s? Give the ratio of the times.",
+              "steps": [
+                "Time = distance ÷ speed, and the distance is the same in both.",
+                "So the ratio of times is the ratio of speeds turned upside down: 300,000 ÷ 200,000 = 1.5.",
+                "So the light takes 1.5 times as long in the glass.",
+                "Check: slower speed, longer time, which fits."
+              ],
+              "answer": "1.5 times as long in the glass"
+            }
+          ],
+          "together": [
+            {
+              "question": "A coin lies at the bottom of an empty plastic cup, just hidden by the rim. Water is gently poured in, and the coin comes into view. Why?",
+              "options": [
+                "Light from the coin bends away from the normal as it leaves the water, over the rim to the eye",
+                "The water lifts the coin up off the bottom, nearer to the top of the cup",
+                "The water surface reflects light from the coin up to the eye like a mirror"
+              ],
+              "answer": 0,
+              "explain": "Light from the coin refracts away from the normal as it leaves the water into the air, so it can now travel over the rim to your eye. The brain traces it back and sees the coin higher than it is."
+            },
+            {
+              "question": "Which lens could make a real image of a lamp on a wall?",
+              "options": [
+                "A convex lens, with the lamp further away than the focal length",
+                "A concave lens, with the lamp very close to it",
+                "A convex lens, with the lamp closer than the focal length"
+              ],
+              "answer": 0,
+              "explain": "Only a converging (convex) lens can bring rays together to make a real image, and only when the object is beyond the focal length. A concave lens alone always makes a virtual image."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What is refraction?",
+              "options": [
+                "The change in direction of light as it passes from one material into another",
+                "The bouncing back of light from a smooth, shiny surface such as a mirror",
+                "The splitting of white light into a band of colours by a prism"
+              ],
+              "answer": 0,
+              "explain": "Refraction is the change of direction at a boundary, caused by a change of speed. Bouncing back is reflection, and splitting into colours is dispersion."
+            },
+            {
+              "question": "In which material does light travel slowest?",
+              "options": [
+                "Glass",
+                "Water",
+                "Air"
+              ],
+              "answer": 0,
+              "explain": "Light is about 300,000 km/s in air, about 225,000 km/s in water and about 200,000 km/s in glass."
+            },
+            {
+              "question": "A ray passes from air into water at an angle. Which way does it bend?",
+              "options": [
+                "Towards the normal",
+                "Away from the normal",
+                "Along the surface of the water"
+              ],
+              "answer": 0,
+              "explain": "Light slows down in water, and passing into a slower material it bends towards the normal."
+            },
+            {
+              "question": "What shape is a convex lens?",
+              "options": [
+                "Thicker in the middle than at the edges",
+                "Thinner in the middle than at the edges",
+                "The same thickness everywhere, like a window"
+              ],
+              "answer": 0,
+              "explain": "A convex lens bulges out: it is thicker in the middle. A concave lens is thinner in the middle."
+            },
+            {
+              "question": "What does a magnifying glass make when you hold it close to small print?",
+              "options": [
+                "A virtual, upright, magnified image",
+                "A real, upside-down, smaller image",
+                "A real, upright image on the page"
+              ],
+              "answer": 0,
+              "explain": "The print is closer to the lens than the focal length, so the lens makes a virtual image that is upright and bigger."
+            },
+            {
+              "question": "Why must a lens never be held in sunlight?",
+              "options": [
+                "It can gather sunlight into a tiny hot spot that can start a fire",
+                "Sunlight can bend the lens out of shape",
+                "Sunlight makes the lens stop refracting light"
+              ],
+              "answer": 0,
+              "explain": "A convex lens can focus sunlight into a very hot spot that can burn skin and set paper or leaves alight. Never look at the Sun, not even through dark glasses, sunglasses, binoculars, a telescope, a camera or a phone, and never through a lens or in a mirror."
+            },
+            {
+              "question": "Two convex lenses are the same width. Lens X is much fatter in the middle than lens Y. Which has the shorter focal length?",
+              "options": [
+                "Lens X, because it bends light more strongly",
+                "Lens Y, because it is thinner and lighter",
+                "Both the same, because they are the same width"
+              ],
+              "answer": 0,
+              "explain": "A fatter, more curved lens bends rays more, so it brings them together closer to the lens: a shorter focal length."
+            },
+            {
+              "question": "Ines says: 'The straw in my water is really bent at the surface.' What is the best answer?",
+              "options": [
+                "The straw is straight; light from it bends as it leaves the water, so it only looks bent",
+                "She is right: water pushes the lower part of a straw sideways",
+                "The straw looks bent because the water reflects it like a mirror"
+              ],
+              "answer": 0,
+              "explain": "Light from the part under the water refracts away from the normal as it leaves the water. The brain traces the rays back in straight lines, so the straw seems to bend."
+            }
+          ],
+          "remember": [
+            "Light is slower in water (about 225,000 km/s) and glass (about 200,000 km/s) than in air.",
+            "Refraction is a change of direction at a boundary, caused by a change of speed.",
+            "Into a slower material light bends towards the normal; into a faster one, away from it.",
+            "A convex (converging) lens brings parallel rays to the focal point; a concave (diverging) lens spreads them out.",
+            "A convex lens makes a real, upside-down image of a far object and a virtual, magnified image of a near one.",
+            "Never hold a lens in sunlight: it can start a fire. Never look at the Sun, not even through dark glasses, sunglasses, binoculars, a telescope, a camera or a phone, and never through a lens or in a mirror."
+          ],
+          "activity": {
+            "title": "Bend light and find a focal length",
+            "materials": [
+              "a clear plastic cup, a straw and a coin, with water from the cold tap",
+              "a magnifying lens (convex) and a concave lens if you have one",
+              "a sheet of white card, a ruler and a lump of sticky tack",
+              "a room with a bright window that has no sunlight coming through it"
+            ],
+            "steps": [
+              "Stand the straw in the empty cup, then the adult pours in water. Look from the side: where does the straw seem to bend? Draw what you see.",
+              "Put the coin in the empty cup and move your head down until the rim just hides it. Keep still while the adult gently pours in water. What happens?",
+              "Go to the side of the room away from the window, where no sunlight falls. Stand the card up with sticky tack, facing the window.",
+              "Hold the magnifying lens between the window and the card, and move it slowly until a sharp image of the window appears. Is it upside down?",
+              "Measure the distance from the lens to the card: this is about the focal length. Repeat twice and find the mean.",
+              "Look at some small print, such as the words on a food packet or a label, through the magnifying lens, then through the concave lens if you have one. Write down how each image looks."
+            ],
+            "safety": "Never hold a lens in sunlight and never leave it where sunlight can fall on it: it can start a fire. Do the lens steps only in a room where no sunlight comes in, pointing only at a bright window with no Sun in view, never at the Sun. Never look at the Sun, not even through dark glasses, sunglasses, binoculars, a telescope, a camera or a phone, and never through a lens or in a mirror. Use a plastic cup, never glass. The adult pours the water; wipe up any spill at once so nobody slips. The water is for looking at only, not for drinking. Never use a laser; we do not use lasers at all."
+          },
+          "tutor": {
+            "prepare": "A clear plastic cup, a straw, a coin, cold tap water, a magnifying lens, white card and a ruler. Choose a room with a bright window but no direct sunlight coming in, and keep the lens out of the Sun all the time. Read the five pages and the examples (10 minutes).",
+            "steps": [
+              "Ask the warm-up question. Say: today we use a lens, which must never be held in sunlight because it can start a fire; and never look at the Sun, not even through dark glasses, sunglasses, binoculars, a telescope, a camera or a phone, and never through a lens or in a mirror.",
+              "Read the hook and page 1. Roll a toy car at an angle from a hard floor onto a rug, if you have one, to show the change of direction.",
+              "Read page 2. Draw a boundary and a normal, and ask the student to draw a ray going into water and a ray coming out.",
+              "Read page 3. Draw parallel rays meeting at the focal point of a convex lens. Ask: what is the focal length?",
+              "Read page 4. Ask: where must the object be for a magnifying glass to work? (Closer than the focal length.)",
+              "Read page 5. Ask the student to compare a convex and a concave lens in two sentences.",
+              "Work through the three examples and the together questions.",
+              "Do the activity together, pouring the water yourself and keeping the lens out of sunlight, then let the student do the practice alone."
+            ],
+            "mistakes": [
+              "Saying light bends at every point inside the water: it bends at the boundary.",
+              "Mixing up towards and away from the normal: slower material, towards; faster, away.",
+              "Thinking a concave lens can make a real image on its own.",
+              "Thinking a real image must be the right way up: the real image of a convex lens is upside down."
+            ],
+            "ifStuck": "Say: slow down, turn towards the normal; speed up, turn away. Act it out by walking at an angle from a hard floor onto a soft rug and taking smaller steps on the rug.",
+            "stretch": "Ask: a ray of light hits a glass block along the normal. What happens to its speed and its direction? (Its speed drops to about 200,000 km/s, but its direction does not change.)"
+          }
+        },
+        {
+          "id": "sc-1214-c15-l5",
+          "title": "Colour and the eye",
+          "minutes": 40,
+          "goal": "By the end you can explain how white light splits into a spectrum, name the primary colours of light and how they mix, explain the colours of objects and filters by reflection, absorption and transmission, and describe how light enters the eye and forms an image on the retina.",
+          "hook": "A red bus looks red in daylight, but under a street lamp that gives orange light it can look a dull brown. A white shirt looks blue under a blue light, and a phone screen makes every colour you see from tiny dots of just three colours. Colour is not paint inside an object: it depends on the light that falls on it and on what the object does to that light. In this lesson you find out how, and how your eye takes the light in.",
+          "warmUp": {
+            "question": "In science 9-11 you learned what a prism does to white light. Which is right?",
+            "options": [
+              "It splits white light into a band of colours, because white light is a mixture of them",
+              "It adds new colours to the white light, as a paint brush adds paint",
+              "It turns all of the white light into a single colour, red"
+            ],
+            "answer": 0,
+            "explain": "Newton showed in the 1660s that a prism does not add colours: white light is already a mixture of all the colours, and the prism separates them."
+          },
+          "pages": [
+            {
+              "heading": "White light and the spectrum",
+              "text": "White light, such as daylight or the light from a white lamp, is a mixture of many colours. When a narrow beam of white light passes through a prism, a triangular block of glass or clear plastic, it refracts as it enters and again as it leaves. Each colour has a slightly different wavelength, and each is refracted by a slightly different amount, so the colours spread apart. This splitting is called dispersion. On a screen they make a band of colours called a spectrum: red, orange, yellow, green, blue, indigo and violet. Red light has the longest wavelength and is refracted least; violet has the shortest wavelength and is refracted most. The colours blend into each other with no sharp edges; Newton chose to name seven. A rainbow is a spectrum made by raindrops: sunlight is refracted as it enters each drop, reflected off the back of the drop and refracted again as it leaves. To see a rainbow, stand with the Sun behind you and look at the rain, and never turn to look at the Sun: never look at the Sun, not even through dark glasses, sunglasses, binoculars, a telescope, a camera or a phone, and never through a lens or in a mirror.",
+              "board": [
+                "WHITE light = a mixture of many colours",
+                "a PRISM refracts each colour by a different amount → DISPERSION",
+                "SPECTRUM: red · orange · yellow · green · blue · indigo · violet",
+                "RED: longest wavelength, refracted LEAST · VIOLET: shortest, refracted MOST",
+                "a RAINBOW: raindrops refract, reflect and refract sunlight",
+                "see a rainbow with the Sun BEHIND you",
+                "NEVER look at the Sun, not even through dark glasses, sunglasses, binoculars, a telescope, a camera or a phone",
+                "and never through a lens or in a mirror"
+              ],
+              "check": {
+                "question": "Which colour is refracted most by a prism?",
+                "options": [
+                  "Violet",
+                  "Red",
+                  "Green"
+                ],
+                "answer": 0,
+                "explain": "Violet light has the shortest wavelength of the visible colours and is refracted most. Red is refracted least, so the two are at opposite ends of the spectrum."
+              }
+            },
+            {
+              "heading": "The primary colours of light",
+              "text": "You can also make white light by mixing coloured lights. Three colours of light are enough to make almost every colour we see: red, green and blue. These are the primary colours of light. Where red and green light overlap on a white wall, we see yellow. Red and blue together make magenta, a pinkish purple. Green and blue together make cyan, a light blue-green. Where all three overlap in the right amounts, we see white. Yellow, magenta and cyan are called the secondary colours of light. A phone, a television or a computer screen uses this. Look at one through a magnifying lens and you may see that it is made of tiny dots or strips of red, green and blue. By making each one brighter or dimmer, the screen can show millions of colours, and from a normal distance your eye blends them. Mixing coloured light is not the same as mixing paint. Paint absorbs light, so mixing paints takes more colours away, and the mixture gets darker; mixing lights adds colours together, and the mixture gets brighter.",
+              "board": [
+                "PRIMARY colours of LIGHT: RED · GREEN · BLUE",
+                "red + green = YELLOW · red + blue = MAGENTA · green + blue = CYAN",
+                "red + green + blue = WHITE",
+                "SECONDARY colours of light: yellow, magenta, cyan",
+                "SCREENS: tiny red, green and blue dots or strips",
+                "mixing LIGHTS adds colours (brighter) · mixing PAINTS takes colours away (darker)"
+              ],
+              "check": {
+                "question": "Which colour do you see where red light and green light overlap on a white wall?",
+                "options": [
+                  "Yellow",
+                  "Brown",
+                  "Cyan"
+                ],
+                "answer": 0,
+                "explain": "Red and green light added together look yellow. Green and blue make cyan. Mixing red and green paint is different: it gives a dark brown."
+              }
+            },
+            {
+              "heading": "Why objects have colours",
+              "text": "Most objects are not light sources, so their colour comes from the light that falls on them. When white light hits an object, some colours are reflected and the others are absorbed, which means taken in by the object and turned into a tiny amount of heat. The colour we see is the colour of the light that is reflected into our eyes. A red apple reflects mostly red light and absorbs most of the other colours. A green leaf reflects mostly green. A white object reflects all the colours, and a black object absorbs nearly all of them. The object does not add any colour to the light: it only takes some away. That is why the colour of an object can change when the light changes. Under pure red light, a red apple still reflects red and looks red. But a green leaf under red light has no green light to reflect, and it absorbs the red, so it reflects almost nothing and looks black. A white shirt looks red under red light, because red is the only colour there is to reflect.",
+              "board": [
+                "an object REFLECTS some colours and ABSORBS the rest",
+                "the colour we see = the colour of the REFLECTED light",
+                "red apple: reflects RED · white: reflects ALL · black: absorbs nearly ALL",
+                "objects ADD no colour: they only take some away",
+                "in RED light: red apple → red · green leaf → BLACK · white shirt → RED"
+              ],
+              "check": {
+                "question": "A blue book is lit only by red light. What colour does it look?",
+                "options": [
+                  "Black",
+                  "Blue",
+                  "Purple"
+                ],
+                "answer": 0,
+                "explain": "A blue book reflects blue light and absorbs the other colours. Red light has no blue in it, and the book absorbs the red, so it reflects almost nothing and looks black."
+              }
+            },
+            {
+              "heading": "Colour filters",
+              "text": "A colour filter is a sheet of coloured transparent plastic, glass or cellophane. It lets through, or transmits, light of its own colour and absorbs the other colours. A red filter in front of a white torch transmits only the red part of the white light, so red light comes out. The filter does not turn white light into red; it removes all the other colours. This means that a filter makes the light dimmer as well as coloured. Filters can be used one after another. If red light from a red filter then reaches a green filter, the green filter absorbs the red and transmits nothing, so almost no light gets through. If white light passes a yellow filter, which transmits red and green light, and then a red filter, red light comes out. Filters are used in stage lights, in cameras and in traffic lights, which have coloured covers over white lamps or use coloured lamps. Looking at an object through a filter works the same way: through a red filter, a green leaf looks dark, almost black.",
+              "board": [
+                "a FILTER TRANSMITS (lets through) its own colour and ABSORBS the others",
+                "white light + red filter → RED light (the other colours removed, so it is dimmer)",
+                "red light + green filter → almost NOTHING gets through",
+                "yellow filter transmits red + green · then a red filter → RED comes out",
+                "uses: stage lights, cameras, traffic lights",
+                "through a red filter, a green leaf looks dark"
+              ],
+              "check": {
+                "question": "White light passes through a blue filter. What comes out?",
+                "options": [
+                  "Blue light only, dimmer than the white light",
+                  "White light with a blue tint added to it",
+                  "Every colour except blue"
+                ],
+                "answer": 0,
+                "explain": "A blue filter transmits blue light and absorbs the other colours. It adds nothing, so the blue light is dimmer than the white light that went in."
+              }
+            },
+            {
+              "heading": "How light enters the eye",
+              "text": "The eye takes light in and focuses it into a picture. Light first passes through the cornea, the clear, curved window at the front of the eye. The cornea does most of the bending of the light. Next it passes through the pupil, the black-looking hole in the middle of the iris, the coloured ring. The iris can make the pupil smaller in bright light and bigger in dim light, to control how much light enters. Behind the pupil is the lens, a clear, flexible convex lens. Muscles around it change its shape, a little fatter or thinner, to fine-tune the focus for near and far objects. The light then crosses the clear jelly inside the eye and lands on the retina, the lining at the back of the eye. The retina has millions of cells that respond to light: some work in dim light, and others, of three kinds, respond to red, green and blue light, which is how we see colours. The cornea and the lens together make a real, upside-down image on the retina, like a convex lens on a screen. The retina sends messages along the optic nerve to the brain, which makes sense of the picture the right way up.",
+              "board": [
+                "CORNEA: the clear front window · does most of the bending",
+                "IRIS: the coloured ring · PUPIL: the hole in it · smaller in bright light, bigger in dim light",
+                "LENS: changes shape to fine-tune the focus",
+                "RETINA: light-sensitive cells · 3 kinds respond to RED, GREEN and BLUE",
+                "the image on the retina is REAL and UPSIDE DOWN",
+                "OPTIC NERVE → the BRAIN, which sees it the right way up"
+              ],
+              "check": {
+                "question": "Which part of the eye does most of the bending of light?",
+                "options": [
+                  "The cornea",
+                  "The iris",
+                  "The optic nerve"
+                ],
+                "answer": 0,
+                "explain": "The cornea, the clear curved front of the eye, does most of the bending. The lens then fine-tunes the focus. The iris controls the size of the pupil."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A girl wears a white T-shirt with a red star on it. On a stage she is lit only by green light. What colours do the shirt and the star look?",
+              "steps": [
+                "The white shirt reflects all colours, so it reflects the green light: the shirt looks green.",
+                "The red star reflects only red and absorbs other colours, including green.",
+                "There is no red in the green light, so the star reflects almost nothing: it looks black.",
+                "So she seems to wear a green shirt with a black star."
+              ],
+              "answer": "The shirt looks green and the star looks black"
+            },
+            {
+              "problem": "White light passes first through a magenta filter, which transmits red and blue light, and then through a blue filter. What comes out?",
+              "steps": [
+                "White light contains all the colours.",
+                "The magenta filter transmits red and blue, and absorbs the rest.",
+                "The blue filter transmits only blue, so it absorbs the red.",
+                "Only blue light gets through both."
+              ],
+              "answer": "Blue light"
+            },
+            {
+              "problem": "Name, in order, the parts of the eye that light passes through, from the outside to the retina, and say what each one does.",
+              "steps": [
+                "The cornea: the clear front window, which does most of the bending.",
+                "The pupil: the hole in the iris, which lets the light in; the iris changes its size.",
+                "The lens: changes shape to fine-tune the focus.",
+                "The clear jelly, then the retina: its cells respond to the light and send messages along the optic nerve to the brain."
+              ],
+              "answer": "Cornea, pupil, lens, jelly, retina"
+            }
+          ],
+          "together": [
+            {
+              "question": "Ahmed shines a red light, a green light and a blue light so that all three overlap on a white wall. What colour is the middle where they all overlap?",
+              "options": [
+                "White",
+                "Black",
+                "Brown"
+              ],
+              "answer": 0,
+              "explain": "Red, green and blue are the primary colours of light. Added together in the right amounts, they make white light."
+            },
+            {
+              "question": "Why does a ripe banana look yellow in sunlight?",
+              "options": [
+                "It reflects yellow light (with red and green) and absorbs most of the rest",
+                "It gives out its own yellow light, like a lamp",
+                "It adds yellow colour to the white light that hits it"
+              ],
+              "answer": 0,
+              "explain": "The banana is not a light source. It reflects the yellow part of white light, which includes red and green, and absorbs most of the blue. It adds no colour of its own."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What is a spectrum?",
+              "options": [
+                "The band of colours that white light splits into",
+                "A curved lens that brings light together",
+                "A light that gives out only one colour"
+              ],
+              "answer": 0,
+              "explain": "A spectrum is the band of colours, red to violet, that white light splits into when it passes through a prism."
+            },
+            {
+              "question": "Which are the primary colours of light?",
+              "options": [
+                "Red, green and blue",
+                "Red, yellow and blue",
+                "Yellow, magenta and cyan"
+              ],
+              "answer": 0,
+              "explain": "The primary colours of light are red, green and blue. Yellow, magenta and cyan are the secondary colours of light."
+            },
+            {
+              "question": "What does a black object do to white light?",
+              "options": [
+                "It absorbs nearly all the colours",
+                "It reflects all the colours",
+                "It transmits all the colours"
+              ],
+              "answer": 0,
+              "explain": "A black object absorbs nearly all the colours of light and reflects very little, so almost no light reaches our eyes from it."
+            },
+            {
+              "question": "Which part of the eye has the cells that respond to light?",
+              "options": [
+                "The retina",
+                "The cornea",
+                "The pupil"
+              ],
+              "answer": 0,
+              "explain": "The retina, at the back of the eye, has millions of light-sensitive cells. The cornea bends the light, and the pupil is the hole that lets it in."
+            },
+            {
+              "question": "What colour do red light and blue light make when they overlap on a white wall?",
+              "options": [
+                "Magenta",
+                "Cyan",
+                "Yellow"
+              ],
+              "answer": 0,
+              "explain": "Red and blue light make magenta. Green and blue make cyan, and red and green make yellow."
+            },
+            {
+              "question": "What happens to the pupil when you go from a dim room into bright light?",
+              "options": [
+                "The iris makes the pupil smaller, letting in less light",
+                "The iris makes the pupil bigger, letting in more light",
+                "The pupil stays the same, and the lens gets darker"
+              ],
+              "answer": 0,
+              "explain": "In bright light the iris makes the pupil smaller to let in less light. In dim light it makes the pupil bigger to let in more."
+            },
+            {
+              "question": "A green apple is seen through a red filter. What colour does it look?",
+              "options": [
+                "Almost black",
+                "Green",
+                "Yellow"
+              ],
+              "answer": 0,
+              "explain": "The apple reflects green light, but the red filter absorbs green and lets through only red. Almost no light from the apple gets through, so it looks dark, almost black."
+            },
+            {
+              "question": "Ella says: 'A red filter turns white light red by adding red to it.' What is the best answer?",
+              "options": [
+                "The filter absorbs the other colours and lets only the red part through",
+                "She is right: the filter adds red dye to the light",
+                "The filter reflects the red light and absorbs nothing"
+              ],
+              "answer": 0,
+              "explain": "White light already contains red. The filter transmits the red part and absorbs the rest, so the light coming out is red and dimmer. Nothing is added."
+            }
+          ],
+          "remember": [
+            "White light is a mixture of colours; a prism splits it into a spectrum (dispersion), with violet refracted most and red least.",
+            "The primary colours of light are red, green and blue; all three together make white.",
+            "Objects reflect some colours and absorb the rest; the colour we see is the reflected light.",
+            "A filter transmits its own colour and absorbs the others; it adds no colour.",
+            "Light enters the eye through the cornea, the pupil and the lens, and forms a real, upside-down image on the retina.",
+            "Never look at the Sun, not even through dark glasses, sunglasses, binoculars, a telescope, a camera or a phone, and never through a lens or in a mirror."
+          ],
+          "activity": {
+            "title": "Colours in coloured light",
+            "materials": [
+              "a phone torch or a torch, held by the adult",
+              "red, green and blue cellophane or clear coloured plastic sheets, and rubber bands",
+              "a few objects of clear colours: a red, a green, a blue, a white and a black one",
+              "a room you can make dark, and paper and a pencil for a results table"
+            ],
+            "steps": [
+              "Make a table with the objects down the side and the columns: white light, red light, green light, blue light. Predict each colour first.",
+              "The adult fixes the red cellophane over the torch with a rubber band, and makes the room dark.",
+              "The adult shines the red light on each object in turn from about an arm's length away. Write down the colour each one looks.",
+              "Repeat with the green and then the blue cellophane.",
+              "Hold two colours of cellophane together, one in front of the other, over the torch. How much light gets through?",
+              "Compare your results with your predictions, and explain one surprise using the words reflect and absorb."
+            ],
+            "safety": "The adult holds the torch. Never look into the torch beam, and never shine it into anyone's eyes. Use a torch or phone torch only: never use a laser; we do not use lasers at all. Never look at the Sun, not even through dark glasses, sunglasses, binoculars, a telescope, a camera or a phone, and never through a lens or in a mirror. Clear the floor and move slowly in the dark room."
+          },
+          "tutor": {
+            "prepare": "A torch or phone torch, red, green and blue cellophane, rubber bands, five objects of clear colours (red, green, blue, white, black) and a room you can make dark. Read the five pages and the examples (10 minutes). You hold the torch.",
+            "steps": [
+              "Ask the warm-up question. Say: we use a torch only, never a laser, and never look at the Sun, not even through dark glasses, sunglasses, binoculars, a telescope, a camera or a phone, and never through a lens or in a mirror.",
+              "Read the hook and page 1. Ask the student to say the colours of the spectrum in order, and which end is refracted most.",
+              "Read page 2. Ask: what do red and green light make? What do red and green paint make? Why are they different?",
+              "Read page 3. Hold up a red object and ask: which colours does it reflect, and which does it absorb?",
+              "Read page 4. Hold a red filter in front of the torch and ask: was the red added, or were the other colours taken away?",
+              "Read page 5. Ask the student to trace the path of light through the eye, naming each part in order.",
+              "Work through the three examples and the together questions.",
+              "Do the activity together, holding the torch yourself, then let the student do the practice alone."
+            ],
+            "mistakes": [
+              "Thinking objects add colour to light, rather than reflecting part of it.",
+              "Thinking a filter dyes the light: it removes the other colours.",
+              "Mixing up the primary colours of light (red, green, blue) with those of paint.",
+              "Thinking light leaves the eye to see things: light enters the eye."
+            ],
+            "ifStuck": "Use one question every time: which colours are in the light that falls on it, and which of those can the object reflect? If none, it looks black.",
+            "stretch": "Ask: a yellow object reflects red and green light. What colour does it look in blue light, and in red light? (In blue light, black: it reflects no blue. In red light, red: it reflects the red.)"
+          }
+        }
+      ],
+      "test": [
+        {
+          "question": "Why is there no sound on the Moon, which has no air?",
+          "options": [
+            "Sound needs particles to pass it on, and there is almost no medium there",
+            "Sound travels too fast on the Moon for anyone to hear it",
+            "The Moon's rocks absorb every sound as soon as it is made"
+          ],
+          "answer": 0,
+          "explain": "Sound is a vibration passed from particle to particle. With almost no air, there is nothing to carry it."
+        },
+        {
+          "question": "A sound wave changes from 200 Hz to 400 Hz, with the same amplitude. What changes?",
+          "options": [
+            "The pitch gets higher; the loudness stays the same",
+            "The sound gets louder; the pitch stays the same",
+            "The sound travels twice as fast through the air"
+          ],
+          "answer": 0,
+          "explain": "Frequency gives pitch, so doubling the frequency raises the pitch. The amplitude, and so the loudness, is unchanged, and the speed in the same air stays about 340 m/s."
+        },
+        {
+          "question": "In which order does the speed of sound increase, from slowest to fastest?",
+          "options": [
+            "Air, water, steel",
+            "Steel, water, air",
+            "Water, air, steel"
+          ],
+          "answer": 0,
+          "explain": "Sound is slowest in gases (about 340 m/s in air), faster in liquids (about 1,500 m/s in water) and fastest in solids (about 5,000 m/s or more in steel)."
+        },
+        {
+          "question": "Lin claps 170 m from a large wall. The speed of sound is about 340 m/s. How long after the clap does she hear the echo?",
+          "options": [
+            "About 1 second",
+            "About 0.5 seconds",
+            "About 2 seconds"
+          ],
+          "answer": 0,
+          "explain": "The sound goes there and back: 2 × 170 = 340 m. Time = distance ÷ speed = 340 ÷ 340 = 1 second."
+        },
+        {
+          "question": "A sonar echo returns from the sea bed after 0.6 seconds. Sound travels about 1,500 m/s in sea water. How deep is the sea?",
+          "options": [
+            "About 450 m",
+            "About 900 m",
+            "About 2,500 m"
+          ],
+          "answer": 0,
+          "explain": "Total distance = 1,500 × 0.6 = 900 m there and back. Halve it: about 450 m deep."
+        },
+        {
+          "question": "Which sound is ultrasound?",
+          "options": [
+            "A sound of 25,000 Hz",
+            "A sound of 15 Hz",
+            "A sound of 2,500 Hz"
+          ],
+          "answer": 0,
+          "explain": "Ultrasound has a frequency above about 20,000 Hz, the top of human hearing. 15 Hz is infrasound, and 2,500 Hz is inside the range people hear."
+        },
+        {
+          "question": "A ray hits a plane mirror with an angle of incidence of 30°. What is the angle between the reflected ray and the mirror's surface?",
+          "options": [
+            "60°",
+            "30°",
+            "120°"
+          ],
+          "answer": 0,
+          "explain": "By the law of reflection the angle of reflection is 30°, measured from the normal. The normal is at 90° to the mirror, so the reflected ray makes 90° − 30° = 60° with the surface."
+        },
+        {
+          "question": "Which describes the image in a plane mirror?",
+          "options": [
+            "Virtual, upright, the same size, and laterally inverted",
+            "Real, upside down, smaller, and on the mirror's surface",
+            "Real, upright, larger, and in front of the mirror"
+          ],
+          "answer": 0,
+          "explain": "A plane mirror image is virtual (it cannot be caught on a screen), upright, the same size, left-right reversed, and as far behind the mirror as the object is in front."
+        },
+        {
+          "question": "A ray of light passes from water into air at an angle. What happens?",
+          "options": [
+            "It speeds up and bends away from the normal",
+            "It slows down and bends towards the normal",
+            "It keeps the same speed and does not bend"
+          ],
+          "answer": 0,
+          "explain": "Light is faster in air than in water. Passing into a faster material it bends away from the normal."
+        },
+        {
+          "question": "A convex lens makes a sharp image of a distant window on a card 15 cm from the lens. What is true?",
+          "options": [
+            "The image is real and upside down, and the focal length is about 15 cm",
+            "The image is virtual and upright, and the focal length is about 30 cm",
+            "The image is real and upright, and the focal length is about 7.5 cm"
+          ],
+          "answer": 0,
+          "explain": "Rays from a distant object are nearly parallel, so they meet close to the focal point: the focal length is about 15 cm. The image is real, so it can be caught on the card, and upside down."
+        },
+        {
+          "question": "A white flag with a green stripe is lit only by red light. What does it look like?",
+          "options": [
+            "A red flag with a black stripe",
+            "A white flag with a green stripe",
+            "A green flag with a red stripe"
+          ],
+          "answer": 0,
+          "explain": "The white parts reflect the red light, so they look red. The green stripe absorbs red and has no green to reflect, so it looks black."
+        },
+        {
+          "question": "Which part of the eye changes its shape to fine-tune the focus?",
+          "options": [
+            "The lens",
+            "The cornea",
+            "The retina"
+          ],
+          "answer": 0,
+          "explain": "Muscles change the shape of the lens to focus on near or far objects. The cornea does most of the bending, and the retina detects the light."
+        }
+      ]
     },
     {
       "id": "sc-1214-c16",

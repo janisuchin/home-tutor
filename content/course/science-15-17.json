@@ -22218,14 +22218,14 @@
       "id": "sc-1517-c15",
       "n": 15,
       "title": "Waves and the electromagnetic spectrum",
-      "bigIdea": "Waves transfer energy without transferring matter; wave speed equals frequency times wavelength, light reflects and refracts, and the electromagnetic spectrum has many uses and some dangers.",
+      "bigIdea": "Waves transfer energy without transferring matter; wave speed equals frequency times wavelength; light reflects, and refracts because its speed changes, and lenses use refraction to form images; the electromagnetic spectrum is one family of waves that all travel at the same speed in a vacuum, with many uses, and with dangers that depend on the kind of wave and the dose.",
       "learn": [
-        "Compare transverse and longitudinal waves and label amplitude, wavelength and frequency",
-        "Use wave speed = frequency × wavelength",
-        "Describe reflection, refraction and how lenses form images",
-        "List the parts of the electromagnetic spectrum in order with a use of each",
-        "Explain the dangers of ultraviolet, X-rays and gamma rays",
-        "Describe sound waves and uses of ultrasound"
+        "Compare transverse and longitudinal waves, and label amplitude, wavelength, frequency and period (T = 1/f)",
+        "Use wave speed = frequency × wavelength (v = f λ) with units and powers of ten, and describe safe ways to measure the speed of sound and of water waves",
+        "Draw ray diagrams for reflection, refraction and lenses, explain refraction by a change of speed, and calculate magnification",
+        "List the parts of the electromagnetic spectrum in order, and explain that all travel at the same speed in a vacuum",
+        "Give a use of each part of the electromagnetic spectrum, and explain the dangers of ultraviolet, X-rays and gamma rays by dose",
+        "Describe sound waves and uses of ultrasound such as sonar and finding cracks in metal"
       ],
       "plan": [
         "Transverse and longitudinal waves",
@@ -22237,43 +22237,59 @@
       "words": [
         {
           "word": "transverse",
-          "meaning": ""
+          "meaning": "a wave whose vibrations are at right angles to the direction the wave travels, such as a ripple on water or light"
         },
         {
           "word": "longitudinal",
-          "meaning": ""
+          "meaning": "a wave whose vibrations are along the same direction as the wave travels, such as sound"
         },
         {
           "word": "amplitude",
-          "meaning": ""
+          "meaning": "the largest distance a point on a wave moves from its rest position"
         },
         {
           "word": "wavelength",
-          "meaning": ""
+          "meaning": "the distance from one point on a wave to the same point on the next wave, such as crest to crest, written with the Greek letter lambda (λ) and measured in metres"
         },
         {
           "word": "frequency",
-          "meaning": ""
+          "meaning": "the number of waves passing a point each second, measured in hertz (Hz)"
+        },
+        {
+          "word": "period",
+          "meaning": "for a wave, the time for one whole wave to pass a point, in seconds: T = 1/f"
         },
         {
           "word": "refraction",
-          "meaning": ""
+          "meaning": "the change in direction of a wave when it passes from one material into another, because its speed changes"
+        },
+        {
+          "word": "focal length",
+          "meaning": "the distance from the centre of a lens to its focal point, where rays parallel to the axis meet or seem to come from"
+        },
+        {
+          "word": "magnification",
+          "meaning": "how many times bigger an image is than the object: image height ÷ object height"
         },
         {
           "word": "electromagnetic spectrum",
-          "meaning": ""
+          "meaning": "the family of electromagnetic waves in order of wavelength: radio, microwave, infrared, visible light, ultraviolet, X-rays and gamma rays"
         },
         {
           "word": "infrared",
-          "meaning": ""
+          "meaning": "electromagnetic waves just longer in wavelength than red light, given out by warm objects and used in remote controls"
         },
         {
           "word": "ultraviolet",
-          "meaning": ""
+          "meaning": "electromagnetic waves just shorter in wavelength than violet light; there is ultraviolet in sunlight"
+        },
+        {
+          "word": "ionising",
+          "meaning": "carrying enough energy to knock electrons out of atoms, which can damage living cells; ultraviolet, X-rays and gamma rays are ionising"
         },
         {
           "word": "ultrasound",
-          "meaning": ""
+          "meaning": "sound waves with a frequency above about 20,000 Hz, too high for people to hear"
         }
       ],
       "boards": [
@@ -22310,8 +22326,1697 @@
         "sf-spectrum",
         "sf-waves"
       ],
-      "hardPart": "Students think waves carry the water or air along with them and that different electromagnetic waves travel at different speeds in a vacuum.",
-      "teachTip": "Make ripples in a baking tray of water to estimate wavelength and frequency, and point a TV remote at a phone camera to 'see' its infrared light."
+      "hardPart": "Many students think a wave carries the water or the air along with it, when only the energy travels and each particle vibrates about its own place; and many think the different electromagnetic waves travel at different speeds in a vacuum, when they all travel at the same speed, about 300,000,000 m/s, and differ only in wavelength and frequency.",
+      "teachTip": "Make ripples in a baking tray of water on a table by tapping it gently and steadily, to estimate the wavelength with a ruler and the frequency by counting, and keep phones and anything electrical away from the water. Then point a TV remote control at a phone camera and press a button: the screen shows the infrared light that the eye cannot see.",
+      "lessons": [
+        {
+          "id": "sc-1517-c15-l1",
+          "title": "Transverse and longitudinal waves",
+          "minutes": 45,
+          "goal": "By the end you can explain that waves transfer energy and not matter, tell transverse from longitudinal waves with examples, label amplitude and wavelength on a wave graph, and use T = 1/f to link period and frequency.",
+          "hook": "An earthquake far out under the ocean can shake buildings hundreds of kilometres away, and the shaking arrives in two waves, minutes apart. Seismologists, the scientists who study earthquakes, use the gap between them to find where the earthquake happened. The two waves are different kinds of wave: one pushes and pulls the rock along its path, the other shakes it from side to side. In science 12-14 you met sound as a wave of compressions. In this lesson you describe every wave with the same small set of words and numbers.",
+          "warmUp": {
+            "question": "In science 12-14 you learned how air particles move as a sound passes. Which is right?",
+            "options": [
+              "Each particle vibrates backwards and forwards about its own place and passes the vibration on",
+              "The particles travel all the way from the source to the listener",
+              "The particles stay still and the sound slides between them"
+            ],
+            "answer": 0,
+            "explain": "A sound wave carries energy, not air. Each particle moves only a little backwards and forwards about its own position, pushing on its neighbours."
+          },
+          "pages": [
+            {
+              "heading": "Waves carry energy, not matter",
+              "text": "A wave is a way of transferring energy, and often information, from one place to another without transferring matter. Watch a cork floating on a pond when a ripple passes. The ripple travels across the pond, but the cork only bobs up and down and stays in about the same place. The water under it does the same: each bit of water moves in a small loop and comes back, while the wave moves on. A crowd doing a wave in a stadium shows the same idea. Each person stands up and sits down in their own seat, but the wave travels round the whole stadium. What travels is the disturbance, and the energy it carries. That energy can do things where the wave arrives: sound makes your eardrum vibrate, ocean waves move pebbles on a beach, and light warms a surface. The material a mechanical wave travels through, such as water, air, rock or a stretched spring, is called the medium. The waves that travel through a medium are called mechanical waves. Light and the other electromagnetic waves need no medium at all.",
+              "board": [
+                "a WAVE transfers ENERGY (and information), NOT MATTER",
+                "a cork on a ripple bobs up and down · it stays in about the same place",
+                "a stadium wave: each person stays in their seat · the wave travels",
+                "MECHANICAL waves need a MEDIUM: water, air, rock, a spring",
+                "ELECTROMAGNETIC waves (such as light) need NO medium"
+              ],
+              "check": {
+                "question": "A ripple passes a leaf floating on a pond. What does the leaf do?",
+                "options": [
+                  "It moves up and down and stays in about the same place",
+                  "It is carried across the pond at the speed of the ripple",
+                  "It stays completely still as the ripple passes under it"
+                ],
+                "answer": 0,
+                "explain": "The wave carries energy, not the water or the leaf. The leaf bobs up and down as the wave passes and is left in about the same place."
+              }
+            },
+            {
+              "heading": "Transverse waves",
+              "text": "In a transverse wave, the vibrations, or oscillations, are at right angles to the direction the wave travels. Tie one end of a rope or a long spring to a fixed post, hold the other end, and move your hand up and down. A wave travels along the rope, away from your hand, while each bit of the rope moves only up and down, at right angles to the wave's direction. The highest points are crests, or peaks, and the lowest points are troughs. Ripples on the surface of water behave as transverse waves. So do all electromagnetic waves, including light, radio waves and X-rays, which you meet in lessons 4 and 5; in those, it is electric and magnetic fields that oscillate, at right angles to the direction of travel, so no medium is needed. In an earthquake, the secondary waves, or S-waves, are transverse: they shake the rock from side to side as they pass. S-waves can travel through solid rock but not through liquids, which is one way scientists learned that part of the Earth's core is liquid.",
+              "board": [
+                "TRANSVERSE: oscillations at RIGHT ANGLES (90°) to the direction of travel",
+                "a rope moved up and down · CRESTS (peaks) and TROUGHS",
+                "examples: ripples on water · ALL electromagnetic waves (light, radio, X-rays)",
+                "electromagnetic waves: electric and magnetic fields oscillate · no medium needed",
+                "earthquake S-waves: transverse · through solids, NOT through liquids"
+              ],
+              "check": {
+                "question": "A wave travels east along a rope while each part of the rope moves up and down. What kind of wave is it?",
+                "options": [
+                  "Transverse, because the movement is at right angles to the direction of travel",
+                  "Longitudinal, because the wave travels along the length of the rope",
+                  "Longitudinal, because each part of the rope stays in its own place"
+                ],
+                "answer": 0,
+                "explain": "Up and down is at right angles to east, so the oscillations are at 90° to the direction of travel: a transverse wave. In every wave the parts stay near their own place."
+              }
+            },
+            {
+              "heading": "Longitudinal waves",
+              "text": "In a longitudinal wave, the oscillations are along the same direction as the wave travels. Stretch a slinky spring along a table and push and pull one end along its length. Regions where the coils are squeezed together, compressions, and regions where they are spread apart, rarefactions, travel along the spring, while each coil moves only backwards and forwards about its own place. Sound is a longitudinal wave: the air particles vibrate along the direction the sound travels, making compressions and rarefactions in the air. Sound is a mechanical wave, so it needs a medium and cannot cross a vacuum. In an earthquake, the primary waves, or P-waves, are longitudinal: they push and pull the rock along their path. P-waves travel faster than S-waves, so they always arrive first at a recording station. Unlike S-waves, P-waves can travel through liquids as well as solids. By timing the gap between the arrivals of the P-waves and the S-waves at several stations, seismologists can work out how far away and where an earthquake happened.",
+              "board": [
+                "LONGITUDINAL: oscillations ALONG the direction of travel",
+                "a slinky pushed and pulled · COMPRESSIONS (squeezed) and RAREFACTIONS (spread out)",
+                "SOUND is longitudinal and mechanical: it needs a medium",
+                "earthquake P-waves: longitudinal · FASTER than S-waves · arrive FIRST",
+                "P-waves: through solids AND liquids",
+                "the P-to-S time gap at several stations → where the earthquake was"
+              ],
+              "check": {
+                "question": "Which kind of earthquake wave arrives first at a recording station?",
+                "options": [
+                  "P-waves, the longitudinal waves, because they travel faster",
+                  "S-waves, the transverse waves, because they travel faster",
+                  "Both together, because all earthquake waves have the same speed"
+                ],
+                "answer": 0,
+                "explain": "P-waves (primary waves) are longitudinal and faster than S-waves, so they always arrive first. The time gap tells seismologists how far away the earthquake was."
+              }
+            },
+            {
+              "heading": "Amplitude and wavelength",
+              "text": "We describe a wave with a few measurements. A displacement-distance graph is like a snapshot of the wave at one moment: distance along the wave across the bottom, and how far each point is displaced from its rest position up the side. The flat middle line is the rest position, where the medium would be with no wave. The amplitude is the maximum displacement of a point from its rest position: on the graph, the height from the middle line to a crest, or from the middle line down to a trough. It is not the height from a trough to a crest, which is twice the amplitude. A bigger amplitude means the wave carries more energy: a louder sound, a brighter light or a bigger ocean wave. The wavelength is the distance from one point on a wave to the same point on the next wave, for example from one crest to the next crest, or from one compression to the next compression. It is written with the Greek letter lambda, λ, and measured in metres. To measure a wavelength accurately, measure across several whole waves and divide by the number of waves.",
+              "board": [
+                "displacement-distance graph: a SNAPSHOT of the wave",
+                "AMPLITUDE: maximum displacement from the REST position (middle line to crest)",
+                "trough to crest = 2 × amplitude",
+                "bigger amplitude → more ENERGY (louder, brighter)",
+                "WAVELENGTH (λ): from one point to the SAME point on the next wave · in metres",
+                "measure several waves and divide: more accurate"
+              ],
+              "check": {
+                "question": "On a wave graph, a crest is 6 cm above a trough. What is the amplitude?",
+                "options": [
+                  "3 cm",
+                  "6 cm",
+                  "12 cm"
+                ],
+                "answer": 0,
+                "explain": "The amplitude is measured from the rest position (the middle line), not from trough to crest. Trough to crest is twice the amplitude, so the amplitude is 6 ÷ 2 = 3 cm."
+              }
+            },
+            {
+              "heading": "Frequency and period",
+              "text": "The frequency, f, of a wave is the number of waves passing a point each second, or the number of oscillations of the source each second. It is measured in hertz (Hz): 1 Hz is one wave each second. Large frequencies use prefixes: 1 kilohertz (kHz) = 10³ Hz = 1,000 Hz, 1 megahertz (MHz) = 10⁶ Hz and 1 gigahertz (GHz) = 10⁹ Hz. The period, T, is the time for one whole wave to pass a point, or for one complete oscillation, in seconds. Period and frequency are linked: if 5 waves pass each second, each one takes 1/5 of a second. So T = 1/f, and also f = 1/T. For example, a wave with a frequency of 50 Hz has a period of 1 ÷ 50 = 0.02 s. A displacement-time graph shows how one point of the medium moves as time goes on; the time from one crest to the next on this graph is the period. Take care with the two graphs: on a displacement-distance graph the repeat length is the wavelength, and on a displacement-time graph the repeat time is the period.",
+              "board": [
+                "FREQUENCY (f): waves each second · HERTZ (Hz)",
+                "1 kHz = 10³ Hz · 1 MHz = 10⁶ Hz · 1 GHz = 10⁹ Hz",
+                "PERIOD (T): the time for ONE wave, in seconds",
+                "T = 1 / f   and   f = 1 / T",
+                "50 Hz → T = 1 ÷ 50 = 0.02 s",
+                "displacement-DISTANCE graph → WAVELENGTH · displacement-TIME graph → PERIOD"
+              ],
+              "check": {
+                "question": "A wave has a period of 0.25 s. What is its frequency?",
+                "options": [
+                  "4 Hz",
+                  "0.25 Hz",
+                  "25 Hz"
+                ],
+                "answer": 0,
+                "explain": "f = 1/T = 1 ÷ 0.25 = 4 Hz. Check: 4 waves each second, each taking 0.25 s, fill exactly 1 second."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A snapshot graph of a water wave shows 4 complete waves across 2.4 m, and the crests are 0.10 m above the troughs. Find the wavelength and the amplitude.",
+              "steps": [
+                "Wavelength: 4 whole waves fill 2.4 m, so λ = 2.4 ÷ 4 = 0.6 m.",
+                "Amplitude: crest to trough is 0.10 m, which is twice the amplitude.",
+                "So the amplitude is 0.10 ÷ 2 = 0.05 m, which is 5 cm.",
+                "Check: 4 × 0.6 = 2.4 m, and 2 × 0.05 = 0.10 m."
+              ],
+              "answer": "λ = 0.6 m and amplitude = 0.05 m"
+            },
+            {
+              "problem": "A radio station broadcasts at 100 MHz. Write the frequency in hertz in standard form, and find the period.",
+              "steps": [
+                "1 MHz = 10⁶ Hz, so 100 MHz = 100 × 10⁶ = 10² × 10⁶ = 10⁸ Hz, which is 1 × 10⁸ Hz.",
+                "T = 1/f = 1 ÷ (1 × 10⁸) = 1 × 10⁻⁸ s.",
+                "That is 0.000 000 01 s, a hundred-millionth of a second.",
+                "Check: f × T = 10⁸ × 10⁻⁸ = 1, as it must be."
+              ],
+              "answer": "f = 1 × 10⁸ Hz and T = 1 × 10⁻⁸ s"
+            },
+            {
+              "problem": "Sort these into transverse and longitudinal: a sound wave in air, a ripple on a pond, light from a lamp, an earthquake P-wave, an earthquake S-wave, a slinky pushed and pulled along its length.",
+              "steps": [
+                "Ask of each: are the oscillations at right angles to the direction of travel (transverse), or along it (longitudinal)?",
+                "Transverse: the ripple on a pond, light (all electromagnetic waves) and the S-wave.",
+                "Longitudinal: sound in air, the P-wave and the slinky pushed along its length.",
+                "Check: the three longitudinal waves all have compressions and rarefactions."
+              ],
+              "answer": "Transverse: ripple, light, S-wave. Longitudinal: sound, P-wave, pushed slinky."
+            }
+          ],
+          "together": [
+            {
+              "question": "A child's toy boat floats on a lake while waves pass under it towards the shore. The wind is still. What happens to the boat?",
+              "options": [
+                "It rises and falls but is not carried to the shore by the waves",
+                "It is carried to the shore at the same speed as the waves",
+                "It sinks, because the waves carry the water away from under it"
+              ],
+              "answer": 0,
+              "explain": "Waves transfer energy, not matter. The water, and the boat on it, moves up and down in small loops while the wave travels on, so the boat stays in about the same place."
+            },
+            {
+              "question": "Mains electricity in many countries changes direction with a frequency of 50 Hz. What is the period of this oscillation?",
+              "options": [
+                "0.02 s",
+                "50 s",
+                "0.5 s"
+              ],
+              "answer": 0,
+              "explain": "T = 1/f = 1 ÷ 50 = 0.02 s. Check: 50 × 0.02 = 1 s."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What does a wave transfer from one place to another?",
+              "options": [
+                "Energy, without transferring matter",
+                "Matter, such as water or air",
+                "Both energy and the whole medium"
+              ],
+              "answer": 0,
+              "explain": "A wave transfers energy (and often information). The particles of the medium only vibrate about their own places."
+            },
+            {
+              "question": "In which kind of wave are the oscillations along the direction of travel?",
+              "options": [
+                "A longitudinal wave",
+                "A transverse wave",
+                "An electromagnetic wave"
+              ],
+              "answer": 0,
+              "explain": "Longitudinal waves, such as sound, oscillate along the direction of travel. Transverse waves, including all electromagnetic waves, oscillate at right angles to it."
+            },
+            {
+              "question": "Which of these is a transverse wave?",
+              "options": [
+                "Light",
+                "Sound in air",
+                "An earthquake P-wave"
+              ],
+              "answer": 0,
+              "explain": "Light is an electromagnetic wave, and all electromagnetic waves are transverse. Sound and P-waves are longitudinal."
+            },
+            {
+              "question": "What is the wavelength of a wave?",
+              "options": [
+                "The distance from one point on a wave to the same point on the next wave",
+                "The height from the rest position to the top of a crest",
+                "The time it takes for one whole wave to pass a point"
+              ],
+              "answer": 0,
+              "explain": "Wavelength is a distance, such as crest to crest. The height from rest to crest is the amplitude, and the time for one wave is the period."
+            },
+            {
+              "question": "A source makes 20 waves each second. What is the frequency?",
+              "options": [
+                "20 Hz",
+                "0.05 Hz",
+                "2 Hz"
+              ],
+              "answer": 0,
+              "explain": "Frequency is the number of waves each second: 20 waves each second is 20 Hz. Its period is 1 ÷ 20 = 0.05 s."
+            },
+            {
+              "question": "A wave has a frequency of 200 Hz. What is its period?",
+              "options": [
+                "0.005 s",
+                "0.05 s",
+                "200 s"
+              ],
+              "answer": 0,
+              "explain": "T = 1/f = 1 ÷ 200 = 0.005 s. Check: 200 × 0.005 = 1."
+            },
+            {
+              "question": "Five whole waves are measured across 1.5 m of a slinky. What is the wavelength?",
+              "options": [
+                "0.3 m",
+                "7.5 m",
+                "1.5 m"
+              ],
+              "answer": 0,
+              "explain": "λ = 1.5 ÷ 5 = 0.3 m. Measuring several waves and dividing gives a more accurate answer than measuring one."
+            },
+            {
+              "question": "Why can S-waves from an earthquake not pass through the Earth's liquid outer core?",
+              "options": [
+                "They are transverse, and transverse waves of this kind cannot travel through liquids",
+                "They are longitudinal, and longitudinal waves cannot travel through liquids",
+                "They travel too slowly to reach the core before they fade"
+              ],
+              "answer": 0,
+              "explain": "S-waves are transverse; they need a solid to shake from side to side. P-waves are longitudinal and can pass through liquids. The missing S-waves were evidence for the liquid outer core."
+            }
+          ],
+          "remember": [
+            "Waves transfer energy (and information) without transferring matter.",
+            "Transverse: oscillations at right angles to the direction of travel (water ripples, all electromagnetic waves, S-waves).",
+            "Longitudinal: oscillations along the direction of travel, with compressions and rarefactions (sound, P-waves).",
+            "Amplitude: the maximum displacement from the rest position. Wavelength (λ): the distance from a point to the same point on the next wave.",
+            "Frequency (f) in hertz: waves each second. Period (T) in seconds: the time for one wave.",
+            "T = 1/f and f = 1/T."
+          ],
+          "activity": {
+            "title": "Two waves on a slinky",
+            "materials": [
+              "a slinky spring (plastic or metal)",
+              "a long table or a smooth floor",
+              "a stopwatch (many phones have one)",
+              "a tape measure, paper and a pencil"
+            ],
+            "steps": [
+              "With a partner, stretch the slinky along the floor or table to about 2 m and keep it lying flat.",
+              "Move one end steadily from side to side: a transverse wave. Then push and pull the end along the slinky: a longitudinal wave. Describe how one coil moves each time.",
+              "Tie a small piece of paper to one coil in the middle, and watch it as each kind of wave passes. Does the paper travel along the slinky?",
+              "Make a steady side-to-side wave. Your partner counts how many times your hand goes from side to side and back in 10 seconds, timed on the stopwatch.",
+              "Work out the frequency (number ÷ 10) and the period (T = 1/f).",
+              "Write which kind of wave sound is and which kind light is, and give the reason for each."
+            ],
+            "safety": "Keep the slinky on the floor or the table, and never let go of a stretched slinky, because it can spring back: walk your ends together to finish. Keep faces away from the coils, keep the floor clear so nobody trips, and keep every sound quiet."
+          },
+          "tutor": {
+            "prepare": "A slinky spring, a stopwatch, a tape measure, a small piece of paper and a clear floor or table. Read the five pages and the examples (10 minutes). Practise T = 1/f yourself with 50 Hz and 4 Hz.",
+            "steps": [
+              "Ask the warm-up question. Say: today we describe every wave with the same few words: amplitude, wavelength, frequency and period.",
+              "Read the hook and page 1. Ask: in a stadium wave, what travels and what stays?",
+              "Read page 2. Make a transverse wave on the slinky and ask the student to show with a hand how one coil moves.",
+              "Read page 3. Make a longitudinal wave and ask the student to point to a compression and a rarefaction.",
+              "Read page 4. Draw a wave on the board and ask the student to mark the amplitude and the wavelength, and to say why trough to crest is not the amplitude.",
+              "Read page 5. Ask: what is the period of a 4 Hz wave, and of a 50 Hz wave? (0.25 s and 0.02 s.)",
+              "Work through the three examples and the together questions.",
+              "Do the slinky activity together, then let the student do the practice alone."
+            ],
+            "mistakes": [
+              "Thinking the medium travels with the wave: only energy does.",
+              "Measuring amplitude from trough to crest, which gives twice the amplitude.",
+              "Mixing up wavelength (a distance, in m) and period (a time, in s).",
+              "Reading a wavelength off a displacement-time graph: that graph gives the period."
+            ],
+            "ifStuck": "Ask two questions about any wave: which way does the wave go, and which way does a bit of the medium move? Same direction: longitudinal. At right angles: transverse.",
+            "stretch": "Ask: at a station, P-waves travel at about 6 km/s and S-waves at about 3.5 km/s through the crust. If the S-waves arrive 50 s after the P-waves, about how far away was the earthquake? (For a distance d km, d/3.5 − d/6 = 50, so d × (1/3.5 − 1/6) = 50; 1/3.5 − 1/6 ≈ 0.2857 − 0.1667 = 0.119, so d ≈ 50 ÷ 0.119 ≈ 420 km.)"
+          }
+        },
+        {
+          "id": "sc-1517-c15-l2",
+          "title": "The wave equation",
+          "minutes": 50,
+          "goal": "By the end you can use wave speed = frequency × wavelength (v = f λ) and rearrange it, work in standard units with powers of ten, describe safe methods to measure the speed of sound and of water waves, and use the speed of sound in calculations about ultrasound.",
+          "hook": "A radio station's frequency is printed on the dial, a musician tunes a string to a frequency, and a ship's sonar sends out ultrasound of a known frequency. In every case, if you know the frequency and the speed of the wave, one short equation gives you the length of each wave. The same equation lets engineers design aerials of the right size and lets scientists measure the depth of the sea. In this lesson you learn it, use it, and find out how the speeds in it are measured.",
+          "warmUp": {
+            "question": "From lesson 1: a wave has a frequency of 10 Hz. What is its period?",
+            "options": [
+              "0.1 s",
+              "10 s",
+              "1 s"
+            ],
+            "answer": 0,
+            "explain": "T = 1/f = 1 ÷ 10 = 0.1 s. Ten waves each second means each one takes a tenth of a second."
+          },
+          "pages": [
+            {
+              "heading": "Wave speed = frequency × wavelength",
+              "text": "Imagine standing beside a wave and counting. If the frequency is f, then f waves pass you every second. Each of those waves is one wavelength, λ, long. So in one second, the front of the wave has moved f lots of λ: the distance the wave travels each second is f × λ. The distance travelled each second is the speed. So wave speed = frequency × wavelength, written v = f λ. The units must match: speed v in metres per second (m/s), frequency f in hertz (Hz) and wavelength λ in metres (m). For example, ripples with a frequency of 4 Hz and a wavelength of 0.5 m travel at v = 4 × 0.5 = 2 m/s. There is a second way to see it: in one period, T, the wave moves forward exactly one wavelength, so v = λ ÷ T, and since T = 1/f, this is again v = f λ. The equation works for every kind of wave: water waves, sound, waves on a string and light. In a given medium, the speed is set by the medium, so if the frequency goes up, the wavelength goes down.",
+              "board": [
+                "f waves pass each second, each λ long → the wave moves f × λ each second",
+                "WAVE SPEED = FREQUENCY × WAVELENGTH",
+                "v = f λ · v in m/s · f in Hz · λ in m",
+                "4 Hz and 0.5 m → v = 4 × 0.5 = 2 m/s",
+                "also v = λ / T (one wavelength in one period)",
+                "same medium, same speed: f up → λ down"
+              ],
+              "check": {
+                "question": "A wave has a frequency of 5 Hz and a wavelength of 3 m. What is its speed?",
+                "options": [
+                  "15 m/s",
+                  "0.6 m/s",
+                  "8 m/s"
+                ],
+                "answer": 0,
+                "explain": "v = f λ = 5 × 3 = 15 m/s. Five waves each second, each 3 m long, carry the wave 15 m in each second."
+              }
+            },
+            {
+              "heading": "Rearranging and powers of ten",
+              "text": "The wave equation can be rearranged to find any one of the three quantities. To find the wavelength, divide the speed by the frequency: λ = v ÷ f. To find the frequency, divide the speed by the wavelength: f = v ÷ λ. A formula triangle with v on top and f and λ below can help you remember, but it is better to rearrange by dividing both sides. Before you put numbers in, change every quantity into its standard unit: kilohertz, megahertz and gigahertz into hertz, and centimetres, millimetres and kilometres into metres. Very large and very small numbers are written in standard form, using powers of ten. For example, light and radio waves travel at about 300,000,000 m/s, which is 3 × 10⁸ m/s. A sound of 680 Hz in air, at about 340 m/s, has λ = 340 ÷ 680 = 0.5 m. A radio wave of 100 MHz has f = 1 × 10⁸ Hz, so λ = (3 × 10⁸) ÷ (1 × 10⁸) = 3 m. When you divide powers of ten, subtract the powers: 10⁸ ÷ 10⁸ = 10⁰ = 1. Always finish with the unit and a quick check that the answer is sensible.",
+              "board": [
+                "λ = v ÷ f      f = v ÷ λ",
+                "change to STANDARD UNITS first: Hz and m",
+                "1 kHz = 10³ Hz · 1 MHz = 10⁶ Hz · 1 GHz = 10⁹ Hz · 1 cm = 10⁻² m · 1 mm = 10⁻³ m",
+                "speed of light and radio waves: about 3 × 10⁸ m/s",
+                "sound 680 Hz in air: λ = 340 ÷ 680 = 0.5 m",
+                "radio 100 MHz: λ = (3 × 10⁸) ÷ (1 × 10⁸) = 3 m",
+                "dividing: SUBTRACT the powers of ten"
+              ],
+              "check": {
+                "question": "Sound travels at about 340 m/s in air. What is the wavelength of a 170 Hz note?",
+                "options": [
+                  "2 m",
+                  "0.5 m",
+                  "57,800 m"
+                ],
+                "answer": 0,
+                "explain": "λ = v ÷ f = 340 ÷ 170 = 2 m. Multiplying 340 × 170 would give 57,800, which is not a wavelength."
+              }
+            },
+            {
+              "heading": "Measuring the speed of sound safely",
+              "text": "There are several safe ways to measure the speed of sound in air. The simplest needs a large, safe open space, such as a school field or a park, with the grown-up, well away from roads. Two people stand a measured distance apart, for example 200 m, using a long tape measure or a map. One claps their hands above their head so the other can see it. The second person starts a stopwatch when they see the clap and stops it when they hear it. Light arrives almost at once, so the time measured is the time the sound took. Speed = distance ÷ time. The times are short, under a second, so reaction time is a big source of error: repeat several times and take the mean, and use a longer distance if you can. A better method uses two microphones a measured distance apart, joined to a computer or a phone app that records exactly when the sound reaches each one. A third method uses echoes from a large wall, as in science 12-14. Published values for dry air are about 330 m/s at 0 °C and about 343 m/s at 20 °C.",
+              "board": [
+                "OPEN SPACE, with the grown-up, away from roads · two people a measured distance apart (e.g. 200 m)",
+                "start the stopwatch on SEEING the clap · stop on HEARING it",
+                "speed = distance ÷ time",
+                "REACTION TIME is the main error → repeat, take the MEAN, use a longer distance",
+                "better: TWO MICROPHONES and a computer or app",
+                "published: about 330 m/s at 0 °C · about 343 m/s at 20 °C (dry air)"
+              ],
+              "check": {
+                "question": "In the two-person method, why is it best to repeat the timing several times and take the mean?",
+                "options": [
+                  "Reaction times make each short time uncertain, and the mean reduces the effect",
+                  "The speed of sound changes a lot from one clap to the next",
+                  "The light from the clap takes several seconds to arrive"
+                ],
+                "answer": 0,
+                "explain": "The times are less than a second, so starting and stopping the stopwatch late or early makes a big difference. Repeating and averaging reduces this random error."
+              }
+            },
+            {
+              "heading": "Measuring water waves in a ripple tank",
+              "text": "In a school laboratory, water waves are studied in a ripple tank: a shallow, clear tray of water with a light above it. A small motor makes a bar dip into the water at a steady frequency, sending straight ripples across the tank. Each crest acts like a lens and makes a bright line in the shadow on a sheet of paper or the floor below, so the waves can be seen and measured. The teacher sets up the tank, because it uses a lamp and a motor near water. To find the wavelength, measure the distance across, say, 10 bright lines and divide by 10. To find the frequency, count how many waves pass a point in 10 seconds and divide by 10, or read it from the motor's setting. Then v = f λ. A second method times one crest as it crosses the tank: speed = distance ÷ time. A phone video, taken by the adult, can be paused to make counting easier. At home you can make a simple version in a baking tray of water, tapping the water gently and steadily with a pencil. Ripples in deeper water travel faster than in shallow water.",
+              "board": [
+                "RIPPLE TANK: a shallow clear tray of water, a light above, a dipping bar · set up by the TEACHER",
+                "each crest makes a BRIGHT LINE in the shadow below",
+                "wavelength: measure across 10 lines, ÷ 10",
+                "frequency: count waves in 10 s, ÷ 10 (or read the motor setting)",
+                "v = f λ · or time one crest: speed = distance ÷ time",
+                "at home: a baking tray of water and a pencil · deeper water → faster ripples"
+              ],
+              "check": {
+                "question": "In a ripple tank, 10 bright lines span 12 cm. What is the wavelength?",
+                "options": [
+                  "1.2 cm",
+                  "12 cm",
+                  "120 cm"
+                ],
+                "answer": 0,
+                "explain": "Ten wavelengths fill 12 cm, so one wavelength is 12 ÷ 10 = 1.2 cm, which is 0.012 m."
+              }
+            },
+            {
+              "heading": "Sound and ultrasound at work",
+              "text": "The wave equation and the speed of sound are used in many jobs. Sound travels at about 340 m/s in air, about 1,500 m/s in water and about 5,000 m/s or more in steel; its frequency stays the same as it passes from one medium into another, so its wavelength changes. Ultrasound is sound with a frequency above about 20,000 Hz, too high for people to hear. Because its wavelength is short, it reflects well from small objects and gives a sharp picture. Ships use sonar: a pulse of ultrasound is sent down, reflects from the sea bed, a shoal of fish or a wreck, and the time for the echo gives the distance, with depth = (speed × time) ÷ 2. In factories, ultrasound pulses are sent into metal parts such as rails, pipes and aircraft wings. A hidden crack reflects part of the pulse back early, so the crack is found without cutting the part open. Ultrasound baths shake dirt off delicate objects such as jewellery and small machine parts. Bats and dolphins use ultrasound echoes to find their way and their food.",
+              "board": [
+                "sound: about 340 m/s (air) · about 1,500 m/s (water) · about 5,000 m/s or more (steel)",
+                "into a new medium: f stays the SAME · v and λ change",
+                "ULTRASOUND: above about 20,000 Hz · short λ → sharp echoes",
+                "SONAR: depth = (speed × time) ÷ 2",
+                "finding CRACKS in rails, pipes and aircraft parts · CLEANING delicate objects",
+                "bats and dolphins: echolocation"
+              ],
+              "check": {
+                "question": "A sound passes from air into water. What stays the same?",
+                "options": [
+                  "Its frequency",
+                  "Its speed",
+                  "Its wavelength"
+                ],
+                "answer": 0,
+                "explain": "The frequency is set by the source and does not change. The speed rises from about 340 to about 1,500 m/s, so by v = f λ the wavelength gets longer."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A wireless network sends signals at 2.4 GHz. The waves travel at 3 × 10⁸ m/s. Find the wavelength in centimetres.",
+              "steps": [
+                "Change to hertz: 2.4 GHz = 2.4 × 10⁹ Hz.",
+                "λ = v ÷ f = (3 × 10⁸) ÷ (2.4 × 10⁹).",
+                "Divide the numbers and the powers separately: 3 ÷ 2.4 = 1.25 and 10⁸ ÷ 10⁹ = 10⁻¹, so λ = 1.25 × 10⁻¹ m = 0.125 m.",
+                "0.125 m = 12.5 cm. Check: 2.4 × 10⁹ × 0.125 = 3 × 10⁸ m/s."
+              ],
+              "answer": "λ = 0.125 m, which is 12.5 cm"
+            },
+            {
+              "problem": "Two students stand 200 m apart on a school field with their teacher. These are example results of the time from seeing a clap to hearing it: 0.60 s, 0.56 s, 0.62 s, 0.58 s, 0.59 s. Find the speed of sound.",
+              "steps": [
+                "Add the times: 0.60 + 0.56 + 0.62 + 0.58 + 0.59 = 2.95 s.",
+                "Mean time = 2.95 ÷ 5 = 0.59 s.",
+                "Speed = distance ÷ time = 200 ÷ 0.59 = 339 m/s, to 3 significant figures.",
+                "Check: it is close to the published value of about 340 m/s, so the method worked."
+              ],
+              "answer": "About 339 m/s"
+            },
+            {
+              "problem": "A ship's sonar uses ultrasound of 40 kHz. The speed of sound in sea water is about 1,500 m/s. Find the wavelength, and the depth of the sea if the echo returns after 0.8 s.",
+              "steps": [
+                "f = 40 kHz = 4 × 10⁴ Hz.",
+                "λ = v ÷ f = 1,500 ÷ 40,000 = 0.0375 m, which is 3.75 cm.",
+                "Depth = (speed × time) ÷ 2 = (1,500 × 0.8) ÷ 2 = 1,200 ÷ 2 = 600 m.",
+                "Check: 40,000 × 0.0375 = 1,500 m/s, and 2 × 600 ÷ 1,500 = 0.8 s."
+              ],
+              "answer": "λ = 0.0375 m (3.75 cm); the sea is about 600 m deep"
+            }
+          ],
+          "together": [
+            {
+              "question": "In a ripple tank, the motor runs at 12 Hz and the wavelength is 1.5 cm. What is the speed of the ripples?",
+              "options": [
+                "0.18 m/s",
+                "18 m/s",
+                "0.125 m/s"
+              ],
+              "answer": 0,
+              "explain": "Change to metres: 1.5 cm = 0.015 m. v = f λ = 12 × 0.015 = 0.18 m/s, which is 18 cm/s."
+            },
+            {
+              "question": "A note of 440 Hz is played in air, where sound travels at about 340 m/s. Its wavelength in air is about 0.77 m. What happens to the wavelength when the same sound travels into water, at about 1,500 m/s?",
+              "options": [
+                "It becomes longer, about 3.4 m",
+                "It becomes shorter, about 0.23 m",
+                "It stays the same, about 0.77 m"
+              ],
+              "answer": 0,
+              "explain": "The frequency stays 440 Hz, so λ = 1,500 ÷ 440 = 3.4 m (to 2 significant figures). A faster speed with the same frequency gives a longer wavelength."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What is the wave equation?",
+              "options": [
+                "Wave speed = frequency × wavelength",
+                "Wave speed = frequency ÷ wavelength",
+                "Wave speed = wavelength ÷ frequency"
+              ],
+              "answer": 0,
+              "explain": "v = f λ: f waves each second, each λ long, carry the wave f λ metres each second."
+            },
+            {
+              "question": "A wave on a string has a frequency of 25 Hz and a wavelength of 0.8 m. What is its speed?",
+              "options": [
+                "20 m/s",
+                "31.25 m/s",
+                "0.032 m/s"
+              ],
+              "answer": 0,
+              "explain": "v = f λ = 25 × 0.8 = 20 m/s."
+            },
+            {
+              "question": "What is 3 MHz in hertz?",
+              "options": [
+                "3 × 10⁶ Hz",
+                "3 × 10³ Hz",
+                "3 × 10⁹ Hz"
+              ],
+              "answer": 0,
+              "explain": "1 MHz = 10⁶ Hz, so 3 MHz = 3 × 10⁶ Hz, which is 3,000,000 Hz."
+            },
+            {
+              "question": "Water waves travel at 1.2 m/s with a wavelength of 0.4 m. What is their frequency?",
+              "options": [
+                "3 Hz",
+                "0.48 Hz",
+                "0.33 Hz"
+              ],
+              "answer": 0,
+              "explain": "f = v ÷ λ = 1.2 ÷ 0.4 = 3 Hz. Check: 3 × 0.4 = 1.2 m/s."
+            },
+            {
+              "question": "In the two-person method for the speed of sound, what is timed?",
+              "options": [
+                "The time from seeing the clap to hearing it",
+                "The time from hearing the clap to hearing its echo",
+                "The time for light to travel between the two people"
+              ],
+              "answer": 0,
+              "explain": "Light arrives almost at once, so the gap between seeing and hearing the clap is the time the sound took to cover the distance."
+            },
+            {
+              "question": "A radio station broadcasts at 200 MHz. The waves travel at 3 × 10⁸ m/s. What is the wavelength?",
+              "options": [
+                "1.5 m",
+                "6 m",
+                "0.67 m"
+              ],
+              "answer": 0,
+              "explain": "200 MHz = 2 × 10⁸ Hz. λ = (3 × 10⁸) ÷ (2 × 10⁸) = 1.5 m."
+            },
+            {
+              "question": "A sonar pulse returns from the sea bed after 1.2 s. Sound travels about 1,500 m/s in sea water. How deep is the sea?",
+              "options": [
+                "About 900 m",
+                "About 1,800 m",
+                "About 1,250 m"
+              ],
+              "answer": 0,
+              "explain": "Depth = (1,500 × 1.2) ÷ 2 = 1,800 ÷ 2 = 900 m. The pulse goes down and back, so the distance is halved."
+            },
+            {
+              "question": "Moving from deep to shallow water, ripples of 5 Hz slow from 0.25 m/s to 0.15 m/s. What happens to their wavelength?",
+              "options": [
+                "It falls from 5 cm to 3 cm",
+                "It rises from 3 cm to 5 cm",
+                "It stays at 5 cm, because the frequency is the same"
+              ],
+              "answer": 0,
+              "explain": "The frequency stays 5 Hz. Deep: λ = 0.25 ÷ 5 = 0.05 m (5 cm). Shallow: λ = 0.15 ÷ 5 = 0.03 m (3 cm). Slower waves with the same frequency are shorter."
+            }
+          ],
+          "remember": [
+            "Wave speed = frequency × wavelength: v = f λ, with v in m/s, f in Hz and λ in m.",
+            "Rearranged: λ = v ÷ f and f = v ÷ λ. Change to Hz and m first.",
+            "Light and radio waves travel at about 3 × 10⁸ m/s; sound at about 340 m/s in air.",
+            "Measure the speed of sound in an open space with the grown-up, away from roads: distance ÷ time, repeated, or with two microphones.",
+            "When a wave enters a new medium its frequency stays the same; its speed and wavelength change.",
+            "Ultrasound (above about 20,000 Hz) is used for sonar, finding cracks in metal and cleaning delicate objects."
+          ],
+          "activity": {
+            "title": "Ripples in a baking tray",
+            "materials": [
+              "a metal or plastic baking tray, placed on a table, with about 1 cm of water from the cold tap",
+              "a pencil and a ruler",
+              "a stopwatch (many phones have one), kept on the table well away from the water",
+              "a towel for spills, paper and a pencil for results"
+            ],
+            "steps": [
+              "Let the water settle until it is still. Tap the surface gently and steadily with the end of the pencil, about twice each second, near one end of the tray.",
+              "Your partner counts the taps in 10 seconds on the stopwatch. Frequency = number of taps ÷ 10.",
+              "Hold the ruler above the water, not in it, and measure across 5 ripples. Wavelength = that distance ÷ 5. Change it into metres.",
+              "Work out the speed with v = f λ.",
+              "Check the speed another way: time one ripple as it crosses the whole tray, and use speed = length of tray ÷ time.",
+              "Pour away a little water so it is shallower and repeat. Write one sentence comparing the speeds."
+            ],
+            "safety": "Keep the tray on the table and use cold tap water only. Keep phones, chargers, lamps and anything that plugs in well away from the water, and never use mains electricity near water. Wipe up any spill at once so nobody slips, and the adult empties the tray afterwards. The water is for looking at only, not for drinking."
+          },
+          "tutor": {
+            "prepare": "A baking tray, a jug of cold tap water, a pencil, a ruler, a stopwatch and a towel. Clear a table away from any socket, lamp or charger. Read the five pages and the examples (10 minutes). Practise one standard-form sum: (3 × 10⁸) ÷ (2 × 10⁸) = 1.5.",
+            "steps": [
+              "Ask the warm-up question. Say: today one equation, v = f λ, joins together everything from lesson 1.",
+              "Read the hook and page 1. Ask the student to explain in their own words why speed is frequency times wavelength.",
+              "Read page 2. Ask the student to rearrange v = f λ for λ and for f, then do the 100 MHz radio example on the board.",
+              "Read page 3. Ask: what is the biggest source of error in the two-person method, and how do we reduce it?",
+              "Read page 4. Ask: how would you measure the wavelength in a ripple tank more accurately than from one wave?",
+              "Read page 5. Ask: when sound goes from air into water, what stays the same, and what changes?",
+              "Work through the three examples and the together questions.",
+              "Do the ripple tray activity together, keeping the phone and anything electrical away from the water, then let the student do the practice alone."
+            ],
+            "mistakes": [
+              "Forgetting to change kHz, MHz or GHz into Hz, or cm into m, before using v = f λ.",
+              "Dividing the wrong way round when rearranging: λ = v ÷ f, not f ÷ v.",
+              "Thinking the frequency changes when a wave enters a new medium: the speed and wavelength change.",
+              "Forgetting to halve the distance in a sonar or echo calculation."
+            ],
+            "ifStuck": "Write v = f λ and cover the quantity you want with a finger. If what is left is side by side (f λ), multiply; if one is above the other (v over f), divide. Then put the units in and check they give m/s, Hz or m.",
+            "stretch": "Ask: a microwave oven uses microwaves of about 2.45 GHz. What is their wavelength? ((3 × 10⁸) ÷ (2.45 × 10⁹) = 0.122 m, about 12 cm.)"
+          }
+        },
+        {
+          "id": "sc-1517-c15-l3",
+          "title": "Reflection, refraction and lenses",
+          "minutes": 50,
+          "goal": "By the end you can draw ray diagrams for reflection and refraction with the normal, explain refraction by a change of wave speed, describe total internal reflection in optical fibres, draw ray diagrams for convex and concave lenses, tell real from virtual images, and calculate magnification.",
+          "hook": "The internet reaches homes, offices and phones through glass threads about as thin as a human hair, which carry messages as flashes of light under streets and across ocean floors. A camera on a phone fits a lens system smaller than a pea. Both depend on the same physics you met in science 12-14: light changes speed and direction at a boundary. In this lesson you explain why, using waves, and you draw the ray diagrams that physicists and engineers use to design lenses.",
+          "warmUp": {
+            "question": "In science 12-14 you learned how light bends entering glass. Which is right?",
+            "options": [
+              "It slows down and bends towards the normal",
+              "It speeds up and bends towards the normal",
+              "It slows down and bends away from the normal"
+            ],
+            "answer": 0,
+            "explain": "Light is slower in glass than in air. Passing into a slower material at an angle, it bends towards the normal."
+          },
+          "pages": [
+            {
+              "heading": "Reflection of waves",
+              "text": "All waves can reflect: light from a mirror, sound from a wall, water waves from the side of a harbour. In every case the law of reflection holds: the angle of incidence equals the angle of reflection, both measured from the normal, the line at 90° to the surface where the ray meets it. A ray diagram shows the direction a wave travels as a straight line with an arrow. Physicists also draw wavefronts, lines that join the crests of a wave, like the lines of ripples you see on water. Rays are always at right angles to the wavefronts. A smooth surface, such as a mirror or calm water, gives specular reflection: parallel rays stay parallel, and an image forms. A rough surface, such as paper, gives diffuse reflection: each small part of the surface obeys the law of reflection, but the parts face different ways, so the rays scatter and no image forms. A plane mirror forms a virtual image, upright, the same size as the object and as far behind the mirror as the object is in front. In every light activity of this chapter we use only plastic or acrylic mirrors and a torch, never a laser.",
+              "board": [
+                "ALL waves reflect: light, sound, water waves",
+                "LAW OF REFLECTION: angle of incidence = angle of reflection (from the NORMAL)",
+                "WAVEFRONTS: lines joining crests · RAYS are at 90° to the wavefronts",
+                "SPECULAR (smooth surface): rays stay parallel → an image",
+                "DIFFUSE (rough surface): rays scatter → no image",
+                "plane mirror: VIRTUAL, upright, same size, same distance behind",
+                "plastic or acrylic mirrors and a torch only · NEVER a laser"
+              ],
+              "check": {
+                "question": "What is the angle between a ray and its wavefronts?",
+                "options": [
+                  "90°",
+                  "45°",
+                  "0°, because they are parallel"
+                ],
+                "answer": 0,
+                "explain": "Rays show the direction a wave travels, and wavefronts join its crests, so a ray is always at right angles to the wavefronts."
+              }
+            },
+            {
+              "heading": "Refraction: a change of speed",
+              "text": "Refraction happens because a wave changes speed when it crosses into a different medium. Light is slower in glass than in air. Water waves are slower in shallow water than in deep water. Picture straight wavefronts arriving at a boundary at an angle. One end of each wavefront reaches the slower medium first and slows down, while the rest of the wavefront is still moving at the faster speed. So the wavefront swings round, and the direction of travel changes, towards the normal. Leaving the slower medium the opposite happens, and the wave bends away from the normal. If the wave meets the boundary along the normal, the whole wavefront slows at the same moment, so its speed changes but its direction does not. The frequency of a wave is set by its source, so it does not change at the boundary. Because v = f λ, when the speed falls, the wavelength falls in the same proportion: the wavefronts in the slower medium are closer together. You can see all of this in a ripple tank with a sheet of glass under one part of the water to make it shallower.",
+              "board": [
+                "REFRACTION: a change of SPEED at a boundary → a change of DIRECTION",
+                "one end of the wavefront slows FIRST → the wavefront swings round",
+                "into a SLOWER medium: bends TOWARDS the normal · into a FASTER one: AWAY",
+                "along the normal: speed changes, direction does NOT",
+                "FREQUENCY stays the same · v = f λ → slower means SHORTER wavelength",
+                "ripple tank: shallow water is slower → wavefronts closer together"
+              ],
+              "check": {
+                "question": "Water waves pass from deep water into shallow water, where they are slower. What happens to their wavelength?",
+                "options": [
+                  "It gets shorter, because the speed falls while the frequency stays the same",
+                  "It gets longer, because the waves have more time in the shallow water",
+                  "It stays the same, because the frequency stays the same"
+                ],
+                "answer": 0,
+                "explain": "The frequency is fixed by the source. By v = f λ, a lower speed with the same frequency means a shorter wavelength."
+              }
+            },
+            {
+              "heading": "Ray diagrams for refraction and total internal reflection",
+              "text": "To draw refraction through a rectangular glass block, draw the block, a normal where the ray enters, and the incident ray. Inside the block, draw the refracted ray closer to the normal. Where it leaves, draw a second normal, and draw the emerging ray bending away from it. With parallel sides the emerging ray is parallel to the incident ray, shifted sideways. Something special happens when light inside glass or water meets the boundary with air at a large angle. As the angle of incidence increases, the refracted ray bends further from the normal, until at one angle, the critical angle, it runs along the surface. For most glass the critical angle is about 42°, and for water about 49°. If the angle of incidence is bigger than the critical angle, no light leaves: all of it reflects back inside. This is total internal reflection. Optical fibres use it. A fibre is a very thin strand of glass, and pulses of light sent into one end reflect again and again off its inside walls, staying inside even round gentle bends. Optical fibres carry most of the world's internet and telephone data.",
+              "board": [
+                "a glass block: in → towards the normal · out → away · the ray leaves PARALLEL, shifted",
+                "glass or water to air: bigger angle of incidence → the ray bends further from the normal",
+                "CRITICAL ANGLE: the refracted ray runs along the surface · glass about 42° · water about 49°",
+                "angle of incidence > critical angle → TOTAL INTERNAL REFLECTION: no light leaves",
+                "OPTICAL FIBRES: light reflects along a thin glass strand · internet and phone data"
+              ],
+              "check": {
+                "question": "Light travels inside glass towards the surface with air. The critical angle is 42°. What happens if the angle of incidence is 50°?",
+                "options": [
+                  "All of the light reflects back inside the glass",
+                  "The light leaves the glass along the surface",
+                  "The light leaves the glass and bends towards the normal"
+                ],
+                "answer": 0,
+                "explain": "50° is bigger than the critical angle of 42°, so there is total internal reflection: all the light reflects back into the glass."
+              }
+            },
+            {
+              "heading": "Lenses and the images they form",
+              "text": "A convex, or converging, lens is thicker in the middle. It refracts rays parallel to its axis so that they meet at the principal focus, F, a focal length f from the centre of the lens. A concave, or diverging, lens is thinner in the middle; it spreads parallel rays out as if they came from a principal focus on the near side. To find an image with a convex lens, draw the object as an upright arrow on the axis and two rays from its top. The first ray travels parallel to the axis and is refracted through F on the far side. The second passes straight through the centre of the lens without bending. Where the two rays cross is the top of the image. If the object is further away than F, the rays really cross on the far side: a real image, upside down, which can be caught on a screen, as in a camera, a projector and the eye. If the object is closer than F, the rays spread apart after the lens; traced back with dashed lines they meet on the same side as the object: a virtual image, upright and magnified, as in a magnifying glass. A concave lens alone always gives a virtual, upright, smaller image.",
+              "board": [
+                "CONVEX (converging): parallel rays → meet at F · FOCAL LENGTH = lens centre to F",
+                "CONCAVE (diverging): parallel rays spread out, as if from F on the near side",
+                "RAY 1: parallel to the axis → through F · RAY 2: through the centre → straight on",
+                "where the rays cross = the top of the IMAGE",
+                "object beyond F → REAL, upside down, on a screen (camera, projector, eye)",
+                "object inside F → VIRTUAL, upright, magnified (magnifying glass)",
+                "concave lens: always VIRTUAL, upright, smaller"
+              ],
+              "check": {
+                "question": "Which kind of image can be caught on a screen?",
+                "options": [
+                  "A real image, where the light rays really meet",
+                  "A virtual image, where the rays only seem to meet",
+                  "Any image, if the room is dark enough"
+                ],
+                "answer": 0,
+                "explain": "A real image forms where light rays actually cross, so a screen placed there catches it. A virtual image is where rays only seem to come from, so no screen can catch it."
+              }
+            },
+            {
+              "heading": "Magnification",
+              "text": "The magnification of an image tells you how many times bigger it is than the object: magnification = image height ÷ object height. Both heights must be in the same unit, and the units cancel, so magnification is a ratio and has no unit. A magnification of 3 means the image is three times the height of the object; a magnification of 0.5 means it is half the height. A magnifying glass might give a magnification of 2 to 4; a camera gives a magnification much smaller than 1, because it fits a whole scene onto a small sensor. You can also find the magnification from distances: magnification = image distance ÷ object distance, each measured from the centre of the lens. A convex lens is a powerful tool, and it must be used with care. It can gather sunlight into a tiny spot hot enough to burn skin and set paper or dry leaves alight, so a lens is never held in sunlight and never left on a sunny windowsill. Never look at the Sun, not even through dark glasses, sunglasses, binoculars, a telescope, a camera or a phone, and never through a lens or in a mirror.",
+              "board": [
+                "MAGNIFICATION = image height ÷ object height · a RATIO, NO unit",
+                "the same unit for both heights",
+                "3 → three times as tall · 0.5 → half as tall",
+                "also: magnification = image distance ÷ object distance",
+                "NEVER hold a lens in sunlight: it can start a FIRE",
+                "NEVER look at the Sun, not even through dark glasses, sunglasses, binoculars, a telescope, a camera or a phone",
+                "and never through a lens or in a mirror"
+              ],
+              "check": {
+                "question": "An insect 4 mm long looks 12 mm long through a magnifying glass. What is the magnification?",
+                "options": [
+                  "3",
+                  "8 mm",
+                  "48"
+                ],
+                "answer": 0,
+                "explain": "Magnification = image height ÷ object height = 12 ÷ 4 = 3. It is a ratio, so it has no unit."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A convex lens has a focal length of 5 cm. An object 1 cm tall stands 15 cm from the lens. Using a scale drawing, the image forms 7.5 cm from the lens on the far side. Describe the image and find the magnification.",
+              "steps": [
+                "The object is beyond F (15 cm is more than 5 cm), so the rays really cross on the far side: a real, upside-down image.",
+                "Magnification = image distance ÷ object distance = 7.5 ÷ 15 = 0.5.",
+                "So the image is 0.5 × 1 cm = 0.5 cm tall: smaller than the object.",
+                "Check with the lens equation used in some courses: 1/15 + 1/7.5 = 1/15 + 2/15 = 3/15 = 1/5, which matches f = 5 cm."
+              ],
+              "answer": "A real, upside-down image, 0.5 cm tall; magnification 0.5"
+            },
+            {
+              "problem": "Light in glass hits the glass-air surface at 30°, and then, in another test, at 60°. The critical angle of the glass is 42°. What happens each time?",
+              "steps": [
+                "30° is less than the critical angle, so the light refracts out into the air, bending away from the normal (a little is also reflected).",
+                "60° is greater than the critical angle, so no light refracts out.",
+                "At 60° all the light reflects back inside: total internal reflection.",
+                "This is what keeps light inside an optical fibre, where it meets the walls at large angles."
+              ],
+              "answer": "At 30° it leaves the glass, bending away from the normal; at 60° it is totally internally reflected"
+            },
+            {
+              "problem": "Light slows from 3.0 × 10⁸ m/s in air to 2.0 × 10⁸ m/s in glass. Green light has a wavelength of 5.4 × 10⁻⁷ m in air. Find its wavelength in the glass.",
+              "steps": [
+                "The frequency does not change at the boundary.",
+                "So the wavelength falls in the same proportion as the speed: 2.0 ÷ 3.0 = 2/3.",
+                "λ in glass = 5.4 × 10⁻⁷ × 2/3 = 3.6 × 10⁻⁷ m.",
+                "Check: f = (3.0 × 10⁸) ÷ (5.4 × 10⁻⁷) ≈ 5.6 × 10¹⁴ Hz in air, and (2.0 × 10⁸) ÷ (3.6 × 10⁻⁷) ≈ 5.6 × 10¹⁴ Hz in glass: the same."
+              ],
+              "answer": "3.6 × 10⁻⁷ m"
+            }
+          ],
+          "together": [
+            {
+              "question": "An object stands 4 cm from a convex lens of focal length 10 cm. What kind of image does the lens give?",
+              "options": [
+                "Virtual, upright and magnified, because the object is inside F",
+                "Real, upside down and smaller, because the object is beyond F",
+                "No image, because the object is too close to the lens"
+              ],
+              "answer": 0,
+              "explain": "4 cm is closer than the focal length of 10 cm, so the rays spread apart after the lens. Traced back, they give a virtual, upright, magnified image: the lens works as a magnifying glass."
+            },
+            {
+              "question": "A slide 2.4 cm tall is projected as an image 1.2 m tall on a wall. What is the magnification?",
+              "options": [
+                "50",
+                "0.5",
+                "2"
+              ],
+              "answer": 0,
+              "explain": "Use the same unit: 1.2 m = 120 cm. Magnification = 120 ÷ 2.4 = 50. Forgetting to change the unit gives the wrong answer 0.5."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What does the law of reflection say?",
+              "options": [
+                "The angle of incidence equals the angle of reflection, from the normal",
+                "The angle of incidence equals the angle of refraction",
+                "The reflected ray always returns along the normal"
+              ],
+              "answer": 0,
+              "explain": "For every wave, the angle of incidence equals the angle of reflection, both measured from the normal."
+            },
+            {
+              "question": "Why does light refract at a boundary between air and glass?",
+              "options": [
+                "Its speed changes as it crosses the boundary",
+                "Its frequency changes as it crosses the boundary",
+                "The glass reflects part of the light sideways"
+              ],
+              "answer": 0,
+              "explain": "Refraction is caused by the change of speed. The frequency stays the same; the speed and wavelength change."
+            },
+            {
+              "question": "What is total internal reflection?",
+              "options": [
+                "All the light reflecting back inside, at angles above the critical angle",
+                "Light passing straight through a material along the normal without bending",
+                "Light reflecting from a rough surface in many directions at once"
+              ],
+              "answer": 0,
+              "explain": "When light inside glass or water meets the surface at more than the critical angle, none escapes: it all reflects back inside."
+            },
+            {
+              "question": "What does a ray through the centre of a thin lens do?",
+              "options": [
+                "It goes straight on without bending",
+                "It bends through the principal focus",
+                "It reflects back towards the object"
+              ],
+              "answer": 0,
+              "explain": "A ray through the centre of a thin lens goes straight through. A ray parallel to the axis is the one refracted through F."
+            },
+            {
+              "question": "An object is 30 cm from a convex lens of focal length 10 cm. What is the image like?",
+              "options": [
+                "Real and upside down",
+                "Virtual and upright",
+                "Virtual and upside down"
+              ],
+              "answer": 0,
+              "explain": "The object is beyond F, so the rays cross on the far side of the lens: a real, upside-down image."
+            },
+            {
+              "question": "An image is 9 cm tall and its object is 3 cm tall. What is the magnification?",
+              "options": [
+                "3",
+                "27",
+                "6 cm"
+              ],
+              "answer": 0,
+              "explain": "Magnification = 9 ÷ 3 = 3. It is a ratio of two heights in the same unit, so it has no unit."
+            },
+            {
+              "question": "Why are optical fibres able to carry light round gentle bends?",
+              "options": [
+                "The light meets the inside walls at more than the critical angle and is totally internally reflected",
+                "The glass slows the light down until it bends to follow the shape of the fibre",
+                "The light is pulled round each bend by the magnetism of the fibre's outer coating"
+              ],
+              "answer": 0,
+              "explain": "Inside a thin fibre the light hits the walls at large angles, bigger than the critical angle, so it reflects again and again and stays inside."
+            },
+            {
+              "question": "A camera lens forms an image 1.5 cm tall of a tree 9 m tall. What is the magnification?",
+              "options": [
+                "About 0.0017",
+                "6",
+                "0.17"
+              ],
+              "answer": 0,
+              "explain": "Same unit: 9 m = 900 cm. Magnification = 1.5 ÷ 900 = 0.00167, about 0.0017. A camera's image is much smaller than the scene."
+            }
+          ],
+          "remember": [
+            "All waves reflect with angle of incidence = angle of reflection, measured from the normal.",
+            "Refraction is caused by a change of speed; the frequency stays the same and the wavelength changes with the speed.",
+            "Into a slower medium a wave bends towards the normal; into a faster one, away from it.",
+            "Above the critical angle, light is totally internally reflected; optical fibres use this.",
+            "A convex lens gives a real, upside-down image of an object beyond F and a virtual, magnified one inside F; a concave lens gives a virtual, smaller image.",
+            "Magnification = image height ÷ object height (no unit).",
+            "Never hold a lens in sunlight. Never look at the Sun, not even through dark glasses, sunglasses, binoculars, a telescope, a camera or a phone, and never through a lens or in a mirror."
+          ],
+          "activity": {
+            "title": "Measure a lens and its magnification",
+            "materials": [
+              "a magnifying lens (convex)",
+              "a sheet of white card and a lump of sticky tack",
+              "a metre ruler or tape measure, graph paper, a pencil and a protractor",
+              "a room with a bright window that has no sunlight coming through it"
+            ],
+            "steps": [
+              "Stand the card on a table on the side of the room away from the window, where no sunlight falls, facing the window.",
+              "Hold the lens between the window and the card and move it until a sharp, upside-down image of the window appears. Measure the lens-to-card distance three times and find the mean: this is about the focal length.",
+              "Measure the height of the window frame in the image on the card, and ask the adult to measure the real frame. Work out the magnification: image height ÷ object height.",
+              "Now look through the lens at a line of print held a little closer than the focal length. Is the image upright or upside down? Real or virtual?",
+              "On graph paper, draw a ray diagram for a lens of your focal length with an object at 3 times the focal length, using the two rays from page 4.",
+              "Measure the image height on your drawing, work out the magnification, and say whether your image is real or virtual."
+            ],
+            "safety": "Never hold a lens in sunlight and never leave it where sunlight can fall on it: it can start a fire. Do this only in a room where no sunlight comes in, pointing the lens only at a bright window with no Sun in view. Never look at the Sun, not even through dark glasses, sunglasses, binoculars, a telescope, a camera or a phone, and never through a lens or in a mirror. Never use a laser; we do not use lasers at all. The adult measures the window, and nobody climbs on furniture."
+          },
+          "tutor": {
+            "prepare": "A magnifying lens, white card, sticky tack, a metre ruler, graph paper and a protractor. Choose a room with a bright window but no direct sunlight coming in, and keep the lens out of the Sun the whole time. Read the five pages and the examples (10 minutes).",
+            "steps": [
+              "Ask the warm-up question. Say: today we use a lens, which is never held in sunlight because it can start a fire; and never look at the Sun, not even through dark glasses, sunglasses, binoculars, a telescope, a camera or a phone, and never through a lens or in a mirror.",
+              "Read the hook and page 1. Ask: why does paper reflect light but show no image?",
+              "Read page 2. Draw wavefronts reaching a boundary at an angle and ask the student to show which end slows first and which way the wave turns.",
+              "Read page 3. Ask: what happens to light inside glass at 40°, and at 45°, if the critical angle is 42°?",
+              "Read page 4. Ask the student to draw the two rays for an object at twice the focal length, and to describe the image.",
+              "Read page 5. Ask: why does magnification have no unit?",
+              "Work through the three examples and the together questions.",
+              "Do the activity together, keeping the lens out of sunlight, then let the student do the practice alone."
+            ],
+            "mistakes": [
+              "Thinking the frequency of light changes when it enters glass: the speed and wavelength change.",
+              "Measuring angles from the surface instead of the normal.",
+              "Giving magnification a unit, or using two different units for the heights.",
+              "Thinking a real image must be upright: the real image of a single convex lens is upside down."
+            ],
+            "ifStuck": "For a lens, always draw the same two rays: one parallel to the axis that bends through F, and one straight through the centre. Where they cross (or seem to cross, traced back) is the image.",
+            "stretch": "Ask: why does a diamond sparkle so much more than glass of the same shape? (Diamond slows light much more, so its critical angle is only about 24°; light inside is totally internally reflected many times before it escapes.)"
+          }
+        },
+        {
+          "id": "sc-1517-c15-l4",
+          "title": "The electromagnetic spectrum",
+          "minutes": 45,
+          "goal": "By the end you can list the parts of the electromagnetic spectrum in order of wavelength and frequency, explain that all electromagnetic waves travel at the same speed in a vacuum, use c = f λ with powers of ten, and describe how different materials absorb, transmit or reflect different parts of the spectrum.",
+          "hook": "The light you read by, the radio signal that carries music to a car, the warmth you feel near a heater and the X-rays that check bags at an airport seem to have nothing in common. In fact they are all the same kind of wave, differing only in wavelength. Together they make the electromagnetic spectrum, and the visible light our eyes detect is only a tiny slice of it. In this lesson you put the whole family in order and work with its very large and very small numbers.",
+          "warmUp": {
+            "question": "From lesson 1: what kind of wave is light?",
+            "options": [
+              "A transverse wave that needs no medium",
+              "A longitudinal wave that needs a medium",
+              "A transverse wave that travels only through air"
+            ],
+            "answer": 0,
+            "explain": "Light is an electromagnetic wave. All electromagnetic waves are transverse, and they need no medium: they can cross empty space."
+          },
+          "pages": [
+            {
+              "heading": "One family of waves",
+              "text": "Electromagnetic waves are transverse waves made of electric and magnetic fields that oscillate at right angles to each other and to the direction of travel. They need no medium, so they can travel through a vacuum, which is how light and other waves from the Sun and the stars reach us across space. They transfer energy from a source, such as the Sun, a lamp or a radio aerial, to an absorber, such as your skin, the retina of your eye or a radio receiver. Most important of all, every electromagnetic wave travels at the same speed in a vacuum, about 300,000,000 m/s, or 3 × 10⁸ m/s. This is the speed of light, often written c. In air they travel almost as fast. The Scottish scientist James Clerk Maxwell worked out in the 1860s that light must be an electromagnetic wave, and he predicted that there should be others. In 1887 the German scientist Heinrich Hertz made and detected radio waves in his laboratory, and showed that they travel at the speed of light, as Maxwell had predicted.",
+              "board": [
+                "ELECTROMAGNETIC waves: oscillating ELECTRIC and MAGNETIC fields · TRANSVERSE",
+                "need NO medium: they cross a vacuum",
+                "transfer ENERGY from a SOURCE to an ABSORBER",
+                "ALL travel at the SAME speed in a vacuum: c ≈ 3 × 10⁸ m/s",
+                "MAXWELL (1860s): light is an electromagnetic wave · others must exist",
+                "HERTZ (1887): made and detected radio waves · same speed as light"
+              ],
+              "check": {
+                "question": "How does the speed of X-rays in a vacuum compare with the speed of radio waves?",
+                "options": [
+                  "They are the same, about 3 × 10⁸ m/s",
+                  "X-rays are faster, because they carry more energy",
+                  "Radio waves are faster, because they have longer waves"
+                ],
+                "answer": 0,
+                "explain": "All electromagnetic waves travel at the same speed in a vacuum, about 3 × 10⁸ m/s. They differ in wavelength and frequency, not in speed."
+              }
+            },
+            {
+              "heading": "The spectrum in order",
+              "text": "The electromagnetic spectrum is continuous, with no gaps, but it is divided into seven groups. In order of decreasing wavelength they are: radio waves, microwaves, infrared, visible light, ultraviolet, X-rays and gamma rays. Radio waves have the longest wavelengths, from about 30 cm to thousands of metres. Microwaves are from about 1 mm to about 30 cm (some books put the line at 1 m). Infrared waves are shorter, down to about 700 nanometres (nm), and 1 nm = 10⁻⁹ m. Visible light runs from about 700 nm (red) to about 400 nm (violet). Ultraviolet is shorter still, then X-rays, and gamma rays have the shortest wavelengths of all, smaller than the width of an atom. The boundaries between the groups are not sharp, and X-rays and gamma rays overlap: they are named by where they come from rather than by wavelength alone. Because all of them travel at the same speed, c = f λ means that as the wavelength gets shorter, the frequency gets higher. So in the same order, from radio to gamma, the frequency increases, and so does the energy each wave carries.",
+              "board": [
+                "RADIO · MICROWAVE · INFRARED · VISIBLE · ULTRAVIOLET · X-RAYS · GAMMA",
+                "wavelength gets SHORTER → · frequency gets HIGHER → · energy gets GREATER →",
+                "radio: about 30 cm to thousands of m · microwaves: about 1 mm to 30 cm",
+                "visible: about 700 nm (red) to about 400 nm (violet) · 1 nm = 10⁻⁹ m",
+                "gamma: the shortest, smaller than an atom",
+                "no gaps · the edges are not sharp"
+              ],
+              "check": {
+                "question": "Which part of the electromagnetic spectrum comes between visible light and X-rays?",
+                "options": [
+                  "Ultraviolet",
+                  "Infrared",
+                  "Microwaves"
+                ],
+                "answer": 0,
+                "explain": "The order is radio, microwave, infrared, visible, ultraviolet, X-rays, gamma. Ultraviolet sits between visible light and X-rays."
+              }
+            },
+            {
+              "heading": "Beyond the colours we see",
+              "text": "Our eyes detect only visible light, so the other parts of the spectrum had to be discovered with instruments. In 1800 the astronomer William Herschel, working in England, split sunlight with a prism and put thermometers in the different colours. He found that a thermometer placed just beyond the red end, where no light could be seen, warmed up even more. He had found infrared. In 1801 Johann Ritter, in Germany, found that something beyond the violet end darkened a chemical, silver chloride, faster than violet light did: ultraviolet. In 1895 Wilhelm Röntgen, also in Germany, found that a tube he was using gave out invisible rays that passed through card and made a screen across the room glow. He called them X-rays, X standing for unknown. In 1900 Paul Villard, in France, found gamma rays coming from a radioactive substance. Today, telescopes study the universe in every part of the spectrum. Many of them must be in space, because the Earth's atmosphere absorbs most of the infrared, ultraviolet, X-rays and gamma rays that come from space.",
+              "board": [
+                "1800 HERSCHEL (England): a thermometer beyond RED warms → INFRARED",
+                "1801 RITTER (Germany): beyond VIOLET darkens silver chloride → ULTRAVIOLET",
+                "1895 RÖNTGEN (Germany): invisible rays through card → X-RAYS (X = unknown)",
+                "1900 VILLARD (France): from a radioactive substance → GAMMA RAYS",
+                "the atmosphere absorbs much of the infrared, ultraviolet, X-rays and gamma from space",
+                "→ many telescopes are in SPACE"
+              ],
+              "check": {
+                "question": "How did Herschel discover infrared in 1800?",
+                "options": [
+                  "A thermometer just beyond the red end of a spectrum warmed up",
+                  "A chemical beyond the violet end of a spectrum darkened",
+                  "A screen glowed when invisible rays passed through card"
+                ],
+                "answer": 0,
+                "explain": "Herschel put thermometers in a spectrum made by a prism, and the one just beyond the red end, in no visible light, warmed up. Ritter found ultraviolet with silver chloride, and Röntgen found X-rays with a glowing screen."
+              }
+            },
+            {
+              "heading": "Working with c = f λ",
+              "text": "Because every electromagnetic wave travels at c = 3 × 10⁸ m/s in a vacuum, the wave equation becomes c = f λ, and knowing either the frequency or the wavelength gives you the other. The numbers are very large or very small, so use standard form and keep the powers of ten separate. To find a wavelength, λ = c ÷ f. A radio station at 100 MHz, which is 1 × 10⁸ Hz, has λ = (3 × 10⁸) ÷ (1 × 10⁸) = 3 m. A Wi-Fi signal at 5 GHz, 5 × 10⁹ Hz, has λ = (3 × 10⁸) ÷ (5 × 10⁹) = 0.6 × 10⁻¹ = 0.06 m, which is 6 cm. To find a frequency, f = c ÷ λ. Green light of wavelength 500 nm, which is 5 × 10⁻⁷ m, has f = (3 × 10⁸) ÷ (5 × 10⁻⁷) = 0.6 × 10¹⁵ = 6 × 10¹⁴ Hz. When dividing, subtract the powers: 8 − (−7) = 15. Then tidy the number so that it lies between 1 and 10: 0.6 × 10¹⁵ = 6 × 10¹⁴. Check each answer against the spectrum: a wavelength of a few metres is radio, a few centimetres is microwave, and hundreds of nanometres is visible.",
+              "board": [
+                "c = f λ · c = 3 × 10⁸ m/s",
+                "λ = c ÷ f · f = c ÷ λ",
+                "100 MHz radio: λ = (3 × 10⁸) ÷ (1 × 10⁸) = 3 m",
+                "5 GHz Wi-Fi: λ = (3 × 10⁸) ÷ (5 × 10⁹) = 0.06 m = 6 cm",
+                "500 nm green light: f = (3 × 10⁸) ÷ (5 × 10⁻⁷) = 6 × 10¹⁴ Hz",
+                "divide: SUBTRACT powers · tidy to a number between 1 and 10",
+                "CHECK against the spectrum: metres → radio · cm → microwave · hundreds of nm → visible"
+              ],
+              "check": {
+                "question": "A microwave signal has a frequency of 1 × 10¹⁰ Hz. What is its wavelength?",
+                "options": [
+                  "0.03 m",
+                  "3 m",
+                  "3 × 10¹⁸ m"
+                ],
+                "answer": 0,
+                "explain": "λ = c ÷ f = (3 × 10⁸) ÷ (1 × 10¹⁰) = 3 × 10⁻² m = 0.03 m, which is 3 cm, in the microwave range."
+              }
+            },
+            {
+              "heading": "Absorbed, transmitted or reflected",
+              "text": "When an electromagnetic wave meets a material, it can be absorbed, transmitted (passed through) or reflected, and what happens depends on both the material and the wavelength. Window glass transmits visible light, so we see through it, but it absorbs some of the ultraviolet in sunlight, especially the shorter wavelengths. Walls and wooden doors absorb visible light but transmit radio waves, which is why a radio works indoors. Metal reflects radio waves and microwaves, so the metal box of a microwave oven, with a fine metal mesh in its door, keeps the microwaves inside while you can still see in. Water absorbs microwaves strongly, which is how a microwave oven warms the water in food. Infrared is absorbed by most surfaces, which is why we feel it as warmth. Dense materials such as lead absorb X-rays and gamma rays far more than light materials such as card, cloth or plastic do. This is why an airport scanner shows the metal objects inside a bag as dark shapes, and why lead and thick concrete are used as shields. When a wave is absorbed, its energy is transferred to the material, usually warming it.",
+              "board": [
+                "a material can ABSORB, TRANSMIT (let through) or REFLECT a wave",
+                "it depends on the MATERIAL and the WAVELENGTH",
+                "glass: transmits visible · absorbs some ULTRAVIOLET",
+                "walls: absorb visible · transmit RADIO",
+                "metal reflects microwaves: the oven's box and door mesh keep them in",
+                "LEAD and thick CONCRETE absorb X-rays and gamma → SHIELDS",
+                "absorbed energy usually WARMS the material"
+              ],
+              "check": {
+                "question": "Why does a radio still work inside a house with closed doors and windows?",
+                "options": [
+                  "Walls and doors transmit radio waves, though they absorb visible light",
+                  "Radio waves travel round the house through the air outside",
+                  "Radio waves are sound waves, so they pass through solid walls"
+                ],
+                "answer": 0,
+                "explain": "Whether a wave is absorbed or transmitted depends on the material and the wavelength. Walls absorb visible light but let radio waves through. Radio waves are electromagnetic waves, not sound."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Put these in order of increasing frequency: X-rays, infrared, radio waves, ultraviolet, microwaves.",
+              "steps": [
+                "Write the full spectrum from lowest frequency to highest: radio, microwave, infrared, visible, ultraviolet, X-rays, gamma.",
+                "Pick out the five named, keeping that order.",
+                "Check: frequency rises as wavelength falls, and radio waves have the longest wavelength."
+              ],
+              "answer": "Radio waves, microwaves, infrared, ultraviolet, X-rays"
+            },
+            {
+              "problem": "A satellite television signal has a frequency of 12 GHz. Find its wavelength and say which part of the spectrum it is in.",
+              "steps": [
+                "f = 12 GHz = 1.2 × 10¹⁰ Hz.",
+                "λ = c ÷ f = (3 × 10⁸) ÷ (1.2 × 10¹⁰) = 2.5 × 10⁻² m.",
+                "2.5 × 10⁻² m = 0.025 m = 2.5 cm.",
+                "A wavelength of a few centimetres is in the microwave part of the spectrum. Check: 1.2 × 10¹⁰ × 0.025 = 3 × 10⁸ m/s."
+              ],
+              "answer": "2.5 cm, a microwave"
+            },
+            {
+              "problem": "Red light has a wavelength of about 700 nm. Find its frequency, and compare it with the frequency of violet light at about 400 nm.",
+              "steps": [
+                "Red: λ = 700 nm = 7 × 10⁻⁷ m, so f = (3 × 10⁸) ÷ (7 × 10⁻⁷) ≈ 0.43 × 10¹⁵ = 4.3 × 10¹⁴ Hz.",
+                "Violet: λ = 400 nm = 4 × 10⁻⁷ m, so f = (3 × 10⁸) ÷ (4 × 10⁻⁷) = 0.75 × 10¹⁵ = 7.5 × 10¹⁴ Hz.",
+                "Violet's frequency is higher, because its wavelength is shorter and the speed is the same.",
+                "Check: 7.5 ÷ 4.3 ≈ 1.75, and 700 ÷ 400 = 1.75, as it must be."
+              ],
+              "answer": "Red about 4.3 × 10¹⁴ Hz; violet about 7.5 × 10¹⁴ Hz, which is higher"
+            }
+          ],
+          "together": [
+            {
+              "question": "Which part of the electromagnetic spectrum has the longest wavelength?",
+              "options": [
+                "Radio waves",
+                "Gamma rays",
+                "Visible light"
+              ],
+              "answer": 0,
+              "explain": "Radio waves are at the long-wavelength end, from about 30 cm to thousands of metres. Gamma rays have the shortest wavelengths."
+            },
+            {
+              "question": "An FM radio station broadcasts at 90 MHz. What is the wavelength of its signal?",
+              "options": [
+                "About 3.3 m",
+                "About 0.3 m",
+                "About 27 m"
+              ],
+              "answer": 0,
+              "explain": "90 MHz = 9 × 10⁷ Hz. λ = (3 × 10⁸) ÷ (9 × 10⁷) = 0.333 × 10¹ = 3.3 m, to 2 significant figures."
+            }
+          ],
+          "practice": [
+            {
+              "question": "Which list is in order of decreasing wavelength?",
+              "options": [
+                "Radio, microwave, infrared, visible, ultraviolet, X-rays, gamma",
+                "Gamma, X-rays, ultraviolet, visible, infrared, microwave, radio",
+                "Radio, infrared, microwave, visible, X-rays, ultraviolet, gamma"
+              ],
+              "answer": 0,
+              "explain": "Radio waves are longest and gamma rays shortest. The list from gamma to radio is in order of increasing wavelength."
+            },
+            {
+              "question": "What do all electromagnetic waves have in common?",
+              "options": [
+                "They are transverse and travel at the same speed in a vacuum",
+                "They are longitudinal and need a medium to travel through",
+                "They have the same frequency but different speeds"
+              ],
+              "answer": 0,
+              "explain": "Every electromagnetic wave is transverse, needs no medium and travels at about 3 × 10⁸ m/s in a vacuum. Their wavelengths and frequencies differ."
+            },
+            {
+              "question": "About how fast do electromagnetic waves travel in a vacuum?",
+              "options": [
+                "3 × 10⁸ m/s",
+                "3 × 10⁵ m/s",
+                "340 m/s"
+              ],
+              "answer": 0,
+              "explain": "All electromagnetic waves travel at about 3 × 10⁸ m/s (300,000 km/s) in a vacuum. 340 m/s is the speed of sound in air."
+            },
+            {
+              "question": "Which part of the spectrum did Röntgen discover in 1895?",
+              "options": [
+                "X-rays",
+                "Infrared",
+                "Radio waves"
+              ],
+              "answer": 0,
+              "explain": "Röntgen found X-rays in 1895. Herschel found infrared in 1800, and Hertz made and detected radio waves in 1887."
+            },
+            {
+              "question": "What is 600 nm in metres, in standard form?",
+              "options": [
+                "6 × 10⁻⁷ m",
+                "6 × 10⁻⁹ m",
+                "6 × 10⁻⁶ m"
+              ],
+              "answer": 0,
+              "explain": "1 nm = 10⁻⁹ m, so 600 nm = 600 × 10⁻⁹ = 6 × 10² × 10⁻⁹ = 6 × 10⁻⁷ m."
+            },
+            {
+              "question": "What is the frequency of light with a wavelength of 6 × 10⁻⁷ m?",
+              "options": [
+                "5 × 10¹⁴ Hz",
+                "2 × 10¹⁵ Hz",
+                "1.8 × 10² Hz"
+              ],
+              "answer": 0,
+              "explain": "f = c ÷ λ = (3 × 10⁸) ÷ (6 × 10⁻⁷) = 0.5 × 10¹⁵ = 5 × 10¹⁴ Hz."
+            },
+            {
+              "question": "Why are X-ray telescopes placed in space rather than on the ground?",
+              "options": [
+                "The Earth's atmosphere absorbs most X-rays coming from space",
+                "X-rays travel more slowly near the Earth's surface",
+                "X-rays from space are too weak to cross a vacuum"
+              ],
+              "answer": 0,
+              "explain": "The atmosphere absorbs most of the X-rays, gamma rays, ultraviolet and much of the infrared from space, so telescopes for those waves must be above it."
+            },
+            {
+              "question": "Why does a microwave oven have a fine metal mesh in its glass door?",
+              "options": [
+                "Metal reflects microwaves, so the mesh keeps them inside while light passes through the holes",
+                "Metal absorbs visible light, so the mesh stops the bright light inside from escaping",
+                "Metal speeds up the microwaves so the food is warmed more quickly"
+              ],
+              "answer": 0,
+              "explain": "The holes in the mesh are much smaller than the wavelength of the microwaves (about 12 cm), so the metal reflects them back in. Light has a far shorter wavelength and passes through the holes, so you can see in."
+            }
+          ],
+          "remember": [
+            "The electromagnetic spectrum, longest wavelength first: radio, microwave, infrared, visible, ultraviolet, X-rays, gamma.",
+            "From radio to gamma, the wavelength falls and the frequency and energy rise.",
+            "All electromagnetic waves are transverse, need no medium and travel at about 3 × 10⁸ m/s in a vacuum.",
+            "c = f λ: λ = c ÷ f and f = c ÷ λ. Use standard form and check the answer against the spectrum.",
+            "Discoveries: infrared 1800 (Herschel), ultraviolet 1801 (Ritter), radio waves made 1887 (Hertz), X-rays 1895 (Röntgen), gamma 1900 (Villard).",
+            "Materials absorb, transmit or reflect each part of the spectrum differently."
+          ],
+          "activity": {
+            "title": "A scale map of the spectrum",
+            "materials": [
+              "a long strip of paper (about 1 m), a ruler and a pencil",
+              "coloured pencils",
+              "a calculator, if you like"
+            ],
+            "steps": [
+              "Draw a line along the strip and mark 14 points 7 cm apart. Label them with wavelengths from 10³ m at the left down to 10⁻¹⁰ m at the right: 10³, 10², 10¹, 10⁰ (1 m), 10⁻¹, and so on, each a power of ten smaller.",
+              "Shade and label each group in its place: radio from 10³ m down to about 3 × 10⁻¹ m, microwaves about 3 × 10⁻¹ to 10⁻³ m, infrared about 10⁻³ to 7 × 10⁻⁷ m.",
+              "Draw visible light as a thin rainbow band between about 7 × 10⁻⁷ m and 4 × 10⁻⁷ m. How much of the strip does it fill?",
+              "Shade ultraviolet next, then X-rays, and let gamma rays run off the right-hand end.",
+              "Under the line, write a frequency at three points using f = c ÷ λ, for example at 1 m, at 10⁻³ m and at 5 × 10⁻⁷ m.",
+              "Write two sentences about what the map shows about visible light and about frequency."
+            ],
+            "safety": "This is a paper, ruler and pencil activity at the table, with nothing that can hurt. We never use an ultraviolet lamp, X-rays, a microwave oven or a laser in any activity. Never look at the Sun, not even through dark glasses, sunglasses, binoculars, a telescope, a camera or a phone, and never through a lens or in a mirror."
+          },
+          "tutor": {
+            "prepare": "A strip of paper about 1 m long, a ruler, coloured pencils and a calculator. Read the five pages and the examples (10 minutes). Practise one sum: (3 × 10⁸) ÷ (5 × 10⁻⁷) = 6 × 10¹⁴.",
+            "steps": [
+              "Ask the warm-up question. Say: today we meet the whole family of light, most of which our eyes cannot see. We never use an ultraviolet lamp, X-rays, a microwave oven or a laser in any activity.",
+              "Read the hook and page 1. Ask: what is the same for every electromagnetic wave in a vacuum? (The speed.)",
+              "Read page 2. Say the seven groups in order together, then ask the student to say them from gamma back to radio.",
+              "Read page 3. Ask: why were these waves discovered with instruments, not with our eyes?",
+              "Read page 4. Work the 5 GHz Wi-Fi example on the board, showing the powers of ten.",
+              "Read page 5. Ask: why does a radio work indoors, but you cannot see through the wall?",
+              "Work through the three examples and the together questions.",
+              "Make the scale map together, then let the student do the practice alone."
+            ],
+            "mistakes": [
+              "Thinking electromagnetic waves travel at different speeds in a vacuum.",
+              "Mixing up the order of microwaves and infrared, or of ultraviolet and X-rays.",
+              "Thinking a longer wavelength means a higher frequency: for the same speed, it is the other way round.",
+              "Slips with powers of ten: subtract the powers when dividing, and change nm, cm, MHz and GHz first."
+            ],
+            "ifStuck": "Write the seven names in a row and draw a long wave above radio and a short, squashed wave above gamma. Then ask: which end has more waves each second?",
+            "stretch": "Ask: light from the Sun takes about 8 minutes 20 seconds to reach the Earth. Use c to find the distance. (500 s × 3 × 10⁸ m/s = 1.5 × 10¹¹ m, which is 150 million km.)"
+          }
+        },
+        {
+          "id": "sc-1517-c15-l5",
+          "title": "Uses and dangers of electromagnetic waves",
+          "minutes": 45,
+          "goal": "By the end you can give uses of each part of the electromagnetic spectrum and link each use to the wave's properties, explain why ultraviolet, X-rays and gamma rays are ionising and how the danger depends on the dose, describe how people protect themselves, and explain why radio waves and microwaves at the levels of phones and Wi-Fi are not ionising.",
+          "hook": "In one ordinary day you may use five or six parts of the electromagnetic spectrum without thinking about it: a phone call by microwaves, the television remote by infrared, a book read by visible light, music by radio, and perhaps your bag checked by X-rays at an airport. Each use depends on what that wave does when it meets matter. Some of these waves can also do harm in large amounts, and knowing which, and why, lets people use them safely. In this lesson you weigh both, calmly and with evidence.",
+          "warmUp": {
+            "question": "From lesson 4: which part of the spectrum has the highest frequency?",
+            "options": [
+              "Gamma rays",
+              "Radio waves",
+              "Visible light"
+            ],
+            "answer": 0,
+            "explain": "From radio to gamma the frequency rises, so gamma rays have the highest frequency and carry the most energy per wave."
+          },
+          "pages": [
+            {
+              "heading": "Radio waves and microwaves",
+              "text": "Radio waves have the longest wavelengths. They can travel long distances, pass through walls, and long radio waves bend round hills and follow the curve of the Earth, so they are used for radio and television broadcasting and for talking with ships and aircraft. An electrical signal in a transmitting aerial makes radio waves; when they reach a receiving aerial, they make a tiny electrical signal of the same frequency, which the radio turns back into sound. Microwaves have shorter wavelengths. They pass easily through the atmosphere, so they carry signals to and from satellites in orbit. Mobile phone networks and Wi-Fi use radio waves and microwaves of short wavelength to carry calls and data. Radar sends out microwaves and times their echoes to find the positions of aircraft, ships and storms. A microwave oven uses microwaves of about 2.45 GHz, which the water in food absorbs strongly, so the water warms up and heats the food; the oven's metal box and door mesh keep the microwaves inside. Microwave ovens are used only by an adult, and never in any activity of this chapter.",
+              "board": [
+                "RADIO: long distances, through walls · broadcasting radio and TV · ships and aircraft",
+                "aerials: a signal makes radio waves · radio waves make a signal",
+                "MICROWAVES: through the atmosphere → SATELLITES",
+                "phones and WI-FI: short radio waves and microwaves",
+                "RADAR: microwave echoes find aircraft, ships and storms",
+                "microwave OVEN: about 2.45 GHz · WATER absorbs → warms the food · metal box keeps them in",
+                "a microwave oven: only an adult, never in any activity"
+              ],
+              "check": {
+                "question": "Why are microwaves used to send signals to satellites?",
+                "options": [
+                  "They pass easily through the atmosphere",
+                  "They bend round the curve of the Earth",
+                  "They are absorbed strongly by the air"
+                ],
+                "answer": 0,
+                "explain": "Microwaves travel through the atmosphere with little absorption, so they reach satellites in orbit. Long radio waves are the ones that can follow the curve of the Earth."
+              }
+            },
+            {
+              "heading": "Infrared and visible light",
+              "text": "All warm objects give out infrared, and the hotter an object is, the more infrared it gives out. Our skin feels infrared as warmth. Electric heaters, toasters and grills use infrared to warm rooms and cook food. Thermal imaging cameras detect infrared and turn it into a picture, with warmer things shown in brighter colours; they are used to find people in smoke or in the dark, to spot where a house is losing heat, and to check machines that are overheating. The remote control for a television sends short flashes of infrared, a coded message that the television reads. Your eye cannot see infrared, but many phone cameras can. Visible light is the part our eyes detect, so we use it to see, for lighting and for photography. Light and infrared are also used to carry data along optical fibres: pulses of light travel along thin glass strands, staying inside by total internal reflection, carrying internet, telephone and television signals between cities and under the oceans. A laser makes a very narrow, strong beam of light; lasers are used in barcode readers and in optical fibre systems, but we never use a laser in any activity.",
+              "board": [
+                "INFRARED: given out by all WARM objects · hotter → more",
+                "heaters, toasters and grills · THERMAL IMAGING cameras",
+                "TV REMOTE CONTROLS: coded flashes of infrared",
+                "VISIBLE: seeing, lighting, photography",
+                "OPTICAL FIBRES: pulses of light or infrared carry data · total internal reflection",
+                "lasers: barcode readers, fibre systems · we NEVER use a laser"
+              ],
+              "check": {
+                "question": "How does a thermal imaging camera find a person in a dark, smoky room?",
+                "options": [
+                  "It detects the infrared the person gives out because they are warm",
+                  "It sends out X-rays that pass through the smoke and reflect off the person",
+                  "It detects the visible light the person reflects in the dark"
+                ],
+                "answer": 0,
+                "explain": "Every warm object gives out infrared, and people are warmer than their surroundings, so the camera shows them as bright shapes even in darkness or smoke."
+              }
+            },
+            {
+              "heading": "Ultraviolet, X-rays and gamma rays at work",
+              "text": "Ultraviolet makes some substances glow with visible light, which is called fluorescence. Bank notes carry special marks that glow under an ultraviolet lamp, so forged notes can be spotted; security pens write in ink that only shows up in ultraviolet. Some kinds of energy-efficient lamp make ultraviolet inside the tube, and a coating turns it into visible light. Ultraviolet is also used to treat drinking water in some water works. X-rays pass through soft materials such as cloth, card and plastic, but are absorbed by dense materials such as metal. Airport scanners use this to show the objects inside bags. Engineers use X-rays to check welds and aircraft parts for hidden cracks, and scientists use them to work out how the atoms in crystals are arranged. Hospitals also use X-rays and gamma rays, always with trained staff and careful shielding. Gamma rays are given out by some radioactive substances. Because they carry so much energy, they are used to sterilise tools and some food packs, which means making them completely clean, even inside sealed packets, and to check for leaks in underground pipes.",
+              "board": [
+                "ULTRAVIOLET: makes some substances glow (FLUORESCENCE)",
+                "security marks on bank notes · security pens · energy-efficient lamps · treating drinking water",
+                "X-RAYS: pass through soft materials · absorbed by DENSE ones (metal)",
+                "airport bag scanners · checking welds and aircraft parts · crystals",
+                "GAMMA RAYS: from radioactive substances · STERILISING tools and food packs · finding pipe leaks",
+                "used by TRAINED people with SHIELDING"
+              ],
+              "check": {
+                "question": "Why can an airport scanner show a metal key inside a cloth bag?",
+                "options": [
+                  "X-rays pass through the cloth but are absorbed by the dense metal",
+                  "X-rays are absorbed by the cloth but pass through the metal",
+                  "The metal key gives out its own X-rays when it is scanned"
+                ],
+                "answer": 0,
+                "explain": "X-rays pass easily through soft, light materials such as cloth but are absorbed by dense materials such as metal, so the key shows up as a dark shape."
+              }
+            },
+            {
+              "heading": "Ionising radiation and dose",
+              "text": "The higher the frequency of an electromagnetic wave, the more energy each wave packet carries. At the high-frequency end, ultraviolet, X-rays and gamma rays carry enough energy to knock electrons out of atoms. This is called ionisation, and these waves are called ionising radiation. Ionisation can damage the cells of living things. The danger depends on the dose: how much radiation energy is absorbed, and for how long. A small dose carries a small risk, and a large dose carries a larger one. Everyone receives a small dose all the time from natural sources, such as some rocks and the cosmic rays from space; this is called background radiation. Ultraviolet in strong sunlight can burn the skin, which we call sunburn, and it can harm the eyes, so people protect their skin and eyes: they stay in the shade at the brightest time of day and wear a hat, clothes that cover the skin, sunscreen and sunglasses that block ultraviolet. Sunglasses protect the eyes from the sky's glare, not for looking at the Sun: never look at the Sun, not even through dark glasses, sunglasses, binoculars, a telescope, a camera or a phone, and never through a lens or in a mirror.",
+              "board": [
+                "higher FREQUENCY → more ENERGY per wave packet",
+                "ULTRAVIOLET, X-RAYS, GAMMA: IONISING · knock electrons out of atoms · can damage living cells",
+                "the danger depends on the DOSE: how much is absorbed, and for how long",
+                "BACKGROUND RADIATION: a small natural dose all the time (rocks, cosmic rays)",
+                "strong sunlight: ultraviolet → SUNBURN and harm to the eyes",
+                "protect: shade, a hat, covering clothes, sunscreen, sunglasses that block ultraviolet",
+                "NEVER look at the Sun, not even through dark glasses, sunglasses, binoculars, a telescope, a camera or a phone",
+                "and never through a lens or in a mirror"
+              ],
+              "check": {
+                "question": "What does the danger from ionising radiation depend on?",
+                "options": [
+                  "The dose: how much energy is absorbed, and for how long",
+                  "Only the colour of the light that the source gives out",
+                  "Only whether the source is made by people or by nature"
+                ],
+                "answer": 0,
+                "explain": "The risk grows with the dose. A small dose, such as background radiation, carries a small risk; a large dose carries a larger one, whatever the source."
+              }
+            },
+            {
+              "heading": "Working safely, and what is not ionising",
+              "text": "People who work with X-rays and gamma rays keep their doses small in three ways: they keep the time near the source short, they keep their distance from it, and they use shielding, such as lead, thick concrete or thick glass containing lead, which absorbs the rays. Trained staff wear badges that record the dose they receive, and the rules for this work are set by law. Radio waves, microwaves, infrared and visible light are not ionising: each wave packet carries far too little energy to knock electrons out of atoms. Their main effect when absorbed is heating. Very strong infrared, such as from a grill or a fire, can burn skin, and very high-power microwaves heat water, which is why a microwave oven is a sealed metal box. The radio waves and microwaves from phones, Wi-Fi routers and broadcast aerials, at the levels they are used, are not ionising, and their heating effect is tiny. Safety limits for them are set by bodies such as the International Commission on Non-Ionizing Radiation Protection (ICNIRP), whose guidelines for these waves were last updated in 2020, and by national regulators. Devices are made to stay within those limits.",
+              "board": [
+                "ionising work: short TIME · large DISTANCE · SHIELDING (lead, thick concrete, lead glass)",
+                "trained staff wear dose BADGES · rules set by law",
+                "NOT ionising: radio, microwaves, infrared, visible · main effect: HEATING",
+                "strong infrared (a grill, a fire) can burn skin · an oven's microwaves stay in its sealed box",
+                "phones and Wi-Fi: NOT ionising · tiny heating",
+                "safety limits: ICNIRP (guidelines updated 2020) and national regulators"
+              ],
+              "check": {
+                "question": "Why are the radio waves from a Wi-Fi router not ionising?",
+                "options": [
+                  "Each wave packet carries far too little energy to knock electrons out of atoms",
+                  "Radio waves travel too slowly to reach the people in a room",
+                  "Radio waves cannot pass through air, so they stay inside the router"
+                ],
+                "answer": 0,
+                "explain": "Ionising needs a high frequency and so a lot of energy per wave packet. Radio waves have a low frequency, so they cannot ionise atoms; at Wi-Fi levels their small heating effect is tiny."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "For each use, name the part of the spectrum and the property it depends on: a TV remote control, a satellite TV link, an airport bag scanner, a security mark on a bank note.",
+              "steps": [
+                "TV remote control: infrared; short coded flashes that the TV detects, invisible to the eye.",
+                "Satellite TV link: microwaves; they pass easily through the atmosphere to and from the satellite.",
+                "Airport bag scanner: X-rays; they pass through soft materials but are absorbed by dense ones such as metal.",
+                "Security mark: ultraviolet; it makes special ink glow with visible light (fluorescence)."
+              ],
+              "answer": "Infrared; microwaves; X-rays; ultraviolet, each for the property given"
+            },
+            {
+              "problem": "A worker can stand 1 m or 2 m from a sealed gamma source, behind a lead screen or not, for 10 minutes or 40 minutes. Which choices keep the dose smallest, and why?",
+              "steps": [
+                "Time: the shorter time, 10 minutes, means less radiation is absorbed.",
+                "Distance: 2 m is further, and the radiation spreads out with distance, so less reaches the worker.",
+                "Shielding: lead absorbs gamma rays, so stand behind the lead screen.",
+                "All three together give the smallest dose."
+              ],
+              "answer": "10 minutes, at 2 m, behind the lead screen"
+            },
+            {
+              "problem": "A student reads a made-up post online: 'Phone signals are like X-rays, so they ionise your cells.' Use the spectrum to check the claim.",
+              "steps": [
+                "Phone signals are radio waves and microwaves, at the low-frequency end of the spectrum.",
+                "X-rays are at the high-frequency end, with at least ten million times the frequency, so each wave packet carries far more energy.",
+                "Only high-frequency waves, from ultraviolet upwards, carry enough energy per packet to ionise atoms.",
+                "So the claim is wrong: phone signals are not ionising, and their limits are set by bodies such as ICNIRP."
+              ],
+              "answer": "Wrong: phone signals are low-frequency, non-ionising waves, unlike X-rays"
+            }
+          ],
+          "together": [
+            {
+              "question": "Which part of the spectrum is used by thermal imaging cameras?",
+              "options": [
+                "Infrared",
+                "Ultraviolet",
+                "Gamma rays"
+              ],
+              "answer": 0,
+              "explain": "Thermal imaging cameras detect the infrared that warm objects give out, and show warmer things as brighter."
+            },
+            {
+              "question": "Which list contains only ionising radiation?",
+              "options": [
+                "Ultraviolet, X-rays and gamma rays",
+                "Radio waves, microwaves and infrared",
+                "Infrared, visible light and ultraviolet"
+              ],
+              "answer": 0,
+              "explain": "Ultraviolet, X-rays and gamma rays have high enough frequencies to ionise atoms. Radio, microwaves, infrared and visible light do not."
+            }
+          ],
+          "practice": [
+            {
+              "question": "Which part of the spectrum is used for broadcasting radio and television over long distances?",
+              "options": [
+                "Radio waves",
+                "Ultraviolet",
+                "X-rays"
+              ],
+              "answer": 0,
+              "explain": "Radio waves travel long distances and pass through walls, so they are used for broadcasting."
+            },
+            {
+              "question": "Why does a microwave oven warm food?",
+              "options": [
+                "The water in the food absorbs the microwaves and warms up",
+                "The microwaves ionise the atoms in the food",
+                "The microwaves reflect off the food and warm the air"
+              ],
+              "answer": 0,
+              "explain": "Water absorbs microwaves of about 2.45 GHz strongly, so the water in the food warms up and heats the food. Microwaves are not ionising."
+            },
+            {
+              "question": "Which wave makes special marks on bank notes glow?",
+              "options": [
+                "Ultraviolet",
+                "Infrared",
+                "Radio waves"
+              ],
+              "answer": 0,
+              "explain": "Ultraviolet makes some inks fluoresce, giving out visible light, so security marks show up under an ultraviolet lamp."
+            },
+            {
+              "question": "What does ionising mean?",
+              "options": [
+                "Carrying enough energy to knock electrons out of atoms",
+                "Travelling faster than the speed of light",
+                "Being absorbed by the water in food"
+              ],
+              "answer": 0,
+              "explain": "Ionising radiation carries enough energy per wave packet to remove electrons from atoms. Nothing travels faster than light in a vacuum."
+            },
+            {
+              "question": "Which is a good way to protect skin and eyes from the ultraviolet in strong sunlight?",
+              "options": [
+                "Shade, a hat, covering clothes, sunscreen and sunglasses that block ultraviolet",
+                "Sitting behind a thin cloth sheet in full sunlight for the whole afternoon",
+                "Wearing dark glasses and looking straight at the Sun to check its brightness"
+              ],
+              "answer": 0,
+              "explain": "Shade, a hat, clothes, sunscreen and sunglasses that block ultraviolet all reduce the dose. Never look at the Sun, not even through dark glasses, sunglasses, binoculars, a telescope, a camera or a phone, and never through a lens or in a mirror."
+            },
+            {
+              "question": "Why do people who work with X-rays stand behind lead screens?",
+              "options": [
+                "Lead is dense and absorbs X-rays, so less reaches them",
+                "Lead reflects X-rays back into the machine to use again",
+                "Lead turns the X-rays into harmless visible light"
+              ],
+              "answer": 0,
+              "explain": "Dense materials such as lead absorb X-rays and gamma rays, so a lead screen reduces the dose the worker receives."
+            },
+            {
+              "question": "What is background radiation?",
+              "options": [
+                "A small dose that everyone receives all the time from natural sources",
+                "Radiation from phones and Wi-Fi that builds up in a room",
+                "Radiation that is given out only by machines at airports"
+              ],
+              "answer": 0,
+              "explain": "Background radiation comes mainly from natural sources such as some rocks and cosmic rays from space. Phones and Wi-Fi give out non-ionising radio waves."
+            },
+            {
+              "question": "Maya says: 'All electromagnetic waves are dangerous in the same way.' What is the best answer?",
+              "options": [
+                "No: only ultraviolet, X-rays and gamma rays are ionising, and the danger depends on the dose",
+                "Yes: every electromagnetic wave ionises atoms whatever its frequency",
+                "No: electromagnetic waves are never dangerous at any dose"
+              ],
+              "answer": 0,
+              "explain": "The effect depends on the frequency and the dose. High-frequency ultraviolet, X-rays and gamma rays are ionising; lower-frequency waves mainly heat, and only at high power."
+            }
+          ],
+          "remember": [
+            "Radio: broadcasting. Microwaves: satellites, phones, Wi-Fi, radar and cooking. Infrared: heaters, remote controls, thermal cameras. Visible: seeing, fibres.",
+            "Ultraviolet: fluorescent security marks. X-rays: bag scanners and checking metal. Gamma: sterilising tools and food packs (making them completely clean).",
+            "Ultraviolet, X-rays and gamma rays are ionising: they can damage living cells, and the danger depends on the dose.",
+            "Protect skin and eyes from strong sunlight: shade, a hat, clothes, sunscreen, sunglasses that block ultraviolet.",
+            "Ionising work keeps time short, distance large and shielding in place, done by trained people.",
+            "Radio waves and microwaves at phone and Wi-Fi levels are not ionising; ICNIRP and national regulators set the limits.",
+            "Never look at the Sun, not even through dark glasses, sunglasses, binoculars, a telescope, a camera or a phone, and never through a lens or in a mirror."
+          ],
+          "activity": {
+            "title": "See the invisible: infrared from a remote control",
+            "materials": [
+              "a TV remote control (most use infrared)",
+              "a phone with a camera (the adult's), in a dim room",
+              "paper and a pencil for a table of uses"
+            ],
+            "steps": [
+              "Make the room dim. The adult opens the phone's camera; some phones show infrared better with the front camera.",
+              "Point the end of the remote control at the camera lens, about 10 cm away, and press a button. Look at the phone screen, not at the remote.",
+              "Describe what you see on the screen. Can you see the same thing looking at the remote with your own eyes?",
+              "Try holding a sheet of paper, then a plastic bag, between the remote and the camera. Which one lets the infrared through?",
+              "Explain in two sentences why the camera shows the flashes but your eyes do not.",
+              "Make a table with the seven parts of the spectrum and, for each, one use you have seen or read about in this lesson."
+            ],
+            "safety": "Use only a TV remote control and a phone camera. We never use an ultraviolet lamp, X-rays, a microwave oven or a laser in any activity. Never point the phone camera at the Sun. Never look at the Sun, not even through dark glasses, sunglasses, binoculars, a telescope, a camera or a phone, and never through a lens or in a mirror. Keep the remote's small batteries in it and away from young children, and move carefully in the dim room."
+          },
+          "tutor": {
+            "prepare": "A TV remote control, your phone with its camera, a sheet of paper and a plastic bag. Try the remote and camera yourself first: some phones show infrared only with the front camera. Read the five pages and the examples (10 minutes). Speak calmly about dangers: the key idea is the dose.",
+            "steps": [
+              "Ask the warm-up question. Say: we never use an ultraviolet lamp, X-rays, a microwave oven or a laser in any activity, and never look at the Sun, not even through dark glasses, sunglasses, binoculars, a telescope, a camera or a phone, and never through a lens or in a mirror.",
+              "Read the hook and page 1. Ask: which waves carry a phone call, and which reach satellites?",
+              "Read page 2. Ask the student to name three things in your home that give out or use infrared.",
+              "Read page 3. Ask: why does a metal key show up on an airport scanner but the cloth of the bag does not?",
+              "Read page 4. Ask: what does dose mean, and which three waves are ionising? Talk about the ways people protect skin and eyes in strong sun.",
+              "Read page 5. Ask the student to give the three ways of keeping a dose small, and to explain why Wi-Fi is not ionising.",
+              "Work through the three examples and the together questions.",
+              "Do the remote control activity together, then let the student do the practice alone."
+            ],
+            "mistakes": [
+              "Thinking every electromagnetic wave is ionising: only ultraviolet, X-rays and gamma rays are.",
+              "Thinking the danger is the same at any dose: it grows with the dose.",
+              "Thinking a phone signal is like an X-ray: it is at the opposite, low-frequency end.",
+              "Thinking sunglasses make it safe to look at the Sun: they never do. Never look at the Sun, not even through dark glasses, sunglasses, binoculars, a telescope, a camera or a phone, and never through a lens or in a mirror."
+            ],
+            "ifStuck": "Go back to the spectrum line from lesson 4 and draw a line between visible light and ultraviolet. Say: to the left, the waves mainly heat; to the right, they can ionise, and the dose matters.",
+            "stretch": "Ask: a phone network uses microwaves of 900 MHz and an X-ray machine uses X-rays of about 3 × 10¹⁸ Hz. How many times higher is the X-ray frequency? ((3 × 10¹⁸) ÷ (9 × 10⁸) ≈ 3.3 × 10⁹, more than three billion times.)"
+          }
+        }
+      ],
+      "test": [
+        {
+          "question": "A sound wave travels through air. What kind of wave is it, and what does it carry?",
+          "options": [
+            "A longitudinal wave that carries energy, not the air itself",
+            "A transverse wave that carries the air from place to place",
+            "A longitudinal wave that carries the air from place to place"
+          ],
+          "answer": 0,
+          "explain": "Sound is longitudinal: the air particles vibrate along the direction of travel. A wave transfers energy, while each particle stays near its own place."
+        },
+        {
+          "question": "A wave has a frequency of 40 Hz. What is its period?",
+          "options": [
+            "0.025 s",
+            "0.4 s",
+            "40 s"
+          ],
+          "answer": 0,
+          "explain": "T = 1/f = 1 ÷ 40 = 0.025 s. Check: 40 × 0.025 = 1."
+        },
+        {
+          "question": "Ripples have a wavelength of 3 cm and a frequency of 6 Hz. What is their speed?",
+          "options": [
+            "0.18 m/s",
+            "18 m/s",
+            "0.5 m/s"
+          ],
+          "answer": 0,
+          "explain": "Change to metres: 3 cm = 0.03 m. v = f λ = 6 × 0.03 = 0.18 m/s."
+        },
+        {
+          "question": "A radio station broadcasts at 150 MHz. What is the wavelength of its waves, which travel at 3 × 10⁸ m/s?",
+          "options": [
+            "2 m",
+            "0.5 m",
+            "4.5 × 10¹⁶ m"
+          ],
+          "answer": 0,
+          "explain": "150 MHz = 1.5 × 10⁸ Hz. λ = (3 × 10⁸) ÷ (1.5 × 10⁸) = 2 m."
+        },
+        {
+          "question": "Two people 300 m apart time the gap between seeing and hearing a clap. The mean of their example results is 0.88 s. What speed of sound do they find?",
+          "options": [
+            "About 341 m/s",
+            "About 264 m/s",
+            "About 3.4 m/s"
+          ],
+          "answer": 0,
+          "explain": "Speed = distance ÷ time = 300 ÷ 0.88 = 340.9, about 341 m/s, close to the published value."
+        },
+        {
+          "question": "Light passes from air into glass. What happens to its speed, frequency and wavelength?",
+          "options": [
+            "The speed and wavelength fall; the frequency stays the same",
+            "The speed falls and the frequency rises; the wavelength stays the same",
+            "All three fall by the same fraction"
+          ],
+          "answer": 0,
+          "explain": "The frequency is set by the source. The speed falls in glass, and by v = f λ the wavelength falls in the same proportion."
+        },
+        {
+          "question": "Light inside a glass fibre meets the wall at 70°. The critical angle is 42°. What happens?",
+          "options": [
+            "It is totally internally reflected and stays inside the fibre",
+            "It leaves the fibre, bending away from the normal",
+            "It leaves the fibre along its surface"
+          ],
+          "answer": 0,
+          "explain": "70° is bigger than the critical angle, so all of the light reflects back inside: total internal reflection."
+        },
+        {
+          "question": "A lens forms an image 2.5 cm tall of an object 0.5 cm tall. What is the magnification?",
+          "options": [
+            "5",
+            "1.25",
+            "2"
+          ],
+          "answer": 0,
+          "explain": "Magnification = image height ÷ object height = 2.5 ÷ 0.5 = 5. It has no unit."
+        },
+        {
+          "question": "Which part of the electromagnetic spectrum lies between microwaves and visible light?",
+          "options": [
+            "Infrared",
+            "Ultraviolet",
+            "X-rays"
+          ],
+          "answer": 0,
+          "explain": "In order: radio, microwave, infrared, visible, ultraviolet, X-rays, gamma. Infrared comes between microwaves and visible light."
+        },
+        {
+          "question": "How do the speeds of gamma rays and radio waves compare in a vacuum?",
+          "options": [
+            "They are the same, about 3 × 10⁸ m/s",
+            "Gamma rays are faster, because their frequency is higher",
+            "Radio waves are faster, because their wavelength is longer"
+          ],
+          "answer": 0,
+          "explain": "Every electromagnetic wave travels at the same speed in a vacuum. Higher frequency means a shorter wavelength, not a higher speed."
+        },
+        {
+          "question": "Why are X-rays and gamma rays handled by trained people with shielding?",
+          "options": [
+            "They are ionising, and the danger grows with the dose absorbed",
+            "They are very hot and can melt the materials around them",
+            "They travel faster than light and cannot be stopped"
+          ],
+          "answer": 0,
+          "explain": "X-rays and gamma rays carry enough energy to ionise atoms and can damage living cells. Short time, large distance and shielding such as lead keep the dose small."
+        },
+        {
+          "question": "Which statement about Wi-Fi signals is right?",
+          "options": [
+            "They are non-ionising radio waves, with safety limits set by bodies such as ICNIRP",
+            "They are ionising, like X-rays, because they pass through walls",
+            "They are non-ionising radio waves, and each router maker sets its own limits"
+          ],
+          "answer": 0,
+          "explain": "Wi-Fi uses low-frequency radio waves and microwaves, which carry too little energy per wave packet to ionise atoms. Safety limits are not left to each maker: they are set by bodies such as ICNIRP and by national regulators, and devices are made to stay within them."
+        }
+      ]
     },
     {
       "id": "sc-1517-c16",
