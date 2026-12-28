@@ -16,11 +16,18 @@ UDHR Article 2). Rounds 1 to 35 are summarised below.
 - **Review edition (owner only, everything unlocked, not indexed):** https://home-tutor-unlocked.german-journey.workers.dev
   (Worker `home-tutor-unlocked`, its own D1 `home-tutor-unlocked`).
 - Deploy from the PC: `bash scripts/deploy.sh` (normal) and `bash scripts/deploy.sh unlocked` (review),
-  in Git Bash with `NODE_OPTIONS=--dns-result-order=ipv4first`. Round 34 adds **no D1 migration**
+  in Git Bash with `NODE_OPTIONS=--dns-result-order=ipv4first`. Round 36 adds **no D1 migration**
   (0001 to 0005 exist), **no Durable Object change** and **no app code change**: content (the class books
   and their Hindi and Gujarati files), tests and docs. Then:
   `E2E_BASE_URL=https://home-tutor.german-journey.workers.dev E2E_UNLOCKED_URL=https://home-tutor-unlocked.german-journey.workers.dev npx playwright test`.
-- **Round 34 is live on both editions** (deployed from the PC on 2026-12-27, 08:59-09:03 UTC, main
+- **Round 36 is live on both editions** (deployed from the PC on 2026-12-28, about 06:20 UTC, main
+  23819fd; no migration). Health (the right edition on each), the live service workers and the WebSocket
+  rooms were checked on both. Live e2e from the PC with 2 workers: **268 passed and 3 skipped in the first
+  full run** (11.8 min, no retries, 0 failed), all 5 round 36 tests and the no-leftovers check among them;
+  the skips are tests of a chapter in English that skip by design once it is translated. Databases after:
+  normal edition 0 accounts (this run's 9 rate-limit rows deleted, 29 older harmless test rows remain);
+  review edition unchanged (the owner's account, 1 account in all; 9 rate-limit rows, left alone).
+- **Round 34 was live on both editions** (deployed from the PC on 2026-12-27, 08:59-09:03 UTC, main
   5c62dd2; no migration, No migrations to apply on both). Health (the right edition on each) and the split
   class books (the new maths 6-8 chapter 11 part in English and the Gujarati history 15-17 chapter 11 part,
   each the same size as the build) were checked on both. Live e2e from the PC with 2 workers: **258 passed
