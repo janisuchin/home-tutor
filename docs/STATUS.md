@@ -20,7 +20,14 @@ to 36 are summarised below.
   (0001 to 0005 exist), **no Durable Object change** and **no app code change**: content (the class books
   and their Hindi and Gujarati files), tests and docs. Then:
   `E2E_BASE_URL=https://home-tutor.german-journey.workers.dev E2E_UNLOCKED_URL=https://home-tutor-unlocked.german-journey.workers.dev npx playwright test`.
-- **Round 36 is live on both editions** (deployed from the PC on 2026-12-28, about 06:20 UTC, main
+- **Round 37 is live on both editions** (deployed from the PC on 2026-12-28, 12:10-12:12 UTC, main
+  0eaf2e9; no migration). Health (the right edition on each) and the WebSocket rooms were checked on both.
+  Live e2e from the PC with 2 workers: **272 passed and 4 skipped in the first full run** (12.1 min, no
+  retries, 0 failed), all 5 round 37 tests and the no-leftovers check among them; the skips are tests of a
+  chapter in English that skip by design once it is translated. Databases after: normal edition 0 accounts
+  (this run's 10 rate-limit rows deleted, 29 older harmless test rows remain); review edition unchanged (the
+  owner's account, 1 account in all, 1 session, 34 records, 1 passkey; 10 rate-limit rows, left alone).
+- **Round 36 was live on both editions** (deployed from the PC on 2026-12-28, about 06:20 UTC, main
   23819fd; no migration). Health (the right edition on each), the live service workers and the WebSocket
   rooms were checked on both. Live e2e from the PC with 2 workers: **268 passed and 3 skipped in the first
   full run** (11.8 min, no retries, 0 failed), all 5 round 36 tests and the no-leftovers check among them;
