@@ -2,7 +2,7 @@
 
 Check: the repo's check-draft still compares with the PLANNED English (10 words, teachTip with no numbers), so it
 prints "needs 10 entries" and "numbers (none)" until the new English is merged. Checked instead with
-`scratchpad/tocB-check.ts` (calls the repo's checkDraft with the books' chapters swapped for WORK/en/<id>.json):
+`SCRATCH/tocB-check.ts` (calls the repo's checkDraft with the books' chapters swapped for WORK/en/<id>.json):
 all four drafts `ok`. Re-run the repo check-draft after the English merge.
 
 ## sc-1214-c13 Energy, work and heat transfer

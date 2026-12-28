@@ -3,7 +3,7 @@
 ## Check
 The repo's `check-draft` still holds the PLANNED English for these chapters (5 learn, 8 words), so it refuses the new
 counts until the new English (WORK/en/<id>.json) is in the repo. I ran the same `checkDraft` with the repo books where
-these three chapters were swapped for WORK/en/<id>.json (script: scratchpad/tocC/check.ts). All six drafts print `ok`.
+these three chapters were swapped for WORK/en/<id>.json (script: SCRATCH/tocC/check.ts). All six drafts print `ok`.
 Run the repo check-draft again after the English is merged.
 
 ## Key words (English : Hindi : Gujarati). Existing key words looked up with scripts/key-words.ts (keyWordTable)
