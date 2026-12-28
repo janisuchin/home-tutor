@@ -20125,12 +20125,13 @@
       "id": "ma-1214-c14",
       "n": 14,
       "title": "Circles, area and volume",
-      "bigIdea": "The distance round any circle is a little over 3 times its diameter, and the areas of flat shapes lead to the volumes of prisms and cylinders.",
+      "bigIdea": "The distance round any circle is a little over 3 times its diameter, and the areas of flat shapes lead to the volumes and surface areas of prisms and cylinders.",
       "learn": [
-        "Name the parts of a circle",
-        "Find the circumference and area of a circle using pi",
-        "Find the area of trapeziums and composite shapes",
-        "Find the volume and surface area of prisms and cylinders",
+        "Name the parts of a circle: centre, radius, diameter, circumference, chord, arc, sector, segment and tangent",
+        "Find the circumference and area of a circle using π, exactly or rounded",
+        "Find the area of trapeziums and composite shapes, including parts of circles",
+        "Find the volume of prisms and cylinders",
+        "Find surface areas from nets",
         "Convert between units of area and of volume"
       ],
       "plan": [
@@ -20143,39 +20144,59 @@
       "words": [
         {
           "word": "radius",
-          "meaning": ""
+          "meaning": "the distance from the centre of a circle to its edge; more than one radius are called radii"
         },
         {
           "word": "diameter",
-          "meaning": ""
+          "meaning": "a straight line across a circle through its centre; it is twice the radius"
         },
         {
           "word": "circumference",
-          "meaning": ""
+          "meaning": "the distance all the way round a circle, its perimeter"
         },
         {
-          "word": "pi",
-          "meaning": ""
+          "word": "chord",
+          "meaning": "a straight line joining two points on a circle; the longest chord is a diameter"
+        },
+        {
+          "word": "arc",
+          "meaning": "a part of the circumference of a circle"
+        },
+        {
+          "word": "sector",
+          "meaning": "a slice of a circle between two radii and an arc, like a slice of a round cake"
+        },
+        {
+          "word": "tangent",
+          "meaning": "a straight line that touches a circle at one point without cutting into it"
+        },
+        {
+          "word": "pi (π)",
+          "meaning": "the number of times the diameter fits round the circumference of any circle, about 3.14"
         },
         {
           "word": "trapezium",
-          "meaning": ""
+          "meaning": "a four-sided shape with one pair of parallel sides"
         },
         {
           "word": "prism",
-          "meaning": ""
+          "meaning": "a solid with the same cross-section all along its length, such as a cuboid or a triangular prism"
+        },
+        {
+          "word": "cross-section",
+          "meaning": "the flat shape you see when you cut straight across a solid"
         },
         {
           "word": "cylinder",
-          "meaning": ""
-        },
-        {
-          "word": "surface area",
-          "meaning": ""
+          "meaning": "a prism-like solid with a circle as its cross-section, like a tin"
         },
         {
           "word": "volume",
-          "meaning": ""
+          "meaning": "the amount of space a solid takes up, measured in cubic units such as cm^3"
+        },
+        {
+          "word": "surface area",
+          "meaning": "the total area of all the faces and surfaces of a solid, measured in square units such as cm^2"
         }
       ],
       "boards": [
@@ -20222,8 +20243,1735 @@
         "mf-circles",
         "mf-volume-prisms"
       ],
-      "hardPart": "Children mix up radius and diameter, and muddle the formulas for circumference and area.",
-      "teachTip": "Wrap string round tins and plates, measure it against the diameter and divide, so the child finds pi comes out at about 3.14 every time."
+      "hardPart": "Students mix up the radius and the diameter, and muddle C = πd with A = πr^2 (or square the diameter). They forget that area is in square units and volume in cubic units, round too early, and convert cm^2 to m^2 by dividing by 100 instead of 10 000.",
+      "teachTip": "Wrap string round a plate, a tin, a lid and a roll of tape on the table, measure each string and each diameter with a ruler, and divide: the student finds the answer comes out at a little over 3 every time. Then write r and d next to every circle before choosing a formula.",
+      "lessons": [
+        {
+          "id": "ma-1214-c14-l1",
+          "title": "Parts of a circle and the discovery of pi",
+          "minutes": 40,
+          "goal": "By the end you can name the centre, radius, diameter, circumference, chord, arc, sector, segment and tangent of a circle, and explain from your own measurements why the circumference is always a little over 3 times the diameter.",
+          "hook": "Wheels, clocks, plates, coins and pipes are round. Anyone who makes a bicycle tyre or a round table top needs to know how far it is round the edge. People in Babylon, Egypt, India, China and Greece measured circles for thousands of years and found the same surprising number every time. Today you find that number yourself with string and a ruler.",
+          "warmUp": {
+            "question": "A circle has a radius of 7 cm. What is its diameter?",
+            "options": [
+              "3.5 cm",
+              "14 cm",
+              "21 cm",
+              "49 cm"
+            ],
+            "answer": 1,
+            "explain": "The diameter goes right across through the centre, so it is two radii: 2 × 7 = 14 cm."
+          },
+          "pages": [
+            {
+              "heading": "Centre, radius and diameter",
+              "text": "Every point on a circle is the same distance from one point inside it, the centre. That distance is the radius, r. A line from the centre to the edge is also called a radius, and two or more are radii. A diameter, d, is a straight line right across the circle through the centre. It is made of two radii, so d = 2r and r = d ÷ 2. The distance all the way round the circle is the circumference, C: it is the perimeter of the circle. Before any circle question, write down r and d. Most mistakes in this chapter come from using one where the other is needed.",
+              "board": [
+                "centre: every point of the circle is the same distance from it",
+                "radius r: centre to edge      diameter d: across, through the centre",
+                "d = 2r      r = d ÷ 2",
+                "circumference C: the distance all the way round",
+                "write r = ... and d = ... before you start"
+              ],
+              "check": {
+                "question": "A circle has a diameter of 18 cm. What is its radius?",
+                "options": [
+                  "36 cm",
+                  "9 cm",
+                  "6 cm",
+                  "18 cm"
+                ],
+                "answer": 1,
+                "explain": "The radius is half the diameter: 18 ÷ 2 = 9 cm."
+              }
+            },
+            {
+              "heading": "Chords, arcs, sectors, segments and tangents",
+              "text": "A chord is a straight line joining two points on the circle. A diameter is the longest chord, because it passes through the centre. An arc is part of the circumference, a curved piece of the edge. A sector is the slice between two radii and an arc, like a slice of a round cake: a semicircle is a sector with half the circle, and a quarter circle is a sector with a quarter. A segment is the part cut off by a chord, between the chord and its arc. A tangent is a straight line that touches the circle at one point only, without cutting into it.",
+              "board": [
+                "chord: a straight line joining two points on the circle (a diameter is the longest chord)",
+                "arc: part of the circumference",
+                "sector: the slice between two radii and an arc (a cake slice)",
+                "segment: the part between a chord and its arc",
+                "tangent: a straight line touching the circle at one point"
+              ],
+              "check": {
+                "question": "Which part is the region between a chord and its arc?",
+                "options": [
+                  "a sector",
+                  "a tangent",
+                  "a segment",
+                  "a radius"
+                ],
+                "answer": 2,
+                "explain": "A segment is cut off by a chord: it lies between the chord and the arc. A sector lies between two radii and an arc."
+              }
+            },
+            {
+              "heading": "Measuring round things on the table",
+              "text": "Find some round things on the table: a plastic or metal plate, a tin, a jar lid and a roll of tape. Wrap a piece of string once round the edge of each one, mark where the string meets itself, then lay the string along a ruler to measure the circumference. Measure the diameter with the ruler straight across the middle, at the widest point. Then divide the circumference by the diameter. Here are some example results: a lid with C = 25.1 cm and d = 8 cm gives 25.1 ÷ 8 = 3.14 to 2 decimal places. A plate with C = 75.5 cm and d = 24 cm gives 3.15. A roll of tape with C = 34.6 cm and d = 11 cm gives 3.15.",
+              "board": [
+                "C by string, d by ruler, then C ÷ d   (example results)",
+                "lid:  25.1 ÷ 8 = 3.1375 -> 3.14",
+                "plate: 75.5 ÷ 24 = 3.1458 -> 3.15",
+                "tape: 34.6 ÷ 11 = 3.1455 -> 3.15",
+                "big or small, C ÷ d is always a little over 3"
+              ],
+              "check": {
+                "question": "A tin has an example circumference of 47.1 cm and a diameter of 15 cm. What is C ÷ d?",
+                "options": [
+                  "3.14",
+                  "32.1",
+                  "0.32",
+                  "62.1"
+                ],
+                "answer": 0,
+                "explain": "47.1 ÷ 15 = 3.14. Like every circle, the circumference is a little over 3 times the diameter."
+              }
+            },
+            {
+              "heading": "The number π",
+              "text": "For every circle, large or small, the circumference divided by the diameter gives the same number. It is called pi and written π, a Greek letter. Measuring with string always gives a value near 3.14, with small differences from measuring. The true value is 3.14159..., and its digits go on for ever without repeating: π is irrational, as you saw in the chapter on the number system. For working we use 3.14, or the fraction 22/7, or the π button that many calculators have. Always say which you used, because the answers differ a little.",
+              "board": [
+                "π = C ÷ d for EVERY circle",
+                "π = 3.14159...  (irrational: the digits never stop or repeat)",
+                "use 3.14, or 22/7, or the π button on many calculators",
+                "say which value of π you used"
+              ],
+              "check": {
+                "question": "Why do the measured values of C ÷ d differ a little from 3.14159...?",
+                "options": [
+                  "because each circle has its own value of π",
+                  "because big circles have a bigger π",
+                  "because π changes with the units",
+                  "because string and rulers cannot measure exactly"
+                ],
+                "answer": 3,
+                "explain": "π is the same for every circle. Small errors in wrapping the string and reading the ruler give values a little above or below it."
+              }
+            },
+            {
+              "heading": "A number found in many places",
+              "text": "People in many lands worked on π. Old Babylonian clay tablets, from about 1900 to 1600 BCE (about 3,600 to 3,900 years ago), use a value equal to 3 1/8 for some circle working. The Greek mathematician Archimedes, who lived in the 200s BCE, drew shapes with many sides inside and outside a circle and showed that π lies between 3 10/71 and 3 1/7. His upper value, 3 1/7, is the same as 22/7. In India, Aryabhata, in his book the Aryabhatiya of 499 CE, gave a value equal to 3.1416. In China, Zu Chongzhi, in the late 400s CE (he lived from 429 to 500 CE), showed that π lies between 3.1415926 and 3.1415927 and used the fraction 355/113. Today computers have found many trillions of its digits.",
+              "board": [
+                "Babylon, about 1900 to 1600 BCE: 3 1/8",
+                "Archimedes (Greece, 200s BCE): between 3 10/71 and 3 1/7 (3 1/7 = 22/7)",
+                "Aryabhata (India, 499 CE): 3.1416",
+                "Zu Chongzhi (China, late 400s CE): 355/113, between 3.1415926 and 3.1415927"
+              ],
+              "check": {
+                "question": "Which mathematician gave the value 3.1416 in a book of 499 CE?",
+                "options": [
+                  "Archimedes",
+                  "Aryabhata",
+                  "Zu Chongzhi",
+                  "Euclid"
+                ],
+                "answer": 1,
+                "explain": "Aryabhata gave a value equal to 3.1416 in the Aryabhatiya, written in India in 499 CE."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A circular table top has a diameter of 1.2 m. What is its radius in centimetres?",
+              "steps": [
+                "Write what you know: d = 1.2 m.",
+                "Change to centimetres: 1.2 m = 120 cm.",
+                "r = d ÷ 2 = 120 ÷ 2 = 60 cm.",
+                "Check: two radii of 60 cm make 120 cm, the diameter."
+              ],
+              "answer": "60 cm"
+            },
+            {
+              "problem": "A line on a circle goes from one point on the edge to another without passing through the centre. Another line from the centre reaches the edge. A third line just touches the edge at one point. Name each line.",
+              "steps": [
+                "A straight line joining two points on the circle is a chord. It does not pass through the centre, so it is not a diameter.",
+                "A line from the centre to the edge is a radius.",
+                "A straight line that touches the circle at one point only is a tangent.",
+                "Check each name against the board definitions."
+              ],
+              "answer": "a chord, a radius and a tangent"
+            },
+            {
+              "problem": "Ngozi wraps string round a bicycle wheel on the floor and gets an example circumference of 192 cm. The wheel's diameter is 61 cm. What does she get for C ÷ d, to 2 decimal places, and is it sensible?",
+              "steps": [
+                "C ÷ d = 192 ÷ 61.",
+                "192 ÷ 61 = 3.1475..., which is 3.15 to 2 decimal places.",
+                "Estimate: 61 × 3 = 183, so the circumference should be a little over 183 cm. 192 cm fits.",
+                "3.15 is close to π = 3.14159..., and the small difference comes from measuring."
+              ],
+              "answer": "3.15, which is sensible"
+            }
+          ],
+          "together": [
+            {
+              "question": "A circle has a radius of 4.5 cm. What is its diameter?",
+              "options": [
+                "2.25 cm",
+                "9 cm",
+                "4.5 cm",
+                "20.25 cm"
+              ],
+              "answer": 1,
+              "explain": "d = 2r = 2 × 4.5 = 9 cm."
+            },
+            {
+              "question": "What is the longest chord of a circle?",
+              "options": [
+                "a radius",
+                "a tangent",
+                "an arc",
+                "a diameter"
+              ],
+              "answer": 3,
+              "explain": "A chord joins two points on the circle. The one through the centre, the diameter, is the longest."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What is the distance all the way round a circle called?",
+              "options": [
+                "the circumference",
+                "the diameter",
+                "the radius",
+                "the area"
+              ],
+              "answer": 0,
+              "explain": "The circumference is the perimeter of a circle, the distance all the way round."
+            },
+            {
+              "question": "A circle has a diameter of 26 cm. What is its radius?",
+              "options": [
+                "52 cm",
+                "13 cm",
+                "26 cm",
+                "8.3 cm"
+              ],
+              "answer": 1,
+              "explain": "r = d ÷ 2 = 26 ÷ 2 = 13 cm."
+            },
+            {
+              "question": "Which part of a circle is like a slice of a round cake?",
+              "options": [
+                "a segment",
+                "a chord",
+                "a sector",
+                "an arc"
+              ],
+              "answer": 2,
+              "explain": "A sector lies between two radii and an arc, like a cake slice."
+            },
+            {
+              "question": "A straight line touches a circle at exactly one point. What is it called?",
+              "options": [
+                "a chord",
+                "a radius",
+                "a diameter",
+                "a tangent"
+              ],
+              "answer": 3,
+              "explain": "A tangent touches the circle at one point and does not cut into it."
+            },
+            {
+              "question": "A plate has an example circumference of 69.1 cm and a diameter of 22 cm. What is C ÷ d to 2 decimal places?",
+              "options": [
+                "3.14",
+                "47.10",
+                "3.41",
+                "0.32"
+              ],
+              "answer": 0,
+              "explain": "69.1 ÷ 22 = 3.1409..., which is 3.14 to 2 decimal places."
+            },
+            {
+              "question": "Which of these is true of π?",
+              "options": [
+                "it is exactly 3.14",
+                "its digits go on for ever without repeating",
+                "it is exactly 22/7",
+                "it is different for big circles"
+              ],
+              "answer": 1,
+              "explain": "π = 3.14159... is irrational. 3.14 and 22/7 are close values we use for working, not the exact value."
+            },
+            {
+              "question": "Archimedes showed that π lies between 3 10/71 and which other number?",
+              "options": [
+                "3",
+                "3 1/8",
+                "3 1/7",
+                "3 1/2"
+              ],
+              "answer": 2,
+              "explain": "Archimedes showed that π lies between 3 10/71 and 3 1/7. The fraction 3 1/7 is 22/7."
+            },
+            {
+              "question": "Tunde measures a lid: C = 31 cm by string and d = 10 cm by ruler, and he works out d ÷ C = 0.32. What should he have done?",
+              "options": [
+                "measured the radius instead",
+                "multiplied C by d",
+                "added C and d",
+                "divided C by d to get 3.1"
+              ],
+              "answer": 3,
+              "explain": "π is the circumference divided by the diameter: 31 ÷ 10 = 3.1, close to π. He divided the other way round."
+            }
+          ],
+          "remember": [
+            "Radius r: centre to edge. Diameter d = 2r. Circumference C: all the way round.",
+            "Chord: joins two points. Arc: part of the edge. Sector: a cake slice. Segment: between a chord and its arc. Tangent: touches at one point.",
+            "For every circle, C ÷ d = π = 3.14159...",
+            "Use 3.14, 22/7 or the π button, and say which.",
+            "Write r = ... and d = ... before every circle question."
+          ],
+          "activity": {
+            "title": "Finding π on the table",
+            "materials": [
+              "round things on the table: a plastic or metal plate (not glass), a closed tin or an empty tin with smooth edges, a jar lid and a roll of tape",
+              "string or thin wool, and a ruler or a tape measure",
+              "a pencil, paper and a calculator (optional)"
+            ],
+            "steps": [
+              "Make a table with four columns: object, circumference C, diameter d and C ÷ d.",
+              "Wrap the string once round the edge of the first object, pinch it where it meets the start, then lay it along the ruler and read C in centimetres.",
+              "Measure the diameter with the ruler straight across the middle, at the widest point, and write d.",
+              "Work out C ÷ d to 2 decimal places for each object.",
+              "Compare the answers. Are they all a little over 3? Find the mean of your values and compare it with 3.14."
+            ],
+            "safety": "Use only closed tins or empty tins with smooth edges: nobody opens a tin with a blade for this activity, and never use glass plates or jars. Keep everything on the table."
+          },
+          "tutor": {
+            "prepare": "String or wool, a ruler, and round things: a plastic or metal plate, a closed tin, a jar lid and a roll of tape (no glass, and no tins opened for the lesson). A calculator if you have one. Read the pages yourself first (5 minutes).",
+            "steps": [
+              "Ask the warm-up question. Draw a circle and mark the centre, a radius and a diameter.",
+              "Say: before any circle question, write r = and d =.",
+              "Show: draw a chord, an arc, a sector, a segment and a tangent, and name each one as you draw it.",
+              "Do: measure the lid together with string and a ruler. Divide C by d.",
+              "Ask: what do you think the plate will give? Measure it and see.",
+              "Say: this number is π, the same for every circle. Show 3.14, 22/7 and the π button if your calculator has one.",
+              "Read the history page together and find the four places on a map if you like.",
+              "Work through the examples and the together questions, then let the student do the practice alone.",
+              "Finish with finding π on the table, if you did not measure everything earlier."
+            ],
+            "mistakes": [
+              "Mixing up the radius and the diameter: write r and d down first and check that d = 2r.",
+              "Mixing up a sector and a segment: a sector has two radii, a segment has a chord.",
+              "Dividing d by C and getting about 0.32: π is C divided by d, a little over 3.",
+              "Measuring the diameter off-centre: move the ruler until the distance across is the biggest."
+            ],
+            "ifStuck": "Use one object only, the biggest plate. Wrap the string round it and then see how many times the diameter fits along the string: three times and a little bit more.",
+            "stretch": "Ask: why is 22/7 a better value of π than 3.14? (22/7 = 3.142857..., which is closer to 3.14159... than 3.14 is: it is about 0.0013 too big, while 3.14 is about 0.0016 too small.)"
+          }
+        },
+        {
+          "id": "ma-1214-c14-l2",
+          "title": "Circumference and area of a circle",
+          "minutes": 45,
+          "goal": "By the end you can find the circumference and the area of a circle from its radius or its diameter, give the answer in terms of π or rounded to a stated number of decimal places, and work backwards from a circumference.",
+          "hook": "How much edging goes round a round garden bed, and how much soil covers it? How far does a bicycle move when its wheel turns once? The first is a circumference and the second an area, and the wheel moves forward one circumference with each turn. Today you learn the two circle formulas and how to keep them apart.",
+          "warmUp": {
+            "question": "What is 3.14 × 10?",
+            "options": [
+              "31.4",
+              "3.14",
+              "314",
+              "13.14"
+            ],
+            "answer": 0,
+            "explain": "Multiplying by 10 moves every digit one place to the left: 3.14 × 10 = 31.4."
+          },
+          "pages": [
+            {
+              "heading": "Circumference: C = πd = 2πr",
+              "text": "Since π = C ÷ d for every circle, the circumference is π times the diameter: C = πd. Because d = 2r, this is the same as C = 2πr. Use whichever fits what you are given. A circle with a diameter of 10 cm has C = π × 10 = 31.415... cm, which is 31.4 cm to 1 decimal place using the π button. A circle with a radius of 3 cm has d = 6 cm, so C = π × 6 = 18.849... cm, which is 18.85 cm to 2 decimal places. With π = 3.14 instead, you get 3.14 × 6 = 18.84 cm. The answers differ a little, which is why you always say which value of π you used.",
+              "board": [
+                "C = πd      or      C = 2πr",
+                "d = 10 cm: C = 10π = 31.415... = 31.4 cm (1 d.p., π button)",
+                "r = 3 cm:  C = 6π = 18.849... = 18.85 cm (2 d.p., π button)",
+                "with π = 3.14: 3.14 × 6 = 18.84 cm",
+                "say which π you used"
+              ],
+              "check": {
+                "question": "A circle has a diameter of 20 cm. What is its circumference, using π = 3.14?",
+                "options": [
+                  "31.4 cm",
+                  "125.6 cm",
+                  "62.8 cm",
+                  "1256 cm"
+                ],
+                "answer": 2,
+                "explain": "C = πd = 3.14 × 20 = 62.8 cm. 125.6 is 2π × 20, which uses the diameter as if it were the radius."
+              }
+            },
+            {
+              "heading": "Exact answers and rounding",
+              "text": "Sometimes a question asks for an answer in terms of π. Then you leave π as a letter, as you would leave √2 as a root. For r = 3 cm the exact circumference is 2 × π × 3 = 6π cm. This is exact: no rounding has happened. If a question asks for a rounded answer, work it out with the π button or the stated value at the very end, and round only once. Write the full calculator display first, then the rounded answer with how you rounded it, for example 18.849... = 18.85 cm (2 d.p.). Rounding in the middle of a calculation can make the last digit wrong.",
+              "board": [
+                "in terms of π: keep π as a letter      r = 3 -> C = 6π cm (exact)",
+                "rounded: work it out at the END, round ONCE",
+                "write the display, then the rounded answer: 18.849... = 18.85 cm (2 d.p.)"
+              ],
+              "check": {
+                "question": "A circle has a radius of 8 cm. What is its circumference in terms of π?",
+                "options": [
+                  "8π cm",
+                  "64π cm",
+                  "4π cm",
+                  "16π cm"
+                ],
+                "answer": 3,
+                "explain": "C = 2πr = 2 × π × 8 = 16π cm. 64π would be the area."
+              }
+            },
+            {
+              "heading": "Why the area is πr^2",
+              "text": "Draw a circle and cut it into 16 equal sectors, like a round cake. Lay them in a row, points up and points down, one after the other. The row looks almost like a rectangle, and the more sectors you cut, the closer it gets. Its height is one radius, r. Its length is made of the curved edges along the top, which is half the circumference: half of 2πr is πr. So the area of the rectangle is πr × r = πr^2. The area of a circle is A = πr^2. Notice that it uses the radius, and that only r is squared, not π.",
+              "board": [
+                "cut into many equal sectors and lay them points up, points down",
+                "almost a rectangle: height r, length half of 2πr = πr",
+                "area = πr × r = πr^2",
+                "A = πr^2      (square the RADIUS; π is not squared)"
+              ],
+              "check": {
+                "question": "In the rearranged sectors, why is the length of the rectangle πr?",
+                "options": [
+                  "it is half of the circumference 2πr",
+                  "it is the diameter",
+                  "it is the radius squared",
+                  "it is the whole circumference"
+                ],
+                "answer": 0,
+                "explain": "Half of the curved edge is along the top and half along the bottom, so the length is half of 2πr, which is πr."
+              }
+            },
+            {
+              "heading": "Finding the area",
+              "text": "To find the area, square the radius first, then multiply by π. For r = 5 cm: r^2 = 25, so A = 25π cm^2, which is 78.539... = 78.5 cm^2 to 1 decimal place. If you are given the diameter, halve it first. For d = 12 cm: r = 6 cm, r^2 = 36, A = 36π = 113.097... = 113.1 cm^2. Area is always in square units, such as cm^2 or m^2. A quick check: the area must be a bit more than 3 times r^2, so 36π should be a bit more than 3 × 36 = 108. It is.",
+              "board": [
+                "A = πr^2: square r first, then × π",
+                "r = 5 cm:  A = 25π = 78.539... = 78.5 cm^2 (1 d.p.)",
+                "d = 12 cm: r = 6, A = 36π = 113.097... = 113.1 cm^2 (1 d.p.)",
+                "units: cm^2      check: a bit more than 3 × r^2"
+              ],
+              "check": {
+                "question": "A circle has a radius of 10 cm. What is its area, using π = 3.14?",
+                "options": [
+                  "62.8 cm^2",
+                  "314 cm^2",
+                  "31.4 cm^2",
+                  "985.96 cm^2"
+                ],
+                "answer": 1,
+                "explain": "A = πr^2 = 3.14 × 10^2 = 3.14 × 100 = 314 cm^2. 62.8 cm is the circumference."
+              }
+            },
+            {
+              "heading": "Semicircles, and working backwards",
+              "text": "A semicircle is half a circle. Its area is half of πr^2. Its perimeter is half the circumference plus the straight diameter: do not forget the straight edge. For a semicircle with d = 10 cm: the curved edge is half of 10π, which is 5π = 15.71 cm, and the perimeter is 5π + 10 = 25.7 cm to 1 decimal place. Its area is half of 25π, which is 39.3 cm^2 to 1 decimal place. You can also work backwards. If a circle's circumference is 50 cm, then d = C ÷ π = 50 ÷ π = 15.915... = 15.9 cm to 1 decimal place.",
+              "board": [
+                "semicircle, d = 10 cm:",
+                "curved edge = half of 10π = 5π = 15.71 cm",
+                "perimeter = 5π + 10 = 25.7 cm (1 d.p.)   <- add the straight edge",
+                "area = half of 25π = 39.3 cm^2 (1 d.p.)",
+                "backwards: d = C ÷ π      C = 50 -> d = 15.9 cm (1 d.p.)"
+              ],
+              "check": {
+                "question": "A circle has a circumference of 31.4 cm. Using π = 3.14, what is its radius?",
+                "options": [
+                  "10 cm",
+                  "3.14 cm",
+                  "5 cm",
+                  "98.6 cm"
+                ],
+                "answer": 2,
+                "explain": "d = C ÷ π = 31.4 ÷ 3.14 = 10 cm, so the radius is half of that: 5 cm."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A circle has a radius of 7 cm. Find its circumference using the π button to 1 decimal place, and using π = 22/7.",
+              "steps": [
+                "Write what you know: r = 7 cm, d = 14 cm.",
+                "C = πd = 14π = 43.982... cm, which is 44.0 cm to 1 decimal place.",
+                "With 22/7: C = 22/7 × 14 = 22 × 2 = 44 cm.",
+                "Check: 3 × 14 = 42, and the answer is a little more than 42."
+              ],
+              "answer": "44.0 cm (π button, 1 d.p.); 44 cm with 22/7"
+            },
+            {
+              "problem": "A round mat has a diameter of 14 cm. Find its area in terms of π and to 1 decimal place, using the π button.",
+              "steps": [
+                "Halve the diameter: r = 14 ÷ 2 = 7 cm.",
+                "Square the radius: r^2 = 49.",
+                "A = 49π cm^2 exactly. With the π button, 49π = 153.938... = 153.9 cm^2 to 1 decimal place.",
+                "Check: 3 × 49 = 147, and the answer is a bit more than 147."
+              ],
+              "answer": "49π cm^2, which is 153.9 cm^2 to 1 decimal place"
+            },
+            {
+              "problem": "A circular rug has a circumference of 314 cm. Using π = 3.14, find its radius and then its area.",
+              "steps": [
+                "Work backwards: d = C ÷ π = 314 ÷ 3.14 = 100 cm.",
+                "r = 100 ÷ 2 = 50 cm.",
+                "A = πr^2 = 3.14 × 50^2 = 3.14 × 2500 = 7850 cm^2.",
+                "Check the circumference: 3.14 × 100 = 314 cm, as given."
+              ],
+              "answer": "radius 50 cm, area 7850 cm^2"
+            }
+          ],
+          "together": [
+            {
+              "question": "A circle has a radius of 10 cm. What is its circumference in terms of π?",
+              "options": [
+                "10π cm",
+                "20π cm",
+                "100π cm",
+                "5π cm"
+              ],
+              "answer": 1,
+              "explain": "C = 2πr = 2 × π × 10 = 20π cm. 100π cm^2 would be the area."
+            },
+            {
+              "question": "A circle has a diameter of 8 cm. What is its area to 1 decimal place, using the π button?",
+              "options": [
+                "201.1 cm^2",
+                "25.1 cm^2",
+                "50.3 cm^2",
+                "12.6 cm^2"
+              ],
+              "answer": 2,
+              "explain": "r = 4 cm, so A = π × 16 = 16π = 50.265... = 50.3 cm^2. 201.1 comes from squaring the diameter, and 25.1 is the circumference."
+            }
+          ],
+          "practice": [
+            {
+              "question": "Which formula gives the circumference of a circle from its diameter?",
+              "options": [
+                "C = πd",
+                "C = πd^2",
+                "C = 2πd",
+                "C = πr^2"
+              ],
+              "answer": 0,
+              "explain": "π is C ÷ d, so C = πd. πr^2 is the area."
+            },
+            {
+              "question": "A circle has a diameter of 20 cm. What is its circumference in terms of π?",
+              "options": [
+                "40π cm",
+                "10π cm",
+                "400π cm",
+                "20π cm"
+              ],
+              "answer": 3,
+              "explain": "C = πd = 20π cm."
+            },
+            {
+              "question": "A circle has a radius of 5 cm. What is its circumference to 1 decimal place, using the π button?",
+              "options": [
+                "15.7 cm",
+                "31.4 cm",
+                "78.5 cm",
+                "62.8 cm"
+              ],
+              "answer": 1,
+              "explain": "C = 2πr = 10π = 31.415... = 31.4 cm. 78.5 is the area."
+            },
+            {
+              "question": "A circle has a radius of 3 cm. What is its area in terms of π?",
+              "options": [
+                "9π cm^2",
+                "6π cm^2",
+                "3π cm^2",
+                "36π cm^2"
+              ],
+              "answer": 0,
+              "explain": "A = πr^2 = π × 3^2 = 9π cm^2. 6π cm is the circumference."
+            },
+            {
+              "question": "A circle has a radius of 20 cm. What is its area using π = 3.14?",
+              "options": [
+                "125.6 cm^2",
+                "1256 cm^2",
+                "5024 cm^2",
+                "394.38 cm^2"
+              ],
+              "answer": 1,
+              "explain": "A = 3.14 × 20^2 = 3.14 × 400 = 1256 cm^2. 5024 comes from squaring the diameter, 40."
+            },
+            {
+              "question": "What is the perimeter of a semicircle with a diameter of 20 cm, to 1 decimal place, using the π button?",
+              "options": [
+                "31.4 cm",
+                "62.8 cm",
+                "41.4 cm",
+                "51.4 cm"
+              ],
+              "answer": 3,
+              "explain": "The curved edge is half of 20π, which is 10π = 31.42 cm. Add the straight diameter: 31.42 + 20 = 51.4 cm."
+            },
+            {
+              "question": "A circle has a circumference of 44 cm. What is its diameter to 1 decimal place, using the π button?",
+              "options": [
+                "14.0 cm",
+                "7.0 cm",
+                "138.2 cm",
+                "88.0 cm"
+              ],
+              "answer": 0,
+              "explain": "d = C ÷ π = 44 ÷ π = 14.005... = 14.0 cm to 1 decimal place."
+            },
+            {
+              "question": "Rosa finds the area of a circle of radius 6 cm as (π × 6)^2 = 355.3 cm^2. What is the right area to 1 decimal place, using the π button?",
+              "options": [
+                "37.7 cm^2",
+                "113.1 cm^2",
+                "18.8 cm^2",
+                "226.2 cm^2"
+              ],
+              "answer": 1,
+              "explain": "Only the radius is squared: A = π × 6^2 = 36π = 113.097... = 113.1 cm^2. Rosa squared π as well."
+            }
+          ],
+          "remember": [
+            "C = πd = 2πr. A = πr^2.",
+            "Circumference is a length (cm). Area is in square units (cm^2).",
+            "Area uses the radius: halve a diameter first. Square only r, not π.",
+            "In terms of π: keep π as a letter. Rounded: round once, at the end, and say how.",
+            "Semicircle perimeter: half the circumference + the diameter.",
+            "Backwards: d = C ÷ π."
+          ],
+          "activity": {
+            "title": "Sectors into a rectangle",
+            "materials": [
+              "a sheet of paper, a pencil and a ruler",
+              "a pair of compasses, or a plate to draw round",
+              "scissors, glue and a second sheet of paper"
+            ],
+            "steps": [
+              "Draw a circle with a radius of 6 cm with the compasses (or draw round a small plate and measure its radius). Mark the centre.",
+              "Draw diameters to cut the circle into 16 equal sectors: first a cross, then lines halfway between, then halfway again.",
+              "Cut out the circle and then the 16 sectors.",
+              "Glue the sectors in a row on the second sheet, points up and points down, one after the other. It makes a shape that is almost a rectangle.",
+              "Measure its length and its height, multiply them, and compare with πr^2 = 36π = 113.1 cm^2 to 1 decimal place."
+            ],
+            "safety": "Use the compass point only with the grown-up watching, keep it pointing down at the paper, and put the compasses away straight after. Cut carefully with the scissors, away from your fingers."
+          },
+          "tutor": {
+            "prepare": "Paper, a ruler, scissors, glue, a calculator if you have one, and a pair of compasses (or a small plate to draw round). Read the pages yourself first (5 minutes).",
+            "steps": [
+              "Ask the warm-up question. Recall from lesson 1: π = C ÷ d.",
+              "Show: turn π = C ÷ d into C = πd and C = 2πr. Work out d = 10 cm and r = 3 cm together.",
+              "Say: in terms of π means keep π as a letter. Rounded means round once, at the end.",
+              "Show: cut a circle into 16 sectors (or use the activity) and lay them points up and points down. Ask: what is the height? What is the length?",
+              "Write A = πr^2 and work out r = 5 cm and d = 12 cm together. Say: area is in square units.",
+              "Show: a semicircle's perimeter. Ask: what did we forget if we only take half of the circumference?",
+              "Work through the examples and the together questions, then let the student do the practice alone.",
+              "Finish with sectors into a rectangle. Watch while the compass point is used, and put the compasses away after."
+            ],
+            "mistakes": [
+              "Using the diameter in A = πr^2: halve it first, and write r = ... before you start.",
+              "Squaring π as well as r: only r is squared.",
+              "Muddling the two formulas: C is a length round the edge (no square), A covers the inside (square units, r^2).",
+              "Forgetting the straight edge of a semicircle: perimeter = curved edge + diameter.",
+              "Rounding in the middle: keep the full display until the last line."
+            ],
+            "ifStuck": "Use only circles with r = 10 cm and π = 3.14 first: C = 62.8 cm and A = 314 cm^2. Ask each time: is this round the edge, or covering the inside?",
+            "stretch": "Ask: a circle has an area of 50 cm^2. What is its radius to 1 decimal place? (r^2 = 50 ÷ π = 15.915..., so r = √15.915... = 3.989... = 4.0 cm.)"
+          }
+        },
+        {
+          "id": "ma-1214-c14-l3",
+          "title": "Area of trapeziums and composite shapes",
+          "minutes": 40,
+          "goal": "By the end you can find the area of a trapezium with A = 1/2(a + b)h, and the area of a composite shape by adding or taking away rectangles, triangles, trapeziums and parts of circles.",
+          "hook": "Floor plans, garden beds, window frames and the side walls of sheds are rarely simple rectangles. A builder who orders floor tiles or a painter who buys paint must work out such areas, often by splitting a shape into pieces they already know. Today you add the trapezium to your shapes and learn to split any shape into parts.",
+          "warmUp": {
+            "question": "What is the area of a triangle with a base of 10 cm and a perpendicular height of 6 cm?",
+            "options": [
+              "60 cm^2",
+              "16 cm^2",
+              "30 cm^2",
+              "32 cm^2"
+            ],
+            "answer": 2,
+            "explain": "The area of a triangle is half of base × height: 1/2 × 10 × 6 = 30 cm^2."
+          },
+          "pages": [
+            {
+              "heading": "The areas you already know",
+              "text": "You already know three area formulas. A rectangle has area length × width. A triangle has area 1/2 × base × perpendicular height, because it is half of a rectangle. A parallelogram has area base × perpendicular height, because cutting off a triangle at one end and moving it to the other makes a rectangle. In every case the height is perpendicular: it meets the base at a right angle. It is not the slanted side. Area is always in square units, and both lengths must be in the same unit before you multiply.",
+              "board": [
+                "rectangle: A = l × w",
+                "triangle: A = 1/2 × b × h",
+                "parallelogram: A = b × h",
+                "h = the PERPENDICULAR height, never the slanted side",
+                "same units first; area in square units"
+              ],
+              "check": {
+                "question": "A parallelogram has a base of 8 cm, slanted sides of 5 cm and a perpendicular height of 4 cm. What is its area?",
+                "options": [
+                  "40 cm^2",
+                  "32 cm^2",
+                  "16 cm^2",
+                  "20 cm^2"
+                ],
+                "answer": 1,
+                "explain": "A = base × perpendicular height = 8 × 4 = 32 cm^2. The slanted side, 5 cm, is not the height."
+              }
+            },
+            {
+              "heading": "The area of a trapezium",
+              "text": "A trapezium has one pair of parallel sides. Call their lengths a and b, and the perpendicular distance between them h. Take two copies of the trapezium, turn one upside down and put them side by side: they make a parallelogram with base a + b and height h. Its area is (a + b) × h, so one trapezium has half of that: A = 1/2(a + b)h. In words: add the parallel sides, multiply by the height, then halve. For a = 5 cm, b = 9 cm and h = 4 cm: 5 + 9 = 14, 14 × 4 = 56, and half of 56 is 28 cm^2.",
+              "board": [
+                "two copies -> a parallelogram with base a + b and height h",
+                "A = 1/2(a + b)h",
+                "add the parallel sides, × height, halve",
+                "a = 5, b = 9, h = 4: 1/2 × 14 × 4 = 28 cm^2"
+              ],
+              "check": {
+                "question": "A trapezium has parallel sides of 3 cm and 7 cm, 4 cm apart. What is its area?",
+                "options": [
+                  "20 cm^2",
+                  "40 cm^2",
+                  "84 cm^2",
+                  "14 cm^2"
+                ],
+                "answer": 0,
+                "explain": "A = 1/2(a + b)h = 1/2 × (3 + 7) × 4 = 1/2 × 40 = 20 cm^2."
+              }
+            },
+            {
+              "heading": "Composite shapes: split and add",
+              "text": "A composite shape is made of simpler shapes. One way to find its area is to split it into pieces you know, find each area and add. Take an L-shape: a bottom part 10 cm long and 3 cm high, with a part 4 cm wide and 5 cm high standing on its left end. The pieces are a 10 by 3 rectangle, area 30 cm^2, and a 4 by 5 rectangle, area 20 cm^2. The total is 30 + 20 = 50 cm^2. Often a length is not written on the drawing: work it out from the others first, by adding or taking away. Mark the pieces A and B so you do not count any part twice.",
+              "board": [
+                "split into shapes you know, find each area, add",
+                "L-shape: A = 10 × 3 = 30      B = 4 × 5 = 20",
+                "total = 30 + 20 = 50 cm^2",
+                "missing lengths: add or take away the given ones first"
+              ],
+              "check": {
+                "question": "A shape is split into a rectangle of area 24 cm^2 and a triangle of area 9 cm^2. What is its area?",
+                "options": [
+                  "15 cm^2",
+                  "216 cm^2",
+                  "33 cm^2",
+                  "42 cm^2"
+                ],
+                "answer": 2,
+                "explain": "The area of a composite shape is the sum of its pieces: 24 + 9 = 33 cm^2."
+              }
+            },
+            {
+              "heading": "Composite shapes: take away",
+              "text": "Another way is to start with a big shape and take away the part that is missing. A picture frame is 30 cm by 20 cm on the outside, and the hole for the picture is 24 cm by 14 cm. The frame's area is the big rectangle take away the hole: 30 × 20 = 600, 24 × 14 = 336, and 600 - 336 = 264 cm^2. A square tile with sides of 10 cm has a round hole of radius 2 cm. Its area is 100 - π × 2^2 = 100 - 4π = 87.43... cm^2, which is 87.4 cm^2 to 1 decimal place. Choose whichever way needs fewer pieces.",
+              "board": [
+                "take away: big shape - the missing part",
+                "frame: 30 × 20 - 24 × 14 = 600 - 336 = 264 cm^2",
+                "tile with a hole: 100 - 4π = 87.43... = 87.4 cm^2 (1 d.p.)",
+                "choose the way with fewer pieces"
+              ],
+              "check": {
+                "question": "A rectangle 12 cm by 10 cm has a 5 cm by 4 cm rectangle cut out of one corner. What area is left?",
+                "options": [
+                  "100 cm^2",
+                  "120 cm^2",
+                  "140 cm^2",
+                  "93 cm^2"
+                ],
+                "answer": 0,
+                "explain": "Big rectangle take away the corner: 12 × 10 - 5 × 4 = 120 - 20 = 100 cm^2."
+              }
+            },
+            {
+              "heading": "Shapes with parts of circles",
+              "text": "Many shapes have a round part. An arched window is a rectangle 80 cm wide and 120 cm high, with a semicircle on top whose diameter is the 80 cm width. The rectangle is 80 × 120 = 9600 cm^2. The semicircle has r = 40 cm, so its area is half of π × 40^2 = half of 1600π = 800π = 2513.27... cm^2. The total is 9600 + 800π = 12 113.27... = 12 113.3 cm^2 to 1 decimal place. You can also give the exact answer 9600 + 800π cm^2. A square with sides of 10 cm with a quarter circle of radius 10 cm taken out leaves 100 - 25π = 21.5 cm^2 to 1 decimal place.",
+              "board": [
+                "window: rectangle 80 × 120 = 9600 cm^2",
+                "semicircle r = 40: 1/2 × π × 40^2 = 800π = 2513.27... cm^2",
+                "total = 9600 + 800π = 12 113.3 cm^2 (1 d.p.)",
+                "square 10 - quarter circle r = 10: 100 - 25π = 21.5 cm^2 (1 d.p.)"
+              ],
+              "check": {
+                "question": "What is the area of a quarter circle of radius 10 cm, in terms of π?",
+                "options": [
+                  "100π cm^2",
+                  "50π cm^2",
+                  "5π cm^2",
+                  "25π cm^2"
+                ],
+                "answer": 3,
+                "explain": "A whole circle is π × 10^2 = 100π cm^2, and a quarter of it is 25π cm^2."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A garden bed is a trapezium with parallel sides of 6 m and 10 m, which are 5 m apart. Find its area.",
+              "steps": [
+                "Write what you know: a = 6 m, b = 10 m, h = 5 m.",
+                "Add the parallel sides: 6 + 10 = 16 m.",
+                "Multiply by the height and halve: 16 × 5 = 80, and 1/2 × 80 = 40.",
+                "Check by splitting: a 6 by 5 rectangle (30 m^2) and triangles with bases adding to 4 m and height 5 m (1/2 × 4 × 5 = 10 m^2) give 40 m^2."
+              ],
+              "answer": "40 m^2"
+            },
+            {
+              "problem": "A room is a rectangle 8 m by 6 m with a 3 m by 2 m corner missing, so it is an L-shape. Find its floor area in two ways.",
+              "steps": [
+                "Take away: the whole rectangle is 8 × 6 = 48 m^2 and the missing corner is 3 × 2 = 6 m^2, so 48 - 6 = 42 m^2.",
+                "Split: the long part is 8 m by 6 - 2 = 4 m, area 32 m^2.",
+                "The short part is 8 - 3 = 5 m by 2 m, area 10 m^2, and 32 + 10 = 42 m^2.",
+                "Both ways give 42 m^2, which checks the answer."
+              ],
+              "answer": "42 m^2"
+            },
+            {
+              "problem": "A school field is a rectangle 100 m long and 60 m wide with a semicircle on each short end (diameter 60 m). Find its area and its perimeter to 1 decimal place, using the π button.",
+              "steps": [
+                "Rectangle: 100 × 60 = 6000 m^2.",
+                "The two semicircles make one whole circle with r = 30 m: π × 30^2 = 900π = 2827.43... m^2.",
+                "Area = 6000 + 900π = 8827.43... = 8827.4 m^2 to 1 decimal place.",
+                "Perimeter: the two straight sides, 2 × 100 = 200 m, and the two curved ends, one whole circumference 60π = 188.50 m. Total 388.5 m to 1 decimal place."
+              ],
+              "answer": "area 8827.4 m^2, perimeter 388.5 m"
+            }
+          ],
+          "together": [
+            {
+              "question": "A trapezium has parallel sides of 8 cm and 12 cm and a perpendicular height of 5 cm. What is its area?",
+              "options": [
+                "100 cm^2",
+                "50 cm^2",
+                "25 cm^2",
+                "480 cm^2"
+              ],
+              "answer": 1,
+              "explain": "A = 1/2(a + b)h = 1/2 × 20 × 5 = 50 cm^2."
+            },
+            {
+              "question": "A square tile of side 20 cm has a round hole of radius 5 cm. What area is left, to 1 decimal place, using the π button?",
+              "options": [
+                "368.6 cm^2",
+                "78.5 cm^2",
+                "321.5 cm^2",
+                "384.3 cm^2"
+              ],
+              "answer": 2,
+              "explain": "400 - π × 5^2 = 400 - 25π = 400 - 78.54 = 321.46... = 321.5 cm^2."
+            }
+          ],
+          "practice": [
+            {
+              "question": "Which formula gives the area of a trapezium with parallel sides a and b and height h?",
+              "options": [
+                "A = 1/2(a + b)h",
+                "A = (a + b)h",
+                "A = abh",
+                "A = 1/2 ab"
+              ],
+              "answer": 0,
+              "explain": "Two copies make a parallelogram of area (a + b)h, so one trapezium is half of it: 1/2(a + b)h."
+            },
+            {
+              "question": "A trapezium has parallel sides of 4 cm and 6 cm, 5 cm apart. What is its area?",
+              "options": [
+                "50 cm^2",
+                "120 cm^2",
+                "15 cm^2",
+                "25 cm^2"
+              ],
+              "answer": 3,
+              "explain": "1/2 × (4 + 6) × 5 = 1/2 × 50 = 25 cm^2."
+            },
+            {
+              "question": "A trapezium has parallel sides of 2.5 m and 5.5 m and a height of 3 m. What is its area?",
+              "options": [
+                "12 m^2",
+                "24 m^2",
+                "13.75 m^2",
+                "8 m^2"
+              ],
+              "answer": 0,
+              "explain": "1/2 × (2.5 + 5.5) × 3 = 1/2 × 8 × 3 = 12 m^2."
+            },
+            {
+              "question": "A trapezium has an area of 36 cm^2 and parallel sides of 5 cm and 7 cm. What is its height?",
+              "options": [
+                "3 cm",
+                "6 cm",
+                "12 cm",
+                "432 cm"
+              ],
+              "answer": 1,
+              "explain": "1/2 × (5 + 7) × h = 36, so 6h = 36 and h = 6 cm. Check: 1/2 × 12 × 6 = 36."
+            },
+            {
+              "question": "An L-shape is a 12 m by 10 m rectangle with a 5 m by 4 m corner missing. What is its area?",
+              "options": [
+                "120 m^2",
+                "20 m^2",
+                "100 m^2",
+                "110 m^2"
+              ],
+              "answer": 2,
+              "explain": "Take away: 12 × 10 - 5 × 4 = 120 - 20 = 100 m^2."
+            },
+            {
+              "question": "A shape is a square of side 6 cm with a semicircle on one side (diameter 6 cm). What is its area to 1 decimal place, using the π button?",
+              "options": [
+                "64.3 cm^2",
+                "50.1 cm^2",
+                "45.4 cm^2",
+                "92.5 cm^2"
+              ],
+              "answer": 1,
+              "explain": "Square: 36 cm^2. Semicircle with r = 3: half of 9π = 4.5π = 14.14 cm^2. Total 36 + 14.14 = 50.1 cm^2."
+            },
+            {
+              "question": "A frame is 40 cm by 30 cm outside, and its hole is 30 cm by 20 cm. What is the area of the frame?",
+              "options": [
+                "1200 cm^2",
+                "600 cm^2",
+                "20 cm^2",
+                "100 cm^2"
+              ],
+              "answer": 1,
+              "explain": "The outside rectangle is 40 × 30 = 1200 cm^2 and the hole is 30 × 20 = 600 cm^2, so the frame is 1200 - 600 = 600 cm^2."
+            },
+            {
+              "question": "A trapezium has parallel sides of 4 cm and 10 cm, slanted sides of 5 cm, and a perpendicular height of 4 cm. Musa uses 5 cm as the height and gets 35 cm^2. What is the area?",
+              "options": [
+                "35 cm^2",
+                "56 cm^2",
+                "28 cm^2",
+                "40 cm^2"
+              ],
+              "answer": 2,
+              "explain": "The height must be perpendicular: 1/2 × (4 + 10) × 4 = 1/2 × 56 = 28 cm^2. 5 cm is the slanted side."
+            }
+          ],
+          "remember": [
+            "Trapezium: A = 1/2(a + b)h. Add the parallel sides, × height, halve.",
+            "Use the perpendicular height, never the slanted side.",
+            "Composite shapes: split and add, or take away from a bigger shape.",
+            "Work out missing lengths first, and label the pieces.",
+            "Semicircle = half of πr^2; quarter circle = a quarter of πr^2.",
+            "Give exact answers with π, or round once at the end and say how."
+          ],
+          "activity": {
+            "title": "Design a garden plan",
+            "materials": [
+              "centimetre squared paper, a ruler and a pencil",
+              "a jar lid or a small plate to draw round for a curved part",
+              "coloured pencils and a calculator (optional)"
+            ],
+            "steps": [
+              "On the squared paper, draw a made-up garden plan with straight sides on the grid lines: one trapezium bed, one L-shaped lawn and one semicircle pond (draw round the lid and use half the circle).",
+              "Write all the lengths you need in centimetres on the plan. If 1 cm on paper stands for 1 m in the garden, write the real lengths too.",
+              "Find the area of each part with the formulas, showing every step.",
+              "Check the trapezium and the L-shape by counting the whole squares and the half squares inside them.",
+              "Find the total area of the garden, and say which part is the biggest."
+            ],
+            "safety": "This is a made-up plan on paper only: nobody needs to go outside or measure a real garden for it."
+          },
+          "tutor": {
+            "prepare": "Centimetre squared paper, a ruler, coloured pencils, a jar lid and a calculator if you have one. Read the pages yourself first (5 minutes).",
+            "steps": [
+              "Ask the warm-up question. Recall the rectangle, triangle and parallelogram formulas.",
+              "Show: draw two copies of a trapezium on squared paper, one upside down, and put them together to make a parallelogram. Ask: what is its base?",
+              "Write A = 1/2(a + b)h and work out a = 5, b = 9, h = 4 together.",
+              "Show: an L-shape split into two rectangles. Then find the same area by taking a corner away from a big rectangle.",
+              "Ask: which way needed fewer pieces?",
+              "Show: the arched window. Find the semicircle with r, not d.",
+              "Work through the examples and the together questions, then let the student do the practice alone.",
+              "Finish with the garden plan."
+            ],
+            "mistakes": [
+              "Using the slanted side as the height: the height meets the parallel sides at a right angle.",
+              "Forgetting to halve in the trapezium formula: say add, times, halve.",
+              "Counting an overlap twice when splitting: label the pieces and shade each one once.",
+              "Using the diameter for a semicircle's area: halve it first to get r.",
+              "Mixed units in one shape: change everything to the same unit first."
+            ],
+            "ifStuck": "Draw the trapezium on squared paper and count the whole squares and half squares inside it. Then show that 1/2(a + b)h gives the same number.",
+            "stretch": "Ask: a running track has two straight sides of 84.4 m and two semicircle ends with an inside diameter of 73 m. How long is the inside edge, to 1 decimal place? (2 × 84.4 + 73π = 168.8 + 229.34 = 398.1 m. These are made-up numbers for practice.)"
+          }
+        },
+        {
+          "id": "ma-1214-c14-l4",
+          "title": "Volume of prisms and cylinders",
+          "minutes": 45,
+          "goal": "By the end you can find the volume of any prism and of a cylinder as the area of the cross-section times the length, work backwards to a missing length, and convert between units of area, volume and capacity.",
+          "hook": "How much water fills a tank, how much juice a tin holds, and how much concrete makes a step? Each of these solids has the same shape all the way through, so one rule finds all their volumes. Engineers, farmers and packaging designers use it every day. Today you learn that rule and how to change between cm^3, m^3 and litres.",
+          "warmUp": {
+            "question": "What is the volume of a cuboid 5 cm long, 4 cm wide and 3 cm high?",
+            "options": [
+              "12 cm^3",
+              "60 cm^3",
+              "47 cm^3",
+              "94 cm^3"
+            ],
+            "answer": 1,
+            "explain": "Volume = length × width × height = 5 × 4 × 3 = 60 cm^3."
+          },
+          "pages": [
+            {
+              "heading": "Prisms: the same cross-section all along",
+              "text": "A prism is a solid with the same cross-section all along its length: if you cut straight across it anywhere, you see the same flat shape. A cuboid is a prism with a rectangle cross-section. A tent shape is a triangular prism. Think of the prism as layers 1 cm thick, each the shape of the cross-section, stacked along the length. So the volume is the area of the cross-section times the length: V = A × l. For a cuboid 5 cm by 4 cm by 3 cm, the cross-section is 5 × 4 = 20 cm^2 and the length is 3 cm, so V = 20 × 3 = 60 cm^3, as length × width × height gives.",
+              "board": [
+                "prism: the same cross-section all along its length",
+                "V = area of cross-section × length      V = A × l",
+                "cuboid: A = 5 × 4 = 20 cm^2, l = 3 cm -> V = 60 cm^3",
+                "volume in cubic units: cm^3, m^3"
+              ],
+              "check": {
+                "question": "A prism has a cross-section of area 15 cm^2 and a length of 8 cm. What is its volume?",
+                "options": [
+                  "23 cm^3",
+                  "120 cm^3",
+                  "60 cm^3",
+                  "1.9 cm^3"
+                ],
+                "answer": 1,
+                "explain": "V = A × l = 15 × 8 = 120 cm^3."
+              }
+            },
+            {
+              "heading": "Triangular prisms",
+              "text": "For a triangular prism, first find the area of the triangle at one end, then multiply by the length of the prism. Take a prism whose triangle end has a base of 6 cm and a perpendicular height of 4 cm, and whose length is 10 cm. The triangle's area is 1/2 × 6 × 4 = 12 cm^2. The volume is 12 × 10 = 120 cm^3. Two different measurements are called height here, so label them: the height of the triangle is part of the cross-section, and the length of the prism is how far it runs. Keep them apart.",
+              "board": [
+                "triangle end: 1/2 × 6 × 4 = 12 cm^2",
+                "length of the prism: 10 cm",
+                "V = 12 × 10 = 120 cm^3",
+                "label: h of the triangle (cross-section) and l of the prism"
+              ],
+              "check": {
+                "question": "A triangular prism has a triangle end with base 5 cm and height 4 cm, and a length of 9 cm. What is its volume?",
+                "options": [
+                  "180 cm^3",
+                  "90 cm^3",
+                  "45 cm^3",
+                  "18 cm^3"
+                ],
+                "answer": 1,
+                "explain": "Triangle: 1/2 × 5 × 4 = 10 cm^2. Volume: 10 × 9 = 90 cm^3. 180 forgets to halve the triangle."
+              }
+            },
+            {
+              "heading": "Cylinders",
+              "text": "A cylinder, like a tin, has a circle as its cross-section all the way along. Many books do not call it a prism, because a prism's cross-section has straight sides, and some books call it a circular prism. Either way, it follows the same rule. The cross-section has area πr^2, so the volume of a cylinder is V = πr^2h, where h is its height or length. For a cylinder with r = 3 cm and h = 10 cm: πr^2 = 9π cm^2, so V = 9π × 10 = 90π cm^3, which is 282.74... = 282.7 cm^3 to 1 decimal place. As with circles, halve a diameter first, and keep π exact until the end.",
+              "board": [
+                "cylinder: cross-section = a circle, area πr^2",
+                "V = πr^2h",
+                "r = 3, h = 10: V = 9π × 10 = 90π = 282.74... = 282.7 cm^3 (1 d.p.)",
+                "halve a diameter first; keep π exact until the end"
+              ],
+              "check": {
+                "question": "A cylinder has a radius of 2 cm and a height of 5 cm. What is its volume in terms of π?",
+                "options": [
+                  "20π cm^3",
+                  "10π cm^3",
+                  "100π cm^3",
+                  "4π cm^3"
+                ],
+                "answer": 0,
+                "explain": "V = πr^2h = π × 4 × 5 = 20π cm^3."
+              }
+            },
+            {
+              "heading": "Other prisms, and working backwards",
+              "text": "The rule works for any prism. A model of a concrete step is a prism whose cross-section is a trapezium with parallel sides of 4 cm and 8 cm, 3 cm apart, and the model is 20 cm long. The cross-section is 1/2 × (4 + 8) × 3 = 18 cm^2, so V = 18 × 20 = 360 cm^3. For an L-shaped cross-section, find its area by splitting, as in lesson 3, and multiply by the length. You can also work backwards. If a cylinder holds 500 cm^3 and has a radius of 5 cm, then 25π × h = 500, so h = 500 ÷ 25π = 6.366... = 6.4 cm to 1 decimal place.",
+              "board": [
+                "trapezium cross-section: 1/2 × (4 + 8) × 3 = 18 cm^2; × 20 = 360 cm^3",
+                "L-shaped cross-section: split, add, then × length",
+                "backwards: 25π × h = 500 -> h = 500 ÷ 25π = 6.4 cm (1 d.p.)"
+              ],
+              "check": {
+                "question": "A prism has a volume of 240 cm^3 and a cross-section of 30 cm^2. How long is it?",
+                "options": [
+                  "7200 cm",
+                  "8 cm",
+                  "210 cm",
+                  "80 cm"
+                ],
+                "answer": 1,
+                "explain": "V = A × l, so l = V ÷ A = 240 ÷ 30 = 8 cm."
+              }
+            },
+            {
+              "heading": "Units of area, volume and capacity",
+              "text": "1 m = 100 cm, but 1 m^2 is a square 100 cm by 100 cm, so 1 m^2 = 100 × 100 = 10 000 cm^2. In the same way 1 cm^2 = 10 × 10 = 100 mm^2. For volume, 1 m^3 is a cube 100 cm on each edge, so 1 m^3 = 100 × 100 × 100 = 1 000 000 cm^3, and 1 cm^3 = 1000 mm^3. Capacity links to volume: 1 cm^3 holds 1 ml, so 1000 cm^3 = 1 litre and 1 m^3 = 1000 litres. A cylinder of 282.7 cm^3 holds 282.7 ml. To change m^2 to cm^2 multiply by 10 000, not by 100.",
+              "board": [
+                "1 m^2 = 100 × 100 = 10 000 cm^2      1 cm^2 = 100 mm^2",
+                "1 m^3 = 100 × 100 × 100 = 1 000 000 cm^3      1 cm^3 = 1000 mm^3",
+                "1 cm^3 = 1 ml      1000 cm^3 = 1 litre      1 m^3 = 1000 litres",
+                "square units: × 100 twice; cubic units: × 100 three times"
+              ],
+              "check": {
+                "question": "How many cm^2 are in 3 m^2?",
+                "options": [
+                  "300 cm^2",
+                  "3000 cm^2",
+                  "30 000 cm^2",
+                  "3 000 000 cm^2"
+                ],
+                "answer": 2,
+                "explain": "1 m^2 = 10 000 cm^2, so 3 m^2 = 3 × 10 000 = 30 000 cm^2."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A tent is a triangular prism. Its triangle end has a base of 1.8 m and a perpendicular height of 1.2 m, and the tent is 2.5 m long. Find the volume inside.",
+              "steps": [
+                "Cross-section: 1/2 × 1.8 × 1.2 = 1.08 m^2.",
+                "Volume: 1.08 × 2.5 = 2.7 m^3.",
+                "Estimate to check: 1/2 × 2 × 1 = 1 m^2, and 1 × 2.5 = 2.5 m^3, which is close.",
+                "In litres: 2.7 × 1000 = 2700 litres of space."
+              ],
+              "answer": "2.7 m^3"
+            },
+            {
+              "problem": "A tin is a cylinder with a diameter of 8 cm and a height of 11 cm. Find its volume to 1 decimal place, using the π button, and say how many millilitres it can hold.",
+              "steps": [
+                "Halve the diameter: r = 4 cm.",
+                "Cross-section: πr^2 = 16π cm^2.",
+                "V = 16π × 11 = 176π = 552.92... = 552.9 cm^3 to 1 decimal place.",
+                "1 cm^3 = 1 ml, so the tin can hold about 552.9 ml, which is a little over half a litre."
+              ],
+              "answer": "552.9 cm^3, about 552.9 ml"
+            },
+            {
+              "problem": "A cylinder holds 500 cm^3 and has a radius of 5 cm. How tall is it, to 1 decimal place, using the π button?",
+              "steps": [
+                "Write the rule: V = πr^2h, so 500 = π × 25 × h = 25πh.",
+                "Divide both sides by 25π: h = 500 ÷ 25π.",
+                "500 ÷ 25π = 6.366... = 6.4 cm to 1 decimal place.",
+                "Check: 25π × 6.366 = 78.54 × 6.366 = 500.0 cm^3."
+              ],
+              "answer": "6.4 cm"
+            }
+          ],
+          "together": [
+            {
+              "question": "A cylinder has a radius of 5 cm and a height of 10 cm. What is its volume to 1 decimal place, using the π button?",
+              "options": [
+                "314.2 cm^3",
+                "157.1 cm^3",
+                "785.4 cm^3",
+                "3141.6 cm^3"
+              ],
+              "answer": 2,
+              "explain": "V = π × 5^2 × 10 = 250π = 785.398... = 785.4 cm^3. 157.1 forgets to square the radius."
+            },
+            {
+              "question": "A water tank holds 2 m^3. How many litres is that?",
+              "options": [
+                "20 litres",
+                "200 litres",
+                "2000 litres",
+                "2 000 000 litres"
+              ],
+              "answer": 2,
+              "explain": "1 m^3 = 1000 litres, so 2 m^3 = 2 × 1000 = 2000 litres."
+            }
+          ],
+          "practice": [
+            {
+              "question": "Which rule gives the volume of any prism?",
+              "options": [
+                "area of the cross-section × length",
+                "perimeter of the cross-section × length",
+                "length × length × length",
+                "area of the cross-section + length"
+              ],
+              "answer": 0,
+              "explain": "A prism is layers of its cross-section stacked along its length, so V = A × l."
+            },
+            {
+              "question": "A prism has a triangle end of area 15 cm^2 and a length of 8 cm. What is its volume?",
+              "options": [
+                "60 cm^3",
+                "23 cm^3",
+                "120 cm^3",
+                "240 cm^3"
+              ],
+              "answer": 2,
+              "explain": "V = A × l = 15 × 8 = 120 cm^3. The triangle's area is already given, so do not halve again."
+            },
+            {
+              "question": "A trapezium prism has parallel sides of 3 cm and 5 cm, 2 cm apart, and a length of 10 cm. What is its volume?",
+              "options": [
+                "160 cm^3",
+                "80 cm^3",
+                "30 cm^3",
+                "40 cm^3"
+              ],
+              "answer": 1,
+              "explain": "Cross-section: 1/2 × (3 + 5) × 2 = 8 cm^2. Volume: 8 × 10 = 80 cm^3."
+            },
+            {
+              "question": "A cylinder has a radius of 3 cm and a height of 5 cm. What is its volume in terms of π?",
+              "options": [
+                "15π cm^3",
+                "30π cm^3",
+                "45π cm^3",
+                "75π cm^3"
+              ],
+              "answer": 2,
+              "explain": "V = πr^2h = π × 9 × 5 = 45π cm^3."
+            },
+            {
+              "question": "A cylinder has a diameter of 10 cm and a height of 4 cm. What is its volume to 1 decimal place, using the π button?",
+              "options": [
+                "314.2 cm^3",
+                "1256.6 cm^3",
+                "125.7 cm^3",
+                "62.8 cm^3"
+              ],
+              "answer": 0,
+              "explain": "r = 5 cm, so V = π × 25 × 4 = 100π = 314.159... = 314.2 cm^3. 1256.6 comes from using the diameter as the radius."
+            },
+            {
+              "question": "How many cm^3 are in 2.5 litres?",
+              "options": [
+                "25 cm^3",
+                "250 cm^3",
+                "2500 cm^3",
+                "25 000 cm^3"
+              ],
+              "answer": 2,
+              "explain": "1 litre = 1000 cm^3, so 2.5 litres = 2.5 × 1000 = 2500 cm^3."
+            },
+            {
+              "question": "How many cm^3 are in 1 m^3?",
+              "options": [
+                "100 cm^3",
+                "10 000 cm^3",
+                "1000 cm^3",
+                "1 000 000 cm^3"
+              ],
+              "answer": 3,
+              "explain": "1 m^3 is a cube 100 cm on each edge: 100 × 100 × 100 = 1 000 000 cm^3."
+            },
+            {
+              "question": "A prism has a volume of 360 cm^3 and a length of 12 cm. What is the area of its cross-section?",
+              "options": [
+                "30 cm^2",
+                "4320 cm^2",
+                "348 cm^2",
+                "3 cm^2"
+              ],
+              "answer": 0,
+              "explain": "V = A × l, so A = V ÷ l = 360 ÷ 12 = 30 cm^2."
+            }
+          ],
+          "remember": [
+            "Prism: V = area of cross-section × length.",
+            "Triangular prism: find the triangle first (1/2 × b × h), then × length.",
+            "Cylinder: V = πr^2h. Halve a diameter first.",
+            "Volume is in cubic units: cm^3, m^3.",
+            "1 m^2 = 10 000 cm^2. 1 m^3 = 1 000 000 cm^3.",
+            "1 cm^3 = 1 ml. 1000 cm^3 = 1 litre. 1 m^3 = 1000 litres."
+          ],
+          "activity": {
+            "title": "How much does it hold?",
+            "materials": [
+              "a closed tin from the cupboard, and an empty cardboard box such as a small cereal box",
+              "a ruler and a pencil",
+              "paper and a calculator (optional)"
+            ],
+            "steps": [
+              "Measure the diameter and the height of the tin in centimetres. Write r = and h =.",
+              "Work out the volume of the tin with V = πr^2h, to the nearest whole cm^3.",
+              "Turn it into millilitres and compare with the amount printed on the label, if there is one. The tin is a little bigger than its contents, and its rims make the measurements rough.",
+              "Measure the box and find its volume as a prism: cross-section × length.",
+              "Which holds more, the tin or the box? Say how many times more, to 1 decimal place."
+            ],
+            "safety": "Use closed tins only and do not open them; never use glass jars. The grown-up checks the box for staples first."
+          },
+          "tutor": {
+            "prepare": "A closed tin, an empty cardboard box (check it for staples), a ruler, paper and a calculator if you have one. Read the pages yourself first (5 minutes).",
+            "steps": [
+              "Ask the warm-up question. Say: a cuboid is the simplest prism.",
+              "Show: a prism as layers of its cross-section. Write V = A × l and do the cuboid as A × l.",
+              "Show: the triangular prism. Ask: which height belongs to the triangle, and which length to the prism?",
+              "Show: the cylinder rule V = πr^2h with r = 3 and h = 10. Keep 90π exact, then round.",
+              "Do: work backwards for a cylinder of 500 cm^3 with r = 5.",
+              "Show: why 1 m^2 = 10 000 cm^2 by sketching a square 100 cm by 100 cm. Then do 1 m^3.",
+              "Work through the examples and the together questions, then let the student do the practice alone.",
+              "Finish with how much does it hold?"
+            ],
+            "mistakes": [
+              "Forgetting to halve the triangle area in a triangular prism: find the cross-section first, then multiply.",
+              "Using the diameter in πr^2h: halve it first.",
+              "Mixing the triangle's height with the prism's length: label both on the drawing.",
+              "Changing m^2 to cm^2 by multiplying by 100: it is 100 × 100 = 10 000.",
+              "Writing volume in cm^2: volume is in cubic units."
+            ],
+            "ifStuck": "Build a prism from layers: stack 3 equal card triangles, or 3 coins, and ask how much one layer covers and how many layers there are. Then use the formula.",
+            "stretch": "Ask: a cylinder and a cuboid both hold 1 litre. The cuboid is 10 cm by 10 cm by 10 cm. The cylinder has a radius of 5 cm. How tall is the cylinder, to 1 decimal place? (25π × h = 1000, so h = 1000 ÷ 25π = 12.7 cm.)"
+          }
+        },
+        {
+          "id": "ma-1214-c14-l5",
+          "title": "Surface area from nets",
+          "minutes": 40,
+          "goal": "By the end you can find the surface area of cubes, cuboids, triangular prisms, cylinders and square-based pyramids by adding the areas of the faces in their nets, including open shapes and curved surfaces only.",
+          "hook": "A box maker needs to know how much card a box uses, a painter how much wall and ceiling to cover, and a tin maker how big to print the paper label. These are all surface areas: the area of the outside of a solid. Unfold the solid into its net, and the problem becomes the flat areas you already know. Today you put nets and areas together.",
+          "warmUp": {
+            "question": "How many faces does a cuboid have?",
+            "options": [
+              "4",
+              "8",
+              "6",
+              "12"
+            ],
+            "answer": 2,
+            "explain": "A cuboid has 6 faces in 3 matching pairs: top and bottom, front and back, and two ends."
+          },
+          "pages": [
+            {
+              "heading": "Surface area: the area of the net",
+              "text": "The surface area of a solid is the total area of all its faces and surfaces. Imagine unfolding the solid into its net: the surface area is the area of the net, without any tabs. So the method is always the same. Sketch the net, or list the faces. Write the size of each face. Find each area, then add them. Surface area is an area, so it is measured in square units, such as cm^2 or m^2, even though the solid itself has a volume in cubic units. Count the faces as you go, so none is missed.",
+              "board": [
+                "surface area = the total area of all the faces = the area of the net",
+                "sketch the net or list the faces -> find each area -> add",
+                "units: cm^2 or m^2 (square units)",
+                "count the faces so none is missed"
+              ],
+              "check": {
+                "question": "A cube has edges of 3 cm. What is its surface area?",
+                "options": [
+                  "27 cm^2",
+                  "9 cm^2",
+                  "54 cm^2",
+                  "36 cm^2"
+                ],
+                "answer": 2,
+                "explain": "A cube has 6 square faces, each 3 × 3 = 9 cm^2, so 6 × 9 = 54 cm^2. 27 cm^3 is its volume."
+              }
+            },
+            {
+              "heading": "Cuboids",
+              "text": "A cuboid has 3 pairs of matching rectangles. For a cuboid 5 cm long, 3 cm wide and 2 cm high: the top and the bottom are 5 × 3 = 15 cm^2 each, so 30 cm^2. The front and the back are 5 × 2 = 10 cm^2 each, so 20 cm^2. The two ends are 3 × 2 = 6 cm^2 each, so 12 cm^2. The surface area is 30 + 20 + 12 = 62 cm^2. As a formula, surface area = 2(lw + lh + wh): 2 × (15 + 10 + 6) = 2 × 31 = 62 cm^2. Writing the three pairs as a list is the safest way.",
+              "board": [
+                "cuboid 5 × 3 × 2:",
+                "top and bottom: 2 × (5 × 3) = 30      front and back: 2 × (5 × 2) = 20",
+                "two ends: 2 × (3 × 2) = 12      total = 62 cm^2",
+                "SA = 2(lw + lh + wh) = 2 × (15 + 10 + 6) = 62 cm^2"
+              ],
+              "check": {
+                "question": "What is the surface area of a cuboid 4 cm by 3 cm by 2 cm?",
+                "options": [
+                  "24 cm^2",
+                  "26 cm^2",
+                  "52 cm^2",
+                  "48 cm^2"
+                ],
+                "answer": 2,
+                "explain": "2 × (4 × 3 + 4 × 2 + 3 × 2) = 2 × (12 + 8 + 6) = 2 × 26 = 52 cm^2. 24 cm^3 is its volume."
+              }
+            },
+            {
+              "heading": "Triangular prisms",
+              "text": "A triangular prism's net has 2 triangles and 3 rectangles. Each rectangle is one side of the triangle by the length of the prism, so you need all three sides of the triangle. Take a prism whose ends are right-angled triangles with sides 3 cm, 4 cm and 5 cm, and whose length is 10 cm. The two triangles are 1/2 × 3 × 4 = 6 cm^2 each, so 12 cm^2. The rectangles are 3 × 10 = 30, 4 × 10 = 40 and 5 × 10 = 50 cm^2, so 120 cm^2. The surface area is 12 + 120 = 132 cm^2. If a side of the triangle is missing, Pythagoras' theorem from the last chapter can find it.",
+              "board": [
+                "2 triangles + 3 rectangles (one for each side of the triangle)",
+                "triangles: 2 × (1/2 × 3 × 4) = 12 cm^2",
+                "rectangles: 3 × 10 + 4 × 10 + 5 × 10 = 120 cm^2",
+                "total = 132 cm^2      missing side? use Pythagoras"
+              ],
+              "check": {
+                "question": "A triangular prism has triangle sides of 6 cm, 8 cm and 10 cm and a length of 5 cm. What is the total area of its three rectangles?",
+                "options": [
+                  "48 cm^2",
+                  "120 cm^2",
+                  "240 cm^2",
+                  "24 cm^2"
+                ],
+                "answer": 1,
+                "explain": "The rectangles are 6 × 5 = 30, 8 × 5 = 40 and 10 × 5 = 50 cm^2, and 30 + 40 + 50 = 120 cm^2."
+              }
+            },
+            {
+              "heading": "Cylinders",
+              "text": "Imagine taking the paper label off a tin and flattening it: it is a rectangle. So the net of a cylinder is two circles and one rectangle. The rectangle's height is the height of the cylinder, h, and its length is the distance round the circle, the circumference 2πr. So the curved surface has area 2πr × h = 2πrh, and the two ends have area 2 × πr^2. The total surface area is 2πr^2 + 2πrh. For r = 3 cm and h = 10 cm: 2 × 9π = 18π and 2 × π × 3 × 10 = 60π, so the total is 78π = 245.04... = 245.0 cm^2 to 1 decimal place.",
+              "board": [
+                "net of a cylinder = 2 circles + 1 rectangle",
+                "rectangle: length = circumference 2πr, height = h",
+                "curved surface = 2πrh      two ends = 2πr^2",
+                "SA = 2πr^2 + 2πrh",
+                "r = 3, h = 10: 18π + 60π = 78π = 245.0 cm^2 (1 d.p.)"
+              ],
+              "check": {
+                "question": "In the net of a cylinder with radius 7 cm, how long is the rectangle?",
+                "options": [
+                  "7 cm",
+                  "49π cm",
+                  "14π cm",
+                  "14 cm"
+                ],
+                "answer": 2,
+                "explain": "The rectangle wraps once round the circle, so its length is the circumference: 2πr = 2 × π × 7 = 14π cm."
+              }
+            },
+            {
+              "heading": "Open shapes, labels and pyramids",
+              "text": "Read each question to see which surfaces count. A box with no lid has only 5 faces: for the 5 by 3 by 2 cuboid, 62 - 15 = 47 cm^2. A tin label covers only the curved surface: for a tin with r = 4 cm and h = 11 cm, the label is 2π × 4 × 11 = 88π = 276.46... = 276.5 cm^2 to 1 decimal place. A square-based pyramid has a square base and 4 equal triangles. With a base of 6 cm and triangles 5 cm high (measured up the middle of each triangle face), the surface area is 6 × 6 + 4 × (1/2 × 6 × 5) = 36 + 60 = 96 cm^2.",
+              "board": [
+                "no lid: leave out the top      62 - 15 = 47 cm^2",
+                "tin label = curved surface only: 2πrh = 88π = 276.5 cm^2 (1 d.p.)",
+                "square-based pyramid: base + 4 triangles",
+                "6 × 6 + 4 × (1/2 × 6 × 5) = 36 + 60 = 96 cm^2"
+              ],
+              "check": {
+                "question": "An open box (no lid) is 10 cm by 10 cm and 5 cm high. What is its surface area?",
+                "options": [
+                  "400 cm^2",
+                  "500 cm^2",
+                  "300 cm^2",
+                  "250 cm^2"
+                ],
+                "answer": 2,
+                "explain": "The base is 10 × 10 = 100 cm^2 and the 4 sides are 10 × 5 = 50 cm^2 each, so 100 + 200 = 300 cm^2. There is no top."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Find the surface area of a cuboid 8 cm long, 5 cm wide and 4 cm high.",
+              "steps": [
+                "Top and bottom: 8 × 5 = 40 cm^2 each, so 80 cm^2.",
+                "Front and back: 8 × 4 = 32 cm^2 each, so 64 cm^2.",
+                "Two ends: 5 × 4 = 20 cm^2 each, so 40 cm^2.",
+                "Total: 80 + 64 + 40 = 184 cm^2. Check with the formula: 2 × (40 + 32 + 20) = 2 × 92 = 184 cm^2."
+              ],
+              "answer": "184 cm^2"
+            },
+            {
+              "problem": "A tin has a diameter of 10 cm and a height of 12 cm. Find its total surface area in terms of π and to 1 decimal place, using the π button.",
+              "steps": [
+                "Halve the diameter: r = 5 cm.",
+                "Two ends: 2 × π × 5^2 = 50π cm^2.",
+                "Curved surface: 2 × π × 5 × 12 = 120π cm^2.",
+                "Total: 50π + 120π = 170π = 534.07... = 534.1 cm^2 to 1 decimal place."
+              ],
+              "answer": "170π cm^2, which is 534.1 cm^2 to 1 decimal place"
+            },
+            {
+              "problem": "A prism has ends that are isosceles triangles with a base of 6 cm and a height of 4 cm, and it is 9 cm long. Find its surface area.",
+              "steps": [
+                "Find the sloping sides with Pythagoras: half the base is 3 cm, so each sloping side is √(3^2 + 4^2) = √25 = 5 cm.",
+                "Two triangles: 2 × (1/2 × 6 × 4) = 24 cm^2.",
+                "Three rectangles: 6 × 9 = 54 cm^2, and two of 5 × 9 = 45 cm^2, so 54 + 90 = 144 cm^2.",
+                "Total: 24 + 144 = 168 cm^2."
+              ],
+              "answer": "168 cm^2"
+            }
+          ],
+          "together": [
+            {
+              "question": "What is the surface area of a cube with edges of 5 cm?",
+              "options": [
+                "125 cm^2",
+                "150 cm^2",
+                "25 cm^2",
+                "100 cm^2"
+              ],
+              "answer": 1,
+              "explain": "6 faces of 5 × 5 = 25 cm^2: 6 × 25 = 150 cm^2. 125 cm^3 is the volume."
+            },
+            {
+              "question": "A cylinder has a radius of 2 cm and a height of 5 cm. What is its total surface area in terms of π?",
+              "options": [
+                "20π cm^2",
+                "24π cm^2",
+                "28π cm^2",
+                "14π cm^2"
+              ],
+              "answer": 2,
+              "explain": "Two ends: 2 × π × 2^2 = 8π. Curved surface: 2 × π × 2 × 5 = 20π. Total: 8π + 20π = 28π cm^2."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What is the surface area of a solid?",
+              "options": [
+                "the total area of all its faces and surfaces",
+                "the space inside it",
+                "the area of its biggest face",
+                "the length of all its edges"
+              ],
+              "answer": 0,
+              "explain": "Surface area is the area of the outside, which is the area of its net."
+            },
+            {
+              "question": "What shapes make up the net of a cylinder?",
+              "options": [
+                "3 circles",
+                "2 circles and a rectangle",
+                "1 circle and a triangle",
+                "2 rectangles and a circle"
+              ],
+              "answer": 1,
+              "explain": "A cylinder unfolds into two circle ends and one rectangle, the curved surface flattened out."
+            },
+            {
+              "question": "What is the surface area of a cuboid 6 cm by 2 cm by 1 cm?",
+              "options": [
+                "12 cm^2",
+                "20 cm^2",
+                "40 cm^2",
+                "24 cm^2"
+              ],
+              "answer": 2,
+              "explain": "2 × (6 × 2 + 6 × 1 + 2 × 1) = 2 × (12 + 6 + 2) = 2 × 20 = 40 cm^2."
+            },
+            {
+              "question": "A square-based pyramid has a base of 4 cm, and each triangle face is 3 cm high. What is its surface area?",
+              "options": [
+                "40 cm^2",
+                "28 cm^2",
+                "64 cm^2",
+                "24 cm^2"
+              ],
+              "answer": 0,
+              "explain": "Base: 4 × 4 = 16 cm^2. Triangles: 4 × (1/2 × 4 × 3) = 24 cm^2. Total: 16 + 24 = 40 cm^2."
+            },
+            {
+              "question": "What is the curved surface area of a cylinder with radius 5 cm and height 8 cm, in terms of π?",
+              "options": [
+                "40π cm^2",
+                "200π cm^2",
+                "80π cm^2",
+                "130π cm^2"
+              ],
+              "answer": 2,
+              "explain": "Curved surface = 2πrh = 2 × π × 5 × 8 = 80π cm^2. 130π includes the two ends as well."
+            },
+            {
+              "question": "A tin label goes round a tin with radius 3 cm and height 8 cm. What is the area of the label to 1 decimal place, using the π button?",
+              "options": [
+                "150.8 cm^2",
+                "75.4 cm^2",
+                "207.3 cm^2",
+                "226.2 cm^2"
+              ],
+              "answer": 0,
+              "explain": "The label is the curved surface only: 2 × π × 3 × 8 = 48π = 150.79... = 150.8 cm^2."
+            },
+            {
+              "question": "A triangular prism has right-angled triangle ends with sides 5 cm, 12 cm and 13 cm, and a length of 10 cm. What is its surface area?",
+              "options": [
+                "300 cm^2",
+                "360 cm^2",
+                "330 cm^2",
+                "600 cm^2"
+              ],
+              "answer": 1,
+              "explain": "Triangles: 2 × (1/2 × 5 × 12) = 60 cm^2. Rectangles: 5 × 10 + 12 × 10 + 13 × 10 = 300 cm^2. Total: 60 + 300 = 360 cm^2."
+            },
+            {
+              "question": "Leila finds the surface area of a closed cylinder with r = 4 cm and h = 10 cm as π × 4^2 + 2π × 4 × 10 = 96π cm^2. What is the right answer?",
+              "options": [
+                "96π cm^2",
+                "80π cm^2",
+                "112π cm^2",
+                "160π cm^2"
+              ],
+              "answer": 2,
+              "explain": "A closed cylinder has two ends. 2 × 16π + 80π = 32π + 80π = 112π cm^2. Leila counted only one end."
+            }
+          ],
+          "remember": [
+            "Surface area = the total area of all the faces = the area of the net.",
+            "Cuboid: 3 pairs of rectangles, SA = 2(lw + lh + wh).",
+            "Triangular prism: 2 triangles + 3 rectangles (one for each side of the triangle).",
+            "Cylinder: SA = 2πr^2 + 2πrh. Curved surface only: 2πrh.",
+            "Read which surfaces count: no lid, label only, base included or not.",
+            "Surface area is in square units; volume is in cubic units."
+          ],
+          "activity": {
+            "title": "Label a tin, wrap a box",
+            "materials": [
+              "a closed tin and an empty cardboard box",
+              "a sheet of paper, a ruler, a pencil and sticky tape",
+              "scissors",
+              "a calculator (optional)"
+            ],
+            "steps": [
+              "Measure the tin's diameter and height. Work out the length of a label that just goes round it (the circumference) and the label's area.",
+              "Draw that rectangle on paper, cut it out and wrap it round the tin. Does it meet exactly? If not, check your measuring.",
+              "Measure the box and work out its surface area by listing the 3 pairs of faces.",
+              "The grown-up opens the box carefully at its glued edges and lays it flat. Measure each face of the net and add the areas, leaving out the tabs.",
+              "Compare the two answers for the box. Why might they differ a little?"
+            ],
+            "safety": "Use a closed tin only and never a glass jar. Cut carefully with the scissors, away from your fingers. The grown-up opens the box and takes out any staples."
+          },
+          "tutor": {
+            "prepare": "A closed tin, an empty cardboard box (staples taken out), paper, a ruler, sticky tape, scissors and a calculator if you have one. Read the pages yourself first (5 minutes).",
+            "steps": [
+              "Ask the warm-up question. Unfold the box, or recall the nets from the age 9-11 book.",
+              "Say: surface area is the area of the net. Do the cube with edge 3 cm together.",
+              "Show: the cuboid 5 × 3 × 2 as three pairs. Then check with 2(lw + lh + wh).",
+              "Show: the triangular prism with sides 3, 4 and 5. Ask: why do we need all three sides?",
+              "Show: imagine peeling the paper label off the tin and laying it flat. Ask: how long is the rectangle? (The circumference.)",
+              "Write SA = 2πr^2 + 2πrh and do r = 3, h = 10 together. Keep π exact, then round.",
+              "Ask: which faces count for a box with no lid? For a tin label?",
+              "Work through the examples and the together questions, then let the student do the practice alone.",
+              "Finish with label a tin, wrap a box."
+            ],
+            "mistakes": [
+              "Counting only three faces of a cuboid: there are 3 PAIRS, 6 faces.",
+              "Using only the two short sides of the triangle for the rectangles: each of the 3 sides gives a rectangle.",
+              "Forgetting one end of a cylinder, or including the ends when only the label is asked for.",
+              "Making the rectangle of a cylinder net as long as the diameter: it wraps round, so it is the circumference.",
+              "Giving surface area in cubic units: it is an area, in square units."
+            ],
+            "ifStuck": "Use a real box and stick a paper note on each face as you find its area, writing the area on the note. When every face has a note, add the notes.",
+            "stretch": "Ask: a cube has a surface area of 96 cm^2. What is its volume? (Each face is 96 ÷ 6 = 16 cm^2, so the edge is 4 cm and the volume is 4 × 4 × 4 = 64 cm^3.)"
+          }
+        }
+      ],
+      "test": [
+        {
+          "question": "Which part of a circle lies between a chord and its arc?",
+          "options": [
+            "a sector",
+            "a segment",
+            "a tangent",
+            "a diameter"
+          ],
+          "answer": 1,
+          "explain": "A chord cuts off a segment, the part between the chord and the arc. A sector lies between two radii."
+        },
+        {
+          "question": "A circle has a diameter of 15 cm. What is its radius?",
+          "options": [
+            "30 cm",
+            "5 cm",
+            "7.5 cm",
+            "225 cm"
+          ],
+          "answer": 2,
+          "explain": "r = d ÷ 2 = 15 ÷ 2 = 7.5 cm."
+        },
+        {
+          "question": "A circle has a radius of 4 cm. What is its circumference in terms of π?",
+          "options": [
+            "8π cm",
+            "16π cm",
+            "4π cm",
+            "2π cm"
+          ],
+          "answer": 0,
+          "explain": "C = 2πr = 2 × π × 4 = 8π cm. 16π would be the area in cm^2."
+        },
+        {
+          "question": "A circle has a diameter of 10 cm. What is its area to 1 decimal place, using the π button?",
+          "options": [
+            "31.4 cm^2",
+            "314.2 cm^2",
+            "15.7 cm^2",
+            "78.5 cm^2"
+          ],
+          "answer": 3,
+          "explain": "r = 5 cm, so A = π × 25 = 25π = 78.539... = 78.5 cm^2. 314.2 comes from squaring the diameter."
+        },
+        {
+          "question": "What is the area of a semicircle with a radius of 6 cm, in terms of π?",
+          "options": [
+            "36π cm^2",
+            "18π cm^2",
+            "6π cm^2",
+            "12π cm^2"
+          ],
+          "answer": 1,
+          "explain": "A whole circle is π × 6^2 = 36π, so a semicircle is half of it: 18π cm^2."
+        },
+        {
+          "question": "A trapezium has parallel sides of 5 cm and 11 cm and a perpendicular height of 6 cm. What is its area?",
+          "options": [
+            "96 cm^2",
+            "48 cm^2",
+            "330 cm^2",
+            "22 cm^2"
+          ],
+          "answer": 1,
+          "explain": "A = 1/2(a + b)h = 1/2 × (5 + 11) × 6 = 1/2 × 96 = 48 cm^2."
+        },
+        {
+          "question": "A shape is a rectangle 10 cm by 6 cm with a semicircle of diameter 6 cm on one short end. What is its area to 1 decimal place, using the π button?",
+          "options": [
+            "88.3 cm^2",
+            "69.4 cm^2",
+            "74.1 cm^2",
+            "64.7 cm^2"
+          ],
+          "answer": 2,
+          "explain": "Rectangle: 60 cm^2. Semicircle with r = 3: half of 9π = 4.5π = 14.14 cm^2. Total: 60 + 14.14 = 74.1 cm^2."
+        },
+        {
+          "question": "A triangular prism has a triangle end with base 8 cm and height 3 cm, and a length of 10 cm. What is its volume?",
+          "options": [
+            "240 cm^3",
+            "120 cm^3",
+            "21 cm^3",
+            "60 cm^3"
+          ],
+          "answer": 1,
+          "explain": "Triangle: 1/2 × 8 × 3 = 12 cm^2. Volume: 12 × 10 = 120 cm^3."
+        },
+        {
+          "question": "A cylinder has a radius of 4 cm and a height of 10 cm. What is its volume to 1 decimal place, using the π button?",
+          "options": [
+            "502.7 cm^3",
+            "125.7 cm^3",
+            "251.3 cm^3",
+            "2010.6 cm^3"
+          ],
+          "answer": 0,
+          "explain": "V = πr^2h = π × 16 × 10 = 160π = 502.65... = 502.7 cm^3. 125.7 forgets to square the radius."
+        },
+        {
+          "question": "How many cm^2 are in 2 m^2?",
+          "options": [
+            "200 cm^2",
+            "2000 cm^2",
+            "2 000 000 cm^2",
+            "20 000 cm^2"
+          ],
+          "answer": 3,
+          "explain": "1 m^2 = 100 × 100 = 10 000 cm^2, so 2 m^2 = 20 000 cm^2."
+        },
+        {
+          "question": "What is the surface area of a cuboid 6 cm by 4 cm by 3 cm?",
+          "options": [
+            "72 cm^2",
+            "54 cm^2",
+            "108 cm^2",
+            "144 cm^2"
+          ],
+          "answer": 2,
+          "explain": "2 × (6 × 4 + 6 × 3 + 4 × 3) = 2 × (24 + 18 + 12) = 2 × 54 = 108 cm^2. 72 cm^3 is its volume."
+        },
+        {
+          "question": "A closed cylinder has a radius of 5 cm and a height of 8 cm. What is its total surface area in terms of π?",
+          "options": [
+            "80π cm^2",
+            "105π cm^2",
+            "200π cm^2",
+            "130π cm^2"
+          ],
+          "answer": 3,
+          "explain": "Two ends: 2 × π × 25 = 50π. Curved surface: 2 × π × 5 × 8 = 80π. Total: 50π + 80π = 130π cm^2."
+        }
+      ]
     },
     {
       "id": "ma-1214-c15",

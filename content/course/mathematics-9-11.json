@@ -18530,14 +18530,13 @@
       "id": "ma-911-c14",
       "n": 14,
       "title": "Symmetry, nets, coordinates and moving shapes",
-      "bigIdea": "Shapes can be reflected, translated and rotated without changing size, solids unfold into nets, and coordinates give every point an exact address.",
+      "bigIdea": "Shapes can be reflected, translated and rotated without changing size, solids unfold into nets, and coordinates give every point on a grid an exact address.",
       "learn": [
-        "Find and draw lines of symmetry and complete symmetric patterns",
+        "Find lines of symmetry, complete symmetric patterns and find the order of rotational symmetry",
         "Match and draw nets of cubes, cuboids, prisms and pyramids",
-        "Plot and read points in the first quadrant, then in all four",
-        "Translate a shape on a grid",
-        "Reflect a shape in a mirror line",
-        "Recognise rotational symmetry"
+        "Plot and read points in the first quadrant, then in all four quadrants",
+        "Translate a shape on a grid and describe the translation",
+        "Reflect a shape in a vertical or horizontal mirror line and in the axes"
       ],
       "plan": [
         "Line and rotational symmetry",
@@ -18548,40 +18547,56 @@
       ],
       "words": [
         {
-          "word": "symmetry",
-          "meaning": ""
+          "word": "line of symmetry",
+          "meaning": "a line that cuts a shape into two halves that are mirror images of each other"
+        },
+        {
+          "word": "rotational symmetry",
+          "meaning": "when a shape fits exactly onto its own outline more than once as it turns through one full turn"
+        },
+        {
+          "word": "order of rotational symmetry",
+          "meaning": "the number of times a shape fits onto its own outline in one full turn"
         },
         {
           "word": "net",
-          "meaning": ""
+          "meaning": "a flat shape that can be folded up to make a solid shape"
         },
         {
           "word": "face",
-          "meaning": ""
+          "meaning": "a flat surface of a solid shape"
         },
         {
-          "word": "coordinate",
-          "meaning": ""
+          "word": "coordinates",
+          "meaning": "a pair of numbers, such as (3, 2), that gives the exact position of a point on a grid"
         },
         {
           "word": "axis",
-          "meaning": ""
+          "meaning": "one of the two number lines on a grid: the x-axis goes across and the y-axis goes up; more than one axis are called axes"
+        },
+        {
+          "word": "origin",
+          "meaning": "the point (0, 0), where the x-axis and the y-axis cross"
         },
         {
           "word": "quadrant",
-          "meaning": ""
+          "meaning": "one of the four parts of a grid made when the two axes cross"
         },
         {
           "word": "translate",
-          "meaning": ""
+          "meaning": "to slide a shape to a new place without turning or flipping it"
         },
         {
           "word": "reflect",
-          "meaning": ""
+          "meaning": "to flip a shape over a mirror line, so the image is the same distance from the line on the other side"
         },
         {
           "word": "rotate",
-          "meaning": ""
+          "meaning": "to turn a shape about a point"
+        },
+        {
+          "word": "image",
+          "meaning": "the new shape you get after a shape has been moved, reflected or turned"
         }
       ],
       "boards": [
@@ -18626,8 +18641,1637 @@
         "ma-911-c10"
       ],
       "steps": [],
-      "hardPart": "Children swap the x and y coordinates, and draw a reflection as a simple copy instead of a flip.",
-      "teachTip": "Unfold cereal boxes to see real nets, and play a coordinate treasure hunt on squared paper with the rule 'along the corridor, then up the stairs'."
+      "hardPart": "Children swap the x and y coordinates, count the gap instead of the squares when they translate, and draw a reflection as a simple copy instead of a flip. They also count the starting position as one of the fits when they find the order of rotational symmetry, and think any six squares joined together make a net of a cube.",
+      "teachTip": "Unfold a cereal box to see a real net, and play a coordinate treasure hunt on squared paper with the rule: along the corridor, then up the stairs. Check every reflection with a plastic mirror standing on the mirror line.",
+      "lessons": [
+        {
+          "id": "ma-911-c14-l1",
+          "title": "Line and rotational symmetry",
+          "minutes": 35,
+          "goal": "By the end you can find all the lines of symmetry of a shape, complete a symmetric pattern on a grid, and find the order of rotational symmetry of a shape.",
+          "hook": "Look at a snowflake picture, a flower, a wheel or the logo of a car maker. Many of them look the same when you fold them in half, and many look the same after a part of a turn. Designers use both kinds of symmetry to make patterns that look balanced. Today you learn to find both kinds and to count them exactly.",
+          "warmUp": {
+            "question": "How many lines of symmetry does a square have?",
+            "options": [
+              "4",
+              "2",
+              "1"
+            ],
+            "answer": 0,
+            "explain": "A square can be folded in half across, up and down, and along both diagonals: 4 lines of symmetry."
+          },
+          "pages": [
+            {
+              "heading": "Lines of symmetry",
+              "text": "A line of symmetry cuts a shape into two halves that are mirror images: if you fold along the line, the two halves fit exactly on top of each other. A shape can have one line, several lines or none. A rectangle that is not a square has 2 lines of symmetry, across the middle and down the middle. Its diagonals are not lines of symmetry: if you fold a long rectangle along a diagonal, the corners do not meet. Regular shapes have all sides equal and all angles equal. A regular shape with 3 sides has 3 lines, with 5 sides 5 lines and with 6 sides 6 lines.",
+              "board": [
+                "line of symmetry: fold along it and the two halves fit exactly",
+                "long rectangle: 2 lines (across and down), NOT the diagonals",
+                "square 4   equilateral triangle 3   regular pentagon 5   regular hexagon 6",
+                "regular shape with n sides -> n lines of symmetry",
+                "circle: as many lines as you like (every line through the centre)"
+              ],
+              "check": {
+                "question": "How many lines of symmetry does a regular hexagon have?",
+                "options": [
+                  "6",
+                  "3",
+                  "2"
+                ],
+                "answer": 0,
+                "explain": "A regular shape has as many lines of symmetry as it has sides. A hexagon has 6 sides, so it has 6 lines: 3 through opposite corners and 3 through the middles of opposite sides."
+              }
+            },
+            {
+              "heading": "Completing a symmetric pattern",
+              "text": "On squared paper you can finish a pattern so that a mirror line becomes a line of symmetry. Work one square at a time. Find a shaded square and count how many squares it is from the mirror line. Then shade the square the same number of squares away on the other side, in the same row. A square that touches the mirror line gets a partner that also touches the line. A square 3 squares to the left of a vertical mirror line has its partner 3 squares to the right. When you finish, put a plastic mirror on the line: the pattern in the mirror should match what you drew.",
+              "board": [
+                "count squares from the mirror line, then the SAME number on the other side",
+                "same row for a vertical mirror line; same column for a horizontal one",
+                "3 squares left of the line -> 3 squares right of the line",
+                "check with a plastic mirror standing on the line"
+              ],
+              "check": {
+                "question": "A shaded square is 2 squares to the left of a vertical mirror line. Where is its partner?",
+                "options": [
+                  "2 squares to the right, in the same row",
+                  "2 squares to the left, one row up",
+                  "on the mirror line"
+                ],
+                "answer": 0,
+                "explain": "The partner is the same distance from the mirror line on the other side, in the same row: 2 squares to the right."
+              }
+            },
+            {
+              "heading": "Rotational symmetry",
+              "text": "Some shapes look exactly the same after part of a turn. Put a square on its outline drawn on paper and turn it about its centre. After a quarter turn it fits its outline again, after a half turn again, after three quarters again, and after a full turn it is back where it began. That is 4 fits in one full turn, so the square has rotational symmetry of order 4. A long rectangle fits after a half turn and after a full turn: order 2. An equilateral triangle fits 3 times: order 3. Count the full turn as one of the fits, and do not count the start.",
+              "board": [
+                "turn the shape about its centre through ONE full turn",
+                "count how many times it fits its outline = the order",
+                "square: 1/4, 1/2, 3/4, full turn -> order 4",
+                "long rectangle -> order 2     equilateral triangle -> order 3",
+                "count the full turn, not the start"
+              ],
+              "check": {
+                "question": "What is the order of rotational symmetry of an equilateral triangle?",
+                "options": [
+                  "3",
+                  "1",
+                  "6"
+                ],
+                "answer": 0,
+                "explain": "An equilateral triangle fits its outline after one third of a turn, two thirds and a full turn: 3 times, so order 3."
+              }
+            },
+            {
+              "heading": "Order 1, and shapes with only one kind",
+              "text": "Every shape fits its outline after a full turn. If that is the only fit, the shape has rotational symmetry of order 1, which means it has no real rotational symmetry. An isosceles triangle that is not equilateral has order 1, but it has 1 line of symmetry. Some shapes are the other way round. The capital letter N, drawn with three straight lines, looks the same after a half turn, so it has order 2, but it has no line of symmetry. A slanting parallelogram with two long and two short sides also has order 2 and no lines of symmetry. The letter H has both: 2 lines and order 2.",
+              "board": [
+                "fits only after a full turn -> order 1 (no rotational symmetry)",
+                "isosceles triangle: 1 line, order 1",
+                "letter N and a slanting parallelogram: 0 lines, order 2",
+                "letter H: 2 lines, order 2",
+                "regular shape with n sides: n lines AND order n"
+              ],
+              "check": {
+                "question": "Which shape has rotational symmetry of order 2 but no line of symmetry?",
+                "options": [
+                  "a slanting parallelogram with two long and two short sides",
+                  "a square",
+                  "an isosceles triangle"
+                ],
+                "answer": 0,
+                "explain": "A slanting parallelogram fits its outline after a half turn and a full turn (order 2), but no fold makes its halves match. A square has 4 lines, and an isosceles triangle has order 1."
+              }
+            },
+            {
+              "heading": "The tracing paper test",
+              "text": "To test rotational symmetry, trace the shape onto tracing paper or thin baking paper. Hold the centre of the tracing still with a fingertip and turn the paper slowly. Each time the tracing sits exactly on top of the shape, count one, until you have made one full turn. Start counting after the start position. To find the centre of a regular shape, it helps to draw two lines of symmetry first: the centre is where they cross. For line symmetry, fold the tracing and check that the two halves meet, or stand a plastic mirror on the line.",
+              "board": [
+                "trace the shape -> hold the centre -> turn slowly",
+                "count each exact fit until one full turn",
+                "centre of a regular shape: where two lines of symmetry cross",
+                "line symmetry: fold test or plastic mirror"
+              ],
+              "check": {
+                "question": "You turn a tracing of a shape and it fits after a quarter, a half, three quarters and a full turn. What is the order?",
+                "options": [
+                  "4",
+                  "3",
+                  "5"
+                ],
+                "answer": 0,
+                "explain": "It fits 4 times in one full turn, counting the full turn and not the start, so the order is 4."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Find the number of lines of symmetry and the order of rotational symmetry of a regular pentagon.",
+              "steps": [
+                "A regular pentagon has 5 equal sides and 5 equal angles.",
+                "Each line of symmetry goes from one corner to the middle of the opposite side. There are 5 corners, so there are 5 lines.",
+                "Turn it about its centre: it fits after each fifth of a turn, so 5 times in a full turn.",
+                "Check with the rule for regular shapes: n sides give n lines and order n, and 5 sides give 5 and 5."
+              ],
+              "answer": "5 lines of symmetry and order 5"
+            },
+            {
+              "problem": "A pattern on squared paper has a vertical mirror line. In row 1 the shaded squares are 1 and 3 squares to the left of the line. In row 2 a shaded square is touching the line on the left. Complete the pattern.",
+              "steps": [
+                "Row 1: the square 1 to the left gets a partner 1 square to the right of the line.",
+                "Row 1: the square 3 to the left gets a partner 3 squares to the right of the line.",
+                "Row 2: the square touching the line on the left gets a partner touching the line on the right.",
+                "Check with a plastic mirror on the line: the reflection matches the right side."
+              ],
+              "answer": "shade 1 and 3 squares to the right in row 1, and the square touching the line on the right in row 2"
+            },
+            {
+              "problem": "Find the lines of symmetry and the order of rotational symmetry of the capital letters A, H and Z, drawn with straight lines.",
+              "steps": [
+                "A: it folds down the middle, so 1 line. Turned upside down it does not fit, so order 1.",
+                "H: it folds down the middle and across the middle, so 2 lines. After a half turn it fits again, so order 2.",
+                "Z: no fold makes the halves match, so 0 lines. After a half turn it looks the same, so order 2.",
+                "Check each letter by turning the page round and by holding a plastic mirror on each fold line."
+              ],
+              "answer": "A: 1 line, order 1. H: 2 lines, order 2. Z: 0 lines, order 2."
+            }
+          ],
+          "together": [
+            {
+              "question": "How many lines of symmetry does a long rectangle have?",
+              "options": [
+                "2",
+                "4",
+                "1"
+              ],
+              "answer": 0,
+              "explain": "A long rectangle folds across the middle and down the middle, so 2 lines. Its diagonals are not lines of symmetry."
+            },
+            {
+              "question": "What is the order of rotational symmetry of a regular octagon (8 equal sides)?",
+              "options": [
+                "8",
+                "4",
+                "1"
+              ],
+              "answer": 0,
+              "explain": "A regular shape with n sides has order n, so a regular octagon fits 8 times in one full turn."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What does a line of symmetry do?",
+              "options": [
+                "cuts a shape into two halves that are mirror images",
+                "cuts a shape into two halves of any kind",
+                "turns a shape about its centre"
+              ],
+              "answer": 0,
+              "explain": "A line of symmetry cuts the shape into two halves that fit exactly when you fold along the line."
+            },
+            {
+              "question": "How many lines of symmetry does an equilateral triangle have?",
+              "options": [
+                "3",
+                "1",
+                "6"
+              ],
+              "answer": 0,
+              "explain": "Each line goes from a corner to the middle of the opposite side. There are 3 corners, so 3 lines."
+            },
+            {
+              "question": "What is the order of rotational symmetry of a square?",
+              "options": [
+                "4",
+                "2",
+                "8"
+              ],
+              "answer": 0,
+              "explain": "A square fits its outline after a quarter, a half, three quarters and a full turn: 4 times."
+            },
+            {
+              "question": "A shaded square is 4 squares below a horizontal mirror line. Where is its partner?",
+              "options": [
+                "4 squares above the line, in the same column",
+                "4 squares to the right of it",
+                "4 squares below the line"
+              ],
+              "answer": 0,
+              "explain": "For a horizontal mirror line, the partner is the same distance on the other side of the line, in the same column: 4 squares above."
+            },
+            {
+              "question": "What is the order of rotational symmetry of an isosceles triangle that is not equilateral?",
+              "options": [
+                "1",
+                "2",
+                "3"
+              ],
+              "answer": 0,
+              "explain": "It fits its outline only after a full turn, so its order is 1. It has 1 line of symmetry."
+            },
+            {
+              "question": "Which capital letter has 2 lines of symmetry and order 2?",
+              "options": [
+                "H",
+                "A",
+                "N"
+              ],
+              "answer": 0,
+              "explain": "H folds both down and across the middle, and it looks the same after a half turn. A has 1 line and order 1. N has 0 lines and order 2."
+            },
+            {
+              "question": "Which shape has 4 lines of symmetry and order 4?",
+              "options": [
+                "a square",
+                "a long rectangle",
+                "a rhombus that is not a square"
+              ],
+              "answer": 0,
+              "explain": "A square has 4 lines and order 4. A long rectangle and a rhombus that is not a square each have 2 lines and order 2."
+            },
+            {
+              "question": "Kofi says a long rectangle has order 3, because it fits at the start, after a half turn and after a full turn. What is right?",
+              "options": [
+                "Order 2: the start is not counted",
+                "Order 3: all three fits count",
+                "Order 4: it has four corners"
+              ],
+              "answer": 0,
+              "explain": "The start and the full turn are the same position, so count it only once. A long rectangle fits after a half turn and after a full turn: order 2."
+            }
+          ],
+          "remember": [
+            "A line of symmetry folds a shape into two matching halves.",
+            "Complete a pattern square by square: the same distance on the other side of the mirror line.",
+            "Order of rotational symmetry = the number of fits in one full turn. Count the full turn, not the start.",
+            "Order 1 means no rotational symmetry.",
+            "A regular shape with n sides has n lines of symmetry and order n.",
+            "A long rectangle has 2 lines and order 2; its diagonals are not lines of symmetry."
+          ],
+          "activity": {
+            "title": "Tracing paper turns",
+            "materials": [
+              "tracing paper or thin baking paper",
+              "squared paper, a pencil and a ruler",
+              "a plastic mirror (never a glass one)",
+              "shapes to test: a square, a long rectangle, an equilateral triangle and the letters H, A, N and Z drawn on paper"
+            ],
+            "steps": [
+              "Draw each shape clearly on paper, with straight lines and a ruler.",
+              "Trace the first shape. Fold the tracing to find its lines of symmetry and check each one with the plastic mirror.",
+              "Lay the tracing back on the shape, hold its centre with a fingertip and turn it slowly through one full turn. Count each exact fit.",
+              "Write the results in a table with three columns: shape, lines of symmetry, order of rotational symmetry.",
+              "Make your own design on squared paper with 4 lines of symmetry and order 4, and test it with the tracing."
+            ],
+            "safety": "Use a plastic mirror only, never glass."
+          },
+          "tutor": {
+            "prepare": "Tracing paper or thin baking paper, squared paper, a pencil, a ruler and a plastic mirror (not glass). Draw a square, a long rectangle and an equilateral triangle before the lesson. Read the pages yourself first (5 minutes).",
+            "steps": [
+              "Ask the warm-up question. Fold a paper square to show all 4 lines.",
+              "Show: fold a long paper rectangle along a diagonal. Ask: do the corners meet? (No, so the diagonal is not a line of symmetry.)",
+              "Show: complete a pattern on squared paper by counting squares from the mirror line. Check with the plastic mirror.",
+              "Show: turn a paper square on its outline and count the fits together: 1, 2, 3, 4. Say: the full turn counts, the start does not.",
+              "Ask: what is the order of a long rectangle? Of the letter A? Turn them to check.",
+              "Say: a regular shape with n sides has n lines and order n.",
+              "Work through the examples and the together questions, then let the child do the practice alone.",
+              "Finish with the tracing paper turns."
+            ],
+            "mistakes": [
+              "Thinking the diagonals of a long rectangle are lines of symmetry: fold one and see that the corners do not meet.",
+              "Counting both the start and the full turn, and getting one too many: count only the fits after you begin to turn.",
+              "Completing a pattern by copying it instead of flipping it: count the squares from the mirror line on both sides.",
+              "Thinking a shape with no lines of symmetry has no rotational symmetry: the letter N and a slanting parallelogram have order 2."
+            ],
+            "ifStuck": "Cut out a paper copy of the shape with child scissors while you watch, mark one corner with a dot, and turn it on its outline. Count a fit only when the shape covers its outline exactly, and watch where the dot goes.",
+            "stretch": "Ask: design a shape on squared paper with order 4 but no lines of symmetry. (A windmill shape: four equal L-shaped arms around the centre, each arm a quarter turn from the next, all bending the same way.)"
+          }
+        },
+        {
+          "id": "ma-911-c14-l2",
+          "title": "Nets: unfolding boxes",
+          "minutes": 40,
+          "goal": "By the end you can say which flat shapes fold into a cube, a cuboid, a triangular prism or a pyramid, check whether a drawing is a real net, and draw a net with the right sizes.",
+          "hook": "Every cardboard box began as one flat piece of card, cut and folded. Box makers draw the flat shape first, so that no card is wasted and every face fits. Open a cereal box carefully at its glued edges and you will see that flat shape. Today you learn which flat shapes fold up into solids.",
+          "warmUp": {
+            "question": "How many faces does a cube have?",
+            "options": [
+              "6",
+              "8",
+              "12"
+            ],
+            "answer": 0,
+            "explain": "A cube has a top, a bottom, a front, a back and two sides: 6 square faces. 8 is the number of vertices and 12 the number of edges."
+          },
+          "pages": [
+            {
+              "heading": "What a net is",
+              "text": "A net is a flat shape that can be folded up to make a solid shape. If you open out a box along some of its edges and lay it flat, you get a net. Each face of the solid is one shape in the net, so a cube's net has 6 squares, one for each face. The fold lines of the net become the edges of the solid. Some edges are not fold lines: they are where two sides of the net meet and are joined with tape or glue when the solid is made. Box makers add small flaps, called tabs, to glue those edges.",
+              "board": [
+                "net = a flat shape that folds up into a solid",
+                "one shape in the net for each face of the solid",
+                "fold lines -> edges of the solid",
+                "tabs = small flaps for gluing the edges that meet"
+              ],
+              "check": {
+                "question": "How many squares are in a net of a cube?",
+                "options": [
+                  "6",
+                  "4",
+                  "8"
+                ],
+                "answer": 0,
+                "explain": "A cube has 6 faces, and the net has one shape for each face, so 6 squares."
+              }
+            },
+            {
+              "heading": "Nets of a cube",
+              "text": "Six squares joined edge to edge do not always fold into a cube. A row of 6 squares just rolls up and two squares overlap. A block of 2 rows of 3 squares also fails. A good net is a row of 4 squares with one square above the row and one square below it: the 4 squares wrap round to make the sides, and the other two become the top and the bottom. Mathematicians have found that there are exactly 11 different nets of a cube. To test a drawing, imagine folding it, or cut it out and try. If two squares would land on the same face, it is not a net.",
+              "board": [
+                "row of 6 squares: NOT a net (squares overlap)",
+                "2 rows of 3 squares: NOT a net",
+                "row of 4 + 1 square above + 1 square below: a net",
+                "there are exactly 11 different nets of a cube",
+                "test: fold it in your head, or cut it out and fold it"
+              ],
+              "check": {
+                "question": "Which arrangement of 6 squares is a net of a cube?",
+                "options": [
+                  "a row of 4 with one square above the row and one below it",
+                  "a row of 6 squares",
+                  "2 rows of 3 squares"
+                ],
+                "answer": 0,
+                "explain": "The row of 4 wraps round to make the 4 sides, and the squares above and below become the top and the bottom. The other two arrangements make squares overlap."
+              }
+            },
+            {
+              "heading": "Nets of a cuboid",
+              "text": "A cuboid has 6 rectangle faces in 3 matching pairs: the top and the bottom are the same size, the front and the back are the same size, and the two ends are the same size. So its net has 3 pairs of matching rectangles. Take a cuboid 4 cm long, 3 cm wide and 2 cm high. The top and bottom are 4 cm by 3 cm, the front and back are 4 cm by 2 cm, and the two ends are 3 cm by 2 cm. Wherever two rectangles meet at a fold in the net, their touching sides must be the same length, or the box will not close.",
+              "board": [
+                "cuboid 4 cm x 3 cm x 2 cm:",
+                "top and bottom: 4 cm by 3 cm (2 of them)",
+                "front and back: 4 cm by 2 cm (2 of them)",
+                "two ends: 3 cm by 2 cm (2 of them)",
+                "sides that meet at a fold must be the same length"
+              ],
+              "check": {
+                "question": "A cuboid is 5 cm long, 3 cm wide and 2 cm high. What size are its two end faces?",
+                "options": [
+                  "3 cm by 2 cm",
+                  "5 cm by 3 cm",
+                  "5 cm by 2 cm"
+                ],
+                "answer": 0,
+                "explain": "The ends use the width and the height: 3 cm by 2 cm. 5 cm by 3 cm is the top and bottom, and 5 cm by 2 cm is the front and back."
+              }
+            },
+            {
+              "heading": "Nets of prisms and pyramids",
+              "text": "A triangular prism, like a tent, has 2 triangle ends and 3 rectangles. Its net can be a row of 3 rectangles with a triangle on each side of the middle rectangle. A square-based pyramid has 1 square base and 4 triangles that meet at the top point. Its net can be a square with a triangle on each of its 4 sides, like a star with four points. A triangle-based pyramid has 4 triangles. Its net can be one large triangle split into 4 smaller ones. In each case, count the faces of the solid and check that the net has the same number of shapes.",
+              "board": [
+                "triangular prism: 2 triangles + 3 rectangles = 5 faces",
+                "square-based pyramid: 1 square + 4 triangles = 5 faces",
+                "triangle-based pyramid: 4 triangles = 4 faces",
+                "net check: same number of shapes as the solid has faces"
+              ],
+              "check": {
+                "question": "Which solid has a net made of 1 square and 4 triangles?",
+                "options": [
+                  "a square-based pyramid",
+                  "a triangular prism",
+                  "a cube"
+                ],
+                "answer": 0,
+                "explain": "A square-based pyramid has a square base and 4 triangles that meet at the top. A triangular prism has 2 triangles and 3 rectangles."
+              }
+            },
+            {
+              "heading": "Checking a net",
+              "text": "Use three checks before you cut out a net. First, count: are there as many shapes as the solid has faces? Second, sizes: wherever two shapes meet, or two sides will be joined, are those sides the same length? Third, fold in your head: will any two shapes land on the same face? A useful fact for a cube net is that in a straight row of 3 squares, the first and the third squares end up opposite each other, so they can never touch when the cube is folded. If two squares would land in the same place, the drawing is not a net.",
+              "board": [
+                "check 1: count the shapes = the number of faces",
+                "check 2: sides that meet are the same length",
+                "check 3: fold in your head: no two shapes on the same face",
+                "cube net: in a straight row of 3 squares, the 1st and 3rd are opposite faces"
+              ],
+              "check": {
+                "question": "In a cube net, three squares are in a straight row. Which two will be opposite faces?",
+                "options": [
+                  "the first and the third",
+                  "the first and the second",
+                  "the second and the third"
+                ],
+                "answer": 0,
+                "explain": "When the row folds, the middle square sits between the other two, so the first and the third end up on opposite sides of the cube."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A drawing shows a row of 4 squares, with two more squares both above the row: one above the first square and one above the second square. Is it a net of a cube?",
+              "steps": [
+                "The row of 4 squares wraps round to make the 4 sides of the cube.",
+                "Both extra squares are above the row, so both fold over to the top.",
+                "They land on the same face, and nothing covers the bottom.",
+                "So the drawing does not fold into a cube."
+              ],
+              "answer": "No. One extra square must be above the row and the other below it."
+            },
+            {
+              "problem": "Draw the sizes of all 6 rectangles in a net of a cuboid 6 cm long, 4 cm wide and 3 cm high.",
+              "steps": [
+                "Top and bottom use the length and the width: two rectangles 6 cm by 4 cm.",
+                "Front and back use the length and the height: two rectangles 6 cm by 3 cm.",
+                "The two ends use the width and the height: two rectangles 4 cm by 3 cm.",
+                "Check: 2 + 2 + 2 = 6 rectangles, one for each face."
+              ],
+              "answer": "two 6 cm by 4 cm, two 6 cm by 3 cm and two 4 cm by 3 cm"
+            },
+            {
+              "problem": "A net has 2 triangles and 3 rectangles. Name the solid and say how many faces, edges and vertices it has.",
+              "steps": [
+                "2 triangles for the ends and 3 rectangles joining them make a triangular prism.",
+                "Faces: 2 + 3 = 5.",
+                "Edges: 3 round each triangle end, which makes 6, and 3 long edges joining the ends, so 6 + 3 = 9.",
+                "Vertices: 3 corners on each triangle end, 3 + 3 = 6."
+              ],
+              "answer": "a triangular prism with 5 faces, 9 edges and 6 vertices"
+            }
+          ],
+          "together": [
+            {
+              "question": "How many rectangles are in the net of a triangular prism?",
+              "options": [
+                "3",
+                "2",
+                "5"
+              ],
+              "answer": 0,
+              "explain": "A triangular prism has 2 triangle ends and 3 rectangles joining them, so its net has 3 rectangles."
+            },
+            {
+              "question": "A cuboid is 8 cm long, 5 cm wide and 2 cm high. What size are its top and bottom faces?",
+              "options": [
+                "8 cm by 5 cm",
+                "8 cm by 2 cm",
+                "5 cm by 2 cm"
+              ],
+              "answer": 0,
+              "explain": "The top and the bottom use the length and the width: 8 cm by 5 cm."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What is a net?",
+              "options": [
+                "a flat shape that folds up into a solid",
+                "a solid with holes in it",
+                "the outline of a flat shape"
+              ],
+              "answer": 0,
+              "explain": "A net is a flat shape that can be folded to make a solid, like an opened-out box."
+            },
+            {
+              "question": "What do the fold lines of a net become?",
+              "options": [
+                "the edges of the solid",
+                "the faces of the solid",
+                "the tabs"
+              ],
+              "answer": 0,
+              "explain": "When you fold the net, each fold line becomes an edge where two faces meet."
+            },
+            {
+              "question": "How many triangles are in the net of a square-based pyramid?",
+              "options": [
+                "4",
+                "1",
+                "5"
+              ],
+              "answer": 0,
+              "explain": "A square-based pyramid has 1 square and 4 triangles, so the net has 4 triangles."
+            },
+            {
+              "question": "How many shapes are in the net of a triangle-based pyramid?",
+              "options": [
+                "4",
+                "3",
+                "5"
+              ],
+              "answer": 0,
+              "explain": "A triangle-based pyramid has 4 triangle faces, so its net has 4 triangles."
+            },
+            {
+              "question": "Is a row of 6 squares a net of a cube?",
+              "options": [
+                "No: the squares overlap when you fold them",
+                "Yes: it has 6 squares",
+                "Yes: any 6 squares make a cube"
+              ],
+              "answer": 0,
+              "explain": "Rolling up a row of 6 squares puts the fifth and sixth squares on top of the first two, and there is no top or bottom."
+            },
+            {
+              "question": "A cuboid is 7 cm long, 4 cm wide and 3 cm high. What size are its front and back faces?",
+              "options": [
+                "7 cm by 3 cm",
+                "7 cm by 4 cm",
+                "4 cm by 3 cm"
+              ],
+              "answer": 0,
+              "explain": "The front and the back use the length and the height: 7 cm by 3 cm."
+            },
+            {
+              "question": "How many different nets does a cube have?",
+              "options": [
+                "11",
+                "6",
+                "1"
+              ],
+              "answer": 0,
+              "explain": "Mathematicians have shown that there are exactly 11 different nets of a cube (nets that are turns or flips of each other count as the same)."
+            },
+            {
+              "question": "Ana draws a cuboid net. Two rectangles meet at a fold, but one side is 5 cm and the other is 4 cm. What will happen?",
+              "options": [
+                "The box will not close neatly, because the sides must be the same length",
+                "The box will close, because only the faces must match",
+                "The box will close, but it will be a cube"
+              ],
+              "answer": 0,
+              "explain": "Sides that meet at a fold, or that are joined, must be the same length. A 5 cm side cannot meet a 4 cm side exactly."
+            }
+          ],
+          "remember": [
+            "A net is a flat shape that folds up into a solid: one shape for each face.",
+            "A cube has 11 different nets. A row of 4 squares with one above and one below is one of them.",
+            "A cuboid net has 3 pairs of matching rectangles.",
+            "Triangular prism: 2 triangles + 3 rectangles. Square-based pyramid: 1 square + 4 triangles.",
+            "Check a net: count the shapes, match the side lengths, fold it in your head.",
+            "In a straight row of 3 squares, the 1st and the 3rd become opposite faces."
+          ],
+          "activity": {
+            "title": "Unfold a box, build a cube",
+            "materials": [
+              "an empty, clean cereal box or other thin card box",
+              "squared paper or thin card, a ruler and a pencil",
+              "child scissors with rounded ends",
+              "sticky tape or glue"
+            ],
+            "steps": [
+              "Together, open the box carefully along its glued edges and lay it flat. Count the faces and colour the tabs.",
+              "On squared paper or card, draw a cube net: a row of 4 squares with sides of 5 cm, one square above the second square and one square below it.",
+              "Draw a small tab on some of the outside edges so you can glue them.",
+              "Cut out the net with child scissors while the grown-up watches. Fold along every line and tape or glue the tabs.",
+              "Draw another arrangement of 6 squares, guess whether it is a net, then cut it out and fold it to test your guess."
+            ],
+            "safety": "The child cuts only with child scissors with rounded ends, with the grown-up watching. Only the grown-up uses a craft knife or any sharp blade, and only the grown-up takes out any staples from the box."
+          },
+          "tutor": {
+            "prepare": "An empty, clean cereal box, squared paper or thin card, a ruler, child scissors with rounded ends and sticky tape. Take out any staples from the box before the lesson. Read the pages yourself first (5 minutes).",
+            "steps": [
+              "Ask the warm-up question. Hold up the closed box and count its faces together.",
+              "Show: open the box along its glued edges and lay it flat. Say: this is a net.",
+              "Ask: which parts were faces, and which are tabs?",
+              "Show: a row of 6 squares and the row of 4 with one above and one below. Ask: which one folds into a cube? Fold them in the air with your hands.",
+              "Show: the cuboid 4 cm by 3 cm by 2 cm and its 3 pairs of rectangles.",
+              "Show: the nets of a triangular prism and a square-based pyramid. Count the shapes and the faces.",
+              "Work through the examples and the together questions, then let the child do the practice alone.",
+              "Finish with unfold a box, build a cube. Only you use a craft knife if one is needed; the child uses child scissors while you watch."
+            ],
+            "mistakes": [
+              "Thinking any 6 joined squares make a cube: fold the drawing in your head, or cut it out and try.",
+              "Putting both extra squares on the same side of a row of 4: one goes above and one below.",
+              "Mixing up the sizes of cuboid faces: name each pair (top and bottom, front and back, the ends) and the two lengths it uses.",
+              "Joining sides of different lengths: check that every pair of sides that meet are equal."
+            ],
+            "ifStuck": "Make a real cube from 6 card squares taped together, then cut some of the tape so it opens out flat. Look at the net it makes, and fold it up again.",
+            "stretch": "Ask: in the net that is a row of 4 squares with one square above the second and one below the second, which square is opposite the first square in the row? (The third square in the row, because they are two apart in a straight row of 3.)"
+          }
+        },
+        {
+          "id": "ma-911-c14-l3",
+          "title": "Coordinates: an address for every point",
+          "minutes": 40,
+          "goal": "By the end you can plot and read points as coordinates (x, y), across first and then up, in the first quadrant and in all four quadrants, and find a missing corner of a rectangle.",
+          "hook": "A map of a town or a seat plan in a theatre uses a grid, so every place has its own address. Computer games and phone maps do the same with pairs of numbers. If you swap the two numbers, you end up somewhere else. Today you learn to give any point on a grid its exact address.",
+          "warmUp": {
+            "question": "Which number is 3 less than 1?",
+            "options": [
+              "-2",
+              "2",
+              "-3"
+            ],
+            "answer": 0,
+            "explain": "Count back 3 from 1 on a number line: 0, -1, -2. So 3 less than 1 is -2."
+          },
+          "pages": [
+            {
+              "heading": "Axes and the origin",
+              "text": "A coordinate grid has two number lines called axes. The x-axis goes across, from left to right. The y-axis goes up, from bottom to top. They cross at a point called the origin, where both numbers are 0. The numbers are written on the lines of the grid, not in the squares, and every point we plot sits where two lines cross. Each step from one line to the next is called one unit. Write x and y at the ends of the axes so nobody mixes them up.",
+              "board": [
+                "x-axis: across (left to right)",
+                "y-axis: up (bottom to top)",
+                "origin = (0, 0), where the axes cross",
+                "numbers go on the LINES, and points sit where lines cross"
+              ],
+              "check": {
+                "question": "What are the coordinates of the origin?",
+                "options": [
+                  "(0, 0)",
+                  "(1, 1)",
+                  "(0, 1)"
+                ],
+                "answer": 0,
+                "explain": "The origin is where the two axes cross, and both numbers are 0 there: (0, 0)."
+              }
+            },
+            {
+              "heading": "Across first, then up",
+              "text": "Coordinates are a pair of numbers in brackets, such as (4, 2). The first number is x: how far across from the origin. The second number is y: how far up. So (4, 2) means start at the origin, go 4 units across, then 2 units up, and mark the point with a small cross. Remember: along the corridor, then up the stairs. The order matters. The point (2, 4) is 2 across and 4 up, which is a different place. Always write a comma between the numbers.",
+              "board": [
+                "(x, y) = (across, up)",
+                "(4, 2): 4 across, then 2 up",
+                "(2, 4): 2 across, then 4 up -> a DIFFERENT point",
+                "along the corridor, then up the stairs"
+              ],
+              "check": {
+                "question": "A point is 5 units across and 1 unit up from the origin. What are its coordinates?",
+                "options": [
+                  "(5, 1)",
+                  "(1, 5)",
+                  "(5, 5)"
+                ],
+                "answer": 0,
+                "explain": "Across comes first, then up: (5, 1). The point (1, 5) is 1 across and 5 up, a different place."
+              }
+            },
+            {
+              "heading": "Points on the axes",
+              "text": "Some points sit right on an axis. The point (0, 3) is 0 across and 3 up, so it is on the y-axis. The point (5, 0) is 5 across and 0 up, so it is on the x-axis. A good way to remember: if x is 0, you have not moved across, so you are still on the y-axis. If y is 0, you have not gone up, so you are still on the x-axis. To read a point's coordinates, go down from the point to the x-axis and read the number, then across to the y-axis and read that number.",
+              "board": [
+                "(0, 3): x = 0 -> on the y-axis",
+                "(5, 0): y = 0 -> on the x-axis",
+                "to read a point: down to the x-axis for x, across to the y-axis for y"
+              ],
+              "check": {
+                "question": "On which axis is the point (0, 6)?",
+                "options": [
+                  "the y-axis",
+                  "the x-axis",
+                  "neither axis"
+                ],
+                "answer": 0,
+                "explain": "x is 0, so the point has not moved across from the origin. It is 6 units up the y-axis."
+              }
+            },
+            {
+              "heading": "All four quadrants",
+              "text": "The axes can carry on past 0. To the left of the origin the x-axis has negative numbers: -1, -2, -3. Below the origin the y-axis has negative numbers too. The two axes now cut the grid into four parts called quadrants. The first quadrant is top right, where x and y are both positive. Going anticlockwise, the second quadrant is top left, the third is bottom left and the fourth is bottom right. The rule stays the same: x first, then y. For (-3, 2), go 3 units left, then 2 units up. For (2, -4), go 2 right, then 4 down.",
+              "board": [
+                "negative x -> go left        negative y -> go down",
+                "(-3, 2): 3 left, 2 up         (2, -4): 2 right, 4 down",
+                "first quadrant (top right): (+, +)     second (top left): (-, +)",
+                "third (bottom left): (-, -)     fourth (bottom right): (+, -)"
+              ],
+              "check": {
+                "question": "Which point is 4 units left of the origin and 1 unit down?",
+                "options": [
+                  "(-4, -1)",
+                  "(-1, -4)",
+                  "(4, -1)"
+                ],
+                "answer": 0,
+                "explain": "Left gives a negative x and down gives a negative y, and x comes first: (-4, -1)."
+              }
+            },
+            {
+              "heading": "Shapes and missing corners",
+              "text": "Coordinates help us draw and check shapes. A rectangle has corners at (1, 1), (6, 1) and (6, 4). Where is the fourth corner? The bottom side goes from x = 1 to x = 6 at height y = 1. The right side goes up from y = 1 to y = 4 at x = 6. The fourth corner must be above (1, 1), at the same height as (6, 4): that is (1, 4). Its width is 6 - 1 = 5 units, and its height is 4 - 1 = 3 units. Across the y-axis, count carefully: from x = -2 to x = 2 is 4 units, because 2 units take you to 0 and 2 more take you to 2.",
+              "board": [
+                "rectangle (1, 1), (6, 1), (6, 4) -> 4th corner (1, 4)",
+                "width: 6 - 1 = 5 units     height: 4 - 1 = 3 units",
+                "from x = -2 to x = 2: 2 units to 0 + 2 more = 4 units",
+                "plot the corners and join them to check"
+              ],
+              "check": {
+                "question": "A square has corners at (2, 1), (5, 1) and (5, 4). What is the fourth corner?",
+                "options": [
+                  "(2, 4)",
+                  "(4, 2)",
+                  "(5, 5)"
+                ],
+                "answer": 0,
+                "explain": "The fourth corner is above (2, 1) at the height of (5, 4), so it is (2, 4). Each side is 3 units long, so it is a square."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Plot A(3, 5) and B(5, 3). Are they the same point?",
+              "steps": [
+                "A(3, 5): start at the origin, go 3 across, then 5 up. Mark a small cross.",
+                "B(5, 3): start at the origin, go 5 across, then 3 up. Mark a small cross.",
+                "The two crosses are in different places: A is higher and further left.",
+                "Check by reading each point back: down to the x-axis, then across to the y-axis."
+              ],
+              "answer": "No. Swapping the numbers gives a different point."
+            },
+            {
+              "problem": "A rectangle has corners at (-3, -2), (4, -2) and (4, 1). Find the fourth corner, the width and the height.",
+              "steps": [
+                "The bottom side is at y = -2, from x = -3 to x = 4.",
+                "The fourth corner is above (-3, -2) at the height of (4, 1), so it is (-3, 1).",
+                "Width: from -3 to 0 is 3 units and from 0 to 4 is 4 units, so 3 + 4 = 7 units.",
+                "Height: from -2 to 0 is 2 units and from 0 to 1 is 1 unit, so 2 + 1 = 3 units. Check by counting the squares on the grid."
+              ],
+              "answer": "fourth corner (-3, 1), width 7 units, height 3 units"
+            },
+            {
+              "problem": "Say where each point is: (-4, 6), (5, -2) and (0, -3).",
+              "steps": [
+                "(-4, 6): x is negative and y is positive, so 4 left and 6 up: the second quadrant (top left).",
+                "(5, -2): x is positive and y is negative, so 5 right and 2 down: the fourth quadrant (bottom right).",
+                "(0, -3): x is 0, so the point has not moved across. It is 3 down on the y-axis, in no quadrant.",
+                "Check each one by sketching the axes and plotting the point."
+              ],
+              "answer": "(-4, 6) second quadrant, (5, -2) fourth quadrant, (0, -3) on the y-axis"
+            }
+          ],
+          "together": [
+            {
+              "question": "What are the coordinates of a point 3 units across and 6 units up?",
+              "options": [
+                "(3, 6)",
+                "(6, 3)",
+                "(3, 3)"
+              ],
+              "answer": 0,
+              "explain": "Across first, then up: (3, 6)."
+            },
+            {
+              "question": "In which quadrant is the point (-2, -5)?",
+              "options": [
+                "the third quadrant (bottom left)",
+                "the second quadrant (top left)",
+                "the fourth quadrant (bottom right)"
+              ],
+              "answer": 0,
+              "explain": "x is negative (left) and y is negative (down), so the point is bottom left, in the third quadrant."
+            }
+          ],
+          "practice": [
+            {
+              "question": "In coordinates (x, y), which number tells you how far across to go?",
+              "options": [
+                "the first number, x",
+                "the second number, y",
+                "the bigger number"
+              ],
+              "answer": 0,
+              "explain": "The first number is x, how far across. The second number is y, how far up."
+            },
+            {
+              "question": "Which point is 2 across and 7 up?",
+              "options": [
+                "(2, 7)",
+                "(7, 2)",
+                "(2, 2)"
+              ],
+              "answer": 0,
+              "explain": "Across first, then up: (2, 7)."
+            },
+            {
+              "question": "On which axis is the point (4, 0)?",
+              "options": [
+                "the x-axis",
+                "the y-axis",
+                "neither axis"
+              ],
+              "answer": 0,
+              "explain": "y is 0, so the point has not gone up. It sits 4 units along the x-axis."
+            },
+            {
+              "question": "How do you plot (-3, 4)?",
+              "options": [
+                "3 left, then 4 up",
+                "3 right, then 4 up",
+                "4 left, then 3 up"
+              ],
+              "answer": 0,
+              "explain": "A negative x means go left, and x comes first: 3 left, then 4 up."
+            },
+            {
+              "question": "In which quadrant is (6, -1)?",
+              "options": [
+                "the fourth quadrant (bottom right)",
+                "the first quadrant (top right)",
+                "the third quadrant (bottom left)"
+              ],
+              "answer": 0,
+              "explain": "x is positive (right) and y is negative (down), so the point is bottom right, in the fourth quadrant."
+            },
+            {
+              "question": "A rectangle has corners at (1, 2), (7, 2) and (7, 5). What is the fourth corner?",
+              "options": [
+                "(1, 5)",
+                "(5, 1)",
+                "(7, 7)"
+              ],
+              "answer": 0,
+              "explain": "The fourth corner is above (1, 2) at the height of (7, 5): (1, 5)."
+            },
+            {
+              "question": "How many units is it from (-3, 2) to (4, 2)?",
+              "options": [
+                "7",
+                "1",
+                "4"
+              ],
+              "answer": 0,
+              "explain": "From -3 to 0 is 3 units and from 0 to 4 is 4 units, so 3 + 4 = 7 units."
+            },
+            {
+              "question": "Sam is asked to plot (4, 1). He goes 4 up and then 1 across. Which point did he plot?",
+              "options": [
+                "(1, 4)",
+                "(4, 1)",
+                "(4, 4)"
+              ],
+              "answer": 0,
+              "explain": "Sam went up first, so he plotted the point 1 across and 4 up, which is (1, 4). He should go along the corridor first, then up the stairs."
+            }
+          ],
+          "remember": [
+            "The x-axis goes across and the y-axis goes up. They cross at the origin (0, 0).",
+            "Coordinates (x, y): across first, then up. Along the corridor, then up the stairs.",
+            "x = 0: on the y-axis. y = 0: on the x-axis.",
+            "Negative x: go left. Negative y: go down.",
+            "Four quadrants: first top right (+, +), then anticlockwise second, third and fourth.",
+            "Plot points where lines cross, not in the middle of squares."
+          ],
+          "activity": {
+            "title": "Coordinate treasure hunt",
+            "materials": [
+              "squared paper, a ruler and two pencils",
+              "a book or a folder to hide each player's grid"
+            ],
+            "steps": [
+              "Each player draws axes from -5 to 5 across and from -5 to 5 up, with the numbers on the lines. Hide your grid behind a book.",
+              "Each player secretly marks a treasure at one point where two lines cross, and writes down its coordinates.",
+              "Take turns to guess the other player's treasure by saying coordinates, x first. The other player marks the guess on their own grid.",
+              "The player answers with directions only: go further left or right, and go further up or down. Keep going until someone finds the treasure.",
+              "Afterwards, check that both grids show each guess at the same point."
+            ]
+          },
+          "tutor": {
+            "prepare": "Squared paper, a ruler and two pencils. Draw a grid with axes from -5 to 5 before the lesson. Read the pages yourself first (5 minutes).",
+            "steps": [
+              "Ask the warm-up question. Count back past 0 on a number line together.",
+              "Show: the x-axis and the y-axis, and the origin. Write x and y at the ends of the axes.",
+              "Show: plot (4, 2) by moving a pencil along the corridor, then up the stairs. Then plot (2, 4) and ask: is it the same place?",
+              "Ask: where are (0, 3) and (5, 0)? Point to each axis.",
+              "Show: carry the axes past 0. Plot (-3, 2) and (2, -4), and name the four quadrants.",
+              "Do: find the fourth corner of the rectangle (1, 1), (6, 1), (6, 4) together and count its width and height.",
+              "Work through the examples and the together questions, then let the child do the practice alone.",
+              "Finish with the coordinate treasure hunt."
+            ],
+            "mistakes": [
+              "Swapping x and y: say along the corridor, then up the stairs, every time.",
+              "Plotting in the middle of a square: points sit where lines cross.",
+              "Going right for a negative x: a minus sign means left for x and down for y.",
+              "Counting the distance across 0 wrongly (from -2 to 2 as 2 units): count to 0, then on from 0."
+            ],
+            "ifStuck": "Make a big grid on the floor with tape or string, with the origin marked. The child walks along first, then forwards for up, and says the coordinates aloud. Then go back to squared paper.",
+            "stretch": "Ask: a square has two corners at (-1, -1) and (3, -1), and the rest of the square is above the line joining them. What are its other two corners? (The side is 4 units, so (3, 3) and (-1, 3).)"
+          }
+        },
+        {
+          "id": "ma-911-c14-l4",
+          "title": "Translations",
+          "minutes": 35,
+          "goal": "By the end you can translate a shape on a grid by moving every corner the same number of squares across and up or down, work out the new coordinates, and describe a translation in words.",
+          "hook": "When you slide a book across a table, or a lift goes straight up, the thing moves but does not turn or flip. Game designers and pattern makers move shapes like this all the time, and tiles on a floor repeat by sliding one pattern again and again. Today you learn to slide shapes exactly and describe the slide.",
+          "warmUp": {
+            "question": "What are the coordinates of the point 2 across and 3 up?",
+            "options": [
+              "(2, 3)",
+              "(3, 2)",
+              "(2, 2)"
+            ],
+            "answer": 0,
+            "explain": "Across first, then up: (2, 3)."
+          },
+          "pages": [
+            {
+              "heading": "What a translation is",
+              "text": "A translation is a slide. Every point of the shape moves the same distance in the same direction. The shape does not turn, it does not flip and it does not change size: only its position changes. The shape we start with is called the object, and the new shape is called the image. If a corner of the object is called A, the matching corner of the image is often called A dash and written A'. After a translation, the object and the image are the same shape and size and face the same way.",
+              "board": [
+                "translation = a slide",
+                "every point moves the same distance in the same direction",
+                "no turn, no flip, same size",
+                "object -> image      corner A -> A' (A dash)"
+              ],
+              "check": {
+                "question": "What changes when a shape is translated?",
+                "options": [
+                  "only its position",
+                  "its size",
+                  "the way it faces"
+                ],
+                "answer": 0,
+                "explain": "A translation is a slide, so the size and the way the shape faces stay the same. Only its position changes."
+              }
+            },
+            {
+              "heading": "Describing a translation in words",
+              "text": "We describe a translation with two moves: how far across (right or left) and how far up or down. For example: 4 squares right and 3 squares up. Say the across move first, as with coordinates. To find the translation between an object and its image, choose one corner of the object and find the matching corner of the image. Count the squares from one corner to the other, across first and then up or down. Do not count the gap between the two shapes: count from a corner to the same corner.",
+              "board": [
+                "translation: 4 right, 3 up   (across first, then up or down)",
+                "choose ONE corner -> find the SAME corner on the image -> count",
+                "count corner to corner, NOT the gap between the shapes"
+              ],
+              "check": {
+                "question": "Which is a full description of a translation?",
+                "options": [
+                  "5 squares left and 2 squares down",
+                  "5 squares",
+                  "move it a bit to the left"
+                ],
+                "answer": 0,
+                "explain": "A translation needs both moves with their directions: how far across and how far up or down."
+              }
+            },
+            {
+              "heading": "Translating a shape on a grid",
+              "text": "To translate a shape, move one corner at a time, then join the new corners. Take a triangle with corners at (1, 1), (3, 1) and (1, 4). Translate it 5 squares right and 2 squares up. The corner (1, 1) moves to (6, 3). The corner (3, 1) moves to (8, 3). The corner (1, 4) moves to (6, 6). Join the three new corners with a ruler. Check: the image should be exactly the same shape and size as the object, and face the same way, as if you slid a paper copy across.",
+              "board": [
+                "triangle (1, 1), (3, 1), (1, 4): translate 5 right, 2 up",
+                "(1, 1) -> (6, 3)     (3, 1) -> (8, 3)     (1, 4) -> (6, 6)",
+                "move each corner, then join with a ruler",
+                "check: same shape, same size, facing the same way"
+              ],
+              "check": {
+                "question": "The corner (2, 3) is translated 4 squares right and 1 square up. Where does it go?",
+                "options": [
+                  "(6, 4)",
+                  "(3, 7)",
+                  "(6, 2)"
+                ],
+                "answer": 0,
+                "explain": "Right 4 adds 4 to x: 2 + 4 = 6. Up 1 adds 1 to y: 3 + 1 = 4. So the corner goes to (6, 4)."
+              }
+            },
+            {
+              "heading": "Translations with coordinates",
+              "text": "You can translate a point without drawing it. Moving right adds to x, and moving left takes away from x. Moving up adds to y, and moving down takes away from y. This works in all four quadrants. Translate (2, 3) by 6 squares left and 5 squares down: x becomes 2 - 6 = -4, and y becomes 3 - 5 = -2, so the image is (-4, -2). Use a number line in your head when you cross 0: from 2, six steps left go to 1, 0, -1, -2, -3, -4.",
+              "board": [
+                "right: add to x       left: take away from x",
+                "up: add to y          down: take away from y",
+                "(2, 3), 6 left and 5 down -> (2 - 6, 3 - 5) = (-4, -2)",
+                "crossing 0: count the steps on a number line"
+              ],
+              "check": {
+                "question": "Translate (1, -2) by 3 squares left and 4 squares up. Where does it go?",
+                "options": [
+                  "(-2, 2)",
+                  "(4, 2)",
+                  "(-2, -6)"
+                ],
+                "answer": 0,
+                "explain": "Left 3: 1 - 3 = -2. Up 4: -2 + 4 = 2. So the point goes to (-2, 2)."
+              }
+            },
+            {
+              "heading": "Finding a translation, and going back",
+              "text": "If you know a point and its image, you can find the translation from the coordinates. Point A is at (2, 5) and its image A' is at (-1, 1). The x goes from 2 to -1: that is 3 smaller, so 3 left. The y goes from 5 to 1: that is 4 smaller, so 4 down. The translation is 3 left and 4 down. To move the image back to where it started, do the opposite: 3 right and 4 up. Check with another corner if you have one: every corner must move by the same amount.",
+              "board": [
+                "A(2, 5) -> A'(-1, 1)",
+                "x: 2 -> -1 is 3 left        y: 5 -> 1 is 4 down",
+                "translation: 3 left, 4 down",
+                "back again: 3 right, 4 up (the opposite)"
+              ],
+              "check": {
+                "question": "A shape was translated 2 right and 6 down. Which translation moves it back?",
+                "options": [
+                  "2 left and 6 up",
+                  "2 right and 6 up",
+                  "6 left and 2 up"
+                ],
+                "answer": 0,
+                "explain": "To go back, do the opposite of each move: right becomes left and down becomes up, with the same numbers."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Translate the triangle with corners (1, 1), (3, 1) and (1, 4) by 5 squares right and 2 squares up. Give the corners of the image.",
+              "steps": [
+                "Right 5: add 5 to every x. 1 + 5 = 6, 3 + 5 = 8, 1 + 5 = 6.",
+                "Up 2: add 2 to every y. 1 + 2 = 3, 1 + 2 = 3, 4 + 2 = 6.",
+                "The image corners are (6, 3), (8, 3) and (6, 6).",
+                "Check on the grid: the image is the same size and faces the same way, with its right angle at (6, 3)."
+              ],
+              "answer": "(6, 3), (8, 3) and (6, 6)"
+            },
+            {
+              "problem": "A square has corners (-3, 2), (-1, 2), (-1, 4) and (-3, 4). Translate it 4 squares right and 5 squares down.",
+              "steps": [
+                "Right 4: add 4 to every x. -3 + 4 = 1 and -1 + 4 = 3.",
+                "Down 5: take 5 from every y. 2 - 5 = -3 and 4 - 5 = -1.",
+                "The corners become (1, -3), (3, -3), (3, -1) and (1, -1).",
+                "Check: the sides are still 2 units long, and the square has moved from the second quadrant to the fourth quadrant."
+              ],
+              "answer": "(1, -3), (3, -3), (3, -1) and (1, -1)"
+            },
+            {
+              "problem": "Point P is at (-2, -1) and its image P' is at (3, 4). Describe the translation.",
+              "steps": [
+                "x goes from -2 to 3: from -2 to 0 is 2 steps and from 0 to 3 is 3 more, so 5 steps to the right.",
+                "y goes from -1 to 4: from -1 to 0 is 1 step and from 0 to 4 is 4 more, so 5 steps up.",
+                "The translation is 5 squares right and 5 squares up.",
+                "Check: -2 + 5 = 3 and -1 + 5 = 4."
+              ],
+              "answer": "5 squares right and 5 squares up"
+            }
+          ],
+          "together": [
+            {
+              "question": "Translate (4, 6) by 3 squares left and 2 squares down.",
+              "options": [
+                "(1, 4)",
+                "(7, 8)",
+                "(1, 8)"
+              ],
+              "answer": 0,
+              "explain": "Left 3: 4 - 3 = 1. Down 2: 6 - 2 = 4. So the image is (1, 4)."
+            },
+            {
+              "question": "A(1, 2) moves to A'(6, 4). Describe the translation.",
+              "options": [
+                "5 right and 2 up",
+                "2 right and 5 up",
+                "6 right and 4 up"
+              ],
+              "answer": 0,
+              "explain": "x goes from 1 to 6, which is 5 right. y goes from 2 to 4, which is 2 up."
+            }
+          ],
+          "practice": [
+            {
+              "question": "Which of these stays the same in a translation?",
+              "options": [
+                "the size, the shape and the way it faces",
+                "only the size, but the shape can change",
+                "only the position, and nothing else"
+              ],
+              "answer": 0,
+              "explain": "A translation is a slide: the shape keeps its size and shape and faces the same way. Only its position changes."
+            },
+            {
+              "question": "Translate (3, 2) by 4 squares right.",
+              "options": [
+                "(7, 2)",
+                "(3, 6)",
+                "(-1, 2)"
+              ],
+              "answer": 0,
+              "explain": "Right adds to x: 3 + 4 = 7. The y stays 2, so the image is (7, 2)."
+            },
+            {
+              "question": "Translate (5, 6) by 2 squares down.",
+              "options": [
+                "(5, 4)",
+                "(3, 6)",
+                "(5, 8)"
+              ],
+              "answer": 0,
+              "explain": "Down takes away from y: 6 - 2 = 4. The x stays 5, so the image is (5, 4)."
+            },
+            {
+              "question": "Translate (1, 4) by 3 squares right and 2 squares up.",
+              "options": [
+                "(4, 6)",
+                "(3, 7)",
+                "(4, 2)"
+              ],
+              "answer": 0,
+              "explain": "x: 1 + 3 = 4. y: 4 + 2 = 6. So the image is (4, 6)."
+            },
+            {
+              "question": "Translate (2, 1) by 5 squares left.",
+              "options": [
+                "(-3, 1)",
+                "(7, 1)",
+                "(2, -4)"
+              ],
+              "answer": 0,
+              "explain": "Left takes away from x: 2 - 5 = -3. The y stays 1, so the image is (-3, 1)."
+            },
+            {
+              "question": "Translate (-2, 3) by 4 squares right and 6 squares down.",
+              "options": [
+                "(2, -3)",
+                "(-6, -3)",
+                "(2, 9)"
+              ],
+              "answer": 0,
+              "explain": "x: -2 + 4 = 2. y: 3 - 6 = -3. So the image is (2, -3)."
+            },
+            {
+              "question": "A shape is translated 3 left and 1 up. Which translation moves it back?",
+              "options": [
+                "3 right and 1 down",
+                "3 left and 1 down",
+                "1 right and 3 down"
+              ],
+              "answer": 0,
+              "explain": "Go back by doing the opposite of each move with the same numbers: 3 right and 1 down."
+            },
+            {
+              "question": "Lina sees a shape 2 squares wide and its image to the right, with a gap of 2 squares between them and no move up or down. She says the translation is 2 right. What is it?",
+              "options": [
+                "4 right, because you count from a corner to the same corner",
+                "2 right, because that is the gap",
+                "6 right, because 2 + 2 + 2 = 6"
+              ],
+              "answer": 0,
+              "explain": "Counting from the left corner of the object to the left corner of the image covers the shape's width (2) and the gap (2): 4 squares right."
+            }
+          ],
+          "remember": [
+            "A translation is a slide: same shape, same size, facing the same way.",
+            "Describe it with two moves: across (right or left), then up or down.",
+            "Count from a corner to the same corner, never the gap.",
+            "Right adds to x, left takes away. Up adds to y, down takes away.",
+            "To go back, do the opposite moves with the same numbers."
+          ],
+          "activity": {
+            "title": "Sliding shapes",
+            "materials": [
+              "squared paper with axes from -6 to 6, a ruler and a pencil",
+              "thin card",
+              "child scissors with rounded ends",
+              "coloured pencils"
+            ],
+            "steps": [
+              "Draw a right-angled triangle on the card with sides of 2 and 3 squares of your grid, and cut it out with child scissors while the grown-up watches.",
+              "Place the triangle on the grid with its corners on crossing points. Draw round it and write the coordinates of its corners.",
+              "The grown-up says a translation, such as 4 right and 3 down. Slide the card triangle without turning it, draw round it in a new colour and write the new coordinates.",
+              "Check every new corner by adding or taking away from x and y.",
+              "Swap roles: the child moves the triangle secretly and the grown-up works out the translation from the two drawings."
+            ],
+            "safety": "The child cuts only with child scissors with rounded ends, with the grown-up watching. Only the grown-up uses a craft knife or any sharp blade."
+          },
+          "tutor": {
+            "prepare": "Squared paper with axes from -6 to 6, thin card, a ruler, child scissors with rounded ends and coloured pencils. Read the pages yourself first (5 minutes).",
+            "steps": [
+              "Ask the warm-up question. Plot two or three points as a reminder.",
+              "Show: slide a book across the table without turning it. Say: this is a translation.",
+              "Show: draw a triangle and translate it 5 right and 2 up, one corner at a time.",
+              "Ask: what happened to the x of each corner? And to the y? Write the rule: right adds to x, up adds to y.",
+              "Show: a translation into another quadrant, such as (2, 3) by 6 left and 5 down. Count across 0 on a number line.",
+              "Show: find the translation from A(2, 5) to A'(-1, 1), and the move that takes it back.",
+              "Work through the examples and the together questions, then let the child do the practice alone.",
+              "Finish with sliding shapes."
+            ],
+            "mistakes": [
+              "Counting the gap between the shapes: put a finger on one corner and count to the same corner of the image.",
+              "Moving only one corner and redrawing the shape by eye: move every corner the same way, then join.",
+              "Turning the card while sliding it: keep one edge lined up with the grid lines as you slide.",
+              "Mixing up the signs: left and down take away, right and up add."
+            ],
+            "ifStuck": "Use one point only. Move a counter along the grid lines, saying each step aloud: one right, two right, three right, one up. Write the new coordinates after each move.",
+            "stretch": "Ask: a point is translated 3 right and 2 up, and then 5 left and 4 up. Which single translation does the same? (2 left and 6 up.)"
+          }
+        },
+        {
+          "id": "ma-911-c14-l5",
+          "title": "Reflections",
+          "minutes": 40,
+          "goal": "By the end you can reflect a shape in a vertical or horizontal mirror line on a grid and in the x-axis or the y-axis, give the new coordinates, and tell a reflection from a translation or a rotation.",
+          "hook": "When you look into a still pond or a mirror, you see a picture that is the same size as the real thing but flipped. Your right hand looks like a left hand. Artists, tile designers and people who make logos use reflections to build balanced patterns. Today you learn to draw reflections exactly, square by square.",
+          "warmUp": {
+            "question": "A shaded square is 3 squares to the left of a vertical mirror line. Where is its mirror partner?",
+            "options": [
+              "3 squares to the right of the line",
+              "3 squares to the left of the line",
+              "on the line"
+            ],
+            "answer": 0,
+            "explain": "A mirror partner is the same distance from the mirror line on the other side: 3 squares to the right."
+          },
+          "pages": [
+            {
+              "heading": "What a reflection is",
+              "text": "A reflection flips a shape over a mirror line. Each point of the image is the same distance from the mirror line as the matching point of the object, but on the other side. The line joining a point to its image crosses the mirror line at a right angle. The image is the same shape and size as the object, but it faces the opposite way, like your hand in a mirror. A point that is on the mirror line stays where it is. A reflection is a flip, not a slide: that is the big difference from a translation.",
+              "board": [
+                "reflection = a flip over a mirror line",
+                "same distance from the line, on the other side",
+                "point -> image: the joining line meets the mirror line at a right angle",
+                "same shape and size, but facing the OPPOSITE way",
+                "a point on the mirror line stays where it is"
+              ],
+              "check": {
+                "question": "How is the image after a reflection different from the object?",
+                "options": [
+                  "it faces the opposite way",
+                  "it is bigger",
+                  "it is a different shape"
+                ],
+                "answer": 0,
+                "explain": "A reflection keeps the shape and the size, but it flips the shape, so the image faces the opposite way."
+              }
+            },
+            {
+              "heading": "Reflecting in a vertical mirror line",
+              "text": "Draw a vertical mirror line on a grid, for example the line going straight up through 4 on the x-axis. Reflect one corner at a time. The corner (1, 2) is 3 squares to the left of the line, so its image is 3 squares to the right of the line: 4 + 3 = 7, which gives (7, 2). The corner (3, 5) is 1 square to the left, so its image is at (5, 5). In a vertical mirror line only the x changes: each point moves straight across, and the y stays the same. Join the image corners with a ruler.",
+              "board": [
+                "vertical mirror line through 4 on the x-axis",
+                "(1, 2): 3 left of the line -> 3 right of the line -> (7, 2)",
+                "(3, 5): 1 left of the line -> 1 right of the line -> (5, 5)",
+                "vertical mirror line: move straight across, y stays the same"
+              ],
+              "check": {
+                "question": "Reflect (2, 3) in the vertical line through 4 on the x-axis.",
+                "options": [
+                  "(6, 3)",
+                  "(2, 5)",
+                  "(4, 3)"
+                ],
+                "answer": 0,
+                "explain": "(2, 3) is 2 squares to the left of the line, so its image is 2 squares to the right: 4 + 2 = 6. The y stays 3, so (6, 3)."
+              }
+            },
+            {
+              "heading": "Reflecting in a horizontal mirror line",
+              "text": "A horizontal mirror line goes straight across, for example the line through 3 on the y-axis. Now each point moves straight up or down, and the x stays the same. The point (2, 1) is 2 squares below the line, so its image is 2 squares above the line: 3 + 2 = 5, which gives (2, 5). The point (5, 4) is 1 square above the line, so its image is 1 square below it, at (5, 2). Count squares from the point to the line, then the same number on the other side.",
+              "board": [
+                "horizontal mirror line through 3 on the y-axis",
+                "(2, 1): 2 below the line -> 2 above the line -> (2, 5)",
+                "(5, 4): 1 above the line -> 1 below the line -> (5, 2)",
+                "horizontal mirror line: move straight up or down, x stays the same"
+              ],
+              "check": {
+                "question": "Reflect (4, 6) in the horizontal line through 3 on the y-axis.",
+                "options": [
+                  "(4, 0)",
+                  "(4, 3)",
+                  "(-4, 6)"
+                ],
+                "answer": 0,
+                "explain": "(4, 6) is 3 squares above the line, so its image is 3 squares below it: 3 - 3 = 0. The x stays 4, so (4, 0)."
+              }
+            },
+            {
+              "heading": "Reflecting in the axes",
+              "text": "The axes themselves can be mirror lines. The y-axis is a vertical line through 0. Reflecting (3, 2) in the y-axis: it is 3 squares to the right, so the image is 3 squares to the left, at (-3, 2). The x changes sign and the y stays the same. The x-axis is a horizontal line through 0. Reflecting (3, 2) in the x-axis: it is 2 squares above, so the image is 2 squares below, at (3, -2). The y changes sign and the x stays the same. Check each image by counting squares to the axis.",
+              "board": [
+                "reflect in the y-axis: (x, y) -> (-x, y)     (3, 2) -> (-3, 2)",
+                "reflect in the x-axis: (x, y) -> (x, -y)     (3, 2) -> (3, -2)",
+                "the y-axis goes up through 0 and the x-axis goes across through 0",
+                "check by counting squares to the axis on both sides"
+              ],
+              "check": {
+                "question": "Reflect (-4, 1) in the y-axis.",
+                "options": [
+                  "(4, 1)",
+                  "(-4, -1)",
+                  "(1, -4)"
+                ],
+                "answer": 0,
+                "explain": "(-4, 1) is 4 squares to the left of the y-axis, so its image is 4 squares to the right: (4, 1). The y stays the same."
+              }
+            },
+            {
+              "heading": "Which move is it?",
+              "text": "A translation, a reflection and a rotation all keep the shape and its size: the image is an exact copy. You can tell them apart by looking at how the image faces. After a translation, the image faces the same way, and every point has moved the same distance in the same direction. After a reflection, the image is a mirror image, flipped over a line. After a rotation, the image has been turned about a point, for example a quarter turn clockwise, as when you turned shapes in the symmetry lesson. A plastic mirror helps: stand it on the line you think is the mirror line and see if the image matches.",
+              "board": [
+                "all three keep the shape and the size",
+                "translation: slid, faces the same way, every point moves the same",
+                "reflection: flipped over a mirror line, a mirror image",
+                "rotation: turned about a point (for example a quarter turn)",
+                "test a reflection with a plastic mirror on the line"
+              ],
+              "check": {
+                "question": "An image faces the same way as the object, and every corner has moved 5 squares right. Which move is it?",
+                "options": [
+                  "a translation",
+                  "a reflection",
+                  "a rotation"
+                ],
+                "answer": 0,
+                "explain": "Every point moved the same distance in the same direction and nothing turned or flipped, so it is a translation."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Reflect the triangle with corners (1, 1), (3, 1) and (3, 4) in the vertical line through 5 on the x-axis.",
+              "steps": [
+                "(1, 1) is 4 squares to the left of the line, so its image is 4 squares to the right: 5 + 4 = 9, giving (9, 1).",
+                "(3, 1) is 2 squares to the left, so its image is at 5 + 2 = 7, giving (7, 1).",
+                "(3, 4) is 2 squares to the left, so its image is at (7, 4). The y values do not change.",
+                "Check with a plastic mirror on the line: the image is flipped, with its right angle at (7, 1) facing the line."
+              ],
+              "answer": "(9, 1), (7, 1) and (7, 4)"
+            },
+            {
+              "problem": "Reflect the triangle with corners (1, 2), (4, 2) and (1, 5) in the x-axis.",
+              "steps": [
+                "In the x-axis, the x stays the same and the y changes sign.",
+                "(1, 2) goes to (1, -2), and (4, 2) goes to (4, -2).",
+                "(1, 5) goes to (1, -5).",
+                "Check: (1, 5) was 5 squares above the axis, and (1, -5) is 5 squares below it."
+              ],
+              "answer": "(1, -2), (4, -2) and (1, -5)"
+            },
+            {
+              "problem": "A triangle has corners (1, 1), (4, 1) and (1, 3). Its image has corners (-1, 1), (-4, 1) and (-1, 3). Was it translated or reflected?",
+              "steps": [
+                "Look at how far each corner moved. (1, 1) went to (-1, 1): 2 squares left.",
+                "(4, 1) went to (-4, 1): 8 squares left. The corners did not all move the same, so it is not a translation.",
+                "Each x changed sign and each y stayed the same, which is the rule for a reflection in the y-axis.",
+                "Check: the long side pointed right from (1, 1) and now points left from (-1, 1), so the image is flipped."
+              ],
+              "answer": "It was reflected in the y-axis."
+            }
+          ],
+          "together": [
+            {
+              "question": "Reflect (5, 2) in the x-axis.",
+              "options": [
+                "(5, -2)",
+                "(-5, 2)",
+                "(2, 5)"
+              ],
+              "answer": 0,
+              "explain": "In the x-axis the x stays the same and the y changes sign: (5, -2)."
+            },
+            {
+              "question": "Reflect (1, 3) in the vertical line through 3 on the x-axis.",
+              "options": [
+                "(5, 3)",
+                "(1, -3)",
+                "(3, 3)"
+              ],
+              "answer": 0,
+              "explain": "(1, 3) is 2 squares to the left of the line, so its image is 2 squares to the right: 3 + 2 = 5, giving (5, 3)."
+            }
+          ],
+          "practice": [
+            {
+              "question": "Which is true of a reflection?",
+              "options": [
+                "the image is the same size and flipped",
+                "the image is the same size and faces the same way",
+                "the image is bigger"
+              ],
+              "answer": 0,
+              "explain": "A reflection keeps the size and shape but flips the shape over the mirror line."
+            },
+            {
+              "question": "Where does a point on the mirror line go when it is reflected?",
+              "options": [
+                "it stays where it is",
+                "one square to the right",
+                "to the origin"
+              ],
+              "answer": 0,
+              "explain": "A point on the mirror line is 0 squares from the line, so its image is 0 squares away on the other side: the same place."
+            },
+            {
+              "question": "Reflect (2, 5) in the y-axis.",
+              "options": [
+                "(-2, 5)",
+                "(2, -5)",
+                "(5, 2)"
+              ],
+              "answer": 0,
+              "explain": "In the y-axis the x changes sign and the y stays the same: (-2, 5)."
+            },
+            {
+              "question": "Reflect (4, 3) in the x-axis.",
+              "options": [
+                "(4, -3)",
+                "(-4, 3)",
+                "(-4, -3)"
+              ],
+              "answer": 0,
+              "explain": "In the x-axis the x stays the same and the y changes sign: (4, -3)."
+            },
+            {
+              "question": "Reflect (1, 2) in the vertical line through 3 on the x-axis.",
+              "options": [
+                "(5, 2)",
+                "(4, 2)",
+                "(1, 4)"
+              ],
+              "answer": 0,
+              "explain": "(1, 2) is 2 squares to the left of the line, so its image is 2 squares to the right: 3 + 2 = 5, giving (5, 2)."
+            },
+            {
+              "question": "Reflect (6, 1) in the horizontal line through 4 on the y-axis.",
+              "options": [
+                "(6, 7)",
+                "(6, 4)",
+                "(2, 1)"
+              ],
+              "answer": 0,
+              "explain": "(6, 1) is 3 squares below the line, so its image is 3 squares above it: 4 + 3 = 7, giving (6, 7)."
+            },
+            {
+              "question": "Reflect (-3, -2) in the x-axis.",
+              "options": [
+                "(-3, 2)",
+                "(3, -2)",
+                "(3, 2)"
+              ],
+              "answer": 0,
+              "explain": "In the x-axis the x stays the same and the y changes sign: -2 becomes 2, so (-3, 2)."
+            },
+            {
+              "question": "Omar is asked to reflect a shape in a vertical mirror line. His image faces the same way as the object, and every corner moved 6 squares right. What did he do?",
+              "options": [
+                "He translated it instead of reflecting it",
+                "He reflected it correctly",
+                "He rotated it a quarter turn"
+              ],
+              "answer": 0,
+              "explain": "When every corner moves the same way and the image faces the same way, the shape has been slid: a translation. A reflection would be flipped."
+            }
+          ],
+          "remember": [
+            "A reflection is a flip over a mirror line: same size, facing the opposite way.",
+            "Each image point is the same distance from the mirror line, on the other side.",
+            "Vertical mirror line: y stays the same. Horizontal mirror line: x stays the same.",
+            "Reflect in the y-axis: (x, y) -> (-x, y). Reflect in the x-axis: (x, y) -> (x, -y).",
+            "Translation slides, reflection flips, rotation turns. All three keep the size.",
+            "Check with a plastic mirror standing on the mirror line."
+          ],
+          "activity": {
+            "title": "Mirror pictures",
+            "materials": [
+              "squared paper with axes from -6 to 6, a ruler and a pencil",
+              "a plastic mirror (never a glass one)",
+              "coloured pencils"
+            ],
+            "steps": [
+              "In the first quadrant, draw a simple flag shape by joining 4 or 5 points. Write down their coordinates.",
+              "Reflect the flag in the y-axis: change the sign of each x, plot the new points and join them.",
+              "Stand the plastic mirror on the y-axis and look: does the drawing match the reflection in the mirror?",
+              "Reflect the first flag in the x-axis as well: change the sign of each y, plot and join.",
+              "Make the picture complete in all four quadrants, then check every point by counting squares to the axis."
+            ],
+            "safety": "Use a plastic mirror only, never glass."
+          },
+          "tutor": {
+            "prepare": "Squared paper with axes from -6 to 6, a ruler, coloured pencils and a plastic mirror (not glass). Read the pages yourself first (5 minutes).",
+            "steps": [
+              "Ask the warm-up question. Hold up your right hand to a plastic mirror and ask: which hand does the image look like?",
+              "Show: reflect one point in a vertical mirror line by counting squares to the line and the same number past it.",
+              "Show: reflect a whole triangle one corner at a time, then check with the plastic mirror.",
+              "Show: a horizontal mirror line. Ask: which number changes now, x or y?",
+              "Show: reflections in the y-axis and the x-axis. Write the two sign rules on the board.",
+              "Ask: how can you tell a translation from a reflection? Look at which way the image faces.",
+              "Work through the examples and the together questions, then let the child do the practice alone.",
+              "Finish with mirror pictures."
+            ],
+            "mistakes": [
+              "Drawing a copy that faces the same way: a reflection flips, so check with the plastic mirror.",
+              "Counting from the edge of the grid instead of from the mirror line: always count to the mirror line.",
+              "Changing both numbers when reflecting in an axis: only one sign changes.",
+              "Mixing up the axes: the y-axis is the vertical line, the x-axis the horizontal one."
+            ],
+            "ifStuck": "Reflect single points only. Put a finger on the point, count the squares to the mirror line aloud, then keep counting the same number past the line. Draw shapes only when single points are easy.",
+            "stretch": "Ask: reflect (2, 5) in the y-axis and then reflect the image in the x-axis. Where does it end up, and which single turn about the origin would do the same? ((2, 5) -> (-2, 5) -> (-2, -5); a half turn about the origin.)"
+          }
+        }
+      ],
+      "test": [
+        {
+          "question": "How many lines of symmetry does a regular pentagon have?",
+          "options": [
+            "5",
+            "1",
+            "10"
+          ],
+          "answer": 0,
+          "explain": "A regular shape with n sides has n lines of symmetry. A pentagon has 5 sides, so 5 lines."
+        },
+        {
+          "question": "What is the order of rotational symmetry of a long rectangle?",
+          "options": [
+            "2",
+            "4",
+            "1"
+          ],
+          "answer": 0,
+          "explain": "A long rectangle fits its outline after a half turn and after a full turn: order 2."
+        },
+        {
+          "question": "Which capital letter has no line of symmetry but has rotational symmetry of order 2?",
+          "options": [
+            "Z",
+            "A",
+            "H"
+          ],
+          "answer": 0,
+          "explain": "Z looks the same after a half turn, but no fold makes its halves match. A has 1 line, and H has 2 lines."
+        },
+        {
+          "question": "Which of these is a net of a cube?",
+          "options": [
+            "a row of 4 squares with one square above the row and one below it",
+            "a row of 6 squares",
+            "a row of 4 squares with both extra squares above the row"
+          ],
+          "answer": 0,
+          "explain": "With a row of 4, one extra square must be above and one below, so they become the top and the bottom. The other two make squares overlap."
+        },
+        {
+          "question": "A net has 1 square and 4 triangles. Which solid does it make?",
+          "options": [
+            "a square-based pyramid",
+            "a triangular prism",
+            "a cuboid"
+          ],
+          "answer": 0,
+          "explain": "A square base with 4 triangles that meet at the top is a square-based pyramid."
+        },
+        {
+          "question": "A cuboid is 6 cm long, 2 cm wide and 3 cm high. What size are its two end faces?",
+          "options": [
+            "2 cm by 3 cm",
+            "6 cm by 2 cm",
+            "6 cm by 3 cm"
+          ],
+          "answer": 0,
+          "explain": "The ends use the width and the height: 2 cm by 3 cm."
+        },
+        {
+          "question": "Which point is 3 units across and 5 units up from the origin?",
+          "options": [
+            "(3, 5)",
+            "(5, 3)",
+            "(3, 3)"
+          ],
+          "answer": 0,
+          "explain": "Across first, then up: (3, 5)."
+        },
+        {
+          "question": "In which quadrant is the point (-5, 2)?",
+          "options": [
+            "the second quadrant (top left)",
+            "the first quadrant (top right)",
+            "the third quadrant (bottom left)"
+          ],
+          "answer": 0,
+          "explain": "x is negative (left) and y is positive (up), so the point is top left, in the second quadrant."
+        },
+        {
+          "question": "A rectangle has corners at (-2, 1), (3, 1) and (3, 4). What is the fourth corner?",
+          "options": [
+            "(-2, 4)",
+            "(4, -2)",
+            "(3, -2)"
+          ],
+          "answer": 0,
+          "explain": "The fourth corner is above (-2, 1) at the height of (3, 4): (-2, 4)."
+        },
+        {
+          "question": "Translate (3, -1) by 5 squares left and 4 squares up.",
+          "options": [
+            "(-2, 3)",
+            "(8, 3)",
+            "(-2, -5)"
+          ],
+          "answer": 0,
+          "explain": "Left 5: 3 - 5 = -2. Up 4: -1 + 4 = 3. So the image is (-2, 3)."
+        },
+        {
+          "question": "Reflect (4, -3) in the y-axis.",
+          "options": [
+            "(-4, -3)",
+            "(4, 3)",
+            "(-3, 4)"
+          ],
+          "answer": 0,
+          "explain": "In the y-axis the x changes sign and the y stays the same: (-4, -3)."
+        },
+        {
+          "question": "Reflect (2, 6) in the horizontal line through 4 on the y-axis.",
+          "options": [
+            "(2, 2)",
+            "(2, 4)",
+            "(6, 6)"
+          ],
+          "answer": 0,
+          "explain": "(2, 6) is 2 squares above the line, so its image is 2 squares below it: 4 - 2 = 2, giving (2, 2)."
+        }
+      ]
     },
     {
       "id": "ma-911-c15",
