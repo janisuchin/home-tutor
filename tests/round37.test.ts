@@ -148,3 +148,18 @@ describe('round 37: twelve English chapters (D-235, D-236)', () => {
     expect(has('ge-1517-c13', /2030/)).toBeGreaterThanOrEqual(1);
   });
 });
+
+describe('round 37: chapter 13 Sun lines whole (D-236)', () => {
+  it('every light activity of science 9-11 chapter 13 gives the whole Sun line, in English and Hindi', () => {
+    for (const a of activities('sc-911-c13')) {
+      expect(a.safety, a.id).toMatch(/Never look at the Sun, not even through/);
+      expect(a.safety, a.id).toMatch(/binoculars, a telescope, a camera or a phone/);
+      expect(a.safety, a.id).toMatch(/never through a lens/);
+    }
+    const hi = read<Tr>('content/i18n/course/hi-science-9-11.json').chapters['sc-911-c13'] as { lessons: { activity?: { safety: string } }[] };
+    for (const l of hi.lessons) if (l.activity) expect(l.activity.safety).toMatch(/दूरबीन, टेलीस्कोप, कैमरे या फ़ोन से होकर भी नहीं/);
+  });
+  it('the noon question of science 6-8 chapter 13 asks when, as its options are times', () => {
+    expect(chapter('sc-68-c13').lessons![1].together[0].question).toBe('When is the Sun at its highest in the sky?');
+  });
+});
