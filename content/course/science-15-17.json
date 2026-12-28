@@ -18640,62 +18640,78 @@
       "id": "sc-1517-c13",
       "n": 13,
       "title": "Electricity and magnetism",
-      "bigIdea": "Current, potential difference and resistance are linked by V = IR; mains electricity must be used safely and is paid for by the kilowatt-hour, and currents create magnetic fields that drive motors.",
+      "bigIdea": "Current, potential difference and resistance are linked by V = IR; the power of an appliance sets the energy it uses and its cost in kilowatt-hours; a current makes a magnetic field, a current in a magnetic field feels a force that drives motors, and a changing magnetic field induces a potential difference, which is how generators and transformers work.",
       "learn": [
-        "Use V = IR and sketch I-V graphs for a resistor, a filament lamp and a diode",
-        "Calculate current, potential difference and resistance in series and parallel circuits",
-        "Describe mains electricity, the three-pin plug and safety devices",
-        "Calculate electrical power and the cost of energy used",
-        "Describe the magnetic fields of magnets and current-carrying wires and the uses of electromagnets",
-        "Explain the motor effect in simple terms"
+        "Use Q = I t and V = I R, and describe the I-V graphs of a resistor, a filament lamp and a diode",
+        "Work out current, potential difference and resistance in series and parallel circuits",
+        "Calculate electrical power and the cost of energy, and describe how mains electricity is kept safe",
+        "Describe the magnetic fields of magnets, wires and solenoids, and how electromagnets are used",
+        "Use F = B I L and Fleming's left-hand rule to explain the motor effect and electric motors",
+        "Explain electromagnetic induction, generators and transformers, and why the National Grid uses very high voltages"
       ],
       "plan": [
-        "Current, potential difference and resistance",
-        "Series and parallel circuits",
-        "Mains electricity and safety",
-        "Power and paying for electricity",
-        "Electromagnetism and motors"
+        "Current, potential difference and resistance in circuits",
+        "Power, mains safety and paying for electricity",
+        "Magnetic fields and electromagnets",
+        "The motor effect and electric motors",
+        "Induction, generators and transformers"
       ],
       "words": [
         {
           "word": "current",
-          "meaning": ""
+          "meaning": "the rate of flow of electric charge, measured in amperes (A): current = charge ÷ time"
         },
         {
           "word": "potential difference",
-          "meaning": ""
+          "meaning": "the energy transferred by each coulomb of charge between two points in a circuit, measured in volts (V); often called the voltage"
         },
         {
           "word": "resistance",
-          "meaning": ""
+          "meaning": "how much a component opposes the current: resistance = potential difference ÷ current"
         },
         {
           "word": "ohm",
-          "meaning": ""
+          "meaning": "the unit of resistance, written Ω: a resistance of 1 ohm lets a current of 1 A flow when the potential difference is 1 V"
         },
         {
           "word": "I-V graph",
-          "meaning": ""
+          "meaning": "a graph of the current through a component against the potential difference across it, which shows how its resistance behaves"
+        },
+        {
+          "word": "alternating current",
+          "meaning": "a current that keeps changing direction, many times a second, as in the mains supply; a current in one direction only is direct current"
         },
         {
           "word": "fuse",
-          "meaning": ""
+          "meaning": "a thin wire in a holder that melts and breaks the circuit if the current becomes too big, so the cable does not overheat"
         },
         {
           "word": "earth wire",
-          "meaning": ""
+          "meaning": "the safety wire that joins the metal case of an appliance to the ground, so a fault makes a big current flow and the fuse or breaker cuts it off"
         },
         {
           "word": "kilowatt-hour",
-          "meaning": ""
+          "meaning": "the unit of energy on electricity bills, written kWh: the energy a 1 kW appliance transfers in 1 hour (3,600,000 J)"
+        },
+        {
+          "word": "magnetic field",
+          "meaning": "the region around a magnet or a current where a magnetic material or another magnet feels a force"
         },
         {
           "word": "electromagnet",
-          "meaning": ""
+          "meaning": "a coil of wire, usually wound round an iron core, that is a magnet only while a current flows in it"
         },
         {
           "word": "motor effect",
-          "meaning": ""
+          "meaning": "the force on a wire that carries a current in a magnetic field: F = B I L"
+        },
+        {
+          "word": "electromagnetic induction",
+          "meaning": "making a potential difference in a wire or coil by moving it in a magnetic field, or by changing the magnetic field through it"
+        },
+        {
+          "word": "transformer",
+          "meaning": "two coils of wire on an iron core that change the size of an alternating potential difference, up or down"
         }
       ],
       "boards": [
@@ -18723,8 +18739,1691 @@
         "sf-series-parallel",
         "sf-power"
       ],
-      "hardPart": "Students think adding resistors in parallel increases the total resistance and confuse current with charge.",
-      "teachTip": "Read the power rating of five appliances and log their use for a week to calculate the cost in kilowatt-hours, and build a simple motor from an AA battery, a strong magnet and copper wire with an adult (the wire gets hot)."
+      "hardPart": "Many students think that adding resistors in parallel increases the total resistance, when it always lowers it; many confuse current, the rate of flow, with the charge itself; and many forget that a transformer works only with alternating current, and that stepping up the voltage steps the current down.",
+      "teachTip": "Use only cells of 1.5 to 9 volts, never the mains: plot an I-V graph for a resistor from one to four AA cells, map a magnet's field with a small compass or with iron filings sealed in a clear bag, and make a strip of kitchen foil jump between the poles of a magnet with a cell and a small bulb in the circuit for a second or two, predicting its direction with Fleming's left-hand rule.",
+      "lessons": [
+        {
+          "id": "sc-1517-c13-l1",
+          "title": "Current, potential difference and resistance in circuits",
+          "minutes": 50,
+          "goal": "By the end you can use Q = I t and V = I R, describe the I-V graphs of a resistor, a filament lamp and a diode, and work out the current, the potential difference and the resistance in series and parallel circuits.",
+          "hook": "Every phone, torch, car and street light depends on circuits that engineers design with a few simple rules. How much current will flow? Which part will get the most energy? What happens if one lamp breaks? In science 9-11 you built series circuits with cells, bulbs and switches and drew them with circuit symbols. In this lesson you will make those ideas exact with equations, so that you can predict what any simple circuit will do before you build it.",
+          "warmUp": {
+            "question": "In science 9-11 you built series circuits. What happens to the other bulbs in a series loop when one bulb breaks?",
+            "options": [
+              "They all go out, because the single loop is broken",
+              "They all get brighter, because they share the current",
+              "They stay lit, because each bulb has its own path"
+            ],
+            "answer": 0,
+            "explain": "A series circuit has only one loop, so a broken bulb breaks the loop and no current can flow anywhere in it. Every bulb goes out."
+          },
+          "pages": [
+            {
+              "heading": "Safety first, then charge and current",
+              "text": "The mains electricity from the sockets in a building is very dangerous, so in this chapter we never use the mains: never a socket, a plug, a charger or anything that plugs into the wall. We use only cells or batteries of 1.5 to 9 volts, we never take anything apart, and a circuit is switched on only for a few seconds at a time, because wires and cells can get warm. An electric current is a flow of electric charge. In metal wires the charge is carried by tiny negatively charged particles called electrons. Charge is measured in coulombs (C), and current in amperes, or amps (A). The current is the rate of flow of charge: charge = current × time, written Q = I t, with Q in coulombs, I in amps and t in seconds. A current of 2 A for 10 s moves 2 × 10 = 20 C of charge past any point. By an old agreement, the direction of the current in diagrams is from the positive terminal of the cell, round the circuit, to the negative terminal; the electrons actually move the other way. In a single loop, the current is the same at every point. An ammeter measures the current, and it is joined in series, in the same loop.",
+              "board": [
+                "SAFETY: never the mains (no socket, plug, charger) · only cells of 1.5 to 9 V · switch on for a few seconds",
+                "CURRENT = rate of flow of CHARGE · in metal wires, electrons carry the charge",
+                "Q = I t · charge (C) = current (A) × time (s)",
+                "2 A for 10 s → 2 × 10 = 20 C",
+                "current arrows: + → round the circuit → − (electrons move the other way)",
+                "in a single loop the current is the same everywhere",
+                "AMMETER: measures current · joined in SERIES, in the same loop"
+              ],
+              "check": {
+                "question": "A current of 0.5 A flows for 60 s. How much charge passes a point in the circuit?",
+                "options": [
+                  "30 C",
+                  "120 C",
+                  "60.5 C"
+                ],
+                "answer": 0,
+                "explain": "Q = I t = 0.5 × 60 = 30 C. Dividing the time by the current gives 120, which is not the charge."
+              }
+            },
+            {
+              "heading": "Potential difference, resistance and V = I R",
+              "text": "The potential difference (p.d.) between two points tells you how much energy each coulomb of charge transfers between them. It is measured in volts (V) with a voltmeter connected in parallel, across the component: 1 volt is 1 joule for each coulomb. A cell gives energy to the charge, and the components in the circuit transfer it, for example as light and heating in a lamp. Every component opposes the current to some extent; this is its resistance, measured in ohms (Ω). The three quantities are linked: potential difference = current × resistance, written V = I R. You can turn it round: I = V ÷ R and R = V ÷ I. With the same p.d., a bigger resistance means a smaller current. For example, a p.d. of 6 V across a 12 Ω resistor gives a current of 6 ÷ 12 = 0.5 A. A lamp that takes 0.2 A with 3 V across it has a resistance of 3 ÷ 0.2 = 15 Ω. The German scientist Georg Ohm published his work on this link in 1827, and the unit of resistance is named after him.",
+              "board": [
+                "POTENTIAL DIFFERENCE (p.d.): energy per coulomb · volts (V) · 1 V = 1 J per C",
+                "voltmeter: in PARALLEL, across the component",
+                "RESISTANCE: opposes the current · ohms (Ω)",
+                "V = I R · I = V ÷ R · R = V ÷ I",
+                "6 V across 12 Ω → I = 6 ÷ 12 = 0.5 A · lamp 3 V and 0.2 A → R = 3 ÷ 0.2 = 15 Ω",
+                "Georg Ohm, 1827"
+              ],
+              "check": {
+                "question": "A current of 0.3 A flows through a resistor with a p.d. of 9 V across it. What is its resistance?",
+                "options": [
+                  "30 Ω",
+                  "2.7 Ω",
+                  "0.03 Ω"
+                ],
+                "answer": 0,
+                "explain": "R = V ÷ I = 9 ÷ 0.3 = 30 Ω. Multiplying the two gives 2.7, which is not a resistance."
+              }
+            },
+            {
+              "heading": "I-V graphs: resistor, lamp and diode",
+              "text": "To see how a component behaves, measure the current through it for several values of the p.d. across it, then plot an I-V graph, with the p.d. along the bottom and the current up the side. Reversing the cell gives negative values, so the graph can cross into the opposite corner. For a fixed resistor kept at a steady temperature, the graph is a straight line through the origin: the current is directly proportional to the p.d., so the resistance stays the same. A component like this is called ohmic. For a filament lamp, the graph is a curve that gets flatter as the p.d. grows. The bigger the current, the hotter the thin filament wire becomes; its particles vibrate more and get in the way of the electrons more, so its resistance rises. For a diode, the current flows in one direction only. In the reverse direction, its resistance is very high and almost no current flows. In the forward direction, almost no current flows until the p.d. reaches about 0.6 to 0.7 V for a common silicon diode, then the current rises steeply. An LED is a kind of diode that gives out light.",
+              "board": [
+                "I-V GRAPH: p.d. along the bottom · current up the side · reverse the cell for negative values",
+                "FIXED RESISTOR (steady temperature): straight line through the origin → I ∝ V → resistance constant (OHMIC)",
+                "FILAMENT LAMP: curve that gets flatter → hotter filament → resistance RISES",
+                "DIODE: current in ONE direction only · reverse: very high resistance",
+                "forward: almost no current until about 0.6 to 0.7 V (silicon), then a steep rise · LED = a diode that gives light"
+              ],
+              "check": {
+                "question": "Why does the I-V graph of a filament lamp curve and get flatter?",
+                "options": [
+                  "The filament gets hotter as the current rises, so its resistance increases",
+                  "The filament gets colder as the current rises, so its resistance falls",
+                  "The current flows in one direction only, as in a diode"
+                ],
+                "answer": 0,
+                "explain": "A bigger current heats the filament, its particles vibrate more and get in the way of the electrons, so the resistance rises and each extra volt adds less current: the curve gets flatter."
+              }
+            },
+            {
+              "heading": "Series circuits",
+              "text": "In a series circuit, the components are joined one after another in a single loop. Three rules follow. First, the current is the same through every component, because there is only one path for the charge. Second, the p.d. of the supply is shared between the components: V total = V1 + V2 + ... The energy each coulomb gets from the cells is all transferred around the loop. Third, the total resistance is the sum of the resistances: R total = R1 + R2 + ... So adding a resistor in series always increases the total resistance and reduces the current. Take a 6 V battery in series with a 4 Ω resistor and an 8 Ω resistor. The total resistance is 4 + 8 = 12 Ω, so the current is 6 ÷ 12 = 0.5 A everywhere in the loop. The p.d. across the 4 Ω resistor is 0.5 × 4 = 2 V, and across the 8 Ω resistor it is 0.5 × 8 = 4 V. Check: 2 + 4 = 6 V, the p.d. of the battery. The bigger resistance takes the bigger share of the p.d. If one component in a series circuit breaks, the loop is broken and everything stops.",
+              "board": [
+                "SERIES: one loop · CURRENT the SAME everywhere",
+                "p.d. SHARED: V total = V1 + V2 + ...",
+                "R total = R1 + R2 + ... (adding in series → more resistance, less current)",
+                "6 V, 4 Ω and 8 Ω: R = 12 Ω → I = 6 ÷ 12 = 0.5 A",
+                "V across 4 Ω = 0.5 × 4 = 2 V · across 8 Ω = 0.5 × 8 = 4 V · 2 + 4 = 6 V ✓",
+                "one part breaks → the whole loop stops"
+              ],
+              "check": {
+                "question": "A 10 Ω and a 20 Ω resistor are in series with a 9 V battery. What is the current?",
+                "options": [
+                  "0.3 A",
+                  "0.9 A",
+                  "270 A"
+                ],
+                "answer": 0,
+                "explain": "In series, R total = 10 + 20 = 30 Ω, so I = V ÷ R = 9 ÷ 30 = 0.3 A. Using only the 10 Ω resistor gives 0.9 A, which forgets the second resistor."
+              }
+            },
+            {
+              "heading": "Parallel circuits",
+              "text": "In a parallel circuit, the components are on separate branches, each joined across the same supply. Again three rules follow. First, the p.d. across each branch is the same as the p.d. of the supply, because each branch is joined directly across it. Second, the current splits between the branches and joins up again, so the total current is the sum of the branch currents: I total = I1 + I2 + ... Third, the total resistance is less than the resistance of the smallest branch. This surprises many students. Adding another branch gives the charge an extra path, so more current flows from the same supply, and more current for the same p.d. means less resistance. Take a 6 V battery with a 6 Ω resistor and a 3 Ω resistor in parallel. The current in the 6 Ω branch is 6 ÷ 6 = 1 A, and in the 3 Ω branch it is 6 ÷ 3 = 2 A. The total current is 1 + 2 = 3 A, so the total resistance is 6 ÷ 3 = 2 Ω: less than 3 Ω, the smallest branch. The lights in a building are wired in parallel, so each can be switched on and off on its own, and one broken lamp does not stop the others.",
+              "board": [
+                "PARALLEL: separate branches across the same supply",
+                "p.d. across EACH branch = p.d. of the supply",
+                "current SPLITS: I total = I1 + I2 + ...",
+                "R total is LESS than the smallest branch (an extra path → more current)",
+                "6 V with 6 Ω and 3 Ω: 6 ÷ 6 = 1 A · 6 ÷ 3 = 2 A · total 3 A → R = 6 ÷ 3 = 2 Ω",
+                "lights in a building: parallel → each on its own switch"
+              ],
+              "check": {
+                "question": "Two 10 Ω resistors are joined in parallel. What can you say about their total resistance?",
+                "options": [
+                  "It is less than 10 Ω",
+                  "It is 20 Ω",
+                  "It is exactly 10 Ω"
+                ],
+                "answer": 0,
+                "explain": "In parallel, the total resistance is always less than the smallest branch. Here it is 5 Ω: with 10 V, each branch takes 1 A, the total is 2 A, and 10 ÷ 2 = 5 Ω. 20 Ω would be the total in series."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A 4.5 V battery is joined in series with a lamp. A current of 0.25 A flows for 2 minutes. Find the charge that flows and the resistance of the lamp.",
+              "steps": [
+                "Change the time to seconds: 2 minutes = 2 × 60 = 120 s.",
+                "Q = I t = 0.25 × 120 = 30 C.",
+                "R = V ÷ I = 4.5 ÷ 0.25 = 18 Ω.",
+                "Check: V = I R = 0.25 × 18 = 4.5 V."
+              ],
+              "answer": "30 C of charge; the lamp's resistance is 18 Ω at this current."
+            },
+            {
+              "problem": "A 9 V battery is in series with a 5 Ω resistor and a 10 Ω resistor. Find the current and the p.d. across each resistor.",
+              "steps": [
+                "Series, so R total = 5 + 10 = 15 Ω.",
+                "Current: I = V ÷ R = 9 ÷ 15 = 0.6 A, the same through both resistors.",
+                "p.d. across 5 Ω: V = I R = 0.6 × 5 = 3 V.",
+                "p.d. across 10 Ω: V = 0.6 × 10 = 6 V.",
+                "Check: 3 + 6 = 9 V, the battery's p.d."
+              ],
+              "answer": "0.6 A; 3 V across the 5 Ω resistor and 6 V across the 10 Ω resistor."
+            },
+            {
+              "problem": "A 6 V battery is joined to a 12 Ω resistor and a 4 Ω resistor in parallel. Find the current in each branch, the total current and the total resistance.",
+              "steps": [
+                "Parallel, so the p.d. across each branch is 6 V.",
+                "12 Ω branch: I = 6 ÷ 12 = 0.5 A.",
+                "4 Ω branch: I = 6 ÷ 4 = 1.5 A.",
+                "Total current = 0.5 + 1.5 = 2 A.",
+                "Total resistance = 6 ÷ 2 = 3 Ω, which is less than 4 Ω, the smallest branch, as it must be."
+              ],
+              "answer": "0.5 A and 1.5 A in the branches, 2 A in total, and a total resistance of 3 Ω."
+            }
+          ],
+          "together": [
+            {
+              "question": "A third resistor is added in parallel to a circuit that already has two resistors in parallel. What happens to the total current from the battery?",
+              "options": [
+                "It increases, because the charge has another path and the total resistance falls",
+                "It decreases, because there is more resistance in the circuit to get through",
+                "It stays the same, because the p.d. of the battery has not changed at all"
+              ],
+              "answer": 0,
+              "explain": "Each new parallel branch adds a path with the full battery p.d. across it, so it adds its own current. The total current rises, which means the total resistance has fallen."
+            },
+            {
+              "question": "On an I-V graph, a component gives a straight line through the origin. When the p.d. is 3 V, the current is 0.15 A. What is the current at 6 V?",
+              "options": [
+                "0.3 A",
+                "0.15 A",
+                "0.075 A"
+              ],
+              "answer": 0,
+              "explain": "A straight line through the origin means the current is directly proportional to the p.d. Doubling the p.d. from 3 V to 6 V doubles the current, to 0.3 A. The resistance stays at 3 ÷ 0.15 = 20 Ω."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What is the unit of resistance?",
+              "options": [
+                "The ohm (Ω)",
+                "The volt (V)",
+                "The coulomb (C)"
+              ],
+              "answer": 0,
+              "explain": "Resistance is measured in ohms. The volt is the unit of potential difference, and the coulomb the unit of charge."
+            },
+            {
+              "question": "How is a voltmeter connected to measure the p.d. across a lamp?",
+              "options": [
+                "In parallel, across the two ends of the lamp",
+                "In series, in the same loop as the lamp",
+                "Between the battery and the switch only"
+              ],
+              "answer": 0,
+              "explain": "A voltmeter compares the energy of the charge at two points, so it is joined across the component, in parallel."
+            },
+            {
+              "question": "A current of 3 A flows for 20 s. How much charge flows?",
+              "options": [
+                "60 C",
+                "6.67 C",
+                "23 C"
+              ],
+              "answer": 0,
+              "explain": "Q = I t = 3 × 20 = 60 C."
+            },
+            {
+              "question": "A 24 Ω resistor has a p.d. of 6 V across it. What is the current?",
+              "options": [
+                "0.25 A",
+                "4 A",
+                "144 A"
+              ],
+              "answer": 0,
+              "explain": "I = V ÷ R = 6 ÷ 24 = 0.25 A."
+            },
+            {
+              "question": "Which component lets a current flow in one direction only?",
+              "options": [
+                "A diode",
+                "A fixed resistor",
+                "A filament lamp"
+              ],
+              "answer": 0,
+              "explain": "A diode has a very high resistance in the reverse direction, so the current flows in one direction only. A resistor and a lamp let current flow either way."
+            },
+            {
+              "question": "Three resistors of 2 Ω, 3 Ω and 5 Ω are joined in series. What is the total resistance?",
+              "options": [
+                "10 Ω",
+                "Less than 2 Ω",
+                "30 Ω"
+              ],
+              "answer": 0,
+              "explain": "In series the resistances add: 2 + 3 + 5 = 10 Ω. Less than the smallest would be true in parallel."
+            },
+            {
+              "question": "In a parallel circuit, the branch currents are 0.4 A, 0.6 A and 1.0 A. What is the current from the battery?",
+              "options": [
+                "2.0 A",
+                "1.0 A",
+                "0.24 A"
+              ],
+              "answer": 0,
+              "explain": "The branch currents join up again, so the total is 0.4 + 0.6 + 1.0 = 2.0 A."
+            },
+            {
+              "question": "A 12 V battery is in series with a 2 Ω and a 4 Ω resistor. What is the p.d. across the 4 Ω resistor?",
+              "options": [
+                "8 V",
+                "4 V",
+                "12 V"
+              ],
+              "answer": 0,
+              "explain": "R total = 2 + 4 = 6 Ω, so I = 12 ÷ 6 = 2 A. The p.d. across the 4 Ω resistor is 2 × 4 = 8 V, and across the 2 Ω resistor 4 V; 8 + 4 = 12 V."
+            }
+          ],
+          "remember": [
+            "Charge = current × time: Q = I t (coulombs, amps, seconds).",
+            "Potential difference = current × resistance: V = I R (volts, amps, ohms).",
+            "A fixed resistor at a steady temperature gives a straight-line I-V graph through the origin; a filament lamp's resistance rises as it gets hotter; a diode lets current flow one way only.",
+            "Series: the same current everywhere, the p.d. is shared, and R total = R1 + R2 + ...",
+            "Parallel: the same p.d. across each branch, the currents add, and the total resistance is less than the smallest branch.",
+            "Only cells of 1.5 to 9 V are used, never the mains, and circuits are switched on only for a few seconds."
+          ],
+          "activity": {
+            "title": "Plot an I-V graph for a resistor",
+            "materials": [
+              "four AA cells (1.5 V each) in holders that can take one, two, three or four cells",
+              "a 100 Ω resistor (a small fixed resistor from an electronics kit)",
+              "a switch and wires with crocodile clips",
+              "a multimeter used as an ammeter (on its milliamp setting) and a second meter or the same one used as a voltmeter, if you have them",
+              "graph paper, a ruler and a pencil"
+            ],
+            "steps": [
+              "With the switch open, join one cell, the switch, the resistor and the ammeter in a single loop. Join the voltmeter across the resistor. The adult checks the circuit.",
+              "Close the switch for a few seconds, read the current and the p.d., and open the switch again. Write both in a table.",
+              "Repeat with two, three and then four cells. The adult checks the circuit each time.",
+              "If you have no meters, use these example results: 1.5 V and 15 mA, 3.0 V and 30 mA, 4.5 V and 45 mA, 6.0 V and 60 mA.",
+              "Plot the current (mA) up the side against the p.d. (V) along the bottom, and draw the best straight line.",
+              "Work out R = V ÷ I for each row, after changing milliamps to amps (15 mA = 0.015 A), and say whether the resistor is ohmic."
+            ],
+            "safety": "Use only AA cells of 1.5 volts, no more than four (6 volts in all): never the mains, never a socket, a plug, a charger or anything that plugs into the wall, and never a phone or laptop battery. Never open a cell or take anything apart. The adult checks every circuit before the switch is closed. Close the switch for only a few seconds at a time, because the resistor, the wires and the cells can get warm; if anything feels warm, open the switch and tell the adult. Never join the two ends of a cell with only a wire. Keep small parts away from young children."
+          },
+          "tutor": {
+            "prepare": "Find four AA cells with holders, a 100 Ω resistor, a switch, crocodile-clip wires and a multimeter if you have one; if not, the example results in the activity are enough. Check every circuit yourself before the student closes the switch. Read the pages and the examples first (10 minutes).",
+            "steps": [
+              "Say first: In this chapter we never use the mains: no socket, plug or charger. We use only cells of 1.5 to 9 volts, we take nothing apart, and we switch on for a few seconds only. Ask the student to repeat the rule.",
+              "Ask the warm-up question. Say: Today we turn what you know about circuits into equations.",
+              "Read page 1. Ask: what is a current, and what does Q = I t tell you?",
+              "Read page 2. Ask the student to write V = I R and turn it round for I and for R, then work out 6 V across 12 Ω.",
+              "Read page 3. Do: sketch the three I-V graphs together and label each one with the reason for its shape.",
+              "Read page 4 and page 5. Ask: which rule is the same in every part of a series circuit, and which in a parallel circuit?",
+              "Work through the three examples and the together questions. In example 3, ask the student to predict whether the total resistance will be more or less than 4 Ω before working it out.",
+              "Do the activity together, then let the student do the practice alone."
+            ],
+            "mistakes": [
+              "Adding parallel resistances as if they were in series: in parallel the total is less than the smallest branch.",
+              "Thinking the current is used up along a series loop: it is the same everywhere.",
+              "Forgetting to change milliamps to amps, or minutes to seconds.",
+              "Mixing up current (the rate of flow) and charge (the amount that flows).",
+              "Thinking a filament lamp has a fixed resistance: it rises as the filament heats up."
+            ],
+            "ifStuck": "Use a picture with water, with care: the cell is a pump, the p.d. is how hard it pushes, the current is how much water flows each second, and a resistor is a narrow pipe. A second narrow pipe after the first (series) makes the flow smaller; a second pipe beside the first (parallel) lets more water through.",
+            "stretch": "Ask: some boards also use 1/R total = 1/R1 + 1/R2 for two resistors in parallel. Check it for 6 Ω and 3 Ω. (1/6 + 1/3 = 1/6 + 2/6 = 3/6 = 1/2, so R total = 2 Ω, the same as page 5.)"
+          }
+        },
+        {
+          "id": "sc-1517-c13-l2",
+          "title": "Power, mains safety and paying for electricity",
+          "minutes": 45,
+          "goal": "By the end you can calculate electrical power with P = I V and P = I² R, work out the energy and the cost of using an appliance, explain the difference between direct and alternating current, and describe how the earth wire and a fuse keep people safe.",
+          "hook": "An electric kettle, a phone charger and an LED lamp all plug into the same kind of socket, but they draw very different currents and cost very different amounts to run. Electricians choose fuses and cables by working out the current, and electricity companies charge for every kilowatt-hour. In this lesson you will do the same sums on paper. You will also learn how the mains supply is kept safe, which is knowledge you read about and never test: the mains is never touched, opened or used in any experiment.",
+          "warmUp": {
+            "question": "In chapter 12 you met power. A device transfers 600 J in 20 s. What is its power?",
+            "options": [
+              "30 W",
+              "12,000 W",
+              "620 W"
+            ],
+            "answer": 0,
+            "explain": "Power = energy transferred ÷ time = 600 ÷ 20 = 30 W, or 30 joules every second."
+          },
+          "pages": [
+            {
+              "heading": "Electrical power",
+              "text": "In chapter 12 you saw that power is the rate of transferring energy, measured in watts: 1 W is 1 J every second. For electricity there is a neat link. The p.d. is the energy each coulomb transfers, and the current is the number of coulombs each second, so multiplying them gives the energy each second: power = current × potential difference, written P = I V. A lamp in a 12 V circuit with a current of 2 A has a power of 2 × 12 = 24 W. Combining P = I V with V = I R gives a second form: P = I² R, power = current squared × resistance. It shows the heating effect of a current: doubling the current through a resistor makes it transfer four times as much energy each second. The energy transferred in a time t is E = P t, or, using charge, E = Q V. For example, the 24 W lamp left on for 5 minutes, which is 300 s, transfers 24 × 300 = 7,200 J. And if 20 C of charge passes through a p.d. of 6 V, it transfers 20 × 6 = 120 J.",
+              "board": [
+                "POWER = CURRENT × p.d. · P = I V (watts = amps × volts)",
+                "12 V lamp, 2 A → P = 2 × 12 = 24 W",
+                "P = I² R: the heating effect · double the current → 4 × the power",
+                "ENERGY: E = P t · or E = Q V",
+                "24 W for 300 s → 7,200 J · 20 C through 6 V → 120 J"
+              ],
+              "check": {
+                "question": "A current of 0.5 A flows through a 9 V motor. What is its power?",
+                "options": [
+                  "4.5 W",
+                  "18 W",
+                  "9.5 W"
+                ],
+                "answer": 0,
+                "explain": "P = I V = 0.5 × 9 = 4.5 W. Dividing 9 by 0.5 gives 18, which is the motor's resistance in ohms, not its power."
+              }
+            },
+            {
+              "heading": "Energy and cost in kilowatt-hours",
+              "text": "Household appliances transfer so much energy that joules become huge numbers. In chapter 12 you met the kilowatt-hour (kWh): the energy a 1 kW appliance transfers in 1 hour, which is 1,000 W × 3,600 s = 3,600,000 J. To find the energy in kWh, use the power in kilowatts and the time in hours: energy (kWh) = power (kW) × time (h). An electricity meter counts the kWh, and the cost is cost = energy (kWh) × price per kWh. All prices in this chapter are made up for practice, because real prices differ between countries and change over time. For example, a 2.5 kW heater used for 4 hours uses 2.5 × 4 = 10 kWh, which at a made-up price of {cur} 7 per kWh costs 10 × 7 = {cur} 70. An 800 W microwave oven used for 15 minutes uses 0.8 × 0.25 = 0.2 kWh, which costs 0.2 × 7 = {cur} 1.40. Appliances that heat, such as kettles, ovens and heaters, have high power ratings, so the time they run matters a great deal; an LED lamp has a low rating and costs very little per hour.",
+              "board": [
+                "1 kWh = 1 kW for 1 h = 1,000 × 3,600 = 3,600,000 J",
+                "ENERGY (kWh) = POWER (kW) × TIME (h)",
+                "COST = ENERGY (kWh) × PRICE PER kWh (made-up prices only)",
+                "2.5 kW for 4 h → 10 kWh × {cur} 7 = {cur} 70",
+                "800 W for 15 min → 0.8 × 0.25 = 0.2 kWh × {cur} 7 = {cur} 1.40",
+                "heating appliances: high power · LED lamps: low power"
+              ],
+              "check": {
+                "question": "A 1.2 kW appliance runs for 30 minutes. With a made-up price of {cur} 5 per kWh, what does it cost?",
+                "options": [
+                  "{cur} 3",
+                  "{cur} 180",
+                  "{cur} 6"
+                ],
+                "answer": 0,
+                "explain": "30 minutes is 0.5 h, so the energy is 1.2 × 0.5 = 0.6 kWh, and the cost is 0.6 × 5 = {cur} 3. Using 30 as the hours gives {cur} 180, and forgetting the half hour gives {cur} 6."
+              }
+            },
+            {
+              "heading": "Direct and alternating current",
+              "text": "A cell or a battery gives direct current (d.c.): the charge always flows the same way round the circuit, because one terminal is always positive and the other always negative. The mains supply in buildings is alternating current (a.c.): the p.d. keeps swapping direction, so the current flows one way, then the other, many times every second. The number of complete back-and-forth cycles each second is the frequency, measured in hertz (Hz). In many countries, including India, the United Kingdom and most of Europe, the mains is about 230 V a.c. at 50 Hz; in some, such as the United States and Canada, it is about 120 V a.c. at 60 Hz. On a graph of p.d. against time, d.c. from a cell is a flat horizontal line, and a.c. is a smooth wave that goes above and below zero. The mains is alternating because a.c. is easy to make in generators and easy to change up or down with transformers, as lesson 5 explains. At 100 to 240 volts, the mains is very dangerous, so only trained electricians ever work on it, and in this chapter we never use it.",
+              "board": [
+                "DIRECT CURRENT (d.c.): one direction · from cells and batteries",
+                "ALTERNATING CURRENT (a.c.): keeps changing direction · the mains",
+                "FREQUENCY: cycles each second, in hertz (Hz)",
+                "about 230 V, 50 Hz: India, UK, most of Europe · about 120 V, 60 Hz: USA, Canada",
+                "p.d.-time graph: d.c. a flat line · a.c. a wave above and below zero",
+                "the mains is very dangerous: only trained electricians work on it · we never use it"
+              ],
+              "check": {
+                "question": "What does a frequency of 50 Hz mean for the mains supply?",
+                "options": [
+                  "The current goes through 50 complete back-and-forth cycles every second",
+                  "The p.d. of the supply is 50 volts",
+                  "The current changes direction once every 50 seconds"
+                ],
+                "answer": 0,
+                "explain": "Frequency is the number of complete cycles each second, so 50 Hz is 50 cycles every second. It says nothing about the size of the p.d."
+              }
+            },
+            {
+              "heading": "The three wires of the mains",
+              "text": "This page describes the mains so that you understand how it is kept safe; you never open a plug, a socket or an appliance to look. Most mains cables have three wires inside, each covered in plastic insulation of its own colour. Under the international colour code used in the United Kingdom, across Europe and in many other countries, the live wire is brown, the neutral wire is blue and the earth wire is striped green and yellow; older buildings and some countries use other colours, which is one more reason only electricians handle wiring. The live wire carries the alternating p.d., about 230 V compared with the ground in a 230 V country. The neutral wire completes the circuit and stays close to 0 V. The earth wire is a safety wire: it joins the metal case of an appliance to the ground and normally carries no current. The live wire is the dangerous one. It can give a shock even when the appliance is switched off, if the switch is faulty or in the wrong wire, because a person touching it is a path between a high p.d. and the ground.",
+              "board": [
+                "described only: we never open a plug, a socket or an appliance",
+                "LIVE (brown): the alternating p.d., about 230 V compared with the ground · the dangerous wire",
+                "NEUTRAL (blue): completes the circuit · close to 0 V",
+                "EARTH (green and yellow): safety wire to the metal case · normally no current",
+                "international colour code (UK, Europe and many other countries) · older wiring and some countries differ"
+              ],
+              "check": {
+                "question": "Which wire of a mains cable is the safety wire joined to the metal case of an appliance?",
+                "options": [
+                  "The earth wire",
+                  "The live wire",
+                  "The neutral wire"
+                ],
+                "answer": 0,
+                "explain": "The earth wire joins the metal case to the ground and normally carries no current; it only carries current if there is a fault. The live wire carries the alternating p.d., and the neutral completes the circuit."
+              }
+            },
+            {
+              "heading": "Fuses, circuit breakers and earthing",
+              "text": "Suppose a fault inside a kettle with a metal case lets the live wire touch the case. Without protection, the case would be at a dangerous p.d., and anyone touching it could get a shock. With an earth wire, a very large current flows straight from the live wire, through the case and the earth wire, to the ground. That large current is what the fuse is waiting for. A fuse is a short, thin wire in a holder, in the live side of the circuit. If the current becomes much bigger than it should, the fuse wire heats up and melts, breaking the circuit, so the case is no longer live and the cable does not overheat. A circuit breaker does the same job with a switch that trips open and can be reset. A fuse is chosen with a rating a little above the normal current. A 2,300 W kettle on 230 V takes I = P ÷ V = 2,300 ÷ 230 = 10 A, so from fuses of 3 A, 5 A and 13 A, the 13 A fuse is right: 3 A or 5 A would melt in normal use. Appliances with a plastic case and double insulation need no earth wire, because no metal part on the outside can become live.",
+              "board": [
+                "FAULT: live touches the metal case → BIG current through the EARTH wire → FUSE melts → circuit broken",
+                "FUSE: thin wire in the live side · melts if the current is too big",
+                "CIRCUIT BREAKER: trips open · can be reset",
+                "rating a little ABOVE the normal current: 2,300 W ÷ 230 V = 10 A → 13 A fuse (not 3 A or 5 A)",
+                "DOUBLE INSULATION: plastic case → no earth wire needed"
+              ],
+              "check": {
+                "question": "A 690 W appliance runs on 230 V. Which fuse should it have, from 3 A, 5 A and 13 A?",
+                "options": [
+                  "5 A",
+                  "3 A",
+                  "13 A"
+                ],
+                "answer": 0,
+                "explain": "The normal current is I = P ÷ V = 690 ÷ 230 = 3 A. A 3 A fuse could melt in normal use, so choose the next one up, 5 A. A 13 A fuse would let a much larger fault current flow before it melts."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A 12 V battery drives a current of 3 A through a small heater in a model (a paper problem). Find the power, the resistance of the heater and the energy transferred in 2 minutes.",
+              "steps": [
+                "Power: P = I V = 3 × 12 = 36 W.",
+                "Resistance: R = V ÷ I = 12 ÷ 3 = 4 Ω.",
+                "Check with P = I² R: 3² × 4 = 9 × 4 = 36 W.",
+                "Energy in 2 minutes = 120 s: E = P t = 36 × 120 = 4,320 J."
+              ],
+              "answer": "36 W, 4 Ω, and 4,320 J in 2 minutes."
+            },
+            {
+              "problem": "In a made-up example, a building uses three appliances in a day: a 2 kW heater for 3 hours, a 100 W television for 4 hours and an 8 W LED lamp for 5 hours. With a made-up price of {cur} 6 per kWh, find the total energy and cost.",
+              "steps": [
+                "Heater: 2 × 3 = 6 kWh.",
+                "Television: 100 W = 0.1 kW, so 0.1 × 4 = 0.4 kWh.",
+                "Lamp: 8 W = 0.008 kW, so 0.008 × 5 = 0.04 kWh.",
+                "Total energy = 6 + 0.4 + 0.04 = 6.44 kWh.",
+                "Cost = 6.44 × 6 = {cur} 38.64. Check: 6 × 6 = 36, 0.4 × 6 = 2.40 and 0.04 × 6 = 0.24; 36 + 2.40 + 0.24 = 38.64."
+              ],
+              "answer": "6.44 kWh, costing {cur} 38.64 at the made-up price; the heater accounts for 36 of it."
+            },
+            {
+              "problem": "Choose a fuse, from 3 A, 5 A and 13 A, for a 230 V toaster rated at 1,150 W and for a 230 V lamp rated at 46 W.",
+              "steps": [
+                "Toaster: I = P ÷ V = 1,150 ÷ 230 = 5 A. A 5 A fuse could melt in normal use, so choose 13 A.",
+                "Lamp: I = 46 ÷ 230 = 0.2 A. The smallest fuse above this is 3 A.",
+                "Check: 5 × 230 = 1,150 W and 0.2 × 230 = 46 W."
+              ],
+              "answer": "13 A for the toaster (normal current 5 A) and 3 A for the lamp (normal current 0.2 A)."
+            }
+          ],
+          "together": [
+            {
+              "question": "The current through a resistor is doubled. What happens to the power it transfers?",
+              "options": [
+                "It becomes four times as big, because P = I² R",
+                "It doubles, because the current has doubled",
+                "It stays the same, because the resistor has not changed"
+              ],
+              "answer": 0,
+              "explain": "P = I² R, and the current is squared: 2² = 4, so the power is four times as big, as long as the resistance stays the same."
+            },
+            {
+              "question": "Why is the fuse placed in the live wire and not in the neutral wire?",
+              "options": [
+                "When it melts, it cuts off the high p.d., so the appliance is no longer live",
+                "The neutral wire carries a much bigger current than the live wire does",
+                "A fuse in the neutral wire would make the appliance work faster"
+              ],
+              "answer": 0,
+              "explain": "The live wire carries the dangerous p.d. If the fuse were in the neutral wire, it could melt and stop the current while the appliance was still joined to the live wire and still dangerous. The current in the two wires is the same."
+            }
+          ],
+          "practice": [
+            {
+              "question": "Which equation gives electrical power?",
+              "options": [
+                "P = I V",
+                "P = V ÷ I",
+                "P = Q t"
+              ],
+              "answer": 0,
+              "explain": "Power = current × potential difference. V ÷ I is the resistance, and charge × time is not a power."
+            },
+            {
+              "question": "What kind of current does a cell give?",
+              "options": [
+                "Direct current, which flows in one direction only",
+                "Alternating current, which keeps changing direction",
+                "No current until it is joined to the mains"
+              ],
+              "answer": 0,
+              "explain": "A cell's terminals are always positive and negative, so it pushes charge the same way round the circuit: direct current."
+            },
+            {
+              "question": "What colour is the earth wire under the international colour code?",
+              "options": [
+                "Green and yellow stripes",
+                "Brown all along",
+                "Blue all along"
+              ],
+              "answer": 0,
+              "explain": "Under the international code, the earth wire is striped green and yellow, the live wire is brown and the neutral wire is blue. Older wiring may use other colours."
+            },
+            {
+              "question": "A 6 V lamp takes a current of 0.5 A. What is its power?",
+              "options": [
+                "3 W",
+                "12 W",
+                "6.5 W"
+              ],
+              "answer": 0,
+              "explain": "P = I V = 0.5 × 6 = 3 W."
+            },
+            {
+              "question": "A current of 2 A flows through a 10 Ω resistor. What is the power?",
+              "options": [
+                "40 W",
+                "20 W",
+                "5 W"
+              ],
+              "answer": 0,
+              "explain": "P = I² R = 2² × 10 = 4 × 10 = 40 W. Using I × R gives 20, which is the p.d. in volts."
+            },
+            {
+              "question": "What does a fuse do when the current becomes too big?",
+              "options": [
+                "Its thin wire melts and breaks the circuit",
+                "It stores the extra current until it is needed",
+                "It turns the current into alternating current"
+              ],
+              "answer": 0,
+              "explain": "The fuse wire heats up and melts when the current is too big, which breaks the circuit and stops the current."
+            },
+            {
+              "question": "A 3 kW appliance runs for 40 minutes. How much energy does it transfer?",
+              "options": [
+                "2 kWh",
+                "120 kWh",
+                "4.5 kWh"
+              ],
+              "answer": 0,
+              "explain": "40 minutes is 40 ÷ 60 = 2/3 h. Energy = 3 × 2/3 = 2 kWh."
+            },
+            {
+              "question": "A 230 V heater has a normal current of 8 A. With fuses of 3 A, 5 A and 13 A available, which should it have, and what is its power?",
+              "options": [
+                "13 A; 1,840 W",
+                "5 A; 1,840 W",
+                "13 A; 28.75 W"
+              ],
+              "answer": 0,
+              "explain": "The fuse must be a little above the normal current, so 13 A, because 3 A and 5 A would melt. The power is P = I V = 8 × 230 = 1,840 W; 230 ÷ 8 = 28.75 is the resistance in ohms."
+            }
+          ],
+          "remember": [
+            "Power: P = I V and P = I² R; energy: E = P t and E = Q V.",
+            "Energy (kWh) = power (kW) × time (h); cost = energy × price per kWh.",
+            "Cells give direct current; the mains is alternating current, about 230 V at 50 Hz in many countries and about 120 V at 60 Hz in some.",
+            "Live (brown) carries the high p.d.; neutral (blue) completes the circuit; earth (green and yellow) is the safety wire.",
+            "A fault current through the earth wire melts the fuse or trips the breaker; a fuse is rated a little above the normal current.",
+            "The mains is never touched, opened or used in any experiment: only trained electricians work on it."
+          ],
+          "activity": {
+            "title": "Power labels and a made-up electricity bill",
+            "materials": [
+              "the power labels on a few household appliances, which the adult shows you while they are switched off, unplugged and cold",
+              "paper with a table: Appliance | Power (W) | Power (kW) | Hours each day (made up) | kWh each week | Cost each week",
+              "a pencil and a calculator"
+            ],
+            "steps": [
+              "The adult shows you the labels on four or five appliances, such as a lamp, a fan, a kettle and a toaster, all switched off, unplugged and cold. Copy the power rating of each into the table.",
+              "Change each power to kilowatts by dividing the watts by 1,000.",
+              "For each appliance, choose a made-up number of hours of use each day from this list: 0.1, 0.5, 2 or 5 hours. These are practice figures, not your household's own use.",
+              "Work out the kWh each week: power (kW) × hours each day × 7.",
+              "Use a made-up price of {cur} 6 per kWh to work out the cost of each appliance for a week, then the total.",
+              "Circle the appliance that costs the most. Is it the one with the highest power, the one used longest, or both? Explain."
+            ],
+            "safety": "This is a reading and paper activity. Read appliance labels only when the adult shows them, with the appliance switched off, unplugged and cold: never plug in, switch on, unplug or open any appliance, and never touch a socket, a plug, a charger or any mains wire. The mains is never used in this chapter, and nothing is taken apart. Every hour and price here is made up for practice."
+          },
+          "tutor": {
+            "prepare": "Choose four or five appliances with readable power labels and make sure each is switched off, unplugged and cold before the student reads it; you unplug anything that needs unplugging. Every hour of use and every price is made up: do not use or talk about your household's own bills or money. Read the pages and the examples first (10 minutes).",
+            "steps": [
+              "Say first: Today we learn how the mains is kept safe, but we never touch, open or use it. Our experiments use only cells of 1.5 to 9 volts.",
+              "Ask the warm-up question. Then read page 1 and ask the student to derive P = I² R from P = I V and V = I R on paper.",
+              "Read page 2. Do: change 800 W and 15 minutes into kilowatts and hours together, then work out the cost.",
+              "Read page 3. Ask the student to sketch the p.d.-time graphs of d.c. and a.c. and say what 50 Hz means.",
+              "Read page 4. Ask: which wire is the dangerous one, and why can it still be dangerous when the appliance is switched off?",
+              "Read page 5. Ask the student to tell the story of a fault in a metal kettle, step by step, from the live wire touching the case to the fuse melting.",
+              "Work through the three examples and the together questions.",
+              "Do the activity together, then let the student do the practice alone."
+            ],
+            "mistakes": [
+              "Forgetting to change watts to kilowatts or minutes to hours before working out kWh.",
+              "Choosing a fuse rated below the normal current, which would melt in normal use.",
+              "Thinking the earth wire carries current all the time: only when there is a fault.",
+              "Using P = I R instead of P = I² R.",
+              "Thinking switching an appliance off always makes the live wire safe."
+            ],
+            "ifStuck": "Write the units in every line: amps × volts = watts; kW × h = kWh; kWh × {cur} per kWh = {cur}. If the units are right, the sum is almost always right too.",
+            "stretch": "Ask: in a made-up example, a 1.8 kW hair dryer and a 9 W LED lamp each run until they have used 1 kWh. How long does each take? (Hair dryer: 1 ÷ 1.8 = 0.56 h to 2 decimal places, about 33 minutes; lamp: 1 ÷ 0.009 = 111.1 hours to 1 decimal place, a little over four and a half days.)"
+          }
+        },
+        {
+          "id": "sc-1517-c13-l3",
+          "title": "Magnetic fields and electromagnets",
+          "minutes": 45,
+          "goal": "By the end you can draw and explain magnetic field lines, describe the Earth's magnetic field, use the right-hand grip rule for the field round a wire and a solenoid, and explain how electromagnets are made stronger and used.",
+          "hook": "A compass needle swings to point north, a fridge door stays shut, and a crane in a scrapyard picks up a car and drops it at the flick of a switch. All three use magnetic fields. In 1820 the Danish scientist Hans Christian Ørsted noticed that a compass needle moved when a current flowed in a wire nearby, and so found the first link between electricity and magnetism. In science 9-11 you made an electromagnet with a nail and a coil; in this lesson you will explain how it works, using magnetic fields.",
+          "warmUp": {
+            "question": "Two magnets are held with their north poles facing each other. What happens?",
+            "options": [
+              "They push each other apart",
+              "They pull together",
+              "Nothing, because two north poles have no effect on each other"
+            ],
+            "answer": 0,
+            "explain": "Like poles repel and unlike poles attract, so two north poles push each other apart."
+          },
+          "pages": [
+            {
+              "heading": "Magnets, poles and magnetic materials",
+              "text": "Every magnet has two poles, a north-seeking pole and a south-seeking pole, usually just called north and south. Like poles repel and unlike poles attract. Only a few materials are magnetic, which means they are attracted by a magnet: iron, steel (which is mostly iron), nickel and cobalt. Most metals, such as copper, aluminium and gold, are not. A permanent magnet makes its own magnetic field all the time. An induced magnet is a piece of magnetic material, such as an iron paper clip, that becomes a magnet only while it is in the field of another magnet. Induced magnetism always causes attraction, never repulsion, which is why a magnet picks up a paper clip with either pole. When the magnet is taken away, an induced magnet in soft iron loses most or all of its magnetism quickly, while steel keeps more of it. A plain safety line before you work with magnets: keep small strong magnets away from young children, and away from phones, bank cards and computers.",
+              "board": [
+                "two POLES: north (N) and south (S) · LIKE poles REPEL · UNLIKE poles ATTRACT",
+                "MAGNETIC materials: iron, steel, nickel, cobalt · not copper, aluminium, gold",
+                "PERMANENT magnet: its own field all the time",
+                "INDUCED magnet: a magnet only while in another magnet's field · always ATTRACTS",
+                "safety: small strong magnets away from young children, phones, bank cards and computers"
+              ],
+              "check": {
+                "question": "Why does a magnet pick up an iron paper clip with either of its poles?",
+                "options": [
+                  "The clip becomes an induced magnet, and induced magnetism always attracts",
+                  "The clip is a permanent magnet with two north poles",
+                  "Iron is attracted only to north poles, and every magnet has two"
+                ],
+                "answer": 0,
+                "explain": "In the magnet's field the clip becomes an induced magnet, with its poles arranged so that it is always pulled towards the magnet, whichever pole is near."
+              }
+            },
+            {
+              "heading": "Magnetic field lines",
+              "text": "A magnetic field is the region around a magnet where a magnetic material or another magnet feels a force. We show it with field lines. Each line shows the direction a tiny north pole would be pushed, so outside a magnet the lines run from the north pole to the south pole, with arrows to show the direction. Where the lines are close together the field is strong; where they spread out it is weaker. So the field of a bar magnet is strongest at the poles. You can find the lines with a small plotting compass: its needle lines up along the field, and its north end points along the arrows. Moving it step by step and marking dots traces out a line. Iron filings also show the pattern, but filings must stay sealed inside a clear plastic bag or a closed plastic box, never loose. Between a north pole and a south pole facing each other close together, the lines are straight, parallel and evenly spaced: the field is the same everywhere there, which is called a uniform field. The Earth has a magnetic field too, made deep in its core. A compass points to magnetic north, which is near, but not exactly at, the North Pole.",
+              "board": [
+                "FIELD LINES: the direction a tiny north pole would be pushed",
+                "outside a magnet: from N to S · lines close together → STRONG field",
+                "bar magnet: strongest at the poles",
+                "plotting compass: its needle lines up with the field · iron filings only SEALED in a bag or closed box",
+                "N facing S, close together: straight, parallel, evenly spaced lines → UNIFORM field",
+                "EARTH: a field from its core · a compass points to magnetic north"
+              ],
+              "check": {
+                "question": "On a drawing of a magnet's field, where is the field strongest?",
+                "options": [
+                  "Where the field lines are closest together",
+                  "Where the field lines are furthest apart",
+                  "Halfway between the poles, where there are no lines"
+                ],
+                "answer": 0,
+                "explain": "The closeness of the lines shows the strength of the field. For a bar magnet, they crowd together at the poles, where the field is strongest."
+              }
+            },
+            {
+              "heading": "The field round a wire",
+              "text": "Ørsted's discovery of 1820 showed that an electric current makes a magnetic field. Around a long straight wire carrying a current, the field lines are circles centred on the wire, in planes at right angles to it. You can find their direction with the right-hand grip rule: imagine gripping the wire with your right hand, with your thumb pointing in the direction of the current. Your fingers curl round the wire in the direction of the field lines. So if a current flows straight up out of a table, the field lines, seen from above, go anticlockwise. If the current is reversed, the field reverses too. The field is stronger with a bigger current, and stronger close to the wire; further away, the circles are drawn further apart. A plotting compass placed near the wire swings to line up along the circles when the current flows, and swings back to point north when it stops. The field of a single wire carrying a small current is weak, which is why the next page coils the wire up.",
+              "board": [
+                "Ørsted, 1820: a current makes a magnetic field",
+                "straight wire: field lines are CIRCLES centred on the wire",
+                "RIGHT-HAND GRIP RULE: thumb along the current → fingers curl the way of the field",
+                "current up out of the table → anticlockwise seen from above · reverse the current → reverse the field",
+                "stronger: BIGGER current · CLOSER to the wire"
+              ],
+              "check": {
+                "question": "A current flows straight down into a table through a vertical wire. Seen from above, which way do the field lines go?",
+                "options": [
+                  "Clockwise",
+                  "Anticlockwise",
+                  "Straight out from the wire, like the spokes of a wheel"
+                ],
+                "answer": 0,
+                "explain": "Point the thumb of your right hand down, along the current: your fingers curl clockwise as seen from above. The lines are circles round the wire, not spokes."
+              }
+            },
+            {
+              "heading": "Solenoids",
+              "text": "A solenoid is a long coil of wire. When a current flows in it, the small fields of all the turns add together. Inside the solenoid the field is strong and almost uniform, with straight, parallel lines along the inside of the coil. Outside, the field has the same shape as the field of a bar magnet, so one end of the solenoid acts as a north pole and the other as a south pole. To find which end is which, look at one end of the coil and see which way the current goes round. If the current flows anticlockwise as you look, that end is a north pole; if it flows clockwise, it is a south pole. The right-hand grip rule gives the same answer: grip the coil so that your fingers curl the way the current flows round the turns, and your thumb points to the north end. Reversing the current swaps the poles. The field of a solenoid is made stronger in three ways: a bigger current, more turns of wire on the same length, and a core of soft iron inside the coil. The iron becomes an induced magnet and adds its own strong field.",
+              "board": [
+                "SOLENOID: a long coil · the fields of the turns ADD",
+                "inside: strong, almost UNIFORM field · outside: like a BAR MAGNET",
+                "look at an end: current ANTICLOCKWISE → NORTH · CLOCKWISE → SOUTH",
+                "grip rule: fingers with the current round the turns → thumb points to N",
+                "stronger: BIGGER CURRENT · MORE TURNS · SOFT IRON CORE"
+              ],
+              "check": {
+                "question": "You look at one end of a solenoid and see the current flowing clockwise. Which pole is that end?",
+                "options": [
+                  "A south pole",
+                  "A north pole",
+                  "Neither: a solenoid has no poles"
+                ],
+                "answer": 0,
+                "explain": "A current flowing clockwise as you look at an end makes that end a south pole; anticlockwise would make it north. A solenoid's field outside is like a bar magnet's, with two poles."
+              }
+            },
+            {
+              "heading": "Electromagnets at work",
+              "text": "A solenoid with a soft iron core is an electromagnet. Its great advantage over a permanent magnet is that it can be switched on and off, and its strength can be changed by changing the current. Soft iron is used because it loses its magnetism almost at once when the current stops; a steel core would stay magnetised. In a scrapyard, a large electromagnet on a crane lifts iron and steel and drops them when the current is switched off. Some door locks in offices hold a door shut with an electromagnet until a card or a button releases it. A relay is a switch worked by an electromagnet: a small current in one circuit makes the electromagnet pull an iron arm, which closes the contacts of a second circuit. In this way a small, safe current can switch on a much larger current, for example the starter motor of a car, which needs a very large current. Electric bells, some recycling machines that sort steel cans from aluminium ones, and the loudspeakers you will meet in lesson 4 all use electromagnets too.",
+              "board": [
+                "ELECTROMAGNET: a solenoid + a SOFT IRON core · switch ON and OFF · change the current to change the strength",
+                "soft iron: loses its magnetism at once · steel would stay magnetised",
+                "uses: scrapyard cranes · door locks · electric bells · sorting steel from aluminium cans",
+                "RELAY: a small current → electromagnet pulls an iron arm → contacts close a second, bigger circuit",
+                "car starter motor: switched on by a relay"
+              ],
+              "check": {
+                "question": "Why is the core of a scrapyard electromagnet made of soft iron rather than steel?",
+                "options": [
+                  "Soft iron loses its magnetism when the current stops, so the load can drop",
+                  "Steel is not a magnetic material, so a steel core would not help at all",
+                  "Soft iron makes the current flow faster through every turn of the coil"
+                ],
+                "answer": 0,
+                "explain": "The crane must let go of the scrap when the current is switched off. Soft iron loses its magnetism almost at once; steel is magnetic, but it would stay magnetised and hold on to the load."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A long straight wire runs from left to right across the page, and the current flows from left to right. Is the field just above the wire coming out of the page or going into it?",
+              "steps": [
+                "Use the right-hand grip rule: point your right thumb from left to right, along the current.",
+                "Your fingers curl round the wire. Above the wire they come towards you, out of the page.",
+                "Below the wire, they go away from you, into the page.",
+                "Check: the field lines are circles round the wire, so they must come out on one side and go in on the other."
+              ],
+              "answer": "Out of the page above the wire (and into the page below it)."
+            },
+            {
+              "problem": "A solenoid lies along a table with its ends to the left and the right. Looking at the right-hand end, you see the current flowing anticlockwise. Which end is the north pole, and what happens to a compass placed beyond the right-hand end?",
+              "steps": [
+                "Anticlockwise as you look at an end means that end is a north pole, so the right-hand end is north.",
+                "So the left-hand end is south.",
+                "Outside, the field lines leave the north pole, so beyond the right-hand end they point away from the solenoid, to the right.",
+                "A plotting compass there lines up with its north end pointing away from the solenoid."
+              ],
+              "answer": "The right-hand end is north; the compass beyond it points away from the solenoid."
+            },
+            {
+              "problem": "Explain how a relay lets a circuit with a small 6 V battery switch on a motor that needs a large current, without the large current ever passing through the small circuit.",
+              "steps": [
+                "Closing the switch in the small circuit sends a small current through the coil of the relay.",
+                "The coil and its iron core become an electromagnet.",
+                "The electromagnet attracts an iron arm, which pivots and pushes two contacts together.",
+                "The contacts complete the second, separate circuit, so the large current flows through the motor.",
+                "Opening the small switch stops the current in the coil, the core loses its magnetism, a spring pulls the arm back, and the motor circuit is broken."
+              ],
+              "answer": "The small current only works the electromagnet; the electromagnet moves an arm that closes the contacts of the separate large-current circuit, so the two currents never mix."
+            }
+          ],
+          "together": [
+            {
+              "question": "Which change would make an electromagnet weaker?",
+              "options": [
+                "Taking out its soft iron core",
+                "Adding more turns of wire",
+                "Increasing the current"
+              ],
+              "answer": 0,
+              "explain": "The soft iron core becomes an induced magnet and adds a strong field of its own; without it the electromagnet is much weaker. More turns and more current both make it stronger."
+            },
+            {
+              "question": "A compass is placed next to a wire. The current is switched on, and the needle swings round. When the current is reversed, what does the needle do?",
+              "options": [
+                "It swings round to point the opposite way, because the field has reversed",
+                "It stays where it was, because the field does not depend on the current's direction",
+                "It points north again, because a reversed current makes no field"
+              ],
+              "answer": 0,
+              "explain": "The direction of the field round a wire depends on the direction of the current, as the grip rule shows. Reversing the current reverses the field, so the needle turns round."
+            }
+          ],
+          "practice": [
+            {
+              "question": "Which of these metals is a magnetic material?",
+              "options": [
+                "Nickel",
+                "Copper",
+                "Aluminium"
+              ],
+              "answer": 0,
+              "explain": "Iron, steel, nickel and cobalt are magnetic. Copper and aluminium are metals, but a magnet does not attract them."
+            },
+            {
+              "question": "Which way do magnetic field lines point outside a bar magnet?",
+              "options": [
+                "From the north pole to the south pole",
+                "From the south pole to the north pole",
+                "Away from both poles, out to the sides"
+              ],
+              "answer": 0,
+              "explain": "Field lines show the push on a tiny north pole, which is pushed away from north and towards south, so outside the magnet they run from N to S."
+            },
+            {
+              "question": "What shape are the field lines round a long straight wire carrying a current?",
+              "options": [
+                "Circles centred on the wire",
+                "Straight lines parallel to the wire",
+                "Straight lines pointing out from the wire"
+              ],
+              "answer": 0,
+              "explain": "The field lines form circles round the wire, in planes at right angles to it, as Ørsted's compass showed."
+            },
+            {
+              "question": "What is a uniform magnetic field like?",
+              "options": [
+                "The same strength and direction everywhere, shown by straight, parallel, evenly spaced lines",
+                "Strongest in the middle, shown by lines that crowd together at one point",
+                "Changing direction from place to place, shown by circles of different sizes"
+              ],
+              "answer": 0,
+              "explain": "A uniform field has the same strength and direction at every point, so its lines are straight, parallel and evenly spaced, as between a north and a south pole facing each other closely."
+            },
+            {
+              "question": "What happens to the poles of a solenoid when the current is reversed?",
+              "options": [
+                "They swap over",
+                "They stay the same",
+                "They both become north poles"
+              ],
+              "answer": 0,
+              "explain": "Reversing the current reverses the field, so the end that was north becomes south and the other end becomes north."
+            },
+            {
+              "question": "Why is the field near a wire much stronger at 1 cm from it than at 10 cm?",
+              "options": [
+                "The field of a wire gets weaker with distance from the wire",
+                "The current is bigger close to the wire than far away",
+                "The field lines are straighter close to the wire"
+              ],
+              "answer": 0,
+              "explain": "The field round a wire weakens as you move away from it, which is why the circles are drawn further apart further out. The current in the wire is the same."
+            },
+            {
+              "question": "Which three changes all make the field of a solenoid stronger?",
+              "options": [
+                "More current, more turns on the same length, and a soft iron core",
+                "Less current, fewer turns, and a copper core",
+                "A longer wire with the same turns, a plastic core, and a lower p.d."
+              ],
+              "answer": 0,
+              "explain": "A bigger current, more turns packed onto the coil and a soft iron core all strengthen the field. Copper and plastic are not magnetic, so they add nothing."
+            },
+            {
+              "question": "A relay is used in a car to switch on the starter motor. What is the main reason?",
+              "options": [
+                "A small current in the switch circuit can turn on the very large current the motor needs",
+                "The relay turns direct current into alternating current for the motor",
+                "The relay stores energy so the motor can run without the battery"
+              ],
+              "answer": 0,
+              "explain": "The driver's switch carries only a small current to the relay's electromagnet, which then closes the separate circuit carrying the large motor current. A relay changes no kind of current and stores no energy."
+            }
+          ],
+          "remember": [
+            "Like poles repel, unlike poles attract; iron, steel, nickel and cobalt are magnetic materials; induced magnetism always attracts.",
+            "Field lines run from N to S outside a magnet; close lines mean a strong field; a uniform field has straight, parallel, evenly spaced lines.",
+            "A current makes a magnetic field: circles round a straight wire, with the direction from the right-hand grip rule.",
+            "A solenoid's field outside is like a bar magnet's; an end with the current anticlockwise as you look at it is north.",
+            "An electromagnet (solenoid + soft iron core) is made stronger by more current, more turns and the iron core, and can be switched off.",
+            "Relays, scrapyard cranes, door locks and electric bells use electromagnets."
+          ],
+          "activity": {
+            "title": "Ørsted's discovery at the table",
+            "materials": [
+              "a small magnetic compass, or a plotting compass",
+              "a bar magnet",
+              "a sheet of paper and a pencil",
+              "one AA cell (1.5 V) in a holder, a switch, a small torch bulb in a holder, and wires with crocodile clips",
+              "if you have them, iron filings sealed inside a clear zip bag that the adult has taped shut (never opened)"
+            ],
+            "steps": [
+              "Put the bar magnet in the middle of the paper and draw round it. Place the compass near the north pole, mark a dot where the needle's north end points, move the compass to that dot and mark again. Join the dots to draw one field line, and draw three or four more.",
+              "If you have the sealed bag of filings, lay it flat on top of the magnet, tap it gently and compare the pattern with your drawing. Do not open the bag.",
+              "Put the magnet well away. With the switch open, join the cell, the switch and the bulb in a loop. Lay one straight part of the wire over the compass, along the direction the needle points. The adult checks the circuit.",
+              "Close the switch for a few seconds only and watch the needle closely: the swing may be small. Open the switch and watch it swing back.",
+              "Turn the cell round in its holder, so the current is reversed. Close the switch again for a few seconds and see which way the needle turns now.",
+              "Use the right-hand grip rule to explain both swings, and write what you saw."
+            ],
+            "safety": "Use only one AA cell of 1.5 volts, with the bulb in the loop: never the mains, never a socket, a plug, a charger or anything that plugs into the wall, and never open a cell or take anything apart. The adult checks the circuit, and the switch is closed for only a few seconds at a time, because the wire and the cell can get warm. Keep small strong magnets away from young children, and away from phones, bank cards and computers. Iron filings stay sealed in their bag; if a bag splits, the adult cleans up the filings, and you do not touch them. Keep the compass and the cell away from young children."
+          },
+          "tutor": {
+            "prepare": "Find a compass, a bar magnet, one AA cell with a holder, a switch, a small torch bulb in a holder and crocodile-clip wires. If you have iron filings, seal them in a clear zip bag and tape it shut before the lesson. Check the circuit yourself before the student closes the switch. Read the pages and the examples first (10 minutes).",
+            "steps": [
+              "Say first: We use only one AA cell, never the mains, and we close the switch for a few seconds only. Keep the strong magnets away from phones, bank cards and computers.",
+              "Ask the warm-up question. Then read the hook and page 1, and ask: what is the difference between a permanent and an induced magnet?",
+              "Read page 2. Do the first two activity steps now: draw the field of the bar magnet with the compass.",
+              "Read page 3. Ask the student to show the right-hand grip rule with their own hand, for a current going up and for one going down.",
+              "Do the rest of the activity: the wire over the compass, then the reversed cell.",
+              "Read page 4. Ask: how can you tell which end of a solenoid is north, just by looking at the current?",
+              "Read page 5. Ask the student to explain a relay in four short steps, then work through the three examples and the together questions.",
+              "Let the student do the practice alone."
+            ],
+            "mistakes": [
+              "Drawing field lines from S to N outside a magnet: they run from N to S.",
+              "Using the left hand for the grip rule: it is the right hand.",
+              "Thinking copper or aluminium are attracted by a magnet.",
+              "Thinking an electromagnet's core should be steel: soft iron is used so it can be switched off.",
+              "Drawing the field round a wire as straight lines, instead of circles."
+            ],
+            "ifStuck": "Make it real with a pencil as the wire: hold it upright, say the current flows up, and grip it with your right hand, thumb up. Then walk a finger round the pencil in the direction your fingers curl. Do the same with the pencil pointing down.",
+            "stretch": "Ask: two long parallel wires carry currents in the same direction. Use the field of each wire to predict whether they attract or repel. (They attract: the field of one wire at the other wire, together with the motor effect of lesson 4, gives a force towards it. Check it again after lesson 4 with Fleming's left-hand rule.)"
+          }
+        },
+        {
+          "id": "sc-1517-c13-l4",
+          "title": "The motor effect and electric motors",
+          "minutes": 45,
+          "goal": "By the end you can explain the motor effect, calculate the force on a wire with F = B I L, find its direction with Fleming's left-hand rule, and explain how a d.c. motor and a loudspeaker work.",
+          "hook": "Electric motors are everywhere: in fans, washing machines, drills, lifts, trains, electric cars and the tiny motor that makes a phone vibrate. Every one of them works because of one effect: a wire carrying a current in a magnetic field is pushed by a force. In lesson 3 you saw that a current makes its own magnetic field. In this lesson you will see what happens when that field meets the field of a magnet, and how engineers turn the push into steady turning.",
+          "warmUp": {
+            "question": "In lesson 3, what happened to a compass needle placed near a wire when a current was switched on?",
+            "options": [
+              "It swung round, because the current made a magnetic field",
+              "It stayed still, because copper is not a magnetic material",
+              "It spun round and round for as long as the current flowed"
+            ],
+            "answer": 0,
+            "explain": "The current makes a magnetic field in circles round the wire, and the needle lines up with it. This is Ørsted's discovery."
+          },
+          "pages": [
+            {
+              "heading": "The motor effect",
+              "text": "Put a straight wire between the poles of a magnet and pass a current through it, and the wire is pushed sideways. This is the motor effect. It happens because the magnetic field of the current and the field of the magnet act on each other, so the wire and the magnet push on each other, in the same way that two magnets do. The force is biggest when the wire is at right angles to the magnet's field lines. It becomes smaller as the wire is turned towards the direction of the field, and it is zero when the wire runs along the field lines, parallel to them. The direction of the force depends on two things: the direction of the current and the direction of the field. Reversing either one reverses the force, so the wire is pushed the other way. Reversing both brings the force back to its first direction. The force is also at right angles to both the current and the field, which is the reason we need a three-dimensional rule to find it, on page 3.",
+              "board": [
+                "MOTOR EFFECT: a wire with a current, in a magnetic field → a FORCE on the wire",
+                "the field of the current and the field of the magnet act on each other",
+                "BIGGEST force: wire at RIGHT ANGLES to the field · ZERO: wire PARALLEL to the field",
+                "reverse the current OR the field → force reverses · reverse BOTH → same as before",
+                "the force is at right angles to both the current and the field"
+              ],
+              "check": {
+                "question": "A wire carrying a current lies along the field lines of a magnet, parallel to them. What force does it feel from the magnet?",
+                "options": [
+                  "No force",
+                  "The biggest possible force",
+                  "A force along the wire"
+                ],
+                "answer": 0,
+                "explain": "The motor effect force is zero when the wire is parallel to the field, and biggest when it is at right angles to it."
+              }
+            },
+            {
+              "heading": "Calculating the force: F = B I L",
+              "text": "For a straight wire at right angles to a uniform magnetic field, the size of the force is force = magnetic flux density × current × length, written F = B I L. Here F is the force in newtons, I the current in amps, and L the length of wire inside the field in metres. B is the magnetic flux density, which measures the strength of the field, in teslas (T). One tesla is a strong field: it gives a force of 1 N on each metre of wire carrying 1 A. The Earth's field at its surface is only about 25 to 65 millionths of a tesla, depending on the place, while the field between the poles of a strong magnet used in school labs is often about a tenth of a tesla. Suppose 5 cm of wire carrying 3 A lies at right angles across a field of 0.2 T. Change 5 cm to 0.05 m. Then F = 0.2 × 3 × 0.05 = 0.03 N. The equation can be turned round: B = F ÷ (I L) and I = F ÷ (B L). Many exam formula sheets give F = B I L, but you still need to know what each letter stands for and which units to use.",
+              "board": [
+                "F = B I L (wire at right angles to a uniform field)",
+                "F force (N) · B magnetic flux density (T, teslas) · I current (A) · L length in the field (m)",
+                "about: Earth's field 25-65 millionths of a tesla · strong lab magnet often about 0.1 T",
+                "5 cm = 0.05 m, 3 A, 0.2 T → F = 0.2 × 3 × 0.05 = 0.03 N",
+                "B = F ÷ (I L) · I = F ÷ (B L)"
+              ],
+              "check": {
+                "question": "A wire 0.1 m long carries 2 A at right angles to a field of 0.5 T. What is the force on it?",
+                "options": [
+                  "0.1 N",
+                  "10 N",
+                  "2.6 N"
+                ],
+                "answer": 0,
+                "explain": "F = B I L = 0.5 × 2 × 0.1 = 0.1 N. Adding the numbers gives 2.6, which is not how the equation works."
+              }
+            },
+            {
+              "heading": "Fleming's left-hand rule",
+              "text": "To find the direction of the force, use Fleming's left-hand rule, named after the English engineer John Ambrose Fleming. Hold the thumb, the first finger and the second finger of your left hand so that each is at right angles to the other two, like the corner of a box. Point your first finger in the direction of the field, from north to south. Point your second finger in the direction of the current, from positive to negative. Your thumb then points in the direction of the force, which is the direction the wire moves. Say it in order to remember it: first finger, field; second finger, current; thumb, motion. Use your left hand for motors; you will meet a rule for the right hand later in your studies, so take care. Try one now. A field points from left to right across the page, and a wire runs straight into the page with the current flowing into it. Point your first finger to the right and your second finger into the page: your thumb points down the page. So the wire is pushed towards the bottom of the page.",
+              "board": [
+                "FLEMING'S LEFT-HAND RULE (motors): thumb, first and second fingers at right angles",
+                "first finger → FIELD (N to S)",
+                "second finger → CURRENT (+ to −)",
+                "thumb → MOTION (the force)",
+                "field left to right, current into the page → force DOWN the page"
+              ],
+              "check": {
+                "question": "In Fleming's left-hand rule, what does the first finger point along?",
+                "options": [
+                  "The magnetic field, from north to south",
+                  "The current, from positive to negative",
+                  "The force on the wire"
+                ],
+                "answer": 0,
+                "explain": "First finger, field; second finger, current; thumb, motion. The field direction is from north to south."
+              }
+            },
+            {
+              "heading": "The d.c. electric motor",
+              "text": "A simple d.c. motor is a rectangular coil of wire that can spin on an axle between the poles of a magnet. Picture the coil lying flat between a north pole on the left and a south pole on the right. Current flows along one side of the coil, away from you, and back along the other side, towards you. Because the currents in the two sides are in opposite directions, Fleming's rule gives forces in opposite directions: one side is pushed up and the other down. Together these forces make the coil turn. After half a turn the sides have swapped places, and if nothing changed, the forces would now push the coil back the way it came. So the motor has a split-ring commutator: a ring cut into two halves, fixed to the axle, with carbon brushes pressing on it to carry the current in. Every half turn, the commutator swaps the connections, so the current in the coil reverses, and the coil keeps turning the same way. A motor turns faster, or with more force, when the current is bigger, when the magnetic field is stronger, and when the coil has more turns. Reversing the current or the field makes it turn the other way.",
+              "board": [
+                "D.C. MOTOR: a coil on an axle between N and S poles",
+                "currents in the two sides are OPPOSITE → forces OPPOSITE (one up, one down) → the coil TURNS",
+                "SPLIT-RING COMMUTATOR + carbon BRUSHES: swap the connections every HALF TURN → keeps turning one way",
+                "faster or stronger: BIGGER current · STRONGER field · MORE turns",
+                "reverse the current or the field → turns the other way"
+              ],
+              "check": {
+                "question": "What does the split-ring commutator of a d.c. motor do?",
+                "options": [
+                  "It reverses the current in the coil every half turn, so the coil keeps turning one way",
+                  "It makes the magnetic field stronger, so the motor turns faster",
+                  "It stops the coil after each half turn, so the motor turns in steps"
+                ],
+                "answer": 0,
+                "explain": "Without the commutator, the forces would reverse the coil's motion after half a turn. By swapping the connections every half turn, it keeps the turning in one direction."
+              }
+            },
+            {
+              "heading": "Loudspeakers and motors at work",
+              "text": "A loudspeaker also uses the motor effect. A light coil of wire is fixed to the back of a paper or plastic cone, and the coil sits in the field of a permanent magnet. The signal from an amplifier is an alternating current that changes direction and size in the same pattern as the sound. Each time the current changes direction, the force on the coil changes direction, so the coil and the cone are pushed out and in, again and again. The cone pushes on the air and makes the sound waves. A bigger current gives a bigger movement and a louder sound; a current that changes direction faster gives a higher note. Headphones work in the same way on a small scale. Electric motors drive fans, pumps, drills, lifts, trains and electric vehicles. In chapter 12 you saw that energy is always partly wasted. In a motor, some energy heats the coil, because of its resistance, and some is wasted by friction in the bearings and as sound. Large electric motors can still be very efficient, often well over 90 per cent, which is one reason they are used so widely.",
+              "board": [
+                "LOUDSPEAKER: coil on a cone, in the field of a permanent magnet",
+                "alternating current → the force keeps reversing → coil and cone move out and in → SOUND waves",
+                "bigger current → louder · faster changes → higher note",
+                "motors: fans, pumps, drills, lifts, trains, electric vehicles",
+                "wasted energy: heating the coil, friction, sound · large motors often well over 90% efficient"
+              ],
+              "check": {
+                "question": "Why does a loudspeaker need an alternating current to make a sound?",
+                "options": [
+                  "The force on the coil must keep reversing, so the cone moves out and in",
+                  "A direct current would make the magnet stop working",
+                  "Alternating current is louder because it has more charge"
+                ],
+                "answer": 0,
+                "explain": "Sound is a vibration. Each reversal of the current reverses the force on the coil, so the cone moves to and fro and pushes the air into sound waves. A steady direct current would push the cone out once and hold it there."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A wire carries a current of 4 A at right angles to a magnetic field of 0.15 T. The length of wire in the field is 8 cm. Find the force on the wire.",
+              "steps": [
+                "Change the length to metres: 8 cm = 0.08 m.",
+                "Use F = B I L = 0.15 × 4 × 0.08.",
+                "0.15 × 4 = 0.6, and 0.6 × 0.08 = 0.048 N.",
+                "Check: 0.048 ÷ (4 × 0.08) = 0.048 ÷ 0.32 = 0.15 T, the field we started with."
+              ],
+              "answer": "0.048 N."
+            },
+            {
+              "problem": "A force of 0.06 N acts on 5 cm of wire at right angles to a field of 0.4 T. What current is flowing?",
+              "steps": [
+                "Turn the equation round: I = F ÷ (B L).",
+                "Change the length to metres: 5 cm = 0.05 m.",
+                "B L = 0.4 × 0.05 = 0.02.",
+                "I = 0.06 ÷ 0.02 = 3 A.",
+                "Check: F = 0.4 × 3 × 0.05 = 0.06 N."
+              ],
+              "answer": "3 A."
+            },
+            {
+              "problem": "A horseshoe magnet stands with its north pole above and its south pole below a horizontal wire, so the field points straight down. The current in the wire flows from left to right. Which way is the wire pushed?",
+              "steps": [
+                "Field from north to south: the first finger of the left hand points down.",
+                "Current from left to right: the second finger points to the right.",
+                "Hold the thumb at right angles to both: it points away from you, into the page.",
+                "So the wire is pushed away from you, into the page. Check: reversing the current would push it towards you, out of the page."
+              ],
+              "answer": "The wire is pushed away from you, into the page."
+            }
+          ],
+          "together": [
+            {
+              "question": "Which change would make a d.c. motor turn the other way?",
+              "options": [
+                "Turning the battery round, so the current is reversed",
+                "Adding more turns of wire to the coil",
+                "Using a bigger current in the same direction"
+              ],
+              "answer": 0,
+              "explain": "Reversing the current reverses the forces on the sides of the coil, so the motor turns the other way. More turns or more current make it turn faster or with more force, but the same way."
+            },
+            {
+              "question": "The current in a wire in a magnetic field is doubled and the length of wire in the field is halved. What happens to the force?",
+              "options": [
+                "It stays the same",
+                "It doubles",
+                "It becomes four times as big"
+              ],
+              "answer": 0,
+              "explain": "F = B I L. Doubling I multiplies the force by 2, and halving L divides it by 2, so overall the force is unchanged."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What is the unit of magnetic flux density?",
+              "options": [
+                "The tesla (T)",
+                "The newton (N)",
+                "The ohm (Ω)"
+              ],
+              "answer": 0,
+              "explain": "Magnetic flux density, B, is measured in teslas. The newton is the unit of force, and the ohm the unit of resistance."
+            },
+            {
+              "question": "In Fleming's left-hand rule, what does the thumb show?",
+              "options": [
+                "The direction of the force, or motion",
+                "The direction of the current",
+                "The direction of the magnetic field"
+              ],
+              "answer": 0,
+              "explain": "The thumb stands for motion: it shows the direction of the force on the wire."
+            },
+            {
+              "question": "What happens to the force on a wire if both the current and the magnetic field are reversed?",
+              "options": [
+                "It stays in the same direction",
+                "It reverses",
+                "It becomes zero"
+              ],
+              "answer": 0,
+              "explain": "Reversing one of them reverses the force; reversing the second as well reverses it back again, so the force keeps its first direction."
+            },
+            {
+              "question": "A wire 0.2 m long carries 5 A at right angles to a field of 0.1 T. What is the force?",
+              "options": [
+                "0.1 N",
+                "10 N",
+                "0.01 N"
+              ],
+              "answer": 0,
+              "explain": "F = B I L = 0.1 × 5 × 0.2 = 0.1 N."
+            },
+            {
+              "question": "Which of these would NOT make a d.c. motor turn faster?",
+              "options": [
+                "Using a plastic axle instead of a metal one",
+                "Using a stronger magnet around the coil",
+                "Using a bigger current through the coil"
+              ],
+              "answer": 0,
+              "explain": "The axle's material does not change the forces on the coil. A stronger field and a bigger current both make the forces bigger, so the motor turns faster."
+            },
+            {
+              "question": "Why are the forces on the two long sides of a motor's coil in opposite directions?",
+              "options": [
+                "The current flows in opposite directions in the two sides",
+                "The two sides are in fields of different strengths",
+                "One side carries current and the other does not"
+              ],
+              "answer": 0,
+              "explain": "The current goes along one side and comes back along the other, so by Fleming's rule the forces are opposite, and together they turn the coil."
+            },
+            {
+              "question": "A wire 6 cm long carries 2.5 A at right angles to a field. The force on it is 0.03 N. What is the magnetic flux density?",
+              "options": [
+                "0.2 T",
+                "0.0045 T",
+                "5 T"
+              ],
+              "answer": 0,
+              "explain": "B = F ÷ (I L) = 0.03 ÷ (2.5 × 0.06) = 0.03 ÷ 0.15 = 0.2 T. Check: 0.2 × 2.5 × 0.06 = 0.03 N."
+            },
+            {
+              "question": "A field points from left to right across the page, and the current in a wire flows out of the page, towards you. Which way is the wire pushed?",
+              "options": [
+                "Up the page",
+                "Down the page",
+                "To the right, along the field"
+              ],
+              "answer": 0,
+              "explain": "On page 3, a current into the page was pushed down. Reversing the current reverses the force, so a current out of the page is pushed up. The force is never along the field."
+            }
+          ],
+          "remember": [
+            "Motor effect: a wire carrying a current in a magnetic field feels a force, biggest at right angles to the field and zero when parallel.",
+            "F = B I L, with F in newtons, B in teslas, I in amps and L in metres.",
+            "Fleming's left-hand rule: first finger, field (N to S); second finger, current (+ to −); thumb, motion.",
+            "Reverse the current or the field and the force reverses.",
+            "A d.c. motor is a coil in a field; a split-ring commutator reverses the current every half turn so it keeps turning one way.",
+            "A loudspeaker's coil is pushed to and fro by an alternating current, so the cone makes sound waves."
+          ],
+          "activity": {
+            "title": "Make a foil strip jump",
+            "materials": [
+              "a strong U-shaped (horseshoe) magnet, or two flat magnets held with a north pole facing a south pole on two small blocks",
+              "a strip of kitchen foil about 15 cm long and 5 mm wide, cut by the adult",
+              "two AA cells (1.5 V each) in a holder, a small torch bulb in a holder, and a switch",
+              "wires with crocodile clips, sticky tape, and a pencil and paper"
+            ],
+            "steps": [
+              "Tape the two ends of the foil strip to the table, about 8 cm apart, so the middle of the strip rises in a loose loop through the gap between the poles of the magnet, without touching them.",
+              "With the switch open, join one end of the foil, the cells, the bulb and the switch, and the other end of the foil, in one loop. The adult checks the circuit.",
+              "Work out which way the field points (north to south) and which way the current flows in the part of the foil between the poles. Use Fleming's left-hand rule to predict which way the foil will move. Write your prediction.",
+              "Close the switch for one or two seconds only, watch the foil, and open the switch.",
+              "Turn the cells round in their holder to reverse the current, predict again and test again for one or two seconds.",
+              "Turn the magnet round so the field is reversed, predict and test once more. Write whether each prediction was right."
+            ],
+            "safety": "Use only two AA cells of 1.5 volts, with the bulb in the loop: never the mains, never a socket, a plug, a charger or anything that plugs into the wall. Never open a cell or take anything apart, and never join the ends of a cell with only the foil and no bulb. Close the switch for only one or two seconds at a time, because the foil, the wires and the cells can get warm; if anything feels warm, open the switch and tell the adult. The adult cuts the foil, whose edges can be sharp. Keep strong magnets away from young children, and away from phones, bank cards and computers, and keep fingers clear so a magnet cannot snap onto them."
+          },
+          "tutor": {
+            "prepare": "Find a strong U-shaped magnet, or two flat magnets and two small blocks, two AA cells in a holder, a small torch bulb in a holder, a switch, crocodile-clip wires and kitchen foil. Cut the foil strip yourself. Set up and check the circuit before the student closes the switch, and keep the magnets away from phones and bank cards. Read the pages and the examples first (10 minutes).",
+            "steps": [
+              "Say first: We use only two AA cells, never the mains, we close the switch for a second or two only, and we keep the magnets away from phones, cards and computers.",
+              "Ask the warm-up question. Then read the hook and page 1, and ask: when is the force on a wire biggest, and when is it zero?",
+              "Read page 2. Do: work out 0.2 × 3 × 0.05 together, writing each unit, then turn the equation round to find I.",
+              "Read page 3. Ask the student to make Fleming's left-hand rule with their own hand and to work out the page's example without looking.",
+              "Do the activity: predict with Fleming's rule before every test.",
+              "Read page 4. Draw the coil between the poles together, mark the current on both sides and the two forces, and ask what the commutator is for.",
+              "Read page 5. Ask: why does a loudspeaker need a current that keeps changing direction?",
+              "Work through the three examples and the together questions, then let the student do the practice alone."
+            ],
+            "mistakes": [
+              "Using the right hand for the motor effect: Fleming's rule for motors uses the left hand.",
+              "Pointing the first finger from south to north: the field goes from north to south.",
+              "Forgetting to change centimetres to metres in F = B I L.",
+              "Thinking the force is along the field lines: it is at right angles to both the field and the current.",
+              "Thinking the commutator makes the motor faster: it keeps it turning in one direction."
+            ],
+            "ifStuck": "Do one direction at a time. Say the field aloud and point the first finger that way. Say the current aloud and point the second finger. Only then look at the thumb. If the hand feels awkward, turn your whole body, not just the hand.",
+            "stretch": "Ask: a coil of 50 turns has sides 4 cm long in a field of 0.25 T, with 0.2 A flowing. What is the force on one side of the coil? (Each turn gives F = 0.25 × 0.2 × 0.04 = 0.002 N, so 50 turns give 50 × 0.002 = 0.1 N.)"
+          }
+        },
+        {
+          "id": "sc-1517-c13-l5",
+          "title": "Induction, generators and transformers",
+          "minutes": 50,
+          "goal": "By the end you can explain electromagnetic induction, describe how a generator makes alternating current, use the transformer equations, and explain why the National Grid sends electricity at very high voltages.",
+          "hook": "Almost all the electricity in the world's grids is made by spinning a magnet and a coil past each other. Whether the turbine is pushed by steam from coal, gas or a nuclear reactor, or by wind or falling water, the last step is the same: a generator uses electromagnetic induction. Then transformers change the voltage so the electricity can travel hundreds of kilometres along power lines with little waste. In this lesson you will see how both work, the idea the English scientist Michael Faraday discovered in 1831.",
+          "warmUp": {
+            "question": "In lesson 4, what did a current in a magnetic field produce?",
+            "options": [
+              "A force on the wire, called the motor effect",
+              "A new magnet that stayed after the current stopped",
+              "An alternating current in the same wire"
+            ],
+            "answer": 0,
+            "explain": "A current in a magnetic field feels a force: the motor effect, F = B I L. This lesson looks at the opposite idea: movement in a field producing a p.d."
+          },
+          "pages": [
+            {
+              "heading": "Electromagnetic induction",
+              "text": "In 1831 Michael Faraday showed that a magnetic field can make electricity, as long as something is changing. Move a wire across the field lines of a magnet, and a potential difference is induced across the ends of the wire. Push a magnet into a coil of wire, and a p.d. is induced across the coil. If the wire or the coil is part of a complete circuit, the induced p.d. makes a current flow. This is electromagnetic induction, also called the generator effect. The key word is change: if the magnet and the coil are both still, nothing is induced, however strong the magnet. When the magnet is pulled out again, the p.d. is induced in the opposite direction; reversing the magnet, so that its other pole goes in first, reverses it too. The induced p.d. is bigger when the magnet or the wire moves faster, when the magnet is stronger, and when the coil has more turns. A coil that a magnet moves in and out of, joined to a sensitive meter, shows all of this: the needle flicks one way as the magnet goes in, stays at zero while it rests, and flicks the other way as it comes out.",
+              "board": [
+                "Faraday, 1831: ELECTROMAGNETIC INDUCTION (the generator effect)",
+                "wire moves across a field, or a magnet moves in a coil → an induced p.d. · a complete circuit → a current",
+                "NO movement, NO change → nothing induced",
+                "magnet IN → one way · OUT → the other way · other pole first → reversed",
+                "bigger p.d.: FASTER movement · STRONGER magnet · MORE TURNS"
+              ],
+              "check": {
+                "question": "A strong magnet rests inside a coil that is joined to a meter. Neither moves. What does the meter show?",
+                "options": [
+                  "Zero, because nothing is changing",
+                  "A large steady reading, because the magnet is strong",
+                  "A reading that slowly grows while the magnet rests"
+                ],
+                "answer": 0,
+                "explain": "Induction needs a change: the magnet or the coil must move, or the field must change. A still magnet in a still coil induces nothing, however strong it is."
+              }
+            },
+            {
+              "heading": "Induction and energy",
+              "text": "Induction does not give energy for free. When the induced p.d. drives a current, that current makes its own magnetic field, and that field always opposes the change that caused it. Push the north pole of a magnet into a coil, and the induced current makes the near end of the coil a north pole too, which pushes back against the magnet. Pull the magnet out, and the near end becomes a south pole, which pulls back on it. Either way, you have to do work to move the magnet, and that work is the energy that ends up in the electrical circuit, as conservation of energy demands. If the circuit is not complete, no current flows, there is no opposing field, and the magnet moves easily, but a p.d. is still induced across the ends of the coil. A bicycle dynamo shows the same idea: when it is pressed against the wheel and lights a lamp, the rider has to push a little harder. A power station works in the same way on a huge scale: the bigger the current its customers draw, the harder its turbines must push to keep the generators turning.",
+              "board": [
+                "the induced current makes a field that OPPOSES the change",
+                "N pole pushed in → near end of the coil becomes N → it pushes back",
+                "pulled out → near end becomes S → it pulls back",
+                "you must do WORK to move the magnet → energy into the circuit (conservation)",
+                "open circuit: no current, no opposing field, but still an induced p.d.",
+                "bicycle dynamo lighting a lamp: the rider pushes a little harder"
+              ],
+              "check": {
+                "question": "Why is it harder to push a magnet into a coil when the coil is part of a complete circuit?",
+                "options": [
+                  "The induced current makes a magnetic field that opposes the movement",
+                  "The wire of the coil becomes heavier when a current flows in it",
+                  "The magnet loses its magnetism as soon as the current flows"
+                ],
+                "answer": 0,
+                "explain": "The induced current's field always opposes the change, so it pushes back against the magnet. The work you do against it becomes the electrical energy in the circuit."
+              }
+            },
+            {
+              "heading": "Generators",
+              "text": "A generator turns a coil in a magnetic field, or turns a magnet inside fixed coils, so the field through the coil keeps changing and a p.d. is induced all the time. In a simple alternator, a coil spins between the poles of a magnet. As it turns, each side of the coil moves up through the field and then down through it, so the induced p.d. keeps reversing: the alternator makes alternating current. Its ends are joined to two slip rings, whole rings fixed to the axle, with carbon brushes pressing on them, so the coil can spin without its wires twisting. A graph of the p.d. against time is a smooth wave. If the coil turns faster, the peaks of the wave are higher, because the field changes faster, and the waves come closer together, because there are more cycles each second: the frequency rises. A dynamo is a generator with a split-ring commutator instead of slip rings, like the d.c. motor of lesson 4. It swaps the connections every half turn, so the output always has the same direction: a bumpy direct current. In power stations, the generators are spun at a steady speed to keep the frequency of the mains at its fixed value, such as 50 Hz.",
+              "board": [
+                "GENERATOR: the field through a coil keeps CHANGING → a p.d. is induced all the time",
+                "ALTERNATOR: coil spins between poles · SLIP RINGS + brushes → ALTERNATING current",
+                "p.d.-time graph: a smooth wave",
+                "turn FASTER → HIGHER peaks + MORE cycles each second (higher frequency)",
+                "DYNAMO: split-ring COMMUTATOR → output in ONE direction (bumpy d.c.)",
+                "power stations: steady speed → steady mains frequency (such as 50 Hz)"
+              ],
+              "check": {
+                "question": "An alternator's coil is made to spin twice as fast. What happens to its output?",
+                "options": [
+                  "The peak p.d. is bigger and the frequency is higher",
+                  "The peak p.d. is bigger, but the frequency stays the same",
+                  "The output changes from alternating to direct current"
+                ],
+                "answer": 0,
+                "explain": "Spinning faster changes the field through the coil faster, so the peaks are higher, and the coil makes more turns each second, so there are more cycles each second: a higher frequency. Only a commutator would change it to d.c."
+              }
+            },
+            {
+              "heading": "Transformers",
+              "text": "A transformer changes the size of an alternating p.d. It has two separate coils of insulated wire wound on the same core of soft iron: the primary coil, joined to the supply, and the secondary coil, joined to whatever is being supplied. An alternating current in the primary coil makes a magnetic field in the iron core that keeps changing in size and direction. The core carries this changing field through the secondary coil, so an alternating p.d. is induced in it. A transformer needs alternating current: a steady direct current would make a steady field, and a steady field induces nothing. The p.d.s are in the same ratio as the numbers of turns: Vp ÷ Vs = Np ÷ Ns, where p means primary and s means secondary. A step-up transformer has more turns on the secondary, so it raises the p.d.; a step-down transformer has fewer, so it lowers it. Real transformers can be very efficient. If we take one as 100 per cent efficient, an ideal transformer, the power in equals the power out: Vp × Ip = Vs × Is. So stepping the p.d. up steps the current down by the same factor. Transformers are mains devices: in this chapter no transformer is ever built, opened or used.",
+              "board": [
+                "TRANSFORMER: PRIMARY coil + SECONDARY coil on a SOFT IRON CORE",
+                "a.c. in the primary → a changing field in the core → an alternating p.d. induced in the secondary",
+                "only works with a.c. (a steady d.c. field induces nothing)",
+                "Vp ÷ Vs = Np ÷ Ns · STEP-UP: more secondary turns · STEP-DOWN: fewer",
+                "ideal (100% efficient): Vp × Ip = Vs × Is → p.d. up, current down",
+                "no transformer is ever built, opened or used in this chapter"
+              ],
+              "check": {
+                "question": "A transformer has 500 turns on its primary coil and 2,500 on its secondary. What kind is it, and by what factor does it change the p.d.?",
+                "options": [
+                  "A step-up transformer that multiplies the p.d. by 5",
+                  "A step-down transformer that divides the p.d. by 5",
+                  "A step-up transformer that adds 2,000 volts"
+                ],
+                "answer": 0,
+                "explain": "The secondary has more turns, so it steps up. The ratio is 2,500 ÷ 500 = 5, so the secondary p.d. is 5 times the primary p.d. The ratio multiplies; it does not add."
+              }
+            },
+            {
+              "heading": "The National Grid",
+              "text": "A national grid is the network of power lines and transformers that carries electricity from power stations to homes, schools and factories; in Britain it is called the National Grid. Power stations generate at a p.d. of thousands of volts. Step-up transformers then raise it to a very high p.d. for the long-distance lines: in Britain the main lines run at 275,000 or 400,000 volts, and some countries use even higher voltages. Near towns, step-down transformers in substations lower it in stages, until it reaches homes at the mains p.d., such as about 230 V. Why go so high? The power sent is P = V I. For the same power, a higher p.d. means a smaller current, and the energy wasted heating the cables is P = I² R. Making the current ten times smaller makes the heating loss one hundred times smaller. So high voltages let the grid send energy over long distances with far less waste, and thinner, cheaper cables can be used. The p.d. on power lines is dangerous even at a distance: never go near power lines, pylons or substations, never climb anything near them, and never fly a kite or a drone near overhead lines.",
+              "board": [
+                "power station → STEP-UP transformer → very high p.d. lines → STEP-DOWN transformers (substations) → homes (about 230 V)",
+                "Britain: main lines at 275,000 or 400,000 V",
+                "P = V I: same power, HIGHER p.d. → SMALLER current",
+                "heating loss in the cables = I² R: current 10 × smaller → loss 100 × smaller",
+                "less waste over long distances · thinner, cheaper cables",
+                "never go near power lines, pylons or substations · no kites or drones near overhead lines"
+              ],
+              "check": {
+                "question": "Why does the grid send electricity at a very high p.d.?",
+                "options": [
+                  "A high p.d. means a small current for the same power, so much less energy is wasted heating the cables",
+                  "A high p.d. makes the electricity travel much faster, so it reaches the homes at the far end sooner",
+                  "A high p.d. is needed because homes and schools use the same very high p.d. for their own lamps"
+                ],
+                "answer": 0,
+                "explain": "For the same power, P = V I, a higher p.d. needs a smaller current, and the heating loss, I² R, falls with the square of the current. Homes use a much lower p.d., about 230 V in many countries, after step-down transformers."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A step-down transformer has 2,000 turns on its primary coil and 100 turns on its secondary. The primary p.d. is 230 V. Find the secondary p.d.",
+              "steps": [
+                "Use Vp ÷ Vs = Np ÷ Ns, so Vs = Vp × Ns ÷ Np.",
+                "Vs = 230 × 100 ÷ 2,000.",
+                "230 × 100 = 23,000, and 23,000 ÷ 2,000 = 11.5 V.",
+                "Check: the turns ratio is 2,000 ÷ 100 = 20, and 230 ÷ 20 = 11.5 V. It is a step-down transformer, so the answer should be smaller than 230 V, as it is."
+              ],
+              "answer": "11.5 V."
+            },
+            {
+              "problem": "The same transformer, taken as ideal, gives a current of 2 A in its secondary coil. Find the current in the primary coil.",
+              "steps": [
+                "For an ideal transformer, Vp × Ip = Vs × Is.",
+                "Power out = Vs × Is = 11.5 × 2 = 23 W.",
+                "So Ip = 23 ÷ 230 = 0.1 A.",
+                "Check: the p.d. was stepped down 20 times, so the current is stepped up 20 times: 0.1 × 20 = 2 A."
+              ],
+              "answer": "0.1 A in the primary coil."
+            },
+            {
+              "problem": "A power station sends 1,000,000 W (1 MW) along cables with a total resistance of 5 Ω (example figures). Compare the heating loss in the cables if it is sent at 10,000 V and at 100,000 V.",
+              "steps": [
+                "At 10,000 V: current I = P ÷ V = 1,000,000 ÷ 10,000 = 100 A.",
+                "Heating loss = I² R = 100² × 5 = 10,000 × 5 = 50,000 W, which is 5% of the power sent.",
+                "At 100,000 V: I = 1,000,000 ÷ 100,000 = 10 A.",
+                "Heating loss = 10² × 5 = 100 × 5 = 500 W, which is 0.05% of the power sent.",
+                "Ten times the p.d. gives one tenth of the current and one hundredth of the loss: 50,000 ÷ 500 = 100."
+              ],
+              "answer": "50,000 W is lost at 10,000 V but only 500 W at 100,000 V: one hundred times less."
+            }
+          ],
+          "together": [
+            {
+              "question": "Why will a transformer not work if its primary coil is joined to a battery?",
+              "options": [
+                "A battery gives a steady direct current, so the field in the core does not change and nothing is induced",
+                "A battery's p.d. is too small for the iron core, so it cannot carry any magnetic field",
+                "A battery gives alternating current, which flows the wrong way through the secondary"
+              ],
+              "answer": 0,
+              "explain": "Induction needs a changing field. A steady direct current makes a steady field in the core, which induces nothing in the secondary coil. Only an alternating current keeps the field changing."
+            },
+            {
+              "question": "An ideal step-up transformer raises the p.d. 40 times. What happens to the current?",
+              "options": [
+                "It falls to one fortieth, because the power in equals the power out",
+                "It rises 40 times as well, because current follows the p.d.",
+                "It stays the same, because transformers do not change the current"
+              ],
+              "answer": 0,
+              "explain": "For an ideal transformer, Vp × Ip = Vs × Is. If V is multiplied by 40, I must be divided by 40 to keep the power the same."
+            }
+          ],
+          "practice": [
+            {
+              "question": "Who discovered electromagnetic induction in 1831?",
+              "options": [
+                "Michael Faraday",
+                "Hans Christian Ørsted",
+                "Georg Ohm"
+              ],
+              "answer": 0,
+              "explain": "Faraday discovered induction in 1831. Ørsted found the magnetic field of a current in 1820, and Ohm published his work on resistance in 1827."
+            },
+            {
+              "question": "Which of these does NOT induce a p.d. in a coil?",
+              "options": [
+                "A magnet resting still inside the coil",
+                "A magnet being pushed into the coil",
+                "A magnet being pulled out of the coil"
+              ],
+              "answer": 0,
+              "explain": "Induction needs change. Pushing a magnet in or pulling it out changes the field through the coil; a magnet resting still changes nothing."
+            },
+            {
+              "question": "What kind of current does a simple alternator with slip rings produce?",
+              "options": [
+                "Alternating current",
+                "Direct current",
+                "No current until it is joined to a battery"
+              ],
+              "answer": 0,
+              "explain": "As the coil turns, each side moves up and then down through the field, so the induced p.d. keeps reversing: an alternating current. A dynamo, with a commutator, gives d.c."
+            },
+            {
+              "question": "What is the core of a transformer made of?",
+              "options": [
+                "Soft iron",
+                "Copper",
+                "Plastic"
+              ],
+              "answer": 0,
+              "explain": "Soft iron carries the changing magnetic field from the primary coil to the secondary coil. The coils are copper wire; plastic is used only for insulation."
+            },
+            {
+              "question": "A transformer has 100 turns on its primary coil and 300 on its secondary. The primary p.d. is 12 V. What is the secondary p.d.?",
+              "options": [
+                "36 V",
+                "4 V",
+                "312 V"
+              ],
+              "answer": 0,
+              "explain": "Vs = Vp × Ns ÷ Np = 12 × 300 ÷ 100 = 36 V. It is a step-up transformer, so the p.d. rises."
+            },
+            {
+              "question": "Which change would make a bigger p.d. when a magnet is pushed into a coil?",
+              "options": [
+                "Pushing the magnet in faster",
+                "Using a coil with fewer turns",
+                "Using a weaker magnet"
+              ],
+              "answer": 0,
+              "explain": "A faster movement changes the field through the coil faster, so the induced p.d. is bigger. Fewer turns and a weaker magnet both make it smaller."
+            },
+            {
+              "question": "An ideal transformer has a primary p.d. of 240 V and a primary current of 0.5 A. Its secondary p.d. is 12 V. What is the secondary current?",
+              "options": [
+                "10 A",
+                "0.025 A",
+                "2.5 A"
+              ],
+              "answer": 0,
+              "explain": "Power in = 240 × 0.5 = 120 W = power out, so Is = 120 ÷ 12 = 10 A. The p.d. is stepped down 20 times, so the current is stepped up 20 times: 0.5 × 20 = 10 A."
+            },
+            {
+              "question": "If the grid's current in a cable is made 5 times smaller, how does the heating loss in that cable change?",
+              "options": [
+                "It becomes 25 times smaller",
+                "It becomes 5 times smaller",
+                "It stays the same"
+              ],
+              "answer": 0,
+              "explain": "The heating loss is I² R. Making I five times smaller makes I² 5 × 5 = 25 times smaller, with the same resistance."
+            }
+          ],
+          "remember": [
+            "Electromagnetic induction: a changing magnetic field through a coil, or a wire moving across a field, induces a p.d.; with a complete circuit, a current flows.",
+            "A bigger p.d. is induced by faster movement, a stronger magnet and more turns; nothing is induced without a change.",
+            "The induced current's field opposes the change, so work must be done: energy is conserved.",
+            "An alternator (slip rings) makes a.c.; a dynamo (commutator) makes d.c.; spinning faster gives higher peaks and a higher frequency.",
+            "Transformers work only with a.c.: Vp ÷ Vs = Np ÷ Ns, and for an ideal transformer Vp × Ip = Vs × Is.",
+            "The grid steps the p.d. up to cut the current and the I² R heating loss, then steps it down for homes; never go near power lines or substations."
+          ],
+          "activity": {
+            "title": "Make a current with a magnet",
+            "materials": [
+              "about 5 m of thin plastic-coated wire, with the last 2 cm of each end stripped by the adult",
+              "a cardboard tube, such as the inside of a kitchen roll, and sticky tape",
+              "a bar magnet that slides into the tube",
+              "a multimeter on its lowest direct-voltage (millivolt) setting, or a sensitive centre-zero meter, if you have one",
+              "paper and a pencil"
+            ],
+            "steps": [
+              "Wind the wire round the middle of the cardboard tube in about 50 turns, all in the same direction, leaving about 30 cm free at each end. Tape the turns in place.",
+              "Join the two stripped ends to the meter with its crocodile clips or probes. No cell is used: the magnet is the only source.",
+              "Push the north pole of the magnet quickly into the tube and watch the meter. Hold it still inside, then pull it out quickly. Write what the reading does each time.",
+              "Repeat slowly, then quickly, and compare the size of the readings.",
+              "Turn the magnet round and push the south pole in first. Write what changes.",
+              "If you have no meter, use these example results: north pole in quickly, +4 mV; held still, 0 mV; pulled out quickly, −4 mV; pushed in slowly, +1 mV. Explain each one with the words change, induced and faster."
+            ],
+            "safety": "No cell, socket or mains supply is used: the moving magnet is the only source, so never join the coil to the mains, a socket, a plug, a charger or anything that plugs into the wall. No transformer is built, opened or used, and nothing is taken apart, not even an old charger. The adult strips the wire ends. Keep strong magnets away from young children, and away from phones, bank cards and computers. In daily life, never go near power lines, pylons or substations."
+          },
+          "tutor": {
+            "prepare": "Find about 5 m of thin plastic-coated wire, a cardboard tube, a bar magnet that slides into it and a multimeter if you have one; if not, the example results in the activity are enough. Strip the wire ends yourself. No cell is needed. Keep the magnet away from phones and bank cards. Read the pages and the examples first (10 minutes).",
+            "steps": [
+              "Say first: No battery and no mains today; the moving magnet is our only source. We never build or open a transformer or take apart a charger, and we never go near power lines.",
+              "Ask the warm-up question. Then read the hook and page 1, and ask: what is the one thing induction always needs?",
+              "Do the activity now: wind the coil, join the meter and try the magnet in, still and out.",
+              "Read page 2. Ask: why must you do work to push the magnet into a coil in a complete circuit? Where does the energy go?",
+              "Read page 3. Do: sketch the p.d.-time graph of an alternator, then sketch it again for a coil spinning twice as fast.",
+              "Read page 4. Ask the student to write both transformer equations and say what step-up and step-down mean.",
+              "Read page 5 and example 3 together. Ask: why does ten times the p.d. give one hundred times less heating loss?",
+              "Work through the other examples and the together questions, then let the student do the practice alone."
+            ],
+            "mistakes": [
+              "Thinking a still magnet in a coil induces a p.d.: only a change induces one.",
+              "Thinking a transformer works with direct current from a battery: it needs alternating current.",
+              "Turning the turns ratio upside down: Vp ÷ Vs = Np ÷ Ns, primary with primary.",
+              "Thinking a step-up transformer gives more power: in an ideal one the power is the same, so the current goes down.",
+              "Forgetting to square the current when working out the heating loss."
+            ],
+            "ifStuck": "Use the turns ratio as a simple scale: if the secondary has twice as many turns, the p.d. doubles and, in an ideal transformer, the current halves. Try it with 100 and 200 turns before using harder numbers.",
+            "stretch": "Ask: a transformer is 95% efficient. It takes in 200 W from the primary and gives 12 V at the secondary. What is the secondary current? (Power out = 0.95 × 200 = 190 W, so Is = 190 ÷ 12 = 15.83 A, to 2 decimal places.)"
+          }
+        }
+      ],
+      "test": [
+        {
+          "question": "A current of 0.4 A flows through a component for 5 minutes. How much charge passes through it?",
+          "options": [
+            "120 C",
+            "2 C",
+            "750 C"
+          ],
+          "answer": 0,
+          "explain": "Change 5 minutes to 300 s. Q = I t = 0.4 × 300 = 120 C. Using 5 as the time gives 2 C, which forgets to change minutes to seconds."
+        },
+        {
+          "question": "A 9 V battery is in series with a 6 Ω and a 12 Ω resistor. What is the current?",
+          "options": [
+            "0.5 A",
+            "1.5 A",
+            "2.25 A"
+          ],
+          "answer": 0,
+          "explain": "In series, R total = 6 + 12 = 18 Ω, and I = 9 ÷ 18 = 0.5 A. 1.5 A uses only the 6 Ω resistor, and 2.25 A comes from treating the pair as if they were in parallel (4 Ω)."
+        },
+        {
+          "question": "A 12 V supply is joined to a 4 Ω and a 12 Ω resistor in parallel. What is the total current?",
+          "options": [
+            "4 A",
+            "0.75 A",
+            "1 A"
+          ],
+          "answer": 0,
+          "explain": "Each branch has the full 12 V: 12 ÷ 4 = 3 A and 12 ÷ 12 = 1 A, so the total is 3 + 1 = 4 A. The total resistance is 12 ÷ 4 = 3 Ω, less than the smallest branch."
+        },
+        {
+          "question": "Which I-V graph belongs to a filament lamp?",
+          "options": [
+            "A curve through the origin that gets flatter as the p.d. increases",
+            "A straight line through the origin with the same slope all the way",
+            "Almost zero current one way, and a steep rise after about 0.7 V the other way"
+          ],
+          "answer": 0,
+          "explain": "As the current rises, the filament gets hotter and its resistance increases, so the curve gets flatter. The straight line is a fixed resistor, and the one-way graph is a diode."
+        },
+        {
+          "question": "A 2 kW heater runs for 90 minutes. With a made-up price of {cur} 8 per kWh, what does it cost?",
+          "options": [
+            "{cur} 24",
+            "{cur} 1,440",
+            "{cur} 16"
+          ],
+          "answer": 0,
+          "explain": "90 minutes is 1.5 h, so the energy is 2 × 1.5 = 3 kWh, and the cost is 3 × 8 = {cur} 24. Using 90 as hours gives {cur} 1,440, and leaving out the time gives {cur} 16."
+        },
+        {
+          "question": "A metal-cased appliance has a fault: its live wire touches the case. What makes it safe?",
+          "options": [
+            "A large current flows through the earth wire and melts the fuse, cutting off the live wire",
+            "The neutral wire carries the current away, so the case stays at a high p.d. but is safe",
+            "The case stores the extra charge until the appliance is switched off again"
+          ],
+          "answer": 0,
+          "explain": "The earth wire joins the case to the ground, so a big fault current flows, the fuse in the live wire melts (or a breaker trips), and the case is no longer live."
+        },
+        {
+          "question": "Which way do magnetic field lines run outside a bar magnet, and where is the field strongest?",
+          "options": [
+            "From north to south; strongest at the poles, where the lines crowd together",
+            "From south to north; strongest in the middle, where the lines spread out",
+            "From north to south; the same strength everywhere around the magnet"
+          ],
+          "answer": 0,
+          "explain": "Outside a magnet, field lines run from the north pole to the south pole. The lines are closest together at the poles, so the field is strongest there."
+        },
+        {
+          "question": "Which change would NOT make an electromagnet stronger?",
+          "options": [
+            "Replacing its soft iron core with a wooden rod",
+            "Increasing the current in the coil",
+            "Adding more turns of wire to the coil"
+          ],
+          "answer": 0,
+          "explain": "Wood is not magnetic, so swapping the iron core for wood makes the electromagnet much weaker. More current and more turns both make it stronger."
+        },
+        {
+          "question": "A wire 4 cm long carries 5 A at right angles to a field of 0.3 T. What is the force on it?",
+          "options": [
+            "0.06 N",
+            "6 N",
+            "0.6 N"
+          ],
+          "answer": 0,
+          "explain": "Change 4 cm to 0.04 m. F = B I L = 0.3 × 5 × 0.04 = 0.06 N. Using 4 instead of 0.04 gives 6 N, one hundred times too big."
+        },
+        {
+          "question": "In a d.c. motor, what is the job of the split-ring commutator?",
+          "options": [
+            "It reverses the current in the coil every half turn so the coil keeps turning the same way",
+            "It turns the direct current into alternating current so that the coil can spin",
+            "It keeps the magnetic field strong by adding iron to the coil every half turn"
+          ],
+          "answer": 0,
+          "explain": "After half a turn the forces would push the coil back. The commutator swaps the connections every half turn, so the current in the coil reverses and the turning keeps going one way."
+        },
+        {
+          "question": "A transformer steps 230 V down to 23 V. Its primary coil has 1,500 turns. How many turns does its secondary have?",
+          "options": [
+            "150",
+            "15,000",
+            "1,477"
+          ],
+          "answer": 0,
+          "explain": "Vp ÷ Vs = Np ÷ Ns, so Ns = Np × Vs ÷ Vp = 1,500 × 23 ÷ 230 = 150. A step-down transformer has fewer turns on its secondary."
+        },
+        {
+          "question": "Why does the National Grid step the p.d. up to hundreds of thousands of volts for long-distance lines?",
+          "options": [
+            "For the same power, the current is much smaller, so far less energy is wasted heating the cables",
+            "A higher p.d. makes the current larger, so more energy reaches homes in the same time",
+            "Generators can only make a.c. at very high p.d.s, so the grid has to keep it high"
+          ],
+          "answer": 0,
+          "explain": "P = V I, so a higher p.d. means a smaller current for the same power, and the heating loss, I² R, falls with the square of the current. Step-down transformers then lower the p.d. for homes."
+        }
+      ]
     },
     {
       "id": "sc-1517-c14",
