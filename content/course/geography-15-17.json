@@ -21962,13 +21962,14 @@
       "id": "ge-1517-c15",
       "n": 15,
       "title": "Data skills: graphs, statistics and sources",
-      "bigIdea": "Choosing the right graph, calculating simple statistics and judging sources turn raw data into reliable geographical evidence.",
+      "bigIdea": "Choosing the right graph or data map, calculating simple statistics and judging where data comes from turn raw numbers into reliable geographical evidence. A good geographer describes the overall pattern, backs it with figures and their sources, and points out anything that does not fit.",
       "learn": [
-        "Choose and draw suitable graphs: bar, line, pie, scatter, population pyramid and choropleth map",
-        "Calculate mean, median, mode, range and percentage change",
-        "Describe trends, patterns and anomalies in data",
-        "Draw a line of best fit and describe a relationship",
-        "Judge the reliability and bias of a source"
+        "Choose and draw suitable graphs for different kinds of data: bar, line, pie, scatter, climate graph and population pyramid",
+        "Read and draw choropleth, proportional symbol, dot and isoline maps, choosing sensible classes and using rates, not totals",
+        "Calculate the mean, median, mode, range, interquartile range and percentage change, and choose the right average and spread",
+        "Describe trends, patterns and anomalies with the frame Overall... For example... However...",
+        "Draw a scatter graph and a line of best fit, describe a relationship, and explain why correlation is not cause",
+        "Judge the reliability and bias of a source by who made it, when, why and how the data was collected, and cite it properly"
       ],
       "plan": [
         "Choosing the right graph",
@@ -21979,40 +21980,60 @@
       ],
       "words": [
         {
+          "word": "primary data",
+          "meaning": "data you collect yourself, for example by measuring, counting or asking questions"
+        },
+        {
+          "word": "secondary data",
+          "meaning": "data collected by someone else, such as a census, a weather service or the World Bank"
+        },
+        {
+          "word": "population pyramid",
+          "meaning": "a back-to-back bar graph showing the share of males and females in each age group of a population"
+        },
+        {
           "word": "choropleth",
-          "meaning": ""
+          "meaning": "a map that shades each area according to a value, such as a rate, with darker shades usually meaning higher values"
         },
         {
           "word": "proportional symbol",
-          "meaning": ""
-        },
-        {
-          "word": "scatter graph",
-          "meaning": ""
-        },
-        {
-          "word": "line of best fit",
-          "meaning": ""
+          "meaning": "a circle, square or bar on a map whose size grows with the value it shows"
         },
         {
           "word": "median",
-          "meaning": ""
+          "meaning": "the middle value when all the values are put in order"
         },
         {
           "word": "interquartile range",
-          "meaning": ""
+          "meaning": "the upper quartile minus the lower quartile: the spread of the middle half of the data"
+        },
+        {
+          "word": "percentage change",
+          "meaning": "how much a value has gone up or down, as a percentage of the starting value"
         },
         {
           "word": "anomaly",
-          "meaning": ""
+          "meaning": "a value or place that does not fit the general pattern of the data"
         },
         {
-          "word": "bias",
-          "meaning": ""
+          "word": "scatter graph",
+          "meaning": "a graph that plots pairs of values as points, to see whether two variables are related"
+        },
+        {
+          "word": "correlation",
+          "meaning": "a relationship between two variables, positive when both rise together and negative when one rises as the other falls"
+        },
+        {
+          "word": "line of best fit",
+          "meaning": "a straight line drawn through the middle of the points on a scatter graph to show the general relationship"
         },
         {
           "word": "reliability",
-          "meaning": ""
+          "meaning": "how far data can be trusted to give the same result if it were collected again in the same way"
+        },
+        {
+          "word": "bias",
+          "meaning": "a leaning in data or a source that gives an unfair or one-sided picture"
         }
       ],
       "boards": [
@@ -22040,8 +22061,1697 @@
         "gf-gis",
         "gf-fieldwork-present"
       ],
-      "hardPart": "Students describe a graph by listing numbers instead of stating the overall trend, the evidence and any anomaly.",
-      "teachTip": "Use the sentence frame 'Overall... For example... However...' to describe every graph, and practise on real climate or population data."
+      "hardPart": "Students describe a graph by listing numbers instead of stating the overall trend, the evidence and any anomaly, and they trust a figure without asking who made it, when and how. Data in this chapter is made up or published with its source and year, never a family's own data.",
+      "teachTip": "Use the sentence frame 'Overall... For example... However...' to describe every graph, and practise on real climate or population data from a named source, such as your national weather service or the United Nations, with its year.",
+      "lessons": [
+        {
+          "id": "ge-1517-c15-l1",
+          "title": "Choosing the right graph",
+          "minutes": 50,
+          "goal": "By the end you can sort data into kinds, choose the right graph for each, draw a bar chart, a line graph and a pie chart correctly, read a population pyramid, and describe any graph with the frame Overall... For example... However....",
+          "hook": "Every geography exam, report and news story about places is full of numbers: rainfall, populations, river flows, visitors, trade. A table of numbers is hard to read, but the right graph shows the pattern at a glance, while the wrong one can hide it or even mislead. In this chapter you build the data skills that the GCSE, IGCSE and CBSE geography courses ask for, and that you will use in your own fieldwork enquiry in chapter 16. Today you learn to choose the right graph for the data and the question, and to describe what it shows.",
+          "warmUp": {
+            "question": "From chapter 1: what does a cross-section drawn from a map show?",
+            "options": [
+              "The shape and height of the land along a line",
+              "The number of people in each district",
+              "The rainfall of a place in each month"
+            ],
+            "answer": 0,
+            "explain": "A cross-section is a graph of height against distance along a line on a map, showing the shape of the land. It is one of many graphs geographers draw."
+          },
+          "pages": [
+            {
+              "heading": "Kinds of data",
+              "text": "Before choosing a graph, decide what kind of data you have. Qualitative data is in words or categories, such as land use (housing, farms, shops) or ways of travelling. Quantitative data is in numbers. Quantitative data can be discrete, counted in whole steps, such as the number of shops in a street, or continuous, measured on a scale where any value is possible, such as rainfall in millimetres or river width in metres. Data can also be primary, collected yourself by measuring, counting or asking questions, or secondary, collected by someone else, such as a census, a weather service or the World Bank. Two more kinds matter in geography. Time-series data shows how a value changes over time, such as the population of a country each year. Spatial data is linked to places on a map, such as the population density of each district. Finally, ask what question you want the graph to answer: are you comparing groups, showing change over time, showing parts of a whole, or looking for a link between two things? The kind of data and the question together decide the graph.",
+              "board": [
+                "QUALITATIVE: words or categories (land use, ways of travelling) · QUANTITATIVE: numbers",
+                "DISCRETE: counted in whole steps (number of shops) · CONTINUOUS: measured on a scale (rainfall, river width)",
+                "PRIMARY: collected yourself · SECONDARY: collected by others (census, weather service, World Bank)",
+                "TIME-SERIES: change over time · SPATIAL: linked to places on a map",
+                "the QUESTION: comparing groups? change over time? parts of a whole? a link between two things?",
+                "kind of data + question → the GRAPH"
+              ],
+              "check": {
+                "question": "River width measured in metres at different sites is which kind of data?",
+                "options": [
+                  "Continuous quantitative data",
+                  "Discrete qualitative data",
+                  "Qualitative data in categories"
+                ],
+                "answer": 0,
+                "explain": "Width is a number measured on a scale where any value is possible, such as 3.45 m, so it is continuous quantitative data."
+              }
+            },
+            {
+              "heading": "Bar charts, line graphs and pie charts",
+              "text": "Three graphs do most of the work. A bar chart compares separate categories or discrete values, such as the number of visitors to five places: the bars are the same width, with gaps between them, and the value axis starts at zero so that the bar lengths are fair. A histogram looks like a bar chart but shows continuous data in classes, such as rainfall of 0-49 mm, 50-99 mm and so on, so the bars touch. A divided or compound bar splits each bar into parts, such as the share of each land use in three villages. A line graph shows how a continuous value changes, most often over time, such as a river's flow day by day or a country's population year by year: plot each point and join them with straight lines, because the line suggests values in between. Do not use a line to join separate categories. A pie chart shows how a whole is divided into parts. Each sector's angle is its share of 360°: angle = (value ÷ total) × 360°. Pie charts work best with a few parts, about six or fewer, and they cannot show change over time unless you draw several and compare them.",
+              "board": [
+                "BAR CHART: separate categories · equal widths, GAPS · value axis from ZERO",
+                "HISTOGRAM: continuous data in classes · bars TOUCH",
+                "DIVIDED (compound) BAR: each bar split into parts",
+                "LINE GRAPH: a continuous value changing, usually over TIME · plot points, join with straight lines",
+                "never join separate categories with a line",
+                "PIE CHART: parts of a whole · angle = (value ÷ total) × 360° · about six parts or fewer"
+              ],
+              "check": {
+                "question": "Which graph best shows how a country's population has changed every year since 1950?",
+                "options": [
+                  "A line graph",
+                  "A pie chart",
+                  "A histogram of land use"
+                ],
+                "answer": 0,
+                "explain": "Population changing over time is continuous time-series data, so a line graph shows the trend best."
+              }
+            },
+            {
+              "heading": "Climate graphs, dispersion graphs and scatter graphs",
+              "text": "Some graphs combine or compare in special ways. A climate graph puts two kinds of data on one graph: rainfall as bars, read against a scale on one side, and temperature as a line, read against a scale on the other side. A dispersion graph shows how spread out a set of values is. It has one vertical scale, and each value is a dot or a cross placed beside it; when two values are the same, the dots sit side by side. Put two or three dispersion graphs next to each other, for example the depths of a river at ten points across two sites, and you can compare their averages and spreads at a glance; in lesson 3 you will calculate these. A rose diagram shows directions, such as how often the wind blew from each of eight compass points, with a bar along each direction. A scatter graph plots pairs of values, such as a river's width and its distance from the source at each site, as points on two axes, to see whether the two are related. You will draw scatter graphs in lesson 4. The question guides the choice: spread suggests a dispersion graph, direction a rose diagram, and a link between two variables a scatter graph.",
+              "board": [
+                "CLIMATE GRAPH: rainfall BARS (one scale) + temperature LINE (other scale)",
+                "DISPERSION GRAPH: one vertical scale · a dot for each value · equal values side by side → shows SPREAD",
+                "two or three dispersion graphs side by side → compare averages and spreads (lesson 3)",
+                "ROSE DIAGRAM: directions (e.g. wind from 8 compass points), a bar along each",
+                "SCATTER GRAPH: PAIRS of values as points → is there a LINK? (lesson 4)",
+                "spread → dispersion · direction → rose · link between two variables → scatter"
+              ],
+              "check": {
+                "question": "Which graph would you use to see whether a river gets wider further from its source?",
+                "options": [
+                  "A scatter graph of width against distance from the source",
+                  "A pie chart of the river's widths",
+                  "A rose diagram of the wind direction"
+                ],
+                "answer": 0,
+                "explain": "A link between two variables, width and distance, is shown by plotting each site as a point on a scatter graph."
+              }
+            },
+            {
+              "heading": "Population pyramids",
+              "text": "A population pyramid shows the structure of a population by age and sex. It is a back-to-back bar chart turned on its side. The age groups, usually in five-year steps such as 0-4, 5-9 and 10-14, run up the middle, with the youngest at the bottom. Bars to the left show the males in each age group and bars to the right show the females, usually as a percentage of the whole population, so that countries of different sizes can be compared. Read the shape. A wide base that narrows quickly shows many children and fewer older people, as in a country with a high birth rate. Straighter sides show similar numbers in most age groups, as birth rates fall. A narrow base with wider bars higher up shows an ageing population with fewer children. As you learned in chapter 8, Japan is an example of an ageing population: its Statistics Bureau gave the share of people aged 65 and over as about 29 per cent in October 2024. A pyramid is a snapshot of one year, so to see change, compare pyramids for the same country in different years, using the same source.",
+              "board": [
+                "POPULATION PYRAMID: structure by AGE and SEX · back-to-back bars on their side",
+                "age groups up the middle (0-4, 5-9 ...), youngest at the bottom · MALES left · FEMALES right · usually as %",
+                "WIDE BASE narrowing fast → many children (high birth rate)",
+                "STRAIGHTER SIDES → similar numbers in most age groups (falling birth rate)",
+                "NARROW BASE, wider higher up → AGEING (e.g. Japan: about 29% aged 65+, October 2024, Statistics Bureau)",
+                "a snapshot of ONE year · compare years with the SAME source"
+              ],
+              "check": {
+                "question": "A population pyramid has a narrow base and wider bars in the middle and upper age groups. What does it show?",
+                "options": [
+                  "An ageing population with fewer children",
+                  "A population with very many young children",
+                  "A population with no older people at all"
+                ],
+                "answer": 0,
+                "explain": "A narrow base means few children compared with older age groups, so the population is ageing, as in Japan."
+              }
+            },
+            {
+              "heading": "Drawing and describing a graph well",
+              "text": "A good graph can be read without any extra words. It has a clear title that says what, where and when, labelled axes with units, even steps on every scale, a key if there is more than one colour, and the source of the data with its year. For bar charts, start the value axis at zero; for line graphs, choose a scale that uses most of the space. Avoid three-dimensional pie charts and bars, which make some parts look bigger than they are. Then describe what the graph shows with a three-part frame. Overall: give the main pattern or trend in one sentence, for example 'Overall, the population rose steadily from 1950 to 2024.' For example: back it with figures read from the graph, with units and years: 'from about 2.5 billion to about 8.2 billion.' However: point out any exception, change of rate or anomaly: 'However, the rate of growth has slowed in recent decades.' This frame stops you from just listing numbers. Describe first, using figures; only then explain, giving reasons. In an exam, the command word tells you which: describe means say what it shows, explain means say why.",
+              "board": [
+                "a good graph: TITLE (what, where, when) · AXES with UNITS · EVEN STEPS · KEY · SOURCE and YEAR",
+                "bars from ZERO · no 3D pies or bars",
+                "OVERALL: the main pattern or trend in one sentence",
+                "FOR EXAMPLE: figures read from the graph, with units and years",
+                "HOWEVER: an exception, a change of rate or an ANOMALY",
+                "DESCRIBE first (what), then EXPLAIN (why) · follow the command word"
+              ],
+              "check": {
+                "question": "In the frame Overall... For example... However..., what goes after For example?",
+                "options": [
+                  "Figures read from the graph, with units and years",
+                  "A reason why the pattern happened",
+                  "The title of the graph again"
+                ],
+                "answer": 0,
+                "explain": "Overall gives the main pattern, For example backs it with figures from the graph, and However points out an exception. Reasons come later, when you explain."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Example results of a made-up survey of 40 visitors to a park: 18 came by car, 10 by bus, 8 walked and 4 cycled. Work out the angles for a pie chart.",
+              "steps": [
+                "Total: 18 + 10 + 8 + 4 = 40 visitors.",
+                "Car: (18 ÷ 40) × 360° = 0.45 × 360° = 162°.",
+                "Bus: (10 ÷ 40) × 360° = 0.25 × 360° = 90°.",
+                "Walk: (8 ÷ 40) × 360° = 0.2 × 360° = 72°. Cycle: (4 ÷ 40) × 360° = 0.1 × 360° = 36°.",
+                "Check: 162 + 90 + 72 + 36 = 360°."
+              ],
+              "answer": "Car 162°, bus 90°, walk 72°, cycle 36°. A bar chart would also work; the pie shows each way as a share of the whole. These are example results."
+            },
+            {
+              "problem": "Choose the best graph for each: (a) monthly rainfall and temperature of one town; (b) the share of a country's electricity from each of five sources in one year; (c) the number of tourists each year from 2000 to 2024; (d) the ages and sexes of a country's people; (e) how pebble size changes along a beach.",
+              "steps": [
+                "(a) Two kinds of data for each month: a climate graph, rainfall bars and a temperature line.",
+                "(b) Parts of one whole, five parts: a pie chart (or a divided bar).",
+                "(c) Change over time: a line graph.",
+                "(d) Age and sex structure: a population pyramid.",
+                "(e) A link between two variables, pebble size and distance along the beach: a scatter graph."
+              ],
+              "answer": "(a) climate graph, (b) pie chart, (c) line graph, (d) population pyramid, (e) scatter graph."
+            },
+            {
+              "problem": "The UN's World Population Prospects 2024 gives the world's population as about 2.5 billion in 1950 and about 8.2 billion in mid-2024. Describe the change on a line graph with the frame, and say how many times larger the population became.",
+              "steps": [
+                "How many times larger: 8.2 ÷ 2.5 = 3.28, a little more than three times.",
+                "Check: 3.28 × 2.5 = 8.2.",
+                "Overall: the world's population rose a great deal between 1950 and 2024.",
+                "For example: from about 2.5 billion in 1950 to about 8.2 billion in 2024, more than three times as many people (UN, 2024).",
+                "However: the yearly rate of growth, as a percentage, has slowed since its peak in the 1960s, by the same UN figures, even though the total is still rising."
+              ],
+              "answer": "Overall it rose strongly, for example from about 2.5 to about 8.2 billion (more than three times), however the yearly growth has slowed. Source: UN World Population Prospects 2024."
+            }
+          ],
+          "together": [
+            {
+              "question": "Together, find one graph in a school book, an atlas or a news report, and describe it aloud with Overall... For example... However.... Then answer: which description is best?",
+              "options": [
+                "One sentence for the trend, figures with units as evidence, then an exception",
+                "A list of every number on the graph from left to right",
+                "A guess at why the pattern happened, with no figures"
+              ],
+              "answer": 0,
+              "explain": "A good description states the overall pattern, backs it with figures and points out an exception. Listing numbers hides the pattern, and reasons come only after describing."
+            },
+            {
+              "question": "A bar chart of visitors to two museums starts its value axis at 900 instead of 0, so one bar looks three times as tall as the other. What is the problem?",
+              "options": [
+                "Bars that do not start at zero exaggerate the difference",
+                "Bar charts should never have a value axis",
+                "The bars should be joined with a line"
+              ],
+              "answer": 0,
+              "explain": "Bar lengths are compared, so the axis must start at zero. Starting at 900 makes a small difference look large. Lesson 5 looks at misleading graphs."
+            }
+          ],
+          "practice": [
+            {
+              "question": "The number of shops in each of six streets is which kind of data?",
+              "options": [
+                "Discrete quantitative data",
+                "Continuous quantitative data",
+                "Qualitative data"
+              ],
+              "answer": 0,
+              "explain": "Shops are counted in whole numbers, so the data is discrete and quantitative."
+            },
+            {
+              "question": "What is the difference between a bar chart and a histogram?",
+              "options": [
+                "A histogram shows continuous data in classes, so its bars touch",
+                "A histogram always shows parts of a whole as angles",
+                "A bar chart is always drawn with a joined line"
+              ],
+              "answer": 0,
+              "explain": "A bar chart compares separate categories, with gaps. A histogram shows continuous data in classes, so the bars touch."
+            },
+            {
+              "question": "A made-up land-use survey finds 30 of 120 plots are farmland. What angle does farmland get in a pie chart?",
+              "options": [
+                "90°",
+                "30°",
+                "120°"
+              ],
+              "answer": 0,
+              "explain": "(30 ÷ 120) × 360° = 0.25 × 360° = 90°. Check: a quarter of 360° is 90°."
+            },
+            {
+              "question": "Which graph shows how often the wind blew from each compass direction?",
+              "options": [
+                "A rose diagram",
+                "A population pyramid",
+                "A climate graph"
+              ],
+              "answer": 0,
+              "explain": "A rose diagram draws a bar along each compass direction, longer for directions the wind blew from more often."
+            },
+            {
+              "question": "In a population pyramid, which side usually shows the females?",
+              "options": [
+                "The right",
+                "The left",
+                "The bottom"
+              ],
+              "answer": 0,
+              "explain": "By the usual layout, males are on the left and females on the right, with the age groups running up the middle."
+            },
+            {
+              "question": "A pyramid with a wide base that narrows quickly shows what?",
+              "options": [
+                "Many children and fewer older people",
+                "An ageing population with few children",
+                "Exactly the same number in every age group"
+              ],
+              "answer": 0,
+              "explain": "A wide base means a large share of young children, often where the birth rate is high, and the quick narrowing means fewer older people."
+            },
+            {
+              "question": "Which of these must a good graph always include?",
+              "options": [
+                "The source of the data and its year",
+                "A three-dimensional effect",
+                "Every number written on every bar"
+              ],
+              "answer": 0,
+              "explain": "A reader needs the source and year to judge the data. 3D effects distort the picture, and writing every number is not needed."
+            },
+            {
+              "question": "A question says 'Describe the trend shown in the graph.' Which answer fits the command word?",
+              "options": [
+                "Overall the rainfall rose, for example from 600 mm to 750 mm, however one year was much drier",
+                "The rainfall rose because the climate is changing and winds have shifted",
+                "Rainfall is measured with a rain gauge"
+              ],
+              "answer": 0,
+              "explain": "Describe means say what the graph shows, with figures and any exception. Giving reasons answers an explain question."
+            }
+          ],
+          "remember": [
+            "Decide the kind of data (qualitative or quantitative, discrete or continuous, primary or secondary) and the question first.",
+            "Bar charts compare categories (from zero, with gaps); histograms show classes (bars touch); line graphs show change over time; pie angle = (value ÷ total) × 360°.",
+            "Climate graphs combine bars and a line; dispersion graphs show spread; rose diagrams show direction; scatter graphs show links.",
+            "A population pyramid shows age and sex: a wide base means many children; a narrow base means an ageing population.",
+            "A good graph has a title, units, even scales, a key and its source and year; describe it with Overall... For example... However...."
+          ],
+          "activity": {
+            "title": "One set of data, three graphs",
+            "materials": [
+              "squared or graph paper, a pencil, a ruler and a protractor",
+              "coloured pencils",
+              "this example table: ways 40 visitors reached a park (car 18, bus 10, walk 8, cycle 4)"
+            ],
+            "steps": [
+              "Draw a bar chart of the example table, with the value axis starting at zero, a title, labels, units and the words 'example data'.",
+              "Draw a pie chart of the same table, using the angles from example 1 and a protractor, with a key.",
+              "Try to draw a line graph of the same table, then write one sentence on why a line graph is the wrong choice for these categories.",
+              "Under the bar chart and the pie chart, write one sentence each in the frame Overall... For example... However....",
+              "Write which graph you think shows the data best, and why."
+            ],
+            "safety": "This is a graph activity at the table. The point of the protractor and the pencil can be sharp, so keep them on the table."
+          },
+          "tutor": {
+            "prepare": "Squared or graph paper, a ruler, a protractor and coloured pencils. Read the pages and examples yourself (10 minutes). Find one real graph from a named source, such as a school book, an atlas or your national statistics office, for the together question. Use only made-up or published data in this chapter, never the family's own figures. Answers: example 1 is 162°, 90°, 72° and 36°; example 3 is about 3.3 times; practice 3 is 90°.",
+            "steps": [
+              "Ask the warm-up question and read the hook. Ask: what is the last graph you saw, and what was it trying to show?",
+              "Read page 1. Sort five examples aloud: rainfall, land use, number of shops, census population, river width.",
+              "Read page 2 and work through example 1, checking that the angles add to 360°.",
+              "Read page 3. Sketch a dispersion graph of five made-up values to see how it shows spread.",
+              "Read page 4. Sketch three quick pyramid shapes: wide base, straight sides and narrow base.",
+              "Read page 5 and work through examples 2 and 3.",
+              "Do the together questions and the practice.",
+              "Do the activity: one set of data, three graphs."
+            ],
+            "mistakes": [
+              "Joining separate categories with a line: a line graph is for continuous change, usually over time.",
+              "Starting a bar chart's axis above zero: it exaggerates the differences.",
+              "Pie angles that do not add to 360°: always check the total.",
+              "Listing numbers instead of describing: use Overall... For example... However....",
+              "Explaining when the question says describe: say what the graph shows first, with figures."
+            ],
+            "ifStuck": "Ask three questions about the data: is it words or numbers? Is it about change over time, parts of a whole, comparing groups or a link between two things? Then pick: line for time, pie for parts, bar for groups, scatter for links.",
+            "stretch": "Ask: a pie chart of world population by continent for 1950 and another for 2024 would show shares, but not the growth in the total. How could you show both the shares and the growth? (For example, two pies drawn with areas in proportion to the totals, or a divided bar for each year drawn to the same scale.)"
+          }
+        },
+        {
+          "id": "ge-1517-c15-l2",
+          "title": "Maps that show data",
+          "minutes": 50,
+          "goal": "By the end you can draw and read a choropleth map with sensible classes, explain why it should show rates rather than totals, size proportional symbols correctly, read dot and isoline maps and interpolate between values, and judge a data map on a GIS by its source, date and classes.",
+          "hook": "A graph shows how values change; a data map shows where they change. A single map can show at a glance which districts are crowded and which have few people, where most rain falls, or which cities are largest. That is why the census, weather services and planners publish so many data maps. But a data map can also mislead, if it shades totals instead of rates or chooses its classes to make a pattern look stronger than it is. In chapter 2 of the 12-14 book you met thematic maps and GIS layers. Today you learn to make data maps properly and to judge them.",
+          "warmUp": {
+            "question": "From the 12-14 book: population density is worked out how?",
+            "options": [
+              "Population ÷ area",
+              "Area ÷ population",
+              "Population × area"
+            ],
+            "answer": 0,
+            "explain": "Density = population ÷ area, in people per km². A district with 120,000 people in 40 km² has 120,000 ÷ 40 = 3,000 people per km²."
+          },
+          "pages": [
+            {
+              "heading": "Choropleth maps: rates, not totals",
+              "text": "A choropleth map shades each area, such as a country, state or district, according to a value. The values are grouped into classes, and each class gets one shade, usually of one colour from light for low values to dark for high values, so the eye reads darker as more. Four to six classes are usually enough: with too few, the pattern is lost; with too many, the shades are hard to tell apart. A choropleth should show a rate or a ratio, such as people per km², a percentage or an amount per person, not a total. A large district usually has more people in total simply because it is large, so shading totals makes big areas look important whatever is happening inside them. Rates let areas of different sizes be compared fairly. Two more limits matter. A choropleth gives each area one shade, so it hides the variation inside it: a district shaded as low density may still contain one crowded town. And the pattern can change if the boundaries are drawn differently, so maps of districts and of states can tell slightly different stories. A good answer points out these limits as well as the pattern.",
+              "board": [
+                "CHOROPLETH: each area shaded by a value · grouped into CLASSES · light = low, dark = high (one colour)",
+                "about 4 to 6 classes: too few lose the pattern, too many are hard to read",
+                "show RATES or RATIOS (per km², %, per person), NOT TOTALS",
+                "totals make big areas look important just because they are big",
+                "LIMITS: one shade hides variation INSIDE each area · different boundaries can change the pattern"
+              ],
+              "check": {
+                "question": "Why should a choropleth map show population density rather than total population?",
+                "options": [
+                  "Big areas have more people in total just because they are big",
+                  "Total population cannot be counted by a census",
+                  "Density is always the same in every district"
+                ],
+                "answer": 0,
+                "explain": "Shading totals makes large areas look crowded even if they are not. A rate such as people per km² compares areas of different sizes fairly."
+              }
+            },
+            {
+              "heading": "Choosing the classes",
+              "text": "The classes decide what the map shows, so choose them with care. Classes must not overlap and must cover every value: 0-149, 150-299, 300-449 and so on, not 0-150 and 150-300, where a value of 150 would fit both. Three common methods are used. Equal intervals give every class the same width: find the range of the data, divide by the number of classes and round to a convenient number. They are easy to read, but if the data is bunched, most areas may fall in one class. Quantiles put the same number of areas in each class: with 12 areas and 4 classes, 3 areas go in each. They spread the shades evenly but can put very different values in the same class. Natural breaks look for gaps in the ordered data and draw the class boundaries there, so similar values stay together. Whatever the method, write the class boundaries clearly in the key, with the units, and say which method you used. A map maker who wants a pattern to look stronger can choose classes to do that, so always read the key before the shades.",
+              "board": [
+                "classes must NOT OVERLAP and must COVER EVERY VALUE: 0-149, 150-299 ... (not 0-150, 150-300)",
+                "EQUAL INTERVALS: range ÷ number of classes, rounded · easy to read · bunched data may crowd one class",
+                "QUANTILES: the same NUMBER of areas in each class (12 areas, 4 classes → 3 each)",
+                "NATURAL BREAKS: boundaries at the gaps in the ordered data",
+                "KEY: the class boundaries with units, and the method",
+                "classes can be chosen to exaggerate · read the KEY before the shades"
+              ],
+              "check": {
+                "question": "What is wrong with the classes 0-100, 100-200 and 200-300?",
+                "options": [
+                  "They overlap, so a value of 100 or 200 fits two classes",
+                  "They have different widths",
+                  "They do not start at zero"
+                ],
+                "answer": 0,
+                "explain": "Class boundaries must not overlap. Better classes are 0-99, 100-199 and 200-299, so every value fits exactly one class."
+              }
+            },
+            {
+              "heading": "Proportional symbols and flow lines",
+              "text": "For totals, use proportional symbols instead of shading. A proportional symbol is a circle, a square or a bar drawn on each place, with its size growing with the value, such as the population of each city or the number of visitors to each site. With circles, it is the area that should be in proportion to the value. Because the area of a circle grows with the square of its radius, the radius must grow with the square root of the value: a city with four times the population gets a circle with twice the radius, and nine times the population gets three times the radius. If you made the radius four times as big, the circle's area would be sixteen times as big, and the map would exaggerate the larger city. Add a key with two or three sample circles and their values. Circles can overlap where places are close together; draw the smaller ones on top. Proportional bars are easier to compare because length is easy to judge. A flow-line map uses arrows or lines whose width is in proportion to the amount moving, such as migrants, goods or traffic between places, so it shows both the direction and the size of a flow.",
+              "board": [
+                "PROPORTIONAL SYMBOLS for TOTALS: circles, squares or bars sized by the value",
+                "circles: AREA in proportion to the value → RADIUS in proportion to the SQUARE ROOT of the value",
+                "4 times the value → 2 times the radius · 9 times → 3 times the radius",
+                "radius 4 times as big → area 16 times as big → exaggerates",
+                "KEY with sample circles · smaller circles on top where they overlap · bars are easier to compare",
+                "FLOW LINES: width in proportion to the amount moving · show DIRECTION and SIZE"
+              ],
+              "check": {
+                "question": "City B has four times the population of City A. On a proportional circle map, how should B's radius compare with A's?",
+                "options": [
+                  "Twice as large",
+                  "Four times as large",
+                  "Sixteen times as large"
+                ],
+                "answer": 0,
+                "explain": "The area should be four times as large, and area grows with the square of the radius, so the radius is √4 = 2 times as large."
+              }
+            },
+            {
+              "heading": "Dot maps and isoline maps",
+              "text": "Two more kinds of map show how something is spread. A dot map uses one dot for a fixed number, for example 1 dot = 10,000 people, with the dots placed where the people actually live, not spread evenly across each district. It shows clusters and empty areas well, but the dots can merge in very crowded places, so choose the value of a dot with care. An isoline map joins places that have the same value with a line. You already know contours, which join places of equal height. Isohyets join places with equal rainfall, isotherms join places with equal temperature and isobars join places with equal air pressure. To draw isolines from values at points, such as rain gauges, you interpolate: estimate where a value lies between two known points, assuming it changes evenly. If one gauge has 800 mm and another 40 km away has 1,200 mm, the 1,000 mm isohyet crosses about halfway between them, 20 km from each. Lines close together show a fast change, such as rainfall rising steeply up a mountainside; lines far apart show a slow change. Isolines are estimates between the points, so they are only as good as the number of points.",
+              "board": [
+                "DOT MAP: 1 dot = a fixed number (e.g. 10,000 people) · placed where they live · shows CLUSTERS · dots can merge",
+                "ISOLINE: joins places with the SAME VALUE",
+                "CONTOURS (height) · ISOHYETS (rainfall) · ISOTHERMS (temperature) · ISOBARS (air pressure)",
+                "INTERPOLATE: estimate between two points, assuming an even change",
+                "e.g. 800 mm and 1,200 mm, 40 km apart → the 1,000 mm isohyet about halfway, 20 km from each",
+                "lines CLOSE = fast change · FAR APART = slow change · only as good as the number of points"
+              ],
+              "check": {
+                "question": "What does an isohyet join?",
+                "options": [
+                  "Places with the same rainfall",
+                  "Places with the same height",
+                  "Places with the same air pressure"
+                ],
+                "answer": 0,
+                "explain": "Isohyets join places with equal rainfall. Contours join equal heights and isobars join equal air pressure."
+              }
+            },
+            {
+              "heading": "Data maps on a GIS",
+              "text": "Today most data maps are made on a GIS, a geographic information system, which stores data in layers that can be shown, hidden and combined, as you learned in the 12-14 book. Census offices and weather services publish data maps and map portals: in India, for example, ISRO's Bhuvan portal shows maps and satellite images, and the census publishes maps of its results. A GIS makes it easy to change the classes, the colours or the boundaries, which is powerful but also means a map can be made to look many different ways from the same data. So judge every data map by asking: who made it and from which source? When was the data collected? Does it show a rate or a total? How many classes, and which method? Does the key give units? For example, the Census of India 2011 gave India's density as 382 people per km², and among the states the highest was Bihar, at about 1,100 per km², and the lowest was Arunachal Pradesh, at about 17 per km². A state choropleth shows that contrast clearly, but it also hides big differences inside each state, between cities, farmland, forests and mountains. Use online map portals only with your grown-up, without making an account or downloading anything.",
+              "board": [
+                "GIS: data in LAYERS · show, hide, combine · easy to change classes, colours, boundaries",
+                "map portals: e.g. ISRO's BHUVAN (India) · census maps · weather service maps",
+                "JUDGE A DATA MAP: who made it, from which source? when? rate or total? classes and method? units?",
+                "e.g. Census of India 2011: India 382 people per km²",
+                "states: highest Bihar, about 1,100 per km² · lowest Arunachal Pradesh, about 17 per km²",
+                "a state map shows the contrast but HIDES variation inside each state",
+                "online portals only with your grown-up · no account, no download"
+              ],
+              "check": {
+                "question": "Which question is most important when judging a choropleth map from a GIS?",
+                "options": [
+                  "Does it show a rate or a total, and which classes does it use?",
+                  "Are its colours the ones I like best?",
+                  "Is it drawn on the largest possible screen?"
+                ],
+                "answer": 0,
+                "explain": "Rates, classes, source and date decide whether the map's pattern is fair and reliable. Colours you like do not."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Example densities (people per km²) for 12 made-up districts: 45, 80, 120, 150, 210, 260, 300, 340, 410, 480, 520, 590. Make four classes of equal width starting at 0, and count the districts in each.",
+              "steps": [
+                "The highest value is 590, so the classes must reach at least 590. Four classes of 150 from 0 reach 599: 0-149, 150-299, 300-449, 450-599.",
+                "0-149: 45, 80, 120 → 3 districts.",
+                "150-299: 150, 210, 260 → 3 districts. 300-449: 300, 340, 410 → 3 districts.",
+                "450-599: 480, 520, 590 → 3 districts.",
+                "Check: 3 + 3 + 3 + 3 = 12 districts, and no value fits two classes."
+              ],
+              "answer": "Classes 0-149, 150-299, 300-449 and 450-599, with 3 districts in each. Here equal intervals also give equal numbers, but with bunched data they would not. Example data."
+            },
+            {
+              "problem": "Example populations of three made-up cities: 100,000, 400,000 and 900,000. If the smallest city's circle has a radius of 5 mm, what radius should the other two have?",
+              "steps": [
+                "Compare each with the smallest: 400,000 ÷ 100,000 = 4 and 900,000 ÷ 100,000 = 9.",
+                "The radius grows with the square root: √4 = 2 and √9 = 3.",
+                "Radii: 5 × 2 = 10 mm and 5 × 3 = 15 mm.",
+                "Check the areas: (10 ÷ 5)² = 4 and (15 ÷ 5)² = 9, the same as the population ratios.",
+                "A circle of 20 mm for the middle city would have 16 times the area: an exaggeration."
+              ],
+              "answer": "10 mm and 15 mm. The areas are then 4 and 9 times the smallest circle's area, in proportion to the populations. Example data."
+            },
+            {
+              "problem": "Census of India 2011: Bihar had a density of about 1,100 people per km² and Arunachal Pradesh about 17 per km². About how many times as dense was Bihar, and what does a state choropleth hide?",
+              "steps": [
+                "Divide: 1,100 ÷ 17 ≈ 64.7, about 65 times.",
+                "Check: 65 × 17 = 1,105, close to 1,100.",
+                "Link to the land: much of Bihar is on the flat, fertile Northern Plains, while much of Arunachal Pradesh is high, steep and forested mountain land.",
+                "What the map hides: each state gets one shade, but inside each there are crowded towns and much emptier areas.",
+                "Source: Census of India 2011, figures rounded."
+              ],
+              "answer": "About 65 times as dense. The state map shows the contrast but hides the differences inside each state, so a district map would give a fuller picture."
+            }
+          ],
+          "together": [
+            {
+              "question": "Together, look at a population density map of your own country in an atlas or a census report. Describe the pattern with Overall... For example... However.... Then answer: what should you also say about the map itself?",
+              "options": [
+                "Its source and year, whether it shows rates, and what its areas hide",
+                "Which region looks the prettiest on the map",
+                "Which region has the best people"
+              ],
+              "answer": 0,
+              "explain": "Judging the map, its source, date, rates and limits, is part of a good answer. Geographers describe patterns without ranking places or people."
+            },
+            {
+              "question": "Two maps use the same data, but one has classes of 0-99, 100-999 and 1,000 or more, and the other 0-499, 500-999 and 1,000 or more. Why might they look very different?",
+              "options": [
+                "Different class boundaries put the same areas in different shades",
+                "One of the maps must use different data",
+                "Classes never change how a map looks"
+              ],
+              "answer": 0,
+              "explain": "Class boundaries decide which shade each area gets, so the same data can look quite different. Always read the key first."
+            }
+          ],
+          "practice": [
+            {
+              "question": "On a choropleth map, what do darker shades usually mean?",
+              "options": [
+                "Higher values",
+                "Lower values",
+                "Areas with no data"
+              ],
+              "answer": 0,
+              "explain": "Choropleths usually shade from light for low values to dark for high values, so the eye reads darker as more. Check the key."
+            },
+            {
+              "question": "Which of these is best shown on a choropleth?",
+              "options": [
+                "The percentage of homes with internet in each district",
+                "The total number of cars in each district",
+                "The route taken by a river"
+              ],
+              "answer": 0,
+              "explain": "A percentage is a rate, so districts of different sizes can be compared fairly. Totals suit proportional symbols, and a river is a line feature."
+            },
+            {
+              "question": "With 20 districts and 4 quantile classes, how many districts go in each class?",
+              "options": [
+                "5",
+                "4",
+                "80"
+              ],
+              "answer": 0,
+              "explain": "Quantiles put the same number of areas in each class: 20 ÷ 4 = 5. Check: 5 × 4 = 20."
+            },
+            {
+              "question": "Example data: values range from 0 to 799. What are four equal-width classes?",
+              "options": [
+                "0-199, 200-399, 400-599, 600-799",
+                "0-200, 200-400, 400-600, 600-800",
+                "0-99, 100-199, 200-299, 300-799"
+              ],
+              "answer": 0,
+              "explain": "800 ÷ 4 = 200, so each class is 200 wide: 0-199, 200-399, 400-599 and 600-799. They do not overlap and all have the same width."
+            },
+            {
+              "question": "Example data: a city with 2,500,000 people and one with 100,000. The small city's circle has a radius of 4 mm. What radius should the large city's circle have?",
+              "options": [
+                "20 mm",
+                "100 mm",
+                "25 mm"
+              ],
+              "answer": 0,
+              "explain": "2,500,000 ÷ 100,000 = 25, and √25 = 5, so the radius is 4 × 5 = 20 mm. Check: (20 ÷ 4)² = 25."
+            },
+            {
+              "question": "On a dot map, 1 dot = 5,000 people. A district has 60 dots. About how many people live there?",
+              "options": [
+                "300,000",
+                "65,000",
+                "12,000"
+              ],
+              "answer": 0,
+              "explain": "60 × 5,000 = 300,000 people. Check: 300,000 ÷ 5,000 = 60 dots."
+            },
+            {
+              "question": "Example values: a gauge has 600 mm of rain a year and another, 30 km away, has 900 mm. Assuming an even change, how far from the first gauge does the 700 mm isohyet cross?",
+              "options": [
+                "10 km",
+                "15 km",
+                "20 km"
+              ],
+              "answer": 0,
+              "explain": "The change is 900 − 600 = 300 mm over 30 km, which is 10 mm per km. 700 mm is 100 mm above 600, so 100 ÷ 10 = 10 km. Check: 600 + 10 × 10 = 700."
+            },
+            {
+              "question": "A choropleth shades a whole district as 'low density'. Which statement is most careful?",
+              "options": [
+                "The district may still contain a crowded town that one shade cannot show",
+                "Nobody lives anywhere in that district",
+                "Every square kilometre of the district has exactly the same number of people"
+              ],
+              "answer": 0,
+              "explain": "A choropleth gives each area one shade, so it hides variation inside the area. A good answer says so."
+            }
+          ],
+          "remember": [
+            "Choropleths shade areas by a rate (per km², %, per person), not a total, with about 4 to 6 non-overlapping classes in one colour.",
+            "Classes can be equal intervals, quantiles or natural breaks; they change how the map looks, so read the key first.",
+            "Proportional circles: area in proportion to the value, so the radius grows with the square root; flow lines show direction and size.",
+            "Dot maps show clusters; isolines (contours, isohyets, isotherms, isobars) join equal values and are drawn by interpolating.",
+            "Judge every data map: source, date, rate or total, classes, units and what one shade hides (e.g. Census of India 2011 state densities)."
+          ],
+          "activity": {
+            "title": "Map the made-up districts",
+            "materials": [
+              "squared paper with a 4 × 3 grid of squares, one square for each made-up district in example 1",
+              "a pencil with four shades of one colour, or one coloured pencil pressed lightly to firmly",
+              "a ruler, and a pair of compasses or round objects such as lids for the circles"
+            ],
+            "steps": [
+              "Write one example density from example 1 in each of the 12 squares, in any order you like.",
+              "Shade each square by its class from example 1, lightest for 0-149 and darkest for 450-599, and draw a key with the class boundaries and the units.",
+              "On a second grid with the same numbers, make new classes by natural breaks: look for the biggest gaps in the ordered values. Shade it again.",
+              "Compare the two maps and write one sentence on how the classes changed the picture.",
+              "On a blank sheet, draw the three proportional circles of example 2 (radii 5, 10 and 15 mm) and add a key with their values."
+            ],
+            "safety": "This is a map activity at the table. The point of a pair of compasses is sharp: hold the compasses by the top, keep the point on the paper and put them away after use. Use lids or round objects instead for younger students."
+          },
+          "tutor": {
+            "prepare": "Squared paper, pencils in one colour, a ruler and a pair of compasses or round lids. Read the pages and examples yourself (10 minutes). If you can, find a population density map of your own country in an atlas or a census report for the together question; use an online map portal only together, without an account or a download. Answers: example 1 is 3 districts in each class; example 2 is 10 mm and 15 mm; example 3 is about 65 times; practice 5 is 20 mm; practice 7 is 10 km.",
+            "steps": [
+              "Ask the warm-up question and read the hook. Ask: where have you seen a map with shaded areas or circles on it?",
+              "Read page 1. Ask: why would shading total population make the largest districts look most crowded?",
+              "Read page 2 and work through example 1, checking that no value fits two classes.",
+              "Read page 3 and work through example 2. Draw two circles, one with twice the radius, and compare their areas by eye.",
+              "Read page 4. Sketch two gauges with values and interpolate an isohyet between them.",
+              "Read page 5 and work through example 3. Find Bihar and Arunachal Pradesh on a map of India.",
+              "Do the together questions and the practice.",
+              "Do the activity: map the made-up districts in two ways and compare."
+            ],
+            "mistakes": [
+              "Shading totals on a choropleth: use a rate such as per km² or a percentage.",
+              "Overlapping classes such as 0-100 and 100-200: use 0-99 and 100-199.",
+              "Making a circle's radius in proportion to the value: it is the area that must be in proportion, so use the square root.",
+              "Reading the shades before the key: classes decide the shades, so read the key first.",
+              "Forgetting that one shade hides variation inside an area: always say what the map cannot show."
+            ],
+            "ifStuck": "Draw two squares of land on paper, one four times as big as the other, and put 40 dots in the big one and 20 dots in the small one. Ask: which has more people? Which is more crowded? Say: the big one has more people, but the small one is twice as crowded. That is why choropleths use rates.",
+            "stretch": "Ask: a GIS lets you show a choropleth of density and, on top of it, proportional circles of city populations. What could the two layers together show that neither shows alone? (Whether the densest districts are the ones with the biggest cities, or whether some dense districts are crowded farmland with no large city.)"
+          }
+        },
+        {
+          "id": "ge-1517-c15-l3",
+          "title": "Averages and spread",
+          "minutes": 50,
+          "goal": "By the end you can calculate the mean, median, mode, range, quartiles and interquartile range of a data set, test for an anomaly, choose the right average and spread, calculate percentage change and percentage points, and describe a trend with figures.",
+          "hook": "A weather service says that a town's July rainfall is 'about 230 mm on average'. But was every July close to that, or were some very wet and some very dry? A single average hides the spread, and one unusual year can pull an average a long way. Geographers need both: a number for the typical value and a number for how much the values vary. They also need to say how fast things are changing, from carbon dioxide in the air to the size of a city. In the maths book for this age you met quartiles and box plots; today you use the same tools on geographical data, with made-up and published figures.",
+          "warmUp": {
+            "question": "What is the median of 3, 8, 5, 10 and 4?",
+            "options": [
+              "5",
+              "6",
+              "8"
+            ],
+            "answer": 0,
+            "explain": "Put the values in order: 3, 4, 5, 8, 10. The median is the middle value, the third of five: 5. The mean would be 30 ÷ 5 = 6."
+          },
+          "pages": [
+            {
+              "heading": "Three averages: mean, median and mode",
+              "text": "Here is an example data set: the July rainfall of a made-up town for 11 years, from 2014 to 2024, in mm: 210, 180, 250, 195, 230, 410, 220, 230, 240, 190, 225. The mean is the total divided by the number of values. The total is 2,580 mm, and 2,580 ÷ 11 ≈ 234.5 mm. The median is the middle value when the values are in order. In order they are 180, 190, 195, 210, 220, 225, 230, 230, 240, 250, 410. With 11 values the middle is the 6th, (11 + 1) ÷ 2 = 6, which is 225 mm. With an even number of values, the median is halfway between the two middle ones. The mode is the value that appears most often: here 230 mm, which appears twice. The mode is most useful for categories or for data with many repeats, such as the most common land use in a survey. Notice that the mean, 234.5 mm, is higher than the median, 225 mm. One very wet July, 410 mm, pulls the mean up, while the median, which only looks at the middle, stays near the typical years.",
+              "board": [
+                "EXAMPLE DATA: July rainfall, made-up town, 2014-2024 (mm): 210 180 250 195 230 410 220 230 240 190 225",
+                "MEAN = total ÷ number of values = 2,580 ÷ 11 ≈ 234.5 mm",
+                "in ORDER: 180 190 195 210 220 225 230 230 240 250 410",
+                "MEDIAN = middle value · position (11 + 1) ÷ 2 = 6th → 225 mm · even number: halfway between the two middle",
+                "MODE = most often → 230 mm (twice) · best for categories and repeats",
+                "one very wet year (410) pulls the MEAN up · the MEDIAN stays near the typical years"
+              ],
+              "check": {
+                "question": "Why is the mean July rainfall of the made-up town higher than the median?",
+                "options": [
+                  "One very wet year of 410 mm pulls the mean up",
+                  "The median always uses only the largest value",
+                  "The mean leaves out the wettest year"
+                ],
+                "answer": 0,
+                "explain": "The mean uses every value, so one extreme value moves it a long way. The median is the middle value, so the extreme year barely affects it."
+              }
+            },
+            {
+              "heading": "Spread: the range and the interquartile range",
+              "text": "Spread tells you how much the values vary. The range is the highest value minus the lowest: 410 − 180 = 230 mm. It is easy to find but depends on just two values, so one extreme can make it very large. The interquartile range (IQR) uses the middle half of the data instead. Split the ordered values into a lower half and an upper half, leaving out the median, as the maths book does for a list. The lower half is 180, 190, 195, 210, 220, and its median, the lower quartile (LQ), is 195 mm. The upper half is 230, 230, 240, 250, 410, and its median, the upper quartile (UQ), is 240 mm. The IQR = UQ − LQ = 240 − 195 = 45 mm. So the middle half of the Julys lay within a band only 45 mm wide, even though the full range was 230 mm. Books and exam boards differ slightly in their methods for quartiles, so follow the one your course uses. A small IQR means the values are consistent; a large IQR means they vary a lot. A dispersion graph or a box plot shows the quartiles and the spread at a glance.",
+              "board": [
+                "RANGE = highest − lowest = 410 − 180 = 230 mm · depends on just TWO values",
+                "split the ordered data into halves, leaving out the median",
+                "lower half 180 190 195 210 220 → LOWER QUARTILE (LQ) = 195 mm",
+                "upper half 230 230 240 250 410 → UPPER QUARTILE (UQ) = 240 mm",
+                "INTERQUARTILE RANGE (IQR) = UQ − LQ = 240 − 195 = 45 mm · the spread of the MIDDLE HALF",
+                "methods differ slightly between books: follow your course's method"
+              ],
+              "check": {
+                "question": "Why is the interquartile range often a better measure of spread than the range?",
+                "options": [
+                  "It uses the middle half of the data, so one extreme value does not change it much",
+                  "It always gives a bigger number than the range",
+                  "It uses only the highest and lowest values"
+                ],
+                "answer": 0,
+                "explain": "The range depends only on the two extreme values. The IQR measures the spread of the middle half, so it is not pulled about by one unusual value."
+              }
+            },
+            {
+              "heading": "Anomalies: testing and explaining",
+              "text": "An anomaly is a value that does not fit the general pattern. In the rainfall data, 410 mm stands out. One common test, used in the maths book, says a value is an outlier if it is more than 1.5 × IQR above the upper quartile or below the lower quartile. Here 1.5 × 45 = 67.5, so the upper limit is 240 + 67.5 = 307.5 mm and the lower limit is 195 − 67.5 = 127.5 mm. The value 410 is above 307.5, so it is an outlier by this rule. What should a geographer do with it? Never simply delete it. First ask whether it could be a mistake: a misread gauge, a number typed wrongly, or a measurement taken in a different way. If it is a mistake, correct it or leave it out and say so. If it is real, it may be the most interesting value of all: perhaps a very strong monsoon or a storm that year. Then report the results with and without it, so the reader can see its effect. Without the 410 mm year, the mean of the other ten years is 2,170 ÷ 10 = 217 mm, which is close to the median.",
+              "board": [
+                "ANOMALY: a value that does not fit the pattern (here 410 mm)",
+                "outlier test: more than 1.5 × IQR above the UQ or below the LQ",
+                "1.5 × 45 = 67.5 → upper limit 240 + 67.5 = 307.5 mm · lower limit 195 − 67.5 = 127.5 mm",
+                "410 > 307.5 → an OUTLIER by this rule",
+                "never just delete it: a MISTAKE (misread, mistyped, different method)? or REAL (a storm, a strong monsoon)?",
+                "report WITH and WITHOUT it · without 410: mean = 2,170 ÷ 10 = 217 mm"
+              ],
+              "check": {
+                "question": "You find an anomaly in your fieldwork data. What should you do first?",
+                "options": [
+                  "Check whether it is a mistake or a real but unusual value",
+                  "Delete it at once so the graph looks neater",
+                  "Change it to match the mean"
+                ],
+                "answer": 0,
+                "explain": "An anomaly may be a mistake to correct or a real value worth explaining. Never delete or change it without checking, and say what you did."
+              }
+            },
+            {
+              "heading": "Percentage change and percentage points",
+              "text": "To say how fast something is changing, use percentage change: percentage change = (new value − old value) ÷ old value × 100. Always divide by the old, starting value. A positive answer is an increase and a negative answer is a decrease. Here is a published example. The US National Oceanic and Atmospheric Administration (NOAA) measured carbon dioxide in the air at Mauna Loa, Hawaii, at about 315 parts per million (ppm) in 1958, when the record began, and about 421 ppm as the yearly average for 2023. The change is 421 − 315 = 106 ppm, and 106 ÷ 315 × 100 ≈ 33.7, so it rose by about 34 per cent. Take care when the values are themselves percentages. Suppose, in made-up figures, the share of a country's people living in towns rose from 30 per cent to 36 per cent. That is a rise of 6 percentage points, the simple difference, but a percentage change of 6 ÷ 30 × 100 = 20 per cent. Both are correct, but they mean different things, so say which one you mean. Also say over which years the change happened, and give the source.",
+              "board": [
+                "PERCENTAGE CHANGE = (new − old) ÷ OLD × 100 · + increase · − decrease",
+                "NOAA, Mauna Loa: CO2 about 315 ppm (1958) → about 421 ppm (2023 yearly average)",
+                "106 ÷ 315 × 100 ≈ 33.7 → about 34 per cent rise",
+                "when values are percentages (made-up): 30% → 36%",
+                "= 6 PERCENTAGE POINTS (the difference) = a 20 per cent CHANGE (6 ÷ 30 × 100)",
+                "always say which, over which years, and the source"
+              ],
+              "check": {
+                "question": "A value rises from 200 to 250. What is the percentage change?",
+                "options": [
+                  "25 per cent",
+                  "50 per cent",
+                  "20 per cent"
+                ],
+                "answer": 0,
+                "explain": "(250 − 200) ÷ 200 × 100 = 50 ÷ 200 × 100 = 25 per cent. Divide by the old value, 200, not the new one."
+              }
+            },
+            {
+              "heading": "Choosing the right average and spread",
+              "text": "Averages and spreads go in pairs. The mean goes with the range, because both use the extreme values. The median goes with the interquartile range, because both come from the ordered data and both ignore the extremes. So when the data has an outlier, or is lopsided with a long tail on one side, use the median and the IQR, as for the rainfall data. When the data has no extreme values, the mean and the range are fine. Use the mode for categories, such as the most common way of travelling in a survey. When you compare two data sets, for example the depths of a river at two sites, give both an average and a spread: which site is deeper on average, and which has more varied depths? Then describe what the numbers show in words, with the frame: 'Overall, Site B is deeper. For example, its median depth is 0.42 m, against 0.25 m at Site A. However, Site B's depths are also more varied, with an IQR of 0.21 m against 0.06 m.' These figures are made up; example 2 works them out. In a real enquiry, also say how many values you had: an average of five readings is less reliable than an average of fifty.",
+              "board": [
+                "PAIRS: MEAN + RANGE (use the extremes) · MEDIAN + IQR (ignore the extremes)",
+                "outliers or a lopsided set → MEDIAN and IQR · no extremes → MEAN and RANGE are fine",
+                "MODE for categories (the most common way of travelling)",
+                "comparing two sets: give an AVERAGE and a SPREAD for each",
+                "e.g. (made-up): Overall Site B is deeper · median 0.42 m vs 0.25 m · However more varied, IQR 0.21 m vs 0.06 m",
+                "say HOW MANY values: 5 readings are less reliable than 50"
+              ],
+              "check": {
+                "question": "A data set has one very large outlier. Which pair of statistics should you use?",
+                "options": [
+                  "The median and the interquartile range",
+                  "The mean and the range",
+                  "The mode and the range"
+                ],
+                "answer": 0,
+                "explain": "The median and the IQR ignore the extreme values, so one outlier does not distort them. The mean and the range would both be pulled by it."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Check the total and the mean of the July rainfall data: 210, 180, 250, 195, 230, 410, 220, 230, 240, 190, 225 mm.",
+              "steps": [
+                "Add in steps: 210 + 180 = 390, + 250 = 640, + 195 = 835, + 230 = 1,065, + 410 = 1,475.",
+                "+ 220 = 1,695, + 230 = 1,925, + 240 = 2,165, + 190 = 2,355, + 225 = 2,580.",
+                "Mean = 2,580 ÷ 11 = 234.545..., about 234.5 mm to one decimal place.",
+                "Check: 234.5 × 11 = 2,579.5, close to 2,580.",
+                "Check the total again from the ordered list: 180 + 190 + 195 + 210 + 220 = 995, and 225 + 230 + 230 + 240 + 250 + 410 = 1,585; 995 + 1,585 = 2,580."
+              ],
+              "answer": "The total is 2,580 mm and the mean is about 234.5 mm. Example data for a made-up town."
+            },
+            {
+              "problem": "Example depths (m) at two made-up river sites, 9 readings each. Site A: 0.20, 0.22, 0.24, 0.25, 0.25, 0.27, 0.28, 0.30, 0.31. Site B: 0.18, 0.30, 0.35, 0.40, 0.42, 0.48, 0.52, 0.55, 0.60. Find the median and IQR of each and compare.",
+              "steps": [
+                "Both lists are in order with 9 values, so the median is the 5th: Site A 0.25 m, Site B 0.42 m.",
+                "Site A lower half 0.20, 0.22, 0.24, 0.25 → LQ = (0.22 + 0.24) ÷ 2 = 0.23; upper half 0.27, 0.28, 0.30, 0.31 → UQ = (0.28 + 0.30) ÷ 2 = 0.29; IQR = 0.29 − 0.23 = 0.06 m.",
+                "Site B lower half 0.18, 0.30, 0.35, 0.40 → LQ = (0.30 + 0.35) ÷ 2 = 0.325; upper half 0.48, 0.52, 0.55, 0.60 → UQ = (0.52 + 0.55) ÷ 2 = 0.535; IQR = 0.535 − 0.325 = 0.21 m.",
+                "Check the medians: 4 values below and 4 above the 5th in each list.",
+                "Overall, Site B is deeper (median 0.42 m against 0.25 m). However, its depths vary much more (IQR 0.21 m against 0.06 m)."
+              ],
+              "answer": "Site A: median 0.25 m, IQR 0.06 m. Site B: median 0.42 m, IQR 0.21 m. Site B is deeper and more varied. Example data; the readings were not taken by the student."
+            },
+            {
+              "problem": "Made-up figures: a city's population was 1.6 million in 2001 and 2.0 million in 2011, and 2.3 million in 2021. Find the percentage change for each ten years, and say whether the growth sped up or slowed down.",
+              "steps": [
+                "2001 to 2011: (2.0 − 1.6) ÷ 1.6 × 100 = 0.4 ÷ 1.6 × 100 = 25 per cent.",
+                "2011 to 2021: (2.3 − 2.0) ÷ 2.0 × 100 = 0.3 ÷ 2.0 × 100 = 15 per cent.",
+                "Check: 1.6 × 1.25 = 2.0 and 2.0 × 1.15 = 2.3.",
+                "The city kept growing, but the percentage growth fell from 25 to 15 per cent, so the growth slowed.",
+                "Over the whole 20 years: (2.3 − 1.6) ÷ 1.6 × 100 = 0.7 ÷ 1.6 × 100 = 43.75, about 44 per cent, not 25 + 15 = 40."
+              ],
+              "answer": "25 per cent, then 15 per cent: still growing, but more slowly. Over 20 years, about 44 per cent. Percentage changes do not simply add. Made-up figures."
+            }
+          ],
+          "together": [
+            {
+              "question": "Together, look up the long-term average rainfall for one month in your own town on your national weather service's website. Then answer: why is an average over about 30 years used, not one year?",
+              "options": [
+                "One year can be unusual; 30 years show the typical value",
+                "A single year is always exactly the same as the average",
+                "Weather services only measure rain once every 30 years"
+              ],
+              "answer": 0,
+              "explain": "Any one year can be much wetter or drier than usual, like the 410 mm July. A long average shows the typical climate, and the spread shows how much years vary."
+            },
+            {
+              "question": "A report says: 'The share of homes with solar panels rose from 10 per cent to 15 per cent, a rise of 5 per cent.' What is more accurate?",
+              "options": [
+                "A rise of 5 percentage points, which is a 50 per cent increase",
+                "A rise of 5 per cent, which is the same as 5 percentage points",
+                "A rise of 15 per cent"
+              ],
+              "answer": 0,
+              "explain": "15 − 10 = 5 percentage points, and 5 ÷ 10 × 100 = 50 per cent. Saying 'a rise of 5 per cent' mixes the two up. The figures here are made up."
+            }
+          ],
+          "practice": [
+            {
+              "question": "Example data (°C): 12, 15, 15, 18, 20. What is the mean?",
+              "options": [
+                "16 °C",
+                "15 °C",
+                "18 °C"
+              ],
+              "answer": 0,
+              "explain": "Total = 12 + 15 + 15 + 18 + 20 = 80, and 80 ÷ 5 = 16 °C. The median and the mode are both 15 °C."
+            },
+            {
+              "question": "Example data (pebble lengths, mm): 30, 42, 25, 50, 38, 45. What is the median?",
+              "options": [
+                "40 mm",
+                "38 mm",
+                "42 mm"
+              ],
+              "answer": 0,
+              "explain": "In order: 25, 30, 38, 42, 45, 50. With six values, the median is halfway between the 3rd and 4th: (38 + 42) ÷ 2 = 40 mm."
+            },
+            {
+              "question": "Example data: 4, 6, 7, 9, 10, 12, 30. What is the interquartile range, using the halves method?",
+              "options": [
+                "6",
+                "26",
+                "3"
+              ],
+              "answer": 0,
+              "explain": "The median is 9. Lower half 4, 6, 7 → LQ = 6. Upper half 10, 12, 30 → UQ = 12. IQR = 12 − 6 = 6. The range would be 30 − 4 = 26."
+            },
+            {
+              "question": "In the data above, the LQ is 6, the UQ is 12 and the IQR is 6. Is 30 an outlier by the 1.5 × IQR rule?",
+              "options": [
+                "Yes, because 30 is above 12 + 9 = 21",
+                "No, because 30 is below 12 + 9 = 21",
+                "No, because outliers are always the smallest value"
+              ],
+              "answer": 0,
+              "explain": "1.5 × 6 = 9, so the upper limit is 12 + 9 = 21. 30 is above 21, so it is an outlier by this rule. Check whether it is a mistake or real."
+            },
+            {
+              "question": "A river's flow falls from 80 to 60 cubic metres per second. What is the percentage change?",
+              "options": [
+                "−25 per cent",
+                "−20 per cent",
+                "−33 per cent"
+              ],
+              "answer": 0,
+              "explain": "(60 − 80) ÷ 80 × 100 = −20 ÷ 80 × 100 = −25 per cent, a decrease of 25 per cent. Divide by the old value, 80."
+            },
+            {
+              "question": "By NOAA's Mauna Loa record, carbon dioxide rose from about 315 ppm in 1958 to about 421 ppm in 2023. About what percentage rise is that?",
+              "options": [
+                "About 34 per cent",
+                "About 25 per cent",
+                "About 106 per cent"
+              ],
+              "answer": 0,
+              "explain": "(421 − 315) ÷ 315 × 100 = 106 ÷ 315 × 100 ≈ 33.7, about 34 per cent. 106 is the rise in ppm, not a percentage."
+            },
+            {
+              "question": "Made-up figures: a forest covered 40 per cent of a region in 2000 and 32 per cent in 2020. Which statement is correct?",
+              "options": [
+                "It fell by 8 percentage points, a 20 per cent decrease",
+                "It fell by 8 per cent, the same as 8 percentage points",
+                "It fell by 32 per cent"
+              ],
+              "answer": 0,
+              "explain": "40 − 32 = 8 percentage points, and 8 ÷ 40 × 100 = 20 per cent. Say which one you mean."
+            },
+            {
+              "question": "Which average is best for the most common type of land use found in a street survey?",
+              "options": [
+                "The mode",
+                "The mean",
+                "The interquartile range"
+              ],
+              "answer": 0,
+              "explain": "Land use is in categories, such as housing, shops and offices, so the mode, the most common category, is the right average. The IQR is a spread, not an average."
+            }
+          ],
+          "remember": [
+            "Mean = total ÷ number of values; median = the middle value in order ((n + 1) ÷ 2); mode = the most common value or category.",
+            "Range = highest − lowest; IQR = UQ − LQ, the spread of the middle half; follow your course's method for quartiles.",
+            "Test anomalies (for example, more than 1.5 × IQR beyond a quartile); never delete one without checking, and report with and without it.",
+            "Percentage change = (new − old) ÷ old × 100; a change between two percentages is in percentage points, which is not the same.",
+            "Use the median and IQR when there are outliers, the mean and range when there are none, and always say how many values you had."
+          ],
+          "activity": {
+            "title": "Two dispersion graphs",
+            "materials": [
+              "graph paper, a pencil and a ruler",
+              "the example depths of Site A and Site B from example 2",
+              "a calculator, if you have one"
+            ],
+            "steps": [
+              "Draw a vertical scale from 0.10 m to 0.70 m in steps of 0.05 m, and draw it twice side by side, one for each site.",
+              "Mark each depth as a small cross beside its value on the scale; where two values are the same, put the crosses side by side.",
+              "Mark the median of each site with a short line across, and the LQ and UQ with dashed lines, using your answers to example 2.",
+              "Under the graphs, write three sentences with Overall... For example... However... comparing the two sites.",
+              "Write the words 'example data' and the number of readings at each site under the graphs."
+            ],
+            "safety": "This is a graph activity at the table, with made-up data. In a real river study, only trained adults measure depth, and you stay on the bank or path with your grown-up, well back from the water."
+          },
+          "tutor": {
+            "prepare": "Graph paper, a ruler and a calculator if you have one. Read the pages and examples yourself (15 minutes), and work example 2 yourself first. Use only made-up or published data; never use the family's own figures for any average. Answers: the July data give mean about 234.5 mm, median 225, mode 230, range 230, LQ 195, UQ 240, IQR 45, upper limit 307.5; example 2: Site A median 0.25 m and IQR 0.06 m, Site B median 0.42 m and IQR 0.21 m; example 3: 25, 15 and about 44 per cent.",
+            "steps": [
+              "Ask the warm-up question and read the hook. Ask: if an average is 230 mm, does that mean every year had about 230 mm?",
+              "Read page 1. Put the 11 July values in order together, then find the mean, median and mode. Work example 1 to check the total.",
+              "Read page 2. Split the ordered list into halves and find the quartiles and the IQR.",
+              "Read page 3. Work the outlier test together, then ask: what could explain a very wet July?",
+              "Read page 4. Work the NOAA percentage change, then the percentage points example.",
+              "Read page 5 and work through examples 2 and 3.",
+              "Do the together questions and the practice.",
+              "Draw the two dispersion graphs (the activity)."
+            ],
+            "mistakes": [
+              "Finding the median without putting the values in order first.",
+              "Dividing by the new value in a percentage change: always divide by the old value.",
+              "Mixing up percentage points and percentage change: the difference between two percentages is in percentage points.",
+              "Deleting an anomaly without checking it or saying so.",
+              "Adding percentage changes over several periods: work out the change from the first value to the last."
+            ],
+            "ifStuck": "Write the 11 values on small pieces of paper and put them in a line from smallest to largest on the table. Point to the middle one (the median), then the middle of each half (the quartiles). Ask: how wide is the band in the middle?",
+            "stretch": "Ask: a box plot of the July data would have a long right whisker. What does that tell a reader, and how could two box plots compare this town with another? (The long whisker shows one very wet year far above the rest. Side-by-side box plots compare the medians and IQRs of the two towns.)"
+          }
+        },
+        {
+          "id": "ge-1517-c15-l4",
+          "title": "Relationships: scatter graphs",
+          "minutes": 50,
+          "goal": "By the end you can plot a scatter graph with the right variable on each axis, describe the type and strength of a correlation, draw a line of best fit through the mean point, use it to estimate values and say when that is unreliable, find anomalies, and explain why correlation is not cause.",
+          "hook": "Does a river get wider the further it flows from its source? Does the air get cooler as you climb a mountain? Do towns further from a city centre have more open space? Questions like these ask whether two things are linked, and they are the heart of many fieldwork enquiries. A scatter graph answers them by plotting each pair of measurements as a point and looking at the pattern the points make. But a link on a graph is only the start: a geographer must also ask whether one thing really causes the other. Today you learn to draw, read and question scatter graphs.",
+          "warmUp": {
+            "question": "From lesson 1: which graph shows whether two variables are related?",
+            "options": [
+              "A scatter graph",
+              "A pie chart",
+              "A rose diagram"
+            ],
+            "answer": 0,
+            "explain": "A scatter graph plots pairs of values as points on two axes, so you can see whether one tends to rise or fall as the other changes."
+          },
+          "pages": [
+            {
+              "heading": "Plotting a scatter graph",
+              "text": "A scatter graph needs pairs of values, measured at the same place or time: for example, the distance from the source and the width of a river at each of several sites. Decide which variable is which. The independent variable is the one you think may affect the other; it goes on the horizontal x-axis. The dependent variable is the one that may change because of it; it goes on the vertical y-axis. Distance downstream may affect width, so distance goes on the x-axis and width on the y-axis. Choose scales that use most of the paper, with even steps; the axes do not have to start at zero if all the values are far from it, but say so clearly. Plot each pair as a small cross or dot: go along to the x-value, then up to the y-value. Do not join the points. Give the graph a title, label both axes with units, and give the source and the number of points. The board shows example data from eight made-up river sites, which the rest of this lesson uses. These are not measurements a student took: in a real river study, only trained adults would go near the water.",
+              "board": [
+                "PAIRS of values from the same place or time",
+                "INDEPENDENT variable (may affect the other) → x-axis · DEPENDENT variable (may change because of it) → y-axis",
+                "EXAMPLE DATA, 8 made-up river sites: distance downstream (km): 1 2 4 5 7 8 10 11",
+                "width (m): 2.0 2.6 3.5 3.9 5.2 5.0 6.8 7.2",
+                "even scales · plot crosses · DO NOT JOIN the points",
+                "title · axis labels with units · source · number of points"
+              ],
+              "check": {
+                "question": "On a scatter graph of river width against distance from the source, which variable goes on the x-axis?",
+                "options": [
+                  "Distance from the source, the independent variable",
+                  "River width, the dependent variable",
+                  "Either one, because it never matters"
+                ],
+                "answer": 0,
+                "explain": "Distance downstream may affect width, so it is the independent variable and goes on the horizontal x-axis. Width goes on the y-axis."
+              }
+            },
+            {
+              "heading": "Describing a correlation",
+              "text": "When the points are plotted, look at the overall pattern. If the points tend to rise from left to right, so that as one variable increases the other increases too, there is a positive correlation: the river data show this, as width tends to grow with distance downstream. If the points tend to fall from left to right, so that as one variable increases the other decreases, there is a negative correlation: for example, air temperature usually falls as height above sea level rises. If the points are scattered with no clear direction, there is no correlation. Next, describe the strength. When the points lie close to a straight line, the correlation is strong; when they form a loose cloud that still has a direction, it is weak. A relationship can also be curved: for example, a value may rise quickly at first and then level off. Describe a scatter graph in this order: the direction (positive, negative or none), the strength (strong or weak), any curve, and any anomalies, with figures. For the river: 'Overall, there is a strong positive correlation: for example, width rises from 2.0 m at 1 km to 7.2 m at 11 km. However, the site at 8 km is a little narrower than the site at 7 km.'",
+              "board": [
+                "POSITIVE: both rise together · points rise from left to right (e.g. width and distance downstream)",
+                "NEGATIVE: one rises as the other falls · points fall left to right (e.g. temperature and height)",
+                "NONE: no clear direction",
+                "STRENGTH: close to a line = STRONG · loose cloud = WEAK · some relationships CURVE",
+                "describe: DIRECTION → STRENGTH → any CURVE → ANOMALIES, with figures",
+                "river: Overall strong positive · For example 2.0 m at 1 km → 7.2 m at 11 km · However 8 km narrower than 7 km"
+              ],
+              "check": {
+                "question": "As height above sea level rises, air temperature usually falls. What kind of correlation is this?",
+                "options": [
+                  "A negative correlation",
+                  "A positive correlation",
+                  "No correlation"
+                ],
+                "answer": 0,
+                "explain": "One variable rises while the other falls, so the points fall from left to right: a negative correlation."
+              }
+            },
+            {
+              "heading": "Drawing a line of best fit",
+              "text": "A line of best fit is a straight line drawn through the middle of the points to show the general relationship. It does not have to pass through any one point, and it should not be forced through zero. A good method is to find the mean point first: the mean of all the x-values and the mean of all the y-values. For the river data, the mean distance is (1 + 2 + 4 + 5 + 7 + 8 + 10 + 11) ÷ 8 = 48 ÷ 8 = 6 km, and the mean width is 36.2 ÷ 8 = 4.525, about 4.5 m. Mark the mean point (6, 4.5) with a small circle. Then lay a clear ruler through it and turn it until there are about as many points above the line as below it, and the points are about as close to it on each side. Draw the line across the range of the data. For this data, the line passes close to (0, 1.5) and (12, 7.5), so it rises about 0.5 m for every 1 km downstream: check that 1.5 + 0.5 × 6 = 4.5, the mean point. Only draw a line of best fit when there is a clear correlation; with no correlation, a line means nothing.",
+              "board": [
+                "LINE OF BEST FIT: a straight line through the MIDDLE of the points · not forced through zero",
+                "1 find the MEAN POINT: mean distance = 48 ÷ 8 = 6 km · mean width = 36.2 ÷ 8 = 4.525 ≈ 4.5 m",
+                "2 mark (6, 4.5) · turn a ruler through it until points above ≈ points below",
+                "3 draw across the range of the data · here close to (0, 1.5) and (12, 7.5)",
+                "gradient ≈ 0.5 m per km · check: 1.5 + 0.5 × 6 = 4.5",
+                "only when there IS a clear correlation"
+              ],
+              "check": {
+                "question": "Which point should a line of best fit pass through?",
+                "options": [
+                  "The mean point: the mean of the x-values and the mean of the y-values",
+                  "The point at zero on both axes, every time",
+                  "The highest point on the graph"
+                ],
+                "answer": 0,
+                "explain": "A line of best fit passes through the mean point, with about as many points above as below it. It is not forced through zero or through any one point."
+              }
+            },
+            {
+              "heading": "Using the line: estimates and their limits",
+              "text": "A line of best fit lets you estimate values you did not measure. Interpolation means estimating within the range of your data. For the river, the data run from 1 km to 11 km, so you can read the width at 6 km from the line: go up from 6 on the x-axis to the line, then across to the y-axis, about 4.5 m. Interpolation is fairly reliable when the correlation is strong. Extrapolation means estimating beyond the range of your data, by extending the line. At 40 km downstream, the line would give 1.5 + 0.5 × 40 = 21.5 m. That is much less reliable, because the relationship may change outside the measured range: a river may meet a big tributary, flow through a gorge or into a lake, and nothing in the data says what happens there. Treat extrapolation with great care and say so. The line also helps you find anomalies: points far from the line, above or below it. Measure how far each is from the line and ask why. Perhaps the river is narrower at 8 km because it flows through hard rock there, or perhaps the reading was taken in a different way. An anomaly is a question to investigate, not a mistake to hide.",
+              "board": [
+                "INTERPOLATION: estimate WITHIN the data's range · e.g. 6 km → about 4.5 m · fairly reliable if strong",
+                "EXTRAPOLATION: estimate BEYOND the range · e.g. 40 km → 1.5 + 0.5 × 40 = 21.5 m · much LESS reliable",
+                "outside the range the relationship may change (a tributary, a gorge, a lake)",
+                "ANOMALIES: points far from the line · measure the distance, ask WHY",
+                "e.g. narrower at 8 km: hard rock? a different method?",
+                "an anomaly is a question to investigate, not a mistake to hide"
+              ],
+              "check": {
+                "question": "Why is extrapolation less reliable than interpolation?",
+                "options": [
+                  "The relationship may change outside the range that was measured",
+                  "Extrapolation always uses a different graph",
+                  "Interpolation can only be done with pie charts"
+                ],
+                "answer": 0,
+                "explain": "Within the measured range, the data show how the variables behave. Beyond it, something new, such as a tributary, could change the relationship."
+              }
+            },
+            {
+              "heading": "Correlation is not cause",
+              "text": "A correlation shows that two variables change together. It does not prove that one causes the other. There are three common traps. First, a third variable may cause both. In made-up figures, towns with more bus stops also have more libraries: buses do not make libraries; bigger towns simply have more of both. Using rates, such as bus stops and libraries per 10,000 people, often removes the trap. Second, the cause may run the other way: does a new road bring shops, or did the shops come first and the road follow? Third, the link may be a chance pattern, especially with only a few points: five points can line up by chance, while fifty points are much harder to fool. In geography, a correlation is strongest as evidence when there is also a sensible reason for the link, a process you can explain, such as more tributaries adding water downstream. Published data shows the same care is needed. World Bank figures show that countries with a higher income per person usually have a higher share of people using the internet, a positive correlation; but many things, such as cables, electricity, prices, laws and skills, lie behind it, so one simple cause cannot be read from the graph.",
+              "board": [
+                "CORRELATION shows two things change together · it does NOT prove CAUSE",
+                "trap 1: a THIRD VARIABLE causes both (made-up: bus stops and libraries → town size) · use RATES",
+                "trap 2: the cause may run the OTHER WAY (road → shops, or shops → road?)",
+                "trap 3: CHANCE, especially with few points (5 points vs 50)",
+                "strongest evidence: a correlation + a PROCESS you can explain (tributaries add water downstream)",
+                "World Bank: higher income per person ↔ more internet use · many factors behind it, not one cause"
+              ],
+              "check": {
+                "question": "In made-up data, towns with more bus stops have more libraries. What is the most likely explanation?",
+                "options": [
+                  "Bigger towns have more of both, so town size is a third variable",
+                  "Bus stops build libraries near them",
+                  "Libraries cause buses to stop more often"
+                ],
+                "answer": 0,
+                "explain": "A third variable, the size of the town, causes both to be higher. Comparing rates per 10,000 people would show whether any link is left."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Check the mean point of the river data on page 1: distances 1, 2, 4, 5, 7, 8, 10, 11 km and widths 2.0, 2.6, 3.5, 3.9, 5.2, 5.0, 6.8, 7.2 m.",
+              "steps": [
+                "Sum of distances: 1 + 2 + 4 + 5 + 7 + 8 + 10 + 11 = 48; mean = 48 ÷ 8 = 6 km.",
+                "Sum of widths: 2.0 + 2.6 = 4.6, + 3.5 = 8.1, + 3.9 = 12.0, + 5.2 = 17.2, + 5.0 = 22.2, + 6.8 = 29.0, + 7.2 = 36.2.",
+                "Mean width = 36.2 ÷ 8 = 4.525 m, about 4.5 m.",
+                "Check the sum of widths another way: (2.0 + 7.2) + (2.6 + 6.8) + (3.5 + 5.0) + (3.9 + 5.2) = 9.2 + 9.4 + 8.5 + 9.1 = 36.2.",
+                "So the line of best fit passes through about (6, 4.5)."
+              ],
+              "answer": "The mean point is (6 km, about 4.5 m). Example data for made-up sites."
+            },
+            {
+              "problem": "Using the line of best fit width ≈ 1.5 + 0.5 × distance, estimate the width at 3 km and at 9 km, and compare the estimate at 8 km with the measured 5.0 m.",
+              "steps": [
+                "At 3 km: 1.5 + 0.5 × 3 = 1.5 + 1.5 = 3.0 m (interpolation, within 1 to 11 km).",
+                "At 9 km: 1.5 + 0.5 × 9 = 1.5 + 4.5 = 6.0 m (interpolation).",
+                "At 8 km: 1.5 + 0.5 × 8 = 5.5 m, but the measured width was 5.0 m.",
+                "The site at 8 km is 5.5 − 5.0 = 0.5 m narrower than the line: a small anomaly to ask about.",
+                "Check: both estimates lie between the measured widths around them (2.6 and 3.5; 5.0 and 6.8)."
+              ],
+              "answer": "About 3.0 m at 3 km and about 6.0 m at 9 km. The 8 km site is about 0.5 m below the line, worth investigating. Example data."
+            },
+            {
+              "problem": "Example data for six made-up weather stations on one mountainside, on the same morning: height (m) 200, 600, 1,000, 1,400, 1,800, 2,200 and temperature (°C) 28, 26, 23, 20, 18, 15. Describe the correlation and estimate the cooling for every 1,000 m.",
+              "steps": [
+                "As height rises, temperature falls: a negative correlation. The points lie close to a straight line: strong.",
+                "Overall change: from 200 m to 2,200 m is 2,000 m of height, and from 28 °C to 15 °C is a fall of 13 °C.",
+                "Cooling for every 1,000 m: 13 ÷ 2 = 6.5 °C.",
+                "Check: 28 − 6.5 × 2 = 15 °C at 2,200 m.",
+                "Cause: here there is a known process, as air cools when it is higher, so the correlation fits a physical reason."
+              ],
+              "answer": "A strong negative correlation, about 6.5 °C cooler for every 1,000 m, close to the average rate geographers use. Example data."
+            }
+          ],
+          "together": [
+            {
+              "question": "Together, plot the eight river points from page 1 on graph paper and draw a line of best fit through the mean point. Then answer: which sentence describes it best?",
+              "options": [
+                "Overall a strong positive correlation; for example 2.0 m at 1 km and 7.2 m at 11 km; however the 8 km site is narrower than expected",
+                "The river is 2.0, 2.6, 3.5, 3.9, 5.2, 5.0, 6.8 and 7.2 m wide",
+                "The river is wider downstream because it is a good river"
+              ],
+              "answer": 0,
+              "explain": "A good description gives the direction, the strength, figures as evidence and the anomaly, not a list of numbers or a vague judgement."
+            },
+            {
+              "question": "A student finds a strong positive correlation from only four points. What is the most careful conclusion?",
+              "options": [
+                "The link may be real, but with so few points it could be chance, so more data is needed",
+                "Four points prove the link beyond any doubt",
+                "A scatter graph can never show any link at all"
+              ],
+              "answer": 0,
+              "explain": "With very few points, a pattern can appear by chance. More points, and a process that explains the link, make the evidence stronger."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What is the dependent variable?",
+              "options": [
+                "The variable that may change because of the other, plotted on the y-axis",
+                "The variable that may affect the other, plotted on the x-axis",
+                "A variable that is never plotted"
+              ],
+              "answer": 0,
+              "explain": "The dependent variable may depend on the independent one, so it goes on the vertical y-axis."
+            },
+            {
+              "question": "Points on a scatter graph rise from left to right and lie close to a line. How do you describe the correlation?",
+              "options": [
+                "Strong positive",
+                "Weak negative",
+                "No correlation"
+              ],
+              "answer": 0,
+              "explain": "Rising from left to right means positive; lying close to a line means strong."
+            },
+            {
+              "question": "Example x-values 2, 4, 6, 8 and y-values 10, 14, 16, 20. What is the mean point?",
+              "options": [
+                "(5, 15)",
+                "(4, 14)",
+                "(6, 16)"
+              ],
+              "answer": 0,
+              "explain": "Mean x = (2 + 4 + 6 + 8) ÷ 4 = 20 ÷ 4 = 5. Mean y = (10 + 14 + 16 + 20) ÷ 4 = 60 ÷ 4 = 15. So the mean point is (5, 15)."
+            },
+            {
+              "question": "A line of best fit is y = 2 + 3x, drawn from data with x from 0 to 10. What is the estimate at x = 4, and what kind of estimate is it?",
+              "options": [
+                "14, an interpolation",
+                "14, an extrapolation",
+                "12, an interpolation"
+              ],
+              "answer": 0,
+              "explain": "y = 2 + 3 × 4 = 2 + 12 = 14. x = 4 is inside the range 0 to 10, so it is an interpolation."
+            },
+            {
+              "question": "Using the same line, y = 2 + 3x, what is the estimate at x = 30, and how reliable is it?",
+              "options": [
+                "92, but an extrapolation far outside the data, so unreliable",
+                "92, and very reliable because it uses the line",
+                "32, an interpolation"
+              ],
+              "answer": 0,
+              "explain": "y = 2 + 3 × 30 = 92. But 30 is far beyond the data's range of 0 to 10, so this extrapolation may be badly wrong."
+            },
+            {
+              "question": "On a scatter graph, one point lies far below the line of best fit. What is it?",
+              "options": [
+                "An anomaly to check and explain",
+                "The mean point",
+                "Proof that the correlation is negative"
+              ],
+              "answer": 0,
+              "explain": "A point far from the line does not fit the pattern, so it is an anomaly. Check whether it is a mistake or a real, interesting value."
+            },
+            {
+              "question": "Made-up data show that in a town, months with more fans sold are also months with more cold drinks sold. What is the most likely reason?",
+              "options": [
+                "Hot weather is a third variable that raises both",
+                "Buying fans makes people buy cold drinks",
+                "Cold drinks cause fans to break"
+              ],
+              "answer": 0,
+              "explain": "Both rise in the hot months. Hot weather causes both, so the link between fans and drinks is not cause and effect."
+            },
+            {
+              "question": "Which makes a correlation strongest as evidence in a geography enquiry?",
+              "options": [
+                "Many points close to a line, and a process that explains the link",
+                "A few points chosen because they fit the idea",
+                "A line of best fit forced through zero"
+              ],
+              "answer": 0,
+              "explain": "Plenty of data, a strong pattern and a sensible process together make good evidence. Choosing only points that fit is bias."
+            }
+          ],
+          "remember": [
+            "Plot the independent variable on the x-axis and the dependent variable on the y-axis; plot crosses and do not join them.",
+            "Describe direction (positive, negative, none), strength (strong, weak), any curve and anomalies, with figures.",
+            "Draw a line of best fit through the mean point, with about as many points above as below; only when there is a correlation.",
+            "Interpolation (within the data) is fairly reliable; extrapolation (beyond it) is not, because the relationship may change.",
+            "Correlation is not cause: look for a third variable, a reverse cause or chance, and for a process that explains the link."
+          ],
+          "activity": {
+            "title": "Scatter graph from the river data",
+            "materials": [
+              "graph paper, a pencil and a clear plastic ruler",
+              "the example river data from page 1",
+              "a calculator, if you have one"
+            ],
+            "steps": [
+              "Draw the x-axis for distance from 0 to 12 km and the y-axis for width from 0 to 8 m, with even steps, labels and units.",
+              "Plot the eight example points as small crosses. Do not join them.",
+              "Work out the mean point (example 1), mark it with a small circle, and draw a line of best fit through it with the clear ruler.",
+              "Read off the width at 6 km and at 9 km (interpolation), and extend the line lightly to 20 km and write why that estimate is less reliable.",
+              "Write a description with Overall... For example... However..., naming one anomaly, and add the title, the words 'example data' and the number of points."
+            ],
+            "safety": "This is a graph activity at the table with made-up data. Real river measurements are taken only by trained adults; never go into or near a river to measure it."
+          },
+          "tutor": {
+            "prepare": "Graph paper, a clear plastic ruler and a calculator if you have one. Read the pages and examples yourself (10 minutes), and plot the river data yourself first so you can check the student's line. Answers: mean point (6, about 4.5); estimates 3.0 m at 3 km and 6.0 m at 9 km; example 3 is about 6.5 °C per 1,000 m; practice 3 is (5, 15); practice 4 is 14; practice 5 is 92.",
+            "steps": [
+              "Ask the warm-up question and read the hook. Ask: what two things near us might be linked, and how could we check?",
+              "Read page 1. Decide together which river variable goes on each axis, and why.",
+              "Read page 2. Sketch three tiny scatter graphs: positive, negative and none.",
+              "Read page 3 and work through example 1, then draw the line of best fit together (the together question).",
+              "Read page 4 and work through example 2. Ask: why is the 40 km estimate risky?",
+              "Read page 5. Ask the student to think of a third variable for one made-up link of their own.",
+              "Work through example 3, then do the practice.",
+              "Finish the scatter graph activity and its description."
+            ],
+            "mistakes": [
+              "Putting the variables on the wrong axes: the one that may cause change goes on the x-axis.",
+              "Joining the points like a line graph: plot crosses only.",
+              "Forcing the line through zero or through the first and last points: use the mean point and balance the points.",
+              "Trusting an extrapolation far beyond the data.",
+              "Saying a correlation proves cause: look for a third variable, a reverse cause or chance."
+            ],
+            "ifStuck": "Cover the graph and look only at the first and last points: 2.0 m at 1 km and 7.2 m at 11 km. Ask: did width go up or down? Then uncover the rest and ask: do most of the points follow the same direction?",
+            "stretch": "Ask: some exam courses measure the strength of a correlation with a number, such as Spearman's rank correlation coefficient, which runs from −1 to +1. What would you expect it to be for the river data: close to +1, close to 0 or close to −1? (Close to +1, because there is a strong positive correlation.)"
+          }
+        },
+        {
+          "id": "ge-1517-c15-l5",
+          "title": "Is this source reliable?",
+          "minutes": 50,
+          "goal": "By the end you can judge a source by who made it, when, why and how its data was collected, explain the strengths and limits of official statistics, recognise sampling bias and misleading graphs, check a figure against other sources, judge how reliable fieldwork data is, and cite every source properly.",
+          "hook": "Two websites give different figures for the population of the same country. A news graph makes a small rise look enormous. A survey says most people in a town want a new car park, but it only asked drivers in the car park. Data is only as good as the way it was made, and part of a geographer's job is to ask hard questions about every figure before using it as evidence. In this last lesson of the chapter you learn the questions to ask, so that your own enquiry in chapter 16 rests on evidence you can trust.",
+          "warmUp": {
+            "question": "From lesson 1: what is secondary data?",
+            "options": [
+              "Data collected by someone else, such as a census or a weather service",
+              "Data you collect yourself by measuring or counting",
+              "Data that is always wrong"
+            ],
+            "answer": 0,
+            "explain": "Secondary data was collected by others, such as a census office, a weather service or the World Bank. Primary data is collected yourself. Both need to be judged."
+          },
+          "pages": [
+            {
+              "heading": "Who, when, why and how",
+              "text": "To judge any source, ask four questions. Who made it? An official statistics office, a weather service, a university or an international body such as the UN or the World Bank usually explains its methods and checks its figures; a company, a campaign group or an unnamed website may also be useful, but it may have a reason to present the data in one light. When was the data collected? Figures change, so a population figure from twenty years ago describes the past, not today, and an undated figure is hard to use at all. Why was it made? A report written to sell a product, win support for a plan or attract visitors may choose the figures that help its purpose. How was the data collected? How many people or places were measured, in what way, at what time, and with what instruments? A large, carefully chosen sample measured in the same way each time gives more reliable data than a few readings taken in different ways. Together, these questions tell you about a source's provenance, where it came from, and its reliability, how far you can trust it to be right.",
+              "board": [
+                "WHO made it? official office, weather service, university, UN, World Bank (methods explained) · company, campaign, unnamed site?",
+                "WHEN was the data collected? old figures describe the past · undated figures are hard to use",
+                "WHY was it made? to sell, to persuade, to attract visitors → may choose helpful figures",
+                "HOW was it collected? how many, what way, what time, what instruments?",
+                "PROVENANCE: where it came from · RELIABILITY: how far you can trust it"
+              ],
+              "check": {
+                "question": "A leaflet from a company that builds car parks says '9 in 10 people want a new car park'. Which question matters most?",
+                "options": [
+                  "Why was it made, and how and whom did it ask?",
+                  "What colour is the leaflet?",
+                  "How many pages does the leaflet have?"
+                ],
+                "answer": 0,
+                "explain": "A company that builds car parks has a reason to want a big figure. You need to know who was asked, how many and how, before you trust it."
+              }
+            },
+            {
+              "heading": "Official statistics: strengths and limits",
+              "text": "Much geographical data comes from official sources. A census counts the whole population, usually every ten years, as in India's census, whose next count has a reference date of 1 March 2027 for most of the country. National statistics offices publish many other figures: in India the National Statistics Office, part of the Ministry of Statistics and Programme Implementation (MoSPI); in the UAE the Federal Competitiveness and Statistics Centre (FCSC); in the United Kingdom the Office for National Statistics (ONS). Weather services publish long climate records. International bodies such as the UN and the World Bank collect figures from many countries in one place, which makes comparisons easier. Official statistics are usually the most reliable data available, because the methods are published and the figures are checked. But they have limits. Many figures are estimates, not counts. Countries may define things differently, such as what counts as a town. Figures for the most recent year are often first estimates that are revised later. Some things are hard to count at all. So use official figures, say which one and which year, and remember that even a good figure has some uncertainty.",
+              "board": [
+                "CENSUS: counts everyone, usually every 10 years · India's next: reference date 1 March 2027 for most of the country",
+                "NATIONAL STATISTICS OFFICES: India: National Statistics Office (MoSPI) · UAE: FCSC · UK: ONS",
+                "WEATHER SERVICES: long climate records · UN and WORLD BANK: many countries in one place",
+                "STRENGTHS: published methods, checked figures → usually the most reliable",
+                "LIMITS: many are ESTIMATES · DEFINITIONS differ · recent figures are REVISED · some things are hard to count",
+                "say WHICH figure and WHICH YEAR"
+              ],
+              "check": {
+                "question": "Why can two countries' figures for 'urban population' be hard to compare?",
+                "options": [
+                  "Countries may define a town in different ways",
+                  "Urban population can never be counted",
+                  "Every country uses exactly the same definition"
+                ],
+                "answer": 0,
+                "explain": "One country may count a place as a town at 5,000 people and another at 20,000, so the same word can mean different things. Check the definitions."
+              }
+            },
+            {
+              "heading": "Estimates, revisions and checking with other sources",
+              "text": "A good way to judge a figure is to check it against other sources, a method called triangulation. If several independent sources agree, you can be more confident; if they differ, find out why. Chapter 14 gave two examples. Money sent home to India by people working abroad, called remittances, was given by the World Bank as about 129 billion US dollars in 2024 in a first estimate of December 2024, and later figures raised it to about 138 billion, while the Reserve Bank of India gave about 135 billion for its financial year 2024-25. The figures differ because they were made at different times, by different bodies, over slightly different periods: none is simply wrong. That is why chapter 14 gave a range, about 130 to 140 billion. In the same way, estimates of the UAE's population in the mid-2020s differ between the UN and UAE sources, so chapter 14 gave about 10 to 11 million. When sources differ, say so, give a range with who estimates what, and prefer the most recent figure from the body with the clearest method. Never pick the figure that best suits your argument and hide the others.",
+              "board": [
+                "TRIANGULATION: check a figure against other INDEPENDENT sources",
+                "agree → more confident · differ → find out WHY",
+                "remittances to India: World Bank about $129 bn for 2024 (first estimate, December 2024) → later about $138 bn",
+                "Reserve Bank of India: about $135 bn (financial year 2024-25) → chapter 14 used a RANGE, about $130-140 bn",
+                "different TIMES, BODIES, PERIODS: none simply wrong",
+                "UAE population mid-2020s: UN and UAE sources differ → about 10 to 11 million",
+                "give a RANGE with who estimates what · never hide the figures that do not suit you"
+              ],
+              "check": {
+                "question": "Two trusted sources give different figures for the same thing. What should you do?",
+                "options": [
+                  "Give both, or a range, and say who estimates what and why they may differ",
+                  "Choose the one that best supports your argument and leave out the other",
+                  "Add them together"
+                ],
+                "answer": 0,
+                "explain": "Different times, bodies or periods can give different figures. A fair answer gives a range with its sources and explains the difference."
+              }
+            },
+            {
+              "heading": "Bias and misleading graphs",
+              "text": "Bias is a leaning that gives an unfair or one-sided picture. Sampling bias happens when the people or places measured do not represent the whole. A survey of how people travel, done only at a bus station at eight in the morning, will find mostly bus users; a river study that measures only the easy, shallow places will miss the deep channel. Good samples are chosen so that every part has a fair chance: random sampling picks at random; systematic sampling picks at regular steps, such as every 10 m along a line; stratified sampling makes sure each group is included in its right share. Graphs can mislead too, even with correct numbers. The board describes a made-up misleading graph: a bar chart of visitors to two made-up parks, 920 and 960, drawn with the value axis starting at 900. The bars look 20 and 60 units tall, so the second park seems to have three times as many visitors, when it really has only about 4 per cent more. Other tricks include stretching or squashing an axis, using uneven steps, choosing only the years that fit a story, and 3D effects. Spot them by reading the axes, the scale and the source.",
+              "board": [
+                "BIAS: a leaning that gives an unfair or one-sided picture",
+                "SAMPLING BIAS: e.g. travel survey only at a bus station at 8 a.m. → mostly bus users",
+                "fair samples: RANDOM · SYSTEMATIC (every 10 m) · STRATIFIED (each group in its right share)",
+                "MADE-UP MISLEADING GRAPH: parks with 920 and 960 visitors, axis starting at 900",
+                "bars look 20 and 60 tall → '3 times as many' · really (960 − 920) ÷ 920 ≈ 4.3% more",
+                "other tricks: stretched axes · uneven steps · chosen years · 3D · read the AXES, SCALE, SOURCE"
+              ],
+              "check": {
+                "question": "A survey asks about public transport only at a bus station at eight in the morning. What is the problem?",
+                "options": [
+                  "Sampling bias: the people asked do not represent the whole town",
+                  "The survey is too large to be useful",
+                  "Morning surveys are always the most reliable"
+                ],
+                "answer": 0,
+                "explain": "People at a bus station are mostly bus users, so the results lean towards them. A fair sample would include other places and times."
+              }
+            },
+            {
+              "heading": "Reliable fieldwork data and citing sources",
+              "text": "The same questions apply to your own primary data. Fieldwork data is more reliable when you take enough readings, use the same method and instruments each time, measure at a similar time of day, repeat readings and take their mean, and record everything as you go, including anything unusual. Accuracy is how close a reading is to the true value; reliability is whether you would get the same results if you did it again. In your evaluation, say honestly what could have made the data less reliable, such as a small sample, rain on one day or a hard-to-read instrument, and what you would do differently. Finally, cite every secondary source so a reader can find it and judge it. A simple reference gives the author or organisation, the title, the year, and for a website the address and the date you looked at it, for example: United Nations, World Population Prospects 2024, 2024. Write the source and year under every graph and map you copy or draw from published data. Look up sources online only with your grown-up, using public pages without making an account or downloading anything, and never collect or share anyone's private details in an enquiry.",
+              "board": [
+                "RELIABLE FIELDWORK: enough readings · same method and instruments · similar time · repeat and take the mean · record as you go",
+                "ACCURACY: close to the true value · RELIABILITY: the same results if done again",
+                "EVALUATE honestly: small sample? weather? hard-to-read instrument? what would you change?",
+                "CITE: author or organisation · title · year · (website: address and date looked at)",
+                "e.g. United Nations, World Population Prospects 2024, 2024",
+                "source and year under every graph and map · online with your grown-up, no account, no download, no private details"
+              ],
+              "check": {
+                "question": "Which change would make river depth readings more reliable?",
+                "options": [
+                  "Taking several readings at each point in the same way and using their mean",
+                  "Taking one reading at one point and guessing the rest",
+                  "Using a different method at each site"
+                ],
+                "answer": 0,
+                "explain": "Repeating readings in the same way and averaging them reduces the effect of any one slip, so the results are more likely to be the same if done again."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Judge two made-up sources for a town's population. Source A: the national statistics office's census table for 2021, with its method published. Source B: an undated travel blog that says the town has 'about a million people'.",
+              "steps": [
+                "Who: A is an official body that checks its figures; B is one writer with no stated source.",
+                "When: A is dated 2021; B has no date, so we cannot tell how old the figure is.",
+                "Why: A is made to count the population; B is written to interest travellers, and a round number may be a guess.",
+                "How: A explains its census method; B gives no method.",
+                "Conclusion: use A, with its year; B might be a clue to check, but not evidence."
+              ],
+              "answer": "Source A is far more reliable: official, dated, with a published method. Cite it as the national statistics office, census table, 2021. Both sources are made up."
+            },
+            {
+              "problem": "The made-up misleading graph on page 4 shows parks with 920 and 960 visitors on an axis starting at 900. How tall do the bars look, how many times taller does the second look, and what is the real percentage difference?",
+              "steps": [
+                "Visible bar heights: 920 − 900 = 20 and 960 − 900 = 60.",
+                "The second bar looks 60 ÷ 20 = 3 times as tall.",
+                "Real difference: 960 − 920 = 40 visitors.",
+                "Percentage: 40 ÷ 920 × 100 ≈ 4.35, about 4.3 per cent more. Check: 920 × 1.043 ≈ 960.",
+                "Redraw with the axis starting at 0: the bars are 920 and 960 tall, almost the same height."
+              ],
+              "answer": "The bars look 3 times different, but the real difference is about 4.3 per cent. A bar chart's axis must start at zero. The graph and the parks are made up."
+            },
+            {
+              "problem": "Write a reference for the population source used in lesson 1 and for the carbon dioxide source used in lesson 3.",
+              "steps": [
+                "Lesson 1: the organisation is the United Nations; the title is World Population Prospects 2024; the year is 2024.",
+                "Reference: United Nations, World Population Prospects 2024, 2024.",
+                "Lesson 3: the organisation is the US National Oceanic and Atmospheric Administration (NOAA); the data is the Mauna Loa carbon dioxide record; the yearly average used is for 2023.",
+                "Reference: NOAA, Mauna Loa carbon dioxide record (yearly averages), figure for 2023.",
+                "If you read them on a website, add the address and the date you looked at it."
+              ],
+              "answer": "United Nations, World Population Prospects 2024, 2024. NOAA, Mauna Loa carbon dioxide record (yearly averages), figure for 2023. Each tells a reader exactly where to look."
+            }
+          ],
+          "together": [
+            {
+              "question": "Together, find one figure about your own country, such as its population, in two official sources (for example your national statistics office and the UN). Then answer: if the two figures differ a little, what is the best way to report it?",
+              "options": [
+                "Give both or a range, with each source and year, and say why they may differ",
+                "Report only the bigger figure because it sounds more impressive",
+                "Make up a figure halfway between them with no source"
+              ],
+              "answer": 0,
+              "explain": "Figures from different bodies, dates or methods can differ. A fair report gives both, or a range, with sources and years."
+            },
+            {
+              "question": "For a survey in your enquiry, which plan avoids sampling bias and keeps everyone's privacy?",
+              "options": [
+                "Ask people your grown-up agrees to, at different times and places near home, away from roads, with no names or private details",
+                "Ask only your friends and write down their addresses",
+                "Ask the first five people you meet and record their phone numbers"
+              ],
+              "answer": 0,
+              "explain": "Different times and places give a fairer sample, no private details are ever collected, and any survey is done near home with your grown-up, away from roads."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What does the provenance of a source mean?",
+              "options": [
+                "Where it came from: who made it, when and how",
+                "How many pages it has",
+                "Whether it agrees with your own opinion"
+              ],
+              "answer": 0,
+              "explain": "Provenance is the origin of a source: who made it, when, why and how. It helps you judge how far to trust it."
+            },
+            {
+              "question": "Which is usually the most reliable source for a country's population?",
+              "options": [
+                "The census or the national statistics office, with its year",
+                "An undated post on a social media site",
+                "A guess in a holiday advert"
+              ],
+              "answer": 0,
+              "explain": "Census and statistics offices publish their methods and check their figures. Undated posts and adverts give no method and may have a reason to exaggerate."
+            },
+            {
+              "question": "Why are figures for the most recent year often changed later?",
+              "options": [
+                "They are first estimates, revised when more data arrives",
+                "Statistics offices like to change numbers for no reason",
+                "Old figures are always more accurate than new ones"
+              ],
+              "answer": 0,
+              "explain": "Early figures are based on part of the data. When more arrives, the estimate is revised, as with the World Bank's remittance figures for 2024."
+            },
+            {
+              "question": "What is systematic sampling?",
+              "options": [
+                "Taking samples at regular steps, such as every 10 m along a line",
+                "Taking samples only where it is easiest to reach",
+                "Taking one sample and copying it many times"
+              ],
+              "answer": 0,
+              "explain": "Systematic sampling picks at regular intervals, which spreads the samples fairly. Choosing only easy places causes bias."
+            },
+            {
+              "question": "A made-up bar chart shows 450 and 500 with the axis starting at 400. How many times taller does the second bar look?",
+              "options": [
+                "2 times",
+                "About 1.1 times",
+                "5 times"
+              ],
+              "answer": 0,
+              "explain": "Visible heights are 450 − 400 = 50 and 500 − 400 = 100, so it looks 100 ÷ 50 = 2 times as tall. Really it is (500 − 450) ÷ 450 ≈ 11 per cent more."
+            },
+            {
+              "question": "What is the difference between accuracy and reliability?",
+              "options": [
+                "Accuracy is closeness to the true value; reliability is getting the same results again",
+                "They mean exactly the same thing",
+                "Reliability is closeness to the true value; accuracy is how many readings you took"
+              ],
+              "answer": 0,
+              "explain": "An accurate reading is close to the true value. A reliable method gives the same results if repeated in the same way."
+            },
+            {
+              "question": "Which reference is complete?",
+              "options": [
+                "United Nations, World Population Prospects 2024, 2024",
+                "The internet, some time ago",
+                "A website I saw"
+              ],
+              "answer": 0,
+              "explain": "A reference gives the organisation or author, the title and the year, so a reader can find the source and judge it."
+            },
+            {
+              "question": "Remittances to India in 2024 were given as about 129, 135 and 138 billion US dollars by different estimates. What is the fairest way to report this?",
+              "options": [
+                "About 130 to 140 billion US dollars, by World Bank and Reserve Bank of India estimates",
+                "Exactly 129 billion, and the others are wrong",
+                "Exactly 402 billion, the three added together"
+              ],
+              "answer": 0,
+              "explain": "The estimates were made at different times and for slightly different periods. A range with its sources is the fair report, as chapter 14 gives."
+            }
+          ],
+          "remember": [
+            "Judge every source: who made it, when, why and how the data was collected (its provenance and reliability).",
+            "Official statistics (census, national statistics offices, weather services, UN, World Bank) are usually the most reliable, but many are estimates that are revised.",
+            "Check figures against other sources (triangulation); when they differ, give a range with who estimates what.",
+            "Watch for sampling bias and misleading graphs: read the axes, the scale and the source; bar axes start at zero.",
+            "Make fieldwork data reliable with enough readings taken the same way, evaluate it honestly, and cite every source (author, title, year)."
+          ],
+          "activity": {
+            "title": "Source detective",
+            "materials": [
+              "one table or graph of published data about your own country, from a named official source, that your grown-up helps you find",
+              "a sheet of paper and a pencil",
+              "a ruler"
+            ],
+            "steps": [
+              "Write the four questions at the top of the sheet: who made it, when, why, how.",
+              "Answer each question for your source, in one line each.",
+              "Look for the same figure in a second source, with your grown-up, and write both figures with their sources and years.",
+              "Check any graph in the source: does the value axis start at zero, are the steps even, and is the source given?",
+              "Write a reference for the source, and a one-line judgement: how far would you trust it, and why?"
+            ],
+            "safety": "Search online only with your grown-up, using public pages, without making an account or downloading anything. Use published figures only, never your family's own data or anyone's private details."
+          },
+          "tutor": {
+            "prepare": "A sheet of paper, a ruler, and one table or graph of published data about your own country from a named official source, such as your national statistics office, census or weather service. Read the pages and examples yourself (10 minutes). Look up a second source only together, without an account or a download. Never use the family's own figures or anyone's private details. Answers: example 2 is 3 times as tall but about 4.3 per cent more; practice 5 is 2 times as tall but about 11 per cent more.",
+            "steps": [
+              "Ask the warm-up question and read the hook. Ask: have you ever seen two different numbers for the same thing?",
+              "Read page 1. Use the four questions on the car park leaflet together.",
+              "Read page 2. Name your own country's census or statistics office and its most recent census year.",
+              "Read page 3. Ask: why is a range fairer than one figure when sources differ?",
+              "Read page 4. Sketch the made-up misleading graph and then redraw it from zero, and work through example 2.",
+              "Read page 5 and work through examples 1 and 3.",
+              "Do the together questions and the practice.",
+              "Do the source detective activity with a real published source."
+            ],
+            "mistakes": [
+              "Trusting a figure without asking who made it, when, why and how.",
+              "Thinking official figures are perfect: many are estimates that are revised later.",
+              "Choosing the figure that suits the argument and hiding the others.",
+              "Reading a bar chart without checking whether its axis starts at zero.",
+              "Leaving out the source and year under a graph or map, or writing a reference with no title or year."
+            ],
+            "ifStuck": "Hold up two made-up notes: 'The town has 52,000 people (Census, 2021)' and 'Loads of people live here!'. Ask: which can you check? Which tells you who, when and how? Then say: a good source lets the reader check it.",
+            "stretch": "Ask: a choropleth on a campaign website uses classes chosen to make one district look much worse than the rest. Using lesson 2, how could you test whether the map is fair? (Find the original data and its source, redraw it with equal intervals or quantiles, and compare the two maps.)"
+          }
+        }
+      ],
+      "test": [
+        {
+          "question": "Which graph is best for showing how a city's population changed every ten years from 1951 to 2021?",
+          "options": [
+            "A line graph",
+            "A pie chart",
+            "A rose diagram"
+          ],
+          "answer": 0,
+          "explain": "Change over time in a continuous value is shown best by a line graph."
+        },
+        {
+          "question": "Made-up data: 12 of 48 homes in a survey have solar panels. What angle does this get in a pie chart?",
+          "options": [
+            "90°",
+            "12°",
+            "48°"
+          ],
+          "answer": 0,
+          "explain": "(12 ÷ 48) × 360° = 0.25 × 360° = 90°. Check: a quarter of 360° is 90°."
+        },
+        {
+          "question": "A population pyramid has a wide base that narrows quickly. What does it suggest?",
+          "options": [
+            "Many children and a high birth rate",
+            "An ageing population with few children",
+            "Equal numbers in every age group"
+          ],
+          "answer": 0,
+          "explain": "A wide base shows a large share of young children; quick narrowing shows fewer older people."
+        },
+        {
+          "question": "Why should a choropleth map show a rate, such as people per km², rather than a total?",
+          "options": [
+            "Large areas have bigger totals just because they are large",
+            "Totals can never be shown on any map",
+            "Rates are always larger numbers"
+          ],
+          "answer": 0,
+          "explain": "A rate lets areas of different sizes be compared fairly. Totals suit proportional symbols."
+        },
+        {
+          "question": "City Y has nine times the population of City X. On a proportional circle map, Y's radius should be...",
+          "options": [
+            "three times X's radius",
+            "nine times X's radius",
+            "81 times X's radius"
+          ],
+          "answer": 0,
+          "explain": "The area must be nine times as big, so the radius is √9 = 3 times as big."
+        },
+        {
+          "question": "Example data: 5, 7, 8, 8, 9, 11, 26. What are the median and the mode?",
+          "options": [
+            "Median 8, mode 8",
+            "Median 9, mode 26",
+            "Median 10.6, mode 5"
+          ],
+          "answer": 0,
+          "explain": "The middle (4th) of the seven ordered values is 8, and 8 appears twice, so both are 8. The mean would be 74 ÷ 7 ≈ 10.6."
+        },
+        {
+          "question": "For the data 5, 7, 8, 8, 9, 11, 26, which pair should you use to describe the average and spread?",
+          "options": [
+            "The median and the interquartile range",
+            "The mean and the range",
+            "The mode and the range"
+          ],
+          "answer": 0,
+          "explain": "26 is far above the rest, so the median and the IQR, which ignore extremes, give the fairer picture."
+        },
+        {
+          "question": "A town's rainfall fell from 1,250 mm to 1,000 mm. What is the percentage change?",
+          "options": [
+            "−20 per cent",
+            "−25 per cent",
+            "−250 per cent"
+          ],
+          "answer": 0,
+          "explain": "(1,000 − 1,250) ÷ 1,250 × 100 = −250 ÷ 1,250 × 100 = −20 per cent. Divide by the old value."
+        },
+        {
+          "question": "Made-up figures: the share of a region's people in towns rose from 20 per cent to 25 per cent. Which statement is correct?",
+          "options": [
+            "A rise of 5 percentage points, a 25 per cent increase",
+            "A rise of 5 per cent, the same as 5 percentage points",
+            "A rise of 25 percentage points"
+          ],
+          "answer": 0,
+          "explain": "25 − 20 = 5 percentage points, and 5 ÷ 20 × 100 = 25 per cent."
+        },
+        {
+          "question": "On a scatter graph, the line of best fit gives an estimate at a value far beyond the measured data. What is this, and how reliable is it?",
+          "options": [
+            "An extrapolation, and much less reliable",
+            "An interpolation, and very reliable",
+            "The mean point, and always exact"
+          ],
+          "answer": 0,
+          "explain": "Estimating beyond the data is extrapolation; the relationship may change outside the measured range."
+        },
+        {
+          "question": "Made-up data show that districts with more shops also have more schools. What is the most likely reason?",
+          "options": [
+            "Larger districts have more people, so more of both",
+            "Shops build schools next to them",
+            "Schools make shops open"
+          ],
+          "answer": 0,
+          "explain": "District size, a third variable, raises both. Correlation is not cause; comparing rates per 10,000 people would test it."
+        },
+        {
+          "question": "A survey of how people travel is done only at a railway station. What is the main problem?",
+          "options": [
+            "Sampling bias: it will find mostly train users",
+            "It will give the same answer as a census",
+            "Surveys at stations are never allowed"
+          ],
+          "answer": 0,
+          "explain": "The people asked do not represent the whole population, so the result leans towards train users."
+        }
+      ]
     },
     {
       "id": "ge-1517-c16",
