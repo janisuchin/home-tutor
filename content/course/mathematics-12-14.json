@@ -21977,13 +21977,13 @@
       "id": "ma-1214-c15",
       "n": 15,
       "title": "Statistics: collecting, displaying and averages",
-      "bigIdea": "Statistics turns a question into data, and the right chart and the right average let us compare groups fairly.",
+      "bigIdea": "Statistics turns a question into data, and the right table, chart and average let us describe and compare groups fairly.",
       "learn": [
-        "Plan a question and collect data with a survey or experiment",
-        "Group data in frequency tables",
-        "Draw and read pie charts, line graphs, stem-and-leaf diagrams and simple histograms",
-        "Calculate the mean, median, mode and range, including from a table",
-        "Choose the best average and spot misleading graphs"
+        "Plan a statistical question and collect fair data with a data collection sheet or a questionnaire",
+        "Group data in frequency tables with class intervals that have no gaps or overlaps",
+        "Draw and read bar charts, dual and compound bar charts, pie charts, stem-and-leaf diagrams, line graphs and simple histograms",
+        "Calculate the mean, median, mode and range, from a list and from a frequency table",
+        "Choose the best average, and spot a misleading graph"
       ],
       "plan": [
         "Asking a statistical question",
@@ -21995,39 +21995,59 @@
       "words": [
         {
           "word": "data",
-          "meaning": ""
+          "meaning": "facts, counts or measurements collected to answer a question"
+        },
+        {
+          "word": "primary data",
+          "meaning": "data that you collect yourself, for example with your own survey or experiment"
+        },
+        {
+          "word": "secondary data",
+          "meaning": "data that someone else collected, for example in a book, on a website or from a national statistics office"
         },
         {
           "word": "survey",
-          "meaning": ""
+          "meaning": "a way of collecting data by asking people questions or by counting and recording"
         },
         {
           "word": "frequency",
-          "meaning": ""
+          "meaning": "how many times a value or an answer appears in the data"
+        },
+        {
+          "word": "class interval",
+          "meaning": "one group of values in a grouped frequency table, such as 10 ≤ h < 20"
+        },
+        {
+          "word": "mean",
+          "meaning": "the total of all the values divided by how many values there are"
         },
         {
           "word": "median",
-          "meaning": ""
+          "meaning": "the middle value when the data is put in order"
         },
         {
           "word": "mode",
-          "meaning": ""
+          "meaning": "the value or answer that appears most often"
         },
         {
           "word": "range",
-          "meaning": ""
+          "meaning": "the largest value minus the smallest value; it shows how spread out the data is"
         },
         {
-          "word": "stem-and-leaf",
-          "meaning": ""
+          "word": "pie chart",
+          "meaning": "a circle cut into sectors, where the angle of each sector shows its share of the whole"
+        },
+        {
+          "word": "stem-and-leaf diagram",
+          "meaning": "a table that shows every value in order, split into a stem (such as the tens) and a leaf (such as the ones)"
         },
         {
           "word": "histogram",
-          "meaning": ""
+          "meaning": "a chart for grouped measured data, with bars that touch and no gaps on the scale"
         },
         {
           "word": "misleading",
-          "meaning": ""
+          "meaning": "giving a wrong idea, even when the numbers are true"
         }
       ],
       "boards": [
@@ -22068,8 +22088,1763 @@
       "steps": [
         "mf-averages-range"
       ],
-      "hardPart": "Children forget to order the data before finding the median, and add up the frequencies instead of the values when finding a mean from a table.",
-      "teachTip": "Measure the hand span of everyone in the family, put the numbers on sticky notes in order to find the median, and compare it with the mean."
+      "hardPart": "Students forget to order the data before finding the median, and add up the frequencies instead of the values when they find a mean from a table. They also leave gaps or overlaps between class intervals, and believe a graph without checking where its scale starts.",
+      "teachTip": "Measure the lengths of about 15 pencils and crayons at home in millimetres, write each length on a sticky note, put the notes in order to find the median, and compare it with the mean. Then draw the same data as a stem-and-leaf diagram.",
+      "lessons": [
+        {
+          "id": "ma-1214-c15-l1",
+          "title": "Asking a statistical question",
+          "minutes": 40,
+          "goal": "By the end you can write a statistical question, say whether data is primary or secondary and what type it is, and design a fair data collection sheet or questionnaire.",
+          "hook": "A school wants to plan a sports day at a park. How will most students get there: on foot, by bus or by bicycle? Guessing could leave a bus half empty or a crowd waiting at the gate. Asking the students gives an answer you can trust, but only if the question is asked well and the answers are recorded carefully. Statistics begins long before any chart is drawn. Today you learn how to ask a good question and collect fair data.",
+          "warmUp": {
+            "question": "A tally shows four lines with a fifth line across them, then three more lines. What number does it show?",
+            "options": [
+              "7",
+              "8",
+              "9",
+              "5"
+            ],
+            "answer": 1,
+            "explain": "Four lines with one across them make a group of 5. Three more lines make 5 + 3 = 8."
+          },
+          "pages": [
+            {
+              "heading": "What is a statistical question?",
+              "text": "Some questions have one fixed answer, such as 'What time does the library open?'. A statistical question is different: we answer it by collecting data, and we expect the answers to vary. 'How do students in our class travel to the park?' is statistical, because different students give different answers. Statisticians work in a cycle. Plan: decide the question and what data you need. Collect: record the data carefully. Process and display: put it in tables and charts and work out averages. Interpret: say what it shows and answer the question. Often the answer leads to a new question, and the cycle starts again. A plan often begins with a hypothesis, a statement you can test, such as 'Most students in our class walk to the park.'",
+              "board": [
+                "statistical question: answered with DATA, and the answers VARY",
+                "the cycle: plan -> collect -> process and display -> interpret",
+                "hypothesis: a statement you can test",
+                "'Most students in our class walk to the park.'"
+              ],
+              "check": {
+                "question": "Which of these is a statistical question?",
+                "options": [
+                  "What colour is our classroom door?",
+                  "How many days are there in a week?",
+                  "Which colour do students in our class like best?",
+                  "What is the name of our school?"
+                ],
+                "answer": 2,
+                "explain": "Different students give different answers about their favourite colour, so we need to collect data. The other questions each have one fixed answer."
+              }
+            },
+            {
+              "heading": "Primary and secondary data",
+              "text": "Data you collect yourself is primary data, for example from your own survey, count or experiment. You know exactly how it was collected, and it fits your question, but it takes time. Data that someone else has collected is secondary data. It may come from a book, a website, a weather service or a country's national statistics office, which runs a census and other surveys. Secondary data is quick to get and can cover far more people than you could ask yourself, but it may be old, it may not fit your question exactly, and you must trust the people who collected it. Whenever you use secondary data, write down who published it and the year it is for, so that a reader can check it.",
+              "board": [
+                "PRIMARY: you collect it yourself (survey, count, experiment)",
+                "   + fits your question     − takes time",
+                "SECONDARY: someone else collected it (book, website, statistics office)",
+                "   + quick, can be large     − may be old or not fit your question",
+                "with secondary data, always write WHO published it and the YEAR"
+              ],
+              "check": {
+                "question": "Rafael copies a table of past rainfall from a weather service's website for his project. What kind of data is this?",
+                "options": [
+                  "Secondary data",
+                  "Primary data",
+                  "Made-up data",
+                  "Grouped data"
+                ],
+                "answer": 0,
+                "explain": "Someone else, the weather service, collected it, so it is secondary data. Rafael should write the name of the weather service and the years the data is for."
+              }
+            },
+            {
+              "heading": "Types of data",
+              "text": "Data comes in different types, and the type decides which charts and averages we can use. Categorical data is in words or groups, such as favourite colour, type of pet or way of travelling. Numerical data is in numbers. Numerical data is discrete when it is counted and can only take certain values, such as the number of pets or the number of books on a shelf: you cannot have 2.5 pets. It is continuous when it is measured and can take any value in a range, such as the length of a leaf, the height of a plant or a time. A measured value is always rounded, so 14 cm may really be 14.3 cm.",
+              "board": [
+                "CATEGORICAL: words or groups   (colour, pet, way of travelling)",
+                "NUMERICAL: numbers",
+                "   discrete = COUNTED: only certain values   (pets, books)",
+                "   continuous = MEASURED: any value in a range   (length, height, time)"
+              ],
+              "check": {
+                "question": "What type of data is the height of a plant in centimetres?",
+                "options": [
+                  "Categorical",
+                  "Discrete numerical",
+                  "Secondary",
+                  "Continuous numerical"
+                ],
+                "answer": 3,
+                "explain": "Height is measured, and it can be any value in a range, such as 14.3 cm, so it is continuous numerical data."
+              }
+            },
+            {
+              "heading": "Data collection sheets",
+              "text": "A data collection sheet is a table you prepare before you collect, so that every answer is recorded the same way. For categorical data it has one row for each answer, a column for tallies and a column for the frequency. Always add a row called 'other', because someone may give an answer you did not expect. Tally in fives: four lines with a fifth across them. When you finish, count the tallies to get each frequency, and check that the frequencies add up to the number of people you asked. If you asked 30 people but the frequencies add up to 29, an answer has been missed or counted twice.",
+              "board": [
+                "way of travelling | tally | frequency",
+                "walk              |       |",
+                "bus               |       |",
+                "bicycle           |       |",
+                "other             |       |",
+                "tally in fives; add an 'other' row",
+                "check: total frequency = number of people asked"
+              ],
+              "check": {
+                "question": "Kemal asks 25 students and records their answers. His frequencies are 9, 7, 5 and 3. What should he do?",
+                "options": [
+                  "Draw the chart, because the numbers look right",
+                  "Look for the missing answer, because they add up to 24",
+                  "Add 1 to the biggest frequency",
+                  "Ask 25 new students"
+                ],
+                "answer": 1,
+                "explain": "9 + 7 + 5 + 3 = 24, but he asked 25 students. One answer has been missed, so he must check his tallies before drawing any chart."
+              }
+            },
+            {
+              "heading": "Writing fair questions",
+              "text": "A good questionnaire question is clear, short and fair. A leading question pushes people towards one answer: 'Don't you agree that cycling is the best way to travel?' A fair version is 'How do you usually travel to the park?' Give answer boxes when you can. For numbers, the boxes must have no gaps and no overlaps, and they must cover every possible answer. Say the time you mean, such as 'last week', not 'usually' for a count. Keep every question polite and never private: a class survey never asks about anyone's money, health, weight, age, family or home life. Ask only people who agree to answer, such as classmates or family members, and tell them what the data is for. Or use made-up data to practise.",
+              "board": [
+                "leading: 'Don't you agree that cycling is best?'   (pushes an answer)",
+                "fair: 'How do you usually travel to the park?'",
+                "answer boxes: no gaps, no overlaps, every answer covered",
+                "say the time: 'last week'",
+                "NEVER private: no money, health, weight, age, family or home life",
+                "ask only people who agree, and say what the data is for"
+              ],
+              "check": {
+                "question": "Which question is fair for a class questionnaire?",
+                "options": [
+                  "Don't you think that blue is the nicest colour?",
+                  "Which colour do you like best?",
+                  "You like red best, don't you?",
+                  "Everyone likes green, so do you?"
+                ],
+                "answer": 1,
+                "explain": "It is clear and does not push towards any answer. The other questions all lead people towards one colour."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Lina wants to know 'Do people like sport?'. Turn this into a statistical question with a plan.",
+              "steps": [
+                "The question is too vague: which people, and which sport? Choose a group and make it precise.",
+                "A statistical question: 'Which sport do students in our class most like to watch: football, cricket, basketball, swimming or other?'",
+                "Hypothesis: 'Football is the most popular sport to watch in our class.'",
+                "Plan: primary data, a data collection sheet with the five answers, ask every student who agrees, then draw a bar chart and find the mode."
+              ],
+              "answer": "Which sport do students in our class most like to watch? Collect with a tally sheet, then find the mode."
+            },
+            {
+              "problem": "A questionnaire asks: 'Don't you agree that the park needs more benches?' Explain what is wrong and write a better question.",
+              "steps": [
+                "It is a leading question: 'Don't you agree' pushes people to say yes.",
+                "A fair question gives every view the same chance.",
+                "Better: 'Should the park have more benches?' with the boxes yes, no and not sure.",
+                "Check: the new question names no answer as the right one, and the boxes cover every view."
+              ],
+              "answer": "It is leading. Better: 'Should the park have more benches?' (yes / no / not sure)"
+            },
+            {
+              "problem": "Design answer boxes for the question 'How many books did you read last month?'.",
+              "steps": [
+                "Books are counted, so the answers are whole numbers: 0, 1, 2, 3 and so on.",
+                "Try the boxes 0, 1-2, 3-5, 6 or more.",
+                "Check every number goes in exactly one box: 0 in the first, 1 and 2 in the second, 3, 4 and 5 in the third, and 6 and above in the last.",
+                "There are no gaps (no number is missed) and no overlaps (no number fits two boxes), and 'or more' covers every large answer."
+              ],
+              "answer": "0 | 1-2 | 3-5 | 6 or more"
+            }
+          ],
+          "together": [
+            {
+              "question": "Kiri times how long 20 students take to finish a puzzle, in seconds. What type of data is this?",
+              "options": [
+                "Categorical",
+                "Discrete numerical",
+                "Continuous numerical",
+                "Secondary"
+              ],
+              "answer": 2,
+              "explain": "Time is measured and can be any value in a range, so it is continuous numerical data. It is also primary data, because Kiri collects it herself."
+            },
+            {
+              "question": "Which set of answer boxes is fair for 'How many minutes did you spend reading yesterday?'",
+              "options": [
+                "0-10, 10-20, 20-30, 30 or more",
+                "0-9, 11-20, 21-30, more than 30",
+                "1-10, 11-20, 21-30",
+                "0-10, 11-20, 21-30, 31 or more"
+              ],
+              "answer": 3,
+              "explain": "Whole minutes from 0 upwards each fit exactly one box, and '31 or more' covers every larger answer. The first set overlaps (10 is in two boxes), the second has a gap (10 is missing) and the third has no box for 0 or for more than 30."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What is primary data?",
+              "options": [
+                "Data that you collect yourself",
+                "Data from a book or a website",
+                "Data that is always in numbers",
+                "Data that is the most important"
+              ],
+              "answer": 0,
+              "explain": "Primary data is collected by you, for example with your own survey or experiment."
+            },
+            {
+              "question": "What type of data is the number of books on each shelf in a library?",
+              "options": [
+                "Continuous numerical",
+                "Categorical",
+                "Discrete numerical",
+                "Made-up"
+              ],
+              "answer": 2,
+              "explain": "Books are counted, and a shelf can only hold a whole number of them, so the data is discrete numerical."
+            },
+            {
+              "question": "What type of data is each student's favourite type of music?",
+              "options": [
+                "Categorical",
+                "Discrete numerical",
+                "Continuous numerical",
+                "Grouped numerical"
+              ],
+              "answer": 0,
+              "explain": "The answers are words, such as pop or classical, not numbers, so the data is categorical."
+            },
+            {
+              "question": "What type of data is the length of a leaf in millimetres?",
+              "options": [
+                "Discrete numerical",
+                "Continuous numerical",
+                "Categorical",
+                "Secondary"
+              ],
+              "answer": 1,
+              "explain": "Length is measured and can be any value in a range, so it is continuous numerical data."
+            },
+            {
+              "question": "What is wrong with the answer boxes 0-2, 2-4, 4-6, 6 or more?",
+              "options": [
+                "There is a gap between the boxes",
+                "There are too few boxes",
+                "Nothing is wrong",
+                "They overlap: 2, 4 and 6 each fit two boxes"
+              ],
+              "answer": 3,
+              "explain": "The value 2 fits both 0-2 and 2-4, and the same happens for 4 and 6. Better boxes are 0-1, 2-3, 4-5, 6 or more."
+            },
+            {
+              "question": "Which question is a leading question?",
+              "options": [
+                "How do you travel to the park?",
+                "Which fruit do you like to draw?",
+                "Wouldn't you agree that buses are too slow?",
+                "How many pets do you have?"
+              ],
+              "answer": 2,
+              "explain": "'Wouldn't you agree' pushes people towards yes, so the question is leading. A fair version is 'What do you think of the bus to the park?'."
+            },
+            {
+              "question": "Which question should never be on a class questionnaire?",
+              "options": [
+                "A question about how you travel to the park",
+                "A private question about someone's family or home life",
+                "A question about your favourite colour",
+                "A question about which games you like to play"
+              ],
+              "answer": 1,
+              "explain": "A class survey never asks private questions, such as questions about anyone's family or home life. The other three are polite questions anyone can answer."
+            },
+            {
+              "question": "Hypothesis: 'Most students in our class walk to the park.' Which data would test it?",
+              "options": [
+                "How each student in the class travels to the park",
+                "The colour of each student's bag",
+                "How far away the park is",
+                "The names of the parks in the town"
+              ],
+              "answer": 0,
+              "explain": "To test the hypothesis you need to know how each student travels. If more than half say walk, the data supports it."
+            }
+          ],
+          "remember": [
+            "A statistical question is answered with data, and the answers vary.",
+            "The cycle: plan, collect, process and display, interpret.",
+            "Primary data you collect yourself; secondary data someone else collected. Write the source and the year.",
+            "Categorical data is in words; discrete data is counted; continuous data is measured.",
+            "Answer boxes need no gaps and no overlaps, and must cover every answer.",
+            "Questions are fair and never private, and people choose whether to answer."
+          ],
+          "activity": {
+            "title": "Plan and run a small survey",
+            "materials": [
+              "paper, a ruler and a pencil",
+              "a list of people you know who agree to answer, such as family members or classmates"
+            ],
+            "steps": [
+              "Choose a polite question whose answers vary, such as 'Which colour do you like best?' or 'How would you travel to the park?'",
+              "Write a hypothesis, then draw a data collection sheet with a row for each answer, a row for 'other', a tally column and a frequency column.",
+              "Ask each person, with the grown-up's help, and say what the data is for. Anyone may say no.",
+              "Tally each answer, count the frequencies and check that they add up to the number of people who answered.",
+              "Keep your sheet: you will put it in a table and draw charts in the next lessons."
+            ],
+            "safety": "Ask only people you and your grown-up know, at home or with your grown-up beside you, and never ask anything private."
+          },
+          "tutor": {
+            "prepare": "Paper, a ruler and a pencil. Think of three or four people the student can ask, with their agreement. Read the pages yourself first (5 minutes).",
+            "steps": [
+              "Ask the warm-up question and draw the tally together.",
+              "Show: two questions, one with a fixed answer and one statistical. Ask: which needs data?",
+              "Show: the statistical cycle on the board. Ask the student to say the four steps back.",
+              "Ask: where could we get secondary data? Say why we always write the source and the year.",
+              "Do: sort some examples into categorical, discrete and continuous data together.",
+              "Show: a leading question, then ask the student to make it fair. Talk about what a class survey never asks.",
+              "Work through the examples and the together questions, then let the student do the practice alone.",
+              "Finish with the survey activity: help to ask the people, and keep the sheet for the next lessons."
+            ],
+            "mistakes": [
+              "Asking a question with one fixed answer: ask whether the answers will vary.",
+              "Answer boxes with overlaps, such as 0-2 and 2-4: check every number fits one box only.",
+              "Calling measured data discrete: ask, is it counted or measured?",
+              "Forgetting the 'other' row, so unexpected answers are lost.",
+              "Using secondary data with no source or year: always write both."
+            ],
+            "ifStuck": "Use real objects. Put some pens and pencils on the table and sort them by colour (categorical), count them (discrete) and measure one (continuous). Then go back to the types on page 3.",
+            "stretch": "Ask: in a made-up example, a website poll asked people to click if they liked a new game, and 95% of clicks said yes. Why might this not show what most players think? (Only people who chose to click answered, and people with strong feelings are more likely to click.)"
+          }
+        },
+        {
+          "id": "ma-1214-c15-l2",
+          "title": "Frequency tables and grouped data",
+          "minutes": 45,
+          "goal": "By the end you can make and read frequency tables, group data into class intervals with no gaps or overlaps, find the modal class, and complete a two-way table.",
+          "hook": "A list of 30 answers or 50 measurements is hard to read: your eyes jump about and nothing stands out. Put the same data in a tidy table and the pattern appears at once: which answer is most common, how many are large and how many are small. Shops, sports clubs and weather services all keep their data in tables like these before they draw a single chart. Today you learn to build them.",
+          "warmUp": {
+            "question": "Add up 7 + 9 + 5 + 4 + 5.",
+            "options": [
+              "28",
+              "31",
+              "30",
+              "29"
+            ],
+            "answer": 2,
+            "explain": "7 + 9 = 16, 16 + 5 = 21, 21 + 4 = 25 and 25 + 5 = 30."
+          },
+          "pages": [
+            {
+              "heading": "Frequency tables",
+              "text": "A frequency table lists each answer and how many times it was given. Here is made-up data from 30 students who were asked their favourite colour: red 7, blue 9, green 5, yellow 4 and purple 5. The frequencies add up to 7 + 9 + 5 + 4 + 5 = 30, which matches the number of students, so nothing is missing. Now the table answers questions quickly. The most popular colour is blue, with 9. Blue was chosen 9 − 7 = 2 more times than red. Green or yellow was chosen 5 + 4 = 9 times. Always add a total row, so that you and your reader can check the table.",
+              "board": [
+                "colour | frequency",
+                "red    | 7",
+                "blue   | 9",
+                "green  | 5",
+                "yellow | 4",
+                "purple | 5",
+                "total  | 30   (made-up data)"
+              ],
+              "check": {
+                "question": "In the colour table, how many students chose green or yellow?",
+                "options": [
+                  "5",
+                  "4",
+                  "20",
+                  "9"
+                ],
+                "answer": 3,
+                "explain": "Green has a frequency of 5 and yellow 4, so 5 + 4 = 9 students chose one of them."
+              }
+            },
+            {
+              "heading": "Numbers in a frequency table",
+              "text": "When the answers are numbers, read the table with care. Here is made-up data from 20 students who said how many pets live in their home: 0 pets: 4 students; 1 pet: 8; 2 pets: 5; 3 pets: 2; 4 pets: 1. The first column is the value, the number of pets. The second column is the frequency, the number of students. So '2 pets: 5' means 5 students have 2 pets each, not 2 students. The total of the frequency column is 4 + 8 + 5 + 2 + 1 = 20, the number of students asked. To find how many students have at least 2 pets, add the frequencies for 2, 3 and 4: 5 + 2 + 1 = 8.",
+              "board": [
+                "pets | frequency (students)",
+                "0    | 4",
+                "1    | 8",
+                "2    | 5",
+                "3    | 2",
+                "4    | 1",
+                "total | 20 students   (made-up data)",
+                "'2 | 5' means 5 students have 2 pets each"
+              ],
+              "check": {
+                "question": "In the pets table, how many students have fewer than 2 pets?",
+                "options": [
+                  "12",
+                  "8",
+                  "4",
+                  "2"
+                ],
+                "answer": 0,
+                "explain": "Fewer than 2 means 0 or 1 pet: 4 + 8 = 12 students."
+              }
+            },
+            {
+              "heading": "Grouping data: class intervals",
+              "text": "When data has many different values, such as the heights of plants, a row for every value would make a very long table. Instead we put the values into groups called class intervals. Use between about 4 and 8 classes, of equal width if you can, with no gaps and no overlaps. For counted data, write the classes as 1-5, 6-10, 11-15. For measured data, use signs: 10 ≤ h < 20 means 'h is 10 or more, but less than 20'. So a plant of exactly 20 cm goes in the next class, 20 ≤ h < 30, and a plant of 19.8 cm stays in 10 ≤ h < 20. The class with the highest frequency is called the modal class.",
+              "board": [
+                "class interval: a group of values",
+                "4 to 8 classes, equal widths, NO gaps, NO overlaps",
+                "counted data: 1-5, 6-10, 11-15",
+                "measured data: 10 ≤ h < 20  means 10 or more, but less than 20",
+                "h = 20 goes in 20 ≤ h < 30",
+                "modal class: the class with the highest frequency"
+              ],
+              "check": {
+                "question": "The classes are 10 ≤ h < 20 and 20 ≤ h < 30. In which class does a height of exactly 20 cm go?",
+                "options": [
+                  "10 ≤ h < 20",
+                  "Both classes",
+                  "20 ≤ h < 30",
+                  "Neither class"
+                ],
+                "answer": 2,
+                "explain": "10 ≤ h < 20 means less than 20, so 20 itself is not in it. 20 is 20 or more, so it goes in 20 ≤ h < 30."
+              }
+            },
+            {
+              "heading": "Building a grouped frequency table",
+              "text": "Here are the heights in cm of 20 bean plants grown by a class (example data): 12, 25, 31, 8, 17, 22, 28, 35, 14, 19, 26, 30, 21, 9, 24, 33, 16, 27, 23, 18. The smallest is 8 and the largest is 35, so classes of width 10 from 0 to 40 cover them all. Go through the list once, in order, and put a tally in the right class for each value, crossing the value out as you go. Then count. 0 ≤ h < 10: 2 plants. 10 ≤ h < 20: 6. 20 ≤ h < 30: 8. 30 ≤ h < 40: 4. Check: 2 + 6 + 8 + 4 = 20. The modal class is 20 ≤ h < 30. A grouped table is easier to read, but we lose the exact values: from the table alone we cannot say how tall the tallest plant is.",
+              "board": [
+                "heights (cm): 12 25 31 8 17 22 28 35 14 19",
+                "              26 30 21 9 24 33 16 27 23 18   (example data)",
+                "0 ≤ h < 10: 2      10 ≤ h < 20: 6",
+                "20 ≤ h < 30: 8     30 ≤ h < 40: 4",
+                "check: 2 + 6 + 8 + 4 = 20      modal class: 20 ≤ h < 30"
+              ],
+              "check": {
+                "question": "In the bean plant table, how many plants are 20 cm tall or taller?",
+                "options": [
+                  "8",
+                  "12",
+                  "4",
+                  "14"
+                ],
+                "answer": 1,
+                "explain": "20 cm or taller means the classes 20 ≤ h < 30 and 30 ≤ h < 40: 8 + 4 = 12 plants."
+              }
+            },
+            {
+              "heading": "Two-way tables",
+              "text": "A two-way table shows two kinds of information at once. Here is made-up data on how 50 students in Years 7 and 8 travel to the park. Year 7: walk 12, bus 8, bicycle 5, total 25. Year 8: walk 9, bus 10, bicycle 6, total 25. The bottom row gives the totals for each way of travelling: walk 12 + 9 = 21, bus 8 + 10 = 18, bicycle 5 + 6 = 11. The grand total in the corner is 50, and it must be the same whether you add the bottom row or the last column: 21 + 18 + 11 = 50 and 25 + 25 = 50. To fill in a missing number, find a row or a column where only one number is missing, and subtract.",
+              "board": [
+                "        | walk | bus | bicycle | total",
+                "Year 7  |  12  |  8  |    5    |  25",
+                "Year 8  |   9  | 10  |    6    |  25",
+                "total   |  21  | 18  |   11    |  50     (made-up data)",
+                "check: 21 + 18 + 11 = 50  and  25 + 25 = 50"
+              ],
+              "check": {
+                "question": "In the two-way table, how many students travel by bicycle in all?",
+                "options": [
+                  "5",
+                  "6",
+                  "25",
+                  "11"
+                ],
+                "answer": 3,
+                "explain": "Add the bicycle column: 5 in Year 7 and 6 in Year 8 make 5 + 6 = 11 students."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "The numbers of pencils in 15 pencil cases are: 3, 5, 2, 4, 3, 6, 3, 2, 5, 4, 3, 4, 2, 3, 5 (made-up data). Make a frequency table.",
+              "steps": [
+                "The values go from 2 to 6, so list 2, 3, 4, 5 and 6.",
+                "Tally each value once, crossing it out: 2 appears 3 times, 3 appears 5 times, 4 appears 3 times, 5 appears 3 times and 6 appears once.",
+                "Write the frequencies: 2 | 3, 3 | 5, 4 | 3, 5 | 3, 6 | 1.",
+                "Check: 3 + 5 + 3 + 3 + 1 = 15, the number of pencil cases."
+              ],
+              "answer": "2 pencils: 3 cases; 3: 5 cases; 4: 3 cases; 5: 3 cases; 6: 1 case (total 15)"
+            },
+            {
+              "problem": "Thirty students time how long they take to finish a puzzle. The times go from 32 seconds to 87 seconds. Choose class intervals.",
+              "steps": [
+                "Time is measured, so use signs: t is the time in seconds.",
+                "Classes of width 10 starting at 30 cover 32 to 87: 30 ≤ t < 40, 40 ≤ t < 50, 50 ≤ t < 60, 60 ≤ t < 70, 70 ≤ t < 80, 80 ≤ t < 90.",
+                "That is 6 classes, which is between 4 and 8.",
+                "Check the ends: 32 is in the first class and 87 is in the last. A time of exactly 50 goes in 50 ≤ t < 60, so there are no overlaps."
+              ],
+              "answer": "30 ≤ t < 40, 40 ≤ t < 50, 50 ≤ t < 60, 60 ≤ t < 70, 70 ≤ t < 80, 80 ≤ t < 90"
+            },
+            {
+              "problem": "40 students in Years 7 and 8 each choose an art club or a music club. 22 are in Year 7, 18 choose art, and 10 of the Year 7 students choose art (made-up data). Complete the two-way table.",
+              "steps": [
+                "Year 7 music: 22 − 10 = 12.",
+                "Year 8 total: 40 − 22 = 18. Year 8 art: 18 − 10 = 8.",
+                "Music total: 40 − 18 = 22. Year 8 music: 22 − 12 = 10.",
+                "Check: Year 8 row 8 + 10 = 18, music column 12 + 10 = 22, and 18 + 22 = 40."
+              ],
+              "answer": "Year 7: art 10, music 12 (22). Year 8: art 8, music 10 (18). Totals: art 18, music 22, all 40."
+            }
+          ],
+          "together": [
+            {
+              "question": "The values 4, 7, 12, 15, 18, 23, 9, 14 are grouped into 0-9, 10-19 and 20-29. What is the frequency of 10-19?",
+              "options": [
+                "3",
+                "4",
+                "1",
+                "8"
+              ],
+              "answer": 1,
+              "explain": "The values from 10 to 19 are 12, 15, 18 and 14, so the frequency is 4. Check: 0-9 has 3 (4, 7, 9) and 20-29 has 1 (23), and 3 + 4 + 1 = 8 values."
+            },
+            {
+              "question": "Which classes are right for lengths of leaves from 0 cm up to 40 cm?",
+              "options": [
+                "0-10, 10-20, 20-30, 30-40",
+                "0 ≤ l < 10, 10 ≤ l < 20, 20 ≤ l < 30, 30 ≤ l < 40",
+                "0 ≤ l < 10, 10 ≤ l < 25, 25 ≤ l < 40",
+                "0-9, 11-20, 21-30, 31-40"
+              ],
+              "answer": 1,
+              "explain": "These classes have no gaps and no overlaps, they are all 10 cm wide, and every length from 0 up to 40 fits exactly one class. In 0-10, 10-20 the value 10 fits two classes, and 0-9, 11-20 misses every length between 9 and 11, such as 10."
+            }
+          ],
+          "practice": [
+            {
+              "question": "In the colour table (red 7, blue 9, green 5, yellow 4, purple 5), what is the frequency of blue?",
+              "options": [
+                "9",
+                "2",
+                "5",
+                "30"
+              ],
+              "answer": 0,
+              "explain": "The frequency of blue is the number of students who chose blue: 9."
+            },
+            {
+              "question": "How many students answered the colour question in all?",
+              "options": [
+                "9",
+                "25",
+                "30",
+                "5"
+              ],
+              "answer": 2,
+              "explain": "Add all the frequencies: 7 + 9 + 5 + 4 + 5 = 30 students."
+            },
+            {
+              "question": "In the pets table (0: 4, 1: 8, 2: 5, 3: 2, 4: 1), how many students have exactly 2 pets?",
+              "options": [
+                "2",
+                "10",
+                "8",
+                "5"
+              ],
+              "answer": 3,
+              "explain": "Read the frequency next to the value 2: 5 students have 2 pets each."
+            },
+            {
+              "question": "In the pets table, how many students have 3 or more pets?",
+              "options": [
+                "3",
+                "7",
+                "2",
+                "8"
+              ],
+              "answer": 0,
+              "explain": "3 or more means 3 or 4 pets: 2 + 1 = 3 students."
+            },
+            {
+              "question": "The classes are 20 ≤ h < 30 and 30 ≤ h < 40. Where does a height of 30 cm go?",
+              "options": [
+                "20 ≤ h < 30",
+                "30 ≤ h < 40",
+                "Both classes",
+                "Neither class"
+              ],
+              "answer": 1,
+              "explain": "20 ≤ h < 30 means less than 30, so 30 is not in it. 30 is 30 or more, so it goes in 30 ≤ h < 40."
+            },
+            {
+              "question": "A grouped table has the frequencies 0 ≤ h < 10: 2, 10 ≤ h < 20: 6, 20 ≤ h < 30: 8, 30 ≤ h < 40: 4. What is the modal class?",
+              "options": [
+                "30 ≤ h < 40",
+                "10 ≤ h < 20",
+                "0 ≤ h < 10",
+                "20 ≤ h < 30"
+              ],
+              "answer": 3,
+              "explain": "The modal class has the highest frequency. 8 is the highest, so the modal class is 20 ≤ h < 30."
+            },
+            {
+              "question": "In the two-way table (Year 7: walk 12, bus 8, bicycle 5; Year 8: walk 9, bus 10, bicycle 6), how many students walk in all?",
+              "options": [
+                "12",
+                "21",
+                "9",
+                "25"
+              ],
+              "answer": 1,
+              "explain": "Add the walk column: 12 + 9 = 21 students."
+            },
+            {
+              "question": "What do we lose when we put data into a grouped frequency table?",
+              "options": [
+                "The total number of values",
+                "The modal class",
+                "The exact values",
+                "The width of the classes"
+              ],
+              "answer": 2,
+              "explain": "A grouped table only says how many values are in each class, so the exact values are lost. The total and the modal class can still be read from it."
+            }
+          ],
+          "remember": [
+            "A frequency table lists each answer and how many times it was given.",
+            "The frequency column counts people or things, not the values themselves.",
+            "Add a total row and check it against the number of answers.",
+            "Class intervals: about 4 to 8, equal widths, no gaps, no overlaps.",
+            "10 ≤ h < 20 means 10 or more, but less than 20. The modal class has the highest frequency.",
+            "In a two-way table, the row totals and the column totals give the same grand total."
+          ],
+          "activity": {
+            "title": "Measure and group",
+            "materials": [
+              "a ruler or a tape measure",
+              "about 20 small things to measure, such as pencils, crayons, books, boxes and shoes",
+              "paper and a pencil"
+            ],
+            "steps": [
+              "Measure the length of each thing to the nearest centimetre and write the lengths in a list.",
+              "Find the smallest and the largest length, and choose 4 to 6 classes of equal width, such as 0 ≤ l < 10, 10 ≤ l < 20 and so on.",
+              "Tally each length into its class, crossing it off the list, then count the frequencies.",
+              "Check that the frequencies add up to the number of things you measured, and find the modal class.",
+              "If you did the survey in lesson 1, turn your tally sheet into a frequency table with a total row too."
+            ],
+            "safety": "Measure only safe everyday things: no knives, scissors or glass."
+          },
+          "tutor": {
+            "prepare": "A ruler or a tape measure, about 20 small safe things to measure, paper and a pencil. Read the pages yourself first (5 minutes).",
+            "steps": [
+              "Ask the warm-up question and talk about adding in a sensible order.",
+              "Show: the colour table, and add the total row together.",
+              "Show: the pets table. Ask: what does '2 | 5' mean? Make sure the student says 5 students, not 2.",
+              "Show: why we group data, and what 10 ≤ h < 20 means. Ask where 20 cm goes.",
+              "Do: build the bean plant table together, crossing off each value as you tally it.",
+              "Show: the two-way table, and check that both totals give 50.",
+              "Work through the examples and the together questions, then let the student do the practice alone.",
+              "Finish with the measuring activity."
+            ],
+            "mistakes": [
+              "Reading the value as the frequency: the second column counts people or things.",
+              "Classes such as 0-10 and 10-20 that overlap: check where 10 goes.",
+              "Missing a value when tallying: cross off each value as you go and check the total.",
+              "Putting 20 in the class 10 ≤ h < 20: less than 20 does not include 20.",
+              "Adding across a two-way table in the wrong row: point to the row and the column first."
+            ],
+            "ifStuck": "Write each value of the bean plant data on a small paper square. Draw four boxes on a sheet for the four classes and let the student place each square in its box, then count the squares in each box.",
+            "stretch": "Ask: the bean plant table uses classes of width 10. Make a new table with classes of width 5 from 5 to 40 (5 ≤ h < 10 and so on). What is the modal class now? (5 ≤ h < 10: 2, 10 ≤ h < 15: 2, 15 ≤ h < 20: 4, 20 ≤ h < 25: 4, 25 ≤ h < 30: 4, 30 ≤ h < 35: 3, 35 ≤ h < 40: 1. Three classes share the highest frequency, 4, so there is no single modal class.)"
+          }
+        },
+        {
+          "id": "ma-1214-c15-l3",
+          "title": "Charts and diagrams",
+          "minutes": 45,
+          "goal": "By the end you can draw and read bar charts, dual and compound bar charts, pie charts, stem-and-leaf diagrams, line graphs and simple histograms, and choose the right one for your data.",
+          "hook": "A table holds the numbers, but a chart lets the eye see the pattern quickly: which bar is tallest, which slice is biggest, which way a line is heading. Newspapers, weather reports and sports pages use charts every day. But each kind of chart suits a different kind of data, and a chart drawn badly can hide the answer. Today you learn to draw each chart properly and to choose the right one.",
+          "warmUp": {
+            "question": "What is 360 ÷ 30?",
+            "options": [
+              "13",
+              "12",
+              "30",
+              "10"
+            ],
+            "answer": 1,
+            "explain": "30 × 12 = 360, so 360 ÷ 30 = 12."
+          },
+          "pages": [
+            {
+              "heading": "Bar charts: single, dual and compound",
+              "text": "A bar chart shows categorical or discrete data. Its bars have equal widths with equal gaps between them, the vertical axis starts at 0 and goes up in equal steps, and both axes are labelled, with a title on top. To compare two groups, use a dual bar chart: for each category, two bars stand side by side, one for each group, with a key to show which is which. For the two-way table of travel to the park, each way of travelling gets a Year 7 bar and a Year 8 bar. A compound bar chart (also called a stacked bar chart) draws one bar for each group and splits it into parts: the Year 7 bar is 25 tall, made of walk 12, bus 8 and bicycle 5 stacked on top of each other. Dual bars compare the parts; a compound bar also shows the total.",
+              "board": [
+                "bar chart: equal widths, equal gaps, scale from 0, labels and a title",
+                "DUAL: two bars side by side for each category + a key",
+                "   walk: Y7 12, Y8 9    bus: Y7 8, Y8 10    bicycle: Y7 5, Y8 6",
+                "COMPOUND (stacked): one bar per group, split into parts",
+                "   Year 7 bar: 12 + 8 + 5 = 25 tall"
+              ],
+              "check": {
+                "question": "In a compound bar chart, what does the height of a whole bar show?",
+                "options": [
+                  "The largest part only",
+                  "The difference between two groups",
+                  "The total for that group",
+                  "The number of categories"
+                ],
+                "answer": 2,
+                "explain": "A compound bar is the parts stacked on top of each other, so its whole height is the total for that group, such as 25 for Year 7."
+              }
+            },
+            {
+              "heading": "Pie charts: working out the angles",
+              "text": "A pie chart shows how a whole is shared out. The whole circle is 360°, so each person or thing gets an equal share of 360°. Step 1: angle for one = 360° ÷ the total frequency. Step 2: multiply by each frequency. For the 30 students and their favourite colours: 360 ÷ 30 = 12°, so each student is 12°. Red: 7 × 12 = 84°. Blue: 9 × 12 = 108°. Green: 5 × 12 = 60°. Yellow: 4 × 12 = 48°. Purple: 5 × 12 = 60°. Step 3: check that the angles add up to 360°: 84 + 108 + 60 + 48 + 60 = 360. If they do not, an angle is wrong. Write the angles in an extra column of the frequency table.",
+              "board": [
+                "the whole circle = 360°",
+                "angle for one = 360° ÷ total frequency = 360 ÷ 30 = 12°",
+                "red 7 × 12 = 84°     blue 9 × 12 = 108°     green 5 × 12 = 60°",
+                "yellow 4 × 12 = 48°     purple 5 × 12 = 60°",
+                "check: 84 + 108 + 60 + 48 + 60 = 360°"
+              ],
+              "check": {
+                "question": "A pie chart shows the answers of 24 people. What angle shows 6 people?",
+                "options": [
+                  "60°",
+                  "6°",
+                  "15°",
+                  "90°"
+                ],
+                "answer": 3,
+                "explain": "Each person is 360 ÷ 24 = 15°, so 6 people are 6 × 15 = 90°. Check: 6 is a quarter of 24, and a quarter of 360° is 90°."
+              }
+            },
+            {
+              "heading": "Drawing and reading a pie chart",
+              "text": "To draw a pie chart, draw a circle by drawing round a lid or a small plastic plate, or with compasses while the grown-up watches. Mark the centre and draw one radius, a line from the centre to the edge. Put the centre of the protractor on the centre of the circle, with its zero line on the radius, and mark the first angle, 84°. Draw the next radius through the mark. Measure the next angle from this new line, and so on round the circle. The last sector should come out at the right angle by itself, which is a good check. Label each sector or use a key. To read a pie chart, turn the angle back into a frequency: frequency = angle ÷ 360 × total. A pie chart shows shares, not sizes: a slice of 90° is a quarter of the group, whether the group is 20 people or 2,000.",
+              "board": [
+                "draw a circle, mark the centre, draw one radius",
+                "protractor centre on the centre, zero line on the radius",
+                "measure 84°, draw the next radius, measure from the new line",
+                "the last sector is a check",
+                "reading: frequency = angle ÷ 360 × total",
+                "a pie chart shows SHARES, not sizes"
+              ],
+              "check": {
+                "question": "A pie chart shows the answers of 60 people. One sector is 120°. How many people does it show?",
+                "options": [
+                  "20",
+                  "120",
+                  "2",
+                  "40"
+                ],
+                "answer": 0,
+                "explain": "120 ÷ 360 = one third, and one third of 60 is 20 people. Check: each person is 360 ÷ 60 = 6°, and 20 × 6 = 120°."
+              }
+            },
+            {
+              "heading": "Stem-and-leaf diagrams",
+              "text": "A stem-and-leaf diagram puts every value in order and still shows its shape, like a bar chart turned on its side. Here are the lengths in mm of 15 leaves (example data): 34, 41, 28, 45, 37, 52, 30, 46, 39, 41, 27, 35, 48, 43, 50. Split each value into a stem, the tens digit, and a leaf, the ones digit. Write the stems 2, 3, 4 and 5 in a column with a line beside them, then write each leaf in the row of its stem. Then put the leaves of each row in order: 2 | 7 8, then 3 | 0 4 5 7 9, then 4 | 1 1 3 5 6 8, then 5 | 0 2. Always give a key, such as 3 | 4 means 34 mm, because without it a reader cannot tell whether 3 | 4 means 34 mm, 3.4 mm or 340 mm. Check: 2 + 5 + 6 + 2 = 15 leaves.",
+              "board": [
+                "2 | 7 8",
+                "3 | 0 4 5 7 9",
+                "4 | 1 1 3 5 6 8",
+                "5 | 0 2",
+                "key: 3 | 4 means 34 mm      (example data)",
+                "stem = tens digit, leaf = ones digit; leaves IN ORDER",
+                "check: 2 + 5 + 6 + 2 = 15 leaves"
+              ],
+              "check": {
+                "question": "In the leaf diagram with the key 3 | 4 means 34 mm, what length does 4 | 3 show?",
+                "options": [
+                  "4.3 mm",
+                  "34 mm",
+                  "43 mm",
+                  "7 mm"
+                ],
+                "answer": 2,
+                "explain": "The stem 4 is the tens digit and the leaf 3 is the ones digit, so 4 | 3 means 43 mm."
+              }
+            },
+            {
+              "heading": "Line graphs and histograms",
+              "text": "A line graph shows how something changes over time. Time goes along the horizontal axis. Here is the height of a class plant measured each week (example data): week 0: 4 cm, week 1: 6, week 2: 9, week 3: 13, week 4: 16, week 5: 18, week 6: 19. Plot each point and join the points with straight lines. The steepest part shows the fastest change: from week 2 to week 3 the plant grew 13 − 9 = 4 cm. A histogram shows grouped measured data, such as the bean plant heights in classes of width 10. It looks like a bar chart, but the bars touch, because the scale along the bottom is continuous: one class ends exactly where the next begins. When all the classes have the same width, the height of each bar is the frequency. In later years you will meet histograms with classes of different widths.",
+              "board": [
+                "line graph: change over TIME (time along the bottom)",
+                "plant (cm): week 0: 4, 1: 6, 2: 9, 3: 13, 4: 16, 5: 18, 6: 19",
+                "steepest part = fastest change: week 2 to 3, +4 cm",
+                "histogram: grouped MEASURED data, bars TOUCH",
+                "the scale along the bottom is continuous: 0, 10, 20, 30, 40",
+                "equal class widths: bar height = frequency"
+              ],
+              "check": {
+                "question": "Using the plant data, between which two weeks did the plant grow the most?",
+                "options": [
+                  "week 0 and week 1",
+                  "week 2 and week 3",
+                  "week 5 and week 6",
+                  "week 3 and week 4"
+                ],
+                "answer": 1,
+                "explain": "The growth each week is 2, 3, 4, 3, 2 and 1 cm. The biggest is 4 cm, from week 2 (9 cm) to week 3 (13 cm)."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "20 students said how many pets live in their home: 0 pets: 4, 1: 8, 2: 5, 3: 2, 4: 1 (made-up data). Work out the angles for a pie chart.",
+              "steps": [
+                "Total frequency: 4 + 8 + 5 + 2 + 1 = 20. Angle for one student: 360 ÷ 20 = 18°.",
+                "0 pets: 4 × 18 = 72°. 1 pet: 8 × 18 = 144°. 2 pets: 5 × 18 = 90°.",
+                "3 pets: 2 × 18 = 36°. 4 pets: 1 × 18 = 18°.",
+                "Check: 72 + 144 + 90 + 36 + 18 = 360°."
+              ],
+              "answer": "72°, 144°, 90°, 36° and 18°"
+            },
+            {
+              "problem": "A pie chart shows how 72 students travel to the park: walk 150°, bus 120°, bicycle 90° (made-up data). How many students use each way?",
+              "steps": [
+                "Check the angles first: 150 + 120 + 90 = 360°.",
+                "Walk: 150 ÷ 360 × 72 = 30 students.",
+                "Bus: 120 ÷ 360 × 72 = 24 students. Bicycle: 90 ÷ 360 × 72 = 18 students.",
+                "Check: 30 + 24 + 18 = 72 students."
+              ],
+              "answer": "walk 30, bus 24, bicycle 18"
+            },
+            {
+              "problem": "Draw a stem-and-leaf diagram for these puzzle times in seconds: 41, 35, 52, 48, 36, 44, 59, 38, 47, 50, 43, 35 (made-up data).",
+              "steps": [
+                "The values go from 35 to 59, so the stems are 3, 4 and 5.",
+                "Put each leaf by its stem in the order of the list: 3 | 5 6 8 5, then 4 | 1 8 4 7 3, then 5 | 2 9 0.",
+                "Order the leaves: 3 | 5 5 6 8, then 4 | 1 3 4 7 8, then 5 | 0 2 9.",
+                "Add a key, 4 | 1 means 41 seconds, and check: 4 + 5 + 3 = 12 values."
+              ],
+              "answer": "3 | 5 5 6 8;  4 | 1 3 4 7 8;  5 | 0 2 9;  key 4 | 1 means 41 seconds"
+            }
+          ],
+          "together": [
+            {
+              "question": "A pie chart shows the answers of 45 people. How many degrees stand for one person?",
+              "options": [
+                "45°",
+                "8°",
+                "9°",
+                "4.5°"
+              ],
+              "answer": 1,
+              "explain": "360 ÷ 45 = 8, so each person is 8°. Check: 45 × 8 = 360."
+            },
+            {
+              "question": "Which chart is best for showing how a plant's height changed week by week?",
+              "options": [
+                "A line graph",
+                "A pie chart",
+                "A compound bar chart",
+                "A stem-and-leaf diagram"
+              ],
+              "answer": 0,
+              "explain": "A line graph shows change over time, with the weeks along the bottom. A pie chart shows shares of a whole, not change."
+            }
+          ],
+          "practice": [
+            {
+              "question": "How should the bars of a bar chart for favourite colours be drawn?",
+              "options": [
+                "Touching, with no gaps",
+                "Equal widths with equal gaps between them",
+                "Different widths for different colours",
+                "As one bar split into parts"
+              ],
+              "answer": 1,
+              "explain": "Colours are categorical data, so the bars have equal widths and equal gaps. Touching bars are for measured data in a histogram."
+            },
+            {
+              "question": "A dual bar chart shows the travel table (Year 8: walk 9, bus 10, bicycle 6). How tall is the Year 8 bus bar?",
+              "options": [
+                "8",
+                "18",
+                "10",
+                "6"
+              ],
+              "answer": 2,
+              "explain": "Each bar shows one number from the table. Year 8 bus is 10."
+            },
+            {
+              "question": "A compound bar chart has one bar for Year 7 (walk 12, bus 8, bicycle 5). How tall is the whole bar?",
+              "options": [
+                "12",
+                "25",
+                "5",
+                "20"
+              ],
+              "answer": 1,
+              "explain": "The parts are stacked, so the whole bar is 12 + 8 + 5 = 25 tall."
+            },
+            {
+              "question": "A pie chart shows 60 people. What angle shows a group of 15 people?",
+              "options": [
+                "90°",
+                "15°",
+                "60°",
+                "45°"
+              ],
+              "answer": 0,
+              "explain": "Each person is 360 ÷ 60 = 6°, so 15 people are 15 × 6 = 90°. Check: 15 is a quarter of 60, and a quarter of 360° is 90°."
+            },
+            {
+              "question": "A pie chart shows 90 people. One sector is 40°. How many people does it show?",
+              "options": [
+                "40",
+                "4",
+                "9",
+                "10"
+              ],
+              "answer": 3,
+              "explain": "Each person is 360 ÷ 90 = 4°, so 40° shows 40 ÷ 4 = 10 people."
+            },
+            {
+              "question": "In the leaf diagram (2 | 7 8, 3 | 0 4 5 7 9, 4 | 1 1 3 5 6 8, 5 | 0 2, key 3 | 4 means 34 mm), how many leaves are longer than 45 mm?",
+              "options": [
+                "5",
+                "4",
+                "6",
+                "2"
+              ],
+              "answer": 1,
+              "explain": "The values longer than 45 are 46 and 48 in the 4 row, and 50 and 52 in the 5 row: 4 leaves. 45 itself is not longer than 45."
+            },
+            {
+              "question": "In the same leaf diagram, what is the shortest length?",
+              "options": [
+                "20 mm",
+                "2 mm",
+                "27 mm",
+                "72 mm"
+              ],
+              "answer": 2,
+              "explain": "The first stem is 2 and its first leaf is 7, so the shortest length is 27 mm."
+            },
+            {
+              "question": "Why do the bars of a histogram touch?",
+              "options": [
+                "To save space on the page",
+                "Because the data is measured, so the scale is continuous",
+                "Because the frequencies are all the same",
+                "Because a histogram shows categories"
+              ],
+              "answer": 1,
+              "explain": "A histogram shows grouped measured data. One class ends exactly where the next begins, so there are no gaps between the bars."
+            }
+          ],
+          "remember": [
+            "Bar charts: equal widths and gaps, a scale from 0, labels, a title.",
+            "Dual bars compare groups side by side; a compound bar stacks the parts and shows the total.",
+            "Pie chart angle = frequency × (360 ÷ total). The angles add up to 360°.",
+            "Reading a pie chart: frequency = angle ÷ 360 × total.",
+            "Stem-and-leaf: leaves in order, and always a key.",
+            "Line graphs show change over time; histograms show grouped measured data with touching bars."
+          ],
+          "activity": {
+            "title": "Draw your own pie chart",
+            "materials": [
+              "a protractor, a ruler and a pencil",
+              "a plastic lid or a small plastic plate to draw round",
+              "your survey sheet from lesson 1, or the colour data on page 2",
+              "coloured pencils"
+            ],
+            "steps": [
+              "Make a table of your data with a total. Work out 360 ÷ the total, then the angle for each answer, and check that the angles add up to 360°.",
+              "Draw round the lid to make a circle. Find and mark the centre, then draw one radius with the ruler.",
+              "Put the protractor's centre on the centre of the circle and its zero line on the radius. Mark the first angle and draw the next radius.",
+              "Measure each next angle from the last line you drew. Check that the last sector has the right angle.",
+              "Colour the sectors, add a key and a title, and write one sentence about what the chart shows."
+            ]
+          },
+          "tutor": {
+            "prepare": "A protractor, a ruler, coloured pencils and a plastic lid or plate to draw round. The survey sheet from lesson 1 if the student made one. Read the pages yourself first (5 minutes).",
+            "steps": [
+              "Ask the warm-up question. Say that a full turn is 360°.",
+              "Show: a bar chart, then a dual and a compound bar chart of the travel table. Ask what each one is best at.",
+              "Show: the pie chart angles for the colour data, with the check that they add up to 360°.",
+              "Do: draw one sector of 84° together with the protractor, starting from a radius.",
+              "Show: reading a pie chart with angle ÷ 360 × total.",
+              "Show: build the leaf diagram together, first unordered, then ordered, and add the key.",
+              "Show: the plant line graph and a histogram of the bean plants. Ask why the histogram bars touch.",
+              "Work through the examples and the together questions, then let the student do the practice alone, and finish with the pie chart activity."
+            ],
+            "mistakes": [
+              "Using the frequency as the angle: multiply by 360 ÷ total first.",
+              "Measuring each angle from the first line, not from the last line drawn.",
+              "Forgetting the key in a stem-and-leaf diagram, or leaving the leaves out of order.",
+              "Leaving gaps between histogram bars, or drawing touching bars for colours.",
+              "Reading a pie chart as sizes: two pies with different totals cannot be compared slice by slice."
+            ],
+            "ifStuck": "Fold a paper circle in half and in half again to see that a quarter is 90° and a half is 180°. Then find simple shares first: a quarter of the people is 90°, half is 180°.",
+            "stretch": "Ask: a pie chart for 40 people has a sector of 99°. Can that be right? (Each person is 360 ÷ 40 = 9°, and 99 ÷ 9 = 11 people, so yes. But a sector of 100° could not be right, because 100 ÷ 9 is not a whole number.)"
+          }
+        },
+        {
+          "id": "ma-1214-c15-l4",
+          "title": "Mean, median, mode and range",
+          "minutes": 45,
+          "goal": "By the end you can find the mean, median, mode and range from a list and from a frequency table, and choose the best average for a set of data.",
+          "hook": "A football coach wants one number that describes how many goals the team usually scores. A shop wants to know which T-shirt size to order most of. A class wants to say how tall its plants grew. Each needs an average: one value that stands for the whole set. But there are three different averages, and each one can give a different answer. Today you learn all three, and how to choose the one that describes the data best.",
+          "warmUp": {
+            "question": "Put these numbers in order from smallest to largest: 7, 3, 9, 1, 5.",
+            "options": [
+              "1, 3, 5, 7, 9",
+              "9, 7, 5, 3, 1",
+              "1, 3, 7, 5, 9",
+              "3, 1, 5, 7, 9"
+            ],
+            "answer": 0,
+            "explain": "Start with the smallest, 1, then 3, 5, 7 and the largest, 9."
+          },
+          "pages": [
+            {
+              "heading": "The mode and the median",
+              "text": "Here are the goals a made-up team scored in 9 matches: 2, 0, 3, 1, 2, 4, 2, 1, 3. The mode is the value that appears most often. 2 appears three times, more than any other value, so the mode is 2 goals. A set can have two modes, or none if every value appears once. The median is the middle value when the data is in order. First put it in order: 0, 1, 1, 2, 2, 2, 3, 3, 4. With 9 values, the middle one is the 5th, because (9 + 1) ÷ 2 = 5. The 5th value is 2, so the median is 2 goals. With an even number of values there are two middle values, and the median is halfway between them. For 3, 5, 8, 10, the median is (5 + 8) ÷ 2 = 6.5.",
+              "board": [
+                "goals: 2, 0, 3, 1, 2, 4, 2, 1, 3   (made-up data)",
+                "mode: the MOST COMMON value = 2",
+                "ORDER first: 0, 1, 1, 2, 2, 2, 3, 3, 4",
+                "median: the MIDDLE value; position (n + 1) ÷ 2 = (9 + 1) ÷ 2 = 5th -> 2",
+                "even number of values: 3, 5, 8, 10 -> median = (5 + 8) ÷ 2 = 6.5"
+              ],
+              "check": {
+                "question": "What is the median of 9, 2, 7, 4, 5?",
+                "options": [
+                  "7",
+                  "5",
+                  "4",
+                  "27"
+                ],
+                "answer": 1,
+                "explain": "Order first: 2, 4, 5, 7, 9. The middle value of 5 values is the 3rd, which is 5. 7 is the middle of the list before it was put in order."
+              }
+            },
+            {
+              "heading": "The mean and the range",
+              "text": "The mean is the average most people mean when they say average. Add up all the values, then divide by how many values there are. For the 9 matches, the total is 0 + 1 + 1 + 2 + 2 + 2 + 3 + 3 + 4 = 18 goals, so the mean is 18 ÷ 9 = 2 goals per match. The mean shares the total out equally, as if every match had the same score. It does not have to be one of the values, and it does not have to be a whole number: the mean of 4, 5 and 9 is 18 ÷ 3 = 6, and the mean of 1, 2 and 2 is 5 ÷ 3 = 1.666..., which is 1.7 to 1 decimal place. The range is not an average. It shows how spread out the data is: range = largest − smallest. For the goals, 4 − 0 = 4.",
+              "board": [
+                "mean = total of the values ÷ number of values",
+                "goals: total 18, 9 matches -> mean = 18 ÷ 9 = 2",
+                "the mean can be a decimal: (1 + 2 + 2) ÷ 3 = 1.666... = 1.7 (1 d.p.)",
+                "range = largest − smallest = 4 − 0 = 4",
+                "the range shows SPREAD; it is not an average"
+              ],
+              "check": {
+                "question": "What is the mean of 4, 8, 6, 10 and 7?",
+                "options": [
+                  "35",
+                  "6",
+                  "8",
+                  "7"
+                ],
+                "answer": 3,
+                "explain": "The total is 4 + 8 + 6 + 10 + 7 = 35, and there are 5 values, so the mean is 35 ÷ 5 = 7."
+              }
+            },
+            {
+              "heading": "The mean from a frequency table",
+              "text": "Here again is the made-up pets table: 0 pets: 4 students; 1 pet: 8; 2 pets: 5; 3 pets: 2; 4 pets: 1. To find the mean number of pets, we need the total number of pets, not the total number of students. Add a third column: value × frequency. 0 × 4 = 0, because the 4 students with no pets have 0 pets between them. 1 × 8 = 8. 2 × 5 = 10. 3 × 2 = 6. 4 × 1 = 4. The total number of pets is 0 + 8 + 10 + 6 + 4 = 28. The number of students is the total frequency, 20. So the mean is 28 ÷ 20 = 1.4 pets per student. Two slips to avoid: adding the frequencies (that gives 20 students, not the pets), and dividing by 5, the number of rows.",
+              "board": [
+                "pets | frequency | pets × frequency",
+                "0    | 4         | 0",
+                "1    | 8         | 8",
+                "2    | 5         | 10",
+                "3    | 2         | 6",
+                "4    | 1         | 4",
+                "total | 20 students | 28 pets",
+                "mean = 28 ÷ 20 = 1.4 pets   (divide by 20, NOT by 5 rows)"
+              ],
+              "check": {
+                "question": "A table shows 1 book: 2 children, 2 books: 3 children, 3 books: 5 children. What is the total number of books read?",
+                "options": [
+                  "10",
+                  "6",
+                  "23",
+                  "30"
+                ],
+                "answer": 2,
+                "explain": "Multiply each value by its frequency: 1 × 2 = 2, 2 × 3 = 6, 3 × 5 = 15. The total is 2 + 6 + 15 = 23 books. 10 is the number of children."
+              }
+            },
+            {
+              "heading": "Median, mode and range from a table",
+              "text": "The mode from a frequency table is the value with the highest frequency. In the pets table, the highest frequency is 8, for 1 pet, so the mode is 1 pet. Be careful: the mode is the value, 1, not the frequency, 8. The median is the middle value of all 20 students in order. With 20 values, it is halfway between the 10th and the 11th, because (20 + 1) ÷ 2 = 10.5. Count down the frequencies with a running total. The 0s are values 1 to 4. The 1s are values 5 to 12, because 4 + 8 = 12. So the 10th and the 11th values are both 1, and the median is 1 pet. The range is the largest value minus the smallest: 4 − 0 = 4 pets.",
+              "board": [
+                "mode = the VALUE with the highest frequency = 1 pet   (not 8)",
+                "median: 20 values -> (20 + 1) ÷ 2 = 10.5 -> between the 10th and the 11th",
+                "running totals: 0 pets -> values 1 to 4,  1 pet -> values 5 to 12",
+                "the 10th and the 11th are both 1 -> median = 1 pet",
+                "range = 4 − 0 = 4 pets"
+              ],
+              "check": {
+                "question": "In the pets table, what is the mode?",
+                "options": [
+                  "8",
+                  "1 pet",
+                  "4 pets",
+                  "1.4 pets"
+                ],
+                "answer": 1,
+                "explain": "The mode is the value with the highest frequency. The highest frequency is 8, and it belongs to 1 pet, so the mode is 1 pet."
+              }
+            },
+            {
+              "heading": "Choosing the best average",
+              "text": "Each average has its strengths. The mode is the only average for categorical data, such as the favourite colour, and it is useful when you want the most common choice: a made-up shop orders most of the T-shirt size that sells most often. The mean uses every value, so it is a good summary when there are no unusual values. The median is better when one value is far from the rest. Five puzzle times are 30, 32, 35, 36 and 120 seconds. The mean is 253 ÷ 5 = 50.6 seconds, which is more than four of the five times, so it does not describe the group well. The median, 35 seconds, does. When you compare two groups, give an average and the range. Example data: class A's plants have a median of 15 cm and a range of 10 cm; class B's have a median of 18 cm and a range of 25 cm. Class B's plants are taller on average, but their heights are more spread out.",
+              "board": [
+                "MODE: categories, or the most common choice (T-shirt sizes)",
+                "MEAN: uses every value; best with no unusual values",
+                "MEDIAN: best when a value is far from the rest",
+                "30, 32, 35, 36, 120: mean 50.6, median 35 -> the median describes it better",
+                "compare groups with an AVERAGE and the RANGE",
+                "A: median 15, range 10    B: median 18, range 25 (example data)"
+              ],
+              "check": {
+                "question": "Which average can you find for data on favourite colours?",
+                "options": [
+                  "The mean only",
+                  "The median only",
+                  "The mode",
+                  "The range"
+                ],
+                "answer": 2,
+                "explain": "Colours are words, so you cannot add them or put them in number order. The mode, the most common colour, is the only average you can find."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Find the mean, median, mode and range of the 15 leaf lengths in the stem-and-leaf diagram: 27, 28, 30, 34, 35, 37, 39, 41, 41, 43, 45, 46, 48, 50, 52 mm (example data).",
+              "steps": [
+                "The data is already in order. Median: (15 + 1) ÷ 2 = 8th value = 41 mm.",
+                "Mode: 41 appears twice and every other value once, so the mode is 41 mm. Range: 52 − 27 = 25 mm.",
+                "Total: 55 + 175 + 264 + 102 = 596 (the rows 27 + 28, then 30 to 39, then 41 to 48, then 50 + 52).",
+                "Mean: 596 ÷ 15 = 39.733..., which is 39.7 mm to 1 decimal place. Check: it lies between 27 and 52, near the middle."
+              ],
+              "answer": "mean 39.7 mm (1 d.p.), median 41 mm, mode 41 mm, range 25 mm"
+            },
+            {
+              "problem": "The pencils in 15 pencil cases: 2 pencils: 3 cases, 3: 5 cases, 4: 3 cases, 5: 3 cases, 6: 1 case (made-up data). Find the mean, median, mode and range.",
+              "steps": [
+                "Value × frequency: 2 × 3 = 6, 3 × 5 = 15, 4 × 3 = 12, 5 × 3 = 15, 6 × 1 = 6. Total pencils: 6 + 15 + 12 + 15 + 6 = 54.",
+                "Mean: 54 ÷ 15 cases = 3.6 pencils.",
+                "Median: (15 + 1) ÷ 2 = the 8th value. Running totals: the 2s are values 1 to 3, the 3s are values 4 to 8, so the 8th value is 3.",
+                "Mode: the highest frequency is 5, for 3 pencils. Range: 6 − 2 = 4."
+              ],
+              "answer": "mean 3.6, median 3, mode 3, range 4 pencils"
+            },
+            {
+              "problem": "Eight puzzle times in seconds are 42, 38, 45, 40, 39, 41, 95, 44 (made-up data). Find the median and the mean, and say which describes the group better.",
+              "steps": [
+                "Order: 38, 39, 40, 41, 42, 44, 45, 95. With 8 values, the median is halfway between the 4th and the 5th: (41 + 42) ÷ 2 = 41.5 seconds.",
+                "Total: 38 + 39 + 40 + 41 + 42 + 44 + 45 + 95 = 384. Mean: 384 ÷ 8 = 48 seconds.",
+                "Seven of the eight times are 45 seconds or less, but one time, 95, is far from the rest and pulls the mean up.",
+                "So the median, 41.5 seconds, describes the group better."
+              ],
+              "answer": "median 41.5 s, mean 48 s; the median is better because of the unusual time of 95 s"
+            }
+          ],
+          "together": [
+            {
+              "question": "What is the mean of 6, 9, 4, 7 and 9?",
+              "options": [
+                "9",
+                "35",
+                "5",
+                "7"
+              ],
+              "answer": 3,
+              "explain": "The total is 6 + 9 + 4 + 7 + 9 = 35, and there are 5 values, so the mean is 35 ÷ 5 = 7. 9 is the mode and 5 is the range."
+            },
+            {
+              "question": "A made-up team scored 0 goals in 1 match, 1 goal in 3 matches, 2 goals in 3 matches, 3 goals in 2 matches and 4 goals in 1 match. What is the mean number of goals per match?",
+              "options": [
+                "2",
+                "3.8",
+                "1.9",
+                "10"
+              ],
+              "answer": 2,
+              "explain": "Total goals: 0 × 1 + 1 × 3 + 2 × 3 + 3 × 2 + 4 × 1 = 0 + 3 + 6 + 6 + 4 = 19. Matches: 1 + 3 + 3 + 2 + 1 = 10. Mean: 19 ÷ 10 = 1.9 goals. Dividing 19 by the 5 rows gives 3.8, which is a slip."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What is the mode of 3, 7, 7, 2, 9, 7, 3?",
+              "options": [
+                "3",
+                "7",
+                "9",
+                "5.4"
+              ],
+              "answer": 1,
+              "explain": "7 appears three times, more than any other value, so the mode is 7."
+            },
+            {
+              "question": "What is the median of 8, 3, 9, 1, 6?",
+              "options": [
+                "9",
+                "5.4",
+                "6",
+                "8"
+              ],
+              "answer": 2,
+              "explain": "Order first: 1, 3, 6, 8, 9. The middle (3rd) value is 6. 9 is the middle of the list before it was put in order."
+            },
+            {
+              "question": "What is the median of 4, 10, 6, 8?",
+              "options": [
+                "7",
+                "6",
+                "8",
+                "14"
+              ],
+              "answer": 0,
+              "explain": "In order: 4, 6, 8, 10. There are two middle values, 6 and 8, so the median is (6 + 8) ÷ 2 = 7."
+            },
+            {
+              "question": "What is the mean of 5, 8, 2, 9, 6?",
+              "options": [
+                "5",
+                "30",
+                "7",
+                "6"
+              ],
+              "answer": 3,
+              "explain": "The total is 5 + 8 + 2 + 9 + 6 = 30, and there are 5 values, so the mean is 30 ÷ 5 = 6."
+            },
+            {
+              "question": "What is the range of 12, 5, 19, 8?",
+              "options": [
+                "14",
+                "19",
+                "7",
+                "11"
+              ],
+              "answer": 0,
+              "explain": "The largest value is 19 and the smallest is 5, so the range is 19 − 5 = 14."
+            },
+            {
+              "question": "Children read books in one week: 1 book: 2 children, 2 books: 3 children, 3 books: 5 children. What is the mean number of books per child?",
+              "options": [
+                "7.7",
+                "3.3",
+                "2.3",
+                "3"
+              ],
+              "answer": 2,
+              "explain": "Total books: 1 × 2 + 2 × 3 + 3 × 5 = 2 + 6 + 15 = 23. Children: 2 + 3 + 5 = 10. Mean: 23 ÷ 10 = 2.3 books."
+            },
+            {
+              "question": "In the same table (1 book: 2, 2 books: 3, 3 books: 5), what is the median?",
+              "options": [
+                "2",
+                "3",
+                "2.5",
+                "5"
+              ],
+              "answer": 2,
+              "explain": "There are 10 children, so the median is halfway between the 5th and the 6th values. The 1s are values 1 to 2 and the 2s are values 3 to 5, so the 5th is 2. The 3s start at the 6th, so the 6th is 3. The median is (2 + 3) ÷ 2 = 2.5."
+            },
+            {
+              "question": "A made-up shop sells T-shirts in sizes small, medium and large. Which average tells it which size to order most of?",
+              "options": [
+                "The mean",
+                "The mode",
+                "The median",
+                "The range"
+              ],
+              "answer": 1,
+              "explain": "The shop wants the size that sells most often, which is the mode. Sizes are categories, so the mean cannot be found."
+            }
+          ],
+          "remember": [
+            "Mode: the most common value. In a table, it is the value with the highest frequency, not the frequency.",
+            "Median: put the data in order first. The middle is at position (n + 1) ÷ 2.",
+            "Mean: total of the values ÷ number of values.",
+            "Mean from a table: add a value × frequency column, then divide by the total frequency.",
+            "Range = largest − smallest. It shows spread, not an average.",
+            "Median when a value is far from the rest; mode for categories; compare groups with an average and the range."
+          ],
+          "activity": {
+            "title": "Sticky-note averages",
+            "materials": [
+              "about 15 pencils and crayons of different lengths",
+              "a ruler marked in millimetres",
+              "sticky notes or small pieces of paper, and a pen"
+            ],
+            "steps": [
+              "Measure each pencil or crayon to the nearest millimetre and write each length on its own sticky note.",
+              "Put the notes in a line from shortest to longest. Find the middle note: that is the median. With an even number of notes, find the halfway value between the two middle ones.",
+              "Look for any length that appears more than once to find the mode, and work out the range.",
+              "Add up all the lengths and divide by the number of notes to find the mean. Compare it with the median.",
+              "Draw the lengths as a stem-and-leaf diagram, with the centimetres as the stem and a key."
+            ]
+          },
+          "tutor": {
+            "prepare": "About 15 pencils and crayons, a ruler in millimetres and sticky notes. Read the pages yourself first (5 minutes).",
+            "steps": [
+              "Ask the warm-up question. Say: the median needs the data in order.",
+              "Show: the mode and the median of the 9 match scores. Ask where the middle of 9 values is.",
+              "Show: the median of 3, 5, 8, 10, halfway between the two middle values.",
+              "Show: the mean as a fair share, and the range as the spread.",
+              "Do: build the third column of the pets table together. Ask: why is 0 × 4 equal to 0?",
+              "Show: the running totals to find the median from the table, and say that the mode is the value, not the frequency.",
+              "Talk about the puzzle times with 120 seconds in them. Ask which average is fairer and why.",
+              "Work through the examples and the together questions, let the student do the practice alone, and finish with the sticky notes."
+            ],
+            "mistakes": [
+              "Finding the middle of the list before ordering it: always order first.",
+              "Giving the frequency as the mode: the mode is the value with the highest frequency.",
+              "Adding the frequencies instead of value × frequency when finding a mean from a table.",
+              "Dividing by the number of rows instead of the total frequency.",
+              "Calling the range an average: it shows how spread out the data is."
+            ],
+            "ifStuck": "Use the sticky notes for every list: put them in order on the table, and remove one from each end until one (or two) are left in the middle. For the mean, use counters: put the totals into equal piles.",
+            "stretch": "Ask: five numbers have a mean of 8. Four of them are 6, 7, 9 and 10. What is the fifth? (The total must be 5 × 8 = 40, and 6 + 7 + 9 + 10 = 32, so the fifth number is 40 − 32 = 8.)"
+          }
+        },
+        {
+          "id": "ma-1214-c15-l5",
+          "title": "Misleading graphs",
+          "minutes": 40,
+          "goal": "By the end you can spot the main ways a graph can mislead (a cut axis, uneven scales, pictures and 3D, missing labels or sources), redraw it fairly, and ask the right questions of any graph.",
+          "hook": "An advert shows a bar that is much taller than another and says 'A huge rise in sales!'. Look closer and the scale starts at 95, not 0. The numbers are true, but the picture gives the wrong idea. Graphs in adverts, news and on social media can mislead by accident or on purpose. Every graph in this lesson is made up for practice. Today you learn to read any graph like a careful detective.",
+          "warmUp": {
+            "question": "The scale of a bar chart goes 0, 5, 10, 15. A bar reaches halfway between 10 and 15. What value does it show?",
+            "options": [
+              "11",
+              "12.5",
+              "15",
+              "13"
+            ],
+            "answer": 1,
+            "explain": "Halfway between 10 and 15 is 10 + 2.5 = 12.5."
+          },
+          "pages": [
+            {
+              "heading": "A cut axis",
+              "text": "This graph is made up. A juice stall sold 96 cups on Monday and 100 cups on Tuesday. A bar chart of this has a vertical axis that starts at 95 instead of 0. Monday's bar rises 96 − 95 = 1 step above the bottom, and Tuesday's bar rises 100 − 95 = 5 steps. So Tuesday's bar looks 5 times as tall, although sales went up by only 4 cups, about 4 per cent (4 ÷ 96 = 0.04...). Starting the axis above 0 is called cutting the axis. It makes small differences look large. A fair bar chart starts at 0. If an axis must start higher, for example to show small changes in a line graph, it should show a clear break sign, a small zigzag near the bottom of the axis, and the reader should be told.",
+              "board": [
+                "MADE-UP graph: juice cups, Monday 96, Tuesday 100",
+                "axis starts at 95: bars 1 and 5 steps tall -> Tuesday looks 5 times as tall",
+                "real change: 4 cups, about 4% (4 ÷ 96)",
+                "fair: start the axis at 0",
+                "or show a break sign (a zigzag) and say so"
+              ],
+              "check": {
+                "question": "What does a bar chart whose vertical axis starts at 95 instead of 0 do to the bars?",
+                "options": [
+                  "It makes every bar the same height",
+                  "It makes small differences look large",
+                  "It makes the totals add up to 100",
+                  "It has no effect on how the bars look"
+                ],
+                "answer": 1,
+                "explain": "Cutting off the bottom of every bar removes the same amount from each, so what is left shows only the difference, which then looks much bigger than it really is."
+              }
+            },
+            {
+              "heading": "Uneven scales",
+              "text": "The steps on a scale must be equal: 0, 10, 20, 30, 40. A made-up graph has its vertical axis labelled 0, 10, 20, 50, 100, with the labels the same distance apart. Then a bar for 50 looks only a little taller than a bar for 20, and the shape of the data is lost. Time scales can be uneven too. A made-up line graph of a club's members puts the years 2018, 2019, 2020, 2024 and 2025 at equal distances along the bottom. The years 2021, 2022 and 2023 are missing, so a rise over four years looks like a rise in one year. When you read any graph, check that each step on each axis is the same size.",
+              "board": [
+                "equal steps: 0, 10, 20, 30, 40   (fair)",
+                "UNEVEN: 0, 10, 20, 50, 100 at equal distances   (misleading)",
+                "years 2018, 2019, 2020, 2024, 2025 at equal distances: 3 years missing",
+                "check every step on BOTH axes"
+              ],
+              "check": {
+                "question": "A made-up graph has its scale labelled 0, 10, 20, 50, 100, all equally spaced. What is wrong?",
+                "options": [
+                  "The scale does not start at 0",
+                  "There are too many labels",
+                  "The steps are not equal, so the bars are out of proportion",
+                  "Nothing is wrong"
+                ],
+                "answer": 2,
+                "explain": "The steps are 10, 10, 30 and 50, but they are drawn the same size. So the heights of the bars no longer match the values."
+              }
+            },
+            {
+              "heading": "Pictures and 3D",
+              "text": "Some graphs use pictures instead of bars. A made-up advert shows two shopping bags: shop B sold twice as many bags as shop A, so its bag picture is drawn twice as tall. But it is also drawn twice as wide, to keep its shape. Its area is 2 × 2 = 4 times as big, so it looks four times as big, not twice. Our eyes judge the area, not only the height. Graphs drawn in 3D cause a similar problem. In a 3D pie chart, the slices at the front look bigger than equal slices at the back, and in 3D bar charts it is hard to read where the top of a bar meets the scale. A fair picture graph uses many small pictures of the same size, each worth the same amount, as in a pictogram with a key.",
+              "board": [
+                "MADE-UP advert: shop B sold 2 times as many as shop A",
+                "picture 2 times as tall AND 2 times as wide -> area 4 times -> looks 4 times as big",
+                "3D pie: front slices look bigger than equal back slices",
+                "fair: same-size pictures, each worth the same, with a key"
+              ],
+              "check": {
+                "question": "A picture is drawn 3 times as tall and 3 times as wide as another. How many times as big does it look?",
+                "options": [
+                  "3 times",
+                  "6 times",
+                  "9 times",
+                  "27 times"
+                ],
+                "answer": 2,
+                "explain": "Its area is 3 × 3 = 9 times as big, so it looks 9 times as big, although it stands for a value only 3 times as large."
+              }
+            },
+            {
+              "heading": "Missing labels and missing information",
+              "text": "A graph can also mislead by what it leaves out. With no title, no labels on the axes or no units, the reader cannot tell what is being measured: cups or bottles, per day or per week. With no source and year, the reader cannot check the data or tell whether it is old. Parts should add up to the whole: a made-up pie chart that shows 45%, 35% and 30% adds up to 110%, so something is wrong. A small sample can mislead too: a made-up advert says '4 out of 5 people prefer our game', but if only 5 people were asked, the result could easily change with another 5. Public data should always name who collected it and the year, and big numbers are usually rounded and given with about.",
+              "board": [
+                "no title, no axis labels, no units -> what is measured?",
+                "no source and year -> it cannot be checked",
+                "parts must add to the whole: 45% + 35% + 30% = 110%  (wrong)",
+                "small sample: '4 out of 5' when only 5 were asked",
+                "public data: WHO collected it and the YEAR"
+              ],
+              "check": {
+                "question": "A made-up pie chart shows three slices labelled 50%, 30% and 25%. What is wrong?",
+                "options": [
+                  "Nothing is wrong",
+                  "A pie chart cannot show three slices",
+                  "The slices add up to 105%, not 100%",
+                  "The largest slice should be at the front"
+                ],
+                "answer": 2,
+                "explain": "The slices of a pie chart make up one whole, so the percentages must add up to 100%. Here 50 + 30 + 25 = 105, so at least one label is wrong."
+              }
+            },
+            {
+              "heading": "Questions to ask of any graph",
+              "text": "When you meet a graph, ask these questions before you believe what it seems to say. Who made it, and why? An advert wants to sell something. Where does the data come from, and what year is it for? How many people or things were counted? Does each axis start at 0, or is there a break sign? Are the steps on each scale equal, and are there gaps in the years? Are there a title, labels and units? Do the parts add up to the whole? Are pictures fair, or does their area grow too much? Then say in your own words what the graph really shows. A careful reader does not say a graph is wrong just because it looks surprising: they check it, and they redraw it fairly if they need to.",
+              "board": [
+                "WHO made it, and WHY?",
+                "WHERE is the data from, and what YEAR? HOW MANY were counted?",
+                "does each axis start at 0? equal steps? missing years?",
+                "title, labels, units?   do the parts add to the whole?",
+                "fair pictures?   then: what does it REALLY show?"
+              ],
+              "check": {
+                "question": "A graph from a website shows a big rise. Which question should you ask first?",
+                "options": [
+                  "What colours were used?",
+                  "Who made it, and where does the data come from?",
+                  "How wide are the bars?",
+                  "Is the title in capital letters?"
+                ],
+                "answer": 1,
+                "explain": "Knowing who made the graph and where its data comes from tells you whether you can trust it and check it. Colours and letters do not change what the data says."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A made-up bar chart shows a school's recycling: term 1 48 kg, term 2 52 kg. Its vertical axis starts at 46 kg. What does it seem to show, and what is the truth?",
+              "steps": [
+                "Above 46, term 1's bar is 48 − 46 = 2 kg tall and term 2's bar is 52 − 46 = 6 kg tall.",
+                "So term 2's bar looks 6 ÷ 2 = 3 times as tall as term 1's.",
+                "The real rise is 52 − 48 = 4 kg, and 4 ÷ 48 = 0.083..., which is about 8%.",
+                "Redraw it fairly with the axis starting at 0: the two bars are then nearly the same height."
+              ],
+              "answer": "It seems to show recycling tripled; in fact it rose by 4 kg, about 8%."
+            },
+            {
+              "problem": "A made-up line graph shows a club's members: 2018: 40, 2019: 44, 2020: 48, 2024: 60, 2025: 62. The years are equally spaced along the bottom. What is misleading?",
+              "steps": [
+                "2021, 2022 and 2023 are missing, but the gap from 2020 to 2024 is drawn the same size as one year.",
+                "The line seems to jump by 60 − 48 = 12 members in one step, the biggest rise on the graph.",
+                "But that rise took 4 years: 12 ÷ 4 = 3 members a year, which is less than the 4 a year from 2018 to 2020.",
+                "Fair: space the years equally, 2018 to 2025, so the gap of four years shows its real width."
+              ],
+              "answer": "The uneven time scale makes a slower rise (3 a year) look like the fastest one."
+            },
+            {
+              "problem": "A made-up advert shows a pie chart with the labels 40% like our game, 35% like it a lot and 30% love it, and says 'Over 100% of players like our game!'. What questions should you ask?",
+              "steps": [
+                "Add the parts: 40 + 35 + 30 = 105%. The slices of one pie must add up to 100%, so the labels are wrong.",
+                "The groups like it, like it a lot and love it may overlap, so a player could be counted twice.",
+                "Ask: how many players were asked, who chose them, and who made the chart? It is an advert.",
+                "No answer box is given for players who do not like the game, so the question was not fair either."
+              ],
+              "answer": "The parts add to 105%, the groups overlap, there is no 'do not like' box, and the size and source of the sample are missing."
+            }
+          ],
+          "together": [
+            {
+              "question": "A made-up advert says 'Our juice is twice as popular!' and shows a bottle picture drawn twice as tall and twice as wide as the other. What is misleading?",
+              "options": [
+                "The bottle looks four times as big, not twice",
+                "The bottle should be drawn three times as tall",
+                "Nothing, because the juice really is twice as popular",
+                "Bottles should never be drawn in adverts"
+              ],
+              "answer": 0,
+              "explain": "Twice as tall and twice as wide gives an area 2 × 2 = 4 times as big, so the picture looks four times as big, although the juice is only twice as popular."
+            },
+            {
+              "question": "A made-up bar chart's vertical axis starts at 90. The two bars show 92 and 98. How many times as tall does the second bar look?",
+              "options": [
+                "About 1.07 times",
+                "2 times",
+                "6 times",
+                "4 times"
+              ],
+              "answer": 3,
+              "explain": "Above 90 the bars are 92 − 90 = 2 and 98 − 90 = 8 tall, so the second looks 8 ÷ 2 = 4 times as tall. The real values differ by only 6, and 98 ÷ 92 is about 1.07."
+            }
+          ],
+          "practice": [
+            {
+              "question": "Why should a bar chart's vertical axis usually start at 0?",
+              "options": [
+                "So that the heights of the bars compare fairly",
+                "So that the chart fits on the page",
+                "So that the bars have gaps",
+                "So that the title is easier to read"
+              ],
+              "answer": 0,
+              "explain": "When the axis starts at 0, a bar twice as tall really does show twice as much, so the heights compare fairly."
+            },
+            {
+              "question": "The years 2010, 2012, 2014, 2020 are equally spaced on a made-up line graph. What is misleading?",
+              "options": [
+                "The years should go down, not up",
+                "There are too few years",
+                "The gap from 2014 to 2020 is 6 years but looks like 2",
+                "Years should never be on a graph"
+              ],
+              "answer": 2,
+              "explain": "The steps are 2, 2 and 6 years, but they are drawn the same size, so a change over 6 years looks like a change over 2 years."
+            },
+            {
+              "question": "A made-up bar chart has no labels on its axes and no title. What can a reader not tell?",
+              "options": [
+                "How many bars there are",
+                "Which bar is tallest",
+                "What the bars measure and in what units",
+                "Whether the bars have gaps"
+              ],
+              "answer": 2,
+              "explain": "You can still see the bars, but without labels, units or a title you cannot tell what they measure: cups, people or kilograms, per day or per year."
+            },
+            {
+              "question": "A made-up pie chart shows 45%, 35% and 30%. What can you say for certain?",
+              "options": [
+                "The chart is fair",
+                "At least one label is wrong, because the parts add to 110%",
+                "The largest slice is 110%",
+                "The chart needs a break sign"
+              ],
+              "answer": 1,
+              "explain": "45 + 35 + 30 = 110, but the slices of one pie make 100%. So at least one label must be wrong."
+            },
+            {
+              "question": "A made-up advert says '9 out of 10 people liked our game'. Which question matters most?",
+              "options": [
+                "How many people were asked, and who chose them?",
+                "What colour was the advert?",
+                "Was the game fun to play?",
+                "Was the advert shown on television?"
+              ],
+              "answer": 0,
+              "explain": "If only 10 people were asked, or the company chose its own fans, the result tells us little about players in general."
+            },
+            {
+              "question": "A made-up bar chart starts its axis at 40. The bars show 44 and 52. How many times as tall does the second bar look?",
+              "options": [
+                "4 times",
+                "3 times",
+                "2 times",
+                "About 1.2 times"
+              ],
+              "answer": 1,
+              "explain": "Above 40 the bars are 44 − 40 = 4 and 52 − 40 = 12 tall, so the second looks 12 ÷ 4 = 3 times as tall. In fact 52 ÷ 44 is only about 1.2 times."
+            },
+            {
+              "question": "What should a graph of public data always give?",
+              "options": [
+                "The name of the person who drew it",
+                "Who collected the data and the year it is for",
+                "A picture for every bar",
+                "A 3D effect"
+              ],
+              "answer": 1,
+              "explain": "With the source and the year, a reader can check the data and see whether it is out of date."
+            },
+            {
+              "question": "A made-up picture graph draws one shop's bag 2 times as tall and 2 times as wide as another's to show 2 times the sales. Which is a fair way to redraw it?",
+              "options": [
+                "Draw it 4 times as tall",
+                "Draw it in 3D",
+                "Use equal-sized bag pictures, each worth the same number",
+                "Leave out the smaller shop"
+              ],
+              "answer": 2,
+              "explain": "Equal-sized pictures, each worth the same, with a key, show 2 times as many bags as twice as many pictures, so the area is fair."
+            }
+          ],
+          "remember": [
+            "A graph can mislead even when every number in it is true.",
+            "A bar chart's scale should start at 0, or show a break sign and say so.",
+            "The steps on every scale must be equal, with no missing years.",
+            "A picture made 2 times as tall and 2 times as wide looks 4 times as big.",
+            "Look for a title, labels, units, a source and a year, and parts that add to the whole.",
+            "Ask who made the graph and why, then say what it really shows."
+          ],
+          "activity": {
+            "title": "Graph detective",
+            "materials": [
+              "squared paper, a ruler and a pencil",
+              "the colour data from lesson 2, or your own survey data"
+            ],
+            "steps": [
+              "Draw a fair bar chart of your data: a scale from 0 in equal steps, labels, units and a title.",
+              "Now draw the same data as a misleading graph on purpose: start the axis just below the smallest bar. Write MADE-UP MISLEADING GRAPH across the top.",
+              "Show both graphs to your grown-up and ask what each one seems to say.",
+              "Make a list of the questions from page 5 and use them on both graphs.",
+              "With the grown-up, look at a graph in a newspaper or on a website and use the same questions. Write down its source and year if they are given."
+            ]
+          },
+          "tutor": {
+            "prepare": "Squared paper, a ruler and a pencil, and the colour data from lesson 2. If you can, find one graph in a newspaper or on a trusted website to look at together. Read the pages yourself first (5 minutes).",
+            "steps": [
+              "Ask the warm-up question about reading a scale.",
+              "Say: every graph in this lesson is made up for practice.",
+              "Show: the juice graph with its axis starting at 95. Ask: how much taller does Tuesday look, and how much did sales really go up?",
+              "Show: the uneven scale and the missing years. Count the steps together.",
+              "Show: two squares, one 2 times as tall and 2 times as wide. Count how many small squares fit inside it.",
+              "Talk about missing labels, sources and years, and parts that do not add up to the whole.",
+              "Read the list of questions on page 5 aloud and use it on one graph together, then work through the examples and the together questions.",
+              "Let the student do the practice alone, and finish with the graph detective activity."
+            ],
+            "mistakes": [
+              "Believing the height of a bar without checking where the scale starts.",
+              "Not checking that the steps on the scale are equal.",
+              "Judging a picture by its height when the eye sees its area.",
+              "Thinking every surprising graph is wrong: check it first, then decide.",
+              "Forgetting that parts of a pie chart must add up to 100%."
+            ],
+            "ifStuck": "Draw the juice data twice on squared paper, once from 0 and once from 95, and count the squares in each bar. Seeing both side by side makes the trick clear.",
+            "stretch": "Ask: a made-up graph says a fruit stall's sales rose from 200 to 210 a week. Draw two bar charts, one that makes the rise look tiny and one that makes it look huge, without changing any number. (Start one axis at 0 and the other at 195 or 200; the rise is 10, which is 5% of 200.)"
+          }
+        }
+      ],
+      "test": [
+        {
+          "question": "Which of these is a statistical question?",
+          "options": [
+            "How many legs does a spider have?",
+            "How long does it take students in our class to finish a puzzle?",
+            "What is the capital of our country?",
+            "How many minutes are there in an hour?"
+          ],
+          "answer": 1,
+          "explain": "Different students take different times, so we must collect data, and the answers vary. The other questions each have one fixed answer."
+        },
+        {
+          "question": "Arjun counts the birds that visit a feeder outside his window each morning for a week. What kind of data has he collected?",
+          "options": [
+            "Secondary data",
+            "Categorical data",
+            "Continuous data",
+            "Primary data"
+          ],
+          "answer": 3,
+          "explain": "Arjun collected the counts himself, so it is primary data. It is also discrete, because birds are counted."
+        },
+        {
+          "question": "Which of these is continuous data?",
+          "options": [
+            "The number of pets in a home",
+            "The favourite colour of each student",
+            "The time taken to finish a puzzle",
+            "The number of goals in a match"
+          ],
+          "answer": 2,
+          "explain": "Time is measured and can take any value in a range, so it is continuous. Pets and goals are counted (discrete), and colours are categorical."
+        },
+        {
+          "question": "The classes are 30 ≤ t < 40 and 40 ≤ t < 50. In which class does a time of exactly 40 seconds go?",
+          "options": [
+            "40 ≤ t < 50",
+            "30 ≤ t < 40",
+            "Both classes",
+            "Neither class"
+          ],
+          "answer": 0,
+          "explain": "30 ≤ t < 40 means less than 40, so 40 is not in it. 40 is 40 or more, so it goes in 40 ≤ t < 50."
+        },
+        {
+          "question": "In a made-up two-way table, 30 students choose chess or drawing. 16 are in Year 7, and 9 of them choose chess. How many Year 7 students choose drawing?",
+          "options": [
+            "9",
+            "14",
+            "7",
+            "21"
+          ],
+          "answer": 2,
+          "explain": "The Year 7 row must add up to 16, so drawing is 16 − 9 = 7."
+        },
+        {
+          "question": "A pie chart shows the answers of 36 people. What angle shows 7 people?",
+          "options": [
+            "70°",
+            "7°",
+            "36°",
+            "63°"
+          ],
+          "answer": 0,
+          "explain": "Each person is 360 ÷ 36 = 10°, so 7 people are 7 × 10 = 70°."
+        },
+        {
+          "question": "A stem-and-leaf diagram shows 1 | 2 5 8, 2 | 0 3 3 7, 3 | 1 4, with the key 2 | 3 means 23. What is the median?",
+          "options": [
+            "20",
+            "23",
+            "25",
+            "3"
+          ],
+          "answer": 1,
+          "explain": "There are 3 + 4 + 2 = 9 values: 12, 15, 18, 20, 23, 23, 27, 31, 34. The middle (5th) value is 23."
+        },
+        {
+          "question": "A made-up table shows 0 goals in 2 matches, 1 goal in 4 matches, 2 goals in 3 matches and 3 goals in 1 match. What is the mean number of goals per match?",
+          "options": [
+            "2.5",
+            "1.3",
+            "1",
+            "4"
+          ],
+          "answer": 1,
+          "explain": "Total goals: 0 × 2 + 1 × 4 + 2 × 3 + 3 × 1 = 0 + 4 + 6 + 3 = 13. Matches: 2 + 4 + 3 + 1 = 10. Mean: 13 ÷ 10 = 1.3 goals."
+        },
+        {
+          "question": "What is the median of 12, 7, 15, 9, 20, 10?",
+          "options": [
+            "12",
+            "15",
+            "11",
+            "9.5"
+          ],
+          "answer": 2,
+          "explain": "Order first: 7, 9, 10, 12, 15, 20. The two middle values are 10 and 12, so the median is (10 + 12) ÷ 2 = 11."
+        },
+        {
+          "question": "Six made-up puzzle times are 40, 42, 43, 45, 46 and 150 seconds. Which average describes the group best?",
+          "options": [
+            "The mean, because it uses every value",
+            "The range, because it is the biggest",
+            "The median, because one time is far from the rest",
+            "The mode, because every time is different"
+          ],
+          "answer": 2,
+          "explain": "The time of 150 seconds pulls the mean up to 61 seconds, more than five of the six times. The median, (43 + 45) ÷ 2 = 44 seconds, describes the group better."
+        },
+        {
+          "question": "A made-up bar chart starts its axis at 60. The bars show 62 and 68. Why is this misleading?",
+          "options": [
+            "The second bar looks 4 times as tall, but the values differ by only 6",
+            "The bars should be drawn in 3D",
+            "The scale should go up in 5s",
+            "The bars should touch"
+          ],
+          "answer": 0,
+          "explain": "Above 60 the bars are 2 and 8 tall, so the second looks 8 ÷ 2 = 4 times as tall. In fact 68 is only about 1.1 times 62."
+        },
+        {
+          "question": "Which chart suits grouped measured data, such as plant heights in classes of width 10 cm?",
+          "options": [
+            "A pie chart of each plant",
+            "A bar chart with gaps between the bars",
+            "A histogram, with bars that touch",
+            "A compound bar chart"
+          ],
+          "answer": 2,
+          "explain": "Measured data has a continuous scale, so the bars of a histogram touch: each class ends where the next begins."
+        }
+      ]
     },
     {
       "id": "ma-1214-c16",

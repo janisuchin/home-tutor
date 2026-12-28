@@ -20277,13 +20277,13 @@
       "id": "ma-911-c15",
       "n": 15,
       "title": "Brackets, letters and simple equations",
-      "bigIdea": "The order of operations says which part of a calculation comes first, and a letter can stand for an unknown number in a rule or an equation.",
+      "bigIdea": "The order of operations says which part of a calculation comes first, and a letter can stand for an unknown number in a rule, a formula or an equation.",
       "learn": [
         "Use the order of operations, including brackets",
         "Write a rule in words and then with a letter",
         "Substitute numbers into a simple formula",
-        "Solve one-step and two-step equations using a balance",
-        "Describe and continue number sequences",
+        "Solve one-step and two-step equations using a balance, and check the answer",
+        "Describe and continue number sequences with a term-to-term rule and a position-to-term rule",
         "Find the rule for a growing pattern of shapes"
       ],
       "plan": [
@@ -20296,35 +20296,55 @@
       "words": [
         {
           "word": "brackets",
-          "meaning": ""
+          "meaning": "the signs ( and ) put round part of a calculation to show that this part is worked out first"
         },
         {
           "word": "order of operations",
-          "meaning": ""
+          "meaning": "the agreed order for working out a calculation: brackets first, then multiplying and dividing, then adding and subtracting"
         },
         {
           "word": "letter",
-          "meaning": ""
+          "meaning": "in maths, a letter such as n or x that stands for a number"
         },
         {
           "word": "unknown",
-          "meaning": ""
+          "meaning": "a number that we do not know yet, often written as a letter"
+        },
+        {
+          "word": "expression",
+          "meaning": "numbers and letters joined by signs such as + and ×, with no equals sign, for example n + 3 or 4n"
         },
         {
           "word": "formula",
-          "meaning": ""
+          "meaning": "a rule written with letters that shows how to work out one amount from others, for example P = 4s"
         },
         {
           "word": "substitute",
-          "meaning": ""
+          "meaning": "to put a number in place of a letter"
         },
         {
           "word": "equation",
-          "meaning": ""
+          "meaning": "a number sentence with an equals sign, where both sides have the same value, often with an unknown to find"
+        },
+        {
+          "word": "solve",
+          "meaning": "to find the number that the letter stands for, so that the equation is true"
         },
         {
           "word": "sequence",
-          "meaning": ""
+          "meaning": "a list of numbers or shapes that follow a rule"
+        },
+        {
+          "word": "term",
+          "meaning": "one of the numbers in a sequence"
+        },
+        {
+          "word": "term-to-term rule",
+          "meaning": "the rule that takes you from one term to the next, such as add 3"
+        },
+        {
+          "word": "position-to-term rule",
+          "meaning": "the rule that works out a term from its position in the sequence, such as 3 × position + 1"
         }
       ],
       "boards": [
@@ -20367,8 +20387,1647 @@
         "mf-expressions",
         "mf-powers-order-operations"
       ],
-      "hardPart": "Children work left to right without noticing brackets or multiplication, and think a letter stands for a word, such as a for apples.",
-      "teachTip": "Hide marbles in a cloth bag called n and use a kitchen balance or drawn scales to show that whatever you do to one side you must do to the other."
+      "hardPart": "Children work from left to right without noticing brackets or multiplication, and think a letter stands for a word, such as a for apples, instead of a number. They also read 3n as thirty-something instead of 3 × n, and do something to only one side of an equation.",
+      "teachTip": "Hide counters in a cloth bag called n and use drawn scales or a kitchen balance to show that whatever you do to one side you must do to the other. Check every answer by putting it back into the equation.",
+      "lessons": [
+        {
+          "id": "ma-911-c15-l1",
+          "title": "Brackets first: the order of operations",
+          "minutes": 35,
+          "goal": "By the end you can work out a calculation with more than one operation, and with brackets, in the agreed order, and check your answer.",
+          "hook": "Two friends work out 2 + 3 × 4. Mira gets 20 and Leo gets 14. They used the same numbers, so how can they get different answers? If everyone worked in their own order, a shop bill, a recipe or a building plan could mean different things to different people. So mathematicians all over the world agreed on one order. Today you learn it, and you find out who was right.",
+          "warmUp": {
+            "question": "What is 6 × 7?",
+            "options": [
+              "42",
+              "48",
+              "36"
+            ],
+            "answer": 0,
+            "explain": "6 × 7 = 42. You can build it from 5 × 7 = 35 and one more 7: 35 + 7 = 42."
+          },
+          "pages": [
+            {
+              "heading": "Why we need an order",
+              "text": "Look again at 2 + 3 × 4. If you work from left to right, you add first: 2 + 3 = 5, then 5 × 4 = 20. If you multiply first, you get 3 × 4 = 12, then 2 + 12 = 14. Only one of these can be the agreed answer, and it is 14. Here is a picture that shows why. You have 2 loose pencils and 3 boxes with 4 pencils in each. The boxes hold 3 × 4 = 12 pencils, and with the 2 loose ones that makes 14 pencils. The multiplication belongs together, so it is done first. Each sign, such as +, −, × or ÷, is called an operation. The order of operations is the agreed order for doing them.",
+              "board": [
+                "2 + 3 × 4",
+                "left to right: 5 × 4 = 20   (not the agreed answer)",
+                "multiply first: 2 + 12 = 14   (the agreed answer)",
+                "2 loose pencils + 3 boxes of 4 pencils = 2 + 12 = 14 pencils"
+              ],
+              "check": {
+                "question": "Work out 5 + 2 × 3.",
+                "options": [
+                  "11",
+                  "21",
+                  "13"
+                ],
+                "answer": 0,
+                "explain": "Multiply first: 2 × 3 = 6. Then 5 + 6 = 11. Adding first gives 7 × 3 = 21, which is not the agreed order."
+              }
+            },
+            {
+              "heading": "Multiply and divide before add and subtract",
+              "text": "The first part of the rule is this: multiplying and dividing come before adding and subtracting. In 10 − 6 ÷ 2, divide first: 6 ÷ 2 = 3, then 10 − 3 = 7. In 4 × 5 + 3 × 2, there are two multiplications. Do both of them first: 4 × 5 = 20 and 3 × 2 = 6. Then add: 20 + 6 = 26. A good habit is to underline the multiplying and dividing parts before you start. Work them out, write the shorter calculation on the next line, and only then add and subtract. Writing one step on each line makes it easy to check your work later.",
+              "board": [
+                "× and ÷ come BEFORE + and −",
+                "10 − 6 ÷ 2 = 10 − 3 = 7",
+                "4 × 5 + 3 × 2 = 20 + 6 = 26",
+                "underline the × and ÷ parts first, then write one step on each line"
+              ],
+              "check": {
+                "question": "Work out 20 − 4 × 3.",
+                "options": [
+                  "8",
+                  "48",
+                  "12"
+                ],
+                "answer": 0,
+                "explain": "Multiply first: 4 × 3 = 12. Then 20 − 12 = 8. Subtracting first gives 16 × 3 = 48, which is not the agreed order."
+              }
+            },
+            {
+              "heading": "Same kind of step: left to right",
+              "text": "Multiplying and dividing are partners: neither one comes before the other. When a calculation has only these two, work from left to right. So 24 ÷ 4 × 2 = 6 × 2 = 12. It is not 24 ÷ 8 = 3. Adding and subtracting are partners too, and they also go from left to right. So 20 − 8 + 2 = 12 + 2 = 14. It is not 20 − 10 = 10. A helpful way to see this: subtracting 8 and then adding 2 is not the same as subtracting 10. Many children make this slip because they add the 8 and the 2 first, so always read from the left.",
+              "board": [
+                "× and ÷ are partners: work LEFT TO RIGHT",
+                "24 ÷ 4 × 2 = 6 × 2 = 12   (not 24 ÷ 8 = 3)",
+                "+ and − are partners: work LEFT TO RIGHT",
+                "20 − 8 + 2 = 12 + 2 = 14   (not 20 − 10 = 10)"
+              ],
+              "check": {
+                "question": "Work out 15 − 5 + 3.",
+                "options": [
+                  "13",
+                  "7",
+                  "23"
+                ],
+                "answer": 0,
+                "explain": "Add and subtract from left to right: 15 − 5 = 10, then 10 + 3 = 13. Adding 5 + 3 first would give 15 − 8 = 7, which is a slip."
+              }
+            },
+            {
+              "heading": "Brackets first",
+              "text": "Sometimes we want an adding step to be done first. Then we put it in brackets, because brackets always come first. In (2 + 3) × 4, work out the bracket: 2 + 3 = 5, then 5 × 4 = 20. So Mira's answer of 20 belongs to a different calculation, the one with brackets. Brackets can change the answer a lot. 30 − (10 − 4) = 30 − 6 = 24, but 30 − 10 − 4 = 20 − 4 = 16. When a number is written right next to a bracket, it means multiply. So 3(4 + 1) means 3 × (4 + 1) = 3 × 5 = 15. Inside a bracket, the same order of operations is used.",
+              "board": [
+                "BRACKETS FIRST",
+                "(2 + 3) × 4 = 5 × 4 = 20",
+                "30 − (10 − 4) = 30 − 6 = 24      30 − 10 − 4 = 16",
+                "3(4 + 1) means 3 × (4 + 1) = 3 × 5 = 15"
+              ],
+              "check": {
+                "question": "Work out (8 − 3) × 2.",
+                "options": [
+                  "10",
+                  "2",
+                  "16"
+                ],
+                "answer": 0,
+                "explain": "Brackets first: 8 − 3 = 5. Then 5 × 2 = 10. Without the brackets, 8 − 3 × 2 = 8 − 6 = 2."
+              }
+            },
+            {
+              "heading": "The whole rule, and calculators",
+              "text": "Here is the whole rule for now. First, brackets. Next, multiplying and dividing, from left to right. Last, adding and subtracting, from left to right. Some people remember it with a word: BODMAS in India and many other countries, BIDMAS in England and PEMDAS in the USA. In BIDMAS and PEMDAS the middle letter, I or E, stands for powers, which you will meet in later years. In BODMAS the O is read as 'of' or 'order'. They are all the same rule. Many calculators follow the order of operations: type 2 + 3 × 4 = and they show 14. Some simple calculators work out each step as soon as you press it and show 20. Try this test on any calculator before you trust it with a long calculation.",
+              "board": [
+                "1st  brackets ( )",
+                "2nd  × and ÷, left to right",
+                "3rd  + and −, left to right",
+                "memory words: BODMAS, BIDMAS, PEMDAS (the same rule)",
+                "calculator test: 2 + 3 × 4 =  should show 14"
+              ],
+              "check": {
+                "question": "A calculator shows 14 when you type 2 + 3 × 4 =. What does this tell you?",
+                "options": [
+                  "It follows the order of operations",
+                  "It works from left to right",
+                  "It has made a mistake"
+                ],
+                "answer": 0,
+                "explain": "The agreed answer is 14, because 3 × 4 is done first. A calculator that works from left to right would show 20."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Work out 18 − 2 × 5 + 4.",
+              "steps": [
+                "Look for brackets: there are none.",
+                "Multiply first: 2 × 5 = 10. Write 18 − 10 + 4.",
+                "Subtract and add from left to right: 18 − 10 = 8, then 8 + 4 = 12.",
+                "Check by working it again, one step on each line: 2 × 5 = 10, 18 − 10 = 8, 8 + 4 = 12."
+              ],
+              "answer": "12"
+            },
+            {
+              "problem": "Work out (7 + 5) ÷ 3 × 2.",
+              "steps": [
+                "Brackets first: 7 + 5 = 12. Write 12 ÷ 3 × 2.",
+                "Divide and multiply from left to right: 12 ÷ 3 = 4.",
+                "Then 4 × 2 = 8.",
+                "Check: working right to left by mistake would give 12 ÷ 6 = 2, which is a different answer, so the left-to-right order matters."
+              ],
+              "answer": "8"
+            },
+            {
+              "problem": "Put one pair of brackets into 3 + 6 × 2 − 1 to make the answer 17.",
+              "steps": [
+                "Without brackets: 3 + 12 − 1 = 14. That is not 17.",
+                "Try (3 + 6) × 2 − 1: the bracket gives 9, then 9 × 2 = 18, then 18 − 1 = 17.",
+                "Check another try: 3 + 6 × (2 − 1) = 3 + 6 × 1 = 9, which is not 17.",
+                "So the brackets go round 3 + 6."
+              ],
+              "answer": "(3 + 6) × 2 − 1 = 17"
+            }
+          ],
+          "together": [
+            {
+              "question": "Work out 6 + 12 ÷ 3.",
+              "options": [
+                "10",
+                "6",
+                "18"
+              ],
+              "answer": 0,
+              "explain": "Divide first: 12 ÷ 3 = 4. Then 6 + 4 = 10. Adding first would give 18 ÷ 3 = 6."
+            },
+            {
+              "question": "Ana buys 3 notebooks at {cur} 4 each and one pen at {cur} 2. Which calculation gives the total cost?",
+              "options": [
+                "3 × 4 + 2",
+                "3 × (4 + 2)",
+                "(3 + 4) × 2"
+              ],
+              "answer": 0,
+              "explain": "The notebooks cost 3 × 4 = {cur} 12 and the pen costs {cur} 2, so the total is 3 × 4 + 2 = {cur} 14. The bracket in 3 × (4 + 2) would mean 3 pens as well."
+            }
+          ],
+          "practice": [
+            {
+              "question": "In 9 + 4 × 2, which part do you work out first?",
+              "options": [
+                "4 × 2",
+                "9 + 4",
+                "whichever part is on the left"
+              ],
+              "answer": 0,
+              "explain": "Multiplying comes before adding, so 4 × 2 = 8 is first. Then 9 + 8 = 17."
+            },
+            {
+              "question": "Work out 7 + 3 × 5.",
+              "options": [
+                "22",
+                "50",
+                "15"
+              ],
+              "answer": 0,
+              "explain": "Multiply first: 3 × 5 = 15. Then 7 + 15 = 22."
+            },
+            {
+              "question": "Work out 40 − 10 − 5.",
+              "options": [
+                "25",
+                "35",
+                "30"
+              ],
+              "answer": 0,
+              "explain": "Subtract from left to right: 40 − 10 = 30, then 30 − 5 = 25."
+            },
+            {
+              "question": "Work out 36 ÷ 6 × 2.",
+              "options": [
+                "12",
+                "3",
+                "72"
+              ],
+              "answer": 0,
+              "explain": "Divide and multiply from left to right: 36 ÷ 6 = 6, then 6 × 2 = 12. Doing 6 × 2 first gives 36 ÷ 12 = 3, which is a slip."
+            },
+            {
+              "question": "Work out (9 − 4) × 3.",
+              "options": [
+                "15",
+                "27",
+                "5"
+              ],
+              "answer": 0,
+              "explain": "Brackets first: 9 − 4 = 5. Then 5 × 3 = 15."
+            },
+            {
+              "question": "Work out 50 − (20 + 5).",
+              "options": [
+                "25",
+                "35",
+                "15"
+              ],
+              "answer": 0,
+              "explain": "Brackets first: 20 + 5 = 25. Then 50 − 25 = 25. Without the brackets, 50 − 20 + 5 would be 35."
+            },
+            {
+              "question": "Work out 4 × (2 + 3) − 6.",
+              "options": [
+                "14",
+                "5",
+                "8"
+              ],
+              "answer": 0,
+              "explain": "Brackets first: 2 + 3 = 5. Then multiply: 4 × 5 = 20. Last, subtract: 20 − 6 = 14."
+            },
+            {
+              "question": "Sam says that 12 − 4 ÷ 2 = 4. What is the right answer, and why?",
+              "options": [
+                "10, because 4 ÷ 2 is done first",
+                "4, because you work from left to right",
+                "8, because you take away 4 first"
+              ],
+              "answer": 0,
+              "explain": "Dividing comes before subtracting: 4 ÷ 2 = 2, then 12 − 2 = 10. Sam worked from left to right, which gives (12 − 4) ÷ 2 = 4."
+            }
+          ],
+          "remember": [
+            "The order of operations: brackets first, then × and ÷, then + and −.",
+            "× and ÷ are partners: work from left to right.",
+            "+ and − are partners: work from left to right.",
+            "A number next to a bracket means multiply: 3(4 + 1) = 3 × 5.",
+            "Write one step on each line, so you can check it.",
+            "Many calculators follow the order of operations, but not all: test with 2 + 3 × 4 = 14."
+          ],
+          "activity": {
+            "title": "Make the target with brackets",
+            "materials": [
+              "paper and a pencil",
+              "10 small squares of paper with the digits 0 to 9 written on them"
+            ],
+            "steps": [
+              "Shuffle the paper squares face down and turn over three of them, for example 2, 5 and 4.",
+              "Each player writes as many calculations as they can that use all three numbers once, with +, −, × and brackets.",
+              "Work out every calculation in the order of operations, one step on each line.",
+              "Choose a target, such as the biggest answer or an answer as close to 20 as possible.",
+              "Swap papers and check each other's working. A calculation only counts if its answer is right."
+            ]
+          },
+          "tutor": {
+            "prepare": "Paper, a pencil and ten small paper squares with the digits 0 to 9. A calculator if you have one. Read the pages yourself first (5 minutes).",
+            "steps": [
+              "Ask the warm-up question, then write 2 + 3 × 4 on the board and ask the child to work it out without help.",
+              "Show: the picture of 2 loose pencils and 3 boxes of 4. Ask: how many pencils are there? Agree on 14.",
+              "Show: underline the × and ÷ parts first, then work them out and write the shorter calculation on the next line.",
+              "Show: 20 − 8 + 2 and 24 ÷ 4 × 2, and work from left to right. Ask why 20 − 10 is a slip.",
+              "Show: put brackets round 2 + 3 and see the answer change to 20.",
+              "If you have a calculator, try the test 2 + 3 × 4 = together and talk about what it shows.",
+              "Work through the examples and the together questions, then let the child do the practice alone.",
+              "Finish with the target game."
+            ],
+            "mistakes": [
+              "Working from left to right and ignoring multiplication: underline the × and ÷ parts first.",
+              "Adding before subtracting in 20 − 8 + 2: + and − are partners, so go from the left.",
+              "Forgetting that 3(4 + 1) means multiply: say 3 lots of (4 + 1).",
+              "Doing several steps in one line and losing track: write one step on each line."
+            ],
+            "ifStuck": "Go back to real objects. Use pencils, buttons or paper squares to show 2 loose ones and 3 groups of 4, and count them. Then write the calculation and show that the groups are counted first.",
+            "stretch": "Ask: using each of the numbers 1, 2, 3 and 4 once, with any operations and brackets, can you make every answer from 1 to 10? (One way to make 10 is 1 + 2 + 3 + 4, and one way to make 1 is (4 − 3) × (2 − 1).)"
+          }
+        },
+        {
+          "id": "ma-911-c15-l2",
+          "title": "From words to letters",
+          "minutes": 35,
+          "goal": "By the end you can use a letter for an unknown number, write an expression from words, and read expressions such as 3n, n − 2 and 2n + 1.",
+          "hook": "A shopkeeper wants a rule for the price of pencils that works whatever the price is. A teacher setting out chairs wants a rule that works for any number of rows. Writing the same sentence again and again with different numbers is slow. Instead, mathematicians use a letter to stand for the number. One short line with a letter can hold a rule for every number at once. Today you learn to turn words into letters.",
+          "warmUp": {
+            "question": "A pack holds 6 cups. How many cups are there in 4 packs?",
+            "options": [
+              "24",
+              "10",
+              "46"
+            ],
+            "answer": 0,
+            "explain": "4 packs of 6 cups is 4 × 6 = 24 cups. Adding 4 + 6 = 10 would count the packs and the cups together."
+          },
+          "pages": [
+            {
+              "heading": "A letter for a number we do not know",
+              "text": "Imagine a cloth bag with some counters inside. We cannot see how many there are, so we call the number n. If we put 3 more counters into the bag, there are now n + 3 counters. If we take 2 out of the first bag instead, there are n − 2. The letter n stands for a number. It does not stand for a word or a thing: n is not short for nuts or for necklaces. When we open the bag and count, say 5 counters, then n = 5, so n + 3 = 8 and n − 2 = 3. A calculation with numbers and letters, but no equals sign, is called an expression. n + 3 is an expression.",
+              "board": [
+                "n = the number of counters in the bag (we do not know it yet)",
+                "3 more counters: n + 3",
+                "2 counters taken out: n − 2",
+                "a letter stands for a NUMBER, not a word",
+                "if n = 5: n + 3 = 8 and n − 2 = 3"
+              ],
+              "check": {
+                "question": "A bag holds n counters. You take 2 out. Which expression shows how many are left?",
+                "options": [
+                  "n − 2",
+                  "2 − n",
+                  "n + 2"
+                ],
+                "answer": 0,
+                "explain": "You start with n and take 2 away, so n − 2 are left. 2 − n would mean starting with 2 and taking n away."
+              }
+            },
+            {
+              "heading": "Writing multiplying with letters",
+              "text": "When we multiply a number by a letter, we leave out the × sign and write the number first. So 4 × n is written 4n, and it means 4 lots of n. Leaving out the sign stops anyone mixing up × with the letter x. Be careful: 3n means 3 × n. It is not a number in the thirties. If n = 5, then 3n = 3 × 5 = 15, not 35. Dividing is often written as n ÷ 2. Here is a real example. If one pencil costs {cur} p, then 5 pencils cost 5 × p, which we write as {cur} 5p. If a pencil costs {cur} 2, then p = 2, and 5 pencils cost 5 × 2 = {cur} 10.",
+              "board": [
+                "4 × n is written 4n   (number first, no × sign)",
+                "3n means 3 × n:  if n = 5, 3n = 15   (NOT 35)",
+                "n ÷ 2: n divided by 2",
+                "1 pencil costs {cur} p  ->  5 pencils cost {cur} 5p"
+              ],
+              "check": {
+                "question": "What does 6n mean?",
+                "options": [
+                  "6 × n",
+                  "6 + n",
+                  "a number in the sixties"
+                ],
+                "answer": 0,
+                "explain": "A number written next to a letter means multiply: 6n = 6 × n, which is 6 lots of n."
+              }
+            },
+            {
+              "heading": "From words to expressions",
+              "text": "Many words in a story tell us which operation to use. More than, add, plus and total mean add. Less than, take away and minus mean subtract. Lots of, times and each mean multiply. Shared equally and divided by mean divide. Watch the order with less than. 4 less than n means you start with n and take 4 away: n − 4. It is not 4 − n. Here are some more. 4 more than n is n + 4. n multiplied by 4 is 4n. n shared equally between 4 is n ÷ 4. Double n and then add 1 is 2n + 1, and the order of operations already tells us to double first.",
+              "board": [
+                "4 more than n -> n + 4",
+                "4 less than n -> n − 4   (NOT 4 − n)",
+                "n multiplied by 4 -> 4n",
+                "n shared equally between 4 -> n ÷ 4",
+                "double n, then add 1 -> 2n + 1"
+              ],
+              "check": {
+                "question": "Which expression means 7 less than n?",
+                "options": [
+                  "n − 7",
+                  "7 − n",
+                  "7n"
+                ],
+                "answer": 0,
+                "explain": "7 less than n means you start with n and take 7 away: n − 7."
+              }
+            },
+            {
+              "heading": "Expressions from real life",
+              "text": "To write an expression from a story, first say what the letter stands for, then write the rule. Some chairs are set out in rows of 6. Let r be the number of rows. Then there are 6r chairs, because each row has 6. A bus has b people on it and 5 get off: now it has b − 5 people. A ribbon is L cm long and is cut into 3 equal pieces: each piece is L ÷ 3 cm long. A good check is to try a number. If there are 4 rows of 6 chairs, the rule 6r gives 6 × 4 = 24 chairs. Count them on a drawing to be sure the rule is right.",
+              "board": [
+                "say what the letter stands for: r = number of rows",
+                "rows of 6 chairs: 6r chairs",
+                "b people on a bus, 5 get off: b − 5",
+                "ribbon L cm cut into 3 equal pieces: L ÷ 3 cm",
+                "test the rule with a number: r = 4 gives 6 × 4 = 24 chairs"
+              ],
+              "check": {
+                "question": "A packet holds 8 biscuits. How many biscuits are there in k packets?",
+                "options": [
+                  "8k",
+                  "k + 8",
+                  "k ÷ 8"
+                ],
+                "answer": 0,
+                "explain": "Each packet holds 8, so k packets hold k lots of 8, which is 8k. Test it: 2 packets hold 16 biscuits."
+              }
+            },
+            {
+              "heading": "Number machines",
+              "text": "A number machine shows a rule as steps. A number goes in, the machine does the steps in order, and a new number comes out. Machine A: multiply by 2, then add 1. If n goes in, 2n comes out of the first step and 2n + 1 comes out at the end. Machine B: add 1, then multiply by 2. If n goes in, n + 1 comes out of the first step, then the whole of it is doubled. We need a bracket to show that: 2(n + 1). Try n = 5. Machine A gives 2 × 5 + 1 = 11. Machine B gives 2 × (5 + 1) = 12. The same two steps in a different order give a different rule.",
+              "board": [
+                "machine A: n -> × 2 -> + 1 -> 2n + 1",
+                "machine B: n -> + 1 -> × 2 -> 2(n + 1)",
+                "n = 5:  A gives 2 × 5 + 1 = 11",
+                "n = 5:  B gives 2 × (5 + 1) = 12",
+                "the order of the steps matters"
+              ],
+              "check": {
+                "question": "A machine does: add 3, then multiply by 2. Which expression comes out when n goes in?",
+                "options": [
+                  "2(n + 3)",
+                  "2n + 3",
+                  "n + 3 × 2"
+                ],
+                "answer": 0,
+                "explain": "The whole of n + 3 is multiplied by 2, so we need a bracket: 2(n + 3). The expression 2n + 3 would mean multiply first and then add."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A pencil costs {cur} p and an eraser costs {cur} 3. Write an expression for the cost of 7 pencils and one eraser. Then find the cost when p = 2.",
+              "steps": [
+                "7 pencils cost 7 × p = 7p.",
+                "Add the eraser: 7p + 3.",
+                "Substitute p = 2: 7 × 2 + 3 = 14 + 3 = 17.",
+                "Check: 7 pencils at {cur} 2 are {cur} 14, and {cur} 14 + {cur} 3 = {cur} 17."
+              ],
+              "answer": "{cur} 7p + 3; when p = 2 the cost is {cur} 17"
+            },
+            {
+              "problem": "Ravi sets out r rows of 8 chairs, then 4 extra chairs at the front. Write an expression for the number of chairs, and find it when r = 5.",
+              "steps": [
+                "Each row has 8 chairs, so r rows have 8r chairs.",
+                "Add the 4 extra chairs: 8r + 4.",
+                "When r = 5: 8 × 5 + 4 = 40 + 4 = 44.",
+                "Check: 5 rows of 8 is 40 chairs, and 4 more is 44."
+              ],
+              "answer": "8r + 4 chairs; 44 chairs when r = 5"
+            },
+            {
+              "problem": "A number machine does: add 5, then multiply by 3. Write the expression that comes out when n goes in, and find the output when n = 2.",
+              "steps": [
+                "After the first step, n + 5 comes out.",
+                "The whole of n + 5 is multiplied by 3, so we write 3(n + 5).",
+                "When n = 2: the bracket is 2 + 5 = 7, and 3 × 7 = 21.",
+                "Check: the other order, 3n + 5, would give 3 × 2 + 5 = 11, a different answer, so the bracket matters."
+              ],
+              "answer": "3(n + 5); the output is 21 when n = 2"
+            }
+          ],
+          "together": [
+            {
+              "question": "Leila has s stickers. She gives 4 of them to a friend. How many stickers does she have now?",
+              "options": [
+                "s − 4",
+                "4 − s",
+                "s + 4"
+              ],
+              "answer": 0,
+              "explain": "She starts with s and gives 4 away, so she has s − 4 left. Try s = 10: 10 − 4 = 6 stickers."
+            },
+            {
+              "question": "Which expression means multiply n by 5, then subtract 2?",
+              "options": [
+                "5n − 2",
+                "5(n − 2)",
+                "2 − 5n"
+              ],
+              "answer": 0,
+              "explain": "Multiply first, 5n, then take away 2: 5n − 2. The bracket in 5(n − 2) would mean subtract first."
+            }
+          ],
+          "practice": [
+            {
+              "question": "In the expression n + 7, what does n stand for?",
+              "options": [
+                "a number we do not know yet",
+                "the number 14, because n is the 14th letter",
+                "a word that starts with n"
+              ],
+              "answer": 0,
+              "explain": "A letter in maths stands for a number. Here n is a number we do not know yet. It has nothing to do with the letter's place in the alphabet."
+            },
+            {
+              "question": "Which expression means 9 more than n?",
+              "options": [
+                "n + 9",
+                "9n",
+                "n − 9"
+              ],
+              "answer": 0,
+              "explain": "More than means add, so 9 more than n is n + 9."
+            },
+            {
+              "question": "Which expression means 3 less than k?",
+              "options": [
+                "k − 3",
+                "3 − k",
+                "3k"
+              ],
+              "answer": 0,
+              "explain": "Start with k and take 3 away: k − 3."
+            },
+            {
+              "question": "If n = 4, what is 5n?",
+              "options": [
+                "20",
+                "54",
+                "9"
+              ],
+              "answer": 0,
+              "explain": "5n means 5 × n, so 5 × 4 = 20. It is not 54, and adding 5 + 4 = 9 is a different expression."
+            },
+            {
+              "question": "A box holds b pens. How many pens are there in 6 boxes?",
+              "options": [
+                "6b",
+                "b + 6",
+                "b ÷ 6"
+              ],
+              "answer": 0,
+              "explain": "6 boxes of b pens is 6 lots of b, which is 6b."
+            },
+            {
+              "question": "A ribbon is r cm long. It is cut into 4 equal pieces. How long is each piece?",
+              "options": [
+                "r ÷ 4 cm",
+                "4r cm",
+                "r − 4 cm"
+              ],
+              "answer": 0,
+              "explain": "Cutting into 4 equal pieces means dividing by 4: each piece is r ÷ 4 cm long."
+            },
+            {
+              "question": "Which expression means double n, then add 3?",
+              "options": [
+                "2n + 3",
+                "2(n + 3)",
+                "3n + 2"
+              ],
+              "answer": 0,
+              "explain": "Double n is 2n, and then add 3: 2n + 3. The bracket in 2(n + 3) would mean add first."
+            },
+            {
+              "question": "Tom says that if t = 6, then 2t = 26. What is right?",
+              "options": [
+                "12, because 2t means 2 × t",
+                "26, because you write 2 and then 6",
+                "8, because 2t means 2 + t"
+              ],
+              "answer": 0,
+              "explain": "A number next to a letter means multiply: 2t = 2 × 6 = 12. Tom wrote the digits side by side."
+            }
+          ],
+          "remember": [
+            "A letter stands for a number, not for a word or a thing.",
+            "An expression has numbers and letters but no equals sign, such as n + 3.",
+            "4n means 4 × n. If n = 5, 4n = 20, not 45.",
+            "4 less than n is n − 4, not 4 − n.",
+            "Say what the letter stands for, then write the rule.",
+            "Test an expression by trying a number."
+          ],
+          "activity": {
+            "title": "The mystery bag",
+            "materials": [
+              "a cloth bag or a paper cup turned upside down",
+              "about 20 counters or buttons",
+              "paper and a pencil"
+            ],
+            "steps": [
+              "The grown-up secretly puts some counters in the bag, and both of you agree to call that number n.",
+              "The grown-up puts 3 more counters in. The child writes the expression for the counters now in the bag: n + 3.",
+              "Take some out, or add a few more, and each time the child writes the new expression.",
+              "Open the bag and count. Now you know n. Work out each expression you wrote and check it against the counters.",
+              "Swap jobs: the child hides the counters and the grown-up writes the expressions."
+            ],
+            "safety": "Counters and buttons are small: keep them away from very young children, who could put them in their mouths."
+          },
+          "tutor": {
+            "prepare": "A cloth bag or a paper cup, about 20 counters or buttons, paper and a pencil. Read the pages yourself first (5 minutes).",
+            "steps": [
+              "Ask the warm-up question about packs of cups.",
+              "Show: hide some counters in the bag and say that we call the number n. Add 3 and write n + 3.",
+              "Ask: what does n stand for? Make sure the child says a number, not a thing.",
+              "Show: 4 × n is written 4n. Ask: if n = 5, what is 3n? Watch for 35.",
+              "Do: turn the words on page 3 into expressions together, saying each one aloud. Spend extra time on less than.",
+              "Show: the two number machines and try n = 5 in each.",
+              "Work through the examples and the together questions, then let the child do the practice alone.",
+              "Finish with the mystery bag."
+            ],
+            "mistakes": [
+              "Thinking a letter stands for a thing, such as a for apples: say a stands for the number of apples.",
+              "Reading 3n as a number in the thirties: say 3 lots of n.",
+              "Writing 4 − n for 4 less than n: ask what you start with.",
+              "Forgetting the bracket when the adding step comes first in a number machine."
+            ],
+            "ifStuck": "Use real counters for every expression. Put n counters in the bag, add 3 on the table beside it, and say: the bag and 3 more. Then write n + 3. Do the same for 2 bags with the same number in each: n + n, which is 2n.",
+            "stretch": "Ask: write an expression for the total number of legs on c chairs with 4 legs each and t stools with 3 legs each. (4c + 3t. With 2 chairs and 3 stools: 8 + 9 = 17 legs.)"
+          }
+        },
+        {
+          "id": "ma-911-c15-l3",
+          "title": "Using formulas",
+          "minutes": 35,
+          "goal": "By the end you can substitute numbers into a formula written in words or with letters, work it out in the order of operations, and give the answer with its units.",
+          "hook": "A bicycle shop has a rule for its prices: {cur} 2 to start, then {cur} 3 for every hour you ride. The person at the counter does not need a long list of prices for 1 hour, 2 hours, 3 hours and so on. One short rule gives the price for any number of hours. A rule like this, written with letters, is called a formula. Builders, cooks, scientists and shopkeepers use formulas every day. Today you learn to use them.",
+          "warmUp": {
+            "question": "Work out 3 × 8 + 2.",
+            "options": [
+              "26",
+              "30",
+              "13"
+            ],
+            "answer": 0,
+            "explain": "Multiply first: 3 × 8 = 24. Then 24 + 2 = 26. Adding first would give 3 × 10 = 30."
+          },
+          "pages": [
+            {
+              "heading": "What is a formula?",
+              "text": "A formula is a rule that shows how to work out one amount from others. It has an equals sign. You already know one in words: the perimeter of a square is 4 times the length of one side. With letters it is shorter: P = 4s. Here P stands for the perimeter and s stands for the side length. Each letter in a formula stands for an amount, and the formula tells you what to do with it. If a square has sides of 7 cm, then s = 7, so P = 4 × 7 = 28. Do not forget the units: the perimeter is 28 cm, because the side was in centimetres.",
+              "board": [
+                "in words: perimeter of a square = 4 × side length",
+                "with letters: P = 4s",
+                "P = perimeter,  s = side length",
+                "s = 7 cm  ->  P = 4 × 7 = 28 cm"
+              ],
+              "check": {
+                "question": "Use P = 4s to find the perimeter of a square with sides of 9 cm.",
+                "options": [
+                  "36 cm",
+                  "13 cm",
+                  "49 cm"
+                ],
+                "answer": 0,
+                "explain": "Put 9 in place of s: P = 4 × 9 = 36 cm. Adding 4 + 9 = 13 is a slip: 4s means 4 × s."
+              }
+            },
+            {
+              "heading": "Substitute: a number in place of a letter",
+              "text": "To substitute means to put a number in place of a letter. Do it in three lines. First, write the formula. Second, write it again with the number in place of the letter, and put back the × sign that was hidden. Third, work it out in the order of operations. The bicycle shop's formula is C = 3h + 2, where C is the cost in {cur} and h is the number of hours. For 4 hours: C = 3h + 2, then C = 3 × 4 + 2, then C = 12 + 2 = 14. So 4 hours cost {cur} 14. Writing 3 × 4 stops you from reading 3h as 34.",
+              "board": [
+                "1) write the formula:      C = 3h + 2",
+                "2) put in the number:      C = 3 × 4 + 2",
+                "3) work it out:            C = 12 + 2 = 14",
+                "4 hours cost {cur} 14",
+                "put the × sign back: 3h with h = 4 is 3 × 4, NOT 34"
+              ],
+              "check": {
+                "question": "Use C = 3h + 2 to find the cost of 6 hours.",
+                "options": [
+                  "{cur} 20",
+                  "{cur} 38",
+                  "{cur} 24"
+                ],
+                "answer": 0,
+                "explain": "C = 3 × 6 + 2 = 18 + 2 = 20, so 6 hours cost {cur} 20. Reading 3h as 36 gives 38, and adding first gives 3 × 8 = 24."
+              }
+            },
+            {
+              "heading": "Formulas with two letters",
+              "text": "Some formulas have more than one letter, and you substitute a number for each. The area of a rectangle is its length times its width: A = l × w, which is written A = lw. For a rectangle 8 cm long and 5 cm wide, A = 8 × 5 = 40. The area is 40 square centimetres, written 40 cm². In a hall where chairs are set out in r rows with s seats in each row, the number of chairs is C = rs. With 12 rows of 10 seats, C = 12 × 10 = 120 chairs. When two letters sit side by side, such as lw or rs, they are multiplied, just like 4s.",
+              "board": [
+                "area of a rectangle: A = lw  (length × width)",
+                "l = 8 cm, w = 5 cm  ->  A = 8 × 5 = 40 cm²",
+                "chairs: C = rs  (rows × seats in each row)",
+                "r = 12, s = 10  ->  C = 12 × 10 = 120 chairs",
+                "letters side by side are multiplied"
+              ],
+              "check": {
+                "question": "Use A = lw to find the area of a rectangle 6 cm long and 4 cm wide.",
+                "options": [
+                  "24 cm²",
+                  "10 cm²",
+                  "20 cm²"
+                ],
+                "answer": 0,
+                "explain": "A = 6 × 4 = 24, so the area is 24 cm². Adding 6 + 4 = 10 is a slip: lw means l × w."
+              }
+            },
+            {
+              "heading": "Formulas with brackets",
+              "text": "The perimeter of a rectangle is the length plus the width, doubled, because there are two lengths and two widths. As a formula: P = 2(l + w). Brackets first: for a rectangle 8 cm long and 5 cm wide, l + w = 8 + 5 = 13, then P = 2 × 13 = 26 cm. Check it the long way: 8 + 5 + 8 + 5 = 26 cm. A formula can also divide. If t sweets are shared equally between n children, each child gets s = t ÷ n sweets. With 24 sweets and 4 children, s = 24 ÷ 4 = 6. Always follow the order of operations when you work out a formula.",
+              "board": [
+                "perimeter of a rectangle: P = 2(l + w)",
+                "l = 8, w = 5:  P = 2 × (8 + 5) = 2 × 13 = 26 cm",
+                "check: 8 + 5 + 8 + 5 = 26 cm",
+                "sharing: s = t ÷ n    t = 24, n = 4  ->  s = 6"
+              ],
+              "check": {
+                "question": "Use P = 2(l + w) to find the perimeter of a rectangle 7 cm long and 3 cm wide.",
+                "options": [
+                  "20 cm",
+                  "17 cm",
+                  "42 cm"
+                ],
+                "answer": 0,
+                "explain": "Brackets first: 7 + 3 = 10. Then 2 × 10 = 20 cm. Check: 7 + 3 + 7 + 3 = 20 cm. 17 comes from forgetting the bracket."
+              }
+            },
+            {
+              "heading": "Making a formula from words",
+              "text": "You can write your own formula from a sentence. Choose a letter for each amount and say what it stands for. A party hall costs {cur} 50 to book and then {cur} 10 for each hour. Let C be the cost in {cur} and h the number of hours. Each hour adds 10, so h hours add 10h. With the 50 for booking, the formula is C = 10h + 50. Test it with a small table. For 1 hour, C = 10 + 50 = 60. For 2 hours, 70. For 3 hours, 80. Each extra hour adds {cur} 10, which matches the words, so the formula is right.",
+              "board": [
+                "hall: {cur} 50 to book + {cur} 10 for each hour",
+                "C = cost in {cur},  h = number of hours",
+                "C = 10h + 50",
+                "test: h = 1 -> 60   h = 2 -> 70   h = 3 -> 80",
+                "each extra hour adds 10: it matches the words"
+              ],
+              "check": {
+                "question": "Each table seats 6 people. Which formula gives the number of people P that t tables can seat?",
+                "options": [
+                  "P = 6t",
+                  "P = t + 6",
+                  "t = 6P"
+                ],
+                "answer": 0,
+                "explain": "Each table seats 6, so t tables seat 6 lots of t: P = 6t. Test it: 3 tables seat 18 people."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "The bicycle shop uses C = 3h + 2, where C is the cost in {cur} and h is the number of hours. Find the cost of 5 hours.",
+              "steps": [
+                "Write the formula: C = 3h + 2.",
+                "Put in the number: C = 3 × 5 + 2.",
+                "Multiply first: 3 × 5 = 15. Then 15 + 2 = 17.",
+                "Check with the words: {cur} 2 to start and {cur} 3 for each of 5 hours: 2 + 15 = 17."
+              ],
+              "answer": "{cur} 17"
+            },
+            {
+              "problem": "Use P = 2(l + w) to find the perimeter of a garden bed 12 m long and 9 m wide.",
+              "steps": [
+                "Write the formula: P = 2(l + w).",
+                "Put in the numbers: P = 2 × (12 + 9).",
+                "Brackets first: 12 + 9 = 21. Then 2 × 21 = 42.",
+                "Check the long way: 12 + 9 + 12 + 9 = 42 m."
+              ],
+              "answer": "42 m"
+            },
+            {
+              "problem": "A class plant is 4 cm tall and grows 2 cm each week (example data). Write a formula for its height H cm after w weeks, and use it for 6 weeks.",
+              "steps": [
+                "Each week adds 2 cm, so w weeks add 2w cm.",
+                "Start at 4 cm: H = 2w + 4.",
+                "For 6 weeks: H = 2 × 6 + 4 = 12 + 4 = 16.",
+                "Check with a table: week 0 is 4, then 6, 8, 10, 12, 14 and 16 at week 6."
+              ],
+              "answer": "H = 2w + 4; after 6 weeks the plant is 16 cm tall"
+            }
+          ],
+          "together": [
+            {
+              "question": "The time in minutes to set up a market stall is T = 4n + 10, where n is the number of tables. Find T when n = 3.",
+              "options": [
+                "22 minutes",
+                "52 minutes",
+                "17 minutes"
+              ],
+              "answer": 0,
+              "explain": "T = 4 × 3 + 10 = 12 + 10 = 22 minutes. Adding first gives 4 × 13 = 52, which ignores the order of operations."
+            },
+            {
+              "question": "Which formula gives the number of wheels W on b bicycles?",
+              "options": [
+                "W = 2b",
+                "W = b + 2",
+                "b = 2W"
+              ],
+              "answer": 0,
+              "explain": "Each bicycle has 2 wheels, so b bicycles have 2 lots of b: W = 2b. Test it: 3 bicycles have 6 wheels."
+            }
+          ],
+          "practice": [
+            {
+              "question": "Use P = 4s to find the perimeter of a square with sides of 6 cm.",
+              "options": [
+                "24 cm",
+                "10 cm",
+                "46 cm"
+              ],
+              "answer": 0,
+              "explain": "P = 4 × 6 = 24 cm."
+            },
+            {
+              "question": "A pen costs {cur} p, so 5 pens cost C = 5p. Find C when p = 3.",
+              "options": [
+                "{cur} 15",
+                "{cur} 53",
+                "{cur} 8"
+              ],
+              "answer": 0,
+              "explain": "C = 5 × 3 = 15, so 5 pens cost {cur} 15. Writing 5 and 3 side by side gives 53, which is a slip."
+            },
+            {
+              "question": "Use A = lw to find the area of a rectangle 9 cm long and 3 cm wide.",
+              "options": [
+                "27 cm²",
+                "12 cm²",
+                "93 cm²"
+              ],
+              "answer": 0,
+              "explain": "A = 9 × 3 = 27 cm²."
+            },
+            {
+              "question": "Use C = 3h + 2 to find the cost of 10 hours of bicycle hire.",
+              "options": [
+                "{cur} 32",
+                "{cur} 36",
+                "{cur} 15"
+              ],
+              "answer": 0,
+              "explain": "C = 3 × 10 + 2 = 30 + 2 = 32, so the cost is {cur} 32. Adding first gives 3 × 12 = 36."
+            },
+            {
+              "question": "Use P = 2(l + w) to find the perimeter of a rectangle 5 cm long and 4 cm wide.",
+              "options": [
+                "18 cm",
+                "14 cm",
+                "40 cm"
+              ],
+              "answer": 0,
+              "explain": "Brackets first: 5 + 4 = 9, then 2 × 9 = 18 cm. Check: 5 + 4 + 5 + 4 = 18 cm."
+            },
+            {
+              "question": "Use y = 20 − 3x to find y when x = 4.",
+              "options": [
+                "8",
+                "68",
+                "13"
+              ],
+              "answer": 0,
+              "explain": "Multiply first: 3 × 4 = 12. Then 20 − 12 = 8. Subtracting first gives 17 × 4 = 68."
+            },
+            {
+              "question": "A museum ticket costs {cur} 12. Which formula gives the cost C in {cur} of t tickets?",
+              "options": [
+                "C = 12t",
+                "C = t + 12",
+                "C = 12 ÷ t"
+              ],
+              "answer": 0,
+              "explain": "Each ticket costs 12, so t tickets cost 12 lots of t: C = 12t. Test it: 2 tickets cost {cur} 24."
+            },
+            {
+              "question": "Mia uses C = 4n + 1 with n = 3 and gets 16. What happened?",
+              "options": [
+                "She added before multiplying; the answer is 13",
+                "She is right; the answer is 16",
+                "She should have got 43 + 1 = 44"
+              ],
+              "answer": 0,
+              "explain": "Multiply first: 4 × 3 = 12, then 12 + 1 = 13. Mia worked out 4 × (3 + 1) = 16, which adds first."
+            }
+          ],
+          "remember": [
+            "A formula is a rule with letters that shows how to work out one amount from others.",
+            "Substitute: put the number in place of the letter.",
+            "Write three lines: the formula, the numbers put in, the working.",
+            "Put the × sign back: 3h with h = 4 is 3 × 4 = 12.",
+            "Use the order of operations, and give the units.",
+            "Test a formula you made with a small table of values."
+          ],
+          "activity": {
+            "title": "Measure, predict and check",
+            "materials": [
+              "a ruler",
+              "a piece of string",
+              "some books, boxes and a square card or tile",
+              "paper and a pencil"
+            ],
+            "steps": [
+              "Measure the side of a square card or tile. Use P = 4s to predict its perimeter and write it down.",
+              "Lay the string all the way round the edge, then measure the string. Compare it with your prediction.",
+              "Measure the length and width of a book. Use P = 2(l + w) to predict its perimeter, then check with the string.",
+              "Use A = lw to work out the area of the book's cover in square centimetres.",
+              "Talk about why your measured answer may be a little different from the formula's answer."
+            ]
+          },
+          "tutor": {
+            "prepare": "A ruler, a piece of string, a few books and a square card or tile. Read the pages yourself first (5 minutes).",
+            "steps": [
+              "Ask the warm-up question and check that the child multiplies first.",
+              "Show: the perimeter of a square in words, then as P = 4s. Ask what P and s stand for.",
+              "Show: the three lines for substituting. Put the × sign back every time.",
+              "Ask: what is 3h when h = 4? Make sure the child says 12, not 34.",
+              "Show: A = lw and P = 2(l + w), and check P the long way by adding all four sides.",
+              "Do: make the party hall formula together and test it with a table.",
+              "Work through the examples and the together questions, then let the child do the practice alone.",
+              "Finish with the measuring activity."
+            ],
+            "mistakes": [
+              "Writing the digits side by side, so 3h with h = 4 becomes 34: put the × sign back.",
+              "Adding before multiplying in C = 3h + 2: use the order of operations.",
+              "Forgetting the brackets in P = 2(l + w): add the length and the width first.",
+              "Leaving out the units: ask what the number measures."
+            ],
+            "ifStuck": "Go back to the words of the formula. Say: the cost is 3 for each hour, and 2 to start. Draw 4 boxes for 4 hours with 3 in each, and one box with 2. Add them up, then show the same working with the formula.",
+            "stretch": "Ask: a second bicycle shop uses C = 2h + 6. For how many hours do both shops charge the same? (Try a table: at 4 hours both charge {cur} 14, because 3 × 4 + 2 = 14 and 2 × 4 + 6 = 14.)"
+          }
+        },
+        {
+          "id": "ma-911-c15-l4",
+          "title": "Balancing to solve equations",
+          "minutes": 40,
+          "goal": "By the end you can solve one-step and two-step equations by doing the same thing to both sides, and check each answer by putting it back into the equation.",
+          "hook": "A market seller puts a bag of apples on one side of an old balance scale and metal weights on the other. When the two sides balance, she knows exactly how heavy the bag is, without opening it. An equation works in the same way. The two sides are equal, like a scale that balances, and one side hides an unknown number. Today you learn to find that hidden number by keeping the scale balanced.",
+          "warmUp": {
+            "question": "What number goes in the box?  □ + 6 = 15",
+            "options": [
+              "9",
+              "21",
+              "6"
+            ],
+            "answer": 0,
+            "explain": "Count on from 6 to 15: that is 9. Check: 9 + 6 = 15."
+          },
+          "pages": [
+            {
+              "heading": "An equation is a balance",
+              "text": "Picture a balance scale. On the left pan there is a bag with n counters inside and 5 loose counters. On the right pan there are 12 counters. The scale balances, so both sides hold the same number of counters. We write this as an equation: n + 5 = 12. An equation has an equals sign, and both sides have the same value. An expression, such as n + 5 on its own, has no equals sign. To solve an equation means to find the number that the letter stands for. Here we want to know how many counters are in the bag.",
+              "board": [
+                "left pan: a bag of n counters + 5 loose counters",
+                "right pan: 12 counters",
+                "balanced:  n + 5 = 12",
+                "equation: has an = sign, both sides have the same value",
+                "expression: no = sign, such as n + 5"
+              ],
+              "check": {
+                "question": "Which of these is an equation?",
+                "options": [
+                  "n + 4 = 10",
+                  "n + 4",
+                  "4n"
+                ],
+                "answer": 0,
+                "explain": "An equation has an equals sign with the same value on both sides. n + 4 and 4n are expressions: they have no equals sign."
+              }
+            },
+            {
+              "heading": "Do the same to both sides",
+              "text": "The main rule of a balance is: whatever you do to one side, you must do to the other, or it tips over. In n + 5 = 12, take 5 loose counters off the left pan. To keep the balance, take 5 off the right pan too. The left pan now holds only the bag, and the right pan holds 12 − 5 = 7. So n = 7. We undo the + 5 with − 5, its opposite, which is called the inverse operation. In n − 3 = 9, undo the − 3 by adding 3 to both sides: n = 9 + 3 = 12. Always check: 12 − 3 = 9. It is true, so the answer is right.",
+              "board": [
+                "n + 5 = 12",
+                "− 5 from BOTH sides:  n = 12 − 5 = 7",
+                "check: 7 + 5 = 12  true",
+                "n − 3 = 9",
+                "+ 3 to BOTH sides:  n = 9 + 3 = 12     check: 12 − 3 = 9  true",
+                "inverse operations: + and − undo each other"
+              ],
+              "check": {
+                "question": "Solve n + 8 = 20.",
+                "options": [
+                  "n = 12",
+                  "n = 28",
+                  "n = 8"
+                ],
+                "answer": 0,
+                "explain": "Subtract 8 from both sides: n = 20 − 8 = 12. Check: 12 + 8 = 20."
+              }
+            },
+            {
+              "heading": "Multiplying and dividing",
+              "text": "Now picture 4 bags on the left pan, each with the same number n of counters, and 20 counters on the right. The equation is 4n = 20. Share both sides into 4 equal groups: one bag on the left balances 20 ÷ 4 = 5 counters on the right. So n = 5. We undo × 4 with ÷ 4, because multiplying and dividing are inverse operations too. Check: 4 × 5 = 20. In n ÷ 3 = 6, a third of the number is 6, so the whole number is 3 times as much. Multiply both sides by 3: n = 6 × 3 = 18. Check: 18 ÷ 3 = 6.",
+              "board": [
+                "4n = 20   (4 bags with n in each)",
+                "÷ 4 on BOTH sides:  n = 20 ÷ 4 = 5     check: 4 × 5 = 20",
+                "n ÷ 3 = 6",
+                "× 3 on BOTH sides:  n = 6 × 3 = 18     check: 18 ÷ 3 = 6",
+                "inverse operations: × and ÷ undo each other"
+              ],
+              "check": {
+                "question": "Solve 6n = 42.",
+                "options": [
+                  "n = 7",
+                  "n = 36",
+                  "n = 48"
+                ],
+                "answer": 0,
+                "explain": "Divide both sides by 6: n = 42 ÷ 6 = 7. Check: 6 × 7 = 42."
+              }
+            },
+            {
+              "heading": "Two-step equations",
+              "text": "In 3n + 4 = 19, two things were done to n: it was multiplied by 3, then 4 was added. To undo them, work backwards. Undo the last step first. Think of getting dressed: socks go on before shoes, but when you get undressed, the shoes come off first. Step 1: subtract 4 from both sides: 3n = 15. Step 2: divide both sides by 3: n = 5. Check: 3 × 5 + 4 = 15 + 4 = 19. True. In 2n − 5 = 11, add 5 to both sides: 2n = 16. Then divide both sides by 2: n = 8. Check: 2 × 8 − 5 = 16 − 5 = 11.",
+              "board": [
+                "3n + 4 = 19",
+                "− 4 from both sides:   3n = 15",
+                "÷ 3 on both sides:     n = 5",
+                "check: 3 × 5 + 4 = 19  true",
+                "undo the LAST step first: the + 4, then the × 3",
+                "2n − 5 = 11  ->  2n = 16  ->  n = 8     check: 16 − 5 = 11"
+              ],
+              "check": {
+                "question": "Solve 2n + 3 = 17.",
+                "options": [
+                  "n = 7",
+                  "n = 10",
+                  "n = 14"
+                ],
+                "answer": 0,
+                "explain": "Subtract 3 from both sides: 2n = 14. Divide both sides by 2: n = 7. Check: 2 × 7 + 3 = 17."
+              }
+            },
+            {
+              "heading": "Equations from stories",
+              "text": "A puzzle can be turned into an equation. Priya thinks of a number, multiplies it by 4 and adds 3. She gets 23. What was her number? Call it n. Multiply by 4 gives 4n, and add 3 gives 4n + 3. So the equation is 4n + 3 = 23. Subtract 3 from both sides: 4n = 20. Divide both sides by 4: n = 5. Check with the story, not just the equation: 5 times 4 is 20, and 3 more is 23. Checking with the story catches a mistake in writing the equation as well as in solving it. Write the check under every answer, every time.",
+              "board": [
+                "think of a number, × 4, then + 3 -> 23",
+                "equation: 4n + 3 = 23",
+                "− 3:  4n = 20      ÷ 4:  n = 5",
+                "check with the story: 5 × 4 = 20, 20 + 3 = 23  true"
+              ],
+              "check": {
+                "question": "I think of a number, double it and subtract 1. I get 13. Which equation shows this?",
+                "options": [
+                  "2n − 1 = 13",
+                  "2(n − 1) = 13",
+                  "n − 1 = 13 × 2"
+                ],
+                "answer": 0,
+                "explain": "Double the number gives 2n, and subtract 1 gives 2n − 1, so 2n − 1 = 13. Solving it: 2n = 14, n = 7, and 2 × 7 − 1 = 13."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Solve n − 7 = 15.",
+              "steps": [
+                "The 7 was subtracted, so undo it by adding 7.",
+                "Add 7 to both sides: n = 15 + 7.",
+                "n = 22.",
+                "Check: 22 − 7 = 15. True."
+              ],
+              "answer": "n = 22"
+            },
+            {
+              "problem": "Solve 5n + 2 = 37.",
+              "steps": [
+                "Undo the last step first: subtract 2 from both sides. 5n = 35.",
+                "Undo the × 5: divide both sides by 5. n = 35 ÷ 5 = 7.",
+                "Check: 5 × 7 + 2 = 35 + 2 = 37. True."
+              ],
+              "answer": "n = 7"
+            },
+            {
+              "problem": "Three notebooks that cost the same and a ruler that costs {cur} 4 cost {cur} 31 in all. Write and solve an equation to find the price of one notebook.",
+              "steps": [
+                "Let p be the price of one notebook in {cur}. Three notebooks cost 3p.",
+                "With the ruler: 3p + 4 = 31.",
+                "Subtract 4 from both sides: 3p = 27. Divide both sides by 3: p = 9.",
+                "Check with the story: 3 notebooks at {cur} 9 cost {cur} 27, and {cur} 27 + {cur} 4 = {cur} 31. True."
+              ],
+              "answer": "one notebook costs {cur} 9"
+            }
+          ],
+          "together": [
+            {
+              "question": "Solve n ÷ 4 = 5.",
+              "options": [
+                "n = 20",
+                "n = 9",
+                "n = 1"
+              ],
+              "answer": 0,
+              "explain": "Multiply both sides by 4: n = 5 × 4 = 20. Check: 20 ÷ 4 = 5."
+            },
+            {
+              "question": "Solve 4n − 3 = 25.",
+              "options": [
+                "n = 7",
+                "n = 28",
+                "n = 5.5"
+              ],
+              "answer": 0,
+              "explain": "Add 3 to both sides: 4n = 28. Divide both sides by 4: n = 7. Check: 4 × 7 − 3 = 28 − 3 = 25."
+            }
+          ],
+          "practice": [
+            {
+              "question": "Solve n + 6 = 14.",
+              "options": [
+                "n = 8",
+                "n = 20",
+                "n = 6"
+              ],
+              "answer": 0,
+              "explain": "Subtract 6 from both sides: n = 14 − 6 = 8. Check: 8 + 6 = 14."
+            },
+            {
+              "question": "Solve n − 4 = 10.",
+              "options": [
+                "n = 14",
+                "n = 6",
+                "n = 40"
+              ],
+              "answer": 0,
+              "explain": "Add 4 to both sides: n = 10 + 4 = 14. Check: 14 − 4 = 10."
+            },
+            {
+              "question": "Solve 3n = 27.",
+              "options": [
+                "n = 9",
+                "n = 24",
+                "n = 81"
+              ],
+              "answer": 0,
+              "explain": "Divide both sides by 3: n = 27 ÷ 3 = 9. Check: 3 × 9 = 27."
+            },
+            {
+              "question": "Solve n ÷ 5 = 4.",
+              "options": [
+                "n = 20",
+                "n = 9",
+                "n = 1"
+              ],
+              "answer": 0,
+              "explain": "Multiply both sides by 5: n = 4 × 5 = 20. Check: 20 ÷ 5 = 4."
+            },
+            {
+              "question": "What is the best first step to solve 2n + 7 = 19?",
+              "options": [
+                "Subtract 7 from both sides",
+                "Divide only the left side by 2",
+                "Add 7 to both sides"
+              ],
+              "answer": 0,
+              "explain": "Undo the last step first. The 7 was added last, so subtract 7 from both sides: 2n = 12. Whatever you do, do it to both sides."
+            },
+            {
+              "question": "Solve 2n + 7 = 19.",
+              "options": [
+                "n = 6",
+                "n = 13",
+                "n = 12"
+              ],
+              "answer": 0,
+              "explain": "Subtract 7 from both sides: 2n = 12. Divide both sides by 2: n = 6. Check: 2 × 6 + 7 = 19."
+            },
+            {
+              "question": "Solve 5n − 4 = 26.",
+              "options": [
+                "n = 6",
+                "n = 30",
+                "n = 4.4"
+              ],
+              "answer": 0,
+              "explain": "Add 4 to both sides: 5n = 30. Divide both sides by 5: n = 6. Check: 5 × 6 − 4 = 30 − 4 = 26."
+            },
+            {
+              "question": "Zara solves 3n + 6 = 21 and gets n = 9. Is she right?",
+              "options": [
+                "No; the check gives 33, and the answer is n = 5",
+                "Yes; she took 6 from 21 and then divided",
+                "No; the answer is n = 7"
+              ],
+              "answer": 0,
+              "explain": "Put 9 back: 3 × 9 + 6 = 27 + 6 = 33, not 21. Solve again: 3n = 21 − 6 = 15, so n = 5. Check: 3 × 5 + 6 = 21."
+            }
+          ],
+          "remember": [
+            "An equation has an equals sign, and both sides have the same value.",
+            "To solve an equation, find the number that the letter stands for.",
+            "Whatever you do to one side, do to the other side.",
+            "Inverse operations undo each other: + and −, × and ÷.",
+            "In a two-step equation, undo the last step first.",
+            "Check every answer by putting it back into the equation or the story."
+          ],
+          "activity": {
+            "title": "Paper-cup balance",
+            "materials": [
+              "a large sheet of paper with a balance scale drawn on it: two pans and a stand",
+              "two or three paper cups",
+              "about 30 counters or buttons",
+              "paper and a pencil"
+            ],
+            "steps": [
+              "The grown-up hides the same number of counters under each of 2 cups, then puts the cups and 3 loose counters on the left pan.",
+              "The grown-up counts out loose counters on the right pan so that both sides hold the same number, for example 11.",
+              "The child writes the equation, here 2n + 3 = 11.",
+              "The child takes 3 loose counters off each pan, then shares the right pan into 2 equal groups, one for each cup. Write each step as a line of the equation.",
+              "Lift the cups and count, to check that each cup holds the number you found. Then swap jobs and make a new equation."
+            ],
+            "safety": "Counters and buttons are small: keep them away from very young children, who could put them in their mouths."
+          },
+          "tutor": {
+            "prepare": "A big drawn balance scale on paper, two or three paper cups and about 30 counters or buttons. A real kitchen balance is fine too if you have one. Read the pages yourself first (5 minutes).",
+            "steps": [
+              "Ask the warm-up question and talk about how the child found the missing number.",
+              "Show: a cup with hidden counters and 5 loose ones balancing 12 counters. Write n + 5 = 12.",
+              "Show: take 5 off BOTH pans. Ask: why must we take them off both sides?",
+              "Show: 4 cups balancing 20 counters, and share the 20 into 4 groups.",
+              "Show: the two-step equation 3n + 4 = 19, undoing the last step first. Talk about socks and shoes.",
+              "Do: write the check under every answer. Ask the child to do the check aloud.",
+              "Work through the examples and the together questions, then let the child do the practice alone.",
+              "Finish with the paper-cup balance."
+            ],
+            "mistakes": [
+              "Doing something to one side only: say the main rule: the same to both sides.",
+              "Undoing the × first in 3n + 4 = 19: undo the last step first, the + 4.",
+              "Forgetting to check: write the check line every time.",
+              "Using the same operation instead of the inverse, such as adding 5 in n + 5 = 12."
+            ],
+            "ifStuck": "Use the cups and counters for every equation, even small ones. Let the child move real counters off both pans and count what is left. Only write the equation lines when the moves make sense.",
+            "stretch": "Ask: solve 7n + 5 = 4n + 17. (Take 4n from both sides: 3n + 5 = 17. Then 3n = 12, so n = 4. Check: 7 × 4 + 5 = 33 and 4 × 4 + 17 = 33.)"
+          }
+        },
+        {
+          "id": "ma-911-c15-l5",
+          "title": "Patterns and sequences",
+          "minutes": 40,
+          "goal": "By the end you can continue a sequence, describe its term-to-term rule, use and find a position-to-term rule, and write the rule for a growing pattern of shapes.",
+          "hook": "Look at the house numbers on one side of a long street: 1, 3, 5, 7, 9. Seats in a stadium may grow by the same number in every row, and square tiles on a path may follow a pattern. If you know the rule of a pattern, you can say what comes next, and even what the hundredth one will be, without drawing them all. Today you learn to find those rules and write them with a letter.",
+          "warmUp": {
+            "question": "What comes next?  5, 10, 15, 20, ...",
+            "options": [
+              "25",
+              "30",
+              "21"
+            ],
+            "answer": 0,
+            "explain": "Each number is 5 more than the one before, so the next one is 20 + 5 = 25."
+          },
+          "pages": [
+            {
+              "heading": "Sequences and terms",
+              "text": "A sequence is a list of numbers that follow a rule. Each number in it is called a term. In 3, 7, 11, 15, ... the first term is 3, the second term is 7, and so on. The three dots mean the sequence carries on. To find the rule, look at how you get from one term to the next. Here each term is 4 more than the one before. This is called the term-to-term rule: start at 3 and add 4. So the next two terms are 15 + 4 = 19 and 19 + 4 = 23. A sequence can also go down. In 50, 45, 40, 35, ... the term-to-term rule is subtract 5, so the next term is 30.",
+              "board": [
+                "sequence: a list that follows a rule     term: one number in it",
+                "3, 7, 11, 15, ...   +4 each time",
+                "term-to-term rule: start at 3, add 4",
+                "next terms: 19, 23",
+                "50, 45, 40, 35, ...   −5 each time  ->  next: 30"
+              ],
+              "check": {
+                "question": "What is the next term?  2, 9, 16, 23, ...",
+                "options": [
+                  "30",
+                  "25",
+                  "32"
+                ],
+                "answer": 0,
+                "explain": "Each term is 7 more than the one before: 9 − 2 = 7. So the next term is 23 + 7 = 30."
+              }
+            },
+            {
+              "heading": "Rules that do not add the same amount",
+              "text": "Not every sequence adds the same amount each time. In 1, 2, 4, 8, 16, ... each term is double the one before, so the next term is 32. In 100, 50, 25, ... each term is half the one before, so the next term is 12.5. In 1, 4, 9, 16, 25, ... the gaps between the terms are 3, 5, 7 and 9. The gaps grow by 2 each time, so the next gap is 11 and the next term is 25 + 11 = 36. These are the square numbers: 1 × 1, 2 × 2, 3 × 3 and so on. To find a rule, write the gaps under the sequence first. If the gaps are all the same, the rule is to add or subtract that amount.",
+              "board": [
+                "1, 2, 4, 8, 16, ...   × 2 each time  ->  next: 32",
+                "100, 50, 25, ...   ÷ 2 each time  ->  next: 12.5",
+                "1, 4, 9, 16, 25, ...   gaps 3, 5, 7, 9  ->  next gap 11  ->  36",
+                "write the gaps under the sequence first"
+              ],
+              "check": {
+                "question": "What is the next term?  3, 6, 12, 24, ...",
+                "options": [
+                  "48",
+                  "27",
+                  "36"
+                ],
+                "answer": 0,
+                "explain": "Each term is double the one before: 3 × 2 = 6, 6 × 2 = 12, 12 × 2 = 24. So the next term is 24 × 2 = 48."
+              }
+            },
+            {
+              "heading": "Position-to-term rules",
+              "text": "The term-to-term rule is slow if you want the 100th term, because you must work out all the terms before it. A position-to-term rule is faster: it works out a term straight from its position. Put the sequence 4, 7, 10, 13 in a table. Position 1 has the term 4, position 2 has 7, position 3 has 10 and position 4 has 13. The terms go up by 3, so compare them with 3 × position: 3, 6, 9, 12. Each term is 1 more than that. So the rule is term = 3 × position + 1. With n for the position, the term is 3n + 1. Now the 10th term is 3 × 10 + 1 = 31, and the 100th term is 3 × 100 + 1 = 301.",
+              "board": [
+                "position:      1    2    3    4",
+                "term:            4    7   10   13      (+3 each time)",
+                "3 × position:  3    6    9   12",
+                "term = 3 × position + 1   ->   3n + 1",
+                "10th term: 3 × 10 + 1 = 31      100th term: 301"
+              ],
+              "check": {
+                "question": "A sequence has the position-to-term rule 2n + 5. What is its 4th term?",
+                "options": [
+                  "13",
+                  "11",
+                  "18"
+                ],
+                "answer": 0,
+                "explain": "Put n = 4: 2 × 4 + 5 = 8 + 5 = 13."
+              }
+            },
+            {
+              "heading": "Finding the position-to-term rule",
+              "text": "Here is a method that works when the gaps are all the same. First, find the gap: it tells you what to multiply the position by. Second, write that times table under the terms. Third, see what you must add or subtract to get the terms. Try 5, 9, 13, 17, .... The gap is 4, so write the 4 times table: 4, 8, 12, 16. Each term is 1 more, so the rule is 4n + 1. Check one term: for position 3, 4 × 3 + 1 = 13. That is right. Try 6, 8, 10, 12, .... The gap is 2. The 2 times table is 2, 4, 6, 8, and each term is 4 more, so the rule is 2n + 4.",
+              "board": [
+                "1) find the gap -> it is the number to multiply n by",
+                "2) write that times table under the terms",
+                "3) what do you add or subtract to get the terms?",
+                "5, 9, 13, 17:  gap 4,  4n gives 4, 8, 12, 16,  +1  ->  4n + 1",
+                "6, 8, 10, 12:  gap 2,  2n gives 2, 4, 6, 8,  +4  ->  2n + 4",
+                "always check one term"
+              ],
+              "check": {
+                "question": "What is the position-to-term rule for 7, 12, 17, 22, ...?",
+                "options": [
+                  "5n + 2",
+                  "n + 5",
+                  "5n + 7"
+                ],
+                "answer": 0,
+                "explain": "The gap is 5, so compare with 5n: 5, 10, 15, 20. Each term is 2 more, so the rule is 5n + 2. Check: 5 × 1 + 2 = 7."
+              }
+            },
+            {
+              "heading": "Growing patterns of shapes",
+              "text": "Patterns of shapes can grow by a rule too. Make squares in a row from craft sticks. One square needs 4 sticks. Two squares side by side need 7 sticks, because they share a side. Three squares need 10 sticks. The number of sticks goes 4, 7, 10, so it grows by 3 each time: each new square needs only 3 new sticks. With the method from page 4, the rule is sticks = 3n + 1, where n is the number of squares. You can see why in the shape: there is 1 stick at the start, then 3 more for each square. So 10 squares need 3 × 10 + 1 = 31 sticks. Square tables pushed together in a row work the same way: 1 table seats 4, 2 tables seat 6, 3 tables seat 8, so n tables seat 2n + 2 people.",
+              "board": [
+                "squares in a row from sticks:  1 -> 4,  2 -> 7,  3 -> 10",
+                "grows by 3: each new square needs 3 new sticks",
+                "sticks = 3n + 1   (1 to start + 3 for each square)",
+                "10 squares: 3 × 10 + 1 = 31 sticks",
+                "tables in a row: 1 -> 4 seats, 2 -> 6, 3 -> 8   ->   2n + 2"
+              ],
+              "check": {
+                "question": "Square tables are pushed together in a row, and n tables seat 2n + 2 people. How many people can 5 tables seat?",
+                "options": [
+                  "12",
+                  "20",
+                  "10"
+                ],
+                "answer": 0,
+                "explain": "Put n = 5: 2 × 5 + 2 = 10 + 2 = 12 people. Check by counting: 5 tables give 5 seats along each long side and 1 at each end, 5 + 5 + 2 = 12."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Continue the sequence 4, 11, 18, 25, ... and find its 8th term.",
+              "steps": [
+                "The gap is 11 − 4 = 7, and every gap is 7, so the term-to-term rule is add 7.",
+                "The 5th to 8th terms are 32, 39, 46 and 53.",
+                "Check with a position-to-term rule: the 7 times table is 7, 14, 21, 28, and each term is 3 less, so the rule is 7n − 3.",
+                "For n = 8: 7 × 8 − 3 = 56 − 3 = 53. Both ways agree."
+              ],
+              "answer": "the next terms are 32, 39, 46, 53; the 8th term is 53"
+            },
+            {
+              "problem": "Find the position-to-term rule for 6, 10, 14, 18, ... and use it to find the 20th term.",
+              "steps": [
+                "The gap is 4, so compare with 4n: 4, 8, 12, 16.",
+                "Each term is 2 more than 4n, so the rule is 4n + 2.",
+                "Check one term: for n = 3, 4 × 3 + 2 = 14. That is right.",
+                "20th term: 4 × 20 + 2 = 80 + 2 = 82."
+              ],
+              "answer": "4n + 2; the 20th term is 82"
+            },
+            {
+              "problem": "Triangles are made in a row from craft sticks. 1 triangle needs 3 sticks, 2 triangles need 5 sticks and 3 triangles need 7 sticks. How many sticks do 15 triangles need?",
+              "steps": [
+                "The numbers 3, 5, 7 go up by 2: each new triangle shares a side, so it needs 2 new sticks.",
+                "Compare with 2n: 2, 4, 6. Each is 1 more, so sticks = 2n + 1.",
+                "Check with the drawing: 1 stick to start, then 2 for each triangle. For 3 triangles: 1 + 6 = 7. That is right.",
+                "For 15 triangles: 2 × 15 + 1 = 30 + 1 = 31 sticks."
+              ],
+              "answer": "31 sticks"
+            }
+          ],
+          "together": [
+            {
+              "question": "What is the next term?  40, 34, 28, 22, ...",
+              "options": [
+                "16",
+                "18",
+                "14"
+              ],
+              "answer": 0,
+              "explain": "Each term is 6 less than the one before, so the next term is 22 − 6 = 16."
+            },
+            {
+              "question": "A sequence has the position-to-term rule 5n − 1. What is its 6th term?",
+              "options": [
+                "29",
+                "25",
+                "31"
+              ],
+              "answer": 0,
+              "explain": "Put n = 6: 5 × 6 − 1 = 30 − 1 = 29. 25 comes from working out 5 × (6 − 1), which takes away first."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What is the term-to-term rule for 8, 13, 18, 23, ...?",
+              "options": [
+                "add 5",
+                "add 8",
+                "subtract 5"
+              ],
+              "answer": 0,
+              "explain": "Each term is 5 more than the one before: 13 − 8 = 5, 18 − 13 = 5. So the rule is add 5."
+            },
+            {
+              "question": "What is the next term?  1, 3, 9, 27, ...",
+              "options": [
+                "81",
+                "36",
+                "54"
+              ],
+              "answer": 0,
+              "explain": "Each term is 3 times the one before, so the next term is 27 × 3 = 81."
+            },
+            {
+              "question": "What is the next term?  60, 52, 44, 36, ...",
+              "options": [
+                "28",
+                "32",
+                "26"
+              ],
+              "answer": 0,
+              "explain": "Each term is 8 less than the one before, so the next term is 36 − 8 = 28."
+            },
+            {
+              "question": "A sequence has the position-to-term rule 4n + 3. What is its 5th term?",
+              "options": [
+                "23",
+                "32",
+                "12"
+              ],
+              "answer": 0,
+              "explain": "Put n = 5: 4 × 5 + 3 = 20 + 3 = 23."
+            },
+            {
+              "question": "Which position-to-term rule gives the sequence 3, 5, 7, 9, ...?",
+              "options": [
+                "2n + 1",
+                "n + 2",
+                "2n + 3"
+              ],
+              "answer": 0,
+              "explain": "The gap is 2, so compare with 2n: 2, 4, 6, 8. Each term is 1 more, so the rule is 2n + 1. Check: 2 × 4 + 1 = 9."
+            },
+            {
+              "question": "What is the 100th term of the sequence with the rule 2n + 1?",
+              "options": [
+                "201",
+                "103",
+                "300"
+              ],
+              "answer": 0,
+              "explain": "Put n = 100: 2 × 100 + 1 = 200 + 1 = 201."
+            },
+            {
+              "question": "Squares in a row made from craft sticks need 3n + 1 sticks for n squares. How many sticks do 12 squares need?",
+              "options": [
+                "37",
+                "48",
+                "39"
+              ],
+              "answer": 0,
+              "explain": "Put n = 12: 3 × 12 + 1 = 36 + 1 = 37 sticks. 48 would mean 4 separate sticks for every square, but squares in a row share sides."
+            },
+            {
+              "question": "Is 50 a term of the sequence 3, 7, 11, 15, ...?",
+              "options": [
+                "No; the terms go 47 and then 51",
+                "Yes; it is the 12th term",
+                "Yes; it is the 13th term"
+              ],
+              "answer": 0,
+              "explain": "The rule is 4n − 1. The 12th term is 4 × 12 − 1 = 47 and the 13th term is 4 × 13 − 1 = 51. The sequence jumps from 47 to 51, so 50 is not a term."
+            }
+          ],
+          "remember": [
+            "A sequence is a list that follows a rule. Each number is a term.",
+            "The term-to-term rule takes you from one term to the next, such as add 4.",
+            "Write the gaps under the sequence to find the rule.",
+            "A position-to-term rule, such as 3n + 1, works out any term from its position n.",
+            "Same gap each time: the gap is the number you multiply n by.",
+            "Check your rule with one term you already know."
+          ],
+          "activity": {
+            "title": "Build a growing pattern",
+            "materials": [
+              "about 40 craft sticks, drinking straws or paper strips of the same length",
+              "paper and a pencil"
+            ],
+            "steps": [
+              "Make 1 square from sticks. Then make 2 squares in a row, then 3, sharing sides. Count the sticks each time and write them in a table.",
+              "Use the table to find the rule for the number of sticks, and check it against your shapes.",
+              "Use the rule to predict the sticks for 6 squares, then build it and count to check.",
+              "Now make your own pattern, such as triangles in a row or an L shape that grows, and write its table.",
+              "Swap with your grown-up: each of you finds the rule for the other's pattern."
+            ]
+          },
+          "tutor": {
+            "prepare": "About 40 craft sticks, straws or paper strips, paper and a pencil. Read the pages yourself first (5 minutes).",
+            "steps": [
+              "Ask the warm-up question, then write 3, 7, 11, 15 and ask for the next term.",
+              "Show: write the gaps under the sequence, and say the term-to-term rule.",
+              "Show: the doubling sequence and the square numbers, where the gaps are not all the same.",
+              "Show: put 4, 7, 10, 13 in a table with the positions, and write the 3 times table under it.",
+              "Do: find the rule 3n + 1 together, then use it for the 10th and the 100th terms.",
+              "Show: build squares in a row from sticks, and ask why each new square needs only 3 sticks.",
+              "Work through the examples and the together questions, then let the child do the practice alone.",
+              "Finish with the growing pattern activity."
+            ],
+            "mistakes": [
+              "Using the gap as the starting number: the gap is what you multiply n by, then add or subtract to fit.",
+              "Saying the next term of 1, 2, 4, 8 is 10: write the gaps or the times-by rule first.",
+              "Mixing up the position and the term in the table: label both rows.",
+              "Not checking the rule: test it with one term you already know."
+            ],
+            "ifStuck": "Use the sticks for every step. Build 1, 2 and 3 squares, count the sticks, and point to the 3 new sticks each new square needs. Then write the table and the rule.",
+            "stretch": "Ask: in the pattern of squares in a row, can you make exactly 100 sticks into a row with none left over? (3n + 1 = 100 gives 3n = 99, so n = 33 squares. Check: 3 × 33 + 1 = 100.)"
+          }
+        }
+      ],
+      "test": [
+        {
+          "question": "Work out 8 + 6 × 2.",
+          "options": [
+            "20",
+            "28",
+            "16"
+          ],
+          "answer": 0,
+          "explain": "Multiply first: 6 × 2 = 12. Then 8 + 12 = 20. Adding first would give 14 × 2 = 28."
+        },
+        {
+          "question": "Work out (15 − 3) ÷ 4.",
+          "options": [
+            "3",
+            "12",
+            "14.25"
+          ],
+          "answer": 0,
+          "explain": "Brackets first: 15 − 3 = 12. Then 12 ÷ 4 = 3."
+        },
+        {
+          "question": "Work out 30 − 12 + 4.",
+          "options": [
+            "22",
+            "14",
+            "18"
+          ],
+          "answer": 0,
+          "explain": "Add and subtract from left to right: 30 − 12 = 18, then 18 + 4 = 22. Adding 12 + 4 first gives 14, which is a slip."
+        },
+        {
+          "question": "Which expression means 5 less than m?",
+          "options": [
+            "m − 5",
+            "5 − m",
+            "5m"
+          ],
+          "answer": 0,
+          "explain": "Start with m and take 5 away: m − 5."
+        },
+        {
+          "question": "If n = 7, what is the value of 4n − 3?",
+          "options": [
+            "25",
+            "44",
+            "16"
+          ],
+          "answer": 0,
+          "explain": "4n means 4 × n: 4 × 7 = 28. Then 28 − 3 = 25."
+        },
+        {
+          "question": "A pencil costs {cur} p and a sharpener costs {cur} 5. Which expression gives the cost of 8 pencils and one sharpener?",
+          "options": [
+            "8p + 5",
+            "8(p + 5)",
+            "5p + 8"
+          ],
+          "answer": 0,
+          "explain": "8 pencils cost 8p, and the sharpener adds 5: 8p + 5. The bracket in 8(p + 5) would mean 8 sharpeners too."
+        },
+        {
+          "question": "Use A = lw to find the area of a rectangle 12 cm long and 7 cm wide.",
+          "options": [
+            "84 cm²",
+            "19 cm²",
+            "38 cm²"
+          ],
+          "answer": 0,
+          "explain": "A = 12 × 7 = 84 cm². 38 cm is the perimeter, a different measure."
+        },
+        {
+          "question": "Use P = 2(l + w) to find the perimeter of a rectangle 10 m long and 6 m wide.",
+          "options": [
+            "32 m",
+            "26 m",
+            "120 m"
+          ],
+          "answer": 0,
+          "explain": "Brackets first: 10 + 6 = 16. Then 2 × 16 = 32 m. Check: 10 + 6 + 10 + 6 = 32 m."
+        },
+        {
+          "question": "Solve n − 9 = 6.",
+          "options": [
+            "n = 15",
+            "n = 3",
+            "n = 54"
+          ],
+          "answer": 0,
+          "explain": "Add 9 to both sides: n = 6 + 9 = 15. Check: 15 − 9 = 6."
+        },
+        {
+          "question": "Solve 4n + 5 = 33.",
+          "options": [
+            "n = 7",
+            "n = 9.5",
+            "n = 28"
+          ],
+          "answer": 0,
+          "explain": "Subtract 5 from both sides: 4n = 28. Divide both sides by 4: n = 7. Check: 4 × 7 + 5 = 33."
+        },
+        {
+          "question": "I think of a number, multiply it by 3 and subtract 8. I get 19. What was my number?",
+          "options": [
+            "9",
+            "27",
+            "11"
+          ],
+          "answer": 0,
+          "explain": "The equation is 3n − 8 = 19. Add 8 to both sides: 3n = 27. Divide by 3: n = 9. Check: 9 × 3 = 27 and 27 − 8 = 19."
+        },
+        {
+          "question": "What is the position-to-term rule for 5, 8, 11, 14, ...?",
+          "options": [
+            "3n + 2",
+            "n + 3",
+            "3n + 5"
+          ],
+          "answer": 0,
+          "explain": "The gap is 3, so compare with 3n: 3, 6, 9, 12. Each term is 2 more, so the rule is 3n + 2. Check: 3 × 4 + 2 = 14."
+        }
+      ]
     },
     {
       "id": "ma-911-c16",

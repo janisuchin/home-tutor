@@ -24123,13 +24123,13 @@
       "id": "ma-1517-c15",
       "n": 15,
       "title": "Probability: combined events, sets and expected value",
-      "bigIdea": "Combined events can be organised with tree diagrams, sets and Venn diagrams, and probability predicts how often things happen and what a game is worth.",
+      "bigIdea": "Combined events can be organised with sets, Venn diagrams, two-way tables and tree diagrams, and probability predicts how often things happen and what a game is worth on average.",
       "learn": [
         "Use set notation and Venn diagrams to find probabilities",
-        "Draw tree diagrams for independent and dependent events",
-        "Use the and and or rules",
-        "Find conditional probabilities from tables, trees and Venn diagrams",
-        "Calculate expected frequency and expected value"
+        "Use the addition rule for mutually exclusive events and the product rule for independent events",
+        "Draw tree diagrams for independent events and for dependent events (without replacement)",
+        "Find conditional probabilities from Venn diagrams, two-way tables and tree diagrams",
+        "Calculate expected frequency and expected value, and decide whether a points game is fair"
       ],
       "plan": [
         "Sets and Venn diagrams",
@@ -24141,35 +24141,55 @@
       "words": [
         {
           "word": "set",
-          "meaning": ""
+          "meaning": "a collection of things, called elements, written inside curly brackets, such as {2, 4, 6}"
         },
         {
-          "word": "union",
-          "meaning": ""
+          "word": "universal set",
+          "meaning": "the set of everything being considered in a question, written ξ in many books (U in others)"
         },
         {
           "word": "intersection",
-          "meaning": ""
+          "meaning": "the elements that are in both sets; A ∩ B is read A intersection B"
+        },
+        {
+          "word": "union",
+          "meaning": "the elements that are in either set or in both; A ∪ B is read A union B"
+        },
+        {
+          "word": "complement",
+          "meaning": "everything in the universal set that is not in a set; A′ (read A dash) is the complement of A"
+        },
+        {
+          "word": "mutually exclusive",
+          "meaning": "describes events that cannot happen at the same time, such as rolling a 2 and rolling a 5 with one dice"
         },
         {
           "word": "independent",
-          "meaning": ""
+          "meaning": "describes events where one happening does not change the probability of the other"
         },
         {
           "word": "dependent",
-          "meaning": ""
+          "meaning": "describes events where one happening changes the probability of the other, as when an item is not put back"
         },
         {
           "word": "tree diagram",
-          "meaning": ""
+          "meaning": "a diagram of branches that shows every outcome of two or more events, with a probability on each branch"
         },
         {
           "word": "conditional probability",
-          "meaning": ""
+          "meaning": "the probability of an event when we know that another event has happened; P(B | A) is read the probability of B given A"
+        },
+        {
+          "word": "expected frequency",
+          "meaning": "the number of times we expect an outcome in a number of trials: probability × number of trials"
         },
         {
           "word": "expected value",
-          "meaning": ""
+          "meaning": "the mean outcome per trial over a very large number of trials, found by multiplying each outcome by its probability and adding"
+        },
+        {
+          "word": "fair game",
+          "meaning": "a game in which every player has the same expected points per go, or the same chance of reaching a target score first"
         }
       ],
       "boards": [
@@ -24216,8 +24236,1806 @@
         "mf-tree-diagrams",
         "mf-expected-value"
       ],
-      "hardPart": "Children forget that probabilities change when an item is not put back, and add along tree branches instead of multiplying.",
-      "teachTip": "Take socks out of a drawer without putting them back and draw the tree diagram as you go, then play a simple dice game and work out whether it is fair."
+      "hardPart": "Students forget that probabilities change when an item is not put back, and add along tree branches instead of multiplying. They also mix up P(B | A) with P(A | B), and add probabilities of events that are not mutually exclusive, so the overlap is counted twice.",
+      "teachTip": "Take counters out of a bag without putting them back and draw the tree diagram as you go, then play a simple dice game for points and work out whether it is fair.",
+      "lessons": [
+        {
+          "id": "ma-1517-c15-l1",
+          "title": "Sets and Venn diagrams",
+          "minutes": 45,
+          "goal": "By the end you can use set notation (ξ, ∈, ∩, ∪, A′ and n(A)), fill in a Venn diagram with elements or with counts, and find probabilities from it.",
+          "hook": "A pack of cards can be sorted in many ways at once: by colour, by suit, by picture or number. A card can be red and a picture card at the same time, so when we count the red cards or the picture cards, we must take care not to count that card twice. Sets give us a short, exact language for groups like these, and a Venn diagram shows the overlaps clearly. Today you learn both, and use them to find probabilities.",
+          "warmUp": {
+            "question": "A fair dice is rolled once. What is the probability of rolling an even number?",
+            "options": [
+              "1/2",
+              "1/3",
+              "1/6",
+              "2/3"
+            ],
+            "answer": 0,
+            "explain": "Three of the six equally likely numbers are even (2, 4 and 6), so the probability is 3/6 = 1/2."
+          },
+          "pages": [
+            {
+              "heading": "Sets and set notation",
+              "text": "A set is a collection of things, called its elements. We list the elements inside curly brackets. For the whole numbers from 1 to 12, the universal set is ξ = {1, 2, 3, ..., 12}: everything we are thinking about in this question. Many books write ξ (a Greek letter), and some write U or S; they mean the same. Inside the universal set we can name smaller sets. Let A be the even numbers: A = {2, 4, 6, 8, 10, 12}. Let B be the multiples of 3: B = {3, 6, 9, 12}. The sign ∈ means is an element of, so 6 ∈ A, and ∉ means is not an element of, so 5 ∉ A. The number of elements in a set is written n(A). Here n(A) = 6 and n(B) = 4. A set with no elements at all is the empty set, written ∅ or { }. The order of the elements in a set does not matter, and each element is listed only once.",
+              "board": [
+                "ξ = {1, 2, 3, ..., 12}   the universal set: everything in the question",
+                "A = even numbers = {2, 4, 6, 8, 10, 12}",
+                "B = multiples of 3 = {3, 6, 9, 12}",
+                "6 ∈ A  (is an element of)      5 ∉ A  (is not an element of)",
+                "n(A) = 6     n(B) = 4      empty set: ∅ or { }"
+              ],
+              "check": {
+                "question": "ξ = {1, 2, ..., 12} and B is the set of multiples of 3. What is n(B)?",
+                "options": [
+                  "4",
+                  "3",
+                  "12",
+                  "36"
+                ],
+                "answer": 0,
+                "explain": "The multiples of 3 up to 12 are 3, 6, 9 and 12, so B has 4 elements: n(B) = 4."
+              }
+            },
+            {
+              "heading": "Intersection and union",
+              "text": "The intersection of A and B, written A ∩ B, is the set of elements that are in both A and B. With A = {2, 4, 6, 8, 10, 12} and B = {3, 6, 9, 12}, the numbers in both are 6 and 12, so A ∩ B = {6, 12}. The union of A and B, written A ∪ B, is the set of elements in A or in B or in both. Each element is listed once: A ∪ B = {2, 3, 4, 6, 8, 9, 10, 12}, so n(A ∪ B) = 8. Notice that n(A) + n(B) = 6 + 4 = 10, which is 2 too many, because 6 and 12 were counted in A and again in B. Taking away the overlap fixes it: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 6 + 4 − 2 = 8. One way to remember the signs: ∪ looks like a cup that holds everything from both sets.",
+              "board": [
+                "A ∩ B (intersection): in BOTH       = {6, 12}",
+                "A ∪ B (union): in A or B or both    = {2, 3, 4, 6, 8, 9, 10, 12}",
+                "n(A) + n(B) = 6 + 4 = 10   (6 and 12 counted twice)",
+                "n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 6 + 4 − 2 = 8"
+              ],
+              "check": {
+                "question": "A = {1, 2, 3, 4} and B = {3, 4, 5}. What is A ∪ B?",
+                "options": [
+                  "{1, 2, 3, 4, 5}",
+                  "{3, 4}",
+                  "{1, 2, 3, 3, 4, 4, 5}",
+                  "{1, 2, 5}"
+                ],
+                "answer": 0,
+                "explain": "The union holds every element that is in A or in B or in both, each listed once: {1, 2, 3, 4, 5}. {3, 4} is the intersection."
+              }
+            },
+            {
+              "heading": "The complement",
+              "text": "The complement of A, written A′ (read A dash), is everything in the universal set that is not in A. Some books write it as A with a small c, or with a bar on top. With ξ = {1, 2, ..., 12} and A the even numbers, A′ = {1, 3, 5, 7, 9, 11}, the odd numbers. Every element of ξ is either in A or in A′, never both, so n(A) + n(A′) = n(ξ): 6 + 6 = 12. We can take the complement of a union or an intersection too. The numbers that are in neither A nor B are (A ∪ B)′ = {1, 5, 7, 11}, and n((A ∪ B)′) = 12 − 8 = 4. Brackets matter here, just as in algebra: (A ∪ B)′ means work out A ∪ B first, then take everything outside it.",
+              "board": [
+                "A′ (A dash): everything in ξ that is NOT in A",
+                "A′ = {1, 3, 5, 7, 9, 11}       n(A) + n(A′) = n(ξ):  6 + 6 = 12",
+                "(A ∪ B)′: in NEITHER A nor B = {1, 5, 7, 11}",
+                "n((A ∪ B)′) = 12 − 8 = 4"
+              ],
+              "check": {
+                "question": "ξ = {1, 2, ..., 10} and A = {1, 2, 3}. What is n(A′)?",
+                "options": [
+                  "7",
+                  "3",
+                  "10",
+                  "13"
+                ],
+                "answer": 0,
+                "explain": "A′ holds the elements of ξ that are not in A: 4, 5, 6, 7, 8, 9 and 10. So n(A′) = 10 − 3 = 7."
+              }
+            },
+            {
+              "heading": "Venn diagrams with counts",
+              "text": "A Venn diagram draws the universal set as a rectangle and each set as a circle inside it. Where two circles overlap is the intersection. Often we write counts in the regions instead of the elements. Here is an example. A bag holds 30 counters. 18 of them are red, 12 have a star printed on them, and 7 are red with a star. Let R be the red counters and S the counters with a star. Always fill a Venn diagram from the middle outwards. Step 1: the overlap R ∩ S is 7. Step 2: red but no star is 18 − 7 = 11. Step 3: a star but not red is 12 − 7 = 5. Step 4: neither red nor star is 30 − (11 + 7 + 5) = 30 − 23 = 7. Check: 11 + 7 + 5 + 7 = 30. A common slip is to write 18 in the red-only region, which counts the 7 twice.",
+              "board": [
+                "30 counters: 18 red (R), 12 with a star (S), 7 red with a star",
+                "fill from the MIDDLE outwards:",
+                "R ∩ S = 7      R only = 18 − 7 = 11      S only = 12 − 7 = 5",
+                "neither = 30 − (11 + 7 + 5) = 7",
+                "check: 11 + 7 + 5 + 7 = 30"
+              ],
+              "check": {
+                "question": "In the counter Venn diagram, how many counters are red or have a star or both, n(R ∪ S)?",
+                "options": [
+                  "23",
+                  "30",
+                  "37",
+                  "16"
+                ],
+                "answer": 0,
+                "explain": "Add the three regions inside the circles: 11 + 7 + 5 = 23. Or use the rule: 18 + 12 − 7 = 23. Adding 18 + 12 = 30 counts the 7 twice."
+              }
+            },
+            {
+              "heading": "Probabilities from a Venn diagram",
+              "text": "When every element is equally likely to be chosen, the probability of a set is the number of elements in it divided by the number in the universal set: P(A) = n(A) ÷ n(ξ). Pick one card at random from cards numbered 1 to 12. With A the even numbers and B the multiples of 3: P(A ∩ B) = 2/12 = 1/6, P(A ∪ B) = 8/12 = 2/3, and P(A′) = 6/12 = 1/2. Always simplify the fraction. For the bag of 30 counters, take one at random: P(red with a star) = 7/30, P(red or star) = 23/30, and P(neither) = 7/30. Because every counter is either in R ∪ S or outside it, P(R ∪ S) + P((R ∪ S)′) = 23/30 + 7/30 = 1. This is a useful check: the probabilities of all the regions of a Venn diagram add up to 1.",
+              "board": [
+                "P(A) = n(A) ÷ n(ξ)    (each element equally likely)",
+                "cards 1-12:  P(A ∩ B) = 2/12 = 1/6    P(A ∪ B) = 8/12 = 2/3    P(A′) = 6/12 = 1/2",
+                "counters:  P(R ∩ S) = 7/30    P(R ∪ S) = 23/30    P(neither) = 7/30",
+                "check: all the regions add up to 1:  (11 + 7 + 5 + 7)/30 = 30/30"
+              ],
+              "check": {
+                "question": "One counter is taken at random from the bag of 30. What is the probability that it has a star but is not red?",
+                "options": [
+                  "1/6",
+                  "5/12",
+                  "2/5",
+                  "7/30"
+                ],
+                "answer": 0,
+                "explain": "The star-only region holds 5 counters out of 30, so the probability is 5/30 = 1/6."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "ξ = {1, 2, ..., 10}, P = the prime numbers and O = the odd numbers. List P ∩ O, P ∪ O and (P ∪ O)′.",
+              "steps": [
+                "P = {2, 3, 5, 7} (1 is not prime) and O = {1, 3, 5, 7, 9}.",
+                "P ∩ O, in both: {3, 5, 7}.",
+                "P ∪ O, in either or both, each once: {1, 2, 3, 5, 7, 9}, so n(P ∪ O) = 6.",
+                "(P ∪ O)′, in neither: {4, 6, 8, 10}. Check: 6 + 4 = 10 = n(ξ)."
+              ],
+              "answer": "P ∩ O = {3, 5, 7}; P ∪ O = {1, 2, 3, 5, 7, 9}; (P ∪ O)′ = {4, 6, 8, 10}"
+            },
+            {
+              "problem": "A bag holds 40 counters: 25 are blue, 18 are large and 10 are large and blue. Draw the Venn diagram with counts, and find P(blue or large) and P(neither) for one counter taken at random.",
+              "steps": [
+                "Middle first: blue and large = 10.",
+                "Blue only: 25 − 10 = 15. Large only: 18 − 10 = 8.",
+                "Neither: 40 − (15 + 10 + 8) = 40 − 33 = 7. Check: 15 + 10 + 8 + 7 = 40.",
+                "P(blue or large) = 33/40. P(neither) = 7/40. Check: 33/40 + 7/40 = 1."
+              ],
+              "answer": "regions 15, 10, 8 and 7; P(blue or large) = 33/40; P(neither) = 7/40"
+            },
+            {
+              "problem": "One card is taken at random from an ordinary pack of 52 playing cards. H is the hearts (13 cards) and F is the picture cards, the jacks, queens and kings (12 cards). Find P(H ∪ F).",
+              "steps": [
+                "The hearts that are picture cards are the jack, queen and king of hearts, so n(H ∩ F) = 3.",
+                "n(H ∪ F) = n(H) + n(F) − n(H ∩ F) = 13 + 12 − 3 = 22.",
+                "P(H ∪ F) = 22/52 = 11/26.",
+                "Check with the regions: hearts only 10, both 3, picture only 9, neither 52 − 22 = 30, and 10 + 3 + 9 + 30 = 52."
+              ],
+              "answer": "P(H ∪ F) = 11/26"
+            }
+          ],
+          "together": [
+            {
+              "question": "ξ = {1, 2, ..., 8}, A = {1, 2, 3, 4} and B = {3, 4, 5, 6}. What is A ∩ B?",
+              "options": [
+                "{3, 4}",
+                "{1, 2, 3, 4, 5, 6}",
+                "{1, 2, 5, 6}",
+                "{7, 8}"
+              ],
+              "answer": 0,
+              "explain": "The intersection holds the elements in both sets: 3 and 4 are in A and in B."
+            },
+            {
+              "question": "With the same sets, one number is chosen at random from ξ. What is P(A ∪ B)?",
+              "options": [
+                "3/4",
+                "1/4",
+                "1/2",
+                "1"
+              ],
+              "answer": 0,
+              "explain": "A ∪ B = {1, 2, 3, 4, 5, 6} has 6 elements out of 8, so P(A ∪ B) = 6/8 = 3/4. Check: n(A ∪ B) = 4 + 4 − 2 = 6."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What does A ∩ B mean?",
+              "options": [
+                "The elements in both A and B",
+                "The elements in A or B or both",
+                "The elements not in A",
+                "The number of elements in A"
+              ],
+              "answer": 0,
+              "explain": "∩ is the intersection: only the elements that are in both sets. The elements in either set are the union, A ∪ B."
+            },
+            {
+              "question": "A = {2, 4, 6} and B = {1, 2, 3}. What is A ∪ B?",
+              "options": [
+                "{1, 2, 3, 4, 6}",
+                "{2}",
+                "{1, 2, 2, 3, 4, 6}",
+                "{1, 3, 4, 6}"
+              ],
+              "answer": 0,
+              "explain": "The union lists every element in A or B or both, each once: {1, 2, 3, 4, 6}."
+            },
+            {
+              "question": "ξ = {1, 2, ..., 20} and A is the set of multiples of 5. What is n(A′)?",
+              "options": [
+                "16",
+                "4",
+                "20",
+                "15"
+              ],
+              "answer": 0,
+              "explain": "A = {5, 10, 15, 20} has 4 elements, so its complement A′ holds the other 20 − 4 = 16 numbers: n(A′) = 16. 4 is n(A), not n(A′)."
+            },
+            {
+              "question": "n(A) = 10, n(B) = 8 and n(A ∩ B) = 3. What is n(A ∪ B)?",
+              "options": [
+                "15",
+                "18",
+                "21",
+                "5"
+              ],
+              "answer": 0,
+              "explain": "n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 10 + 8 − 3 = 15. Adding 10 + 8 = 18 counts the overlap twice."
+            },
+            {
+              "question": "In the counter Venn diagram (red only 11, red and star 7, star only 5, neither 7), how many counters are red?",
+              "options": [
+                "18",
+                "11",
+                "7",
+                "23"
+              ],
+              "answer": 0,
+              "explain": "All the red counters are inside the R circle: 11 red only and 7 red with a star, so 11 + 7 = 18."
+            },
+            {
+              "question": "In the same diagram, one counter is taken at random. What is P(not red)?",
+              "options": [
+                "2/5",
+                "11/30",
+                "3/5",
+                "1/6"
+              ],
+              "answer": 0,
+              "explain": "Not red means star only or neither: 5 + 7 = 12 counters out of 30, so P = 12/30 = 2/5. Check: P(red) = 18/30 = 3/5, and 3/5 + 2/5 = 1."
+            },
+            {
+              "question": "Cards are numbered 1 to 20. A is the multiples of 4 and B is the multiples of 5. One card is taken at random. What is P(A ∩ B)?",
+              "options": [
+                "1/20",
+                "9/20",
+                "1/4",
+                "1/5"
+              ],
+              "answer": 0,
+              "explain": "A = {4, 8, 12, 16, 20} and B = {5, 10, 15, 20}. Only 20 is in both, so P(A ∩ B) = 1/20."
+            },
+            {
+              "question": "With the same cards, what is P(A ∪ B)?",
+              "options": [
+                "2/5",
+                "9/20",
+                "1/2",
+                "1/20"
+              ],
+              "answer": 0,
+              "explain": "n(A ∪ B) = 5 + 4 − 1 = 8, so P(A ∪ B) = 8/20 = 2/5. Adding 5 + 4 = 9 counts the card 20 twice."
+            },
+            {
+              "question": "A fair dice is rolled. E is the set of even numbers and O is the set of odd numbers. What is E ∩ O?",
+              "options": [
+                "The empty set ∅",
+                "{1, 2, 3, 4, 5, 6}",
+                "{2, 4, 6}",
+                "{1, 3, 5}"
+              ],
+              "answer": 0,
+              "explain": "No number is both even and odd, so the intersection has no elements: E ∩ O = ∅. In a Venn diagram the two circles would not overlap."
+            }
+          ],
+          "remember": [
+            "ξ is the universal set: everything in the question. n(A) is the number of elements in A.",
+            "A ∩ B: in both. A ∪ B: in either or both. A′: not in A.",
+            "n(A ∪ B) = n(A) + n(B) − n(A ∩ B): take the overlap away once.",
+            "Fill a Venn diagram from the middle outwards, then check that the regions add up to n(ξ).",
+            "P(A) = n(A) ÷ n(ξ) when each element is equally likely. Simplify the fraction.",
+            "The probabilities of all the regions add up to 1."
+          ],
+          "activity": {
+            "title": "Sort a pack of cards",
+            "materials": [
+              "an ordinary pack of 52 playing cards",
+              "two loops of string or two large circles drawn on paper, overlapping, inside a drawn rectangle",
+              "paper and a pencil"
+            ],
+            "steps": [
+              "Label one circle R for red cards and the other F for picture cards (jacks, queens and kings). The rectangle is ξ, the whole pack.",
+              "Sort all 52 cards into the four regions: red only, both, picture only and neither.",
+              "Count each region and write the counts on paper. Check that they add up to 52.",
+              "Work out n(R ∪ F) with the rule n(R) + n(F) − n(R ∩ F), and check it against your counts.",
+              "Shuffle the pack. Before each draw, say the probability of a red picture card and of a card that is neither. Draw ten cards, putting each one back and shuffling, and compare what happens with your probabilities."
+            ]
+          },
+          "tutor": {
+            "prepare": "An ordinary pack of 52 playing cards, two loops of string or a drawn Venn diagram, paper and a pencil. Read the five pages (10 minutes).",
+            "steps": [
+              "Ask the warm-up question. Recall that a probability is a number from 0 to 1.",
+              "Read page 1. Write ξ, A and B for the numbers 1 to 12 on paper together, and ask: is 9 ∈ A?",
+              "Read page 2. Ask the student to find A ∩ B and A ∪ B, then show why n(A) + n(B) counts 6 and 12 twice.",
+              "Read page 3. Ask: what is in (A ∪ B)′? Why do the brackets matter?",
+              "Read page 4. Fill the counter Venn diagram from the middle together, and check that the regions add up to 30.",
+              "Read page 5. Turn each region into a probability and simplify it.",
+              "Work through the three examples and the together questions.",
+              "Do the card-sorting activity, then let the student do the practice alone."
+            ],
+            "mistakes": [
+              "Mixing up ∩ and ∪: ∩ is in both, ∪ is in either or both.",
+              "Writing the whole of a set's count in the only region, which counts the overlap twice: fill from the middle.",
+              "Forgetting the region outside the circles (neither).",
+              "Listing an element twice in a union.",
+              "Leaving fractions unsimplified, such as 6/8 instead of 3/4."
+            ],
+            "ifStuck": "Use the real cards. Put the three red picture cards of one suit and a few other cards in the loops of string, and count each region aloud. Then go back to the numbers 1 to 12 and do the same on paper.",
+            "stretch": "Ask: in a bag of 50 counters, 30 are green, 25 are spotted and 8 are neither. How many are green and spotted? (n(G ∪ S) = 50 − 8 = 42, so n(G ∩ S) = 30 + 25 − 42 = 13.)"
+          }
+        },
+        {
+          "id": "ma-1517-c15-l2",
+          "title": "Tree diagrams for independent events",
+          "minutes": 45,
+          "goal": "By the end you can list a sample space for two events, use the addition rule for mutually exclusive events and the product rule for independent events, and draw and use a tree diagram.",
+          "hook": "Roll two dice and add the scores. Is a total of 7 as likely as a total of 12? Spin a spinner twice: how likely are two reds? When two things happen one after the other, the number of possible results grows quickly, and guessing becomes unreliable. A sample space or a tree diagram lays out every possibility in order, so nothing is missed. Today you learn the two rules that make combined events easy: add for or, multiply for and.",
+          "warmUp": {
+            "question": "What is 1/2 × 1/6?",
+            "options": [
+              "1/12",
+              "2/3",
+              "1/8",
+              "2/12"
+            ],
+            "answer": 0,
+            "explain": "Multiply the tops and multiply the bottoms: (1 × 1)/(2 × 6) = 1/12. Adding them, 1/2 + 1/6 = 2/3, is a different calculation."
+          },
+          "pages": [
+            {
+              "heading": "Sample spaces for two events",
+              "text": "The sample space is the list of every possible outcome. For two events, list the outcomes in an order so that none is missed. Toss two coins: HH, HT, TH, TT, which is 4 outcomes. HT and TH are different outcomes, because the first coin and the second coin are different coins. Toss a coin and roll a dice: H1, H2, ..., H6, T1, ..., T6, which is 2 × 6 = 12 outcomes. Roll two dice: a 6 by 6 grid has 36 equally likely outcomes. Write the first dice across the top and the second down the side, and in each cell write the total. A total of 7 appears in 6 cells, (1, 6), (2, 5), (3, 4), (4, 3), (5, 2) and (6, 1), so P(total 7) = 6/36 = 1/6. A total of 12 appears only once, (6, 6), so P(total 12) = 1/36. The totals are not equally likely, even though the 36 cells are.",
+              "board": [
+                "two coins: HH, HT, TH, TT   (4 outcomes; HT and TH are different)",
+                "coin and dice: 2 × 6 = 12 outcomes",
+                "two dice: a 6 × 6 grid = 36 equally likely outcomes",
+                "total 7: (1,6) (2,5) (3,4) (4,3) (5,2) (6,1) -> P = 6/36 = 1/6",
+                "total 12: only (6,6) -> P = 1/36"
+              ],
+              "check": {
+                "question": "Two fair dice are rolled. What is the probability that the total is 8?",
+                "options": [
+                  "5/36",
+                  "1/6",
+                  "8/36",
+                  "1/11"
+                ],
+                "answer": 0,
+                "explain": "The cells with a total of 8 are (2, 6), (3, 5), (4, 4), (5, 3) and (6, 2): 5 of the 36, so P = 5/36. The 11 possible totals are not equally likely, so 1/11 is wrong."
+              }
+            },
+            {
+              "heading": "Mutually exclusive events: the addition rule",
+              "text": "Two events are mutually exclusive if they cannot happen at the same time. With one roll of a dice, rolling a 2 and rolling an odd number are mutually exclusive: 2 is not odd. For mutually exclusive events, the probability of one or the other is found by adding: P(A or B) = P(A) + P(B). So P(2 or odd) = 1/6 + 3/6 = 4/6 = 2/3. An event and its complement are always mutually exclusive, and together they cover everything, so P(not A) = 1 − P(A). If events can happen together, adding counts the overlap twice. Rolling an even number {2, 4, 6} and rolling a multiple of 3 {3, 6} share the 6. Then P(even or multiple of 3) is not 3/6 + 2/6 = 5/6. The right answer is 4/6 = 2/3, from the set {2, 3, 4, 6}, which matches the rule from lesson 1: P(A ∪ B) = P(A) + P(B) − P(A ∩ B) = 3/6 + 2/6 − 1/6 = 4/6.",
+              "board": [
+                "mutually exclusive: CANNOT happen together",
+                "P(A or B) = P(A) + P(B)       P(2 or odd) = 1/6 + 3/6 = 2/3",
+                "P(not A) = 1 − P(A)",
+                "NOT mutually exclusive: even {2,4,6}, multiple of 3 {3,6} share 6",
+                "P(A ∪ B) = P(A) + P(B) − P(A ∩ B) = 3/6 + 2/6 − 1/6 = 2/3"
+              ],
+              "check": {
+                "question": "A fair dice is rolled once. What is the probability of a 5 or a 6?",
+                "options": [
+                  "1/3",
+                  "1/36",
+                  "1/6",
+                  "5/6"
+                ],
+                "answer": 0,
+                "explain": "Rolling a 5 and rolling a 6 cannot happen together, so add: 1/6 + 1/6 = 2/6 = 1/3."
+              }
+            },
+            {
+              "heading": "Independent events: the product rule",
+              "text": "Two events are independent if one happening does not change the probability of the other. A coin does not know what a dice shows, so tossing a head and rolling a 6 are independent. Two separate spins of a fair spinner are independent too: the spinner has no memory. For independent events, the probability of one and the other is found by multiplying: P(A and B) = P(A) × P(B). So P(head and 6) = 1/2 × 1/6 = 1/12. Check with the sample space: H6 is 1 of the 12 equally likely outcomes. Why multiply? Half of all tries give a head, and a sixth of those also give a 6, and a sixth of a half is 1/12. The result of multiplying two probabilities is smaller than either of them, which makes sense: both things happening is less likely than one of them. Never add for and: adding can give a total above 1, which is impossible.",
+              "board": [
+                "independent: one does not change the probability of the other",
+                "coin and dice, or two spins of a spinner (it has no memory)",
+                "P(A and B) = P(A) × P(B)",
+                "P(H and 6) = 1/2 × 1/6 = 1/12   (check: H6 is 1 of 12 outcomes)",
+                "AND: multiply (smaller)      OR (mutually exclusive): add"
+              ],
+              "check": {
+                "question": "A fair coin is tossed and a fair dice is rolled. What is the probability of a tail and an even number?",
+                "options": [
+                  "1/4",
+                  "1",
+                  "1/12",
+                  "2/3"
+                ],
+                "answer": 0,
+                "explain": "The events are independent, so multiply: P(tail) × P(even) = 1/2 × 3/6 = 1/2 × 1/2 = 1/4. Check: T2, T4 and T6 are 3 of the 12 outcomes, and 3/12 = 1/4."
+              }
+            },
+            {
+              "heading": "Tree diagrams",
+              "text": "A tree diagram shows two or more events one after the other. A spinner lands on red with probability 0.3 and on blue with probability 0.7. It is spun twice. Draw two branches for the first spin, red 0.3 and blue 0.7. From the end of each one, draw two branches for the second spin, again red 0.3 and blue 0.7, because the spins are independent. The branches from any one point always add up to 1. There are four paths. To find the probability of a path, multiply along it: red then red is 0.3 × 0.3 = 0.09, red then blue 0.3 × 0.7 = 0.21, blue then red 0.7 × 0.3 = 0.21, blue then blue 0.7 × 0.7 = 0.49. Check: 0.09 + 0.21 + 0.21 + 0.49 = 1. When more than one path gives the event you want, add those paths. One red and one blue: 0.21 + 0.21 = 0.42.",
+              "board": [
+                "spinner: red 0.3, blue 0.7; spun twice",
+                "1st spin -> R 0.3 / B 0.7;  2nd spin from each -> R 0.3 / B 0.7",
+                "multiply ALONG a path:  RR 0.09   RB 0.21   BR 0.21   BB 0.49",
+                "check: 0.09 + 0.21 + 0.21 + 0.49 = 1",
+                "ADD the paths you want: one of each = 0.21 + 0.21 = 0.42"
+              ],
+              "check": {
+                "question": "Using the spinner tree, what is the probability of at least one red in two spins?",
+                "options": [
+                  "0.51",
+                  "0.09",
+                  "0.6",
+                  "0.3"
+                ],
+                "answer": 0,
+                "explain": "At least one red is every path except blue then blue: 1 − 0.49 = 0.51. Check by adding: 0.09 + 0.21 + 0.21 = 0.51."
+              }
+            },
+            {
+              "heading": "With replacement",
+              "text": "A bag holds 3 red counters and 2 green counters. One counter is taken at random, its colour is noted, and it is put back. The bag is shaken and a second counter is taken. Because the first counter was put back, the bag is the same for the second draw, so the two draws are independent: P(red) = 3/5 and P(green) = 2/5 both times. Multiply along each path: red red 3/5 × 3/5 = 9/25, red green 3/5 × 2/5 = 6/25, green red 6/25, green green 2/5 × 2/5 = 4/25. Check: 9 + 6 + 6 + 4 = 25, so the four add up to 25/25 = 1. Two counters of the same colour: 9/25 + 4/25 = 13/25. For at least one green, it is quicker to use the complement: at least one green is everything except red red, so it is 1 − 9/25 = 16/25. Writing all the fractions over the same denominator makes the adding easy.",
+              "board": [
+                "bag: 3 red, 2 green; take one, PUT IT BACK, take another",
+                "both draws: P(R) = 3/5, P(G) = 2/5   (independent)",
+                "RR 9/25   RG 6/25   GR 6/25   GG 4/25    check: 25/25 = 1",
+                "same colour: 9/25 + 4/25 = 13/25",
+                "at least one green = 1 − P(RR) = 1 − 9/25 = 16/25"
+              ],
+              "check": {
+                "question": "With the same bag and replacement, what is the probability of one red and one green in either order?",
+                "options": [
+                  "12/25",
+                  "6/25",
+                  "13/25",
+                  "1/2"
+                ],
+                "answer": 0,
+                "explain": "Two paths give one of each: red then green 6/25 and green then red 6/25. Add them: 12/25. Check: 9/25 + 12/25 + 4/25 = 1."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A fair coin is tossed three times. Find the probability of exactly two heads.",
+              "steps": [
+                "Each toss is independent with P(H) = P(T) = 1/2, so each path of three tosses has probability 1/2 × 1/2 × 1/2 = 1/8.",
+                "A tree with three levels has 2 × 2 × 2 = 8 paths: HHH, HHT, HTH, HTT, THH, THT, TTH, TTT.",
+                "Exactly two heads: HHT, HTH and THH, which is 3 paths.",
+                "Add them: 3 × 1/8 = 3/8. Check: the number of heads, 0, 1, 2 or 3, has probabilities 1/8, 3/8, 3/8 and 1/8, which add up to 1."
+              ],
+              "answer": "3/8"
+            },
+            {
+              "problem": "A spinner lands on yellow with probability 0.6. It is spun twice. Find the probability of at least one yellow.",
+              "steps": [
+                "The probability of not yellow is 1 − 0.6 = 0.4.",
+                "Not yellow on both spins: 0.4 × 0.4 = 0.16.",
+                "At least one yellow is the complement: 1 − 0.16 = 0.84.",
+                "Check with the tree: yellow yellow 0.36 + yellow other 0.24 + other yellow 0.24 = 0.84."
+              ],
+              "answer": "0.84"
+            },
+            {
+              "problem": "Two fair dice are rolled. Find the probability that both show a number greater than 4.",
+              "steps": [
+                "On one dice, greater than 4 means 5 or 6, so the probability is 2/6 = 1/3.",
+                "The dice are independent, so multiply: 1/3 × 1/3 = 1/9.",
+                "Check with the 6 × 6 grid: the cells (5, 5), (5, 6), (6, 5) and (6, 6) are 4 of 36, and 4/36 = 1/9.",
+                "So the probability is 1/9."
+              ],
+              "answer": "1/9"
+            }
+          ],
+          "together": [
+            {
+              "question": "A fair coin is tossed and a fair dice is rolled. What is the probability of a head and a 3?",
+              "options": [
+                "1/12",
+                "2/3",
+                "1/8",
+                "1/6"
+              ],
+              "answer": 0,
+              "explain": "The events are independent, so multiply: 1/2 × 1/6 = 1/12. H3 is 1 of the 12 equally likely outcomes."
+            },
+            {
+              "question": "A bag holds 4 blue counters and 1 white counter. One is taken, put back, and a second is taken. What is the probability that both are white?",
+              "options": [
+                "1/25",
+                "1/5",
+                "2/5",
+                "1/10"
+              ],
+              "answer": 0,
+              "explain": "With replacement the draws are independent, and P(white) = 1/5 each time, so P(both white) = 1/5 × 1/5 = 1/25."
+            }
+          ],
+          "practice": [
+            {
+              "question": "Two fair coins are tossed. What is the probability of two heads?",
+              "options": [
+                "1/4",
+                "1/2",
+                "1/3",
+                "1"
+              ],
+              "answer": 0,
+              "explain": "The outcomes HH, HT, TH and TT are equally likely, and only HH has two heads, so P = 1/4. Or multiply: 1/2 × 1/2 = 1/4."
+            },
+            {
+              "question": "What does it mean for two events to be independent?",
+              "options": [
+                "One happening does not change the probability of the other",
+                "They cannot happen at the same time",
+                "They always happen together",
+                "Their probabilities add up to 1"
+              ],
+              "answer": 0,
+              "explain": "Independent events do not affect each other, like a coin and a dice. Events that cannot happen together are mutually exclusive, which is a different idea."
+            },
+            {
+              "question": "With one roll of a fair dice, which pair of events is mutually exclusive?",
+              "options": [
+                "Rolling a 1 and rolling a 6",
+                "Rolling an even number and rolling a 6",
+                "Rolling an odd number and rolling a 3",
+                "Rolling a number less than 4 and rolling a 2"
+              ],
+              "answer": 0,
+              "explain": "One roll cannot show both 1 and 6. In each other pair the events can happen together, for example a 6 is even."
+            },
+            {
+              "question": "P(A) = 0.35. What is P(not A)?",
+              "options": [
+                "0.65",
+                "0.35",
+                "1.35",
+                "0.53"
+              ],
+              "answer": 0,
+              "explain": "An event and its complement add up to 1, so P(not A) = 1 − 0.35 = 0.65."
+            },
+            {
+              "question": "A spinner lands on red with probability 0.3. It is spun twice. What is the probability of red both times?",
+              "options": [
+                "0.09",
+                "0.6",
+                "0.3",
+                "0.21"
+              ],
+              "answer": 0,
+              "explain": "The spins are independent, so multiply along the path: 0.3 × 0.3 = 0.09. Adding 0.3 + 0.3 = 0.6 is the slip of adding for and."
+            },
+            {
+              "question": "With the same spinner (red 0.3, blue 0.7), what is the probability of exactly one red in two spins?",
+              "options": [
+                "0.42",
+                "0.21",
+                "0.51",
+                "1"
+              ],
+              "answer": 0,
+              "explain": "Two paths give exactly one red: red then blue 0.21, and blue then red 0.21. Add them: 0.42."
+            },
+            {
+              "question": "A bag holds 3 red and 2 green counters. One is taken, put back, and a second is taken. What is the probability that both are green?",
+              "options": [
+                "4/25",
+                "1/10",
+                "2/5",
+                "6/25"
+              ],
+              "answer": 0,
+              "explain": "With replacement P(green) = 2/5 both times, so P(both green) = 2/5 × 2/5 = 4/25."
+            },
+            {
+              "question": "Two fair dice are rolled. What is the probability of a double (both dice the same)?",
+              "options": [
+                "1/6",
+                "1/36",
+                "1/12",
+                "1/3"
+              ],
+              "answer": 0,
+              "explain": "The doubles are (1, 1), (2, 2), ..., (6, 6): 6 of the 36 outcomes, so P = 6/36 = 1/6."
+            },
+            {
+              "question": "Ella says the probability of a head on a coin and a 6 on a dice is 1/2 + 1/6 = 2/3. What should it be?",
+              "options": [
+                "1/12, because for independent events we multiply",
+                "2/3, because we add for and",
+                "1/8, because we add the bottoms",
+                "1/3, because there are 3 sides in all"
+              ],
+              "answer": 0,
+              "explain": "For and with independent events, multiply: 1/2 × 1/6 = 1/12. Adding is only for or with mutually exclusive events, and here it would give a far too large answer."
+            }
+          ],
+          "remember": [
+            "The sample space lists every outcome. Two dice give 36 equally likely outcomes.",
+            "Mutually exclusive (cannot happen together): P(A or B) = P(A) + P(B).",
+            "P(not A) = 1 − P(A). If events overlap, take away P(A ∩ B).",
+            "Independent: P(A and B) = P(A) × P(B).",
+            "Tree diagrams: multiply along the branches, add the paths you want.",
+            "The branches from one point add up to 1, and so do all the paths."
+          ],
+          "activity": {
+            "title": "Two dice totals",
+            "materials": [
+              "two dice, one of each colour if you have them",
+              "paper and a pencil"
+            ],
+            "steps": [
+              "Draw a 6 by 6 grid with the first dice across the top and the second down the side, and write the total in every cell. Count how many cells give each total from 2 to 12.",
+              "Write the probability of each total as a fraction of 36 and simplify it.",
+              "Roll the two dice 36 times and tally the totals.",
+              "Compare your tallies with the grid. Which totals came up most often? Did 7 come up about 6 times?",
+              "Put together your results with your grown-up's 36 rolls, and see whether 72 rolls are closer to the grid's pattern."
+            ],
+            "safety": "Dice are small: keep them away from very young children, who could put them in their mouths."
+          },
+          "tutor": {
+            "prepare": "Two dice, paper and a pencil. Read the five pages (10 minutes). Draw the 6 by 6 grid of totals before the lesson.",
+            "steps": [
+              "Ask the warm-up question. Make sure the student multiplies fractions top times top and bottom times bottom.",
+              "Read page 1. Fill in a few cells of the totals grid together and ask: why are HT and TH different outcomes?",
+              "Read page 2. Ask: can you roll an even number and a 6 at once? So can we just add?",
+              "Read page 3. Ask the student to explain in words why we multiply for and.",
+              "Read page 4. Draw the spinner tree together, multiply along each path and check that the four paths add up to 1.",
+              "Read page 5. Draw the bag tree with replacement and find at least one green with the complement.",
+              "Work through the three examples and the together questions.",
+              "Do the two dice activity, then let the student do the practice alone."
+            ],
+            "mistakes": [
+              "Adding along a branch instead of multiplying.",
+              "Counting HT and TH as one outcome.",
+              "Adding probabilities of events that overlap, so the overlap is counted twice.",
+              "Forgetting one of the paths, such as blue then red, when the order can be either way.",
+              "Not checking that all the paths add up to 1."
+            ],
+            "ifStuck": "Go back to the sample space grid. Count the cells for each question, then show that multiplying gives the same answer. For example, a head and a 6 is 1 cell out of 12, and 1/2 × 1/6 = 1/12.",
+            "stretch": "Ask: a fair dice is rolled three times. What is the probability of at least one 6? (Not a 6 three times: 5/6 × 5/6 × 5/6 = 125/216. So at least one 6 is 1 − 125/216 = 91/216, about 0.421 to 3 decimal places.)"
+          }
+        },
+        {
+          "id": "ma-1517-c15-l3",
+          "title": "Without replacement: dependent events",
+          "minutes": 45,
+          "goal": "By the end you can draw a tree diagram for items taken without replacement, change the second-branch probabilities correctly, and find probabilities of combined dependent events, including at least one.",
+          "hook": "Deal two cards from a pack. If the first card is a heart, there is one heart fewer left for the second card, so the chance of another heart has gone down. Many real choices work like this: once something is taken, it is not there to be taken again. The two events are no longer independent. Today you learn how a tree diagram changes when nothing is put back, and why the second set of branches is different.",
+          "warmUp": {
+            "question": "What is 3/5 × 2/4, simplified?",
+            "options": [
+              "3/10",
+              "6/9",
+              "5/9",
+              "1/4"
+            ],
+            "answer": 0,
+            "explain": "Multiply the tops and the bottoms: (3 × 2)/(5 × 4) = 6/20, which simplifies to 3/10."
+          },
+          "pages": [
+            {
+              "heading": "When the second probability changes",
+              "text": "A bag holds 3 red counters and 2 green counters, 5 in all. One counter is taken at random and NOT put back. Then a second counter is taken. For the first draw, P(red) = 3/5 and P(green) = 2/5, as before. But the second draw depends on what happened first. If the first counter was red, the bag now holds 2 red and 2 green, 4 in all, so P(second red) = 2/4 and P(second green) = 2/4. If the first counter was green, the bag holds 3 red and 1 green, so P(second red) = 3/4 and P(second green) = 1/4. Events like these, where the first result changes the probabilities of the second, are called dependent. A good habit is to say aloud what is left in the bag before you write each second branch: how many of each colour, and how many in all.",
+              "board": [
+                "bag: 3 red, 2 green; take one, do NOT put it back",
+                "1st draw: P(R) = 3/5, P(G) = 2/5",
+                "if 1st was R: 2 R, 2 G left -> P(R) = 2/4, P(G) = 2/4",
+                "if 1st was G: 3 R, 1 G left -> P(R) = 3/4, P(G) = 1/4",
+                "DEPENDENT: the 1st result changes the 2nd probabilities",
+                "say what is LEFT before writing each 2nd branch"
+              ],
+              "check": {
+                "question": "From the bag of 3 red and 2 green, a green counter is taken and not put back. What is the probability that the next counter is green?",
+                "options": [
+                  "1/4",
+                  "2/5",
+                  "2/4",
+                  "1/5"
+                ],
+                "answer": 0,
+                "explain": "After a green is taken, the bag holds 3 red and 1 green, 4 in all. So P(green) = 1/4."
+              }
+            },
+            {
+              "heading": "Tree diagrams without replacement",
+              "text": "The tree for the bag looks like the one with replacement, but its second branches are different. First branches: red 3/5, green 2/5. After red: red 2/4, green 2/4. After green: red 3/4, green 1/4. The branches from each point still add up to 1: 2/4 + 2/4 = 1 and 3/4 + 1/4 = 1. Multiply along each path as before. Red then red: 3/5 × 2/4 = 6/20 = 3/10. Red then green: 3/5 × 2/4 = 6/20 = 3/10. Green then red: 2/5 × 3/4 = 6/20 = 3/10. Green then green: 2/5 × 1/4 = 2/20 = 1/10. Check: 6 + 6 + 6 + 2 = 20, so the paths add up to 20/20 = 1. Leaving the fractions over 20 until the end makes this check easy. Compare: with replacement, P(two green) was 4/25 = 0.16; without replacement it is 1/10 = 0.1, smaller, because one green has gone.",
+              "board": [
+                "1st: R 3/5   G 2/5",
+                "after R: R 2/4, G 2/4        after G: R 3/4, G 1/4",
+                "RR 3/5 × 2/4 = 6/20     RG 3/5 × 2/4 = 6/20",
+                "GR 2/5 × 3/4 = 6/20     GG 2/5 × 1/4 = 2/20",
+                "check: (6 + 6 + 6 + 2)/20 = 1",
+                "GG: 4/25 = 0.16 with replacement, 1/10 = 0.1 without"
+              ],
+              "check": {
+                "question": "From the same tree, what is the probability that the two counters are the same colour?",
+                "options": [
+                  "2/5",
+                  "3/10",
+                  "13/25",
+                  "1/2"
+                ],
+                "answer": 0,
+                "explain": "Same colour means red red or green green: 6/20 + 2/20 = 8/20 = 2/5. 13/25 is the answer with replacement."
+              }
+            },
+            {
+              "heading": "Cards without replacement",
+              "text": "Cards dealt from a pack are not put back, so card problems are usually dependent. An ordinary pack has 52 cards: 4 suits of 13 cards each, two red suits (hearts and diamonds) and two black suits (clubs and spades). Two cards are dealt. What is the probability that both are hearts? First card: 13 hearts out of 52, so P = 13/52 = 1/4. If it was a heart, 12 hearts are left out of 51 cards, so P(second heart) = 12/51 = 4/17. Multiply: 1/4 × 4/17 = 4/68 = 1/17. You can also multiply first and simplify at the end: 13/52 × 12/51 = 156/2652, which is 1/17 too. Notice that 1/17 is a little less than 1/4 × 1/4 = 1/16, the answer we would get if the first card were put back and the pack shuffled. The difference is small because 52 is a large number, but it is real.",
+              "board": [
+                "pack: 52 cards, 4 suits × 13; red: hearts, diamonds; black: clubs, spades",
+                "two cards dealt, no replacement",
+                "1st heart: 13/52 = 1/4      2nd heart: 12/51 = 4/17",
+                "P(both hearts) = 1/4 × 4/17 = 1/17",
+                "with replacement it would be 1/4 × 1/4 = 1/16"
+              ],
+              "check": {
+                "question": "Two cards are dealt from a full pack of 52. The first is a heart. What is the probability that the second is a heart?",
+                "options": [
+                  "12/51",
+                  "13/52",
+                  "12/52",
+                  "13/51"
+                ],
+                "answer": 0,
+                "explain": "After one heart is dealt, 12 hearts are left among 51 cards, so the probability is 12/51 = 4/17."
+              }
+            },
+            {
+              "heading": "At least one, and three draws",
+              "text": "Questions that say at least one are often quickest with the complement. From the bag of 3 red and 2 green, two counters are taken without replacement. At least one green means everything except red red. So P(at least one green) = 1 − P(red red) = 1 − 3/10 = 7/10. Check by adding the three paths: 3/10 + 3/10 + 1/10 = 7/10. Trees can have three levels too. A bag holds 4 red and 3 blue counters. Three are taken without replacement. P(all three red) = 4/7 × 3/6 × 2/5 = 24/210 = 4/35. Each time a red goes, both the number of reds and the total go down by one. For three draws, you do not need to draw the whole tree: draw only the path you need, and write what is left in the bag at each step.",
+              "board": [
+                "at least one green = 1 − P(no green) = 1 − P(RR) = 1 − 3/10 = 7/10",
+                "check: RG + GR + GG = 3/10 + 3/10 + 1/10 = 7/10",
+                "3 draws, 4 red + 3 blue, no replacement:",
+                "P(RRR) = 4/7 × 3/6 × 2/5 = 24/210 = 4/35",
+                "each red taken: reds − 1 AND total − 1"
+              ],
+              "check": {
+                "question": "From a bag of 4 red and 3 blue counters, two are taken without replacement. What is the probability that both are blue?",
+                "options": [
+                  "1/7",
+                  "9/49",
+                  "1/2",
+                  "2/7"
+                ],
+                "answer": 0,
+                "explain": "P(blue) = 3/7, then 2 blue are left of 6: 2/6. Multiply: 3/7 × 2/6 = 6/42 = 1/7. 9/49 would be the answer with replacement."
+              }
+            },
+            {
+              "heading": "Choosing the right tree",
+              "text": "Before you draw any tree, ask one question: is the item put back? If it is put back, or if the events are separate, such as two spins or a coin and a dice, the events are independent and every set of second branches is the same. If it is not put back, the events are dependent: the denominator goes down by one, and the numerator goes down by one on the branch that repeats the colour or the kind already taken. Some problems hide this in the words. 'Two counters are taken together' or 'two cards are dealt' means without replacement. 'A counter is taken, its colour noted and returned' means with replacement. In both kinds of tree, multiply along the branches, add the paths you want, and check that all the paths add up to 1. If they do not, a second branch is probably wrong.",
+              "board": [
+                "ASK: is the item put back?",
+                "yes (or separate events): INDEPENDENT, second branches all the same",
+                "no: DEPENDENT, denominator − 1, and numerator − 1 on the repeated kind",
+                "'taken together', 'dealt' -> without replacement",
+                "'noted and returned' -> with replacement",
+                "always: multiply along, add the paths, check the total is 1"
+              ],
+              "check": {
+                "question": "Two counters are taken together from a bag. How should the tree diagram be drawn?",
+                "options": [
+                  "Without replacement: the second branches depend on the first counter",
+                  "With replacement: the second branches are the same as the first",
+                  "With one set of branches only",
+                  "With all branches equal to 1/2"
+                ],
+                "answer": 0,
+                "explain": "Taking two counters together is the same as taking one and then another without putting the first back, so the events are dependent."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A bag holds 5 red and 3 blue counters. Two are taken without replacement. Find the probability of both blue, of one of each colour, and of both red.",
+              "steps": [
+                "Both blue: 3/8 × 2/7 = 6/56 = 3/28.",
+                "One of each: red then blue 5/8 × 3/7 = 15/56, and blue then red 3/8 × 5/7 = 15/56. Add them: 30/56 = 15/28.",
+                "Both red: 5/8 × 4/7 = 20/56 = 5/14.",
+                "Check over 56: 6 + 30 + 20 = 56, so the three add up to 1."
+              ],
+              "answer": "both blue 3/28; one of each 15/28; both red 5/14"
+            },
+            {
+              "problem": "Two cards are dealt from a full pack of 52. Find the probability that both are aces.",
+              "steps": [
+                "There are 4 aces. First card: P(ace) = 4/52 = 1/13.",
+                "If the first was an ace, 3 aces are left among 51 cards: P(second ace) = 3/51 = 1/17.",
+                "Multiply: 1/13 × 1/17 = 1/221.",
+                "Check: 4/52 × 3/51 = 12/2652, and 2652 ÷ 12 = 221, so it is 1/221."
+              ],
+              "answer": "1/221"
+            },
+            {
+              "problem": "Ten cards are numbered 1 to 10. Two are taken without replacement. Find the probability that at least one is odd.",
+              "steps": [
+                "There are 5 even and 5 odd cards.",
+                "No odd card means both even: 5/10 × 4/9 = 20/90 = 2/9.",
+                "At least one odd is the complement: 1 − 2/9 = 7/9.",
+                "Check by the other paths: odd odd 5/10 × 4/9 = 20/90, odd even 25/90, even odd 25/90, total 70/90 = 7/9."
+              ],
+              "answer": "7/9"
+            }
+          ],
+          "together": [
+            {
+              "question": "A bag holds 2 white and 4 black counters. Two are taken without replacement. What is the probability that both are white?",
+              "options": [
+                "1/15",
+                "1/9",
+                "1/3",
+                "2/15"
+              ],
+              "answer": 0,
+              "explain": "P(first white) = 2/6. Then 1 white is left of 5: 1/5. Multiply: 2/6 × 1/5 = 2/30 = 1/15. 1/9 would be the answer with replacement."
+            },
+            {
+              "question": "With the same bag, what is the probability that the two counters are different colours?",
+              "options": [
+                "8/15",
+                "4/9",
+                "4/15",
+                "2/5"
+              ],
+              "answer": 0,
+              "explain": "White then black: 2/6 × 4/5 = 8/30. Black then white: 4/6 × 2/5 = 8/30. Add them: 16/30 = 8/15. Check: both black is 4/6 × 3/5 = 12/30, and 2/30 + 16/30 + 12/30 = 1."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What does it mean for two events to be dependent?",
+              "options": [
+                "The first result changes the probability of the second",
+                "They cannot happen at the same time",
+                "They have the same probability",
+                "They always happen one after the other"
+              ],
+              "answer": 0,
+              "explain": "Dependent events affect each other, as when a counter is not put back and the bag changes for the next draw."
+            },
+            {
+              "question": "From a bag of 3 red and 2 green counters, a red counter is taken and not put back. What is the probability that the next counter is red?",
+              "options": [
+                "1/2",
+                "3/5",
+                "2/5",
+                "3/4"
+              ],
+              "answer": 0,
+              "explain": "After one red is taken, 2 red and 2 green are left, 4 in all. So P(red) = 2/4 = 1/2."
+            },
+            {
+              "question": "From a bag of 3 red and 2 green counters, two are taken without replacement. What is the probability that both are green?",
+              "options": [
+                "1/10",
+                "4/25",
+                "2/5",
+                "1/5"
+              ],
+              "answer": 0,
+              "explain": "2/5 × 1/4 = 2/20 = 1/10. With replacement it would be 2/5 × 2/5 = 4/25."
+            },
+            {
+              "question": "A bag holds 4 red and 6 yellow counters. Two are taken without replacement. What is the probability that both are red?",
+              "options": [
+                "2/15",
+                "4/25",
+                "1/5",
+                "2/9"
+              ],
+              "answer": 0,
+              "explain": "4/10 × 3/9 = 12/90 = 2/15."
+            },
+            {
+              "question": "With the same bag, what is the probability that both are yellow?",
+              "options": [
+                "1/3",
+                "9/25",
+                "3/5",
+                "5/9"
+              ],
+              "answer": 0,
+              "explain": "6/10 × 5/9 = 30/90 = 1/3."
+            },
+            {
+              "question": "With the same bag, what is the probability of one red and one yellow?",
+              "options": [
+                "8/15",
+                "4/15",
+                "12/25",
+                "1/2"
+              ],
+              "answer": 0,
+              "explain": "Red then yellow: 4/10 × 6/9 = 24/90. Yellow then red: 6/10 × 4/9 = 24/90. Add them: 48/90 = 8/15. Check: 2/15 + 1/3 + 8/15 = 2/15 + 5/15 + 8/15 = 1."
+            },
+            {
+              "question": "Two cards are dealt from a full pack of 52. What is the probability that both are red?",
+              "options": [
+                "25/102",
+                "1/4",
+                "13/51",
+                "26/51"
+              ],
+              "answer": 0,
+              "explain": "26 of the 52 cards are red: 26/52 = 1/2. Then 25 red are left of 51: 25/51. Multiply: 1/2 × 25/51 = 25/102."
+            },
+            {
+              "question": "In a tree diagram without replacement, what do the second branches from one point add up to?",
+              "options": [
+                "1",
+                "The first branch's probability",
+                "Less than 1, because an item has gone",
+                "More than 1"
+              ],
+              "answer": 0,
+              "explain": "From any one point, the branches cover every possible next result, so they always add up to 1, with or without replacement."
+            },
+            {
+              "question": "Leo takes two counters without replacement from a bag of 3 red and 2 green, and writes P(two red) = 3/5 × 3/5 = 9/25. What is right?",
+              "options": [
+                "3/10, because the second fraction should be 2/4",
+                "9/25, because both draws are from the same bag",
+                "6/25, because one red has gone",
+                "3/5, because the colour is the same"
+              ],
+              "answer": 0,
+              "explain": "After one red is taken, 2 red are left of 4, so the second fraction is 2/4. 3/5 × 2/4 = 6/20 = 3/10. Leo used the numbers for drawing with replacement."
+            }
+          ],
+          "remember": [
+            "Without replacement, the events are dependent: the second probabilities change.",
+            "Say what is left before each second branch: one fewer in all, and one fewer of the kind taken.",
+            "Multiply along the branches and add the paths you want, as before.",
+            "The branches from one point add up to 1, and so do all the paths.",
+            "At least one: use 1 − P(none).",
+            "'Taken together' and 'dealt' mean without replacement."
+          ],
+          "activity": {
+            "title": "Counters without replacement",
+            "materials": [
+              "a cloth bag or a paper bag",
+              "3 red and 2 green counters (or any two colours)",
+              "paper and a pencil"
+            ],
+            "steps": [
+              "Draw the tree diagram for taking two counters without replacement, and work out P(same colour) = 2/5. Over 20 tries you would expect same colour about 20 × 2/5 = 8 times.",
+              "Take one counter without looking, note its colour, keep it out, then take a second. Record the pair.",
+              "Put both counters back, shake the bag and repeat until you have 20 pairs.",
+              "Count how many pairs were the same colour and compare with 8. Talk about why the result is close to 8 but not always exactly 8.",
+              "Now do 20 more tries with replacement (put the first counter back before the second) and compare with 13/25 × 20 = 10.4, about 10."
+            ],
+            "safety": "Counters are small: keep them away from very young children, who could put them in their mouths."
+          },
+          "tutor": {
+            "prepare": "A bag, 3 red and 2 green counters, paper and a pencil. Read the five pages (10 minutes).",
+            "steps": [
+              "Ask the warm-up question and simplify 6/20 together.",
+              "Read page 1. Take a red counter out of the bag and keep it out. Ask: what is left? Write the new probabilities.",
+              "Read page 2. Draw the full tree without replacement and check that the paths add up to 20/20.",
+              "Read page 3. Ask: why is P(both hearts) less than 1/16?",
+              "Read page 4. Find at least one green with the complement, then check it by adding the paths.",
+              "Read page 5. Read the hidden words together: taken together, dealt, noted and returned.",
+              "Work through the three examples and the together questions.",
+              "Do the counters activity, then let the student do the practice alone."
+            ],
+            "mistakes": [
+              "Keeping the second branches the same as the first when nothing is put back.",
+              "Lowering the denominator but not the numerator on the branch that repeats the colour.",
+              "Lowering the numerator on the wrong branch, such as making green 1/4 after a red was taken.",
+              "Adding along the branches instead of multiplying.",
+              "Forgetting that 'taken together' means without replacement."
+            ],
+            "ifStuck": "Use the real counters for every branch. Take the first counter out, put it on the table, and count what is left before writing each second branch. Then put it back and do the other branch.",
+            "stretch": "Ask: a bag holds n counters, and 2 of them are green. Two are taken without replacement, and the probability that both are green is 1/15. How many counters are in the bag? (2/n × 1/(n − 1) = 1/15, so n(n − 1) = 30, and n = 6, because 6 × 5 = 30.)"
+          }
+        },
+        {
+          "id": "ma-1517-c15-l4",
+          "title": "Conditional probability",
+          "minutes": 45,
+          "goal": "By the end you can find a conditional probability P(B | A) from a list of outcomes, a Venn diagram, a two-way table or a tree diagram, use P(B | A) = P(A ∩ B) ÷ P(A), and test whether two events are independent.",
+          "hook": "A card is dealt face down. What is the chance that it is the king of hearts? 1 in 52. Now someone peeks and tells you it is a heart. The chance is now 1 in 13. The card did not change, but what you know did. New information can make an event more likely or less likely. Conditional probability is the mathematics of updating a probability when you are told something has happened. Today you learn to find it from every kind of diagram.",
+          "warmUp": {
+            "question": "What is (2/20) ÷ (8/20)?",
+            "options": [
+              "1/4",
+              "4",
+              "16/400",
+              "1/40"
+            ],
+            "answer": 0,
+            "explain": "Both fractions are over 20, so dividing them is the same as 2 ÷ 8 = 1/4."
+          },
+          "pages": [
+            {
+              "heading": "What 'given' means",
+              "text": "P(B | A) means the probability of B, given that A has happened. The upright line | is read given. When we are told that A has happened, every outcome outside A is no longer possible, so A becomes our new, smaller sample space. Roll a fair dice. P(6) = 1/6. Now suppose you are told the number is even. The possible outcomes are only 2, 4 and 6, three equally likely outcomes, and one of them is 6. So P(6 | even) = 1/3. The information has made a 6 twice as likely as before. Information can also make an event less likely or impossible: P(5 | even) = 0, because 5 is not even. The method for equally likely outcomes is: count the outcomes in A, then count how many of those are also in B. P(B | A) = n(A ∩ B) ÷ n(A).",
+              "board": [
+                "P(B | A): the probability of B GIVEN that A has happened",
+                "A becomes the new, smaller sample space",
+                "dice: P(6) = 1/6      given even {2, 4, 6}: P(6 | even) = 1/3",
+                "P(5 | even) = 0",
+                "equally likely outcomes: P(B | A) = n(A ∩ B) ÷ n(A)"
+              ],
+              "check": {
+                "question": "A fair dice is rolled. Given that the number is odd, what is the probability that it is a 3?",
+                "options": [
+                  "1/3",
+                  "1/6",
+                  "1/2",
+                  "0"
+                ],
+                "answer": 0,
+                "explain": "Given odd, the possible outcomes are 1, 3 and 5, and one of them is 3. So P(3 | odd) = 1/3."
+              }
+            },
+            {
+              "heading": "From a Venn diagram",
+              "text": "In lesson 1 a bag held 30 counters: red only 11, red with a star 7, star only 5, neither 7. A counter is taken at random, and you are told that it is red. What is the probability that it has a star? Given red, only the R circle counts: 11 + 7 = 18 counters. Of these, 7 have a star. So P(star | red) = 7/18. Now turn it round. Given that the counter has a star, what is the probability that it is red? Only the S circle counts: 7 + 5 = 12 counters, and 7 of them are red. So P(red | star) = 7/12. The two answers are different, because the 'given' part changes which circle is the whole. P(B | A) and P(A | B) are almost never the same, and mixing them up is the most common mistake in this topic. Always find the circle for the given event first.",
+              "board": [
+                "counters: R only 11, R ∩ S 7, S only 5, neither 7  (30 in all)",
+                "given RED: the R circle is the whole = 11 + 7 = 18",
+                "P(star | red) = 7/18",
+                "given STAR: the S circle is the whole = 7 + 5 = 12",
+                "P(red | star) = 7/12      P(S | R) ≠ P(R | S)"
+              ],
+              "check": {
+                "question": "From the same counters, one is taken at random and it has no star. What is the probability that it is red?",
+                "options": [
+                  "11/18",
+                  "11/30",
+                  "7/12",
+                  "1/2"
+                ],
+                "answer": 0,
+                "explain": "No star means red only or neither: 11 + 7 = 18 counters. Of these, 11 are red. So P(red | no star) = 11/18."
+              }
+            },
+            {
+              "heading": "From a two-way table",
+              "text": "A set of 40 cards each shows one shape in one colour (made-up set). Red circle 12, red square 8, blue circle 6, blue square 14. So the red cards number 20, the blue 20, the circles 18 and the squares 22. A card is taken at random. Given that it is red, what is the probability that it shows a circle? Use only the red row: 12 circles out of 20 red cards, so P(circle | red) = 12/20 = 3/5. Given that it shows a circle, what is the probability that it is red? Use only the circle column: 12 red out of 18 circles, so P(red | circle) = 12/18 = 2/3. The rule is the same as for a Venn diagram: the given event tells you which row or column is the whole. Put a finger on that row or column total before you write the fraction.",
+              "board": [
+                "        | circle | square | total",
+                "red     |   12   |    8   |  20",
+                "blue    |    6   |   14   |  20",
+                "total   |   18   |   22   |  40",
+                "P(circle | red) = 12/20 = 3/5   (the red ROW is the whole)",
+                "P(red | circle) = 12/18 = 2/3   (the circle COLUMN is the whole)"
+              ],
+              "check": {
+                "question": "From the card table, given that a card shows a square, what is the probability that it is blue?",
+                "options": [
+                  "7/11",
+                  "7/10",
+                  "7/20",
+                  "11/20"
+                ],
+                "answer": 0,
+                "explain": "Use the square column: 14 blue out of 22 squares, so P(blue | square) = 14/22 = 7/11. 7/10 is P(square | blue), the other way round."
+              }
+            },
+            {
+              "heading": "From a tree diagram, and the formula",
+              "text": "In a tree diagram, the second branches are already conditional probabilities. For the bag of 3 red and 2 green taken without replacement, the branch red after red is P(second red | first red) = 2/4. The product rule for any two events is P(A ∩ B) = P(A) × P(B | A): multiply the first branch by the conditional second branch. Rearranged, it gives a formula for conditional probability: P(B | A) = P(A ∩ B) ÷ P(A). Check it with the bag: P(first red and second red) = 3/10 and P(first red) = 3/5, so P(second red | first red) = 3/10 ÷ 3/5 = 3/10 × 5/3 = 1/2, which matches the branch 2/4. The formula is most useful when you want a probability the other way round from the tree, such as the first counter given the second. Example 3 does this.",
+              "board": [
+                "second branches ARE conditional: P(2nd R | 1st R) = 2/4",
+                "P(A ∩ B) = P(A) × P(B | A)",
+                "P(B | A) = P(A ∩ B) ÷ P(A)",
+                "check: P(RR) ÷ P(1st R) = 3/10 ÷ 3/5 = 1/2 = 2/4"
+              ],
+              "check": {
+                "question": "P(A) = 0.4 and P(A ∩ B) = 0.1. What is P(B | A)?",
+                "options": [
+                  "0.25",
+                  "0.04",
+                  "0.5",
+                  "4"
+                ],
+                "answer": 0,
+                "explain": "P(B | A) = P(A ∩ B) ÷ P(A) = 0.1 ÷ 0.4 = 0.25."
+              }
+            },
+            {
+              "heading": "Testing for independence",
+              "text": "Two events are independent if knowing that one happened does not change the probability of the other: P(B | A) = P(B). An equal test is P(A ∩ B) = P(A) × P(B). Roll a fair dice. Let A be an even number {2, 4, 6} and B a number of 2 or less {1, 2}. Then P(A) = 1/2, P(B) = 1/3 and A ∩ B = {2}, so P(A ∩ B) = 1/6. Since 1/2 × 1/3 = 1/6, A and B are independent. Now let C be a number greater than 3, {4, 5, 6}. Then A ∩ C = {4, 6}, so P(A ∩ C) = 2/6 = 1/3, but P(A) × P(C) = 1/2 × 1/2 = 1/4. These are not equal, so A and C are not independent: knowing the number is greater than 3 makes even more likely, P(A | C) = 2/3. Do not confuse independent with mutually exclusive. Mutually exclusive events can never be independent unless one has probability 0, because if one happens, the other is impossible.",
+              "board": [
+                "independent  <=>  P(B | A) = P(B)  <=>  P(A ∩ B) = P(A) × P(B)",
+                "dice: A even, B ≤ 2:  P(A ∩ B) = 1/6 = 1/2 × 1/3  -> independent",
+                "A even, C > 3:  P(A ∩ C) = 1/3, but 1/2 × 1/2 = 1/4  -> NOT independent",
+                "P(A | C) = 2/3 ≠ 1/2",
+                "mutually exclusive ≠ independent"
+              ],
+              "check": {
+                "question": "P(A) = 0.5, P(B) = 0.4 and P(A ∩ B) = 0.2. Are A and B independent?",
+                "options": [
+                  "Yes, because 0.5 × 0.4 = 0.2",
+                  "No, because 0.5 + 0.4 is not 1",
+                  "No, because 0.2 is less than 0.4",
+                  "Yes, because 0.5 is more than 0.4"
+                ],
+                "answer": 0,
+                "explain": "P(A) × P(B) = 0.5 × 0.4 = 0.2 = P(A ∩ B), so the events are independent. Check: P(B | A) = 0.2 ÷ 0.5 = 0.4 = P(B)."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Use the card table (red circle 12, red square 8, blue circle 6, blue square 14) to find P(square | blue) and P(blue | square).",
+              "steps": [
+                "Given blue: use the blue row, total 20. Blue squares: 14. So P(square | blue) = 14/20 = 7/10.",
+                "Given square: use the square column, total 8 + 14 = 22. Blue squares: 14. So P(blue | square) = 14/22 = 7/11.",
+                "The two answers differ because the given event changes the whole.",
+                "Check with the formula: P(blue ∩ square) = 14/40 and P(blue) = 20/40, so 14/40 ÷ 20/40 = 14/20. That matches."
+              ],
+              "answer": "P(square | blue) = 7/10; P(blue | square) = 7/11"
+            },
+            {
+              "problem": "In the bag of 40 counters from lesson 1 (blue only 15, blue and large 10, large only 8, neither 7), find P(large | blue) and P(blue | large).",
+              "steps": [
+                "Given blue: the blue circle holds 15 + 10 = 25 counters, and 10 of them are large. P(large | blue) = 10/25 = 2/5.",
+                "Given large: the large circle holds 10 + 8 = 18 counters, and 10 of them are blue. P(blue | large) = 10/18 = 5/9.",
+                "Test for independence: P(large) = 18/40 = 9/20, but P(large | blue) = 2/5 = 8/20.",
+                "They are not equal, so in this bag, being blue and being large are not independent."
+              ],
+              "answer": "P(large | blue) = 2/5; P(blue | large) = 5/9; not independent"
+            },
+            {
+              "problem": "From the bag of 3 red and 2 green, two counters are taken without replacement. Given that the second counter is green, find the probability that the first was green.",
+              "steps": [
+                "From the tree: red then green 6/20 and green then green 2/20.",
+                "P(second green) = 6/20 + 2/20 = 8/20.",
+                "P(first green and second green) = 2/20.",
+                "P(first green | second green) = 2/20 ÷ 8/20 = 2/8 = 1/4. Check: if the second is green, the other 4 counters are 3 red and 1 green, and the first is one of them, so 1/4 is right."
+              ],
+              "answer": "1/4"
+            }
+          ],
+          "together": [
+            {
+              "question": "A fair dice is rolled. Given that the number is greater than 3, what is the probability that it is even?",
+              "options": [
+                "2/3",
+                "1/2",
+                "1/3",
+                "1/6"
+              ],
+              "answer": 0,
+              "explain": "Given greater than 3, the outcomes are 4, 5 and 6. Two of them, 4 and 6, are even, so P(even | greater than 3) = 2/3."
+            },
+            {
+              "question": "Two fair dice are rolled. Given that the total is 8, what is the probability that the roll is a double?",
+              "options": [
+                "1/5",
+                "1/6",
+                "1/36",
+                "5/36"
+              ],
+              "answer": 0,
+              "explain": "A total of 8 comes from (2, 6), (3, 5), (4, 4), (5, 3) and (6, 2): 5 outcomes. Only (4, 4) is a double, so P(double | total 8) = 1/5."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What does P(B | A) mean?",
+              "options": [
+                "The probability of B, given that A has happened",
+                "The probability of A and B",
+                "The probability of A divided by B",
+                "The probability of B or A"
+              ],
+              "answer": 0,
+              "explain": "The line | is read given. P(B | A) is the probability of B when we know that A has happened."
+            },
+            {
+              "question": "A fair dice is rolled. Given that the number is less than 4, what is the probability that it is a 1?",
+              "options": [
+                "1/3",
+                "1/6",
+                "1/4",
+                "1/2"
+              ],
+              "answer": 0,
+              "explain": "Given less than 4, the outcomes are 1, 2 and 3. One of them is 1, so the probability is 1/3."
+            },
+            {
+              "question": "In the card table (red circle 12, red square 8, blue circle 6, blue square 14), what is P(red | square)?",
+              "options": [
+                "4/11",
+                "2/5",
+                "1/5",
+                "4/9"
+              ],
+              "answer": 0,
+              "explain": "Use the square column: 8 red out of 22 squares, so P(red | square) = 8/22 = 4/11. 2/5 is P(square | red)."
+            },
+            {
+              "question": "In the same table, what is P(circle | blue)?",
+              "options": [
+                "3/10",
+                "1/3",
+                "3/20",
+                "9/20"
+              ],
+              "answer": 0,
+              "explain": "Use the blue row: 6 circles out of 20 blue cards, so P(circle | blue) = 6/20 = 3/10."
+            },
+            {
+              "question": "In the counter Venn diagram (red only 11, both 7, star only 5, neither 7), what is P(star | red)?",
+              "options": [
+                "7/18",
+                "7/12",
+                "7/30",
+                "5/12"
+              ],
+              "answer": 0,
+              "explain": "Given red, the red circle holds 11 + 7 = 18 counters, and 7 of them have a star. So P(star | red) = 7/18."
+            },
+            {
+              "question": "A card is taken from a full pack of 52. Given that it is a heart, what is the probability that it is a picture card (jack, queen or king)?",
+              "options": [
+                "3/13",
+                "3/52",
+                "1/13",
+                "1/4"
+              ],
+              "answer": 0,
+              "explain": "Given a heart, there are 13 cards, and 3 of them are picture cards. So the probability is 3/13."
+            },
+            {
+              "question": "A card is taken from a full pack. Given that it is a picture card, what is the probability that it is a heart?",
+              "options": [
+                "1/4",
+                "3/13",
+                "3/52",
+                "1/13"
+              ],
+              "answer": 0,
+              "explain": "There are 12 picture cards, and 3 of them are hearts. So the probability is 3/12 = 1/4."
+            },
+            {
+              "question": "P(A) = 0.6 and P(A ∩ B) = 0.15. What is P(B | A)?",
+              "options": [
+                "0.25",
+                "0.09",
+                "0.45",
+                "4"
+              ],
+              "answer": 0,
+              "explain": "P(B | A) = P(A ∩ B) ÷ P(A) = 0.15 ÷ 0.6 = 0.25."
+            },
+            {
+              "question": "From a bag of 3 red and 2 green, two counters are taken without replacement. What is P(second green | first red)?",
+              "options": [
+                "1/2",
+                "2/5",
+                "1/4",
+                "3/10"
+              ],
+              "answer": 0,
+              "explain": "After a red is taken, 2 red and 2 green are left, so P(second green | first red) = 2/4 = 1/2. This is the second branch on the tree."
+            }
+          ],
+          "remember": [
+            "P(B | A) is the probability of B given that A has happened: A becomes the new whole.",
+            "Equally likely outcomes: P(B | A) = n(A ∩ B) ÷ n(A).",
+            "Find the given event's circle, row or column first. P(B | A) is usually not P(A | B).",
+            "The second branches of a tree are conditional probabilities.",
+            "P(B | A) = P(A ∩ B) ÷ P(A).",
+            "Independent if P(B | A) = P(B), or P(A ∩ B) = P(A) × P(B)."
+          ],
+          "activity": {
+            "title": "Is the suit independent of the picture?",
+            "materials": [
+              "an ordinary pack of 52 playing cards",
+              "paper and a pencil"
+            ],
+            "steps": [
+              "Sort the pack into a two-way table with the rows heart and not heart and the columns picture card and not picture card. Count each cell and check that the total is 52.",
+              "Work out P(picture), P(picture | heart) and P(picture | not heart) from your table.",
+              "Compare them. If they are all equal, knowing the suit tells you nothing about whether the card is a picture card, so the two events are independent.",
+              "Now take out the four aces and make a new table for the 48 cards that are left. Is being a heart still independent of being a picture card?",
+              "Make up your own question with the word given, and ask your grown-up to answer it from the table."
+            ]
+          },
+          "tutor": {
+            "prepare": "An ordinary pack of 52 playing cards, paper and a pencil. Read the five pages (10 minutes). Copy the card table from page 3 onto paper.",
+            "steps": [
+              "Ask the warm-up question. Note that dividing two fractions with the same bottom is the same as dividing the tops.",
+              "Read page 1. Roll a dice under a cup, say 'it is even', and ask for the new probability of a 6.",
+              "Read page 2. Ask the student to point to the circle for the given event before each fraction.",
+              "Read page 3. Put a finger on the row or column for the given event, then write the fraction.",
+              "Read page 4. Check the formula against the tree branch 2/4 together.",
+              "Read page 5. Ask: what is the difference between independent and mutually exclusive?",
+              "Work through the three examples and the together questions.",
+              "Do the card table activity, then let the student do the practice alone."
+            ],
+            "mistakes": [
+              "Mixing up P(B | A) and P(A | B): find the given event first.",
+              "Dividing by the grand total instead of the total of the given row, column or circle.",
+              "Thinking independent means the same as mutually exclusive.",
+              "Using the formula with P(B) instead of P(A) in the bottom of P(A ∩ B) ÷ P(A).",
+              "Forgetting that the second branches of a tree are already conditional."
+            ],
+            "ifStuck": "Use a highlighter or a finger: cover everything that is not in the given event, then count only what is left. Once the student can do it with counts, show that the formula gives the same fraction.",
+            "stretch": "Ask: change the four counts of the 40-card set so that colour and shape become independent, still with 20 red cards, 20 blue cards and 18 circles. (Independence needs P(circle | red) = P(circle) = 18/40, so 18/40 of the 20 red cards are circles: 9. The table becomes red circle 9, red square 11, blue circle 9, blue square 11.)"
+          }
+        },
+        {
+          "id": "ma-1517-c15-l5",
+          "title": "Expected value and fair games",
+          "minutes": 45,
+          "goal": "By the end you can work out an expected frequency, find the expected value of a game scored in points, and decide whether a game is fair and how to make it fair.",
+          "hook": "Two friends invent a dice game: one scores 3 points when a 6 comes up, the other scores 1 point when a 1 or a 2 comes up. It sounds even, because each has a way to score. But play it a hundred times and one player will usually be ahead. Probability can tell you, before a single dice is rolled, what to expect on average and whether a game is fair. Every game in this lesson is scored in points only. Today you learn to work out what a game is worth.",
+          "warmUp": {
+            "question": "A fair dice is rolled 60 times. About how many times would you expect a 4?",
+            "options": [
+              "10",
+              "6",
+              "4",
+              "15"
+            ],
+            "answer": 0,
+            "explain": "P(4) = 1/6, and 1/6 of 60 is 10. The real number may be a little more or less."
+          },
+          "pages": [
+            {
+              "heading": "Expected frequency",
+              "text": "If you know the probability of an outcome, you can predict about how many times it will happen in a number of trials. Expected frequency = probability × number of trials. A fair dice rolled 120 times: the expected number of sixes is 1/6 × 120 = 20. A spinner lands on red with probability 0.3; in 50 spins the expected number of reds is 0.3 × 50 = 15. An expected frequency is a prediction of what happens on average, not a promise. In one set of 120 rolls you might get 17 sixes or 24. The more trials you do, the closer the relative frequency (the fraction of trials that gave the outcome) usually comes to the probability. An expected frequency does not have to be a whole number: rolling a dice 100 times, the expected number of sixes is 100/6 = 16.66..., about 16.7, although any one set of rolls gives a whole number.",
+              "board": [
+                "expected frequency = probability × number of trials",
+                "dice, 120 rolls: 1/6 × 120 = 20 sixes",
+                "spinner P(red) = 0.3, 50 spins: 0.3 × 50 = 15 reds",
+                "a prediction ON AVERAGE, not a promise",
+                "more trials -> relative frequency usually closer to the probability"
+              ],
+              "check": {
+                "question": "A spinner lands on green with probability 0.2. About how many greens would you expect in 150 spins?",
+                "options": [
+                  "30",
+                  "20",
+                  "75",
+                  "15"
+                ],
+                "answer": 0,
+                "explain": "Expected frequency = 0.2 × 150 = 30 greens."
+              }
+            },
+            {
+              "heading": "Expected value",
+              "text": "In a game scored in points, the expected value is the mean number of points per go over a very large number of goes. To find it, multiply each outcome by its probability and add the results. A spinner has three sectors. Half the spinner scores 0 points, a quarter scores 2 points and a quarter scores 5 points. The expected value is 0 × 1/2 + 2 × 1/4 + 5 × 1/4 = 0 + 0.5 + 1.25 = 1.75 points per spin. Nobody can score 1.75 points in one spin: each spin gives 0, 2 or 5. The expected value is a long-run average. Over 100 spins you would expect about 100 × 1.75 = 175 points in total. Why does the method work? In 100 spins, about 50 score 0, about 25 score 2 and about 25 score 5, which is 0 + 50 + 125 = 175 points, and 175 ÷ 100 = 1.75.",
+              "board": [
+                "expected value = sum of (outcome × probability)",
+                "spinner: 0 points (1/2), 2 points (1/4), 5 points (1/4)",
+                "E = 0 × 1/2 + 2 × 1/4 + 5 × 1/4 = 0 + 0.5 + 1.25 = 1.75 points per spin",
+                "a LONG-RUN average: no single spin scores 1.75",
+                "100 spins: about 100 × 1.75 = 175 points"
+              ],
+              "check": {
+                "question": "A spinner scores 0 points with probability 0.5, 4 points with probability 0.3 and 10 points with probability 0.2. What is the expected value per spin?",
+                "options": [
+                  "3.2 points",
+                  "4.67 points",
+                  "14 points",
+                  "1 point"
+                ],
+                "answer": 0,
+                "explain": "0 × 0.5 + 4 × 0.3 + 10 × 0.2 = 0 + 1.2 + 2 = 3.2 points. Averaging 0, 4 and 10 as if they were equally likely gives 4.67, which is wrong."
+              }
+            },
+            {
+              "heading": "Setting out an expected value",
+              "text": "A table keeps the working tidy. Write the outcomes in the first column, their probabilities in the second, and outcome × probability in the third. Then check that the probabilities add up to 1 before you add the third column. For a fair dice where you score the number you roll: the outcomes are 1 to 6, each with probability 1/6. The third column is 1/6, 2/6, 3/6, 4/6, 5/6 and 6/6. Their total is 21/6 = 3.5. So the expected score is 3.5 points per roll, which is also the mean of the numbers 1 to 6. The expected value is often not one of the possible outcomes. If the probabilities do not add up to 1, an outcome is missing or a probability is wrong, and the expected value will be wrong too.",
+              "board": [
+                "outcome | probability | outcome × probability",
+                "1 | 1/6 | 1/6",
+                "2 | 1/6 | 2/6      3 | 1/6 | 3/6",
+                "4 | 1/6 | 4/6      5 | 1/6 | 5/6",
+                "6 | 1/6 | 6/6",
+                "check: probabilities add to 1      E = 21/6 = 3.5 points per roll"
+              ],
+              "check": {
+                "question": "A spinner has four equal sectors scoring 1, 2, 3 and 6 points. What is the expected score per spin?",
+                "options": [
+                  "3 points",
+                  "2.5 points",
+                  "12 points",
+                  "6 points"
+                ],
+                "answer": 0,
+                "explain": "Each sector has probability 1/4: (1 + 2 + 3 + 6) × 1/4 = 12/4 = 3 points."
+              }
+            },
+            {
+              "heading": "Fair games",
+              "text": "A game between players is fair when every player has the same expected points per go (or, in a race to reach a target score, the same chance of reaching it first). Look at the game from the hook. One fair dice is rolled each go. Player A scores 3 points when it shows a 6. Player B scores 1 point when it shows a 1 or a 2. A expects 3 × 1/6 = 0.5 points per roll. B expects 1 × 2/6 = 1/3, about 0.33 points per roll. So the game is not fair: it favours A. Over 60 rolls, A would expect about 60 × 0.5 = 30 points and B about 60 × 1/3 = 20 points. To make it fair, change a rule so that the two expected values are equal. One way: B scores 1 point when the dice shows 1, 2 or 3, so B expects 1 × 3/6 = 0.5. Another way: B scores 1.5 points on a 1 or a 2, so B expects 1.5 × 2/6 = 0.5. Always check the new rule by working out both expected values again.",
+              "board": [
+                "FAIR: every player has the same expected points per go",
+                "A: 3 points on a 6 -> 3 × 1/6 = 0.5 per roll",
+                "B: 1 point on 1 or 2 -> 1 × 2/6 = 1/3 per roll",
+                "not fair: it favours A (60 rolls: about 30 against 20)",
+                "fix: B scores 1 point on 1, 2 or 3 -> 1 × 3/6 = 0.5",
+                "or: B scores 1.5 points on 1 or 2 -> 1.5 × 2/6 = 0.5"
+              ],
+              "check": {
+                "question": "A coin is tossed. Player A scores 2 points on a head, and player B scores 2 points on a tail. Is the game fair?",
+                "options": [
+                  "Yes, both expect 1 point per toss",
+                  "No, A always scores first",
+                  "No, B expects 2 points per toss",
+                  "Yes, because only one player scores each toss"
+                ],
+                "answer": 0,
+                "explain": "Each player expects 2 × 1/2 = 1 point per toss, so the expected values are equal and the game is fair."
+              }
+            },
+            {
+              "heading": "Points won and lost",
+              "text": "In some games a player can lose points as well as score them. A spinner gives +3 points on red and −1 point on any other colour. If P(red) = 1/4, the expected value is 3 × 1/4 + (−1) × 3/4 = 3/4 − 3/4 = 0. An expected value of 0 means that, over many spins, the points gained and the points lost balance out: for a game played by one player, this is what fair means. If P(red) = 1/5 instead, the expected value is 3 × 1/5 + (−1) × 4/5 = 3/5 − 4/5 = −1/5 = −0.2 points per spin. Over 50 spins the player would expect to lose about 50 × 0.2 = 10 points. A negative expected value means the player loses points on average. Games can also be compared by their chances. With two dice, player A scores 1 point on a total of 7 (6 of 36 outcomes) and player B scores 1 point on a total of 2, 3, 11 or 12 (1 + 2 + 2 + 1 = 6 of 36). Each expects 6/36 = 1/6 points per roll, so this game is fair.",
+              "board": [
+                "+3 on red, −1 otherwise",
+                "P(red) = 1/4: E = 3 × 1/4 − 1 × 3/4 = 0   -> fair",
+                "P(red) = 1/5: E = 3/5 − 4/5 = −0.2 per spin -> 50 spins: about −10 points",
+                "negative E: the player loses points on average",
+                "two dice: A 1 point on 7 (6/36), B 1 point on 2, 3, 11, 12 (6/36) -> fair"
+              ],
+              "check": {
+                "question": "A spinner gives +4 points on blue and −1 point otherwise, and P(blue) = 1/5. What is the expected value per spin?",
+                "options": [
+                  "0",
+                  "0.8 points",
+                  "−0.2 points",
+                  "3 points"
+                ],
+                "answer": 0,
+                "explain": "4 × 1/5 + (−1) × 4/5 = 4/5 − 4/5 = 0. The points gained and lost balance, so the game is fair."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A fair dice is rolled 300 times. How many times would you expect a 5 or a 6? Two fair coins are tossed 200 times. How many times would you expect two heads?",
+              "steps": [
+                "P(5 or 6) = 2/6 = 1/3, because the two outcomes are mutually exclusive.",
+                "Expected frequency: 1/3 × 300 = 100 times.",
+                "P(two heads) = 1/2 × 1/2 = 1/4, because the coins are independent.",
+                "Expected frequency: 1/4 × 200 = 50 times."
+              ],
+              "answer": "about 100 times; about 50 times"
+            },
+            {
+              "problem": "A spinner has four equal sectors scoring 1, 1, 2 and 4 points. Find the expected score per spin and the expected total for 50 spins.",
+              "steps": [
+                "The outcomes are 1 point (2 sectors, probability 2/4 = 1/2), 2 points (1/4) and 4 points (1/4). Check: 1/2 + 1/4 + 1/4 = 1.",
+                "E = 1 × 1/2 + 2 × 1/4 + 4 × 1/4 = 0.5 + 0.5 + 1 = 2 points per spin.",
+                "Check: the mean of 1, 1, 2 and 4 is 8 ÷ 4 = 2, because the sectors are equal.",
+                "For 50 spins: about 50 × 2 = 100 points in total."
+              ],
+              "answer": "2 points per spin; about 100 points in 50 spins"
+            },
+            {
+              "problem": "A bag holds 3 red and 5 blue counters. One counter is taken and put back each go. Player A scores 5 points for a red counter, and player B scores 3 points for a blue counter. Is the game fair?",
+              "steps": [
+                "P(red) = 3/8 and P(blue) = 5/8.",
+                "A expects 5 × 3/8 = 15/8 = 1.875 points per go.",
+                "B expects 3 × 5/8 = 15/8 = 1.875 points per go.",
+                "The expected values are equal, so the game is fair, although B scores more often and A scores more each time."
+              ],
+              "answer": "Yes: each player expects 15/8 = 1.875 points per go."
+            }
+          ],
+          "together": [
+            {
+              "question": "A fair dice is rolled 90 times. How many even numbers would you expect?",
+              "options": [
+                "45",
+                "15",
+                "30",
+                "90"
+              ],
+              "answer": 0,
+              "explain": "P(even) = 3/6 = 1/2, so the expected number is 1/2 × 90 = 45."
+            },
+            {
+              "question": "Player A scores 4 points when a dice shows a 6. Player B scores 1 point when it shows 1, 2, 3 or 4. Is the game fair?",
+              "options": [
+                "Yes, both expect 2/3 of a point per roll",
+                "No, A expects more points",
+                "No, B scores more often, so B expects more",
+                "Yes, because both can score"
+              ],
+              "answer": 0,
+              "explain": "A expects 4 × 1/6 = 4/6 = 2/3. B expects 1 × 4/6 = 2/3. The expected values are equal, so the game is fair."
+            }
+          ],
+          "practice": [
+            {
+              "question": "A spinner lands on yellow with probability 0.35. How many yellows would you expect in 200 spins?",
+              "options": [
+                "70",
+                "35",
+                "200",
+                "57"
+              ],
+              "answer": 0,
+              "explain": "Expected frequency = 0.35 × 200 = 70."
+            },
+            {
+              "question": "Two fair coins are tossed 80 times. How many times would you expect two heads?",
+              "options": [
+                "20",
+                "40",
+                "10",
+                "80"
+              ],
+              "answer": 0,
+              "explain": "P(two heads) = 1/2 × 1/2 = 1/4, so the expected number is 1/4 × 80 = 20."
+            },
+            {
+              "question": "What does an expected value of 1.75 points per spin mean?",
+              "options": [
+                "Over many spins, the mean score per spin is close to 1.75",
+                "Every spin scores exactly 1.75 points",
+                "The most common score is 1.75",
+                "The highest possible score is 1.75"
+              ],
+              "answer": 0,
+              "explain": "The expected value is a long-run average. Single spins give the scores on the spinner, but over many spins the mean is close to 1.75."
+            },
+            {
+              "question": "You score the number shown on a fair dice. What is your expected score per roll?",
+              "options": [
+                "3.5",
+                "3",
+                "21",
+                "6"
+              ],
+              "answer": 0,
+              "explain": "(1 + 2 + 3 + 4 + 5 + 6) × 1/6 = 21/6 = 3.5."
+            },
+            {
+              "question": "A spinner scores 0 points with probability 0.6 and 5 points with probability 0.4. What is the expected value per spin?",
+              "options": [
+                "2 points",
+                "2.5 points",
+                "5 points",
+                "3 points"
+              ],
+              "answer": 0,
+              "explain": "0 × 0.6 + 5 × 0.4 = 0 + 2 = 2 points per spin."
+            },
+            {
+              "question": "In 30 goes of the spinner in the last question, about how many points would you expect in total?",
+              "options": [
+                "60",
+                "150",
+                "30",
+                "75"
+              ],
+              "answer": 0,
+              "explain": "Expected total = 30 × 2 = 60 points."
+            },
+            {
+              "question": "Player A scores 6 points when a dice shows a 1. Player B scores 2 points when it shows a 5 or a 6. Is the game fair?",
+              "options": [
+                "No: A expects 1 point per roll and B expects 2/3",
+                "Yes: both expect 1 point per roll",
+                "No: B expects more points than A",
+                "Yes: both can score on some rolls"
+              ],
+              "answer": 0,
+              "explain": "A expects 6 × 1/6 = 1 point. B expects 2 × 2/6 = 2/3 point. They are not equal, so the game favours A."
+            },
+            {
+              "question": "How could the game in the last question be made fair by changing only B's points?",
+              "options": [
+                "B scores 3 points on a 5 or a 6",
+                "B scores 6 points on a 5 or a 6",
+                "B scores 1 point on a 5 or a 6",
+                "B scores 2 points on a 6 only"
+              ],
+              "answer": 0,
+              "explain": "B needs an expected value of 1: 3 × 2/6 = 1. Check: A also expects 1 point per roll, so the game is now fair."
+            },
+            {
+              "question": "A spinner gives +3 points on red and −1 point otherwise, and P(red) = 1/5. What is the expected value per spin?",
+              "options": [
+                "−0.2 points",
+                "0 points",
+                "0.6 points",
+                "2 points"
+              ],
+              "answer": 0,
+              "explain": "3 × 1/5 + (−1) × 4/5 = 0.6 − 0.8 = −0.2 points per spin. The player loses points on average."
+            }
+          ],
+          "remember": [
+            "Expected frequency = probability × number of trials. It is an average, not a promise.",
+            "Expected value = sum of (outcome × probability), the mean result per go in the long run.",
+            "Use a table: outcome, probability, outcome × probability. Check the probabilities add up to 1.",
+            "A game is fair when every player has the same expected points per go.",
+            "With points won and lost, an expected value of 0 is fair; a negative one means the player loses points on average.",
+            "Check any new rule by working out every player's expected value again."
+          ],
+          "activity": {
+            "title": "Is this dice game fair?",
+            "materials": [
+              "one dice",
+              "paper and a pencil for the score sheet"
+            ],
+            "steps": [
+              "Play the game from page 4 for 30 rolls: player A scores 3 points on a 6, and player B scores 1 point on a 1 or a 2. Keep a score sheet.",
+              "Before you start, work out the expected totals for 30 rolls: A about 30 × 0.5 = 15 points, B about 30 × 1/3 = 10 points.",
+              "After 30 rolls, compare the real totals with the expected ones. Talk about why they are close but not exactly the same.",
+              "Change one rule to make the game fair, check it by working out both expected values, and play another 30 rolls.",
+              "Invent your own fair game with a dice, a coin, a spinner or counters, scored in points, and prove that it is fair."
+            ],
+            "safety": "Dice and counters are small: keep them away from very young children, who could put them in their mouths."
+          },
+          "tutor": {
+            "prepare": "One dice, paper and a pencil. Read the five pages (10 minutes). Every game in this lesson is scored in points only.",
+            "steps": [
+              "Ask the warm-up question. Then roll a dice 12 times and see how close you get to 2 fours.",
+              "Read page 1. Ask: why is an expected frequency a prediction and not a promise?",
+              "Read page 2. Work out the spinner's expected value together, and then check it by thinking about 100 spins.",
+              "Read page 3. Set out the dice table together and check that the probabilities add up to 1.",
+              "Read page 4. Work out both players' expected values for the hook game, and find two ways to make it fair.",
+              "Read page 5. Ask: what does a negative expected value tell a player?",
+              "Work through the three examples and the together questions.",
+              "Play the dice game activity together, then let the student do the practice alone."
+            ],
+            "mistakes": [
+              "Averaging the outcomes as if they were equally likely, when the probabilities are different.",
+              "Thinking the expected value must be one of the possible outcomes.",
+              "Forgetting to check that the probabilities add up to 1.",
+              "Calling a game fair because every player can score, without working out the expected values.",
+              "Leaving out the minus sign for points lost."
+            ],
+            "ifStuck": "Imagine exactly 100 goes. Work out how many of each outcome you would expect, add up the points, and divide by 100. This always gives the expected value, and it shows why the method works.",
+            "stretch": "Ask: a spinner has three sectors scoring 1, 2 and x points, with probabilities 1/2, 1/3 and 1/6. For what value of x is the expected value 2 points per spin? (1 × 1/2 + 2 × 1/3 + x/6 = 2, so 1/2 + 2/3 + x/6 = 2, x/6 = 2 − 7/6 = 5/6, and x = 5. Check: 1/2 + 2/3 + 5/6 = 3/6 + 4/6 + 5/6 = 12/6 = 2.)"
+          }
+        }
+      ],
+      "test": [
+        {
+          "question": "In a Venn diagram, ξ has 25 elements, n(A) = 12, n(B) = 9 and n(A ∩ B) = 4. One element is chosen at random. What is the probability that it is in neither A nor B?",
+          "options": [
+            "8/25",
+            "4/25",
+            "17/25",
+            "9/25"
+          ],
+          "answer": 0,
+          "explain": "n(A ∪ B) = 12 + 9 − 4 = 17, so 25 − 17 = 8 elements are in neither. The probability is 8/25."
+        },
+        {
+          "question": "Cards are numbered 1 to 15. A is the multiples of 3 and B is the multiples of 5. One card is taken at random. What is P(A ∪ B)?",
+          "options": [
+            "7/15",
+            "8/15",
+            "1/15",
+            "1/2"
+          ],
+          "answer": 0,
+          "explain": "A = {3, 6, 9, 12, 15} and B = {5, 10, 15}. n(A ∪ B) = 5 + 3 − 1 = 7, because 15 is in both. So P(A ∪ B) = 7/15."
+        },
+        {
+          "question": "A spinner lands on red with probability 0.25 and on blue with probability 0.4. What is the probability of red or blue on one spin?",
+          "options": [
+            "0.65",
+            "0.1",
+            "0.35",
+            "0.29"
+          ],
+          "answer": 0,
+          "explain": "One spin cannot land on red and blue at once, so the events are mutually exclusive: 0.25 + 0.4 = 0.65."
+        },
+        {
+          "question": "A spinner lands on green with probability 0.2. It is spun twice. What is the probability of green both times?",
+          "options": [
+            "0.04",
+            "0.4",
+            "0.2",
+            "0.64"
+          ],
+          "answer": 0,
+          "explain": "The spins are independent, so multiply: 0.2 × 0.2 = 0.04."
+        },
+        {
+          "question": "A bag holds 2 yellow and 3 black counters. One is taken, put back, and a second is taken. What is the probability of one of each colour?",
+          "options": [
+            "12/25",
+            "6/25",
+            "3/5",
+            "3/10"
+          ],
+          "answer": 0,
+          "explain": "Yellow then black: 2/5 × 3/5 = 6/25. Black then yellow: 3/5 × 2/5 = 6/25. Add the two paths: 12/25."
+        },
+        {
+          "question": "A bag holds 6 red and 4 white counters. Two are taken without replacement. What is the probability that both are white?",
+          "options": [
+            "2/15",
+            "4/25",
+            "1/6",
+            "2/5"
+          ],
+          "answer": 0,
+          "explain": "4/10 × 3/9 = 12/90 = 2/15. With replacement it would be 4/10 × 4/10 = 4/25."
+        },
+        {
+          "question": "Two cards are dealt from a full pack of 52. What is the probability that both are spades?",
+          "options": [
+            "1/17",
+            "1/16",
+            "1/4",
+            "13/51"
+          ],
+          "answer": 0,
+          "explain": "13/52 × 12/51 = 1/4 × 4/17 = 1/17. 1/16 would be the answer if the first card were put back."
+        },
+        {
+          "question": "A bag holds 5 blue and 2 red counters. Two are taken without replacement. What is the probability that at least one is red?",
+          "options": [
+            "11/21",
+            "10/21",
+            "4/49",
+            "2/7"
+          ],
+          "answer": 0,
+          "explain": "No red means both blue: 5/7 × 4/6 = 20/42 = 10/21. So at least one red is 1 − 10/21 = 11/21."
+        },
+        {
+          "question": "A box holds 50 made-up counters: green large 8, green small 12, yellow large 18, yellow small 12. A counter is taken at random, and it is green. What is the probability that it is large?",
+          "options": [
+            "2/5",
+            "4/13",
+            "4/25",
+            "3/5"
+          ],
+          "answer": 0,
+          "explain": "Given green, use only the green counters: 8 + 12 = 20. Of these, 8 are large, so P(large | green) = 8/20 = 2/5. 4/13 is P(green | large) = 8/26."
+        },
+        {
+          "question": "P(A) = 0.5 and P(A ∩ B) = 0.15. What is P(B | A)?",
+          "options": [
+            "0.3",
+            "0.075",
+            "0.65",
+            "0.35"
+          ],
+          "answer": 0,
+          "explain": "P(B | A) = P(A ∩ B) ÷ P(A) = 0.15 ÷ 0.5 = 0.3."
+        },
+        {
+          "question": "A fair dice is rolled 240 times. How many sixes would you expect?",
+          "options": [
+            "40",
+            "24",
+            "60",
+            "6"
+          ],
+          "answer": 0,
+          "explain": "Expected frequency = 1/6 × 240 = 40."
+        },
+        {
+          "question": "Player A scores 5 points when a dice shows a 6. Player B scores 1 point when it shows a 1, 2, 3, 4 or 5. Is the game fair?",
+          "options": [
+            "Yes: both expect 5/6 of a point per roll",
+            "No: B scores more often, so B expects more",
+            "No: A expects 5 points per roll",
+            "Yes: because both players can score"
+          ],
+          "answer": 0,
+          "explain": "A expects 5 × 1/6 = 5/6. B expects 1 × 5/6 = 5/6. The expected values are equal, so the game is fair."
+        }
+      ]
     },
     {
       "id": "ma-1517-c16",
