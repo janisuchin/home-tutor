@@ -17137,13 +17137,13 @@
       "id": "ma-911-c13",
       "n": 13,
       "title": "Ratio and rate",
-      "bigIdea": "A ratio compares two amounts and a rate compares an amount with time or another unit, and both can be drawn as bar models.",
+      "bigIdea": "A ratio compares two amounts, such as 3 red for every 2 blue, and a rate compares an amount with one unit of another, such as {cur}4 for each pen or 60 km in each hour; both can be scaled up and down and drawn as bar models.",
       "learn": [
-        "Write and read a ratio such as 2 : 3",
-        "Find equivalent ratios and simplify them",
+        "Write and read a ratio such as 2 : 3, in the right order",
+        "Turn a ratio into fractions of the whole",
+        "Find equivalent ratios, simplify them and scale a recipe or a map",
         "Share an amount in a given ratio using a bar model",
-        "Scale a recipe up or down",
-        "Work out a rate, such as cost per item or words per minute"
+        "Work out a rate, such as cost per item or kilometres per hour, and find the best buy"
       ],
       "plan": [
         "Comparing with ratios",
@@ -17154,35 +17154,43 @@
       "words": [
         {
           "word": "ratio",
-          "meaning": ""
+          "meaning": "a way to compare two amounts, written with a colon, such as 3 : 2 (3 for every 2)"
         },
         {
           "word": "compare",
-          "meaning": ""
+          "meaning": "to look at two amounts to see how they are alike or different"
         },
         {
           "word": "equivalent ratio",
-          "meaning": ""
+          "meaning": "a ratio that compares in the same way, made by multiplying or dividing both numbers by the same number, such as 2 : 3 and 4 : 6"
+        },
+        {
+          "word": "simplest form",
+          "meaning": "a ratio with the smallest possible whole numbers, where the numbers have no common factor except 1"
         },
         {
           "word": "share",
-          "meaning": ""
+          "meaning": "to split an amount into parts; sharing in a ratio means the parts are not all the same size"
+        },
+        {
+          "word": "bar model",
+          "meaning": "a drawing of equal boxes in a row, used to show the parts of an amount"
         },
         {
           "word": "scale",
-          "meaning": ""
+          "meaning": "to make every amount bigger or smaller by the same number; on a map, the scale tells you how a length on the map matches a length on the ground"
         },
         {
           "word": "rate",
-          "meaning": ""
+          "meaning": "an amount for each one of something else, such as 60 km in each hour or {cur}3 for each pen"
         },
         {
           "word": "per",
-          "meaning": ""
+          "meaning": "for each, or in each: 5 per box means 5 in each box"
         },
         {
           "word": "unit cost",
-          "meaning": ""
+          "meaning": "the price of one item, or of one gram, one litre or one other unit"
         }
       ],
       "boards": [
@@ -17224,8 +17232,1299 @@
       "steps": [
         "mf-ratio-sharing"
       ],
-      "hardPart": "Children confuse the ratio 2 : 3 with the fraction 2/3 and forget that the whole has 5 parts.",
-      "teachTip": "Mix squash or paint in a 1 : 4 ratio with cups, then draw a bar of 5 equal boxes to share 40 sweets in the same ratio."
+      "hardPart": "Children confuse the ratio 2 : 3 with the fraction 2/3 and forget that the whole has 2 + 3 = 5 parts. When sharing, they divide the amount by one of the numbers in the ratio instead of by the total number of parts. When scaling, they add the same number to both parts instead of multiplying.",
+      "teachTip": "Make bead or counter patterns such as 3 red for every 2 blue, and draw a bar of 5 equal boxes to share 40 counters in the ratio 3 : 2. Scale a made-up recipe on paper with a ratio table, and compare made-up prices by working out the price of one.",
+      "lessons": [
+        {
+          "id": "ma-911-c13-l1",
+          "title": "Comparing with ratios",
+          "minutes": 30,
+          "goal": "By the end you can write and read a ratio in the right order, use the words for every, and turn a ratio into fractions of the whole.",
+          "hook": "A painter mixes 1 tin of white paint for every 3 tins of blue to get the same light blue every time. A recipe uses 2 cups of flour for every cup of water. A made-up sports club has 1 coach for every 8 children. Each of these compares two amounts, and the tool for comparing like this is a ratio.",
+          "warmUp": {
+            "question": "A box has 3 red pens and 5 black pens. What fraction of the pens are red?",
+            "options": [
+              "3/8",
+              "3/5",
+              "5/8"
+            ],
+            "answer": 0,
+            "explain": "There are 3 + 5 = 8 pens in all, and 3 of them are red, so 3/8 are red. 3/5 compares red with black only, not with all the pens."
+          },
+          "pages": [
+            {
+              "heading": "What a ratio is",
+              "text": "A ratio compares two amounts. A bag has 3 red beads and 2 blue beads. The ratio of red beads to blue beads is 3 : 2. The two dots are a colon, and we read 3 : 2 as three to two. A ratio tells us how many of one thing there are for every so many of another. Here, for every 3 red beads there are 2 blue beads. A ratio does not say how many there are in all, only how the two amounts compare.",
+              "board": [
+                "3 red beads, 2 blue beads",
+                "red : blue = 3 : 2      read: three to two",
+                "for every 3 red there are 2 blue"
+              ],
+              "check": {
+                "question": "A shelf has 5 books and 4 boxes. What is the ratio of books to boxes?",
+                "options": [
+                  "5 : 4",
+                  "4 : 5",
+                  "5 : 9"
+                ],
+                "answer": 0,
+                "explain": "Books come first in the question, so write the books first: 5 : 4."
+              }
+            },
+            {
+              "heading": "The order matters",
+              "text": "The numbers in a ratio go in the same order as the words. With 3 red and 2 blue beads, red to blue is 3 : 2, but blue to red is 2 : 3. These are different ratios: 3 : 2 says there are more red beads, and 2 : 3 says there are more blue beads. Before you write a ratio, read the question and write the first thing named first. It helps to write the words above the numbers: red : blue, then 3 : 2.",
+              "board": [
+                "red : blue = 3 : 2",
+                "blue : red = 2 : 3",
+                "write the words first, then the numbers under them"
+              ],
+              "check": {
+                "question": "A class has 12 boys and 15 girls. What is the ratio of girls to boys?",
+                "options": [
+                  "15 : 12",
+                  "12 : 15",
+                  "15 : 27"
+                ],
+                "answer": 0,
+                "explain": "Girls are named first, so their number comes first: girls : boys = 15 : 12."
+              }
+            },
+            {
+              "heading": "For every: ratios in groups",
+              "text": "A bead pattern goes red, red, red, blue, blue and then starts again. Each group has 3 red and 2 blue. If the pattern is repeated 4 times, there are 4 groups. That makes 4 × 3 = 12 red beads and 4 × 2 = 8 blue beads, 20 beads in all. The ratio red : blue is still 3 : 2, because for every 3 red there are still 2 blue. So when you know the ratio and one amount, think in groups: 12 red beads is 12 ÷ 3 = 4 groups, so there are 4 × 2 = 8 blue beads.",
+              "board": [
+                "one group: R R R B B   (3 red, 2 blue)",
+                "4 groups: 4 × 3 = 12 red,  4 × 2 = 8 blue,  20 in all",
+                "red : blue is still 3 : 2",
+                "12 red -> 12 ÷ 3 = 4 groups -> 4 × 2 = 8 blue"
+              ],
+              "check": {
+                "question": "A pattern has 1 blue tile for every 3 white tiles. There are 5 blue tiles. How many white tiles are there?",
+                "options": [
+                  "15",
+                  "8",
+                  "3"
+                ],
+                "answer": 0,
+                "explain": "Each group has 1 blue and 3 white. 5 blue tiles make 5 groups, so there are 5 × 3 = 15 white tiles. 8 comes from adding 5 and 3."
+              }
+            },
+            {
+              "heading": "Ratios and fractions",
+              "text": "Here is the hard part. A ratio compares one part with another part. A fraction compares a part with the whole. With red : blue = 3 : 2, each group has 3 + 2 = 5 beads. So 3 out of every 5 beads are red: the fraction of red beads is 3/5. The fraction of blue beads is 2/5. The fraction is not 2/3: that would compare blue with red, not blue with all the beads. Always add the parts of the ratio first to find the whole.",
+              "board": [
+                "ratio: part to part        fraction: part to whole",
+                "red : blue = 3 : 2  ->  3 + 2 = 5 parts in each group",
+                "red = 3/5 of the beads      blue = 2/5 of the beads",
+                "blue is NOT 2/3 of the beads"
+              ],
+              "check": {
+                "question": "In a class, boys : girls = 4 : 5. What fraction of the class are girls?",
+                "options": [
+                  "5/9",
+                  "5/4",
+                  "4/9"
+                ],
+                "answer": 0,
+                "explain": "There are 4 + 5 = 9 parts in each group, and 5 of them are girls, so girls are 5/9 of the class. 4/9 is the fraction of boys."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A box holds 5 black pens and 3 red pens. Write the ratio of black to red, the ratio of red to black, and the fraction of pens that are black.",
+              "steps": [
+                "Black to red: black first, so 5 : 3.",
+                "Red to black: red first, so 3 : 5.",
+                "The whole box has 5 + 3 = 8 pens, and 5 are black, so the fraction is 5/8."
+              ],
+              "answer": "black : red = 5 : 3, red : black = 3 : 5, and 5/8 of the pens are black"
+            },
+            {
+              "problem": "A necklace pattern goes white, white, green and then starts again. It is repeated 4 times. How many beads of each colour are there, and what fraction are green?",
+              "steps": [
+                "One group has 2 white and 1 green, so white : green = 2 : 1.",
+                "4 groups: 4 × 2 = 8 white and 4 × 1 = 4 green, 12 beads in all.",
+                "Green is 4 out of 12, which simplifies to 1/3. Check with the ratio: 1 part out of 2 + 1 = 3 parts is 1/3."
+              ],
+              "answer": "8 white and 4 green; 1/3 of the beads are green"
+            },
+            {
+              "problem": "In a club, children : adults = 2 : 3. Omar says 2/3 of the club are children. Is he right?",
+              "steps": [
+                "Add the parts: 2 + 3 = 5, so every group of 5 people has 2 children and 3 adults.",
+                "So the fraction of children is 2/5.",
+                "Omar compared children with adults (2 to 3), not with the whole club."
+              ],
+              "answer": "No. 2/5 of the club are children."
+            }
+          ],
+          "together": [
+            {
+              "question": "A garden bed has 4 rows of beans and 6 rows of peas. What is the ratio of peas to beans?",
+              "options": [
+                "6 : 4",
+                "4 : 6",
+                "6 : 10"
+              ],
+              "answer": 0,
+              "explain": "Peas are named first, so their number comes first: peas : beans = 6 : 4."
+            },
+            {
+              "question": "A bag has 2 green marbles for every 5 yellow marbles. There are 10 yellow marbles. How many green marbles are there?",
+              "options": [
+                "4",
+                "7",
+                "25"
+              ],
+              "answer": 0,
+              "explain": "Each group has 5 yellow, so 10 yellow is 10 ÷ 5 = 2 groups. Each group has 2 green, so 2 × 2 = 4 green marbles."
+            }
+          ],
+          "practice": [
+            {
+              "question": "An animal shelter has 4 cats and 7 dogs. What is the ratio of cats to dogs?",
+              "options": [
+                "4 : 7",
+                "7 : 4",
+                "4 : 11"
+              ],
+              "answer": 0,
+              "explain": "Cats are named first: cats : dogs = 4 : 7."
+            },
+            {
+              "question": "How do we read the ratio 3 : 5?",
+              "options": [
+                "three to five",
+                "three fifths",
+                "thirty-five"
+              ],
+              "answer": 0,
+              "explain": "A ratio is read with the word to: 3 : 5 is three to five. Three fifths is the fraction 3/5, which means something different."
+            },
+            {
+              "question": "The ratio of red to blue beads is 3 : 2. How many parts are there in each group?",
+              "options": [
+                "5",
+                "3",
+                "6"
+              ],
+              "answer": 0,
+              "explain": "Add the parts: 3 + 2 = 5 beads in each group."
+            },
+            {
+              "question": "The ratio of red to blue beads is 3 : 2. What fraction of the beads are blue?",
+              "options": [
+                "2/5",
+                "2/3",
+                "3/5"
+              ],
+              "answer": 0,
+              "explain": "Each group has 5 beads and 2 of them are blue, so 2/5 are blue. 2/3 compares blue with red only."
+            },
+            {
+              "question": "A pattern has 2 stars for every 1 moon. There are 6 moons. How many stars are there?",
+              "options": [
+                "12",
+                "3",
+                "8"
+              ],
+              "answer": 0,
+              "explain": "6 moons make 6 groups, and each group has 2 stars, so there are 6 × 2 = 12 stars."
+            },
+            {
+              "question": "Leila has 6 star stickers and 4 heart stickers. What fraction of her stickers have stars?",
+              "options": [
+                "6/10",
+                "6/4",
+                "4/6"
+              ],
+              "answer": 0,
+              "explain": "She has 6 + 4 = 10 stickers, and 6 have stars, so the fraction is 6/10. 6/4 compares stars with hearts, which is the ratio 6 : 4."
+            },
+            {
+              "question": "A drink is made with 1 cup of juice for every 4 cups of water. What fraction of the drink is juice?",
+              "options": [
+                "1/5",
+                "1/4",
+                "4/5"
+              ],
+              "answer": 0,
+              "explain": "Each group has 1 + 4 = 5 cups, and 1 of them is juice, so 1/5 of the drink is juice. 1/4 compares juice with water only."
+            },
+            {
+              "question": "In a team, girls : boys = 3 : 4. There are 12 girls. How many children are in the team?",
+              "options": [
+                "28",
+                "16",
+                "21"
+              ],
+              "answer": 0,
+              "explain": "12 girls is 12 ÷ 3 = 4 groups. Each group has 3 + 4 = 7 children, so 4 × 7 = 28 children: 12 girls and 16 boys."
+            }
+          ],
+          "remember": [
+            "A ratio compares two amounts: red : blue = 3 : 2, read three to two.",
+            "Write the numbers in the same order as the words.",
+            "For every 3 red there are 2 blue: think in groups.",
+            "Add the parts to find the whole: 3 : 2 has 5 parts.",
+            "Red is 3/5 of the whole and blue is 2/5, not 2/3."
+          ],
+          "activity": {
+            "title": "Bead and counter ratios",
+            "materials": [
+              "about 30 beads, buttons or counters in two colours",
+              "a pencil and paper"
+            ],
+            "steps": [
+              "The adult makes a pattern group, such as 3 red and 2 blue, and the child writes the ratio red : blue and blue : red.",
+              "The child repeats the group 4 times and counts each colour. Check that the ratio of the totals still matches one group.",
+              "The child writes the fraction of each colour, adding the parts first.",
+              "The adult says: I have 9 red beads in the 3 : 2 pattern. The child works out how many blue there are by thinking in groups, then builds it to check.",
+              "Swap: the child makes a secret pattern, and the adult writes its ratio and its fractions."
+            ],
+            "safety": "Keep beads, buttons and counters away from babies and young children, who could put them in their mouths, and put them all away after the lesson."
+          },
+          "tutor": {
+            "prepare": "About 30 beads, buttons or counters in two colours, paper and a pencil. Read the pages yourself first (5 minutes).",
+            "steps": [
+              "Ask the warm-up question. Say: a fraction compares a part with the whole.",
+              "Show: 3 red and 2 blue counters. Write red : blue = 3 : 2 and read it: three to two.",
+              "Ask: what is blue to red? Write the words first, then the numbers.",
+              "Show: make the 3 red, 2 blue group four times. Count each colour and say: for every 3 red there are still 2 blue.",
+              "Ask: what fraction of the counters are red? Add the parts first: 3 + 2 = 5, so 3/5.",
+              "Say: the fraction of blue is 2/5, not 2/3. Point to the whole group of 5.",
+              "Work through the examples and the together questions, then let the child do the practice alone.",
+              "Finish with the bead and counter ratios."
+            ],
+            "mistakes": [
+              "Writing the numbers in the wrong order: write the words above the numbers first.",
+              "Turning 3 : 2 into the fraction 3/2 or 2/3: add the parts to find the whole, 5.",
+              "Adding instead of thinking in groups (2 green for every 5 yellow, 10 yellow, so 7 green): ask, how many groups are there?",
+              "Thinking a ratio tells you how many in all: 3 : 2 could be 5 beads or 50 beads."
+            ],
+            "ifStuck": "Use real counters every time. Build one group, then repeat it, and count. Write the ratio only after the child can say for every 3 red there are 2 blue.",
+            "stretch": "Ask: a bag has red and blue beads in the ratio 3 : 2, and there are 4 more red beads than blue. How many beads are there? (Each group has 1 more red than blue, so there are 4 groups: 12 red and 8 blue, 20 beads.)"
+          }
+        },
+        {
+          "id": "ma-911-c13-l2",
+          "title": "Equivalent ratios and recipes",
+          "minutes": 35,
+          "goal": "By the end you can make equivalent ratios, write a ratio in its simplest form, scale a recipe up or down, and use the scale of a map or a plan.",
+          "hook": "A made-up recipe makes 8 pancakes, but 12 people want one each. A map shows two towns 5 cm apart, but how far apart are they really? Both questions need the same idea: change every amount by the same multiplier, so that the ratio between them stays the same.",
+          "warmUp": {
+            "question": "Which fraction is 6/8 in its simplest form?",
+            "options": [
+              "3/4",
+              "2/3",
+              "6/4"
+            ],
+            "answer": 0,
+            "explain": "Divide the top and the bottom by their common factor 2: 6 ÷ 2 = 3 and 8 ÷ 2 = 4, so 6/8 = 3/4."
+          },
+          "pages": [
+            {
+              "heading": "Equivalent ratios",
+              "text": "If you multiply both numbers in a ratio by the same number, you get an equivalent ratio: it compares in exactly the same way. 2 red beads for every 3 blue is 2 : 3. Two groups give 4 : 6 and three groups give 6 : 9. All of these are equivalent: 2 : 3 = 4 : 6 = 6 : 9. A ratio table shows this neatly, one column for each amount. Never add the same number to both parts: 2 : 3 and 4 : 5 are not equivalent, because 4 : 5 has nearly as many red as blue.",
+              "board": [
+                "red    2    4    6    8",
+                "blue   3    6    9   12",
+                "2 : 3 = 4 : 6 = 6 : 9 = 8 : 12   (× the same number)",
+                "2 : 3 is NOT 4 : 5   (adding 2 to both changes the comparison)"
+              ],
+              "check": {
+                "question": "Which ratio is equivalent to 3 : 4?",
+                "options": [
+                  "9 : 12",
+                  "6 : 7",
+                  "4 : 3"
+                ],
+                "answer": 0,
+                "explain": "Multiply both parts by 3: 3 × 3 = 9 and 4 × 3 = 12, so 9 : 12. 6 : 7 adds 3 to both, and 4 : 3 is the wrong order."
+              }
+            },
+            {
+              "heading": "Simplifying a ratio",
+              "text": "To simplify a ratio, divide both numbers by a common factor, just as with fractions. 12 : 18: both are in the 6 times table, so divide both by 6 to get 2 : 3. If you use a smaller factor, such as 2, you get 6 : 9, and you must divide again by 3 to reach 2 : 3. Dividing by the biggest common factor does it in one step. A ratio is in its simplest form when the two numbers have no common factor except 1. If the amounts have units, make them the same unit first: 50 cm : 1 m is 50 cm : 100 cm, which is 1 : 2.",
+              "board": [
+                "12 : 18   ÷ 6   ->   2 : 3",
+                "or: 12 : 18  ÷ 2  ->  6 : 9  ÷ 3  ->  2 : 3",
+                "simplest form: no common factor except 1",
+                "same units first: 50 cm : 1 m = 50 : 100 = 1 : 2"
+              ],
+              "check": {
+                "question": "Write 8 : 12 in its simplest form.",
+                "options": [
+                  "2 : 3",
+                  "4 : 6",
+                  "3 : 2"
+                ],
+                "answer": 0,
+                "explain": "The biggest common factor of 8 and 12 is 4: 8 ÷ 4 = 2 and 12 ÷ 4 = 3, so 2 : 3. 4 : 6 is equivalent, but both numbers can still be divided by 2."
+              }
+            },
+            {
+              "heading": "Scaling a recipe up",
+              "text": "A recipe is a list of ratios. Here is a made-up recipe that makes 8 pancakes: 120 g of flour, 2 eggs and 240 ml of milk. To make 16 pancakes, you need twice as many, so multiply every amount by 2: 240 g of flour, 4 eggs and 480 ml of milk. Every amount must be multiplied by the same number. If you double the flour but not the milk, the pancakes will not turn out the same, because the ratio of flour to milk has changed.",
+              "board": [
+                "made-up recipe for 8 pancakes: 120 g flour, 2 eggs, 240 ml milk",
+                "16 pancakes = 8 × 2   ->   multiply EVERY amount by 2",
+                "240 g flour, 4 eggs, 480 ml milk"
+              ],
+              "check": {
+                "question": "A made-up recipe for 4 people uses 300 g of rice. How much rice is needed for 8 people?",
+                "options": [
+                  "600 g",
+                  "304 g",
+                  "150 g"
+                ],
+                "answer": 0,
+                "explain": "8 people is 4 × 2, so double the rice: 300 × 2 = 600 g. 304 g adds 4 instead of multiplying."
+              }
+            },
+            {
+              "heading": "Scaling down and by other amounts",
+              "text": "To make fewer, divide. The pancake recipe for 8 made into 4 pancakes is half: 60 g of flour, 1 egg and 120 ml of milk. To make 12 pancakes, which is not a double, go through a number you can reach easily. From 8, halve to get 4, then multiply by 3 to get 12. Flour: 120 ÷ 2 = 60, then 60 × 3 = 180 g. Eggs: 2 ÷ 2 = 1, then 1 × 3 = 3. Milk: 240 ÷ 2 = 120, then 120 × 3 = 360 ml. A ratio table keeps the steps tidy.",
+              "board": [
+                "pancakes   8      4      12",
+                "flour      120 g  60 g   180 g",
+                "eggs       2      1      3",
+                "milk       240 ml 120 ml 360 ml",
+                "8 -> 4: ÷ 2      4 -> 12: × 3"
+              ],
+              "check": {
+                "question": "A made-up recipe for 6 people uses 3 cups of water. How much water is needed for 2 people?",
+                "options": [
+                  "1 cup",
+                  "9 cups",
+                  "2 cups"
+                ],
+                "answer": 0,
+                "explain": "2 people is 6 ÷ 3, so divide the water by 3: 3 ÷ 3 = 1 cup. 9 cups multiplies by 3 instead of dividing."
+              }
+            },
+            {
+              "heading": "Maps and scale",
+              "text": "A map is a small copy of the land, drawn to scale. A map may say: 1 cm to 2 km. That means every 1 cm on the map stands for 2 km on the ground. Two villages 5 cm apart on the map are 5 × 2 = 10 km apart on the ground. To go the other way, divide: 14 km on the ground is 14 ÷ 2 = 7 cm on the map. A plan of a room may say 1 : 100. That means every length on the ground is 100 times the length on the plan, so 1 cm on the plan stands for 100 cm, which is 1 m.",
+              "board": [
+                "scale 1 cm to 2 km: map -> ground, multiply by 2",
+                "5 cm on the map = 5 × 2 = 10 km",
+                "14 km on the ground = 14 ÷ 2 = 7 cm on the map",
+                "plan 1 : 100: 1 cm on the plan = 100 cm = 1 m"
+              ],
+              "check": {
+                "question": "A map has the scale 1 cm to 3 km. Two towns are 6 cm apart on the map. How far apart are they?",
+                "options": [
+                  "18 km",
+                  "9 km",
+                  "2 km"
+                ],
+                "answer": 0,
+                "explain": "Each 1 cm stands for 3 km, so 6 cm stands for 6 × 3 = 18 km. 9 km adds instead of multiplying, and 2 km divides."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Write 15 : 25 in its simplest form.",
+              "steps": [
+                "Find the biggest common factor: 15 and 25 are both in the 5 times table, and 5 is the biggest number that divides both.",
+                "Divide both parts by 5: 15 ÷ 5 = 3 and 25 ÷ 5 = 5.",
+                "Check: 3 and 5 have no common factor except 1, so 3 : 5 is the simplest form."
+              ],
+              "answer": "3 : 5"
+            },
+            {
+              "problem": "A made-up recipe for 6 muffins uses 180 g of flour, 2 eggs and 150 ml of milk. How much of each is needed for 9 muffins?",
+              "steps": [
+                "From 6 to 9 is not a double. Go through 3: 6 ÷ 2 = 3, then 3 × 3 = 9.",
+                "Flour: 180 ÷ 2 = 90, then 90 × 3 = 270 g.",
+                "Eggs: 2 ÷ 2 = 1, then 1 × 3 = 3. Milk: 150 ÷ 2 = 75, then 75 × 3 = 225 ml.",
+                "Check: 9 is 1 and a half times 6, and 180 + 90 = 270, 2 + 1 = 3, 150 + 75 = 225."
+              ],
+              "answer": "270 g of flour, 3 eggs and 225 ml of milk"
+            },
+            {
+              "problem": "A map has the scale 1 cm to 5 km. Two towns are 7 cm apart on the map. A lake is 20 km long. How far apart are the towns, and how long is the lake on the map?",
+              "steps": [
+                "Map to ground: multiply by 5. 7 cm stands for 7 × 5 = 35 km.",
+                "Ground to map: divide by 5. 20 km is 20 ÷ 5 = 4 cm on the map.",
+                "Check: 4 cm × 5 = 20 km, which is the lake's length."
+              ],
+              "answer": "The towns are 35 km apart. The lake is 4 cm long on the map."
+            }
+          ],
+          "together": [
+            {
+              "question": "Paint is mixed yellow : blue = 2 : 5 to make a green. Ana has 6 tins of yellow. How many tins of blue does she need?",
+              "options": [
+                "15",
+                "9",
+                "30"
+              ],
+              "answer": 0,
+              "explain": "6 tins of yellow is 6 ÷ 2 = 3 groups. Each group has 5 blue, so 3 × 5 = 15 tins. 9 comes from adding 4 to both parts, which changes the colour."
+            },
+            {
+              "question": "A plan of a room has the scale 1 : 50. A table is 3 cm long on the plan. How long is the real table?",
+              "options": [
+                "150 cm",
+                "53 cm",
+                "50 cm"
+              ],
+              "answer": 0,
+              "explain": "Each length on the ground is 50 times the length on the plan: 3 × 50 = 150 cm, which is 1.5 m."
+            }
+          ],
+          "practice": [
+            {
+              "question": "Which ratio is equivalent to 1 : 2?",
+              "options": [
+                "5 : 10",
+                "2 : 3",
+                "2 : 1"
+              ],
+              "answer": 0,
+              "explain": "Multiply both parts by 5: 1 × 5 = 5 and 2 × 5 = 10. 2 : 3 adds 1 to both, and 2 : 1 is the wrong order."
+            },
+            {
+              "question": "Write 18 : 24 in its simplest form.",
+              "options": [
+                "3 : 4",
+                "9 : 12",
+                "6 : 8"
+              ],
+              "answer": 0,
+              "explain": "The biggest common factor of 18 and 24 is 6: 18 ÷ 6 = 3 and 24 ÷ 6 = 4. 9 : 12 and 6 : 8 are equivalent, but they can still be simplified."
+            },
+            {
+              "question": "Write 10 : 35 in its simplest form.",
+              "options": [
+                "2 : 7",
+                "1 : 3",
+                "5 : 7"
+              ],
+              "answer": 0,
+              "explain": "Both numbers are in the 5 times table: 10 ÷ 5 = 2 and 35 ÷ 5 = 7. 2 and 7 have no common factor except 1."
+            },
+            {
+              "question": "A made-up recipe for 8 pancakes uses 240 ml of milk. How much milk is needed for 12 pancakes?",
+              "options": [
+                "360 ml",
+                "480 ml",
+                "244 ml"
+              ],
+              "answer": 0,
+              "explain": "Halve to get 4 pancakes (120 ml), then multiply by 3 to get 12 pancakes: 120 × 3 = 360 ml. 480 ml is for 16 pancakes."
+            },
+            {
+              "question": "A made-up recipe for 10 biscuits uses 150 g of flour. How much flour is needed for 5 biscuits?",
+              "options": [
+                "75 g",
+                "145 g",
+                "300 g"
+              ],
+              "answer": 0,
+              "explain": "5 biscuits is half of 10, so halve the flour: 150 ÷ 2 = 75 g. 145 g takes away 5 instead of halving."
+            },
+            {
+              "question": "Write 40 cm : 2 m in its simplest form.",
+              "options": [
+                "1 : 5",
+                "20 : 1",
+                "4 : 2"
+              ],
+              "answer": 0,
+              "explain": "Change to the same unit first: 2 m = 200 cm, so 40 : 200. Divide both by 40: 1 : 5. 20 : 1 forgets to change the metres to centimetres."
+            },
+            {
+              "question": "A map has the scale 1 cm to 4 km. Two places are 32 km apart on the ground. How far apart are they on the map?",
+              "options": [
+                "8 cm",
+                "128 cm",
+                "28 cm"
+              ],
+              "answer": 0,
+              "explain": "Ground to map, divide by 4: 32 ÷ 4 = 8 cm. Check: 8 × 4 = 32 km."
+            },
+            {
+              "question": "Kofi makes a drink with 2 cups of juice and 3 cups of water. He wants the same taste with 8 cups of juice. How much water does he need?",
+              "options": [
+                "12 cups",
+                "9 cups",
+                "11 cups"
+              ],
+              "answer": 0,
+              "explain": "From 2 to 8 cups of juice is × 4, so the water is 3 × 4 = 12 cups. 9 cups comes from adding 6 to the water, the same amount added to the juice, which changes the taste."
+            }
+          ],
+          "remember": [
+            "Equivalent ratios: multiply or divide BOTH parts by the same number. Never add.",
+            "Simplest form: divide by the biggest common factor; make the units the same first.",
+            "To scale a recipe, multiply or divide every amount by the same number.",
+            "For a number that is not a double, go through an easy number (8 -> 4 -> 12).",
+            "Map scale 1 cm to 2 km: map to ground multiply by 2, ground to map divide by 2."
+          ],
+          "activity": {
+            "title": "A scale plan of a table top",
+            "materials": [
+              "a tape measure or a metre stick",
+              "squared paper or plain paper",
+              "a ruler and a pencil"
+            ],
+            "steps": [
+              "Choose a table and measure its length and its width in centimetres with the tape measure, and write them down.",
+              "Choose a scale: 1 cm on the paper stands for 10 cm on the table, so the scale is 1 : 10.",
+              "Divide each measurement by 10 to find the lengths for the plan. For example, a table 120 cm long is drawn 12 cm long.",
+              "Draw the table top to scale with a ruler. Add a book or a plate lying on the table, measured and drawn the same way.",
+              "Check one length the other way: measure it on your plan, multiply by 10 and compare with the real table."
+            ],
+            "safety": "Measure only things on the floor or on a table that you can reach while standing on the floor: no climbing on chairs or tables."
+          },
+          "tutor": {
+            "prepare": "A tape measure or a metre stick, paper, a ruler and a pencil. All recipes in this lesson are made up and are only for practising amounts; if you cook any of them, the adult does all cooking, with the child only measuring cold ingredients. Read the pages yourself first (5 minutes).",
+            "steps": [
+              "Ask the warm-up question. Say: simplifying a ratio works just like simplifying a fraction.",
+              "Show: the ratio table 2 : 3, 4 : 6, 6 : 9. Ask: what did we multiply by each time?",
+              "Ask: is 4 : 5 equivalent to 2 : 3? Build both with counters and compare.",
+              "Show: simplify 12 : 18 in one step by 6, and in two steps by 2 and then 3.",
+              "Show: the pancake recipe for 8, doubled for 16. Say: every amount, by the same number.",
+              "Show: 8 to 12 pancakes through 4, with the ratio table.",
+              "Show: a map scale of 1 cm to 2 km. Ask: 5 cm on the map is how far? 14 km is how long on the map?",
+              "Work through the examples and the together questions, then let the child do the practice alone.",
+              "Finish with the scale plan of a table top."
+            ],
+            "mistakes": [
+              "Adding the same number to both parts: build the ratio with counters to see that adding changes it.",
+              "Stopping too early when simplifying (6 : 9): ask, is there still a number that divides both?",
+              "Scaling only one amount in a recipe: tick each amount as you scale it.",
+              "Dividing when going from the map to the ground: the ground is bigger, so the number must grow."
+            ],
+            "ifStuck": "Use only doubling and halving first: recipes for 2, 4 and 8 people, and a map scale of 1 cm to 2 km. Add the three-step scaling (8 to 4 to 12) later.",
+            "stretch": "Ask: a model car is made to the scale 1 : 40. The model is 10 cm long. How long is the real car, in metres? (10 × 40 = 400 cm = 4 m.)"
+          }
+        },
+        {
+          "id": "ma-911-c13-l3",
+          "title": "Sharing in a ratio with bar models",
+          "minutes": 35,
+          "goal": "By the end you can share an amount in a given ratio with a bar model, and find the other share or the whole when you know one share or the difference.",
+          "hook": "Two friends do a job together, but one works for 3 hours and the other for 2. Sharing what they earn equally would not be fair, so they share it in the ratio 3 : 2. Shops, clubs and builders share things in a ratio every day. A simple drawing, the bar model, makes every sharing problem clear.",
+          "warmUp": {
+            "question": "What is 40 ÷ 5?",
+            "options": [
+              "8",
+              "9",
+              "35"
+            ],
+            "answer": 0,
+            "explain": "5 × 8 = 40, so 40 ÷ 5 = 8."
+          },
+          "pages": [
+            {
+              "heading": "Sharing in a ratio",
+              "text": "Sharing equally means everyone gets the same. Sharing in a ratio means the shares follow a pattern. Ana and Ben share 40 stickers in the ratio 3 : 2. That means for every 3 stickers Ana gets, Ben gets 2. You could hand them out in rounds: 3 to Ana, 2 to Ben, 3 to Ana, 2 to Ben, until all 40 are gone. Each round uses 3 + 2 = 5 stickers, so there are 40 ÷ 5 = 8 rounds. Ana gets 8 × 3 = 24 and Ben gets 8 × 2 = 16.",
+              "board": [
+                "share 40 in the ratio 3 : 2 (Ana : Ben)",
+                "each round: 3 to Ana, 2 to Ben = 5 stickers",
+                "40 ÷ 5 = 8 rounds",
+                "Ana 8 × 3 = 24      Ben 8 × 2 = 16"
+              ],
+              "check": {
+                "question": "Ana and Ben share stickers in the ratio 3 : 2. How many stickers are used in each round?",
+                "options": [
+                  "5",
+                  "3",
+                  "6"
+                ],
+                "answer": 0,
+                "explain": "Each round gives 3 to Ana and 2 to Ben, so 3 + 2 = 5 stickers."
+              }
+            },
+            {
+              "heading": "The bar model",
+              "text": "A bar model shows the same thing as a drawing. Draw a bar of 3 equal boxes for Ana and, underneath, a bar of 2 boxes of the same size for Ben. All 5 boxes together make the 40 stickers. So one box is 40 ÷ 5 = 8. Write 8 in every box. Ana has 3 boxes: 3 × 8 = 24. Ben has 2 boxes: 2 × 8 = 16. Always check that the shares add up to the whole: 24 + 16 = 40.",
+              "board": [
+                "Ana  [ 8 ][ 8 ][ 8 ]   = 24",
+                "Ben  [ 8 ][ 8 ]        = 16",
+                "5 boxes = 40   ->   1 box = 40 ÷ 5 = 8",
+                "check: 24 + 16 = 40"
+              ],
+              "check": {
+                "question": "In a bar model, 5 equal boxes make 40. What is one box worth?",
+                "options": [
+                  "8",
+                  "5",
+                  "200"
+                ],
+                "answer": 0,
+                "explain": "Share the 40 equally between the 5 boxes: 40 ÷ 5 = 8."
+              }
+            },
+            {
+              "heading": "Three steps every time",
+              "text": "Here is the hard part. Many people divide the amount by one of the numbers in the ratio, such as 40 ÷ 3. That is not right: the amount is shared among all the boxes. Use three steps every time. Step one: add the parts of the ratio to find the number of boxes. Step two: divide the amount by the number of boxes to find one box. Step three: multiply one box by each part of the ratio. Then check that the shares add up to the amount.",
+              "board": [
+                "1) add the parts: number of boxes",
+                "2) amount ÷ number of boxes = 1 box",
+                "3) 1 box × each part = each share",
+                "check: the shares add up to the amount",
+                "NOT amount ÷ 3 for a ratio 3 : 2"
+              ],
+              "check": {
+                "question": "Ravi shares 40 counters in the ratio 3 : 5. What should he divide 40 by to find one box?",
+                "options": [
+                  "8",
+                  "3",
+                  "5"
+                ],
+                "answer": 0,
+                "explain": "There are 3 + 5 = 8 boxes in all, so one box is 40 ÷ 8 = 5. Dividing by 3 or 5 uses only one share."
+              }
+            },
+            {
+              "heading": "When you know one share",
+              "text": "Sometimes you know a share, not the whole. Mei and Sam collect shells in the ratio 3 : 5, and Mei has 18 shells. Draw the bar model: Mei has 3 boxes and Sam has 5 boxes. Mei's 3 boxes are 18 shells, so one box is 18 ÷ 3 = 6. Sam has 5 boxes: 5 × 6 = 30 shells. Together they have 8 boxes: 8 × 6 = 48 shells. Check: 18 + 30 = 48.",
+              "board": [
+                "Mei  [ 6 ][ 6 ][ 6 ]            = 18",
+                "Sam  [ 6 ][ 6 ][ 6 ][ 6 ][ 6 ]  = 30",
+                "3 boxes = 18 -> 1 box = 6",
+                "total: 8 boxes = 48      check: 18 + 30 = 48"
+              ],
+              "check": {
+                "question": "Two shares are in the ratio 2 : 3, and the bigger share is 21. What is one box worth?",
+                "options": [
+                  "7",
+                  "10.5",
+                  "4.2"
+                ],
+                "answer": 0,
+                "explain": "The bigger share has 3 boxes, so 3 boxes = 21 and one box is 21 ÷ 3 = 7. The smaller share is then 2 × 7 = 14."
+              }
+            },
+            {
+              "heading": "When you know the difference",
+              "text": "Sometimes you know how many more one person has. Leila and Musa share marbles in the ratio 5 : 3, and Leila has 12 more than Musa. In the bar model, Leila's bar is 2 boxes longer than Musa's, because 5 - 3 = 2. Those 2 extra boxes are the 12 extra marbles, so one box is 12 ÷ 2 = 6. Leila has 5 × 6 = 30 and Musa has 3 × 6 = 18. Check: 30 - 18 = 12, the difference we were given.",
+              "board": [
+                "Leila [ ][ ][ ][ ][ ]",
+                "Musa  [ ][ ][ ]   -> Leila has 5 - 3 = 2 boxes more",
+                "2 boxes = 12 -> 1 box = 6",
+                "Leila 30, Musa 18      check: 30 - 18 = 12"
+              ],
+              "check": {
+                "question": "Two shares are in the ratio 4 : 1, and the first share is 9 more than the second. What is one box worth?",
+                "options": [
+                  "3",
+                  "9",
+                  "2.25"
+                ],
+                "answer": 0,
+                "explain": "The first bar is 4 - 1 = 3 boxes longer, and those 3 boxes are 9, so one box is 9 ÷ 3 = 3. The shares are 12 and 3."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Share 35 marbles between Tom and Rosa in the ratio 4 : 3.",
+              "steps": [
+                "Add the parts: 4 + 3 = 7 boxes.",
+                "One box: 35 ÷ 7 = 5.",
+                "Tom: 4 × 5 = 20. Rosa: 3 × 5 = 15.",
+                "Check: 20 + 15 = 35."
+              ],
+              "answer": "Tom gets 20 and Rosa gets 15."
+            },
+            {
+              "problem": "Mei and Sipho win a made-up quiz prize of {cur}90 and share it in the ratio 2 : 7. How much does each get?",
+              "steps": [
+                "Add the parts: 2 + 7 = 9 boxes.",
+                "One box: 90 ÷ 9 = 10, so each box is {cur}10.",
+                "Mei: 2 × 10 = {cur}20. Sipho: 7 × 10 = {cur}70.",
+                "Check: 20 + 70 = 90."
+              ],
+              "answer": "Mei gets {cur}20 and Sipho gets {cur}70."
+            },
+            {
+              "problem": "A ribbon is cut into two pieces in the ratio 3 : 5. The shorter piece is 18 cm. How long is the longer piece, and how long was the ribbon?",
+              "steps": [
+                "The shorter piece has 3 boxes, so 3 boxes = 18 cm and one box is 18 ÷ 3 = 6 cm.",
+                "The longer piece has 5 boxes: 5 × 6 = 30 cm.",
+                "The whole ribbon has 8 boxes: 8 × 6 = 48 cm. Check: 18 + 30 = 48."
+              ],
+              "answer": "The longer piece is 30 cm, and the ribbon was 48 cm long."
+            }
+          ],
+          "together": [
+            {
+              "question": "Share 30 in the ratio 1 : 2. What are the two shares?",
+              "options": [
+                "10 and 20",
+                "15 and 15",
+                "1 and 29"
+              ],
+              "answer": 0,
+              "explain": "1 + 2 = 3 boxes, so one box is 30 ÷ 3 = 10. The shares are 1 × 10 = 10 and 2 × 10 = 20. Check: 10 + 20 = 30."
+            },
+            {
+              "question": "Boys : girls in a club is 4 : 5, and there are 3 more girls than boys. How many children are in the club?",
+              "options": [
+                "27",
+                "9",
+                "12"
+              ],
+              "answer": 0,
+              "explain": "The girls' bar is 5 - 4 = 1 box longer, so one box is 3. There are 4 × 3 = 12 boys and 5 × 3 = 15 girls, 27 children in all."
+            }
+          ],
+          "practice": [
+            {
+              "question": "You share some counters in the ratio 1 : 3. How many boxes do you draw in the bar model?",
+              "options": [
+                "4",
+                "3",
+                "2"
+              ],
+              "answer": 0,
+              "explain": "Add the parts: 1 + 3 = 4 boxes, 1 in one bar and 3 in the other."
+            },
+            {
+              "question": "Share 20 in the ratio 1 : 3. What are the two shares?",
+              "options": [
+                "5 and 15",
+                "10 and 10",
+                "6 and 14"
+              ],
+              "answer": 0,
+              "explain": "4 boxes make 20, so one box is 5. The shares are 1 × 5 = 5 and 3 × 5 = 15. Check: 5 + 15 = 20."
+            },
+            {
+              "question": "Tom and Rosa share 45 cards in the ratio 4 : 5. How many cards does Rosa get?",
+              "options": [
+                "25",
+                "20",
+                "9"
+              ],
+              "answer": 0,
+              "explain": "4 + 5 = 9 boxes, so one box is 45 ÷ 9 = 5. Rosa has 5 boxes: 5 × 5 = 25. Tom gets 20."
+            },
+            {
+              "question": "Two made-up clubs share a prize of {cur}60 in the ratio 7 : 5. How much does the first club get?",
+              "options": [
+                "{cur}35",
+                "{cur}25",
+                "{cur}30"
+              ],
+              "answer": 0,
+              "explain": "7 + 5 = 12 boxes, so one box is 60 ÷ 12 = {cur}5. The first club gets 7 × 5 = {cur}35 and the second gets {cur}25."
+            },
+            {
+              "question": "A rope is cut into two pieces in the ratio 2 : 3. The shorter piece is 10 m. How long was the whole rope?",
+              "options": [
+                "25 m",
+                "15 m",
+                "30 m"
+              ],
+              "answer": 0,
+              "explain": "The shorter piece is 2 boxes, so one box is 10 ÷ 2 = 5 m. The whole rope is 5 boxes: 5 × 5 = 25 m. 15 m is the longer piece."
+            },
+            {
+              "question": "Orange paint is mixed red : yellow = 1 : 4. Diego wants 500 ml of orange paint. How much red paint does he need?",
+              "options": [
+                "100 ml",
+                "125 ml",
+                "400 ml"
+              ],
+              "answer": 0,
+              "explain": "1 + 4 = 5 boxes make 500 ml, so one box is 100 ml. Red is 1 box: 100 ml. 125 ml comes from dividing by 4 instead of by 5."
+            },
+            {
+              "question": "Two shares are in the ratio 5 : 2, and the first share is 15 more than the second. What is the total?",
+              "options": [
+                "35",
+                "21",
+                "50"
+              ],
+              "answer": 0,
+              "explain": "The first bar is 5 - 2 = 3 boxes longer, so 3 boxes = 15 and one box is 5. The total is 7 boxes: 7 × 5 = 35 (25 and 10)."
+            },
+            {
+              "question": "Zara and Priya share some beads in the ratio 3 : 4. Zara gets 24 beads. How many beads were there in all?",
+              "options": [
+                "56",
+                "32",
+                "42"
+              ],
+              "answer": 0,
+              "explain": "Zara's 3 boxes are 24, so one box is 8. There are 3 + 4 = 7 boxes: 7 × 8 = 56 beads. 32 is Priya's share."
+            }
+          ],
+          "remember": [
+            "Sharing in a ratio: the shares follow the pattern, such as 3 for every 2.",
+            "Step one: add the parts to find the number of boxes.",
+            "Step two: amount ÷ number of boxes = one box. Step three: multiply for each share.",
+            "If you know one share, divide it by its number of boxes to find one box.",
+            "If you know the difference, divide it by the difference in boxes.",
+            "Check: the shares add up to the whole."
+          ],
+          "activity": {
+            "title": "Paper-strip bar models",
+            "materials": [
+              "40 counters, buttons or dried beans",
+              "strips of paper and a ruler",
+              "a pencil"
+            ],
+            "steps": [
+              "The child draws two bars of equal boxes on the paper strips, 3 boxes and 2 boxes, each box 3 cm long.",
+              "The child shares the 40 counters into the 5 boxes, one at a time, until all are used. Count one box.",
+              "Write the shares: 3 boxes and 2 boxes. Check that they add up to 40.",
+              "Do it again for 40 in the ratio 1 : 4 and in the ratio 3 : 5, drawing new bars each time.",
+              "The adult hides some counters under one bar and says how many are under it. The child works out the other share and the whole."
+            ],
+            "safety": "Keep counters, buttons and beans away from babies and young children, who could put them in their mouths, and put them all away afterwards."
+          },
+          "tutor": {
+            "prepare": "40 counters or buttons, paper strips, a ruler and a pencil. Read the pages yourself first (5 minutes).",
+            "steps": [
+              "Ask the warm-up question.",
+              "Do: hand out 40 counters in rounds of 3 to Ana's pile and 2 to Ben's pile. Count the rounds together (8).",
+              "Show: draw the bar model, 3 boxes and 2 boxes. Say: all 5 boxes make 40.",
+              "Ask: what is one box worth? Write 8 in every box.",
+              "Say the three steps: add the parts, divide, multiply. Write them on the board.",
+              "Show: Mei's 3 boxes are 18 shells. Ask: what is one box? What is Sam's share?",
+              "Show: Leila has 12 more than Musa. Point to the 2 extra boxes and ask what each is worth.",
+              "Work through the examples and the together questions, then let the child do the practice alone.",
+              "Finish with the paper-strip bar models."
+            ],
+            "mistakes": [
+              "Dividing by one part of the ratio (40 ÷ 3): count all the boxes first.",
+              "Drawing boxes of different sizes: every box in both bars must be the same size.",
+              "Giving the shares in the wrong order: label each bar with its name.",
+              "Stopping at one box: ask, is one box the answer, or do we need the share?"
+            ],
+            "ifStuck": "Share real counters in rounds before drawing any bars. Then draw the bar model for the same sharing, and only then try a new one with the bars alone.",
+            "stretch": "Ask: share 60 counters among three friends in the ratio 1 : 2 : 3. (1 + 2 + 3 = 6 boxes, one box is 10, so the shares are 10, 20 and 30.)"
+          }
+        },
+        {
+          "id": "ma-911-c13-l4",
+          "title": "Rates and unit cost",
+          "minutes": 35,
+          "goal": "By the end you can work out a rate such as a price per item or kilometres per hour, use it to find other amounts, and compare unit prices to find the best buy.",
+          "hook": "A made-up shop sells pens in packs of 3 and packs of 5 at different prices. Which pack gives the cheaper pen? A train covers 240 km in 3 hours: how fast is that? Both questions are about rates, an amount for each one of something else. Rates help people compare fairly.",
+          "warmUp": {
+            "question": "What is 24 ÷ 4?",
+            "options": [
+              "6",
+              "8",
+              "20"
+            ],
+            "answer": 0,
+            "explain": "4 × 6 = 24, so 24 ÷ 4 = 6."
+          },
+          "pages": [
+            {
+              "heading": "What a rate is",
+              "text": "A rate tells you how much of one thing there is for each one of something else. Reading 5 pages each day is a rate: 5 pages per day. A car going 60 km in each hour is a rate: 60 km per hour, written 60 km/h. A price of {cur}3 for each pen is a rate: {cur}3 per pen. The word per means for each, or in each. A ratio compares two amounts of the same kind, such as red beads and blue beads. A rate often compares two different kinds of things, such as kilometres and hours.",
+              "board": [
+                "per = for each, in each",
+                "5 pages per day      60 km per hour = 60 km/h      {cur}3 per pen",
+                "rate: an amount for each ONE of something else"
+              ],
+              "check": {
+                "question": "What does 8 km per hour mean?",
+                "options": [
+                  "8 km in each hour",
+                  "8 hours for each km",
+                  "8 km in all"
+                ],
+                "answer": 0,
+                "explain": "Per means for each, so 8 km per hour means 8 km in each hour."
+              }
+            },
+            {
+              "heading": "Unit cost: the price of one",
+              "text": "The unit cost is the price of one item. In a made-up shop, 4 pens cost {cur}12. To find the price of one pen, divide the total cost by the number of pens: 12 ÷ 4 = 3, so one pen costs {cur}3. Once you know the price of one, you can find the price of any number: 7 pens cost 7 × 3 = {cur}21. So the method is: find one, then multiply. Check that the answer makes sense: 7 pens are more than 4 pens, so they must cost more than {cur}12.",
+              "board": [
+                "4 pens cost {cur}12",
+                "one pen: 12 ÷ 4 = {cur}3      (unit cost)",
+                "7 pens: 7 × 3 = {cur}21",
+                "find ONE, then multiply"
+              ],
+              "check": {
+                "question": "5 erasers cost {cur}10. What is the cost of one eraser?",
+                "options": [
+                  "{cur}2",
+                  "{cur}5",
+                  "{cur}50"
+                ],
+                "answer": 0,
+                "explain": "Divide the cost by the number of erasers: 10 ÷ 5 = 2, so one eraser costs {cur}2."
+              }
+            },
+            {
+              "heading": "Best buys",
+              "text": "A best buy is the choice that gives you the lowest price for each one. In a made-up shop, pack A has 3 notebooks for {cur}6 and pack B has 5 notebooks for {cur}9. The packs hold different numbers, so compare the unit cost. Pack A: 6 ÷ 3 = {cur}2 per notebook. Pack B: 9 ÷ 5 = {cur}1.80 per notebook. Pack B is the better buy, because each notebook costs less. For things sold by weight, compare the price for the same amount, such as the price per 100 g or per kilogram.",
+              "board": [
+                "pack A: 3 for {cur}6  ->  6 ÷ 3 = {cur}2 each",
+                "pack B: 5 for {cur}9  ->  9 ÷ 5 = {cur}1.80 each",
+                "lower unit cost -> better buy: pack B",
+                "by weight: compare the price per 100 g or per kg"
+              ],
+              "check": {
+                "question": "Bag A has 2 kg of rice for {cur}6. Bag B has 5 kg of rice for {cur}12. Which is the better buy?",
+                "options": [
+                  "Bag B",
+                  "Bag A",
+                  "They cost the same per kilogram"
+                ],
+                "answer": 0,
+                "explain": "Bag A: 6 ÷ 2 = {cur}3 per kg. Bag B: 12 ÷ 5 = {cur}2.40 per kg. Bag B costs less for each kilogram."
+              }
+            },
+            {
+              "heading": "Speed: distance per hour",
+              "text": "Speed is a rate: how far something goes in each hour. A train goes 240 km in 3 hours at the same speed all the way. In each hour it goes 240 ÷ 3 = 80 km, so its speed is 80 km per hour, or 80 km/h. To find the distance, multiply: at 60 km/h for 2 hours, a car goes 60 × 2 = 120 km. To find the time, divide: 150 km at 50 km/h takes 150 ÷ 50 = 3 hours. In real journeys the speed changes, so the speed we work out is the average for the whole journey.",
+              "board": [
+                "speed = distance ÷ time:   240 km in 3 h -> 240 ÷ 3 = 80 km/h",
+                "distance = speed × time:   60 km/h for 2 h -> 120 km",
+                "time = distance ÷ speed:   150 km at 50 km/h -> 3 h"
+              ],
+              "check": {
+                "question": "A bus travels 150 km in 3 hours. What is its average speed?",
+                "options": [
+                  "50 km/h",
+                  "450 km/h",
+                  "30 km/h"
+                ],
+                "answer": 0,
+                "explain": "Speed = distance ÷ time = 150 ÷ 3 = 50 km/h. 450 multiplies instead of dividing."
+              }
+            },
+            {
+              "heading": "Other rates",
+              "text": "Many other things are rates. Typing 120 words in 4 minutes is 120 ÷ 4 = 30 words per minute. At the same rate, 10 minutes of typing gives 30 × 10 = 300 words. A machine that prints 240 pages in 6 minutes prints 240 ÷ 6 = 40 pages per minute. The method is always the same: divide to find the amount for one unit, then multiply for as many units as you need. Always write the units, such as words per minute or pages per minute, so the answer makes sense.",
+              "board": [
+                "120 words in 4 min -> 120 ÷ 4 = 30 words per minute",
+                "30 words per minute × 10 min = 300 words",
+                "240 pages in 6 min -> 40 pages per minute",
+                "divide for ONE unit, multiply for many; write the units"
+              ],
+              "check": {
+                "question": "Sara types 25 words per minute. How many words does she type in 8 minutes?",
+                "options": [
+                  "200",
+                  "33",
+                  "225"
+                ],
+                "answer": 0,
+                "explain": "25 words in each minute for 8 minutes is 25 × 8 = 200 words. 33 adds the numbers instead of multiplying."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "In a made-up shop, 6 pencils cost {cur}9. How much do 10 pencils cost?",
+              "steps": [
+                "Find one: 9 ÷ 6 = 1.50, so one pencil costs {cur}1.50.",
+                "Multiply: 10 × 1.50 = 15, so 10 pencils cost {cur}15.",
+                "Check another way: 2 pencils cost 9 ÷ 3 = {cur}3, and 10 pencils are 5 lots of 2, so 5 × 3 = {cur}15."
+              ],
+              "answer": "{cur}15"
+            },
+            {
+              "problem": "Glue sticks come in a pack of 3 for {cur}4.50 or a pack of 5 for {cur}7. Which is the better buy?",
+              "steps": [
+                "Pack of 3: 4.50 ÷ 3 = 1.50, so {cur}1.50 per glue stick.",
+                "Pack of 5: 7 ÷ 5 = 1.40, so {cur}1.40 per glue stick.",
+                "{cur}1.40 is less than {cur}1.50, so each glue stick costs less in the pack of 5.",
+                "Check: 3 × 1.50 = 4.50 and 5 × 1.40 = 7."
+              ],
+              "answer": "The pack of 5 is the better buy."
+            },
+            {
+              "problem": "A cyclist rides 45 km in 3 hours. What is her average speed? At the same speed, how far would she ride in 5 hours?",
+              "steps": [
+                "Speed = distance ÷ time = 45 ÷ 3 = 15 km/h.",
+                "Distance = speed × time = 15 × 5 = 75 km.",
+                "Check: 75 km is more than 45 km, which makes sense for a longer time."
+              ],
+              "answer": "15 km/h, and 75 km in 5 hours"
+            }
+          ],
+          "together": [
+            {
+              "question": "A car travels 180 km in 3 hours. What is its average speed?",
+              "options": [
+                "60 km/h",
+                "540 km/h",
+                "183 km/h"
+              ],
+              "answer": 0,
+              "explain": "Speed = distance ÷ time = 180 ÷ 3 = 60 km/h."
+            },
+            {
+              "question": "8 stickers cost {cur}4. What is the cost of one sticker?",
+              "options": [
+                "{cur}0.50",
+                "{cur}2",
+                "{cur}32"
+              ],
+              "answer": 0,
+              "explain": "Divide the cost by the number of stickers: 4 ÷ 8 = 0.50, so each sticker costs {cur}0.50. {cur}2 divides the wrong way round."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What does per mean in 5 per box?",
+              "options": [
+                "for each box",
+                "in all the boxes together",
+                "fewer than in a box"
+              ],
+              "answer": 0,
+              "explain": "Per means for each, so 5 per box means 5 in each box."
+            },
+            {
+              "question": "One notebook costs {cur}3. How much do 6 notebooks cost?",
+              "options": [
+                "{cur}18",
+                "{cur}9",
+                "{cur}2"
+              ],
+              "answer": 0,
+              "explain": "Multiply the price of one by the number: 6 × 3 = {cur}18."
+            },
+            {
+              "question": "A machine prints 240 pages in 6 minutes. How many pages does it print per minute?",
+              "options": [
+                "40",
+                "1440",
+                "234"
+              ],
+              "answer": 0,
+              "explain": "Divide the pages by the minutes: 240 ÷ 6 = 40 pages per minute."
+            },
+            {
+              "question": "3 pens cost {cur}4.50. How much do 7 pens cost?",
+              "options": [
+                "{cur}10.50",
+                "{cur}8.50",
+                "{cur}31.50"
+              ],
+              "answer": 0,
+              "explain": "One pen costs 4.50 ÷ 3 = {cur}1.50. Then 7 × 1.50 = {cur}10.50. {cur}31.50 is the price of 7 packs of 3."
+            },
+            {
+              "question": "A train travels at 90 km/h. How long does it take to go 270 km?",
+              "options": [
+                "3 hours",
+                "4 hours",
+                "2 hours"
+              ],
+              "answer": 0,
+              "explain": "Time = distance ÷ speed = 270 ÷ 90 = 3 hours. Check: 90 × 3 = 270."
+            },
+            {
+              "question": "A walker goes at 4 km/h for 3 hours. How far does the walker go?",
+              "options": [
+                "12 km",
+                "7 km",
+                "1 km"
+              ],
+              "answer": 0,
+              "explain": "Distance = speed × time = 4 × 3 = 12 km. 7 km adds the numbers instead of multiplying."
+            },
+            {
+              "question": "Box A has 6 crayons for {cur}3. Box B has 10 crayons for {cur}4. Which box gives the lower price per crayon?",
+              "options": [
+                "Box B",
+                "Box A",
+                "They are the same per crayon"
+              ],
+              "answer": 0,
+              "explain": "Box A: 3 ÷ 6 = {cur}0.50 per crayon. Box B: 4 ÷ 10 = {cur}0.40 per crayon. Box B is cheaper for each crayon."
+            },
+            {
+              "question": "A 500 g bag of flour costs {cur}4 and a 200 g bag costs {cur}2. Which costs less per 100 g?",
+              "options": [
+                "the 500 g bag",
+                "the 200 g bag",
+                "both cost the same per 100 g"
+              ],
+              "answer": 0,
+              "explain": "500 g is 5 lots of 100 g: 4 ÷ 5 = {cur}0.80 per 100 g. 200 g is 2 lots: 2 ÷ 2 = {cur}1 per 100 g. The 500 g bag costs less for each 100 g."
+            }
+          ],
+          "remember": [
+            "A rate is an amount for each one of something else. Per means for each.",
+            "Unit cost = total cost ÷ number of items. Find one, then multiply.",
+            "Best buy: compare the price of one item, or of the same weight such as 100 g.",
+            "Speed = distance ÷ time. Distance = speed × time. Time = distance ÷ speed.",
+            "Always write the units: km/h, words per minute, {cur} per pen."
+          ],
+          "activity": {
+            "title": "Best-buy detective",
+            "materials": [
+              "6 small cards or slips of paper",
+              "a pencil",
+              "a clock or a timer that shows seconds"
+            ],
+            "steps": [
+              "The adult writes three pairs of made-up packs on the cards, such as 4 pencils for {cur}6 and 6 pencils for {cur}8.40.",
+              "The child works out the unit cost on each card and writes it in a corner.",
+              "The child puts each pair side by side and circles the better buy. The adult checks one answer by multiplying back.",
+              "Reading rate: the child reads a page of a book aloud for 2 minutes while the adult times it, then counts the words read.",
+              "Work out the words per minute, and how many words the child would read in 10 minutes at the same rate. This is the child's own example rate, not a score."
+            ]
+          },
+          "tutor": {
+            "prepare": "Small cards, a pencil and a clock or timer. All prices in this lesson are made up for practice; never use the family's own money or bills. Read the pages yourself first (5 minutes).",
+            "steps": [
+              "Ask the warm-up question.",
+              "Say: per means for each. Ask: what does 60 km/h mean? What does {cur}3 per pen mean?",
+              "Show: 4 pens for {cur}12. Find one by dividing, then multiply for 7 pens.",
+              "Show: pack A and pack B of notebooks. Ask: why can we not just compare {cur}6 and {cur}9?",
+              "Work out both unit costs and circle the better buy.",
+              "Show: the train, 240 km in 3 hours. Write the three speed lines on the board.",
+              "Ask: at 30 words per minute, how many words in 10 minutes?",
+              "Work through the examples and the together questions, then let the child do the practice alone.",
+              "Finish with the best-buy detective."
+            ],
+            "mistakes": [
+              "Dividing the wrong way round (8 stickers for {cur}4 gives {cur}2 each): ask, does one sticker cost less or more than the whole pack?",
+              "Comparing whole pack prices when the packs hold different amounts: find the price of one first.",
+              "Multiplying distance by time to get speed: say, speed is how far in ONE hour, so divide.",
+              "Leaving out the units: ask, 50 what? 50 km per hour."
+            ],
+            "ifStuck": "Use only whole-number unit costs first, such as 4 for {cur}12 and 5 for {cur}20, and speeds such as 100 km in 2 hours. Bring in decimal prices once the method is steady.",
+            "stretch": "Ask: a car goes 150 km in 2 hours and then 90 km in 1 hour. What is its average speed for the whole journey? (240 km in 3 hours, so 80 km/h, not the average of 75 and 90.)"
+          }
+        }
+      ],
+      "test": [
+        {
+          "question": "A tray holds 7 cups and 3 plates. What is the ratio of plates to cups?",
+          "options": [
+            "3 : 7",
+            "7 : 3",
+            "3 : 10"
+          ],
+          "answer": 0,
+          "explain": "Plates are named first, so their number comes first: plates : cups = 3 : 7."
+        },
+        {
+          "question": "Red : green beads are in the ratio 2 : 7. What fraction of the beads are red?",
+          "options": [
+            "2/9",
+            "2/7",
+            "7/9"
+          ],
+          "answer": 0,
+          "explain": "Each group has 2 + 7 = 9 beads, and 2 are red, so 2/9 of the beads are red. 2/7 compares red with green only."
+        },
+        {
+          "question": "A pattern has 3 white tiles for every 1 black tile. There are 24 white tiles. How many black tiles are there?",
+          "options": [
+            "8",
+            "72",
+            "22"
+          ],
+          "answer": 0,
+          "explain": "24 white tiles is 24 ÷ 3 = 8 groups, and each group has 1 black tile, so there are 8 black tiles."
+        },
+        {
+          "question": "Write 16 : 24 in its simplest form.",
+          "options": [
+            "2 : 3",
+            "4 : 6",
+            "8 : 12"
+          ],
+          "answer": 0,
+          "explain": "The biggest common factor of 16 and 24 is 8: 16 ÷ 8 = 2 and 24 ÷ 8 = 3. 4 : 6 and 8 : 12 can still be simplified."
+        },
+        {
+          "question": "Which ratio is NOT equivalent to 2 : 5?",
+          "options": [
+            "4 : 7",
+            "4 : 10",
+            "6 : 15"
+          ],
+          "answer": 0,
+          "explain": "4 : 7 adds 2 to both parts, which changes the comparison. 4 : 10 is 2 : 5 times 2, and 6 : 15 is 2 : 5 times 3."
+        },
+        {
+          "question": "A made-up recipe for 4 people uses 200 g of pasta. How much pasta is needed for 10 people?",
+          "options": [
+            "500 g",
+            "2000 g",
+            "206 g"
+          ],
+          "answer": 0,
+          "explain": "Halve to get 2 people (100 g), then multiply by 5 to get 10 people: 100 × 5 = 500 g."
+        },
+        {
+          "question": "A map has the scale 1 cm to 5 km. Two towns are 9 cm apart on the map. How far apart are they on the ground?",
+          "options": [
+            "45 km",
+            "14 km",
+            "1.8 km"
+          ],
+          "answer": 0,
+          "explain": "Map to ground, multiply: 9 × 5 = 45 km. 14 km adds the numbers, and 1.8 km divides."
+        },
+        {
+          "question": "Share 56 in the ratio 3 : 4. What are the two shares?",
+          "options": [
+            "24 and 32",
+            "28 and 28",
+            "21 and 35"
+          ],
+          "answer": 0,
+          "explain": "3 + 4 = 7 boxes, so one box is 56 ÷ 7 = 8. The shares are 3 × 8 = 24 and 4 × 8 = 32. Check: 24 + 32 = 56."
+        },
+        {
+          "question": "Two made-up teams share a prize of {cur}80 in the ratio 1 : 3. How much does the team with the smaller share get?",
+          "options": [
+            "{cur}20",
+            "{cur}60",
+            "{cur}40"
+          ],
+          "answer": 0,
+          "explain": "1 + 3 = 4 boxes, so one box is 80 ÷ 4 = {cur}20. The smaller share is 1 box, {cur}20, and the other team gets {cur}60."
+        },
+        {
+          "question": "Leo and Hana share cards in the ratio 5 : 3, and Leo has 10 more cards than Hana. How many cards does Leo have?",
+          "options": [
+            "25",
+            "15",
+            "50"
+          ],
+          "answer": 0,
+          "explain": "Leo's bar is 5 - 3 = 2 boxes longer, so 2 boxes = 10 and one box is 5. Leo has 5 × 5 = 25 and Hana has 15."
+        },
+        {
+          "question": "Glue sticks come in a pack of 4 for {cur}10 or a pack of 6 for {cur}14.40. Which is the better buy?",
+          "options": [
+            "the pack of 6",
+            "the pack of 4",
+            "both cost the same per glue stick"
+          ],
+          "answer": 0,
+          "explain": "Pack of 4: 10 ÷ 4 = {cur}2.50 each. Pack of 6: 14.40 ÷ 6 = {cur}2.40 each. The pack of 6 costs less for each glue stick."
+        },
+        {
+          "question": "A car travels at an average speed of 60 km/h for 4 hours. How far does it go?",
+          "options": [
+            "240 km",
+            "64 km",
+            "15 km"
+          ],
+          "answer": 0,
+          "explain": "Distance = speed × time = 60 × 4 = 240 km. 15 km divides instead of multiplying."
+        }
+      ]
     },
     {
       "id": "ma-911-c14",

@@ -18690,13 +18690,13 @@
       "id": "ma-1214-c13",
       "n": 13,
       "title": "Pythagoras' theorem",
-      "bigIdea": "In every right-angled triangle the square on the longest side equals the two smaller squares added together.",
+      "bigIdea": "In every right-angled triangle, the square on the longest side (the hypotenuse) equals the squares on the two shorter sides added together: a^2 + b^2 = c^2. This lets us find any side from the other two, and test whether a corner is a right angle.",
       "learn": [
         "Identify the hypotenuse of a right-angled triangle",
-        "Explain the theorem with squares drawn on each side",
-        "Find the length of the hypotenuse",
+        "Explain the theorem with squares drawn on each side, and why it is always true",
+        "Find the length of the hypotenuse, exactly or rounded to a stated number of decimal places",
         "Find the length of a shorter side",
-        "Use the theorem in real problems and to test for a right angle",
+        "Use the theorem in real problems and to test whether a triangle has a right angle",
         "Find the distance between two points on a grid"
       ],
       "plan": [
@@ -18708,31 +18708,39 @@
       "words": [
         {
           "word": "right angle",
-          "meaning": ""
+          "meaning": "an angle of exactly 90°, a quarter turn, marked with a small square in the corner"
         },
         {
           "word": "hypotenuse",
-          "meaning": ""
+          "meaning": "the side opposite the right angle in a right-angled triangle; it is always the longest side"
         },
         {
           "word": "square",
-          "meaning": ""
+          "meaning": "a number multiplied by itself, such as 5^2 = 5 × 5 = 25; also the shape with four equal sides and four right angles"
         },
         {
           "word": "square root",
-          "meaning": ""
+          "meaning": "the positive number that, multiplied by itself, gives the number; √25 = 5 because 5 × 5 = 25"
         },
         {
           "word": "theorem",
-          "meaning": ""
+          "meaning": "a statement in mathematics that has been proved to be true"
         },
         {
           "word": "converse",
-          "meaning": ""
+          "meaning": "a statement turned the other way round: if a^2 + b^2 = c^2, then the triangle has a right angle"
         },
         {
           "word": "Pythagorean triple",
-          "meaning": ""
+          "meaning": "three whole numbers that fit a^2 + b^2 = c^2, such as 3, 4, 5"
+        },
+        {
+          "word": "decimal place",
+          "meaning": "a digit after the decimal point; 8.06 has two decimal places"
+        },
+        {
+          "word": "exact form",
+          "meaning": "an answer left with the root sign, such as √65, so that nothing is lost by rounding"
         }
       ],
       "boards": [
@@ -18774,8 +18782,1344 @@
       "steps": [
         "mf-pythagoras"
       ],
-      "hardPart": "Children add the squares even when they are finding a shorter side, and forget to take the square root at the end.",
-      "teachTip": "Draw a 3-4-5 triangle on squared paper with real squares on each side and count the little squares, then check the corner of a room with a 3-4-5 knotted rope."
+      "hardPart": "Students add the squares even when they are finding a shorter side, forget to take the square root at the end, or square the sides and add the sides instead of the squares. They also use the theorem on triangles with no right angle, and round too early in a long calculation.",
+      "teachTip": "Draw a 3-4-5 triangle on squared paper with a real square on each side and count the little squares. Then lay a rope with 12 equal spaces on the floor as a 3-4-5 triangle and check its corner with the corner of a book.",
+      "lessons": [
+        {
+          "id": "ma-1214-c13-l1",
+          "title": "Squares on the sides (the Baudhayana-Pythagoras theorem)",
+          "minutes": 40,
+          "goal": "By the end you can find the hypotenuse of a right-angled triangle, show with squares that a^2 + b^2 = c^2, explain why it is always true, and say where the rule was known long ago.",
+          "hook": "Builders, carpenters and tilers need exact square corners, and people who make maps need distances they cannot measure directly. One rule about right-angled triangles helps with all of these, and it was known in several parts of the ancient world. In India it is also called the Baudhayana-Pythagoras theorem. Today you meet it by drawing squares and counting.",
+          "warmUp": {
+            "question": "What is 7^2?",
+            "options": [
+              "49",
+              "14",
+              "72"
+            ],
+            "answer": 0,
+            "explain": "7^2 means 7 × 7 = 49. 14 is 7 × 2, which is a common slip."
+          },
+          "pages": [
+            {
+              "heading": "Right-angled triangles and the hypotenuse",
+              "text": "A right-angled triangle has one angle of exactly 90°, marked with a small square in its corner. The side opposite the right angle, the one that does not touch the little square, is called the hypotenuse. It is always the longest side of the triangle. The two sides that make the right angle are the shorter sides. We often call the shorter sides a and b, and the hypotenuse c. To find the hypotenuse in any drawing, find the right angle first, then look straight across the triangle to the side facing it. It may be at the top, the bottom or slanting: its place on the page does not matter.",
+              "board": [
+                "right angle = 90°, marked with a small square",
+                "hypotenuse = the side OPPOSITE the right angle = the longest side, c",
+                "the two sides that make the right angle: a and b",
+                "find the right angle, then look across to the side facing it"
+              ],
+              "check": {
+                "question": "In triangle PQR the right angle is at Q. Which side is the hypotenuse?",
+                "options": [
+                  "PR",
+                  "PQ",
+                  "QR"
+                ],
+                "answer": 0,
+                "explain": "The hypotenuse is opposite the right angle at Q, so it is the side that does not touch Q: PR. PQ and QR both meet at Q and make the right angle."
+              }
+            },
+            {
+              "heading": "Squares on the sides",
+              "text": "On squared paper, draw a right-angled triangle with shorter sides of 3 squares and 4 squares. Measure the third side: it is 5 squares long. Now draw a square on the outside of each side. The square on the side of 3 has 3 × 3 = 9 small squares. The square on the side of 4 has 4 × 4 = 16. The square on the hypotenuse is tilted, but its side is 5, so its area is 5 × 5 = 25 small squares. Look: 9 + 16 = 25. The two smaller squares together make exactly the big square. Try it with sides 6 and 8: 36 + 64 = 100, and the hypotenuse is 10, because 10 × 10 = 100.",
+              "board": [
+                "sides 3 and 4, hypotenuse 5",
+                "square on 3: 3^2 = 9      square on 4: 4^2 = 16",
+                "square on 5: 5^2 = 25",
+                "9 + 16 = 25: the two small squares make the big square",
+                "6, 8, 10:  36 + 64 = 100 = 10^2"
+              ],
+              "check": {
+                "question": "The shorter sides of a right-angled triangle are 3 cm and 4 cm. What is the area of the square drawn on the hypotenuse?",
+                "options": [
+                  "25 cm^2",
+                  "7 cm^2",
+                  "49 cm^2"
+                ],
+                "answer": 0,
+                "explain": "Add the two smaller squares: 3^2 + 4^2 = 9 + 16 = 25 cm^2. 49 cm^2 comes from adding the sides first, (3 + 4)^2, which is not the rule."
+              }
+            },
+            {
+              "heading": "The theorem: a^2 + b^2 = c^2",
+              "text": "A theorem is a statement that has been proved to be true. Pythagoras' theorem says: in every right-angled triangle, the square on the hypotenuse equals the sum of the squares on the two shorter sides. With shorter sides a and b and hypotenuse c, a^2 + b^2 = c^2. It works for every right-angled triangle, whatever its size and however it is turned. It does not work for a triangle without a right angle. A triangle with sides 4, 5 and 6 has no right angle, and 4^2 + 5^2 = 16 + 25 = 41, which is not 6^2 = 36.",
+              "board": [
+                "Pythagoras' theorem (right-angled triangles only):",
+                "a^2 + b^2 = c^2      (c = hypotenuse)",
+                "3^2 + 4^2 = 5^2:  9 + 16 = 25  ✓",
+                "no right angle: 4, 5, 6 -> 16 + 25 = 41, not 36  ✗"
+              ],
+              "check": {
+                "question": "Which equation is Pythagoras' theorem, with c the hypotenuse?",
+                "options": [
+                  "a^2 + b^2 = c^2",
+                  "a + b = c",
+                  "a^2 - b^2 = c^2"
+                ],
+                "answer": 0,
+                "explain": "The squares of the two shorter sides add up to the square of the hypotenuse: a^2 + b^2 = c^2. The sides themselves do not add up: 3 + 4 is not 5."
+              }
+            },
+            {
+              "heading": "Why it is always true",
+              "text": "Counting squares shows the rule for one triangle. A proof shows it for every right-angled triangle. Take four copies of a triangle with shorter sides a and b and hypotenuse c. Draw a big square with side a + b. Arrangement one: put one triangle in each corner of the big square, so their hypotenuses make a tilted square in the middle. The space left is that tilted square, with area c^2. Arrangement two: put the four triangles in pairs, making two rectangles in opposite corners. The space left is two squares, one with area a^2 and one with area b^2. Both times we took the same four triangles away from the same big square, so the spaces are equal: c^2 = a^2 + b^2.",
+              "board": [
+                "big square, side a + b, and 4 copies of the triangle",
+                "one: a triangle in each corner -> space left = tilted square c^2",
+                "two: triangles in 2 rectangles -> space left = a^2 + b^2",
+                "same big square - same 4 triangles  ->  c^2 = a^2 + b^2"
+              ],
+              "check": {
+                "question": "In the proof, why must the two spaces left over have the same area?",
+                "options": [
+                  "The same four triangles are taken from the same big square",
+                  "Both spaces are squares, and all squares are the same",
+                  "The triangles are all turned the same way each time"
+                ],
+                "answer": 0,
+                "explain": "The big square and the four triangles are the same in both arrangements, so what is left over must have the same area. Squares can have different sizes, so being square is not the reason."
+              }
+            },
+            {
+              "heading": "A rule known in many places",
+              "text": "The rule is very old and was known in several places. A clay tablet from Babylon, called Plimpton 322, is usually dated by historians to about 1800 BCE; it lists numbers that many historians read as sides of right-angled triangles. In India, the Baudhayana Sulba Sutra, a text on measuring out fire altars of exact shapes, states the rule for the diagonal of a rectangle; historians date it to roughly 800 to 500 BCE, and the dates are not certain. Pythagoras was a Greek thinker who lived about 570 to 495 BCE; none of his own writings survive, later writers linked the rule with his name, and historians are not sure whether he or his followers proved it. Euclid's Elements, written about 300 BCE, gives a proof. An old Chinese book, the Zhoubi Suanjing, also explains the rule with a 3, 4, 5 triangle.",
+              "board": [
+                "Babylon: tablet Plimpton 322, about 1800 BCE",
+                "India: Baudhayana Sulba Sutra, roughly 800-500 BCE (dates uncertain)",
+                "Greece: Pythagoras, about 570-495 BCE; Euclid's proof about 300 BCE",
+                "China: Zhoubi Suanjing explains it with 3, 4, 5"
+              ],
+              "check": {
+                "question": "Why is the theorem also called the Baudhayana-Pythagoras theorem, as in the NCERT books?",
+                "options": [
+                  "The rule is in an Indian text by Baudhayana and in Greek writings",
+                  "Baudhayana and Pythagoras worked together on one geometry book",
+                  "Pythagoras is known to have learned it from a tablet in Babylon"
+                ],
+                "answer": 0,
+                "explain": "The rule is stated in the Baudhayana Sulba Sutra, a very old Indian text, and it is also linked with Pythagoras in Greek writings, so both names are used. No one knows of a book they wrote together."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "In triangle ABC the right angle is at C. Name the hypotenuse and write Pythagoras' theorem for this triangle.",
+              "steps": [
+                "The hypotenuse is opposite the right angle at C. The side that does not touch C is AB.",
+                "The two shorter sides meet at C: they are AC and BC.",
+                "So the theorem says AC^2 + BC^2 = AB^2."
+              ],
+              "answer": "The hypotenuse is AB, and AC^2 + BC^2 = AB^2."
+            },
+            {
+              "problem": "A right-angled triangle has shorter sides of 5 cm and 12 cm. Use the squares on the sides to find the hypotenuse.",
+              "steps": [
+                "Square each shorter side: 5^2 = 25 and 12^2 = 144.",
+                "Add the squares: 25 + 144 = 169. This is the area of the square on the hypotenuse, in cm^2.",
+                "Which number times itself is 169? 13 × 13 = 169, so the hypotenuse is 13 cm.",
+                "Check: 13 cm is longer than both 5 cm and 12 cm, as the hypotenuse must be."
+              ],
+              "answer": "13 cm"
+            },
+            {
+              "problem": "The squares drawn on the two shorter sides of a right-angled triangle have areas of 49 cm^2 and 576 cm^2. How long is each side of the triangle?",
+              "steps": [
+                "The shorter sides: √49 = 7 cm and √576 = 24 cm, because 7 × 7 = 49 and 24 × 24 = 576.",
+                "The square on the hypotenuse: 49 + 576 = 625 cm^2.",
+                "The hypotenuse: √625 = 25 cm, because 25 × 25 = 625."
+              ],
+              "answer": "7 cm, 24 cm and 25 cm"
+            }
+          ],
+          "together": [
+            {
+              "question": "In triangle XYZ the right angle is at Z. Which side is the hypotenuse?",
+              "options": [
+                "XY",
+                "XZ",
+                "YZ"
+              ],
+              "answer": 0,
+              "explain": "The hypotenuse is the side opposite the right angle at Z, the side that does not touch Z: XY."
+            },
+            {
+              "question": "The squares on the two shorter sides of a right-angled triangle have areas 36 cm^2 and 64 cm^2. What is the area of the square on the hypotenuse?",
+              "options": [
+                "100 cm^2",
+                "196 cm^2",
+                "28 cm^2"
+              ],
+              "answer": 0,
+              "explain": "The two smaller squares add up to the big one: 36 + 64 = 100 cm^2. So the hypotenuse is √100 = 10 cm."
+            }
+          ],
+          "practice": [
+            {
+              "question": "Which side of a right-angled triangle is the hypotenuse?",
+              "options": [
+                "the side opposite the right angle",
+                "the side at the bottom of the drawing",
+                "the side next to the right angle on the left"
+              ],
+              "answer": 0,
+              "explain": "The hypotenuse is always opposite the right angle. Its place on the page does not matter."
+            },
+            {
+              "question": "Which side of a right-angled triangle is always the longest?",
+              "options": [
+                "the hypotenuse",
+                "either of the shorter sides, if it is drawn longer",
+                "it depends on how the triangle is turned"
+              ],
+              "answer": 0,
+              "explain": "The hypotenuse is always the longest side. Turning a triangle does not change the lengths of its sides."
+            },
+            {
+              "question": "Does a^2 + b^2 = c^2 work for every triangle?",
+              "options": [
+                "Only for right-angled triangles",
+                "Yes, for every triangle",
+                "Only for triangles with three equal sides"
+              ],
+              "answer": 0,
+              "explain": "The theorem is only for right-angled triangles. A triangle with sides 4, 5 and 6 has no right angle, and 16 + 25 = 41 is not 36."
+            },
+            {
+              "question": "The square on the hypotenuse has an area of 169 cm^2. How long is the hypotenuse?",
+              "options": [
+                "13 cm",
+                "84.5 cm",
+                "169 cm"
+              ],
+              "answer": 0,
+              "explain": "The side of a square is the square root of its area: √169 = 13, because 13 × 13 = 169. 84.5 halves the area instead."
+            },
+            {
+              "question": "The shorter sides of a right-angled triangle are 8 cm and 15 cm. What is the area of the square on the hypotenuse?",
+              "options": [
+                "289 cm^2",
+                "529 cm^2",
+                "23 cm^2"
+              ],
+              "answer": 0,
+              "explain": "8^2 + 15^2 = 64 + 225 = 289 cm^2, so the hypotenuse is √289 = 17 cm. 529 is (8 + 15)^2."
+            },
+            {
+              "question": "The square on the hypotenuse is 100 cm^2 and the square on one shorter side is 36 cm^2. What is the area of the square on the other shorter side?",
+              "options": [
+                "64 cm^2",
+                "136 cm^2",
+                "8 cm^2"
+              ],
+              "answer": 0,
+              "explain": "The two smaller squares add up to 100, so the missing one is 100 - 36 = 64 cm^2. Its side is √64 = 8 cm, which is not the area."
+            },
+            {
+              "question": "In the proof with four triangles in a big square, what is the area of the tilted square left in the middle of the first arrangement?",
+              "options": [
+                "c^2",
+                "a^2 + b^2 + c^2",
+                "(a + b)^2"
+              ],
+              "answer": 0,
+              "explain": "The tilted square has the hypotenuse c as its side, so its area is c^2. (a + b)^2 is the area of the whole big square."
+            },
+            {
+              "question": "Rosa draws squares on the sides of a triangle with sides 5 cm, 6 cm and 7 cm. She finds 25 + 36 = 61, but 7^2 = 49. What does this tell her?",
+              "options": [
+                "The triangle does not have a right angle",
+                "She must have measured a side wrongly",
+                "The theorem is wrong for long sides"
+              ],
+              "answer": 0,
+              "explain": "The theorem holds for every right-angled triangle. Since 61 is not 49, this triangle cannot have a right angle. You will use this idea as a test in lesson 4."
+            }
+          ],
+          "remember": [
+            "The hypotenuse is opposite the right angle and is always the longest side.",
+            "Pythagoras' theorem: a^2 + b^2 = c^2, for right-angled triangles only.",
+            "Square the sides first, then add the squares. Do not add the sides.",
+            "The proof: the same big square minus the same four triangles leaves c^2 one way and a^2 + b^2 the other.",
+            "The rule was known in Babylon, India, Greece and China; NCERT calls it the Baudhayana-Pythagoras theorem."
+          ],
+          "activity": {
+            "title": "Count the squares",
+            "materials": [
+              "squared paper (1 cm squares)",
+              "a ruler and a pencil",
+              "coloured pencils"
+            ],
+            "steps": [
+              "Draw a right-angled triangle with shorter sides of 3 cm and 4 cm along the grid lines, and join the ends to make the hypotenuse.",
+              "Measure the hypotenuse with the ruler. It should be 5 cm.",
+              "Draw a square on the outside of each side. Colour the square on 3 cm in one colour and the square on 4 cm in another.",
+              "Find the area of the tilted square on the hypotenuse: draw the smallest grid-line square that fits round it (7 by 7 = 49 small squares), then take away the four right-angled triangles in its corners, each half of a 3 by 4 rectangle (6 small squares each): 49 - 24 = 25.",
+              "Repeat with a triangle of 6 cm and 8 cm on a new sheet, and check that 36 + 64 = 100 with a hypotenuse of 10 cm."
+            ]
+          },
+          "tutor": {
+            "prepare": "Squared paper, a ruler and coloured pencils. Draw the 3-4-5 triangle with its three squares before the lesson if you can. Read the pages yourself first (5 minutes).",
+            "steps": [
+              "Ask the warm-up question. Say: squaring means a number times itself, not times 2.",
+              "Show: a right-angled triangle. Point to the right angle, then to the side facing it. Say: this is the hypotenuse, always the longest side.",
+              "Show: the 3-4-5 triangle with a square on each side. Count 9 and 16 together and ask: what is 9 + 16?",
+              "Ask: what is the area of the square on the 5 cm side? (25.) Write a^2 + b^2 = c^2 on the board.",
+              "Show: the triangle 4, 5, 6. Ask: does the rule work? (16 + 25 = 41, not 36.) Say: only for right angles.",
+              "Show: the proof with four triangles in a big square, drawing both arrangements side by side.",
+              "Say: the rule was known in Babylon, in India in the Baudhayana Sulba Sutra, in Greece and in China.",
+              "Work through the examples and the together questions, then let the student do the practice alone.",
+              "Finish with the count the squares activity."
+            ],
+            "mistakes": [
+              "Choosing the side at the bottom as the hypotenuse: always look for the right angle first.",
+              "Adding the sides and then squaring ((3 + 4)^2 = 49): square each side first, then add.",
+              "Squaring by doubling (7^2 = 14): say, 7^2 is 7 × 7.",
+              "Using the rule on any triangle: check for the right angle mark first."
+            ],
+            "ifStuck": "Stay with the 3-4-5 triangle on squared paper. Count every small square in the two smaller squares, then find the area of the tilted square with the 7 by 7 square round it, before writing any letters.",
+            "stretch": "Ask: the squares on the three sides of a right-angled triangle have areas 64 cm^2, 225 cm^2 and one more. What could the third area be, and what lengths does the triangle have? (If 64 and 225 are on the shorter sides: 289 cm^2, sides 8, 15 and 17 cm. If 225 is on the hypotenuse: 225 - 64 = 161 cm^2, sides 8 cm, √161 cm, about 12.7 cm, and 15 cm.)"
+          }
+        },
+        {
+          "id": "ma-1214-c13-l2",
+          "title": "Finding the longest side",
+          "minutes": 40,
+          "goal": "By the end you can find the hypotenuse from the two shorter sides, give it exactly or rounded to a stated number of decimal places, spot Pythagorean triples and check that the answer is sensible.",
+          "hook": "A tablet screen is sold by the length of its diagonal, and a carpenter checks a door frame by measuring from corner to corner. In both cases the diagonal is the hypotenuse of a right-angled triangle, and you can work it out from the two sides without measuring it. Today you learn the three steps to find the longest side.",
+          "warmUp": {
+            "question": "What is √81?",
+            "options": [
+              "9",
+              "40.5",
+              "18"
+            ],
+            "answer": 0,
+            "explain": "√81 is the positive number that times itself gives 81: 9 × 9 = 81, so √81 = 9."
+          },
+          "pages": [
+            {
+              "heading": "Three steps to the hypotenuse",
+              "text": "To find the hypotenuse c when you know the shorter sides a and b, use three steps. Step one: square both shorter sides. Step two: add the squares; this gives c^2. Step three: take the square root to get c. For shorter sides of 6 cm and 8 cm: 6^2 = 36 and 8^2 = 64; 36 + 64 = 100, so c^2 = 100; c = √100 = 10 cm. Write each step on its own line, with c^2 = and c = at the start, so you never forget the last step.",
+              "board": [
+                "c^2 = a^2 + b^2      c = √(a^2 + b^2)",
+                "a = 6, b = 8",
+                "c^2 = 36 + 64 = 100",
+                "c = √100 = 10 cm",
+                "square, add, square root"
+              ],
+              "check": {
+                "question": "The shorter sides of a right-angled triangle are 6 cm and 8 cm. What is c^2?",
+                "options": [
+                  "100",
+                  "14",
+                  "196"
+                ],
+                "answer": 0,
+                "explain": "c^2 = 6^2 + 8^2 = 36 + 64 = 100. Then c = √100 = 10 cm. 196 is (6 + 8)^2."
+              }
+            },
+            {
+              "heading": "When the root is not a whole number",
+              "text": "Most hypotenuses are not whole numbers. For shorter sides of 4 cm and 7 cm: c^2 = 16 + 49 = 65. 65 is not a square number, so first estimate: 8^2 = 64 and 9^2 = 81, so √65 lies between 8 and 9, very close to 8. Many calculators have a √ key; on some you press √ and then the number, on others the number and then √. A calculator shows √65 = 8.0622... To 1 decimal place this is 8.1 cm, and to 2 decimal places it is 8.06 cm. Compare with your estimate: 8.06 is just over 8, so it fits.",
+              "board": [
+                "a = 4, b = 7:  c^2 = 16 + 49 = 65",
+                "estimate: 8^2 = 64, 9^2 = 81 -> √65 is just over 8",
+                "calculator: √65 = 8.0622...",
+                "c = 8.1 cm (1 d.p.)      c = 8.06 cm (2 d.p.)"
+              ],
+              "check": {
+                "question": "Between which two whole numbers does √40 lie?",
+                "options": [
+                  "6 and 7",
+                  "20 and 21",
+                  "4 and 5"
+                ],
+                "answer": 0,
+                "explain": "6^2 = 36 and 7^2 = 49, and 40 is between them, so √40 is between 6 and 7. A calculator gives 6.32..."
+              }
+            },
+            {
+              "heading": "Exact answers and rounding",
+              "text": "You can give an answer in two ways. The exact form keeps the root: c = √65 cm. Nothing is lost, and many exam questions ask for it. A rounded answer is easier to measure: 8.1 cm to 1 decimal place. When a question says how to round, round only at the very end, and write how you rounded, such as (1 d.p.). If you round in the middle and keep calculating, the error can grow. For shorter sides of 2 cm and 3 cm: c^2 = 4 + 9 = 13, so c = √13 cm exactly, or 3.6 cm to 1 decimal place, because √13 = 3.605...",
+              "board": [
+                "exact form: c = √65 cm",
+                "rounded: c = 8.1 cm (1 d.p.)",
+                "round only at the END and say how: (1 d.p.), (2 d.p.)",
+                "a = 2, b = 3: c = √13 = 3.605... = 3.6 cm (1 d.p.)"
+              ],
+              "check": {
+                "question": "The shorter sides are 3 cm and 5 cm. What is the hypotenuse in exact form?",
+                "options": [
+                  "√34 cm",
+                  "8 cm",
+                  "√8 cm"
+                ],
+                "answer": 0,
+                "explain": "c^2 = 9 + 25 = 34, so c = √34 cm exactly (5.8 cm to 1 decimal place). √8 adds the sides instead of the squares."
+              }
+            },
+            {
+              "heading": "Pythagorean triples",
+              "text": "Some right-angled triangles have three whole-number sides. Three whole numbers that fit a^2 + b^2 = c^2 are called a Pythagorean triple. The best known are 3, 4, 5 (9 + 16 = 25), 5, 12, 13 (25 + 144 = 169) and 8, 15, 17 (64 + 225 = 289). Any multiple of a triple is also a triple: 3, 4, 5 times 2 is 6, 8, 10, and times 3 is 9, 12, 15. If you spot a triple, you can write the hypotenuse straight away, but still check it by squaring.",
+              "board": [
+                "3, 4, 5:     9 + 16 = 25",
+                "5, 12, 13:   25 + 144 = 169",
+                "8, 15, 17:   64 + 225 = 289",
+                "multiples: 6, 8, 10   9, 12, 15   30, 40, 50"
+              ],
+              "check": {
+                "question": "Which set of numbers is a Pythagorean triple?",
+                "options": [
+                  "5, 12, 13",
+                  "4, 5, 6",
+                  "2, 3, 4"
+                ],
+                "answer": 0,
+                "explain": "5^2 + 12^2 = 25 + 144 = 169 = 13^2. For 4, 5, 6: 16 + 25 = 41, not 36. For 2, 3, 4: 4 + 9 = 13, not 16."
+              }
+            },
+            {
+              "heading": "Is the answer sensible?",
+              "text": "Two quick checks catch most mistakes. First, the hypotenuse must be longer than each of the shorter sides. Second, it must be shorter than the two shorter sides added together, because a straight line is the shortest way between two points. For 6 and 8, the hypotenuse must be more than 8 and less than 14, and 10 fits. Before you start, make sure both sides are in the same unit: 30 cm and 0.4 m become 30 cm and 40 cm, and then the hypotenuse is 50 cm.",
+              "board": [
+                "check 1: hypotenuse > the longer shorter side",
+                "check 2: hypotenuse < a + b",
+                "6 and 8: 8 < c < 14 -> 10 ✓",
+                "same units first: 30 cm and 0.4 m -> 30 cm and 40 cm -> 50 cm"
+              ],
+              "check": {
+                "question": "Ben works out that the hypotenuse of a triangle with shorter sides 6 cm and 8 cm is 7 cm. How can he tell at once that this is wrong?",
+                "options": [
+                  "The hypotenuse must be longer than 8 cm",
+                  "The hypotenuse must be shorter than 6 cm",
+                  "The hypotenuse must be exactly 14 cm"
+                ],
+                "answer": 0,
+                "explain": "The hypotenuse is the longest side, so it must be more than 8 cm. It must also be less than 6 + 8 = 14 cm. The right answer is 10 cm."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A right-angled triangle has shorter sides of 9 cm and 12 cm. Find the hypotenuse.",
+              "steps": [
+                "Square: 9^2 = 81 and 12^2 = 144.",
+                "Add: c^2 = 81 + 144 = 225.",
+                "Square root: c = √225 = 15 cm.",
+                "Check: 9, 12, 15 is 3, 4, 5 times 3, and 12 < 15 < 21."
+              ],
+              "answer": "15 cm"
+            },
+            {
+              "problem": "A right-angled triangle has shorter sides of 5 cm and 9 cm. Find the hypotenuse in exact form and to 1 decimal place.",
+              "steps": [
+                "Square: 5^2 = 25 and 9^2 = 81.",
+                "Add: c^2 = 25 + 81 = 106, so c = √106 cm exactly.",
+                "Estimate: 10^2 = 100 and 11^2 = 121, so √106 is between 10 and 11.",
+                "Calculator: √106 = 10.2956..., which is 10.3 cm to 1 decimal place. Check: 9 < 10.3 < 14."
+              ],
+              "answer": "√106 cm, or 10.3 cm (1 d.p.)"
+            },
+            {
+              "problem": "The shorter sides of a right-angled triangle are 30 cm and 0.4 m. Find the hypotenuse.",
+              "steps": [
+                "Same units first: 0.4 m = 40 cm.",
+                "Square and add: c^2 = 30^2 + 40^2 = 900 + 1600 = 2500.",
+                "Square root: c = √2500 = 50 cm.",
+                "Check: 30, 40, 50 is 3, 4, 5 times 10."
+              ],
+              "answer": "50 cm (0.5 m)"
+            }
+          ],
+          "together": [
+            {
+              "question": "The shorter sides of a right-angled triangle are 12 cm and 16 cm. How long is the hypotenuse?",
+              "options": [
+                "20 cm",
+                "28 cm",
+                "400 cm"
+              ],
+              "answer": 0,
+              "explain": "c^2 = 144 + 256 = 400, so c = √400 = 20 cm. Also 12, 16, 20 is 3, 4, 5 times 4. 400 is c^2, before the square root."
+            },
+            {
+              "question": "The shorter sides are 7 cm and 7 cm. How long is the hypotenuse, to 1 decimal place?",
+              "options": [
+                "9.9 cm",
+                "9.8 cm",
+                "14.0 cm"
+              ],
+              "answer": 0,
+              "explain": "c^2 = 49 + 49 = 98, and √98 = 9.899..., which rounds up to 9.9 cm. 9.8 cuts off the digits instead of rounding."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What is the first step in finding the hypotenuse from the two shorter sides?",
+              "options": [
+                "Square both shorter sides",
+                "Add the two shorter sides",
+                "Take the square root of each side"
+              ],
+              "answer": 0,
+              "explain": "Square, add, square root: the first step is to square both shorter sides."
+            },
+            {
+              "question": "The shorter sides are 5 cm and 12 cm. How long is the hypotenuse?",
+              "options": [
+                "13 cm",
+                "17 cm",
+                "169 cm"
+              ],
+              "answer": 0,
+              "explain": "c^2 = 25 + 144 = 169, so c = √169 = 13 cm. 169 is c^2, and 17 adds the sides."
+            },
+            {
+              "question": "The shorter sides are 2 cm and 3 cm. How long is the hypotenuse, to 1 decimal place?",
+              "options": [
+                "3.6 cm",
+                "5.0 cm",
+                "13.0 cm"
+              ],
+              "answer": 0,
+              "explain": "c^2 = 4 + 9 = 13, and √13 = 3.605..., so c = 3.6 cm to 1 decimal place."
+            },
+            {
+              "question": "The shorter sides are 8 cm and 15 cm. How long is the hypotenuse?",
+              "options": [
+                "17 cm",
+                "23 cm",
+                "289 cm"
+              ],
+              "answer": 0,
+              "explain": "c^2 = 64 + 225 = 289, so c = √289 = 17 cm. 8, 15, 17 is a Pythagorean triple."
+            },
+            {
+              "question": "The shorter sides are 3 cm and 5 cm. How long is the hypotenuse, to 1 decimal place?",
+              "options": [
+                "5.8 cm",
+                "5.9 cm",
+                "8.0 cm"
+              ],
+              "answer": 0,
+              "explain": "c^2 = 9 + 25 = 34, and √34 = 5.830..., which is 5.8 cm to 1 decimal place."
+            },
+            {
+              "question": "The shorter sides are 0.5 m and 120 cm. How long is the hypotenuse?",
+              "options": [
+                "130 cm",
+                "170 cm",
+                "120.5 cm"
+              ],
+              "answer": 0,
+              "explain": "Same units first: 0.5 m = 50 cm. c^2 = 2500 + 14400 = 16900, so c = √16900 = 130 cm. 50, 120, 130 is 5, 12, 13 times 10."
+            },
+            {
+              "question": "The shorter sides are 6 cm and 9 cm. How long is the hypotenuse, to 2 decimal places?",
+              "options": [
+                "10.82 cm",
+                "10.81 cm",
+                "15.00 cm"
+              ],
+              "answer": 0,
+              "explain": "c^2 = 36 + 81 = 117, and √117 = 10.8166..., which rounds up to 10.82 cm to 2 decimal places."
+            },
+            {
+              "question": "Musa rounds √65 to 8 and then squares it to check, getting 64, not 65. What is the best way to avoid this?",
+              "options": [
+                "Keep the exact value and round only at the end",
+                "Always round to a whole number before squaring",
+                "Round √65 up to 9 instead of down to 8"
+              ],
+              "answer": 0,
+              "explain": "Rounding in the middle loses accuracy. Keep √65, or all the calculator digits, until the last step, then round once and say how."
+            }
+          ],
+          "remember": [
+            "Hypotenuse: square, add, square root. c = √(a^2 + b^2).",
+            "Estimate the root first, between two square numbers.",
+            "Exact form keeps the root (√65). Round only at the end and say how (1 d.p.).",
+            "Triples: 3, 4, 5; 5, 12, 13; 8, 15, 17; and their multiples.",
+            "Check: the hypotenuse is longer than each shorter side and shorter than their sum.",
+            "Same units before you start."
+          ],
+          "activity": {
+            "title": "Diagonals on the table",
+            "materials": [
+              "three flat things with square corners, such as a book, a sheet of A4 paper and a tray",
+              "a ruler or a tape measure",
+              "a pencil and paper",
+              "a calculator (optional)"
+            ],
+            "steps": [
+              "Lay the first thing flat on the table. Measure its length and its width in centimetres, to the nearest millimetre.",
+              "Work out the diagonal with Pythagoras: square, add, square root. Round it to 1 decimal place.",
+              "Now measure the diagonal from corner to corner with the ruler and write it next to your answer.",
+              "Repeat for the other two things. For A4 paper (210 mm by 297 mm), the working gives √132309, about 363.7 mm.",
+              "Compare each worked-out diagonal with the measured one. Small differences come from measuring, not from the theorem."
+            ],
+            "safety": "Measure only things lying flat on the table or on the floor. Nobody climbs or stands on chairs or tables to measure anything."
+          },
+          "tutor": {
+            "prepare": "A ruler or tape measure, a book, a sheet of A4 paper, a tray, and a calculator if you have one (many calculators have a √ key). Read the pages yourself first (5 minutes).",
+            "steps": [
+              "Ask the warm-up question. Say: a square root undoes a square.",
+              "Show: the three steps with 6 and 8. Write c^2 = and c = at the start of the lines.",
+              "Show: 4 and 7. Ask: what is c^2? Is 65 a square number? Estimate between 8 and 9 first.",
+              "Show: the calculator gives 8.0622... Round to 1 and to 2 decimal places together.",
+              "Say: the exact form is √65. Round only at the end and say how.",
+              "Show: the triples 3, 4, 5; 5, 12, 13; 8, 15, 17. Check one by squaring.",
+              "Ask: could a triangle with shorter sides 6 and 8 have a hypotenuse of 7? Of 15? Why not?",
+              "Work through the examples and the together questions, then let the student do the practice alone.",
+              "Finish with the diagonals on the table activity."
+            ],
+            "mistakes": [
+              "Stopping at c^2 (giving 100 instead of 10): write c = on a new line every time.",
+              "Adding the sides before squaring: square, then add.",
+              "Cutting off digits instead of rounding (9.899 written as 9.8): look at the next digit.",
+              "Mixing units (30 cm and 0.4 m): change to the same unit first."
+            ],
+            "ifStuck": "Use only the triples first: 3, 4, 5 and 6, 8, 10. Write the three steps every time until the student says them without help, then try 4 and 7 with a calculator.",
+            "stretch": "Ask: a square has sides of 1 m. How long is its diagonal, exactly and to 2 decimal places? (√2 m, 1.41 m.) What about a square with sides of 5 m? (√50 = 5√2 m, about 7.07 m.)"
+          }
+        },
+        {
+          "id": "ma-1214-c13-l3",
+          "title": "Finding a shorter side",
+          "minutes": 40,
+          "goal": "By the end you can find a shorter side of a right-angled triangle from the hypotenuse and the other side, decide whether to add or subtract, and find the height of an isosceles triangle.",
+          "hook": "Sometimes you know the longest side and want one of the others. A tent pole holds a sloping side of known length, and you want to know how high the top is. A plan shows the slope of a roof and its width, and you want its height. Today you turn the theorem round to find a shorter side.",
+          "warmUp": {
+            "question": "What is 13^2?",
+            "options": [
+              "169",
+              "26",
+              "139"
+            ],
+            "answer": 0,
+            "explain": "13^2 = 13 × 13 = 169. 26 is 13 × 2."
+          },
+          "pages": [
+            {
+              "heading": "Turning the theorem round",
+              "text": "Pythagoras' theorem says a^2 + b^2 = c^2. If you know c and b, take b^2 away from both sides: a^2 = c^2 - b^2. So to find a shorter side, square both known sides, subtract the smaller square from the bigger one, then take the square root. For a hypotenuse of 13 cm and a shorter side of 5 cm: 13^2 = 169 and 5^2 = 25; a^2 = 169 - 25 = 144; a = √144 = 12 cm. Check: 12^2 + 5^2 = 144 + 25 = 169 = 13^2. This is the reason for the RHS test in chapter 12: when you know the right angle, the hypotenuse and one other side, Pythagoras gives the third side, so the whole triangle is fixed.",
+              "board": [
+                "a^2 + b^2 = c^2   ->   a^2 = c^2 - b^2",
+                "c = 13, b = 5",
+                "a^2 = 169 - 25 = 144",
+                "a = √144 = 12 cm      check: 144 + 25 = 169 ✓"
+              ],
+              "check": {
+                "question": "The hypotenuse is 5 cm and one shorter side is 3 cm. How long is the other shorter side?",
+                "options": [
+                  "4 cm",
+                  "2 cm",
+                  "5.8 cm"
+                ],
+                "answer": 0,
+                "explain": "a^2 = 25 - 9 = 16, so a = √16 = 4 cm. 5.8 cm adds the squares, which finds a hypotenuse, and 2 cm subtracts the sides."
+              }
+            },
+            {
+              "heading": "Add or subtract?",
+              "text": "Here is the hard part. Many students add the squares every time. Before you calculate, mark the right angle and find the hypotenuse. Then ask: is the side I want the hypotenuse? If yes, add the squares, because the hypotenuse is the longest side and its square is the biggest. If no, subtract: take the square of the other shorter side away from the square of the hypotenuse. Saying the rule aloud helps: finding the longest side, add; finding a shorter side, subtract.",
+              "board": [
+                "1) mark the right angle  2) find the hypotenuse",
+                "want the hypotenuse?  ADD:       c^2 = a^2 + b^2",
+                "want a shorter side?  SUBTRACT:  a^2 = c^2 - b^2",
+                "the hypotenuse's square is always the biggest"
+              ],
+              "check": {
+                "question": "You know the hypotenuse and one shorter side, and want the other shorter side. What do you do with the squares?",
+                "options": [
+                  "Subtract the smaller square from the bigger one",
+                  "Add the two squares together as usual",
+                  "Multiply the two squares together"
+                ],
+                "answer": 0,
+                "explain": "The missing side is a shorter side, so subtract: a^2 = c^2 - b^2. Adding would give a side longer than the hypotenuse, which is impossible."
+              }
+            },
+            {
+              "heading": "When the answer is not a whole number",
+              "text": "For a hypotenuse of 10 cm and a shorter side of 7 cm: a^2 = 100 - 49 = 51. 51 is not a square number. Estimate: 7^2 = 49 and 8^2 = 64, so √51 is between 7 and 8, close to 7. A calculator gives √51 = 7.1414..., so a = 7.1 cm to 1 decimal place, or √51 cm exactly. Always check that a shorter side is less than the hypotenuse: 7.1 is less than 10, so it is sensible. If your answer is longer than the hypotenuse, you added instead of subtracting.",
+              "board": [
+                "c = 10, b = 7:  a^2 = 100 - 49 = 51",
+                "estimate: 7^2 = 49, 8^2 = 64 -> √51 is just over 7",
+                "a = √51 = 7.1414... = 7.1 cm (1 d.p.)",
+                "check: a shorter side must be LESS than the hypotenuse"
+              ],
+              "check": {
+                "question": "The hypotenuse is 8 cm and one shorter side is 3 cm. How long is the other shorter side, to 1 decimal place?",
+                "options": [
+                  "7.4 cm",
+                  "8.5 cm",
+                  "5.0 cm"
+                ],
+                "answer": 0,
+                "explain": "a^2 = 64 - 9 = 55, and √55 = 7.416..., so 7.4 cm to 1 decimal place. 8.5 cm comes from adding, and it is longer than the hypotenuse, so it cannot be right."
+              }
+            },
+            {
+              "heading": "The height of an isosceles triangle",
+              "text": "An isosceles triangle has two equal sides. A line from the top straight down to the base meets it at a right angle, in the middle of the base. This height cuts the triangle into two equal right-angled triangles. Take a triangle with equal sides of 10 cm and a base of 12 cm. Each half has a hypotenuse of 10 cm (the equal side) and a base of 12 ÷ 2 = 6 cm. So h^2 = 100 - 36 = 64 and h = 8 cm. Now you can find the area too: 1/2 × base × height = 1/2 × 12 × 8 = 48 cm^2.",
+              "board": [
+                "isosceles: 10 cm, 10 cm, base 12 cm",
+                "the height meets the base at a right angle, in the middle: 12 ÷ 2 = 6",
+                "h^2 = 10^2 - 6^2 = 100 - 36 = 64 -> h = 8 cm",
+                "area = 1/2 × 12 × 8 = 48 cm^2"
+              ],
+              "check": {
+                "question": "An isosceles triangle has equal sides of 5 cm and a base of 6 cm. How tall is it?",
+                "options": [
+                  "4 cm",
+                  "5.8 cm",
+                  "2 cm"
+                ],
+                "answer": 0,
+                "explain": "Half the base is 3 cm, so h^2 = 25 - 9 = 16 and h = 4 cm. Using the whole base of 6 would give 25 - 36, which is less than zero."
+              }
+            },
+            {
+              "heading": "Checking a shorter side",
+              "text": "After finding a shorter side, put all three sides back into a^2 + b^2 = c^2. For 12, 5 and 13: 144 + 25 = 169 = 13^2, so the answer is right. With a rounded answer the check is close but not exact. For 7.1, 7 and 10: 7.1^2 + 7^2 = 50.41 + 49 = 99.41, which is close to 100, as it should be. Two more checks: a shorter side is always less than the hypotenuse, and a triangle with a hypotenuse shorter than another side cannot exist at all.",
+              "board": [
+                "check: put all three sides into a^2 + b^2 = c^2",
+                "12, 5, 13: 144 + 25 = 169 ✓",
+                "rounded: 7.1^2 + 7^2 = 99.41 ≈ 100 ✓ (close, not exact)",
+                "a shorter side > the hypotenuse? impossible"
+              ],
+              "check": {
+                "question": "Kai is told that a right-angled triangle has a hypotenuse of 5 cm and a shorter side of 6 cm. What should he say?",
+                "options": [
+                  "It is impossible: the hypotenuse is the longest side",
+                  "The other shorter side must be √11 cm",
+                  "The other shorter side must be √61 cm"
+                ],
+                "answer": 0,
+                "explain": "The hypotenuse is always the longest side, so a side of 6 cm cannot sit beside a hypotenuse of 5 cm. Working gives 25 - 36, which is less than zero."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A right-angled triangle has a hypotenuse of 17 cm and a shorter side of 8 cm. Find the other shorter side.",
+              "steps": [
+                "The missing side is not the hypotenuse, so subtract.",
+                "Square: 17^2 = 289 and 8^2 = 64.",
+                "Subtract: a^2 = 289 - 64 = 225, so a = √225 = 15 cm.",
+                "Check: 15^2 + 8^2 = 225 + 64 = 289 = 17^2."
+              ],
+              "answer": "15 cm"
+            },
+            {
+              "problem": "A right-angled triangle has a hypotenuse of 12 cm and a shorter side of 5 cm. Find the other shorter side, exactly and to 1 decimal place.",
+              "steps": [
+                "Subtract the squares: a^2 = 144 - 25 = 119, so a = √119 cm exactly.",
+                "Estimate: 10^2 = 100 and 11^2 = 121, so √119 is just under 11.",
+                "Calculator: √119 = 10.9087..., which is 10.9 cm to 1 decimal place.",
+                "Check: 10.9 is less than 12, and 10.9^2 + 25 = 118.81 + 25 = 143.81, close to 144."
+              ],
+              "answer": "√119 cm, or 10.9 cm (1 d.p.)"
+            },
+            {
+              "problem": "An isosceles triangle has equal sides of 13 cm and a base of 10 cm. Find its height and its area.",
+              "steps": [
+                "The height cuts the base in half: 10 ÷ 2 = 5 cm, and makes two right-angled triangles with hypotenuse 13 cm.",
+                "h^2 = 13^2 - 5^2 = 169 - 25 = 144, so h = 12 cm.",
+                "Area = 1/2 × base × height = 1/2 × 10 × 12 = 60 cm^2.",
+                "Check: 5, 12, 13 is a Pythagorean triple."
+              ],
+              "answer": "Height 12 cm, area 60 cm^2"
+            }
+          ],
+          "together": [
+            {
+              "question": "The hypotenuse is 10 cm and one shorter side is 6 cm. How long is the other shorter side?",
+              "options": [
+                "8 cm",
+                "11.7 cm",
+                "64 cm"
+              ],
+              "answer": 0,
+              "explain": "a^2 = 100 - 36 = 64, so a = √64 = 8 cm. 64 is a^2 before the square root, and 11.7 cm comes from adding."
+            },
+            {
+              "question": "Lina finds a shorter side when the hypotenuse is 9 cm and the other side is 4 cm. She writes a^2 = 81 + 16 = 97, so a = 9.8 cm. What went wrong?",
+              "options": [
+                "She added; subtracting gives √65, about 8.1 cm",
+                "She forgot to take the square root at the end",
+                "Nothing: 9.8 cm is the right answer"
+              ],
+              "answer": 0,
+              "explain": "A shorter side needs subtraction: a^2 = 81 - 16 = 65, and √65 = 8.06..., so about 8.1 cm. Her answer is longer than the hypotenuse, which is the clue."
+            }
+          ],
+          "practice": [
+            {
+              "question": "To find a shorter side, what do you do with the squares of the known sides?",
+              "options": [
+                "subtract them",
+                "add them",
+                "multiply them"
+              ],
+              "answer": 0,
+              "explain": "a^2 = c^2 - b^2: take the smaller square away from the square of the hypotenuse."
+            },
+            {
+              "question": "The hypotenuse is 25 cm and one shorter side is 7 cm. How long is the other shorter side?",
+              "options": [
+                "24 cm",
+                "18 cm",
+                "26 cm"
+              ],
+              "answer": 0,
+              "explain": "a^2 = 625 - 49 = 576, so a = √576 = 24 cm. 18 cm subtracts the sides, not the squares."
+            },
+            {
+              "question": "The hypotenuse is 15 cm and one shorter side is 9 cm. How long is the other shorter side?",
+              "options": [
+                "12 cm",
+                "6 cm",
+                "144 cm"
+              ],
+              "answer": 0,
+              "explain": "a^2 = 225 - 81 = 144, so a = √144 = 12 cm. This is 3, 4, 5 times 3."
+            },
+            {
+              "question": "The hypotenuse is 11 cm and one shorter side is 6 cm. How long is the other shorter side, to 1 decimal place?",
+              "options": [
+                "9.2 cm",
+                "12.5 cm",
+                "5.0 cm"
+              ],
+              "answer": 0,
+              "explain": "a^2 = 121 - 36 = 85, and √85 = 9.219..., so 9.2 cm to 1 decimal place. 12.5 cm comes from adding and is longer than the hypotenuse."
+            },
+            {
+              "question": "Which answer shows at once that a mistake was made? A right-angled triangle has a hypotenuse of 10 cm, and the student's answer for a shorter side is",
+              "options": [
+                "12.2 cm",
+                "7.1 cm",
+                "8 cm"
+              ],
+              "answer": 0,
+              "explain": "A shorter side must be less than the hypotenuse of 10 cm. 12.2 cm is longer, so the student must have added instead of subtracting."
+            },
+            {
+              "question": "An isosceles triangle has equal sides of 10 cm and a base of 16 cm. How tall is it?",
+              "options": [
+                "6 cm",
+                "12.8 cm",
+                "8 cm"
+              ],
+              "answer": 0,
+              "explain": "Half the base is 8 cm, so h^2 = 100 - 64 = 36 and h = 6 cm. 8 cm is half the base, not the height."
+            },
+            {
+              "question": "An equilateral triangle has sides of 6 cm. How tall is it, to 1 decimal place?",
+              "options": [
+                "5.2 cm",
+                "6.7 cm",
+                "3.0 cm"
+              ],
+              "answer": 0,
+              "explain": "The height cuts the base into 3 cm and 3 cm, with hypotenuse 6 cm: h^2 = 36 - 9 = 27, and √27 = 5.196..., so 5.2 cm. 6.7 cm comes from adding."
+            },
+            {
+              "question": "The hypotenuse is 12 cm and one shorter side is 5 cm. Which is the exact form of the other side?",
+              "options": [
+                "√119 cm",
+                "√169 cm",
+                "√7 cm"
+              ],
+              "answer": 0,
+              "explain": "a^2 = 144 - 25 = 119, so a = √119 cm exactly, about 10.9 cm. √169 = 13 adds the squares, and √7 subtracts the sides."
+            }
+          ],
+          "remember": [
+            "Finding a shorter side: a^2 = c^2 - b^2. Square, SUBTRACT, square root.",
+            "Mark the right angle and find the hypotenuse before you choose add or subtract.",
+            "A shorter side is always less than the hypotenuse; if not, you added.",
+            "The height of an isosceles triangle cuts the base in half and makes two right-angled triangles.",
+            "Check by putting all three sides back into a^2 + b^2 = c^2."
+          ],
+          "activity": {
+            "title": "Swing a ruler to find a side",
+            "materials": [
+              "plain paper and a sharp pencil",
+              "a 30 cm ruler",
+              "the corner of a book, to draw right angles"
+            ],
+            "steps": [
+              "Draw a straight line 6 cm long along the bottom of the paper. At its right end, use the corner of the book to draw a long upright line at a right angle.",
+              "Put the 0 of the ruler on the left end of the 6 cm line. Swing the ruler up until its 10 cm mark touches the upright line. Mark that point and join it to the left end: this is a hypotenuse of 10 cm.",
+              "Measure the height up the upright line to your mark. Then work it out with Pythagoras: 100 - 36 = 64, so 8 cm. Compare.",
+              "Repeat with a base of 5 cm and a hypotenuse of 9 cm. Work out √56 to 1 decimal place first (about 7.5 cm), then measure.",
+              "Make up one more triangle for the adult to work out, and check their answer by measuring."
+            ],
+            "safety": "This is a table activity on paper; keep pencil points on the paper."
+          },
+          "tutor": {
+            "prepare": "Paper, a sharp pencil, a 30 cm ruler and a book with square corners. A calculator helps for the decimal answers. Read the pages yourself first (5 minutes).",
+            "steps": [
+              "Ask the warm-up question.",
+              "Show: start from a^2 + b^2 = c^2 and take b^2 from both sides to get a^2 = c^2 - b^2.",
+              "Show: 13 and 5. Square, subtract, square root to get 12, then check with 144 + 25 = 169.",
+              "Ask: before calculating, how do we know whether to add or subtract? (Is the missing side the hypotenuse?)",
+              "Show: 10 and 7 with a calculator. Estimate between 7 and 8, then round √51 to 1 decimal place.",
+              "Show: the isosceles triangle 10, 10, 12. Draw the height and ask: why do we use 6, not 12?",
+              "Work through the examples and the together questions, then let the student do the practice alone.",
+              "Finish with swing a ruler to find a side."
+            ],
+            "mistakes": [
+              "Adding when a shorter side is missing: ask, is the side you want the longest one?",
+              "Subtracting the wrong way (25 - 169): the hypotenuse's square comes first.",
+              "Using the whole base for an isosceles triangle: the height cuts the base in half.",
+              "Forgetting the square root (writing 144 for 12): write a = on a new line."
+            ],
+            "ifStuck": "Give two triangles side by side, one with the hypotenuse missing and one with a shorter side missing, from the same triple 6, 8, 10. Work both, and talk about why one adds and the other subtracts.",
+            "stretch": "Ask: a right-angled triangle has a hypotenuse of 2x and a shorter side of x. Find the other side in terms of x. (a^2 = 4x^2 - x^2 = 3x^2, so a = x√3, about 1.73x.)"
+          }
+        },
+        {
+          "id": "ma-1214-c13-l4",
+          "title": "Pythagoras in real life and on grids",
+          "minutes": 45,
+          "goal": "By the end you can find right-angled triangles in real problems such as rectangles and ladders drawn on paper, test whether a triangle has a right angle with the converse, and find the distance between two points on a grid.",
+          "hook": "A builder lays out the corner of a room with a measuring tape and the numbers 3, 4 and 5. A computer drawing program works out straight-line distances between points on a grid. A tiler cuts a tile from corner to corner. Each of these hides a right-angled triangle. Today you learn to find it, sketch it and use the theorem.",
+          "warmUp": {
+            "question": "What is 6^2 + 8^2?",
+            "options": [
+              "100",
+              "196",
+              "28"
+            ],
+            "answer": 0,
+            "explain": "6^2 + 8^2 = 36 + 64 = 100. 196 is (6 + 8)^2, and 28 is 2 × 6 + 2 × 8."
+          },
+          "pages": [
+            {
+              "heading": "Find the triangle: diagonals of rectangles",
+              "text": "In a real problem, first draw a sketch. Mark the right angle, write the lengths you know and put a letter for the one you want. Then decide: is it the hypotenuse (add) or a shorter side (subtract)? A rectangle's corners are right angles, so its diagonal is the hypotenuse of a right-angled triangle whose shorter sides are the length and the width. A floor 8 m by 6 m has a diagonal of √(64 + 36) = √100 = 10 m. A sheet of A4 paper, 210 mm by 297 mm, has a diagonal of √132309, which is about 363.7 mm (1 d.p.).",
+              "board": [
+                "1) sketch  2) mark the right angle  3) label known sides and the unknown",
+                "rectangle: diagonal^2 = length^2 + width^2",
+                "8 m by 6 m: d = √(64 + 36) = √100 = 10 m",
+                "A4, 210 mm by 297 mm: d = √132309 ≈ 363.7 mm (1 d.p.)"
+              ],
+              "check": {
+                "question": "A rectangle is 6 cm by 8 cm. How long is its diagonal?",
+                "options": [
+                  "10 cm",
+                  "14 cm",
+                  "48 cm"
+                ],
+                "answer": 0,
+                "explain": "The diagonal is the hypotenuse: √(36 + 64) = √100 = 10 cm. 14 cm adds the sides, and 48 is the area in cm^2."
+              }
+            },
+            {
+              "heading": "Ladder problems on paper",
+              "text": "Many textbook problems describe a ladder leaning against a wall. The wall is upright and the ground is flat, so they meet at a right angle, and the ladder is the hypotenuse. In this lesson ladders appear only as drawings and numbers on paper: nobody climbs, stands on anything or leans a real ladder. A 4 m ladder drawn with its foot 1 m from the wall: the height it reaches is a shorter side, so subtract. h^2 = 16 - 1 = 15, so h = √15 = 3.87..., which is 3.9 m to 1 decimal place.",
+              "board": [
+                "wall upright + ground flat = right angle; ladder = hypotenuse",
+                "ladder 4 m, foot 1 m from the wall",
+                "h^2 = 4^2 - 1^2 = 16 - 1 = 15",
+                "h = √15 = 3.87... ≈ 3.9 m (1 d.p.)",
+                "on paper only: nobody climbs or leans a ladder"
+              ],
+              "check": {
+                "question": "A ladder drawn on paper leans against a wall. Which side of the right-angled triangle is the ladder?",
+                "options": [
+                  "the hypotenuse",
+                  "the side along the ground",
+                  "the side up the wall"
+                ],
+                "answer": 0,
+                "explain": "The right angle is where the wall meets the ground, and the ladder is opposite it, so the ladder is the hypotenuse."
+              }
+            },
+            {
+              "heading": "Is it a right angle? The converse",
+              "text": "The theorem also works backwards. This is called the converse: if the square of the longest side equals the sum of the squares of the other two, then the triangle has a right angle, opposite the longest side. To test a triangle, square all three sides and compare. 9, 12, 15: 81 + 144 = 225 = 15^2, so there is a right angle. 6, 7, 9: 36 + 49 = 85, but 9^2 = 81, so there is no right angle. Builders use this idea: a loop of rope with 12 equal spaces, pulled into a triangle of 3, 4 and 5 spaces, gives a right angle in the corner between the 3 and the 4.",
+              "board": [
+                "converse: if a^2 + b^2 = c^2 (c the longest), there IS a right angle opposite c",
+                "9, 12, 15: 81 + 144 = 225 = 15^2 ✓ right angle",
+                "6, 7, 9: 36 + 49 = 85, 9^2 = 81 ✗ no right angle",
+                "rope with 12 equal spaces: 3 + 4 + 5 -> right angle between 3 and 4"
+              ],
+              "check": {
+                "question": "A triangle has sides 7 cm, 8 cm and 11 cm. Does it have a right angle?",
+                "options": [
+                  "No, because 49 + 64 = 113, not 121",
+                  "Yes, because 7 + 8 is more than 11",
+                  "Yes, because every triangle with a long side has one"
+                ],
+                "answer": 0,
+                "explain": "Square the two shorter sides and add: 49 + 64 = 113. The longest side squared is 11^2 = 121. They are not equal, so there is no right angle."
+              }
+            },
+            {
+              "heading": "Distance between two points on a grid",
+              "text": "To find the straight-line distance between two points on a coordinate grid, draw a right-angled triangle: one side goes across, one side goes up or down, and the distance is the hypotenuse. From (1, 2) to (4, 6): across is 4 - 1 = 3 and up is 6 - 2 = 4, so the distance is √(9 + 16) = √25 = 5 units. Negative coordinates work the same way. From (-2, 1) to (3, -1): across is 3 - (-2) = 5 and down is 1 - (-1) = 2, so the distance is √(25 + 4) = √29 = 5.385..., which is 5.4 units to 1 decimal place.",
+              "board": [
+                "across = difference in x      up or down = difference in y",
+                "(1, 2) to (4, 6): across 3, up 4 -> √(9 + 16) = 5",
+                "(-2, 1) to (3, -1): across 3 - (-2) = 5, down 1 - (-1) = 2",
+                "√(25 + 4) = √29 = 5.385... ≈ 5.4 (1 d.p.)"
+              ],
+              "check": {
+                "question": "What is the distance between (1, 1) and (4, 5)?",
+                "options": [
+                  "5 units",
+                  "7 units",
+                  "25 units"
+                ],
+                "answer": 0,
+                "explain": "Across 4 - 1 = 3 and up 5 - 1 = 4, so the distance is √(9 + 16) = √25 = 5. 7 adds the steps, and 25 is the distance squared."
+              }
+            },
+            {
+              "heading": "Putting it together",
+              "text": "Some problems need more than one step. A rectangular park on a map is 30 m by 40 m. Walking along two sides from one corner to the opposite corner is 30 + 40 = 70 m. The path straight across is the diagonal: √(900 + 1600) = √2500 = 50 m. So the straight path is 70 - 50 = 20 m shorter. In every problem, write a short sentence at the end that answers the question asked, with units, and say how you rounded if you did.",
+              "board": [
+                "park 30 m by 40 m",
+                "round two sides: 30 + 40 = 70 m",
+                "straight across: √(30^2 + 40^2) = √2500 = 50 m",
+                "saving: 70 - 50 = 20 m",
+                "finish with a sentence, units and the rounding"
+              ],
+              "check": {
+                "question": "A square floor tile has sides of 30 cm. How long is its diagonal, to 1 decimal place?",
+                "options": [
+                  "42.4 cm",
+                  "60.0 cm",
+                  "45.0 cm"
+                ],
+                "answer": 0,
+                "explain": "d^2 = 900 + 900 = 1800, and √1800 = 42.426..., so 42.4 cm to 1 decimal place. 60 cm adds the two sides."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A rectangle is 15 cm long and 8 cm wide. How long is its diagonal?",
+              "steps": [
+                "Sketch: the diagonal cuts the rectangle into two right-angled triangles with shorter sides 15 cm and 8 cm.",
+                "The diagonal is the hypotenuse, so add the squares: 225 + 64 = 289.",
+                "d = √289 = 17 cm.",
+                "Check: 8, 15, 17 is a Pythagorean triple, and 15 < 17 < 23."
+              ],
+              "answer": "17 cm"
+            },
+            {
+              "problem": "On paper, a 5 m ladder is drawn leaning against a wall with its foot 1.4 m from the wall. How high up the wall does it reach?",
+              "steps": [
+                "Sketch: the right angle is where the wall meets the ground. The ladder is the hypotenuse, 5 m.",
+                "The height is a shorter side, so subtract: h^2 = 5^2 - 1.4^2 = 25 - 1.96 = 23.04.",
+                "h = √23.04 = 4.8 m exactly.",
+                "Check: 1.4^2 + 4.8^2 = 1.96 + 23.04 = 25 = 5^2."
+              ],
+              "answer": "4.8 m up the wall"
+            },
+            {
+              "problem": "Find the distance between the points (-1, 2) and (5, -6).",
+              "steps": [
+                "Across: 5 - (-1) = 6. Down: 2 - (-6) = 8.",
+                "The distance is the hypotenuse: d^2 = 36 + 64 = 100.",
+                "d = √100 = 10 units.",
+                "Check: 6, 8, 10 is 3, 4, 5 times 2."
+              ],
+              "answer": "10 units"
+            },
+            {
+              "problem": "Does a triangle with sides 20 cm, 21 cm and 29 cm have a right angle? If so, where?",
+              "steps": [
+                "The longest side is 29 cm. Square it: 29^2 = 841.",
+                "Square the other two and add: 20^2 + 21^2 = 400 + 441 = 841.",
+                "The two results are equal, so by the converse there is a right angle, opposite the 29 cm side."
+              ],
+              "answer": "Yes: the right angle is between the 20 cm and 21 cm sides, opposite the 29 cm side."
+            }
+          ],
+          "together": [
+            {
+              "question": "A triangle has sides 5 cm, 6 cm and 8 cm. Does it have a right angle?",
+              "options": [
+                "No, because 25 + 36 = 61, not 64",
+                "Yes, because 5 + 6 is more than 8",
+                "Yes, because 8 is an even number"
+              ],
+              "answer": 0,
+              "explain": "Compare the squares: 5^2 + 6^2 = 61 and 8^2 = 64. They are not equal, so the triangle has no right angle."
+            },
+            {
+              "question": "What is the distance between (0, 0) and (5, 12)?",
+              "options": [
+                "13 units",
+                "17 units",
+                "169 units"
+              ],
+              "answer": 0,
+              "explain": "Across 5 and up 12, so d = √(25 + 144) = √169 = 13. 17 adds the steps, and 169 is d^2."
+            }
+          ],
+          "practice": [
+            {
+              "question": "Is a triangle with sides 8 cm, 15 cm and 17 cm right-angled?",
+              "options": [
+                "Yes, because 64 + 225 = 289 = 17^2",
+                "No, because 8 + 15 is not 17",
+                "We cannot tell without a protractor"
+              ],
+              "answer": 0,
+              "explain": "By the converse, if the squares fit a^2 + b^2 = c^2 there is a right angle: 64 + 225 = 289 = 17^2. The sides themselves never add up."
+            },
+            {
+              "question": "What is the distance between (2, 3) and (7, 5), to 1 decimal place?",
+              "options": [
+                "5.4 units",
+                "5.3 units",
+                "7.0 units"
+              ],
+              "answer": 0,
+              "explain": "Across 5 and up 2: d = √(25 + 4) = √29 = 5.385..., which rounds up to 5.4. 5.3 cuts off the digits, and 7.0 adds the steps."
+            },
+            {
+              "question": "On paper, a 4 m ladder leans against a wall with its foot 1 m from the wall. How high does it reach, to 1 decimal place?",
+              "options": [
+                "3.9 m",
+                "4.1 m",
+                "3.0 m"
+              ],
+              "answer": 0,
+              "explain": "The height is a shorter side: h^2 = 16 - 1 = 15, and √15 = 3.87..., so 3.9 m. 4.1 m comes from adding and is longer than the ladder."
+            },
+            {
+              "question": "A park on a map is 30 m by 40 m. How much shorter is the straight path across it than walking along two sides?",
+              "options": [
+                "20 m",
+                "50 m",
+                "70 m"
+              ],
+              "answer": 0,
+              "explain": "Two sides: 30 + 40 = 70 m. The diagonal: √(900 + 1600) = 50 m. The saving is 70 - 50 = 20 m."
+            },
+            {
+              "question": "A triangle has sides 9 cm, 40 cm and 41 cm, and it is right-angled. Where is the right angle?",
+              "options": [
+                "opposite the 41 cm side",
+                "opposite the 9 cm side",
+                "between the 9 cm and 41 cm sides"
+              ],
+              "answer": 0,
+              "explain": "81 + 1600 = 1681 = 41^2, so the right angle is opposite the longest side, 41 cm, between the 9 cm and 40 cm sides."
+            },
+            {
+              "question": "What is the distance between (-3, -1) and (3, 7)?",
+              "options": [
+                "10 units",
+                "14 units",
+                "√72 units"
+              ],
+              "answer": 0,
+              "explain": "Across 3 - (-3) = 6 and up 7 - (-1) = 8, so d = √(36 + 64) = 10. √72 uses 7 - 1 = 6 for the up step instead of 7 - (-1) = 8."
+            },
+            {
+              "question": "A TV screen is 80 cm wide and 60 cm high. How long is its diagonal?",
+              "options": [
+                "100 cm",
+                "140 cm",
+                "52.9 cm"
+              ],
+              "answer": 0,
+              "explain": "The diagonal is the hypotenuse: √(6400 + 3600) = √10000 = 100 cm. 52.9 cm subtracts the squares, which would find a shorter side."
+            },
+            {
+              "question": "Arjun lays a rope on the floor as a triangle with sides of 30 cm, 40 cm and 50 cm. What can he say about the corner between the 30 cm and 40 cm sides?",
+              "options": [
+                "It is a right angle",
+                "It is smaller than a right angle",
+                "It is bigger than a right angle"
+              ],
+              "answer": 0,
+              "explain": "900 + 1600 = 2500 = 50^2, so by the converse the angle opposite the 50 cm side, between the 30 cm and 40 cm sides, is a right angle."
+            }
+          ],
+          "remember": [
+            "Sketch, mark the right angle, label, then add (hypotenuse) or subtract (shorter side).",
+            "A rectangle's diagonal: d^2 = length^2 + width^2.",
+            "Converse: if a^2 + b^2 = c^2, the triangle has a right angle opposite c.",
+            "Grid distance: across and up are the shorter sides, the distance is the hypotenuse.",
+            "Answer with a sentence, units and the rounding you used.",
+            "Ladders are for paper only: nobody climbs or leans a ladder."
+          ],
+          "activity": {
+            "title": "A 3-4-5 rope corner on the floor",
+            "materials": [
+              "a piece of string or rope about 1.5 m long",
+              "a tape measure and a felt-tip pen",
+              "a few pieces of masking tape",
+              "a book with square corners"
+            ],
+            "steps": [
+              "With the tape measure, the student marks the string every 10 cm, making 12 equal spaces (13 marks), and ties the ends together at the first and last marks to make a loop.",
+              "On a clear floor, lay the loop out as a triangle with sides of 3 spaces, 4 spaces and 5 spaces, pulling it straight. The adult holds one corner and the student holds another, and tape holds them down.",
+              "Fit the corner of the book into the corner between the 3 and the 4. Does it fit exactly?",
+              "Try a triangle of 4, 4 and 4 spaces with the same loop, and check its corners with the book: no right angles now.",
+              "Without standing on anything, measure the length and width of a floor tile or a tabletop, work out its diagonal, and check it with the tape measure."
+            ],
+            "safety": "Work only on the floor and the table. Nobody climbs, stands on a chair or a table, or uses or leans a ladder. Take the tape off the floor afterwards so that nobody trips on the string."
+          },
+          "tutor": {
+            "prepare": "String or rope about 1.5 m long, a tape measure, a felt-tip pen, masking tape and a book with square corners. A calculator helps. Ladder problems are worked on paper only. Read the pages yourself first (5 minutes).",
+            "steps": [
+              "Ask the warm-up question.",
+              "Say: in every problem, sketch first, mark the right angle and label the sides. Show the 8 m by 6 m floor.",
+              "Show: the ladder drawn on paper. Say: this is only a drawing; we never climb or lean a ladder. Ask: is the ladder the hypotenuse? Is the height a shorter side?",
+              "Show: the converse with 9, 12, 15 (yes) and 6, 7, 9 (no).",
+              "Show: (1, 2) to (4, 6) on a grid. Draw the across and up sides, then work out the hypotenuse.",
+              "Show: (-2, 1) to (3, -1). Ask: how far across? How far down? Take care with the minus signs.",
+              "Work through the examples and the together questions, then let the student do the practice alone.",
+              "Finish with the 3-4-5 rope corner on the floor."
+            ],
+            "mistakes": [
+              "Not drawing a sketch: the right angle and the hypotenuse are easy to miss without one.",
+              "Treating the ladder as a shorter side: the ladder is opposite the right angle, so it is the hypotenuse.",
+              "Testing the converse with the wrong side as c: the longest side must be c.",
+              "Getting the across or up wrong with negative coordinates: count the squares on a grid to check."
+            ],
+            "ifStuck": "Draw every problem on squared paper first, with the right angle marked in red, and use whole-number triples such as 6, 8, 10 until the student chooses add or subtract without help.",
+            "stretch": "Ask: a box is 3 cm by 4 cm by 12 cm. How long is the longest straight line from one bottom corner to the opposite top corner? (The bottom diagonal is 5 cm; then √(25 + 144) = 13 cm.)"
+          }
+        }
+      ],
+      "test": [
+        {
+          "question": "In triangle ABC the right angle is at B. Which side is the hypotenuse?",
+          "options": [
+            "AC",
+            "AB",
+            "BC"
+          ],
+          "answer": 0,
+          "explain": "The hypotenuse is opposite the right angle at B, the side that does not touch B: AC."
+        },
+        {
+          "question": "The squares on the two shorter sides of a right-angled triangle have areas 25 cm^2 and 144 cm^2. What is the area of the square on the hypotenuse?",
+          "options": [
+            "169 cm^2",
+            "289 cm^2",
+            "119 cm^2"
+          ],
+          "answer": 0,
+          "explain": "The two smaller squares add up to the big one: 25 + 144 = 169 cm^2, so the hypotenuse is 13 cm."
+        },
+        {
+          "question": "The shorter sides of a right-angled triangle are 9 cm and 40 cm. How long is the hypotenuse?",
+          "options": [
+            "41 cm",
+            "49 cm",
+            "1681 cm"
+          ],
+          "answer": 0,
+          "explain": "c^2 = 81 + 1600 = 1681, so c = √1681 = 41 cm. 49 adds the sides, and 1681 is c^2."
+        },
+        {
+          "question": "The shorter sides of a right-angled triangle are 4 cm and 6 cm. How long is the hypotenuse, to 1 decimal place?",
+          "options": [
+            "7.2 cm",
+            "10.0 cm",
+            "4.5 cm"
+          ],
+          "answer": 0,
+          "explain": "c^2 = 16 + 36 = 52, and √52 = 7.211..., so 7.2 cm to 1 decimal place. 4.5 cm comes from subtracting, which finds a shorter side."
+        },
+        {
+          "question": "Which set of numbers is a Pythagorean triple?",
+          "options": [
+            "8, 15, 17",
+            "6, 8, 9",
+            "5, 10, 15"
+          ],
+          "answer": 0,
+          "explain": "8^2 + 15^2 = 64 + 225 = 289 = 17^2. For 6, 8, 9: 36 + 64 = 100, not 81. For 5, 10, 15: 25 + 100 = 125, not 225."
+        },
+        {
+          "question": "The hypotenuse is 26 cm and one shorter side is 10 cm. How long is the other shorter side?",
+          "options": [
+            "24 cm",
+            "16 cm",
+            "36 cm"
+          ],
+          "answer": 0,
+          "explain": "a^2 = 676 - 100 = 576, so a = √576 = 24 cm. 16 cm subtracts the sides, and 36 cm adds them."
+        },
+        {
+          "question": "The hypotenuse is 7 cm and one shorter side is 4 cm. How long is the other shorter side, to 1 decimal place?",
+          "options": [
+            "5.7 cm",
+            "8.1 cm",
+            "3.0 cm"
+          ],
+          "answer": 0,
+          "explain": "a^2 = 49 - 16 = 33, and √33 = 5.744..., so 5.7 cm to 1 decimal place. 8.1 cm comes from adding and is longer than the hypotenuse."
+        },
+        {
+          "question": "An isosceles triangle has equal sides of 17 cm and a base of 16 cm. How tall is it?",
+          "options": [
+            "15 cm",
+            "18.8 cm",
+            "9 cm"
+          ],
+          "answer": 0,
+          "explain": "Half the base is 8 cm, so h^2 = 289 - 64 = 225 and h = 15 cm. 18.8 cm comes from adding the squares."
+        },
+        {
+          "question": "Does a triangle with sides 10 cm, 24 cm and 26 cm have a right angle?",
+          "options": [
+            "Yes, because 10^2 + 24^2 = 26^2",
+            "No, because 10 + 24 is not 26",
+            "No, because 26 is not a square number"
+          ],
+          "answer": 0,
+          "explain": "100 + 576 = 676 = 26^2, so by the converse there is a right angle, opposite the 26 cm side."
+        },
+        {
+          "question": "What is the distance between (-2, 1) and (3, -1), to 1 decimal place?",
+          "options": [
+            "5.4 units",
+            "7.0 units",
+            "3.6 units"
+          ],
+          "answer": 0,
+          "explain": "Across 3 - (-2) = 5 and down 1 - (-1) = 2, so d = √(25 + 4) = √29 = 5.385..., which is 5.4 to 1 decimal place."
+        },
+        {
+          "question": "On paper, a 2.5 m ladder leans against a wall with its foot 0.7 m from the wall. How high up the wall does it reach?",
+          "options": [
+            "2.4 m",
+            "2.6 m",
+            "1.8 m"
+          ],
+          "answer": 0,
+          "explain": "The ladder is the hypotenuse, so subtract: h^2 = 6.25 - 0.49 = 5.76, and h = √5.76 = 2.4 m. 2.6 m comes from adding, and 1.8 m subtracts the lengths."
+        },
+        {
+          "question": "A rectangle is 20 cm by 21 cm. How long is its diagonal?",
+          "options": [
+            "29 cm",
+            "41 cm",
+            "841 cm"
+          ],
+          "answer": 0,
+          "explain": "d^2 = 400 + 441 = 841, so d = √841 = 29 cm. 41 cm adds the sides, and 841 is d^2."
+        }
+      ]
     },
     {
       "id": "ma-1214-c14",
