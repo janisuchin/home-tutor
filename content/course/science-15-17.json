@@ -20429,14 +20429,14 @@
       "id": "sc-1517-c14",
       "n": 14,
       "title": "Forces and motion",
-      "bigIdea": "Forces are vectors that change an object's motion; velocity and acceleration can be read from graphs, and Newton's three laws link force, mass and acceleration, including in road safety.",
+      "bigIdea": "Forces are vectors: their sizes and directions combine into one resultant force, which changes an object's velocity; motion graphs show speed, acceleration and distance, Newton's three laws link force, mass and acceleration, and the same physics explains stopping distances on the road and the stretching of springs.",
       "learn": [
-        "Tell scalar from vector quantities and find resultant forces",
-        "Calculate speed, velocity and acceleration and read velocity-time graphs",
-        "Apply Newton's three laws, including F = ma",
-        "Explain weight, mass and gravitational field strength",
-        "Describe the factors that affect stopping distance",
-        "Investigate how springs stretch (Hooke's law) and calculate the energy stored"
+        "Tell scalar from vector quantities, and find resultant forces along a line and at right angles, by calculation and by scale drawing",
+        "Calculate speed, velocity and acceleration, use v² − u² = 2 a s, and read gradients and areas on distance-time and velocity-time graphs",
+        "Apply Newton's three laws, including F = m a, and explain inertia",
+        "Explain weight, mass and gravitational field strength, using W = m g",
+        "Describe the thinking and braking distances that make up a stopping distance, and the factors that change each",
+        "Investigate how a spring stretches (Hooke's law, F = k e), find the limit of proportionality and calculate the energy stored"
       ],
       "plan": [
         "Scalars, vectors and resultant forces",
@@ -20447,44 +20447,60 @@
       ],
       "words": [
         {
-          "word": "vector",
-          "meaning": ""
+          "word": "scalar",
+          "meaning": "a quantity that has a size only, such as distance, speed, mass, time or energy"
         },
         {
-          "word": "scalar",
-          "meaning": ""
+          "word": "vector",
+          "meaning": "a quantity that has both a size and a direction, such as displacement, velocity, acceleration or force"
         },
         {
           "word": "resultant force",
-          "meaning": ""
+          "meaning": "the single force that has the same effect as all the forces acting on an object together"
+        },
+        {
+          "word": "displacement",
+          "meaning": "the distance moved in a straight line from the start to the finish, in a stated direction"
         },
         {
           "word": "velocity",
-          "meaning": ""
+          "meaning": "speed in a stated direction; it changes if either the speed or the direction changes"
         },
         {
           "word": "acceleration",
-          "meaning": ""
+          "meaning": "how quickly the velocity changes: change in velocity ÷ time taken, in metres per second squared (m/s²)"
         },
         {
           "word": "inertia",
-          "meaning": ""
+          "meaning": "the tendency of an object to keep moving as it is, or to stay still, unless a resultant force acts on it"
         },
         {
           "word": "Newton's laws",
-          "meaning": ""
+          "meaning": "three laws of motion published by Isaac Newton in 1687, which link forces with the way objects move"
+        },
+        {
+          "word": "weight",
+          "meaning": "the force of gravity on an object, in newtons: weight = mass × gravitational field strength"
         },
         {
           "word": "stopping distance",
-          "meaning": ""
+          "meaning": "the total distance a vehicle travels from the moment the driver sees a danger until it stops: thinking distance + braking distance"
         },
         {
           "word": "reaction time",
-          "meaning": ""
+          "meaning": "the time between seeing something and starting to respond to it, often about 0.2 to 0.9 seconds"
+        },
+        {
+          "word": "braking distance",
+          "meaning": "the distance a vehicle travels after the brakes are put on until it stops"
         },
         {
           "word": "spring constant",
-          "meaning": ""
+          "meaning": "the force needed to stretch a spring by 1 metre, written k, in newtons per metre (N/m): a stiffer spring has a bigger k"
+        },
+        {
+          "word": "limit of proportionality",
+          "meaning": "the point beyond which the extension of a spring is no longer proportional to the force on it"
         }
       ],
       "boards": [
@@ -20521,8 +20537,1682 @@
         "sf-newton",
         "sf-speed"
       ],
-      "hardPart": "Students think a constant force is needed to keep a constant speed and that the two forces in Newton's third law act on the same object.",
-      "teachTip": "Film a toy car rolling down a ramp past metre marks in slow motion on a phone to plot a motion graph and find its acceleration, and hang masses in a bag from a spring to plot extension against force."
+      "hardPart": "Many students think a constant force is needed to keep a constant speed, when a resultant force of zero keeps the velocity steady and a resultant force changes it; many think the two forces in a Newton's third law pair act on the same object and cancel, when they act on different objects; and many read the height of a velocity-time graph as distance instead of using its area.",
+      "teachTip": "Let a toy car roll down a ramp of books on the table past paper marks every 10 cm, and have the adult film it in slow motion on a phone to read off times and plot a motion graph; then hang a bag with up to five 100 g masses from a spring over the table, measure each extension with a ruler, and plot force against extension, always keeping eyes away from the stretched spring and feet clear of the masses.",
+      "lessons": [
+        {
+          "id": "sc-1517-c14-l1",
+          "title": "Scalars, vectors and resultant forces",
+          "minutes": 45,
+          "goal": "By the end you can sort quantities into scalars and vectors, describe the forces on an object with a free-body diagram, find the resultant of forces along a line and at right angles, and split one force into two parts at right angles.",
+          "hook": "A boat crossing a river is pushed forward by its engine and sideways by the current, and it ends up moving in a direction that neither push alone would give. A pilot, a ship's navigator and an engineer designing a bridge all need the same skill: combining forces that act in different directions. In science 12-14 you added forces along a line and drew force arrows. In this lesson you will treat forces as vectors and combine them at angles too.",
+          "warmUp": {
+            "question": "In science 12-14 you found resultant forces. A box is pushed with 30 N to the right while friction acts with 10 N to the left. What is the resultant force?",
+            "options": [
+              "20 N to the right",
+              "40 N to the right",
+              "20 N to the left"
+            ],
+            "answer": 0,
+            "explain": "Forces in opposite directions are subtracted: 30 − 10 = 20 N, in the direction of the bigger force, to the right."
+          },
+          "pages": [
+            {
+              "heading": "Scalars and vectors",
+              "text": "Some quantities are fully described by a number and a unit: a mass of 3 kg, a time of 20 s, a temperature of 18 °C. These are scalars, which have a size, or magnitude, only. Other quantities also need a direction: a force of 5 N downwards, a velocity of 12 m/s due north. These are vectors, which have both a magnitude and a direction. Scalars include distance, speed, mass, time, energy and temperature. Vectors include displacement, velocity, acceleration, force and weight. Distance and displacement show the difference clearly. If you walk 300 m east to a shop and 300 m back west, you have walked a distance of 600 m, but your displacement is zero, because you finish where you started. Speed and velocity are the same pair: a car going round a roundabout at a steady 10 m/s has a constant speed, but its velocity is changing all the time, because its direction is. We draw a vector as an arrow. The length of the arrow, to a chosen scale, shows the magnitude, and the way it points shows the direction.",
+              "board": [
+                "SCALAR: magnitude (size) only · distance, speed, mass, time, energy, temperature",
+                "VECTOR: magnitude AND direction · displacement, velocity, acceleration, force, weight",
+                "300 m east + 300 m west: distance 600 m · displacement 0",
+                "steady 10 m/s round a roundabout: constant speed · changing velocity",
+                "a vector is drawn as an ARROW: length (to scale) = magnitude · it points in the direction"
+              ],
+              "check": {
+                "question": "Which list contains only vectors?",
+                "options": [
+                  "Force, velocity, acceleration",
+                  "Force, speed, mass",
+                  "Distance, time, energy"
+                ],
+                "answer": 0,
+                "explain": "Force, velocity and acceleration all need a direction. Speed, mass, distance, time and energy have a size only, so they are scalars."
+              }
+            },
+            {
+              "heading": "Forces and free-body diagrams",
+              "text": "A force is a push or a pull, measured in newtons (N). Contact forces act when objects touch: friction, air resistance, tension in a rope or spring, and the normal contact force, the push of a surface at right angles to it. Non-contact forces act at a distance: gravity, magnetic forces and electrostatic forces. A free-body diagram shows one object on its own, often as a box or a dot, with an arrow for every force acting on it, and only on it. Each arrow starts on the object, points in the direction of the force, has a length to show its size, and is labelled with the name and the size. For a book resting on a table, there are two arrows: the weight, pulling down, and the normal contact force from the table, pushing up, equal in size. For a cyclist riding along a flat road, there are four: the weight down, the normal contact force up, the driving force forward, and friction and air resistance backward. A free-body diagram leaves out the forces that the object puts on other things.",
+              "board": [
+                "CONTACT forces: friction, air resistance, tension, normal contact force (at right angles to a surface)",
+                "NON-CONTACT forces: gravity, magnetic, electrostatic",
+                "FREE-BODY DIAGRAM: one object, an arrow for EVERY force ON it, labelled with name and size",
+                "book on a table: weight ↓ · normal contact force ↑ (equal)",
+                "cyclist on a flat road: weight ↓ · normal force ↑ · driving force → · friction + air resistance ←"
+              ],
+              "check": {
+                "question": "Which forces belong on the free-body diagram of a ball hanging still on a string?",
+                "options": [
+                  "Its weight downwards and the tension in the string upwards",
+                  "Its weight downwards and the pull of the ball on the ceiling",
+                  "Only its weight downwards, because the ball is not moving"
+                ],
+                "answer": 0,
+                "explain": "Only forces acting on the ball are drawn: gravity pulls it down and the string pulls it up. They are equal, so the ball stays still."
+              }
+            },
+            {
+              "heading": "Resultant forces along a line",
+              "text": "When several forces act on an object, their combined effect is the same as one force, the resultant force. Along a line, choose one direction as positive. Forces in the same direction add, and forces in opposite directions subtract: the resultant points the way of the larger side. For a tug of war with 520 N pulling left and 480 N pulling right, the resultant is 520 − 480 = 40 N to the left. If the forces balance, the resultant is zero. Then, as you learned in science 12-14, a still object stays still and a moving object keeps the same velocity: the same speed in the same direction. A non-zero resultant changes the velocity: it speeds the object up, slows it down or changes its direction. For example, a car's engine gives a driving force of 3,000 N forward while friction and air resistance together give 2,400 N backward. The resultant is 600 N forward, so the car speeds up. As it goes faster, air resistance grows, until the forces balance and the car moves at a steady speed.",
+              "board": [
+                "RESULTANT FORCE: one force with the same effect as all of them",
+                "choose a positive direction · same direction: ADD · opposite: SUBTRACT",
+                "tug of war: 520 N left, 480 N right → 40 N left",
+                "resultant ZERO: still stays still, or the velocity stays the same",
+                "resultant NOT zero: the velocity changes (faster, slower or a new direction)",
+                "car: 3,000 N forward − 2,400 N back = 600 N forward → speeds up"
+              ],
+              "check": {
+                "question": "A falling parachutist has a weight of 700 N and air resistance of 700 N. What is happening?",
+                "options": [
+                  "The forces balance, so the parachutist falls at a steady speed",
+                  "The resultant is 1,400 N, so the parachutist speeds up quickly",
+                  "The forces balance, so the parachutist stops moving in mid-air"
+                ],
+                "answer": 0,
+                "explain": "700 − 700 = 0, so the resultant is zero. A moving object with a zero resultant keeps the same velocity: it falls at a steady speed. It does not stop."
+              }
+            },
+            {
+              "heading": "Forces at right angles",
+              "text": "When two forces act at right angles, the resultant is found from a triangle. Draw the first force as an arrow. From its tip, draw the second force. This is called tip to tail. The resultant is the arrow from the tail of the first to the tip of the second. Because the two forces are at right angles, the triangle has a right angle, so the size of the resultant comes from Pythagoras' theorem: R² = F₁² + F₂². The direction comes from trigonometry: the angle θ between the first force and the resultant has tan θ = F₂ ÷ F₁. For example, 3 N east and 4 N north give R² = 9 + 16 = 25, so R = 5 N. Then tan θ = 4 ÷ 3, so θ = 53° (to the nearest degree) north of east. You can also find the resultant by scale drawing: choose a scale such as 1 cm for 1 N, draw both arrows tip to tail with a ruler and a protractor, then measure the length and angle of the resultant. Scale drawings work for any angle, not only right angles.",
+              "board": [
+                "TIP TO TAIL: draw F₁, then F₂ from its tip · the resultant goes from the start to the end",
+                "at right angles: R² = F₁² + F₂² (Pythagoras) · tan θ = F₂ ÷ F₁",
+                "3 N east + 4 N north: R² = 9 + 16 = 25 → R = 5 N",
+                "tan θ = 4 ÷ 3 → θ = 53° north of east",
+                "SCALE DRAWING: for example 1 cm = 1 N · ruler and protractor · works for any angle"
+              ],
+              "check": {
+                "question": "Forces of 5 N and 12 N act on an object at right angles. What is the size of the resultant?",
+                "options": [
+                  "13 N",
+                  "17 N",
+                  "7 N"
+                ],
+                "answer": 0,
+                "explain": "R² = 5² + 12² = 25 + 144 = 169, so R = √169 = 13 N. Adding (17 N) or subtracting (7 N) only works along a line."
+              }
+            },
+            {
+              "heading": "Splitting a force into two parts",
+              "text": "The tip-to-tail idea also works backwards. One force acting at an angle can be replaced by two forces at right angles to each other, called its components. Imagine pulling a sledge with a rope at 30° above the ground with a force of 40 N. Part of the pull moves the sledge forward, and part of it lifts it a little. The horizontal component is 40 × cos 30° = 34.6 N (to 3 significant figures), and the vertical component is 40 × sin 30° = 20 N. Check with Pythagoras: 34.6² + 20² = 1,197 + 400 = 1,597, and 40² = 1,600; the small gap comes only from rounding 34.6. Components help in two ways. They let you add forces at any angle, by adding all the horizontal parts and all the vertical parts separately. And they explain balance: an object is in equilibrium when its forces have a resultant of zero. Drawn tip to tail, the arrows of forces in equilibrium make a closed shape, finishing where they started.",
+              "board": [
+                "one force at an angle → two COMPONENTS at right angles",
+                "horizontal = F × cos θ · vertical = F × sin θ (θ measured from the horizontal)",
+                "sledge: 40 N at 30° → horizontal 40 × cos 30° = 34.6 N · vertical 40 × sin 30° = 20 N",
+                "check: 34.6² + 20² ≈ 40² (rounding)",
+                "EQUILIBRIUM: resultant zero · arrows tip to tail make a CLOSED shape"
+              ],
+              "check": {
+                "question": "A 10 N force acts at 60° above the horizontal. What is its vertical component, to 3 significant figures?",
+                "options": [
+                  "8.66 N",
+                  "5.00 N",
+                  "10.0 N"
+                ],
+                "answer": 0,
+                "explain": "Vertical component = F × sin θ = 10 × sin 60° = 10 × 0.866 = 8.66 N. The horizontal component is 10 × cos 60° = 5.00 N."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A motorboat's engine pushes it east with 600 N while the river's current pushes it north with 250 N. Find the size and direction of the resultant force.",
+              "steps": [
+                "The forces are at right angles, so draw them tip to tail: 600 N east, then 250 N north from its tip.",
+                "Size: R² = 600² + 250² = 360,000 + 62,500 = 422,500, so R = √422,500 = 650 N.",
+                "Direction: tan θ = 250 ÷ 600 = 0.4167, so θ = 22.6°, which is 23° to the nearest degree.",
+                "Check: 650 N is bigger than either force but less than their sum (850 N), as it must be."
+              ],
+              "answer": "650 N at about 23° north of east."
+            },
+            {
+              "problem": "A walker goes 1.2 km north and then 0.5 km east. Find the distance walked and the displacement.",
+              "steps": [
+                "Distance is a scalar: add the two parts: 1.2 + 0.5 = 1.7 km.",
+                "Displacement is a vector, from the start straight to the finish: the two parts are at right angles, so use Pythagoras.",
+                "d² = 1.2² + 0.5² = 1.44 + 0.25 = 1.69, so d = √1.69 = 1.3 km.",
+                "Direction: tan θ = 0.5 ÷ 1.2 = 0.4167, so θ = 22.6°, which is 23° east of north to the nearest degree."
+              ],
+              "answer": "Distance 1.7 km; displacement 1.3 km at about 23° east of north."
+            },
+            {
+              "problem": "A child pulls a toy cart with a string at 45° to the floor, with a force of 8.0 N. Find the horizontal and vertical components.",
+              "steps": [
+                "Horizontal component = F × cos θ = 8.0 × cos 45° = 8.0 × 0.7071 = 5.66 N.",
+                "Vertical component = F × sin θ = 8.0 × sin 45° = 5.66 N, the same, because the angle is 45°.",
+                "Check with Pythagoras: 5.66² + 5.66² = 32.0 + 32.0 = 64.0, and 8.0² = 64.0."
+              ],
+              "answer": "Both components are about 5.7 N (5.66 N): one pulls the cart forward, one lifts it slightly."
+            }
+          ],
+          "together": [
+            {
+              "question": "Tomás says: My car drove 2 km round a closed loop of road at a steady 15 m/s and came back to the start, so its velocity never changed. Is he right?",
+              "options": [
+                "No: the speed was steady, but the direction kept changing, so the velocity changed",
+                "Yes: the speed stayed at 15 m/s, and velocity is just another word for speed",
+                "Yes: the car came back to the start, so its velocity was zero all the way"
+              ],
+              "answer": 0,
+              "explain": "Velocity is a vector: a change of direction is a change of velocity, even at a steady speed. The displacement after the whole loop is zero, but the velocity was 15 m/s in a changing direction."
+            },
+            {
+              "question": "Three forces act on a still object: 6 N east, 8 N north and a third force. The object stays still. What is the third force?",
+              "options": [
+                "10 N, pointing exactly opposite the resultant of the other two forces",
+                "14 N, pointing between east and north, the sum of the other two forces",
+                "2 N, pointing west, the difference between the other two forces"
+              ],
+              "answer": 0,
+              "explain": "The resultant of 6 N east and 8 N north is √(36 + 64) = 10 N, at about 53° north of east (tan θ = 8 ÷ 6). For a zero resultant, the third force must be 10 N in exactly the opposite direction, about 53° south of west."
+            }
+          ],
+          "practice": [
+            {
+              "question": "Which of these is a scalar?",
+              "options": [
+                "Speed",
+                "Velocity",
+                "Weight"
+              ],
+              "answer": 0,
+              "explain": "Speed has a size only. Velocity and weight both have a direction, so they are vectors."
+            },
+            {
+              "question": "A runner does one full lap of a 400 m track and finishes where she started. What are her distance and displacement?",
+              "options": [
+                "Distance 400 m, displacement 0 m",
+                "Distance 0 m, displacement 400 m",
+                "Distance 400 m, displacement 400 m"
+              ],
+              "answer": 0,
+              "explain": "She ran 400 m in all, but finished at the start, so her straight-line change of position is zero."
+            },
+            {
+              "question": "Which force is a non-contact force?",
+              "options": [
+                "Gravity",
+                "Friction",
+                "Tension"
+              ],
+              "answer": 0,
+              "explain": "Gravity acts at a distance, without touching. Friction and tension need the objects to touch."
+            },
+            {
+              "question": "A rocket has a thrust of 15,000 N upwards and a weight of 9,000 N. What is the resultant force?",
+              "options": [
+                "6,000 N upwards",
+                "24,000 N upwards",
+                "6,000 N downwards"
+              ],
+              "answer": 0,
+              "explain": "Opposite forces subtract: 15,000 − 9,000 = 6,000 N, in the direction of the bigger force, upwards."
+            },
+            {
+              "question": "Forces of 9 N and 12 N act at right angles. What is the resultant?",
+              "options": [
+                "15 N",
+                "21 N",
+                "3 N"
+              ],
+              "answer": 0,
+              "explain": "R² = 9² + 12² = 81 + 144 = 225, so R = 15 N."
+            },
+            {
+              "question": "A force of 20 N acts at 30° above the horizontal. What is its horizontal component, to 3 significant figures?",
+              "options": [
+                "17.3 N",
+                "10.0 N",
+                "20.0 N"
+              ],
+              "answer": 0,
+              "explain": "Horizontal component = 20 × cos 30° = 20 × 0.866 = 17.3 N. The vertical component is 20 × sin 30° = 10.0 N."
+            },
+            {
+              "question": "On a scale drawing, 1 cm stands for 50 N. The resultant arrow measures 7.4 cm. What force is this?",
+              "options": [
+                "370 N",
+                "57.4 N",
+                "6.8 N"
+              ],
+              "answer": 0,
+              "explain": "Each centimetre is 50 N, so 7.4 cm is 7.4 × 50 = 370 N."
+            },
+            {
+              "question": "A ship is pulled by two tugs with 30 kN east and 40 kN north. In which direction is the resultant?",
+              "options": [
+                "About 53° north of east",
+                "About 37° north of east",
+                "Exactly north-east, at 45°"
+              ],
+              "answer": 0,
+              "explain": "tan θ = 40 ÷ 30 = 1.333, so θ = 53° north of east (to the nearest degree). The resultant leans towards the bigger force, so it is more than 45°. Its size is √(900 + 1,600) = 50 kN."
+            }
+          ],
+          "remember": [
+            "Scalars have a size only; vectors have a size and a direction.",
+            "A free-body diagram shows every force acting on one object, as labelled arrows.",
+            "Along a line: same direction add, opposite directions subtract.",
+            "At right angles: R² = F₁² + F₂², and tan θ = F₂ ÷ F₁; or use a scale drawing tip to tail.",
+            "A force F at an angle θ has components F cos θ and F sin θ.",
+            "Zero resultant: the velocity stays the same; a non-zero resultant changes it."
+          ],
+          "activity": {
+            "title": "Forces on paper",
+            "materials": [
+              "squared or plain paper, a sharp pencil and a ruler",
+              "a protractor",
+              "a calculator (many calculators have sin, cos and tan buttons; set to degrees)"
+            ],
+            "steps": [
+              "Choose a scale of 1 cm for 1 N. Draw a 6 cm arrow pointing right (6 N east). From its tip, draw an 8 cm arrow pointing up the page (8 N north).",
+              "Draw the resultant from the start of the first arrow to the tip of the second. Measure its length and convert it to newtons.",
+              "Measure the angle between the first arrow and the resultant with the protractor.",
+              "Check both answers by calculation: R² = 6² + 8², and tan θ = 8 ÷ 6.",
+              "Now try two forces that are not at right angles: 5 N east, then 5 N at 60° above east. Draw them tip to tail and measure the resultant. Compare it with the 10 N you would get along a line.",
+              "Write one sentence about when adding the sizes gives the right answer, and when it does not."
+            ],
+            "safety": "This is a paper, ruler and protractor activity at the table: nothing is pulled, lifted or thrown."
+          },
+          "tutor": {
+            "prepare": "Find paper, a ruler, a protractor and a calculator, and check that the calculator is set to degrees: sin 30 should give 0.5. Read the pages and the examples (10 minutes).",
+            "steps": [
+              "Ask the warm-up question. Say: today we treat forces as arrows that have a size and a direction.",
+              "Read the hook and page 1. Ask the student to sort ten quantities you call out into scalars and vectors.",
+              "Read page 2. Ask the student to describe, in words, the free-body diagram of a phone lying on a table and of a person standing in a lift.",
+              "Read page 3. Ask: what happens to a moving car if the forward and backward forces balance?",
+              "Read page 4. Work the 3 N and 4 N example together on the board, with Pythagoras and tan.",
+              "Read page 5. Work out the sledge components together and do the Pythagoras check.",
+              "Work through the three examples and the together questions.",
+              "Do the scale drawings together, then let the student do the practice alone."
+            ],
+            "mistakes": [
+              "Adding the sizes of forces that are at an angle: that only works along a line.",
+              "Using sin where cos is needed: with θ measured from the horizontal, horizontal = F cos θ.",
+              "Drawing forces that act on other objects on a free-body diagram.",
+              "Thinking a zero resultant means the object must be still: it can be moving at a steady velocity."
+            ],
+            "ifStuck": "Walk it: in a room, take 3 steps forward and then 4 steps to the side. Measure the straight line back to the start with steps or a tape: about 5 steps. That is a resultant at right angles.",
+            "stretch": "Ask: two forces of 10 N each act on an object. What are the biggest and smallest possible resultants, and at what angle between them is the resultant 10 N? (Biggest 20 N, along the same line; smallest 0 N, opposite. The resultant is 10 N when they are at 120° to each other: the tip-to-tail triangle is then equilateral.)"
+          }
+        },
+        {
+          "id": "sc-1517-c14-l2",
+          "title": "Velocity, acceleration and motion graphs",
+          "minutes": 50,
+          "goal": "By the end you can calculate acceleration from a change in velocity, use v² − u² = 2 a s, find speed from the gradient of a distance-time graph, and find acceleration and distance from the gradient and area of a velocity-time graph.",
+          "hook": "A train timetable, a sprinter's race and a lift that starts and stops smoothly all depend on acceleration: how quickly speed changes. Engineers who design lifts and trains keep the acceleration small enough to be comfortable, and sports scientists study a sprinter's first few strides. In science 12-14 you used speed = distance ÷ time and drew distance-time graphs. In this lesson you will add velocity-time graphs, which hide a surprising amount of information in their slopes and areas.",
+          "warmUp": {
+            "question": "In science 12-14 you used distance-time graphs. What does a flat, horizontal line on a distance-time graph mean?",
+            "options": [
+              "The object is not moving",
+              "The object is moving at a steady speed",
+              "The object is speeding up"
+            ],
+            "answer": 0,
+            "explain": "A flat line means the distance is not changing as time goes on, so the object is stopped. A straight sloping line means a steady speed."
+          },
+          "pages": [
+            {
+              "heading": "Speed, velocity and distance-time graphs",
+              "text": "Speed = distance ÷ time, in metres per second (m/s). Velocity is speed in a stated direction. Some typical speeds are useful to know, all of them rough: a person walking about 1.5 m/s, running about 3 m/s and cycling about 6 m/s; sound in air travels at about 330 to 340 m/s. On a distance-time graph, the gradient, or slope, of the line is the speed: gradient = change in distance ÷ change in time. A steeper line means a faster speed. If the line curves, the speed is changing: a line that gets steeper shows an object speeding up, and one that flattens out shows it slowing down. To find the speed at one moment on a curve, draw a tangent, a straight line that just touches the curve at that point, and find its gradient. For example, if a tangent rises 30 m over 5 s, the speed at that moment is 30 ÷ 5 = 6 m/s. When a question asks for the average speed of a whole journey, use the total distance divided by the total time, including any stops.",
+              "board": [
+                "speed = distance ÷ time (m/s) · velocity = speed in a stated direction",
+                "typical: walking ≈ 1.5 m/s · running ≈ 3 m/s · cycling ≈ 6 m/s · sound in air ≈ 330-340 m/s",
+                "DISTANCE-TIME graph: GRADIENT = SPEED · steeper = faster",
+                "curve getting steeper: speeding up · flattening: slowing down",
+                "speed at one moment: draw a TANGENT and find its gradient (30 m ÷ 5 s = 6 m/s)",
+                "average speed = total distance ÷ total time (with stops)"
+              ],
+              "check": {
+                "question": "A straight line on a distance-time graph goes from 0 m at 0 s to 120 m at 40 s. What is the speed?",
+                "options": [
+                  "3 m/s",
+                  "4,800 m/s",
+                  "0.33 m/s"
+                ],
+                "answer": 0,
+                "explain": "The gradient is the speed: 120 m ÷ 40 s = 3 m/s."
+              }
+            },
+            {
+              "heading": "Acceleration",
+              "text": "Acceleration tells you how quickly the velocity changes. Acceleration = change in velocity ÷ time taken, written a = (v − u) ÷ t, where u is the starting velocity and v is the final velocity. The unit is metres per second squared, m/s², which means metres per second gained every second. A car that goes from 0 to 20 m/s in 8 s has an acceleration of (20 − 0) ÷ 8 = 2.5 m/s²: it gains 2.5 m/s every second. If an object slows down, v is smaller than u, so the acceleration is negative. This is often called a deceleration. A bus slowing from 15 m/s to 5 m/s in 4 s has a = (5 − 15) ÷ 4 = −2.5 m/s², a deceleration of 2.5 m/s². Because acceleration is a vector, an object going round a circle at a steady speed is also accelerating, because its direction changes. An object falling freely near the Earth's surface, with no air resistance, accelerates at about 9.8 m/s², whatever its mass. The equation can be turned round: v = u + a t, and t = (v − u) ÷ a.",
+              "board": [
+                "ACCELERATION = change in velocity ÷ time · a = (v − u) ÷ t",
+                "u = starting velocity · v = final velocity · unit: m/s²",
+                "0 → 20 m/s in 8 s: a = 20 ÷ 8 = 2.5 m/s²",
+                "slowing: a is NEGATIVE (deceleration) · 15 → 5 m/s in 4 s: a = −2.5 m/s²",
+                "free fall near the Earth, no air resistance: about 9.8 m/s²",
+                "v = u + a t · t = (v − u) ÷ a"
+              ],
+              "check": {
+                "question": "A cyclist speeds up from 2 m/s to 8 m/s in 4 s. What is the acceleration?",
+                "options": [
+                  "1.5 m/s²",
+                  "2.5 m/s²",
+                  "24 m/s²"
+                ],
+                "answer": 0,
+                "explain": "a = (v − u) ÷ t = (8 − 2) ÷ 4 = 6 ÷ 4 = 1.5 m/s². Using 8 ÷ 4 would forget the starting velocity."
+              }
+            },
+            {
+              "heading": "Velocity-time graphs",
+              "text": "A velocity-time graph has time along the bottom and velocity up the side. It is easy to confuse with a distance-time graph, so always read the labels first. On a velocity-time graph, a horizontal line means a steady velocity, not stopped: the object keeps moving at the same speed. A straight line sloping up means a steady acceleration, and a line sloping down means a steady deceleration. The gradient of the line is the acceleration: gradient = change in velocity ÷ change in time. A steeper line means a bigger acceleration. The area under the line, between the line and the time axis, is the distance travelled. For a horizontal line, the area is a rectangle: velocity × time. For a straight line from zero, the area is a triangle: ½ × base × height. For a shape made of both, split it into rectangles and triangles and add their areas. If the line is curved, count the squares under it and multiply by the distance that one square stands for. For example, if one square is 1 m/s by 2 s, each square stands for 2 m.",
+              "board": [
+                "VELOCITY-TIME graph: read the labels first!",
+                "horizontal line: STEADY VELOCITY (still moving) · sloping up: accelerating · down: decelerating",
+                "GRADIENT = ACCELERATION",
+                "AREA under the line = DISTANCE travelled",
+                "rectangle: v × t · triangle: ½ × base × height · split mixed shapes",
+                "curved: count squares × the distance one square stands for (1 m/s × 2 s = 2 m)"
+              ],
+              "check": {
+                "question": "On a velocity-time graph a line goes straight from 0 m/s at 0 s to 10 m/s at 5 s. How far has the object travelled in those 5 s?",
+                "options": [
+                  "25 m",
+                  "50 m",
+                  "2 m"
+                ],
+                "answer": 0,
+                "explain": "The distance is the area of the triangle under the line: ½ × 5 s × 10 m/s = 25 m. The gradient, 10 ÷ 5 = 2 m/s², is the acceleration, not the distance."
+              }
+            },
+            {
+              "heading": "A useful equation: v² − u² = 2 a s",
+              "text": "When the acceleration is steady, there is an equation that links the starting and final velocities with the acceleration and the distance, without needing the time: v² − u² = 2 a s. Here u is the starting velocity, v the final velocity, a the acceleration and s the distance, or more exactly the displacement. It comes from the velocity-time graph: the area under a straight sloping line, and the gradient of the same line, combine to give it. Here is how to use it. A car starts from rest (u = 0) and accelerates at 2 m/s² for 25 m. Then v² − 0² = 2 × 2 × 25 = 100, so v² = 100 and v = 10 m/s. It works for slowing down too. A car going at 20 m/s brakes with a deceleration of 5 m/s², so a = −5 m/s², and stops, so v = 0. Then 0² − 20² = 2 × (−5) × s, which gives −400 = −10 s, so s = 40 m. Notice that the stopping distance depends on the square of the speed. You will use this in lesson 4.",
+              "board": [
+                "for STEADY acceleration: v² − u² = 2 a s",
+                "u start velocity · v final velocity · a acceleration · s distance (displacement)",
+                "from rest, a = 2 m/s², s = 25 m: v² = 2 × 2 × 25 = 100 → v = 10 m/s",
+                "braking: u = 20 m/s, v = 0, a = −5 m/s²: −400 = −10 s → s = 40 m",
+                "braking distance depends on the SQUARE of the speed"
+              ],
+              "check": {
+                "question": "A ball is dropped from rest and falls 4.9 m with no air resistance (g = 9.8 m/s²). How fast is it going at the bottom?",
+                "options": [
+                  "9.8 m/s",
+                  "96 m/s",
+                  "4.9 m/s"
+                ],
+                "answer": 0,
+                "explain": "v² = u² + 2 a s = 0 + 2 × 9.8 × 4.9 = 96.04, so v = √96.04 = 9.8 m/s. 96 is v², not v."
+              }
+            },
+            {
+              "heading": "Reading a whole journey",
+              "text": "A velocity-time graph of a whole journey can be read in stages. Take this example. A tram starts from rest and its velocity rises steadily to 12 m/s in 6 s. It then travels at 12 m/s for 10 s, and slows steadily to rest in the last 4 s. Stage 1, the gradient: 12 ÷ 6 = 2 m/s². The area is a triangle: ½ × 6 × 12 = 36 m. Stage 2, the gradient is zero: no acceleration. The area is a rectangle: 12 × 10 = 120 m. Stage 3, the gradient: (0 − 12) ÷ 4 = −3 m/s², a deceleration of 3 m/s². The area is a triangle: ½ × 4 × 12 = 24 m. The total distance is 36 + 120 + 24 = 180 m, in a total time of 6 + 10 + 4 = 20 s, so the average speed is 180 ÷ 20 = 9 m/s. Always describe each stage in words too: speeding up steadily, a steady speed, slowing down steadily. If the line goes below the time axis, the object is moving backwards, in the opposite direction.",
+              "board": [
+                "tram: 0 → 12 m/s in 6 s · 12 m/s for 10 s · 12 → 0 m/s in 4 s",
+                "stage 1: a = 12 ÷ 6 = 2 m/s² · area ½ × 6 × 12 = 36 m",
+                "stage 2: a = 0 · area 12 × 10 = 120 m",
+                "stage 3: a = −12 ÷ 4 = −3 m/s² · area ½ × 4 × 12 = 24 m",
+                "total 180 m in 20 s → average speed 9 m/s",
+                "below the time axis = moving backwards"
+              ],
+              "check": {
+                "question": "In stage 2 of the tram's journey the line is horizontal. What is the tram doing?",
+                "options": [
+                  "Moving at a steady 12 m/s",
+                  "Standing still at a tram stop",
+                  "Accelerating at 12 m/s²"
+                ],
+                "answer": 0,
+                "explain": "On a velocity-time graph a horizontal line means the velocity is not changing: the tram moves at a steady 12 m/s. A stopped tram would be a line along the time axis, at 0 m/s."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A lift starts from rest and reaches 3.0 m/s in 2.0 s. Find its acceleration, and the time it would take to stop again from 3.0 m/s with a deceleration of 1.0 m/s².",
+              "steps": [
+                "Acceleration: a = (v − u) ÷ t = (3.0 − 0) ÷ 2.0 = 1.5 m/s².",
+                "Stopping: u = 3.0 m/s, v = 0, a = −1.0 m/s².",
+                "t = (v − u) ÷ a = (0 − 3.0) ÷ (−1.0) = 3.0 s.",
+                "Check: v = u + a t = 3.0 + (−1.0 × 3.0) = 0, as it should be."
+              ],
+              "answer": "The acceleration is 1.5 m/s², and it takes 3.0 s to stop."
+            },
+            {
+              "problem": "A train slows steadily from 30 m/s to 10 m/s over a distance of 400 m. Find its acceleration.",
+              "steps": [
+                "Write what you know: u = 30 m/s, v = 10 m/s, s = 400 m; the time is not given, so use v² − u² = 2 a s.",
+                "10² − 30² = 2 × a × 400, so 100 − 900 = 800 a.",
+                "−800 = 800 a, so a = −1.0 m/s².",
+                "The minus sign means it is slowing down: a deceleration of 1.0 m/s²."
+              ],
+              "answer": "a = −1.0 m/s², a deceleration of 1.0 m/s²."
+            },
+            {
+              "problem": "A velocity-time graph for a runner: from rest the velocity rises steadily to 4 m/s in 2 s, then stays at 4 m/s until 10 s. How far does she run in the 10 s, and what is her average speed?",
+              "steps": [
+                "Split the area into a triangle and a rectangle.",
+                "Triangle, 0 to 2 s: ½ × 2 × 4 = 4 m.",
+                "Rectangle, 2 to 10 s: 8 s at 4 m/s, so 4 × 8 = 32 m.",
+                "Total distance: 4 + 32 = 36 m. Average speed: 36 ÷ 10 = 3.6 m/s."
+              ],
+              "answer": "36 m, at an average speed of 3.6 m/s."
+            }
+          ],
+          "together": [
+            {
+              "question": "Two graphs both show a straight line sloping up. Graph P is distance-time and graph Q is velocity-time. What is the object doing in each?",
+              "options": [
+                "P: moving at a steady speed · Q: speeding up steadily",
+                "P: speeding up steadily · Q: moving at a steady speed",
+                "Both: moving at the same steady speed, so the graphs show the same thing"
+              ],
+              "answer": 0,
+              "explain": "On a distance-time graph the gradient is the speed, so a straight line means a steady speed. On a velocity-time graph the gradient is the acceleration, so a straight line up means a steady acceleration."
+            },
+            {
+              "question": "A car brakes from 30 m/s to rest at a steady 6 m/s². How far does it travel while braking?",
+              "options": [
+                "75 m",
+                "5 m",
+                "150 m"
+              ],
+              "answer": 0,
+              "explain": "v² − u² = 2 a s: 0 − 30² = 2 × (−6) × s, so −900 = −12 s and s = 75 m. The braking time would be 30 ÷ 6 = 5 s, which is a time, not a distance."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What is the unit of acceleration?",
+              "options": [
+                "m/s²",
+                "m/s",
+                "N/kg²"
+              ],
+              "answer": 0,
+              "explain": "Acceleration is metres per second gained each second: metres per second squared, m/s²."
+            },
+            {
+              "question": "What does the gradient of a velocity-time graph show?",
+              "options": [
+                "The acceleration",
+                "The distance travelled",
+                "The time taken"
+              ],
+              "answer": 0,
+              "explain": "Gradient = change in velocity ÷ change in time, which is the acceleration. The area under the line gives the distance."
+            },
+            {
+              "question": "A car goes from rest to 27 m/s in 9 s. What is its acceleration?",
+              "options": [
+                "3 m/s²",
+                "243 m/s²",
+                "0.33 m/s²"
+              ],
+              "answer": 0,
+              "explain": "a = (27 − 0) ÷ 9 = 3 m/s²."
+            },
+            {
+              "question": "A skateboarder slows from 15 m/s to rest in 3 s. What is the acceleration?",
+              "options": [
+                "−5 m/s²",
+                "5 m/s²",
+                "−45 m/s²"
+              ],
+              "answer": 0,
+              "explain": "a = (0 − 15) ÷ 3 = −5 m/s². The minus sign shows a deceleration."
+            },
+            {
+              "question": "A velocity-time graph has a horizontal line at 5 m/s from 0 s to 12 s. How far does the object travel?",
+              "options": [
+                "60 m",
+                "2.4 m",
+                "17 m"
+              ],
+              "answer": 0,
+              "explain": "The area under the line is a rectangle: 5 m/s × 12 s = 60 m."
+            },
+            {
+              "question": "A distance-time graph is a curve that gets steeper and steeper. What is the object doing?",
+              "options": [
+                "Speeding up",
+                "Slowing down",
+                "Moving at a steady speed"
+              ],
+              "answer": 0,
+              "explain": "The gradient of a distance-time graph is the speed. A line that gets steeper means the speed is increasing."
+            },
+            {
+              "question": "A velocity-time graph rises in a straight line from 0 to 8 m/s in 4 s. How far does the object travel in this time?",
+              "options": [
+                "16 m",
+                "32 m",
+                "2 m"
+              ],
+              "answer": 0,
+              "explain": "The area is a triangle: ½ × 4 × 8 = 16 m. 32 m would be the rectangle, and 2 is the acceleration in m/s²."
+            },
+            {
+              "question": "A trolley starts from rest and accelerates at 0.5 m/s² for 16 m. What is its final velocity?",
+              "options": [
+                "4 m/s",
+                "16 m/s",
+                "8 m/s"
+              ],
+              "answer": 0,
+              "explain": "v² = u² + 2 a s = 0 + 2 × 0.5 × 16 = 16, so v = √16 = 4 m/s."
+            }
+          ],
+          "remember": [
+            "Acceleration = change in velocity ÷ time: a = (v − u) ÷ t, in m/s²; slowing down gives a negative value.",
+            "For steady acceleration: v² − u² = 2 a s.",
+            "Distance-time graph: the gradient is the speed; use a tangent on a curve.",
+            "Velocity-time graph: the gradient is the acceleration; the area under the line is the distance.",
+            "A horizontal line on a velocity-time graph means a steady velocity, not stopped.",
+            "Free fall near the Earth with no air resistance: about 9.8 m/s²."
+          ],
+          "activity": {
+            "title": "A ramp, a toy car and a slow-motion film",
+            "materials": [
+              "a smooth board or a large hardback book as a ramp, propped on two or three books on the table",
+              "a toy car",
+              "a strip of paper along the ramp and the table, marked every 10 cm",
+              "a cushion at the end of the table to stop the car",
+              "a phone with a slow-motion or ordinary video setting, used by the adult",
+              "graph paper and a pencil"
+            ],
+            "steps": [
+              "The adult sets up the ramp on the table, with the paper strip along it and the cushion at the end so the car cannot fall off.",
+              "Let the car go from the top without pushing. The adult films it from the side, close to the marks.",
+              "Play the film back slowly. Using the clock on the video or counting frames, write down the time at which the front of the car passes each 10 cm mark (the adult helps).",
+              "Plot a distance-time graph. Does the line curve? What does that tell you about the speed?",
+              "Draw a tangent near the bottom of the ramp and find the speed there. Then estimate the acceleration down the ramp: final speed ÷ time taken.",
+              "Repeat with one more book under the ramp and compare the accelerations."
+            ],
+            "safety": "Work at the table with the adult: never climb or stand on a chair or a table, and keep the ramp low, no more than three books high. The adult handles the phone and sets up the ramp, and the cushion stops the car so it cannot fall off the table. Keep the floor clear so nobody trips. Small toy cars and parts are kept away from young children."
+          },
+          "tutor": {
+            "prepare": "Find a smooth board or a large book, a toy car, a cushion and a strip of paper marked every 10 cm. Try the slow-motion setting on a phone once, and see how to read the time on the playback. Read the pages and the examples (10 minutes).",
+            "steps": [
+              "Ask the warm-up question. Say: today we learn to read speed and acceleration from graphs, and we keep all our work at the table.",
+              "Read the hook and page 1. Ask the student to sketch a distance-time graph for a walk to a shop, a stop, and a walk back.",
+              "Read page 2. Ask: what does a negative acceleration mean?",
+              "Read page 3. Draw a velocity-time graph and ask the student to label each part: steady velocity, acceleration, deceleration.",
+              "Read page 4. Work both of the page's examples on the board, writing u, v, a and s each time.",
+              "Read page 5. Work through the tram journey together, stage by stage.",
+              "Work through the three examples and the together questions.",
+              "Do the ramp activity together, then let the student do the practice alone."
+            ],
+            "mistakes": [
+              "Reading a velocity-time graph as a distance-time graph: always read the axis labels first.",
+              "Thinking a horizontal line on a velocity-time graph means stopped: it means a steady velocity.",
+              "Forgetting the starting velocity: a = (v − u) ÷ t, not v ÷ t.",
+              "Forgetting the square root at the end of v² − u² = 2 a s."
+            ],
+            "ifStuck": "Use a table with three columns, time, velocity and change in velocity, for a car that gains 2 m/s every second: 0, 2, 4, 6, 8 m/s. The change each second is the acceleration, 2 m/s². Then draw the graph from the table.",
+            "stretch": "Ask: a ball is thrown straight up at 14.7 m/s. Taking g = 9.8 m/s² and ignoring air resistance, how long until it stops rising, and how high does it go? (t = 14.7 ÷ 9.8 = 1.5 s; s = 14.7² ÷ (2 × 9.8) = 216.09 ÷ 19.6 = 11.0 m, to 3 significant figures.)"
+          }
+        },
+        {
+          "id": "sc-1517-c14-l3",
+          "title": "Newton's laws",
+          "minutes": 50,
+          "goal": "By the end you can state Newton's three laws, explain inertia, use F = m a and W = m g in calculations, and pick out the two forces of a third-law pair.",
+          "hook": "A spacecraft far from any planet can coast for years without its engines running. A footballer kicks a ball and feels the ball push back on her foot. A loaded lorry needs a much longer time to speed up than an empty one. Isaac Newton explained all three with his laws of motion, published in 1687 in a book usually called the Principia. Engineers still use them to design cars, lifts and rockets. In this lesson you will learn the three laws and how to use them.",
+          "warmUp": {
+            "question": "In lesson 1, what happens to a moving object when the resultant force on it is zero?",
+            "options": [
+              "It keeps moving at the same speed in the same direction",
+              "It slows down and stops after a while",
+              "It speeds up until the force runs out"
+            ],
+            "answer": 0,
+            "explain": "A zero resultant force means no change in velocity: the object keeps the same speed in the same direction."
+          },
+          "pages": [
+            {
+              "heading": "Newton's first law and inertia",
+              "text": "Newton's first law says: an object stays at rest, or keeps moving at the same speed in the same direction, unless a resultant force acts on it. This goes against what many people expect. On Earth, a ball rolling on grass slows down and stops, so it is easy to think that moving things need a force to keep them going. In fact the ball stops because friction and air resistance act on it. With no resultant force, it would roll for ever. Spacecraft such as the two Voyager probes, launched in 1977, have travelled for decades far from the Sun with no engine pushing them along, because almost nothing acts to slow them. A car on a flat road needs its engine only to balance friction and air resistance; when the forces balance, it moves at a steady speed. The tendency of an object to keep doing what it is doing is called inertia. The more mass an object has, the more inertia it has, and the harder it is to start it, stop it or turn it. This is why passengers in a bus that brakes suddenly keep moving forward, and why seat belts are worn.",
+              "board": [
+                "FIRST LAW: at rest stays at rest · moving keeps the same velocity · UNLESS a resultant force acts",
+                "a rolling ball stops because of friction and air resistance, not because its force runs out",
+                "Voyager probes (launched 1977): coasting for decades with no engine pushing them",
+                "steady speed on a road: the driving force BALANCES friction and air resistance",
+                "INERTIA: the tendency to keep doing what it is doing · more mass → more inertia"
+              ],
+              "check": {
+                "question": "A puck slides across smooth ice at a steady 4 m/s. Which statement is right?",
+                "options": [
+                  "The resultant force on it is zero, or very close to zero",
+                  "A forward force of at least 4 N must be pushing it along",
+                  "Its inertia is running out, so it is about to stop"
+                ],
+                "answer": 0,
+                "explain": "A steady velocity means no resultant force, by the first law. On smooth ice the friction is so small that the puck keeps going a long way."
+              }
+            },
+            {
+              "heading": "Newton's second law: F = m a",
+              "text": "Newton's second law says how big a change a resultant force makes. The acceleration of an object is proportional to the resultant force on it, and inversely proportional to its mass: resultant force = mass × acceleration, F = m a. Use the resultant force, in newtons, the mass in kilograms, and the acceleration in m/s². This equation defines the newton: 1 N is the resultant force that gives a mass of 1 kg an acceleration of 1 m/s². Double the resultant force on the same mass and the acceleration doubles. Put the same force on double the mass and the acceleration halves. For example, a resultant force of 3,000 N on a car of mass 1,200 kg gives a = F ÷ m = 3,000 ÷ 1,200 = 2.5 m/s². The same force on a loaded van of mass 2,400 kg gives only 1.25 m/s². The mass in F = m a is a measure of the object's inertia: inertial mass = force ÷ acceleration. The equation also works for slowing down: the resultant force then points backwards and the acceleration is negative.",
+              "board": [
+                "SECOND LAW: resultant force = mass × acceleration · F = m a",
+                "F in newtons (N) · m in kilograms (kg) · a in m/s²",
+                "1 N gives 1 kg an acceleration of 1 m/s²",
+                "double F → double a · double m → half a",
+                "3,000 N on 1,200 kg → 2.5 m/s² · on 2,400 kg → 1.25 m/s²",
+                "inertial mass = force ÷ acceleration"
+              ],
+              "check": {
+                "question": "A resultant force of 12 N acts on a 4 kg trolley. What is its acceleration?",
+                "options": [
+                  "3 m/s²",
+                  "48 m/s²",
+                  "0.33 m/s²"
+                ],
+                "answer": 0,
+                "explain": "a = F ÷ m = 12 ÷ 4 = 3 m/s². Check: 4 × 3 = 12 N."
+              }
+            },
+            {
+              "heading": "Weight, mass and gravitational field strength",
+              "text": "Mass is the amount of matter in an object, in kilograms, and it is the same wherever the object is. Weight is the force of gravity on the object, in newtons, and it depends on where the object is. Weight = mass × gravitational field strength: W = m g. On Earth, g is about 9.8 N/kg: each kilogram is pulled down with about 9.8 N. In this chapter we use g = 9.8 N/kg unless a question says otherwise; some exam questions round it to 10 N/kg and tell you so. On the Moon, g is about 1.6 N/kg, so a 60 kg astronaut weighs about 60 × 9.8 = 588 N on Earth but only about 60 × 1.6 = 96 N on the Moon, with the same mass of 60 kg. Weight is measured with a newton meter, a spring balance marked in newtons. Notice that g has two units that mean the same thing: N/kg, as a field strength, and m/s², as the acceleration of a freely falling object. This is F = m a in action: if weight is the only force, a = W ÷ m = g, so every object, heavy or light, falls with the same acceleration when there is no air resistance.",
+              "board": [
+                "MASS: amount of matter (kg) · the same everywhere",
+                "WEIGHT: the force of gravity (N) · depends on where you are",
+                "W = m g · Earth: g ≈ 9.8 N/kg (some questions use 10, and say so) · Moon: g ≈ 1.6 N/kg",
+                "60 kg: Earth 588 N · Moon 96 N · mass still 60 kg",
+                "measured with a NEWTON METER",
+                "g in N/kg = g in m/s² → with no air resistance, everything falls with the same acceleration"
+              ],
+              "check": {
+                "question": "What is the weight of a 5.0 kg bag of rice on Earth, with g = 9.8 N/kg?",
+                "options": [
+                  "49 N",
+                  "5.0 N",
+                  "0.51 N"
+                ],
+                "answer": 0,
+                "explain": "W = m g = 5.0 × 9.8 = 49 N. The mass is 5.0 kg; the weight is a force, in newtons."
+              }
+            },
+            {
+              "heading": "Newton's third law",
+              "text": "Newton's third law says: when two objects interact, they put forces on each other that are equal in size and opposite in direction. If you push on a wall with 50 N, the wall pushes on you with 50 N. A swimmer pushes water backwards, and the water pushes the swimmer forwards. A rocket pushes hot gases out backwards, and the gases push the rocket forwards; it needs no air to push against. The two forces of a third-law pair are always the same type of force, they act along the same line, and, most important, they act on two different objects. That is why they never cancel each other out: to cancel, forces must act on the same object. A book resting on a table shows the trap. The book's weight (the Earth pulls the book down) and the table's push up on the book are equal and opposite, but they both act on the book, and they are different types, so they are not a third-law pair; they balance by the first law. The partner of the book's weight is the book pulling the Earth up with the same force; the partner of the table's push on the book is the book pushing down on the table.",
+              "board": [
+                "THIRD LAW: A pushes B → B pushes A with an EQUAL and OPPOSITE force",
+                "you push the wall 50 N → the wall pushes you 50 N · swimmer and water · rocket and gases",
+                "a third-law pair: SAME TYPE · same line · act on TWO DIFFERENT objects → never cancel",
+                "book on a table: weight and table's push are NOT a pair (both on the book, different types)",
+                "pairs: Earth pulls book down ↔ book pulls Earth up · table pushes book up ↔ book pushes table down"
+              ],
+              "check": {
+                "question": "A child pulls a sledge with a rope. What is the third-law partner of the child's pull on the rope?",
+                "options": [
+                  "The rope pulling back on the child with an equal force",
+                  "Friction from the snow acting backwards on the sledge",
+                  "The weight of the sledge pulling it down onto the snow"
+                ],
+                "answer": 0,
+                "explain": "A third-law pair is between the same two objects: the child pulls the rope, so the rope pulls the child, equally and in the opposite direction. Friction and weight act on the sledge and involve other objects."
+              }
+            },
+            {
+              "heading": "Using the three laws together",
+              "text": "Many problems use all three laws. Think of a skydiver jumping from a plane, as a physics problem. At first the only force is her weight, so she accelerates downwards at about 9.8 m/s² (second law). As she speeds up, air resistance grows, so the resultant force gets smaller and her acceleration falls. When air resistance equals her weight, the resultant is zero and she falls at a steady speed, her terminal velocity (first law). When the parachute opens, air resistance becomes much bigger than her weight: the resultant now points upwards, so she slows down, until air resistance falls to equal her weight again at a new, much lower terminal velocity. Meanwhile, at every moment she pushes on the air and the air pushes back on her with an equal force (third law). The method is the same for a lift, a car or a trolley: draw the free-body diagram, find the resultant force, then use F = m a. In school laboratories, the second law is tested with a trolley pulled by different falling masses, measuring the acceleration each time with light gates.",
+              "board": [
+                "skydiver, step by step:",
+                "jump: only weight → a ≈ 9.8 m/s² downwards",
+                "faster → more air resistance → smaller resultant → smaller acceleration",
+                "air resistance = weight → resultant 0 → TERMINAL VELOCITY",
+                "parachute opens: air resistance > weight → slows → a new, lower terminal velocity",
+                "METHOD: free-body diagram → resultant force → F = m a"
+              ],
+              "check": {
+                "question": "Just after a skydiver's parachute opens, which way does the resultant force on her point?",
+                "options": [
+                  "Upwards, so she slows down",
+                  "Downwards, so she speeds up",
+                  "Nowhere: it is zero, so her speed stays the same"
+                ],
+                "answer": 0,
+                "explain": "The open parachute makes air resistance much bigger than her weight, so the resultant points up. She is still moving down, but her velocity decreases until the forces balance again."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A cyclist and her bicycle have a total mass of 80 kg. The driving force is 200 N and the friction and air resistance together are 120 N. Find her acceleration.",
+              "steps": [
+                "Find the resultant force: 200 N forward − 120 N backward = 80 N forward.",
+                "Use F = m a, so a = F ÷ m.",
+                "a = 80 ÷ 80 = 1.0 m/s², forward.",
+                "Check: 80 kg × 1.0 m/s² = 80 N, the resultant force."
+              ],
+              "answer": "1.0 m/s² forward. Using the 200 N driving force alone would give the wrong answer, 2.5 m/s²."
+            },
+            {
+              "problem": "A car of mass 1,500 kg brakes from 20 m/s to rest in 5.0 s. Find the deceleration and the braking force.",
+              "steps": [
+                "Acceleration: a = (v − u) ÷ t = (0 − 20) ÷ 5.0 = −4.0 m/s².",
+                "Use F = m a: F = 1,500 × (−4.0) = −6,000 N.",
+                "The minus sign means the force points backwards, against the motion.",
+                "Check: 6,000 N ÷ 1,500 kg = 4.0 m/s², the size of the deceleration."
+              ],
+              "answer": "A deceleration of 4.0 m/s², from a braking force of 6,000 N backwards."
+            },
+            {
+              "problem": "A newton meter shows that a rock weighs 29.4 N on Earth (g = 9.8 N/kg). Find its mass, and what it would weigh on Mars, where g is about 3.7 N/kg.",
+              "steps": [
+                "From W = m g, m = W ÷ g = 29.4 ÷ 9.8 = 3.0 kg.",
+                "The mass is the same on Mars: 3.0 kg.",
+                "Weight on Mars: W = m g = 3.0 × 3.7 = 11.1 N, which is about 11 N.",
+                "Check: the weight on Mars is smaller, because g there is smaller, while the mass stays the same."
+              ],
+              "answer": "The mass is 3.0 kg everywhere; on Mars the rock would weigh about 11 N."
+            }
+          ],
+          "together": [
+            {
+              "question": "Kaito says: When a horse pulls a cart, the cart pulls back on the horse with an equal force, so the forces cancel and they can never move. Where is his mistake?",
+              "options": [
+                "The two forces act on different objects, so they cannot cancel; the horse moves because the ground pushes it forward more than the cart pulls back",
+                "The cart actually pulls back with a smaller force than the horse pulls, so the horse's force wins and they move",
+                "There is no mistake: the horse and cart only move because the third law does not apply to animals"
+              ],
+              "answer": 0,
+              "explain": "Third-law forces act on different objects. To see whether the horse speeds up, add only the forces on the horse: the ground's forward push on its hooves and the cart's backward pull. If the forward push is bigger, it accelerates."
+            },
+            {
+              "question": "The same resultant force acts on a 2 kg trolley and on an 8 kg trolley. How do their accelerations compare?",
+              "options": [
+                "The 2 kg trolley's acceleration is four times as big",
+                "The 8 kg trolley's acceleration is four times as big",
+                "They are equal, because the force is the same"
+              ],
+              "answer": 0,
+              "explain": "a = F ÷ m. With the same F, a quarter of the mass gives four times the acceleration: the 2 kg trolley has less inertia."
+            }
+          ],
+          "practice": [
+            {
+              "question": "Which statement is Newton's first law?",
+              "options": [
+                "An object keeps the same velocity unless a resultant force acts on it",
+                "Every moving object needs a steady force to keep it moving",
+                "Every force on an object is balanced by an equal force on the same object"
+              ],
+              "answer": 0,
+              "explain": "The first law: without a resultant force, an object stays at rest or keeps moving at the same speed in the same direction."
+            },
+            {
+              "question": "A resultant force of 6 N acts on a 2 kg ball. What is its acceleration?",
+              "options": [
+                "3 m/s²",
+                "12 m/s²",
+                "4 m/s²"
+              ],
+              "answer": 0,
+              "explain": "a = F ÷ m = 6 ÷ 2 = 3 m/s²."
+            },
+            {
+              "question": "What resultant force gives a 900 kg car an acceleration of 2.0 m/s²?",
+              "options": [
+                "1,800 N",
+                "450 N",
+                "902 N"
+              ],
+              "answer": 0,
+              "explain": "F = m a = 900 × 2.0 = 1,800 N."
+            },
+            {
+              "question": "What is the weight of a 12 kg suitcase on Earth, with g = 9.8 N/kg?",
+              "options": [
+                "117.6 N",
+                "12 N",
+                "1.22 N"
+              ],
+              "answer": 0,
+              "explain": "W = m g = 12 × 9.8 = 117.6 N, about 118 N."
+            },
+            {
+              "question": "An astronaut takes a 2 kg tool from the Earth to the Moon. What happens to its mass and its weight?",
+              "options": [
+                "The mass stays 2 kg; the weight becomes smaller",
+                "The mass becomes smaller; the weight stays the same",
+                "Both the mass and the weight stay the same"
+              ],
+              "answer": 0,
+              "explain": "Mass is the amount of matter, so it does not change. Weight is m × g, and g on the Moon (about 1.6 N/kg) is smaller than on Earth."
+            },
+            {
+              "question": "Which pair of forces is a Newton's third law pair?",
+              "options": [
+                "The Earth pulls a falling apple down; the apple pulls the Earth up",
+                "The weight of a lamp down; the tension in its cable up",
+                "The driving force on a car forward; air resistance on the car backward"
+              ],
+              "answer": 0,
+              "explain": "A third-law pair acts on two different objects and is the same type of force: gravity between the Earth and the apple. The other two pairs both act on one object."
+            },
+            {
+              "question": "Why is it harder to stop a loaded supermarket trolley than an empty one moving at the same speed?",
+              "options": [
+                "The loaded trolley has more mass, so more inertia",
+                "The loaded trolley has less friction with the floor",
+                "The empty trolley is pushed by more air resistance"
+              ],
+              "answer": 0,
+              "explain": "More mass means more inertia: by F = m a, a bigger force is needed to give the same deceleration."
+            },
+            {
+              "question": "A lift of total mass 800 kg is pulled up by a cable with a tension of 8,640 N (g = 9.8 N/kg). What is its acceleration?",
+              "options": [
+                "1.0 m/s² upwards",
+                "10.8 m/s² upwards",
+                "0 m/s², because the forces balance"
+              ],
+              "answer": 0,
+              "explain": "Weight = 800 × 9.8 = 7,840 N. Resultant = 8,640 − 7,840 = 800 N upwards. a = 800 ÷ 800 = 1.0 m/s² upwards. Using the tension alone gives 10.8 m/s², which forgets the weight."
+            }
+          ],
+          "remember": [
+            "First law: without a resultant force, velocity stays the same; inertia grows with mass.",
+            "Second law: resultant force = mass × acceleration, F = m a (N, kg, m/s²).",
+            "Weight = mass × gravitational field strength, W = m g; g ≈ 9.8 N/kg on Earth, about 1.6 N/kg on the Moon.",
+            "Mass is the same everywhere; weight changes with g.",
+            "Third law: forces come in equal and opposite pairs, of the same type, on two different objects.",
+            "Method: free-body diagram → resultant force → F = m a."
+          ],
+          "activity": {
+            "title": "Inertia and a balloon rocket",
+            "materials": [
+              "a plastic cup, a stiff playing card or postcard, and one coin",
+              "a long, round balloon, blown up by the adult",
+              "about 4 m of smooth string or fishing line, a drinking straw and sticky tape",
+              "a peg or a bulldog clip to hold the balloon's neck closed",
+              "a tape measure"
+            ],
+            "steps": [
+              "Inertia: put the card on top of the plastic cup and the coin in the middle of the card. Flick the card sharply sideways with a finger. Watch where the coin goes. Then try pulling the card slowly. Explain the difference with the first law.",
+              "Rocket: thread the string through the straw. The adult ties the string tightly between two chairs, at about table height, across the room away from any doorway.",
+              "The adult blows up the balloon and clips its neck closed. Tape the balloon under the straw, with the neck pointing towards one chair.",
+              "Pull the straw and balloon back to that end. Take the clip off and let go. Measure how far the balloon travels along the string.",
+              "Repeat three times, then try a balloon blown up only half as much. Compare the distances.",
+              "Explain the motion with the third law: what pushes on what, and in which directions?"
+            ],
+            "safety": "Work indoors at table height with the adult, and never climb or stand on a chair or a table. Use a plastic cup, never glass. The adult blows up and clips the balloons and ties the string, low and away from doorways so nobody walks into it, and takes it down straight after. Keep balloons, pieces of a burst balloon and the coin away from young children, who could put them in their mouths. Point the balloon along the string, never towards a face."
+          },
+          "tutor": {
+            "prepare": "Find a plastic cup, a card, a coin, a long balloon, a straw, tape, string and a clip. Practise the card flick once. Read the pages and the examples (10 minutes).",
+            "steps": [
+              "Ask the warm-up question. Say: today we meet Newton's three laws of motion.",
+              "Read the hook and page 1. Ask: why does a ball rolling on grass stop, if moving things do not need a force to keep moving?",
+              "Read page 2. Ask the student to predict the acceleration when the force doubles, and when the mass doubles.",
+              "Read page 3. Ask: what is the weight of a 1 kg bag of sugar on Earth, and on the Moon? (About 9.8 N and 1.6 N.)",
+              "Read page 4. Draw the book on the table and ask the student to name the partner of each force.",
+              "Read page 5. Ask the student to tell the skydiver's story in four stages, naming the law at each stage.",
+              "Work through the three examples and the together questions.",
+              "Do the activity together, then let the student do the practice alone."
+            ],
+            "mistakes": [
+              "Thinking a steady speed needs a resultant force: it needs a resultant of zero.",
+              "Using one force instead of the resultant force in F = m a.",
+              "Mixing up mass (kg) and weight (N), or giving weight in kilograms.",
+              "Thinking the two forces in a third-law pair act on the same object and cancel."
+            ],
+            "ifStuck": "Press your palms against the adult's palms and push gently: each of you feels a push. Then put two toy cars nose to nose with a folded strip of card pressed flat between them and let go: both roll apart. One interaction, two objects, two equal and opposite forces.",
+            "stretch": "Ask: a lift of mass 800 kg moves down and slows with a deceleration of 0.5 m/s². What is the tension in the cable? (Slowing while moving down means the resultant points up: T − W = m a, so T = 800 × 9.8 + 800 × 0.5 = 7,840 + 400 = 8,240 N.)"
+          }
+        },
+        {
+          "id": "sc-1517-c14-l4",
+          "title": "Stopping distances and road safety",
+          "minutes": 45,
+          "goal": "By the end you can explain that stopping distance = thinking distance + braking distance, name the factors that change each part, calculate both parts, and read typical stopping distances from a published table.",
+          "hook": "A driver sees a ball roll into the road ahead. Even with quick reactions and good brakes, the car travels a long way before it stops, and at higher speeds that distance grows much faster than you might expect. This is why there are lower speed limits near schools and in town centres, and why every driving test includes questions on stopping distances. In this lesson you will use the physics of lessons 2 and 3 to see where those distances come from. All our work is with numbers, published tables and a ruler at the table: never an experiment on or near a road.",
+          "warmUp": {
+            "question": "In lesson 2 you met v² − u² = 2 a s. A car braking with the same deceleration starts at twice the speed. What happens to its braking distance?",
+            "options": [
+              "It becomes four times as long",
+              "It becomes twice as long",
+              "It stays the same"
+            ],
+            "answer": 0,
+            "explain": "With v = 0, the distance is s = u² ÷ (2 × deceleration), so it depends on the square of the starting speed: 2² = 4 times as long."
+          },
+          "pages": [
+            {
+              "heading": "Two parts of a stopping distance",
+              "text": "When a driver sees a danger, the vehicle does not stop at once. First, the driver has to notice the danger, decide what to do and move a foot to the brake pedal. The time this takes is the reaction time, and the distance the vehicle travels in it, still at full speed, is the thinking distance. Second, once the brakes are on, the vehicle slows down over a distance called the braking distance. So stopping distance = thinking distance + braking distance. The UK Highway Code (Rule 126) prints a table of typical stopping distances for a car in good conditions, and its figures are widely used in teaching. They are typical values, not exact ones: real distances depend on the driver, the vehicle and the road. At 30 mph (about 48 km/h) the table gives 9 m thinking + 14 m braking = 23 m. At 50 mph (about 80 km/h) it gives 15 m + 38 m = 53 m. At 70 mph (about 112 km/h) it gives 21 m + 75 m = 96 m, which is about the length of a football pitch.",
+              "board": [
+                "STOPPING DISTANCE = THINKING DISTANCE + BRAKING DISTANCE",
+                "THINKING distance: travelled during the reaction time, at full speed",
+                "BRAKING distance: travelled while the brakes slow the vehicle",
+                "UK Highway Code, Rule 126, typical figures for a car in good conditions:",
+                "30 mph (≈ 48 km/h): 9 m + 14 m = 23 m",
+                "50 mph (≈ 80 km/h): 15 m + 38 m = 53 m · 70 mph (≈ 112 km/h): 21 m + 75 m = 96 m"
+              ],
+              "check": {
+                "question": "In a made-up test, a driver's thinking distance is 12 m and the braking distance is 24 m. What is the stopping distance?",
+                "options": [
+                  "36 m",
+                  "12 m",
+                  "288 m"
+                ],
+                "answer": 0,
+                "explain": "Stopping distance = thinking distance + braking distance = 12 + 24 = 36 m. (This matches the Highway Code's typical figures for 40 mph.)"
+              }
+            },
+            {
+              "heading": "Reaction time and thinking distance",
+              "text": "During the reaction time, the vehicle is still moving at its full speed, so thinking distance = speed × reaction time. Reaction times are often about 0.2 to 0.9 seconds, and they differ from person to person and from moment to moment. Working backwards from the Highway Code's figures, its thinking distances use a reaction time of about two-thirds of a second: at 30 mph, which is about 13.4 m/s, 13.4 × 0.67 = 9.0 m. Because the speed is multiplied by the reaction time, the thinking distance is proportional to the speed: double the speed and the thinking distance doubles, as the table shows, from 9 m at 30 mph to 18 m at 60 mph. Several things make the reaction time longer, and so the thinking distance longer. Tiredness slows reactions. Distraction does too: using a phone, even hands-free, or anything else that takes attention off the road. Alcohol and drugs slow reactions and judgement, and they are reasons never to drive. These are choices that every driver can control, which is why the law in many countries sets strict limits on alcohol for drivers and bans holding a phone while driving.",
+              "board": [
+                "THINKING DISTANCE = SPEED × REACTION TIME",
+                "reaction times: often about 0.2 to 0.9 s",
+                "Highway Code: about 0.67 s → 30 mph ≈ 13.4 m/s → 13.4 × 0.67 ≈ 9 m",
+                "thinking distance ∝ speed: double the speed → double (9 m → 18 m)",
+                "LONGER reaction time: tiredness · distraction (a phone) · alcohol or drugs: reasons never to drive"
+              ],
+              "check": {
+                "question": "A cyclist in a made-up example travels at 6 m/s and has a reaction time of 0.5 s. What is the thinking distance?",
+                "options": [
+                  "3 m",
+                  "12 m",
+                  "6.5 m"
+                ],
+                "answer": 0,
+                "explain": "Thinking distance = speed × reaction time = 6 × 0.5 = 3 m."
+              }
+            },
+            {
+              "heading": "Braking distance",
+              "text": "When the brakes are on, the brake pads press on discs or drums in the wheels, and friction slows the wheels. The braking force does work on the vehicle: work done = braking force × braking distance, and this work takes away the vehicle's kinetic energy, ½ m v², transferring it to the thermal store of the brakes, which get very hot. So F × d = ½ m v². For the same braking force, the braking distance is proportional to the square of the speed: double the speed and the braking distance becomes four times as long. The Highway Code table shows this: 14 m at 30 mph and 55 m at 60 mph, about four times as far. Several things make the braking distance longer. A higher speed, most of all. A heavier load, because more mass means more kinetic energy to remove. Wet or icy roads, loose gravel or leaves, because the tyres grip less: the Highway Code says that stopping distances will be at least double on wet roads (Rule 227) and can be ten times greater on icy roads than on dry roads (Rule 230). Worn tyres with little tread, and worn brakes, also make the braking force smaller.",
+              "board": [
+                "brakes: friction on the wheels · work done = braking force × braking distance",
+                "F × d = ½ m v² · kinetic energy → thermal store of the brakes (they get hot)",
+                "braking distance ∝ speed² · double the speed → four times (14 m → 55 m)",
+                "LONGER braking distance: higher speed · more mass · wet or icy roads, gravel, leaves · worn tyres · worn brakes",
+                "Highway Code: at least double in the wet (Rule 227) · can be ten times on ice (Rule 230)"
+              ],
+              "check": {
+                "question": "A car's braking distance on a dry road is 20 m at a certain speed. On icy roads, the Highway Code says stopping distances can be ten times greater than on dry roads. Which change on ice causes this?",
+                "options": [
+                  "Less grip between the tyres and the road, so a smaller braking force",
+                  "A longer reaction time, because the driver feels cold",
+                  "More mass, because ice sticks to the car and makes it heavier"
+                ],
+                "answer": 0,
+                "explain": "Ice gives the tyres much less grip, so the braking force is much smaller and, from F × d = ½ m v², the braking distance is much longer."
+              }
+            },
+            {
+              "heading": "Big forces and safety features",
+              "text": "Stopping quickly needs a big deceleration, and by F = m a a big deceleration needs a big force. A car of mass 1,200 kg stopping from 25 m/s in a braking distance of 50 m has a deceleration of 25² ÷ (2 × 50) = 6.25 m/s², so the braking force is 1,200 × 6.25 = 7,500 N. In a collision a car stops in a far shorter distance and time, so the forces are very much bigger. Safety features work by making the stopping time and distance for the people inside longer, so that the deceleration and the force on them are smaller. Crumple zones at the front and back of a car fold up in a collision, so the passenger area stops over a longer distance. Seat belts stretch a little, and airbags fill with gas and squash, both making the stop slower and spreading the force over a larger area. Cycle helmets have a layer that squashes for the same reason. Engineers test these features with crash-test dummies. We study them only through published information: there is never a test with a vehicle.",
+              "board": [
+                "quick stop → big deceleration → big force (F = m a)",
+                "1,200 kg, 25 m/s, stops in 50 m: a = 625 ÷ 100 = 6.25 m/s² → F = 7,500 N",
+                "SAFETY FEATURES: longer stopping time and distance for the people → smaller deceleration → smaller force",
+                "crumple zones · seat belts (stretch a little) · airbags (fill and squash) · cycle helmets",
+                "studied from published information only: no test with any vehicle"
+              ],
+              "check": {
+                "question": "How does a crumple zone help the people inside a car in a collision?",
+                "options": [
+                  "It makes the passenger area stop over a longer time, so the force is smaller",
+                  "It makes the car stop in a shorter time, so the collision is over sooner",
+                  "It makes the car heavier, so it has more inertia and stops more slowly"
+                ],
+                "answer": 0,
+                "explain": "By folding up, the crumple zone lets the passenger area slow down over a longer time and distance. A smaller deceleration means, by F = m a, a smaller force."
+              }
+            },
+            {
+              "heading": "Reading the numbers",
+              "text": "Put the whole Highway Code table side by side, in metres: 20 mph, 6 + 6 = 12; 30 mph, 9 + 14 = 23; 40 mph, 12 + 24 = 36; 50 mph, 15 + 38 = 53; 60 mph, 18 + 55 = 73; 70 mph, 21 + 75 = 96. The thinking distances go up by 3 m for every 10 mph: a straight-line pattern, because thinking distance is proportional to speed. The braking distances grow faster and faster: on a graph they make a curve that bends upwards, because braking distance depends on the speed squared. At low speeds the two parts are about equal; at high speeds braking is by far the bigger part. Compare 20 mph and 40 mph: the speed doubles, the thinking distance doubles from 6 m to 12 m, the braking distance quadruples from 6 m to 24 m, and the stopping distance trebles from 12 m to 36 m. This is why speed limits matter so much in places where people walk and cycle. Remember: these are typical figures for a car in good conditions on a dry road, as the Highway Code says; real ones can be much longer.",
+              "board": [
+                "Highway Code, typical, metres: 20 mph 6 + 6 = 12 · 30 mph 9 + 14 = 23 · 40 mph 12 + 24 = 36",
+                "50 mph 15 + 38 = 53 · 60 mph 18 + 55 = 73 · 70 mph 21 + 75 = 96",
+                "thinking: +3 m per 10 mph → a STRAIGHT LINE (∝ speed)",
+                "braking: a CURVE bending up (∝ speed²)",
+                "20 → 40 mph: thinking × 2 · braking × 4 · stopping × 3",
+                "typical figures, good dry conditions: real ones can be much longer"
+              ],
+              "check": {
+                "question": "Using the Highway Code table, how much longer is the typical stopping distance at 60 mph than at 30 mph?",
+                "options": [
+                  "50 m longer: 73 m instead of 23 m",
+                  "23 m longer: exactly double, 46 m",
+                  "9 m longer: the thinking distance doubles from 9 m to 18 m"
+                ],
+                "answer": 0,
+                "explain": "73 − 23 = 50 m. Doubling the speed doubles the thinking distance but roughly quadruples the braking distance, so the total is more than three times as long."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "In a made-up example, a car travels at 20 m/s. The driver's reaction time is 0.7 s, and the car brakes with a steady deceleration of 5.0 m/s². Find the stopping distance.",
+              "steps": [
+                "Thinking distance = speed × reaction time = 20 × 0.7 = 14 m.",
+                "Braking distance: from v² − u² = 2 a s with v = 0, u = 20 m/s and a = −5.0 m/s², 0 − 400 = −10 s, so s = 40 m.",
+                "Stopping distance = 14 + 40 = 54 m.",
+                "Check: the braking time is 20 ÷ 5.0 = 4 s, and the average speed while braking is 10 m/s, so 4 × 10 = 40 m."
+              ],
+              "answer": "14 m thinking + 40 m braking = 54 m."
+            },
+            {
+              "problem": "In a ruler-drop test at the table, the ruler falls 18 cm before it is caught. Using g = 9.8 m/s² and s = ½ g t², find the reaction time.",
+              "steps": [
+                "Change to metres: 18 cm = 0.18 m. The ruler starts from rest and falls freely.",
+                "s = ½ g t², so t² = 2 s ÷ g = 2 × 0.18 ÷ 9.8 = 0.0367.",
+                "t = √0.0367 = 0.19 s (to 2 significant figures).",
+                "Check: ½ × 9.8 × 0.19² = 0.177 m, close to 0.18 m."
+              ],
+              "answer": "A reaction time of about 0.19 s."
+            },
+            {
+              "problem": "A car of mass 1,000 kg travels at 15 m/s. The brakes give a braking force of 5,000 N. How far does it travel while braking?",
+              "steps": [
+                "Kinetic energy = ½ m v² = ½ × 1,000 × 15² = 112,500 J.",
+                "The brakes must do this much work: F × d = 112,500 J.",
+                "d = 112,500 ÷ 5,000 = 22.5 m.",
+                "Check with F = m a: a = 5,000 ÷ 1,000 = 5 m/s², and s = 15² ÷ (2 × 5) = 225 ÷ 10 = 22.5 m."
+              ],
+              "answer": "A braking distance of 22.5 m."
+            }
+          ],
+          "together": [
+            {
+              "question": "Which pair of changes would make the thinking distance longer but leave the braking distance the same?",
+              "options": [
+                "A tired driver, and a driver distracted by a phone",
+                "A wet road, and worn tyres with little tread",
+                "A heavier load, and worn brakes"
+              ],
+              "answer": 0,
+              "explain": "Tiredness and distraction lengthen the reaction time, so the thinking distance. Road, tyres, load and brakes change the braking distance."
+            },
+            {
+              "question": "At 10 m/s a car's braking distance is 8 m. With the same braking force, what is it at 30 m/s?",
+              "options": [
+                "72 m",
+                "24 m",
+                "16 m"
+              ],
+              "answer": 0,
+              "explain": "Braking distance ∝ speed². Three times the speed gives 3² = 9 times the distance: 9 × 8 = 72 m."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What is the stopping distance of a vehicle?",
+              "options": [
+                "Thinking distance + braking distance",
+                "Braking distance − thinking distance",
+                "Thinking distance × braking distance"
+              ],
+              "answer": 0,
+              "explain": "The vehicle first travels during the reaction time, then while braking, so the two distances add."
+            },
+            {
+              "question": "A car travels at 25 m/s. The driver's reaction time is 0.6 s. What is the thinking distance?",
+              "options": [
+                "15 m",
+                "41.7 m",
+                "25.6 m"
+              ],
+              "answer": 0,
+              "explain": "Thinking distance = speed × reaction time = 25 × 0.6 = 15 m."
+            },
+            {
+              "question": "Which factor changes the thinking distance?",
+              "options": [
+                "The driver being tired",
+                "The road being icy",
+                "The tyres being worn"
+              ],
+              "answer": 0,
+              "explain": "Tiredness slows reactions, so the car travels further before the brakes go on. Ice and worn tyres change the braking distance."
+            },
+            {
+              "question": "According to the Highway Code, what happens to stopping distances on a wet road?",
+              "options": [
+                "They are at least double those on a dry road",
+                "They are about the same as on a dry road",
+                "They are about half those on a dry road"
+              ],
+              "answer": 0,
+              "explain": "Water between the tyres and the road reduces the grip, so the Highway Code says stopping distances are at least doubled."
+            },
+            {
+              "question": "Where does the kinetic energy of a car go when it brakes to a stop?",
+              "options": [
+                "Mostly to the thermal store of the brakes, which get hot",
+                "Into the chemical store of the fuel, ready for later",
+                "Nowhere: the energy is destroyed by the braking force"
+              ],
+              "answer": 0,
+              "explain": "The work done by friction in the brakes transfers the kinetic energy to the thermal store of the brakes and the surroundings. Energy is never destroyed."
+            },
+            {
+              "question": "A ruler falls 0.20 m before it is caught. Using g = 9.8 m/s², about what is the reaction time?",
+              "options": [
+                "0.20 s",
+                "0.041 s",
+                "2.0 s"
+              ],
+              "answer": 0,
+              "explain": "t = √(2 s ÷ g) = √(2 × 0.20 ÷ 9.8) = √0.0408 = 0.20 s (to 2 significant figures)."
+            },
+            {
+              "question": "Why do seat belts and airbags reduce the force on the people in a car that stops suddenly?",
+              "options": [
+                "They make the people stop over a longer time, so the deceleration is smaller",
+                "They make the people stop over a shorter time, so the deceleration is bigger",
+                "They make the people lighter, so less force is needed to stop them"
+              ],
+              "answer": 0,
+              "explain": "A longer stopping time means a smaller deceleration, and by F = m a a smaller force on each person."
+            },
+            {
+              "question": "A 1,500 kg car stops from 20 m/s in a braking distance of 40 m. What is the average braking force?",
+              "options": [
+                "7,500 N",
+                "750 N",
+                "300,000 N"
+              ],
+              "answer": 0,
+              "explain": "Kinetic energy = ½ × 1,500 × 20² = 300,000 J. F = energy ÷ distance = 300,000 ÷ 40 = 7,500 N. 300,000 is the energy in joules, not the force."
+            }
+          ],
+          "remember": [
+            "Stopping distance = thinking distance + braking distance.",
+            "Thinking distance = speed × reaction time; it is proportional to speed.",
+            "Tiredness, distraction such as a phone, alcohol and drugs lengthen reaction times: they are reasons never to drive.",
+            "Braking: F × d = ½ m v², so braking distance is proportional to speed squared.",
+            "Speed, mass, wet or icy roads, worn tyres and worn brakes lengthen the braking distance.",
+            "Safety features lengthen the stopping time for the people, so the force on them is smaller.",
+            "Published figures, such as the UK Highway Code's, are typical values: never test on or near a road."
+          ],
+          "activity": {
+            "title": "Reaction-time ruler drop",
+            "materials": [
+              "a 30 cm ruler",
+              "a table and a chair for the catcher",
+              "paper, a pencil and a calculator"
+            ],
+            "steps": [
+              "The catcher sits at the table with the forearm resting on the table and the hand just over the edge, thumb and first finger open about 3 cm apart.",
+              "The adult holds the ruler by its top end, hanging straight down, with the 0 cm mark level with the top of the catcher's thumb.",
+              "Without warning, the adult lets go. The catcher pinches the ruler as fast as possible. Read the mark at the top of the thumb, in centimetres.",
+              "Do ten drops and find the mean distance, leaving out any drop that was clearly a guess.",
+              "Change the mean to metres and work out the reaction time with t = √(2 s ÷ g), using g = 9.8 m/s².",
+              "Repeat ten drops while the catcher counts backwards aloud in threes from 100, as a distraction. Compare the two mean reaction times, and use each to work out the thinking distance at 13.4 m/s (30 mph)."
+            ],
+            "safety": "Do this only at the table, sitting down. Never test reactions, thinking distances or stopping distances on or near a road, with a bicycle, a car or any vehicle: those figures come only from published tables and videos. The adult drops the ruler straight down and never throws it, and keeps it away from faces and eyes."
+          },
+          "tutor": {
+            "prepare": "Find a 30 cm ruler and a calculator. If you wish, look up Rule 126 of the UK Highway Code (or your own country's driving rules) to see the table of typical stopping distances. Read the pages and the examples (10 minutes).",
+            "steps": [
+              "Ask the warm-up question. Say: today we study stopping distances with numbers, published tables and a ruler at the table only, never on or near a road or with any vehicle.",
+              "Read the hook and page 1. Write the equation stopping distance = thinking distance + braking distance on the board.",
+              "Read page 2. Ask the student to list the things that make a reaction time longer, and say plainly that alcohol, drugs and phones are reasons never to drive.",
+              "Read page 3. Ask: why does doubling the speed make the braking distance four times as long?",
+              "Read page 4. Work the 1,200 kg example together, then ask how a crumple zone makes the force smaller.",
+              "Read page 5. Ask the student to plot the thinking and braking distances against speed, and describe the two shapes.",
+              "Work through the three examples and the together questions.",
+              "Do the ruler drop together, then let the student do the practice alone."
+            ],
+            "mistakes": [
+              "Thinking the car starts to slow as soon as the danger appears: it travels the whole thinking distance at full speed.",
+              "Thinking braking distance is proportional to speed: it is proportional to speed squared.",
+              "Mixing up the factors: the driver changes the thinking distance; the road, tyres, brakes, mass and speed change the braking distance.",
+              "Taking the published figures as exact: they are typical values for good conditions."
+            ],
+            "ifStuck": "Use a table with two columns, speed and speed squared: 1, 2, 3, 4 and 1, 4, 9, 16. Show that the braking distance follows the second column and the thinking distance the first.",
+            "stretch": "Ask: from the Highway Code table, the braking distance at 70 mph is 75 m. Assuming a steady deceleration, what deceleration does that imply? (70 mph ≈ 31.3 m/s; a = 31.3² ÷ (2 × 75) = 979.7 ÷ 150 ≈ 6.5 m/s².)"
+          }
+        },
+        {
+          "id": "sc-1517-c14-l5",
+          "title": "Springs and elasticity",
+          "minutes": 50,
+          "goal": "By the end you can tell elastic from inelastic deformation, use Hooke's law F = k e, find the spring constant and the limit of proportionality from a force-extension graph, and calculate the energy stored in a stretched spring.",
+          "hook": "A car's suspension, a mattress, a trampoline and the newton meter in a laboratory all depend on springs that stretch or squash by a predictable amount and then spring back. Engineers who design bridges and buildings also need to know how far a material can be stretched before it is damaged for good. In science 12-14 you met Hooke's law. In this lesson you will use it to find spring constants from graphs and to calculate the energy a spring stores.",
+          "warmUp": {
+            "question": "In science 12-14 you measured extensions. A spring is 8.0 cm long with no load and 11.5 cm long with a load. What is the extension?",
+            "options": [
+              "3.5 cm",
+              "11.5 cm",
+              "19.5 cm"
+            ],
+            "answer": 0,
+            "explain": "Extension = new length − original length = 11.5 − 8.0 = 3.5 cm. The extension is the increase in length, not the whole length."
+          },
+          "pages": [
+            {
+              "heading": "Elastic and inelastic deformation",
+              "text": "To change the shape of an object, by stretching, squashing or bending it, you need more than one force. A spring hanging from a hook is stretched because the hook pulls it up at the top while the load pulls it down at the bottom; with only one force, the spring would simply move. Some changes of shape are elastic: when the forces are taken away, the object goes back to its original shape and length. A rubber band and a steel spring behave like this when they are stretched gently. Other changes are inelastic, also called plastic: the object stays changed after the forces are taken away. Modelling clay and a bent paper clip behave like this. Many materials are elastic for small forces and become inelastic if the forces are too big: a spring stretched too far is left longer for good. The point beyond which an object no longer returns to its original shape is called its elastic limit. Engineers keep the forces on a bridge or a crane well below the elastic limit of its parts.",
+              "board": [
+                "stretching, squashing, bending: needs MORE THAN ONE force",
+                "a hanging spring: the hook pulls up · the load pulls down",
+                "ELASTIC deformation: goes back to its original shape (a spring stretched gently)",
+                "INELASTIC (plastic) deformation: stays changed (modelling clay, a bent paper clip)",
+                "ELASTIC LIMIT: beyond it, the object does not go back"
+              ],
+              "check": {
+                "question": "A spring is stretched by a large load. When the load is taken off, the spring is 2 cm longer than before. What has happened?",
+                "options": [
+                  "It was stretched beyond its elastic limit, so the deformation was partly inelastic",
+                  "It was stretched elastically, so it is now permanently longer",
+                  "It was only squashed, not stretched, so it gained length"
+                ],
+                "answer": 0,
+                "explain": "An elastic change goes back completely. A spring left longer has been stretched beyond its elastic limit."
+              }
+            },
+            {
+              "heading": "Hooke's law: F = k e",
+              "text": "For a spring stretched elastically, the extension is directly proportional to the force: double the force and the extension doubles. This is Hooke's law, named after the English scientist Robert Hooke, who published it in 1678. It is written force = spring constant × extension, or F = k e. The force F is in newtons. The extension e is the increase in length, in metres: extension = new length − original length. The spring constant k is in newtons per metre (N/m). It tells you how stiff the spring is: k is the force needed to stretch the spring by 1 metre. A stiff car spring might have a k of many thousands of N/m; a soft laboratory spring might have a k of about 20 to 50 N/m. Hooke's law works for squashing a spring too, with e as the compression, the decrease in length. Take care with units: an extension measured in centimetres must be divided by 100 to give metres. For example, a force of 2.0 N stretches a spring by 5.0 cm, which is 0.050 m, so k = F ÷ e = 2.0 ÷ 0.050 = 40 N/m.",
+              "board": [
+                "HOOKE'S LAW (Robert Hooke, 1678): extension ∝ force",
+                "F = k e · F in N · e in m · k in N/m",
+                "EXTENSION = new length − original length (or compression = decrease in length)",
+                "k = the force to stretch the spring by 1 m · bigger k = stiffer spring",
+                "cm ÷ 100 → m · 2.0 N, 5.0 cm = 0.050 m → k = 2.0 ÷ 0.050 = 40 N/m"
+              ],
+              "check": {
+                "question": "A spring has a spring constant of 200 N/m. What force stretches it by 0.03 m?",
+                "options": [
+                  "6 N",
+                  "6,667 N",
+                  "0.00015 N"
+                ],
+                "answer": 0,
+                "explain": "F = k e = 200 × 0.03 = 6 N."
+              }
+            },
+            {
+              "heading": "Force-extension graphs",
+              "text": "If you hang loads on a spring and measure the extension each time, you can plot a force-extension graph, with the force on one axis and the extension on the other. While the spring obeys Hooke's law, the points lie on a straight line through the origin, because the extension is proportional to the force. If the force is on the vertical axis and the extension on the horizontal axis, the gradient of this straight part is the spring constant: k = change in force ÷ change in extension. A steeper line means a stiffer spring. If the loads keep increasing, the line eventually starts to curve: the extension grows faster than before for each extra newton. The point where the straight line ends is the limit of proportionality. Beyond it, Hooke's law no longer applies. For many springs, the elastic limit is at or just beyond the limit of proportionality, so a spring loaded past the straight part may be left permanently stretched. Some exam boards put extension on the vertical axis instead; then the gradient is 1 ÷ k, so always read the axes before using a gradient.",
+              "board": [
+                "FORCE-EXTENSION graph: a STRAIGHT LINE THROUGH THE ORIGIN while Hooke's law applies",
+                "force up, extension along: GRADIENT = k (steeper = stiffer)",
+                "the line starts to CURVE: the LIMIT OF PROPORTIONALITY",
+                "beyond it: Hooke's law no longer applies",
+                "the elastic limit is often at or just beyond it → the spring may stay stretched",
+                "extension up, force along: gradient = 1 ÷ k · READ THE AXES"
+              ],
+              "check": {
+                "question": "On a force-extension graph (force up, extension along), spring A's straight line is steeper than spring B's. Which statement is right?",
+                "options": [
+                  "Spring A has the bigger spring constant: it is stiffer",
+                  "Spring B has the bigger spring constant: it is stiffer",
+                  "Both springs have the same spring constant, because both lines are straight"
+                ],
+                "answer": 0,
+                "explain": "With force on the vertical axis, the gradient is k. A steeper line means more force for each metre of extension: a stiffer spring."
+              }
+            },
+            {
+              "heading": "Energy stored in a stretched spring",
+              "text": "Stretching a spring takes work, and while the spring is stretched elastically, that work is stored in its elastic potential store. When it is let go, the energy can be transferred to other stores, for example to the kinetic store of a toy launched by a spring. The work done is the area under the force-extension graph. Up to the limit of proportionality, the graph is a straight line through the origin, so the area is a triangle: ½ × F × e. Because F = k e, this gives the equation elastic potential energy = ½ × spring constant × extension², written E = ½ k e². Use E in joules, k in N/m and e in metres. Notice that the extension is squared: doubling the extension stores four times the energy. For example, a spring with k = 40 N/m stretched by 0.10 m stores E = ½ × 40 × 0.10² = ½ × 40 × 0.01 = 0.20 J. The equation is used only up to the limit of proportionality. Beyond that the graph curves, the area must be found by counting squares, and some of the work is not stored but changes the spring for good.",
+              "board": [
+                "work done stretching = energy in the ELASTIC POTENTIAL STORE",
+                "work done = AREA under the force-extension graph",
+                "straight line: area = ½ × F × e",
+                "E = ½ k e² (J, N/m, m) · up to the limit of proportionality",
+                "double the extension → four times the energy",
+                "k = 40 N/m, e = 0.10 m: E = ½ × 40 × 0.01 = 0.20 J"
+              ],
+              "check": {
+                "question": "A spring with k = 100 N/m is stretched by 0.1 m. How much energy does it store?",
+                "options": [
+                  "0.5 J",
+                  "5 J",
+                  "10 J"
+                ],
+                "answer": 0,
+                "explain": "E = ½ k e² = ½ × 100 × 0.1² = ½ × 100 × 0.01 = 0.5 J. Forgetting to square the extension gives 5 J."
+              }
+            },
+            {
+              "heading": "Investigating a spring safely",
+              "text": "In the standard investigation, a spring hangs from a hook or a clamp stand with a ruler beside it. The independent variable is the force, changed by adding masses: each 100 g mass has a weight of 0.1 × 9.8 = 0.98 N. The dependent variable is the extension, measured with the ruler. Control variables include using the same spring, at the same temperature, and measuring from the same point on the spring each time. A pointer, such as a strip of card taped to the bottom of the spring, makes the readings more accurate, and reading the ruler level with the pointer avoids a parallax error, the error from looking at a scale at an angle. Take each reading after the spring has stopped moving, and repeat the whole set, taking the load off again to check the spring returns to its original length. Work safely: a stretched spring or rubber band can snap or fly off, so keep eyes and face away from it and never stretch one towards a face. Wear safety glasses if you have them. Put a cushion under the masses so that a mass that falls cannot land on feet.",
+              "board": [
+                "INDEPENDENT: the force (100 g mass → 0.98 N) · DEPENDENT: the extension · CONTROL: same spring, same temperature, same point",
+                "a POINTER on the spring · read level with it → no PARALLAX error",
+                "read when the spring is still · repeat · unload to check it returns",
+                "SAFETY: eyes and face AWAY from a stretched spring · never stretched towards a face",
+                "safety glasses if you have them · a cushion under the masses, feet clear"
+              ],
+              "check": {
+                "question": "Why should the pointer be read with the eye level with it?",
+                "options": [
+                  "To avoid a parallax error from reading the scale at an angle",
+                  "To make the spring stretch further, so the readings are bigger",
+                  "To keep the spring at the same temperature during the test"
+                ],
+                "answer": 0,
+                "explain": "Looking at a scale from above or below makes the pointer seem to sit at a different mark. Reading level with it avoids this parallax error. Keep your face back from the spring while you do so."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A spring is 6.0 cm long with no load. With a load of 1.4 N it is 9.5 cm long. Find the extension and the spring constant.",
+              "steps": [
+                "Extension = new length − original length = 9.5 − 6.0 = 3.5 cm.",
+                "Change to metres: 3.5 ÷ 100 = 0.035 m.",
+                "k = F ÷ e = 1.4 ÷ 0.035 = 40 N/m.",
+                "Check: F = k e = 40 × 0.035 = 1.4 N."
+              ],
+              "answer": "An extension of 3.5 cm (0.035 m) and a spring constant of 40 N/m."
+            },
+            {
+              "problem": "Example results for a spring loaded with 100 g masses (g = 9.8 N/kg): force 0.98 N, 1.96 N, 2.94 N, 3.92 N, 4.90 N; extension 2.5 cm, 4.9 cm, 7.4 cm, 9.8 cm, 13.6 cm. Find the spring constant and say where the limit of proportionality is.",
+              "steps": [
+                "Change each extension to metres and find F ÷ e: 0.98 ÷ 0.025 = 39.2; 1.96 ÷ 0.049 = 40.0; 2.94 ÷ 0.074 = 39.7; 3.92 ÷ 0.098 = 40.0 N/m.",
+                "These four are all about 40 N/m, so the extension is proportional to the force up to 3.92 N.",
+                "For the last load, 4.90 ÷ 0.136 = 36.0 N/m. If the spring still obeyed Hooke's law, the extension would be 4.90 ÷ 40 = 0.1225 m, about 12.3 cm, not 13.6 cm.",
+                "So the graph is straight up to about 3.92 N and then curves."
+              ],
+              "answer": "k is about 40 N/m; the limit of proportionality lies between 3.92 N and 4.90 N."
+            },
+            {
+              "problem": "The spring with k = 40 N/m is stretched by 3.5 cm. How much energy does it store? How much would it store at twice the extension?",
+              "steps": [
+                "Change to metres: e = 0.035 m.",
+                "E = ½ k e² = ½ × 40 × 0.035² = 20 × 0.001225 = 0.0245 J.",
+                "At twice the extension, e = 0.070 m: E = 20 × 0.0049 = 0.098 J.",
+                "Check: 0.098 ÷ 0.0245 = 4, so doubling the extension gives four times the energy (as long as the spring is still within its limit of proportionality)."
+              ],
+              "answer": "About 0.0245 J (24.5 mJ); at twice the extension, 0.098 J, four times as much."
+            }
+          ],
+          "together": [
+            {
+              "question": "Spring P has k = 50 N/m and spring Q has k = 25 N/m. The same 2 N load hangs on each. Which statement is right?",
+              "options": [
+                "Q stretches twice as far as P: 0.08 m compared with 0.04 m",
+                "P stretches twice as far as Q: 0.08 m compared with 0.04 m",
+                "Both stretch 0.04 m, because the load is the same"
+              ],
+              "answer": 0,
+              "explain": "e = F ÷ k. For P: 2 ÷ 50 = 0.04 m. For Q: 2 ÷ 25 = 0.08 m. The softer spring, with the smaller k, stretches more."
+            },
+            {
+              "question": "On a force-extension graph, a straight line goes from the origin to 8 N at an extension of 0.04 m. How much energy is stored at that point?",
+              "options": [
+                "0.16 J",
+                "0.32 J",
+                "200 J"
+              ],
+              "answer": 0,
+              "explain": "The energy is the area of the triangle: ½ × 8 × 0.04 = 0.16 J. 0.32 J forgets the half, and 200 is the spring constant in N/m (8 ÷ 0.04)."
+            }
+          ],
+          "practice": [
+            {
+              "question": "Which is an example of inelastic deformation?",
+              "options": [
+                "Squashing a ball of modelling clay",
+                "Stretching a spring gently and letting go",
+                "Pulling a rubber band a little and letting it go back"
+              ],
+              "answer": 0,
+              "explain": "Modelling clay stays in its new shape: the change is inelastic. A gently stretched spring or band goes back to its shape."
+            },
+            {
+              "question": "What is the unit of the spring constant?",
+              "options": [
+                "N/m",
+                "N m",
+                "J/kg"
+              ],
+              "answer": 0,
+              "explain": "k = F ÷ e, so it is newtons per metre, N/m."
+            },
+            {
+              "question": "A spring is 12.0 cm long. With a load it is 15.5 cm long. What is the extension in metres?",
+              "options": [
+                "0.035 m",
+                "3.5 m",
+                "0.155 m"
+              ],
+              "answer": 0,
+              "explain": "Extension = 15.5 − 12.0 = 3.5 cm = 3.5 ÷ 100 = 0.035 m."
+            },
+            {
+              "question": "A force of 5 N stretches a spring by 0.25 m. What is the spring constant?",
+              "options": [
+                "20 N/m",
+                "1.25 N/m",
+                "0.05 N/m"
+              ],
+              "answer": 0,
+              "explain": "k = F ÷ e = 5 ÷ 0.25 = 20 N/m. Check: 20 × 0.25 = 5 N."
+            },
+            {
+              "question": "A spring with k = 30 N/m is stretched by 0.20 m. What force is needed?",
+              "options": [
+                "6 N",
+                "150 N",
+                "0.0067 N"
+              ],
+              "answer": 0,
+              "explain": "F = k e = 30 × 0.20 = 6 N."
+            },
+            {
+              "question": "What is the limit of proportionality?",
+              "options": [
+                "The point beyond which the extension is no longer proportional to the force",
+                "The biggest force a spring can take before it snaps into two pieces",
+                "The length of a spring when no force at all is acting on it"
+              ],
+              "answer": 0,
+              "explain": "Up to the limit of proportionality the force-extension graph is a straight line; beyond it, the line curves."
+            },
+            {
+              "question": "A spring with k = 80 N/m is stretched by 0.05 m. How much energy does it store?",
+              "options": [
+                "0.1 J",
+                "2 J",
+                "4 J"
+              ],
+              "answer": 0,
+              "explain": "E = ½ k e² = ½ × 80 × 0.05² = 40 × 0.0025 = 0.1 J. Forgetting to square the extension gives 2 J."
+            },
+            {
+              "question": "The extension of a spring is trebled, still within its limit of proportionality. What happens to the energy stored?",
+              "options": [
+                "It becomes nine times as big",
+                "It becomes three times as big",
+                "It becomes six times as big"
+              ],
+              "answer": 0,
+              "explain": "E = ½ k e². The extension is squared, so three times the extension gives 3² = 9 times the energy."
+            }
+          ],
+          "remember": [
+            "Changing shape needs more than one force; elastic changes go back, inelastic changes stay.",
+            "Hooke's law: F = k e, with e the extension in metres and k in N/m.",
+            "Extension = new length − original length.",
+            "Force-extension graph: straight through the origin up to the limit of proportionality; with force up, the gradient is k.",
+            "Energy stored = area under the graph = ½ k e², up to the limit of proportionality.",
+            "Keep eyes and face away from a stretched spring, and keep feet clear of hanging masses."
+          ],
+          "activity": {
+            "title": "Stretch a spring",
+            "materials": [
+              "a small steel spring with a loop or hook at each end",
+              "a sturdy hook, or a clamp stand set up and weighted by the adult on the table",
+              "a small bag or a mass hanger and up to five 100 g masses (or five 100 g bags of rice, closed)",
+              "a 30 cm ruler held upright beside the spring with tape or a clamp",
+              "a strip of card taped to the bottom of the spring as a pointer",
+              "a cushion, graph paper and a pencil; safety glasses if you have them"
+            ],
+            "steps": [
+              "The adult fixes the hook or the clamp stand firmly at the edge of the table and hangs the spring from it, with the ruler upright beside it and the cushion on the floor below.",
+              "Read the pointer against the ruler with the spring unloaded, with your eye level with the pointer and your face back from the spring. Write down this original reading.",
+              "Hang the empty bag or the hanger and add one 100 g mass gently. When the spring is still, read the pointer again and work out the extension.",
+              "Add the masses one at a time, up to five, reading the extension each time. Never add more than the five masses.",
+              "Take the masses off one at a time and check whether the spring goes back to its original reading.",
+              "Plot force (0.98 N per 100 g, with g = 9.8 N/kg) against extension in metres. Draw the best straight line through the origin, find its gradient (k), and say whether you reached the limit of proportionality."
+            ],
+            "safety": "Work at the table with the adult, standing on the floor: never climb or stand on a chair or a table. A stretched spring or band can snap or fly off, so keep your eyes and face away from it, never stretch it towards a face, and wear safety glasses if you have them. Use only small masses, no more than five of 100 g, and add them gently. Keep feet clear: the cushion goes under the masses, and nobody stands or puts their feet under them. Keep the masses and small parts away from young children."
+          },
+          "tutor": {
+            "prepare": "Find a small spring, five 100 g masses (or closed 100 g bags of rice) and a hook or clamp stand you can fix firmly at the table edge. Set up the ruler and pointer once before the lesson. Read the pages and the examples (10 minutes).",
+            "steps": [
+              "Ask the warm-up question. Say: today we stretch a spring at the table; we keep our eyes and face away from it, never stretch it towards a face, and keep our feet clear of the masses.",
+              "Read the hook and page 1. Ask the student to give one example of elastic and one of inelastic deformation from the home.",
+              "Read page 2. Ask: a spring with k = 50 N/m is stretched by 2 cm. What force is needed? (50 × 0.02 = 1 N.)",
+              "Read page 3. Sketch a force-extension graph that is straight and then curves, and ask the student to mark the limit of proportionality.",
+              "Read page 4. Work the 0.20 J example on the board, and ask why the half appears.",
+              "Read page 5. Ask the student to name the independent, dependent and control variables, and to say the safety rules aloud.",
+              "Work through the three examples and the together questions.",
+              "Do the activity together, then let the student do the practice alone."
+            ],
+            "mistakes": [
+              "Using the whole length of the spring instead of the extension.",
+              "Leaving the extension in centimetres when k is in N/m.",
+              "Forgetting to square the extension, or forgetting the half, in E = ½ k e².",
+              "Using F = k e beyond the limit of proportionality, where it no longer applies."
+            ],
+            "ifStuck": "Make a table with four columns: load, force, length, extension. Fill in one row at a time, and say aloud: extension is length now minus length at the start. Then divide force by extension for each row and look for a number that stays the same.",
+            "stretch": "Ask: two identical springs, each with k = 40 N/m, hang one below the other and carry a 2.0 N load. What is the total extension, and what is the spring constant of the pair? (Each spring carries the full 2.0 N, so each stretches 2.0 ÷ 40 = 0.05 m; total 0.10 m; k of the pair = 2.0 ÷ 0.10 = 20 N/m.)"
+          }
+        }
+      ],
+      "test": [
+        {
+          "question": "Which quantity is a vector?",
+          "options": [
+            "Displacement",
+            "Distance",
+            "Mass"
+          ],
+          "answer": 0,
+          "explain": "Displacement has a size and a direction. Distance and mass have a size only, so they are scalars."
+        },
+        {
+          "question": "Forces of 8 N east and 6 N north act on an object. What is the size of the resultant force?",
+          "options": [
+            "10 N",
+            "14 N",
+            "2 N"
+          ],
+          "answer": 0,
+          "explain": "The forces are at right angles: R² = 8² + 6² = 64 + 36 = 100, so R = 10 N."
+        },
+        {
+          "question": "A train speeds up from 10 m/s to 25 m/s in 30 s. What is its acceleration?",
+          "options": [
+            "0.5 m/s²",
+            "0.83 m/s²",
+            "450 m/s²"
+          ],
+          "answer": 0,
+          "explain": "a = (v − u) ÷ t = (25 − 10) ÷ 30 = 15 ÷ 30 = 0.5 m/s². Using 25 ÷ 30 would forget the starting velocity."
+        },
+        {
+          "question": "What does the area under a velocity-time graph show?",
+          "options": [
+            "The distance travelled",
+            "The acceleration",
+            "The resultant force"
+          ],
+          "answer": 0,
+          "explain": "Velocity × time is distance, so the area under the line is the distance. The gradient is the acceleration."
+        },
+        {
+          "question": "A velocity-time graph rises steadily from 0 to 6 m/s in 3 s and then stays at 6 m/s for 5 s more. How far does the object travel in the 8 s?",
+          "options": [
+            "39 m",
+            "48 m",
+            "30 m"
+          ],
+          "answer": 0,
+          "explain": "Triangle: ½ × 3 × 6 = 9 m. Rectangle: 6 × 5 = 30 m. Total: 9 + 30 = 39 m."
+        },
+        {
+          "question": "A car at a steady speed on a flat road has a driving force of 2,000 N. What is the total of friction and air resistance?",
+          "options": [
+            "2,000 N, because a steady velocity means a zero resultant force",
+            "Less than 2,000 N, because the car must have a forward resultant to keep moving",
+            "0 N, because a car moving at a steady speed feels no backward forces"
+          ],
+          "answer": 0,
+          "explain": "By Newton's first law, a steady velocity means the forces balance, so friction and air resistance add up to 2,000 N backwards."
+        },
+        {
+          "question": "A resultant force of 450 N acts on a 90 kg motorbike and rider. What is the acceleration?",
+          "options": [
+            "5 m/s²",
+            "40,500 m/s²",
+            "0.2 m/s²"
+          ],
+          "answer": 0,
+          "explain": "a = F ÷ m = 450 ÷ 90 = 5 m/s²."
+        },
+        {
+          "question": "What is the weight of a 70 kg person on Earth, with g = 9.8 N/kg?",
+          "options": [
+            "686 N",
+            "70 N",
+            "7.1 N"
+          ],
+          "answer": 0,
+          "explain": "W = m g = 70 × 9.8 = 686 N. The mass is 70 kg; the weight is a force in newtons."
+        },
+        {
+          "question": "A hammer hits a nail. What is the Newton's third law partner of the hammer's force on the nail?",
+          "options": [
+            "The nail's force on the hammer, equal in size and opposite in direction",
+            "The wood's force on the nail, which slows the nail as it goes in",
+            "The weight of the hammer, pulling it down towards the nail"
+          ],
+          "answer": 0,
+          "explain": "Third-law pairs are between the same two objects and act on different ones: the hammer pushes the nail, so the nail pushes back on the hammer equally."
+        },
+        {
+          "question": "A car travels at 30 m/s and the driver's reaction time is 0.8 s. What is the thinking distance?",
+          "options": [
+            "24 m",
+            "37.5 m",
+            "30.8 m"
+          ],
+          "answer": 0,
+          "explain": "Thinking distance = speed × reaction time = 30 × 0.8 = 24 m."
+        },
+        {
+          "question": "Which change would make a car's braking distance longer but not its thinking distance?",
+          "options": [
+            "Driving on a wet road",
+            "A driver who is tired",
+            "A driver distracted by a phone"
+          ],
+          "answer": 0,
+          "explain": "A wet road reduces the tyres' grip, so the braking distance grows. Tiredness and distraction lengthen the reaction time, which changes the thinking distance."
+        },
+        {
+          "question": "A spring with k = 50 N/m is stretched by 0.20 m, within its limit of proportionality. What is the force, and how much energy is stored?",
+          "options": [
+            "10 N and 1.0 J",
+            "10 N and 2.0 J",
+            "250 N and 1.0 J"
+          ],
+          "answer": 0,
+          "explain": "F = k e = 50 × 0.20 = 10 N. E = ½ k e² = ½ × 50 × 0.04 = 1.0 J. Forgetting the half gives 2.0 J."
+        }
+      ]
     },
     {
       "id": "sc-1517-c15",

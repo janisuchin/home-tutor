@@ -20461,14 +20461,14 @@
       "id": "sc-1214-c14",
       "n": 14,
       "title": "Electricity and magnetism",
-      "bigIdea": "Current is a flow of charge pushed by voltage and slowed by resistance; series and parallel circuits behave differently, and electric currents produce heating and magnetic effects.",
+      "bigIdea": "An electric current is a flow of charge round a complete circuit, pushed by a potential difference and slowed by resistance; current is never used up, series and parallel circuits share current and voltage in different ways, charges at rest give static electricity, and a current makes heating and magnetic effects that we use in electromagnets.",
       "learn": [
-        "Measure current and voltage with meters and draw circuit diagrams",
-        "Compare current and voltage in series and parallel circuits",
-        "Explain resistance and calculate it from voltage and current",
-        "Describe static electricity and charging by rubbing",
-        "Draw magnetic field patterns and describe the Earth's magnetism",
-        "Build an electromagnet and explain the heating and magnetic effects of a current"
+        "Measure current with an ammeter in series and potential difference with a voltmeter in parallel, and draw circuit diagrams with the right symbols",
+        "Use the rules for current and voltage in series and parallel circuits, and explain why current is not used up",
+        "Explain resistance, calculate it with V = I × R, and add resistances in series",
+        "Describe static electricity: charging by rubbing, attraction and repulsion, and how lightning forms",
+        "Describe magnets and magnetic field patterns, using a compass or sealed iron filings, and the Earth's magnetism",
+        "Build an electromagnet, explain how to make it stronger, and describe the heating and magnetic effects of a current"
       ],
       "plan": [
         "Current and voltage",
@@ -20479,44 +20479,60 @@
       ],
       "words": [
         {
+          "word": "charge",
+          "meaning": "a property of tiny particles such as electrons: it can be positive or negative, and moving charge is an electric current"
+        },
+        {
           "word": "current",
-          "meaning": ""
-        },
-        {
-          "word": "voltage",
-          "meaning": ""
-        },
-        {
-          "word": "resistance",
-          "meaning": ""
+          "meaning": "the rate of flow of charge round a circuit, measured in amperes with an ammeter"
         },
         {
           "word": "ampere",
-          "meaning": ""
+          "meaning": "the unit of current, written A and often called an amp; 1 milliamp (mA) is one thousandth of an amp"
+        },
+        {
+          "word": "voltage",
+          "meaning": "the everyday name for potential difference: the push that a cell gives to the charge, or the energy given to or taken from the charge between two points"
         },
         {
           "word": "volt",
-          "meaning": ""
+          "meaning": "the unit of potential difference, written V; one AA cell gives about 1.5 V"
+        },
+        {
+          "word": "ammeter",
+          "meaning": "a meter that measures current; it is joined in series, in the same loop as the part it measures"
+        },
+        {
+          "word": "voltmeter",
+          "meaning": "a meter that measures potential difference; it is joined in parallel, across the part it measures"
+        },
+        {
+          "word": "resistance",
+          "meaning": "how much a part of a circuit slows the current down: resistance = potential difference ÷ current"
         },
         {
           "word": "ohm",
-          "meaning": ""
+          "meaning": "the unit of resistance, written Ω; a part has a resistance of 1 Ω if 1 V across it drives a current of 1 A"
         },
         {
           "word": "series",
-          "meaning": ""
+          "meaning": "joined one after another in a single loop, so the same current passes through every part"
         },
         {
           "word": "parallel",
-          "meaning": ""
+          "meaning": "joined side by side on separate branches, so each branch has the same potential difference across it"
         },
         {
-          "word": "static",
-          "meaning": ""
+          "word": "static electricity",
+          "meaning": "charge that builds up and stays on an object, often after rubbing, instead of flowing round a circuit"
         },
         {
           "word": "magnetic field",
-          "meaning": ""
+          "meaning": "the space around a magnet, or a wire carrying a current, where a magnetic material or a compass feels a force"
+        },
+        {
+          "word": "electromagnet",
+          "meaning": "a coil of insulated wire, usually round an iron core, that is a magnet only while a current flows through it"
         }
       ],
       "boards": [
@@ -20552,8 +20568,1680 @@
       "steps": [
         "sf-series-parallel"
       ],
-      "hardPart": "Students think current gets used up as it goes round a circuit, so bulbs further along should be dimmer.",
-      "teachTip": "Rub a balloon on a woolly jumper to pick up paper bits and bend a thin stream of tap water, and sprinkle iron filings in a sealed zip bag over a bar magnet to see its field; use AA batteries only."
+      "hardPart": "Many students think current gets used up as it goes round a circuit, so a bulb further along should be dimmer; in fact the current is the same all the way round a series loop, and it is the energy carried by the charge that is passed to the bulbs. Many also mix up current and voltage, and join an ammeter across a part instead of in the loop.",
+      "teachTip": "Use the rope-loop model: stand round in a circle, holding a loop of rope loosely, while one person (the cell) pulls it round; everyone feels the rope move at the same speed at the same time, nothing is used up, and a hand that grips the rope (a bulb) warms a little. Then rub a balloon on a woolly jumper to pick up small pieces of paper, and put iron filings in a sealed zip bag over a bar magnet to see its field. Use AA cells of 1.5 V only, never the mains.",
+      "lessons": [
+        {
+          "id": "sc-1214-c14-l1",
+          "title": "Current and voltage",
+          "minutes": 40,
+          "goal": "By the end you can explain what an electric current is, measure it with an ammeter joined in series, measure a potential difference with a voltmeter joined in parallel, and draw both meters in a circuit diagram.",
+          "hook": "A torch, a doorbell, a remote control and a phone all need an electric current, and an electrician who fixes a fault must measure two things before anything else: how big the current is, and how hard it is being pushed. In science 9-11 you built series circuits with cells, bulbs and switches and drew them with symbols. In this chapter you will measure what is happening inside the wires, with two meters that every electrician uses.",
+          "warmUp": {
+            "question": "In science 9-11 you lit a bulb with a cell. What must the circuit have for the bulb to light?",
+            "options": [
+              "A complete loop with no gaps, from one end of the cell back to the other",
+              "One wire from the cell to the bulb, with the other end left free",
+              "Two cells joined with their positive ends together"
+            ],
+            "answer": 0,
+            "explain": "A current flows only round a complete loop. One wire is not enough: the charge must be able to go from the cell, through the bulb and back to the cell."
+          },
+          "pages": [
+            {
+              "heading": "Charge and current",
+              "text": "Everything is made of atoms, and atoms contain tiny particles called electrons, which carry a negative electric charge. In a metal such as copper, some electrons are free to move between the atoms. When a metal wire joins the two ends of a cell in a complete loop, the cell pushes these free electrons round the loop. A flow of charge like this is an electric current. The current tells us how much charge passes a point in the circuit every second. It is measured in amperes, written A and often called amps. A torch bulb may take about 0.3 A; small currents are given in milliamps (mA), and 1 A = 1,000 mA. When scientists first drew circuits, they did not know about electrons, and they agreed to draw the current going from the positive (+) end of the cell, round the circuit, to the negative (−) end. We still draw it that way, and call it the conventional current. The electrons themselves move the other way, from − to +. Most important of all: the charge is not used up. Every bit of charge that leaves the cell comes back to it.",
+              "board": [
+                "ELECTRONS: tiny particles with a negative charge · free to move in metals",
+                "CURRENT: the flow of charge · how much charge passes a point each second",
+                "unit: the AMPERE (A), or amp · 1 A = 1,000 milliamps (mA)",
+                "conventional current: drawn from + to − · electrons really move from − to +",
+                "charge is NOT used up: all the charge that leaves the cell comes back"
+              ],
+              "check": {
+                "question": "How many milliamps are there in 0.5 A?",
+                "options": [
+                  "500 mA",
+                  "50 mA",
+                  "5,000 mA"
+                ],
+                "answer": 0,
+                "explain": "1 A is 1,000 mA, so 0.5 A is 0.5 × 1,000 = 500 mA."
+              }
+            },
+            {
+              "heading": "Measuring current: the ammeter",
+              "text": "A meter that measures current is called an ammeter. In a circuit diagram it is drawn as a circle with the letter A inside. Because current is the flow of charge through a wire, the charge has to flow through the ammeter for it to be counted. So an ammeter is always joined in series: you open the loop at the point you want to measure and put the ammeter in the gap, so the loop is complete again through the meter. Many homes and schools use a digital multimeter, which can measure current, voltage and resistance, with a dial to choose which. If you put an ammeter in different places in a single loop, before a bulb, after it, or next to the cell, it shows the same reading every time. This is strong evidence that the current is not used up by the bulb. An ammeter lets charge pass through it very easily, so it must never be joined straight across the two ends of a cell: a large current would flow, the meter could be damaged and the wires could get hot.",
+              "board": [
+                "AMMETER: measures current · symbol: a circle with A inside",
+                "joined in SERIES: open the loop and put the meter in the gap",
+                "in one loop: the same reading before the bulb, after the bulb and next to the cell",
+                "→ the current is NOT used up",
+                "NEVER join an ammeter straight across a cell"
+              ],
+              "check": {
+                "question": "How is an ammeter joined to measure the current through a bulb?",
+                "options": [
+                  "In series, in the same loop as the bulb, so the current flows through the meter",
+                  "In parallel, with one lead on each side of the bulb, outside the loop",
+                  "Straight across the two ends of the cell, with no bulb in the loop"
+                ],
+                "answer": 0,
+                "explain": "The current must flow through an ammeter to be measured, so it goes in series, in the loop. Joining it across a cell would let a large current flow and could damage it."
+              }
+            },
+            {
+              "heading": "Potential difference: the push",
+              "text": "A cell does not make charge. It gives energy to the charge that passes through it, and the charge carries this energy round the circuit to the bulb, the motor or the buzzer, where it is transferred, for example to light and to the thermal store of the bulb. In chapter 13 you met this as energy transferred electrically. The size of the push, the energy given to each bit of charge, is called the potential difference, or p.d. Its everyday name is the voltage. It is measured in volts, written V. One AA cell gives about 1.5 V, and two AA cells in a row, the same way round, give about 3 V. A potential difference is always between two points: across a cell it tells you how much energy the cell gives the charge; across a bulb it tells you how much energy the charge passes to the bulb. A bigger p.d. across the same bulb drives a bigger current through it, and the bulb glows more brightly. In this book we use only cells of 1.5 V, at most a few of them together, and never the mains.",
+              "board": [
+                "a cell GIVES ENERGY to the charge · the charge carries it to the bulb",
+                "POTENTIAL DIFFERENCE (p.d.) = VOLTAGE: the push · the energy given to each bit of charge",
+                "unit: the VOLT (V) · one AA cell ≈ 1.5 V · two in a row ≈ 3 V",
+                "p.d. is always BETWEEN TWO POINTS: across a cell, or across a bulb",
+                "bigger p.d. across the same bulb → bigger current → brighter"
+              ],
+              "check": {
+                "question": "Three AA cells of 1.5 V are joined in a row, all the same way round. About what p.d. do they give?",
+                "options": [
+                  "4.5 V",
+                  "1.5 V",
+                  "3 V"
+                ],
+                "answer": 0,
+                "explain": "Cells in a row, the same way round, add their voltages: 1.5 + 1.5 + 1.5 = 4.5 V."
+              }
+            },
+            {
+              "heading": "Measuring voltage: the voltmeter",
+              "text": "A meter that measures potential difference is called a voltmeter. In a circuit diagram it is a circle with the letter V inside. A potential difference is between two points, so a voltmeter has two leads, and you touch or clip them to the two sides of the part you want to measure. We say the voltmeter is joined in parallel, or across the part. You do not need to open the circuit: the circuit is built first, and the voltmeter is added on its own small loop beside the part. Almost no current goes through a good voltmeter, so adding it does not change the circuit. Across the cells, it shows the p.d. the cells give. Across a bulb, it shows the p.d. across the bulb. On a digital meter, a minus sign in front of the reading means only that the leads are the wrong way round: swap them and the sign goes. The key to remember is simple. The ammeter goes in the loop, because current flows through things. The voltmeter goes across, because a p.d. is between two points.",
+              "board": [
+                "VOLTMETER: measures p.d. · symbol: a circle with V inside",
+                "joined in PARALLEL, ACROSS the part: one lead on each side",
+                "no need to open the circuit · almost no current through the voltmeter",
+                "a minus sign on a digital meter: the leads are the wrong way round",
+                "AMMETER IN THE LOOP (current flows through) · VOLTMETER ACROSS (p.d. is between two points)"
+              ],
+              "check": {
+                "question": "Where should the voltmeter go to measure the p.d. across a bulb?",
+                "options": [
+                  "Across the bulb, with one lead on each side of it",
+                  "In the loop, in a gap made next to the bulb",
+                  "Across the switch, with the switch closed"
+                ],
+                "answer": 0,
+                "explain": "A p.d. is between two points, so the voltmeter is joined in parallel, one lead on each side of the bulb. The ammeter is the meter that goes in the loop."
+              }
+            },
+            {
+              "heading": "Circuit symbols and a model",
+              "text": "You already know the symbols for a wire, a cell, a bulb, a switch, a motor and an LED. Here are the new ones for this chapter. An ammeter is a circle with A, and a voltmeter is a circle with V. A resistor, a part made to slow the current, is a small rectangle on the wire. A variable resistor, whose resistance can be changed, is a rectangle with a slanting arrow through it. A battery is two or more cells drawn side by side. A model helps us to picture what happens inside the wires. Imagine a loop of rope held loosely by people standing in a circle. One person, the cell, pulls the rope round. The rope is the charge: it is already in the wires everywhere, and it all starts moving at once. How fast the rope moves is the current, the same everywhere in the loop. A person who grips the rope tightly is like a bulb: their hands get warm, because energy is transferred, but no rope is used up. Every model has limits: in a real wire, the electrons move slowly, but the circuit works at once.",
+              "board": [
+                "AMMETER: circle with A · VOLTMETER: circle with V",
+                "RESISTOR: small rectangle · VARIABLE RESISTOR: rectangle with a slanting arrow through it",
+                "BATTERY: two or more cells side by side",
+                "ROPE MODEL: rope = charge · speed of the rope = current (the same everywhere)",
+                "person pulling = cell · tight grip = bulb (hands warm, energy transferred, no rope used up)"
+              ],
+              "check": {
+                "question": "In the rope model, what stands for the current?",
+                "options": [
+                  "How fast the rope moves round the loop",
+                  "How long the rope is from end to end",
+                  "How warm the gripping hands become"
+                ],
+                "answer": 0,
+                "explain": "The rope stands for the charge, so how fast it moves stands for the current. The warm hands stand for the energy transferred in the bulb."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Describe how to join an ammeter and a voltmeter to measure the current through a bulb and the p.d. across it, in a circuit of two AA cells, a switch and the bulb.",
+              "steps": [
+                "Draw the simple loop first: the cells, the switch and the bulb in one rectangle, joined by straight lines.",
+                "The ammeter measures current, so it goes in the loop: open the wire next to the bulb and put the circle with A in the gap.",
+                "The voltmeter measures p.d., so it goes across the bulb: draw a second small loop from one side of the bulb, through the circle with V, to the other side of the bulb.",
+                "Check: the ammeter has the current flowing through it; the voltmeter sits beside the bulb, not in the main loop."
+              ],
+              "answer": "The ammeter in series, in the main loop next to the bulb; the voltmeter in parallel, across the bulb, on its own small loop."
+            },
+            {
+              "problem": "In a single loop with one cell and one bulb, ammeter A1 is between the cell and the bulb and reads 0.25 A. Ammeter A2 is after the bulb, on the way back to the cell. What does A2 read, and why?",
+              "steps": [
+                "There is only one loop, so all the charge that goes through A1 must also go through the bulb and then A2.",
+                "The bulb does not use up charge: it takes energy from the charge, but the charge itself carries on.",
+                "So the same amount of charge passes A2 every second as passes A1."
+              ],
+              "answer": "A2 also reads 0.25 A: the current is the same all the way round a single loop."
+            },
+            {
+              "problem": "A meter reads 80 mA. Write this in amps. Then write 1.2 A in milliamps.",
+              "steps": [
+                "1 A = 1,000 mA, so to change milliamps to amps, divide by 1,000.",
+                "80 ÷ 1,000 = 0.08, so 80 mA = 0.08 A.",
+                "To change amps to milliamps, multiply by 1,000: 1.2 × 1,000 = 1,200.",
+                "Check: 0.08 A × 1,000 = 80 mA, back where we started."
+              ],
+              "answer": "80 mA = 0.08 A, and 1.2 A = 1,200 mA."
+            }
+          ],
+          "together": [
+            {
+              "question": "Ayesha joins a voltmeter in the loop, in series with a bulb, instead of across it. The bulb does not light. Why?",
+              "options": [
+                "Almost no current can pass through a voltmeter, so placed in the loop it stops the current",
+                "A voltmeter gives extra charge to the circuit, so the bulb receives far too much",
+                "A voltmeter always shows a reading of zero, so the cell switches itself off"
+              ],
+              "answer": 0,
+              "explain": "A good voltmeter lets almost no current through it. In the loop it acts almost like a gap, so the bulb goes out. It should be joined across the bulb instead."
+            },
+            {
+              "question": "Which pair is right?",
+              "options": [
+                "Current is measured in amps with an ammeter; p.d. is measured in volts with a voltmeter",
+                "Current is measured in volts with a voltmeter; p.d. is measured in amps with an ammeter",
+                "Current and p.d. are both measured in volts, with the same kind of meter joined in series"
+              ],
+              "answer": 0,
+              "explain": "Current (amps) is measured by an ammeter in series. Potential difference (volts) is measured by a voltmeter in parallel."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What is an electric current?",
+              "options": [
+                "A flow of charge round a circuit",
+                "A store of light inside a bulb",
+                "The heat given out by a cell"
+              ],
+              "answer": 0,
+              "explain": "A current is moving charge. In metal wires the charge is carried by free electrons."
+            },
+            {
+              "question": "What is the unit of potential difference?",
+              "options": [
+                "The volt (V)",
+                "The ampere (A)",
+                "The joule (J)"
+              ],
+              "answer": 0,
+              "explain": "Potential difference, or voltage, is measured in volts. Current is in amperes, and energy is in joules."
+            },
+            {
+              "question": "Which symbol stands for an ammeter?",
+              "options": [
+                "A circle with the letter A inside",
+                "A circle with a cross inside",
+                "A small rectangle on the wire"
+              ],
+              "answer": 0,
+              "explain": "An ammeter is a circle with A inside. A circle with a cross is a bulb, and a small rectangle is a resistor."
+            },
+            {
+              "question": "A meter reads 0.4 A. How many milliamps is this?",
+              "options": [
+                "400 mA",
+                "40 mA",
+                "4,000 mA"
+              ],
+              "answer": 0,
+              "explain": "Multiply by 1,000 to change amps to milliamps: 0.4 × 1,000 = 400 mA."
+            },
+            {
+              "question": "In which direction do we draw the conventional current?",
+              "options": [
+                "From the positive end of the cell, round the circuit, to the negative end",
+                "From the negative end of the cell, round the circuit, to the positive end",
+                "From both ends of the cell at once, meeting in the middle of the bulb"
+              ],
+              "answer": 0,
+              "explain": "The conventional current is drawn from + to −. The electrons really move the other way, from − to +, but the drawing rule was agreed before electrons were known."
+            },
+            {
+              "question": "Four ammeters are placed at different points of one single loop with a cell and two bulbs. The first reads 0.15 A. What do the others read?",
+              "options": [
+                "0.15 A each",
+                "Less and less, the further they are from the cell",
+                "0.15 A, then 0.10 A, then 0.05 A"
+              ],
+              "answer": 0,
+              "explain": "In a single loop the current is the same at every point, because the bulbs do not use up the charge."
+            },
+            {
+              "question": "A voltmeter is joined across two AA cells that are in a row, the same way round. What should it read, about?",
+              "options": [
+                "About 3 V",
+                "About 1.5 V",
+                "About 0.75 V"
+              ],
+              "answer": 0,
+              "explain": "Each AA cell gives about 1.5 V, and cells in a row the same way round add up: 1.5 + 1.5 = 3 V."
+            },
+            {
+              "question": "A digital voltmeter across a bulb shows −2.7 V. What does the minus sign tell you?",
+              "options": [
+                "The leads are the wrong way round; the p.d. across the bulb is 2.7 V",
+                "The bulb is giving energy back to the cell, so it is switched off",
+                "The current has stopped and is now flowing out of the meter"
+              ],
+              "answer": 0,
+              "explain": "On a digital meter a minus sign only means the leads are swapped. Swap them and it reads 2.7 V."
+            }
+          ],
+          "remember": [
+            "Current is the flow of charge, measured in amps (A) with an ammeter; 1 A = 1,000 mA.",
+            "An ammeter is joined in series, in the loop, so the current flows through it.",
+            "Potential difference (voltage) is the push, the energy given to the charge, measured in volts (V).",
+            "A voltmeter is joined in parallel, across the part, with one lead on each side.",
+            "Conventional current is drawn from + to −; electrons move from − to +.",
+            "Current is not used up: the same charge that leaves the cell comes back to it.",
+            "Use only cells of 1.5 V, a few at a time, never the mains."
+          ],
+          "activity": {
+            "title": "Measure it with a meter",
+            "materials": [
+              "two AA cells of 1.5 volts in a cell holder",
+              "a torch bulb of about 2.5 volts in a bulb holder",
+              "a switch and four or five leads with crocodile clips",
+              "a digital multimeter (or a separate ammeter and voltmeter)",
+              "paper and a pencil for the results"
+            ],
+            "steps": [
+              "The adult sets the meter: the amps setting for current (with the red lead in the amps socket) and the 20 V setting for voltage (with the red lead in the volts socket).",
+              "Build the loop with the switch open: the cells, the switch and the bulb, with the meter on its amps setting in the gap between the cell holder and the bulb. The adult checks it.",
+              "Close the switch for a few seconds, read the current and write it down, then open the switch.",
+              "Move the meter to the gap after the bulb and measure again. Compare the two readings.",
+              "Take the meter out and join the loop again. The adult changes the meter to volts. With the switch closed for a few seconds, touch the leads across the bulb, then across the cell holder, and write down both readings.",
+              "Write one sentence about the two current readings and one about the two voltage readings."
+            ],
+            "safety": "Use only AA cells of 1.5 volts, no more than two: never the mains, never a socket, a plug, a charger or anything that plugs into the wall. Never open a cell or take anything apart, and never use a phone or laptop battery. The adult sets the meter and checks every circuit before the switch is closed. Never join the meter on its amps setting, or a bare wire, straight across the cells. Close the switch for only a few seconds at a time; if anything feels warm, open the switch and tell the adult. Keep the cells and small parts away from young children, and the adult puts the cells away after the lesson."
+          },
+          "tutor": {
+            "prepare": "Collect two AA cells in a holder, a torch bulb of about 2.5 V in a holder, a switch, leads and a multimeter. Learn how to change the meter between amps and volts, and which socket the red lead goes in for each, before the lesson. Read the pages and the examples (10 minutes).",
+            "steps": [
+              "Say: Today we measure current and voltage. We use only AA cells, never the mains, a socket, a plug or a charger. Then ask the warm-up question.",
+              "Read the hook and page 1. Ask: does the bulb use up the charge? (No: all the charge comes back to the cell.)",
+              "Read page 2. Draw a loop on paper and ask the student to show where the ammeter goes, and why it must never go straight across the cell.",
+              "Read page 3. Ask: what does a cell give to the charge? (Energy.) What is two cells' p.d., about? (3 V.)",
+              "Read page 4. Ask the student to say the rule in their own words: the ammeter in the loop, the voltmeter across.",
+              "Read page 5. If there is room and a rope or a long scarf, try the rope model for one minute: one person pulls, one grips loosely.",
+              "Work through the three examples and the together questions.",
+              "Do the activity together, closing the switch only for a few seconds each time, then let the student do the practice alone."
+            ],
+            "mistakes": [
+              "Thinking current is used up by a bulb: the ammeter readings before and after the bulb are the same.",
+              "Joining the ammeter across a part, or the voltmeter in the loop: current goes through, p.d. goes across.",
+              "Saying voltage flows round the circuit: current flows; a p.d. is between two points.",
+              "Mixing up milliamps and amps: 1 A = 1,000 mA."
+            ],
+            "ifStuck": "Use two hands: put one finger on the wire and say this is where current flows through, so the ammeter goes here, in the wire. Then put two fingers on either side of the bulb and say a p.d. is between two points, so the voltmeter goes across here.",
+            "stretch": "Ask: a voltmeter across a switch that is closed reads almost 0 V, but across the same switch when it is open it reads about 3 V. Why? (Closed, the switch passes the current easily, so no energy is transferred in it. Open, the gap stops the current, so the whole push of the cells is across the gap.)"
+          }
+        },
+        {
+          "id": "sc-1214-c14-l2",
+          "title": "Series and parallel circuits",
+          "minutes": 40,
+          "goal": "By the end you can tell a series circuit from a parallel one, use the rules for current and potential difference in each, and explain why the lights in a building are joined in parallel.",
+          "hook": "If one bulb in an old string of party lights breaks, the whole string can go dark. But when one lamp in a room breaks, the other lamps in the building stay on. The difference is not the bulbs: it is how they are joined. Engineers choose series or parallel for every circuit they design, from a torch to a car. In this lesson you will learn the rules that tell you what the current and the voltage do in each kind of circuit.",
+          "warmUp": {
+            "question": "In lesson 1, an ammeter was moved to different points of one single loop. What did it show?",
+            "options": [
+              "The same current at every point of the loop",
+              "A smaller current after each bulb than before it",
+              "No current at all after the last bulb"
+            ],
+            "answer": 0,
+            "explain": "In a single loop the current is the same everywhere, because the charge is not used up: the bulbs take energy from it, but the charge carries on."
+          },
+          "pages": [
+            {
+              "heading": "Series circuits",
+              "text": "In a series circuit all the parts are joined one after another in a single loop. The charge has only one path, so the current is the same at every point. The potential difference of the cells is shared between the parts: the p.d. across each part adds up to the p.d. of the supply. For example, with two AA cells (3 V) and two identical bulbs in series, each bulb has about 1.5 V across it, because 1.5 V + 1.5 V = 3 V. If the bulbs are not identical, the share is not equal, but the shares still add up to 3 V. Adding more bulbs in series makes every bulb dimmer, because each gets a smaller share of the push and the current through the whole loop gets smaller. And because there is only one path, if one bulb breaks or is taken out, there is a gap in the loop and every bulb goes out. The same happens when you open the switch: one switch controls everything in a series loop.",
+              "board": [
+                "SERIES: one loop, one path for the charge",
+                "CURRENT: the same at every point · I = I₁ = I₂",
+                "P.D.: shared · V supply = V₁ + V₂ (3 V = 1.5 V + 1.5 V for two identical bulbs)",
+                "more bulbs in series → each bulb dimmer",
+                "one bulb out → all out · one switch controls everything"
+              ],
+              "check": {
+                "question": "Two bulbs are in series with a 4.5 V battery. The p.d. across the first bulb is 3 V. What is the p.d. across the second?",
+                "options": [
+                  "1.5 V",
+                  "4.5 V",
+                  "3 V"
+                ],
+                "answer": 0,
+                "explain": "In series the p.d.s across the parts add up to the supply: 4.5 V − 3 V = 1.5 V."
+              }
+            },
+            {
+              "heading": "Parallel circuits",
+              "text": "In a parallel circuit the parts are on separate branches, side by side. The current leaves the cell and comes to a junction, a point where the wire splits. There some of the charge goes along one branch and the rest along the other, and the branches join again at a second junction before going back to the cell. Because no charge is lost, the currents in the branches add up to the current from the cell: if the branches carry 0.3 A and 0.2 A, the cell supplies 0.5 A. The potential difference works differently. Each branch is joined straight across the cell, so each branch has the full p.d. of the supply across it. With two AA cells (3 V), a voltmeter across a bulb on either branch reads about 3 V. You can picture a parallel circuit as two separate loops that share the same cell and the same wires near it.",
+              "board": [
+                "PARALLEL: separate branches, side by side · a JUNCTION is where the wire splits or joins",
+                "CURRENT: splits at a junction and joins again · I total = I₁ + I₂ (0.3 A + 0.2 A = 0.5 A)",
+                "P.D.: the same across every branch · each branch has the full supply p.d.",
+                "picture: two loops that share the same cell"
+              ],
+              "check": {
+                "question": "A cell supplies 0.6 A to two branches. One branch carries 0.4 A. What does the other carry?",
+                "options": [
+                  "0.2 A",
+                  "0.6 A",
+                  "1.0 A"
+                ],
+                "answer": 0,
+                "explain": "In parallel the branch currents add up to the total: 0.6 A − 0.4 A = 0.2 A."
+              }
+            },
+            {
+              "heading": "Brighter bulbs, and a cost",
+              "text": "Compare two identical bulbs on the same two AA cells. In series, each bulb has about half the push, 1.5 V, and both glow dimly. In parallel, each bulb has about the full 3 V across it, so each glows about as brightly as one bulb would on its own. In parallel, each bulb can also be switched on and off by a switch in its own branch, and if one bulb breaks, the other branch is still a complete loop, so the other bulb stays lit. There is a cost. Each branch takes its own current from the cells, so two bulbs in parallel take about twice the current of one bulb, and the cells run down about twice as fast. Real cells also give a little less push when a large current is drawn, so in a real test the parallel bulbs may be very slightly dimmer than one bulb on its own. That is a limit of real cells, not a broken rule.",
+              "board": [
+                "two identical bulbs, two AA cells (3 V):",
+                "SERIES: about 1.5 V each → both dim · one out → both out",
+                "PARALLEL: about 3 V each → each about as bright as one bulb alone · one out → the other stays lit",
+                "parallel: a switch for each branch · but about twice the current → the cells run down faster",
+                "real cells give a little less push at a large current"
+              ],
+              "check": {
+                "question": "Two identical bulbs are joined in parallel to a cell, and one of them breaks. What happens to the other bulb?",
+                "options": [
+                  "It stays lit, because its own branch is still a complete loop",
+                  "It goes out, because the whole circuit now has a gap in it",
+                  "It gets much brighter, because it now has twice the voltage"
+                ],
+                "answer": 0,
+                "explain": "In parallel each branch is its own loop through the cell. A break in one branch does not stop the current in the other, and the p.d. across the working bulb stays the same."
+              }
+            },
+            {
+              "heading": "Circuits in buildings and vehicles",
+              "text": "The lights and sockets in a building are joined in parallel. Each lamp gets the full supply p.d., each can be switched on and off without changing the others, and one broken lamp does not turn off the rest. In a car, the headlights are also in parallel, so if one fails, the other still lights the road. Series circuits are used where one part must control everything: a switch is always in series with the lamp it controls, and a fuse or a circuit breaker is in series with the circuit it protects, so that it can cut the whole current if something goes wrong. Many older strings of party lights had their small bulbs in series, which is why one broken bulb could make the whole string go dark; many newer strings are built differently. The supply in a building, the mains, has a far bigger p.d. than a cell and can kill: only trained electricians ever work on it. We learn about it from diagrams only, and every circuit in this book uses cells.",
+              "board": [
+                "building lights and sockets: PARALLEL → full p.d. each, own switch, one broken lamp does not stop the rest",
+                "car headlights: PARALLEL",
+                "SERIES where one part controls everything: a switch with its lamp · a fuse or circuit breaker",
+                "older party-light strings: often series → one broken bulb, all dark",
+                "the MAINS can kill: only trained electricians work on it · we use cells only"
+              ],
+              "check": {
+                "question": "Why is a switch joined in series with the lamp it controls?",
+                "options": [
+                  "Opening the switch makes a gap in that lamp's only loop, so the current stops",
+                  "A switch in series gives the lamp a bigger share of the voltage",
+                  "A switch in parallel would make the lamp much too bright to look at"
+                ],
+                "answer": 0,
+                "explain": "A switch works by opening a gap. It must be in the same loop as the lamp, so that opening it stops the current through that lamp."
+              }
+            },
+            {
+              "heading": "Solving circuit questions",
+              "text": "Use the same steps every time. First, look at the diagram and decide which parts are in series, in one loop, and which are in parallel, on separate branches. Trace the path of the charge with your finger from the + end of the cell: if it can only go one way, the parts are in series; if it can split at a junction, there are branches. Second, write down what you know, with units. Third, use the right rule. In series, the current is the same everywhere and the p.d.s add up to the supply. In parallel, the p.d. is the same across each branch and the branch currents add up to the total. Fourth, check that your answer makes sense: a share of the p.d. can never be more than the supply, and a branch current can never be more than the total current. Some circuits mix both kinds: a bulb in series with two bulbs in parallel. Then work out each part in turn, starting with the part that has only one path.",
+              "board": [
+                "TRACE the charge from + : one way only → SERIES · splits at a junction → PARALLEL",
+                "WRITE what you know, with units",
+                "SERIES: same current · p.d.s add up to the supply",
+                "PARALLEL: same p.d. on each branch · branch currents add up to the total",
+                "CHECK: a share of p.d. ≤ the supply · a branch current ≤ the total"
+              ],
+              "check": {
+                "question": "A student works out that one of two bulbs in series has 5 V across it, but the supply is 3 V. What should the student think?",
+                "options": [
+                  "The answer must be wrong: a share of the p.d. cannot be more than the supply",
+                  "The answer is fine: one bulb in series often has more than the supply",
+                  "The answer is fine if the other bulb has 2 V across it the other way"
+                ],
+                "answer": 0,
+                "explain": "In series the p.d.s across the parts add up to the supply, and each is positive, so no single share can be bigger than the 3 V supply."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Two identical bulbs are in series with two AA cells (3 V). An ammeter next to the cells reads 0.2 A. What is the current through each bulb, and the p.d. across each bulb?",
+              "steps": [
+                "Trace the charge: there is only one path, so this is a series circuit.",
+                "In series the current is the same everywhere, so each bulb carries 0.2 A.",
+                "In series the p.d. is shared, and the shares add up to 3 V.",
+                "The bulbs are identical, so they share it equally: 3 V ÷ 2 = 1.5 V each.",
+                "Check: 1.5 V + 1.5 V = 3 V, the supply."
+              ],
+              "answer": "Each bulb carries 0.2 A and has 1.5 V across it."
+            },
+            {
+              "problem": "Two bulbs are joined in parallel to two AA cells (3 V). The ammeter in the first branch reads 0.3 A and the ammeter in the second branch reads 0.2 A. What current does the cell supply, and what is the p.d. across each bulb?",
+              "steps": [
+                "Trace the charge: it splits at a junction, so the bulbs are in parallel.",
+                "In parallel the branch currents add up to the total: 0.3 A + 0.2 A = 0.5 A.",
+                "In parallel each branch has the full supply p.d. across it: 3 V each.",
+                "Check: each branch current (0.3 A, 0.2 A) is less than the total (0.5 A)."
+              ],
+              "answer": "The cell supplies 0.5 A, and each bulb has 3 V across it."
+            },
+            {
+              "problem": "A buzzer and a bulb are in series with a 4.5 V battery. A voltmeter across the bulb reads 2.0 V. What does a voltmeter across the buzzer read?",
+              "steps": [
+                "There is one loop, so the buzzer and the bulb are in series.",
+                "In series the p.d.s add up to the supply: V buzzer + 2.0 V = 4.5 V.",
+                "So V buzzer = 4.5 V − 2.0 V = 2.5 V.",
+                "Check: 2.5 V + 2.0 V = 4.5 V, and each share is less than the supply."
+              ],
+              "answer": "2.5 V across the buzzer."
+            }
+          ],
+          "together": [
+            {
+              "question": "Jomo says: In a series circuit the bulb nearest the + end of the cell gets the most current, so it is the brightest. Is he right?",
+              "options": [
+                "No: the current is the same everywhere in a series loop, so identical bulbs glow equally",
+                "Yes: each bulb uses up some current, so later bulbs get less of it",
+                "Yes: the current always starts at full size and fades along the wire"
+              ],
+              "answer": 0,
+              "explain": "Current is not used up. Ammeters before, between and after identical bulbs in series all read the same, and the bulbs glow equally brightly."
+            },
+            {
+              "question": "Three identical bulbs are in parallel with a 3 V supply. Each branch carries 0.2 A. What is the current from the supply and the p.d. across each bulb?",
+              "options": [
+                "0.6 A from the supply, and 3 V across each bulb",
+                "0.2 A from the supply, and 1 V across each bulb",
+                "0.6 A from the supply, and 1 V across each bulb"
+              ],
+              "answer": 0,
+              "explain": "In parallel the currents add up: 0.2 + 0.2 + 0.2 = 0.6 A. Each branch has the full supply p.d. across it, so 3 V each."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What is a series circuit?",
+              "options": [
+                "A circuit where all the parts are in one loop, one after another",
+                "A circuit where the parts are on separate branches, side by side",
+                "A circuit that has no cell, only a bulb and some wires"
+              ],
+              "answer": 0,
+              "explain": "In a series circuit there is only one path, so all the parts are in one loop."
+            },
+            {
+              "question": "What is a junction in a circuit?",
+              "options": [
+                "A point where the wire splits into branches or joins again",
+                "The end of the cell marked with a plus sign",
+                "A gap left in the loop by an open switch"
+              ],
+              "answer": 0,
+              "explain": "A junction is where the path splits or joins, as at the start and end of the branches in a parallel circuit."
+            },
+            {
+              "question": "In a series circuit, an ammeter reads 0.3 A between the cell and the first bulb. What does an ammeter read between the two bulbs?",
+              "options": [
+                "0.3 A",
+                "0.15 A",
+                "0.6 A"
+              ],
+              "answer": 0,
+              "explain": "The current is the same at every point in a series loop."
+            },
+            {
+              "question": "Two identical bulbs are in parallel with a 1.5 V cell. What is the p.d. across each bulb?",
+              "options": [
+                "1.5 V",
+                "0.75 V",
+                "3 V"
+              ],
+              "answer": 0,
+              "explain": "In parallel each branch has the full supply p.d. across it: 1.5 V each."
+            },
+            {
+              "question": "A 6 V battery has three identical bulbs in series. What is the p.d. across each bulb?",
+              "options": [
+                "2 V",
+                "6 V",
+                "18 V"
+              ],
+              "answer": 0,
+              "explain": "In series the p.d. is shared. Three identical bulbs share it equally: 6 V ÷ 3 = 2 V. Check: 2 + 2 + 2 = 6 V."
+            },
+            {
+              "question": "A cell supplies 0.9 A to three branches. Two branches carry 0.4 A and 0.3 A. What does the third carry?",
+              "options": [
+                "0.2 A",
+                "0.7 A",
+                "0.3 A"
+              ],
+              "answer": 0,
+              "explain": "The branch currents add up to the total: 0.9 − 0.4 − 0.3 = 0.2 A. Check: 0.4 + 0.3 + 0.2 = 0.9 A."
+            },
+            {
+              "question": "Why are the lamps in a building joined in parallel and not in series?",
+              "options": [
+                "Each lamp gets the full p.d., has its own switch and stays on if another breaks",
+                "Parallel lamps take less current altogether, so the supply lasts much longer",
+                "Lamps in series would all be far too bright to use in a room"
+              ],
+              "answer": 0,
+              "explain": "In parallel each lamp is on its own branch with the full supply p.d., so it can be switched alone and keeps working if another lamp breaks."
+            },
+            {
+              "question": "Two identical bulbs on the same cells are first joined in series and then in parallel. What is true?",
+              "options": [
+                "In parallel they are brighter, but the cells run down faster",
+                "In series they are brighter, and the cells also last longer",
+                "They are equally bright in both, and the cells last just as long"
+              ],
+              "answer": 0,
+              "explain": "In parallel each bulb gets about the full p.d., so it is brighter, but the two branches together take more current, so the cells run down sooner."
+            }
+          ],
+          "remember": [
+            "Series: one loop; the current is the same everywhere; the p.d.s add up to the supply.",
+            "Parallel: separate branches; each branch has the full supply p.d.; the branch currents add up to the total.",
+            "In series, one bulb out means all out; in parallel, the other branches stay on.",
+            "Identical bulbs in parallel are brighter than in series, but take more current from the cells.",
+            "Lights in buildings are in parallel; a switch or a fuse is in series with what it controls.",
+            "The mains is only for trained electricians: we use cells only."
+          ],
+          "activity": {
+            "title": "Series or parallel?",
+            "materials": [
+              "two AA cells of 1.5 volts in a cell holder",
+              "two identical torch bulbs of about 2.5 volts in bulb holders",
+              "a switch and six or seven leads with crocodile clips",
+              "a digital multimeter if you have one",
+              "paper and a pencil"
+            ],
+            "steps": [
+              "With the switch open, build a series circuit: the cells, the switch and both bulbs in one loop. The adult checks it.",
+              "Close the switch for a few seconds and look at how bright the bulbs are. Open the switch.",
+              "Wait a minute, then gently unscrew one bulb, close the switch and see what happens to the other. Open the switch and put the bulb back.",
+              "With the switch open, build a parallel circuit: each bulb on its own branch across the cells, with the switch next to the cells. The adult checks it.",
+              "Close the switch for a few seconds and compare the brightness with the series circuit. Then repeat the unscrewing test with the switch open first.",
+              "If you have a meter, the adult helps you measure the p.d. across one bulb in each circuit. Write down what you saw in a table: series and parallel, brightness, one bulb out."
+            ],
+            "safety": "Use only AA cells of 1.5 volts, no more than two: never the mains, never a socket, a plug, a charger or anything that plugs into the wall. Never open a cell or take anything apart. The adult checks every circuit before the switch is closed, and the switch is always opened before you change the circuit. Never clip a wire straight from one end of the cells to the other: it gets hot. Close the switch for only a few seconds at a time. Bulbs can get warm when lit, so touch them only after they have been off for a minute. Keep small parts away from young children, and the adult puts the cells away after the lesson."
+          },
+          "tutor": {
+            "prepare": "Collect two AA cells in a holder, two identical torch bulbs in holders, a switch and leads, and the meter if you have one. Practise building the parallel circuit once before the lesson. Read the pages and the examples (10 minutes).",
+            "steps": [
+              "Say: Today we compare series and parallel circuits, using only AA cells, never the mains, a socket, a plug or a charger. Then ask the warm-up question.",
+              "Read the hook and page 1. Ask: if a 3 V supply has two identical bulbs in series, what is the p.d. across each? (1.5 V.)",
+              "Read page 2. Draw two branches and ask the student to trace the charge with a finger, splitting at the first junction and joining at the second.",
+              "Read page 3. Ask: what is the advantage of parallel, and what is the cost?",
+              "Read page 4. Make clear that the mains is only for trained electricians, and that we learn about it from diagrams only.",
+              "Read page 5 and work through the three examples, asking the student to name the rule they use at each step.",
+              "Do the together questions.",
+              "Do the activity together, opening the switch before every change, then let the student do the practice alone."
+            ],
+            "mistakes": [
+              "Thinking current is shared between bulbs in series: the current is the same; it is the p.d. that is shared.",
+              "Thinking each branch in parallel gets half the voltage: each branch has the full supply p.d.",
+              "Forgetting that the branch currents add up to the total current from the cell.",
+              "Thinking a parallel circuit is free: the extra brightness costs more current from the cells."
+            ],
+            "ifStuck": "Go back to the rope model. In series, one rope goes through every gripping hand, so its speed (the current) is the same at each. In parallel, picture two ropes pulled by the same person: each rope feels the full pull.",
+            "stretch": "Ask: a 3 V supply has bulb X in series with two identical bulbs Y and Z, which are in parallel with each other. The p.d. across X is 1 V. What is the p.d. across Y and across Z? (3 − 1 = 2 V is left for the parallel part, and both Y and Z have that 2 V across them.)"
+          }
+        },
+        {
+          "id": "sc-1214-c14-l3",
+          "title": "Resistance",
+          "minutes": 40,
+          "goal": "By the end you can explain what resistance is, calculate it with V = I × R, describe what makes a wire's resistance bigger, add resistances in series and describe the heating effect of a current.",
+          "hook": "A toaster glows red, but the wire that brings the current to it stays cool. A small LED would burn out on its own across a battery, so every LED circuit has a tiny part, a resistor, to protect it. Both of these depend on one idea: resistance. The German scientist Georg Ohm studied it with careful measurements and published his results in 1827, and the unit of resistance, the ohm, is named after him. In this lesson you will calculate resistance and see what it does.",
+          "warmUp": {
+            "question": "In lesson 1, what happened to a bulb when a bigger p.d. was put across it?",
+            "options": [
+              "A bigger current flowed through it and it glowed more brightly",
+              "A smaller current flowed through it and it glowed more dimly",
+              "The current stayed the same and only the colour changed"
+            ],
+            "answer": 0,
+            "explain": "A bigger push drives a bigger current through the same bulb, so more energy is transferred and it is brighter."
+          },
+          "pages": [
+            {
+              "heading": "What resistance is",
+              "text": "Every part of a circuit makes it a little harder for the current to flow. As the free electrons move through a material, they bump into its atoms, which slows them down. This is called resistance. A copper wire has a very small resistance, so the current passes easily. A bulb filament or a resistor has a much bigger one. For the same push, a bigger resistance means a smaller current. Resistance is found by comparing the push with the current it drives: resistance = potential difference ÷ current, or R = V ÷ I. Its unit is the ohm, written with the Greek letter omega, Ω. A part has a resistance of 1 Ω if a p.d. of 1 V across it drives a current of 1 A. For example, if 3 V across a bulb drives 0.3 A, the bulb's resistance is 3 ÷ 0.3 = 10 Ω. Each time the electrons bump into the atoms, they pass on some energy, and the atoms vibrate more. So a current through a resistance always warms it: this is the heating effect of a current.",
+              "board": [
+                "RESISTANCE: how much a part slows the current · electrons bump into atoms",
+                "R = V ÷ I · unit: the OHM (Ω)",
+                "1 Ω: 1 V drives 1 A",
+                "same push, bigger resistance → smaller current",
+                "example: 3 V, 0.3 A → R = 3 ÷ 0.3 = 10 Ω",
+                "bumping passes on energy → the part warms (HEATING EFFECT)"
+              ],
+              "check": {
+                "question": "A p.d. of 6 V drives a current of 2 A through a heater coil in a model. What is its resistance?",
+                "options": [
+                  "3 Ω",
+                  "12 Ω",
+                  "8 Ω"
+                ],
+                "answer": 0,
+                "explain": "R = V ÷ I = 6 ÷ 2 = 3 Ω. Check: 2 A × 3 Ω = 6 V."
+              }
+            },
+            {
+              "heading": "Calculating with V = I × R",
+              "text": "The rule R = V ÷ I can be written in three ways, and you choose the one that gives the quantity you want. Potential difference = current × resistance: V = I × R. Current = potential difference ÷ resistance: I = V ÷ R. Resistance = potential difference ÷ current: R = V ÷ I. A memory aid is a triangle with V at the top and I and R side by side at the bottom: cover the one you want, and the other two show you whether to multiply (side by side) or divide (one above the other). The units must match: volts, amps and ohms. If a current is given in milliamps, change it to amps first by dividing by 1,000. For example, a current of 20 mA through a resistor of 100 Ω: 20 mA = 0.02 A, so V = 0.02 × 100 = 2 V. Always end with a check: put your answer back into V = I × R and see whether it gives the number you started with.",
+              "board": [
+                "V = I × R · I = V ÷ R · R = V ÷ I",
+                "triangle: V on top · I and R below · cover the one you want",
+                "units: VOLTS, AMPS, OHMS · milliamps ÷ 1,000 → amps",
+                "20 mA through 100 Ω: 0.02 A × 100 Ω = 2 V",
+                "CHECK: put the answer back into V = I × R"
+              ],
+              "check": {
+                "question": "What current flows through a 20 Ω resistor with 4 V across it?",
+                "options": [
+                  "0.2 A",
+                  "80 A",
+                  "5 A"
+                ],
+                "answer": 0,
+                "explain": "I = V ÷ R = 4 ÷ 20 = 0.2 A. Check: 0.2 A × 20 Ω = 4 V."
+              }
+            },
+            {
+              "heading": "What changes the resistance of a wire",
+              "text": "Four things decide how big the resistance of a wire is. Length: a longer wire has a bigger resistance, because the electrons have further to go and more atoms to bump into; double the length and the resistance doubles. Thickness: a thinner wire has a bigger resistance, because there is less room for the electrons to pass; this is why the thick cable of a heater has a small resistance. Material: some metals let the current pass much more easily than others. Copper has a very low resistance, which is why it is used for wires. Nichrome, a mix of nickel and chromium, has a much bigger one, so it is used for the glowing coils in toasters and heaters. Graphite, the grey part of a pencil, conducts but has a much bigger resistance than a metal. Temperature: when a metal gets hotter, its atoms vibrate more, the electrons bump into them more often, and its resistance goes up. This is why a bulb's resistance is bigger when it is glowing than when it is cold.",
+              "board": [
+                "LONGER wire → BIGGER resistance (double the length → double the resistance)",
+                "THINNER wire → BIGGER resistance",
+                "MATERIAL: copper low (wires) · nichrome high (toaster and heater coils) · graphite conducts, high",
+                "HOTTER metal → BIGGER resistance (a glowing bulb > a cold bulb)"
+              ],
+              "check": {
+                "question": "A 1 m length of a wire has a resistance of 4 Ω. What is the resistance of 3 m of the same wire?",
+                "options": [
+                  "12 Ω",
+                  "4 Ω",
+                  "1.3 Ω"
+                ],
+                "answer": 0,
+                "explain": "The resistance is proportional to the length: three times as long, three times the resistance, so 3 × 4 = 12 Ω."
+              }
+            },
+            {
+              "heading": "Resistors and resistance in series",
+              "text": "A resistor is a part made to have a set resistance, such as 100 Ω. Resistors control the current. An LED, for example, needs only a small current, so it is always joined in series with a resistor that keeps the current small enough. A variable resistor has a resistance that can be changed by turning a knob or sliding a contact along a coil of wire, which changes the length of wire the current goes through. Variable resistors are used to make a bulb dimmer or a motor turn more slowly. When resistors are joined in series, the charge has to pass through every one of them, so their resistances add up: R total = R₁ + R₂. For example, 10 Ω and 20 Ω in series make 30 Ω. With 6 V across them, the current is 6 ÷ 30 = 0.2 A, and the p.d. is shared in proportion to the resistances: 0.2 × 10 = 2 V across the 10 Ω resistor and 0.2 × 20 = 4 V across the 20 Ω resistor. Check: 2 V + 4 V = 6 V. In science 15-17 you will also work out resistors in parallel.",
+              "board": [
+                "RESISTOR: a set resistance, for example 100 Ω · controls the current",
+                "an LED always has a resistor in series to keep its current small",
+                "VARIABLE RESISTOR: turn or slide to change the length of wire → dimmer bulb, slower motor",
+                "SERIES: R total = R₁ + R₂ · 10 Ω + 20 Ω = 30 Ω",
+                "6 V across 30 Ω → I = 0.2 A · 2 V across 10 Ω, 4 V across 20 Ω (2 + 4 = 6 V)"
+              ],
+              "check": {
+                "question": "Resistors of 15 Ω and 45 Ω are joined in series. What is the total resistance?",
+                "options": [
+                  "60 Ω",
+                  "30 Ω",
+                  "3 Ω"
+                ],
+                "answer": 0,
+                "explain": "In series the resistances add up: 15 + 45 = 60 Ω."
+              }
+            },
+            {
+              "heading": "The heating effect of a current",
+              "text": "Whenever a current passes through a resistance, energy is transferred to the thermal store of that part, and it warms up. Sometimes this is exactly what we want. The coils of a toaster, an electric heater and the element of an electric kettle have a fairly large resistance, so a large current makes them very hot. The thin filament of an old-style bulb gets so hot that it glows white, which is why it gives light, though most of the energy goes to heating. A fuse is a short, thin wire in series with a circuit: if too big a current flows, the fuse wire gets hot enough to melt, which breaks the circuit and stops the current. Sometimes the heating is wasted energy. The wires that carry a current warm a little, and so do phone chargers and computers. Because a large current heats a wire, never join a bare wire straight across a cell: the wire and the cell can get hot quickly. In this book, any heater, kettle or toaster is only described in words: we never use or open one.",
+              "board": [
+                "current through a resistance → energy to the THERMAL STORE → it warms up",
+                "USEFUL: toaster and heater coils · kettle element · old-style bulb filament (glows white)",
+                "FUSE: a thin wire in series · too big a current → it melts → the circuit breaks",
+                "WASTED: warm wires, chargers and computers",
+                "never join a bare wire straight across a cell · heaters, kettles and toasters: described only"
+              ],
+              "check": {
+                "question": "How does a fuse protect a circuit?",
+                "options": [
+                  "Its thin wire melts if the current is too big, which breaks the circuit",
+                  "It stores extra charge and gives it back when the current is too small",
+                  "It turns a big current into light, so that nothing in the circuit gets warm"
+                ],
+                "answer": 0,
+                "explain": "A fuse uses the heating effect: a current that is too big heats its thin wire until it melts, making a gap so the current stops."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Two AA cells give 3.0 V across a torch bulb, and an ammeter reads 0.25 A. What is the bulb's resistance while it is lit?",
+              "steps": [
+                "Write what you know: V = 3.0 V, I = 0.25 A, and we want R.",
+                "Choose the rule: R = V ÷ I.",
+                "R = 3.0 ÷ 0.25 = 12.",
+                "Check: I × R = 0.25 × 12 = 3.0 V, the p.d. we started with."
+              ],
+              "answer": "The bulb's resistance is 12 Ω while it is lit."
+            },
+            {
+              "problem": "An LED circuit has a 150 Ω resistor. The current is 15 mA. What is the p.d. across the resistor?",
+              "steps": [
+                "Change the current to amps: 15 mA ÷ 1,000 = 0.015 A.",
+                "Choose the rule: V = I × R.",
+                "V = 0.015 × 150 = 2.25 V.",
+                "Check: 2.25 ÷ 150 = 0.015 A, which is 15 mA."
+              ],
+              "answer": "2.25 V across the resistor."
+            },
+            {
+              "problem": "A 4.5 V battery is joined to a 30 Ω resistor and a 15 Ω resistor in series. Find the total resistance, the current, and the p.d. across each resistor.",
+              "steps": [
+                "In series the resistances add up: 30 + 15 = 45 Ω.",
+                "Current: I = V ÷ R = 4.5 ÷ 45 = 0.1 A. In series it is the same through both resistors.",
+                "P.d. across the 30 Ω resistor: V = I × R = 0.1 × 30 = 3.0 V.",
+                "P.d. across the 15 Ω resistor: V = 0.1 × 15 = 1.5 V.",
+                "Check: 3.0 V + 1.5 V = 4.5 V, the supply."
+              ],
+              "answer": "45 Ω in total; 0.1 A through both; 3.0 V across the 30 Ω resistor and 1.5 V across the 15 Ω resistor."
+            }
+          ],
+          "together": [
+            {
+              "question": "Wire P and wire Q are made of the same metal and have the same thickness. P is twice as long as Q. Which statement is right?",
+              "options": [
+                "P has twice the resistance of Q, so for the same p.d. it carries half the current",
+                "P has half the resistance of Q, so for the same p.d. it carries twice the current",
+                "P and Q have the same resistance, because they are made of the same metal"
+              ],
+              "answer": 0,
+              "explain": "Resistance is proportional to length: twice as long, twice the resistance. With the same push, I = V ÷ R, so the current halves."
+            },
+            {
+              "question": "Lena measures 1.5 V and 0.1 A for a resistor, then 3.0 V and 0.2 A. What can she say?",
+              "options": [
+                "The resistance is 15 Ω both times, so it stayed the same",
+                "The resistance doubled, because the voltage doubled",
+                "The resistance halved, because the current doubled"
+              ],
+              "answer": 0,
+              "explain": "R = V ÷ I: 1.5 ÷ 0.1 = 15 Ω and 3.0 ÷ 0.2 = 15 Ω. Doubling the p.d. doubled the current, so the resistance stayed the same."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What is the unit of resistance?",
+              "options": [
+                "The ohm (Ω)",
+                "The volt (V)",
+                "The ampere (A)"
+              ],
+              "answer": 0,
+              "explain": "Resistance is measured in ohms, written Ω. Volts are for p.d. and amps for current."
+            },
+            {
+              "question": "Which rule gives the resistance?",
+              "options": [
+                "R = V ÷ I",
+                "R = V × I",
+                "R = I ÷ V"
+              ],
+              "answer": 0,
+              "explain": "Resistance is potential difference divided by current: R = V ÷ I."
+            },
+            {
+              "question": "A resistor has 9 V across it and carries 0.3 A. What is its resistance?",
+              "options": [
+                "30 Ω",
+                "2.7 Ω",
+                "3 Ω"
+              ],
+              "answer": 0,
+              "explain": "R = V ÷ I = 9 ÷ 0.3 = 30 Ω. Check: 0.3 × 30 = 9 V."
+            },
+            {
+              "question": "What current flows through a 50 Ω resistor with 1.5 V across it?",
+              "options": [
+                "0.03 A",
+                "75 A",
+                "0.3 A"
+              ],
+              "answer": 0,
+              "explain": "I = V ÷ R = 1.5 ÷ 50 = 0.03 A, which is 30 mA. Check: 0.03 × 50 = 1.5 V."
+            },
+            {
+              "question": "Which change makes the resistance of a wire smaller?",
+              "options": [
+                "Using a thicker wire of the same metal and length",
+                "Using a longer wire of the same metal and thickness",
+                "Making the same wire hotter than before"
+              ],
+              "answer": 0,
+              "explain": "A thicker wire gives the electrons more room to pass, so its resistance is smaller. Longer or hotter wires have bigger resistances."
+            },
+            {
+              "question": "Why is copper used for the wires that join the parts of a circuit?",
+              "options": [
+                "It has a very low resistance, so little energy is wasted in the wires",
+                "It has a very high resistance, so the wires glow and give light",
+                "It is an insulator, so no current can leak out of the wires"
+              ],
+              "answer": 0,
+              "explain": "Copper is an excellent conductor with a very low resistance, so the current passes easily and the wires stay cool."
+            },
+            {
+              "question": "Resistors of 22 Ω, 33 Ω and 45 Ω are joined in series. What is the total resistance?",
+              "options": [
+                "100 Ω",
+                "55 Ω",
+                "78 Ω"
+              ],
+              "answer": 0,
+              "explain": "In series the resistances add up: 22 + 33 + 45 = 100 Ω."
+            },
+            {
+              "question": "A 6 V battery is joined to 20 Ω and 40 Ω resistors in series. What is the p.d. across the 40 Ω resistor?",
+              "options": [
+                "4 V",
+                "2 V",
+                "6 V"
+              ],
+              "answer": 0,
+              "explain": "Total R = 20 + 40 = 60 Ω, so I = 6 ÷ 60 = 0.1 A. The p.d. across 40 Ω is 0.1 × 40 = 4 V. Check: 0.1 × 20 = 2 V, and 2 + 4 = 6 V."
+            }
+          ],
+          "remember": [
+            "Resistance slows the current: R = V ÷ I, measured in ohms (Ω).",
+            "V = I × R, I = V ÷ R, R = V ÷ I; use volts, amps and ohms.",
+            "Longer, thinner and hotter wires have bigger resistances; copper is low, nichrome is high.",
+            "Resistances in series add up: R total = R₁ + R₂.",
+            "A current through a resistance heats it: useful in heaters and fuses, wasted in wires.",
+            "Never join a bare wire straight across a cell."
+          ],
+          "activity": {
+            "title": "Find a resistance",
+            "materials": [
+              "two AA cells of 1.5 volts in a cell holder",
+              "two resistors of 100 Ω, from a pack of small resistors",
+              "a switch and five leads with crocodile clips",
+              "a digital multimeter",
+              "a sheet of paper and a soft pencil (6B or 4B), and a ruler"
+            ],
+            "steps": [
+              "With the switch open, build a loop: the cells, the switch, one 100 Ω resistor and the meter on its milliamps setting (200 mA). The adult checks it.",
+              "Close the switch for a few seconds and read the current; write it in amps (divide by 1,000). Open the switch.",
+              "The adult changes the meter to volts and joins it across the resistor. Close the switch for a few seconds and read the p.d.",
+              "Work out R = V ÷ I. Is it close to 100 Ω? Repeat with the two resistors in series and work out the total.",
+              "Now take the cells out of the circuit. On the paper, draw a thick, dark pencil strip about 1 cm wide and 10 cm long, going over it several times.",
+              "The adult sets the meter to resistance (Ω, the 2 MΩ setting or whichever gives a reading). Press one lead on one end of the strip and the other at 2 cm, 4 cm, 6 cm and 8 cm. Write down each reading. What happens as the length grows?"
+            ],
+            "safety": "Use only AA cells of 1.5 volts, no more than two: never the mains, never a socket, a plug, a charger or anything that plugs into the wall. Never open a cell or take anything apart. The adult sets the meter and checks every circuit before the switch is closed. Never join a bare wire or the meter on a current setting straight across the cells. Close the switch for only a few seconds at a time; if a resistor or anything else feels warm, open the switch and tell the adult. The pencil test uses only the meter's own small battery, with no cells. Keep the small resistors away from young children, and the adult puts the cells away after the lesson."
+          },
+          "tutor": {
+            "prepare": "Buy or borrow a small pack of resistors (100 Ω ones are common) and practise switching the meter between milliamps, volts and ohms. With 3 V across 100 Ω the current is about 30 mA (example result), so the 200 mA setting is right. Read the pages and the examples (10 minutes).",
+            "steps": [
+              "Say: Today we measure and calculate resistance, using only AA cells, never the mains, a socket, a plug or a charger. Then ask the warm-up question.",
+              "Read the hook and page 1. Ask: for the same push, does a bigger resistance give a bigger or a smaller current?",
+              "Read page 2. Draw the V, I, R triangle together and practise covering each letter.",
+              "Read page 3. Ask the student to give the four things that change a wire's resistance, with the direction of each.",
+              "Read page 4. Work through the 10 Ω and 20 Ω example on the board together, then the third worked example.",
+              "Read page 5. Ask: where is the heating effect useful, and where is it wasted? Make clear that heaters, kettles and toasters are only described, never used in the lesson.",
+              "Work through the first two examples and the together questions, always ending with a check.",
+              "Do the activity together, then let the student do the practice alone."
+            ],
+            "mistakes": [
+              "Multiplying instead of dividing: R = V ÷ I, not V × I.",
+              "Leaving the current in milliamps: change it to amps before using V = I × R.",
+              "Thinking doubling the p.d. doubles the resistance: for a resistor it doubles the current, and R stays the same.",
+              "Thinking a longer wire has a smaller resistance: longer means more resistance."
+            ],
+            "ifStuck": "Start with easy numbers: 6 V and 2 A gives 3 Ω, because 2 × 3 = 6. Then check every answer the same way: does current × resistance give the p.d.?",
+            "stretch": "Ask: an LED needs about 2 V across it and a current of 20 mA. It is in series with a resistor on a 4.5 V battery. What resistor is needed? (The resistor takes 4.5 − 2 = 2.5 V; R = 2.5 ÷ 0.02 = 125 Ω.)"
+          }
+        },
+        {
+          "id": "sc-1214-c14-l4",
+          "title": "Static electricity",
+          "minutes": 35,
+          "goal": "By the end you can explain how rubbing charges an object, use the rule that like charges repel and unlike charges attract, explain sparks and earthing, and describe how lightning forms and how to stay safe in a storm.",
+          "hook": "On a dry day your hair may stand up after you pull off a woolly hat, or you may feel a tiny shock when you touch a metal door handle after walking on a carpet. Rub a balloon on a jumper and it will stick to the wall. All of these are static electricity: charge that builds up and stays put instead of flowing round a circuit. The same idea, on a giant scale, makes lightning. In this lesson you will find out where the charge comes from and why it pushes and pulls.",
+          "warmUp": {
+            "question": "In lesson 1 you learned what an electron is. What kind of charge does an electron carry?",
+            "options": [
+              "A negative charge",
+              "A positive charge",
+              "No charge at all"
+            ],
+            "answer": 0,
+            "explain": "Electrons carry a negative charge. In metal wires, moving electrons make the current."
+          },
+          "pages": [
+            {
+              "heading": "Charging by rubbing",
+              "text": "An atom has a tiny centre, the nucleus, with a positive charge, and electrons around it with a negative charge. Normally an object has equal amounts of positive and negative charge, so the charges cancel out and the object is neutral, or uncharged. When two different insulators are rubbed together, for example a balloon and a woolly jumper, some electrons are rubbed off one material and onto the other. Only the electrons move: the positive charges stay in the nuclei, held in place. The material that gains electrons now has more negative charge than positive, so it is negatively charged. The material that loses electrons is left with more positive charge, so it is positively charged. The two always get equal and opposite charges, because the electrons one gains are the electrons the other lost. A balloon rubbed on wool usually gains electrons and becomes negative, and the wool becomes positive. A polythene rod rubbed with a cloth becomes negative; an acetate rod becomes positive. Insulators keep the charge where it was rubbed, which is why it stays static.",
+              "board": [
+                "atom: positive NUCLEUS · negative ELECTRONS around it",
+                "NEUTRAL: equal positive and negative charge",
+                "RUBBING two different insulators: ELECTRONS move from one to the other",
+                "gains electrons → NEGATIVE · loses electrons → POSITIVE (equal and opposite)",
+                "balloon on wool: balloon −, wool + · polythene rod − · acetate rod +",
+                "only electrons move · insulators hold the charge in place (STATIC)"
+              ],
+              "check": {
+                "question": "A plastic comb is rubbed with a cloth and becomes negatively charged. What has happened?",
+                "options": [
+                  "Electrons have moved from the cloth onto the comb",
+                  "Positive charges have moved from the comb onto the cloth",
+                  "The rubbing has made new electrons inside the comb"
+                ],
+                "answer": 0,
+                "explain": "Only electrons move when things are rubbed. The comb gained electrons from the cloth, so the comb is negative and the cloth is equally positive. No charge is made or destroyed."
+              }
+            },
+            {
+              "heading": "Attraction and repulsion",
+              "text": "Charged objects push or pull on each other without touching. The rule is short: like charges repel and unlike charges attract. Two negative objects push apart; two positive objects push apart; a negative and a positive object pull together. You can see this with two balloons, each hung from a thread and both rubbed on wool: both are negative, so they swing apart. Bring the wool near one balloon and the balloon swings towards it, because the wool is positive. A charged object can also attract a neutral one, such as small pieces of paper. When a negative balloon comes near the paper, it pushes the electrons in the paper a little way back, so the near side of the paper becomes slightly positive and the far side slightly negative. The near side is closer, so its pull is stronger than the far side's push, and the paper jumps up to the balloon. This is called induced charge. The forces are stronger when the charges are bigger and when the objects are closer.",
+              "board": [
+                "LIKE charges REPEL: − and − push apart · + and + push apart",
+                "UNLIKE charges ATTRACT: − and + pull together",
+                "two rubbed balloons on threads (both −) → swing apart",
+                "charged balloon + neutral paper: electrons pushed back → near side + → the paper is pulled up (INDUCED charge)",
+                "bigger charges and closer objects → bigger forces"
+              ],
+              "check": {
+                "question": "A negatively charged rod is brought near a positively charged balloon hanging on a thread. What happens?",
+                "options": [
+                  "The balloon swings towards the rod, because unlike charges attract",
+                  "The balloon swings away from the rod, because unlike charges repel",
+                  "Nothing happens, because the rod and the balloon do not touch"
+                ],
+                "answer": 0,
+                "explain": "Negative and positive are unlike charges, and unlike charges attract, even without touching."
+              }
+            },
+            {
+              "heading": "The electric field",
+              "text": "How can a charged balloon pull on paper that it is not touching? Scientists say that every charged object has an electric field around it: a region where another charged object feels a force. The field is strongest close to the charged object and gets weaker further away, which is why the paper jumps only when the balloon is held close. We can draw the field with lines and arrows. The arrows show the direction a small positive charge would be pushed: away from a positive object and towards a negative one. The lines are closest together where the field is strongest. You cannot see an electric field, just as you cannot see the pull of gravity, but you can see what it does. Later in this chapter you will meet another field that is easier to show, the magnetic field around a magnet, and in science 15-17 you will learn that electric and magnetic fields are closely linked.",
+              "board": [
+                "ELECTRIC FIELD: the region round a charged object where another charge feels a force",
+                "strongest CLOSE to the object · weaker further away",
+                "field lines: arrows show the push on a small POSITIVE charge",
+                "away from + · towards − · lines closer together = stronger field",
+                "invisible, like gravity, but we see what it does"
+              ],
+              "check": {
+                "question": "Why do small pieces of paper jump to a charged balloon only when it is held close?",
+                "options": [
+                  "The electric field is strongest close to the balloon",
+                  "The electric field is strongest far away from the balloon",
+                  "The paper has its own field that pushes the balloon away"
+                ],
+                "answer": 0,
+                "explain": "The field round a charged object gets weaker with distance, so the pull on the paper is only big enough to lift it when the balloon is close."
+              }
+            },
+            {
+              "heading": "Sparks and earthing",
+              "text": "When a lot of charge builds up, it can jump across a small gap of air as a spark. Walking on a carpet in rubber-soled shoes on a dry day can rub electrons onto your body. When you reach for a metal door handle, the charge jumps through the air to the metal, and you may see a tiny spark or feel a small shock. Static builds up more on dry days, because damp air lets charge leak away. Charge flows away safely if a conductor joins the charged object to the ground. This is called earthing. The ground is so big that it can take or give any amount of charge. Earthing is used wherever a spark could be dangerous, for example where fuel is being pumped, because a spark could set fuel vapour alight. When an aircraft is refuelled, a cable joins it to the ground and to the fuel tanker first, so no charge can build up between them. A metal object held in your hand does not stay charged when you rub it: the charge flows through the metal and you into the ground.",
+              "board": [
+                "a big build-up of charge can jump a gap as a SPARK",
+                "carpet + rubber soles + dry day → small shock at a metal handle",
+                "dry air: charge builds up · damp air: charge leaks away",
+                "EARTHING: a conductor joins the object to the ground → the charge flows away safely",
+                "used where a spark is dangerous: fuel pumps, refuelling aircraft",
+                "metals do not stay charged in the hand: the charge flows away"
+              ],
+              "check": {
+                "question": "Why is an aircraft joined to the ground by a cable before it is refuelled?",
+                "options": [
+                  "So that charge flows away safely and no spark can set the fuel vapour alight",
+                  "So that the aircraft gains extra charge to help the engines start",
+                  "So that the fuel flows faster through the hose into the tanks"
+                ],
+                "answer": 0,
+                "explain": "Earthing lets any charge flow away to the ground, so no charge builds up and no spark can jump near the fuel."
+              }
+            },
+            {
+              "heading": "Lightning, and static at work",
+              "text": "Inside a tall storm cloud, ice and water drops are thrown up and down by strong winds and rub against each other. Charge is separated: the bottom of the cloud usually becomes negative and the top positive. When enough charge has built up, it jumps between the cloud and the ground, or between clouds, as a giant spark: lightning. The flash heats the air so fast that it expands with a bang, which we hear as thunder. Light travels much faster than sound, so we see the flash before we hear the thunder. Lightning is very dangerous. If you hear thunder, go indoors at once and stay indoors until the storm has passed; do not shelter under a tree, and keep away from open fields and water. We never do experiments with lightning: we learn about it from books and videos. Static electricity is also useful. Photocopiers and many printers use charged drums to pick up toner powder; paint sprayers charge the paint so it is attracted evenly onto a car body; and some chimneys use charged plates to catch dust and smoke particles before they reach the air.",
+              "board": [
+                "storm cloud: ice and drops rub → bottom usually −, top + → giant spark = LIGHTNING",
+                "the air is heated, expands with a bang = THUNDER · light first, then sound",
+                "STORM RULE: hear thunder → go indoors at once and stay in until it has passed",
+                "never shelter under a tree · no experiments with lightning: books and videos only",
+                "USES: photocopiers and printers (toner) · paint sprayers · dust catchers in chimneys"
+              ],
+              "check": {
+                "question": "You are in a park and hear thunder. What should you do?",
+                "options": [
+                  "Go indoors at once and stay indoors until the storm has passed",
+                  "Shelter under the tallest tree until the rain stops",
+                  "Stay where you are and count the flashes until it ends"
+                ],
+                "answer": 0,
+                "explain": "If you can hear thunder, lightning is close enough to be dangerous. A building is the safe place, and a tall tree can be struck."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A balloon is rubbed on a woolly jumper and becomes negatively charged. Explain what has happened to the balloon and to the jumper.",
+              "steps": [
+                "Before rubbing, both the balloon and the jumper are neutral: equal positive and negative charge.",
+                "Rubbing moves some electrons from the wool onto the balloon. Only electrons move.",
+                "The balloon now has extra electrons, so it is negatively charged.",
+                "The jumper has lost the same number of electrons, so it is positively charged, by the same amount."
+              ],
+              "answer": "Electrons moved from the jumper to the balloon: the balloon is negative and the jumper is equally positive."
+            },
+            {
+              "problem": "A polythene rod rubbed with a cloth is hung from a thread. A second rubbed polythene rod is brought near it, and then a rubbed acetate rod. What happens each time?",
+              "steps": [
+                "Rubbed polythene becomes negative, and rubbed acetate becomes positive.",
+                "Second polythene rod: negative near negative. Like charges repel, so the hanging rod swings away.",
+                "Acetate rod: positive near negative. Unlike charges attract, so the hanging rod swings towards it."
+              ],
+              "answer": "It swings away from the polythene rod and towards the acetate rod."
+            },
+            {
+              "problem": "Explain why a negatively charged comb picks up small pieces of neutral paper.",
+              "steps": [
+                "The comb's negative charge pushes some electrons in the paper a little way back, away from the comb.",
+                "So the side of the paper nearest the comb becomes slightly positive and the far side slightly negative: an induced charge.",
+                "The positive near side is attracted to the comb, and the negative far side is repelled, but less, because it is further away.",
+                "The pull is bigger than the push, so the paper moves up to the comb."
+              ],
+              "answer": "The comb induces a positive charge on the near side of the paper; unlike charges attract and the near side is closer, so the paper is pulled up."
+            }
+          ],
+          "together": [
+            {
+              "question": "Two balloons are both rubbed on the same jumper and hung side by side. What do they do, and why?",
+              "options": [
+                "They push apart, because both have the same kind of charge",
+                "They pull together, because they now have opposite charges",
+                "They stay still, because rubbing has made them both neutral"
+              ],
+              "answer": 0,
+              "explain": "Both balloons gain electrons from the same kind of material, so both are negative. Like charges repel, so they swing apart."
+            },
+            {
+              "question": "Why does static electricity build up more on a dry day than on a damp day?",
+              "options": [
+                "In damp air the charge leaks away more easily, so less can build up",
+                "In dry air the electrons are lighter and are rubbed off more easily",
+                "On damp days objects have no electrons that can be moved by rubbing"
+              ],
+              "answer": 0,
+              "explain": "Damp air lets charge leak away from charged objects. In dry air the charge stays, so more can build up before it sparks."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What moves when two insulators are rubbed together and become charged?",
+              "options": [
+                "Electrons",
+                "Positive nuclei",
+                "Whole atoms"
+              ],
+              "answer": 0,
+              "explain": "Only electrons are rubbed from one material to the other. The positive charges stay in the nuclei."
+            },
+            {
+              "question": "An object loses electrons. What charge does it now have?",
+              "options": [
+                "Positive",
+                "Negative",
+                "No charge"
+              ],
+              "answer": 0,
+              "explain": "Electrons are negative. Losing some leaves more positive charge than negative, so the object is positive."
+            },
+            {
+              "question": "What happens when two positively charged objects are brought close together?",
+              "options": [
+                "They repel",
+                "They attract",
+                "They become neutral"
+              ],
+              "answer": 0,
+              "explain": "Like charges repel, so two positive objects push each other apart."
+            },
+            {
+              "question": "A rubbed balloon gains 1,000 electrons from a cloth, in a made-up example. What has the cloth lost?",
+              "options": [
+                "1,000 electrons, so it has an equal positive charge",
+                "500 electrons, so it has half the charge of the balloon",
+                "No electrons, because only the balloon was charged"
+              ],
+              "answer": 0,
+              "explain": "The electrons the balloon gained came from the cloth, so the cloth lost exactly as many and has an equal and opposite, positive, charge."
+            },
+            {
+              "question": "What is an electric field?",
+              "options": [
+                "A region round a charged object where another charge feels a force",
+                "A wire that carries a large current from a power station",
+                "A space where all charges become neutral and feel no force"
+              ],
+              "answer": 0,
+              "explain": "An electric field surrounds every charged object, and any other charge in it is pushed or pulled."
+            },
+            {
+              "question": "What does earthing do?",
+              "options": [
+                "It joins a charged object to the ground with a conductor, so the charge flows away",
+                "It wraps a charged object in an insulator, so the charge can never leave",
+                "It rubs a charged object until it gains enough extra charge to spark"
+              ],
+              "answer": 0,
+              "explain": "A conductor to the ground lets the charge flow away safely, so it cannot build up and spark."
+            },
+            {
+              "question": "Why do we see lightning before we hear the thunder?",
+              "options": [
+                "Light travels much faster than sound",
+                "The thunder is made a long time after the flash",
+                "Sound travels faster than light, but our ears are slow"
+              ],
+              "answer": 0,
+              "explain": "The flash and the bang happen together, but light reaches us almost at once and sound takes longer to travel the same distance."
+            },
+            {
+              "question": "A paint sprayer gives the paint drops a negative charge. Why does this help the drops spread out evenly?",
+              "options": [
+                "Like charges repel, so the drops push each other apart into a fine, even spray",
+                "Unlike charges attract, so the drops pull together into large, even blobs",
+                "Charged paint dries at once, so no drops are wasted on the floor"
+              ],
+              "answer": 0,
+              "explain": "All the drops have the same charge, so they repel each other and spread out. The car body is given the opposite charge, so the drops are attracted onto it."
+            }
+          ],
+          "remember": [
+            "Rubbing two different insulators moves electrons from one to the other.",
+            "Gaining electrons gives a negative charge; losing them gives an equal positive charge.",
+            "Like charges repel; unlike charges attract; a charged object can attract a neutral one by induced charge.",
+            "An electric field surrounds a charged object; it is strongest close to it.",
+            "A big build-up of charge can spark; earthing lets it flow away safely.",
+            "Lightning is a giant spark: if you hear thunder, go indoors and stay there until the storm has passed."
+          ],
+          "activity": {
+            "title": "Balloons, combs and paper",
+            "materials": [
+              "two round balloons, blown up and tied by the adult",
+              "two pieces of thread about 50 cm long, and some sticky tape",
+              "a woolly jumper, scarf or piece of wool cloth",
+              "a clean, dry plastic comb",
+              "small pieces of tissue paper or paper, about the size of a fingernail, on a plate"
+            ],
+            "steps": [
+              "Rub one balloon on the wool for about ten seconds. Hold it just above the pieces of paper and lower it slowly. Watch what happens and at what distance.",
+              "Rub the balloon again and hold it against a wall. Does it stick? Count how many seconds it stays.",
+              "The adult tapes the two threads to the edge of a table so the balloons hang side by side, a few centimetres apart. Rub both balloons on the wool and let them hang. What do they do?",
+              "Bring the wool near one hanging balloon. What does the balloon do now?",
+              "Rub the comb with the wool and hold it near the pieces of paper. Compare it with the balloon.",
+              "Write down what you saw, and explain each result with the words like charges repel and unlike charges attract."
+            ],
+            "safety": "Static here comes only from a balloon or a plastic comb and small pieces of paper. The adult blows up and ties the balloons. Keep balloons, pieces of a burst balloon and the small paper pieces away from young children, who could put them in their mouths. Never bring a charged balloon or comb near a socket, a plug, a charger or anything that plugs into the wall, or near a computer or phone. Never try anything with lightning: if you hear thunder, go indoors and stay there."
+          },
+          "tutor": {
+            "prepare": "Blow up and tie two balloons, tear a few small pieces of tissue paper, and find a woolly jumper or scarf and a plastic comb. Static works best on a dry day. Read the pages and the examples (10 minutes).",
+            "steps": [
+              "Say: Today we look at static electricity, using only balloons, a comb and small pieces of paper, never the mains. Then ask the warm-up question.",
+              "Read the hook and page 1. Ask: when a balloon is rubbed and becomes negative, where did the extra electrons come from?",
+              "Read page 2. Write the rule like charges repel, unlike charges attract on the board and ask the student to give one example of each.",
+              "Read page 3. Ask: where is the field round a charged balloon strongest?",
+              "Read page 4. Ask: why are aircraft and fuel tankers earthed before refuelling?",
+              "Read page 5. Say the storm rule clearly and ask the student to repeat it: if you hear thunder, go indoors and stay there until the storm has passed.",
+              "Work through the three examples and the together questions.",
+              "Do the activity together, then let the student do the practice alone."
+            ],
+            "mistakes": [
+              "Thinking positive charges move when things are rubbed: only electrons move.",
+              "Thinking rubbing makes charge: it only moves electrons from one object to another.",
+              "Thinking a charged object can only attract an object with the opposite charge: it can also attract a neutral one, by induced charge.",
+              "Thinking it is safe under a tall tree in a storm: go indoors."
+            ],
+            "ifStuck": "Use counters: put ten red counters (positive) and ten blue counters (electrons) on each of two papers, the balloon and the wool. Move three blue counters from the wool to the balloon. Count: the balloon has three more blue than red (negative); the wool has three more red than blue (positive).",
+            "stretch": "Ask: in a made-up storm, the thunder is heard 6 seconds after the flash. Sound travels about 340 metres every second in air. About how far away was the lightning? (6 × 340 = 2,040 m, about 2 km; the light arrives almost at once. That is close enough to be dangerous, so go indoors.)"
+          }
+        },
+        {
+          "id": "sc-1214-c14-l5",
+          "title": "Magnets and electromagnets",
+          "minutes": 45,
+          "goal": "By the end you can describe magnetic poles and materials, draw the field round a bar magnet, explain how a compass uses the Earth's magnetism, build an electromagnet, give three ways to make it stronger, and name the heating and magnetic effects of a current.",
+          "hook": "A scrapyard crane lifts a whole car with a huge electromagnet, then drops it exactly where it wants simply by switching off the current. A compass needle, a fridge magnet and the lock on many office doors all use magnetism. In science 9-11 you made a simple electromagnet. In this lesson you will map the invisible field round a magnet, find out why a compass points north, and test what makes an electromagnet stronger.",
+          "warmUp": {
+            "question": "In science 9-11 you made an electromagnet. When is an electromagnet a magnet?",
+            "options": [
+              "Only while a current flows through its coil",
+              "Always, even after the cell is taken away",
+              "Only when it is rubbed on a woolly jumper"
+            ],
+            "answer": 0,
+            "explain": "An electromagnet is a coil with a current. When the current stops, it stops being a magnet, so it can be switched on and off."
+          },
+          "pages": [
+            {
+              "heading": "Magnets and magnetic materials",
+              "text": "Every magnet has two ends where its pull is strongest, called poles: a north-seeking pole (N) and a south-seeking pole (S). When two magnets are brought together, like poles repel and unlike poles attract: N pushes N away, and N pulls S. Only a few materials are attracted to a magnet. They are called magnetic materials: iron, steel (which is mostly iron), nickel and cobalt. Most other metals, such as copper, aluminium, gold and silver, are not magnetic, and neither are plastic, wood or paper. When a piece of iron or steel is near a magnet, it becomes a magnet itself for a while. This is called induced magnetism, and it always makes the piece attracted, never repelled. That is why a magnet can pick up a chain of paper clips. A permanent magnet, such as a fridge magnet, keeps its magnetism. Small strong magnets need care: keep them out of young children's reach, and away from phones, bank cards and computers, which they can damage.",
+              "board": [
+                "two POLES: north-seeking (N) and south-seeking (S) · the pull is strongest there",
+                "LIKE poles REPEL · UNLIKE poles ATTRACT",
+                "MAGNETIC materials: iron, steel, nickel, cobalt · NOT copper, aluminium, gold, plastic, wood",
+                "INDUCED magnetism: iron near a magnet becomes a magnet → always ATTRACTED",
+                "small strong magnets: out of young children's reach · away from phones, bank cards and computers"
+              ],
+              "check": {
+                "question": "Which of these is attracted to a magnet?",
+                "options": [
+                  "A steel paper clip",
+                  "An aluminium drinks can",
+                  "A copper coin"
+                ],
+                "answer": 0,
+                "explain": "Steel is mostly iron, a magnetic material. Aluminium and copper are metals, but they are not magnetic."
+              }
+            },
+            {
+              "heading": "Magnetic fields",
+              "text": "A magnet has a magnetic field around it: the space where a magnetic material or another magnet feels a force. We show the field with field lines. Outside the magnet, the lines go from the N pole round to the S pole, and an arrow on each line shows that direction. Where the lines are close together, near the poles, the field is strongest. The lines never cross. You can find the field in two safe ways. One is a small plotting compass: its needle is a tiny magnet, and its north end points along the field line, in the direction of the arrow. Move it round the magnet, mark where the needle points, and join the marks. The other is iron filings, tiny bits of iron, which line up along the field. Keep the filings sealed in a zip bag or a closed plastic box, and lay it on top of the magnet: the pattern appears without the filings ever touching the magnet or your hands. Between two unlike poles the lines join straight across; between two like poles they push away from each other, leaving a point in the middle with no field.",
+              "board": [
+                "MAGNETIC FIELD: the space where a magnetic material feels a force",
+                "field lines: from N to S outside the magnet · arrows show the direction · never cross",
+                "lines close together (near the poles) = strongest field",
+                "PLOTTING COMPASS: its north end points along the line",
+                "IRON FILINGS: ONLY in a sealed bag or a closed plastic box, on top of the magnet",
+                "unlike poles: lines join across · like poles: lines push apart, a point with no field between"
+              ],
+              "check": {
+                "question": "Where is the magnetic field of a bar magnet strongest?",
+                "options": [
+                  "Near the poles, where the field lines are closest together",
+                  "In the middle of its side, where there are no field lines at all",
+                  "A long way from the magnet, where the lines spread out"
+                ],
+                "answer": 0,
+                "explain": "The field is strongest where the lines are closest, and they crowd together at the poles. That is where a magnet picks up the most paper clips."
+              }
+            },
+            {
+              "heading": "The Earth is a magnet",
+              "text": "A compass needle that is free to turn always settles pointing roughly north and south. This is because the Earth has a magnetic field, as if a giant bar magnet lay inside it. The field comes from the movement of hot, liquid iron deep in the Earth's outer core. The north-seeking end of a compass needle points towards a place in the Arctic called the north magnetic pole, which is near, but not at, the geographic North Pole. Think about the rule: unlike poles attract. If the north end of the needle is pulled towards the Arctic, then the Earth's magnetic pole in the Arctic must behave like the south pole of a magnet. This sounds strange, but it follows from the rule. The magnetic poles also move slowly over the years, so maps for navigators give the difference between magnetic north and true north, with the year. People have used magnetic compasses to find their way for about a thousand years: the Chinese scholar Shen Kuo described a magnetic needle that points south and north in a book he wrote in about 1088.",
+              "board": [
+                "the EARTH has a magnetic field, as if a giant bar magnet lay inside it",
+                "it comes from moving liquid iron in the outer core",
+                "a compass's north end points to the NORTH MAGNETIC POLE (near, not at, the geographic North Pole)",
+                "unlike poles attract → the Earth's magnetic pole in the Arctic acts like a S pole",
+                "the magnetic poles move slowly: maps give magnetic north for a stated year",
+                "compasses for about a thousand years: Shen Kuo, about 1088"
+              ],
+              "check": {
+                "question": "Why does the north-seeking end of a compass needle point towards the Arctic?",
+                "options": [
+                  "The Earth's magnetic pole there acts like a south pole, and unlike poles attract",
+                  "The Earth's magnetic pole there acts like a north pole, and like poles attract",
+                  "The needle is pulled by the cold, which is strongest near the North Pole"
+                ],
+                "answer": 0,
+                "explain": "Unlike poles attract. For the north end of the needle to be pulled towards the Arctic, the magnetic pole there must act like a south pole."
+              }
+            },
+            {
+              "heading": "The magnetic effect of a current",
+              "text": "In 1820 the Danish scientist Hans Christian Ørsted noticed that a compass needle moved when a current flowed in a wire near it. A current always makes a magnetic field. Around a straight wire, the field lines are circles round the wire, and if the current is turned round, the field is turned round too. If the wire is wound into a coil, called a solenoid, the fields of all the turns add together, and the field outside the coil has the same shape as the field of a bar magnet, with a N pole at one end and a S pole at the other. Put a core of iron inside the coil and the field becomes much stronger, because the iron becomes a magnet by induction. This is an electromagnet. It is a magnet only while the current flows, and its poles swap if the current is turned round. You can make it stronger in three ways: more turns of wire on the coil, a bigger current (for example two cells instead of one), and an iron core. A good test changes only one of these at a time and keeps the others the same.",
+              "board": [
+                "1820, Hans Christian ØRSTED: a current makes a compass needle move",
+                "a current ALWAYS makes a magnetic field · straight wire: circles round it",
+                "COIL (solenoid): a field like a bar magnet's, N at one end, S at the other",
+                "ELECTROMAGNET = coil + iron core + current · a magnet only while the current flows",
+                "turn the current round → the poles swap",
+                "STRONGER: more turns · bigger current · an iron core (change one thing at a time)"
+              ],
+              "check": {
+                "question": "Which change would NOT make an electromagnet stronger?",
+                "options": [
+                  "Using a plastic straw for the core instead of an iron nail",
+                  "Winding more turns of wire on the coil",
+                  "Using two cells instead of one to give a bigger current"
+                ],
+                "answer": 0,
+                "explain": "An iron core makes the field much stronger, because the iron becomes a magnet. A plastic core does not. More turns and a bigger current both make it stronger."
+              }
+            },
+            {
+              "heading": "Using electromagnets, and the two effects of a current",
+              "text": "Electromagnets are useful because they can be switched on and off, and their strength can be changed. A scrapyard crane uses a very large one to pick up iron and steel, and drops them when the current is switched off. Many electric door locks hold a steel plate with an electromagnet until the right card or code switches it off. An electric bell uses an electromagnet to pull a striker towards the bell again and again. A relay uses a small current in an electromagnet to switch on a second circuit with a big current, so a tiny switch can safely control a large motor. Loudspeakers and electric motors use a coil and a magnet pushing on each other. Now put together what this chapter has shown you. A current in a wire has two effects. It has a heating effect, from lesson 3: the wire warms up, which is useful in heaters and fuses and wasted elsewhere. And it has a magnetic effect: it makes a magnetic field, which is used in electromagnets, bells, relays, speakers and motors. A coil gets both: it makes a magnetic field and it also gets warm, which is why the switch is closed only for a few seconds.",
+              "board": [
+                "electromagnets: switched ON and OFF · strength can be changed",
+                "scrapyard crane · door locks · electric bell · RELAY (a small current switches a big one)",
+                "loudspeakers and motors: a coil and a magnet push on each other",
+                "TWO EFFECTS of a current: HEATING (heaters, fuses, wasted warmth) · MAGNETIC (electromagnets, bells, relays, speakers, motors)",
+                "a coil also gets warm → close the switch for a few seconds only"
+              ],
+              "check": {
+                "question": "Why does a scrapyard use an electromagnet instead of a permanent magnet to move scrap iron?",
+                "options": [
+                  "It can be switched off, so the crane can drop the iron exactly where it is wanted",
+                  "It can pick up every metal, including copper, aluminium and gold",
+                  "It never needs a current, so it costs nothing at all to run"
+                ],
+                "answer": 0,
+                "explain": "An electromagnet is a magnet only while the current flows. Switching off the current lets go of the load, which a permanent magnet could not do."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Describe the pattern made by iron filings in a sealed bag laid on top of a bar magnet.",
+              "steps": [
+                "The filings crowd thickly at the two ends, the poles, where the field is strongest.",
+                "They form curved lines that leave one pole, loop round the sides and go into the other pole.",
+                "The lines are spread out far from the magnet, where the field is weak, and few filings line up there.",
+                "The lines never cross each other."
+              ],
+              "answer": "Curved lines from pole to pole, crowded together at the poles and spreading out further away, with no lines crossing."
+            },
+            {
+              "problem": "A plotting compass is put just beyond the N pole of a bar magnet, along the line of the magnet. Which way does the north end of the compass needle point?",
+              "steps": [
+                "Field lines go from the N pole outwards, round to the S pole.",
+                "The north end of a compass needle points along a field line, in the direction of its arrow.",
+                "Just beyond the N pole, the line points straight away from the magnet.",
+                "Check with the rule: the needle's north end is repelled by the magnet's N pole, so it points away."
+              ],
+              "answer": "Straight away from the magnet's N pole."
+            },
+            {
+              "problem": "Example results: an electromagnet with one AA cell picks up 3 paper clips with 10 turns, 6 clips with 20 turns and 9 clips with 30 turns. What do these results show, and what must be kept the same?",
+              "steps": [
+                "Look at the pattern: each extra 10 turns picks up 3 more clips.",
+                "So more turns make the electromagnet stronger; here, doubling the turns from 10 to 20 doubled the clips from 3 to 6.",
+                "For a fair test, keep the same cell, the same nail, the same kind of clips and the same way of lifting them.",
+                "Repeat each count and take the mean, because a clip can hang on by chance."
+              ],
+              "answer": "More turns give a stronger electromagnet; keep the cell, the core and the clips the same, and repeat each count."
+            }
+          ],
+          "together": [
+            {
+              "question": "Rahul has two iron bars that look the same. One is a magnet and one is not. How can he tell which is the magnet, using only the two bars?",
+              "options": [
+                "Hold the end of bar A at the middle of bar B: if they attract, A is the magnet",
+                "Hold the two bars end to end: if they attract, both bars must be magnets",
+                "Drop both bars together: the magnet falls faster because of its field"
+              ],
+              "answer": 0,
+              "explain": "A magnet is weakest in the middle. If the end of A pulls on the middle of B, A must be the magnet. If not, B is the magnet. Attraction end to end could come from induced magnetism, so it proves nothing."
+            },
+            {
+              "question": "A current flows through a coil wound on an iron nail. What happens when the cell is turned round, so the current flows the other way?",
+              "options": [
+                "The nail is still a magnet, but its N and S poles swap ends",
+                "The nail stops being a magnet, because the current is now backwards",
+                "The nail becomes twice as strong, because the current has more room"
+              ],
+              "answer": 0,
+              "explain": "Turning the current round turns the magnetic field round, so the poles swap. The strength stays about the same."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What happens when the N pole of one magnet is brought near the N pole of another?",
+              "options": [
+                "They repel",
+                "They attract",
+                "Nothing happens"
+              ],
+              "answer": 0,
+              "explain": "Like poles repel, so two N poles push each other away."
+            },
+            {
+              "question": "Which list contains only magnetic materials?",
+              "options": [
+                "Iron, steel, nickel, cobalt",
+                "Iron, copper, nickel, gold",
+                "Steel, aluminium, cobalt, silver"
+              ],
+              "answer": 0,
+              "explain": "The magnetic materials are iron, steel, nickel and cobalt. Copper, gold, aluminium and silver are metals, but they are not magnetic."
+            },
+            {
+              "question": "In which direction do magnetic field lines go outside a bar magnet?",
+              "options": [
+                "From the N pole round to the S pole",
+                "From the S pole round to the N pole",
+                "From the middle out to both poles"
+              ],
+              "answer": 0,
+              "explain": "By agreement, field lines go from N to S outside the magnet, the way the north end of a compass needle points."
+            },
+            {
+              "question": "How should iron filings be used to show a magnetic field at home?",
+              "options": [
+                "Sealed in a zip bag or a closed plastic box laid on top of the magnet",
+                "Sprinkled loose straight onto the magnet and then brushed off by hand",
+                "Mixed with water in an open dish and poured over the magnet"
+              ],
+              "answer": 0,
+              "explain": "Sealed filings show the same pattern but never touch the magnet, your hands or the table, so nothing is spilled and they are easy to put away."
+            },
+            {
+              "question": "What makes the Earth's magnetic field?",
+              "options": [
+                "The movement of liquid iron deep in the Earth's outer core",
+                "Iron filings lying on the surface of the Arctic ice",
+                "The light and heat that reach the Earth from the Sun"
+              ],
+              "answer": 0,
+              "explain": "Scientists explain the Earth's field by moving liquid iron in the outer core, which acts like a giant electromagnet."
+            },
+            {
+              "question": "Who first showed, in 1820, that a current in a wire moves a compass needle?",
+              "options": [
+                "Hans Christian Ørsted",
+                "Georg Ohm",
+                "Shen Kuo"
+              ],
+              "answer": 0,
+              "explain": "Ørsted saw the needle move in 1820, which showed that a current makes a magnetic field. Ohm studied resistance, and Shen Kuo described the compass in about 1088."
+            },
+            {
+              "question": "Which change would make an electromagnet weaker?",
+              "options": [
+                "Taking away some turns of wire from the coil",
+                "Using two cells instead of one, the same way round",
+                "Putting an iron nail inside the coil as a core"
+              ],
+              "answer": 0,
+              "explain": "Fewer turns give a weaker field. A bigger current and an iron core both make it stronger."
+            },
+            {
+              "question": "A relay lets a small switch control a big motor. Which effect of a current does a relay use?",
+              "options": [
+                "The magnetic effect: a small current in its coil pulls a switch closed",
+                "The heating effect: a small current melts a wire to start the motor",
+                "Static electricity: rubbing the switch builds up a charge for the motor"
+              ],
+              "answer": 0,
+              "explain": "A relay is an electromagnet. A small current makes its coil a magnet, which pulls the contacts of the second, bigger circuit together."
+            }
+          ],
+          "remember": [
+            "Magnets have N and S poles: like poles repel, unlike poles attract.",
+            "Iron, steel, nickel and cobalt are magnetic; induced magnetism always attracts.",
+            "Field lines go from N to S outside a magnet and are closest at the poles; use a compass or sealed filings.",
+            "The Earth's field makes a compass's north end point to the north magnetic pole.",
+            "A current makes a magnetic field; an electromagnet is a coil with an iron core and a current.",
+            "Make it stronger: more turns, a bigger current, an iron core.",
+            "A current has a heating effect and a magnetic effect."
+          ],
+          "activity": {
+            "title": "Fields and an electromagnet",
+            "materials": [
+              "a bar magnet and a plotting compass",
+              "a small amount of iron filings, sealed by the adult in a zip bag taped shut, or in a closed plastic box",
+              "a large iron nail with a flat head, about 7 to 10 cm long",
+              "about 1.5 m of thin insulated wire, with the ends stripped by the adult",
+              "two AA cells of 1.5 volts in a cell holder, and a switch",
+              "a small pile of steel paper clips, and paper and a pencil"
+            ],
+            "steps": [
+              "Lay the bar magnet on the table and put the sealed bag of filings flat on top of it. Tap the bag gently and look at the pattern. Draw it.",
+              "Take the bag away. Move the plotting compass slowly round the magnet and mark with arrows on paper which way its north end points.",
+              "Hold the nail by its flat head and wind 10 turns of wire round it, all in the same direction, leaving both ends free.",
+              "With the switch open, join the wire ends, the switch and one cell in a loop. The adult checks it.",
+              "Close the switch for a few seconds, dip the point of the nail into the paper clips, lift it and count the clips. Open the switch and watch the clips fall.",
+              "Wind more turns to make 20, then 30, and repeat. Do each count twice. Then try two cells with 30 turns.",
+              "Put your results in a table: turns, cells, clips picked up. Bring the compass near the end of the nail with the switch closed for a moment and see which pole it is."
+            ],
+            "safety": "Use only AA cells of 1.5 volts, no more than two: never the mains, never a socket, a plug, a charger or anything that plugs into the wall. Never open a cell or take anything apart. The adult checks the circuit before the switch is closed. Close the switch for only a few seconds at a time, because the coil and the cells get warm; if anything feels hot, open the switch and tell the adult. Hold the nail by its flat head, because the point is sharp. The iron filings stay sealed in their bag or box; if it splits, the adult cleans them up, and you do not touch them. Keep small strong magnets out of young children's reach, and away from phones, bank cards and computers. Keep paper clips away from young children, and the adult puts the cells away after the lesson."
+          },
+          "tutor": {
+            "prepare": "Seal a teaspoon of iron filings in a zip bag and tape it shut, or use a closed plastic box. Strip the ends of the wire and find a large iron nail, a bar magnet, a plotting compass, two AA cells in a holder, a switch and some paper clips. Keep magnets away from phones and bank cards. Read the pages and the examples (10 minutes).",
+            "steps": [
+              "Say: Today we explore magnets and build an electromagnet, using only AA cells, never the mains, a socket, a plug or a charger, and the coil is joined for only a few seconds at a time. Then ask the warm-up question.",
+              "Read the hook and page 1. Ask: which materials does a magnet attract? Test a few safe objects from the room, such as a spoon, a coin and a paper clip.",
+              "Read page 2. Ask the student to draw the field round a bar magnet, with arrows from N to S.",
+              "Read page 3. Ask: why must the Earth's magnetic pole in the Arctic act like a S pole?",
+              "Read page 4. Ask the student to give the three ways to make an electromagnet stronger.",
+              "Read page 5. Ask the student to sort uses into the heating effect and the magnetic effect.",
+              "Work through the three examples and the together questions.",
+              "Do the activity together, closing the switch only for a few seconds each time, then let the student do the practice alone."
+            ],
+            "mistakes": [
+              "Thinking all metals are magnetic: only iron, steel, nickel and cobalt are.",
+              "Drawing field lines that cross, or arrows from S to N outside the magnet.",
+              "Thinking the north end of a compass points to a north-type magnetic pole: it points to a pole that acts like a S pole.",
+              "Changing two things at once when testing an electromagnet, so the test is not fair."
+            ],
+            "ifStuck": "Go back to the rule: like poles repel, unlike poles attract. Let the student feel two magnets push and pull, then ask: if the north end of the needle is pulled north, what kind of pole must be pulling it?",
+            "stretch": "Ask: an electromagnet on one cell lifts 6 paper clips (example result). With two cells and the same coil it lifts 11. Did doubling the cells exactly double the strength? Why might it not? (Not exactly: 2 × 6 = 12, not 11. Clips are a rough measure, real cells give a little less push at a bigger current, and a nail can only become so strongly magnetised.)"
+          }
+        }
+      ],
+      "test": [
+        {
+          "question": "How is an ammeter joined to measure the current through a buzzer?",
+          "options": [
+            "In series, in the same loop as the buzzer",
+            "In parallel, with one lead on each side of the buzzer",
+            "Straight across the two ends of the cell"
+          ],
+          "answer": 0,
+          "explain": "The current must flow through an ammeter to be counted, so it goes in the loop, in series. Across the cell it would let a large current flow."
+        },
+        {
+          "question": "A single loop has a cell and three bulbs. An ammeter before the first bulb reads 0.2 A. What does an ammeter after the last bulb read?",
+          "options": [
+            "0.2 A",
+            "0.6 A",
+            "Almost 0 A"
+          ],
+          "answer": 0,
+          "explain": "Current is not used up. In a single loop it is the same at every point, so it is still 0.2 A after the last bulb."
+        },
+        {
+          "question": "What does a voltmeter across a bulb measure?",
+          "options": [
+            "The potential difference across the bulb: the energy the charge passes to it",
+            "The current that flows through the bulb, counted in amps",
+            "The resistance of the bulb when it is cold and switched off"
+          ],
+          "answer": 0,
+          "explain": "A voltmeter, joined across a part, measures the potential difference between its two sides, in volts."
+        },
+        {
+          "question": "Two identical bulbs are in series with a 3 V supply. What is the p.d. across each bulb?",
+          "options": [
+            "1.5 V",
+            "3 V",
+            "6 V"
+          ],
+          "answer": 0,
+          "explain": "In series the p.d. is shared and the shares add up to the supply. Identical bulbs share it equally: 3 ÷ 2 = 1.5 V."
+        },
+        {
+          "question": "Two bulbs are in parallel. Their branches carry 0.25 A and 0.35 A. What current does the cell supply?",
+          "options": [
+            "0.6 A",
+            "0.1 A",
+            "0.35 A"
+          ],
+          "answer": 0,
+          "explain": "In parallel the branch currents add up to the total: 0.25 + 0.35 = 0.6 A."
+        },
+        {
+          "question": "Why are the lamps in a house joined in parallel?",
+          "options": [
+            "Each lamp gets the full p.d. and can be switched on or off by itself",
+            "Each lamp then takes the same share of a single small current",
+            "If one lamp breaks, all the others turn off to keep the house safe"
+          ],
+          "answer": 0,
+          "explain": "On parallel branches each lamp has the full supply p.d., its own switch, and keeps working if another lamp breaks."
+        },
+        {
+          "question": "A resistor has 12 V across it and a current of 0.4 A. What is its resistance?",
+          "options": [
+            "30 Ω",
+            "4.8 Ω",
+            "3 Ω"
+          ],
+          "answer": 0,
+          "explain": "R = V ÷ I = 12 ÷ 0.4 = 30 Ω. Check: 0.4 × 30 = 12 V."
+        },
+        {
+          "question": "Resistors of 40 Ω and 20 Ω are in series with a 3 V battery. What is the current?",
+          "options": [
+            "0.05 A",
+            "0.15 A",
+            "20 A"
+          ],
+          "answer": 0,
+          "explain": "In series the resistances add: 40 + 20 = 60 Ω. Then I = V ÷ R = 3 ÷ 60 = 0.05 A, which is 50 mA."
+        },
+        {
+          "question": "A balloon rubbed on wool becomes negatively charged. What has happened?",
+          "options": [
+            "Electrons have moved from the wool to the balloon",
+            "Positive charges have moved from the balloon to the wool",
+            "Rubbing has made new negative charges on the balloon"
+          ],
+          "answer": 0,
+          "explain": "Only electrons move when things are rubbed. The balloon gained some from the wool, so the balloon is negative and the wool equally positive."
+        },
+        {
+          "question": "You are outdoors and you hear thunder. What should you do?",
+          "options": [
+            "Go indoors at once and stay there until the storm has passed",
+            "Shelter under a tall tree until the thunder stops",
+            "Stand in an open field so that you can see the lightning coming"
+          ],
+          "answer": 0,
+          "explain": "Hearing thunder means lightning is close enough to be dangerous. A building is the safe place; trees and open ground are not."
+        },
+        {
+          "question": "Which pattern shows the field of a bar magnet correctly?",
+          "options": [
+            "Lines from N round to S, closest together at the poles, never crossing",
+            "Lines from S round to N, closest together in the middle, often crossing",
+            "Straight lines going out from the middle of the magnet in all directions"
+          ],
+          "answer": 0,
+          "explain": "Outside a magnet the field lines go from N to S, crowd together at the poles where the field is strongest, and never cross."
+        },
+        {
+          "question": "Which three changes make an electromagnet stronger?",
+          "options": [
+            "More turns of wire, a bigger current and an iron core",
+            "Fewer turns of wire, a smaller current and a plastic core",
+            "A copper core instead of iron, and fewer turns of thinner wire"
+          ],
+          "answer": 0,
+          "explain": "More turns, more current and an iron core all strengthen the field. The switch is closed only for a few seconds, because the coil gets warm."
+        }
+      ]
     },
     {
       "id": "sc-1214-c15",
