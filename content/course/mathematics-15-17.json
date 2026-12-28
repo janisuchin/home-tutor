@@ -22188,10 +22188,10 @@
       "bigIdea": "A good sample represents the whole population, and comparing both an average and a measure of spread tells the real story of the data.",
       "learn": [
         "Choose a fair sampling method and spot bias",
-        "Estimate the mean from grouped data",
+        "Estimate the mean from grouped data, and find the modal class and the class that contains the median",
         "Draw and read cumulative frequency graphs, box plots and histograms",
         "Find the median, quartiles and interquartile range",
-        "Compare two distributions using an average and the spread",
+        "Compare two distributions using an average and a measure of spread, in context",
         "Draw scatter graphs, describe correlation and use a line of best fit"
       ],
       "plan": [
@@ -22203,40 +22203,52 @@
       ],
       "words": [
         {
-          "word": "sample",
-          "meaning": ""
+          "word": "population",
+          "meaning": "the whole group that a statistical question is about, such as every student in a school or every battery a factory makes in a day"
         },
         {
-          "word": "population",
-          "meaning": ""
+          "word": "sample",
+          "meaning": "a smaller group chosen from the population, so that we can learn about the whole population without asking or measuring every member"
         },
         {
           "word": "bias",
-          "meaning": ""
+          "meaning": "a fault in the way data is collected that makes some answers more likely than they should be, so the sample does not fairly represent the population"
         },
         {
-          "word": "quartile",
-          "meaning": ""
+          "word": "stratified sample",
+          "meaning": "a sample in which each group of the population is given the same share of the sample as it has of the population, chosen at random inside each group"
         },
         {
-          "word": "interquartile range",
-          "meaning": ""
-        },
-        {
-          "word": "box plot",
-          "meaning": ""
-        },
-        {
-          "word": "cumulative frequency",
-          "meaning": ""
+          "word": "modal class",
+          "meaning": "the class (group) in a grouped frequency table that has the highest frequency"
         },
         {
           "word": "histogram",
-          "meaning": ""
+          "meaning": "a chart for grouped data with no gaps between the bars, in which the area of each bar shows the frequency; with unequal classes the height is the frequency density"
+        },
+        {
+          "word": "cumulative frequency",
+          "meaning": "the running total of the frequencies: how many values are less than or equal to the upper end of each class"
+        },
+        {
+          "word": "quartile",
+          "meaning": "one of the values that cut ordered data into four equal parts: the lower quartile is a quarter of the way along, the upper quartile three quarters of the way"
+        },
+        {
+          "word": "interquartile range",
+          "meaning": "the upper quartile minus the lower quartile; it measures how spread out the middle half of the data is"
+        },
+        {
+          "word": "box plot",
+          "meaning": "a diagram on a number line that shows the lowest value, the lower quartile, the median, the upper quartile and the highest value"
         },
         {
           "word": "correlation",
-          "meaning": ""
+          "meaning": "a pattern between two sets of data: positive when both tend to rise together, negative when one tends to fall as the other rises"
+        },
+        {
+          "word": "line of best fit",
+          "meaning": "a straight line drawn on a scatter graph through the middle of the points, following the pattern, with about as many points on each side"
         }
       ],
       "boards": [
@@ -22283,8 +22295,1829 @@
         "mf-spread-sampling",
         "mf-scatter-correlation"
       ],
-      "hardPart": "Children think a correlation proves that one thing causes the other, and read a cumulative frequency graph as if it were ordinary frequency.",
-      "teachTip": "Test the reaction times of two family members with a dropped ruler, then draw box plots side by side to discuss who is faster and who is more consistent."
+      "hardPart": "Students think a correlation proves that one thing causes the other, read a cumulative frequency graph as if it showed ordinary frequency, and compare two sets of data with an average alone, leaving out the spread.",
+      "teachTip": "Do 11 ruler drops with each hand, draw the two box plots one above the other on the same scale, and talk about which hand is quicker on average and which is more consistent.",
+      "lessons": [
+        {
+          "id": "ma-1517-c14-l1",
+          "title": "Samples, populations and bias",
+          "minutes": 45,
+          "goal": "By the end you can say what the population and the sample of a survey are, choose a random or a stratified sample, work out how many to take from each group, and spot and fix bias.",
+          "hook": "Before an election, a news company may ask about a thousand people how they plan to vote, and then talk about a whole country of millions. A factory that makes batteries cannot test every battery until it runs flat, or it would have none left to sell. A wildlife group cannot count every fish in a lake. In each case people learn about a large group by looking closely at a small part of it. That only works if the small part is chosen well. Today you learn how to choose it fairly, and how to spot a survey that was not.",
+          "warmUp": {
+            "question": "A hat holds 30 names on folded slips of paper. Which is the fairest way to choose 5 of them?",
+            "options": [
+              "Mix the slips well and draw 5 without looking",
+              "Pick the 5 names that you know the best",
+              "Take the 5 slips lying on top without mixing",
+              "Choose the 5 names that come first in the alphabet"
+            ],
+            "answer": 0,
+            "explain": "Mixing well and drawing without looking gives every name the same chance of being chosen. The other ways favour some names over others."
+          },
+          "pages": [
+            {
+              "heading": "Population, census and sample",
+              "text": "Every statistical question is about a group. The whole group is called the population. It may be people, such as every student in a school, but it can also be things, such as every battery a factory makes in one day, or every tree in a forest. If we collect data from every member of the population, that is a census. A country's national census tries to count every person who lives there. A census gives the full picture, but it takes a lot of time and work. So most of the time we choose a sample: a smaller group taken from the population. We collect data from the sample and use it to say something about the whole population. The sample is only useful if it is like the population, so that what is true of the sample is close to what is true of everyone. We say a good sample represents the population.",
+              "board": [
+                "population: the WHOLE group the question is about (people or things)",
+                "census: data from EVERY member of the population",
+                "sample: a smaller group chosen from the population",
+                "a good sample REPRESENTS the population: it is like the whole group"
+              ],
+              "check": {
+                "question": "A town council wants to know how the town's 20,000 workers travel to work. It asks 400 of them. What is the population?",
+                "options": [
+                  "All 20,000 workers in the town",
+                  "The 400 workers who are asked",
+                  "Every person who lives in the country",
+                  "Only the workers who travel by bus"
+                ],
+                "answer": 0,
+                "explain": "The question is about all the town's workers, so the population is all 20,000 of them. The 400 who are asked are the sample."
+              }
+            },
+            {
+              "heading": "Why take a sample, and how big?",
+              "text": "A sample has three big advantages over a census. It is quicker, it costs less, and sometimes it is the only possible way. To find out how long a battery lasts, you must run it until it is flat, so a factory can only test a sample. But a sample also has a weakness: it is only part of the population, so its results are estimates. A different sample would give slightly different results. In general, a bigger sample gives estimates that are more reliable, because one unusual member makes less difference. A bigger sample also takes more time and costs more. So the size is a balance. A sample of 5 people tells you very little about a town; a sample of 500 well-chosen people tells you much more. Most important of all, the sample must be chosen fairly. A huge sample chosen badly can still give a wrong answer.",
+              "board": [
+                "sample: quicker, cheaper, sometimes the only way (testing that uses things up)",
+                "census: the full picture, but slow and costly",
+                "sample results are ESTIMATES: another sample gives slightly different ones",
+                "bigger sample: usually more reliable, but more time and cost",
+                "a big sample chosen badly can still mislead"
+              ],
+              "check": {
+                "question": "Why does a factory test only a sample of its batteries to find how long they last?",
+                "options": [
+                  "Testing runs a battery flat, so it could not be sold",
+                  "A sample always gives exactly the same answer as a census",
+                  "The law allows a factory to test only a few batteries",
+                  "Batteries that are tested last longer than the others"
+                ],
+                "answer": 0,
+                "explain": "To find how long a battery lasts you must use it up. Testing every battery would leave none to sell, so a sample is the only sensible way."
+              }
+            },
+            {
+              "heading": "Random sampling",
+              "text": "In a random sample, every member of the population has the same chance of being chosen. Here is how to take one. First make a list of the whole population; this list is called the sampling frame. Number the list. For 800 students, number them 001 to 800. Then choose numbers at random: draw numbered slips from a bag, or use a random number generator. Many calculators have a random number key, and spreadsheets have one too. If a number is too big (for example 912 when the list stops at 800), or comes up a second time, ignore it and take the next one. Keep going until you have the sample size you need. A random sample is fair because nobody chooses who is in it, so no person's opinion or habit can push the results one way. It can still be unlucky, by chance, which is one reason why a bigger random sample is more reliable.",
+              "board": [
+                "random sample: every member has the SAME chance of being chosen",
+                "list the population (the sampling frame) and number it: 001 to 800",
+                "pick random numbers: slips in a bag, a random key, a spreadsheet",
+                "too big (912)? skip it.   comes up again? skip it.",
+                "nobody chooses who is in it, so no opinion pushes the results"
+              ],
+              "check": {
+                "question": "Members of a club are numbered 001 to 250. A random number generator gives 087, 263, 145, 087, 019. Which members are chosen?",
+                "options": [
+                  "087, 145 and 019",
+                  "087, 263, 145 and 019",
+                  "087, 145, 087 and 019",
+                  "263, 145 and 019"
+                ],
+                "answer": 0,
+                "explain": "263 is bigger than 250, so it is skipped, and the second 087 is a repeat, so it is skipped too. That leaves members 087, 145 and 019."
+              }
+            },
+            {
+              "heading": "Stratified sampling",
+              "text": "Sometimes the population is made of groups that may answer differently, such as the year groups in a school. A random sample might, by chance, take too many from one group. A stratified sample stops this: each group gets the same share of the sample as it has of the population. The groups are called strata (one group is a stratum). The rule is: number from a group = (group size ÷ population size) × sample size. Example: a school has 800 students: 320 in Year 10, 280 in Year 11 and 200 in Year 12. We want a sample of 40. Year 10: 320 ÷ 800 × 40 = 16. Year 11: 280 ÷ 800 × 40 = 14. Year 12: 200 ÷ 800 × 40 = 10. Check: 16 + 14 + 10 = 40. Then, inside each year group, choose that many students at random. If the answers are not whole numbers, round them, and check that they still add up to the sample size.",
+              "board": [
+                "stratified: each group gets the same SHARE of the sample as of the population",
+                "number from a group = group size ÷ population × sample size",
+                "800 students, sample 40:",
+                "Year 10: 320 ÷ 800 × 40 = 16    Year 11: 280 ÷ 800 × 40 = 14",
+                "Year 12: 200 ÷ 800 × 40 = 10    check: 16 + 14 + 10 = 40",
+                "then choose AT RANDOM inside each group"
+              ],
+              "check": {
+                "question": "A club has 150 members: 90 juniors and 60 seniors. A stratified sample of 20 is taken. How many juniors are in it?",
+                "options": [
+                  "12",
+                  "9",
+                  "10",
+                  "18"
+                ],
+                "answer": 0,
+                "explain": "Juniors are 90 ÷ 150 = 0.6 of the club, and 0.6 × 20 = 12. The seniors give 60 ÷ 150 × 20 = 8, and 12 + 8 = 20."
+              }
+            },
+            {
+              "heading": "Bias: when a sample is not fair",
+              "text": "A sample is biased when some members of the population are more likely to be in it than others, or when the way the question is asked pushes the answers one way. Then the sample does not represent the population, however big it is. Here are four common causes. The wrong place or time: asking how people travel to work, but only at a railway station, finds too many train travellers. Self-selection: when people choose whether to answer, such as an online poll, the people with strong feelings answer most. A leading question: 'Don't you agree that the park needs a new playground?' pushes people towards yes; 'Should the park have a new playground?' does not. A sample that is too small: a few people can be unusual just by chance. To reduce bias, choose the sample at random from the whole population, at different places and times if needed, ask questions in a neutral way, and take a sample that is big enough.",
+              "board": [
+                "BIASED: some members more likely to be chosen, or answers pushed one way",
+                "wrong place or time: asking at a railway station finds train travellers",
+                "self-selected: only people with strong feelings choose to answer",
+                "leading question: 'Don't you agree that ...?'",
+                "too small: a few people can be unusual by chance",
+                "fix: random from the WHOLE population, neutral questions, big enough"
+              ],
+              "check": {
+                "question": "Which question is the least likely to push people towards one answer?",
+                "options": [
+                  "How many days a week do you use the library?",
+                  "Don't you agree that the library is very useful?",
+                  "Surely you use the wonderful new library a lot?",
+                  "Most people love the library; do you love it too?"
+                ],
+                "answer": 0,
+                "explain": "The question about how many days asks for a fact in a neutral way. The others tell people which answer is expected, so they are leading questions."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A library has 500 members: 240 adults, 160 teenagers and 100 children. The librarian wants a stratified sample of 30 members. How many should come from each group?",
+              "steps": [
+                "Adults: 240 ÷ 500 × 30 = 14.4, which rounds to 14.",
+                "Teenagers: 160 ÷ 500 × 30 = 9.6, which rounds to 10.",
+                "Children: 100 ÷ 500 × 30 = 6.",
+                "Check the total: 14 + 10 + 6 = 30, the sample size.",
+                "Choose 14 adults at random from the list of adults, and the same inside the other two groups."
+              ],
+              "answer": "14 adults, 10 teenagers and 6 children"
+            },
+            {
+              "problem": "A café owner wants to know which new drink her customers would like. She asks the first 20 customers on a Monday morning. Give two reasons why this sample may be biased, and describe a better sample.",
+              "steps": [
+                "Only Monday morning: people who come at other times, such as weekends or evenings, may like different drinks.",
+                "The first 20 customers are not chosen at random, and 20 is a small sample.",
+                "Better: choose times at random across the whole week, and ask customers chosen at random at those times.",
+                "Take a bigger sample, for example 60 customers, and ask a neutral question such as 'Which of these drinks would you buy?'"
+              ],
+              "answer": "Only one time of the week, not random, and small; choose customers at random at random times across the week, with a bigger sample and a neutral question"
+            },
+            {
+              "problem": "A sports club has 250 members, numbered 001 to 250. A random number generator gives: 187, 342, 056, 187, 009, 251, 230. The club needs 4 members for a sample. Which members are chosen?",
+              "steps": [
+                "187: on the list, so choose it.",
+                "342: more than 250, so skip it.",
+                "056: choose it.   187 again: a repeat, so skip it.",
+                "009: choose it.   251: more than 250, so skip it.",
+                "230: choose it. That makes 4 members."
+              ],
+              "answer": "Members 187, 056, 009 and 230"
+            }
+          ],
+          "together": [
+            {
+              "question": "A swimming club has 120 members: 72 are under 16 and 48 are 16 or over. A stratified sample of 15 is taken. How many of each?",
+              "options": [
+                "9 under 16 and 6 aged 16 or over",
+                "8 under 16 and 7 aged 16 or over",
+                "72 under 16 and 48 aged 16 or over",
+                "10 under 16 and 5 aged 16 or over"
+              ],
+              "answer": 0,
+              "explain": "Under 16: 72 ÷ 120 × 15 = 9. Aged 16 or over: 48 ÷ 120 × 15 = 6. Check: 9 + 6 = 15."
+            },
+            {
+              "question": "A sports website runs an online poll: 'Do you enjoy watching sport?' Most people say yes. Why is this sample biased?",
+              "options": [
+                "People who visit a sports website and choose to answer are more likely to enjoy sport",
+                "Online polls always get more answers than surveys on paper do",
+                "The question has only two possible answers, yes and no",
+                "Too many people answered, so the result cannot be trusted"
+              ],
+              "answer": 0,
+              "explain": "The sample is self-selected and comes from a sports website, so it is full of sports fans. It does not represent everyone."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What is a census?",
+              "options": [
+                "Collecting data from every member of the population",
+                "Collecting data from a small group chosen at random",
+                "Collecting data only from people who volunteer",
+                "Collecting data from one member of each group"
+              ],
+              "answer": 0,
+              "explain": "A census collects data from every member of the population. A sample uses only part of it."
+            },
+            {
+              "question": "A head teacher asks 50 of the school's 900 students about the lunch break. What is the sample?",
+              "options": [
+                "The 50 students who are asked",
+                "All 900 students in the school",
+                "The teachers who plan the lunch break",
+                "Every school in the town"
+              ],
+              "answer": 0,
+              "explain": "The sample is the smaller group that is actually asked: the 50 students. The population is all 900 students."
+            },
+            {
+              "question": "In a random sample, which of these is true?",
+              "options": [
+                "Every member of the population has the same chance of being chosen",
+                "The person collecting the data chooses the most helpful members",
+                "Only the members who want to take part are chosen",
+                "The sample always gives exactly the right answer"
+              ],
+              "answer": 0,
+              "explain": "Random means every member has the same chance. A random sample is fair, but its results are still estimates."
+            },
+            {
+              "question": "A school has 600 students, and 150 of them are in Year 7. A stratified sample of 40 students is taken. How many come from Year 7?",
+              "options": [
+                "10",
+                "15",
+                "4",
+                "25"
+              ],
+              "answer": 0,
+              "explain": "150 ÷ 600 = 0.25, a quarter of the school, and a quarter of 40 is 10."
+            },
+            {
+              "question": "To find how people travel to work, Sami asks people at a railway station. Why is his sample biased?",
+              "options": [
+                "Most people at a station travel by train, so train users are over-represented",
+                "A railway station is too noisy a place to ask any questions",
+                "People at a station are always in too much of a hurry to answer",
+                "He should have asked people who do not go to work"
+              ],
+              "answer": 0,
+              "explain": "Asking at a station finds far more train travellers than there are in the whole population, so the results lean towards the train."
+            },
+            {
+              "question": "Which of these is a leading question?",
+              "options": [
+                "Don't you agree that the bus service is too slow?",
+                "How long does your bus journey usually take?",
+                "How many times a week do you take the bus?",
+                "Which bus route do you use most often?"
+              ],
+              "answer": 0,
+              "explain": "Starting with 'Don't you agree' pushes people towards saying yes. The others ask for facts in a neutral way."
+            },
+            {
+              "question": "A hall has 400 seats: 130 upstairs and 270 downstairs. A stratified sample of 30 seats is checked. How many upstairs seats, to the nearest whole number?",
+              "options": [
+                "10",
+                "13",
+                "9",
+                "20"
+              ],
+              "answer": 0,
+              "explain": "130 ÷ 400 × 30 = 9.75, which rounds to 10. Downstairs: 270 ÷ 400 × 30 = 20.25, which rounds to 20, and 10 + 20 = 30."
+            },
+            {
+              "question": "Two random samples are taken from the same town: one of 20 people and one of 500 people. Which statement is true?",
+              "options": [
+                "The sample of 500 usually gives a more reliable estimate, but takes more time",
+                "The sample of 20 is better because it is quicker to collect",
+                "Both samples must give exactly the same results",
+                "The sample of 500 cannot be biased, however it is chosen"
+              ],
+              "answer": 0,
+              "explain": "A bigger random sample is usually more reliable, because one unusual person makes less difference. It costs more time, and a badly chosen big sample can still be biased."
+            },
+            {
+              "question": "A survey about a new park is put on a notice board, and anyone who wants to can fill it in. What is the main problem?",
+              "options": [
+                "It is self-selected: people with strong feelings are the most likely to answer",
+                "It is a census, so it takes far too long to finish",
+                "It is a stratified sample with the wrong group sizes",
+                "Notice boards can only be read by adults"
+              ],
+              "answer": 0,
+              "explain": "When people choose whether to answer, those with strong feelings answer most, so the sample does not represent the whole town."
+            }
+          ],
+          "remember": [
+            "The population is the whole group; a sample is a smaller group chosen from it; a census uses every member.",
+            "A sample is quicker and cheaper, but its results are estimates.",
+            "Random sample: every member has the same chance; number a list and use random numbers, skipping repeats and numbers that are too big.",
+            "Stratified sample: number from a group = group size ÷ population × sample size, then random inside each group.",
+            "Bias comes from the wrong place or time, self-selection, leading questions or a sample that is too small.",
+            "A bigger random sample is usually more reliable, but a badly chosen sample misleads at any size."
+          ],
+          "activity": {
+            "title": "Sample the words on a page",
+            "materials": [
+              "a book with a full page of ordinary text",
+              "paper and a pencil",
+              "a calculator with a random number key, or two dice, or numbered slips in a cup"
+            ],
+            "steps": [
+              "Choose one full page of the book. The population is every word on that page. The question is: what is the mean number of letters in a word on this page?",
+              "Count the lines on the page. Use random numbers to choose a line, then a random number to choose a word in that line. Write the word and count its letters.",
+              "Repeat until you have a random sample of 20 words. Skip a number that is too big for the page or the line.",
+              "Work out the mean number of letters for your sample.",
+              "Now take a biased sample: choose the 20 words that you notice first. Work out their mean too.",
+              "If you have time, count the letters in every word on the page (a census) and work out the true mean. Which sample came closer? Why?"
+            ]
+          },
+          "tutor": {
+            "prepare": "A book with full pages of ordinary text, paper, a pencil and a calculator with a random number key (or two dice, or numbered slips). Read the five pages (10 minutes). Practise the stratified rule once yourself with the 800-student example on page 4.",
+            "steps": [
+              "Ask the warm-up question. Then ask: why is drawing without looking fairer than choosing? Say: today we learn to choose samples fairly.",
+              "Read page 1. Ask the student to name the population and the sample in the hook's election example.",
+              "Read page 2. Ask: name something that can only be tested with a sample, because testing uses it up.",
+              "Read page 3. Do the check together, saying aloud why each skipped number is skipped.",
+              "Read page 4. Ask the student to work out the 800-student example alone, then check that the three numbers add to 40.",
+              "Read page 5. For each of the four causes of bias, ask the student to give one new example of their own.",
+              "Work through the three examples and the together questions. In the library example, point out the check that the rounded numbers still add to 30.",
+              "Do the activity, then let the student do the practice alone."
+            ],
+            "mistakes": [
+              "Mixing up the population (the whole group) and the sample (the part that is asked).",
+              "Thinking a big sample cannot be biased.",
+              "In a stratified sample, dividing the sample size equally between the groups instead of in proportion.",
+              "Rounding stratified numbers so that they no longer add up to the sample size.",
+              "Keeping a random number that is too big, or using a repeated number twice."
+            ],
+            "ifStuck": "Ask three questions in turn: who is the question about (the population)? Who is actually asked (the sample)? Is anyone more likely to be asked than anyone else (bias)? For stratified samples, first find each group's fraction of the population, then take that fraction of the sample size.",
+            "stretch": "Another method is the systematic sample: choose a random start, then take every 20th name on a list of 800. How big is the sample? (40.) Can you think of a list where this might give a biased sample? (For example, a list of flats where every 20th flat is on the top floor.)"
+          }
+        },
+        {
+          "id": "ma-1517-c14-l2",
+          "title": "Grouped data and the estimated mean",
+          "minutes": 45,
+          "goal": "By the end you can read and make a grouped frequency table, estimate the mean from the midpoints, find the modal class and the class that contains the median, and draw and read a histogram with frequency density.",
+          "hook": "A bus company records how long 2,000 journeys take. A list of 2,000 times would be impossible to read, so it puts them into groups: up to 10 minutes, 10 to 20 minutes, and so on. Now the pattern is easy to see. But grouping hides the exact times, so how can the company still work out an average? Today you learn the method: pretend that every value sits in the middle of its group. The answer is an estimate, but often a very good one.",
+          "warmUp": {
+            "question": "A team scored 0 goals in 2 matches, 1 goal in 3 matches and 2 goals in 5 matches. What is the mean number of goals per match?",
+            "options": [
+              "1.3",
+              "1",
+              "2",
+              "4.33"
+            ],
+            "answer": 0,
+            "explain": "There are 2 + 3 + 5 = 10 matches. The total of the goals is 0 × 2 + 1 × 3 + 2 × 5 = 13. The mean is 13 ÷ 10 = 1.3 goals per match. The value 4.33 comes from dividing by the 3 rows instead of the 10 matches."
+          },
+          "pages": [
+            {
+              "heading": "Grouped frequency tables",
+              "text": "When there are many different values, or the data is measured (such as time, length or mass), we put the values into groups called classes. A grouped frequency table shows each class and its frequency: how many values fall in it. Measured data is continuous: a time could be 12 minutes, 12.5 or 12.48. So the classes are written with inequalities, so that every value has exactly one place. The class 10 < t ≤ 20 means more than 10 and up to and including 20. So a time of exactly 20 minutes goes in 10 < t ≤ 20, and a time of 20.1 minutes goes in 20 < t ≤ 30. The class width is the difference between the ends: 20 - 10 = 10. Grouping makes the pattern clear, but we lose the exact values. That is why some results from a grouped table are estimates.",
+              "board": [
+                "grouped frequency table: classes and how many values in each (frequency)",
+                "10 < t ≤ 20: MORE than 10, UP TO AND INCLUDING 20",
+                "t = 20 goes in 10 < t ≤ 20;   t = 20.1 goes in 20 < t ≤ 30",
+                "class width = top - bottom = 20 - 10 = 10",
+                "grouping shows the pattern, but hides the exact values"
+              ],
+              "check": {
+                "question": "The classes are 20 < x ≤ 30 and 30 < x ≤ 40. In which class does the value 30 go?",
+                "options": [
+                  "20 < x ≤ 30",
+                  "30 < x ≤ 40",
+                  "In both classes",
+                  "In neither class"
+                ],
+                "answer": 0,
+                "explain": "The sign ≤ means up to and including, so 30 belongs to 20 < x ≤ 30. The class 30 < x ≤ 40 starts just above 30."
+              }
+            },
+            {
+              "heading": "The estimated mean",
+              "text": "This example data shows how long 40 students took to travel to school. 0 < t ≤ 10: 6 students. 10 < t ≤ 20: 12. 20 < t ≤ 30: 14. 30 < t ≤ 40: 5. 40 < t ≤ 50: 3. We do not know each exact time, so we use the midpoint of each class, the value halfway between its ends: (0 + 10) ÷ 2 = 5, then 15, 25, 35 and 45. We pretend every value in a class sits at its midpoint. Multiply each midpoint by its frequency: 5 × 6 = 30, 15 × 12 = 180, 25 × 14 = 350, 35 × 5 = 175 and 45 × 3 = 135. Add them: 30 + 180 + 350 + 175 + 135 = 870. This is an estimate of the total of all 40 times. Divide by the total frequency, 40: 870 ÷ 40 = 21.75 minutes. This is the estimated mean. It is only an estimate, because the real times are spread through each class, not all at the midpoints.",
+              "board": [
+                "midpoint = (bottom + top) ÷ 2:   5, 15, 25, 35, 45",
+                "midpoint × frequency:  5×6=30  15×12=180  25×14=350  35×5=175  45×3=135",
+                "estimated total = 30 + 180 + 350 + 175 + 135 = 870",
+                "total frequency = 6 + 12 + 14 + 5 + 3 = 40",
+                "estimated mean = 870 ÷ 40 = 21.75 minutes",
+                "an ESTIMATE: we assumed every value sits at its midpoint"
+              ],
+              "check": {
+                "question": "What is the midpoint of the class 30 < t ≤ 40?",
+                "options": [
+                  "35",
+                  "30",
+                  "40",
+                  "10"
+                ],
+                "answer": 0,
+                "explain": "The midpoint is halfway between the ends: (30 + 40) ÷ 2 = 35. The value 10 is the class width."
+              }
+            },
+            {
+              "heading": "The modal class and the class that contains the median",
+              "text": "The modal class is the class with the highest frequency. In the travel table, 20 < t ≤ 30 has 14 students, more than any other class, so it is the modal class. We cannot give one exact mode, because we do not know the exact times. To find the median, first find its position. With 40 values in order, the median is halfway between the 20th and the 21st value, because (40 + 1) ÷ 2 = 20.5. Now add up the frequencies as you go down the table: 6, then 6 + 12 = 18, then 18 + 14 = 32. The first 18 values are in the first two classes, and values 19 to 32 are in 20 < t ≤ 30. Both the 20th and the 21st value are there, so the class that contains the median is 20 < t ≤ 30. In this table the modal class and the median's class happen to be the same, but they are often different.",
+              "board": [
+                "modal class: the class with the HIGHEST frequency: 20 < t ≤ 30 (14)",
+                "median position: (40 + 1) ÷ 2 = 20.5, between the 20th and 21st values",
+                "running totals: 6, 18, 32, 37, 40",
+                "values 19 to 32 are in 20 < t ≤ 30, so the median is in 20 < t ≤ 30",
+                "modal class and median class are often different"
+              ],
+              "check": {
+                "question": "25 values are grouped: 0-10: 4, 10-20: 7, 20-30: 9, 30-40: 5 (each class includes its top value). Which class contains the median?",
+                "options": [
+                  "20-30",
+                  "10-20",
+                  "30-40",
+                  "0-10"
+                ],
+                "answer": 0,
+                "explain": "The median is the 13th value, because (25 + 1) ÷ 2 = 13. The running totals are 4, 11, 20, 25. Values 12 to 20 are in 20-30, so the 13th value is there."
+              }
+            },
+            {
+              "heading": "Histograms and frequency density",
+              "text": "A histogram is a chart for grouped continuous data. The horizontal axis is a number line, and the bars touch, with no gaps, because the classes join up. The key idea is that the area of each bar shows the frequency. When all the classes have the same width, the heights can simply be the frequencies. When the widths are different, we must use frequency density: frequency density = frequency ÷ class width. This example data gives the lengths of 50 leaves in cm. 0 < l ≤ 4: 8 leaves, width 4, density 8 ÷ 4 = 2. 4 < l ≤ 6: 12, width 2, density 6. 6 < l ≤ 8: 16, width 2, density 8. 8 < l ≤ 12: 10, width 4, density 2.5. 12 < l ≤ 20: 4, width 8, density 0.5. The vertical axis is labelled frequency density. A wide class with few leaves gets a long, low bar, so it does not look bigger than it really is.",
+              "board": [
+                "histogram: bars TOUCH; the AREA of a bar shows the frequency",
+                "frequency density = frequency ÷ class width",
+                "0-4: 8 ÷ 4 = 2     4-6: 12 ÷ 2 = 6     6-8: 16 ÷ 2 = 8",
+                "8-12: 10 ÷ 4 = 2.5     12-20: 4 ÷ 8 = 0.5",
+                "vertical axis: frequency density (not frequency)"
+              ],
+              "check": {
+                "question": "A class 10 < x ≤ 15 has a frequency of 20. What is its frequency density?",
+                "options": [
+                  "4",
+                  "20",
+                  "100",
+                  "2"
+                ],
+                "answer": 0,
+                "explain": "The class width is 15 - 10 = 5, and the frequency density is 20 ÷ 5 = 4. The value 100 comes from multiplying instead of dividing."
+              }
+            },
+            {
+              "heading": "Reading a histogram",
+              "text": "To read a histogram, turn the rule round: frequency = frequency density × class width. In other words, the frequency is the area of the bar. Example: a bar for 50 < x ≤ 75 has a height of 1.2. Its width is 25, so its frequency is 1.2 × 25 = 30. You can also estimate how many values lie in part of a class, if you assume the values are spread evenly through it. A bar for 30 < x ≤ 50 has a frequency density of 0.8, so its frequency is 0.8 × 20 = 16. How many values lie between 30 and 40? That is half of the width of the class, so about half of the 16 values: about 8. This is an estimate, because the values might not be spread evenly. Always check the label on the vertical axis first: if it says frequency, the heights are the frequencies; if it says frequency density, multiply by the width.",
+              "board": [
+                "frequency = frequency density × class width = AREA of the bar",
+                "50 < x ≤ 75, height 1.2:   1.2 × 25 = 30",
+                "30 < x ≤ 50, height 0.8:   0.8 × 20 = 16",
+                "30 to 40 is half the class: about half of 16 = about 8 (an estimate)",
+                "read the vertical axis label first"
+              ],
+              "check": {
+                "question": "A histogram bar for 0 < t ≤ 5 has a frequency density of 3. What is the frequency?",
+                "options": [
+                  "15",
+                  "3",
+                  "8",
+                  "0.6"
+                ],
+                "answer": 0,
+                "explain": "Frequency = frequency density × class width = 3 × 5 = 15. The value 0.6 comes from dividing 3 by 5."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "This example data gives the masses of 30 parcels in kg. 0 < m ≤ 2: 4. 2 < m ≤ 4: 9. 4 < m ≤ 6: 11. 6 < m ≤ 8: 6. Estimate the mean mass to 2 decimal places, and give the modal class and the class that contains the median.",
+              "steps": [
+                "Midpoints: 1, 3, 5 and 7 kg.",
+                "Midpoint × frequency: 1 × 4 = 4, 3 × 9 = 27, 5 × 11 = 55, 7 × 6 = 42.",
+                "Estimated total = 4 + 27 + 55 + 42 = 128 kg. Total frequency = 4 + 9 + 11 + 6 = 30.",
+                "Estimated mean = 128 ÷ 30 = 4.266..., which is 4.27 kg to 2 decimal places.",
+                "Modal class: 4 < m ≤ 6, with the highest frequency, 11.",
+                "Median position: (30 + 1) ÷ 2 = 15.5. Running totals 4, 13, 24, 30, so the 15th and 16th values are both in 4 < m ≤ 6."
+              ],
+              "answer": "Estimated mean 4.27 kg; modal class 4 < m ≤ 6; the median is in 4 < m ≤ 6"
+            },
+            {
+              "problem": "Use the leaf data from page 4 (0-4: 8, 4-6: 12, 6-8: 16, 8-12: 10, 12-20: 4, lengths in cm) to say how tall each histogram bar should be. Which bar is tallest, and which class has the most leaves?",
+              "steps": [
+                "Divide each frequency by its class width: 8 ÷ 4 = 2, 12 ÷ 2 = 6, 16 ÷ 2 = 8, 10 ÷ 4 = 2.5, 4 ÷ 8 = 0.5.",
+                "The tallest bar is 6 < l ≤ 8, with a frequency density of 8.",
+                "The class with the most leaves is also 6 < l ≤ 8, with 16 leaves.",
+                "Check the areas: 2 × 4 = 8, 6 × 2 = 12, 8 × 2 = 16, 2.5 × 4 = 10 and 0.5 × 8 = 4, which add up to 50 leaves."
+              ],
+              "answer": "Heights 2, 6, 8, 2.5 and 0.5; the 6 < l ≤ 8 bar is tallest and has the most leaves (16)"
+            },
+            {
+              "problem": "A histogram of the lengths of 60 example phone calls has these bars (minutes): 0 < t ≤ 5, density 2; 5 < t ≤ 10, density 4; 10 < t ≤ 20, density 1.6; 20 < t ≤ 40, density 0.7. Find each frequency, and estimate how many calls lasted more than 15 minutes.",
+              "steps": [
+                "Frequency = density × width: 2 × 5 = 10, 4 × 5 = 20, 1.6 × 10 = 16, 0.7 × 20 = 14.",
+                "Check: 10 + 20 + 16 + 14 = 60 calls.",
+                "From 15 to 20 minutes is half of the class 10 < t ≤ 20, so about half of 16 = 8 calls.",
+                "All 14 calls in 20 < t ≤ 40 are longer than 15 minutes.",
+                "Estimate: 8 + 14 = 22 calls."
+              ],
+              "answer": "Frequencies 10, 20, 16 and 14; about 22 calls lasted more than 15 minutes"
+            }
+          ],
+          "together": [
+            {
+              "question": "This example data gives the heights of 20 bean plants: 0 < h ≤ 10 cm: 5 plants; 10 < h ≤ 20: 10; 20 < h ≤ 30: 5. What is the estimated mean height?",
+              "options": [
+                "15 cm",
+                "20 cm",
+                "6.7 cm",
+                "300 cm"
+              ],
+              "answer": 0,
+              "explain": "Midpoints 5, 15 and 25: 5 × 5 + 15 × 10 + 25 × 5 = 25 + 150 + 125 = 300. Then 300 ÷ 20 = 15 cm. The value 300 is the estimated total, not the mean."
+            },
+            {
+              "question": "On a histogram, the bar for 40 < x ≤ 60 has a frequency density of 1.5. How many values are in that class?",
+              "options": [
+                "30",
+                "1.5",
+                "60",
+                "13.3"
+              ],
+              "answer": 0,
+              "explain": "The class width is 20, so the frequency is 1.5 × 20 = 30. The value 13.3 comes from dividing 20 by 1.5."
+            }
+          ],
+          "practice": [
+            {
+              "question": "In which class does the value 50 go: 40 < x ≤ 50 or 50 < x ≤ 60?",
+              "options": [
+                "40 < x ≤ 50",
+                "50 < x ≤ 60",
+                "In both classes",
+                "In neither class"
+              ],
+              "answer": 0,
+              "explain": "The sign ≤ means up to and including, so 50 belongs to 40 < x ≤ 50."
+            },
+            {
+              "question": "What is the midpoint of the class 40 < x ≤ 60?",
+              "options": [
+                "50",
+                "20",
+                "40",
+                "100"
+              ],
+              "answer": 0,
+              "explain": "(40 + 60) ÷ 2 = 50. The value 20 is the class width, and 100 is the sum before halving."
+            },
+            {
+              "question": "Why is a mean worked out from a grouped frequency table only an estimate?",
+              "options": [
+                "We use the midpoints, because we do not know the exact values",
+                "We divide by the number of classes, not by the frequency",
+                "Grouped tables always have mistakes in their frequencies",
+                "The mean can only be found exactly from a histogram"
+              ],
+              "answer": 0,
+              "explain": "Grouping hides the exact values, so we pretend each value sits at its class midpoint. The real values are spread through each class."
+            },
+            {
+              "question": "A table has these classes and frequencies: 0-5: 3, 5-10: 8, 10-15: 12, 15-20: 7 (each class includes its top value). What is the modal class?",
+              "options": [
+                "10-15",
+                "15-20",
+                "5-10",
+                "0-5"
+              ],
+              "answer": 0,
+              "explain": "The modal class has the highest frequency: 10-15, with 12 values."
+            },
+            {
+              "question": "Example data: 0 < t ≤ 4: 3, 4 < t ≤ 8: 5, 8 < t ≤ 12: 2. What is the estimated mean?",
+              "options": [
+                "5.6",
+                "6",
+                "18.7",
+                "4.8"
+              ],
+              "answer": 0,
+              "explain": "Midpoints 2, 6 and 10: 2 × 3 + 6 × 5 + 10 × 2 = 6 + 30 + 20 = 56. There are 10 values, so 56 ÷ 10 = 5.6. The value 18.7 comes from dividing by the 3 classes."
+            },
+            {
+              "question": "The estimated mean of 40 travel times is 21.75 minutes. What is the estimated total of all 40 times?",
+              "options": [
+                "870 minutes",
+                "61.75 minutes",
+                "0.54 minutes",
+                "435 minutes"
+              ],
+              "answer": 0,
+              "explain": "Mean = total ÷ number of values, so total = mean × number = 21.75 × 40 = 870 minutes."
+            },
+            {
+              "question": "33 values are grouped: 0 < x ≤ 10: 5; 10 < x ≤ 20: 9; 20 < x ≤ 30: 12; 30 < x ≤ 40: 7. Which class contains the median?",
+              "options": [
+                "20 < x ≤ 30",
+                "10 < x ≤ 20",
+                "30 < x ≤ 40",
+                "0 < x ≤ 10"
+              ],
+              "answer": 0,
+              "explain": "The median is the 17th value, because (33 + 1) ÷ 2 = 17. The running totals are 5, 14, 26, 33, so values 15 to 26 are in 20 < x ≤ 30."
+            },
+            {
+              "question": "A class 25 < x ≤ 40 has a frequency of 21. What is its frequency density?",
+              "options": [
+                "1.4",
+                "21",
+                "0.71",
+                "315"
+              ],
+              "answer": 0,
+              "explain": "The width is 40 - 25 = 15, and 21 ÷ 15 = 1.4. The value 0.71 comes from dividing 15 by 21."
+            },
+            {
+              "question": "A histogram bar for 50 < x ≤ 80 has a frequency density of 0.4. About how many values lie between 50 and 60, if they are spread evenly?",
+              "options": [
+                "4",
+                "12",
+                "6",
+                "0.4"
+              ],
+              "answer": 0,
+              "explain": "The whole bar has frequency 0.4 × 30 = 12. From 50 to 60 is one third of the width, so about one third of 12 = 4 values."
+            }
+          ],
+          "remember": [
+            "10 < t ≤ 20 means more than 10, up to and including 20.",
+            "Estimated mean = total of (midpoint × frequency) ÷ total frequency.",
+            "It is an estimate, because every value is treated as if it were at its midpoint.",
+            "The modal class has the highest frequency; find the median's class from the running totals.",
+            "Histogram: frequency density = frequency ÷ class width, and the area of a bar is the frequency.",
+            "Read the vertical axis label: frequency or frequency density."
+          ],
+          "activity": {
+            "title": "How long is a sentence?",
+            "materials": [
+              "a book with ordinary sentences",
+              "paper, a pencil and a ruler",
+              "a calculator"
+            ],
+            "steps": [
+              "Choose 30 sentences in a row from the book. Count the words in each one and write the 30 counts down.",
+              "Make a grouped frequency table with the classes 1-5, 6-10, 11-15, 16-20 and 21-30 words. Tally the counts and write the frequencies.",
+              "The counts are whole numbers, so the midpoint of 1-5 is (1 + 5) ÷ 2 = 3. Find the other midpoints in the same way.",
+              "Estimate the mean number of words per sentence from the table.",
+              "Now add up all 30 real counts and divide by 30 to find the real mean. How close was the estimate?",
+              "Find the modal class and the class that contains the median."
+            ]
+          },
+          "tutor": {
+            "prepare": "A book, paper, a pencil, a ruler and a calculator. Read the five pages (10 minutes). Draw the travel-time table from page 2 on paper before the lesson, with empty columns for the midpoints and for midpoint × frequency.",
+            "steps": [
+              "Ask the warm-up question. Ask: why do we divide by 10 and not by 3? Say: today we do the same with grouped data.",
+              "Read page 1. Write the class 10 < t ≤ 20 and ask where 10, 15, 20 and 20.1 go.",
+              "Read page 2. Fill in the midpoint column and the midpoint × frequency column of your table together, then divide.",
+              "Ask: why is 21.75 only an estimate? Let the student explain it in their own words.",
+              "Read page 3. Write the running totals down the side of the table and find the median's class together.",
+              "Read pages 4 and 5. Sketch the leaf histogram on squared paper with the student: widths along the bottom, frequency density up the side. Check that each area gives the frequency.",
+              "Work through the three examples and the together questions.",
+              "Do the activity, then let the student do the practice alone."
+            ],
+            "mistakes": [
+              "Dividing the total by the number of classes instead of the total frequency.",
+              "Adding the midpoints without multiplying them by the frequencies.",
+              "Giving the frequency of the modal class (14) instead of the class itself (20 < t ≤ 30).",
+              "Drawing a histogram with unequal classes using frequency instead of frequency density.",
+              "Leaving gaps between the bars of a histogram."
+            ],
+            "ifStuck": "Make the table bigger, with one column for each step: class, frequency, midpoint, midpoint × frequency. Fill one column at a time, and only add up and divide at the very end. For histograms, say aloud: area means frequency.",
+            "stretch": "The real mean of the 40 travel times could be different from 21.75. What is the smallest it could possibly be, if every time were at the bottom of its class? (0 × 6 + 10 × 12 + 20 × 14 + 30 × 5 + 40 × 3 = 670, and 670 ÷ 40 = 16.75 minutes; in fact a little more, because each class starts just above its bottom value.)"
+          }
+        },
+        {
+          "id": "ma-1517-c14-l3",
+          "title": "Cumulative frequency and box plots",
+          "minutes": 45,
+          "goal": "By the end you can make a cumulative frequency table and graph, read the median, the quartiles and the interquartile range from it, find the quartiles of a list, and draw and read a box plot.",
+          "hook": "A teacher has the times of 80 students on a puzzle and wants to know: what was the middle time? How long did the quickest quarter take? How spread out were the middle half of the students? An average alone cannot answer all of that. A cumulative frequency graph can, and a box plot then shows the whole spread in one small picture, so that two groups can be compared quickly. Today you learn to draw both and read them.",
+          "warmUp": {
+            "question": "What is the median of 3, 9, 4, 7, 5?",
+            "options": [
+              "5",
+              "4",
+              "7",
+              "5.6"
+            ],
+            "answer": 0,
+            "explain": "Put the values in order first: 3, 4, 5, 7, 9. The middle one of the five is 5. The value 4 comes from taking the middle of the list without ordering it, and 5.6 is the mean."
+          },
+          "pages": [
+            {
+              "heading": "Cumulative frequency",
+              "text": "Cumulative frequency is a running total of the frequencies. It tells you how many values are less than or equal to the top of each class. This example data shows the times 80 students took to finish a puzzle, in seconds. 0 < t ≤ 20: 5. 20 < t ≤ 40: 15. 40 < t ≤ 60: 20. 60 < t ≤ 80: 20. 80 < t ≤ 100: 15. 100 < t ≤ 120: 5. Add as you go: 5, then 5 + 15 = 20, then 40, 60, 75 and 80. The last running total must equal the total frequency, 80, which is a useful check. The cumulative frequency of 40 at 60 seconds means: 40 students took 60 seconds or less. To draw the graph, plot each running total at the TOP of its class: (20, 5), (40, 20), (60, 40), (80, 60), (100, 75), (120, 80), and start at (0, 0). Join the points with a smooth curve or with straight lines; in this lesson we use straight lines. The graph always goes up or stays level, often in a stretched S shape.",
+              "board": [
+                "cumulative frequency = RUNNING TOTAL of the frequencies",
+                "frequencies: 5, 15, 20, 20, 15, 5",
+                "running totals: 5, 20, 40, 60, 75, 80 (last = total, 80)",
+                "cf 40 at t = 60:  40 students took 60 s OR LESS",
+                "plot at the TOP of each class: (0,0) (20,5) (40,20) (60,40) (80,60) (100,75) (120,80)",
+                "the graph never goes down"
+              ],
+              "check": {
+                "question": "On the puzzle graph, the point (40, 20) is plotted. What does it mean?",
+                "options": [
+                  "20 students took 40 seconds or less",
+                  "20 students took exactly 40 seconds",
+                  "40 students took 20 seconds or less",
+                  "20 students took between 20 and 40 seconds"
+                ],
+                "answer": 0,
+                "explain": "A cumulative frequency counts everything up to the top of the class, so 20 students took 40 seconds or less. Only 15 of them took between 20 and 40 seconds."
+              }
+            },
+            {
+              "heading": "Reading the median and the quartiles",
+              "text": "For a large set of data shown on a cumulative frequency graph, use these positions: the median at half of the total, the lower quartile (LQ) at a quarter and the upper quartile (UQ) at three quarters. With 80 students: the median is at 80 ÷ 2 = 40, the LQ at 80 ÷ 4 = 20 and the UQ at 3 × 80 ÷ 4 = 60. Find 40 on the cumulative frequency axis, go across to the graph, then down to the time axis: 60 seconds. That is the median. In the same way, the LQ is 40 seconds and the UQ is 80 seconds. The interquartile range (IQR) is UQ - LQ = 80 - 40 = 40 seconds. It tells you how spread out the middle half of the students were. You can also answer other questions: how many took 50 seconds or less? Go up from 50 to the line between (40, 20) and (60, 40); halfway along it the cumulative frequency is 30. So about 30 students.",
+              "board": [
+                "positions for a graph:  median at n ÷ 2,  LQ at n ÷ 4,  UQ at 3n ÷ 4",
+                "n = 80:  median at 40,  LQ at 20,  UQ at 60",
+                "go ACROSS from the cf, then DOWN to the time axis",
+                "median = 60 s,  LQ = 40 s,  UQ = 80 s",
+                "IQR = UQ - LQ = 80 - 40 = 40 s: the spread of the middle half",
+                "50 s or less: go UP from 50 and read across: about 30 students"
+              ],
+              "check": {
+                "question": "A cumulative frequency graph shows 120 values. At which cumulative frequency do you read across to find the upper quartile?",
+                "options": [
+                  "90",
+                  "60",
+                  "30",
+                  "100"
+                ],
+                "answer": 0,
+                "explain": "The upper quartile is three quarters of the way along: 3 × 120 ÷ 4 = 90. Then 60 is for the median and 30 for the lower quartile."
+              }
+            },
+            {
+              "heading": "Quartiles from a list",
+              "text": "For a short list, find the quartiles from the ordered values. These are the times of 11 example bus journeys, in minutes, already in order: 18, 22, 25, 25, 27, 30, 31, 33, 36, 40, 52. The median is the middle value, the 6th: 30 minutes. Now split the data into a lower half and an upper half, leaving out the median: 18, 22, 25, 25, 27 and 31, 33, 36, 40, 52. The lower quartile is the median of the lower half: 25. The upper quartile is the median of the upper half: 36. So the IQR is 36 - 25 = 11 minutes. The range is 52 - 18 = 34 minutes. Notice that the one long journey of 52 minutes makes the range big, but it does not change the IQR at all. That is why the IQR is often a better measure of spread when there are extreme values. With an even number of values, split the list into two equal halves. Books differ slightly in their methods, so follow the one your exam uses.",
+              "board": [
+                "order: 18, 22, 25, 25, 27, | 30 |, 31, 33, 36, 40, 52",
+                "median = 6th value = 30",
+                "lower half 18, 22, 25, 25, 27:  LQ = 25",
+                "upper half 31, 33, 36, 40, 52:  UQ = 36",
+                "IQR = 36 - 25 = 11     range = 52 - 18 = 34",
+                "one extreme value changes the range, but not the IQR"
+              ],
+              "check": {
+                "question": "What is the interquartile range of 3, 5, 6, 8, 9, 12, 15?",
+                "options": [
+                  "7",
+                  "12",
+                  "8",
+                  "9"
+                ],
+                "answer": 0,
+                "explain": "The median is 8. The lower half 3, 5, 6 has median 5, and the upper half 9, 12, 15 has median 12. So the IQR is 12 - 5 = 7. The value 12 is the range, 15 - 3."
+              }
+            },
+            {
+              "heading": "Drawing a box plot",
+              "text": "A box plot shows five values on a number line: the lowest value, the lower quartile, the median, the upper quartile and the highest value. Draw a scale first, and mark it evenly. Draw a box from the LQ to the UQ, and a line across the box at the median. Then draw a line, called a whisker, from the box out to the lowest value, and another out to the highest value. For the bus journeys: lowest 18, LQ 25, median 30, UQ 36, highest 52. So the box runs from 25 to 36, with the median line at 30, the left whisker goes to 18 and the right whisker goes to 52. A box plot shows the data in four parts, each with about a quarter of the values: the left whisker, the left part of the box, the right part of the box and the right whisker. So about half of the values lie inside the box. A long whisker or a long part of the box means those values are more spread out, not that there are more of them.",
+              "board": [
+                "five values: lowest, LQ, median, UQ, highest",
+                "box from LQ to UQ, a line across it at the median",
+                "whiskers out to the lowest and the highest values",
+                "bus journeys: 18 |---- [25 | 30 | 36] ---------------| 52",
+                "about a QUARTER of the values in each of the four parts",
+                "about HALF of the values inside the box"
+              ],
+              "check": {
+                "question": "About what fraction of the values in a box plot lie inside the box?",
+                "options": [
+                  "Half",
+                  "A quarter",
+                  "Three quarters",
+                  "All of them"
+                ],
+                "answer": 0,
+                "explain": "The box runs from the lower quartile to the upper quartile, so it holds the middle half of the values: about a quarter on each side of the median."
+              }
+            },
+            {
+              "heading": "Outliers and reading a box plot",
+              "text": "An outlier is a value that is far from the rest of the data. It may be a mistake, or a real but unusual value, so always ask which before you remove it. One common rule says: a value is an outlier if it is more than 1.5 × IQR above the upper quartile, or more than 1.5 × IQR below the lower quartile. For the bus journeys, the IQR is 11, and 1.5 × 11 = 16.5. The upper limit is 36 + 16.5 = 52.5, and the lower limit is 25 - 16.5 = 8.5. The longest journey, 52 minutes, is just inside the limit, so by this rule it is not an outlier. When you read a box plot, read the five values from the scale first. Then you can say: the median, the IQR, the range, and roughly how many values lie in each part. For example, if a box plot shows 200 values and its upper quartile is 34, then about 50 values are more than 34, because a quarter of 200 is 50.",
+              "board": [
+                "outlier: a value far from the rest (a mistake? or real but unusual?)",
+                "one common rule: more than 1.5 × IQR above UQ or below LQ",
+                "bus: 1.5 × 11 = 16.5;  limits 25 - 16.5 = 8.5 and 36 + 16.5 = 52.5",
+                "52 < 52.5, so 52 is NOT an outlier by this rule",
+                "200 values, UQ 34:  about 200 ÷ 4 = 50 values above 34"
+              ],
+              "check": {
+                "question": "Data has LQ 20 and UQ 30. By the 1.5 × IQR rule, which value is an outlier?",
+                "options": [
+                  "48",
+                  "44",
+                  "6",
+                  "40"
+                ],
+                "answer": 0,
+                "explain": "The IQR is 10, and 1.5 × 10 = 15. The limits are 20 - 15 = 5 and 30 + 15 = 45. Only 48 is outside them."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "This example data gives the heights of 60 sunflower plants in cm: 0 < h ≤ 40: 6. 40 < h ≤ 80: 12. 80 < h ≤ 120: 24. 120 < h ≤ 160: 12. 160 < h ≤ 200: 6. The cumulative frequency graph joins the points with straight lines. Find the median, the quartiles and the IQR.",
+              "steps": [
+                "Running totals: 6, 18, 42, 54, 60. Points: (0, 0), (40, 6), (80, 18), (120, 42), (160, 54), (200, 60).",
+                "Median at 60 ÷ 2 = 30. 30 is between 18 (at 80 cm) and 42 (at 120 cm): 12 of the 24 steps, which is half way. Half of 40 cm is 20, so the median is 80 + 20 = 100 cm.",
+                "LQ at 60 ÷ 4 = 15. 15 is between 6 (at 40 cm) and 18 (at 80 cm): 9 of the 12 steps, which is three quarters. 3/4 of 40 cm is 30, so the LQ is 40 + 30 = 70 cm.",
+                "UQ at 3 × 60 ÷ 4 = 45. 45 is between 42 (at 120 cm) and 54 (at 160 cm): 3 of the 12 steps, a quarter. 1/4 of 40 cm is 10, so the UQ is 120 + 10 = 130 cm.",
+                "IQR = 130 - 70 = 60 cm."
+              ],
+              "answer": "Median 100 cm, LQ 70 cm, UQ 130 cm, IQR 60 cm"
+            },
+            {
+              "problem": "These are 15 example quiz scores out of 20, in order: 4, 7, 8, 9, 10, 11, 11, 12, 13, 13, 14, 15, 16, 18, 19. Find the five values for a box plot, and check for outliers with the 1.5 × IQR rule.",
+              "steps": [
+                "The median is the 8th value: 12.",
+                "Lower half (the 7 values before it): 4, 7, 8, 9, 10, 11, 11. Its median, the 4th, is 9, so LQ = 9.",
+                "Upper half: 13, 13, 14, 15, 16, 18, 19. Its median is 15, so UQ = 15.",
+                "Lowest 4, highest 19. IQR = 15 - 9 = 6.",
+                "1.5 × 6 = 9. Limits: 9 - 9 = 0 and 15 + 9 = 24. Every score is inside, so there are no outliers."
+              ],
+              "answer": "Lowest 4, LQ 9, median 12, UQ 15, highest 19; no outliers"
+            },
+            {
+              "problem": "A box plot of 200 example values shows: lowest 12, LQ 20, median 26, UQ 34, highest 50. Find the range and the IQR, say about how many values are more than 26, and decide whether 50 is an outlier.",
+              "steps": [
+                "Range = 50 - 12 = 38.   IQR = 34 - 20 = 14.",
+                "Half the values are above the median, so about 200 ÷ 2 = 100 values are more than 26.",
+                "1.5 × 14 = 21, and the upper limit is 34 + 21 = 55.",
+                "50 is less than 55, so it is not an outlier by this rule."
+              ],
+              "answer": "Range 38, IQR 14, about 100 values more than 26; 50 is not an outlier"
+            }
+          ],
+          "together": [
+            {
+              "question": "On the puzzle graph (80 students, cumulative frequency 40 at 60 seconds), how many students took more than 60 seconds?",
+              "options": [
+                "40",
+                "60",
+                "20",
+                "80"
+              ],
+              "answer": 0,
+              "explain": "40 students took 60 seconds or less, so 80 - 40 = 40 students took more than 60 seconds."
+            },
+            {
+              "question": "What are the lower and upper quartiles of 2, 4, 5, 7, 8, 9, 11, 12, 14, 15, 20?",
+              "options": [
+                "LQ 5 and UQ 14",
+                "LQ 4 and UQ 15",
+                "LQ 5 and UQ 15",
+                "LQ 7 and UQ 12"
+              ],
+              "answer": 0,
+              "explain": "The median is the 6th value, 9. The lower half 2, 4, 5, 7, 8 has median 5, and the upper half 11, 12, 14, 15, 20 has median 14. So the IQR is 14 - 5 = 9."
+            }
+          ],
+          "practice": [
+            {
+              "question": "On a cumulative frequency graph, the cumulative frequency at 30 kg is 18. What does this mean?",
+              "options": [
+                "18 values are 30 kg or less",
+                "18 values are exactly 30 kg",
+                "30 values are 18 kg or less",
+                "18 values are more than 30 kg"
+              ],
+              "answer": 0,
+              "explain": "A cumulative frequency is a running total, so 18 values are less than or equal to 30 kg."
+            },
+            {
+              "question": "The frequencies of three classes are 4, 9 and 7. What are the cumulative frequencies?",
+              "options": [
+                "4, 13, 20",
+                "4, 9, 7",
+                "4, 13, 16",
+                "20, 16, 7"
+              ],
+              "answer": 0,
+              "explain": "Add as you go: 4, then 4 + 9 = 13, then 13 + 7 = 20. The last one is the total frequency."
+            },
+            {
+              "question": "Where do you plot each point of a cumulative frequency graph?",
+              "options": [
+                "At the top of each class",
+                "At the midpoint of each class",
+                "At the bottom of each class",
+                "At the class width"
+              ],
+              "answer": 0,
+              "explain": "The running total counts every value up to the top of the class, so it is plotted at the top of the class."
+            },
+            {
+              "question": "A cumulative frequency graph shows 200 values. At which cumulative frequency do you find the lower quartile?",
+              "options": [
+                "50",
+                "100",
+                "150",
+                "25"
+              ],
+              "answer": 0,
+              "explain": "The lower quartile is a quarter of the way along: 200 ÷ 4 = 50. Then 100 is for the median and 150 for the upper quartile."
+            },
+            {
+              "question": "What is the median of 6, 8, 9, 12, 13, 15, 21?",
+              "options": [
+                "12",
+                "9",
+                "13",
+                "12.5"
+              ],
+              "answer": 0,
+              "explain": "The seven values are in order, and the middle one, the 4th, is 12. With an odd number of values the median is one of the values, so there is no need to go halfway between 12 and 13."
+            },
+            {
+              "question": "What is the interquartile range of 10, 12, 15, 17, 18, 20, 23, 26, 30, 31, 40?",
+              "options": [
+                "15",
+                "30",
+                "13",
+                "20"
+              ],
+              "answer": 0,
+              "explain": "The median is 20. The lower half 10, 12, 15, 17, 18 has median 15, and the upper half 23, 26, 30, 31, 40 has median 30. The IQR is 30 - 15 = 15. The range is 40 - 10 = 30."
+            },
+            {
+              "question": "In the sunflower example (60 plants, running totals 6, 18, 42, 54, 60 at 40, 80, 120, 160, 200 cm), how many plants are taller than 120 cm?",
+              "options": [
+                "18",
+                "42",
+                "12",
+                "24"
+              ],
+              "answer": 0,
+              "explain": "42 plants are 120 cm or less, so 60 - 42 = 18 are taller. The value 12 is only the class 120 < h ≤ 160."
+            },
+            {
+              "question": "A box plot has a long right whisker and a short left whisker. What does this tell you?",
+              "options": [
+                "The highest quarter of the values is more spread out than the lowest quarter",
+                "There are more values in the right whisker than in the left one",
+                "The median is bigger than the upper quartile",
+                "The data has no lowest value"
+              ],
+              "answer": 0,
+              "explain": "Each whisker holds about a quarter of the values. A longer whisker means those values are more spread out, not that there are more of them."
+            },
+            {
+              "question": "Data has LQ 40, median 46 and UQ 52. By the 1.5 × IQR rule, what is the upper limit for outliers?",
+              "options": [
+                "70",
+                "64",
+                "58",
+                "78"
+              ],
+              "answer": 0,
+              "explain": "The IQR is 52 - 40 = 12, and 1.5 × 12 = 18. The upper limit is 52 + 18 = 70. The value 64 adds 12 instead of 18."
+            }
+          ],
+          "remember": [
+            "Cumulative frequency is a running total; plot it at the top of each class, starting from zero.",
+            "On a graph of n values: median at n ÷ 2, LQ at n ÷ 4, UQ at 3n ÷ 4; read across, then down.",
+            "For a list: the median of the lower half is the LQ, the median of the upper half is the UQ.",
+            "IQR = UQ - LQ: the spread of the middle half, not changed by extreme values.",
+            "A box plot shows the lowest value, LQ, median, UQ and highest value; about a quarter of the data is in each part.",
+            "One common outlier rule: more than 1.5 × IQR beyond a quartile."
+          ],
+          "activity": {
+            "title": "The ruler drop box plot",
+            "materials": [
+              "a 30 cm ruler",
+              "a helper",
+              "paper, a pencil and a calculator"
+            ],
+            "steps": [
+              "Sit at a table with your forearm resting on it and your hand just over the edge, thumb and finger open about 2 cm apart.",
+              "The helper holds the ruler upright with its 0 cm end level with the top of your thumb, then lets go without warning.",
+              "Catch the ruler as quickly as you can and read the number at the top of your thumb. A smaller number means a quicker catch.",
+              "Do 11 catches with the same hand and write them down. Put them in order.",
+              "Find the lowest value, the LQ, the median, the UQ and the highest value, and draw a box plot on a scale from 0 to 30 cm.",
+              "Keep your results: in the next lesson you compare them with the other hand."
+            ],
+            "safety": "The helper holds the ruler at the top end, away from faces and eyes, and drops it straight down; never throw or flick the ruler. Stay seated at the table."
+          },
+          "tutor": {
+            "prepare": "A 30 cm ruler, squared or graph paper, a pencil and a calculator. Read the five pages (10 minutes). Draw the puzzle cumulative frequency graph from page 1 on graph paper before the lesson, joining the points with straight lines.",
+            "steps": [
+              "Ask the warm-up question. Ask: what must you always do first? (Put the values in order.)",
+              "Read page 1. Ask the student to say in words what each running total means, for example: 60 students took 80 seconds or less.",
+              "Read page 2. On your graph, show how to read across from 40, then down. Let the student find the LQ and the UQ in the same way.",
+              "Read page 3. Ask the student to cover the long journey of 52 minutes and say which of the range and the IQR would change.",
+              "Read page 4. Draw the bus box plot together on a scale from 10 to 60.",
+              "Read page 5. Work the outlier limits together.",
+              "Work through the three examples and the together questions. In the sunflower example, mark the points on graph paper so the student sees the halfway and three-quarter steps.",
+              "Do the activity as the helper, holding the ruler at the top and away from faces. Then let the student do the practice alone."
+            ],
+            "mistakes": [
+              "Plotting cumulative frequencies at the midpoints instead of the tops of the classes.",
+              "Reading a cumulative frequency as the number in one class only.",
+              "Forgetting to put a list in order before finding the median and quartiles.",
+              "Giving the IQR as LQ + UQ, or giving the range instead.",
+              "Thinking a long whisker means there are more values in it."
+            ],
+            "ifStuck": "For a graph, say the question as a sentence first: 'How many took 50 seconds or less?' means go up from 50. 'What time did half of them beat?' means go across from half the total. For a list, write the values in order on separate scraps of paper and physically split the pile into halves.",
+            "stretch": "Draw a box plot for the puzzle data from the graph, using 0 and 120 seconds as the lowest and highest possible times. Why might the real lowest and highest times be different from these? (The graph only tells you the classes, so the real quickest time could be anywhere above 0 and up to 20 seconds.)"
+          }
+        },
+        {
+          "id": "ma-1517-c14-l4",
+          "title": "Comparing distributions",
+          "minutes": 45,
+          "goal": "By the end you can compare two sets of data using an average and a measure of spread, choose the right pair (median and IQR, or mean and range), compare box plots drawn on the same scale, and write the comparison in the words of the question.",
+          "hook": "Two bus routes go to the same place. On most days Route B is quicker, but now and then it takes much longer. Route A is a little slower, but almost always takes about the same time. Which would you choose for an important appointment? An average alone cannot answer that question: you also need to know how spread out the times are. Today you learn to compare two sets of data the way statisticians do, with an average AND a spread, and to say what the numbers mean in real life.",
+          "warmUp": {
+            "question": "What is the range of 18, 22, 25, 25, 27, 30, 31, 33, 36, 40, 52?",
+            "options": [
+              "34",
+              "11",
+              "52",
+              "30"
+            ],
+            "answer": 0,
+            "explain": "The range is the highest value minus the lowest value: 52 - 18 = 34. The value 11 is the interquartile range of the same data, and 30 is its median."
+          },
+          "pages": [
+            {
+              "heading": "Two questions: where is it, and how spread out?",
+              "text": "To compare two sets of data, always ask two questions. First: where is each set centred? Use an average, such as the median or the mean. Second: how spread out is each set? Use a measure of spread, such as the interquartile range or the range. A small spread means the values are close together: the data is consistent. A large spread means the values vary a lot. Here are example times of 11 journeys on each of two bus routes, in minutes. Route A: 18, 22, 25, 25, 27, 30, 31, 33, 36, 40, 52. Median 30, LQ 25, UQ 36, IQR 11. Route B: 15, 17, 19, 20, 22, 26, 29, 34, 38, 41, 45. Median 26, LQ 19, UQ 38, IQR 19. Route B has the lower median, so on average its journeys are quicker. Route A has the smaller IQR, so its journey times are more consistent. Both facts matter, and neither one alone tells the whole story.",
+              "board": [
+                "compare TWO things: an AVERAGE (centre) and a SPREAD (consistency)",
+                "Route A: median 30, IQR 36 - 25 = 11",
+                "Route B: median 26, IQR 38 - 19 = 19",
+                "B: lower median, so quicker on average",
+                "A: smaller IQR, so more consistent",
+                "small spread = consistent;  large spread = varies a lot"
+              ],
+              "check": {
+                "question": "Machine A fills bags of rice with a median of 502 g and an IQR of 4 g. Machine B has a median of 500 g and an IQR of 12 g. Which machine is more consistent?",
+                "options": [
+                  "Machine A, because its IQR is smaller",
+                  "Machine B, because its median is exactly 500 g",
+                  "Machine A, because its median is larger",
+                  "Machine B, because its IQR is larger"
+                ],
+                "answer": 0,
+                "explain": "Consistency is about the spread. Machine A's IQR of 4 g is smaller than Machine B's 12 g, so its bags vary less."
+              }
+            },
+            {
+              "heading": "Writing the comparison in context",
+              "text": "A good comparison has two sentences, one for the average and one for the spread. Each sentence gives the numbers and says what they mean in the words of the question. A weak answer says only: 'B's median is lower and A's IQR is smaller.' That is true, but it does not say what it means for the bus journeys. A strong answer says: 'On average, Route B is quicker, because its median journey time (26 minutes) is lower than Route A's (30 minutes). Route A is more reliable, because its IQR (11 minutes) is smaller than Route B's (19 minutes), so its journey times vary less.' Watch the meaning of low and high in each question. For journey times or reaction times, lower is quicker. For battery life, higher is better. Then, if the question asks for a choice, use both facts: for an appointment where being late matters, the more reliable Route A may be the better choice, even though it is slower on average.",
+              "board": [
+                "sentence 1, the AVERAGE: 'On average, B is quicker, because its median (26 min) is lower than A's (30 min).'",
+                "sentence 2, the SPREAD: 'A is more consistent, because its IQR (11 min) is smaller than B's (19 min).'",
+                "give the numbers AND say what they mean in the question's words",
+                "times: lower = quicker.   battery life: higher = better",
+                "a choice uses BOTH facts and the situation"
+              ],
+              "check": {
+                "question": "Which is the best way to compare the spreads of two brands of battery?",
+                "options": [
+                  "Brand X's battery life is more consistent, because its IQR (3 hours) is smaller than Brand Y's (8 hours)",
+                  "Brand X's IQR (3 hours) is smaller than Brand Y's IQR (8 hours)",
+                  "Brand Y's battery life is more consistent, because its IQR (8 hours) is bigger",
+                  "Brand X lasts longer on average, because its IQR (3 hours) is the smaller one"
+                ],
+                "answer": 0,
+                "explain": "A good comparison gives the numbers and says what they mean: a smaller IQR means the battery life varies less, so Brand X is more consistent. Giving only the numbers does not say what they mean, a bigger IQR means less consistent, and an IQR says nothing about which brand lasts longer on average."
+              }
+            },
+            {
+              "heading": "Choosing the right pair",
+              "text": "Averages and spreads go in pairs. The median goes with the interquartile range, because both are found from the ordered data and both ignore the extreme values at the ends. The mean goes with the range, because both use every value, including the extremes. (Later you may meet the standard deviation, a spread that also uses every value and goes with the mean.) Which pair should you use? If the data has an outlier, or is lopsided with a long tail on one side, use the median and the IQR, because one extreme value can pull the mean and the range a long way. Example: five example times of 4, 5, 5, 6 and 30 minutes. The mean is 50 ÷ 5 = 10 minutes, bigger than four of the five values, and the range is 26. The median of 5 and the IQR give a much fairer picture of a typical time. If the data has no extreme values, the mean and the range are fine and easy to work out.",
+              "board": [
+                "median + IQR: ignore the extremes (use with outliers or lopsided data)",
+                "mean + range: use every value (fine when there are no extremes)",
+                "times 4, 5, 5, 6, 30:  mean = 50 ÷ 5 = 10;  range = 26",
+                "median = 5: a much better picture of a typical time",
+                "one extreme value can pull the mean and the range a long way"
+              ],
+              "check": {
+                "question": "A set of data has one very large outlier. Which pair of measures gives the fairest comparison?",
+                "options": [
+                  "The median and the interquartile range",
+                  "The mean and the range",
+                  "The mean and the highest value",
+                  "The range and the total"
+                ],
+                "answer": 0,
+                "explain": "The median and the IQR are found from the middle of the ordered data, so one extreme value hardly changes them. The mean and the range are both pulled by it."
+              }
+            },
+            {
+              "heading": "Comparing box plots",
+              "text": "Box plots are made for comparing. Draw them one above the other on the same scale, so that the eye can compare them directly. This example data shows the heights of two varieties of tomato plant, in cm, after eight weeks. Variety P: lowest 40, LQ 55, median 62, UQ 70, highest 85. Variety Q: lowest 30, LQ 62, median 68, UQ 72, highest 80. Compare the medians: 68 is more than 62, so Q plants were taller on average. Compare the IQRs: Q's is 72 - 62 = 10 and P's is 70 - 55 = 15, so Q's heights were more consistent. Now look at the ranges: Q's is 50 and P's is 45, which would suggest the opposite. Why? Q has one very short plant at 30 cm, which stretches its range. The IQR, which looks only at the middle half, is the better guide here. You can also say: three quarters of the Q plants (those above its LQ of 62) were at least as tall as P's median of 62 cm.",
+              "board": [
+                "draw the box plots ONE ABOVE THE OTHER on the SAME scale",
+                "P: 40, 55, 62, 70, 85      Q: 30, 62, 68, 72, 80",
+                "medians: Q 68 > P 62, so Q taller on average",
+                "IQRs: Q 10 < P 15, so Q more consistent",
+                "ranges: Q 50 > P 45, because of one short Q plant at 30 cm",
+                "the IQR is the better guide when there is an extreme value"
+              ],
+              "check": {
+                "question": "Box plot S has LQ 14 and UQ 20. Box plot T has LQ 11 and UQ 25. Which statement is true?",
+                "options": [
+                  "The middle half of S is less spread out than that of T",
+                  "The middle half of T is less spread out than that of S",
+                  "S and T have the same interquartile range",
+                  "T must have the higher median"
+                ],
+                "answer": 0,
+                "explain": "S has IQR 20 - 14 = 6 and T has IQR 25 - 11 = 14, so S's middle half is less spread out. The quartiles alone do not tell you which median is higher."
+              }
+            },
+            {
+              "heading": "A fair comparison",
+              "text": "Before you trust a comparison, check that it is fair. Compare averages, not totals, when the two sets have different sizes: a shop open for 50 days will sell more in total than one open for 20 days, even if it is quieter each day. Check that the data was collected in the same way and under the same conditions: comparing plants grown in the sun with plants grown in the shade tells you about the sun as well as the variety. Check the size of the samples: with only 5 values in each set, a difference could easily come from chance, and a bigger sample would make the comparison more reliable. Finally, say what the data shows and no more. In this chapter we compare things such as routes, batteries, plant varieties, machines and our own two hands. Statistics describes data; it never shows that one person or group of people is worth more than another.",
+              "board": [
+                "different sizes? compare AVERAGES, not totals",
+                "same method and same conditions for both sets",
+                "small samples: a difference may be chance",
+                "say what the data shows, and no more",
+                "statistics describes data; it never ranks the worth of people"
+              ],
+              "check": {
+                "question": "Shop A recorded its customers on 50 days and Shop B on 20 days. Shop A had more customers in total. Why can we not say Shop A is busier?",
+                "options": [
+                  "Shop A was counted on more days, so we should compare customers per day",
+                  "Shop B's customers were not chosen at random from the town",
+                  "Totals can only ever be compared by drawing two box plots",
+                  "Shop A must have a bigger interquartile range than Shop B"
+                ],
+                "answer": 0,
+                "explain": "More days means a bigger total even for a quieter shop. To compare fairly, find the mean (or median) number of customers per day for each shop."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Example data: the lives of 6 batteries of each of two brands, in hours. Brand X: 19, 20, 21, 22, 23, 24. Brand Y: 16, 20, 23, 25, 26, 28. Compare the two brands using the mean and the range.",
+              "steps": [
+                "Brand X: total 19 + 20 + 21 + 22 + 23 + 24 = 129, mean 129 ÷ 6 = 21.5 hours; range 24 - 19 = 5 hours.",
+                "Brand Y: total 16 + 20 + 23 + 25 + 26 + 28 = 138, mean 138 ÷ 6 = 23 hours; range 28 - 16 = 12 hours.",
+                "Average: Brand Y lasts longer on average, because its mean (23 hours) is higher than Brand X's (21.5 hours).",
+                "Spread: Brand X is more consistent, because its range (5 hours) is smaller than Brand Y's (12 hours).",
+                "There are no extreme values, so the mean and the range are a sensible pair here."
+              ],
+              "answer": "Brand Y lasts longer on average (mean 23 h against 21.5 h); Brand X is more consistent (range 5 h against 12 h)"
+            },
+            {
+              "problem": "Amira does 11 ruler drops with each hand (distances in cm; smaller means quicker). Example results as box plots: right hand: 9, 12, 14, 16, 21. Left hand: 10, 13, 17, 22, 27 (lowest, LQ, median, UQ, highest). Compare her two hands.",
+              "steps": [
+                "Medians: right 14 cm, left 17 cm. The right hand's distances are smaller, so it is quicker on average.",
+                "IQRs: right 16 - 12 = 4 cm, left 22 - 13 = 9 cm. The right hand's catches are more consistent.",
+                "Ranges agree: right 21 - 9 = 12 cm, left 27 - 10 = 17 cm.",
+                "In context: her right hand is both quicker on average and more consistent. With only 11 drops a hand, more drops would make the comparison more reliable."
+              ],
+              "answer": "Her right hand is quicker on average (median 14 cm against 17 cm) and more consistent (IQR 4 cm against 9 cm)"
+            },
+            {
+              "problem": "A delivery must arrive within 40 minutes. Example data for two routes: Route 1: median 34, UQ 36, highest 41 minutes. Route 2: median 31, UQ 40, highest 58 minutes. Which route should the driver choose?",
+              "steps": [
+                "On average, Route 2 is quicker: its median of 31 minutes is lower than Route 1's 34.",
+                "But Route 2's upper quartile is 40, so about a quarter of its journeys take 40 minutes or more, and some take up to 58.",
+                "Route 1's upper quartile is 36 and its slowest journey is 41, so nearly every journey is within 40 minutes.",
+                "The delivery must not be late, so being consistent matters more than being quick on average."
+              ],
+              "answer": "Route 1: it is slightly slower on average, but much more reliable, so it nearly always arrives within 40 minutes"
+            }
+          ],
+          "together": [
+            {
+              "question": "Example data: heights of 4 seedlings of each kind after three weeks. Seed P: 12, 14, 15, 19 cm. Seed Q: 10, 16, 17, 21 cm. Which kind was taller on average, using the mean?",
+              "options": [
+                "Q, with a mean of 16 cm against P's 15 cm",
+                "P, with a mean of 15 cm against Q's 14 cm",
+                "Q, with a mean of 21 cm against P's 19 cm",
+                "They have the same mean of 15 cm"
+              ],
+              "answer": 0,
+              "explain": "P: (12 + 14 + 15 + 19) ÷ 4 = 60 ÷ 4 = 15 cm. Q: (10 + 16 + 17 + 21) ÷ 4 = 64 ÷ 4 = 16 cm. So Q was taller on average."
+            },
+            {
+              "question": "Using the same seedlings, which kind had heights that were more consistent, using the range?",
+              "options": [
+                "P, with a range of 7 cm against Q's 11 cm",
+                "Q, with a range of 11 cm against P's 7 cm",
+                "P, with a range of 19 cm against Q's 21 cm",
+                "Both kinds have the same range"
+              ],
+              "answer": 0,
+              "explain": "P's range is 19 - 12 = 7 cm and Q's is 21 - 10 = 11 cm. The smaller range means P's heights were more consistent."
+            }
+          ],
+          "practice": [
+            {
+              "question": "To compare two sets of data well, what should you compare?",
+              "options": [
+                "An average and a measure of spread",
+                "The two highest values only",
+                "The two totals only",
+                "The number of values in each set"
+              ],
+              "answer": 0,
+              "explain": "An average tells you where each set is centred and a spread tells you how consistent it is. You need both."
+            },
+            {
+              "question": "Set A has an IQR of 5 and set B has an IQR of 15. What does this tell you?",
+              "options": [
+                "The middle half of set A is more consistent",
+                "Set B has higher values on average",
+                "Set A has fewer values than set B",
+                "The two sets have the same median"
+              ],
+              "answer": 0,
+              "explain": "A smaller IQR means the middle half of the values are closer together. The IQR says nothing about which set is higher on average."
+            },
+            {
+              "question": "Route A has a median journey of 30 minutes and Route B has a median of 26 minutes. Which is quicker on average?",
+              "options": [
+                "Route B",
+                "Route A",
+                "They are equally quick",
+                "We need the ranges to say"
+              ],
+              "answer": 0,
+              "explain": "For journey times, lower is quicker. Route B's median of 26 minutes is lower than Route A's 30."
+            },
+            {
+              "question": "Which sentence compares two machines best?",
+              "options": [
+                "Machine B is more consistent, because its IQR (2 g) is smaller than A's (6 g), so its bags vary less",
+                "Machine B has an IQR of 2 g and Machine A has an IQR of 6 g, so they differ",
+                "Machine A is more consistent, because its IQR (6 g) is bigger than B's (2 g)",
+                "Machine B fills heavier bags on average, because its IQR (2 g) is the smaller one"
+              ],
+              "answer": 0,
+              "explain": "A good comparison gives the numbers and says what they mean in context: Machine B's smaller IQR means its bags vary less, so B is more consistent. A bigger IQR means less consistent, and an IQR says nothing about how heavy the bags are on average."
+            },
+            {
+              "question": "Example data: the times of 5 runs are 12, 13, 13, 14 and 33 seconds. Which average gives the best picture of a typical run?",
+              "options": [
+                "The median, 13 seconds",
+                "The mean, 17 seconds",
+                "The range, 21 seconds",
+                "The highest value, 33 seconds"
+              ],
+              "answer": 0,
+              "explain": "The mean is (12 + 13 + 13 + 14 + 33) ÷ 5 = 85 ÷ 5 = 17 seconds, pulled up by the one slow run. The median, 13, is much closer to a typical run. The range is a spread, not an average."
+            },
+            {
+              "question": "Why does the median go with the IQR, and the mean with the range?",
+              "options": [
+                "The median and IQR ignore the extremes, while the mean and range use every value",
+                "The median and IQR are always bigger numbers than the mean and range",
+                "The mean and range can only be used with box plots",
+                "It is only a habit; any pair works equally well"
+              ],
+              "answer": 0,
+              "explain": "The median and the IQR both come from the middle of the ordered data. The mean and the range both use every value, including the extremes."
+            },
+            {
+              "question": "Box plot P: 40, 55, 62, 70, 85. Box plot Q: 30, 62, 68, 72, 80. What is the difference between their medians?",
+              "options": [
+                "6",
+                "5",
+                "10",
+                "15"
+              ],
+              "answer": 0,
+              "explain": "Q's median is 68 and P's is 62, and 68 - 62 = 6. The values 10 and 15 are the two IQRs, and 5 is the difference between the ranges."
+            },
+            {
+              "question": "Batteries of brand X have a median life of 20 hours and an IQR of 2 hours. Brand Y has a median of 22 hours and an IQR of 9 hours. A torch must never run flat before 17 hours. Which brand looks safer, and why?",
+              "options": [
+                "X, because its lives vary so little that hardly any fall far below 20 hours",
+                "Y, because its median is higher, so every Y battery lasts longer",
+                "Y, because its larger IQR means its batteries last longer",
+                "X, because its median is lower than Y's median"
+              ],
+              "answer": 0,
+              "explain": "Y lasts longer on average, but its lives are spread widely, so some may fall well below 17 hours. X is very consistent around 20 hours. A higher median does not mean every battery lasts longer."
+            },
+            {
+              "question": "Ravi compares the heights of 3 plants grown in the sun with 3 plants grown in a dark cupboard, and says the sunny variety is better. What is the main problem?",
+              "options": [
+                "The conditions were different and the samples are very small",
+                "He should have compared the totals, not the averages",
+                "Plants can never be compared with statistics",
+                "He should have used the range instead of the median"
+              ],
+              "answer": 0,
+              "explain": "A fair comparison needs the same conditions for both sets, or the difference may come from the light, not the variety. With only 3 plants each, chance could also explain the difference."
+            }
+          ],
+          "remember": [
+            "Compare an average (where the data is centred) and a spread (how consistent it is).",
+            "Write two sentences, with the numbers, in the words of the question.",
+            "Median goes with IQR (use them when there are outliers); mean goes with range.",
+            "A smaller spread means more consistent; for times, a lower average means quicker.",
+            "Draw box plots one above the other on the same scale.",
+            "A fair comparison uses averages, the same conditions and samples big enough."
+          ],
+          "activity": {
+            "title": "Which hand is quicker?",
+            "materials": [
+              "a 30 cm ruler",
+              "a helper",
+              "your 11 ruler-drop results from the last lesson",
+              "paper, a pencil and a calculator"
+            ],
+            "steps": [
+              "Do 11 more ruler drops in the same way as last time, but with your other hand. Write the results down and put them in order.",
+              "Find the five values for the new hand: lowest, LQ, median, UQ and highest.",
+              "Draw both box plots one above the other on the same scale from 0 to 30 cm.",
+              "Write one sentence comparing the medians and one comparing the IQRs, with the numbers, in the words of the question: which hand is quicker on average, and which is more consistent?",
+              "Write one sentence on whether the comparison was fair: were both hands tested in the same way, and is 11 drops enough?"
+            ],
+            "safety": "The helper holds the ruler at the top end, away from faces and eyes, and drops it straight down; never throw or flick the ruler. Stay seated at the table."
+          },
+          "tutor": {
+            "prepare": "A 30 cm ruler, the student's ruler-drop results from lesson 3, paper, a pencil and a calculator. Read the five pages (10 minutes). Write the two bus routes' data from page 1 on paper.",
+            "steps": [
+              "Ask the warm-up question. Then ask: is a big range good or bad for bus journeys? Let the student explain.",
+              "Read page 1. Ask: which route would you take to catch a train? Which would you take on an ordinary day? Why?",
+              "Read page 2. Ask the student to write the two sentences for the bus routes without looking, then compare them with the board.",
+              "Read page 3. Work out the mean of 4, 5, 5, 6 and 30 together, then cover the 30 and see how much the mean changes.",
+              "Read page 4. Draw the two tomato box plots one above the other on the same scale, and ask the student to point to each median and each box.",
+              "Read page 5. Ask: how could we make Ravi's plant test fair?",
+              "Work through the three examples and the together questions.",
+              "Do the activity as the helper, holding the ruler at the top and away from faces. Then let the student do the practice alone."
+            ],
+            "mistakes": [
+              "Comparing only the averages, or only the spreads.",
+              "Giving the numbers without saying what they mean in the question.",
+              "Thinking a bigger spread is better, or that a bigger IQR means higher values.",
+              "Mixing the pairs, for example comparing a median with a mean.",
+              "Comparing totals of two sets with different sizes."
+            ],
+            "ifStuck": "Give the student two sentence starters to fill in: 'On average, ... is ..., because its median (...) is ... than ...'s (...).' and '... is more consistent, because its IQR (...) is smaller than ...'s (...).' Then ask: what does that mean for the person who has to choose?",
+            "stretch": "Make up two sets of 7 values that have the same median but very different IQRs, and two sets with the same IQR but different medians. Draw the four box plots on one scale."
+          }
+        },
+        {
+          "id": "ma-1517-c14-l5",
+          "title": "Scatter graphs and correlation",
+          "minutes": 45,
+          "goal": "By the end you can plot a scatter graph, describe its correlation as positive, negative or none and as strong or weak, draw a line of best fit through the mean point, use it to estimate within the data, and explain why correlation does not prove that one thing causes the other.",
+          "hook": "On hot days a drinks stall sells more cold drinks. Older cars usually cost less to buy. Is there a pattern between two things, and how strong is it? A scatter graph shows it in one picture. It also lets us make careful estimates: if tomorrow will be 28 °C, about how many drinks should the stall have ready? But scatter graphs can also mislead people into thinking that one thing causes another. Today you learn to read them, use them and question them.",
+          "warmUp": {
+            "question": "On a graph, the point (25, 44) is plotted. What does it mean?",
+            "options": [
+              "Go 25 across on the horizontal axis and 44 up on the vertical axis",
+              "Go 44 across on the horizontal axis and 25 up on the vertical axis",
+              "Go 25 up and then 44 down",
+              "Add 25 and 44 and plot 69 on the horizontal axis"
+            ],
+            "answer": 0,
+            "explain": "Coordinates give the horizontal value first and the vertical value second: 25 across, then 44 up."
+          },
+          "pages": [
+            {
+              "heading": "Scatter graphs",
+              "text": "A scatter graph shows two sets of data that come in pairs, such as the temperature on a day and the number of drinks sold that day. Each pair becomes one point. This example data comes from a drinks stall on 8 days (temperature in °C, then cold drinks sold): (20, 30), (22, 35), (23, 40), (25, 44), (27, 52), (28, 53), (30, 61), (33, 69). Put the temperature on the horizontal axis and the drinks on the vertical axis. Choose a scale for each axis that fits the data: here the horizontal axis could run from 15 to 35 and the vertical axis from 20 to 80. A scale does not have to start at zero, but it must be even, and both axes need labels with units. Plot each point with a small cross. Do not join the points: a scatter graph shows a cloud of separate points. Here the points go up from left to right: on hotter days, the stall sold more drinks.",
+              "board": [
+                "scatter graph: PAIRS of data, one point for each pair",
+                "example data (°C, drinks): (20,30) (22,35) (23,40) (25,44) (27,52) (28,53) (30,61) (33,69)",
+                "horizontal axis: temperature, 15 to 35 °C;  vertical axis: drinks, 20 to 80",
+                "even scales, labels and units; a scale need not start at 0",
+                "plot small crosses; do NOT join the points"
+              ],
+              "check": {
+                "question": "Why do we not join the points on a scatter graph with lines?",
+                "options": [
+                  "Each point is a separate pair of data; the days in between have no values",
+                  "Lines would make the graph too dark to read clearly",
+                  "Joining the points is only allowed on a box plot",
+                  "The points must be joined, but only with a ruler"
+                ],
+                "answer": 0,
+                "explain": "Each point is one day's pair of values. There is no data between the points, so joining them would show values that were never measured."
+              }
+            },
+            {
+              "heading": "Describing correlation",
+              "text": "Correlation is the pattern in a scatter graph. Positive correlation: as one value goes up, the other tends to go up, so the points rise from left to right, like the drinks and the temperature. Negative correlation: as one value goes up, the other tends to go down, so the points fall from left to right. For example, older cars usually sell for less money. No correlation: the points are scattered with no pattern, such as the number on a bus ticket and the length of the journey. We also say how strong the correlation is. Strong: the points lie close to a straight line. Weak: there is a pattern, but the points are spread out around it. The drinks data has a strong positive correlation. Use the word tends: correlation describes the general pattern, so a few points may go against it. A point far away from the pattern of all the others is an outlier. Check it: it may be a mistake in the data, or a real but unusual day.",
+              "board": [
+                "POSITIVE: both tend to rise together (points go UP left to right)",
+                "NEGATIVE: one tends to fall as the other rises (points go DOWN)",
+                "NONE: no pattern",
+                "STRONG: points close to a line.   WEAK: a pattern, but spread out",
+                "outlier: a point far from the pattern: a mistake, or a real unusual value?"
+              ],
+              "check": {
+                "question": "Example data shows that in places where it rains more often, fewer sunglasses are sold. What type of correlation is this?",
+                "options": [
+                  "Negative",
+                  "Positive",
+                  "No correlation",
+                  "Strong positive"
+                ],
+                "answer": 0,
+                "explain": "As the rain goes up, the sales of sunglasses go down. One rises while the other falls, which is negative correlation."
+              }
+            },
+            {
+              "heading": "The line of best fit",
+              "text": "When the correlation is strong enough, we can draw a line of best fit: a straight line that follows the pattern through the middle of the points. Here is a good way to draw it. First find the mean point: the mean of the horizontal values and the mean of the vertical values. For the drinks data: (20 + 22 + 23 + 25 + 27 + 28 + 30 + 33) ÷ 8 = 208 ÷ 8 = 26, and (30 + 35 + 40 + 44 + 52 + 53 + 61 + 69) ÷ 8 = 384 ÷ 8 = 48. So the mean point is (26, 48). Mark it on the graph. Draw a straight line through the mean point that follows the slope of the points, with about as many points above the line as below it. The line does not have to go through (0, 0), and it does not have to go through any of the data points. For this data, a good line is drinks = 3 × temperature - 30. Check: 3 × 26 - 30 = 48, so it passes through the mean point. Do not draw a line of best fit if there is no correlation.",
+              "board": [
+                "line of best fit: a straight line through the MIDDLE of the points",
+                "mean point: (208 ÷ 8, 384 ÷ 8) = (26, 48)",
+                "draw through the mean point, following the slope",
+                "about as many points above the line as below it",
+                "it need not pass through (0, 0) or through any data point",
+                "here: drinks = 3 × temperature - 30;  check 3 × 26 - 30 = 48"
+              ],
+              "check": {
+                "question": "A scatter graph has 6 points with horizontal values 2, 4, 5, 7, 8, 10 and vertical values 10, 14, 15, 19, 22, 28. What is the mean point?",
+                "options": [
+                  "(6, 18)",
+                  "(5, 15)",
+                  "(7, 19)",
+                  "(36, 108)"
+                ],
+                "answer": 0,
+                "explain": "The horizontal values add to 36, and 36 ÷ 6 = 6. The vertical values add to 108, and 108 ÷ 6 = 18. So the mean point is (6, 18)."
+              }
+            },
+            {
+              "heading": "Estimating: inside and outside the data",
+              "text": "A line of best fit lets us estimate one value from the other. To estimate the drinks sold on a day of 28 °C, go up from 28 to the line and across: about 54 drinks. With the equation: 3 × 28 - 30 = 54. This is an estimate inside the range of the data (20 to 33 °C), which is called interpolation, and it is fairly reliable when the correlation is strong. An estimate outside the range of the data is called extrapolation, and it can be badly wrong, because we do not know whether the pattern carries on. Try 5 °C: 3 × 5 - 30 = -15 drinks, which is impossible. Try 45 °C: 3 × 45 - 30 = 105 drinks; but on such a hot day people may stay indoors, or the stall may run out. The line was built only from days between 20 and 33 °C, so it only tells us about days like those. Never extrapolate far beyond the data, and when you must go a little outside it, say clearly that the estimate is less reliable.",
+              "board": [
+                "28 °C: up to the line and across: 3 × 28 - 30 = 54 drinks",
+                "INSIDE the data (20 to 33 °C): interpolation, fairly reliable",
+                "OUTSIDE the data: extrapolation, can be badly wrong",
+                "5 °C: 3 × 5 - 30 = -15 drinks: impossible!",
+                "never extrapolate far beyond the data"
+              ],
+              "check": {
+                "question": "Using the line drinks = 3 × temperature - 30, about how many drinks would be sold on a day of 24 °C?",
+                "options": [
+                  "42",
+                  "72",
+                  "48",
+                  "54"
+                ],
+                "answer": 0,
+                "explain": "3 × 24 - 30 = 72 - 30 = 42 drinks. The value 72 forgets to take away the 30. 24 °C is inside the data, so this is a fair estimate."
+              }
+            },
+            {
+              "heading": "Correlation is not causation",
+              "text": "A correlation shows that two things change together. It does not prove that one causes the other. There are three common reasons why two things can be correlated without one causing the other. A third factor: towns with more fire stations have more fires, but fire stations do not cause fires. Both are bigger in bigger towns, so the size of the town is the third factor. In the same way, sales of sunglasses and sales of cold drinks rise together because both go up in sunny, hot weather. Chance: with small samples, a pattern can appear by luck. The cause going the other way: two things may be linked, but it may be the second that affects the first. For the drinks stall, it makes sense that hot weather leads people to buy cold drinks, but the scatter graph alone does not prove it. To show that one thing causes another, scientists use a fair test, an experiment where they change one thing and keep everything else the same.",
+              "board": [
+                "correlation shows two things change TOGETHER, not that one CAUSES the other",
+                "a third factor: fire stations and fires are both higher in bigger towns",
+                "sunglasses and cold drinks both rise in hot, sunny weather",
+                "chance: small samples can show a pattern by luck",
+                "to show a cause: a fair test that changes one thing at a time"
+              ],
+              "check": {
+                "question": "In a group of towns, the number of libraries and the number of traffic lights show a strong positive correlation. What is the most likely reason?",
+                "options": [
+                  "Bigger towns tend to have more of both",
+                  "Libraries cause traffic lights to be built",
+                  "Traffic lights make people read more books",
+                  "The correlation proves that the two are the same thing"
+                ],
+                "answer": 0,
+                "explain": "The size of the town is a third factor: a bigger town has more people, so it tends to have more libraries and more traffic lights. Neither causes the other."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Example data: the ages of 8 used cars of the same model and their prices, in thousands of {cur}. Age 1: 18. Age 2: 16. Age 3: 15. Age 4: 12. Age 5: 11. Age 6: 9. Age 7: 8. Age 8: 6. Describe the correlation and what it means.",
+              "steps": [
+                "As the age goes up from 1 to 8, the price goes down from 18 to 6 thousand {cur}.",
+                "The points fall from left to right, so the correlation is negative.",
+                "They lie close to a straight line, so it is strong.",
+                "In context: older cars of this model tend to cost less."
+              ],
+              "answer": "Strong negative correlation: older cars of this model tend to sell for less"
+            },
+            {
+              "problem": "For the drinks stall (mean point (26, 48), line of best fit drinks = 3 × temperature - 30), estimate the drinks sold at 30 °C and at 10 °C, and say which estimate is reliable.",
+              "steps": [
+                "At 30 °C: 3 × 30 - 30 = 90 - 30 = 60 drinks.",
+                "30 °C is inside the data (20 to 33 °C), so this is interpolation, and it is fairly reliable. The real day at 30 °C sold 61, which is close.",
+                "At 10 °C: 3 × 10 - 30 = 30 - 30 = 0 drinks.",
+                "10 °C is far outside the data, so this is extrapolation. The stall might still sell some drinks; we do not know whether the pattern carries on."
+              ],
+              "answer": "About 60 drinks at 30 °C (reliable); the 0 drinks at 10 °C is an unreliable extrapolation"
+            },
+            {
+              "problem": "A newspaper says: 'In 20 towns, the more ice cream shops a town has, the more parking spaces it has. Ice cream shops cause parking spaces!' Explain what is wrong.",
+              "steps": [
+                "The data shows a positive correlation between ice cream shops and parking spaces.",
+                "But correlation does not prove that one causes the other.",
+                "A third factor explains it: bigger towns, with more people and more shops of every kind, tend to have more of both.",
+                "To compare fairly, you could look at shops and parking spaces per 1,000 people."
+              ],
+              "answer": "Correlation is not causation: the size of the town is a third factor that increases both"
+            }
+          ],
+          "together": [
+            {
+              "question": "Example data: on days with more hours of sunshine, a shop sells fewer umbrellas. What type of correlation is this?",
+              "options": [
+                "Negative",
+                "Positive",
+                "No correlation",
+                "It cannot be described"
+              ],
+              "answer": 0,
+              "explain": "As the sunshine goes up, the umbrella sales go down, so the correlation is negative."
+            },
+            {
+              "question": "The drinks data runs from 20 °C to 33 °C. Which estimate from the line of best fit is the most reliable?",
+              "options": [
+                "The drinks sold on a day of 26 °C",
+                "The drinks sold on a day of 5 °C",
+                "The drinks sold on a day of 45 °C",
+                "The drinks sold on a day of 0 °C"
+              ],
+              "answer": 0,
+              "explain": "26 °C is inside the data, so the estimate is interpolation, which is fairly reliable. The others are far outside the data."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What does a scatter graph show?",
+              "options": [
+                "Whether there is a pattern between two sets of paired data",
+                "How the frequencies of one set of data are spread",
+                "The five values of a box plot",
+                "The running total of a frequency table"
+              ],
+              "answer": 0,
+              "explain": "Each point on a scatter graph is a pair of values, so the graph shows whether the two sets of data are related."
+            },
+            {
+              "question": "What does positive correlation mean?",
+              "options": [
+                "As one value goes up, the other tends to go up",
+                "As one value goes up, the other tends to go down",
+                "The two values are always exactly equal",
+                "All the values are positive numbers"
+              ],
+              "answer": 0,
+              "explain": "Positive correlation means the two values tend to rise together, so the points go up from left to right."
+            },
+            {
+              "question": "Which pair would most likely show no correlation?",
+              "options": [
+                "The number on a bus ticket and the length of the journey",
+                "The temperature and the number of cold drinks sold",
+                "The age of a car and its price",
+                "The hours of sunshine and the number of umbrellas sold"
+              ],
+              "answer": 0,
+              "explain": "A ticket number is just a counting number, so it has nothing to do with the journey length. The other pairs are linked."
+            },
+            {
+              "question": "Points on a scatter graph lie very close to a straight line going down from left to right. How do we describe the correlation?",
+              "options": [
+                "Strong negative",
+                "Weak negative",
+                "Strong positive",
+                "No correlation"
+              ],
+              "answer": 0,
+              "explain": "Going down from left to right is negative, and lying close to a straight line is strong."
+            },
+            {
+              "question": "Which is true of a good line of best fit?",
+              "options": [
+                "It follows the pattern, with about as many points on each side",
+                "It must pass through the point (0, 0)",
+                "It must join the first point to the last point",
+                "It must pass through every point on the graph"
+              ],
+              "answer": 0,
+              "explain": "A line of best fit goes through the middle of the points, following their slope, with about as many above as below. It need not pass through (0, 0) or any data point."
+            },
+            {
+              "question": "Example data: the mean point of a scatter graph is found from the horizontal values 10, 20, 30, 40 and the vertical values 5, 9, 11, 15. What is it?",
+              "options": [
+                "(25, 10)",
+                "(20, 9)",
+                "(100, 40)",
+                "(30, 11)"
+              ],
+              "answer": 0,
+              "explain": "(10 + 20 + 30 + 40) ÷ 4 = 100 ÷ 4 = 25, and (5 + 9 + 11 + 15) ÷ 4 = 40 ÷ 4 = 10. So the mean point is (25, 10)."
+            },
+            {
+              "question": "Use the line drinks = 3 × temperature - 30 to estimate the drinks sold at 32 °C.",
+              "options": [
+                "66",
+                "96",
+                "62",
+                "2"
+              ],
+              "answer": 0,
+              "explain": "3 × 32 - 30 = 96 - 30 = 66 drinks. The value 96 forgets to take away the 30."
+            },
+            {
+              "question": "The line drinks = 3 × temperature - 30 gives -15 drinks at 5 °C. What does this show?",
+              "options": [
+                "Extrapolating far outside the data can give impossible answers",
+                "The stall will lose 15 drinks on a cold day",
+                "The line of best fit must be wrong for every temperature",
+                "Interpolation is never reliable"
+              ],
+              "answer": 0,
+              "explain": "5 °C is far below the data (20 to 33 °C), so the pattern may not carry on there. A negative number of drinks is impossible, which shows the danger of extrapolation."
+            },
+            {
+              "question": "Over one summer, the sales of sunglasses and of cold drinks in a town show a strong positive correlation. Which conclusion is best?",
+              "options": [
+                "Both probably rise because of a third factor, such as hot, sunny weather",
+                "Buying sunglasses makes people want cold drinks",
+                "Buying cold drinks makes people want sunglasses",
+                "The correlation proves that each one causes the other"
+              ],
+              "answer": 0,
+              "explain": "Correlation does not prove causation. Hot, sunny weather is a third factor that makes both sales go up."
+            }
+          ],
+          "remember": [
+            "A scatter graph plots pairs of data as separate points; do not join them.",
+            "Positive: both tend to rise together. Negative: one falls as the other rises. None: no pattern.",
+            "Strong: points close to a line. Weak: a pattern, but spread out.",
+            "Draw the line of best fit through the mean point, following the pattern, with points on both sides.",
+            "Interpolation (inside the data) is fairly reliable; extrapolation (outside it) can be badly wrong.",
+            "Correlation is not causation: look for a third factor or chance."
+          ],
+          "activity": {
+            "title": "How high does it bounce?",
+            "materials": [
+              "a ball that bounces well, such as a tennis ball",
+              "a tape measure or a metre rule, fixed upright against a wall or a table leg with sticky tape",
+              "a helper, paper, a pencil and graph paper"
+            ],
+            "steps": [
+              "Stand on the floor next to the upright tape measure. Hold the ball so that its bottom is at 20 cm, and let it drop (do not throw it).",
+              "The helper crouches with their eyes level with the top of the bounce and reads the height the bottom of the ball reaches. Do each drop twice and use the mean.",
+              "Repeat from 40, 60, 80 and 100 cm, still standing on the floor.",
+              "Plot a scatter graph: drop height across, bounce height up. Describe the correlation.",
+              "Find the mean point, draw a line of best fit, and use it to estimate the bounce from 70 cm. Test it: drop from 70 cm and compare.",
+              "Use the line to estimate the bounce from 3 metres. Do NOT test it. Write one sentence on why this estimate is less reliable."
+            ],
+            "safety": "Stand on the floor for every drop: never climb on a chair, a table, a step or the stairs, and never test the 3 metre drop. Drop the ball straight down in a clear space, away from windows, glass and anything that can break."
+          },
+          "tutor": {
+            "prepare": "A bouncy ball, a tape measure or metre rule taped upright, graph paper, a pencil and a ruler. Read the five pages (10 minutes). Draw the axes for the drinks data on graph paper before the lesson (15 to 35 °C across, 20 to 80 drinks up).",
+            "steps": [
+              "Ask the warm-up question. Then say: today each point stands for a day at a drinks stall.",
+              "Read page 1. Let the student plot the 8 points on your axes with small crosses.",
+              "Read page 2. Ask: name one pair of things you think shows positive correlation, one negative and one with no correlation.",
+              "Read page 3. Work out the mean point together, mark it, and let the student draw the line through it with a ruler.",
+              "Read page 4. Read off 28 °C from the line, then work it out with the equation. Ask: what would the line say about a freezing day? Does that make sense?",
+              "Read page 5. Ask the student to explain the fire station example in their own words, and to think of one more pair with a third factor.",
+              "Work through the three examples and the together questions.",
+              "Do the activity, standing on the floor; never let anyone climb to drop the ball higher. Then let the student do the practice alone."
+            ],
+            "mistakes": [
+              "Joining the points of a scatter graph like a line graph.",
+              "Forcing the line of best fit through (0, 0), or joining the first point to the last.",
+              "Saying that a correlation proves that one thing causes the other.",
+              "Using the line far outside the data without saying the estimate is unreliable.",
+              "Calling a scatter with no pattern 'negative'."
+            ],
+            "ifStuck": "Cover the graph with a sheet of paper and slide it slowly from left to right: are the points generally getting higher, lower or neither? For causation, always ask: is there something else that could make both of these go up?",
+            "stretch": "Mathematicians measure the strength of a correlation with a number from -1 to 1, the correlation coefficient. For the drinks data it is about 0.998, which many calculators can work out in their statistics mode. What would you expect it to be for the car data, roughly? (Close to -1, because the correlation is strong and negative.)"
+          }
+        }
+      ],
+      "test": [
+        {
+          "question": "A factory makes 5,000 bolts a day and checks 100 of them. What is the sample?",
+          "options": [
+            "The 100 bolts that are checked",
+            "All 5,000 bolts made that day",
+            "Every bolt the factory has ever made",
+            "The bolts that fail the check"
+          ],
+          "answer": 0,
+          "explain": "The sample is the smaller group actually checked: the 100 bolts. The population is all 5,000 bolts made that day."
+        },
+        {
+          "question": "A club has 300 members: 180 adults and 120 children. A stratified sample of 25 is taken. How many adults are in it?",
+          "options": [
+            "15",
+            "10",
+            "18",
+            "12"
+          ],
+          "answer": 0,
+          "explain": "180 ÷ 300 × 25 = 0.6 × 25 = 15 adults. The children give 120 ÷ 300 × 25 = 10, and 15 + 10 = 25."
+        },
+        {
+          "question": "A survey about a library's opening hours asks only people in the library on a Saturday morning. Why is it biased?",
+          "options": [
+            "It misses people who cannot come at that time, who may want different hours",
+            "Saturday morning is too busy a time to ask anybody questions",
+            "People in a library cannot answer questions about the library",
+            "The survey has too many people in it to be useful"
+          ],
+          "answer": 0,
+          "explain": "Only people who can already come on Saturday morning are asked. People who need other opening hours are left out, so the sample does not represent all library users."
+        },
+        {
+          "question": "Example data: 0 < x ≤ 10: 2; 10 < x ≤ 20: 5; 20 < x ≤ 30: 3. What is the estimated mean?",
+          "options": [
+            "16",
+            "15",
+            "53.3",
+            "160"
+          ],
+          "answer": 0,
+          "explain": "Midpoints 5, 15 and 25: 5 × 2 + 15 × 5 + 25 × 3 = 10 + 75 + 75 = 160. There are 10 values, so 160 ÷ 10 = 16. The value 160 is the estimated total, and 53.3 divides by the 3 classes."
+        },
+        {
+          "question": "A class 20 < x ≤ 35 has a frequency of 45. What is the frequency density for its histogram bar?",
+          "options": [
+            "3",
+            "45",
+            "1.29",
+            "675"
+          ],
+          "answer": 0,
+          "explain": "The class width is 35 - 20 = 15, and the frequency density is 45 ÷ 15 = 3. The value 1.29 comes from dividing 45 by 35."
+        },
+        {
+          "question": "On a cumulative frequency graph of 120 parcels, the cumulative frequency at 50 kg is 90. How many parcels weigh more than 50 kg?",
+          "options": [
+            "30",
+            "90",
+            "70",
+            "60"
+          ],
+          "answer": 0,
+          "explain": "90 parcels weigh 50 kg or less, so 120 - 90 = 30 weigh more."
+        },
+        {
+          "question": "What is the interquartile range of 1, 3, 4, 6, 7, 9, 10, 12, 15, 16, 18?",
+          "options": [
+            "11",
+            "17",
+            "9",
+            "12"
+          ],
+          "answer": 0,
+          "explain": "The median is the 6th value, 9. The lower half 1, 3, 4, 6, 7 has median 4, and the upper half 10, 12, 15, 16, 18 has median 15. The IQR is 15 - 4 = 11. The range is 18 - 1 = 17."
+        },
+        {
+          "question": "A box plot shows 80 values. About how many values are less than the lower quartile?",
+          "options": [
+            "20",
+            "40",
+            "60",
+            "10"
+          ],
+          "answer": 0,
+          "explain": "The lower quartile is a quarter of the way through the data, so about a quarter of the 80 values, 20, are below it."
+        },
+        {
+          "question": "Route A has a median journey of 25 minutes and an IQR of 4 minutes. Route B has a median of 22 minutes and an IQR of 12 minutes. Which statement is right?",
+          "options": [
+            "B is quicker on average, but A's journey times are more consistent",
+            "A is quicker on average, and A's times are more consistent",
+            "B is quicker on average, and B's times are more consistent",
+            "A is quicker on average, but B's times are more consistent"
+          ],
+          "answer": 0,
+          "explain": "B's lower median (22 against 25 minutes) makes it quicker on average. A's smaller IQR (4 against 12 minutes) means its times vary less."
+        },
+        {
+          "question": "A set of example times is 31, 32, 33, 35 and 90 seconds. Which pair of measures gives the fairest picture?",
+          "options": [
+            "The median and the interquartile range",
+            "The mean and the range",
+            "The mean and the highest value",
+            "The total and the range"
+          ],
+          "answer": 0,
+          "explain": "The 90 seconds is an extreme value. It pulls the mean and the range a long way, but hardly changes the median and the IQR."
+        },
+        {
+          "question": "Example data shows that older used cars of one model tend to cost less. What type of correlation is this?",
+          "options": [
+            "Negative",
+            "Positive",
+            "No correlation",
+            "Positive and negative at the same time"
+          ],
+          "answer": 0,
+          "explain": "As the age goes up, the price tends to go down, so the correlation is negative."
+        },
+        {
+          "question": "A study of many towns finds that towns with more swimming pools also have more bus stops. What is the best explanation?",
+          "options": [
+            "Bigger towns tend to have more of both, so town size is a third factor",
+            "Building swimming pools causes more bus stops to be built",
+            "Bus stops make people go swimming more often",
+            "The correlation proves that pools and bus stops depend on each other"
+          ],
+          "answer": 0,
+          "explain": "Correlation does not prove causation. Bigger towns have more people, so they tend to have more swimming pools and more bus stops."
+        }
+      ]
     },
     {
       "id": "ma-1517-c15",
