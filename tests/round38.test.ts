@@ -160,3 +160,13 @@ describe('round 38: twelve English chapters (D-239)', () => {
     expect(has('ge-1214-c14', /Paris Agreement/)).toBeGreaterThanOrEqual(1);
   });
 });
+
+describe('round 38: chapter 14 Sun lines whole (D-239)', () => {
+  it('the light activities of science 6-8 and 9-11 chapter 14 give the whole Sun line, in English and Hindi', () => {
+    for (const [id, li] of [['sc-68-c14', 0], ['sc-911-c14', 1], ['sc-911-c14', 3]] as const) {
+      expect(chapter(id).lessons![li].activity!.safety, `${id} ${li}`).toMatch(/[Nn]ever look at the Sun, not even through dark glasses, sunglasses, binoculars, a telescope, a camera or a phone, and never through a lens or in a mirror/);
+      const hi = trChapter('hi', id) as { lessons: { activity?: { safety: string } }[] };
+      expect(hi.lessons[li].activity!.safety, `hi ${id} ${li}`).toMatch(/दूरबीन, टेलीस्कोप, कैमरे या फ़ोन से होकर भी नहीं/);
+    }
+  });
+});
