@@ -1557,3 +1557,66 @@ Please check, as a reviewer (Gujarati):
       એક્સક્લૂડર; બારી પરનાં છજાં (window shades); હીટિંગ; લાઇવ / ન્યૂટ્રલ વાયર; વિભાજિત વલય કૉમ્યુટેટર and સરકતાં
       વલયો (slip rings); ગજિયું ચુંબક in a 15-17 book; કેન્દ્ર for the Earth's core; the full વિદ્યુતસ્થિતિમાનનો
       તફાવત on every board (or વોલ્ટેજ?); કેટલાય લાખ વોલ્ટ; મિલિયનમા ભાગ.
+
+### Round 38: chapter 14 of maths and science 6-17 and chapter 13 of history and geography 12-17, and the contents of the twelve new chapters
+
+Round 38 translated two sets into both languages:
+
+- chapter 14 of the maths and science books for ages 6 to 17, and chapter 13 of the history and geography books for ages 12 to 17 (12 chapters per language, D-240);
+- the contents of the twelve new English chapters: maths and science 9-17 chapter 15, and history and geography 9-17 chapter 14 (D-239).
+
+One helper drafted each file and another rechecked it, working every question again (notes in `docs/research/course-checks/notes-r38-*.md`). Done:
+
+- [x] The round 37 leftovers (D-238):
+  - no bare बर्बर / બર્બર is left: the older chapters say अमाज़ीग़ (बर्बर) / અમાઝીગ (બર્બર);
+  - Hindi Lena stays लीना (लेना is the verb to take; Ling and Lena never meet in one lesson);
+  - the conserve gloss is in the geography 6-8 contents;
+  - science 15-17 chapter 13 writes उलटा;
+  - the history 6-8 flag option is reworded;
+  - m/s² is मी/से² / મી/સે².
+- [x] One word each:
+  - Gujarati axis is અક્ષ for a graph or a lens, ધરી for the Earth and ધરી રાષ્ટ્રો for the Axis powers (house glossary);
+  - the Gujarati circuit loop is બંધ માર્ગ, as the other Gujarati science books write it (the sc-1214-c14 contents mended);
+  - a Hindi table column is कॉलम, kept apart from the pillar key word;
+  - the Gujarati unit options of science 15-17 chapter 14 take the book's form, the full name with the symbol;
+  - a constitution Article is अनुच्छेद in Hindi and કલમ in Gujarati, as each book family writes it.
+- [x] A question whose Hindi word showed its answer (सीमा, the carrying-capacity word) now asks what has been passed, as the English does (D-200).
+- [x] English slips mended in all three languages: the whole Sun line in science 6-8 chapter 14 lesson 1 and science 9-11 chapter 14 lessons 2 and 4; the reflection and refraction sentence of science 15-17 chapter 15.
+
+Please check, as a reviewer (Hindi):
+
+- [ ] maths: फाटक for a gate of five tally marks; बनावटी उदाहरण डेटा; वस्तु / प्रतिबिंब; सरकाव; त्रिज्यखंड /
+      वृत्तखंड; अनुप्रस्थ काट; नमूना ढाँचा, स्व-चयन, बाहरी मान, व्हिस्कर; उल्टा in the maths books, while science
+      15-17 writes उलटा.
+- [ ] science: चिकनी मिट्टी वाली मिट्टी, मडस्टोन, ढलाई (cast); the kJ form (N kJ (किलोजूल) in science 9-11 and 15-17,
+      bare किलोजूल in 12-14); लूप, जंक्शन, प्लॉटिंग कंपास, परिनालिका; नोक-से-पूँछ; संतुलन for equilibrium in physics
+      and साम्यावस्था in chemistry; ढलान for a ramp in science 15-17 (D-228 says रैंप); the unit options
+      न्यूटन/किग्रा² and J/किग्रा.
+- [ ] history: ओझा for a spirit medium (it may sound loaded; the Gujarati now says ધાર્મિક આગેવાન); पैग़ंबरों for
+      prophets; विद्रोह for both the Mutiny and an uprising; 'सभ्य बनाने का मिशन'; अनुच्छेद 51क (अनुच्छेद also
+      means a paragraph in the same chapter); the new names हॉकशिल्ड, हॉल्बवाक्स, जूनटीन्थ, गैल्वेस्टन; a few
+      sentences keep the English number order and read a little stiff.
+- [ ] geography: बड़े अर्थ में जीवन की गुणवत्ता; HDR 2025 on a 12-14 board (younger readers may not know the
+      abbreviation); गोडावण (great Indian bustard); भारित तालिका / निर्णय तालिका; Ade अदे here and अदे / अडे in
+      geography 15-17.
+
+Please check, as a reviewer (Gujarati):
+
+- [ ] maths: સ્તંભ for both a table column and a bar of a bar chart in maths 6-8 (or ખાનું / કૉલમ?); ટ્રેસિંગ પેપર;
+      ઊલટું and ઉલટાવવું; આંતરવેશન / બહિર્વેશન; અલગ પડતું મૂલ્ય for an outlier.
+- [ ] science: ઊર્જાનું સ્થાનાંતર (transfer) next to ઊર્જાનું રૂપાંતરણ (change); ડેલ્ટા asked bare after the gloss;
+      શિલાખંડ, કાંપ-માટી, ગોરાડુ માટી, નિશાન-અશ્મિ, બીબું / ઢાળો; રૂઢિગત વિદ્યુતપ્રવાહ (coined); પ્લોટિંગ હોકાયંત્ર here
+      but પ્લોટિંગ કંપાસ in science 15-17 chapter 13; બ્રેક લગાવ્યા પછીનું અંતર, વિચારવાનું અંતર; સ્તંભ for a table
+      column in science 15-17 chapter 14; દૃષ્ટિસ્થાનભેદની ત્રુટિ (parallax error).
+- [ ] history: હજારો ને હજારો for tens of thousands; પયગંબર for prophets; અશ્વેત અમેરિકનો; મૂળ વતની રાષ્ટ્રો;
+      સભ્યતા ફેલાવવાનું મિશન; સ્મરણ-સમારોહ; ઇટાલીનું રાજ્ય for the Kingdom of Italy (may read as the state of
+      Italy); કલમ 51A; ધાર્મિક આગેવાન for a spirit medium.
+- [ ] geography: સ્તંભ for both the pillar key word and a table column in geography 15-17 chapter 13; હાર for a
+      row; કાયમી નોકરીઓ; the names એસી (Esi) and અદે (Ade); આંતરરાષ્ટ્રીય ડૉલર; ટકા-બિંદુ; સૂક્ષ્મ ધિરાણ;
+      ભારાંકિત કોષ્ટક; દૃઢ (robust); ઘોરાડ (bustard); ભીની ભૂમિ (wetland); સમાધાન for a trade-off; કાંકરી for counters.
+- [ ] contents of the new chapters 15 and 14 (both languages): the new key words (order of operations, the
+      term-to-term and position-to-term rules, stem-and-leaf diagram, misleading, universal set, mutually
+      exclusive, conditional probability, fair game, dwarf planet, tilt, pitch, ultrasound, focal point,
+      transverse and longitudinal, ionising, early medieval, chronicle, militarism, no man's land, home front,
+      armistice, thematic study, pace of change, food miles, fair trade, ice core, mitigation and adaptation,
+      relief, regional inequality, remittance).
