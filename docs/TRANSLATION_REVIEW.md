@@ -1410,3 +1410,57 @@ Please check, as a reviewer (Gujarati):
       Wear, અમદાવાદ (અહમદાબાદ)).
 - [ ] contents of the new chapters: વિખેરાયેલી (dissipated); બંધ માર્ગ (loop); water stress and desalination as
       written in geography 12-17 chapter 12.
+
+### Round 36: chapter 12 of maths and science 6-17 and of history and geography 12-17, and the contents of the twelve new chapters
+
+Round 36 translated chapter 12 of the maths and science books for ages 6 to 17 and of the history and geography
+books for ages 12 to 17 in both languages (12 per language) and the contents of the twelve new English chapters
+(maths and science 6-17 chapter 13, history and geography 6-11 chapter 13, D-231). Every file was drafted by one
+helper and rechecked by another, who worked every question again (notes in
+`docs/research/course-checks/notes-r36-*.md`). Done:
+
+- [x] The round 35 follow-ups (D-229, D-230): Gujarati bridging point પુલ-સ્થળ, dry point સૂકું સ્થળ and hamlet
+      નેસડો in every file, ford છીછરો ઘાટ kept; the Gujarati face of a solid સપાટી (surface area stays પૃષ્ઠફળ);
+      Hindi percussion ताल वाले, never थाप वाले; the space diagonal अंतः विकर्ण / અંતઃવિકર્ણ and dissipated बिखरी
+      हुई / વિખેરાયેલી kept, dissipated now asked with the English word; the Gujarati UDHR Article 2 line now quotes
+      the official Gujarati translation (read from the UDHR in Unicode text).
+- [x] Checks where a word shows its own answer now ask with the English word, glossed once before (D-206):
+      congruent and counter-example (maths 12-17); opaque and insulator (Gujarati science 6-11); dissipated (science
+      15-17); urbanisation, supply chain, multilateral and hindsight (history 12-17); arable, perishable,
+      footloose, terracing and the other geography words listed in the notes (geography 12-17).
+- [x] One word each: a switch closed and open as खुला / बंद with ऑन / ऑफ़ (Hindi) and બંધ (જોડાયેલી), બંધ કરો
+      (જોડો), અટકે (Gujarati), because everyday बंद करो / બંધ કરો means switch off (D-232, the sc-911-c12 contents
+      too); never look straight into the torch's light; Gujarati renewable પુનઃપ્રાપ્ય, never નવીનીકરણીય (D-234,
+      33 texts); Hindi फ़व्वारों with the nukta; Zollverein ज़ॉलवेराइन; nuclear नाभिकीय (Hindi).
+
+Please check, as a reviewer (Hindi):
+
+- [ ] maths: साझा भुजा for common side (NCERT उभयनिष्ठ); प्रति-उदाहरण (NCERT प्रत्युदाहरण); अटकल for conjecture;
+      खड़ा खिसकाव for the move up of a vector; the order-safe forms 10 मिनट ऊपर 9, 20 मिनट कम 6, X% × Y and X प्रति
+      100; लाइब्रेरी की सैर.
+- [ ] science: the switch words खुला (ऑफ़) / बंद (ऑन); क्रेन चलाने वाला; बिना जुड़े क्लिप; m/s as मी/से (the books
+      mostly मीटर/सेकंड); पास्कल and किलोवाट-घंटे in options; नाभिकीय विखंडन, सीमांत वेग, तात्क्षणिक चाल, ड्रैग,
+      सुघट्य, बाट for weights.
+- [ ] history: बाड़ाबंदी (enclosure); -शायर for English counties; उप-लक्ष्य for the SDG targets; 736 मिलियन (a
+      करोड़ form?); अमीरा नाम की एक विद्यार्थी.
+- [ ] geography: ऊर्जा त्रिदुविधा (energy trilemma), पट्टीदार खेती (strip cropping), जल अंतरण योजना, प्राकृतिक
+      पानी से पकड़े गए जानवर (wild catch), आईआर8 / एचवाईवी-1970 in options, मरुस्थलीकरण asked in Hindi.
+
+- [ ] contents of the new chapters 13: अभिलंब (normal, asked with the English), कक्षा (orbit), परिनालिका
+      (solenoid), ऊष्मा का कुचालक (thermal insulator), सर्वांगसम, the Qur'an line in its followers' terms.
+
+Please check, as a reviewer (Gujarati):
+
+- [ ] maths: the order-safe forms 10 મિનિટ ઉપર 9, 20 મિનિટ ઓછા 6 and X% લેખે Y ના; લીના for Lina (the same as
+      Ling); ફણસી, પઝલ; in 12-17: એકરૂપ glossed twice in ma-1214-c12, સ્પર્શક, આંતરવું (subtend), પ્રતીપ
+      (converse), પ્રતિઉદાહરણ, ટ્રેસિંગ કાગળ, અચળ (rigid).
+- [ ] science: the switch words બંધ (જોડાયેલી) / ખોલો and the explaining sentence on sc-911-c12 lesson 1 page 4;
+      એલઇડી (LED); ચાલુ લૅમ્પ; in 12-17: ઉષ્માવાહકતા (coined), બાષ્પાયનની / ગલનની ગુપ્ત ઉષ્મા, જૂલમીટર, ડ્રાફ્ટ
+      એક્સક્લૂડર, વજનિયાં, નાભિ for a nucleus, રસોડાનો વજનકાંટો.
+- [ ] history: વીશી (inn), કેટલાય મિલિયન, મૂળ for a source's origin, 2000વાળા દાયકામાં, અમેરિકા / યુકે for US /
+      UK, મોટી વ્યક્તિ for the adult.
+- [ ] geography: ઊર્જાની ત્રિ-મૂંઝવણ (energy trilemma), પટ્ટી પાક પદ્ધતિ (strip cropping), IR8 નામની જાત, commas
+      in thousands (100,000) where older books write a space, બ્રેડ for a loaf of bread, એસિ (Esi) and આદે (Ade), પુનઃપ્રાપ્ય મીઠું પાણી.
+- [ ] contents of the new chapters 13: શંકુનો આડછેદ (frustum, always in full, asked with the English),
+      લંબ (normal, the perpendicular key word, so asked with the English), ભ્રમણકક્ષા, લોખંડનો ગર્ભ (iron core),
+      ઉષ્માનો અવાહક, ઇસ્લામિક જગત, સૂત્ર (motto), સ્ટિકી નોટ, ફેરો (turn).
