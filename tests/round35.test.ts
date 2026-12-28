@@ -80,9 +80,9 @@ describe('round 35: follow-ups of round 34 (D-222 to D-224)', () => {
     expect(seen).toBeGreaterThan(10);
   });
 
-  it('keep the Gujarati UDHR Article 2 line marked as a translation (the official text is not quoted, D-224)', () => {
+  it('say where the Gujarati UDHR Article 2 words come from (a marked translation, D-224, until round 36 read the official text, D-230)', () => {
     const t = JSON.stringify(text('gu', 'history-15-17').chapters['hi-1517-c11']);
-    expect(t).toMatch(/કલમ 2 કહે છે કે તેમાં ગણાવેલા અધિકારો દરેકને છે, ગુજરાતી અનુવાદમાં:/u);
+    expect(t).toMatch(/કલમ 2 કહે છે કે તેમાં ગણાવેલા અધિકારો દરેકને છે, (ગુજરાતી અનુવાદમાં|સત્તાવાર ગુજરાતી અનુવાદના શબ્દોમાં):/u);
   });
 });
 
