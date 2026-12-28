@@ -57,3 +57,106 @@ describe('round 38: the round 37 leftovers (D-238)', () => {
     expect(q.options[q.answer]).toBe('Green does not mean exactly the same thing on each flag');
   });
 });
+
+/** The chapters written in English in round 38: chapter 15 of maths and science 9-17, chapter 14 of history and geography 9-17. */
+const R38_ENGLISH = [
+  'ma-911-c15', 'ma-1214-c15', 'ma-1517-c15',
+  'sc-911-c15', 'sc-1214-c15', 'sc-1517-c15',
+  'hi-911-c14', 'hi-1214-c14', 'hi-1517-c14',
+  'ge-911-c14', 'ge-1214-c14', 'ge-1517-c14',
+];
+const all = (o: unknown) => strings(o).map(([, s]) => s);
+const has = (id: string, re: RegExp) => all(chapter(id)).filter((s) => re.test(s)).length;
+const activities = (id: string) => chapter(id).lessons!.flatMap((l) => (l.activity ? [{ id: l.id, ...l.activity }] : []));
+const tutorSteps = (id: string) => chapter(id).lessons!.flatMap((l) => l.tutor.steps);
+const stepsAndMaterials = (a: { steps: string[]; materials: string[] }) => [...a.steps, ...a.materials].join(' ');
+const SUN_LINE = /Never look at the Sun, not even through dark glasses, sunglasses, binoculars, a telescope, a camera or a phone, and never through a lens or in a mirror/;
+
+describe('round 38: twelve English chapters (D-239)', () => {
+  it('are written, their plan is their lesson titles, and each has a chapter test', () => {
+    for (const id of R38_ENGLISH) {
+      const c = chapter(id);
+      expect(c.lessons?.length, id).toBeGreaterThanOrEqual(4);
+      expect(c.lessons!.map((l) => l.title), id).toEqual(c.plan);
+      expect(c.test!.length, id).toBeGreaterThanOrEqual(8);
+      for (const w of c.words) expect(w.meaning.trim(), `${id} ${w.word}`).not.toBe('');
+    }
+  });
+
+  it('have their contents in Hindi and Gujarati, every key word with its meaning', () => {
+    for (const lang of ['hi', 'gu'])
+      for (const id of R38_ENGLISH) {
+        const c = chapter(id);
+        const t = trChapter(lang, id) as { plan?: string[]; learn?: string[]; words?: { word: string; meaning: string }[] };
+        expect(t.plan?.length, `${lang} ${id}`).toBe(c.plan!.length);
+        expect(t.learn?.length, `${lang} ${id}`).toBe(c.learn.length);
+        expect(t.words?.length, `${lang} ${id}`).toBe(c.words.length);
+        for (const w of t.words!) expect(w.meaning?.trim(), `${lang} ${id} ${w.word}`).toBeTruthy();
+      }
+  });
+
+  it('keep health out: no illness, disease, diet or the 1918 influenza (sunburn named only in science 15-17 chapter 15)', () => {
+    for (const id of R38_ENGLISH) {
+      const health = id === 'sc-1517-c15' ? /symptom|vaccin|\bcure\b|nutrition|puberty|\bdiet\b|illness|disease|body temperature|fever|poisoning|influenza|pandemic|healthy food|unhealthy/i : /symptom|vaccin|\bcure\b|nutrition|puberty|\bdiet\b|illness|disease|sunburn|body temperature|fever|poisoning|influenza|pandemic|healthy food|unhealthy/i;
+      expect(all(chapter(id)).join(' '), id).not.toMatch(health);
+    }
+  });
+
+  it('play for points with coins, dice, cards and counters, never money or betting (maths 15-17 chapter 15)', () => {
+    expect(all(chapter('ma-1517-c15')).join(' ')).not.toMatch(/\bbet(s|ting)?\b|gambl|lottery|casino|\{cur\}/i);
+    expect(has('ma-1517-c15', /points/i)).toBeGreaterThanOrEqual(5);
+  });
+
+  it('label made-up data and misleading graphs as made up (maths 12-14 chapter 15)', () => {
+    expect(has('ma-1214-c15', /made-up|made up|example data/i)).toBeGreaterThanOrEqual(5);
+    for (const s of all(chapter('ma-1214-c15'))) expect(s).not.toMatch(/your (family'?s? )?(income|salary|savings|weight)|how much (you|your family) (earn|weigh)/i);
+  });
+
+  it('give the whole Sun line in every activity that uses the Sun, a lens, a telescope or a mirror (science and geography)', () => {
+    for (const id of ['sc-911-c15', 'sc-1214-c15', 'sc-1517-c15', 'ge-1214-c14'])
+      for (const a of activities(id))
+        if (/\bSun\b|lens|telescope|binocular|mirror/i.test(stepsAndMaterials(a))) expect(a.safety, a.id).toMatch(SUN_LINE);
+    for (const a of activities('sc-911-c15')) expect(a.safety, a.id).toMatch(SUN_LINE);
+  });
+
+  it('keep sounds low and nothing near the ear, plastic mirrors and no laser (science 12-14 chapter 15)', () => {
+    for (const a of activities('sc-1214-c15')) {
+      expect(stepsAndMaterials(a), a.id).not.toMatch(/laser(?! pointer is never)/i);
+      if (/sound|noise|drum|music|tuning|speaker/i.test(stepsAndMaterials(a))) expect(a.safety, a.id).toMatch(/low|quiet/i);
+      if (/mirror/i.test(stepsAndMaterials(a))) expect(a.safety, a.id).toMatch(/plastic/i);
+    }
+    expect(has('sc-1214-c15', /ears?\b/i)).toBeGreaterThanOrEqual(2);
+  });
+
+  it('name the dangers of waves calmly and never say a phone or Wi-Fi makes people ill (science 15-17 chapter 15)', () => {
+    for (const a of activities('sc-1517-c15')) expect(stepsAndMaterials(a), a.id).not.toMatch(/ultraviolet lamp|UV lamp|X-ray machine|microwave oven|laser/i);
+    expect(has('sc-1517-c15', /ICNIRP/)).toBeGreaterThanOrEqual(1);
+    expect(has('sc-1517-c15', /non-ionising|not ionising/i)).toBeGreaterThanOrEqual(1);
+  });
+
+  it('go out at night only with the grown-up (science 9-11 chapter 15)', () => {
+    expect(has('sc-911-c15', /grown-up/i)).toBeGreaterThanOrEqual(5);
+    expect(has('sc-911-c15', /1957|1969/)).toBeGreaterThanOrEqual(2);
+  });
+
+  it('give war deaths as named estimates with a stop to talk first, and no 1918 influenza (history 12-14 chapter 14)', () => {
+    expect(tutorSteps('hi-1214-c14').filter((s) => /either of you can stop at any time to talk/i.test(s)).length).toBeGreaterThanOrEqual(5);
+    expect(has('hi-1214-c14', /Overmans/)).toBeGreaterThanOrEqual(1);
+    for (const y of ['1914', '1918']) expect(has('hi-1214-c14', new RegExp(y)), y).toBeGreaterThanOrEqual(3);
+  });
+
+  it('call no people barbarians except as their enemies’ word (history 9-11 chapter 14)', () => {
+    for (const [p, s] of strings(chapter('hi-911-c14'))) {
+      const bare = s.replace(/'barbarians?'|barbaroi/gi, '');
+      if (/barbarian/i.test(bare)) expect(bare, p).toMatch(/enem|Greek|word/i);
+    }
+  });
+
+  it('work for any country, rank none and date their figures (geography 9-17 chapter 14)', () => {
+    expect((chapter('ge-1517-c14') as { country?: boolean }).country).toBe(true);
+    for (const id of ['ge-911-c14', 'ge-1214-c14', 'ge-1517-c14'])
+      for (const [p, s] of strings(chapter(id))) if (!p.includes('/options/')) expect(s, `${id} ${p}`).not.toMatch(/\b(is|are) (a )?backward\b|third world|(best|greatest|worst) (country|nation|people) in the world/i);
+    expect(has('ge-1214-c14', /IPCC|NOAA|NASA|WMO/)).toBeGreaterThanOrEqual(3);
+    expect(has('ge-1214-c14', /Paris Agreement/)).toBeGreaterThanOrEqual(1);
+  });
+});
