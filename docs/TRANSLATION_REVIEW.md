@@ -1464,3 +1464,96 @@ Please check, as a reviewer (Gujarati):
 - [ ] contents of the new chapters 13: શંકુનો આડછેદ (frustum, always in full, asked with the English),
       લંબ (normal, the perpendicular key word, so asked with the English), ભ્રમણકક્ષા, લોખંડનો ગર્ભ (iron core),
       ઉષ્માનો અવાહક, ઇસ્લામિક જગત, સૂત્ર (motto), સ્ટિકી નોટ, ફેરો (turn).
+
+### Round 37: chapter 13 of maths and science 6-17 and of history and geography 6-11, and the contents of the twelve new chapters
+
+Round 37 translated two sets into both languages:
+
+- chapter 13 of the maths and science books for ages 6 to 17, and of the history and geography books for ages 6 to 11 (12 chapters per language, D-237);
+- the contents of the twelve new English chapters: maths and science 6-17 chapter 14, and history and geography 12-17 chapter 13 (D-235).
+
+One helper drafted each file and another rechecked it, working every question again (notes in `docs/research/course-checks/notes-r37-*.md`). Done:
+
+- [x] The round 36 leftover: the Gujarati frustum is always written in full as શંકુનો આડછેદ, and normal is asked with the English word (Hindi अभिलंब, Gujarati લંબ) and glossed once (D-206).
+- [x] Questions where the word shows its own answer now ask with the English word, glossed once before (D-206):
+  - apartheid, commemorate, national emblem, oasis and Hijra (history 6-11);
+  - conserve and ore (geography 6-11);
+  - refraction (Gujarati science 9-11);
+  - normal (science 9-11).
+- [x] One word each:
+  - the Berbers are अमाज़ीग़ (बर्बर) / અમાઝીગ (બર્બર) at their first mention in a lesson;
+  - the rebellion key word stays बग़ावत / વિપ્લવ;
+  - Hindi ampere is एम्पियर;
+  - Gujarati acrylic is ઍક્રિલિક (the sc-911-c13 contents mended);
+  - Gujarati real is વાસ્તવિક / ખરેખરનું, never સાચું (which reads as correct);
+  - Gujarati tally chart is ટૅલી કોષ્ટક;
+  - the geography 9-11 tutor-step labels follow chapters 7 to 12;
+  - Global Electricity Review stays in Latin letters in Gujarati, as geography 12-17 writes it.
+- [x] English slips mended in all three languages:
+  - the never-a-charger line (geography 9-11 chapter 13);
+  - the whole Sun line in five light activities (science 9-11 chapter 13) and in one remember line (science 6-8 chapter 13);
+  - when, not where, the Sun is highest (science 6-8 chapter 13).
+
+Please check, as a reviewer (Hindi):
+
+- [ ] maths: प्रमाण for proof (12-14); समकोण वाले कोने; वामावर्त dropped for plain words; बंटन for a distribution.
+- [ ] science 6-11:
+  - Ling and Lena are both लीना, though they never meet in one lesson; should Lena be लेना as in Gujarati?
+  - the Moon phases अमावस्या, हँसिया चाँद (coined), आधा चाँद, पूरा चाँद, and साबुत गोल घेरा;
+  - किरण-पुंज for a beam.
+- [ ] science 12-17:
+  - fluids as बहने वाले पदार्थ, glossed with the English;
+  - हीटर for a radiator, and हवा रोकने वाली पट्टियाँ for draught strips;
+  - दाएँ हाथ की पकड़ का नियम (NCERT दक्षिण-हस्त अंगुष्ठ नियम);
+  - विभक्त वलय दिक्परिवर्तक, सर्पी वलय and उच्चायी / अपचायी;
+  - विद्युन्मय / उदासीन तार;
+  - कई लाख वोल्ट;
+  - मिलियनवें भाग.
+- [ ] history:
+  - अमाज़ीग़;
+  - गरुड़ for eagle;
+  - राजचिह्न also for Mexico's coat of arms;
+  - स्लेटी ताजधारी सारस;
+  - उमर for both the caliph Umar and the child Omar.
+- [ ] geography: the conserve gloss; the initials प्र / लो for nature and people; लगभग 97 हिस्से, हर 100 हिस्सों में.
+- [ ] contents of the new chapters 14 and 13: the new key words (tally chart, bar graph, rotational symmetry, net,
+      surface area, stratified sample, modal class, the three rock types, charge, voltmeter, static electricity,
+      cash crop, Human Development Index, landlocked, three pillars, cost-benefit analysis, rights and duties).
+- [ ] science 12-17 (more): उलटी / उल्टी spelt both ways in sc-1517-c13; तंत्र for system; पंखुड़ियाँ for fan
+      blades; चालक for a driver (also a conductor); ऑफ़ for an appliance switched off, kept apart from बंद (ऑन);
+      लागत for the cost key word, ख़र्च only for money spent.
+
+Please check, as a reviewer (Gujarati):
+
+- [ ] maths:
+  - શંકુનો આડછેદ in full;
+  - પ્રિઝમનો આડછેદ named in full;
+  - રોજિંદા દાખલા and ખરેખરની for real;
+  - કાઈ નામનો એક છોકરો (કાઈ reads as કાંઈ);
+  - સારાહ for Sara.
+- [ ] science 6-11:
+  - the Moon phases પૂનમનો ચંદ્ર, અમાસ, ચંદ્રકોર and અડધો ચંદ્ર;
+  - શેરડો for a beam (or પ્રકાશનો પુંજ?);
+  - ઘેરા રંગનાં ચશ્માં and તડકાનાં ચશ્માં;
+  - the eye words કીકી, લેન્સ (નેત્રમણિ) and નેત્રપટલ (રેટિના);
+  - the ray and angle words આપાત / પરાવર્તિત કિરણ;
+  - તેનું એક પિતરાઈ;
+  - ભાત for pattern.
+- [ ] history:
+  - ફરી કાયદેસર બનાવી;
+  - રાખોડી મુગટધારી સારસ and ગર્જનાનો ડ્રેગન;
+  - ફ્રીડમ ડે and સર્વાઇવલ ડે;
+  - ખુલફા-એ-રાશિદીન, ઝિમ્મી, જજિયા and રણદ્વીપ;
+  - અનુવાદનું આંદોલન;
+  - 'પાછું જોડવું' for al-jabr.
+- [ ] geography:
+  - the initials ક / લ;
+  - પૃથ્વીના પાણીમાંથી આશરે 97 ભાગ (દર 100 ભાગમાંથી);
+  - 5નું એક જૂથ અને તે ઉપરાંત 1 લીટી;
+  - ત્યારે જઈને 1 સેમી ઉપલી માટી બને;
+  - વંશવૃક્ષ, કૉડ માછલીનો ભંડાર, ફરકડી, સ્તંભાલેખ and ખરાની નિશાની;
+  - આશા as a name.
+- [ ] science 12-17: તરલ for fluid (GSEB; the books write liquid as પ્રવાહી); ઉષ્માવહન / ઉષ્માનયન; ડ્રાફ્ટ
+      એક્સક્લૂડર; બારી પરનાં છજાં (window shades); હીટિંગ; લાઇવ / ન્યૂટ્રલ વાયર; વિભાજિત વલય કૉમ્યુટેટર and સરકતાં
+      વલયો (slip rings); ગજિયું ચુંબક in a 15-17 book; કેન્દ્ર for the Earth's core; the full વિદ્યુતસ્થિતિમાનનો
+      તફાવત on every board (or વોલ્ટેજ?); કેટલાય લાખ વોલ્ટ; મિલિયનમા ભાગ.
