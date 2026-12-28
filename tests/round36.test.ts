@@ -195,3 +195,14 @@ describe('round 36: lesson 3 of history 15-17 chapter 12 teaches multilateral be
     expect(s).toContain('Bodies in which many countries decide together, such as the UN and the WTO, are called multilateral.');
   });
 });
+
+describe('round 36: one Gujarati word for renewable (D-234)', () => {
+  it('write renewable પુનઃપ્રાપ્ય, never નવીનીકરણીય, in every Gujarati file of the class book', () => {
+    let seen = 0;
+    for (const [p, s] of courseStrings('gu')) {
+      expect(s, p).not.toMatch(/નવીનીકરણીય/u);
+      if (/પુનઃપ્રાપ્ય/u.test(s)) seen++;
+    }
+    expect(seen).toBeGreaterThan(50);
+  });
+});
