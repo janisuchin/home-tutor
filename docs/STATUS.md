@@ -19,6 +19,18 @@ to 40 are summarised below.
   (0001 to 0005 exist), **no Durable Object change** and **no app code change**: content (the class books
   and their Hindi and Gujarati files), tests and docs. Then:
   `E2E_BASE_URL=https://home-tutor.german-journey.workers.dev E2E_UNLOCKED_URL=https://home-tutor-unlocked.german-journey.workers.dev npx playwright test`.
+- **Round 41 is live on both editions** (deployed from the PC on 2026-12-29, 15:53-15:56 UTC, main 361b43c;
+  no migration, No migrations to apply on both; the review upload hit one network error and went through on the
+  second try). Health (the right edition on each) was checked on both. Live e2e from the PC with 2 workers:
+  **277 passed, 4 skipped and 11 failed in the first full run** (26.1 min, no retries) on a slow connection: every
+  failure was a network timeout (ERR_TIMED_OUT, socket hang up), and one of them, the class-mode test, could not
+  delete its test account, so the no-leftovers check failed too. That example.org account was deleted through
+  the app's own delete route, and the 8 spec files of the failed tests were run again: **65 passed and 1 failed**
+  (a teen maths ladder test that had passed in the first run), which then passed on its own; the no-leftovers
+  check passed. All 4 round 41 tests passed. The local run before the deploy: **288 passed, 4 skipped, 0
+  failed** (10.4 min). Databases after: normal edition 0 accounts (this run's 20 rate-limit rows deleted, 29
+  older harmless test rows remain); review edition unchanged (the owner's account, 1 account in all, 1 session,
+  34 records, 1 passkey; 10 rate-limit rows, left alone).
 - **Round 40 was live on both editions** (deployed from the PC on 2026-12-29, 12:40-12:45 UTC, main dd27b1b;
   no migration, No migrations to apply on both). Health (the right edition on each) was checked on both. Live e2e
   from the PC with 2 workers: **283 passed, 4 skipped and 1 failed in the first full run** (11.3 min, no
