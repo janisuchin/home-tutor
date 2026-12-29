@@ -20,6 +20,16 @@ read in full in both languages: every chapter except the 5 last ones). Rounds 1 
   (0001 to 0005 exist), **no Durable Object change** and **no app code change**: content (the class books
   and their Hindi and Gujarati files), tests and docs. Then:
   `E2E_BASE_URL=https://home-tutor.german-journey.workers.dev E2E_UNLOCKED_URL=https://home-tutor-unlocked.german-journey.workers.dev npx playwright test`.
+- **Round 40 is live on both editions** (deployed from the PC on 2026-12-29, 12:40-12:45 UTC, main dd27b1b;
+  no migration, No migrations to apply on both). Health (the right edition on each) was checked on both. Live e2e
+  from the PC with 2 workers: **283 passed, 4 skipped and 1 failed in the first full run** (11.3 min, no
+  retries), all 4 round 40 tests, the round 23 and 24 planned-chapter tests with their new fallback (D-247) and
+  the no-leftovers check among them. The one failure was the review-edition banner check, the second test of the
+  run, which waited 15 s on a cold first page; run again it passed at once (2.8 s, with the other 2 review
+  edition tests). The skips are tests of a chapter in English that skip by design once it is translated.
+  Databases after: normal edition 0 accounts (this run's 9 rate-limit rows deleted, 29 older harmless test rows
+  remain); review edition unchanged (the owner's account, 1 account in all, 1 session, 34 records, 1 passkey; 10
+  rate-limit rows, left alone).
 - **Round 39 was live on both editions** (deployed from the PC on 2026-12-29, 05:19-05:21 UTC, main 4284ce7;
   no migration). Health (the right edition on each) was checked on both. Live e2e from the PC with 2 workers:
   **279 passed, 4 skipped and 1 failed in the first full run** (11.8 min, no retries), all 4 round 39 tests and
