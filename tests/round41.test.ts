@@ -88,3 +88,26 @@ describe('round 41: one spelling per book (D-250)', () => {
       }
   });
 });
+
+describe('round 41: the class book complete in three languages (D-251)', () => {
+  it('has every one of the 280 chapters in full (lessons and test) in Hindi and in Gujarati', () => {
+    for (const lang of ['hi', 'gu']) {
+      let n = 0;
+      for (const k of bookKeys()) {
+        const tr = book(lang, k) as Record<string, { lessons?: unknown[]; test?: unknown[] }>;
+        for (const c of read<CourseBook>(`content/course/${k}.json`).chapters) {
+          const t = tr[c.id];
+          expect(t?.lessons?.length, `${lang} ${c.id}`).toBe(c.lessons?.length);
+          expect(t?.test?.length, `${lang} ${c.id}`).toBe(c.test?.length);
+          n++;
+        }
+      }
+      expect(n, lang).toBe(280);
+    }
+  });
+  it('asks what a null hypothesis is with the English word in geography 15-17 chapter 16 (D-206)', () => {
+    for (const lang of ['hi', 'gu'])
+      for (const [e, t] of pairs(lang, 'geography-15-17')['ge-1517-c16'] ?? [])
+        if (/^(?:What|Which)\b[^?]*\bnull hypothesis\b/i.test(e) && /\?$/.test(e)) expect(t, `${lang}: ${e}`).toMatch(/null hypothesis/i);
+  });
+});
