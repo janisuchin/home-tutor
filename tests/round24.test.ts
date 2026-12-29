@@ -19,7 +19,15 @@ import { checkKeyWords, keyWordTable } from '../scripts/key-words';
 import { languageSaveRanks, translationBases } from '../scripts/pwa-precache';
 
 const books = readBooks(root);
-const ma911 = books.get('mathematics-9-11')!;
+/** Maths 9-11 with its last chapter made planned again (no lessons, no test), so the tests keep a planned chapter after every chapter is written (round 39). */
+const ma911: CourseBook = structuredClone(books.get('mathematics-9-11')!);
+{
+  const last = ma911.chapters[ma911.chapters.length - 1] as Partial<CourseBook['chapters'][number]>;
+  delete last.lessons;
+  delete last.test;
+}
+/** Puts the fixture book into a temp copy of the content folder. */
+const writeFixture = (dir: string) => writeFileSync(join(dir, 'content', 'course', 'mathematics-9-11.json'), JSON.stringify(ma911, null, 2));
 const written = ma911.chapters.find((c) => c.lessons?.length)!;
 const planned = ma911.chapters.find((c) => !c.lessons?.length)!;
 
@@ -133,6 +141,7 @@ describe('round 24: the class book checker (D-170)', () => {
     const dir = mkdtempSync(join(tmpdir(), 'ht-course-'));
     tmp.push(dir);
     cpSync(join(root, 'content', 'course'), join(dir, 'content', 'course'), { recursive: true });
+    writeFixture(dir);
     mkdirSync(join(dir, 'drafts'));
     const chDraft = join(dir, 'drafts', `${written.id}.json`);
     writeFileSync(chDraft, JSON.stringify({ id: written.id, ...fake(chapterSkeleton(written)) }));
@@ -163,6 +172,7 @@ describe('round 24: the class book checker (D-170)', () => {
     const dir = mkdtempSync(join(tmpdir(), 'ht-course-'));
     tmp.push(dir);
     cpSync(join(root, 'content', 'course'), join(dir, 'content', 'course'), { recursive: true });
+    writeFixture(dir);
     mkdirSync(join(dir, 'drafts'));
     const tocDraft = join(dir, 'drafts', 'toc.json');
     writeFileSync(tocDraft, JSON.stringify({ book: 'mathematics-9-11', intro: fake(ma911.intro), chapters: Object.fromEntries(ma911.chapters.map((c) => [c.id, fake(tocSkeleton(c))])) }));

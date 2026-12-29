@@ -24022,14 +24022,14 @@
       "id": "sc-1517-c16",
       "n": 16,
       "title": "Atoms, radioactivity and the universe",
-      "bigIdea": "Some atomic nuclei are unstable and give out alpha, beta or gamma radiation; nuclear fusion powers the stars, and red-shift tells us the universe began with the Big Bang and is still expanding.",
+      "bigIdea": "Some atomic nuclei are unstable and give out alpha, beta or gamma radiation at random, halving in activity every half-life; splitting heavy nuclei (fission) and joining light ones (fusion) release huge energy, fusion powers the stars, and red-shift and the cosmic microwave background tell us the universe began with the Big Bang and is still expanding.",
       "learn": [
-        "Describe the nuclear model of the atom and how it replaced the plum-pudding model",
-        "Compare alpha, beta and gamma radiation, how far they penetrate and their dangers",
-        "Explain half-life using a graph",
-        "Describe uses of radiation in medicine and industry and how to work safely",
-        "Describe nuclear fission and fusion",
-        "Describe the life cycle of stars, orbits in the solar system and the evidence for the Big Bang"
+        "Describe the nuclear model of the atom, how it replaced the plum pudding model, and nuclear notation for isotopes",
+        "Compare alpha, beta and gamma radiation: what each is, how far it goes, what stops it and how it ionises",
+        "Write balanced nuclear equations and explain half-life using made-up counts and graphs",
+        "Describe background radiation, uses of radiation and how trained people work safely with sources",
+        "Describe nuclear fission and fusion and the life cycle of stars",
+        "Describe orbits in the solar system and the evidence for the Big Bang: red-shift and the cosmic microwave background"
       ],
       "plan": [
         "The nuclear atom",
@@ -24041,43 +24041,59 @@
       "words": [
         {
           "word": "nucleus",
-          "meaning": ""
+          "meaning": "the tiny, dense centre of an atom, made of protons and neutrons, holding nearly all the atom's mass"
         },
         {
           "word": "isotope",
-          "meaning": ""
+          "meaning": "one of the forms of an element whose atoms have the same number of protons but different numbers of neutrons"
+        },
+        {
+          "word": "radioactive decay",
+          "meaning": "the random change of an unstable nucleus into a more stable one, giving out radiation"
+        },
+        {
+          "word": "activity",
+          "meaning": "the number of nuclei that decay each second in a source, measured in becquerels (Bq): 1 Bq is one decay per second"
         },
         {
           "word": "alpha",
-          "meaning": ""
+          "meaning": "alpha radiation: a particle of 2 protons and 2 neutrons (a helium nucleus) given out by an unstable nucleus; it is stopped by paper"
         },
         {
           "word": "beta",
-          "meaning": ""
+          "meaning": "beta radiation: a fast electron given out by a nucleus when a neutron turns into a proton; it is stopped by a few millimetres of aluminium"
         },
         {
           "word": "gamma",
-          "meaning": ""
+          "meaning": "gamma radiation: an electromagnetic wave of very high frequency given out by a nucleus; thick lead or concrete reduces it"
+        },
+        {
+          "word": "ionising",
+          "meaning": "able to knock electrons out of atoms, which is what makes alpha, beta and gamma radiation able to damage living cells"
+        },
+        {
+          "word": "background radiation",
+          "meaning": "the low level of ionising radiation around us all the time, mostly from natural sources such as rocks, the air and space"
         },
         {
           "word": "half-life",
-          "meaning": ""
+          "meaning": "the time it takes for the number of unstable nuclei in a sample, or its activity, to fall to half"
         },
         {
           "word": "fission",
-          "meaning": ""
+          "meaning": "the splitting of a large nucleus, such as uranium-235, into two smaller nuclei, giving out neutrons and a large amount of energy"
         },
         {
           "word": "fusion",
-          "meaning": ""
+          "meaning": "the joining of two light nuclei, such as hydrogen nuclei, into a heavier one, giving out a large amount of energy; it powers the stars"
         },
         {
           "word": "red-shift",
-          "meaning": ""
+          "meaning": "the shift of the lines in the light from a galaxy towards the red end of the spectrum, showing that the galaxy is moving away from us"
         },
         {
           "word": "Big Bang",
-          "meaning": ""
+          "meaning": "the theory that the universe began about 13.8 billion years ago from an extremely hot, dense state and has been expanding and cooling ever since"
         }
       ],
       "boards": [
@@ -24114,8 +24130,1681 @@
       "steps": [
         "sf-universe"
       ],
-      "hardPart": "Students think half-life is half the time until a substance is all gone, and that being near radiation always makes an object radioactive.",
-      "teachTip": "Model half-life with 100 coins: throw them, remove all that land heads, count the rest and repeat, then plot the number left after each throw to see the curve."
+      "hardPart": "Students think half-life is half the time until a substance is all gone, and that being near radiation always makes an object radioactive; many also mix up the range of alpha, beta and gamma with how strongly each ionises.",
+      "teachTip": "Model half-life with 100 coins: throw them, remove all that land heads, count the rest and repeat, then plot the number left after each throw to see the curve. No radioactive source of any kind is used or bought in this chapter: the coins, made-up counts and graphs do the work.",
+      "lessons": [
+        {
+          "id": "sc-1517-c16-l1",
+          "title": "The nuclear atom",
+          "minutes": 45,
+          "goal": "By the end you can trace the atom model from Dalton to Chadwick with dates, compare the size of an atom and its nucleus, write isotopes in nuclear notation, and explain that unstable nuclei decay at random, with activity measured in becquerels.",
+          "hook": "In 1896 the French scientist Henri Becquerel left some uranium salts in a drawer on top of a photographic plate wrapped in black paper. When he developed the plate, it was fogged, as if light had reached it. Something invisible was coming out of the uranium and passing through the paper. Two years later, Marie Curie and Pierre Curie found two new elements, polonium and radium, that gave out far more of it, and Marie Curie named the effect radioactivity. The source of these rays turned out to be the nucleus, a part of the atom nobody yet knew existed. In this lesson you revisit the atom and look closely at its nucleus.",
+          "warmUp": {
+            "question": "In the atoms and bonding chapter, what did the alpha scattering experiment show?",
+            "options": [
+              "Most of the atom is empty space, with a tiny, dense, positive nucleus",
+              "The atom is a solid ball of positive charge with electrons spread through it",
+              "Electrons are found inside the nucleus, packed with the protons"
+            ],
+            "answer": 0,
+            "explain": "Most alpha particles went straight through the gold foil, a few were deflected and very few bounced back. This showed a tiny, dense, positive nucleus with empty space around it."
+          },
+          "pages": [
+            {
+              "heading": "How the model of the atom changed",
+              "text": "You met the story of the atom in the atoms and bonding chapter; here it is as a timeline, because each step matters for nuclear physics. In the early 1800s John Dalton, using measurements of how elements combine, pictured each atom as a tiny solid sphere that could not be divided; his book of 1808 set the idea out. In 1897 J. J. Thomson discovered the electron, so atoms had smaller parts, and in 1904 he proposed the plum pudding model: a ball of positive charge with electrons scattered through it. From 1909 Hans Geiger and Ernest Marsden, working with Ernest Rutherford in Manchester, fired alpha particles at thin gold foil. A few bounced back, which the plum pudding model could not explain, and in 1911 Rutherford proposed the nuclear model: a tiny positive nucleus, with electrons around it and mostly empty space. In 1913 Niels Bohr placed the electrons in fixed shells, or energy levels. The proton was identified as the unit of positive charge in the nucleus, and in 1932 James Chadwick discovered the neutron, a particle with mass but no charge, which explained why nuclei are heavier than their protons alone.",
+              "board": [
+                "DALTON (early 1800s, book 1808): atoms = tiny solid spheres that cannot be divided",
+                "THOMSON: discovers the ELECTRON (1897) · PLUM PUDDING model (1904)",
+                "GEIGER and MARSDEN with RUTHERFORD: alpha particles on gold foil (1909-1911)",
+                "RUTHERFORD (1911): the NUCLEAR model · tiny positive nucleus, mostly empty space",
+                "BOHR (1913): electrons in fixed SHELLS",
+                "CHADWICK (1932): discovers the NEUTRON (mass, no charge)"
+              ],
+              "check": {
+                "question": "Which result of the gold foil experiment could the plum pudding model not explain?",
+                "options": [
+                  "A very small number of alpha particles bounced almost straight back",
+                  "Most alpha particles went straight through the foil",
+                  "The gold foil was very thin"
+                ],
+                "answer": 0,
+                "explain": "In the plum pudding model the positive charge is spread thinly, so nothing could turn an alpha particle back. The few that bounced back showed a tiny, concentrated, positive nucleus."
+              }
+            },
+            {
+              "heading": "How small is the nucleus?",
+              "text": "An atom has a radius of about 1 × 10⁻¹⁰ m. The nucleus is far smaller: its radius is about 1 × 10⁻¹⁴ m to 1 × 10⁻¹⁵ m, depending on the element. Take 10⁻¹⁵ m to compare: 10⁻¹⁰ ÷ 10⁻¹⁵ = 10⁵, so the atom is about 100,000 times as wide as its nucleus. If the nucleus were a marble 1 cm across, the atom would be about 100,000 cm, which is 1 km, across, and the electrons would be found out at that distance, with almost nothing in between. Yet nearly all the mass of the atom is in the nucleus, because protons and neutrons each have a mass about 1,840 times that of an electron. A proton and a neutron have almost the same mass, called 1 on the relative mass scale; an electron's relative mass is about 1/1,840, often treated as almost zero. The proton has a charge of +1, the electron −1 and the neutron 0. In a neutral atom the number of electrons equals the number of protons, so the charges cancel.",
+              "board": [
+                "atom radius about 1 × 10⁻¹⁰ m · nucleus radius about 1 × 10⁻¹⁴ to 1 × 10⁻¹⁵ m",
+                "10⁻¹⁰ ÷ 10⁻¹⁵ = 10⁵ → the atom is about 100,000 × as wide as its nucleus",
+                "model: a 1 cm marble nucleus → an atom about 1 km across",
+                "PROTON: relative mass 1, charge +1 · NEUTRON: mass 1, charge 0",
+                "ELECTRON: relative mass about 1/1,840 (almost 0), charge −1",
+                "neutral atom: number of electrons = number of protons"
+              ],
+              "check": {
+                "question": "Where is nearly all the mass of an atom?",
+                "options": [
+                  "In the nucleus, in the protons and neutrons",
+                  "In the electrons spread round the outside",
+                  "Spread evenly through the whole atom"
+                ],
+                "answer": 0,
+                "explain": "Protons and neutrons are each about 1,800 times as massive as an electron, and they are packed in the tiny nucleus."
+              }
+            },
+            {
+              "heading": "Nuclear notation and isotopes",
+              "text": "Each nucleus is described by two numbers. The atomic number, Z, is the number of protons; it decides which element the atom is. The mass number, A, is the total number of protons and neutrons, which are together called nucleons. The number of neutrons is A − Z. Nuclear notation writes the symbol of the element with A at the top left and Z at the bottom left. For example, carbon-14 is written with 14 above and 6 below the symbol C: it has 6 protons and 14 − 6 = 8 neutrons. In this book we also write it on one line as C-14 (Z = 6). As you saw in the atoms chapter, isotopes are atoms of the same element, so with the same Z, but with different numbers of neutrons, so with different A. Carbon-12, carbon-13 and carbon-14 are all carbon, with 6 protons, but with 6, 7 and 8 neutrons. Isotopes react the same way in chemistry, because their electrons are the same, but their nuclei can behave very differently. Carbon-12 and carbon-13 are stable and last for ever; carbon-14 is unstable and slowly decays.",
+              "board": [
+                "ATOMIC NUMBER Z = number of PROTONS (decides the element)",
+                "MASS NUMBER A = protons + neutrons (NUCLEONS)",
+                "number of NEUTRONS = A − Z",
+                "notation: A at the top left, Z at the bottom left of the symbol · here also C-14 (Z = 6)",
+                "ISOTOPES: same Z, different A (different numbers of neutrons)",
+                "carbon-12 and carbon-13 STABLE · carbon-14 UNSTABLE"
+              ],
+              "check": {
+                "question": "Uranium-238 has Z = 92. How many neutrons does it have?",
+                "options": [
+                  "146",
+                  "92",
+                  "238"
+                ],
+                "answer": 0,
+                "explain": "Neutrons = A − Z = 238 − 92 = 146. Check: 92 + 146 = 238."
+              }
+            },
+            {
+              "heading": "Unstable nuclei",
+              "text": "Inside a nucleus, the positive protons repel each other, but a very strong attraction that acts only over tiny distances, the strong nuclear force, holds the protons and neutrons together. In many nuclei the balance is right and the nucleus is stable: it never changes. Some nuclei are unstable, because they have too many neutrons for their protons, too few, or are simply too big. An unstable nucleus can change into a more stable one by giving out radiation. This is radioactive decay, and a substance with unstable nuclei is called radioactive. When a nucleus gives out alpha or beta radiation, the number of protons changes, so it becomes a nucleus of a different element. Radioactivity comes from the nucleus, not from the electrons, so it does not depend on chemistry: heating, cooling, crushing or reacting a radioactive substance does not change its rate of decay. Becquerel's uranium fogged the plate whether it was in a pure metal or in a salt. Most of the radioactive nuclei on the Earth are natural, such as uranium and thorium in rocks, potassium-40 in rocks and in living things, and carbon-14 in the air and in all living things.",
+              "board": [
+                "protons repel · the STRONG NUCLEAR FORCE holds nucleons together (tiny distances)",
+                "STABLE nucleus: never changes",
+                "UNSTABLE: too many or too few neutrons, or too big → gives out RADIATION",
+                "RADIOACTIVE DECAY: an unstable nucleus → a more stable one",
+                "alpha or beta decay changes Z → a NEW ELEMENT",
+                "decay comes from the NUCLEUS: heat, pressure and chemistry do not change it",
+                "natural sources: uranium, thorium, potassium-40 (rocks) · carbon-14 (air, living things)"
+              ],
+              "check": {
+                "question": "A sample of a radioactive metal is turned into a compound by a chemical reaction. What happens to its rate of decay?",
+                "options": [
+                  "It stays the same, because decay comes from the nucleus, not the electrons",
+                  "It stops, because the atoms are now joined to other atoms",
+                  "It doubles, because the reaction gives the nuclei extra energy"
+                ],
+                "answer": 0,
+                "explain": "Chemical reactions involve electrons. Radioactive decay happens in the nucleus, so chemistry, heat and pressure do not change its rate."
+              }
+            },
+            {
+              "heading": "Random decay, activity and detectors",
+              "text": "Radioactive decay is random. There is no way to tell which nucleus in a sample will decay next, or when; each unstable nucleus has the same chance of decaying in the next second, whatever has happened before. But a sample holds an enormous number of nuclei, so the total behaves in a very predictable way, just as nobody can say how one coin will land but about half of a million coins will land heads. The activity of a source is the number of nuclei that decay each second. It is measured in becquerels (Bq), named after Henri Becquerel: 1 Bq means one decay per second. Radiation is detected with instruments such as a Geiger-Müller tube connected to a counter, which clicks or counts each time radiation enters it. The count rate is the number of counts each second or minute. It is always less than the activity, because the radiation goes out in all directions and only some of it enters the tube. Detectors always pick up a small count even with no source nearby: this is background radiation, which you meet in the next lesson. In this course you only read made-up counts: no radioactive source of any kind is used or bought.",
+              "board": [
+                "decay is RANDOM: we cannot say which nucleus decays next, or when",
+                "a huge number of nuclei → the TOTAL is predictable (like many coins)",
+                "ACTIVITY = decays each second · unit: BECQUEREL (Bq) · 1 Bq = 1 decay per second",
+                "GEIGER-MÜLLER TUBE + counter → COUNT RATE (counts per second or minute)",
+                "count rate < activity: radiation goes in all directions",
+                "a small count with no source = BACKGROUND · here: made-up counts only, no source used"
+              ],
+              "check": {
+                "question": "A source has an activity of 500 Bq. What does this mean?",
+                "options": [
+                  "500 nuclei decay in it every second",
+                  "500 nuclei are left in it",
+                  "It will last for 500 seconds"
+                ],
+                "answer": 0,
+                "explain": "1 Bq is one decay per second, so 500 Bq means 500 nuclei decay each second."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Find the number of protons, neutrons and electrons in a neutral atom of potassium-40 (Z = 19) and in a neutral atom of radium-226 (Z = 88).",
+              "steps": [
+                "Protons = Z. Neutrons = A − Z. Electrons in a neutral atom = Z.",
+                "Potassium-40: 19 protons, 40 − 19 = 21 neutrons, 19 electrons.",
+                "Radium-226: 88 protons, 226 − 88 = 138 neutrons, 88 electrons.",
+                "Check: 19 + 21 = 40 and 88 + 138 = 226."
+              ],
+              "answer": "K-40: 19 p, 21 n, 19 e · Ra-226: 88 p, 138 n, 88 e"
+            },
+            {
+              "problem": "In a model, a nucleus is shown as a pea 5 mm across. If the atom is about 100,000 times as wide as its nucleus, how wide is the model atom?",
+              "steps": [
+                "Width = 5 mm × 100,000 = 500,000 mm.",
+                "500,000 mm ÷ 1,000 = 500 m.",
+                "Check with powers of ten: 5 × 10⁻³ m × 10⁵ = 5 × 10² m = 500 m.",
+                "That is about five football pitches end to end, with only electrons out at the edge."
+              ],
+              "answer": "About 500 m across"
+            },
+            {
+              "problem": "A detector near a made-up source counts 1,800 counts in 5 minutes. With the source taken away, it counts 150 counts in 5 minutes. What is the count rate from the source alone, in counts per minute?",
+              "steps": [
+                "The 150 counts are background, which must be taken away.",
+                "Counts from the source = 1,800 − 150 = 1,650 counts in 5 minutes.",
+                "Count rate = 1,650 ÷ 5 = 330 counts per minute.",
+                "Check: 330 × 5 = 1,650, and 1,650 + 150 = 1,800."
+              ],
+              "answer": "330 counts per minute (made-up counts)"
+            }
+          ],
+          "together": [
+            {
+              "question": "Two atoms each have 17 protons. One has 18 neutrons and the other has 20. What are they?",
+              "options": [
+                "Isotopes of the same element, chlorine-35 and chlorine-37",
+                "Two different elements, because their mass numbers differ",
+                "Ions of the same element, because their charges differ"
+              ],
+              "answer": 0,
+              "explain": "The same number of protons means the same element. Different numbers of neutrons make them isotopes: 17 + 18 = 35 and 17 + 20 = 37."
+            },
+            {
+              "question": "Why did Chadwick's discovery of the neutron in 1932 matter?",
+              "options": [
+                "It explained why nuclei have more mass than their protons alone",
+                "It showed that atoms are solid spheres after all",
+                "It proved that electrons are found inside the nucleus"
+              ],
+              "answer": 0,
+              "explain": "A helium nucleus has 2 protons but about 4 times the mass of a hydrogen nucleus. Neutrons, with mass but no charge, supply the missing mass."
+            }
+          ],
+          "practice": [
+            {
+              "question": "Who discovered the electron, in 1897?",
+              "options": [
+                "J. J. Thomson",
+                "James Chadwick",
+                "Niels Bohr"
+              ],
+              "answer": 0,
+              "explain": "Thomson discovered the electron in 1897. Chadwick discovered the neutron in 1932, and Bohr proposed electron shells in 1913."
+            },
+            {
+              "question": "What is the mass number of an atom?",
+              "options": [
+                "The number of protons plus neutrons",
+                "The number of protons only",
+                "The number of electrons plus protons"
+              ],
+              "answer": 0,
+              "explain": "The mass number A is the total number of nucleons: protons and neutrons."
+            },
+            {
+              "question": "What is the charge of a neutron?",
+              "options": [
+                "0",
+                "+1",
+                "−1"
+              ],
+              "answer": 0,
+              "explain": "The neutron has no charge. The proton is +1 and the electron is −1."
+            },
+            {
+              "question": "About how many times wider is an atom than its nucleus?",
+              "options": [
+                "About 100,000 times",
+                "About 10 times",
+                "About 100 times"
+              ],
+              "answer": 0,
+              "explain": "Atom radius about 10⁻¹⁰ m, nucleus about 10⁻¹⁵ m: 10⁻¹⁰ ÷ 10⁻¹⁵ = 10⁵ = 100,000."
+            },
+            {
+              "question": "Which statement about radioactive decay is right?",
+              "options": [
+                "It is random: we cannot say which nucleus will decay next",
+                "It happens faster when the sample is heated",
+                "It happens only when a detector is near the sample"
+              ],
+              "answer": 0,
+              "explain": "Decay is random and comes from the nucleus. Heat does not change it, and it happens whether or not anything is measuring it."
+            },
+            {
+              "question": "Caesium-137 has Z = 55. How many neutrons does it have?",
+              "options": [
+                "82",
+                "55",
+                "137"
+              ],
+              "answer": 0,
+              "explain": "Neutrons = A − Z = 137 − 55 = 82. Check: 55 + 82 = 137."
+            },
+            {
+              "question": "A made-up source gives 960 counts in 4 minutes, and the background is 20 counts per minute. What is the count rate from the source alone?",
+              "options": [
+                "220 counts per minute",
+                "240 counts per minute",
+                "260 counts per minute"
+              ],
+              "answer": 0,
+              "explain": "Total rate = 960 ÷ 4 = 240 counts per minute. Take away the background: 240 − 20 = 220 counts per minute."
+            },
+            {
+              "question": "Kenji says: 'Carbon-14 and nitrogen-14 are isotopes, because they have the same mass number.' What is right?",
+              "options": [
+                "They are different elements, because they have different numbers of protons (6 and 7)",
+                "He is right: the same mass number always means isotopes",
+                "They are isotopes because they both have 14 neutrons"
+              ],
+              "answer": 0,
+              "explain": "Isotopes have the same number of protons. Carbon has 6 and nitrogen has 7, so they are different elements, even though both have A = 14."
+            }
+          ],
+          "remember": [
+            "Dalton (1808), Thomson (electron 1897, plum pudding 1904), Rutherford's nuclear model (1911, from Geiger and Marsden's work from 1909), Bohr (1913), Chadwick (neutron 1932).",
+            "The atom is about 100,000 times as wide as its nucleus, which holds nearly all the mass.",
+            "Z = protons, A = protons + neutrons, neutrons = A − Z; isotopes have the same Z, different A.",
+            "Unstable nuclei decay at random; heat and chemistry do not change the rate.",
+            "Activity is decays per second, in becquerels; a Geiger-Müller tube gives a count rate."
+          ],
+          "activity": {
+            "title": "A timeline of the atom",
+            "materials": [
+              "a long strip of paper about 1.5 m long (sheets taped end to end)",
+              "a ruler, a pencil and coloured pens",
+              "sticky tape"
+            ],
+            "steps": [
+              "Draw a line along the strip and mark the years from 1800 to 1940, with 1 cm for each year (140 cm in all).",
+              "Mark these events at their years: Dalton's book (1808), the electron (1897), radioactivity found by Becquerel (1896), polonium and radium (1898), the plum pudding model (1904), the gold foil experiment (1909), the nuclear model (1911), Bohr's shells (1913), the neutron (1932).",
+              "Above each mark, draw a small picture of the model of the atom at that time.",
+              "Look at where the events crowd together. Why do you think so much was found between 1896 and 1913?",
+              "Below the line, write for each new model the evidence that made scientists change their minds.",
+              "Tape the timeline to a wall to use in the rest of the chapter."
+            ],
+            "safety": "Lay the strip where nobody can trip on it, and peel the tape off the wall gently so no paint comes off."
+          },
+          "tutor": {
+            "prepare": "Make the paper strip and find coloured pens. Read the five pages and the examples (15 minutes). Say at the start, and mean it: no radioactive source, kit, mineral or watch of any kind is used or bought in this chapter; all the counts are made up.",
+            "steps": [
+              "Ask the warm-up question. Say: this chapter works only with made-up counts and graphs; we never use or buy any radioactive source.",
+              "Read the hook and page 1. Start the timeline activity and mark the dates as you read.",
+              "Read page 2. Work example 2 together and picture a pea in the middle of a big field.",
+              "Read page 3. Write carbon-14 and uranium-238 in nuclear notation together and work out their neutrons.",
+              "Read page 4. Ask: why does heating not change the rate of decay? (Decay is in the nucleus; heat affects how atoms move and bond.)",
+              "Read page 5. Toss ten coins: ask which will be heads before you throw. Then say why a million coins are predictable.",
+              "Work through the examples and the together questions.",
+              "Let the child do the practice alone and finish the timeline."
+            ],
+            "mistakes": [
+              "Mixing up the atomic number (protons) and the mass number (protons plus neutrons).",
+              "Thinking isotopes are different elements: they have the same number of protons.",
+              "Thinking radioactivity comes from the electrons, or can be changed by heating.",
+              "Forgetting to take away the background count."
+            ],
+            "ifStuck": "Write three boxes for any nucleus: protons = Z, neutrons = A − Z, electrons (neutral atom) = Z. Fill them in every time.",
+            "stretch": "Ask: a nucleus has a radius of 1 × 10⁻¹⁵ m and its atom a radius of 1 × 10⁻¹⁰ m. Volume goes with the cube of the radius. How many times bigger is the volume of the atom? ((10⁵)³ = 10¹⁵ times.)"
+          }
+        },
+        {
+          "id": "sc-1517-c16-l2",
+          "title": "Alpha, beta and gamma",
+          "minutes": 45,
+          "goal": "By the end you can describe alpha, beta and gamma radiation, compare how far each travels, what stops it and how strongly it ionises, write balanced nuclear equations, and explain background radiation and how trained people work safely.",
+          "hook": "In 1899 Ernest Rutherford found that the radiation from uranium was of at least two kinds: one was stopped by a thin sheet of aluminium foil, and the other got through. He called them alpha and beta, the first two letters of the Greek alphabet. In 1900 Paul Villard, in France, found a third kind that passed through even thick metal, and it was named gamma, the third letter. Knowing which kind a source gives out tells scientists how to use it and how to shield it. In this lesson you compare the three and write the changes they make to a nucleus.",
+          "warmUp": {
+            "question": "In the last lesson, what is the mass number of a nucleus?",
+            "options": [
+              "The number of protons plus neutrons",
+              "The number of protons only",
+              "The number of neutrons only"
+            ],
+            "answer": 0,
+            "explain": "The mass number A counts all the nucleons, protons and neutrons. The atomic number Z counts the protons."
+          },
+          "pages": [
+            {
+              "heading": "Three kinds of radiation",
+              "text": "An unstable nucleus can give out three main kinds of radiation. An alpha particle is made of 2 protons and 2 neutrons, the same as a helium nucleus. It has a charge of +2 and a relative mass of 4, so it is heavy and slow by nuclear standards. A beta particle is a fast-moving electron. It does not come from the electron shells: it is made in the nucleus when a neutron turns into a proton and an electron, and the electron is shot out. It has a charge of −1 and almost no mass. Gamma radiation is not a particle of matter at all but an electromagnetic wave of very high frequency, like the gamma rays at the end of the spectrum in the waves chapter. It has no charge and no mass. A nucleus often gives out gamma after an alpha or beta decay, to get rid of extra energy. Some unstable nuclei also give out neutrons, which you will meet in fission in lesson 4. Because alpha and beta particles have charge, electric and magnetic fields bend their paths in opposite directions, while gamma rays go straight on.",
+              "board": [
+                "ALPHA (α): 2 protons + 2 neutrons = a HELIUM NUCLEUS · charge +2 · mass 4",
+                "BETA (β): a fast ELECTRON made in the nucleus (neutron → proton + electron) · charge −1 · mass almost 0",
+                "GAMMA (γ): an ELECTROMAGNETIC WAVE of very high frequency · no charge, no mass",
+                "gamma often follows alpha or beta decay (extra energy)",
+                "fields bend α and β in opposite directions · γ goes straight on"
+              ],
+              "check": {
+                "question": "What is a beta particle?",
+                "options": [
+                  "A fast electron made in the nucleus when a neutron turns into a proton",
+                  "A helium nucleus of 2 protons and 2 neutrons",
+                  "An electromagnetic wave with no mass and no charge"
+                ],
+                "answer": 0,
+                "explain": "A beta particle is a fast electron that comes from the nucleus. An alpha particle is a helium nucleus, and gamma is an electromagnetic wave."
+              }
+            },
+            {
+              "heading": "How far they go and what stops them",
+              "text": "As radiation passes through matter, it knocks electrons off atoms, making ions. This is ionisation. Each time it ionises an atom it loses a little energy, so the more strongly a radiation ionises, the sooner it is stopped. Alpha particles are big and have a +2 charge, so they ionise very strongly. They lose their energy quickly and travel only a few centimetres in air; a sheet of paper or the outer layer of dead skin stops them. Beta particles ionise less strongly. They travel further, typically tens of centimetres to a few metres in air depending on their energy, and they are stopped by a few millimetres of aluminium. Gamma rays ionise only weakly, so they travel a long way in air and pass through paper and aluminium. They are never stopped completely, but thick lead or many centimetres of concrete reduce them a great deal. So the order of penetrating power, alpha < beta < gamma, is the opposite of the order of ionising power, alpha > beta > gamma.",
+              "board": [
+                "IONISATION: knocking electrons off atoms · it uses up the radiation's energy",
+                "ALPHA: ionises MOST · a few cm in air · stopped by PAPER or skin",
+                "BETA: ionises less · tens of cm to a few m in air · stopped by a few mm of ALUMINIUM",
+                "GAMMA: ionises LEAST · far in air · REDUCED by thick LEAD or concrete",
+                "PENETRATING: α < β < γ · IONISING: α > β > γ"
+              ],
+              "check": {
+                "question": "Which radiation is stopped by a sheet of paper?",
+                "options": [
+                  "Alpha",
+                  "Beta",
+                  "Gamma"
+                ],
+                "answer": 0,
+                "explain": "Alpha particles ionise so strongly that they lose their energy in a few centimetres of air or a sheet of paper. Beta needs a few millimetres of aluminium, and gamma needs thick lead or concrete to be reduced."
+              }
+            },
+            {
+              "heading": "Nuclear equations",
+              "text": "A nuclear equation shows what happens to a nucleus in a decay. Like a chemical equation it must balance, but here two things are kept: the total mass number A on each side must be equal, and the total atomic number Z (the charge) on each side must be equal. In alpha decay, the nucleus loses 2 protons and 2 neutrons, so A falls by 4 and Z falls by 2. For example, uranium-238 (Z = 92) gives out an alpha particle, helium-4 (Z = 2), and becomes thorium-234 (Z = 90): 238 = 234 + 4 and 92 = 90 + 2. In beta decay, a neutron becomes a proton, so A stays the same and Z rises by 1. The beta particle is written as an electron with A = 0 and Z = −1. For example, carbon-14 (Z = 6) becomes nitrogen-14 (Z = 7) and a beta particle: 14 = 14 + 0 and 6 = 7 + (−1). In gamma emission, neither A nor Z changes: the nucleus only loses energy. The new nucleus made by a decay is sometimes called the daughter nucleus.",
+              "board": [
+                "a NUCLEAR EQUATION must balance: total A equal on both sides · total Z equal on both sides",
+                "ALPHA: A − 4, Z − 2 · U-238 (92) → Th-234 (90) + He-4 (2)",
+                "check: 238 = 234 + 4 · 92 = 90 + 2",
+                "BETA: A same, Z + 1 · C-14 (6) → N-14 (7) + e (A 0, Z −1)",
+                "check: 14 = 14 + 0 · 6 = 7 + (−1)",
+                "GAMMA: A and Z do NOT change"
+              ],
+              "check": {
+                "question": "Radium-226 (Z = 88) gives out an alpha particle. What is the new nucleus?",
+                "options": [
+                  "Radon-222, Z = 86",
+                  "Actinium-226, Z = 89",
+                  "Radium-222, Z = 88"
+                ],
+                "answer": 0,
+                "explain": "Alpha decay lowers A by 4 and Z by 2: 226 − 4 = 222 and 88 − 2 = 86, which is radon. Check: 222 + 4 = 226 and 86 + 2 = 88."
+              }
+            },
+            {
+              "heading": "The dangers, named calmly",
+              "text": "Alpha, beta and gamma are all ionising radiation. Ionising radiation can damage living cells, because knocking electrons off atoms can break the molecules a cell needs. The larger the dose of radiation absorbed, the greater the risk. That is why radioactive sources are handled only by trained people, under rules set by law. Where the source is matters. Outside the body, alpha is the least hazardous, because paper, clothes or the outer layer of dead skin stop it, while beta and gamma can reach living cells. If a source gets inside the body, for example in dust that is breathed in, alpha becomes the most hazardous, because all its strong ionisation happens in the cells close by. Two words help here. Irradiation means being exposed to radiation from a source outside the object; it does not make the object radioactive, so food or tools that have been irradiated by gamma rays are not radioactive afterwards. Contamination means radioactive atoms have got onto or into something; it stays radioactive until the atoms are removed or have decayed. So being near radiation does not, by itself, make an object radioactive.",
+              "board": [
+                "IONISING radiation can DAMAGE LIVING CELLS · bigger dose → bigger risk",
+                "sources are handled only by TRAINED people, under rules set by law",
+                "OUTSIDE the body: alpha least hazardous (stopped by skin) · beta and gamma reach cells",
+                "INSIDE the body: alpha most hazardous (strong ionisation close by)",
+                "IRRADIATION: exposed to radiation from outside → does NOT become radioactive",
+                "CONTAMINATION: radioactive atoms ON or IN something → stays radioactive"
+              ],
+              "check": {
+                "question": "A sealed pack of tools is exposed to gamma rays to make it completely clean. Is the pack radioactive afterwards?",
+                "options": [
+                  "No: it was irradiated, not contaminated, so it does not become radioactive",
+                  "Yes: anything exposed to gamma rays becomes radioactive for ever",
+                  "Yes, but only for the first few seconds after the gamma rays stop"
+                ],
+                "answer": 0,
+                "explain": "Irradiation does not put radioactive atoms into the object, so it does not make it radioactive. Contamination, with radioactive atoms on or in it, would."
+              }
+            },
+            {
+              "heading": "Background radiation and working safely",
+              "text": "Everyone receives a small dose of ionising radiation all the time. This is background radiation, and most of it is natural. The largest part, by the figures of UNSCEAR, the United Nations scientific committee on radiation, comes from radon, a radioactive gas given off by the uranium in rocks and soil, which collects in the air of buildings. Other natural sources are rocks and building materials, cosmic rays from space, and tiny amounts of radioactive atoms such as potassium-40 and carbon-14 in everything around us, including food and our own bodies. UNSCEAR's 2008 report gave the world average dose from natural sources as about 2.4 millisieverts (mSv) a year, with radon making up about half; the figure is higher in some places with more uranium in the rocks and at high altitude. Human-made sources add a smaller amount on average. People who work with sources keep their doses low in three ways: they keep the time near a source short, keep their distance, often using long tongs, and use shielding. They wear badges that record their dose, and national regulators, such as the Atomic Energy Regulatory Board (AERB) in India, set the rules, with guidance from the International Atomic Energy Agency (IAEA).",
+              "board": [
+                "BACKGROUND RADIATION: a small dose all the time, mostly NATURAL",
+                "RADON gas from uranium in rocks and soil (the largest part) · rocks and building materials",
+                "COSMIC RAYS from space · tiny amounts in everything (potassium-40, carbon-14)",
+                "world average from natural sources about 2.4 mSv a year, radon about half (UNSCEAR, 2008 report)",
+                "higher with more uranium in the rocks and at high altitude",
+                "WORKING SAFELY: short TIME · DISTANCE (tongs) · SHIELDING · dose badges · regulators (AERB, IAEA)"
+              ],
+              "check": {
+                "question": "By UNSCEAR's figures, what is the largest natural source of background radiation?",
+                "options": [
+                  "Radon gas from uranium in rocks and soil",
+                  "Mobile phones and Wi-Fi routers",
+                  "Radio and television broadcasts"
+                ],
+                "answer": 0,
+                "explain": "Radon makes up about half of the world average natural dose. Phones, Wi-Fi and broadcasts use radio waves and microwaves, which are not ionising."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A made-up source is tested with a detector 3 cm away. The count rate is 410 counts per minute with nothing in the way, 405 with paper in the way, 30 with 5 mm of aluminium, and 30 with 5 cm of lead. The background is 30 counts per minute. Which radiation does the source give out?",
+              "steps": [
+                "Take away the background from each count: 380, 375, 0 and 0 counts per minute.",
+                "Paper hardly changes the count (380 to 375), so there is little or no alpha.",
+                "5 mm of aluminium stops all of it (down to 0 above background), so it is beta.",
+                "If there were gamma, some counts would still get through the aluminium and the lead; there are none, so there is no gamma."
+              ],
+              "answer": "Beta only (made-up readings)"
+            },
+            {
+              "problem": "Thorium-234 (Z = 90) decays by beta emission. Write the products and check the equation balances.",
+              "steps": [
+                "In beta decay, A stays the same and Z rises by 1.",
+                "New nucleus: A = 234, Z = 91, which is the element protactinium (Pa): Pa-234.",
+                "Equation: Th-234 (Z 90) → Pa-234 (Z 91) + beta particle (A 0, Z −1).",
+                "Check A: 234 = 234 + 0. Check Z: 90 = 91 + (−1)."
+              ],
+              "answer": "Th-234 → Pa-234 + β (balanced)"
+            },
+            {
+              "problem": "Using UNSCEAR's world average of about 2.4 mSv a year from natural sources, with radon about half, estimate the average dose from radon in 10 years.",
+              "steps": [
+                "Radon is about half of 2.4 mSv: 2.4 ÷ 2 = 1.2 mSv a year.",
+                "In 10 years: 1.2 × 10 = 12 mSv.",
+                "Check: the total natural dose in 10 years is 2.4 × 10 = 24 mSv, and half of 24 is 12.",
+                "This is an average: real doses vary from place to place."
+              ],
+              "answer": "About 12 mSv from radon in 10 years, on the world average"
+            }
+          ],
+          "together": [
+            {
+              "question": "A paper mill uses a radioactive source and a detector to check that paper is the right thickness. Which radiation should it use?",
+              "options": [
+                "Beta, because a little more or less paper changes how much gets through",
+                "Alpha, because it passes easily through thick paper",
+                "Gamma, because paper stops almost all of it"
+              ],
+              "answer": 0,
+              "explain": "Alpha would be stopped completely by paper and gamma would pass through almost unchanged. Beta is partly absorbed, so the count changes when the paper gets thicker or thinner."
+            },
+            {
+              "question": "Sana says: 'If I stand near a gamma source, I will become radioactive.' What is right?",
+              "options": [
+                "Being irradiated does not make you radioactive; only contamination with radioactive atoms would",
+                "She is right: gamma rays always make people radioactive",
+                "She will become radioactive only if the source is alpha"
+              ],
+              "answer": 0,
+              "explain": "Irradiation from outside does not leave radioactive atoms behind. That is why trained workers follow rules on time, distance and shielding, and on keeping sources sealed so nothing is contaminated."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What is an alpha particle made of?",
+              "options": [
+                "2 protons and 2 neutrons",
+                "1 proton and 1 electron",
+                "2 electrons and 2 neutrons"
+              ],
+              "answer": 0,
+              "explain": "An alpha particle is 2 protons and 2 neutrons, the same as a helium nucleus."
+            },
+            {
+              "question": "Which radiation ionises most strongly?",
+              "options": [
+                "Alpha",
+                "Beta",
+                "Gamma"
+              ],
+              "answer": 0,
+              "explain": "Alpha particles are large and have a +2 charge, so they ionise most strongly, which is also why they are stopped so quickly."
+            },
+            {
+              "question": "What is needed to reduce gamma radiation a great deal?",
+              "options": [
+                "Thick lead or concrete",
+                "A sheet of paper",
+                "A thin sheet of plastic"
+              ],
+              "answer": 0,
+              "explain": "Gamma rays pass through paper and thin materials. Thick lead or many centimetres of concrete reduce them, though never to exactly zero."
+            },
+            {
+              "question": "In beta decay, what happens to the atomic number Z?",
+              "options": [
+                "It rises by 1",
+                "It falls by 2",
+                "It stays the same"
+              ],
+              "answer": 0,
+              "explain": "A neutron turns into a proton, so there is one more proton: Z rises by 1, and A stays the same."
+            },
+            {
+              "question": "Polonium-210 (Z = 84) decays by alpha emission. What is the new nucleus?",
+              "options": [
+                "Lead-206, Z = 82",
+                "Bismuth-210, Z = 83",
+                "Polonium-206, Z = 84"
+              ],
+              "answer": 0,
+              "explain": "Alpha decay: A − 4 = 206 and Z − 2 = 82, which is lead. Check: 206 + 4 = 210 and 82 + 2 = 84."
+            },
+            {
+              "question": "Which of these is a natural source of background radiation?",
+              "options": [
+                "Cosmic rays from space",
+                "A television remote control",
+                "A microwave oven"
+              ],
+              "answer": 0,
+              "explain": "Cosmic rays from space are a natural source. Remote controls use infrared and microwave ovens use microwaves, which are not ionising."
+            },
+            {
+              "question": "Strontium-90 (Z = 38) decays by beta emission. What is the new nucleus?",
+              "options": [
+                "Yttrium-90, Z = 39",
+                "Rubidium-90, Z = 37",
+                "Krypton-86, Z = 36"
+              ],
+              "answer": 0,
+              "explain": "Beta decay keeps A at 90 and raises Z by 1 to 39, which is yttrium. Check: 90 = 90 + 0 and 38 = 39 + (−1)."
+            },
+            {
+              "question": "Why do trained workers use long tongs to move a source?",
+              "options": [
+                "Greater distance from the source means a smaller dose",
+                "Tongs absorb all three kinds of radiation completely",
+                "Tongs stop the source from decaying while it is moved"
+              ],
+              "answer": 0,
+              "explain": "Time, distance and shielding keep doses low. Tongs keep the hands further from the source; they do not change the decay."
+            }
+          ],
+          "remember": [
+            "Alpha: helium nucleus (+2, mass 4); beta: fast electron from the nucleus (−1); gamma: electromagnetic wave (no charge, no mass).",
+            "Penetration α < β < γ: paper stops alpha, a few mm of aluminium stops beta, thick lead or concrete reduces gamma.",
+            "Ionising power α > β > γ; ionising radiation can damage living cells, so only trained people handle sources.",
+            "Nuclear equations balance A and Z: alpha A − 4, Z − 2; beta A same, Z + 1; gamma no change.",
+            "Irradiation does not make things radioactive; contamination does.",
+            "Background radiation, mostly radon: world average natural dose about 2.4 mSv a year (UNSCEAR, 2008 report)."
+          ],
+          "activity": {
+            "title": "A shielding table from made-up readings",
+            "materials": [
+              "paper, a ruler and a pencil",
+              "the made-up readings in the steps"
+            ],
+            "steps": [
+              "Draw a table with four columns: absorber, count rate (counts per minute), count rate minus background, and what got through.",
+              "Use these made-up readings for a source that gives out more than one kind of radiation, with a background of 25 counts per minute: no absorber 925, paper 625, 5 mm aluminium 325, 5 cm lead 125.",
+              "Take away the background from each reading and fill in the third column.",
+              "Work out how much each absorber stopped: no absorber to paper, paper to aluminium, aluminium to lead.",
+              "Decide which kinds of radiation the source gives out, and give the evidence for each.",
+              "Write one sentence about why trained people, not students, take real readings like these."
+            ]
+          },
+          "tutor": {
+            "prepare": "Read the five pages and the examples (15 minutes). All the readings in this lesson are made up: no source, kit, mineral or watch of any kind is used or bought. Never open, take apart or test a smoke alarm; it is mentioned in the next lesson only as a use.",
+            "steps": [
+              "Ask the warm-up question. Say: today we compare three kinds of radiation using made-up readings only.",
+              "Read the hook and page 1. Make a table together: name, what it is, charge, mass.",
+              "Read page 2. Add two columns to the table: how far in air, what stops it. Ask: why is the most ionising one the least penetrating?",
+              "Read page 3. Write the uranium-238 alpha equation together, then check A and Z on each side.",
+              "Read page 4 calmly. Ask the child to explain irradiation and contamination in their own words.",
+              "Read page 5. Ask: what three things keep a worker's dose low? (Time, distance, shielding.)",
+              "Do the shielding table activity together, then work through the examples and the together questions.",
+              "Let the child do the practice alone."
+            ],
+            "mistakes": [
+              "Thinking the beta particle comes from the electron shells: it is made in the nucleus.",
+              "Mixing up penetrating power and ionising power: they go in opposite orders.",
+              "Forgetting that Z goes up by 1 in beta decay.",
+              "Thinking anything near radiation becomes radioactive: irradiation does not do that."
+            ],
+            "ifStuck": "Remember the stoppers in order: paper, aluminium, lead. Alpha is stopped first, beta second, and only thick lead or concrete reduces gamma.",
+            "stretch": "Ask: uranium-238 becomes lead-206 after a chain of alpha and beta decays. How many alpha decays are needed? (A falls by 238 − 206 = 32, and only alpha changes A, by 4 each time: 32 ÷ 4 = 8 alpha decays.) How many beta decays? (8 alpha decays lower Z by 16, from 92 to 76; lead has Z = 82, so 82 − 76 = 6 beta decays.)"
+          }
+        },
+        {
+          "id": "sc-1517-c16-l3",
+          "title": "Half-life",
+          "minutes": 45,
+          "goal": "By the end you can define half-life, find it from a graph of made-up counts, work out what is left after a whole number of half-lives, and explain how half-life and the kind of radiation decide the uses of a radioactive isotope.",
+          "hook": "In 1949 the American chemist Willard Libby and his team showed how to find the age of old wood, bone and cloth from the carbon-14 left in them. Living things take in carbon-14 from the air all the time, but once they die, no new carbon-14 comes in, and the carbon-14 already there slowly decays. Because scientists know how fast it decays, the amount left works like a clock. Archaeologists all over the world now use this method. The clock is the half-life, and in this lesson you learn to read it.",
+          "warmUp": {
+            "question": "In lesson 1, which statement about radioactive decay is right?",
+            "options": [
+              "It is random for each nucleus, but predictable for a large number of nuclei",
+              "Each nucleus decays at an exact time that can be worked out in advance",
+              "Decay can be made faster by heating the sample"
+            ],
+            "answer": 0,
+            "explain": "Nobody can say when one nucleus will decay, but with huge numbers of nuclei the total follows a predictable pattern. Heat does not change the rate."
+          },
+          "pages": [
+            {
+              "heading": "What half-life means",
+              "text": "In any sample of a radioactive isotope, each unstable nucleus has the same chance of decaying in the next minute. So the more unstable nuclei there are, the more decay each minute, and as the nuclei decay, there are fewer left to decay. The number of unstable nuclei, and so the activity, falls quickly at first and then more and more slowly. The half-life of an isotope is the time it takes for the number of unstable nuclei in a sample to halve, which is also the time for the activity, or the count rate from it, to halve. Every isotope has its own half-life, which does not change. Some are tiny fractions of a second; radon-222 has a half-life of about 3.8 days, carbon-14 about 5,730 years, and uranium-238 about 4.5 billion years, about the age of the Earth. Half-life does not depend on how much of the substance there is: 1 g and 1 kg of the same isotope have the same half-life. A common mistake is to think that after two half-lives everything has gone. It has not: after one half-life, half is left; after two, half of a half, one quarter, is left.",
+              "board": [
+                "HALF-LIFE = the time for the number of unstable nuclei (or the activity) to HALVE",
+                "the activity falls fast at first, then more and more slowly",
+                "each isotope has its OWN half-life, which does not change",
+                "radon-222 about 3.8 days · carbon-14 about 5,730 years · uranium-238 about 4.5 billion years",
+                "same half-life for 1 g or 1 kg",
+                "after 2 half-lives: 1/4 is LEFT, not none"
+              ],
+              "check": {
+                "question": "A sample has 1,000,000 unstable nuclei. How many are left after two half-lives?",
+                "options": [
+                  "250,000",
+                  "0",
+                  "500,000"
+                ],
+                "answer": 0,
+                "explain": "After one half-life: 500,000. After two: half of 500,000 = 250,000, one quarter of the start. The sample is not all gone."
+              }
+            },
+            {
+              "heading": "Finding the half-life from a graph",
+              "text": "Scientists measure the count rate from a sample at regular times, take away the background count, and plot a graph of corrected count rate (up the side) against time (along the bottom). The points make a curve that falls steeply at first and then flattens, getting closer and closer to zero without a sudden end. Here are made-up example results for an isotope: at 0 hours, 800 counts per minute; at 2 hours, 400; at 4 hours, 200; at 6 hours, 100; at 8 hours, 50. To find the half-life from a graph, pick any starting count rate, find the time when it has fallen to half, and read off the time taken. From 800 to 400 takes 2 hours; from 400 to 200 also takes 2 hours; from 200 to 100, 2 hours again. The half-life is 2 hours. It is good practice to read it more than once from different starting points and take the average, because real counts are random and the points scatter a little around a smooth curve. Always draw a smooth curve through the points rather than joining them with straight lines.",
+              "board": [
+                "measure count rate → take away BACKGROUND → plot against TIME",
+                "the curve falls fast, then flattens, never suddenly ending",
+                "made-up example: 0 h 800 · 2 h 400 · 4 h 200 · 6 h 100 · 8 h 50 (counts per minute)",
+                "pick a value → find HALF of it on the curve → read the TIME taken",
+                "800 → 400: 2 h · 400 → 200: 2 h · half-life = 2 HOURS",
+                "read it more than once and AVERAGE · draw a SMOOTH curve"
+              ],
+              "check": {
+                "question": "A made-up graph shows a count rate of 600 counts per minute at 0 minutes and 300 at 15 minutes. What is the half-life?",
+                "options": [
+                  "15 minutes",
+                  "30 minutes",
+                  "7.5 minutes"
+                ],
+                "answer": 0,
+                "explain": "The count rate halved, from 600 to 300, in 15 minutes, so the half-life is 15 minutes."
+              }
+            },
+            {
+              "heading": "Working with whole half-lives",
+              "text": "When a time is a whole number of half-lives, you can find what is left by halving step by step. After 1 half-life, 1/2 is left; after 2, 1/4; after 3, 1/8; after 4, 1/16. In general, after n half-lives the fraction left is (1/2)ⁿ. Here is a made-up example: a source has an activity of 6,400 Bq and its isotope has a half-life of 5 days. After 5 days the activity is 3,200 Bq, after 10 days 1,600 Bq, after 15 days 800 Bq and after 20 days 400 Bq. So in 20 days, which is 4 half-lives, the activity falls to 400 Bq, which is 1/16 of 6,400. You can also work backwards: if a sample's activity has fallen from 6,400 Bq to 800 Bq, that is 6,400 → 3,200 → 1,600 → 800, three halvings, so 3 half-lives have passed, which here is 15 days. It helps to write the halvings in a row with arrows and count them, rather than dividing in your head. Check your answer by multiplying back: 800 × 2 × 2 × 2 = 6,400.",
+              "board": [
+                "after n half-lives, the fraction LEFT = (1/2)ⁿ: 1/2, 1/4, 1/8, 1/16 ...",
+                "made-up example: 6,400 Bq, half-life 5 days",
+                "6,400 → 3,200 (5 d) → 1,600 (10 d) → 800 (15 d) → 400 (20 d)",
+                "20 days = 4 half-lives → 1/16 left",
+                "BACKWARDS: count the halvings, then × the half-life",
+                "CHECK by doubling back: 800 × 2 × 2 × 2 = 6,400"
+              ],
+              "check": {
+                "question": "What fraction of the unstable nuclei is left after 3 half-lives?",
+                "options": [
+                  "1/8",
+                  "1/6",
+                  "1/3"
+                ],
+                "answer": 0,
+                "explain": "Halve three times: 1/2, then 1/4, then 1/8. In general (1/2)³ = 1/8."
+              }
+            },
+            {
+              "heading": "Using half-life to find ages",
+              "text": "Radioactive dating uses half-life as a clock. In radiocarbon dating, a living plant or animal keeps the same small fraction of carbon-14 as the air, because it keeps taking in carbon. When it dies, the carbon-14 is no longer topped up and decays with a half-life of about 5,730 years. Scientists measure how much carbon-14 is left in a sample of old wood, cloth or bone, compared with living material. If a piece of wood has half the carbon-14 of living wood, it died about 5,730 years ago; if it has a quarter, two half-lives have passed, about 2 × 5,730 = 11,460 years. The method works for things up to about 50,000 years old; after that, too little carbon-14 is left to measure. Scientists also check and adjust the results against tree rings and other records, because the amount of carbon-14 in the air has changed a little over time. For rocks, much longer half-lives are used: uranium-238 decays through a chain of steps to lead-206 with a half-life of about 4.5 billion years, so the ratio of lead to uranium in a rock gives its age. Methods like this, using uranium and lead in old rocks and in meteorites, gave the age of the Earth, about 4.5 billion years.",
+              "board": [
+                "RADIOCARBON DATING: living things keep the air's fraction of carbon-14",
+                "after death: no new C-14 · it decays with half-life about 5,730 years",
+                "1/2 left → about 5,730 years · 1/4 left → about 11,460 years",
+                "works up to about 50,000 years · results checked against tree rings",
+                "ROCKS: uranium-238 → lead-206, half-life about 4.5 billion years",
+                "→ the age of the Earth, about 4.5 billion years"
+              ],
+              "check": {
+                "question": "A piece of old cloth has one eighth of the carbon-14 of living material. About how old is it?",
+                "options": [
+                  "About 17,190 years",
+                  "About 11,460 years",
+                  "About 45,840 years"
+                ],
+                "answer": 0,
+                "explain": "One eighth means 3 half-lives (1/2, 1/4, 1/8). 3 × 5,730 = 17,190 years."
+              }
+            },
+            {
+              "heading": "Choosing an isotope for a job",
+              "text": "Two facts decide which isotope is right for a use: the kind of radiation it gives out and its half-life. Smoke alarms in many homes contain a tiny sealed source of americium-241, which gives out alpha particles and has a half-life of about 430 years, so it lasts far longer than the alarm. The alpha particles ionise the air inside a small chamber so that a tiny current flows; smoke absorbs the alpha particles, the current falls, and the alarm sounds. Never open, take apart or test a smoke alarm yourself: the grown-up looks after it, following its instructions. Factories making paper or plastic sheet use a beta source and a detector to check the thickness, as you saw in the last lesson. Engineers use tracers, isotopes that give out gamma and have short half-lives of hours or days, to find leaks in pipes buried underground: a little is added to the liquid, and a detector on the surface finds where the gamma count is high. The short half-life means little is left after the job. Strong gamma sources, such as cobalt-60, are used to sterilise, which means making sealed packs of tools and some foods completely clean of microbes; as you saw, they do not become radioactive.",
+              "board": [
+                "choose by: the KIND of radiation + the HALF-LIFE",
+                "SMOKE ALARMS: americium-241, ALPHA, half-life about 430 years · smoke absorbs alpha → alarm",
+                "never open, take apart or test a smoke alarm yourself",
+                "THICKNESS of paper and plastic sheet: BETA",
+                "TRACERS to find leaks in buried pipes: GAMMA, SHORT half-life (hours or days)",
+                "STERILISING sealed packs of tools and some foods: strong GAMMA (cobalt-60)"
+              ],
+              "check": {
+                "question": "Why does a tracer used to find a leak in a buried pipe need a short half-life?",
+                "options": [
+                  "So that little radioactive material is left in the ground after the job",
+                  "So that it gives out alpha particles that pass through soil",
+                  "So that the pipe itself becomes radioactive and easier to find"
+                ],
+                "answer": 0,
+                "explain": "A half-life of hours or days is long enough to do the job, and short enough that the activity soon falls to a very low level. It must give out gamma, which can pass through the soil to the detector."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Made-up count rates from a sample, with background taken away, are: 0 min 1,200; 10 min 850; 20 min 600; 30 min 425; 40 min 300 counts per minute. Find the half-life.",
+              "steps": [
+                "Start at 1,200: half is 600, reached at 20 min, so the half-life is 20 min.",
+                "Check from 850: half is 425, reached at 30 min, which is 30 − 10 = 20 min later.",
+                "Check from 600: half is 300, reached at 40 min, 40 − 20 = 20 min later.",
+                "All three readings agree."
+              ],
+              "answer": "The half-life is 20 minutes (made-up results)"
+            },
+            {
+              "problem": "A sample of an isotope with a half-life of 8 days has 4,000 unstable nuclei left after 32 days. How many were there at the start?",
+              "steps": [
+                "Number of half-lives = 32 ÷ 8 = 4.",
+                "Each half-life halves the number, so going backwards each half-life doubles it.",
+                "4,000 × 2 × 2 × 2 × 2 = 4,000 × 16 = 64,000.",
+                "Check forwards: 64,000 → 32,000 → 16,000 → 8,000 → 4,000, four halvings."
+              ],
+              "answer": "64,000 nuclei at the start"
+            },
+            {
+              "problem": "A wooden bowl has one sixteenth of the carbon-14 of living wood. The half-life of carbon-14 is about 5,730 years. About how old is the bowl?",
+              "steps": [
+                "One sixteenth: 1/2, 1/4, 1/8, 1/16 is 4 halvings, so 4 half-lives.",
+                "Age = 4 × 5,730 = 22,920 years.",
+                "Check: 5,730 × 2 = 11,460, and 11,460 × 2 = 22,920.",
+                "Round sensibly: about 23,000 years, inside the 50,000-year limit of the method."
+              ],
+              "answer": "About 23,000 years (22,920 years)"
+            }
+          ],
+          "together": [
+            {
+              "question": "Ben says: 'The half-life is 2 hours, so after 4 hours the sample will be all gone.' What is right?",
+              "options": [
+                "After 4 hours, two half-lives, one quarter of the nuclei is still left",
+                "He is right: two half-lives make one whole life",
+                "After 4 hours, half of the nuclei is still left"
+              ],
+              "answer": 0,
+              "explain": "Each half-life halves what is left: after 2 hours half is left, after 4 hours half of that, one quarter. The amount never just reaches zero after two half-lives."
+            },
+            {
+              "question": "Why is americium-241, with a half-life of about 430 years, a good choice for smoke alarms?",
+              "options": [
+                "It gives out alpha, which ionises air strongly, and its long half-life means it lasts longer than the alarm",
+                "It gives out gamma, which passes through smoke without being absorbed",
+                "Its short half-life means it is safe to open the alarm after a few days"
+              ],
+              "answer": 0,
+              "explain": "Alpha particles ionise the air in the chamber and are easily absorbed by smoke, and the long half-life keeps the source working for the alarm's whole life. Nobody opens, takes apart or tests a smoke alarm themselves."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What is the half-life of an isotope?",
+              "options": [
+                "The time for the number of unstable nuclei to halve",
+                "Half the time it takes for all the nuclei to decay",
+                "The time for the mass of the sample to double"
+              ],
+              "answer": 0,
+              "explain": "The half-life is the time for the number of unstable nuclei, or the activity, to fall to half. It is not half the time to decay completely."
+            },
+            {
+              "question": "Does the half-life of an isotope depend on the size of the sample?",
+              "options": [
+                "No: 1 g and 1 kg of the same isotope have the same half-life",
+                "Yes: a bigger sample has a longer half-life",
+                "Yes: a bigger sample has a shorter half-life"
+              ],
+              "answer": 0,
+              "explain": "The half-life depends only on the isotope. A bigger sample has more decays each second, but it still takes the same time to halve."
+            },
+            {
+              "question": "An isotope has a half-life of 3 days. What fraction of it is left after 9 days?",
+              "options": [
+                "1/8",
+                "1/3",
+                "1/9"
+              ],
+              "answer": 0,
+              "explain": "9 ÷ 3 = 3 half-lives, and (1/2)³ = 1/8."
+            },
+            {
+              "question": "A made-up source has an activity of 2,400 Bq. Its half-life is 6 hours. What is its activity after 18 hours?",
+              "options": [
+                "300 Bq",
+                "800 Bq",
+                "600 Bq"
+              ],
+              "answer": 0,
+              "explain": "18 ÷ 6 = 3 half-lives: 2,400 → 1,200 → 600 → 300 Bq. Check: 300 × 8 = 2,400."
+            },
+            {
+              "question": "The activity of a made-up sample falls from 640 Bq to 40 Bq in 12 minutes. What is its half-life?",
+              "options": [
+                "3 minutes",
+                "4 minutes",
+                "6 minutes"
+              ],
+              "answer": 0,
+              "explain": "640 → 320 → 160 → 80 → 40 is 4 halvings, so 12 minutes is 4 half-lives: 12 ÷ 4 = 3 minutes. Check: 40 × 16 = 640."
+            },
+            {
+              "question": "A piece of old bone has a quarter of the carbon-14 of living bone. About how old is it, if the half-life is about 5,730 years?",
+              "options": [
+                "About 11,460 years",
+                "About 5,730 years",
+                "About 22,920 years"
+              ],
+              "answer": 0,
+              "explain": "A quarter is 2 half-lives: 2 × 5,730 = 11,460 years."
+            },
+            {
+              "question": "Which kind of radiation should a tracer for a buried pipe give out?",
+              "options": [
+                "Gamma, so it can pass through the soil to a detector",
+                "Alpha, so it is stopped inside the pipe",
+                "Beta, so it is stopped by the first few millimetres of soil"
+              ],
+              "answer": 0,
+              "explain": "Only gamma passes easily through the soil above the pipe, so a detector on the surface can find where the tracer has leaked out."
+            },
+            {
+              "question": "Why can radiocarbon dating not be used to find the age of a 10-million-year-old rock?",
+              "options": [
+                "After so many half-lives almost no carbon-14 is left, and rocks were never living",
+                "Carbon-14 decays faster inside rocks than in wood",
+                "Rocks contain too much carbon-14 to measure"
+              ],
+              "answer": 0,
+              "explain": "Radiocarbon dating works only on things that were once alive, and only up to about 50,000 years. Rocks are dated with isotopes with much longer half-lives, such as uranium-238."
+            }
+          ],
+          "remember": [
+            "Half-life is the time for the number of unstable nuclei, or the activity, to halve.",
+            "Find it from a smooth curve of corrected count rate against time; read it more than once.",
+            "After n half-lives, (1/2)ⁿ is left: 1/2, 1/4, 1/8, 1/16; it never suddenly reaches zero.",
+            "Radiocarbon dating uses carbon-14 (about 5,730 years) up to about 50,000 years; rocks use uranium-238.",
+            "Uses depend on the radiation and the half-life: smoke alarms (alpha, long), thickness (beta), tracers (gamma, short), sterilising (gamma).",
+            "Never open, take apart or test a smoke alarm yourself."
+          ],
+          "activity": {
+            "title": "Half-life with 100 coins",
+            "materials": [
+              "100 coins (or 100 small cards with a mark on one side)",
+              "a tray or a box lid to throw them into",
+              "graph paper, a ruler and a pencil"
+            ],
+            "steps": [
+              "Each coin stands for one unstable nucleus. Throw all 100 coins into the tray.",
+              "Take out every coin that lands heads: these nuclei have decayed. Count the coins that are left and write the number.",
+              "Throw the coins that are left again, take out the heads, and count the rest. Each throw stands for one half-life.",
+              "Keep going until no coins are left, writing the number left after each throw in a table.",
+              "Plot the number left (up the side) against the number of throws (along the bottom) and draw a smooth curve.",
+              "Compare your results with 100, 50, 25, 12.5, 6.25. Why do your numbers not match exactly, and why would 10,000 coins give a closer match?"
+            ],
+            "safety": "Coins are small: keep them away from young children, who could put them in their mouths, and wash your hands after handling them."
+          },
+          "tutor": {
+            "prepare": "Collect 100 coins or make 100 small marked cards, and find graph paper. Read the five pages and the examples (15 minutes). The coins do the work of a radioactive source here; no real source of any kind is used or bought. Never open, take apart or test a smoke alarm: it is only named as a use.",
+            "steps": [
+              "Ask the warm-up question. Say: today we learn the clock inside radioactive decay.",
+              "Read the hook and page 1. Ask: after two half-lives, what fraction is left? (One quarter, not none.)",
+              "Do the coin activity now, together, and keep the graph.",
+              "Read page 2. Read the half-life from your coin graph: about how many throws does it take for the number to halve?",
+              "Read page 3. Write the halvings in a row with arrows for example 2, and check by doubling back.",
+              "Read page 4. Work the one-eighth question together: count the halvings first, then multiply.",
+              "Read page 5. Make a table of uses with two columns: the radiation and the half-life, and say why each fits.",
+              "Work through the examples and the together questions, then let the child do the practice alone."
+            ],
+            "mistakes": [
+              "Thinking that after two half-lives the sample is all gone.",
+              "Thinking the half-life gets shorter or longer as the sample gets smaller.",
+              "Forgetting to take away the background count before finding the half-life.",
+              "Joining points with straight lines instead of a smooth curve."
+            ],
+            "ifStuck": "Write the halvings in a row: start → 1/2 → 1/4 → 1/8 → 1/16, with one half-life for each arrow. Count the arrows.",
+            "stretch": "Ask: a made-up source has a half-life of 2 hours. Roughly what fraction is left after 1 hour, half a half-life? (Not one quarter, but (1/2)^(1/2) = 1 ÷ √2, about 0.71, so about 71% is left.)"
+          }
+        },
+        {
+          "id": "sc-1517-c16-l4",
+          "title": "Fission, fusion and the stars",
+          "minutes": 45,
+          "goal": "By the end you can describe nuclear fission and a chain reaction, explain how a nuclear reactor is controlled, describe nuclear fusion and why it needs extreme conditions, and describe the life cycles of stars of different masses.",
+          "hook": "At the end of 1938, in Berlin, the chemists Otto Hahn and Fritz Strassmann found the element barium in uranium that had been hit by neutrons. A barium atom has only a little more than half the mass of a uranium atom. Early in 1939 Lise Meitner and Otto Frisch explained what had happened: the uranium nucleus had split in two, releasing a huge amount of energy. Today that splitting, fission, gives a part of the world's electricity, while the opposite process, fusion, has been powering the Sun for about 4.6 billion years. In this lesson you meet both, and follow them into the life of the stars.",
+          "warmUp": {
+            "question": "From the energy resources chapter, how does a nuclear power station make electricity?",
+            "options": [
+              "Energy from splitting uranium nuclei boils water into steam, which turns turbines",
+              "Uranium burns in air like coal and the flames turn the turbines",
+              "Radiation from uranium falls directly on solar cells"
+            ],
+            "answer": 0,
+            "explain": "The energy released by fission heats water into steam, which turns a turbine and a generator, as in other thermal power stations. Nothing burns."
+          },
+          "pages": [
+            {
+              "heading": "Nuclear fission",
+              "text": "Fission is the splitting of a large, unstable nucleus into two smaller nuclei. Uranium-235 and plutonium-239 are the main fuels. Spontaneous fission is rare; usually the nucleus must first absorb a neutron. A uranium-235 nucleus that absorbs a slow-moving neutron becomes uranium-236, which is very unstable and splits almost at once into two smaller nuclei, called fission products, and two or three fast neutrons. Gamma rays are given out too. One example is: uranium-235 + 1 neutron → barium-141 + krypton-92 + 3 neutrons. Check the mass numbers: 235 + 1 = 236 on the left, and 141 + 92 + 3 = 236 on the right. Check the protons: uranium has 92, and barium 56 + krypton 36 = 92. The two smaller nuclei and the neutrons fly apart very fast, carrying a great deal of kinetic energy, which heats the surrounding material. The energy released by one fission is many millions of times the energy released by one chemical reaction between two atoms, such as in burning. The fission products are themselves radioactive, which is why used nuclear fuel must be stored safely for a very long time.",
+              "board": [
+                "FISSION: a large unstable nucleus SPLITS into two smaller nuclei",
+                "fuels: uranium-235, plutonium-239 · usually a NEUTRON is absorbed first",
+                "U-235 + n → U-236 → Ba-141 + Kr-92 + 3 n (+ gamma)",
+                "check A: 235 + 1 = 236 = 141 + 92 + 3 · check Z: 92 = 56 + 36",
+                "the pieces fly apart fast → KINETIC energy → heat",
+                "many MILLIONS of times the energy of one chemical reaction · products are radioactive"
+              ],
+              "check": {
+                "question": "What usually starts the fission of a uranium-235 nucleus?",
+                "options": [
+                  "Absorbing a slow-moving neutron",
+                  "Being heated in a flame",
+                  "Losing an electron from its outer shell"
+                ],
+                "answer": 0,
+                "explain": "A uranium-235 nucleus absorbs a neutron, becomes very unstable uranium-236 and splits. Heat and chemistry do not cause fission."
+              }
+            },
+            {
+              "heading": "Chain reactions and reactors",
+              "text": "Each fission gives out two or three neutrons. If at least one of them goes on to split another uranium-235 nucleus, the process keeps itself going: this is a chain reaction. If, on average, more than one neutron from each fission causes another fission, the number of fissions grows very fast and the energy is released very quickly, which must never happen in a power station. In a nuclear reactor the chain reaction is carefully controlled so that, on average, exactly one neutron from each fission causes another, and the energy comes out at a steady rate. Three parts make this work. The moderator, often water or graphite, slows the fast neutrons down, because uranium-235 absorbs slow neutrons far more easily. Control rods, made of materials such as boron that absorb neutrons, are lowered into the core to slow the reaction down or raised to speed it up; in an emergency they drop in fully and stop it. A coolant, such as water, carries the heat away to make steam for the turbines. The whole core sits inside thick steel and concrete, which shield people from the radiation.",
+              "board": [
+                "each fission → 2 or 3 NEUTRONS → can split more nuclei = a CHAIN REACTION",
+                "a REACTOR keeps it CONTROLLED: on average ONE neutron per fission causes another",
+                "MODERATOR (water, graphite): SLOWS the neutrons so U-235 absorbs them",
+                "CONTROL RODS (boron): ABSORB neutrons · lowered to slow, dropped in fully to stop",
+                "COOLANT (water): carries the heat to make steam",
+                "thick steel and concrete SHIELDING round the core"
+              ],
+              "check": {
+                "question": "What do the control rods in a nuclear reactor do?",
+                "options": [
+                  "Absorb neutrons to slow or stop the chain reaction",
+                  "Slow the neutrons down so that more fissions happen",
+                  "Carry the heat away to the turbines"
+                ],
+                "answer": 0,
+                "explain": "Control rods absorb neutrons, so fewer are left to cause fission. Slowing neutrons is the moderator's job, and carrying heat is the coolant's."
+              }
+            },
+            {
+              "heading": "Nuclear fusion",
+              "text": "Fusion is the joining of two light nuclei to make a heavier nucleus. In stars, hydrogen nuclei join, in a series of steps, to make helium, and a large amount of energy is released. Fusion is hard to start, because nuclei are positive and repel each other strongly. They only get close enough for the strong nuclear force to join them if they are moving extremely fast, which means an extremely high temperature, many millions of degrees, and they must be packed very closely, at a very high density. In the core of the Sun, gravity squeezes the hydrogen to a huge density, and the temperature is about 15 million °C, by NASA's figure, so fusion happens all the time. By astronomers' estimates, the Sun turns about 600 million tonnes of hydrogen into helium every second, and the tiny loss of mass on the way becomes the energy that eventually reaches us as sunlight. On the Earth, scientists are trying to build fusion power stations, which would use heavy forms of hydrogen as fuel, one of them taken from sea water, and make little long-lived waste. The international project ITER is being built in southern France to test the idea. Making fusion give out more energy than it uses, steadily, is still a very hard problem.",
+              "board": [
+                "FUSION: two LIGHT nuclei JOIN into a heavier one · e.g. hydrogen → helium",
+                "nuclei REPEL → need EXTREMELY HIGH temperature (millions of °C) and DENSITY",
+                "the SUN's core: about 15 million °C (NASA) · gravity squeezes the hydrogen",
+                "about 600 million tonnes of hydrogen → helium every second (estimates) · lost mass → ENERGY",
+                "on Earth: ITER, being built in France · still a very hard problem"
+              ],
+              "check": {
+                "question": "Why does fusion need an extremely high temperature?",
+                "options": [
+                  "The positive nuclei repel each other, so they must move very fast to get close enough to join",
+                  "Fusion only happens when the nuclei are melted into a liquid",
+                  "The high temperature splits the nuclei so that they can join"
+                ],
+                "answer": 0,
+                "explain": "Like charges repel. Only nuclei moving extremely fast, at many millions of degrees, can get close enough for the strong nuclear force to join them."
+              }
+            },
+            {
+              "heading": "The life of a star like the Sun",
+              "text": "Stars are born in nebulae, huge clouds of gas, mostly hydrogen, and dust. Gravity pulls parts of a cloud together. As the gas falls inwards, it heats up and forms a protostar. When the centre becomes hot and dense enough, hydrogen fusion begins and the star starts to shine. It is now a main sequence star, the long, steady stage of its life. Two effects balance: gravity pulls the star inwards, and the pressure of its hot gas, kept hot by fusion, pushes outwards. The Sun has been a main sequence star for about 4.6 billion years and, by astronomers' estimates, will stay one for about another 5 billion. When the hydrogen in its core runs low, the core shrinks and heats up, and the outer layers swell and cool into a red giant, many times bigger than today. Later the outer layers drift off into space as a glowing shell of gas, and the core is left as a white dwarf: a small, very dense, hot star about the size of the Earth, with no fusion, which slowly cools and fades. Whenever the Sun is mentioned in this chapter: Never look at the Sun, not even through dark glasses, sunglasses, binoculars, a telescope, a camera or a phone, and never through a lens or in a mirror.",
+              "board": [
+                "NEBULA (gas and dust) → gravity pulls it in → PROTOSTAR",
+                "hydrogen FUSION starts → MAIN SEQUENCE star (the long, steady stage)",
+                "BALANCE: gravity inwards = gas pressure outwards",
+                "the Sun: about 4.6 billion years so far, about 5 billion more (estimates)",
+                "core hydrogen runs low → RED GIANT → outer layers drift off → WHITE DWARF (Earth-sized, cools)",
+                "Never look at the Sun, not even through dark glasses, sunglasses, binoculars, a telescope, a camera or a phone"
+              ],
+              "check": {
+                "question": "What keeps a main sequence star stable for billions of years?",
+                "options": [
+                  "Gravity pulling inwards is balanced by gas pressure pushing outwards",
+                  "The star stops all fusion and slowly cools down",
+                  "The star spins so fast that it cannot collapse"
+                ],
+                "answer": 0,
+                "explain": "Fusion keeps the core hot, so the hot gas pushes outwards with a pressure that balances the inward pull of gravity."
+              }
+            },
+            {
+              "heading": "Massive stars, supernovae and new elements",
+              "text": "Stars much more massive than the Sun live faster. They burn their fuel more quickly, so they shine far brighter but for a much shorter time, perhaps only millions of years. When the hydrogen in the core runs low, a massive star swells into a red supergiant. In its core, fusion goes on making heavier and heavier elements: helium into carbon and oxygen, and on through the elements to iron. Fusion beyond iron does not release energy, so when the core is iron the star can no longer hold itself up. The core collapses in a fraction of a second, and the outer layers are blown off in a huge explosion called a supernova, which can for a few weeks shine as brightly as a whole galaxy. The energy of a supernova makes elements heavier than iron, and collisions of neutron stars make more. What is left of the core becomes a neutron star, an object only about 20 km across made almost entirely of neutrons, or, for the most massive stars, a black hole, whose gravity is so strong that not even light can escape. The elements made in stars are scattered into space and become part of new stars and planets. Most of the atoms in the Earth, and in you, apart from hydrogen, were made inside stars.",
+              "board": [
+                "MASSIVE stars: brighter, shorter lives (millions of years)",
+                "→ RED SUPERGIANT · core fusion makes heavier elements up to IRON",
+                "iron core → COLLAPSE → SUPERNOVA (for weeks as bright as a galaxy)",
+                "elements heavier than iron: from supernovae and NEUTRON STAR collisions",
+                "left over: a NEUTRON STAR (about 20 km across) or a BLACK HOLE (not even light escapes)",
+                "most atoms in the Earth and in you, except hydrogen, were made in STARS"
+              ],
+              "check": {
+                "question": "What is left after a supernova of a very massive star?",
+                "options": [
+                  "A neutron star or a black hole",
+                  "A white dwarf the size of the Earth",
+                  "A new main sequence star in the same place"
+                ],
+                "answer": 0,
+                "explain": "After a supernova, the collapsed core becomes a neutron star, or for the most massive stars a black hole. White dwarfs are left by stars like the Sun."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Complete this fission equation and check it balances: uranium-235 (Z 92) + 1 neutron → krypton-89 (Z 36) + barium-? (Z ?) + 3 neutrons.",
+              "steps": [
+                "Mass numbers on the left: 235 + 1 = 236.",
+                "On the right: 89 + A + 3 = 236, so A = 236 − 92 = 144. Barium-144.",
+                "Protons: the left has 92 (a neutron has Z = 0). On the right: 36 + Z = 92, so Z = 56, which is barium.",
+                "Check: 89 + 144 + 3 = 236 and 36 + 56 = 92."
+              ],
+              "answer": "Barium-144, with Z = 56"
+            },
+            {
+              "problem": "In a made-up model of a chain reaction with no control, each fission causes 2 more fissions. Starting with 1 fission, how many fissions happen in the 10th step?",
+              "steps": [
+                "Step 1: 1 fission. Step 2: 2. Step 3: 4. Each step doubles.",
+                "Step n has 2^(n − 1) fissions.",
+                "Step 10: 2⁹ = 512 fissions.",
+                "Check: 1, 2, 4, 8, 16, 32, 64, 128, 256, 512 is ten numbers. In a reactor, control rods keep it at about 1 fission causing 1 more, so the number stays steady."
+              ],
+              "answer": "512 fissions in step 10 (made-up model)"
+            },
+            {
+              "problem": "By astronomers' estimates, the Sun turns about 600 million tonnes of hydrogen into helium each second. About how many tonnes is that in one day?",
+              "steps": [
+                "One day = 24 × 60 × 60 = 86,400 seconds.",
+                "600,000,000 × 86,400 = 6 × 10⁸ × 8.64 × 10⁴ = 51.84 × 10¹² tonnes.",
+                "That is about 5.2 × 10¹³ tonnes.",
+                "Check roughly: 6 × 10⁸ × 9 × 10⁴ = 54 × 10¹², close to 52 × 10¹²."
+              ],
+              "answer": "About 5.2 × 10¹³ tonnes a day, about 52 trillion tonnes"
+            }
+          ],
+          "together": [
+            {
+              "question": "What is the main difference between fission and fusion?",
+              "options": [
+                "Fission splits a heavy nucleus; fusion joins light nuclei",
+                "Fission joins light nuclei; fusion splits a heavy nucleus",
+                "Fission happens in stars; fusion happens only in power stations"
+              ],
+              "answer": 0,
+              "explain": "Fission splits large nuclei such as uranium-235 and is used in today's power stations. Fusion joins light nuclei such as hydrogen and powers the stars."
+            },
+            {
+              "question": "Put these stages of a star like the Sun in order: white dwarf, nebula, red giant, main sequence, protostar.",
+              "options": [
+                "Nebula, protostar, main sequence, red giant, white dwarf",
+                "Protostar, nebula, red giant, main sequence, white dwarf",
+                "Nebula, main sequence, protostar, white dwarf, red giant"
+              ],
+              "answer": 0,
+              "explain": "Gas and dust (nebula) collapse into a protostar; fusion starts (main sequence); the star swells (red giant); the core is left (white dwarf)."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What is nuclear fission?",
+              "options": [
+                "The splitting of a large nucleus into two smaller ones",
+                "The joining of two small nuclei into a larger one",
+                "The giving out of an electron from a nucleus"
+              ],
+              "answer": 0,
+              "explain": "Fission is splitting. Joining is fusion, and giving out an electron from the nucleus is beta decay."
+            },
+            {
+              "question": "What does the moderator in a reactor do?",
+              "options": [
+                "Slows the neutrons down",
+                "Absorbs the neutrons",
+                "Stores the used fuel"
+              ],
+              "answer": 0,
+              "explain": "The moderator slows fast neutrons so that uranium-235 nuclei absorb them more easily. Control rods absorb neutrons."
+            },
+            {
+              "question": "In a reactor working steadily, about how many neutrons from each fission go on to cause another fission?",
+              "options": [
+                "One",
+                "None",
+                "Three"
+              ],
+              "answer": 0,
+              "explain": "Exactly one, on average, keeps the reaction steady. Fewer and it dies away; more and it grows."
+            },
+            {
+              "question": "What does fusion in the Sun's core turn hydrogen into?",
+              "options": [
+                "Helium",
+                "Uranium",
+                "Iron"
+              ],
+              "answer": 0,
+              "explain": "In the Sun, hydrogen nuclei fuse in steps into helium. Massive stars later make heavier elements, up to iron."
+            },
+            {
+              "question": "What is left at the end of the life of a star like the Sun?",
+              "options": [
+                "A white dwarf",
+                "A black hole",
+                "A neutron star"
+              ],
+              "answer": 0,
+              "explain": "A star like the Sun swells into a red giant, loses its outer layers and leaves a white dwarf. Neutron stars and black holes come from much more massive stars."
+            },
+            {
+              "question": "Where were most elements heavier than iron made?",
+              "options": [
+                "In supernovae and collisions of neutron stars",
+                "In the Sun's core, by ordinary hydrogen fusion",
+                "In the Earth's core, from melted rock"
+              ],
+              "answer": 0,
+              "explain": "Fusion up to iron happens in massive stars, but heavier elements need the enormous energy of supernovae and neutron star collisions."
+            },
+            {
+              "question": "Uranium-235 (Z 92) absorbs a neutron and splits into strontium-90 (Z 38), xenon-? (Z 54) and 2 neutrons. What is the mass number of the xenon?",
+              "options": [
+                "144",
+                "145",
+                "146"
+              ],
+              "answer": 0,
+              "explain": "Left: 235 + 1 = 236. Right: 90 + A + 2 = 236, so A = 144. Check Z: 38 + 54 = 92."
+            },
+            {
+              "question": "Ama says: 'Nothing can control the chain reaction in a nuclear power station once it starts.' What is the best reply?",
+              "options": [
+                "Control rods absorb neutrons to keep it steady, and can drop in fully to stop it, under trained people and strict rules",
+                "She is right: once fission starts in a reactor it can never be slowed down",
+                "Fission in a reactor stops by itself after every single split, so no control is needed"
+              ],
+              "answer": 0,
+              "explain": "Control rods absorb neutrons: lowering them slows the reaction and dropping them in fully stops it. Moderators, cooling, shielding and strict rules, run by trained people and checked by national regulators, keep reactors steady."
+            }
+          ],
+          "remember": [
+            "Fission: a heavy nucleus such as uranium-235 absorbs a neutron and splits into two smaller nuclei and 2 or 3 neutrons, releasing energy.",
+            "A chain reaction is controlled in a reactor: the moderator slows neutrons, control rods absorb them, the coolant carries heat.",
+            "Fusion joins light nuclei, such as hydrogen into helium; it needs extreme temperature and density and powers the stars.",
+            "A star like the Sun: nebula, protostar, main sequence, red giant, white dwarf.",
+            "Massive stars: red supergiant, supernova, neutron star or black hole; stars make the elements.",
+            "Never look at the Sun, not even through dark glasses, sunglasses, binoculars, a telescope, a camera or a phone, and never through a lens or in a mirror."
+          ],
+          "activity": {
+            "title": "A chain reaction with paper counters",
+            "materials": [
+              "about 40 small paper squares, cut by the grown-up or with scissors used carefully",
+              "a pencil",
+              "a large sheet of paper"
+            ],
+            "steps": [
+              "Draw one circle in the middle of the large sheet: this is the first uranium nucleus to split.",
+              "From it, draw 3 arrows (the neutrons) to 3 new circles, and put a paper square on each new circle to show a fission.",
+              "From each of those, draw 3 arrows again. Count how many fissions there are in each round. How many after 3 rounds?",
+              "Now model a controlled reactor: from each new fission, let only one arrow reach a new circle, and cross out the other two (absorbed by control rods).",
+              "Count the fissions in each round for the controlled model. What stays the same?",
+              "Write two sentences comparing the two models, using the words chain reaction, control rod and steady."
+            ],
+            "safety": "The grown-up cuts the paper squares, or watches closely if a careful older child cuts. Carry and put down scissors with the points closed."
+          },
+          "tutor": {
+            "prepare": "Cut about 40 small paper squares and find a large sheet of paper. Read the five pages and the examples (15 minutes). Keep the tone calm and factual: the lesson is about how reactors and stars work, and it names weapons only if the child asks, in one plain sentence.",
+            "steps": [
+              "Ask the warm-up question. Say: whenever we talk about the Sun, remember this rule. Never look at the Sun, not even through dark glasses, sunglasses, binoculars, a telescope, a camera or a phone, and never through a lens or in a mirror.",
+              "Read the hook and page 1. Write the barium-krypton equation and check A and Z together.",
+              "Read page 2, then do the chain reaction activity together.",
+              "Read page 3. Ask: why is fusion so hard to start on the Earth? (The nuclei repel, so they need extreme temperature and density.)",
+              "Read page 4. Draw the life cycle of a star like the Sun as a row of five pictures.",
+              "Read page 5. Add a second row for a massive star, splitting at the end into neutron star and black hole.",
+              "Work through the examples and the together questions.",
+              "Let the child do the practice alone."
+            ],
+            "mistakes": [
+              "Mixing up fission (splitting) and fusion (joining).",
+              "Mixing up the moderator (slows neutrons) and the control rods (absorb neutrons).",
+              "Thinking the Sun burns like a fire: it is powered by fusion, not burning.",
+              "Thinking the Sun will become a black hole: it is not massive enough; it will become a white dwarf."
+            ],
+            "ifStuck": "Remember: fission splits one heavy nucleus into two, and fusion joins two light nuclei into one. Then say which one powers the stars (fusion) and which one today's power stations use (fission).",
+            "stretch": "Ask: the Sun is about 4.6 billion years old and will stay on the main sequence for about another 5 billion years. About what fraction of its main sequence life has passed? (4.6 ÷ (4.6 + 5) = 4.6 ÷ 9.6, about 0.48, a little less than half.)"
+          }
+        },
+        {
+          "id": "sc-1517-c16-l5",
+          "title": "The solar system and the expanding universe",
+          "minutes": 45,
+          "goal": "By the end you can explain circular orbits as motion with a changing velocity held by gravity, relate orbital speed to orbit radius, explain red-shift and what it shows, and describe the Big Bang theory with its evidence, red-shift and the cosmic microwave background.",
+          "hook": "In 1964 two radio astronomers in the United States, Arno Penzias and Robert Wilson, could not get rid of a faint hiss in their big horn-shaped antenna. It came from every direction in the sky, day and night, all year. They checked every part of the equipment and even cleaned out the droppings of pigeons nesting in it, but the hiss stayed. Other scientists soon realised what it was: the faint, cooled glow of the universe when it was very young. The discovery, published in 1965, changed how we picture the beginning of everything. In this lesson you look at the evidence that the universe had a beginning and is still expanding.",
+          "warmUp": {
+            "question": "From the Earth and space chapter, what holds the planets in their orbits round the Sun?",
+            "options": [
+              "The pull of the Sun's gravity",
+              "The pressure of sunlight pushing them outwards",
+              "Magnetic forces between the planets"
+            ],
+            "answer": 0,
+            "explain": "The Sun's gravity pulls on each planet towards the Sun and bends its path into an orbit."
+          },
+          "pages": [
+            {
+              "heading": "Circular orbits",
+              "text": "The solar system formed about 4.6 billion years ago from a spinning cloud of gas and dust. The Sun formed at the centre, and the planets formed from the disc around it, which is why they all orbit in nearly the same flat plane and in the same direction. Most planets and moons move in orbits that are almost circles; comets move in long, stretched orbits called ellipses. Think about an object moving in a circle at a steady speed. Its speed does not change, but its direction changes all the time. Velocity is speed in a given direction, so its velocity is always changing. From the forces chapter, a changing velocity means the object is accelerating, and that needs a resultant force. For an orbit, the force is gravity, and it always points towards the centre of the circle: the Sun for a planet, the Earth for the Moon or a satellite. If gravity suddenly stopped, the object would carry on in a straight line in the direction it was moving at that moment, along a tangent to the circle.",
+              "board": [
+                "the solar system formed about 4.6 billion years ago from a spinning cloud",
+                "planets: nearly CIRCULAR orbits in one plane · comets: stretched ELLIPSES",
+                "steady SPEED in a circle, but the DIRECTION changes → VELOCITY changes",
+                "changing velocity = ACCELERATION → needs a resultant FORCE",
+                "the force is GRAVITY, pointing towards the CENTRE",
+                "no gravity → a straight line along a TANGENT"
+              ],
+              "check": {
+                "question": "A satellite moves in a circle at a steady speed. Is it accelerating?",
+                "options": [
+                  "Yes, because its direction, and so its velocity, keeps changing",
+                  "No, because its speed stays the same",
+                  "No, because there is no force on it in space"
+                ],
+                "answer": 0,
+                "explain": "Velocity includes direction. In a circle the direction changes all the time, so the velocity changes: the satellite is accelerating towards the centre, pulled by gravity."
+              }
+            },
+            {
+              "heading": "Orbit radius and speed",
+              "text": "The closer an object is to the body it orbits, the stronger the pull of gravity on it, so it must move faster to stay in its orbit instead of falling inwards. Further out, the pull is weaker and the orbital speed is lower. The planets show this clearly. By NASA's figures, Mercury, nearest the Sun, moves at about 47 km/s, the Earth at about 30 km/s and Neptune, the furthest planet, at only about 5.4 km/s. The further planets also have much longer paths, so their years are much longer. The same rule works for satellites round the Earth. The International Space Station, about 400 km up, moves at about 7.7 km/s and goes round in about 92 minutes. A geostationary satellite, about 36,000 km up, moves at only about 3.1 km/s and takes 24 hours. This also means that if a satellite's speed changes, the radius of its orbit must change too: to move to a higher, slower orbit, a spacecraft fires its engine to speed up, rises, and slows down as it climbs.",
+              "board": [
+                "CLOSER → stronger gravity → must move FASTER",
+                "FURTHER → weaker gravity → SLOWER and a longer path",
+                "Mercury about 47 km/s · Earth about 30 km/s · Neptune about 5.4 km/s (NASA)",
+                "ISS about 400 km up: about 7.7 km/s, about 92 minutes per orbit",
+                "geostationary about 36,000 km up: about 3.1 km/s, 24 hours",
+                "change the SPEED → the orbit RADIUS changes"
+              ],
+              "check": {
+                "question": "Which planet has the lowest orbital speed?",
+                "options": [
+                  "Neptune, the furthest from the Sun",
+                  "Mercury, the nearest to the Sun",
+                  "The Earth, the third from the Sun"
+                ],
+                "answer": 0,
+                "explain": "The further a planet is from the Sun, the weaker the pull and the slower it moves. Neptune moves at only about 5.4 km/s."
+              }
+            },
+            {
+              "heading": "Red-shift",
+              "text": "When light from a star or a galaxy is spread into a spectrum, it shows dark lines at exact wavelengths, made by elements such as hydrogen and calcium absorbing light. In a laboratory on Earth these lines are always in the same places. In the light from most galaxies, the same pattern of lines is there, but every line is shifted towards longer wavelengths, towards the red end of the spectrum. This is red-shift, and it shows that the galaxy is moving away from us: the waves are stretched out as the source moves away, much as the sound of a passing car's engine drops to a lower note as it moves away from you. The faster a galaxy moves away, the bigger its red-shift. In 1929 the American astronomer Edwin Hubble, using measurements of distances and red-shifts, showed that the further away a galaxy is, the bigger its red-shift, so the faster it is moving away. The Belgian scientist Georges Lemaître had already suggested this in 1927. The best explanation is that the whole universe is expanding: space itself is stretching, carrying the galaxies further apart. Never look at the Sun, not even through dark glasses, sunglasses, binoculars, a telescope, a camera or a phone, and never through a lens or in a mirror.",
+              "board": [
+                "spectra of galaxies show the same dark LINES as on Earth (hydrogen, calcium ...)",
+                "but SHIFTED to longer wavelengths, towards RED = RED-SHIFT",
+                "red-shift → the galaxy is moving AWAY · bigger red-shift → faster",
+                "Lemaître (1927), Hubble (1929): FURTHER galaxies have BIGGER red-shifts",
+                "→ the UNIVERSE is EXPANDING: space itself is stretching"
+              ],
+              "check": {
+                "question": "What did Hubble find in 1929?",
+                "options": [
+                  "The further away a galaxy is, the bigger its red-shift",
+                  "Nearby galaxies have bigger red-shifts than distant ones",
+                  "All galaxies are moving towards us at the same speed"
+                ],
+                "answer": 0,
+                "explain": "Hubble showed that more distant galaxies have bigger red-shifts, so they are moving away faster. This is evidence that the universe is expanding."
+              }
+            },
+            {
+              "heading": "The Big Bang theory",
+              "text": "If the galaxies are moving apart now, they must have been closer together in the past. Running the expansion backwards in time, everything in the universe was once packed into an extremely small, extremely hot and dense state. The Big Bang theory says that the universe began from this state and has been expanding and cooling ever since. From the rate of expansion and other measurements, scientists estimate that this was about 13.8 billion years ago; the European Space Agency's Planck mission gave this figure in 2018. The name is a little misleading: the Big Bang was not an explosion of matter into empty space, but the expansion of space itself, everywhere at once. As the young universe cooled, the first atoms of hydrogen and helium formed, and much later gravity pulled the gas into stars and galaxies. In 1948 another theory was put forward by Fred Hoyle, Hermann Bondi and Thomas Gold: the Steady State theory, which said that the universe has always existed and always looks the same, with new matter slowly made as it expands. For some years scientists argued over the two theories. As in every part of science, it was new evidence that decided between them.",
+              "board": [
+                "galaxies moving apart NOW → closer together in the PAST",
+                "BIG BANG: the universe began from an extremely small, hot, dense state",
+                "it has been EXPANDING and COOLING ever since",
+                "about 13.8 billion years ago (ESA Planck mission, 2018)",
+                "not an explosion INTO space: the expansion OF space",
+                "STEADY STATE theory (Hoyle, Bondi, Gold, 1948): always the same · decided by EVIDENCE"
+              ],
+              "check": {
+                "question": "What does the Big Bang theory say?",
+                "options": [
+                  "The universe began from an extremely hot, dense state and has been expanding and cooling since",
+                  "The universe has always existed and has always looked the same",
+                  "The universe began as a giant star that exploded into empty space"
+                ],
+                "answer": 0,
+                "explain": "The Big Bang theory says the universe began about 13.8 billion years ago from an extremely hot, dense state and has been expanding ever since. The Steady State theory said it has always looked the same."
+              }
+            },
+            {
+              "heading": "The cosmic microwave background",
+              "text": "If the universe began very hot, the light from that early time should still be around us. In the first few hundred thousand years, the universe was so hot and dense that light could not travel far. When it had cooled enough, about 380,000 years after the Big Bang by today's estimates, atoms formed and light could travel freely. As the universe expanded since then, that light has been stretched to much longer wavelengths, so today it should arrive as faint microwaves from every direction. In 1948 Ralph Alpher and Robert Herman predicted such a background. Penzias and Wilson found it by chance in 1964, and their report was published in 1965; they shared a Nobel Prize in Physics in 1978. This cosmic microwave background (CMB) matches a temperature of only about 2.7 degrees above absolute zero, about −270 °C. Satellites have since mapped it in great detail: COBE by NASA from 1989, WMAP by NASA, and Planck by ESA from 2009. The Steady State theory could not explain the CMB, but the Big Bang theory had predicted it. Questions remain: for example, scientists found in 1998 that the expansion is speeding up, and what drives this, called dark energy, is not yet known.",
+              "board": [
+                "early universe: too hot and dense for light to travel far",
+                "about 380,000 years: atoms formed → light travels freely",
+                "expansion STRETCHED that light → faint MICROWAVES from every direction",
+                "predicted 1948 (Alpher, Herman) · found 1964-65 (Penzias, Wilson) · Nobel 1978",
+                "CMB: about 2.7 degrees above absolute zero, about −270 °C",
+                "mapped by COBE (1989), WMAP, Planck (2009) · explained by the Big Bang, NOT Steady State"
+              ],
+              "check": {
+                "question": "Why is the cosmic microwave background strong evidence for the Big Bang theory?",
+                "options": [
+                  "The theory predicted a faint, cooled glow from the hot early universe, and it was found",
+                  "It shows that new matter is being made all the time as the universe expands",
+                  "It comes from the Sun, so it shows how the solar system began"
+                ],
+                "answer": 0,
+                "explain": "A hot early universe should leave light that has been stretched into microwaves arriving from every direction. The Big Bang theory predicted it; the Steady State theory could not explain it."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "The Earth orbits the Sun in a nearly circular path of radius about 150 million km, once in about 365.25 days. Find its orbital speed in km/s.",
+              "steps": [
+                "Distance round the orbit = 2πr = 2 × 3.14 × 150,000,000 km = about 942,000,000 km.",
+                "Time = 365.25 × 86,400 s = 31,557,600 s, about 3.16 × 10⁷ s.",
+                "Speed = distance ÷ time = 9.42 × 10⁸ ÷ 3.16 × 10⁷ = about 29.8 km/s.",
+                "Check: this agrees with NASA's figure of about 30 km/s."
+              ],
+              "answer": "About 30 km/s"
+            },
+            {
+              "problem": "The ISS orbits about 400 km above the Earth's surface, and the Earth's radius is about 6,370 km. It goes round in about 92 minutes. Find its speed.",
+              "steps": [
+                "Radius of the orbit = 6,370 + 400 = 6,770 km.",
+                "Distance round = 2 × 3.14 × 6,770 = about 42,500 km.",
+                "Time = 92 × 60 = 5,520 s.",
+                "Speed = 42,500 ÷ 5,520 = about 7.7 km/s. Check: 7.7 × 5,520 = 42,504 km."
+              ],
+              "answer": "About 7.7 km/s"
+            },
+            {
+              "problem": "Made-up data: galaxy A is 100 million light years away and moving away at about 2,200 km/s. Galaxy B is moving away at about 6,600 km/s. If speed is in proportion to distance, about how far away is B?",
+              "steps": [
+                "Hubble's pattern: speed of moving away is in proportion to distance.",
+                "B is moving 6,600 ÷ 2,200 = 3 times as fast as A.",
+                "So B is about 3 times as far away: 3 × 100 million = 300 million light years.",
+                "Check: 2,200 ÷ 100 = 22 km/s per million light years, and 22 × 300 = 6,600 km/s."
+              ],
+              "answer": "About 300 million light years (made-up data)"
+            }
+          ],
+          "together": [
+            {
+              "question": "Why is red-shift evidence that the universe is expanding?",
+              "options": [
+                "Galaxies further away have bigger red-shifts, so they are moving away faster, as if space is stretching",
+                "All galaxies have exactly the same red-shift, so they are all at the same distance",
+                "Red-shift shows that galaxies are getting hotter and glowing redder"
+              ],
+              "answer": 0,
+              "explain": "Red-shift shows a galaxy moving away. Because more distant galaxies move away faster, the pattern fits a universe in which space is stretching everywhere."
+            },
+            {
+              "question": "Why did most scientists come to accept the Big Bang theory rather than the Steady State theory?",
+              "options": [
+                "The cosmic microwave background, predicted by the Big Bang theory, was found in 1964-65",
+                "The Steady State theory was never written down clearly",
+                "A photograph of the Big Bang was taken in 1929"
+              ],
+              "answer": 0,
+              "explain": "Both theories fitted red-shift. The CMB fitted the Big Bang theory and could not be explained by the Steady State theory, so the evidence decided."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What force keeps the Moon in its orbit round the Earth?",
+              "options": [
+                "Gravity",
+                "Friction",
+                "Magnetism"
+              ],
+              "answer": 0,
+              "explain": "The Earth's gravity pulls the Moon towards the centre of its orbit."
+            },
+            {
+              "question": "For an object in a steady circular orbit, which stays the same?",
+              "options": [
+                "Its speed",
+                "Its velocity",
+                "Its direction"
+              ],
+              "answer": 0,
+              "explain": "Its speed is steady, but its direction keeps changing, so its velocity changes."
+            },
+            {
+              "question": "What happens to orbital speed as the radius of an orbit gets bigger?",
+              "options": [
+                "It gets smaller",
+                "It gets bigger",
+                "It stays the same"
+              ],
+              "answer": 0,
+              "explain": "Further out, gravity is weaker, so a smaller speed keeps the object in orbit. Neptune moves far more slowly than Mercury."
+            },
+            {
+              "question": "What does red-shift in the light from a galaxy tell us?",
+              "options": [
+                "The galaxy is moving away from us",
+                "The galaxy is moving towards us",
+                "The galaxy is made only of red stars"
+              ],
+              "answer": 0,
+              "explain": "Light from a source moving away is stretched to longer wavelengths, towards the red end of the spectrum."
+            },
+            {
+              "question": "About how long ago did the Big Bang happen, by ESA's Planck estimate?",
+              "options": [
+                "About 13.8 billion years ago",
+                "About 4.6 billion years ago",
+                "About 380,000 years ago"
+              ],
+              "answer": 0,
+              "explain": "About 13.8 billion years ago. The solar system formed about 4.6 billion years ago, and light began to travel freely about 380,000 years after the Big Bang."
+            },
+            {
+              "question": "Who found the cosmic microwave background in 1964-65?",
+              "options": [
+                "Arno Penzias and Robert Wilson",
+                "Edwin Hubble and Georges Lemaître",
+                "Fred Hoyle and Hermann Bondi"
+              ],
+              "answer": 0,
+              "explain": "Penzias and Wilson found the CMB by chance with a radio antenna. Hubble and Lemaître worked on red-shift, and Hoyle and Bondi proposed the Steady State theory."
+            },
+            {
+              "question": "Made-up data: a galaxy 50 million light years away moves away at 1,100 km/s. If speed is in proportion to distance, how fast does a galaxy 200 million light years away move?",
+              "options": [
+                "4,400 km/s",
+                "2,200 km/s",
+                "275 km/s"
+              ],
+              "answer": 0,
+              "explain": "200 ÷ 50 = 4 times as far, so 4 times as fast: 4 × 1,100 = 4,400 km/s. Check: 4,400 ÷ 200 = 22 and 1,100 ÷ 50 = 22 km/s per million light years."
+            },
+            {
+              "question": "Lucas says: 'The Big Bang was an explosion at one point in empty space, and we are far from that point.' What is right?",
+              "options": [
+                "The Big Bang was the expansion of space itself everywhere at once, so there is no centre to be far from",
+                "He is right: the Big Bang happened at the centre of the Milky Way",
+                "The Big Bang happened inside the Sun, about 4.6 billion years ago"
+              ],
+              "answer": 0,
+              "explain": "The theory describes space itself expanding everywhere. Every galaxy sees the others moving away, so no place is the centre."
+            }
+          ],
+          "remember": [
+            "In a circular orbit the speed is steady but the velocity changes; gravity towards the centre gives the acceleration.",
+            "Closer orbits are faster: Mercury about 47 km/s, Earth about 30 km/s, Neptune about 5.4 km/s (NASA).",
+            "Red-shift: galaxies' light is stretched towards red; further galaxies move away faster (Lemaître 1927, Hubble 1929).",
+            "Big Bang: the universe began about 13.8 billion years ago (ESA Planck, 2018) from a hot, dense state and is expanding.",
+            "The CMB, found 1964-65 by Penzias and Wilson, is the cooled glow of the early universe, about −270 °C.",
+            "Never look at the Sun, not even through dark glasses, sunglasses, binoculars, a telescope, a camera or a phone, and never through a lens or in a mirror."
+          ],
+          "activity": {
+            "title": "An expanding line of galaxies",
+            "materials": [
+              "a wide, flat elastic band or a strip of elastic about 20 cm long",
+              "a pen that writes on it",
+              "a ruler and a pencil and paper"
+            ],
+            "steps": [
+              "Lay the elastic flat on a table without stretching it. Mark five dots along it, 2 cm apart, and label them A, B, C, D and E.",
+              "Choose dot A as 'our galaxy'. Measure and write down the distance from A to each of the other dots.",
+              "Hold the ends and stretch the elastic slowly and gently along the ruler until A to B is 3 cm. Keep it low over the table.",
+              "Measure again from A to each dot, and work out how far each dot moved away from A.",
+              "Which dot moved away the most? Is the distance each dot moved in proportion to its starting distance?",
+              "Now choose dot C as 'our galaxy' and look again. Write one sentence about why every galaxy sees the others moving away."
+            ],
+            "safety": "Stretch the elastic slowly and only a little, keep it low over the table and pointed away from faces and eyes, and let it go back gently, because a stretched band can snap or fly off."
+          },
+          "tutor": {
+            "prepare": "Find a wide elastic band or a strip of elastic, a pen and a ruler. Read the five pages and the examples (15 minutes). A calculator helps with the orbit sums; many calculators have a π key.",
+            "steps": [
+              "Ask the warm-up question. Say: Never look at the Sun, not even through dark glasses, sunglasses, binoculars, a telescope, a camera or a phone, and never through a lens or in a mirror.",
+              "Read the hook and page 1. Ask: how can something be accelerating if its speed is not changing? (Its direction is changing.)",
+              "Read page 2 and work example 1 together with the calculator.",
+              "Read page 3. Draw two spectra one above the other: the lab lines and the same lines shifted towards red.",
+              "Do the elastic activity together. Ask: what does the stretching elastic stand for? (Space itself expanding.)",
+              "Read page 4. Ask the child to say what each theory, Big Bang and Steady State, would predict.",
+              "Read page 5. Ask: what evidence decided between the two theories? (The CMB.)",
+              "Work through the examples and the together questions, then let the child do the practice alone."
+            ],
+            "mistakes": [
+              "Thinking an object at steady speed in a circle is not accelerating.",
+              "Thinking red-shift means a galaxy is made of red stars or is getting hotter.",
+              "Picturing the Big Bang as an explosion at one point in empty space.",
+              "Thinking the CMB comes from the Sun or from our galaxy: it comes from every direction."
+            ],
+            "ifStuck": "Line up the evidence in two steps: red-shift shows the universe is expanding now; the CMB shows it was once very hot and dense. Together they support the Big Bang.",
+            "stretch": "Ask: Hubble's pattern gives about 22 km/s for each million light years (an example value). Light travels about 300,000 km/s. At about what distance would a galaxy move away at the speed of light by this pattern? (300,000 ÷ 22 = about 13,600 million light years, about 13.6 billion light years.)"
+          }
+        }
+      ],
+      "test": [
+        {
+          "question": "What did Rutherford's nuclear model of 1911 replace?",
+          "options": [
+            "The plum pudding model, with positive charge spread through the atom",
+            "Bohr's model, with electrons in fixed shells",
+            "Chadwick's model, with neutrons in the nucleus"
+          ],
+          "answer": 0,
+          "explain": "The gold foil results from 1909 could not be explained by Thomson's plum pudding model of 1904, so Rutherford proposed the nuclear model in 1911. Bohr's shells (1913) and the neutron (1932) came later."
+        },
+        {
+          "question": "Cobalt-60 has Z = 27. How many neutrons does it have?",
+          "options": [
+            "33",
+            "27",
+            "60"
+          ],
+          "answer": 0,
+          "explain": "Neutrons = A − Z = 60 − 27 = 33. Check: 27 + 33 = 60."
+        },
+        {
+          "question": "Which radiation is stopped by a few millimetres of aluminium but passes through paper?",
+          "options": [
+            "Beta",
+            "Alpha",
+            "Gamma"
+          ],
+          "answer": 0,
+          "explain": "Alpha is stopped by paper, and gamma passes through aluminium and is only reduced by thick lead or concrete. Beta passes through paper and is stopped by a few millimetres of aluminium."
+        },
+        {
+          "question": "Uranium-238 (Z = 92) decays by alpha emission. What is the new nucleus?",
+          "options": [
+            "Thorium-234, Z = 90",
+            "Neptunium-238, Z = 93",
+            "Uranium-234, Z = 92"
+          ],
+          "answer": 0,
+          "explain": "Alpha decay: A − 4 = 234 and Z − 2 = 90, which is thorium. Check: 234 + 4 = 238 and 90 + 2 = 92."
+        },
+        {
+          "question": "What is the difference between irradiation and contamination?",
+          "options": [
+            "Irradiation is exposure from outside and does not make an object radioactive; contamination puts radioactive atoms on or in it",
+            "Irradiation makes an object radioactive for ever; contamination never does",
+            "They are two names for the same thing"
+          ],
+          "answer": 0,
+          "explain": "Irradiated objects, such as gamma-sterilised tools, are not radioactive afterwards. Contaminated objects carry radioactive atoms until they are removed or decay."
+        },
+        {
+          "question": "By UNSCEAR's 2008 report, about what is the world average yearly dose from natural background radiation?",
+          "options": [
+            "About 2.4 mSv",
+            "About 24 mSv",
+            "About 0.024 mSv"
+          ],
+          "answer": 0,
+          "explain": "UNSCEAR gave about 2.4 mSv a year from natural sources, with radon making up about half."
+        },
+        {
+          "question": "A made-up source has an activity of 3,200 Bq and a half-life of 4 hours. What is its activity after 12 hours?",
+          "options": [
+            "400 Bq",
+            "800 Bq",
+            "1,067 Bq"
+          ],
+          "answer": 0,
+          "explain": "12 ÷ 4 = 3 half-lives: 3,200 → 1,600 → 800 → 400 Bq. Check: 400 × 8 = 3,200."
+        },
+        {
+          "question": "Why is an isotope with a half-life of a few hours, giving out gamma, used as a tracer for buried pipes?",
+          "options": [
+            "Gamma passes through the soil to a detector, and little is left after the job",
+            "Gamma is stopped by the pipe, so it cannot leak out",
+            "A short half-life makes it give out alpha particles that pass through soil"
+          ],
+          "answer": 0,
+          "explain": "Gamma can pass through the soil above the pipe, and the short half-life means the activity soon falls to a very low level."
+        },
+        {
+          "question": "In a nuclear reactor, what do the control rods do?",
+          "options": [
+            "Absorb neutrons so the chain reaction stays steady or stops",
+            "Slow the neutrons down so more fissions happen",
+            "Turn the steam into electricity"
+          ],
+          "answer": 0,
+          "explain": "Control rods absorb neutrons. The moderator slows neutrons, and the turbine and generator make the electricity."
+        },
+        {
+          "question": "What powers the Sun?",
+          "options": [
+            "Nuclear fusion of hydrogen into helium in its core",
+            "Nuclear fission of uranium in its core",
+            "Burning of gas in oxygen, like a fire"
+          ],
+          "answer": 0,
+          "explain": "In the Sun's core, at about 15 million °C, hydrogen nuclei fuse into helium, releasing energy. Never look at the Sun, not even through dark glasses, sunglasses, binoculars, a telescope, a camera or a phone, and never through a lens or in a mirror."
+        },
+        {
+          "question": "What will a star like the Sun become at the end of its life?",
+          "options": [
+            "A white dwarf, after a red giant stage",
+            "A black hole, after a supernova",
+            "A neutron star, after a supernova"
+          ],
+          "answer": 0,
+          "explain": "A star like the Sun swells into a red giant, loses its outer layers and leaves a white dwarf. Only much more massive stars end as neutron stars or black holes."
+        },
+        {
+          "question": "Which two pieces of evidence support the Big Bang theory?",
+          "options": [
+            "The red-shift of distant galaxies and the cosmic microwave background",
+            "The half-life of carbon-14 and the age of old wood",
+            "The tides on the Earth and the phases of the Moon"
+          ],
+          "answer": 0,
+          "explain": "Red-shift that grows with distance shows the universe is expanding, and the CMB, found in 1964-65, is the cooled glow of the hot early universe."
+        }
+      ]
     }
   ]
 }

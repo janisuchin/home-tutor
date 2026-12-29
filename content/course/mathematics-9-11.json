@@ -22033,58 +22033,78 @@
       "id": "ma-911-c16",
       "n": 16,
       "title": "Data and chance: graphs, pie charts, averages and likelihood",
-      "bigIdea": "Graphs show patterns in data, an average gives one number that stands for a whole set, and chance can be described in words and as a number from 0 to 1.",
+      "bigIdea": "Tables and graphs show patterns in data, an average gives one number that stands for a whole set, and chance can be described in words and as a number from 0 to 1.",
       "learn": [
+        "Collect data in a tally chart and a frequency table, and read data from tables",
         "Read and draw bar graphs and line graphs",
-        "Read and draw simple pie charts",
-        "Read data from tables",
-        "Calculate the mean and say when it is a fair summary",
-        "Describe how likely an event is, from impossible to certain",
-        "Give a probability as a fraction from 0 to 1"
+        "Read and draw simple pie charts with halves, quarters and eighths",
+        "Find the mean, the median, the mode and the range of a small list, and say when the mean is a fair summary",
+        "Describe how likely an event is, from impossible to certain, on a scale from 0 to 1",
+        "Give a probability as a fraction from 0 to 1 for coins, dice, spinners, cards and counters in a bag"
       ],
       "plan": [
-        "Bar graphs and line graphs",
+        "Tables, bar graphs and line graphs",
         "Pie charts",
-        "The mean as a fair share",
+        "Averages: the mean as a fair share, the median and the mode",
         "How likely? From impossible to certain",
         "Probability as a number"
       ],
       "words": [
         {
+          "word": "table",
+          "meaning": "a grid of rows and columns that sets out data clearly so it is easy to read"
+        },
+        {
+          "word": "frequency",
+          "meaning": "how many times something happens or how many times an answer is given"
+        },
+        {
           "word": "line graph",
-          "meaning": ""
+          "meaning": "a graph of points joined by straight lines, often used to show how something changes over time"
         },
         {
           "word": "pie chart",
-          "meaning": ""
-        },
-        {
-          "word": "table",
-          "meaning": ""
-        },
-        {
-          "word": "mean",
-          "meaning": ""
+          "meaning": "a circle cut into slices, where each slice shows what fraction of the whole data one group is"
         },
         {
           "word": "average",
-          "meaning": ""
+          "meaning": "one number that stands for a whole set of numbers, such as the mean, the median or the mode"
         },
         {
-          "word": "likely",
-          "meaning": ""
+          "word": "mean",
+          "meaning": "the total of all the values shared out equally: add the values and divide by how many there are"
         },
         {
-          "word": "certain",
-          "meaning": ""
+          "word": "median",
+          "meaning": "the middle value when the values are put in order"
+        },
+        {
+          "word": "mode",
+          "meaning": "the value or answer that appears most often"
+        },
+        {
+          "word": "range",
+          "meaning": "the largest value take away the smallest value; it shows how spread out the data is"
         },
         {
           "word": "impossible",
-          "meaning": ""
+          "meaning": "cannot happen at all; its probability is 0"
+        },
+        {
+          "word": "likely",
+          "meaning": "will probably happen; more likely to happen than not"
+        },
+        {
+          "word": "even chance",
+          "meaning": "just as likely to happen as not to happen; a probability of 1/2"
+        },
+        {
+          "word": "certain",
+          "meaning": "will happen for sure; its probability is 1"
         },
         {
           "word": "probability",
-          "meaning": ""
+          "meaning": "a number from 0 to 1 that says how likely something is to happen"
         }
       ],
       "boards": [
@@ -22128,8 +22148,1646 @@
         "mf-bar-line-graphs",
         "mf-chance"
       ],
-      "hardPart": "Children think the mean must be one of the numbers in the data, and believe a coin that landed heads three times is due a tails.",
-      "teachTip": "Level out towers of cubes to show the mean as a fair share, and toss a coin 20 times, tallying the results to talk about chance."
+      "hardPart": "Children think the mean must be one of the numbers in the data, find the median without putting the values in order first, and think a bigger pie-chart slice always means more people. They also believe a coin that landed heads three times is due a tails.",
+      "teachTip": "Level out towers of cubes to show the mean as a fair share, and line up number cards to find the middle value. Toss a coin 20 times and tally the results to talk about chance, and remind the child that the coin does not remember what it did before.",
+      "lessons": [
+        {
+          "id": "ma-911-c16-l1",
+          "title": "Tables, bar graphs and line graphs",
+          "minutes": 40,
+          "goal": "By the end you can collect data in a tally chart and a frequency table, read and draw a bar graph, and read and draw a line graph that shows a change over time.",
+          "hook": "The leaders of a made-up sports club want to know how the children travel to the park on sports day, so that they can plan where bicycles go and where the bus stops. A long list of answers is hard to read. Put into a table or a graph, the same answers show quickly which way is the most common. Graphs are used everywhere: to show the weather, how plants grow and how many people visit a library. Today you collect data, read it and draw it.",
+          "warmUp": {
+            "question": "How many tally marks are 2 gates and 4 lines?",
+            "options": [
+              "14",
+              "6",
+              "24"
+            ],
+            "answer": 0,
+            "explain": "Each gate stands for 5. Count the gates in fives: 5, 10. Then count on the 4 lines: 11, 12, 13, 14."
+          },
+          "pages": [
+            {
+              "heading": "Tally charts and frequency tables",
+              "text": "Data is a set of answers or measurements. To collect it, we ask a question, such as: how did you travel to the park today? Each time a child answers, we draw a tally mark next to their answer. Every fifth mark goes across the four before it to make a gate, so the marks are quick to count. When the counting is done, we write each total as a number. The number of times an answer is given is called its frequency. A frequency table has one column for the answers and one for the frequencies. In a made-up club, 24 children answered: 9 walked, 6 came by bus, 5 came by car and 4 cycled. Always add the frequencies to check: 9 + 6 + 5 + 4 = 24, the same as the number of children asked.",
+              "board": [
+                "question: how did you travel to the park?   (made-up data)",
+                "walk      a gate and ||||       frequency 9",
+                "bus       a gate and |          frequency 6",
+                "car       a gate                frequency 5",
+                "bicycle   ||||                  frequency 4",
+                "check the total: 9 + 6 + 5 + 4 = 24 children"
+              ],
+              "check": {
+                "question": "A frequency table shows cat 7, dog 5 and fish 3. How many pets were counted altogether?",
+                "options": [
+                  "15",
+                  "12",
+                  "7"
+                ],
+                "answer": 0,
+                "explain": "Add all the frequencies: 7 + 5 + 3 = 15 pets. 12 leaves out the fish, and 7 is only the cats."
+              }
+            },
+            {
+              "heading": "Reading a bar graph",
+              "text": "A bar graph shows each frequency as a bar. Before you read any bar, read the parts of the graph. The title says what the data is about. The axis along the bottom names the groups, and the axis going up has a scale with numbers. Read the scale first: it starts at 0 and goes up in equal steps, such as 1s, 2s, 5s or 10s. In a made-up graph of favourite fruits, the scale goes up in 2s. The mango bar reaches 8, the banana bar 6 and the orange bar 3, halfway between 2 and 4. The apple bar ends halfway between 4 and 6, so it shows 5. Now you can compare: 8 − 3 = 5 more children chose mango than orange.",
+              "board": [
+                "read the TITLE, the LABELS and the SCALE first",
+                "scale in 2s: 0, 2, 4, 6, 8, 10",
+                "mango 8   banana 6   apple 5   orange 3   (made-up data)",
+                "a bar halfway between 4 and 6 shows 5",
+                "how many more chose mango than orange?  8 − 3 = 5"
+              ],
+              "check": {
+                "question": "On a bar graph, the scale goes up in 2s. The bar for apple ends halfway between 4 and 6. How many children chose apple?",
+                "options": [
+                  "5",
+                  "4",
+                  "6"
+                ],
+                "answer": 0,
+                "explain": "Halfway between 4 and 6 is 5, because 4 + 1 = 5 and 5 + 1 = 6. So 5 children chose apple."
+              }
+            },
+            {
+              "heading": "Drawing a bar graph",
+              "text": "To draw a bar graph from a frequency table, work in this order. First, write a title. Second, draw the two axes with a ruler and label them: the groups along the bottom and the frequency going up. Third, choose a scale. Look at the largest frequency and pick equal steps that reach it and fit your paper. For the travel data the largest frequency is 9, so steps of 2 from 0 to 10 work well. Fourth, draw the bars. Make every bar the same width, leave the same gap between bars, and stop each bar exactly at its frequency. The bar for walk stops at 9, halfway between 8 and 10. Last, check every bar against the table before you finish.",
+              "board": [
+                "1st  title",
+                "2nd  axes with a ruler, and labels on both",
+                "3rd  scale: start at 0, equal steps that reach the largest frequency",
+                "4th  bars: same width, same gaps, each one stops at its frequency",
+                "last  check every bar against the table"
+              ],
+              "check": {
+                "question": "The largest frequency in a table is 18, and the frequency axis has room for 10 equal steps. Which scale fits best?",
+                "options": [
+                  "Steps of 2, from 0 to 20",
+                  "Steps of 1, from 0 to 10",
+                  "Steps of 5, from 5 to 50"
+                ],
+                "answer": 0,
+                "explain": "Ten steps of 2 go from 0 to 20, which reaches 18 and fits. Steps of 1 stop at 10, which is too short, and a scale must start at 0, not at 5."
+              }
+            },
+            {
+              "heading": "Line graphs show change over time",
+              "text": "Some data is measured again and again over time, such as the height of a plant every week. A line graph is good for this. Time goes along the bottom axis, and the measurement goes up the side. Each measurement is plotted as a point, and the points are joined with straight lines. Here is a made-up example of a bean plant measured once a week: week 1, 2 cm; week 2, 5 cm; week 3, 9 cm; week 4, 12 cm; week 5, 14 cm; week 6, 15 cm. The line goes up all the time, so the plant kept growing. Where the line is steepest, the plant grew fastest: from week 2 to week 3 it grew 9 − 5 = 4 cm. At the end the line is almost flat, because it grew only 1 cm.",
+              "board": [
+                "bean plant (made-up example data)",
+                "week:        1   2   3   4    5    6",
+                "height (cm): 2   5   9   12   14   15",
+                "growth:        +3  +4  +3   +2   +1",
+                "steepest line = fastest growth (week 2 to week 3: 4 cm)"
+              ],
+              "check": {
+                "question": "Using the bean plant data, between which two weeks did the plant grow the most?",
+                "options": [
+                  "Week 2 and week 3",
+                  "Week 5 and week 6",
+                  "Week 1 and week 2"
+                ],
+                "answer": 0,
+                "explain": "Find each growth: 3, 4, 3, 2 and 1 cm. The biggest is 9 − 5 = 4 cm, from week 2 to week 3. From week 1 to week 2 the plant grew 3 cm."
+              }
+            },
+            {
+              "heading": "Drawing a line graph, and choosing the graph",
+              "text": "To draw a line graph, put time along the bottom in equal steps, such as weeks or hours. Choose a scale up the side that starts at 0 and reaches the largest measurement. Plot each point carefully with a small cross: go along to the time, then up to the measurement. Join the crosses in order with a ruler. Give the graph a title and label both axes, with units such as cm or hours. Which graph should you use? A bar graph is best when the data is in separate groups, such as kinds of fruit or ways to travel. A line graph is best when one thing is measured again and again over time, because the line shows how it rises and falls.",
+              "board": [
+                "time along the bottom, equal steps",
+                "plot: along to the time, then up to the value, mark x",
+                "join the crosses IN ORDER with a ruler",
+                "separate groups (fruits, pets, colours) -> bar graph",
+                "one thing measured over time (height, temperature) -> line graph"
+              ],
+              "check": {
+                "question": "Which of these data sets suits a line graph best?",
+                "options": [
+                  "The height of a sunflower measured every week",
+                  "The favourite colours of the children in a class",
+                  "The kinds of pets owned by children in a club"
+                ],
+                "answer": 0,
+                "explain": "The sunflower is one thing measured again and again over time, so a line graph shows how it grows. Colours and kinds of pets are separate groups, so they suit a bar graph."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Fifteen children in a made-up class named their favourite colour: red, blue, blue, green, red, blue, yellow, red, blue, green, blue, red, yellow, blue, green. Make a frequency table.",
+              "steps": [
+                "Write the four colours in the first column: red, blue, green, yellow.",
+                "Go through the list once, from the start, and draw one tally mark for each answer. Cross out each answer as you tally it, so none is counted twice.",
+                "Count the tally marks: red 4, blue 6, green 3, yellow 2.",
+                "Check the total: 4 + 6 + 3 + 2 = 15, which is the number of children. Blue is the most common answer."
+              ],
+              "answer": "red 4, blue 6, green 3, yellow 2 (total 15)"
+            },
+            {
+              "problem": "A bar graph shows the books a made-up school library lent in one week, with a scale in 2s: Monday 12, Tuesday 8, Wednesday 15, Thursday 10, Friday 5. How many books were lent altogether, and how many more on the busiest day than on the quietest day?",
+              "steps": [
+                "Read the scale first: it goes up in 2s, so the Wednesday bar ends halfway between 14 and 16, at 15, and the Friday bar halfway between 4 and 6, at 5.",
+                "Add all five days: 12 + 8 + 15 + 10 + 5 = 50 books.",
+                "The busiest day has the tallest bar, Wednesday with 15. The quietest day has the shortest bar, Friday with 5.",
+                "Find the difference: 15 − 5 = 10. Check by adding again in a different order: 15 + 5 + 12 + 8 + 10 = 50."
+              ],
+              "answer": "50 books; 10 more on Wednesday than on Friday"
+            },
+            {
+              "problem": "A line graph shows the air temperature in a made-up town on one spring day: 6 am, 14 °C; 9 am, 18 °C; 12 noon, 24 °C; 3 pm, 26 °C; 6 pm, 21 °C; 9 pm, 17 °C. When was it warmest, and in which three hours did the temperature rise fastest?",
+              "steps": [
+                "The highest point on the line is at 3 pm, with 26 °C, so that was the warmest time.",
+                "Work out each change: 6 am to 9 am, 18 − 14 = 4 degrees up; 9 am to noon, 24 − 18 = 6 up; noon to 3 pm, 26 − 24 = 2 up.",
+                "After 3 pm the line goes down: 26 − 21 = 5 degrees down, then 21 − 17 = 4 down.",
+                "The biggest rise is 6 degrees, from 9 am to 12 noon, where the line is steepest going up."
+              ],
+              "answer": "Warmest at 3 pm (26 °C); fastest rise from 9 am to 12 noon (6 degrees)"
+            }
+          ],
+          "together": [
+            {
+              "question": "In a tally chart, the row for bus has 3 gates and 2 lines. What number goes in the frequency column?",
+              "options": [
+                "17",
+                "5",
+                "32"
+              ],
+              "answer": 0,
+              "explain": "Count the gates in fives: 5, 10, 15. Then count on the 2 lines: 16, 17. The frequency is 17."
+            },
+            {
+              "question": "The scale of a bar graph goes up in 10s. The bar for football ends halfway between 20 and 30. How many children chose football?",
+              "options": [
+                "25",
+                "20",
+                "30"
+              ],
+              "answer": 0,
+              "explain": "Halfway between 20 and 30 is 25, because 20 + 5 = 25 and 25 + 5 = 30."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What does the frequency column of a table show?",
+              "options": [
+                "How many times each answer was given",
+                "The order in which the answers came",
+                "Which answer the person asking liked best"
+              ],
+              "answer": 0,
+              "explain": "Frequency means how many times. The frequency column gives the number of times each answer was given."
+            },
+            {
+              "question": "How do you write 13 as tally marks?",
+              "options": [
+                "2 gates and 3 lines",
+                "1 gate and 3 lines",
+                "3 gates and 1 line"
+              ],
+              "answer": 0,
+              "explain": "13 = 5 + 5 + 3, so it is 2 gates and 3 lines. 1 gate and 3 lines is 8, and 3 gates and 1 line is 16."
+            },
+            {
+              "question": "A made-up table of pets shows cat 6, dog 9, fish 4 and rabbit 2. How many more dogs than fish are there?",
+              "options": [
+                "5",
+                "13",
+                "4"
+              ],
+              "answer": 0,
+              "explain": "Take away to compare: 9 − 4 = 5 more dogs than fish. 13 is what you get if you add them."
+            },
+            {
+              "question": "Using the same pets table (cat 6, dog 9, fish 4, rabbit 2), how many pets are there altogether?",
+              "options": [
+                "21",
+                "19",
+                "17"
+              ],
+              "answer": 0,
+              "explain": "Add all four frequencies: 6 + 9 + 4 + 2 = 21. Check in another order: 9 + 6 = 15, 15 + 4 = 19, 19 + 2 = 21."
+            },
+            {
+              "question": "The scale of a bar graph goes up in 2s. A bar ends halfway between 14 and 16. What does it show?",
+              "options": [
+                "15",
+                "14",
+                "16"
+              ],
+              "answer": 0,
+              "explain": "Halfway between 14 and 16 is 15, because 14 + 1 = 15 and 15 + 1 = 16."
+            },
+            {
+              "question": "A line graph of a made-up plant shows 3 cm in week 1 and 15 cm in week 4. How much did the plant grow from week 1 to week 4?",
+              "options": [
+                "12 cm",
+                "18 cm",
+                "5 cm"
+              ],
+              "answer": 0,
+              "explain": "Growth is the difference: 15 − 3 = 12 cm. 18 cm comes from adding the two heights, which does not give the growth."
+            },
+            {
+              "question": "What should the scale on a bar graph do?",
+              "options": [
+                "Start at 0 and go up in equal steps",
+                "Start at the smallest number in the data",
+                "Change the size of its steps to fit each bar"
+              ],
+              "answer": 0,
+              "explain": "A scale starts at 0 and goes up in equal steps, so that the length of every bar can be compared fairly."
+            },
+            {
+              "question": "A made-up shop sold juice cartons on four days: Monday 14, Tuesday 20, Wednesday 11 and Thursday 25. Which two days together sold as many as Thursday?",
+              "options": [
+                "Monday and Wednesday",
+                "Monday and Tuesday",
+                "Tuesday and Wednesday"
+              ],
+              "answer": 0,
+              "explain": "Monday and Wednesday: 14 + 11 = 25, the same as Thursday. Monday and Tuesday make 34, and Tuesday and Wednesday make 31."
+            }
+          ],
+          "remember": [
+            "Tally marks: every fifth mark goes across to make a gate. Count the gates in fives.",
+            "Frequency means how many times. Add the frequencies to check the total.",
+            "Read the title, the labels and the scale of a graph before you read the bars.",
+            "A scale starts at 0 and goes up in equal steps.",
+            "A bar graph compares separate groups; a line graph shows how one thing changes over time.",
+            "On a line graph, the steepest part shows the fastest change."
+          ],
+          "activity": {
+            "title": "Our own survey and bar graph",
+            "materials": [
+              "paper and a pencil",
+              "squared paper if you have it",
+              "a ruler",
+              "coloured pencils"
+            ],
+            "steps": [
+              "Choose a question with four or five answers to pick from, such as: which fruit do you like best? or which colour do you like best?",
+              "Ask people at home who are happy to answer, or use made-up answers for 20 children. Draw a tally mark for each answer.",
+              "Turn the tally chart into a frequency table, and check that the frequencies add up to the number of answers.",
+              "Draw a bar graph with a title, labels and a scale that starts at 0 and goes up in equal steps.",
+              "Write two sentences about your graph, such as which answer was the most common and how many more chose it than the least common answer."
+            ]
+          },
+          "tutor": {
+            "prepare": "Paper, squared paper if you have it, a ruler and coloured pencils. Read the pages yourself first (5 minutes).",
+            "steps": [
+              "Ask the warm-up question. Remind the child that a gate stands for 5.",
+              "Show: the travel data as a tally chart, then as a frequency table. Ask: how can we check that no one was missed?",
+              "Show: the parts of a bar graph. Point to the title, the labels and the scale before reading any bar.",
+              "Do: read a bar that ends halfway between two numbers on the scale. Ask: what number is halfway?",
+              "Show: the order for drawing a bar graph, and choose a scale for the travel data together.",
+              "Show: the bean plant line graph. Ask: where did the plant grow fastest, and how can you tell from the line?",
+              "Work through the examples and the together questions, then let the child do the practice alone.",
+              "Finish with the survey and bar graph activity."
+            ],
+            "mistakes": [
+              "Reading a bar before reading the scale: always find out what each step is worth first.",
+              "Starting the scale at a number other than 0, or using steps that are not equal.",
+              "Forgetting to check that the frequencies add up to the number of answers.",
+              "Joining the points of a line graph out of order, or using a line graph for separate groups such as colours."
+            ],
+            "ifStuck": "Go back to real objects. Line up coloured pencils or paper squares in rows, one for each answer, so the rows become a picture of a bar graph. Then draw the same rows on squared paper, one square for each answer.",
+            "stretch": "Ask: the made-up plant grew 3, 4, 3, 2 and 1 cm in the five weeks between week 1 and week 6. If it had kept growing 4 cm every week from 2 cm in week 1, how tall would it be in week 6? (2 + 5 × 4 = 22 cm, which is 7 cm more than the real 15 cm.)"
+          }
+        },
+        {
+          "id": "ma-911-c16-l2",
+          "title": "Pie charts",
+          "minutes": 35,
+          "goal": "By the end you can read a pie chart as fractions of a whole, work out how many each slice stands for, and draw a simple pie chart with halves, quarters and eighths.",
+          "hook": "Imagine 40 children in a made-up club voting for the place of their next trip. A bar graph shows how many chose each place. But sometimes the question is different: did half of the children choose the museum? Did more than a quarter choose the farm? A pie chart answers questions like these quickly, because it shows every group as a slice of one whole circle. Today you use the fractions you already know to read and draw pie charts.",
+          "warmUp": {
+            "question": "What is 1/4 of 20?",
+            "options": [
+              "5",
+              "4",
+              "80"
+            ],
+            "answer": 0,
+            "explain": "To find a quarter, divide by 4: 20 ÷ 4 = 5. 80 is 20 × 4, which multiplies instead of dividing."
+          },
+          "pages": [
+            {
+              "heading": "A whole circle shared into slices",
+              "text": "A pie chart is a circle that stands for all the data, every answer that was counted. The circle is cut into slices, one for each group. The bigger the fraction of the answers a group has, the bigger its slice. In a made-up class, 20 children chose a favourite fruit. Half of them chose mango, so the mango slice is half the circle. A quarter chose banana, and a quarter chose apple, so each of those slices is a quarter of the circle. To find how many children a slice stands for, find that fraction of the total: half of 20 is 20 ÷ 2 = 10, and a quarter of 20 is 20 ÷ 4 = 5. Check: 10 + 5 + 5 = 20, the whole class.",
+              "board": [
+                "the WHOLE circle = ALL the data   (20 children, made-up)",
+                "mango: 1/2 of the circle -> 20 ÷ 2 = 10 children",
+                "banana: 1/4 -> 20 ÷ 4 = 5     apple: 1/4 -> 5",
+                "check: 10 + 5 + 5 = 20"
+              ],
+              "check": {
+                "question": "A pie chart shows the favourite sports of 12 children. Half of the circle is football. How many children chose football?",
+                "options": [
+                  "6",
+                  "12",
+                  "2"
+                ],
+                "answer": 0,
+                "explain": "Half of 12 is 12 ÷ 2 = 6. The whole circle stands for all 12 children, and half of it for 6 of them."
+              }
+            },
+            {
+              "heading": "Quarters and eighths",
+              "text": "A quarter slice is easy to spot: its two straight edges meet at the centre in a right angle, like the corner of a page. Cut a quarter in half and you get an eighth, because there are 8 eighths in a whole. In a made-up club of 40 children, the pie chart for how they travel to the park shows: walk, half the circle; bus, a quarter; car, an eighth; bicycle, an eighth. Work out each slice: 40 ÷ 2 = 20 walk, 40 ÷ 4 = 10 by bus, 40 ÷ 8 = 5 by car and 5 by bicycle. The fractions must make one whole: 1/2 + 1/4 + 1/8 + 1/8 = 4/8 + 2/8 + 1/8 + 1/8 = 8/8 = 1. The numbers check too: 20 + 10 + 5 + 5 = 40.",
+              "board": [
+                "a quarter slice has a right angle at the centre",
+                "half a quarter = an eighth (8 eighths make a whole)",
+                "40 children (made-up): walk 1/2 = 20, bus 1/4 = 10, car 1/8 = 5, bicycle 1/8 = 5",
+                "fractions: 4/8 + 2/8 + 1/8 + 1/8 = 8/8 = 1",
+                "numbers: 20 + 10 + 5 + 5 = 40"
+              ],
+              "check": {
+                "question": "A pie chart shows 40 children. The slice for car is 1/8 of the circle. How many children came by car?",
+                "options": [
+                  "5",
+                  "8",
+                  "10"
+                ],
+                "answer": 0,
+                "explain": "To find an eighth, divide by 8: 40 ÷ 8 = 5. A slice of 10 would be a quarter of 40."
+              }
+            },
+            {
+              "heading": "Angles at the centre",
+              "text": "In the chapter on angles you learned that a full turn is 360°. The slices of a pie chart meet at the centre of the circle, and all their angles together make a full turn, 360°. So the angle of a slice shows its fraction. A half slice has an angle of 360° ÷ 2 = 180°, a straight line through the centre. A quarter slice has 360° ÷ 4 = 90°, a right angle. An eighth slice has 360° ÷ 8 = 45°, half a right angle. For halves, quarters and eighths you can draw the slices by folding a paper circle or by drawing two lines at right angles through the centre. In later years you will work out the angle for any fraction and draw it with a protractor.",
+              "board": [
+                "all the angles at the centre make a full turn: 360°",
+                "half:    360° ÷ 2 = 180°  (a straight line)",
+                "quarter: 360° ÷ 4 = 90°   (a right angle)",
+                "eighth:  360° ÷ 8 = 45°   (half a right angle)"
+              ],
+              "check": {
+                "question": "A slice of a pie chart is one quarter of the circle. What is the angle at its centre?",
+                "options": [
+                  "90°",
+                  "45°",
+                  "25°"
+                ],
+                "answer": 0,
+                "explain": "A full turn is 360°, and a quarter of it is 360° ÷ 4 = 90°, a right angle. 45° is an eighth of a turn."
+              }
+            },
+            {
+              "heading": "Drawing a simple pie chart",
+              "text": "To draw a pie chart, start with the numbers. First, find the total. Second, write each group as a fraction of the total and simplify it. Third, draw the slices. Fourth, colour each slice, label it or make a key, and give the chart a title. Here is a made-up example: 8 children named their pets: 4 cats, 2 dogs, 1 fish and 1 rabbit. The total is 4 + 2 + 1 + 1 = 8. Cats are 4/8 = 1/2 of the total, dogs 2/8 = 1/4, fish 1/8 and rabbit 1/8. Fold a paper circle in half, then in half again and in half again, and open it: the folds show 8 equal slices. Colour 4 slices for cats, 2 for dogs, 1 for fish and 1 for rabbit.",
+              "board": [
+                "1st  total: 4 + 2 + 1 + 1 = 8   (made-up pets)",
+                "2nd  fractions: cat 4/8 = 1/2, dog 2/8 = 1/4, fish 1/8, rabbit 1/8",
+                "3rd  fold the circle into 8 equal slices",
+                "4th  colour 4 + 2 + 1 + 1 slices, then add labels or a key and a title"
+              ],
+              "check": {
+                "question": "Out of 16 children, 4 chose blue. What fraction of the pie chart is the blue slice?",
+                "options": [
+                  "1/4",
+                  "1/2",
+                  "1/3"
+                ],
+                "answer": 0,
+                "explain": "Blue is 4 out of 16, which is 4/16. Divide the top and bottom by 4 to get 1/4. Check: 16 ÷ 4 = 4."
+              }
+            },
+            {
+              "heading": "A bigger slice does not always mean more",
+              "text": "A pie chart shows fractions, not numbers. To know how many a slice stands for, you also need the total. This matters when you compare two pie charts. In a made-up class of 20 children, half chose mango, which is 10 children. In a made-up club of 60 children, only a quarter chose mango, which is 60 ÷ 4 = 15 children. The club's mango slice is smaller, yet more children in the club chose mango, because the club is bigger. So before you compare two pie charts, always ask: how many people does each whole circle stand for? A bar graph is better for comparing numbers, and a pie chart is better for seeing what fraction of the whole each group is.",
+              "board": [
+                "a pie chart shows FRACTIONS of the whole",
+                "class of 20: 1/2 chose mango -> 10 children",
+                "club of 60: 1/4 chose mango -> 15 children",
+                "smaller slice, but MORE children: always ask for the totals"
+              ],
+              "check": {
+                "question": "Pie chart A shows 20 children, with half the circle for cats. Pie chart B shows 60 children, with a quarter of the circle for cats. Which chart shows more children choosing cats?",
+                "options": [
+                  "B, with 15 children",
+                  "A, with 10 children",
+                  "They show the same number"
+                ],
+                "answer": 0,
+                "explain": "A: half of 20 = 10. B: a quarter of 60 = 60 ÷ 4 = 15. B's slice is smaller, but its whole circle stands for more children."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A pie chart shows how 24 children in a made-up class voted for a trip: a museum, half the circle; a science centre, a quarter; a farm, an eighth; a library, an eighth. How many children chose each place?",
+              "steps": [
+                "Museum: half of 24 is 24 ÷ 2 = 12.",
+                "Science centre: a quarter of 24 is 24 ÷ 4 = 6.",
+                "Farm: an eighth of 24 is 24 ÷ 8 = 3, and the library is also 3.",
+                "Check: 12 + 6 + 3 + 3 = 24, the whole class."
+              ],
+              "answer": "museum 12, science centre 6, farm 3, library 3"
+            },
+            {
+              "problem": "Draw a pie chart for 12 children's made-up pets: 6 dogs, 3 cats and 3 fish.",
+              "steps": [
+                "Find the total: 6 + 3 + 3 = 12.",
+                "Write the fractions and simplify: dogs 6/12 = 1/2, cats 3/12 = 1/4, fish 3/12 = 1/4.",
+                "Check that they make a whole: 1/2 + 1/4 + 1/4 = 2/4 + 1/4 + 1/4 = 4/4 = 1.",
+                "Draw a circle and two lines at right angles through its centre, making 4 quarters. Colour 2 quarters for dogs, 1 for cats and 1 for fish, then add a key and a title."
+              ],
+              "answer": "dogs half the circle, cats a quarter, fish a quarter"
+            },
+            {
+              "problem": "In a pie chart, the quarter slice for green stands for 7 children. How many children does the whole chart show, and how many does a half slice stand for?",
+              "steps": [
+                "A quarter is 7, and 4 quarters make the whole, so the whole is 4 × 7 = 28 children.",
+                "A half is 2 quarters, so a half slice stands for 2 × 7 = 14 children.",
+                "Check the other way: a quarter of 28 is 28 ÷ 4 = 7, as the chart says.",
+                "And half of 28 is 28 ÷ 2 = 14, the same as before."
+              ],
+              "answer": "28 children altogether; a half slice stands for 14"
+            }
+          ],
+          "together": [
+            {
+              "question": "A pie chart shows 30 people. Half of the circle is the slice for walk. How many people walked?",
+              "options": [
+                "15",
+                "30",
+                "60"
+              ],
+              "answer": 0,
+              "explain": "Half of 30 is 30 ÷ 2 = 15. 60 would be double, not half."
+            },
+            {
+              "question": "In a pie chart, the slice for bus is 1/4 and the slice for car is 1/4. The rest is one slice for walk. What fraction is the walk slice?",
+              "options": [
+                "1/2",
+                "1/4",
+                "1/3"
+              ],
+              "answer": 0,
+              "explain": "The two quarters make 1/4 + 1/4 = 2/4 = 1/2. The whole is 1, so the rest is 1 − 1/2 = 1/2."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What does the whole circle of a pie chart stand for?",
+              "options": [
+                "All the data, every answer that was counted",
+                "The group with the most answers",
+                "Half of the answers that were counted"
+              ],
+              "answer": 0,
+              "explain": "The whole circle is all the data. Each slice is one group's share of it."
+            },
+            {
+              "question": "A pie chart shows 32 children. The slice for red is a quarter. How many children chose red?",
+              "options": [
+                "8",
+                "4",
+                "16"
+              ],
+              "answer": 0,
+              "explain": "A quarter of 32 is 32 ÷ 4 = 8. 16 would be half of 32."
+            },
+            {
+              "question": "A pie chart shows 48 children. The slice for cricket is an eighth. How many children chose cricket?",
+              "options": [
+                "6",
+                "8",
+                "12"
+              ],
+              "answer": 0,
+              "explain": "An eighth of 48 is 48 ÷ 8 = 6. 12 would be a quarter of 48."
+            },
+            {
+              "question": "A pie chart has four slices. Three of them are 1/2, 1/4 and 1/8. What fraction is the fourth slice?",
+              "options": [
+                "1/8",
+                "1/4",
+                "1/3"
+              ],
+              "answer": 0,
+              "explain": "In eighths, the three slices are 4/8 + 2/8 + 1/8 = 7/8. The whole is 8/8, so the last slice is 8/8 − 7/8 = 1/8."
+            },
+            {
+              "question": "A slice of a pie chart has a right angle at the centre. What fraction of the circle is it?",
+              "options": [
+                "1/4",
+                "1/2",
+                "1/3"
+              ],
+              "answer": 0,
+              "explain": "A right angle is 90°, and 90° is a quarter of the full turn of 360°, so the slice is 1/4."
+            },
+            {
+              "question": "Out of 20 children in a made-up club, 5 chose swimming. What fraction of the pie chart is the swimming slice?",
+              "options": [
+                "1/4",
+                "1/5",
+                "1/2"
+              ],
+              "answer": 0,
+              "explain": "Swimming is 5 out of 20, which is 5/20. Divide the top and bottom by 5 to get 1/4. Check: 20 ÷ 4 = 5."
+            },
+            {
+              "question": "In a pie chart, the half slice for blue stands for 18 children. How many children does the whole chart show?",
+              "options": [
+                "36",
+                "9",
+                "18"
+              ],
+              "answer": 0,
+              "explain": "Half is 18, and 2 halves make the whole, so the whole is 2 × 18 = 36 children."
+            },
+            {
+              "question": "Mina says: in club X the swimming slice is bigger, so more children in club X chose swimming. Club X has 12 children, with half for swimming. Club Y has 40 children, with a quarter for swimming. Is Mina right?",
+              "options": [
+                "No: club Y has 10 swimmers and club X has 6",
+                "Yes: club X has 6 swimmers and club Y has 4",
+                "Yes: a bigger slice always means more children"
+              ],
+              "answer": 0,
+              "explain": "Club X: half of 12 = 6. Club Y: a quarter of 40 = 40 ÷ 4 = 10. The slice in Y is smaller, but Y's whole circle stands for many more children."
+            }
+          ],
+          "remember": [
+            "A pie chart shows how one whole is shared: the whole circle is all the data.",
+            "Each slice is a fraction of the whole. All the fractions add up to 1.",
+            "To find how many a slice stands for, find that fraction of the total.",
+            "All the angles at the centre make 360°: a half is 180°, a quarter 90°, an eighth 45°.",
+            "To draw one: find the total, write each fraction and simplify, then draw and label the slices.",
+            "To compare two pie charts, you must know the total of each."
+          ],
+          "activity": {
+            "title": "Fold a pie chart",
+            "materials": [
+              "two paper plates, or two paper circles that the grown-up cuts out with scissors",
+              "coloured pencils",
+              "a pencil and a ruler"
+            ],
+            "steps": [
+              "Fold the first circle in half, then in half again, then in half again. Open it and draw along the folds with a pencil and ruler: you now have 8 equal slices.",
+              "Use this made-up data: 8 children chose a favourite season, 4 chose summer, 2 chose winter, 1 chose spring and 1 chose autumn. Write each as a fraction of 8 and simplify it.",
+              "Colour 4 slices for summer, 2 for winter, 1 for spring and 1 for autumn. Add a key and a title.",
+              "On the second circle, make your own pie chart for 8 made-up answers, or for 8 answers from people at home who are happy to answer.",
+              "Ask your grown-up three questions about your chart, such as: what fraction chose summer? How many is that?"
+            ],
+            "safety": "Only the grown-up uses the scissors to cut out the circles. Paper plates need no cutting at all."
+          },
+          "tutor": {
+            "prepare": "Two paper plates or two paper circles, coloured pencils, a pencil and a ruler. If you cut circles from paper, do it before the lesson. Read the pages yourself first (5 minutes).",
+            "steps": [
+              "Ask the warm-up question. Say: finding a quarter means dividing by 4.",
+              "Show: the fruit pie chart. Ask: what does the whole circle stand for?",
+              "Show: how a quarter has a right angle at the centre, and how half a quarter is an eighth.",
+              "Do: work out each slice of the travel pie chart for 40 children, and check that the numbers add up to 40.",
+              "Show: the angles at the centre make 360°, and work out the half, the quarter and the eighth together.",
+              "Show: the order for drawing a pie chart with the pets example, and fold a circle into eighths.",
+              "Talk about the two mango pie charts. Ask: why can a smaller slice stand for more children?",
+              "Work through the examples and the together questions, let the child do the practice alone, and finish with the folding activity."
+            ],
+            "mistakes": [
+              "Reading the slice as a number instead of a fraction: ask what fraction of the whole it is, then find that fraction of the total.",
+              "Forgetting to simplify, so that 4/16 is not seen as a quarter: divide the top and bottom by the same number.",
+              "Thinking a bigger slice always means more people: compare the totals of the two charts first.",
+              "Slices that do not make a whole: check that the fractions add up to 1 and the numbers add up to the total."
+            ],
+            "ifStuck": "Use a real circle. Fold a paper plate into halves, then quarters, then eighths, and put counters on each slice to share out a total, such as 16 counters into 8 slices of 2. Then count how many counters are on the half, the quarter and the eighth.",
+            "stretch": "Ask: a pie chart shows 24 children. Can you make one with a half, a quarter and two eighths, using whole numbers of children? (Yes: 12, 6, 3 and 3.) What happens with 20 children? (An eighth of 20 is 2.5, so 20 children cannot be shown with eighths of whole children.)"
+          }
+        },
+        {
+          "id": "ma-911-c16-l3",
+          "title": "Averages: the mean as a fair share, the median and the mode",
+          "minutes": 40,
+          "goal": "By the end you can find the mean of a small list by sharing out equally, find the median, the mode and the range, and say which average describes the data best.",
+          "hook": "Five friends build towers of cubes. Their towers are 2, 5, 3, 6 and 4 cubes tall. If they share out all the cubes so that every tower is the same height, how tall is each tower? That height is called the mean, one of the averages. People use averages all the time: the average rainfall of a town, the average number of visitors to a library each day, or the average time a class takes to finish a puzzle. Today you learn three averages, and how to choose the one that describes the data best.",
+          "warmUp": {
+            "question": "What is 20 ÷ 5?",
+            "options": [
+              "4",
+              "5",
+              "100"
+            ],
+            "answer": 0,
+            "explain": "20 shared into 5 equal groups gives 4 in each group, because 5 × 4 = 20."
+          },
+          "pages": [
+            {
+              "heading": "The mean as a fair share",
+              "text": "Look at the five towers of 2, 5, 3, 6 and 4 cubes. Move cubes from the tall towers to the short ones until every tower is the same height. Take 2 cubes from the tower of 6 and give them to the tower of 2: both are now 4. Take 1 cube from the tower of 5 and give it to the tower of 3: both are now 4. Every tower is now 4 cubes tall, so the mean is 4. There is a quicker way that gives the same answer. Add all the values to find the total, then divide by how many values there are: 2 + 5 + 3 + 6 + 4 = 20 cubes, and 20 ÷ 5 = 4. The mean shares the total out equally.",
+              "board": [
+                "towers: 2, 5, 3, 6, 4 cubes",
+                "level them out: 6 -> 4 and 2 -> 4;  5 -> 4 and 3 -> 4",
+                "mean = total ÷ number of values",
+                "total 2 + 5 + 3 + 6 + 4 = 20,   20 ÷ 5 = 4"
+              ],
+              "check": {
+                "question": "What is the mean of 3, 5 and 7?",
+                "options": [
+                  "5",
+                  "15",
+                  "7"
+                ],
+                "answer": 0,
+                "explain": "The total is 3 + 5 + 7 = 15, and there are 3 values, so the mean is 15 ÷ 3 = 5. 15 is the total, not the mean."
+              }
+            },
+            {
+              "heading": "The mean does not have to be in the list",
+              "text": "Many children think the mean must be one of the numbers in the data. It does not have to be. The mean of 1, 2 and 6 is 9 ÷ 3 = 3, and 3 is not in the list. The mean can even be a decimal: the mean of 1, 2, 2 and 5 is 10 ÷ 4 = 2.5. When is the mean a fair summary? It is fair when the values are fairly close together. Here is a made-up example where it is not. Four children read 10, 12, 11 and 47 pages in a week. The total is 80, so the mean is 80 ÷ 4 = 20 pages. But three of the four children read far fewer than 20 pages. One large value pulled the mean up, so here the mean does not describe a usual child.",
+              "board": [
+                "mean of 1, 2, 6 = 9 ÷ 3 = 3     (3 is not in the list)",
+                "mean of 1, 2, 2, 5 = 10 ÷ 4 = 2.5   (a decimal)",
+                "pages: 10, 12, 11, 47   (made-up)   mean = 80 ÷ 4 = 20",
+                "one very large value pulls the mean up: then it is not a fair summary"
+              ],
+              "check": {
+                "question": "What is the mean of 2, 4 and 9?",
+                "options": [
+                  "5",
+                  "4",
+                  "15"
+                ],
+                "answer": 0,
+                "explain": "The total is 2 + 4 + 9 = 15, and there are 3 values, so the mean is 15 ÷ 3 = 5. It is not in the list, and that is fine."
+              }
+            },
+            {
+              "heading": "The median: the middle value",
+              "text": "The median is another average. It is the middle value when the data is put in order. Putting the values in order always comes first. For 7, 3, 9, 4, 6, write them from smallest to largest: 3, 4, 6, 7, 9. There are 5 values, so the middle one is the 3rd, with 2 values on each side. The median is 6. A neat way to find the middle is to cross off one value from each end, again and again, until one value is left. When there is an even number of values, two values are left in the middle. Then the median is halfway between them. For 2, 5, 7, 10, the two middle values are 5 and 7, and halfway between them is 6.",
+              "board": [
+                "median = the MIDDLE value, after putting the data IN ORDER",
+                "7, 3, 9, 4, 6 -> in order: 3, 4, 6, 7, 9 -> median 6",
+                "cross off one value from each end until the middle is left",
+                "even number of values: 2, 5, 7, 10 -> halfway between 5 and 7 = 6"
+              ],
+              "check": {
+                "question": "What is the median of 8, 1 and 5?",
+                "options": [
+                  "5",
+                  "1",
+                  "8"
+                ],
+                "answer": 0,
+                "explain": "Put them in order first: 1, 5, 8. The middle value is 5. The value 1 is in the middle of the list only before it is put in order."
+              }
+            },
+            {
+              "heading": "The mode and the range",
+              "text": "The mode is the value that appears most often. In 3, 5, 5, 2, 5, 4, the value 5 appears three times, more than any other value, so the mode is 5. A set of data can have two modes, or no mode if every value appears only once. The mode also works for answers that are not numbers: if more children chose blue than any other colour, blue is the mode. The range is different. It is not an average. It tells you how spread out the data is: range = largest value − smallest value. In 3, 5, 5, 2, 5, 4, the largest value is 5 and the smallest is 2, so the range is 5 − 2 = 3. A small range means the values are close together.",
+              "board": [
+                "mode = the value that appears MOST OFTEN",
+                "3, 5, 5, 2, 5, 4 -> 5 appears 3 times -> mode 5",
+                "the mode works for colours and names too",
+                "range = largest − smallest = 5 − 2 = 3",
+                "the range shows the SPREAD; it is not an average"
+              ],
+              "check": {
+                "question": "What is the mode of 4, 2, 4, 7, 2, 4?",
+                "options": [
+                  "4",
+                  "2",
+                  "7"
+                ],
+                "answer": 0,
+                "explain": "4 appears three times, 2 appears twice and 7 appears once. The value that appears most often is 4."
+              }
+            },
+            {
+              "heading": "Which average describes the data best?",
+              "text": "Each average can give a different answer, so choose the one that describes the data best. Go back to the made-up reading data: 10, 12, 11 and 47 pages. The mean is 20, which is higher than three of the four values. In order, the data is 10, 11, 12, 47, so the median is halfway between 11 and 12, which is 11.5. The median is close to what most of the children read, so here it is the fairer average. Every value appears only once, so there is no mode. Use the mean when the values are close together and you want every value to count. Use the median when one or two values are much bigger or smaller than the rest. Use the mode for the most common answer, such as a favourite colour.",
+              "board": [
+                "pages 10, 11, 12, 47:  mean 20,  median 11.5,  no mode",
+                "values close together -> the mean is a fair summary",
+                "one very big or very small value -> the median is fairer",
+                "answers that are words (colours, fruits) -> the mode"
+              ],
+              "check": {
+                "question": "A class names its favourite colours. Which average can you find?",
+                "options": [
+                  "The mode",
+                  "The mean",
+                  "The median"
+                ],
+                "answer": 0,
+                "explain": "Colours are words, not numbers, so you cannot add them or put them in order of size. The mode, the most common colour, still works."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Five made-up bean plants are 12, 15, 9, 14 and 10 cm tall. Find their mean height.",
+              "steps": [
+                "Add the heights: 12 + 15 = 27, 27 + 9 = 36, 36 + 14 = 50, 50 + 10 = 60 cm.",
+                "There are 5 plants, so divide the total by 5: 60 ÷ 5 = 12 cm.",
+                "Check with a fair share: compared with 12, the plants are 0, 3 more, 3 less, 2 more and 2 less.",
+                "The extra 3 + 2 = 5 cm exactly fills the missing 3 + 2 = 5 cm, so 12 cm is the fair share."
+              ],
+              "answer": "12 cm"
+            },
+            {
+              "problem": "Six children in a made-up club took 8, 12, 5, 9, 15 and 7 minutes to finish a puzzle. Find the median and the range.",
+              "steps": [
+                "Put the times in order: 5, 7, 8, 9, 12, 15.",
+                "There are 6 values, an even number, so cross off from each end until two are left: 8 and 9.",
+                "The median is halfway between 8 and 9, which is 8.5 minutes.",
+                "The range is the largest minus the smallest: 15 − 5 = 10 minutes."
+              ],
+              "answer": "median 8.5 minutes, range 10 minutes"
+            },
+            {
+              "problem": "Four numbers have a mean of 6. Three of them are 5, 8 and 4. What is the fourth number?",
+              "steps": [
+                "The mean is the total shared by 4, so the total must be 4 × 6 = 24.",
+                "The three numbers you know add up to 5 + 8 + 4 = 17.",
+                "The fourth number is what is missing from the total: 24 − 17 = 7.",
+                "Check: 5 + 8 + 4 + 7 = 24, and 24 ÷ 4 = 6."
+              ],
+              "answer": "7"
+            }
+          ],
+          "together": [
+            {
+              "question": "What is the mean of 6, 8 and 10?",
+              "options": [
+                "8",
+                "24",
+                "10"
+              ],
+              "answer": 0,
+              "explain": "The total is 6 + 8 + 10 = 24, and there are 3 values, so the mean is 24 ÷ 3 = 8."
+            },
+            {
+              "question": "What is the median of 2, 10, 5 and 3?",
+              "options": [
+                "4",
+                "7.5",
+                "5"
+              ],
+              "answer": 0,
+              "explain": "In order: 2, 3, 5, 10. The two middle values are 3 and 5, and halfway between them is 4. The mean of these numbers is 20 ÷ 4 = 5, which is a different average."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What is the mean of 4, 6 and 8?",
+              "options": [
+                "6",
+                "18",
+                "8"
+              ],
+              "answer": 0,
+              "explain": "The total is 4 + 6 + 8 = 18, and 18 ÷ 3 = 6."
+            },
+            {
+              "question": "What is the median of 9, 3, 6, 1 and 4?",
+              "options": [
+                "4",
+                "6",
+                "3"
+              ],
+              "answer": 0,
+              "explain": "In order: 1, 3, 4, 6, 9. The middle value is 4. The value 6 is in the middle of the list before it is put in order."
+            },
+            {
+              "question": "What is the mode of 2, 5, 3, 5, 1, 5, 2?",
+              "options": [
+                "5",
+                "2",
+                "3"
+              ],
+              "answer": 0,
+              "explain": "5 appears three times, 2 appears twice, and 3 and 1 appear once each. So the mode is 5."
+            },
+            {
+              "question": "What is the range of 12, 7, 15 and 9?",
+              "options": [
+                "8",
+                "6",
+                "5"
+              ],
+              "answer": 0,
+              "explain": "The largest value is 15 and the smallest is 7, so the range is 15 − 7 = 8."
+            },
+            {
+              "question": "What is the mean of 5, 7, 3 and 9?",
+              "options": [
+                "6",
+                "24",
+                "7"
+              ],
+              "answer": 0,
+              "explain": "The total is 5 + 7 + 3 + 9 = 24, and there are 4 values, so the mean is 24 ÷ 4 = 6."
+            },
+            {
+              "question": "What is the mean of 1, 2, 3 and 4?",
+              "options": [
+                "2.5",
+                "10",
+                "2"
+              ],
+              "answer": 0,
+              "explain": "The total is 1 + 2 + 3 + 4 = 10, and 10 ÷ 4 = 2.5. The mean can be a decimal."
+            },
+            {
+              "question": "The mean of three numbers is 5. Two of them are 4 and 6. What is the third number?",
+              "options": [
+                "5",
+                "15",
+                "10"
+              ],
+              "answer": 0,
+              "explain": "The total must be 3 × 5 = 15. The two known numbers make 4 + 6 = 10, so the third is 15 − 10 = 5."
+            },
+            {
+              "question": "Five children in a made-up race took 3, 4, 4, 5 and 34 seconds to hop across a mat. Which average describes a usual time best?",
+              "options": [
+                "The median, 4 seconds, because one big value pulls the mean up to 10",
+                "The mean, 10 seconds, because it uses every value",
+                "The range, 31 seconds, because it is the largest number"
+              ],
+              "answer": 0,
+              "explain": "The mean is 50 ÷ 5 = 10, which is more than four of the five times. The median of 3, 4, 4, 5, 34 is 4, close to most times. The range shows spread and is not an average."
+            }
+          ],
+          "remember": [
+            "Mean: add all the values, then divide by how many there are. It is a fair share.",
+            "The mean does not have to be one of the values, and it can be a decimal.",
+            "Median: put the values in order first, then find the middle value.",
+            "With an even number of values, the median is halfway between the two middle values.",
+            "Mode: the value that appears most often. It works for words such as colours too.",
+            "Range = largest − smallest. It shows the spread and is not an average."
+          ],
+          "activity": {
+            "title": "Level the towers",
+            "materials": [
+              "about 30 interlocking cubes, or small piles of buttons or counters",
+              "paper and a pencil"
+            ],
+            "steps": [
+              "Build five towers of different heights, for example 3, 7, 4, 8 and 3 cubes. Write the heights down.",
+              "Guess the mean. Then move cubes from the tall towers to the short ones until all five towers are the same height. That height is the mean.",
+              "Check with a calculation: add the heights and divide by 5. Did you get the same answer?",
+              "Line the towers up in order of height before you level them, and find the middle tower. That is the median. Which height appears most often? That is the mode.",
+              "Build a new set of five towers whose total cannot be shared equally, such as 2, 3, 3, 4 and 4. What happens when you level them? Talk about what a mean of 3.2 means."
+            ],
+            "safety": "Cubes, buttons and counters are small: keep them away from very young children, who could put them in their mouths."
+          },
+          "tutor": {
+            "prepare": "About 30 interlocking cubes, buttons or counters, paper and a pencil. Read the pages yourself first (5 minutes).",
+            "steps": [
+              "Ask the warm-up question. Say: the mean is a kind of sharing out, so dividing is the key.",
+              "Show: the five towers of 2, 5, 3, 6 and 4 cubes, and level them out to 4. Then show total ÷ 5 gives the same answer.",
+              "Show: the mean of 1, 2 and 6 is 3, which is not in the list. Ask: is that allowed?",
+              "Talk about the reading data with 47 pages in it. Ask: does 20 describe a usual child?",
+              "Show: the median of 7, 3, 9, 4, 6 by putting the values in order first, and crossing off from each end.",
+              "Show: the mode and the range of 3, 5, 5, 2, 5, 4. Say: the range is a spread, not an average.",
+              "Work through the examples and the together questions, then let the child do the practice alone.",
+              "Finish with the level the towers activity."
+            ],
+            "mistakes": [
+              "Finding the middle value before putting the data in order: order first, every time.",
+              "Thinking the mean must be one of the values: show 1, 2, 6 with a mean of 3.",
+              "Giving the total instead of the mean: after adding, remember to divide by how many values there are.",
+              "Calling the range an average: it tells you the spread, from the smallest to the largest value."
+            ],
+            "ifStuck": "Use the cubes for every list. Build a tower for each value, level them out for the mean, line them up in order of height for the median, and look for towers of the same height for the mode.",
+            "stretch": "Ask: can you find five whole numbers with a mean of 6, a median of 5 and a mode of 4? (One answer is 4, 4, 5, 8, 9: the total is 30, and 30 ÷ 5 = 6.)"
+          }
+        },
+        {
+          "id": "ma-911-c16-l4",
+          "title": "How likely? From impossible to certain",
+          "minutes": 35,
+          "goal": "By the end you can describe how likely an event is with the words impossible, unlikely, even chance, likely and certain, and place it on a likelihood scale from 0 to 1.",
+          "hook": "A weather report says that rain is likely tomorrow. A game says you need to roll a 6 to start. A bag has only one red counter among many blue ones. Each of these is about chance: how likely something is to happen. We cannot always say for sure what will happen, but we can say how likely it is, and we can compare chances. Today you learn the words for chance and a line that puts them in order, from impossible to certain.",
+          "warmUp": {
+            "question": "Which number is exactly halfway between 0 and 1?",
+            "options": [
+              "1/2",
+              "1/4",
+              "2"
+            ],
+            "answer": 0,
+            "explain": "Halfway between 0 and 1 is one half, 1/2, which is 0.5 as a decimal."
+          },
+          "pages": [
+            {
+              "heading": "Words for chance",
+              "text": "An event is something that may or may not happen, such as rolling a 6 on a dice. We use five words to say how likely an event is. Impossible means it cannot happen: rolling a 7 on an ordinary dice numbered 1 to 6. Certain means it will happen for sure: taking a red counter from a bag that holds only red counters. Even chance means it is just as likely to happen as not: a fair coin landing on heads. Unlikely means it could happen, but it probably will not: taking the one red counter from a bag of 1 red and 9 blue. Likely means it will probably happen: taking a blue counter from that same bag.",
+              "board": [
+                "impossible: cannot happen (roll a 7 on a dice numbered 1 to 6)",
+                "unlikely: could happen, but probably will not (1 red among 10 counters)",
+                "even chance: as likely as not (a coin lands on heads)",
+                "likely: will probably happen (9 blue among 10 counters)",
+                "certain: will happen for sure (a red counter from a bag of only red ones)"
+              ],
+              "check": {
+                "question": "A bag holds only green counters. You take one counter without looking. Taking a green counter is:",
+                "options": [
+                  "certain",
+                  "likely",
+                  "even chance"
+                ],
+                "answer": 0,
+                "explain": "Every counter in the bag is green, so whichever one you take must be green. That is certain."
+              }
+            },
+            {
+              "heading": "The likelihood scale from 0 to 1",
+              "text": "We can put the chance words in order on a line called a likelihood scale, or probability scale. The line goes from 0 to 1. Impossible is at 0, because the event happens in none of the possible results. Certain is at 1, because it happens every time. Even chance is exactly in the middle, at 1/2. Unlikely events go between 0 and 1/2, and likely events go between 1/2 and 1. The closer an event is to 1, the more likely it is. An event that is very unlikely, such as taking the one red counter from a bag of 100 counters, goes very close to 0, but not on it, because it can still happen.",
+              "board": [
+                "0 ---------- 1/2 ---------- 1",
+                "impossible   even chance    certain",
+                "unlikely: between 0 and 1/2",
+                "likely: between 1/2 and 1",
+                "closer to 1 = more likely; very unlikely is close to 0, but not 0"
+              ],
+              "check": {
+                "question": "Where does an event with an even chance go on the likelihood scale?",
+                "options": [
+                  "At 1/2",
+                  "At 1",
+                  "At 0"
+                ],
+                "answer": 0,
+                "explain": "Even chance means as likely to happen as not, so it goes exactly halfway, at 1/2. 1 is certain and 0 is impossible."
+              }
+            },
+            {
+              "heading": "Equally likely, fair and unfair",
+              "text": "The possible results of an event are called outcomes. A coin has two outcomes, heads and tails. A dice numbered 1 to 6 has six outcomes. When a coin or a dice is fair, all its outcomes are equally likely: each one has the same chance. A spinner is fair when its sections are all the same size, so every section is equally likely. To choose fairly between colours, every colour also needs the same share of the circle. Now think of a spinner with half of it red, a quarter blue and a quarter yellow. It has three colours, but they are not equally likely. Red covers half the spinner, so red has an even chance, and blue and yellow are each unlikely. A spinner like this is unfair if you use it to choose fairly between three colours, because red has more of the circle.",
+              "board": [
+                "outcomes: the possible results",
+                "coin: heads, tails (2)    dice: 1, 2, 3, 4, 5, 6 (6)",
+                "fair: every outcome is equally likely",
+                "spinner: red 1/2, blue 1/4, yellow 1/4 -> red is the most likely",
+                "unequal sections -> not fair for choosing between the colours"
+              ],
+              "check": {
+                "question": "A spinner is half red, a quarter blue and a quarter yellow. Which colour is it most likely to land on?",
+                "options": [
+                  "Red",
+                  "Blue",
+                  "Yellow"
+                ],
+                "answer": 0,
+                "explain": "Red covers half of the spinner, more than blue or yellow, which cover a quarter each. So red is the most likely colour."
+              }
+            },
+            {
+              "heading": "Comparing chances",
+              "text": "To compare chances, compare how many of the outcomes give the event with how many outcomes there are in all. Bag A has 3 red counters and 1 blue: 3 out of 4 counters are red. Bag B has 2 red and 2 blue: 2 out of 4 are red. Taking a red counter is more likely from bag A, because a bigger part of bag A is red. Bag C has 6 red and 6 blue: 6 out of 12 are red, which is half, just like bag B. So taking red from bag C has the same even chance as from bag B, even though bag C has more red counters. What matters is the part of the whole, not only the number of red counters.",
+              "board": [
+                "bag A: 3 red, 1 blue -> 3 out of 4 are red",
+                "bag B: 2 red, 2 blue -> 2 out of 4 are red (half)",
+                "bag C: 6 red, 6 blue -> 6 out of 12 are red (half)",
+                "red is more likely from A; B and C give the same even chance",
+                "compare the PART of the whole, not just the number"
+              ],
+              "check": {
+                "question": "Bag A has 2 red and 3 blue counters. Bag B has 4 red and 1 blue. From which bag is taking a red counter more likely?",
+                "options": [
+                  "Bag B",
+                  "Bag A",
+                  "Both are the same"
+                ],
+                "answer": 0,
+                "explain": "In bag B, 4 out of 5 counters are red. In bag A, only 2 out of 5 are red. So red is more likely from bag B."
+              }
+            },
+            {
+              "heading": "A coin has no memory",
+              "text": "Suppose a fair coin lands on heads three times in a row. Many people think tails is now due. It is not. The coin does not remember what it did before, so on the next toss heads and tails still have an even chance. The same is true for a fair dice: a 6 is just as likely after two 6s as at any other time. Short runs, such as three heads in a row, happen quite often by chance. What we can say is that over a very large number of tosses, heads and tails each come up about half of the time. You will test this in the next lesson by tossing a coin many times.",
+              "board": [
+                "H, H, H ... next toss?   still an even chance of heads or tails",
+                "a coin or a dice does not remember what it did before",
+                "short runs happen often by chance",
+                "over MANY tosses: heads about half of the time"
+              ],
+              "check": {
+                "question": "A fair dice has landed on 6 twice in a row. How likely is a 6 on the next roll, compared with before?",
+                "options": [
+                  "Just as likely as before",
+                  "Less likely, because 6 has had its turn",
+                  "More likely, because 6 keeps coming up"
+                ],
+                "answer": 0,
+                "explain": "A fair dice does not remember its last rolls, so the chance of a 6 is the same on every roll."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A fair dice numbered 1 to 6 is rolled once. Use a chance word for each event: rolling an even number; rolling a number less than 7; rolling a 6; rolling a 0; rolling a number bigger than 1.",
+              "steps": [
+                "Even numbers are 2, 4 and 6: 3 of the 6 outcomes, which is half. So rolling an even number is an even chance.",
+                "Every number on the dice is less than 7, so rolling a number less than 7 is certain.",
+                "Only 1 of the 6 outcomes is a 6, so rolling a 6 is unlikely. There is no 0 on the dice, so rolling a 0 is impossible.",
+                "Numbers bigger than 1 are 2, 3, 4, 5 and 6: 5 of the 6 outcomes, more than half. So it is likely."
+              ],
+              "answer": "even number: even chance; less than 7: certain; a 6: unlikely; a 0: impossible; bigger than 1: likely"
+            },
+            {
+              "problem": "A fair spinner has 8 equal sections: 5 red, 2 blue and 1 green. Describe the chance of landing on red, blue, green and yellow.",
+              "steps": [
+                "Red has 5 of the 8 sections, which is more than half (half would be 4). So red is likely.",
+                "Blue has 2 of the 8 sections, less than half, so blue is unlikely.",
+                "Green has only 1 of the 8 sections, so green is unlikely too, and less likely than blue.",
+                "There is no yellow section, so landing on yellow is impossible."
+              ],
+              "answer": "red likely; blue unlikely; green unlikely (less likely than blue); yellow impossible"
+            },
+            {
+              "problem": "Put 10 red and blue counters in a bag so that taking a red counter is likely but not certain, and taking a blue counter is unlikely but possible.",
+              "steps": [
+                "Likely means more than half, so more than 5 of the 10 counters must be red.",
+                "Not certain means at least one counter must not be red.",
+                "So try 8 red and 2 blue: 8 out of 10 is more than half, and 2 out of 10 blue means blue can still happen.",
+                "Check: 8 + 2 = 10 counters. Other answers such as 7 red and 3 blue, or 9 red and 1 blue, also work."
+              ],
+              "answer": "for example 8 red and 2 blue"
+            }
+          ],
+          "together": [
+            {
+              "question": "A bag has 1 red counter and 9 blue counters. You take one without looking. Taking the red counter is:",
+              "options": [
+                "unlikely",
+                "impossible",
+                "even chance"
+              ],
+              "answer": 0,
+              "explain": "There is one red counter, so it can happen, but only 1 of the 10 counters is red. That is unlikely, not impossible."
+            },
+            {
+              "question": "A spinner is half red and half blue. Is it fair for choosing between red and blue?",
+              "options": [
+                "Yes: red and blue each have an even chance",
+                "No: red is more likely because it comes first",
+                "No: a spinner can never be fair"
+              ],
+              "answer": 0,
+              "explain": "Red and blue each cover half of the spinner, so they are equally likely. Each has an even chance, so the spinner is fair for this choice."
+            }
+          ],
+          "practice": [
+            {
+              "question": "You roll an ordinary dice numbered 1 to 6. Rolling a 9 is:",
+              "options": [
+                "impossible",
+                "unlikely",
+                "even chance"
+              ],
+              "answer": 0,
+              "explain": "There is no 9 on a dice numbered 1 to 6, so rolling a 9 cannot happen. It is impossible."
+            },
+            {
+              "question": "You toss a fair coin. Getting tails is:",
+              "options": [
+                "even chance",
+                "likely",
+                "certain"
+              ],
+              "answer": 0,
+              "explain": "A fair coin has two equally likely outcomes, heads and tails, so tails has an even chance."
+            },
+            {
+              "question": "A bag has 9 green counters and 1 yellow counter. You take one without looking. Taking a green counter is:",
+              "options": [
+                "likely",
+                "certain",
+                "unlikely"
+              ],
+              "answer": 0,
+              "explain": "9 of the 10 counters are green, so green will probably come out. It is not certain, because the yellow counter could come out."
+            },
+            {
+              "question": "Where does certain go on the likelihood scale?",
+              "options": [
+                "At 1",
+                "At 1/2",
+                "At 0"
+              ],
+              "answer": 0,
+              "explain": "Certain events happen every time, so they go at the top of the scale, at 1. Impossible events go at 0."
+            },
+            {
+              "question": "With a fair dice numbered 1 to 6, which is more likely: rolling a 6 or rolling an even number?",
+              "options": [
+                "Rolling an even number",
+                "Rolling a 6",
+                "They are equally likely"
+              ],
+              "answer": 0,
+              "explain": "An even number can be 2, 4 or 6, which is 3 of the 6 outcomes. A 6 is only 1 of the 6 outcomes. So an even number is more likely."
+            },
+            {
+              "question": "A spinner has 4 equal sections: red, red, red and blue. Is it fair for choosing between red and blue?",
+              "options": [
+                "No: red has 3 sections and blue has only 1",
+                "Yes: there are only two colours",
+                "Yes: every section is the same size"
+              ],
+              "answer": 0,
+              "explain": "The sections are equal, but red has 3 of them and blue has 1. So red is likely and blue is unlikely, and the choice is not fair."
+            },
+            {
+              "question": "Bag P has 3 red and 3 blue counters. Bag Q has 5 red and 5 blue. From which bag is taking a red counter more likely?",
+              "options": [
+                "Both bags give the same chance",
+                "Bag Q gives a better chance",
+                "Bag P gives a better chance"
+              ],
+              "answer": 0,
+              "explain": "In bag P, 3 out of 6 are red, which is half. In bag Q, 5 out of 10 are red, which is also half. So both give an even chance of red."
+            },
+            {
+              "question": "Leo has a bag of 5 red and 5 blue counters. He takes one, looks at it and puts it back, three times. Each time it is red. What is the chance of red the next time?",
+              "options": [
+                "Still an even chance, because the bag has not changed",
+                "Unlikely, because blue is due",
+                "Likely, because red keeps coming out"
+              ],
+              "answer": 0,
+              "explain": "Leo puts each counter back, so the bag still holds 5 red and 5 blue. Half of the counters are red, so red still has an even chance."
+            }
+          ],
+          "remember": [
+            "Chance words in order: impossible, unlikely, even chance, likely, certain.",
+            "The likelihood scale goes from 0 (impossible) through 1/2 (even chance) to 1 (certain).",
+            "Outcomes are the possible results. Fair means every outcome is equally likely.",
+            "A spinner with unequal sections, or more sections of one colour, is not fair for choosing between the colours.",
+            "To compare chances, compare the part of the whole, not just the number.",
+            "Coins and dice have no memory: the chance is the same on every toss or roll."
+          ],
+          "activity": {
+            "title": "A likelihood line",
+            "materials": [
+              "a long strip of paper and a pencil",
+              "small pieces of paper or sticky notes",
+              "a dice, and a bag with some red and blue counters"
+            ],
+            "steps": [
+              "Draw a line along the strip. Write 0 and impossible at one end, 1 and certain at the other end, and 1/2 and even chance in the middle.",
+              "Write one event on each piece of paper, such as: roll a 6 on the dice; take a red counter from the bag; roll a number less than 10; a coin lands on heads.",
+              "Put each event on the line where you think it belongs. Talk about why.",
+              "Count the counters in the bag. Do you want to move the red counter event? Change the counters in the bag and move it again.",
+              "Make up two events of your own, one unlikely and one likely, and place them on the line."
+            ],
+            "safety": "Dice and counters are small: keep them away from very young children, who could put them in their mouths."
+          },
+          "tutor": {
+            "prepare": "A long strip of paper, small pieces of paper or sticky notes, a dice, a coin and a bag with some red and blue counters. Read the pages yourself first (5 minutes).",
+            "steps": [
+              "Ask the warm-up question. Say: today 0 and 1 will mean impossible and certain.",
+              "Show: the five chance words, with a dice and a bag of counters as examples.",
+              "Show: the likelihood scale from 0 to 1, and ask the child to place each of the five words on it.",
+              "Show: a fair spinner and an unfair one. Ask: what makes a spinner fair?",
+              "Do: compare bags A, B and C with real counters if you have them. Ask: why do B and C give the same chance?",
+              "Talk about a coin that lands on heads three times. Ask: is tails due? Say: the coin does not remember.",
+              "Work through the examples and the together questions, then let the child do the practice alone.",
+              "Finish with the likelihood line activity."
+            ],
+            "mistakes": [
+              "Calling something impossible when it is only unlikely: if it can happen at all, it is not impossible.",
+              "Thinking that more red counters always means a better chance of red: compare red with the whole bag.",
+              "Believing a result is due after a run, such as tails after three heads: the chance stays the same.",
+              "Thinking a spinner is fair because its sections are equal, when one colour has more sections."
+            ],
+            "ifStuck": "Use real counters. Put 1 red and 9 blue counters in a bag, take one out without looking and put it back, ten times, tallying the colours. Then change the bag to 5 red and 5 blue, and then to 10 red, and talk about how the chance of red changes.",
+            "stretch": "Ask: can you make a spinner with 6 equal sections where red is likely, blue is unlikely, and green is less likely than blue but still possible? (With 6 sections it cannot be done: green needs at least 1 section, so blue needs at least 2, and red needs at least 4 to be likely, which makes 7 sections. With 8 equal sections, 5 red, 2 blue and 1 green works.)"
+          }
+        },
+        {
+          "id": "ma-911-c16-l5",
+          "title": "Probability as a number",
+          "minutes": 40,
+          "goal": "By the end you can write the probability of an event as a fraction from 0 to 1, simplify it, use the fact that all the probabilities add up to 1, and compare a probability with the results of an experiment.",
+          "hook": "Zara and Leo use a dice to decide who goes first in a board game. Zara goes first if she rolls a 1 or a 2, and Leo goes first if he rolls a 3, 4, 5 or 6. Is that fair? Words such as likely and unlikely help, but they cannot say exactly how much more likely one thing is than another. A number can. Today you learn to give a chance as a fraction from 0 to 1, called a probability, and you find out whether Zara and Leo's rule is fair.",
+          "warmUp": {
+            "question": "Write 3/6 in its simplest form.",
+            "options": [
+              "1/2",
+              "1/3",
+              "2/3"
+            ],
+            "answer": 0,
+            "explain": "Divide the top and the bottom by 3: 3 ÷ 3 = 1 and 6 ÷ 3 = 2, so 3/6 = 1/2."
+          },
+          "pages": [
+            {
+              "heading": "Probability as a fraction",
+              "text": "When all the outcomes are equally likely, the probability of an event is a fraction. On the top, write the number of outcomes that give the event. On the bottom, write the total number of outcomes. We write P(event) for the probability of the event. A fair dice has 6 equally likely outcomes: 1, 2, 3, 4, 5 and 6. Only one of them is a 4, so P(4) = 1/6. Three of them are even numbers, 2, 4 and 6, so P(even) = 3/6, which simplifies to 1/2. That matches the chance word: an even number has an even chance. A probability is always between 0 and 1, so it fits on the likelihood scale.",
+              "board": [
+                "P(event) = number of outcomes that give the event ÷ total number of outcomes",
+                "(when all the outcomes are equally likely)",
+                "fair dice: 6 outcomes, 1 2 3 4 5 6",
+                "P(4) = 1/6",
+                "P(even) = 3/6 = 1/2"
+              ],
+              "check": {
+                "question": "A fair dice numbered 1 to 6 is rolled. What is P(5), the probability of rolling a 5?",
+                "options": [
+                  "1/6",
+                  "1/5",
+                  "5/6"
+                ],
+                "answer": 0,
+                "explain": "One of the 6 equally likely outcomes is a 5, so P(5) = 1/6."
+              }
+            },
+            {
+              "heading": "Counters in a bag",
+              "text": "A bag holds 3 red, 5 blue and 2 green counters, 10 counters in all. You shake the bag and take one counter without looking, so each counter is equally likely to come out. There are 3 red counters out of 10, so P(red) = 3/10. P(blue) = 5/10, which simplifies to 1/2. P(green) = 2/10, which simplifies to 1/5. There are no yellow counters, so P(yellow) = 0/10 = 0, which is impossible. Always count the total first, and always put the total on the bottom of the fraction. A common slip is to compare the green counters with the other counters, 2 with 8, instead of with all 10 counters in the bag.",
+              "board": [
+                "bag: 3 red, 5 blue, 2 green -> total 10",
+                "P(red) = 3/10",
+                "P(blue) = 5/10 = 1/2",
+                "P(green) = 2/10 = 1/5",
+                "P(yellow) = 0/10 = 0   (impossible)"
+              ],
+              "check": {
+                "question": "Using the same bag (3 red, 5 blue, 2 green), what is P(green) in its simplest form?",
+                "options": [
+                  "1/5",
+                  "1/4",
+                  "1/2"
+                ],
+                "answer": 0,
+                "explain": "2 of the 10 counters are green, so P(green) = 2/10 = 1/5. 1/4 comes from comparing the 2 green counters with the 8 others, but the bottom must be all 10."
+              }
+            },
+            {
+              "heading": "Spinners and cards",
+              "text": "The same rule works for spinners and cards. A fair spinner with 8 equal sections, 3 of them red, gives P(red) = 3/8. If the sections are not equal, you cannot just count them: on a spinner that is half red and half split into two blue quarters, P(red) = 1/2, not 1/3. Now take ten cards numbered 1 to 10, shuffle them and place them face down, then take one. Each card is equally likely. Five cards are even, 2, 4, 6, 8 and 10, so P(even) = 5/10 = 1/2. Three cards are multiples of 3, 3, 6 and 9, so P(multiple of 3) = 3/10. List the cards that give the event, then count them.",
+              "board": [
+                "spinner, 8 equal sections, 3 red: P(red) = 3/8",
+                "equal sections only: count them; unequal sections: use the fractions of the circle",
+                "cards 1 to 10, face down, take one:",
+                "P(even) = 5/10 = 1/2   (2, 4, 6, 8, 10)",
+                "P(multiple of 3) = 3/10   (3, 6, 9)"
+              ],
+              "check": {
+                "question": "Ten cards numbered 1 to 10 are shuffled and placed face down. You take one. What is P(a number greater than 7)?",
+                "options": [
+                  "3/10",
+                  "7/10",
+                  "3/7"
+                ],
+                "answer": 0,
+                "explain": "The numbers greater than 7 are 8, 9 and 10: 3 of the 10 cards, so the probability is 3/10. 7 itself is not greater than 7."
+              }
+            },
+            {
+              "heading": "All the probabilities add up to 1",
+              "text": "Go back to the bag of 3 red, 5 blue and 2 green counters. Add the probabilities of all the colours: 3/10 + 5/10 + 2/10 = 10/10 = 1. This is always true: the probabilities of all the outcomes add up to 1, because it is certain that one of them will happen. It gives a quick way to find the probability that an event does not happen. Every counter is either red or not red, so P(red) + P(not red) = 1. That means P(not red) = 1 − 3/10 = 7/10. Check by counting: 5 blue + 2 green = 7 counters are not red, out of 10, so P(not red) = 7/10.",
+              "board": [
+                "3/10 + 5/10 + 2/10 = 10/10 = 1",
+                "the probabilities of ALL the outcomes add up to 1",
+                "P(not red) = 1 − P(red) = 1 − 3/10 = 7/10",
+                "check by counting: 5 + 2 = 7 counters are not red -> 7/10"
+              ],
+              "check": {
+                "question": "On a spinner, P(red) = 3/8. What is the probability of not landing on red?",
+                "options": [
+                  "5/8",
+                  "3/8",
+                  "1/8"
+                ],
+                "answer": 0,
+                "explain": "P(not red) = 1 − 3/8 = 8/8 − 3/8 = 5/8. Check: 3/8 + 5/8 = 8/8 = 1."
+              }
+            },
+            {
+              "heading": "Trying it out: experiments",
+              "text": "Probability tells you what to expect, not exactly what will happen. Toss a fair coin 20 times and you expect about half of the tosses, about 10, to be heads, but you will often get a few more or a few fewer. Here are made-up example results: 11 heads and 9 tails in 20 tosses. The fraction of heads is 11/20, which is close to 1/2 = 10/20, but not exactly. In a made-up longer experiment, 100 tosses gave 52 heads, which is 52/100, even closer to one half. More tosses usually give a fraction closer to the probability. If a spinner that should be fair gives one colour far more often than expected, even after many spins, it may be unfair.",
+              "board": [
+                "fair coin, 20 tosses: expect about 10 heads",
+                "made-up results: 11 heads, 9 tails -> 11/20 heads (close to 10/20 = 1/2)",
+                "made-up results, 100 tosses: 52 heads -> 52/100 (closer still)",
+                "MORE tries usually come CLOSER to the probability",
+                "results far from what you expect, after many tries -> maybe unfair"
+              ],
+              "check": {
+                "question": "In a made-up experiment, a coin was tossed 20 times and landed on heads 8 times. What fraction of the tosses were heads, in its simplest form?",
+                "options": [
+                  "2/5",
+                  "1/2",
+                  "2/3"
+                ],
+                "answer": 0,
+                "explain": "8 out of 20 tosses were heads: 8/20 = 2/5, after dividing the top and the bottom by 4. It is not exactly 1/2, which is normal in only 20 tosses. 2/3 compares heads with tails, 8 with 12."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A fair dice numbered 1 to 6 is rolled. Find the probability of rolling a number greater than 4, and of not rolling a number greater than 4.",
+              "steps": [
+                "List the outcomes that are greater than 4: 5 and 6. That is 2 of the 6 outcomes.",
+                "P(greater than 4) = 2/6. Divide the top and the bottom by 2: 2/6 = 1/3.",
+                "P(not greater than 4) = 1 − 1/3 = 2/3. Check by counting: 1, 2, 3 and 4 are 4 of the 6 outcomes, and 4/6 = 2/3.",
+                "Check that they add to 1: 1/3 + 2/3 = 3/3 = 1."
+              ],
+              "answer": "P(greater than 4) = 1/3; P(not greater than 4) = 2/3"
+            },
+            {
+              "problem": "A bag holds 4 red and 6 yellow counters. You take one without looking. Find P(red) and P(yellow), and describe each with a chance word.",
+              "steps": [
+                "The total is 4 + 6 = 10 counters.",
+                "P(red) = 4/10 = 2/5, and P(yellow) = 6/10 = 3/5.",
+                "Check: 2/5 + 3/5 = 5/5 = 1.",
+                "3/5 is more than 1/2, so yellow is likely. 2/5 is less than 1/2, so red is unlikely, but possible."
+              ],
+              "answer": "P(red) = 2/5 (unlikely); P(yellow) = 3/5 (likely)"
+            },
+            {
+              "problem": "Zara goes first if a fair dice shows 1 or 2. Leo goes first if it shows 3, 4, 5 or 6. Is the rule fair? If not, make it fair.",
+              "steps": [
+                "Zara has 2 of the 6 outcomes: P(Zara goes first) = 2/6 = 1/3.",
+                "Leo has 4 of the 6 outcomes: P(Leo goes first) = 4/6 = 2/3. Check: 1/3 + 2/3 = 1.",
+                "Leo's probability is twice Zara's, so the rule is not fair.",
+                "A fair rule gives each of them 3 outcomes: Zara on 1, 2 or 3 and Leo on 4, 5 or 6, so each has 3/6 = 1/2."
+              ],
+              "answer": "Not fair (1/3 against 2/3). Fair rule: Zara on 1, 2, 3 and Leo on 4, 5, 6 (1/2 each)"
+            }
+          ],
+          "together": [
+            {
+              "question": "A bag holds 2 red and 6 blue counters. You take one without looking. What is P(red) in its simplest form?",
+              "options": [
+                "1/4",
+                "1/3",
+                "3/4"
+              ],
+              "answer": 0,
+              "explain": "The total is 2 + 6 = 8, so P(red) = 2/8 = 1/4. 1/3 comes from comparing red with blue, 2 with 6, but the bottom must be all 8 counters."
+            },
+            {
+              "question": "A fair spinner has 5 equal sections numbered 1 to 5. What is the probability of landing on an odd number?",
+              "options": [
+                "3/5",
+                "2/5",
+                "1/2"
+              ],
+              "answer": 0,
+              "explain": "The odd numbers are 1, 3 and 5: 3 of the 5 sections, so the probability is 3/5. 2/5 is the probability of an even number."
+            }
+          ],
+          "practice": [
+            {
+              "question": "A fair coin is tossed. What is P(heads)?",
+              "options": [
+                "1/2",
+                "1/3",
+                "1"
+              ],
+              "answer": 0,
+              "explain": "A coin has 2 equally likely outcomes, and 1 of them is heads, so P(heads) = 1/2."
+            },
+            {
+              "question": "A fair dice numbered 1 to 6 is rolled. What is P(3)?",
+              "options": [
+                "1/6",
+                "1/3",
+                "1/2"
+              ],
+              "answer": 0,
+              "explain": "Only 1 of the 6 outcomes is a 3, so P(3) = 1/6."
+            },
+            {
+              "question": "A bag holds 7 green and 3 white counters. What is P(white)?",
+              "options": [
+                "3/10",
+                "3/7",
+                "7/10"
+              ],
+              "answer": 0,
+              "explain": "The total is 7 + 3 = 10, and 3 are white, so P(white) = 3/10. 7/10 is P(green)."
+            },
+            {
+              "question": "Ten cards numbered 1 to 10 are face down. You take one. What is P(odd number)?",
+              "options": [
+                "1/2",
+                "1/5",
+                "1/10"
+              ],
+              "answer": 0,
+              "explain": "The odd numbers are 1, 3, 5, 7 and 9: 5 of the 10 cards. 5/10 = 1/2."
+            },
+            {
+              "question": "A fair dice numbered 1 to 6 is rolled. What is the probability of rolling a 7?",
+              "options": [
+                "0",
+                "1/7",
+                "1/6"
+              ],
+              "answer": 0,
+              "explain": "There is no 7 on the dice, so rolling a 7 is impossible, and its probability is 0."
+            },
+            {
+              "question": "A fair dice numbered 1 to 6 is rolled. What is the probability of a number less than 3?",
+              "options": [
+                "1/3",
+                "1/2",
+                "2/3"
+              ],
+              "answer": 0,
+              "explain": "The numbers less than 3 are 1 and 2: 2 of the 6 outcomes. 2/6 = 1/3. 1/2 would include the 3 as well, but 3 is not less than 3."
+            },
+            {
+              "question": "The probability of taking a red counter from a bag is 2/5. What is the probability of not taking a red counter?",
+              "options": [
+                "3/5",
+                "2/5",
+                "1/5"
+              ],
+              "answer": 0,
+              "explain": "P(not red) = 1 − 2/5 = 5/5 − 2/5 = 3/5. Check: 2/5 + 3/5 = 1."
+            },
+            {
+              "question": "A spinner with 4 equal sections, red, blue, green and yellow, is spun 40 times. Made-up results: red 25, blue 5, green 4, yellow 6. What do these results suggest?",
+              "options": [
+                "The spinner may be unfair: red came up far more often than about 10 times",
+                "The spinner is fair, because every colour came up at least once",
+                "Red is now certain to come up on the next spin"
+              ],
+              "answer": 0,
+              "explain": "Each colour should have a probability of 1/4, so in 40 spins we expect about 40 ÷ 4 = 10 of each. Red came up 25 times, far more than 10, so the spinner may be unfair. No colour is ever certain."
+            }
+          ],
+          "remember": [
+            "P(event) = number of outcomes that give the event ÷ total number of equally likely outcomes.",
+            "Always put the total on the bottom, and simplify the fraction.",
+            "A probability is from 0 (impossible) to 1 (certain).",
+            "The probabilities of all the outcomes add up to 1.",
+            "P(not happening) = 1 − P(happening).",
+            "In an experiment, results are close to the probability but rarely exact. More tries usually come closer."
+          ],
+          "activity": {
+            "title": "Twenty tosses of a coin",
+            "materials": [
+              "one coin",
+              "paper and a pencil"
+            ],
+            "steps": [
+              "Before you start, write the probability of heads and say how many heads you expect in 20 tosses.",
+              "Toss the coin 20 times onto a table or the floor, and draw a tally mark for heads or tails after each toss.",
+              "Count the tallies and write the fraction of heads, such as 9/20. Simplify it if you can.",
+              "Ask your grown-up to do 20 tosses too, and put your results together for 40 tosses. Is the fraction of heads now closer to 1/2?",
+              "Talk about any runs of heads or tails you saw. Did the coin seem to remember?"
+            ],
+            "safety": "Coins are small: keep them away from very young children, who could put them in their mouths."
+          },
+          "tutor": {
+            "prepare": "A coin, a dice, a bag with some coloured counters, ten cards numbered 1 to 10 (paper squares are fine), paper and a pencil. Read the pages yourself first (5 minutes).",
+            "steps": [
+              "Ask the warm-up question. Say: probabilities are fractions, and we always simplify them.",
+              "Show: the rule for a probability, with the dice. Work out P(4) and P(even) together.",
+              "Show: the bag of 3 red, 5 blue and 2 green counters. Ask: what goes on the bottom of the fraction, and why?",
+              "Do: the ten number cards. Ask the child to list the cards that give each event before counting them.",
+              "Show: the probabilities of all the colours add up to 1, and use it to find P(not red). Check by counting.",
+              "Talk about Zara and Leo's rule. Ask: is it fair, and how could we make it fair?",
+              "Work through the examples and the together questions, then let the child do the practice alone.",
+              "Finish with twenty tosses of a coin, and talk about how close the results came to 1/2."
+            ],
+            "mistakes": [
+              "Putting the number of other outcomes on the bottom, such as 2/8 instead of 2/10: the bottom is always the total.",
+              "Forgetting to simplify, so that 5/10 is not seen as 1/2.",
+              "Counting unequal sections of a spinner as if they were equally likely.",
+              "Expecting an experiment to give exactly the probability: results vary, especially with few tries."
+            ],
+            "ifStuck": "Go back to real counters. Put them in the bag, count them all, and write the total on the bottom first. Then take out the counters of one colour, count them for the top, and put them back before the next question.",
+            "stretch": "Ask: a bag holds 12 counters. P(red) = 1/4 and P(blue) = 1/3. The rest are green. How many counters of each colour are there? (Red: 12 ÷ 4 = 3. Blue: 12 ÷ 3 = 4. Green: 12 − 3 − 4 = 5, so P(green) = 5/12. Check: 3/12 + 4/12 + 5/12 = 12/12 = 1.)"
+          }
+        }
+      ],
+      "test": [
+        {
+          "question": "In a tally chart, a row has 4 gates and 3 lines. What is its frequency?",
+          "options": [
+            "23",
+            "7",
+            "43"
+          ],
+          "answer": 0,
+          "explain": "Count the gates in fives: 5, 10, 15, 20. Then count on the 3 lines: 21, 22, 23."
+        },
+        {
+          "question": "The scale of a bar graph goes up in 10s. A bar ends halfway between 40 and 50. What does it show?",
+          "options": [
+            "45",
+            "40",
+            "50"
+          ],
+          "answer": 0,
+          "explain": "Halfway between 40 and 50 is 45, because 40 + 5 = 45 and 45 + 5 = 50."
+        },
+        {
+          "question": "Which graph is best for showing the air temperature of a made-up town every hour through one day?",
+          "options": [
+            "A line graph",
+            "A pie chart",
+            "A tally chart"
+          ],
+          "answer": 0,
+          "explain": "The temperature is one thing measured again and again over time, so a line graph shows clearly how it rises and falls."
+        },
+        {
+          "question": "A pie chart shows 36 children. The slice for blue is a quarter of the circle. How many children chose blue?",
+          "options": [
+            "9",
+            "4",
+            "18"
+          ],
+          "answer": 0,
+          "explain": "A quarter of 36 is 36 ÷ 4 = 9. 18 would be half of 36."
+        },
+        {
+          "question": "A slice of a pie chart has an angle of 180° at the centre. What fraction of the circle is it?",
+          "options": [
+            "1/2",
+            "1/4",
+            "1/8"
+          ],
+          "answer": 0,
+          "explain": "A full turn is 360°, and 180° is half of 360°, so the slice is half of the circle."
+        },
+        {
+          "question": "What is the mean of 3, 8, 7 and 6?",
+          "options": [
+            "6",
+            "24",
+            "7"
+          ],
+          "answer": 0,
+          "explain": "The total is 3 + 8 + 7 + 6 = 24, and there are 4 values, so the mean is 24 ÷ 4 = 6."
+        },
+        {
+          "question": "What is the median of 6, 2, 9, 4 and 1?",
+          "options": [
+            "4",
+            "9",
+            "6"
+          ],
+          "answer": 0,
+          "explain": "Put the values in order first: 1, 2, 4, 6, 9. The middle value is 4. The value 9 is in the middle only before the list is put in order."
+        },
+        {
+          "question": "What are the mode and the range of 5, 3, 5, 8 and 2?",
+          "options": [
+            "Mode 5, range 6",
+            "Mode 5, range 3",
+            "Mode 8, range 6"
+          ],
+          "answer": 0,
+          "explain": "5 appears twice, more than any other value, so the mode is 5. The range is the largest minus the smallest: 8 − 2 = 6."
+        },
+        {
+          "question": "A fair spinner has 6 equal sections: 4 blue and 2 red. Landing on blue is:",
+          "options": [
+            "likely",
+            "certain",
+            "unlikely"
+          ],
+          "answer": 0,
+          "explain": "4 of the 6 sections are blue, which is more than half, so blue is likely. It is not certain, because the spinner can land on red."
+        },
+        {
+          "question": "A fair coin has landed on heads 5 times in a row. What is the chance of heads on the next toss?",
+          "options": [
+            "Still an even chance",
+            "Unlikely, because tails is due",
+            "Likely, because heads keeps coming"
+          ],
+          "answer": 0,
+          "explain": "A coin has no memory. On every toss, heads and tails each have an even chance, a probability of 1/2."
+        },
+        {
+          "question": "A bag holds 5 red, 3 blue and 2 green counters. You take one without looking. What is P(blue)?",
+          "options": [
+            "3/10",
+            "3/7",
+            "1/3"
+          ],
+          "answer": 0,
+          "explain": "The total is 5 + 3 + 2 = 10, and 3 are blue, so P(blue) = 3/10. 3/7 compares blue with the other 7 counters instead of with all 10."
+        },
+        {
+          "question": "Eight cards numbered 1 to 8 are face down. You take one. What is the probability of a multiple of 4?",
+          "options": [
+            "1/4",
+            "1/2",
+            "1/8"
+          ],
+          "answer": 0,
+          "explain": "The multiples of 4 up to 8 are 4 and 8: 2 of the 8 cards. 2/8 = 1/4."
+        }
+      ]
     }
   ]
 }

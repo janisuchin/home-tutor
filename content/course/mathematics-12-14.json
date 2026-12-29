@@ -23850,12 +23850,13 @@
       "id": "ma-1214-c16",
       "n": 16,
       "title": "Probability: outcomes, experiments and Venn diagrams",
-      "bigIdea": "Probability measures how likely something is from 0 to 1, and listing outcomes or running experiments lets us work it out or estimate it.",
+      "bigIdea": "Probability measures how likely something is on a scale from 0 to 1. Listing every outcome lets us work a probability out, and running an experiment many times lets us estimate it.",
       "learn": [
-        "Use the probability scale from 0 to 1",
-        "List all outcomes with lists, tables and sample-space diagrams",
-        "Use the fact that the probabilities of all outcomes add to 1",
-        "Estimate probability from an experiment using relative frequency",
+        "Use the probability scale from 0 to 1, with fractions, decimals and percentages",
+        "List all the outcomes systematically with lists, tables and sample space diagrams",
+        "Use the fact that the probabilities of all the outcomes add up to 1, including P(not A) = 1 − P(A)",
+        "Use the addition rule for mutually exclusive events",
+        "Estimate a probability from an experiment with relative frequency, and work out expected frequencies",
         "Use Venn diagrams and two-way tables to find probabilities"
       ],
       "plan": [
@@ -23868,35 +23869,55 @@
       "words": [
         {
           "word": "outcome",
-          "meaning": ""
+          "meaning": "one possible result, such as a 4 when you roll a dice"
         },
         {
           "word": "event",
-          "meaning": ""
-        },
-        {
-          "word": "sample space",
-          "meaning": ""
+          "meaning": "one or more outcomes that we are interested in, such as rolling an even number"
         },
         {
           "word": "equally likely",
-          "meaning": ""
+          "meaning": "having the same chance of happening, like the six numbers on a fair dice"
         },
         {
-          "word": "relative frequency",
-          "meaning": ""
+          "word": "probability",
+          "meaning": "a number from 0 (impossible) to 1 (certain) that measures how likely an event is"
+        },
+        {
+          "word": "sample space",
+          "meaning": "the list or table of every possible outcome"
+        },
+        {
+          "word": "mutually exclusive",
+          "meaning": "events that cannot happen at the same time, such as rolling a 1 and rolling a 6 with one dice"
         },
         {
           "word": "experiment",
-          "meaning": ""
+          "meaning": "something you do again and again to see what happens, such as spinning a spinner 50 times"
+        },
+        {
+          "word": "trial",
+          "meaning": "one go in an experiment, such as one roll of a dice"
+        },
+        {
+          "word": "relative frequency",
+          "meaning": "the number of times an event happened ÷ the number of trials; it estimates the probability"
+        },
+        {
+          "word": "expected frequency",
+          "meaning": "how many times you expect an event to happen: probability × number of trials"
+        },
+        {
+          "word": "biased",
+          "meaning": "not fair: some outcomes are more likely than they should be"
         },
         {
           "word": "Venn diagram",
-          "meaning": ""
+          "meaning": "a diagram with a rectangle for everything and overlapping circles for groups, showing what is in one group, both or neither"
         },
         {
           "word": "two-way table",
-          "meaning": ""
+          "meaning": "a table that sorts the same things in two ways at the same time, by its rows and by its columns"
         }
       ],
       "boards": [
@@ -23938,8 +23959,1738 @@
       "steps": [
         "mf-probability"
       ],
-      "hardPart": "Children assume every outcome is equally likely, so they think a total of 7 on two dice is as likely as a total of 2.",
-      "teachTip": "Roll two dice 50 times and tally the totals, then compare with a 6 x 6 table showing all 36 possible outcomes."
+      "hardPart": "Students assume every outcome is equally likely, so they think a total of 7 on two dice is as likely as a total of 2. They also count HT and TH as one outcome, add probabilities of events that can happen together, and expect an experiment to give exactly the theoretical probability.",
+      "teachTip": "Roll two dice 50 times and tally the totals, then compare with a 6 by 6 table showing all 36 possible outcomes. Put number cards 1 to 20 into the regions of a Venn diagram drawn on a large sheet of paper, so the student can see every card is in exactly one region.",
+      "lessons": [
+        {
+          "id": "ma-1214-c16-l1",
+          "title": "The probability scale",
+          "minutes": 40,
+          "goal": "By the end you can find a probability when the outcomes are equally likely, write it as a fraction, a decimal or a percentage, place it on the probability scale, find P(not A) and compare probabilities.",
+          "hook": "A weather report may say that there is a 70% chance of rain. A game may say that you need a 6 to start. A bag may hold 5 red counters out of 12. Each of these is a probability: a number that measures how likely something is. In earlier years you described chance in words and as simple fractions. Now you will use fractions, decimals and percentages, compare probabilities exactly, and see that the probability of something not happening is just as useful as the probability of it happening.",
+          "warmUp": {
+            "question": "Write 3/12 in its simplest form.",
+            "options": [
+              "1/3",
+              "1/4",
+              "3/4",
+              "1/6"
+            ],
+            "answer": 1,
+            "explain": "Divide the top and the bottom by 3: 3 ÷ 3 = 1 and 12 ÷ 3 = 4, so 3/12 = 1/4."
+          },
+          "pages": [
+            {
+              "heading": "Outcomes and events",
+              "text": "When you roll a dice, each possible result, 1, 2, 3, 4, 5 or 6, is an outcome. An event is one or more outcomes that we are interested in. The event 'a number greater than 4' is made of the outcomes 5 and 6. The event 'an even number' is made of 2, 4 and 6. If the dice is fair, its six outcomes are equally likely: each has the same chance. Then the probability of an event is: P(event) = number of outcomes in the event ÷ total number of outcomes. So P(greater than 4) = 2/6 = 1/3, and P(even) = 3/6 = 1/2. Always simplify the fraction. This rule only works when every outcome is equally likely.",
+              "board": [
+                "outcome: one possible result (1, 2, 3, 4, 5, 6 on a dice)",
+                "event: the outcomes we want ('greater than 4' -> 5, 6)",
+                "equally likely outcomes: P(event) = outcomes in the event ÷ total outcomes",
+                "P(greater than 4) = 2/6 = 1/3       P(even) = 3/6 = 1/2"
+              ],
+              "check": {
+                "question": "A fair dice numbered 1 to 6 is rolled. Which outcomes make the event 'a prime number'?",
+                "options": [
+                  "1, 2, 3 and 5",
+                  "2, 4 and 6",
+                  "2, 3 and 5",
+                  "3 and 5"
+                ],
+                "answer": 2,
+                "explain": "A prime number has exactly two factors, 1 and itself. On a dice the primes are 2, 3 and 5. The number 1 has only one factor, so it is not prime, and 2 is prime even though it is even."
+              }
+            },
+            {
+              "heading": "The probability scale",
+              "text": "Every probability lies on a scale from 0 to 1. An impossible event has probability 0, and a certain event has probability 1. An even chance is 1/2. A probability can be written as a fraction, a decimal or a percentage: 1/4 = 0.25 = 25%. To change a fraction into a decimal, divide the top by the bottom: 3/8 = 3 ÷ 8 = 0.375, which is 37.5%. To change a decimal into a percentage, multiply by 100. Because the scale stops at 0 and at 1, a probability can never be negative and never more than 1. If your answer is 1.2, or 120%, or −0.3, you know a mistake has been made somewhere.",
+              "board": [
+                "0 ---------------- 0.5 ---------------- 1",
+                "impossible       even chance          certain",
+                "1/4 = 0.25 = 25%       3/8 = 3 ÷ 8 = 0.375 = 37.5%",
+                "a probability is never below 0 and never above 1",
+                "1.2, 120% or −0.3 -> check your working"
+              ],
+              "check": {
+                "question": "Which of these cannot be a probability?",
+                "options": [
+                  "0.95",
+                  "7/8",
+                  "0",
+                  "1.05"
+                ],
+                "answer": 3,
+                "explain": "1.05 is more than 1, and no probability can be more than 1, which is certain. 0.95 and 7/8 are between 0 and 1, and 0 is the probability of an impossible event."
+              }
+            },
+            {
+              "heading": "When outcomes are not equally likely",
+              "text": "The fraction rule needs equally likely outcomes, so first find outcomes that are. A bag holds 3 red counters and 1 blue counter. The two colours are not equally likely, but each of the 4 counters is, so P(red) = 3/4 and P(blue) = 1/4. A spinner may have sections of different sizes. Then use the angle of each section: the angles add up to 360°, so P(section) = angle ÷ 360°. A spinner with red 180°, blue 120° and green 60° gives P(red) = 180/360 = 1/2, P(blue) = 120/360 = 1/3 and P(green) = 60/360 = 1/6. In the next lesson you will meet another case: the totals of two dice are not equally likely, although the 36 ways the two dice can land are.",
+              "board": [
+                "find EQUALLY LIKELY outcomes first",
+                "3 red + 1 blue: count the counters -> P(red) = 3/4, P(blue) = 1/4",
+                "spinner with unequal sections: P = angle ÷ 360°",
+                "red 180°, blue 120°, green 60° -> 1/2, 1/3, 1/6"
+              ],
+              "check": {
+                "question": "On a spinner, the blue section has an angle of 90° at the centre. What is P(blue)?",
+                "options": [
+                  "1/4",
+                  "1/90",
+                  "1/9",
+                  "1/3"
+                ],
+                "answer": 0,
+                "explain": "P(blue) = 90 ÷ 360 = 1/4, because 90° is a quarter of a full turn of 360°. 1/90 forgets to divide by the 360° of the whole spinner."
+              }
+            },
+            {
+              "heading": "The probability that an event does not happen",
+              "text": "Every time you roll a dice, either a 6 comes up or it does not. One of these two must happen, so their probabilities add up to 1. This gives a useful rule: P(not A) = 1 − P(A). For a fair dice, P(6) = 1/6, so P(not 6) = 1 − 1/6 = 5/6. Check by counting: 1, 2, 3, 4 and 5 are 5 of the 6 outcomes. The rule works with decimals and percentages too. If P(red) = 0.35 on a spinner, then P(not red) = 1 − 0.35 = 0.65. If an event has a 30% chance, it has a 100% − 30% = 70% chance of not happening. The rule is often quicker than counting all the other outcomes.",
+              "board": [
+                "A happens or A does not happen: P(A) + P(not A) = 1",
+                "P(not A) = 1 − P(A)",
+                "dice: P(not 6) = 1 − 1/6 = 5/6   (check: 1, 2, 3, 4, 5)",
+                "P(red) = 0.35 -> P(not red) = 0.65",
+                "30% -> not: 100% − 30% = 70%"
+              ],
+              "check": {
+                "question": "The probability that a spinner lands on green is 0.42. What is the probability that it does not land on green?",
+                "options": [
+                  "0.42",
+                  "0.58",
+                  "0.68",
+                  "1.42"
+                ],
+                "answer": 1,
+                "explain": "P(not green) = 1 − 0.42 = 0.58. Check: 0.42 + 0.58 = 1."
+              }
+            },
+            {
+              "heading": "Comparing probabilities",
+              "text": "To compare two probabilities, write them in the same form. Bag A holds 3 red counters out of 8, and bag B holds 4 red counters out of 10. Which bag gives the better chance of red? As decimals, 3/8 = 0.375 and 4/10 = 0.4, so bag B gives the better chance, even though the difference is small. You can also use a common denominator: 3/8 = 15/40 and 4/10 = 16/40, so again bag B is higher. Do not compare only the number of red counters: a bag with 6 red out of 20 has more red counters than bag A, but P(red) = 6/20 = 0.3, which is lower. The probability depends on the part of the whole.",
+              "board": [
+                "bag A: 3 red of 8 -> 3/8 = 0.375",
+                "bag B: 4 red of 10 -> 4/10 = 0.4   (higher)",
+                "common denominator: 15/40 < 16/40",
+                "6 red of 20 -> 0.3: more red counters, but a LOWER probability"
+              ],
+              "check": {
+                "question": "Which probability is greater, 2/5 or 3/8?",
+                "options": [
+                  "3/8, because 3 is greater than 2",
+                  "They are equal",
+                  "2/5, because 0.4 is greater than 0.375",
+                  "3/8, because 8 is greater than 5"
+                ],
+                "answer": 2,
+                "explain": "As decimals, 2/5 = 0.4 and 3/8 = 0.375, so 2/5 is greater. With a common denominator, 2/5 = 16/40 and 3/8 = 15/40, which agrees."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Twenty cards numbered 1 to 20 are shuffled and one is taken. Find the probability that it is a prime number, as a fraction, a decimal and a percentage, and the probability that it is not prime.",
+              "steps": [
+                "List the primes from 1 to 20: 2, 3, 5, 7, 11, 13, 17 and 19. That is 8 cards. (1 is not prime.)",
+                "P(prime) = 8/20. Divide the top and the bottom by 4: 8/20 = 2/5.",
+                "As a decimal, 2 ÷ 5 = 0.4, and as a percentage, 0.4 × 100 = 40%.",
+                "P(not prime) = 1 − 2/5 = 3/5. Check by counting: 20 − 8 = 12 cards are not prime, and 12/20 = 3/5."
+              ],
+              "answer": "P(prime) = 2/5 = 0.4 = 40%; P(not prime) = 3/5"
+            },
+            {
+              "problem": "A spinner has three sections: red with an angle of 150°, blue with 120° and green with 90°. Find the probability of each colour, and P(not green).",
+              "steps": [
+                "Check the angles: 150° + 120° + 90° = 360°, a full turn.",
+                "P(red) = 150/360 = 5/12 (divide by 30). P(blue) = 120/360 = 1/3. P(green) = 90/360 = 1/4.",
+                "Check that they add to 1: 5/12 + 4/12 + 3/12 = 12/12 = 1.",
+                "P(not green) = 1 − 1/4 = 3/4. Check: red and blue together are 5/12 + 4/12 = 9/12 = 3/4."
+              ],
+              "answer": "P(red) = 5/12, P(blue) = 1/3, P(green) = 1/4, P(not green) = 3/4"
+            },
+            {
+              "problem": "Bag A holds 5 red counters out of 12. Bag B holds 7 red counters out of 16. From which bag is a red counter more likely?",
+              "steps": [
+                "P(red from A) = 5/12 and P(red from B) = 7/16.",
+                "Find a common denominator: 48 is a multiple of both 12 and 16. 5/12 = 20/48 and 7/16 = 21/48.",
+                "21/48 is greater than 20/48, so bag B gives the better chance.",
+                "Check with decimals: 5 ÷ 12 = 0.416... and 7 ÷ 16 = 0.4375, so bag B is higher, by a small amount."
+              ],
+              "answer": "Bag B (7/16 = 21/48 against 5/12 = 20/48)"
+            }
+          ],
+          "together": [
+            {
+              "question": "A fair dice numbered 1 to 6 is rolled. What is the probability of a number less than 5?",
+              "options": [
+                "2/3",
+                "5/6",
+                "1/2",
+                "4/5"
+              ],
+              "answer": 0,
+              "explain": "The numbers less than 5 are 1, 2, 3 and 4: 4 of the 6 outcomes. 4/6 = 2/3. 5/6 would include the 5, which is not less than 5."
+            },
+            {
+              "question": "The probability that a counter taken from a bag is red is 0.27. What is the probability that it is not red?",
+              "options": [
+                "0.27",
+                "0.83",
+                "0.73",
+                "1.27"
+              ],
+              "answer": 2,
+              "explain": "P(not red) = 1 − 0.27 = 0.73. Check: 0.27 + 0.73 = 1. A probability cannot be 1.27, because it is more than 1."
+            }
+          ],
+          "practice": [
+            {
+              "question": "A fair coin is tossed. What is the probability of heads, written as a decimal?",
+              "options": [
+                "0.2",
+                "1",
+                "0.5",
+                "2"
+              ],
+              "answer": 2,
+              "explain": "P(heads) = 1/2, and 1 ÷ 2 = 0.5."
+            },
+            {
+              "question": "Ten cards numbered 1 to 10 are face down. One is taken. What is the probability that it is a multiple of 4?",
+              "options": [
+                "1/5",
+                "1/4",
+                "2/5",
+                "1/10"
+              ],
+              "answer": 0,
+              "explain": "The multiples of 4 up to 10 are 4 and 8: 2 of the 10 cards. 2/10 = 1/5."
+            },
+            {
+              "question": "Which of these cannot be a probability?",
+              "options": [
+                "0.01",
+                "3/4",
+                "1",
+                "110%"
+              ],
+              "answer": 3,
+              "explain": "110% is 1.1, which is more than 1. A probability is always from 0 to 1, which is from 0% to 100%."
+            },
+            {
+              "question": "A bag holds 4 red, 5 blue and 3 green counters. One is taken without looking. What is P(blue)?",
+              "options": [
+                "5/7",
+                "5/12",
+                "1/3",
+                "5/9"
+              ],
+              "answer": 1,
+              "explain": "The total is 4 + 5 + 3 = 12, and 5 are blue, so P(blue) = 5/12. 5/7 compares blue with the 7 other counters instead of with all 12."
+            },
+            {
+              "question": "Using the same bag (4 red, 5 blue, 3 green), what is P(not green)?",
+              "options": [
+                "1/4",
+                "2/3",
+                "9/10",
+                "3/4"
+              ],
+              "answer": 3,
+              "explain": "P(green) = 3/12 = 1/4, so P(not green) = 1 − 1/4 = 3/4. Check by counting: 4 + 5 = 9 counters are not green, and 9/12 = 3/4."
+            },
+            {
+              "question": "An event has a probability of 35%. What is the probability that it does not happen?",
+              "options": [
+                "65%",
+                "35%",
+                "75%",
+                "135%"
+              ],
+              "answer": 0,
+              "explain": "P(not A) = 100% − 35% = 65%. The probabilities of happening and not happening add up to 100%, and 135% is more than 100%, so it cannot be a probability."
+            },
+            {
+              "question": "On a spinner, the red section has an angle of 120°. What is P(red)?",
+              "options": [
+                "1/4",
+                "1/3",
+                "2/3",
+                "1/120"
+              ],
+              "answer": 1,
+              "explain": "P(red) = 120 ÷ 360 = 1/3, because the angles of the whole spinner make 360°."
+            },
+            {
+              "question": "Bag A holds 3 red counters out of 5, bag B holds 5 red out of 8, and bag C holds 7 red out of 12. From which bag is a red counter most likely?",
+              "options": [
+                "Bag A",
+                "Bag C",
+                "Bag B",
+                "All three are the same"
+              ],
+              "answer": 2,
+              "explain": "As decimals: 3/5 = 0.6, 5/8 = 0.625 and 7/12 = 0.583 (to 3 d.p.). The greatest is 0.625, so bag B. Bag C has the most red counters but the lowest probability."
+            }
+          ],
+          "remember": [
+            "An outcome is one possible result; an event is the outcomes you want.",
+            "With equally likely outcomes: P(event) = outcomes in the event ÷ total outcomes.",
+            "Probabilities go from 0 (impossible) to 1 (certain), as fractions, decimals or percentages.",
+            "If the outcomes are not equally likely, count equally likely things (counters) or use angle ÷ 360°.",
+            "P(not A) = 1 − P(A).",
+            "Compare probabilities as decimals or with a common denominator, not by the number of counters."
+          ],
+          "activity": {
+            "title": "A probability washing line",
+            "materials": [
+              "a long strip of paper or a piece of string laid on a table",
+              "small pieces of paper or sticky notes and a pen",
+              "a dice, ten cards numbered 1 to 10 and a bag with some coloured counters"
+            ],
+            "steps": [
+              "Mark 0 at one end of the line, 1 at the other end, and 0.5 in the middle. Add 0.25 and 0.75.",
+              "Write events on the pieces of paper, such as: roll a 6; take an even card from the ten cards; take a red counter from the bag; roll a number less than 7.",
+              "Work out the probability of each event as a fraction, then as a decimal, and write both on its paper.",
+              "Place each event on the line at its probability. Talk about any two events that are close together and which is higher.",
+              "For each event, make a second paper for not that event, work out 1 − P, and place it too. Notice that each pair sits the same distance from 0.5, on opposite sides."
+            ],
+            "safety": "Dice and counters are small: keep them away from very young children, who could put them in their mouths."
+          },
+          "tutor": {
+            "prepare": "A dice, ten cards numbered 1 to 10 (paper squares are fine), a bag with some coloured counters, a long strip of paper and small pieces of paper. Read the pages yourself first (5 minutes).",
+            "steps": [
+              "Ask the warm-up question. Say: probabilities are usually given in their simplest form.",
+              "Show: outcomes and events with a dice. Ask the student to list the outcomes in 'an even number' and 'a prime number'.",
+              "Show: the probability scale with fractions, decimals and percentages. Ask: why can a probability never be 1.2?",
+              "Show: a bag of 3 red and 1 blue counter. Ask: are red and blue equally likely? What is equally likely here?",
+              "Do: the spinner with angles of 180°, 120° and 60°, using angle ÷ 360°.",
+              "Show: P(not A) = 1 − P(A), first by counting and then with decimals and percentages.",
+              "Talk about the bags: 3 out of 8 against 4 out of 10. Compare them as decimals and with a common denominator.",
+              "Work through the examples and the together questions, let the student do the practice alone, and finish with the washing line."
+            ],
+            "mistakes": [
+              "Using the fraction rule when the outcomes are not equally likely, such as P(blue) = 1/2 for a bag of 3 red and 1 blue.",
+              "Putting the number of other outcomes on the bottom, such as 5/7 instead of 5/12.",
+              "Giving a probability above 1 or below 0 without noticing: check every answer against the scale.",
+              "Comparing the number of red counters instead of the probability of red."
+            ],
+            "ifStuck": "Use real counters and a strip of paper marked 0 to 1. Put the counters in the bag, count all of them for the bottom of the fraction, count the ones you want for the top, and place the fraction on the strip. Then change the bag and see the point move.",
+            "stretch": "Ask: a bag holds red and blue counters, and P(red) = 3/8. When 4 more red counters are added, P(red) becomes 1/2. How many counters were in the bag at first? (Say there were 8k counters with 3k red. Then (3k + 4) ÷ (8k + 4) = 1/2 gives 6k + 8 = 8k + 4, so k = 2: there were 16 counters, 6 of them red. Check: 10 red out of 20 = 1/2.)"
+          }
+        },
+        {
+          "id": "ma-1214-c16-l2",
+          "title": "Listing outcomes and sample spaces",
+          "minutes": 45,
+          "goal": "By the end you can list every outcome of two or three events in a systematic way, draw a two-way table or a sample space diagram, and use it to find probabilities.",
+          "hook": "Roll two dice and add the scores. The totals can be anything from 2 to 12, which is 11 different totals. So is a total of 7 just as likely as a total of 2? Many people think so, but if you roll two dice 50 times, you will see 7 far more often than 2. The reason is hidden in the ways the two dice can land. Today you learn to list every outcome so that none is missed and none is counted twice, and the mystery of the 7 is solved.",
+          "warmUp": {
+            "question": "How many outcomes are there when you toss one coin?",
+            "options": [
+              "1",
+              "2",
+              "4",
+              "6"
+            ],
+            "answer": 1,
+            "explain": "A coin can land on heads or tails, so there are 2 outcomes."
+          },
+          "pages": [
+            {
+              "heading": "Listing outcomes in order",
+              "text": "Toss two coins, a large one and a small one. Write each outcome with the large coin first: H for heads and T for tails. A systematic way to list them is to fix the first coin and change the second. Large coin H: HH, HT. Large coin T: TH, TT. So there are 4 outcomes. HT and TH are different outcomes: in HT the large coin shows heads, and in TH the small coin does. It helps to imagine the coins in different colours. The 4 outcomes are equally likely, so P(two heads) = 1/4, P(two tails) = 1/4 and P(one head and one tail) = 2/4 = 1/2. Check: 1/4 + 1/4 + 1/2 = 1.",
+              "board": [
+                "two coins, large coin first:",
+                "first H: HH, HT        first T: TH, TT     -> 4 outcomes",
+                "HT and TH are DIFFERENT outcomes",
+                "P(HH) = 1/4   P(TT) = 1/4   P(one of each) = 2/4 = 1/2",
+                "check: 1/4 + 1/4 + 1/2 = 1"
+              ],
+              "check": {
+                "question": "Two fair coins are tossed. What is the probability of two tails?",
+                "options": [
+                  "1/3",
+                  "1/2",
+                  "3/4",
+                  "1/4"
+                ],
+                "answer": 3,
+                "explain": "The 4 equally likely outcomes are HH, HT, TH and TT. Only TT is two tails, so P = 1/4. 1/3 comes from counting HT and TH as one outcome."
+              }
+            },
+            {
+              "heading": "A coin and a spinner: a two-way table",
+              "text": "Now toss a coin and spin a fair spinner with three equal sections: red, blue and green. A two-way table lists the outcomes neatly. Write the coin's outcomes down the side and the spinner's along the top. Each cell is one outcome: H and red, H and blue, H and green, T and red, T and blue, T and green. There are 2 × 3 = 6 cells, and because the coin and the spinner are both fair, all 6 outcomes are equally likely. So P(H and blue) = 1/6. To find P(T and not red), find the cells: T and blue, T and green, which is 2 cells, so P = 2/6 = 1/3. A table like this is called a sample space, because it shows every possible outcome.",
+              "board": [
+                "            red      blue      green",
+                "H         H, red   H, blue   H, green",
+                "T         T, red   T, blue   T, green",
+                "2 × 3 = 6 equally likely outcomes",
+                "P(H and blue) = 1/6      P(T and not red) = 2/6 = 1/3"
+              ],
+              "check": {
+                "question": "Using the same coin and spinner, what is the probability of heads and a colour that is not red?",
+                "options": [
+                  "1/6",
+                  "1/3",
+                  "1/2",
+                  "2/3"
+                ],
+                "answer": 1,
+                "explain": "The cells are H and blue, and H and green: 2 of the 6 cells. 2/6 = 1/3."
+              }
+            },
+            {
+              "heading": "Two dice: the sample space diagram",
+              "text": "For two dice, draw a 6 by 6 grid. Write the first dice's scores across the top and the second dice's down the side, and in each cell write the total. There are 6 × 6 = 36 cells, and each is an equally likely outcome. Now count. A total of 2 needs 1 and 1, which is one cell, so P(total 2) = 1/36. A total of 7 appears in six cells: 1 and 6, 2 and 5, 3 and 4, 4 and 3, 5 and 2, 6 and 1. So P(total 7) = 6/36 = 1/6, six times as likely as a total of 2. The 11 totals are not equally likely, but the 36 cells are. That is why we always count cells, not totals.",
+              "board": [
+                "+  | 1  2  3  4  5  6",
+                "1  | 2  3  4  5  6  7",
+                "2  | 3  4  5  6  7  8",
+                "3  | 4  5  6  7  8  9",
+                "4  | 5  6  7  8  9  10",
+                "5  | 6  7  8  9  10 11",
+                "6  | 7  8  9  10 11 12",
+                "36 equally likely cells: P(2) = 1/36,  P(7) = 6/36 = 1/6"
+              ],
+              "check": {
+                "question": "Two fair dice are rolled and the scores are added. What is the probability of a total of 10?",
+                "options": [
+                  "1/12",
+                  "1/11",
+                  "1/6",
+                  "1/36"
+                ],
+                "answer": 0,
+                "explain": "A total of 10 is in 3 cells: 4 and 6, 5 and 5, 6 and 4. So P = 3/36 = 1/12. 1/11 treats the 11 totals as equally likely, which they are not."
+              }
+            },
+            {
+              "heading": "Other events from the grid",
+              "text": "The same 36 cells answer many questions. A double, both dice the same, is in the 6 cells on the diagonal, so P(double) = 6/36 = 1/6. For at least one 6, count the cells in the row for 6 and the column for 6. The row has 6 cells and the column has 6, but the cell 6 and 6 is in both, so there are 6 + 6 − 1 = 11 cells, and P(at least one 6) = 11/36. Do not count a cell twice. A total of more than 9 means 10, 11 or 12: 3 + 2 + 1 = 6 cells, so P = 6/36 = 1/6. You can also draw a new grid for a different rule, such as the difference between the scores or their product, and count in the same way.",
+              "board": [
+                "double: the 6 cells on the diagonal -> 6/36 = 1/6",
+                "at least one 6: row 6 + column 6 − the shared cell = 6 + 6 − 1 = 11 -> 11/36",
+                "total more than 9: totals 10, 11, 12 -> 3 + 2 + 1 = 6 -> 1/6",
+                "new rule (difference, product)? draw a new 6 by 6 grid"
+              ],
+              "check": {
+                "question": "Two fair dice are rolled. What is the probability of at least one 6?",
+                "options": [
+                  "1/3",
+                  "1/6",
+                  "11/36",
+                  "5/36"
+                ],
+                "answer": 2,
+                "explain": "The row for 6 and the column for 6 have 6 cells each, but they share the cell 6 and 6, so there are 6 + 6 − 1 = 11 cells. P = 11/36. 1/3 = 12/36 counts the shared cell twice."
+              }
+            },
+            {
+              "heading": "Counting outcomes without listing them all",
+              "text": "When two things happen, such as tossing a coin and rolling a dice, the number of outcomes is the number for the first thing times the number for the second. A coin and a dice give 2 × 6 = 12 outcomes. Two dice give 6 × 6 = 36. A dice and a spinner with 4 equal sections give 6 × 4 = 24. For three things, multiply three numbers: three coins give 2 × 2 × 2 = 8 outcomes. This tells you quickly how big the sample space is, so you know when your list is complete. But to find the probability of an event, you still need to list or mark the outcomes that are in it, so a systematic list or a grid is still the safest method.",
+              "board": [
+                "number of outcomes = first number × second number",
+                "coin and dice: 2 × 6 = 12        two dice: 6 × 6 = 36",
+                "dice and 4-section spinner: 6 × 4 = 24",
+                "three coins: 2 × 2 × 2 = 8",
+                "use the count to check that a list is complete"
+              ],
+              "check": {
+                "question": "A coin is tossed and a fair spinner with 5 equal sections is spun. How many outcomes are there?",
+                "options": [
+                  "7",
+                  "10",
+                  "25",
+                  "5"
+                ],
+                "answer": 1,
+                "explain": "Multiply the numbers of outcomes: 2 × 5 = 10. Adding them, 2 + 5 = 7, does not give the number of pairs."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Three fair coins are tossed. List the outcomes, and find P(exactly two heads) and P(at least one head).",
+              "steps": [
+                "There should be 2 × 2 × 2 = 8 outcomes. Fix the first coin, then the second, and change the last: HHH, HHT, HTH, HTT, THH, THT, TTH, TTT.",
+                "Exactly two heads: HHT, HTH and THH. That is 3 of the 8, so P = 3/8.",
+                "At least one head means every outcome except TTT, which is 7 of the 8, so P = 7/8.",
+                "Check with the rule for not: P(at least one head) = 1 − P(no heads) = 1 − 1/8 = 7/8."
+              ],
+              "answer": "8 outcomes; P(exactly two heads) = 3/8; P(at least one head) = 7/8"
+            },
+            {
+              "problem": "Spinner A has 3 equal sections numbered 1, 2, 3, and spinner B has 4 equal sections numbered 1, 2, 3, 4. Both are spun and the scores are added. Find P(sum of 5) and the most likely sums.",
+              "steps": [
+                "Draw a table with A down the side and B along the top: 3 × 4 = 12 equally likely cells.",
+                "Row A = 1: 2, 3, 4, 5. Row A = 2: 3, 4, 5, 6. Row A = 3: 4, 5, 6, 7.",
+                "A sum of 5 is in 3 cells (1 and 4, 2 and 3, 3 and 2), so P(sum of 5) = 3/12 = 1/4.",
+                "Count every sum: 2 once, 3 twice, 4 three times, 5 three times, 6 twice, 7 once. Check: 1 + 2 + 3 + 3 + 2 + 1 = 12. The most likely sums are 4 and 5."
+              ],
+              "answer": "P(sum of 5) = 1/4; the most likely sums are 4 and 5 (each 3/12 = 1/4)"
+            },
+            {
+              "problem": "Ivan says: 'There are 11 possible totals with two dice, so each total has a probability of 1/11.' Explain why he is wrong, using the totals 2 and 7.",
+              "steps": [
+                "The 11 totals are not equally likely, so the fraction rule cannot be used with them.",
+                "The equally likely outcomes are the 36 cells of the grid.",
+                "A total of 2 is in 1 cell, so P(2) = 1/36. A total of 7 is in 6 cells, so P(7) = 6/36 = 1/6.",
+                "Check: if every total had 1/11, then P(2) and P(7) would be equal, but the grid shows 7 is six times as likely."
+              ],
+              "answer": "The totals are not equally likely: P(2) = 1/36 but P(7) = 1/6"
+            }
+          ],
+          "together": [
+            {
+              "question": "A coin is tossed and a fair dice numbered 1 to 6 is rolled. How many outcomes are there?",
+              "options": [
+                "8",
+                "12",
+                "36",
+                "6"
+              ],
+              "answer": 1,
+              "explain": "Multiply the numbers of outcomes: 2 × 6 = 12. For example H and 1, H and 2, up to T and 6."
+            },
+            {
+              "question": "Two fair dice are rolled and the scores are added. What is the probability of a total of 4?",
+              "options": [
+                "1/12",
+                "1/11",
+                "1/9",
+                "1/6"
+              ],
+              "answer": 0,
+              "explain": "A total of 4 is in 3 cells: 1 and 3, 2 and 2, 3 and 1. So P = 3/36 = 1/12."
+            }
+          ],
+          "practice": [
+            {
+              "question": "Two fair coins are tossed. What is the probability of one head and one tail?",
+              "options": [
+                "1/3",
+                "1/2",
+                "1/4",
+                "2/3"
+              ],
+              "answer": 1,
+              "explain": "The outcomes are HH, HT, TH and TT. One head and one tail is HT or TH: 2 of 4, so P = 2/4 = 1/2. 1/3 counts HT and TH as one outcome."
+            },
+            {
+              "question": "A coin is tossed and a fair spinner with three equal sections, red, blue and green, is spun. What is P(tails and green)?",
+              "options": [
+                "1/5",
+                "1/6",
+                "1/3",
+                "1/2"
+              ],
+              "answer": 1,
+              "explain": "There are 2 × 3 = 6 equally likely outcomes, and tails and green is one of them, so P = 1/6."
+            },
+            {
+              "question": "Two fair dice are rolled and the scores are added. What is P(total of 7)?",
+              "options": [
+                "1/11",
+                "1/6",
+                "1/12",
+                "7/36"
+              ],
+              "answer": 1,
+              "explain": "A total of 7 is in 6 of the 36 cells: 1 and 6, 2 and 5, 3 and 4, 4 and 3, 5 and 2, 6 and 1. 6/36 = 1/6."
+            },
+            {
+              "question": "Two fair dice are rolled and the scores are added. What is P(total of 12)?",
+              "options": [
+                "1/36",
+                "1/12",
+                "1/11",
+                "1/6"
+              ],
+              "answer": 0,
+              "explain": "Only 6 and 6 gives 12, which is 1 of the 36 cells, so P = 1/36."
+            },
+            {
+              "question": "Two fair dice are rolled. What is the probability that both scores are even?",
+              "options": [
+                "1/2",
+                "1/4",
+                "1/3",
+                "1/6"
+              ],
+              "answer": 1,
+              "explain": "Each dice has 3 even scores, so there are 3 × 3 = 9 cells with both even. P = 9/36 = 1/4."
+            },
+            {
+              "question": "Three fair coins are tossed. What is the probability of three heads?",
+              "options": [
+                "1/3",
+                "1/6",
+                "1/8",
+                "1/4"
+              ],
+              "answer": 2,
+              "explain": "There are 2 × 2 × 2 = 8 equally likely outcomes, and only HHH is three heads, so P = 1/8."
+            },
+            {
+              "question": "Spinner A has equal sections 1, 2, 3 and spinner B has equal sections 1, 2, 3, 4. Both are spun and the scores are added. What is the probability that the sum is even?",
+              "options": [
+                "1/3",
+                "5/12",
+                "1/2",
+                "7/12"
+              ],
+              "answer": 2,
+              "explain": "The 12 sums are 2, 3, 4, 5 / 3, 4, 5, 6 / 4, 5, 6, 7. The even sums are 2, 4, 4, 6, 4, 6: 6 of the 12 cells, so P = 6/12 = 1/2."
+            },
+            {
+              "question": "Two fair dice are rolled. What is the probability that the difference between the two scores is 1?",
+              "options": [
+                "1/6",
+                "1/3",
+                "5/36",
+                "5/18"
+              ],
+              "answer": 3,
+              "explain": "The cells are 1 and 2, 2 and 1, 2 and 3, 3 and 2, 3 and 4, 4 and 3, 4 and 5, 5 and 4, 5 and 6, 6 and 5: 10 cells. 10/36 = 5/18."
+            }
+          ],
+          "remember": [
+            "List outcomes systematically: fix the first item and change the next.",
+            "HT and TH are different outcomes.",
+            "A two-way table or a sample space diagram shows every outcome of two events.",
+            "Two dice give 36 equally likely outcomes. The totals are NOT equally likely: count cells, not totals.",
+            "Number of outcomes = first number × second number (× third number for three events).",
+            "Do not count a cell twice: at least one 6 is 6 + 6 − 1 = 11 cells."
+          ],
+          "activity": {
+            "title": "Fifty rolls of two dice",
+            "materials": [
+              "two dice, one of each colour if you have them",
+              "paper, a pencil and a ruler"
+            ],
+            "steps": [
+              "Draw the 6 by 6 grid of totals and count how many cells give each total from 2 to 12. Write each count as a fraction of 36.",
+              "Before you roll, write which total you expect most often and which you expect least often.",
+              "Roll the two dice 50 times, add the scores each time and tally the totals from 2 to 12.",
+              "Draw a bar chart of your tallies. Does its shape look like the counts from the grid, highest in the middle at 7?",
+              "Put your 50 rolls together with 50 rolls by your grown-up, and see whether 100 rolls match the grid's shape more closely."
+            ],
+            "safety": "Dice are small: keep them away from very young children, who could put them in their mouths."
+          },
+          "tutor": {
+            "prepare": "Two dice (two colours if possible), two coins of different sizes, paper, a pencil and a ruler. Read the pages yourself first (5 minutes).",
+            "steps": [
+              "Ask the warm-up question. Then ask: is a total of 7 with two dice as likely as a total of 2? Write down the student's guess.",
+              "Show: the two coins listed in order, large coin first. Ask: why are HT and TH different? Toss the two real coins to show it.",
+              "Show: the coin and spinner two-way table, and find P(H and blue) and P(T and not red).",
+              "Do: draw the 6 by 6 grid of totals together. Ask the student to fill in the totals and count the cells for 2 and for 7.",
+              "Talk about the guess from the start. Say: the totals are not equally likely, but the cells are.",
+              "Show: doubles and at least one 6 on the grid, and point to the shared cell that must not be counted twice.",
+              "Show: number of outcomes = first number × second number, and use it to check the three-coin list.",
+              "Work through the examples and the together questions, let the student do the practice alone, and finish with the fifty rolls."
+            ],
+            "mistakes": [
+              "Treating the 11 totals of two dice as equally likely: count the 36 cells instead.",
+              "Counting HT and TH as one outcome, which gives three outcomes for two coins instead of four.",
+              "Counting the cell 6 and 6 twice for at least one 6.",
+              "Missing outcomes in a list: work out how many there should be first, then list in a fixed order."
+            ],
+            "ifStuck": "Use two dice of different colours. Hold the red dice on 1 and turn the blue dice through 1 to 6, writing each pair. Then move the red dice to 2 and do the same. The list becomes the grid, row by row.",
+            "stretch": "Ask: with two fair dice, which is more likely, a total of 8 or a product of 6? (Total 8: 2 and 6, 3 and 5, 4 and 4, 5 and 3, 6 and 2, which is 5 cells. Product 6: 1 and 6, 2 and 3, 3 and 2, 6 and 1, which is 4 cells. So a total of 8 is more likely: 5/36 against 4/36 = 1/9.)"
+          }
+        },
+        {
+          "id": "ma-1214-c16-l3",
+          "title": "Probabilities that add to 1",
+          "minutes": 40,
+          "goal": "By the end you can use the fact that the probabilities of all the outcomes add up to 1 to find a missing probability, use P(not A) = 1 − P(A), tell whether two events are mutually exclusive, and add their probabilities when they are.",
+          "hook": "A made-up spinner is not fair: its maker tested it and wrote the probability of every colour except one, green. Can you find the missing probability without spinning it at all? You can, because one of the colours must come up on every spin, so all the probabilities together make 1. This simple fact, together with a rule for adding probabilities, lets you answer many questions with almost no counting. Today you learn when you may add probabilities and when adding gives the wrong answer.",
+          "warmUp": {
+            "question": "What is 1 − 0.35?",
+            "options": [
+              "0.75",
+              "0.65",
+              "0.35",
+              "1.35"
+            ],
+            "answer": 1,
+            "explain": "1 − 0.35 = 0.65. Check by adding: 0.35 + 0.65 = 1."
+          },
+          "pages": [
+            {
+              "heading": "All the probabilities add up to 1",
+              "text": "On every spin, exactly one colour comes up, so it is certain that one of the outcomes happens. That is why the probabilities of all the outcomes add up to 1. Here is a made-up table for a spinner that is not fair: P(red) = 0.2, P(blue) = 0.35, P(yellow) = 0.15 and P(green) is missing. The known probabilities add up to 0.2 + 0.35 + 0.15 = 0.7, so P(green) = 1 − 0.7 = 0.3. Always check your answer by adding all four: 0.2 + 0.35 + 0.15 + 0.3 = 1. This works for any list of outcomes that covers every possibility with no overlaps, as long as only one of them can happen at a time.",
+              "board": [
+                "made-up spinner:  red 0.2   blue 0.35   yellow 0.15   green ?",
+                "all the outcomes together: total = 1",
+                "known: 0.2 + 0.35 + 0.15 = 0.7",
+                "green = 1 − 0.7 = 0.3",
+                "check: 0.2 + 0.35 + 0.15 + 0.3 = 1"
+              ],
+              "check": {
+                "question": "A made-up table gives P(1) = 0.1, P(2) = 0.25 and P(3) = 0.4 for a spinner with sections 1, 2, 3 and 4. What is P(4)?",
+                "options": [
+                  "0.35",
+                  "0.75",
+                  "0.25",
+                  "0.2"
+                ],
+                "answer": 2,
+                "explain": "The known probabilities add up to 0.1 + 0.25 + 0.4 = 0.75, so P(4) = 1 − 0.75 = 0.25. 0.75 is the total of the others, not the missing value."
+              }
+            },
+            {
+              "heading": "Using P(not A) with sample spaces",
+              "text": "The rule P(not A) = 1 − P(A) saves a lot of counting. With two dice, a double is in 6 of the 36 cells, so P(double) = 1/6 and P(not a double) = 1 − 1/6 = 5/6, without counting the other 30 cells. It is especially useful for at least one. Every outcome either has at least one 6, or has no 6 at all. The cells with no 6 use only the scores 1 to 5 on each dice, which is 5 × 5 = 25 cells. So P(no 6) = 25/36, and P(at least one 6) = 1 − 25/36 = 11/36. That matches the 11 cells you counted on the grid in the last lesson, which is a good check that both methods are right.",
+              "board": [
+                "P(not a double) = 1 − 6/36 = 30/36 = 5/6",
+                "at least one 6 = NOT (no 6)",
+                "no 6: 5 × 5 = 25 cells -> P(no 6) = 25/36",
+                "P(at least one 6) = 1 − 25/36 = 11/36   (the same as counting)"
+              ],
+              "check": {
+                "question": "Three fair coins are tossed. What is the probability of at least one tail?",
+                "options": [
+                  "1/8",
+                  "3/8",
+                  "1/2",
+                  "7/8"
+                ],
+                "answer": 3,
+                "explain": "The only outcome with no tail is HHH, with probability 1/8. So P(at least one tail) = 1 − 1/8 = 7/8."
+              }
+            },
+            {
+              "heading": "Mutually exclusive events",
+              "text": "Two events are mutually exclusive when they cannot both happen on the same trial. Roll one dice. The events 'a 1' and 'an even number' are mutually exclusive: the dice cannot show 1 and an even number at the same time. But 'an even number' and 'a number greater than 4' are not mutually exclusive, because a 6 is both. To test any pair, look for one outcome that is in both events. If you find one, the events are not mutually exclusive. If there is none, they are. On a spinner, the colours of one spin are always mutually exclusive, because the pointer lands on only one colour. Taking one card, 'an odd number' and 'a multiple of 2' are mutually exclusive, because no number is both odd and even.",
+              "board": [
+                "mutually exclusive: they CANNOT happen together on one trial",
+                "one dice: 'a 1' and 'even' -> mutually exclusive",
+                "one dice: 'even' and 'greater than 4' -> NOT (6 is in both)",
+                "test: look for one outcome in both events"
+              ],
+              "check": {
+                "question": "One card is taken from cards numbered 1 to 10. Which pair of events is mutually exclusive?",
+                "options": [
+                  "A multiple of 3 and an even number",
+                  "A number less than 5 and a prime number",
+                  "An odd number and a multiple of 2",
+                  "A number greater than 6 and a multiple of 4"
+                ],
+                "answer": 2,
+                "explain": "Every multiple of 2 is even, so no card is both odd and a multiple of 2. The other pairs share a card: 6 is a multiple of 3 and even, 2 and 3 are less than 5 and prime, and 8 is greater than 6 and a multiple of 4."
+              }
+            },
+            {
+              "heading": "The addition rule",
+              "text": "If two events A and B are mutually exclusive, the probability that A or B happens is found by adding: P(A or B) = P(A) + P(B). With one dice, P(a 1 or an even number) = 1/6 + 3/6 = 4/6 = 2/3. Check by listing: 1, 2, 4 and 6 are 4 of the 6 outcomes. With the made-up spinner, P(red or blue) = 0.2 + 0.35 = 0.55. Be careful: the rule is only for mutually exclusive events. For 'even or greater than 4', adding gives 3/6 + 2/6 = 5/6, which is wrong. Listing gives 2, 4, 5 and 6, which is 4/6 = 2/3. Adding counted the 6 twice, once in each event. When events overlap, list the outcomes and count each one only once.",
+              "board": [
+                "mutually exclusive:  P(A or B) = P(A) + P(B)",
+                "dice: P(1 or even) = 1/6 + 3/6 = 4/6 = 2/3   (list: 1, 2, 4, 6)",
+                "spinner: P(red or blue) = 0.2 + 0.35 = 0.55",
+                "NOT mutually exclusive: even or greater than 4",
+                "adding gives 5/6 (6 counted twice); listing 2, 4, 5, 6 gives 4/6 = 2/3"
+              ],
+              "check": {
+                "question": "A fair dice is rolled. What is the probability of a 2 or a 5?",
+                "options": [
+                  "1/3",
+                  "1/6",
+                  "1/36",
+                  "2/3"
+                ],
+                "answer": 0,
+                "explain": "A 2 and a 5 cannot happen together, so add: 1/6 + 1/6 = 2/6 = 1/3."
+              }
+            },
+            {
+              "heading": "Missing probabilities with algebra",
+              "text": "Sometimes the probabilities are given with a letter, and the fact that they add up to 1 makes an equation. A made-up spinner lands on red with probability x, on blue with probability 2x and on green with probability 0.4. The three colours cover every outcome, so x + 2x + 0.4 = 1. Collect the x terms: 3x + 0.4 = 1. Subtract 0.4 from both sides: 3x = 0.6. Divide by 3: x = 0.2. So P(red) = 0.2 and P(blue) = 2 × 0.2 = 0.4. Check: 0.2 + 0.4 + 0.4 = 1. You solved equations like this in the chapter on equations, with the balance method: do the same to both sides.",
+              "board": [
+                "P(red) = x    P(blue) = 2x    P(green) = 0.4",
+                "they add to 1:  x + 2x + 0.4 = 1",
+                "3x + 0.4 = 1  ->  3x = 0.6  ->  x = 0.2",
+                "P(red) = 0.2,  P(blue) = 0.4",
+                "check: 0.2 + 0.4 + 0.4 = 1"
+              ],
+              "check": {
+                "question": "A spinner has sections A, B and C. P(A) = x, P(B) = x and P(C) = 0.5. What is x?",
+                "options": [
+                  "0.5",
+                  "0.2",
+                  "0.25",
+                  "0.75"
+                ],
+                "answer": 2,
+                "explain": "x + x + 0.5 = 1, so 2x = 0.5 and x = 0.25. Check: 0.25 + 0.25 + 0.5 = 1."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A bag holds 40 red, blue and green counters. One is taken at random. P(red) = 0.25 and P(blue) = 0.4. Find P(green) and the number of green counters.",
+              "steps": [
+                "The three colours cover every counter, so P(green) = 1 − 0.25 − 0.4 = 1 − 0.65 = 0.35.",
+                "Each probability is the fraction of the 40 counters, so green counters = 0.35 × 40 = 14.",
+                "Check the other colours: red 0.25 × 40 = 10 and blue 0.4 × 40 = 16.",
+                "Check the total: 10 + 16 + 14 = 40 counters."
+              ],
+              "answer": "P(green) = 0.35; 14 green counters"
+            },
+            {
+              "problem": "One card is taken at random from cards numbered 1 to 20. Find the probability that it is a multiple of 5 or less than 4.",
+              "steps": [
+                "Multiples of 5: 5, 10, 15, 20, which is 4 cards, so P = 4/20. Less than 4: 1, 2, 3, which is 3 cards, so P = 3/20.",
+                "No card is in both lists, so the events are mutually exclusive.",
+                "Add: P(multiple of 5 or less than 4) = 4/20 + 3/20 = 7/20.",
+                "Check by listing: 1, 2, 3, 5, 10, 15, 20 is 7 cards out of 20."
+              ],
+              "answer": "7/20"
+            },
+            {
+              "problem": "A made-up dice is not fair. P(6) = 0.25, and the scores 1, 2, 3, 4 and 5 are equally likely. Find P(1) and P(an even number).",
+              "steps": [
+                "Let each of P(1) to P(5) be x. All six add up to 1: 5x + 0.25 = 1.",
+                "Subtract 0.25: 5x = 0.75. Divide by 5: x = 0.15. So P(1) = 0.15.",
+                "The even scores 2, 4 and 6 are mutually exclusive, so add: 0.15 + 0.15 + 0.25 = 0.55.",
+                "Check the whole table: 5 × 0.15 + 0.25 = 0.75 + 0.25 = 1."
+              ],
+              "answer": "P(1) = 0.15; P(even) = 0.55"
+            }
+          ],
+          "together": [
+            {
+              "question": "A made-up spinner has P(red) = 0.3 and P(blue) = 0.45. The only other colour is green. What is P(green)?",
+              "options": [
+                "0.75",
+                "0.15",
+                "0.25",
+                "0.35"
+              ],
+              "answer": 2,
+              "explain": "P(green) = 1 − 0.3 − 0.45 = 1 − 0.75 = 0.25. Check: 0.3 + 0.45 + 0.25 = 1."
+            },
+            {
+              "question": "A fair dice is rolled. What is the probability of a 3 or a 4?",
+              "options": [
+                "1/3",
+                "1/6",
+                "2/3",
+                "1/36"
+              ],
+              "answer": 0,
+              "explain": "A 3 and a 4 cannot happen together, so add: 1/6 + 1/6 = 2/6 = 1/3."
+            }
+          ],
+          "practice": [
+            {
+              "question": "P(A) = 0.6. What is P(not A)?",
+              "options": [
+                "0.6",
+                "0.4",
+                "1.6",
+                "0.04"
+              ],
+              "answer": 1,
+              "explain": "P(not A) = 1 − 0.6 = 0.4."
+            },
+            {
+              "question": "A made-up spinner has P(red) = 0.15, P(blue) = 0.25 and P(green) = 0.4. The only other colour is white. What is P(white)?",
+              "options": [
+                "0.2",
+                "0.8",
+                "0.25",
+                "0.3"
+              ],
+              "answer": 0,
+              "explain": "The known probabilities add up to 0.15 + 0.25 + 0.4 = 0.8, so P(white) = 1 − 0.8 = 0.2."
+            },
+            {
+              "question": "A dice is rolled once. Which pair of events is mutually exclusive?",
+              "options": [
+                "An odd number and a number less than 3",
+                "An even number and a prime number",
+                "A number greater than 3 and an even number",
+                "A 2 and a 5"
+              ],
+              "answer": 3,
+              "explain": "One roll cannot show both 2 and 5. The other pairs share outcomes: 1 is odd and less than 3, 2 is even and prime, and 4 and 6 are greater than 3 and even."
+            },
+            {
+              "question": "One card is taken at random from cards numbered 1 to 10. What is the probability that it is a 1 or a 10?",
+              "options": [
+                "1/10",
+                "1/5",
+                "1/2",
+                "2/5"
+              ],
+              "answer": 1,
+              "explain": "The events are mutually exclusive, so add: 1/10 + 1/10 = 2/10 = 1/5."
+            },
+            {
+              "question": "Two fair dice are rolled. What is the probability that the total is not 7?",
+              "options": [
+                "5/6",
+                "1/6",
+                "6/7",
+                "10/11"
+              ],
+              "answer": 0,
+              "explain": "P(total 7) = 6/36 = 1/6, so P(not 7) = 1 − 1/6 = 5/6."
+            },
+            {
+              "question": "A spinner has sections A, B and C. P(A) = 2x, P(B) = 3x and P(C) = 0.5. What is P(B)?",
+              "options": [
+                "0.1",
+                "0.3",
+                "0.2",
+                "0.5"
+              ],
+              "answer": 1,
+              "explain": "2x + 3x + 0.5 = 1, so 5x = 0.5 and x = 0.1. Then P(B) = 3 × 0.1 = 0.3. Check: 0.2 + 0.3 + 0.5 = 1."
+            },
+            {
+              "question": "A fair dice is rolled. What is the probability of an even number or a number less than 3?",
+              "options": [
+                "5/6",
+                "2/3",
+                "1/2",
+                "1/3"
+              ],
+              "answer": 1,
+              "explain": "These events are not mutually exclusive, because 2 is in both. List the outcomes once each: 1, 2, 4, 6, which is 4/6 = 2/3. Adding 3/6 + 2/6 = 5/6 counts the 2 twice."
+            },
+            {
+              "question": "A bag holds 60 counters. P(red) = 0.3 and P(blue) = 0.5, and the rest are green. How many green counters are there?",
+              "options": [
+                "12",
+                "18",
+                "30",
+                "20"
+              ],
+              "answer": 0,
+              "explain": "P(green) = 1 − 0.3 − 0.5 = 0.2, so there are 0.2 × 60 = 12 green counters. Check: red 18 + blue 30 + green 12 = 60."
+            }
+          ],
+          "remember": [
+            "The probabilities of all the outcomes add up to 1.",
+            "Missing probability = 1 − the total of the others. Check by adding them all.",
+            "P(not A) = 1 − P(A). For 'at least one', use 1 − P(none).",
+            "Mutually exclusive events cannot happen together on one trial.",
+            "For mutually exclusive events only: P(A or B) = P(A) + P(B).",
+            "If two events share an outcome, list the outcomes and count each one only once."
+          ],
+          "activity": {
+            "title": "Can they happen together?",
+            "materials": [
+              "ten cards numbered 1 to 10 (paper squares are fine)",
+              "small pieces of paper and a pencil"
+            ],
+            "steps": [
+              "Write six events on small pieces of paper, such as: odd; even; prime; less than 4; a multiple of 3; greater than 7.",
+              "Choose two event papers. Search the ten number cards for one card that fits both events.",
+              "If you find a card, put the pair under the heading not mutually exclusive, with the card. If there is none, put the pair under mutually exclusive.",
+              "For each mutually exclusive pair, work out P(A or B) by adding, and check by counting the cards.",
+              "For one pair that is not mutually exclusive, show that adding gives the wrong answer, and find the right one by listing."
+            ]
+          },
+          "tutor": {
+            "prepare": "Ten cards numbered 1 to 10 (paper squares are fine), a dice, small pieces of paper and a pencil. Read the pages yourself first (5 minutes).",
+            "steps": [
+              "Ask the warm-up question. Say: today 1 is the total of all the probabilities.",
+              "Show: the made-up spinner table with green missing, and find it with 1 − 0.7. Always check by adding.",
+              "Show: P(not a double) and P(at least one 6) with the rule for not, and compare with the grid count of 11.",
+              "Do: test pairs of dice events for mutually exclusive by looking for one outcome in both.",
+              "Show: the addition rule for 'a 1 or even', and check by listing.",
+              "Talk about 'even or greater than 4'. Ask: why does adding give 5/6 when the list gives 4/6?",
+              "Show: the spinner with x and 2x, and solve the equation with the balance method.",
+              "Work through the examples and the together questions, let the student do the practice alone, and finish with the card activity."
+            ],
+            "mistakes": [
+              "Adding probabilities of events that can happen together: test for a shared outcome first.",
+              "Giving the total of the known probabilities as the missing probability, instead of 1 − the total.",
+              "Working out P(at least one) by adding P(one) + P(two) and missing some cases: use 1 − P(none).",
+              "Forgetting to check that all the probabilities add up to exactly 1."
+            ],
+            "ifStuck": "Lay out the ten number cards. For each event, push the cards that fit it into a pile. If one card has to go into two piles at the same time, the events are not mutually exclusive. Count the cards in the piles to find each probability, and count all the cards that are in either pile for P(A or B).",
+            "stretch": "Ask: a made-up spinner has P(red) = x, P(blue) = x + 0.1 and P(green) = 2x. Find all three probabilities. (4x + 0.1 = 1, so 4x = 0.9 and x = 0.225. Red 0.225, blue 0.325, green 0.45. Check: 0.225 + 0.325 + 0.45 = 1.)"
+          }
+        },
+        {
+          "id": "ma-1214-c16-l4",
+          "title": "Experiments and relative frequency",
+          "minutes": 45,
+          "goal": "By the end you can estimate a probability from an experiment with relative frequency, explain why more trials give a better estimate, work out an expected frequency, and use results to judge whether a dice, coin or spinner may be biased.",
+          "hook": "Your grown-up puts 10 counters into a bag, some red and some blue, and you are not allowed to look inside. Can you find out the probability of taking a red counter? You cannot count the counters, but you can take one, note its colour, put it back and repeat, again and again. The results will not give the exact answer, but they give an estimate that gets better the more times you try. People who make dice, coins and spinners can test them in the same way. Today you learn how to run such an experiment and how far to trust it.",
+          "warmUp": {
+            "question": "What is 18 ÷ 50 as a decimal?",
+            "options": [
+              "0.36",
+              "3.6",
+              "0.18",
+              "0.5"
+            ],
+            "answer": 0,
+            "explain": "18/50 = 36/100 (multiply the top and the bottom by 2), which is 0.36."
+          },
+          "pages": [
+            {
+              "heading": "When we cannot count the outcomes",
+              "text": "So far we have worked out probabilities by counting equally likely outcomes. A probability found like this is called a theoretical probability. But sometimes counting is impossible: the counters in a bag are hidden, or a home-made card spinner may not be perfectly even, so its colours may not be equally likely. Then we estimate the probability with an experiment. Each go, such as one spin or one counter taken and put back, is called a trial. Every trial must be done in the same way: shake the bag well, take a counter without looking, write down its colour and put it back before the next trial. If the counter were not put back, the bag would change from trial to trial.",
+              "board": [
+                "theoretical probability: from counting equally likely outcomes",
+                "cannot count? (hidden counters, an uneven spinner) -> do an EXPERIMENT",
+                "trial: one go, done the same way every time",
+                "shake, take without looking, record, PUT IT BACK"
+              ],
+              "check": {
+                "question": "For which of these can the probability only be estimated with an experiment?",
+                "options": [
+                  "Rolling a 6 on a fair dice",
+                  "Taking a red counter from a closed bag whose mix you do not know",
+                  "Heads on a fair coin",
+                  "Taking an even card from cards numbered 1 to 10"
+                ],
+                "answer": 1,
+                "explain": "In the closed bag you cannot count the red counters, so you must estimate with trials. The fair dice, the fair coin and the number cards all have equally likely outcomes you can count."
+              }
+            },
+            {
+              "heading": "Relative frequency",
+              "text": "After an experiment, the relative frequency of an event is the number of times it happened divided by the number of trials. In a made-up experiment, a counter was taken from the hidden bag and put back 50 times, and it was red 18 times. The relative frequency of red is 18 ÷ 50 = 18/50 = 0.36. This is our estimate of P(red). The relative frequencies of all the outcomes add up to 1, just as probabilities do: the other 32 trials gave blue, and 32/50 = 0.64, with 0.36 + 0.64 = 1. A relative frequency can be written as a fraction, a decimal or a percentage, like any probability. It is an estimate, so it may be different next time.",
+              "board": [
+                "relative frequency = number of times the event happened ÷ number of trials",
+                "made-up: 50 trials, red 18 times -> 18/50 = 0.36",
+                "blue 32 times -> 32/50 = 0.64",
+                "0.36 + 0.64 = 1",
+                "relative frequency ESTIMATES the probability"
+              ],
+              "check": {
+                "question": "A spinner is spun 40 times and lands on blue 14 times (made-up results). What is the relative frequency of blue?",
+                "options": [
+                  "0.35",
+                  "0.14",
+                  "0.4",
+                  "2.86"
+                ],
+                "answer": 0,
+                "explain": "Relative frequency = 14 ÷ 40 = 0.35. Dividing 40 by 14 instead gives about 2.86, which is more than 1, so it cannot be a probability."
+              }
+            },
+            {
+              "heading": "More trials give a better estimate",
+              "text": "Here are made-up example results for the hidden bag, worked out as the experiment went on. After 10 trials, red came up 5 times: 5/10 = 0.5. After 50 trials, 18 times: 0.36. After 100 trials, 32 times: 0.32. After 200 trials, 61 times: 61/200 = 0.305. At the end the bag was opened: it held 3 red counters out of 10, so the true probability is 0.3. Notice the pattern. With few trials the relative frequency jumped about, and after many trials it settled close to 0.3. On a graph of relative frequency against the number of trials, the line wobbles a lot at first and then levels out near the probability. More trials usually give a better estimate, but even 200 trials did not give exactly 0.3.",
+              "board": [
+                "trials:    10     50     100     200    (made-up results)",
+                "red:        5     18      32      61",
+                "rel. freq: 0.5   0.36   0.32   0.305",
+                "the bag held 3 red out of 10 -> true P(red) = 0.3",
+                "few trials: jumps about;  many trials: settles near the probability"
+              ],
+              "check": {
+                "question": "Mina did 20 trials and Omar did 200 trials with the same hidden bag. Whose relative frequency is likely to be the better estimate?",
+                "options": [
+                  "Mina's, because fewer trials make fewer mistakes",
+                  "They are always equally good",
+                  "Omar's, because more trials usually give a better estimate",
+                  "Neither, because experiments never help"
+                ],
+                "answer": 2,
+                "explain": "With more trials, the relative frequency usually settles closer to the true probability. Omar's 200 trials are likely to give the better estimate."
+              }
+            },
+            {
+              "heading": "Expected frequency",
+              "text": "If you know a probability, or have a good estimate of it, you can say how many times you expect an event to happen in a number of trials. Expected frequency = probability × number of trials. Roll a fair dice 120 times: P(6) = 1/6, so you expect 1/6 × 120 = 120 ÷ 6 = 20 sixes. With the hidden bag, our estimate of P(red) was about 0.3, so in 500 more trials we expect about 0.3 × 500 = 150 reds. An expected frequency is what happens on average, not a promise. In a real experiment of 120 rolls you might get 17 sixes or 24 sixes. It would be surprising, though, to get only 3 sixes or as many as 60.",
+              "board": [
+                "expected frequency = probability × number of trials",
+                "fair dice, 120 rolls: 1/6 × 120 = 20 sixes",
+                "hidden bag, P(red) about 0.3, 500 trials: 0.3 × 500 = 150",
+                "expected = about this many, NOT exactly"
+              ],
+              "check": {
+                "question": "A spinner has P(blue) = 0.25. It is spun 80 times. How many times do you expect it to land on blue?",
+                "options": [
+                  "25",
+                  "80",
+                  "20",
+                  "4"
+                ],
+                "answer": 2,
+                "explain": "Expected frequency = 0.25 × 80 = 20. You would not be surprised by a few more or a few fewer."
+              }
+            },
+            {
+              "heading": "Fair or biased?",
+              "text": "A dice, coin or spinner is biased if some outcomes are more likely than they should be. An experiment can give evidence of bias. In a made-up test, a dice was rolled 300 times and showed a 6 82 times. A fair dice would give about 300 × 1/6 = 50 sixes. The relative frequency is 82/300 = 0.273 (to 3 d.p.), far above 1/6 = 0.167 (to 3 d.p.). With so many trials, a result this far from what we expect suggests that the dice is biased. But be careful with small experiments. If a dice shows four 6s in 12 rolls, when about 2 are expected, that is not good evidence: short runs like this happen quite often with a fair dice. An experiment can suggest bias, but it can never prove it for certain.",
+              "board": [
+                "biased: some outcomes more likely than they should be",
+                "made-up: 300 rolls, 82 sixes; fair dice expects 300 × 1/6 = 50",
+                "82/300 = 0.273 against 1/6 = 0.167 (3 d.p.) -> suggests biased",
+                "12 rolls, four 6s (expected 2): too few trials to tell",
+                "many trials -> evidence; never certain proof"
+              ],
+              "check": {
+                "question": "In a made-up test, a coin is tossed 1000 times and lands on heads 508 times. What do the results suggest?",
+                "options": [
+                  "The coin seems fair: 508 is close to the expected 500",
+                  "The coin is biased towards heads, because 508 is more than 500",
+                  "The coin is biased towards tails",
+                  "Nothing, because 1000 tosses are too few"
+                ],
+                "answer": 0,
+                "explain": "A fair coin is expected to give 0.5 × 1000 = 500 heads. 508 is very close: the relative frequency is 0.508. Small differences like this are normal, so the coin seems fair."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A home-made spinner with three colours is spun 80 times (made-up results): red 28, blue 20, green 32. Find the relative frequency of each colour.",
+              "steps": [
+                "Check the total: 28 + 20 + 32 = 80 trials.",
+                "Red: 28 ÷ 80 = 0.35. Blue: 20 ÷ 80 = 0.25. Green: 32 ÷ 80 = 0.4.",
+                "Check that they add to 1: 0.35 + 0.25 + 0.4 = 1.",
+                "These are estimates of the probabilities. More spins would give better ones."
+              ],
+              "answer": "red 0.35, blue 0.25, green 0.4"
+            },
+            {
+              "problem": "A fair dice is rolled 240 times. How many times do you expect a 5 or a 6? Using the spinner in the first example, how many greens do you expect in 300 spins?",
+              "steps": [
+                "A 5 and a 6 are mutually exclusive, so P(5 or 6) = 1/6 + 1/6 = 2/6 = 1/3.",
+                "Expected frequency = 1/3 × 240 = 240 ÷ 3 = 80.",
+                "For the spinner, the best estimate of P(green) is the relative frequency, 0.4.",
+                "Expected greens = 0.4 × 300 = 120. Check: 0.4 × 300 = 4 × 30 = 120."
+              ],
+              "answer": "about 80 times; about 120 greens"
+            },
+            {
+              "problem": "Ana did 20 trials with a hidden bag and got red 6 times. Ben did 200 trials with the same bag and got red 46 times. Whose estimate of P(red) is better? Give an estimate that uses all the trials.",
+              "steps": [
+                "Ana: 6 ÷ 20 = 0.3. Ben: 46 ÷ 200 = 0.23.",
+                "Ben did ten times as many trials, so his estimate, 0.23, is likely to be better.",
+                "Put the results together: 6 + 46 = 52 reds in 20 + 200 = 220 trials.",
+                "52 ÷ 220 = 0.2363..., which is 0.24 to 2 decimal places. Check: 0.24 × 220 = 52.8, close to 52."
+              ],
+              "answer": "Ben's (0.23); using all the trials, about 0.24 (2 d.p.)"
+            }
+          ],
+          "together": [
+            {
+              "question": "A counter is taken from a bag and put back 25 times. It is yellow 10 times (made-up results). What is the relative frequency of yellow?",
+              "options": [
+                "0.25",
+                "0.4",
+                "2.5",
+                "0.1"
+              ],
+              "answer": 1,
+              "explain": "Relative frequency = 10 ÷ 25 = 0.4. Dividing 25 by 10 gives 2.5, which cannot be a probability."
+            },
+            {
+              "question": "A fair dice is rolled 90 times. How many times do you expect a 3?",
+              "options": [
+                "30",
+                "6",
+                "15",
+                "9"
+              ],
+              "answer": 2,
+              "explain": "Expected frequency = 1/6 × 90 = 90 ÷ 6 = 15."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What is the relative frequency of an event?",
+              "options": [
+                "The number of trials ÷ the number of times it happened",
+                "The number of times it happened ÷ the number of trials",
+                "The number of times it happened",
+                "The probability × the number of trials"
+              ],
+              "answer": 1,
+              "explain": "Relative frequency = number of times the event happened ÷ number of trials. Probability × number of trials is the expected frequency."
+            },
+            {
+              "question": "In 60 trials, a spinner landed on green 15 times (made-up results). What is the relative frequency of green?",
+              "options": [
+                "0.15",
+                "0.25",
+                "4",
+                "0.6"
+              ],
+              "answer": 1,
+              "explain": "15 ÷ 60 = 0.25, which is 1/4."
+            },
+            {
+              "question": "Four students estimated P(red) for the same hidden bag. Which estimate is most reliable?",
+              "options": [
+                "10 trials, 0.4",
+                "50 trials, 0.34",
+                "500 trials, 0.31",
+                "5 trials, 0.2"
+              ],
+              "answer": 2,
+              "explain": "The estimate from the most trials, 500, is usually the most reliable."
+            },
+            {
+              "question": "A fair coin is tossed 50 times. How many heads do you expect?",
+              "options": [
+                "50",
+                "25",
+                "2",
+                "100"
+              ],
+              "answer": 1,
+              "explain": "Expected frequency = 0.5 × 50 = 25. The real number may be a little more or less."
+            },
+            {
+              "question": "After many trials, the relative frequency of red from a bag is 0.35. In 200 more trials, about how many reds do you expect?",
+              "options": [
+                "35",
+                "57",
+                "70",
+                "165"
+              ],
+              "answer": 2,
+              "explain": "Expected frequency = 0.35 × 200 = 70. 165 is 200 − 35, which mixes up the method."
+            },
+            {
+              "question": "A spinner with 4 equal sections is spun 200 times (made-up results): red 52, blue 47, green 49, yellow 52. What do the results suggest?",
+              "options": [
+                "Red and yellow are biased, because they came up more than 50 times",
+                "The spinner seems fair: each colour is close to the expected 50",
+                "Blue is impossible next time",
+                "The spinner is biased, because the numbers are not all 50"
+              ],
+              "answer": 1,
+              "explain": "A fair spinner gives each colour P = 1/4, so 200 ÷ 4 = 50 of each are expected. All four counts are close to 50, so the spinner seems fair. Exact equality is not expected."
+            },
+            {
+              "question": "A dice is rolled 600 times and shows a 6 160 times (made-up results). What do the results suggest?",
+              "options": [
+                "The dice seems fair, because 6 can come up any number of times",
+                "The dice is certainly biased",
+                "The dice may be biased: a fair dice would give about 100 sixes",
+                "Too few rolls to say anything"
+              ],
+              "answer": 2,
+              "explain": "Expected sixes = 1/6 × 600 = 100. The relative frequency is 160/600 = 0.267 (3 d.p.), far above 0.167. With 600 rolls this suggests bias, but an experiment can never make it certain."
+            },
+            {
+              "question": "A bag holds 20 counters. After 400 trials with replacement, the relative frequency of red is 0.35 (made-up results). About how many red counters are in the bag?",
+              "options": [
+                "7",
+                "35",
+                "140",
+                "13"
+              ],
+              "answer": 0,
+              "explain": "The best estimate of P(red) is 0.35, so about 0.35 × 20 = 7 of the 20 counters are red. 140 is the expected number of reds in the 400 trials, not in the bag."
+            }
+          ],
+          "remember": [
+            "Relative frequency = number of times the event happened ÷ number of trials.",
+            "Relative frequency estimates a probability when the outcomes cannot be counted.",
+            "More trials usually give a better estimate, but rarely the exact probability.",
+            "Expected frequency = probability × number of trials. It is about this many, not exactly.",
+            "Results far from the expected values, after many trials, suggest bias.",
+            "A few trials can never show bias, and no experiment proves it for certain."
+          ],
+          "activity": {
+            "title": "Guess the hidden bag",
+            "materials": [
+              "a cloth bag or a box you cannot see into",
+              "10 counters in two colours",
+              "paper and a pencil"
+            ],
+            "steps": [
+              "Without the student seeing, the grown-up puts 10 counters of two colours into the bag, for example 3 red and 7 blue.",
+              "The student shakes the bag, takes one counter without looking, writes down its colour and puts it back. Repeat for 50 trials.",
+              "After 10, 20, 30, 40 and 50 trials, work out the relative frequency of red and write it in a table.",
+              "Use the last relative frequency to estimate how many of the 10 counters are red: relative frequency × 10.",
+              "Open the bag and count. How close was the estimate? Did it get closer as the number of trials grew?"
+            ],
+            "safety": "Counters are small: keep them away from very young children, who could put them in their mouths."
+          },
+          "tutor": {
+            "prepare": "A cloth bag or box, 10 counters in two colours, a dice, a coin, paper and a pencil. Fill the bag secretly before the lesson. Read the pages yourself first (5 minutes).",
+            "steps": [
+              "Ask the warm-up question. Say: relative frequencies are divisions like this one.",
+              "Show: the hidden bag. Ask: how can we find P(red) if we cannot look? Agree on trials with the counter put back.",
+              "Show: relative frequency with the made-up 50 trials, and check that red and blue add up to 1.",
+              "Show: the table of 10, 50, 100 and 200 trials. Ask: what happens to the relative frequency as the trials grow?",
+              "Do: expected frequency for 120 rolls of a fair dice. Ask: will it be exactly 20?",
+              "Talk about the dice with 82 sixes in 300 rolls, and the dice with four 6s in 12 rolls. Ask: which result is better evidence of bias, and why?",
+              "Work through the examples and the together questions, then let the student do the practice alone.",
+              "Finish with guess the hidden bag, and open the bag at the end."
+            ],
+            "mistakes": [
+              "Dividing the wrong way round: relative frequency is times ÷ trials, and must be from 0 to 1.",
+              "Not putting the counter back, so the bag changes between trials.",
+              "Expecting an experiment to give exactly the expected frequency: results vary.",
+              "Deciding that a dice is biased from a few rolls, or that it is certainly biased from many."
+            ],
+            "ifStuck": "Do the trials and the sums at the same time. After every 10 trials, stop and divide the reds by the trials so far, and mark the answer on a line from 0 to 1. The student will see the marks jump at first and then gather in one place.",
+            "stretch": "Ask: a hidden bag holds some counters, and 4 of them are red. After many trials, the relative frequency of red is about 0.2. About how many counters are in the bag? (If P(red) is about 0.2 = 1/5 and 4 counters are red, the total is about 4 × 5 = 20 counters.)"
+          }
+        },
+        {
+          "id": "ma-1214-c16-l5",
+          "title": "Venn diagrams and two-way tables",
+          "minutes": 45,
+          "goal": "By the end you can complete a two-way table and a Venn diagram with two sets, find probabilities from each, and use a Venn diagram to see whether two events are mutually exclusive.",
+          "hook": "Take the number cards from 1 to 20. Some are even, some are multiples of 3, some are both, such as 6, and some are neither, such as 7. When the same things are sorted in two ways at the same time, it is easy to miss a card or to count one twice. A two-way table and a Venn diagram are two neat ways to sort things in two ways at the same time, so that every card has exactly one place. Once everything has its place, probabilities are just counting.",
+          "warmUp": {
+            "question": "Which list shows all the multiples of 3 from 1 to 20?",
+            "options": [
+              "3, 6, 9, 12, 15, 18",
+              "3, 6, 9, 12, 15",
+              "1, 3, 6, 9, 12, 15, 18",
+              "3, 9, 15"
+            ],
+            "answer": 0,
+            "explain": "Count in 3s and stop before 20: 3, 6, 9, 12, 15, 18. The next one, 21, is too big. 1 is not a multiple of 3."
+          },
+          "pages": [
+            {
+              "heading": "Two-way tables",
+              "text": "A bag holds 30 counters. Each counter is red or blue, and each one either has a star printed on it or is plain. A two-way table sorts the counters both ways at the same time: colour down the side and star or plain along the top. In this made-up bag there are 8 red with a star, 7 red plain, 5 blue with a star and 10 blue plain. Add a total column and a total row. Red: 8 + 7 = 15. Blue: 5 + 10 = 15. Star: 8 + 5 = 13. Plain: 7 + 10 = 17. The corner total is 30, and you can reach it two ways: 15 + 15 = 30 and 13 + 17 = 30. If the two ways do not agree, a number is wrong. Each counter is in exactly one of the four inner cells.",
+              "board": [
+                "           star   plain   total",
+                "red          8      7       15",
+                "blue         5     10       15",
+                "total       13     17       30",
+                "check the corner two ways: 15 + 15 = 30 and 13 + 17 = 30"
+              ],
+              "check": {
+                "question": "Using the table, how many counters are plain?",
+                "options": [
+                  "10",
+                  "17",
+                  "15",
+                  "7"
+                ],
+                "answer": 1,
+                "explain": "Add the plain column: 7 red plain + 10 blue plain = 17. Check: 13 with a star + 17 plain = 30."
+              }
+            },
+            {
+              "heading": "Probabilities from a two-way table",
+              "text": "Shake the bag and take one counter without looking. Every counter is equally likely, so every probability has the corner total, 30, on the bottom. For one cell, use that cell: P(red with a star) = 8/30 = 4/15, and P(blue plain) = 10/30 = 1/3. For a whole row or column, use its total: P(star) = 13/30, which cannot be simplified, and P(blue) = 15/30 = 1/2. Read the question carefully to see whether it asks for one cell, such as red with a star, or for a whole row or column, such as all the red counters. The probabilities of the four inner cells add up to 1: 8/30 + 7/30 + 5/30 + 10/30 = 30/30 = 1.",
+              "board": [
+                "every counter equally likely -> the corner total 30 goes on the bottom",
+                "one cell:  P(red with a star) = 8/30 = 4/15     P(blue plain) = 10/30 = 1/3",
+                "a total:   P(star) = 13/30     P(blue) = 15/30 = 1/2",
+                "the four cells: 8/30 + 7/30 + 5/30 + 10/30 = 1"
+              ],
+              "check": {
+                "question": "Using the same bag, what is the probability of taking a blue counter with a star?",
+                "options": [
+                  "1/6",
+                  "1/3",
+                  "5/13",
+                  "1/5"
+                ],
+                "answer": 0,
+                "explain": "There are 5 blue counters with a star out of 30 counters, so P = 5/30 = 1/6. 5/13 uses only the counters with a star on the bottom, but the bottom must be all 30."
+              }
+            },
+            {
+              "heading": "Venn diagrams with two sets",
+              "text": "A Venn diagram is another way to sort things in two ways. Draw a rectangle: everything inside it is one of the cards from 1 to 20. Draw two overlapping circles: one for even numbers and one for multiples of 3. A card that is both goes in the overlap, a card that is only one goes in the rest of its circle, and a card that is neither goes outside both circles but inside the rectangle. Fill the overlap first. Even and a multiple of 3: 6, 12, 18. Even only: 2, 4, 8, 10, 14, 16, 20. Multiples of 3 only: 3, 9, 15. Neither: 1, 5, 7, 11, 13, 17, 19. Write the numbers, or just how many there are: 7, 3, 3 and 7. Check: 7 + 3 + 3 + 7 = 20.",
+              "board": [
+                "rectangle = all the cards 1 to 20;  circles: EVEN and MULTIPLE OF 3",
+                "fill the OVERLAP first: 6, 12, 18   (3 cards)",
+                "even only: 2, 4, 8, 10, 14, 16, 20   (7)",
+                "multiple of 3 only: 3, 9, 15   (3)",
+                "outside both: 1, 5, 7, 11, 13, 17, 19   (7)",
+                "check: 7 + 3 + 3 + 7 = 20"
+              ],
+              "check": {
+                "question": "In this Venn diagram, how many cards are outside both circles?",
+                "options": [
+                  "3",
+                  "13",
+                  "10",
+                  "7"
+                ],
+                "answer": 3,
+                "explain": "The cards that are neither even nor a multiple of 3 are 1, 5, 7, 11, 13, 17 and 19, which is 7 cards. Check: 20 − 7 − 3 − 3 = 7."
+              }
+            },
+            {
+              "heading": "Probabilities from a Venn diagram",
+              "text": "Now take one of the 20 cards at random. Each card is equally likely, so 20 goes on the bottom. Both even and a multiple of 3 is the overlap: P = 3/20. Even, whether or not it is also a multiple of 3, is the whole even circle: 7 + 3 = 10 cards, so P(even) = 10/20 = 1/2. Even or a multiple of 3, or both, is everything inside the two circles: 7 + 3 + 3 = 13 cards, so P = 13/20. Neither is outside both circles: P = 7/20. Check: 13/20 + 7/20 = 1, because every card is either inside a circle or outside both. In later years you will write these regions with set symbols; for now, the words both, only, or and neither are enough.",
+              "board": [
+                "both (the overlap): 3 -> 3/20",
+                "even (the whole circle): 7 + 3 = 10 -> 10/20 = 1/2",
+                "even or multiple of 3 or both (inside the circles): 7 + 3 + 3 = 13 -> 13/20",
+                "neither (outside): 7 -> 7/20",
+                "check: 13/20 + 7/20 = 1"
+              ],
+              "check": {
+                "question": "Using the same diagram, what is the probability that the card is a multiple of 3 but not even?",
+                "options": [
+                  "3/20",
+                  "1/10",
+                  "3/10",
+                  "13/20"
+                ],
+                "answer": 0,
+                "explain": "Multiple of 3 but not even means the part of that circle outside the overlap: 3, 9 and 15. That is 3 cards, so P = 3/20. 3/10 is the whole circle of multiples of 3, which is 6/20."
+              }
+            },
+            {
+              "heading": "Mutually exclusive events in a Venn diagram",
+              "text": "If two circles do not overlap, no card can be in both, so the events are mutually exclusive. Take the cards 1 to 20 again, with one circle for multiples of 5 (5, 10, 15, 20) and one for numbers less than 5 (1, 2, 3, 4). No card is in both, so the circles are drawn apart. Then the addition rule works: P(multiple of 5 or less than 5) = 4/20 + 4/20 = 8/20 = 2/5. When circles overlap, adding does not work. For even or a multiple of 3, adding gives 10/20 + 6/20 = 16/20, but the right answer is 13/20. The 3 cards in the overlap were counted twice, once in each circle. The Venn diagram shows at the same time whether you may add: you may only when there is no overlap.",
+              "board": [
+                "no overlap -> mutually exclusive -> you may ADD",
+                "multiples of 5 (5, 10, 15, 20) and less than 5 (1, 2, 3, 4): 4/20 + 4/20 = 8/20 = 2/5",
+                "overlap -> do NOT just add: even or multiple of 3",
+                "10/20 + 6/20 = 16/20 counts 6, 12, 18 twice; the right answer is 13/20"
+              ],
+              "check": {
+                "question": "In a Venn diagram, the circles for events A and B do not overlap. P(A) = 0.3 and P(B) = 0.25. What is P(A or B)?",
+                "options": [
+                  "0.075",
+                  "0.05",
+                  "0.45",
+                  "0.55"
+                ],
+                "answer": 3,
+                "explain": "The circles do not overlap, so A and B are mutually exclusive, and P(A or B) = 0.3 + 0.25 = 0.55."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A bag holds 50 counters. 20 are red and the rest are yellow. 12 of the red counters have a star, and 18 counters altogether have a star. Complete a two-way table and find the probability that a counter taken at random is yellow with a star.",
+              "steps": [
+                "Yellow total: 50 − 20 = 30. Red plain: 20 − 12 = 8.",
+                "Yellow with a star: 18 − 12 = 6. Yellow plain: 30 − 6 = 24.",
+                "Check the plain total two ways: 8 + 24 = 32, and 50 − 18 = 32. The four cells make 12 + 8 + 6 + 24 = 50.",
+                "P(yellow with a star) = 6/50 = 3/25."
+              ],
+              "answer": "red: star 12, plain 8; yellow: star 6, plain 24; P(yellow with a star) = 3/25"
+            },
+            {
+              "problem": "Cards numbered 1 to 30 are sorted into a Venn diagram with circles for multiples of 3 and multiples of 5. Find the number in each region, P(a multiple of 3 or 5, or both) and P(neither).",
+              "steps": [
+                "Overlap first: multiples of both 3 and 5 are multiples of 15: 15 and 30, which is 2 cards.",
+                "Multiples of 3: 30 ÷ 3 = 10 cards, so 3 only = 10 − 2 = 8. Multiples of 5: 30 ÷ 5 = 6 cards, so 5 only = 6 − 2 = 4.",
+                "Neither: 30 − 8 − 2 − 4 = 16 cards. Check by listing: 1, 2, 4, 7, 8, 11, 13, 14, 16, 17, 19, 22, 23, 26, 28, 29 is 16 cards.",
+                "P(3 or 5 or both) = (8 + 2 + 4)/30 = 14/30 = 7/15, and P(neither) = 16/30 = 8/15. Check: 7/15 + 8/15 = 1."
+              ],
+              "answer": "3 only 8, both 2, 5 only 4, neither 16; P(3 or 5 or both) = 7/15; P(neither) = 8/15"
+            },
+            {
+              "problem": "A bag holds 40 counters. 22 are red, 15 have a star, and 8 are red with a star. Draw a Venn diagram and find P(neither red nor with a star) and P(red or with a star, or both).",
+              "steps": [
+                "Overlap first: red with a star = 8.",
+                "Red only = 22 − 8 = 14. Star only = 15 − 8 = 7.",
+                "Neither = 40 − 14 − 8 − 7 = 11. Check: 14 + 8 + 7 + 11 = 40.",
+                "P(neither) = 11/40. P(red or with a star, or both) = (14 + 8 + 7)/40 = 29/40. Check: 11/40 + 29/40 = 1."
+              ],
+              "answer": "P(neither) = 11/40; P(red or with a star, or both) = 29/40"
+            }
+          ],
+          "together": [
+            {
+              "question": "A bag of 20 counters has 6 red round, 4 red square, 3 blue round and 7 blue square counters. What is the probability of taking a square counter?",
+              "options": [
+                "7/20",
+                "4/11",
+                "1/2",
+                "11/20"
+              ],
+              "answer": 3,
+              "explain": "Square counters: 4 red + 7 blue = 11, out of 20 counters, so P(square) = 11/20."
+            },
+            {
+              "question": "A Venn diagram of 25 cards has 9 cards in A only, 4 in both, 6 in B only and 6 outside both circles. What is P(A)?",
+              "options": [
+                "9/25",
+                "13/25",
+                "4/25",
+                "19/25"
+              ],
+              "answer": 1,
+              "explain": "The whole circle A is A only plus both: 9 + 4 = 13 cards, so P(A) = 13/25. 9/25 forgets the overlap, which is also part of A."
+            }
+          ],
+          "practice": [
+            {
+              "question": "A bag of 40 counters has 9 red with a star, 11 red plain, 6 green with a star and 14 green plain. What is P(red)?",
+              "options": [
+                "1/2",
+                "9/40",
+                "11/40",
+                "9/20"
+              ],
+              "answer": 0,
+              "explain": "Red counters: 9 + 11 = 20, out of 40, so P(red) = 20/40 = 1/2."
+            },
+            {
+              "question": "Using the same bag, what is P(green plain)?",
+              "options": [
+                "7/10",
+                "7/20",
+                "1/4",
+                "3/5"
+              ],
+              "answer": 1,
+              "explain": "There are 14 green plain counters out of 40, so P = 14/40 = 7/20."
+            },
+            {
+              "question": "Using the same bag, what is P(with a star)?",
+              "options": [
+                "3/8",
+                "3/5",
+                "1/4",
+                "5/8"
+              ],
+              "answer": 0,
+              "explain": "Counters with a star: 9 + 6 = 15, out of 40, so P = 15/40 = 3/8. 5/8 is P(plain)."
+            },
+            {
+              "question": "Cards 1 to 12 are sorted into a Venn diagram with circles for even numbers and multiples of 4. How many cards go in the overlap?",
+              "options": [
+                "3",
+                "6",
+                "9",
+                "0"
+              ],
+              "answer": 0,
+              "explain": "The multiples of 4 up to 12 are 4, 8 and 12, and all of them are even, so all 3 go in the overlap. The circle for multiples of 4 has nothing outside the overlap."
+            },
+            {
+              "question": "A Venn diagram of 30 cards has 12 in A only, 5 in both, 8 in B only and 5 outside both circles. What is P(neither A nor B)?",
+              "options": [
+                "1/5",
+                "1/3",
+                "1/6",
+                "5/12"
+              ],
+              "answer": 2,
+              "explain": "5 cards are outside both circles, out of 30, so P = 5/30 = 1/6. Check: 12 + 5 + 8 + 5 = 30."
+            },
+            {
+              "question": "Using the same diagram, what is P(A or B, or both)?",
+              "options": [
+                "5/6",
+                "2/3",
+                "17/30",
+                "1/2"
+              ],
+              "answer": 0,
+              "explain": "Inside the circles: 12 + 5 + 8 = 25 cards, so P = 25/30 = 5/6. Check: 1 − 1/6 = 5/6. 2/3 leaves out the 5 in the overlap."
+            },
+            {
+              "question": "Events A and B are shown in a Venn diagram by circles that do not overlap. P(A) = 0.4 and P(B) = 0.35. What is P(A or B)?",
+              "options": [
+                "0.14",
+                "0.05",
+                "0.25",
+                "0.75"
+              ],
+              "answer": 3,
+              "explain": "No overlap means A and B are mutually exclusive, so add: 0.4 + 0.35 = 0.75. 0.25 is the probability of neither."
+            },
+            {
+              "question": "A bag holds 50 counters. 30 are blue, 20 have a star, and 12 are blue with a star. What is the probability that a counter is neither blue nor with a star?",
+              "options": [
+                "0",
+                "6/25",
+                "2/5",
+                "9/25"
+              ],
+              "answer": 1,
+              "explain": "Blue only = 30 − 12 = 18, star only = 20 − 12 = 8, so neither = 50 − 18 − 12 − 8 = 12. P = 12/50 = 6/25. Taking 30 and 20 from 50 gives 0, because it counts the 12 blue counters with a star twice."
+            }
+          ],
+          "remember": [
+            "A two-way table sorts things two ways at the same time. Check the corner total by adding the rows and the columns.",
+            "In a Venn diagram, the rectangle holds everything, and each item goes in exactly one region.",
+            "Fill a Venn diagram from the overlap outwards: both, then only, then neither.",
+            "For a probability, put the total of everything on the bottom.",
+            "A or B (or both) is everything inside the circles; neither is outside them.",
+            "Circles that do not overlap show mutually exclusive events: only then may you add."
+          ],
+          "activity": {
+            "title": "A Venn diagram on the table",
+            "materials": [
+              "a large sheet of paper and a pencil",
+              "thirty cards numbered 1 to 30 (paper squares are fine)"
+            ],
+            "steps": [
+              "Draw a big rectangle on the paper with two overlapping circles inside it. Label the circles with two rules, such as even and a multiple of 5.",
+              "Place every card in its region: in the overlap if it fits both rules, in one circle if it fits one rule, and outside the circles if it fits neither.",
+              "Count the cards in each region and check that the four counts add up to 30.",
+              "Work out P(both), P(neither) and P(one rule or the other, or both) as fractions of 30, and simplify them.",
+              "Choose two new rules whose circles do not overlap, such as less than 6 and greater than 25, and use the addition rule. Check by counting the cards."
+            ]
+          },
+          "tutor": {
+            "prepare": "A large sheet of paper, a pencil and thirty cards numbered 1 to 30 (paper squares are fine). Read the pages yourself first (5 minutes).",
+            "steps": [
+              "Ask the warm-up question. Then ask: which numbers from 1 to 20 are even and multiples of 3?",
+              "Show: the two-way table of counters, and check the corner total by adding rows and by adding columns.",
+              "Show: probabilities from the table, one for a cell and one for a whole row or column. Ask: what goes on the bottom?",
+              "Do: draw the Venn diagram for even and multiples of 3 with real cards 1 to 20, filling the overlap first.",
+              "Show: P(both), P(even), P(even or a multiple of 3, or both) and P(neither) from the diagram.",
+              "Talk about why adding 10/20 + 6/20 gives the wrong answer, and point to the overlap.",
+              "Show: two circles that do not overlap, and use the addition rule.",
+              "Work through the examples and the together questions, let the student do the practice alone, and finish with the Venn diagram on the table."
+            ],
+            "mistakes": [
+              "Filling a circle with its full count instead of the only part: fill the overlap first, then take it away.",
+              "Forgetting the region outside both circles, so the counts do not add up to the total.",
+              "Using the wrong bottom number, such as the row total instead of the corner total.",
+              "Adding probabilities of two circles that overlap, so the overlap is counted twice."
+            ],
+            "ifStuck": "Use real cards and lay them in the regions. Move each card only once, and say the rule out loud for both circles before placing it. Then count the cards in each region instead of working with numbers.",
+            "stretch": "Ask: cards numbered 1 to 50 are sorted with circles for multiples of 4 and multiples of 6. How many cards are in each region? (Multiples of 4: 12. Multiples of 6: 8. Both are multiples of 12: 12, 24, 36, 48, which is 4. So 4 only = 8, 6 only = 4, both = 4, and neither = 50 − 16 = 34.)"
+          }
+        }
+      ],
+      "test": [
+        {
+          "question": "Which of these cannot be a probability?",
+          "options": [
+            "0.2",
+            "−0.2",
+            "1",
+            "2/3"
+          ],
+          "answer": 1,
+          "explain": "A probability is never less than 0, so −0.2 cannot be a probability. 1 is the probability of a certain event."
+        },
+        {
+          "question": "A bag holds 3 yellow and 9 green counters. One is taken at random. What is P(yellow)?",
+          "options": [
+            "1/3",
+            "1/4",
+            "3/4",
+            "1/9"
+          ],
+          "answer": 1,
+          "explain": "The total is 3 + 9 = 12, so P(yellow) = 3/12 = 1/4. 1/3 compares yellow with green, 3 with 9, instead of with all 12."
+        },
+        {
+          "question": "P(A) = 0.08. What is P(not A)?",
+          "options": [
+            "0.92",
+            "0.08",
+            "0.98",
+            "1.08"
+          ],
+          "answer": 0,
+          "explain": "P(not A) = 1 − 0.08 = 0.92. Check: 0.08 + 0.92 = 1."
+        },
+        {
+          "question": "Two fair coins are tossed. What is the probability of at least one head?",
+          "options": [
+            "1/2",
+            "2/3",
+            "3/4",
+            "1/4"
+          ],
+          "answer": 2,
+          "explain": "The outcomes are HH, HT, TH and TT. Three of the four have at least one head, so P = 3/4. Check: 1 − P(TT) = 1 − 1/4 = 3/4."
+        },
+        {
+          "question": "Two fair dice are rolled and the scores are added. What is the probability of a total of 9?",
+          "options": [
+            "1/9",
+            "1/11",
+            "1/12",
+            "1/6"
+          ],
+          "answer": 0,
+          "explain": "A total of 9 is in 4 of the 36 cells: 3 and 6, 4 and 5, 5 and 4, 6 and 3. 4/36 = 1/9."
+        },
+        {
+          "question": "A coin is tossed and a fair dice is rolled. What is the probability of heads and an even number?",
+          "options": [
+            "1/2",
+            "1/8",
+            "1/4",
+            "2/3"
+          ],
+          "answer": 2,
+          "explain": "There are 2 × 6 = 12 outcomes. Heads with 2, 4 or 6 is 3 of them, so P = 3/12 = 1/4."
+        },
+        {
+          "question": "A made-up spinner has four colours with P(A) = 0.3, P(B) = 0.25 and P(C) = 0.1. What is P(D)?",
+          "options": [
+            "0.35",
+            "0.65",
+            "0.45",
+            "0.25"
+          ],
+          "answer": 0,
+          "explain": "The known probabilities add up to 0.3 + 0.25 + 0.1 = 0.65, so P(D) = 1 − 0.65 = 0.35."
+        },
+        {
+          "question": "One card is taken at random from cards numbered 1 to 10. What is the probability that it is less than 3 or greater than 8?",
+          "options": [
+            "1/5",
+            "4/5",
+            "1/2",
+            "2/5"
+          ],
+          "answer": 3,
+          "explain": "Less than 3: 1 and 2. Greater than 8: 9 and 10. No card is in both, so add: 2/10 + 2/10 = 4/10 = 2/5."
+        },
+        {
+          "question": "A spinner is spun 50 times and lands on red 21 times (made-up results). What is the relative frequency of red?",
+          "options": [
+            "0.21",
+            "0.42",
+            "2.38",
+            "0.5"
+          ],
+          "answer": 1,
+          "explain": "Relative frequency = 21 ÷ 50 = 0.42. Dividing 50 by 21 gives about 2.38, which is more than 1."
+        },
+        {
+          "question": "A spinner has P(blue) = 0.15. It is spun 400 times. How many times do you expect it to land on blue?",
+          "options": [
+            "15",
+            "40",
+            "60",
+            "600"
+          ],
+          "answer": 2,
+          "explain": "Expected frequency = 0.15 × 400 = 60."
+        },
+        {
+          "question": "A bag of 24 counters has 5 red round, 7 red square, 8 blue round and 4 blue square counters. What is the probability of taking a blue round counter?",
+          "options": [
+            "1/3",
+            "8/13",
+            "2/3",
+            "1/6"
+          ],
+          "answer": 0,
+          "explain": "There are 8 blue round counters out of 24, so P = 8/24 = 1/3. 8/13 uses only the 13 round counters on the bottom."
+        },
+        {
+          "question": "Cards 1 to 20 are sorted into a Venn diagram with circles for multiples of 2 and multiples of 5. What is the probability that a card is a multiple of 2 or 5, or both?",
+          "options": [
+            "7/10",
+            "3/5",
+            "1/10",
+            "2/5"
+          ],
+          "answer": 1,
+          "explain": "Multiples of 2: 10 cards. Multiples of 5: 4 cards. Both: 10 and 20, which is 2. Inside the circles: 10 + 4 − 2 = 12, so P = 12/20 = 3/5. 7/10 = 14/20 counts 10 and 20 twice."
+        }
+      ]
     }
   ]
 }

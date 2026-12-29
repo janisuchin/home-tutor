@@ -26041,13 +26041,13 @@
       "id": "ma-1517-c16",
       "n": 16,
       "title": "Algorithms, iteration and logic",
-      "bigIdea": "An algorithm is a precise list of steps, and iteration repeats a step to get closer and closer to an answer, which is how computers solve many problems.",
+      "bigIdea": "An algorithm is a finite list of exact steps that always gives an answer, and iteration repeats a step to get closer and closer to an answer. Tracing algorithms by hand, finding shortest routes and reasoning with logic are the ideas behind how computers solve many problems.",
       "learn": [
-        "Follow and write step-by-step algorithms and flowcharts",
-        "Trace an algorithm such as Euclid's method for the HCF",
-        "Use iteration to find approximate solutions of equations",
-        "Find shortest routes in simple networks",
-        "Use if-then statements and test whether the converse is true"
+        "Follow, trace and write step-by-step algorithms as flowcharts and pseudocode, using a trace table",
+        "Trace standard algorithms by hand: a linear and a binary search, a bubble sort and Euclid's method for the HCF",
+        "Use iteration x(n+1) = g(x(n)) to find approximate solutions of equations to a stated accuracy",
+        "Find shortest routes in simple weighted networks by listing routes and with a labelling algorithm",
+        "Work with statements, NOT, AND, OR and truth tables, and test whether the converse of an if-then statement is true"
       ],
       "plan": [
         "What is an algorithm? Steps and flowcharts",
@@ -26059,35 +26059,59 @@
       "words": [
         {
           "word": "algorithm",
-          "meaning": ""
-        },
-        {
-          "word": "flowchart",
-          "meaning": ""
+          "meaning": "a finite list of exact steps that solves a problem and always comes to an end"
         },
         {
           "word": "step",
-          "meaning": ""
+          "meaning": "one exact instruction in an algorithm"
         },
         {
-          "word": "iteration",
-          "meaning": ""
+          "word": "flowchart",
+          "meaning": "a diagram of an algorithm with boxes for the steps and arrows that show the order"
+        },
+        {
+          "word": "pseudocode",
+          "meaning": "an algorithm written in short, exact lines like a computer program, but in plain words that need no programming language"
+        },
+        {
+          "word": "trace table",
+          "meaning": "a table that records the value of every variable after each step, to follow an algorithm by hand"
         },
         {
           "word": "loop",
-          "meaning": ""
+          "meaning": "a part of an algorithm that is repeated, either a set number of times or until a condition is met"
+        },
+        {
+          "word": "iteration",
+          "meaning": "repeating a step, each time using the answer from the step before"
+        },
+        {
+          "word": "converge",
+          "meaning": "to get closer and closer to one value as a process is repeated"
         },
         {
           "word": "network",
-          "meaning": ""
+          "meaning": "a set of points, called nodes, joined by lines, called edges"
+        },
+        {
+          "word": "weight",
+          "meaning": "a number on an edge of a network, such as a distance or a time"
+        },
+        {
+          "word": "statement",
+          "meaning": "a sentence that is either true or false"
+        },
+        {
+          "word": "truth table",
+          "meaning": "a table that shows whether a combined statement is true or false for every possible case"
         },
         {
           "word": "converse",
-          "meaning": ""
+          "meaning": "an if-then statement turned round: the converse of if P then Q is if Q then P"
         },
         {
           "word": "logic",
-          "meaning": ""
+          "meaning": "the study of correct reasoning: how true statements lead to other true statements"
         }
       ],
       "boards": [
@@ -26119,8 +26143,1805 @@
       "steps": [
         "mf-algorithms"
       ],
-      "hardPart": "Children skip or reorder steps when they follow an algorithm, and stop iterating before the answer has settled.",
-      "teachTip": "Write the steps for making a cup of tea as a flowchart, then run Euclid's algorithm on paper for two numbers and watch the remainders shrink."
+      "hardPart": "Students skip or reorder steps when they follow an algorithm, and stop iterating before the answer has settled to the accuracy asked for. They also take the middle item of an unsorted list in a binary search, choose the nearest node at each stage of a network instead of the smallest total, and assume that the converse of a true statement is true.",
+      "teachTip": "Write the steps for putting a row of books in order of height as a flowchart, then run Euclid's algorithm on paper for two numbers and watch the remainders shrink. Use a trace table for every algorithm, one row for each step, so no step is skipped.",
+      "lessons": [
+        {
+          "id": "ma-1517-c16-l1",
+          "title": "What is an algorithm? Steps and flowcharts",
+          "minutes": 45,
+          "goal": "By the end you can say what makes a list of steps an algorithm, read and write flowcharts and pseudocode, trace an algorithm by hand with a trace table, and trace a linear search, a binary search and a bubble sort.",
+          "hook": "Every time a phone finds a name in a long list of contacts, or puts photos in date order, it follows an algorithm: a list of exact steps. The steps were written by people long before the phone was made, and many of them are older than computers. You already know some: the column method for adding and the method for long division are algorithms. Today you learn to write algorithms clearly, to follow them exactly on paper, as a computer would, and to trace three famous ones by hand: two ways to search and one way to sort.",
+          "warmUp": {
+            "question": "A rule says: double the number, then add 3. What do you get when you start with 7?",
+            "options": [
+              "17",
+              "20",
+              "13",
+              "10"
+            ],
+            "answer": 0,
+            "explain": "Double 7 first: 2 × 7 = 14. Then add 3: 14 + 3 = 17. Adding first would give (7 + 3) × 2 = 20, which follows the steps in the wrong order."
+          },
+          "pages": [
+            {
+              "heading": "What makes a list of steps an algorithm?",
+              "text": "An algorithm is a list of steps that solves a problem. To count as an algorithm, it must have three things. First, every step must be exact, so that two people following it always do the same thing: 'add 3' is exact, but 'add a little' is not. Second, the steps must be in a fixed order. Third, it must be finite: it must come to an end after a limited number of steps and give an answer. An algorithm usually starts with an input, such as a number or a list, and ends with an output, the answer. The word comes from the name of al-Khwarizmi, a mathematician who worked in Baghdad in the 800s CE and wrote about methods of calculation.",
+              "board": [
+                "algorithm: a list of steps that solves a problem",
+                "1) every step is EXACT     2) the steps are in a fixed ORDER",
+                "3) it is FINITE: it ends and gives an answer",
+                "input -> steps -> output",
+                "the word comes from al-Khwarizmi (Baghdad, 800s CE)"
+              ],
+              "check": {
+                "question": "Which of these is NOT an algorithm?",
+                "options": [
+                  "Draw some lines until the picture looks nice",
+                  "Multiply the number by 3, add 4, and output the answer",
+                  "Divide the number by 2 and write down the remainder; repeat with the whole-number answer until it is 0",
+                  "Compare each pair of neighbours in a list and swap them if they are in the wrong order; repeat until no swaps are made"
+                ],
+                "answer": 0,
+                "explain": "'Until the picture looks nice' is not exact: two people would stop at different times, so it is not an algorithm. The other three have exact steps, a fixed order and a clear end."
+              }
+            },
+            {
+              "heading": "Flowcharts",
+              "text": "A flowchart draws an algorithm as boxes joined by arrows that show the order. Each kind of box has its own shape. A rounded box, an oval, marks Start and Stop. A rectangle holds an instruction, such as 'x = x + 1'. A box with sloping sides, a parallelogram, is for input and output, such as 'input n' or 'output the answer'. A diamond holds a question with the answer yes or no, and two arrows leave it, one for each answer. Here is a flowchart in words. Start. Input a whole number n. Diamond: is the remainder of n ÷ 2 equal to 0? If yes, output 'even'. If no, output 'odd'. Stop. An arrow that goes back to an earlier box makes a loop, which repeats steps.",
+              "board": [
+                "oval: Start / Stop",
+                "rectangle: an instruction (x = x + 1)",
+                "parallelogram: input or output",
+                "diamond: a yes / no question, with two arrows out",
+                "Start -> input n -> [remainder of n ÷ 2 = 0?] yes -> output even / no -> output odd -> Stop",
+                "an arrow back to an earlier box = a LOOP"
+              ],
+              "check": {
+                "question": "In a flowchart, which shape holds a question with the answer yes or no?",
+                "options": [
+                  "A diamond",
+                  "A rectangle",
+                  "An oval",
+                  "A parallelogram"
+                ],
+                "answer": 0,
+                "explain": "A diamond is a decision box, with one arrow out for yes and one for no. Rectangles hold instructions, ovals mark Start and Stop, and parallelograms are for input and output."
+              }
+            },
+            {
+              "heading": "Pseudocode and trace tables",
+              "text": "Pseudocode writes an algorithm in short, exact lines, like a computer program, but in plain words that need no programming language. The arrow ← means 'becomes': total ← total + k means the new total is the old total plus k. Here is a loop that runs a set number of times. Line 1: total ← 0. Line 2: for k from 1 to 5, do line 3. Line 3: total ← total + k. Line 4: output total. To follow it by hand, make a trace table with a column for each variable and one row for each time a value changes. k = 1 gives total 1, k = 2 gives 3, k = 3 gives 6, k = 4 gives 10, k = 5 gives 15. So the output is 15. A second kind of loop repeats while a condition is true, and the trace table shows you exactly when it stops.",
+              "board": [
+                "← means 'becomes'",
+                "total ← 0",
+                "for k from 1 to 5:   total ← total + k",
+                "output total",
+                "trace:  k:      1   2   3   4    5",
+                "        total:  1   3   6   10   15     output 15"
+              ],
+              "check": {
+                "question": "Trace this: x ← 5, then x ← 3x − 2, then x ← x + 4, then output x. What is the output?",
+                "options": [
+                  "17",
+                  "13",
+                  "21",
+                  "11"
+                ],
+                "answer": 0,
+                "explain": "x starts at 5. Then 3 × 5 − 2 = 13, so x becomes 13. Then 13 + 4 = 17, so x becomes 17, and 17 is the output. 13 is the value after only two lines."
+              }
+            },
+            {
+              "heading": "Searching: linear and binary",
+              "text": "To find an item in a list, a linear search checks the items one by one from the start until it finds the item or reaches the end. It works on any list, but in a long list it may check every item. A binary search is much faster, but it only works on a list that is already in order. Look at the middle item. If it is the one you want, stop. If what you want is larger, throw away the middle item and the half before it; if smaller, the half after it. Repeat with what is left. In this book, the middle position is (first + last) ÷ 2, rounded down. Some books round up instead; both work if you do it the same way every time. To find 30 in 3, 8, 12, 17, 21, 26, 30, 35, 41: positions 1 to 9 give middle position 5, which is 21. 30 is larger, so keep positions 6 to 9. Middle: (6 + 9) ÷ 2 = 7.5, rounded down to 7, which is 30. Found in 2 looks; a linear search needs 7.",
+              "board": [
+                "linear search: check each item in turn (any list)",
+                "binary search: the list MUST be in order",
+                "middle position = (first + last) ÷ 2, rounded down (rounding up also works: just do it the same way every time)",
+                "find 30 in: 3, 8, 12, 17, 21, 26, 30, 35, 41",
+                "positions 1-9: middle 5 -> 21; 30 > 21 -> keep 6-9",
+                "positions 6-9: (6 + 9) ÷ 2 = 7.5 -> 7 -> 30  found in 2 looks"
+              ],
+              "check": {
+                "question": "Why can a binary search not be used to find 9 in the list 7, 3, 9, 1, 5?",
+                "options": [
+                  "The list is not in order",
+                  "The list has an odd number of items",
+                  "9 is not the middle item",
+                  "The list is too short"
+                ],
+                "answer": 0,
+                "explain": "A binary search throws away half of the list each time, which only works if the items are in order. This list must be sorted first, or searched with a linear search."
+              }
+            },
+            {
+              "heading": "Sorting: the bubble sort",
+              "text": "A bubble sort puts a list in order by comparing neighbours. Start at the left. Compare the first two items and swap them if they are in the wrong order. Then compare the second and third, and so on to the end. That is one pass. After the first pass, the largest item has moved to the end, like a bubble rising. Make more passes, and stop after a pass with no swaps. Sort 5, 1, 4, 2, 8. Pass 1: 5 and 1 swap, giving 1, 5, 4, 2, 8; 5 and 4 swap, giving 1, 4, 5, 2, 8; 5 and 2 swap, giving 1, 4, 2, 5, 8; 5 and 8 stay. Pass 2: 1 and 4 stay; 4 and 2 swap, giving 1, 2, 4, 5, 8; the rest stay. Pass 3 makes no swaps, so the list 1, 2, 4, 5, 8 is sorted.",
+              "board": [
+                "compare neighbours; swap if in the wrong order; one sweep = a PASS",
+                "start:  5, 1, 4, 2, 8",
+                "pass 1: 1, 4, 2, 5, 8   (3 swaps)",
+                "pass 2: 1, 2, 4, 5, 8   (1 swap)",
+                "pass 3: no swaps -> STOP: sorted"
+              ],
+              "check": {
+                "question": "What is the list 6, 2, 9, 4, 1 after the first pass of a bubble sort into ascending order?",
+                "options": [
+                  "2, 6, 4, 1, 9",
+                  "1, 2, 4, 6, 9",
+                  "2, 6, 9, 4, 1",
+                  "2, 4, 6, 1, 9"
+                ],
+                "answer": 0,
+                "explain": "6 and 2 swap: 2, 6, 9, 4, 1. 6 and 9 stay. 9 and 4 swap: 2, 6, 4, 9, 1. 9 and 1 swap: 2, 6, 4, 1, 9. The list is not sorted yet, but the largest item, 9, is now at the end."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Trace this algorithm with the input list 7, 12, 5, 19, 8. Line 1: largest ← the first item. Line 2: for each other item in turn, if the item > largest, then largest ← the item. Line 3: output largest.",
+              "steps": [
+                "Line 1: largest ← 7.",
+                "Line 2 with 12: is 12 > 7? Yes, so largest ← 12. With 5: is 5 > 12? No. With 19: is 19 > 12? Yes, so largest ← 19. With 8: is 8 > 19? No.",
+                "Line 3: output 19.",
+                "Check: the trace table has largest = 7, 12, 12, 19, 19, and 19 is the largest number in the list."
+              ],
+              "answer": "19 (the algorithm finds the largest item)"
+            },
+            {
+              "problem": "Trace this pseudocode and give the output. Line 1: x ← 1. Line 2: while x < 50, do line 3. Line 3: x ← 2x + 1. Line 4: output x.",
+              "steps": [
+                "Start: x = 1. Test 1 < 50: true, so x ← 2 × 1 + 1 = 3.",
+                "Test 3 < 50: true, x ← 7. Test 7 < 50: true, x ← 15. Test 15 < 50: true, x ← 31.",
+                "Test 31 < 50: true, x ← 2 × 31 + 1 = 63. Test 63 < 50: false, so the loop stops.",
+                "Output 63. Check the trace table: x = 1, 3, 7, 15, 31, 63, and the loop ran 5 times."
+              ],
+              "answer": "63"
+            },
+            {
+              "problem": "Use a binary search to look for 10 in the ordered list 3, 8, 12, 17, 21, 26, 30, 35, 41. Round middle positions down.",
+              "steps": [
+                "Positions 1 to 9: middle (1 + 9) ÷ 2 = 5, which is 21. 10 < 21, so keep positions 1 to 4.",
+                "Positions 1 to 4: middle (1 + 4) ÷ 2 = 2.5, rounded down to 2, which is 8. 10 > 8, so keep positions 3 to 4.",
+                "Positions 3 to 4: middle (3 + 4) ÷ 2 = 3.5, rounded down to 3, which is 12. 10 < 12, so keep positions 3 to 2.",
+                "The first position, 3, is now after the last, 2, so nothing is left: 10 is not in the list. It took 3 looks; a linear search would check all 9 items."
+              ],
+              "answer": "10 is not in the list (found out after 3 looks)"
+            }
+          ],
+          "together": [
+            {
+              "question": "Trace this: total ← 0; for k from 1 to 4, total ← total + 2k; output total. What is the output?",
+              "options": [
+                "20",
+                "10",
+                "8",
+                "16"
+              ],
+              "answer": 0,
+              "explain": "k = 1 adds 2, k = 2 adds 4, k = 3 adds 6 and k = 4 adds 8, so the total goes 2, 6, 12, 20. 10 is 1 + 2 + 3 + 4, which forgets to double k."
+            },
+            {
+              "question": "A list of 6 numbers, 14, 9, 22, 5, 17, 30, is not in order. A linear search looks for 17. How many items does it check?",
+              "options": [
+                "5",
+                "1",
+                "6",
+                "3"
+              ],
+              "answer": 0,
+              "explain": "It checks 14, 9, 22, 5 and then 17, which is found at the 5th item, so it stops after 5 checks."
+            }
+          ],
+          "practice": [
+            {
+              "question": "Which of these is needed for a list of steps to be an algorithm?",
+              "options": [
+                "It must end after a limited number of steps",
+                "It must be drawn as a flowchart",
+                "It must be run on a computer",
+                "It must use numbers"
+              ],
+              "answer": 0,
+              "explain": "An algorithm must be finite, with exact steps in a fixed order. It can be written in words, pseudocode or a flowchart, it can be followed by a person, and it can sort words as well as numbers."
+            },
+            {
+              "question": "In a flowchart, which shape marks Start and Stop?",
+              "options": [
+                "An oval",
+                "A diamond",
+                "A rectangle",
+                "A parallelogram"
+              ],
+              "answer": 0,
+              "explain": "Start and Stop go in ovals, rounded boxes. Diamonds are decisions, rectangles are instructions and parallelograms are input and output."
+            },
+            {
+              "question": "Trace this: a ← 4; b ← 7; a ← a + b; b ← a − b; output a and b. What is the output?",
+              "options": [
+                "a = 11, b = 4",
+                "a = 11, b = 7",
+                "a = 4, b = 7",
+                "a = 11, b = −3"
+              ],
+              "answer": 0,
+              "explain": "a becomes 4 + 7 = 11. Then b becomes a − b, using the NEW a: 11 − 7 = 4. So a = 11 and b = 4. Using the old a would give 4 − 7 = −3."
+            },
+            {
+              "question": "Trace this: n ← 100; while n > 10, n ← n ÷ 2; output n. What is the output?",
+              "options": [
+                "6.25",
+                "12.5",
+                "10",
+                "3.125"
+              ],
+              "answer": 0,
+              "explain": "n goes 100, 50, 25, 12.5, 6.25. After 12.5 the test 12.5 > 10 is still true, so it halves again to 6.25. Then 6.25 > 10 is false, so the loop stops."
+            },
+            {
+              "question": "The ordered list 2, 4, 6, ..., 30 holds the 15 even numbers from 2 to 30. A binary search looks for 22, rounding middle positions down. How many items does it look at?",
+              "options": [
+                "4",
+                "11",
+                "2",
+                "8"
+              ],
+              "answer": 0,
+              "explain": "Positions 1-15: middle 8 is 16; 22 > 16. Positions 9-15: middle 12 is 24; 22 < 24. Positions 9-11: middle 10 is 20; 22 > 20. Position 11 is 22: found on the 4th look. A linear search would need 11."
+            },
+            {
+              "question": "A bubble sort puts 3, 1, 2 into ascending order. How many passes does it make, including the last pass with no swaps?",
+              "options": [
+                "2",
+                "1",
+                "3",
+                "4"
+              ],
+              "answer": 0,
+              "explain": "Pass 1: 3 and 1 swap (1, 3, 2), then 3 and 2 swap (1, 2, 3). Pass 2: no swaps, so it stops. That is 2 passes."
+            },
+            {
+              "question": "Which statement about linear and binary searches is true?",
+              "options": [
+                "A binary search needs an ordered list, but a linear search does not",
+                "A linear search needs an ordered list, but a binary search does not",
+                "Both need an ordered list",
+                "A binary search always checks every item"
+              ],
+              "answer": 0,
+              "explain": "A binary search halves an ordered list each time. A linear search checks items in turn, so it works on any list, ordered or not."
+            },
+            {
+              "question": "Trace this: x ← 2; count ← 0; while x < 100, do x ← x × x and count ← count + 1; output count. What is the output?",
+              "options": [
+                "3",
+                "2",
+                "4",
+                "7"
+              ],
+              "answer": 0,
+              "explain": "x goes 2, 4, 16, 256, and count goes 0, 1, 2, 3. After x = 256, the test 256 < 100 is false, so the loop stops and the output is 3."
+            },
+            {
+              "question": "A binary search halves the list that is left each time. What is the largest number of looks it needs to find a number in an ordered list of 100 different numbers?",
+              "options": [
+                "7",
+                "50",
+                "10",
+                "100"
+              ],
+              "answer": 0,
+              "explain": "Each look about halves what is left: 100, 50, 25, 12, 6, 3, 1. Six halvings leave one item, which is the 7th look. Check: 2 × 2 × 2 × 2 × 2 × 2 × 2 = 128, which is at least 100. A linear search may need 100."
+            }
+          ],
+          "remember": [
+            "An algorithm is a finite list of exact steps in a fixed order.",
+            "Flowcharts: oval for Start and Stop, rectangle for an instruction, parallelogram for input and output, diamond for a yes / no question.",
+            "In pseudocode, ← means 'becomes'. Always use the newest value of each variable.",
+            "Trace an algorithm with a trace table: one column for each variable, one row for each change.",
+            "Linear search: check each item in turn. Binary search: halve an ORDERED list each time.",
+            "Bubble sort: compare neighbours and swap; stop after a pass with no swaps."
+          ],
+          "activity": {
+            "title": "Sort and search with cards",
+            "materials": [
+              "ten cards or paper squares with different numbers on them",
+              "paper and a pencil"
+            ],
+            "steps": [
+              "Shuffle the cards and lay them in a row. Sort them with a bubble sort, saying each comparison out loud. Count the swaps and the passes.",
+              "Shuffle again and ask your grown-up to sort them by any method they like while you count their comparisons. Talk about which method used fewer.",
+              "With the cards in order and face down, your grown-up names a number. Find it with a binary search, turning over only the middle card each time.",
+              "Play the guessing game: your grown-up thinks of a whole number from 1 to 100. Guess, and they say higher or lower. Use a binary search and see if you always find it in 7 guesses or fewer.",
+              "Write the guessing game as a flowchart with one decision diamond."
+            ]
+          },
+          "tutor": {
+            "prepare": "Ten cards or paper squares with different numbers, paper and a pencil. No computer, app or website is needed: every algorithm here is traced on paper. Read the pages yourself first (5 minutes).",
+            "steps": [
+              "Ask the warm-up question. Say: the order of the steps matters, which is the most important idea in an algorithm.",
+              "Show: the three things that make an algorithm. Ask the student to say why 'draw until it looks nice' fails.",
+              "Show: the four flowchart shapes, and draw the even or odd flowchart from its description.",
+              "Do: trace the for loop with a trace table, one row for each value of k. Ask: why is the output 15?",
+              "Show: the while loop from x = 1 to 63 in the examples, testing the condition before each repeat.",
+              "Show: a linear search and a binary search for 30. Ask: why must the list be in order for a binary search?",
+              "Do: the bubble sort of 5, 1, 4, 2, 8 with cards, one pass at a time, until a pass makes no swaps.",
+              "Work through the examples and the together questions, let the student do the practice alone, and finish with the card activity."
+            ],
+            "mistakes": [
+              "Skipping a step or doing two steps at the same time: write one row of the trace table for every change.",
+              "Using an old value after a variable has changed, as in b ← a − b: always use the newest value.",
+              "Stopping a while loop one step too early or too late: test the condition each time before repeating.",
+              "Using a binary search on a list that is not in order, or forgetting to round the middle position the agreed way.",
+              "Stopping a bubble sort before a pass with no swaps."
+            ],
+            "ifStuck": "Act the algorithm out. Write each variable's name on a piece of paper and its value underneath. Every time a line changes a value, cross out the old value and write the new one. For searches and sorts, move real cards and say each comparison out loud.",
+            "stretch": "Ask: a bubble sort of n items makes at most n − 1 comparisons in each pass. What is the largest number of swaps needed for the list 5, 4, 3, 2, 1? (Every pair is in the wrong order: 4 + 3 + 2 + 1 = 10 swaps, in 4 passes, then a 5th pass with no swaps.)"
+          }
+        },
+        {
+          "id": "ma-1517-c16-l2",
+          "title": "Euclid's algorithm for the HCF",
+          "minutes": 40,
+          "goal": "By the end you can explain why Euclid's algorithm works, trace it by hand with a trace table to find the HCF of two whole numbers, and use the HCF to find the LCM.",
+          "hook": "A floor is 252 cm long and 105 cm wide, and it must be covered with equal square tiles, with no cutting. What is the largest tile that fits exactly? The answer is the highest common factor, the HCF, of 252 and 105. You can find it from prime factors, but for large numbers finding the factors is very slow, even for computers. More than two thousand years ago, Greek mathematicians wrote down a method that needs no factors at all, only division. It is still used inside computers today. Today you learn it and trace it by hand.",
+          "warmUp": {
+            "question": "What is the remainder when 47 is divided by 6?",
+            "options": [
+              "5",
+              "7",
+              "1",
+              "41"
+            ],
+            "answer": 0,
+            "explain": "6 × 7 = 42, which is the largest multiple of 6 not above 47. 47 − 42 = 5, so the remainder is 5. 7 is the whole-number answer, not the remainder."
+          },
+          "pages": [
+            {
+              "heading": "The HCF and the problem with big numbers",
+              "text": "The highest common factor of two whole numbers is the largest number that divides both of them exactly. In an earlier chapter you found it from prime factors. For 252 and 105: 252 = 2 × 2 × 3 × 3 × 7 and 105 = 3 × 5 × 7. The primes they share are one 3 and one 7, so HCF(252, 105) = 3 × 7 = 21. This works well for small numbers. But finding the prime factors of a large number, such as one with 50 digits, is very slow, because there are so many possible factors to try. Euclid's algorithm finds the HCF without finding any factors. It is described in Book 7 of Euclid's Elements, written in Greek about 300 BCE.",
+              "board": [
+                "HCF = the largest number that divides both exactly",
+                "prime factors: 252 = 2 × 2 × 3 × 3 × 7,   105 = 3 × 5 × 7",
+                "shared: 3 × 7 -> HCF(252, 105) = 21",
+                "large numbers: finding the factors is very slow",
+                "Euclid's algorithm: no factors needed (Euclid's Elements, Book 7, about 300 BCE)"
+              ],
+              "check": {
+                "question": "What is the HCF of 12 and 18?",
+                "options": [
+                  "6",
+                  "3",
+                  "36",
+                  "2"
+                ],
+                "answer": 0,
+                "explain": "The factors of 12 are 1, 2, 3, 4, 6, 12, and of 18 are 1, 2, 3, 6, 9, 18. The largest one they share is 6. 36 is the LCM, a common multiple."
+              }
+            },
+            {
+              "heading": "The key idea",
+              "text": "Suppose a number d divides both a and b exactly. Then d also divides a − b, because both a and b are whole numbers of d. In the same way d divides a − 2b, a − 3b and so on. Divide a by b to get a whole-number answer q and a remainder r, so that a = q × b + r. Then r = a − q × b, so d divides r too. It works the other way as well: any number that divides both b and r also divides q × b + r, which is a. So a and b have exactly the same common factors as b and r. That means HCF(a, b) = HCF(b, r). The numbers b and r are smaller than a and b, so the problem has become a smaller one with the same answer.",
+              "board": [
+                "d divides a and b -> d divides a − b, a − 2b, ... and the remainder r",
+                "a = q × b + r     (q = whole-number answer, r = remainder)",
+                "same common factors: HCF(a, b) = HCF(b, r)",
+                "252 = 2 × 105 + 42 -> HCF(252, 105) = HCF(105, 42)",
+                "smaller numbers, same HCF"
+              ],
+              "check": {
+                "question": "Which of these is equal to HCF(91, 35)?",
+                "options": [
+                  "HCF(35, 21)",
+                  "HCF(91, 21)",
+                  "HCF(56, 21)",
+                  "HCF(35, 56)"
+                ],
+                "answer": 0,
+                "explain": "91 = 2 × 35 + 21, so the remainder is 21 and HCF(91, 35) = HCF(35, 21). Both equal 7."
+              }
+            },
+            {
+              "heading": "The algorithm",
+              "text": "Euclid's algorithm repeats the key idea until the remainder is 0. Step 1: divide the larger number a by the smaller number b, and write a = q × b + r. Step 2: if r = 0, then b is the HCF, so stop. Step 3: otherwise, replace a by b and b by r, and go back to step 1. For 252 and 105: 252 = 2 × 105 + 42. The remainder is not 0, so use 105 and 42: 105 = 2 × 42 + 21. Not 0, so use 42 and 21: 42 = 2 × 21 + 0. The remainder is 0, so the HCF is 21, the last number we divided by. This matches the answer from prime factors. Always check at the end that the HCF divides both of the starting numbers: 252 ÷ 21 = 12 and 105 ÷ 21 = 5.",
+              "board": [
+                "1) a = q × b + r",
+                "2) r = 0? -> the HCF is b. STOP",
+                "3) otherwise a ← b, b ← r; back to 1)",
+                "252 = 2 × 105 + 42      105 = 2 × 42 + 21      42 = 2 × 21 + 0",
+                "HCF = 21   check: 252 ÷ 21 = 12, 105 ÷ 21 = 5"
+              ],
+              "check": {
+                "question": "Use Euclid's algorithm to find the HCF of 48 and 18.",
+                "options": [
+                  "6",
+                  "12",
+                  "2",
+                  "3"
+                ],
+                "answer": 0,
+                "explain": "48 = 2 × 18 + 12, then 18 = 1 × 12 + 6, then 12 = 2 × 6 + 0. The remainder is 0, so the HCF is 6. 12 is a remainder on the way, not the answer."
+              }
+            },
+            {
+              "heading": "A trace table and a flowchart",
+              "text": "To trace Euclid's algorithm, use a table with the columns a, b, q and r, and one row for each division. For 252 and 105 the rows are: a = 252, b = 105, q = 2, r = 42; then a = 105, b = 42, q = 2, r = 21; then a = 42, b = 21, q = 2, r = 0. Each new row takes its a and b from the b and r of the row above, so the numbers move one place to the left. The HCF is the b in the row where r = 0. As a flowchart: Start; input a and b; work out r, the remainder of a ÷ b; diamond: is r = 0? If yes, output b and stop. If no, set a ← b and b ← r, and go back to the remainder box. Notice how quickly the remainders shrink: 42, 21, 0.",
+              "board": [
+                "a      b      q     r",
+                "252    105    2     42",
+                "105    42     2     21",
+                "42     21     2     0     -> HCF = b = 21",
+                "new a = old b, new b = old r (move one place left)",
+                "flowchart: input a, b -> r = remainder of a ÷ b -> [r = 0?] yes: output b / no: a ← b, b ← r, loop"
+              ],
+              "check": {
+                "question": "In the trace table for HCF(96, 60), the rows are 96, 60, 1, 36 and then 60, 36, 1, 24. What is the remainder r in the next row?",
+                "options": [
+                  "12",
+                  "24",
+                  "36",
+                  "0"
+                ],
+                "answer": 0,
+                "explain": "The next row is a = 36, b = 24: 36 = 1 × 24 + 12, so r = 12. Then 24 = 2 × 12 + 0, so HCF(96, 60) = 12."
+              }
+            },
+            {
+              "heading": "Why it always stops, and the LCM",
+              "text": "Does Euclid's algorithm always end? Yes. Each remainder is smaller than the number we divided by, so the remainders form a list of whole numbers that gets smaller every time: for 252 and 105 they are 42, 21, 0. Whole numbers cannot keep getting smaller for ever without reaching 0, so the algorithm is finite, as every algorithm must be. Once you have the HCF, the lowest common multiple, the LCM, is quick: LCM(a, b) = a × b ÷ HCF(a, b). For 252 and 105: 252 × 105 = 26 460, and 26 460 ÷ 21 = 1260. A quicker way is to divide first: 252 ÷ 21 = 12, and 12 × 105 = 1260. Check: 1260 ÷ 252 = 5 and 1260 ÷ 105 = 12, both exact.",
+              "board": [
+                "each remainder < the number divided by -> the remainders shrink",
+                "whole numbers that keep shrinking must reach 0 -> the algorithm ENDS",
+                "LCM(a, b) = a × b ÷ HCF(a, b)",
+                "LCM(252, 105) = 252 × 105 ÷ 21 = 12 × 105 = 1260",
+                "check: 1260 ÷ 252 = 5, 1260 ÷ 105 = 12"
+              ],
+              "check": {
+                "question": "The HCF of 84 and 35 is 7. What is their LCM?",
+                "options": [
+                  "420",
+                  "2940",
+                  "245",
+                  "119"
+                ],
+                "answer": 0,
+                "explain": "LCM = 84 × 35 ÷ 7. Divide first: 84 ÷ 7 = 12, then 12 × 35 = 420. Check: 420 ÷ 84 = 5 and 420 ÷ 35 = 12. 2940 is 84 × 35, before dividing by the HCF."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Use Euclid's algorithm to find HCF(1071, 462).",
+              "steps": [
+                "1071 ÷ 462: 2 × 462 = 924, and 1071 − 924 = 147, so 1071 = 2 × 462 + 147.",
+                "462 ÷ 147: 3 × 147 = 441, and 462 − 441 = 21, so 462 = 3 × 147 + 21.",
+                "147 ÷ 21: 7 × 21 = 147, so 147 = 7 × 21 + 0. The remainder is 0, so the HCF is 21.",
+                "Check: 1071 ÷ 21 = 51 and 462 ÷ 21 = 22, and 51 = 3 × 17 and 22 = 2 × 11 share no factor except 1, so 21 is the highest."
+              ],
+              "answer": "21"
+            },
+            {
+              "problem": "A floor 252 cm by 105 cm is covered with equal square tiles with no cutting and no gaps. What is the largest possible tile, and how many tiles are needed?",
+              "steps": [
+                "The side of the tile must divide both 252 and 105 exactly, and be as large as possible, so it is HCF(252, 105).",
+                "By Euclid's algorithm: 252 = 2 × 105 + 42, 105 = 2 × 42 + 21, 42 = 2 × 21 + 0. So the HCF is 21.",
+                "Along the length: 252 ÷ 21 = 12 tiles. Across the width: 105 ÷ 21 = 5 tiles. Number of tiles: 12 × 5 = 60.",
+                "Check by area: 60 tiles × 21 × 21 = 60 × 441 = 26 460 cm², and the floor is 252 × 105 = 26 460 cm²."
+              ],
+              "answer": "Tiles 21 cm by 21 cm; 60 tiles"
+            },
+            {
+              "problem": "Use Euclid's algorithm to find HCF(89, 55), and count the divisions.",
+              "steps": [
+                "89 = 1 × 55 + 34;  55 = 1 × 34 + 21;  34 = 1 × 21 + 13.",
+                "21 = 1 × 13 + 8;  13 = 1 × 8 + 5;  8 = 1 × 5 + 3.",
+                "5 = 1 × 3 + 2;  3 = 1 × 2 + 1;  2 = 2 × 1 + 0. The HCF is 1, after 9 divisions.",
+                "An HCF of 1 means 89 and 55 have no common factor except 1. The remainders 34, 21, 13, 8, 5, 3, 2, 1 are Fibonacci numbers, which shrink as slowly as remainders can, so pairs like this need the most steps."
+              ],
+              "answer": "HCF(89, 55) = 1, after 9 divisions"
+            }
+          ],
+          "together": [
+            {
+              "question": "Use Euclid's algorithm to find HCF(84, 35).",
+              "options": [
+                "7",
+                "5",
+                "14",
+                "35"
+              ],
+              "answer": 0,
+              "explain": "84 = 2 × 35 + 14, then 35 = 2 × 14 + 7, then 14 = 2 × 7 + 0. The remainder is 0, so the HCF is 7. Check: 84 = 7 × 12 and 35 = 7 × 5."
+            },
+            {
+              "question": "Two numbers have a product of 600 and an HCF of 5. What is their LCM?",
+              "options": [
+                "120",
+                "3000",
+                "60",
+                "595"
+              ],
+              "answer": 0,
+              "explain": "LCM = a × b ÷ HCF = 600 ÷ 5 = 120. For example, 15 and 40 have a product of 600 and an HCF of 5, and their LCM is 120. 3000 multiplies by the HCF instead of dividing."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What is the first line of Euclid's algorithm for 270 and 192?",
+              "options": [
+                "270 = 1 × 192 + 78",
+                "270 = 1 × 192 + 87",
+                "192 = 1 × 270 + 78",
+                "270 = 2 × 192 − 114"
+              ],
+              "answer": 0,
+              "explain": "Divide the larger by the smaller: 192 goes into 270 once, and 270 − 192 = 78. So 270 = 1 × 192 + 78."
+            },
+            {
+              "question": "Continue the algorithm to find HCF(270, 192).",
+              "options": [
+                "6",
+                "2",
+                "12",
+                "78"
+              ],
+              "answer": 0,
+              "explain": "270 = 1 × 192 + 78; 192 = 2 × 78 + 36; 78 = 2 × 36 + 6; 36 = 6 × 6 + 0. The HCF is 6. Check: 270 ÷ 6 = 45 and 192 ÷ 6 = 32."
+            },
+            {
+              "question": "Use Euclid's algorithm to find HCF(391, 299).",
+              "options": [
+                "23",
+                "13",
+                "17",
+                "92"
+              ],
+              "answer": 0,
+              "explain": "391 = 1 × 299 + 92; 299 = 3 × 92 + 23; 92 = 4 × 23 + 0. The HCF is 23. Check: 391 = 17 × 23 and 299 = 13 × 23."
+            },
+            {
+              "question": "Use Euclid's algorithm to find HCF(143, 91).",
+              "options": [
+                "13",
+                "11",
+                "7",
+                "52"
+              ],
+              "answer": 0,
+              "explain": "143 = 1 × 91 + 52; 91 = 1 × 52 + 39; 52 = 1 × 39 + 13; 39 = 3 × 13 + 0. The HCF is 13. Check: 143 = 11 × 13 and 91 = 7 × 13."
+            },
+            {
+              "question": "Use Euclid's algorithm to find HCF(1001, 221).",
+              "options": [
+                "13",
+                "17",
+                "7",
+                "117"
+              ],
+              "answer": 0,
+              "explain": "1001 = 4 × 221 + 117; 221 = 1 × 117 + 104; 117 = 1 × 104 + 13; 104 = 8 × 13 + 0. The HCF is 13. Check: 1001 = 77 × 13 and 221 = 17 × 13."
+            },
+            {
+              "question": "Use Euclid's algorithm to find HCF(210, 165).",
+              "options": [
+                "15",
+                "45",
+                "5",
+                "30"
+              ],
+              "answer": 0,
+              "explain": "210 = 1 × 165 + 45; 165 = 3 × 45 + 30; 45 = 1 × 30 + 15; 30 = 2 × 15 + 0. The HCF is 15. Check: 210 = 14 × 15 and 165 = 11 × 15."
+            },
+            {
+              "question": "Euclid's algorithm gives HCF(a, b) = 1. What does this tell you about a and b?",
+              "options": [
+                "Their only common factor is 1",
+                "One of them is 1",
+                "They are both prime numbers",
+                "One of them divides the other"
+              ],
+              "answer": 0,
+              "explain": "An HCF of 1 means no number bigger than 1 divides both. They need not be prime: 8 and 9 have HCF 1, but neither is prime."
+            },
+            {
+              "question": "HCF(455, 325) = 65. What is LCM(455, 325)?",
+              "options": [
+                "2275",
+                "147 875",
+                "455",
+                "1625"
+              ],
+              "answer": 0,
+              "explain": "LCM = 455 × 325 ÷ 65. Divide first: 325 ÷ 65 = 5, then 455 × 5 = 2275. Check: 2275 ÷ 455 = 5 and 2275 ÷ 325 = 7. 147 875 is the product before dividing by the HCF."
+            },
+            {
+              "question": "Why does Euclid's algorithm always come to an end?",
+              "options": [
+                "Each remainder is a whole number smaller than the one before, so the remainders must reach 0",
+                "The two numbers always become prime numbers after a few divisions, and then it stops",
+                "It always stops after exactly three divisions, whatever the two numbers are",
+                "The whole-number answers q always become 1, and a division by 1 ends it"
+              ],
+              "answer": 0,
+              "explain": "A remainder is always smaller than the number divided by, so the remainders keep shrinking. Whole numbers cannot shrink for ever, so a remainder of 0 must come. The number of divisions changes from pair to pair."
+            }
+          ],
+          "remember": [
+            "Write each step as a = q × b + r, with r smaller than b.",
+            "HCF(a, b) = HCF(b, r): the pair gets smaller, the HCF stays the same.",
+            "Repeat until r = 0. The HCF is the last number you divided by.",
+            "Trace it in a table with columns a, b, q, r; each row moves the numbers one place left.",
+            "It always ends, because the remainders are whole numbers that keep getting smaller.",
+            "LCM(a, b) = a × b ÷ HCF(a, b). Check that the HCF divides both numbers."
+          ],
+          "activity": {
+            "title": "Euclid with squares",
+            "materials": [
+              "squared paper",
+              "a pencil, a ruler and coloured pencils"
+            ],
+            "steps": [
+              "Draw a rectangle 21 squares long and 6 squares wide on the squared paper.",
+              "Shade the largest square you can at one end: 6 by 6. Keep shading 6 by 6 squares along the rectangle until one will not fit. You shade 3 of them and a strip 3 by 6 is left.",
+              "In the strip, shade the largest squares that fit: 3 by 3. Two of them fill it exactly.",
+              "The last square, 3 by 3, is the HCF. Write the same steps as Euclid's algorithm: 21 = 3 × 6 + 3 and 6 = 2 × 3 + 0.",
+              "Draw a rectangle of your own, such as 16 by 10 or 15 by 9, and find its HCF both by shading squares and by the algorithm."
+            ]
+          },
+          "tutor": {
+            "prepare": "Squared paper, a pencil, a ruler and coloured pencils. A calculator is useful for checking divisions, but the student should do each division by hand first. Read the pages yourself first (5 minutes).",
+            "steps": [
+              "Ask the warm-up question. Say: today every step is a division with a remainder.",
+              "Show: the HCF of 252 and 105 from prime factors. Ask: what would happen with numbers of 50 digits?",
+              "Show: the key idea with 252, 105 and the remainder 42. Ask the student to check that 21 divides all three.",
+              "Do: the algorithm for 252 and 105, one line at a time, and check that 21 divides both.",
+              "Show: the trace table with columns a, b, q, r, and point out how the numbers move one place left.",
+              "Talk about why the algorithm must stop, then find the LCM by dividing first.",
+              "Work through the examples and the together questions, then let the student do the practice alone.",
+              "Finish with Euclid with squares, so the student sees the algorithm as a picture."
+            ],
+            "mistakes": [
+              "Giving a remainder as the HCF instead of the last number divided by (the b in the row where r = 0).",
+              "Dividing the smaller number by the larger one at the start.",
+              "Moving the wrong numbers to the next row: the new a is the old b, and the new b is the old r.",
+              "Making a division slip and not noticing: check that the HCF divides both starting numbers.",
+              "Multiplying the two numbers for the LCM and forgetting to divide by the HCF."
+            ],
+            "ifStuck": "Go back to squared paper. Draw a small rectangle, such as 10 by 4, and cut it into the largest squares by shading: two 4 by 4 squares leave a 2 by 4 strip, which holds two 2 by 2 squares. Each shading step is one line of the algorithm.",
+            "stretch": "Ask: find HCF(3 × 7 × 11 × 13, 5 × 7 × 13 × 17) = HCF(3003, 7735) with Euclid's algorithm, and check with the factors. (7735 = 2 × 3003 + 1729; 3003 = 1 × 1729 + 1274; 1729 = 1 × 1274 + 455; 1274 = 2 × 455 + 364; 455 = 1 × 364 + 91; 364 = 4 × 91 + 0. HCF = 91 = 7 × 13.)"
+          }
+        },
+        {
+          "id": "ma-1517-c16-l3",
+          "title": "Iteration to solve equations",
+          "minutes": 45,
+          "goal": "By the end you can show that an equation has a root between two values by a change of sign, rearrange it into the form x = g(x), use the iteration x(n+1) = g(x(n)) to find the root to a stated accuracy, and say whether an iteration converges.",
+          "hook": "The equation x^3 + x − 3 = 0 has a solution, but there is no simple formula like the quadratic formula to find it. Engineers and scientists meet equations like this all the time. Instead of solving them exactly, they use a step that gives a better and better answer each time it is repeated, until the answer is as accurate as they need. Computers do this millions of times a second. Today you do it yourself with a calculator, and learn how to know when to stop and when the method will not work.",
+          "warmUp": {
+            "question": "Rearrange x^3 + x − 3 = 0 to make x^3 the subject.",
+            "options": [
+              "x^3 = 3 − x",
+              "x^3 = x − 3",
+              "x^3 = 3 + x",
+              "x^3 = −x − 3"
+            ],
+            "answer": 0,
+            "explain": "Take x from both sides and add 3 to both sides: x^3 = 3 − x. Check by putting it back: 3 − x + x − 3 = 0."
+          },
+          "pages": [
+            {
+              "heading": "A root between two values: change of sign",
+              "text": "In the chapter on functions you met equations that algebra cannot solve yet, and you found their roots from a graph. Here is another way to find where a root is. Write the equation as f(x) = 0, with f(x) = x^3 + x − 3. Work out f at two values: f(1) = 1 + 1 − 3 = −1, and f(2) = 8 + 2 − 3 = 7. The value changes from negative to positive. The graph of y = x^3 + x − 3 is a smooth curve with no gaps, so to get from below the x-axis to above it, it must cross the axis somewhere between x = 1 and x = 2. So there is a root between 1 and 2. This is called a change of sign. It tells you where to start, and later it confirms your answer.",
+              "board": [
+                "f(x) = x^3 + x − 3",
+                "f(1) = 1 + 1 − 3 = −1   (negative)",
+                "f(2) = 8 + 2 − 3 = 7    (positive)",
+                "change of sign + a smooth unbroken curve -> a root between 1 and 2"
+              ],
+              "check": {
+                "question": "f(x) = x^3 + 2x − 5. Between which two whole numbers is there a root?",
+                "options": [
+                  "1 and 2",
+                  "0 and 1",
+                  "2 and 3",
+                  "−1 and 0"
+                ],
+                "answer": 0,
+                "explain": "f(1) = 1 + 2 − 5 = −2 and f(2) = 8 + 4 − 5 = 7: the sign changes, so a root lies between 1 and 2. f(0) = −5 and f(3) = 28 show no change of sign in the other intervals, and f(−1) = −8."
+              }
+            },
+            {
+              "heading": "Rearranging into x = g(x)",
+              "text": "To iterate, rearrange the equation so that x is alone on one side: x = g(x). From x^3 + x − 3 = 0, add 3 and take away x: x^3 = 3 − x. Take the cube root of both sides: x = ∛(3 − x). Now turn it into an iteration formula: x(n+1) = ∛(3 − x(n)). Read it as: the next value is the cube root of 3 minus the value you have now. Start with a first value x(0), chosen from the change of sign, such as x(0) = 1. Put it into the formula to get x(1), put x(1) in to get x(2), and so on. Each output becomes the next input. If the values settle down to one number, that number is a root of the equation, because then x and g(x) are equal.",
+              "board": [
+                "x^3 + x − 3 = 0",
+                "x^3 = 3 − x",
+                "x = ∛(3 − x)",
+                "iteration formula:  x(n+1) = ∛(3 − x(n))",
+                "start x(0) = 1; each output is the next input"
+              ],
+              "check": {
+                "question": "Which is a correct rearrangement of x^3 − 6x + 2 = 0 into the form x = g(x)?",
+                "options": [
+                  "x = (x^3 + 2) ÷ 6",
+                  "x = (x^3 − 2) ÷ 6",
+                  "x = ∛(6x + 2)",
+                  "x = 6 ÷ (x^3 + 2)"
+                ],
+                "answer": 0,
+                "explain": "Add 6x to both sides: x^3 + 2 = 6x. Divide by 6: x = (x^3 + 2) ÷ 6. A cube root form would be x = ∛(6x − 2), not ∛(6x + 2)."
+              }
+            },
+            {
+              "heading": "Running the iteration with a calculator",
+              "text": "Start with x(0) = 1. Then x(1) = ∛(3 − 1) = ∛2 = 1.259921 (to 6 decimal places). Next, x(2) = ∛(3 − 1.259921...) = 1.202790. Then x(3) = 1.215812, x(4) = 1.212868, x(5) = 1.213535, x(6) = 1.213384 and x(7) = 1.213418. Many calculators have an ANS key, which holds the answer of the last calculation. Type 1 and press =. Then type ∛(3 − ANS) and press =. Each time you press = again, the calculator puts the last answer into the formula and shows the next value. Keep the full calculator value for the next step; write the values down rounded to a few more decimal places than you need. Notice the values go up and down, but by less each time, closing in on one number.",
+              "board": [
+                "x(0) = 1",
+                "x(1) = ∛2 = 1.259921     x(2) = 1.202790     x(3) = 1.215812",
+                "x(4) = 1.212868     x(5) = 1.213535     x(6) = 1.213384     x(7) = 1.213418",
+                "(all to 6 d.p.; keep the full value for the next step)",
+                "many calculators: 1 =, then ∛(3 − ANS) =, =, = ..."
+              ],
+              "check": {
+                "question": "Using x(n+1) = ∛(3 − x(n)) with x(0) = 1, what is x(1) to 3 decimal places?",
+                "options": [
+                  "1.260",
+                  "1.442",
+                  "1.000",
+                  "1.587"
+                ],
+                "answer": 0,
+                "explain": "x(1) = ∛(3 − 1) = ∛2 = 1.259921..., which is 1.260 to 3 decimal places. 1.442 is ∛3, which forgets to take away x(0)."
+              }
+            },
+            {
+              "heading": "When to stop: a stated accuracy",
+              "text": "A question usually asks for the root to a stated accuracy, such as 2 decimal places. Keep iterating until two values in a row round to the same answer. Here x(3) = 1.215812 rounds to 1.22, but x(4) = 1.212868 rounds to 1.21 and x(5) = 1.213535 also rounds to 1.21. So the root is 1.21 to 2 decimal places. To be sure, use a change of sign at the edges of the rounding: every number that rounds to 1.21 lies between 1.205 and 1.215. f(1.205) = −0.045 and f(1.215) = 0.009 (to 3 d.p.). The sign changes, so the root is between 1.205 and 1.215, and it is 1.21 to 2 d.p. For 3 decimal places, keep going: x(6) = 1.213384 and x(7) = 1.213418 both round to 1.213.",
+              "board": [
+                "stop when two values in a row agree to the accuracy asked for",
+                "x(4) = 1.212868 -> 1.21      x(5) = 1.213535 -> 1.21",
+                "root = 1.21 (2 d.p.)",
+                "confirm: f(1.205) = −0.045,  f(1.215) = 0.009 (3 d.p.)  -> change of sign",
+                "3 d.p.: x(6) = 1.213384, x(7) = 1.213418 -> 1.213"
+              ],
+              "check": {
+                "question": "To confirm that a root is 1.21 to 2 decimal places, at which two values should you check for a change of sign?",
+                "options": [
+                  "1.205 and 1.215",
+                  "1.2 and 1.22",
+                  "1.21 and 1.22",
+                  "1.2 and 1.3"
+                ],
+                "answer": 0,
+                "explain": "Every number that rounds to 1.21 (2 d.p.) lies from 1.205 up to 1.215. A change of sign between these two values shows the root is in that interval."
+              }
+            },
+            {
+              "heading": "Convergence and divergence",
+              "text": "When the values close in on one number, the iteration converges. Not every rearrangement converges. From x^3 + x − 3 = 0 you could also write x = 3 − x^3. Start at 1: 3 − 1 = 2, then 3 − 8 = −5, then 3 − (−125) = 128. The values move further and further from the root: the iteration diverges. A picture helps. The root is where the graphs y = x and y = g(x) meet. Each step goes up to the curve y = g(x), then across to the line y = x, making a staircase or a cobweb pattern. In a staircase the values move towards the root from one side only, always going up or always going down. In a cobweb they go above and below the root in turn. If, near the root, the curve is less steep than the line y = x, the pattern closes in and the iteration converges. If the curve is steeper, it spreads out and diverges. If your values grow or jump about, try a different rearrangement or a different start.",
+              "board": [
+                "converges: the values close in on one number",
+                "x = 3 − x^3 from x(0) = 1: 2, −5, 128 ... -> DIVERGES",
+                "root: where y = x meets y = g(x)",
+                "staircase or cobweb: up to the curve, across to the line",
+                "near the root: curve less steep than y = x -> converges; steeper -> diverges"
+              ],
+              "check": {
+                "question": "An iteration gives 2, −5, 128, −2 097 149. What is happening?",
+                "options": [
+                  "It diverges, so this rearrangement cannot find the root",
+                  "It converges to 128, because 128 is the largest value so far",
+                  "It converges to 0, because the values change sign each time",
+                  "The root is −5, because the values pass through it"
+                ],
+                "answer": 0,
+                "explain": "The values move further and further apart instead of closing in, so the iteration diverges. Another rearrangement, such as x = ∛(3 − x), is needed."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Use x(n+1) = 2 + 1 ÷ x(n) with x(0) = 2 to find a root to 2 decimal places. Which equation does it solve?",
+              "steps": [
+                "x(1) = 2 + 1/2 = 2.5. x(2) = 2 + 1/2.5 = 2.4. x(3) = 2 + 1/2.4 = 2.416667 (6 d.p.).",
+                "x(4) = 2 + 1/2.416667 = 2.413793. x(5) = 2.414286 (6 d.p.).",
+                "x(3) rounds to 2.42, but x(4) and x(5) both round to 2.41, so the root is 2.41 to 2 d.p.",
+                "The equation: x = 2 + 1/x. Multiply by x: x^2 = 2x + 1, so x^2 − 2x − 1 = 0. The quadratic formula gives x = 1 + √2 = 2.414214, which agrees."
+              ],
+              "answer": "2.41 (2 d.p.); it solves x^2 − 2x − 1 = 0"
+            },
+            {
+              "problem": "Show that x^3 − 2x − 5 = 0 has a root between 2 and 3. Use x(n+1) = ∛(2x(n) + 5) with x(0) = 2 to find it to 2 decimal places.",
+              "steps": [
+                "f(2) = 8 − 4 − 5 = −1 and f(3) = 27 − 6 − 5 = 16. The sign changes, so there is a root between 2 and 3.",
+                "x(1) = ∛(2 × 2 + 5) = ∛9 = 2.080084. x(2) = ∛(2 × 2.080084 + 5) = 2.092351. x(3) = 2.094217 (6 d.p.).",
+                "x(1) rounds to 2.08, but x(2) and x(3) both round to 2.09, so the root is 2.09 to 2 d.p.",
+                "Confirm: f(2.085) = −0.106 and f(2.095) = 0.005 (3 d.p.). The sign changes, so the root is between 2.085 and 2.095."
+              ],
+              "answer": "2.09 (2 d.p.)"
+            },
+            {
+              "problem": "Rearrange x^2 − 5x + 3 = 0 as x = (x^2 + 3) ÷ 5. Use x(0) = 1 to find a root to 1 decimal place.",
+              "steps": [
+                "Check the rearrangement: x^2 + 3 = 5x, so x^2 − 5x + 3 = 0.",
+                "x(1) = (1 + 3) ÷ 5 = 0.8. x(2) = (0.64 + 3) ÷ 5 = 0.728. x(3) = (0.728^2 + 3) ÷ 5 = 0.705997 (6 d.p.).",
+                "x(2) and x(3) both round to 0.7, so the root is 0.7 to 1 d.p. Confirm: f(0.65) = 0.1725 and f(0.75) = −0.1875, a change of sign.",
+                "Check with the quadratic formula: x = (5 − √13) ÷ 2 = 0.697 (3 d.p.), which is 0.7 to 1 d.p. This iteration found the smaller root; the other root, 4.303, needs a different rearrangement."
+              ],
+              "answer": "0.7 (1 d.p.)"
+            }
+          ],
+          "together": [
+            {
+              "question": "Use x(n+1) = √(x(n) + 1) with x(0) = 1. What is x(2) to 3 decimal places?",
+              "options": [
+                "1.554",
+                "1.414",
+                "1.732",
+                "2.414"
+              ],
+              "answer": 0,
+              "explain": "x(1) = √2 = 1.414214. x(2) = √(1.414214 + 1) = √2.414214 = 1.553774, which is 1.554 to 3 d.p. 1.414 is only x(1)."
+            },
+            {
+              "question": "If x(n+1) = √(x(n) + 1) converges, which equation does its limit solve?",
+              "options": [
+                "x^2 − x − 1 = 0",
+                "x^2 + x − 1 = 0",
+                "x^2 − x + 1 = 0",
+                "x^2 − 1 = 0"
+              ],
+              "answer": 0,
+              "explain": "When the values settle, x = √(x + 1). Square both sides: x^2 = x + 1, so x^2 − x − 1 = 0."
+            }
+          ],
+          "practice": [
+            {
+              "question": "In the iteration formula x(n+1) = g(x(n)), what is x(n+1)?",
+              "options": [
+                "The next value, found by putting the value x(n) into g",
+                "The value x(n) with 1 added to it each time",
+                "The first value, chosen before the iteration starts",
+                "The exact root of the equation, found at the end"
+              ],
+              "answer": 0,
+              "explain": "x(n+1) is the next value in the list. You get it by putting the value you have now, x(n), into the formula."
+            },
+            {
+              "question": "Use x(n+1) = 2 + 1 ÷ x(n) with x(0) = 1. What is x(1)?",
+              "options": [
+                "3",
+                "2",
+                "1",
+                "2.5"
+              ],
+              "answer": 0,
+              "explain": "x(1) = 2 + 1 ÷ 1 = 2 + 1 = 3."
+            },
+            {
+              "question": "Continue the same iteration. What is x(2) to 2 decimal places?",
+              "options": [
+                "2.33",
+                "3.33",
+                "2.5",
+                "0.33"
+              ],
+              "answer": 0,
+              "explain": "x(2) = 2 + 1 ÷ 3 = 2.333..., which is 2.33 to 2 d.p. The values then close in on 2.414..., as in the worked example."
+            },
+            {
+              "question": "Many calculators have an ANS key. What does it hold?",
+              "options": [
+                "The answer of the last calculation",
+                "The exact root of the equation",
+                "The first value x(0) only",
+                "The number of steps done so far"
+              ],
+              "answer": 0,
+              "explain": "ANS holds the answer of the most recent calculation. Typing the formula with ANS in place of x(n) and pressing = again and again gives x(1), x(2), x(3) and so on."
+            },
+            {
+              "question": "Which equation is solved by the iteration x(n+1) = (x(n)^2 + 3) ÷ 5 when it converges?",
+              "options": [
+                "x^2 − 5x + 3 = 0",
+                "x^2 + 5x + 3 = 0",
+                "x^2 − 5x − 3 = 0",
+                "5x^2 − x + 3 = 0"
+              ],
+              "answer": 0,
+              "explain": "At the limit, x = (x^2 + 3) ÷ 5. Multiply by 5: 5x = x^2 + 3, so x^2 − 5x + 3 = 0."
+            },
+            {
+              "question": "An iteration gives x(1) = 1.4142, x(2) = 1.5538, x(3) = 1.5981, x(4) = 1.6118, x(5) = 1.6161 and x(6) = 1.6174 (4 d.p.). What is the root to 2 decimal places?",
+              "options": [
+                "1.62",
+                "1.61",
+                "1.60",
+                "1.63"
+              ],
+              "answer": 0,
+              "explain": "x(4) rounds to 1.61, but x(5) and x(6) both round to 1.62, so the root is 1.62 to 2 d.p. Stopping at x(4) would be too early."
+            },
+            {
+              "question": "Starting from x(0) = 1.6, the iteration x(n+1) = x(n)^2 − 1 gives 1.56, 1.4336, 1.0552, 0.1135, −0.9871 (4 d.p.). What does this show?",
+              "options": [
+                "It does not converge to the root near 1.618, so another rearrangement is needed",
+                "It converges to 1.6, because that was the value it started from",
+                "The root of the equation is −0.9871, the last value it reached",
+                "The calculator must be broken, because the values change sign"
+              ],
+              "answer": 0,
+              "explain": "The values move away from 1.618 instead of closing in, so this rearrangement does not find that root. Near 1.618 the curve y = x^2 − 1 is steeper than y = x."
+            },
+            {
+              "question": "An iteration for a root gives 3.27, 3.19, 3.23, 3.21, 3.22. What kind of pattern is this?",
+              "options": [
+                "A cobweb: the values go above and below the root and close in",
+                "A staircase: the values only increase as they close in",
+                "Divergence: the values move further away from the root",
+                "No pattern: the values jump about and cannot settle"
+              ],
+              "answer": 0,
+              "explain": "The values go down, up, down, up, by less each time, closing in on about 3.2. Going above and below like this is the cobweb pattern of a converging iteration."
+            },
+            {
+              "question": "x(n+1) = ∛(3 − x(n)) gives x(5) = 1.213535, x(6) = 1.213384 and x(7) = 1.213418. What is the root to 3 decimal places?",
+              "options": [
+                "1.213",
+                "1.214",
+                "1.21",
+                "1.2134"
+              ],
+              "answer": 0,
+              "explain": "x(5) rounds to 1.214, but x(6) and x(7) both round to 1.213, so the root is 1.213 to 3 d.p. 1.21 is only 2 d.p. and 1.2134 is 4 d.p."
+            }
+          ],
+          "remember": [
+            "Change of sign: if f(a) and f(b) have different signs and the graph has no gaps, there is a root between a and b.",
+            "Rearrange f(x) = 0 into x = g(x), then iterate x(n+1) = g(x(n)) from a starting value x(0).",
+            "Keep the full calculator value at each step. Many calculators have an ANS key for this.",
+            "Stop when two values in a row agree to the accuracy asked for.",
+            "Confirm the answer with a change of sign at the edges of the rounding, such as 1.205 and 1.215.",
+            "Not every rearrangement converges: if the values grow or jump about, try another one."
+          ],
+          "activity": {
+            "title": "Chase the root with the ANS key",
+            "materials": [
+              "a calculator (many calculators have an ANS key)",
+              "paper and a pencil"
+            ],
+            "steps": [
+              "Type 1 and press =. Then type √(ANS + 1) and press = ten times, writing each value to 4 decimal places in a table.",
+              "Start again with 100 instead of 1. Do the values close in on the same number? How many presses does it take to agree to 2 decimal places?",
+              "Show by algebra that the limit solves x^2 − x − 1 = 0, and check with the quadratic formula that the positive root is (1 + √5) ÷ 2.",
+              "Now try the rearrangement x(n+1) = x(n)^2 − 1, starting at 1.6. Write the values. Does it close in on the same root?",
+              "Sketch y = x with y = √(x + 1), and then with y = x^2 − 1, near x = 1.6. Which curve is less steep than the line there?"
+            ]
+          },
+          "tutor": {
+            "prepare": "A calculator (many calculators have an ANS key; if yours does not, write each value down and type it in again), paper and a pencil. Read the pages yourself first (5 minutes).",
+            "steps": [
+              "Ask the warm-up question. Say: rearranging is the first step of every iteration.",
+              "Show: f(1) and f(2) for x^3 + x − 3, and explain the change of sign with a quick sketch of the curve crossing the x-axis.",
+              "Show: the rearrangement into x = ∛(3 − x) and the iteration formula. Read the formula aloud in words.",
+              "Do: the iteration from x(0) = 1 with the calculator, using the ANS key if there is one. Write every value in a table to 6 d.p.",
+              "Show: the stopping rule for 2 d.p., and confirm with the change of sign at 1.205 and 1.215.",
+              "Show: x = 3 − x^3 moving further and further from the root. Sketch y = x and a curve to show a staircase or a cobweb, and talk about steepness.",
+              "Work through the examples and the together questions, then let the student do the practice alone.",
+              "Finish with chase the root, and compare the two rearrangements."
+            ],
+            "mistakes": [
+              "Stopping when one value rounds to the answer: wait until two values in a row agree.",
+              "Rounding each value before using it in the next step, which can change later values: keep the full calculator value.",
+              "Checking the change of sign at the wrong values, such as 1.21 and 1.22, instead of the edges of the rounding.",
+              "Making a sign slip in the rearrangement: check it by putting the rearranged form back into the equation.",
+              "Thinking the method has failed for every rearrangement when one diverges: try another."
+            ],
+            "ifStuck": "Make a table with two columns, x(n) and x(n+1). Fill one row at a time: write the value you have, put it into the formula, and copy the answer down to the start of the next row. Say aloud: this answer becomes the next input.",
+            "stretch": "Ask: x^3 − 3x + 1 = 0 has three roots. Use changes of sign to find intervals for all three. (f(−2) = −1 and f(−1) = 3; f(0) = 1 and f(1) = −1; f(1) = −1 and f(2) = 3. So the roots lie between −2 and −1, between 0 and 1, and between 1 and 2.)"
+          }
+        },
+        {
+          "id": "ma-1517-c16-l4",
+          "title": "Networks and shortest routes",
+          "minutes": 40,
+          "goal": "By the end you can describe a weighted network, find the shortest route in a small network by listing the routes, and find it in a larger network with Dijkstra's labelling algorithm, tracing back the route.",
+          "hook": "A delivery driver must get from the depot to a customer, and there are many roads to choose from. Which way is shortest? With three or four roads you can try every route. With a whole town of roads there are far too many routes to try. Route finders in maps solve this kind of problem in less than a second, using algorithms built on one clever idea from 1959. Today you learn to draw a problem like this as a network and to find the shortest route by hand, with no computer at all.",
+          "warmUp": {
+            "question": "A route goes 4 km, then 3 km, then 5 km. How long is the route?",
+            "options": [
+              "12 km",
+              "7 km",
+              "60 km",
+              "9 km"
+            ],
+            "answer": 0,
+            "explain": "Add the lengths of the parts: 4 + 3 + 5 = 12 km. 60 is 4 × 3 × 5, which multiplies instead of adding."
+          },
+          "pages": [
+            {
+              "heading": "Networks: nodes, edges and weights",
+              "text": "A network is a set of points joined by lines. The points are called nodes, and they might be towns, street corners or rooms. The lines are called edges, and they might be roads, paths or corridors. When each edge has a number on it, such as a distance in kilometres or a time in minutes, the network is weighted, and the numbers are called weights. A route is a way from one node to another along edges, and its length is the total of its weights. Because this book has no pictures, a network is given as a list of its edges. For example, network 1: P–Q 3 km, P–R 5 km, Q–R 1 km, Q–S 6 km, R–S 2 km. Draw it yourself: four dots for P, Q, R and S, and a line with its weight for each edge.",
+              "board": [
+                "network: NODES (points) joined by EDGES (lines)",
+                "weight: the number on an edge (a distance or a time)",
+                "route length = the total of its weights",
+                "network 1:  P–Q 3,  P–R 5,  Q–R 1,  Q–S 6,  R–S 2   (km)",
+                "draw it: a dot for each node, a line with its weight for each edge"
+              ],
+              "check": {
+                "question": "In network 1, how long is the route P–R–S?",
+                "options": [
+                  "7 km",
+                  "5 km",
+                  "10 km",
+                  "8 km"
+                ],
+                "answer": 0,
+                "explain": "Add the weights along the route: P–R is 5 km and R–S is 2 km, so the route is 5 + 2 = 7 km."
+              }
+            },
+            {
+              "heading": "Listing routes",
+              "text": "In a small network, you can find the shortest route by listing every route and adding the weights. List them in a system so that none is missed, and do not visit a node twice, because that only makes a route longer. From P to S in network 1 there are four routes. P–Q–S: 3 + 6 = 9 km. P–R–S: 5 + 2 = 7 km. P–Q–R–S: 3 + 1 + 2 = 6 km. P–R–Q–S: 5 + 1 + 6 = 12 km. The shortest is P–Q–R–S, 6 km, even though it uses three edges and the others use two. So the route with the fewest edges is not always the shortest. Listing works well for small networks, but the number of routes grows very fast as the network grows, so for larger networks we need an algorithm.",
+              "board": [
+                "P to S in network 1:",
+                "P–Q–S     3 + 6 = 9",
+                "P–R–S     5 + 2 = 7",
+                "P–Q–R–S   3 + 1 + 2 = 6   <- shortest",
+                "P–R–Q–S   5 + 1 + 6 = 12",
+                "fewest edges is NOT always shortest"
+              ],
+              "check": {
+                "question": "A network has edges A–B 2, B–D 7, A–C 4, C–D 3 and B–C 1. What is the shortest route from A to D?",
+                "options": [
+                  "A–B–C–D, 6",
+                  "A–C–D, 7",
+                  "A–B–D, 9",
+                  "A–C–B–D, 12"
+                ],
+                "answer": 0,
+                "explain": "The routes are A–B–D = 9, A–C–D = 7, A–B–C–D = 2 + 1 + 3 = 6 and A–C–B–D = 4 + 1 + 7 = 12. The shortest is A–B–C–D, 6."
+              }
+            },
+            {
+              "heading": "Dijkstra's algorithm: labelling the nodes",
+              "text": "Dijkstra's algorithm is named after Edsger Dijkstra, a Dutch computer scientist, who published it in 1959. It gives every node a label: the shortest distance from the start found so far. A label is working while it may still get smaller, and permanent once it is final. Step 1: give the start the permanent label 0. Step 2: for each node joined to the newest permanent node, add that node's label and the edge weight. If the total is smaller than the node's working label, or it has none, write the total as its new working label. Step 3: make the smallest working label in the whole network permanent. Repeat steps 2 and 3 until the end node is permanent. Its label is the length of the shortest route. Network 2: A–B 4, A–C 2, B–C 1, B–D 5, C–D 8, C–E 10, D–E 2, D–F 6, E–F 3 (km).",
+              "board": [
+                "network 2: A–B 4, A–C 2, B–C 1, B–D 5, C–D 8, C–E 10, D–E 2, D–F 6, E–F 3",
+                "1) start: permanent label 0",
+                "2) from the NEWEST permanent node: label + edge; keep it if smaller",
+                "3) make the SMALLEST working label permanent",
+                "repeat 2) and 3) until the end node is permanent",
+                "A = 0 -> working B 4, C 2 -> C = 2 permanent -> B becomes 3, D 10, E 12"
+              ],
+              "check": {
+                "question": "In network 2, A is permanent with 0 and C is permanent with 2. B had the working label 4. What is B's working label after updating from C?",
+                "options": [
+                  "3",
+                  "4",
+                  "1",
+                  "7"
+                ],
+                "answer": 0,
+                "explain": "From C, the route to B is C's label plus the edge C–B: 2 + 1 = 3. This is smaller than 4, so B's working label becomes 3."
+              }
+            },
+            {
+              "heading": "Finishing the labels and tracing back the route",
+              "text": "Carry on with network 2. The working labels are B 3, D 10 and E 12, so B, the smallest, becomes permanent with 3. From B: D is 3 + 5 = 8, smaller than 10, so D becomes 8. Now D is the smallest working label, so D is permanent with 8. From D: E is 8 + 2 = 10, smaller than 12, and F is 8 + 6 = 14. E is permanent with 10. From E: F is 10 + 3 = 13, smaller than 14, so F becomes 13 and is made permanent. The shortest route has length 13 km. To find the route itself, go backwards from F. Look for an edge where the label at one end plus the weight equals the label at the other: E 10 + 3 = 13, D 8 + 2 = 10, B 3 + 5 = 8, C 2 + 1 = 3, A 0 + 2 = 2. So the route is A–C–B–D–E–F.",
+              "board": [
+                "permanent order: A 0, C 2, B 3, D 8, E 10, F 13",
+                "trace back: label + weight = the next label",
+                "F 13 = E 10 + 3;  E 10 = D 8 + 2;  D 8 = B 3 + 5",
+                "B 3 = C 2 + 1;  C 2 = A 0 + 2",
+                "shortest route A–C–B–D–E–F = 2 + 1 + 5 + 2 + 3 = 13 km"
+              ],
+              "check": {
+                "question": "In network 2, F has the permanent label 13 and D has the permanent label 8. The edge D–F has weight 6. Is D the node just before F on the shortest route?",
+                "options": [
+                  "No, because 8 + 6 = 14, not 13",
+                  "Yes, because D is joined to F",
+                  "Yes, because 8 is less than 13",
+                  "No, because D has the label 8"
+                ],
+                "answer": 0,
+                "explain": "The node before F must have a label that, plus the edge weight, equals 13. 8 + 6 = 14, so D is not it. E works: 10 + 3 = 13."
+              }
+            },
+            {
+              "heading": "Why not just take the nearest node?",
+              "text": "It may seem easier to start at the beginning and always take the shortest edge to a new node. But this can lead you the wrong way. Take a made-up network with times in minutes: X–Y 1, Y–Z 10, X–W 4, W–Z 4. Taking the nearest node each time goes X–Y, 1 minute, then Y–Z, 10 minutes: 11 minutes in all. But X–W–Z takes 4 + 4 = 8 minutes. The short first edge led to a long second one. Dijkstra's algorithm does not make this mistake, because it compares total distances from the start, not single edges. Notice too that the weights can be times instead of distances: the quickest route and the shortest route may be different. The algorithm works for any weights, as long as none of them is negative.",
+              "board": [
+                "made-up network (minutes): X–Y 1, Y–Z 10, X–W 4, W–Z 4",
+                "nearest node each time: X–Y–Z = 1 + 10 = 11",
+                "best: X–W–Z = 4 + 4 = 8",
+                "Dijkstra compares TOTALS from the start, not single edges",
+                "weights can be distances or times; none may be negative"
+              ],
+              "check": {
+                "question": "Why can taking the nearest node at each step give a route that is not the shortest?",
+                "options": [
+                  "A short edge now can lead to a long edge later",
+                  "The nearest node is always the end node",
+                  "Short edges always come at the end of a route",
+                  "It always gives the shortest route"
+                ],
+                "answer": 0,
+                "explain": "Taking the nearest node only looks one edge ahead. In the example, the 1-minute edge led to a 10-minute edge, so the total was longer than the other route."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "A network has edges J–K 7, J–L 3, L–K 2, K–M 4 and L–M 9 (km). List the routes from J to M and find the shortest.",
+              "steps": [
+                "Routes with two edges: J–K–M = 7 + 4 = 11, and J–L–M = 3 + 9 = 12.",
+                "Routes with three edges: J–L–K–M = 3 + 2 + 4 = 9, and J–K–L–M = 7 + 2 + 9 = 18.",
+                "No other route reaches M without visiting a node twice, so these four are all of them.",
+                "The shortest is J–L–K–M, 9 km. Check: 3 + 2 = 5 and 5 + 4 = 9."
+              ],
+              "answer": "J–L–K–M, 9 km"
+            },
+            {
+              "problem": "A network has edges S–T 6, S–U 2, U–T 3, T–V 1, U–V 7, U–W 8 and V–W 2 (km). Use Dijkstra's algorithm to find the shortest route from S to W.",
+              "steps": [
+                "S = 0 permanent. From S: T 6, U 2. Make U permanent with 2. From U: T is 2 + 3 = 5 (smaller than 6), V is 2 + 7 = 9, W is 2 + 8 = 10.",
+                "Smallest working label: T 5, so T is permanent. From T: V is 5 + 1 = 6 (smaller than 9).",
+                "Smallest working label: V 6, so V is permanent. From V: W is 6 + 2 = 8 (smaller than 10). Make W permanent with 8.",
+                "Trace back: W 8 = V 6 + 2, V 6 = T 5 + 1, T 5 = U 2 + 3, U 2 = S 0 + 2. Check other routes: S–U–W = 10 and S–T–V–W = 9 are longer."
+              ],
+              "answer": "S–U–T–V–W, 8 km"
+            },
+            {
+              "problem": "In network 2 (A–B 4, A–C 2, B–C 1, B–D 5, C–D 8, C–E 10, D–E 2, D–F 6, E–F 3), the edge E–F is closed. What is the shortest route from A to F now?",
+              "steps": [
+                "Without E–F, the only edge into F is D–F, so every route to F must end D–F, 6 km.",
+                "The permanent label of D does not use E–F: D = 8, by A–C–B–D (2 + 1 + 5).",
+                "So the shortest route to F is A–C–B–D–F = 8 + 6 = 14 km.",
+                "Check against another route: A–B–D–F = 4 + 5 + 6 = 15 km, which is longer."
+              ],
+              "answer": "A–C–B–D–F, 14 km"
+            }
+          ],
+          "together": [
+            {
+              "question": "A network has edges X–Y 5, Y–Z 4, X–Z 10, X–W 3 and W–Z 5. What is the shortest route from X to Z?",
+              "options": [
+                "X–W–Z, 8",
+                "X–Y–Z, 9",
+                "X–Z, 10",
+                "X–W–Z, 15"
+              ],
+              "answer": 0,
+              "explain": "The routes are X–Z = 10, X–Y–Z = 5 + 4 = 9 and X–W–Z = 3 + 5 = 8. The shortest is X–W–Z, 8. The direct edge is not the shortest here."
+            },
+            {
+              "question": "During Dijkstra's algorithm, node G has the working label 11. The newest permanent node H has the label 6, and the edge H–G has weight 4. What is G's working label now?",
+              "options": [
+                "10",
+                "11",
+                "4",
+                "21"
+              ],
+              "answer": 0,
+              "explain": "From H, the route to G is 6 + 4 = 10. This is smaller than 11, so G's working label becomes 10."
+            }
+          ],
+          "practice": [
+            {
+              "question": "In a network, what is a node?",
+              "options": [
+                "A point, such as a town or a corner",
+                "A line between two points",
+                "The number on a line",
+                "The shortest route"
+              ],
+              "answer": 0,
+              "explain": "Nodes are the points of a network. The lines are edges, and the numbers on them are weights."
+            },
+            {
+              "question": "What does the weight on an edge of a network show?",
+              "options": [
+                "A number such as the distance or time along that edge",
+                "How many edges meet at the node at each end",
+                "How many different routes use that edge",
+                "The total length of all the edges in the network"
+              ],
+              "answer": 0,
+              "explain": "A weight is the number on one edge, such as its length in kilometres or the time it takes in minutes."
+            },
+            {
+              "question": "In network 1 (P–Q 3, P–R 5, Q–R 1, Q–S 6, R–S 2), how long is the route P–R–Q–S?",
+              "options": [
+                "12 km",
+                "6 km",
+                "9 km",
+                "14 km"
+              ],
+              "answer": 0,
+              "explain": "Add the weights: P–R 5, R–Q 1 and Q–S 6, so 5 + 1 + 6 = 12 km. It is the longest of the four routes."
+            },
+            {
+              "question": "During Dijkstra's algorithm, the working labels are B 7, C 5 and D 9. Which node becomes permanent next?",
+              "options": [
+                "C",
+                "B",
+                "D",
+                "The node with the most edges"
+              ],
+              "answer": 0,
+              "explain": "The smallest working label in the network is made permanent next, and 5 is the smallest, so C."
+            },
+            {
+              "question": "Node K has the working label 15. The newest permanent node L has the label 9, and the edge L–K has weight 8. What is K's working label now?",
+              "options": [
+                "15",
+                "17",
+                "8",
+                "9"
+              ],
+              "answer": 0,
+              "explain": "From L, the route to K is 9 + 8 = 17, which is larger than 15. So K keeps its working label of 15."
+            },
+            {
+              "question": "In network 2, what is the shortest distance from A to D?",
+              "options": [
+                "8 km",
+                "9 km",
+                "10 km",
+                "5 km"
+              ],
+              "answer": 0,
+              "explain": "Dijkstra's algorithm gives D the permanent label 8, by A–C–B–D = 2 + 1 + 5. The routes A–B–D = 9 and A–C–D = 10 are longer."
+            },
+            {
+              "question": "In network 2, what is the shortest distance from A to E?",
+              "options": [
+                "10 km",
+                "12 km",
+                "13 km",
+                "11 km"
+              ],
+              "answer": 0,
+              "explain": "E gets the permanent label 10, by A–C–B–D–E = 2 + 1 + 5 + 2. The route A–C–E is 2 + 10 = 12, which is longer."
+            },
+            {
+              "question": "After Dijkstra's algorithm, Q has the permanent label 12. Its neighbours have permanent labels R 7 (edge R–Q 5), S 9 (edge S–Q 4) and T 10 (edge T–Q 3). Which node comes just before Q on the shortest route?",
+              "options": [
+                "R",
+                "S",
+                "T",
+                "All three"
+              ],
+              "answer": 0,
+              "explain": "Look for label + weight = 12: R gives 7 + 5 = 12. S gives 9 + 4 = 13 and T gives 10 + 3 = 13, which do not match, so the route comes into Q from R."
+            },
+            {
+              "question": "In a made-up network with times in minutes, X–Y 1, Y–Z 10, X–W 4 and W–Z 4, what is the quickest route from X to Z?",
+              "options": [
+                "X–W–Z, 8 minutes",
+                "X–Y–Z, 11 minutes",
+                "X–Y–Z, 1 minute",
+                "X–W–Z, 4 minutes"
+              ],
+              "answer": 0,
+              "explain": "X–Y–Z = 1 + 10 = 11 minutes and X–W–Z = 4 + 4 = 8 minutes, so X–W–Z is quickest, even though X–Y is the shortest single edge."
+            }
+          ],
+          "remember": [
+            "A network has nodes joined by edges; the weights are distances or times.",
+            "Small network: list every route without repeating a node, and add the weights.",
+            "The route with the fewest edges is not always the shortest.",
+            "Dijkstra: start at 0; update the neighbours of the newest permanent node; make the smallest working label permanent; repeat.",
+            "Trace back from the end: label + weight = the next label along the route.",
+            "Taking the nearest node each time can fail; Dijkstra compares totals from the start."
+          ],
+          "activity": {
+            "title": "A shortest route on paper",
+            "materials": [
+              "paper, a pencil and a ruler",
+              "a coloured pencil"
+            ],
+            "steps": [
+              "Draw a made-up town with 6 places, such as a school, a library, a market, a station, a museum and a sports ground, as nodes. Join them with 8 or 9 edges and write a made-up distance on each.",
+              "Choose a start and an end. List as many routes between them as you can, and find the shortest by adding.",
+              "Now use Dijkstra's algorithm on the same network. Write each working label in pencil, and box a label when it becomes permanent.",
+              "Trace back the route from the end and colour it. Did the algorithm agree with your list?",
+              "Change one weight so that a different route becomes the shortest, and run the algorithm again."
+            ]
+          },
+          "tutor": {
+            "prepare": "Paper, a pencil, a ruler and a coloured pencil. No map app, website or download is needed: every network is drawn and solved on paper. Read the pages yourself first (5 minutes).",
+            "steps": [
+              "Ask the warm-up question. Say: the length of a route is the total of its parts.",
+              "Show: how to draw network 1 from its list of edges. Ask the student to draw network 2 the same way.",
+              "Do: list the four routes from P to S together. Ask: why is the three-edge route the shortest?",
+              "Show: the three steps of Dijkstra's algorithm, and do the first two steps on network 2 together.",
+              "Let the student finish the labels, then show how to trace back from F with label + weight.",
+              "Talk about the made-up X, Y, W, Z network. Ask: why does taking the nearest node fail here?",
+              "Work through the examples and the together questions, then let the student do the practice alone.",
+              "Finish with the student's own network of a made-up town."
+            ],
+            "mistakes": [
+              "Making the nearest neighbour permanent instead of the smallest working label in the whole network.",
+              "Updating from an old permanent node instead of the newest one.",
+              "Replacing a working label with a larger total: only keep a new total if it is smaller.",
+              "Tracing back along an edge that is joined to the node but does not give label + weight = the next label.",
+              "Missing a route when listing: list routes in a fixed order, by the second node, then the third."
+            ],
+            "ifStuck": "Write each label in a small box beside its node, and cross out a working label when a smaller one replaces it. Use a coloured pencil to box the permanent labels, so the student can always see which nodes are finished and which is the newest one.",
+            "stretch": "Ask: in network 2, the edge B–C is closed. What is the shortest route from A to F now? (A = 0; B 4, C 2; C permanent: D 10, E 12; B permanent 4: D becomes 9; D permanent 9: E 11, F 15; E permanent 11: F 14. The route is A–B–D–E–F = 4 + 5 + 2 + 3 = 14 km.)"
+          }
+        },
+        {
+          "id": "ma-1517-c16-l5",
+          "title": "Logic: if-then statements and converses",
+          "minutes": 40,
+          "goal": "By the end you can tell whether a sentence is a statement, combine statements with NOT, AND and OR, complete a truth table, find a counter-example to an if-then statement, and test whether its converse is true.",
+          "hook": "Someone says: if it rains, the ground gets wet. The ground is wet, so it must have rained. Is that good reasoning? It is not: someone may have watered the plants. Mistakes like this are common in everyday arguments, and they matter in mathematics, where one wrong step spoils a whole proof. Computers depend on logic too: every decision a program makes is built from true and false, joined by NOT, AND and OR. Today you learn the rules of logic and how to spot when an argument has turned a statement the wrong way round.",
+          "warmUp": {
+            "question": "Is 91 a prime number?",
+            "options": [
+              "No, because 91 = 7 × 13",
+              "Yes, because it is odd",
+              "Yes, because it ends in 1",
+              "No, because it is even"
+            ],
+            "answer": 0,
+            "explain": "91 = 7 × 13, so it has factors other than 1 and itself, and it is not prime. Being odd does not make a number prime."
+          },
+          "pages": [
+            {
+              "heading": "Statements: true or false",
+              "text": "In logic, a statement is a sentence that is either true or false, but not both. Some books call it a proposition. '7 is a prime number' is a true statement. '12 is an odd number' is a false statement; it is still a statement, because it has a truth value. 'Is 12 odd?' is a question, and 'Shut the door' is an instruction, so neither is a statement. A sentence with a letter in it, such as 'x + 2 = 5', is true when x = 3 and false for every other value, so it only becomes a statement when we know what x is, or when it says 'for every x' or 'for some x'. We often give statements short names, such as P and Q, so that we can combine them.",
+              "board": [
+                "statement: a sentence that is TRUE or FALSE, not both",
+                "'7 is a prime number'  -> true          '12 is odd' -> false",
+                "'Is 12 odd?' (question), 'Shut the door' (instruction) -> not statements",
+                "'x + 2 = 5' -> true only when x = 3",
+                "name statements P, Q, ... to combine them"
+              ],
+              "check": {
+                "question": "Which of these is a statement?",
+                "options": [
+                  "Every square has four equal sides.",
+                  "Draw a square.",
+                  "Is this shape a square?",
+                  "Please measure the sides."
+                ],
+                "answer": 0,
+                "explain": "'Every square has four equal sides' is either true or false (it is true), so it is a statement. The others are an instruction, a question and a request."
+              }
+            },
+            {
+              "heading": "NOT, AND, OR",
+              "text": "NOT P is the opposite of P: when P is true, NOT P is false, and when P is false, NOT P is true. P AND Q is true only when both P and Q are true. P OR Q is true when at least one of them is true, and that includes when both are true. In everyday speech 'or' sometimes means one but not both, but in mathematics and in computing OR always allows both. Take P: '6 is even', which is true, and Q: '6 is greater than 10', which is false. Then P AND Q is false, because Q is false. P OR Q is true, because P is true. NOT Q, '6 is not greater than 10', is true. A library catalogue that searches for 'maths AND history' finds only books on both subjects; 'maths OR history' finds books on either or both.",
+              "board": [
+                "NOT P: the opposite truth value",
+                "P AND Q: true only when BOTH are true",
+                "P OR Q: true when AT LEAST ONE is true (both is allowed)",
+                "P: 6 is even (T)     Q: 6 > 10 (F)",
+                "P AND Q = F     P OR Q = T     NOT Q = T"
+              ],
+              "check": {
+                "question": "P: '15 is a multiple of 5' and Q: '15 is even'. Which of these is true?",
+                "options": [
+                  "P OR Q",
+                  "P AND Q",
+                  "Q",
+                  "NOT P"
+                ],
+                "answer": 0,
+                "explain": "P is true and Q is false. P OR Q is true because at least one part, P, is true. P AND Q needs both, so it is false, and NOT P is false because P is true."
+              }
+            },
+            {
+              "heading": "Truth tables",
+              "text": "A truth table shows the truth value of a combined statement in every possible case. With two statements P and Q there are four cases: both true; P true and Q false; P false and Q true; both false. Write T for true and F for false. In the AND column there is only one T, in the row where both are true. In the OR column there is only one F, in the row where both are false. The NOT P column just swaps the values of P. With three statements P, Q and R there are 2 × 2 × 2 = 8 rows, because each statement can be T or F. To build a bigger table, add one column at a time, working out each new column from the columns before it.",
+              "board": [
+                "P  Q  |  P AND Q  |  P OR Q  |  NOT P",
+                "T  T  |     T     |    T     |    F",
+                "T  F  |     F     |    T     |    F",
+                "F  T  |     F     |    T     |    T",
+                "F  F  |     F     |    F     |    T",
+                "3 statements: 2 × 2 × 2 = 8 rows"
+              ],
+              "check": {
+                "question": "P is false and Q is true. What is P OR Q?",
+                "options": [
+                  "True",
+                  "False",
+                  "Both true and false",
+                  "It cannot be decided"
+                ],
+                "answer": 0,
+                "explain": "P OR Q is true when at least one part is true. Q is true, so P OR Q is true. This is the third row of the truth table."
+              }
+            },
+            {
+              "heading": "If-then statements and counter-examples",
+              "text": "Many statements in mathematics have the form 'if P, then Q'. P is the hypothesis, the 'if' part, and Q is the conclusion. 'If a number is a multiple of 4, then it is even' is true: every multiple of 4 is 4 × k = 2 × 2k, which is even. An if-then statement is false only when P is true and Q is false, so to show it is false you need just one case like that, called a counter-example. 'If a number is prime, then it is odd' is false, because 2 is prime and even. When P is false, the statement makes no promise, so it is counted as true: the statement about multiples of 4 is not broken by the number 7. Checking many examples cannot prove an if-then statement; a proof is needed. One counter-example is enough to disprove it.",
+              "board": [
+                "if P, then Q:   P = hypothesis,   Q = conclusion",
+                "false ONLY when P is true and Q is false",
+                "'If n is a multiple of 4, then n is even' -> true (4k = 2 × 2k)",
+                "'If n is prime, then n is odd' -> false: counter-example 2",
+                "many examples do not prove it; ONE counter-example disproves it"
+              ],
+              "check": {
+                "question": "Which number is a counter-example to 'If n is a multiple of 3, then n is odd'?",
+                "options": [
+                  "6",
+                  "9",
+                  "5",
+                  "15"
+                ],
+                "answer": 0,
+                "explain": "A counter-example must make the 'if' part true and the 'then' part false. 6 is a multiple of 3 and is even. 9 and 15 are multiples of 3 that are odd, and 5 is not a multiple of 3."
+              }
+            },
+            {
+              "heading": "Converses",
+              "text": "The converse of 'if P, then Q' is 'if Q, then P': the two parts swap places. A converse is a new statement, and it may be true or false, even when the first statement is true. 'If a number is a multiple of 4, then it is even' is true, but its converse, 'if a number is even, then it is a multiple of 4', is false: 6 is even and not a multiple of 4. The rain argument in the hook used a false converse: 'if the ground is wet, then it rained'. Sometimes a statement and its converse are both true. 'If a triangle has three equal sides, then it has three equal angles' and its converse are both true, and we write 'a triangle has three equal sides if and only if it has three equal angles'. You met converses of Pythagoras' theorem and of circle theorems in geometry: each needs its own proof.",
+              "board": [
+                "statement:  if P, then Q        converse:  if Q, then P",
+                "'if multiple of 4, then even' -> TRUE",
+                "converse 'if even, then multiple of 4' -> FALSE (6)",
+                "both true -> 'P if and only if Q'",
+                "a converse always needs its own proof"
+              ],
+              "check": {
+                "question": "What is the converse of 'If x = 3, then x^2 = 9', and is it true?",
+                "options": [
+                  "'If x^2 = 9, then x = 3'; false, because x could be −3",
+                  "'If x^2 = 9, then x = 3'; true, because 3^2 = 9",
+                  "'If x is not 3, then x^2 is not 9'; true",
+                  "'If x = 3, then x^2 is not 9'; false"
+                ],
+                "answer": 0,
+                "explain": "Swap the two parts: if x^2 = 9, then x = 3. It is false, because (−3)^2 = 9 as well, so x = −3 is a counter-example."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Complete a truth table to show that NOT (P AND Q) has the same truth values as (NOT P) OR (NOT Q).",
+              "steps": [
+                "List the four cases for P and Q: TT, TF, FT, FF. P AND Q is T, F, F, F, so NOT (P AND Q) is F, T, T, T.",
+                "NOT P is F, F, T, T and NOT Q is F, T, F, T.",
+                "(NOT P) OR (NOT Q) is true when at least one of them is true: F, T, T, T.",
+                "The two columns are the same in every row, so the two statements always agree. This is one of De Morgan's laws, named after the British mathematician Augustus De Morgan, who wrote about them in the 1800s."
+              ],
+              "answer": "Both columns are F, T, T, T, so the statements are equivalent"
+            },
+            {
+              "problem": "Statement: 'If a whole number n is odd, then n^2 is odd.' Is it true? Write its converse and decide whether the converse is true.",
+              "steps": [
+                "An odd number can be written n = 2k + 1. Then n^2 = 4k^2 + 4k + 1 = 2(2k^2 + 2k) + 1, which is odd. So the statement is true.",
+                "Converse: 'If n^2 is odd, then n is odd.'",
+                "Suppose n were even: n = 2k, so n^2 = 4k^2 = 2(2k^2), which is even. So an even n always gives an even square, and an odd square can only come from an odd n. The converse is true.",
+                "Both are true, so: n is odd if and only if n^2 is odd. Check with numbers: 7^2 = 49 (odd), 8^2 = 64 (even)."
+              ],
+              "answer": "Both the statement and its converse are true: n is odd if and only if n^2 is odd"
+            },
+            {
+              "problem": "Statement: 'If a quadrilateral is a square, then its diagonals are equal in length.' Write its converse and test it.",
+              "steps": [
+                "The statement is true: the diagonals of a square are equal, as the symmetry of the square shows.",
+                "Converse: 'If a quadrilateral has diagonals equal in length, then it is a square.'",
+                "Look for a counter-example: a rectangle 4 cm by 3 cm has diagonals √(4^2 + 3^2) = √25 = 5 cm each, so they are equal, but it is not a square.",
+                "One counter-example is enough: the converse is false."
+              ],
+              "answer": "The converse is false: a 4 cm by 3 cm rectangle is a counter-example"
+            }
+          ],
+          "together": [
+            {
+              "question": "P: '9 is a square number' and Q: '9 is even'. What is P AND Q?",
+              "options": [
+                "False",
+                "True",
+                "Both true and false",
+                "It cannot be decided"
+              ],
+              "answer": 0,
+              "explain": "P is true, because 9 = 3 × 3, but Q is false. AND needs both parts to be true, so P AND Q is false."
+            },
+            {
+              "question": "What is the converse of 'If a number ends in 0, then it is a multiple of 5'?",
+              "options": [
+                "If a number is a multiple of 5, then it ends in 0",
+                "If a number does not end in 0, then it is not a multiple of 5",
+                "If a number ends in 5, then it is a multiple of 0",
+                "If a number is not a multiple of 5, then it ends in 0"
+              ],
+              "answer": 0,
+              "explain": "The converse swaps the two parts. It is false: 15 is a multiple of 5 that ends in 5, not 0."
+            }
+          ],
+          "practice": [
+            {
+              "question": "Which of these is NOT a statement?",
+              "options": [
+                "Please close the window.",
+                "8 is a cube number.",
+                "Every triangle has four sides.",
+                "100 is greater than 99."
+              ],
+              "answer": 0,
+              "explain": "'Please close the window' is a request, which is neither true nor false. The others are statements: two are true and 'every triangle has four sides' is false."
+            },
+            {
+              "question": "P is the statement '7 is less than 5'. What is NOT P, and is it true?",
+              "options": [
+                "'7 is not less than 5', which is true",
+                "'7 is not less than 5', which is false",
+                "'5 is less than 7', which is false",
+                "'7 is less than 5', which is true"
+              ],
+              "answer": 0,
+              "explain": "P is false, because 7 is greater than 5. NOT P, '7 is not less than 5', has the opposite truth value, so it is true."
+            },
+            {
+              "question": "P: '20 is a multiple of 4' and Q: '20 is a multiple of 3'. What are P AND Q, and P OR Q?",
+              "options": [
+                "P AND Q is false; P OR Q is true",
+                "P AND Q is true; P OR Q is true",
+                "P AND Q is false; P OR Q is false",
+                "P AND Q is true; P OR Q is false"
+              ],
+              "answer": 0,
+              "explain": "P is true (20 = 4 × 5) and Q is false (20 ÷ 3 is not whole). AND needs both, so it is false; OR needs at least one, so it is true."
+            },
+            {
+              "question": "How many rows does a truth table need for three statements P, Q and R?",
+              "options": [
+                "8",
+                "6",
+                "3",
+                "9"
+              ],
+              "answer": 0,
+              "explain": "Each statement can be true or false, so there are 2 × 2 × 2 = 8 cases, one row for each."
+            },
+            {
+              "question": "When is the statement 'if P, then Q' false?",
+              "options": [
+                "Only when P is true and Q is false",
+                "Whenever P is false",
+                "Whenever Q is true",
+                "Only when both P and Q are false"
+              ],
+              "answer": 0,
+              "explain": "An if-then statement promises that Q follows whenever P is true. It is broken only when P is true and Q is false."
+            },
+            {
+              "question": "Which number is a counter-example to 'If a number is a multiple of 6, then it is a multiple of 12'?",
+              "options": [
+                "18",
+                "12",
+                "24",
+                "36"
+              ],
+              "answer": 0,
+              "explain": "18 is a multiple of 6 (6 × 3), but 18 ÷ 12 = 1.5, so it is not a multiple of 12. 12, 24 and 36 are multiples of both."
+            },
+            {
+              "question": "The statement 'If x > 5, then x > 2' is true. Is its converse true?",
+              "options": [
+                "No: x = 3 is greater than 2 but not greater than 5",
+                "Yes: the converse of a true statement is always true",
+                "Yes: 6 is greater than 5 and greater than 2",
+                "No: x = 6 is greater than 5 but not greater than 2"
+              ],
+              "answer": 0,
+              "explain": "The converse is 'if x > 2, then x > 5'. x = 3 makes the 'if' part true and the 'then' part false, so it is a counter-example and the converse is false."
+            },
+            {
+              "question": "Which statement has a converse that is also true?",
+              "options": [
+                "If a triangle has three equal sides, then it has three equal angles",
+                "If a number is a multiple of 10, then it is even",
+                "If x = 4, then x^2 = 16",
+                "If a shape is a square, then it has four equal sides"
+              ],
+              "answer": 0,
+              "explain": "A triangle with three equal angles also has three equal sides, so that converse is true. The others fail: 4 is even but not a multiple of 10, x = −4 gives x^2 = 16, and a rhombus has four equal sides but need not be a square."
+            },
+            {
+              "question": "Leila says: 'I checked the first 20 whole numbers, and for each one n^2 + n + 41 was prime, so it is prime for every whole number n.' What is wrong?",
+              "options": [
+                "Examples cannot prove it; n = 40 gives 1681 = 41 × 41, a counter-example",
+                "Nothing: twenty examples in a row are enough to prove it",
+                "She should have checked the first 10 numbers instead",
+                "n^2 + n + 41 is never prime for any whole number n"
+              ],
+              "answer": 0,
+              "explain": "Checking examples, however many, cannot prove a statement for every n. At n = 40: 1600 + 40 + 41 = 1681 = 41 × 41, which is not prime, so one counter-example disproves the claim."
+            }
+          ],
+          "remember": [
+            "A statement is true or false, not both. Questions and instructions are not statements.",
+            "NOT swaps true and false. AND is true only when both are true. OR is true when at least one is true.",
+            "A truth table lists every case: 4 rows for two statements, 8 rows for three.",
+            "'If P, then Q' is false only when P is true and Q is false.",
+            "One counter-example disproves a statement; examples alone never prove it.",
+            "The converse of 'if P, then Q' is 'if Q, then P'. It needs its own proof, and it is often false."
+          ],
+          "activity": {
+            "title": "Statement and converse cards",
+            "materials": [
+              "small cards or pieces of paper and a pen",
+              "twenty cards numbered 1 to 20 (paper squares are fine)"
+            ],
+            "steps": [
+              "Each of you writes four if-then statements about whole numbers on cards, such as: if a number is a multiple of 4, then it is even.",
+              "Swap cards. For each statement, decide whether it is true. If it is false, find a counter-example among the number cards.",
+              "Write the converse of each statement on the back of its card, and test the converse in the same way.",
+              "Sort the cards into three piles: both true (write 'if and only if'), statement true but converse false, and statement false.",
+              "Choose two statements P and Q about the number 12, and make a truth table row for P AND Q, P OR Q and NOT P. Then do the same for 13."
+            ]
+          },
+          "tutor": {
+            "prepare": "Small cards or pieces of paper, a pen and twenty number cards 1 to 20 (paper squares are fine). Read the pages yourself first (5 minutes).",
+            "steps": [
+              "Ask the warm-up question, then read the rain example in the hook aloud. Ask: what is wrong with the reasoning?",
+              "Show: what a statement is, and sort a few sentences into statements and not statements.",
+              "Show: NOT, AND and OR with P '6 is even' and Q '6 > 10'. Say: in mathematics, OR allows both.",
+              "Do: build the truth table for AND, OR and NOT together, one column at a time.",
+              "Show: an if-then statement, its hypothesis and conclusion, and a counter-example. Say: one counter-example is enough.",
+              "Show: the converse of 'if a multiple of 4, then even', and find the counter-example 6.",
+              "Work through the examples and the together questions, then let the student do the practice alone.",
+              "Finish with the statement and converse cards."
+            ],
+            "mistakes": [
+              "Treating OR as one but not both: in mathematics, P OR Q is true when both are true.",
+              "Thinking a false 'if' part makes an if-then statement false: it is false only when P is true and Q is false.",
+              "Believing that the converse of a true statement must be true.",
+              "Thinking many examples prove a statement: only a proof does, and one counter-example disproves it.",
+              "Giving a counter-example where the 'if' part is false, such as 5 for 'if a multiple of 3, then odd'."
+            ],
+            "ifStuck": "Use the number cards. For an if-then statement, first pick out every card that makes the 'if' part true. Then check only those cards for the 'then' part. Any card that fails is a counter-example. For the converse, pick out the cards for the 'then' part instead and check them for the 'if' part.",
+            "stretch": "Ask: the contrapositive of 'if P, then Q' is 'if NOT Q, then NOT P'. Write the contrapositive of 'if a number is a multiple of 4, then it is even' and decide whether it is true. ('If a number is not even, then it is not a multiple of 4.' It is true: an odd number cannot be a multiple of 4. A statement and its contrapositive are always both true or both false.)"
+          }
+        }
+      ],
+      "test": [
+        {
+          "question": "Trace this: x ← 3; repeat 3 times: x ← 2x − 1; output x. What is the output?",
+          "options": [
+            "17",
+            "9",
+            "33",
+            "15"
+          ],
+          "answer": 0,
+          "explain": "x goes 3, then 2 × 3 − 1 = 5, then 2 × 5 − 1 = 9, then 2 × 9 − 1 = 17. The loop runs 3 times, so the output is 17. 9 stops one repeat too early."
+        },
+        {
+          "question": "What is the list 4, 3, 1, 5, 2 after the first pass of a bubble sort into ascending order?",
+          "options": [
+            "3, 1, 4, 2, 5",
+            "1, 2, 3, 4, 5",
+            "3, 4, 1, 5, 2",
+            "1, 3, 2, 4, 5"
+          ],
+          "answer": 0,
+          "explain": "4 and 3 swap: 3, 4, 1, 5, 2. 4 and 1 swap: 3, 1, 4, 5, 2. 4 and 5 stay. 5 and 2 swap: 3, 1, 4, 2, 5. The largest item, 5, is now at the end."
+        },
+        {
+          "question": "A binary search looks for 33 in the ordered list 5, 9, 14, 20, 27, 33, 41, rounding middle positions down. How many items does it look at?",
+          "options": [
+            "2",
+            "6",
+            "3",
+            "1"
+          ],
+          "answer": 0,
+          "explain": "Positions 1 to 7: middle (1 + 7) ÷ 2 = 4, which is 20. 33 > 20, so keep positions 5 to 7. Middle (5 + 7) ÷ 2 = 6, which is 33: found on the 2nd look. A linear search would need 6."
+        },
+        {
+          "question": "Use Euclid's algorithm to find HCF(165, 120).",
+          "options": [
+            "15",
+            "5",
+            "45",
+            "30"
+          ],
+          "answer": 0,
+          "explain": "165 = 1 × 120 + 45; 120 = 2 × 45 + 30; 45 = 1 × 30 + 15; 30 = 2 × 15 + 0. The HCF is 15. Check: 165 = 11 × 15 and 120 = 8 × 15."
+        },
+        {
+          "question": "The last two lines of Euclid's algorithm for two numbers are 96 = 1 × 72 + 24 and 72 = 3 × 24 + 0. What is the HCF of the two numbers?",
+          "options": [
+            "24",
+            "72",
+            "3",
+            "0"
+          ],
+          "answer": 0,
+          "explain": "The remainder is 0 in the line where 24 is the number divided by, so the HCF is 24."
+        },
+        {
+          "question": "HCF(48, 36) = 12. What is LCM(48, 36)?",
+          "options": [
+            "144",
+            "1728",
+            "12",
+            "72"
+          ],
+          "answer": 0,
+          "explain": "LCM = 48 × 36 ÷ 12. Divide first: 36 ÷ 12 = 3, then 48 × 3 = 144. Check: 144 ÷ 48 = 3 and 144 ÷ 36 = 4. 1728 is the product before dividing."
+        },
+        {
+          "question": "Use x(n+1) = ∛(x(n) + 10) with x(0) = 2. What is x(1) to 3 decimal places?",
+          "options": [
+            "2.289",
+            "2.154",
+            "2.000",
+            "4.000"
+          ],
+          "answer": 0,
+          "explain": "x(1) = ∛(2 + 10) = ∛12 = 2.289428..., which is 2.289 to 3 d.p. 2.154 is ∛10, which forgets to add x(0)."
+        },
+        {
+          "question": "An iteration gives 0.8000, 0.7280, 0.7060, 0.6997, 0.6979 (4 d.p.). What is the root to 2 decimal places?",
+          "options": [
+            "0.70",
+            "0.71",
+            "0.73",
+            "0.69"
+          ],
+          "answer": 0,
+          "explain": "0.7060 rounds to 0.71, but 0.6997 and 0.6979 both round to 0.70. Two values in a row agree, so the root is 0.70 to 2 d.p."
+        },
+        {
+          "question": "f(x) = x^3 − x − 1. Between which two whole numbers does a change of sign show a root?",
+          "options": [
+            "1 and 2",
+            "0 and 1",
+            "2 and 3",
+            "−1 and 0"
+          ],
+          "answer": 0,
+          "explain": "f(1) = 1 − 1 − 1 = −1 and f(2) = 8 − 2 − 1 = 5, so the sign changes between 1 and 2. f(−1) = −1, f(0) = −1 and f(3) = 23 show no other change of sign."
+        },
+        {
+          "question": "A network has edges A–B 3, A–C 6, B–C 2, B–D 7 and C–D 3. What is the shortest route from A to D?",
+          "options": [
+            "A–B–C–D, 8",
+            "A–C–D, 9",
+            "A–B–D, 10",
+            "A–C–B–D, 15"
+          ],
+          "answer": 0,
+          "explain": "Dijkstra: A = 0; B 3, C 6. B permanent 3: C becomes 3 + 2 = 5, D 3 + 7 = 10. C permanent 5: D becomes 5 + 3 = 8. So the route is A–B–C–D, 3 + 2 + 3 = 8."
+        },
+        {
+          "question": "P is true and Q is false. Which of these is true?",
+          "options": [
+            "P OR Q",
+            "P AND Q",
+            "NOT P",
+            "If P, then Q"
+          ],
+          "answer": 0,
+          "explain": "P OR Q is true because P is true. P AND Q needs both, NOT P is false, and 'if P, then Q' is false exactly when P is true and Q is false."
+        },
+        {
+          "question": "The statement 'If n is a multiple of 8, then n is a multiple of 4' is true. What is its converse, and is it true?",
+          "options": [
+            "'If n is a multiple of 4, then n is a multiple of 8'; false, for example 12",
+            "'If n is a multiple of 4, then n is a multiple of 8'; true, for example 16",
+            "'If n is not a multiple of 8, then n is not a multiple of 4'; true",
+            "'If n is a multiple of 8, then n is not a multiple of 4'; false"
+          ],
+          "answer": 0,
+          "explain": "Swap the parts to get the converse. 12 is a multiple of 4 but not of 8, so it is a counter-example and the converse is false. One example such as 16 cannot prove a statement."
+        }
+      ]
     }
   ]
 }
