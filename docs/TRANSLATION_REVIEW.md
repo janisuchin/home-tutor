@@ -1662,3 +1662,31 @@ Please check, as a reviewer (Gujarati):
 - [ ] history: કૅરિયરો; શાહી યુદ્ધ સંગ્રહાલયો and the other institutions translated (the Hindi transliterates them); about 50 new place names of the First World War (ઇપ્રે, સૉમ, પાશેનડેલ); 'અસભ્ય' for the quoted barbarian; મૂળ / હેતુ as source labels; કેટલાય મિલિયન / કરોડો.
 - [ ] geography: સાટા પદ્ધતિ (barter); મુંદ્રા; કુદરતી વાયુ / વાયુ for gas; ભૂપૃષ્ઠ (relief); હિમનદીય કાળ / આંતરહિમનદીય કાળ; છેલ્લો હિમનદીય મહત્તમ; પરવાળાંનું વિરંજન; ડેન્ડ્રોક્રોનોલૉજી; બોયા; the name રવિ (also the sun); રાતવાસો કરનારા મુલાકાતીઓ; ટકા-બિંદુ; years placed in brackets after their figures.
 - [ ] contents of the new chapters 16 and 15 (both languages): the new key words. These include even chance, trial, biased, pseudocode, trace table, converge, truth table, weathering, plate, isotope, half-life, light year, first peoples, memorial, investigation, research log, utility, plagiarism, risk, evacuate, watershed, perennial river, rain shadow and recovery (Hindi बहाली).
+
+### Round 40: chapter 16 of maths and science 9-17 and chapter 15 of history and geography 9-17, and the contents of the five last English chapters
+
+Round 40 translated two sets into both languages:
+
+- chapter 16 of the maths and science books for ages 9 to 17, and chapter 15 of the history and geography books for ages 9 to 17, in full (12 chapters per language, D-249);
+- the contents of the five last English chapters: history 9-11 and 12-14 chapter 16 (the Your country chapters) and geography 9-17 chapter 16 (fieldwork) (D-248).
+
+The English class book is now complete (280 of 280 chapters). One helper drafted each file and another rechecked it, working every question again (notes in `docs/research/course-checks/notes-r40-*.md`). Every recheck found 0 wrong answers. Done:
+
+- [x] The round 39 leftovers (D-246): the Gujarati column સ્તંભ in the maths data chapters, one Hindi dominion gloss, Mustafa Kemal थे, ओवरलैप in Hindi maths 12-14 chapter 15, Gujarati ઉલૂગ બેગ, the Gujarati galaxy તારાવિશ્વ, institutions written by their names, and census, urbanisation, counter-urbanisation and relief asked through the English word.
+- [x] A question whose own word showed its answer now asks through the English word, glossed once in the text (D-206): umbra, nuclear fission and fusion, investigation, bushfire, build back better, watershed, perennial river, isohyet, provenance, and migration (Gujarati).
+- [x] English slips mended in all three languages: five boxes (science 9-11 chapter 16), the split Sun line on the star-life board (science 15-17 chapter 16), two explanations in history 12-14 chapter 15, a doubled and and the pencil line (geography 15-17 chapter 15), and the flash-flood options (geography 9-11 chapter 15).
+
+Please check, as a reviewer (Hindi):
+
+- [ ] maths: चढ़ (overlap) in maths 12-14 chapter 16, where chapter 15 says ओवरलैप; कोटि (rank).
+- [ ] science: आग्नेय, अवसादी, कायांतरित asked as Hindi words although they show their meaning; बृहत् ज्वार / लघु ज्वार (geography 15-17 writes दीर्घ ज्वार); ऐल्फ़ा / अस्थिर in science 15-17 chapter 16 against अल्फ़ा / अस्थायी in chapter 8; जनित्र against जनरेटर; शृंखला अभिक्रिया, मंदक, नियंत्रक छड़ें, शीतलक; आदितारा, लाल दानव / महादानव, श्वेत वामन; किरणन, संदूषण, संतति नाभिक, गणन दर, अनुरेखक; स्थिर अवस्था सिद्धांत; परम शून्य; शांत उद्गार; नौवहन (नेविगेशन).
+- [ ] history: प्रथम निवासी; खिंचाव वाले / धक्के वाले कारण against the geography खिंचाव कारक / धक्का कारक; परख / परखना for test and for judge; राजचिह्न; -आबाद in a place-name question; transliterations सर्वाइवल डे, टेरिटरी, ग्रेट ट्रिगोनोमेट्रिकल सर्वे, बरजील; PEEL in Latin letters; English bibliography entries kept in Latin letters.
+- [ ] geography: आपातकालीन थैला (grab bag); बचाव / राहत / बहाली; the IMD colour meanings; तूफ़ानी लहर asked in Hindi; दसियों हज़ार; मौसमी नदी (seasonal river); वर्ग for map classes and चौकोर for a square; कमज़ोर / प्रबल for weak and strong correlation; आश्रित चर and व्यवस्थित नमूना लेना asked in Hindi; असामान्य नतीजा (anomaly); साइट / जगह.
+
+Please check, as a reviewer (Gujarati):
+
+- [ ] maths: પ્રતિધનાત્મક વિધાન (contrapositive), પ્રતીપ (converse), સત્યાર્થતા મૂલ્ય, અપસારી; NOT, AND, OR, T and F in Latin letters with a gloss; ચોક્કસ for exact in maths 15-17 chapter 16.
+- [ ] science: અગ્નિકૃત, રૂપાંતરિત asked as Gujarati words although they show their meaning; શૃંખલા પ્રક્રિયા, મંદક, નિયંત્રક સળિયા, શીતક, ગર્ભ (reactor core); નિહારિકા, આદ્યતારો, લાલ દાનવ / મહાદાનવ, શ્વેત વામન; બ્રહ્માંડીય માઇક્રોવેવ પૃષ્ઠભૂમિ; નિરપેક્ષ શૂન્ય; ઉધાન / લઘુ ભરતી; પ્રચ્છાયા / ઉપચ્છાયા / કિરીટ; થોડાં લાખ વર્ષ; number options with a word added (દળાંક 144).
+- [ ] history: પછાત, in quote marks, for a quoted primitive; રાજ્યચિહ્ન and રાજચિહ્ન; અભિપ્રાય for judgement; the English place-name endings in Latin letters; English sources kept in Latin letters with a Gujarati note.
+- [ ] geography: the map key સૂચિ and the north arrow ઉત્તર દિશાનું તીર; કેટલાક દસ હજાર (tens of thousands; is it too formal?); the fire danger names (અતિ ઊંચું for Extreme); the IMD colour warnings; નીલગિરિ for gum trees; NDRF; ઇમારત / મકાન; INCOIS, INGV and the Sendai Framework in Gujarati. Geography 12-17 chapter 15: ઉચ્ચપ્રદેશ asked natively, as geography 6-8 does, though ઉચ્ચ hints the answer; પ્રકારો for categories next to the data-type પ્રકાર; ત્રિજ્યાના વર્ગ (ત્રિજ્યા × ત્રિજ્યા); ભેદ for contrast; ક્વૉન્ટાઇલ; સેંકડો મિલિયન / કેટલાય મિલિયન; બહુલક (mode); વ્યવસ્થિત નમૂના પસંદગી; ત્રિકોણીય ચકાસણી (triangulation).
+- [ ] contents of the five new chapters (both languages): the new key words, among them sketch map (Gujarati કાચો નકશો or રેખાચિત્ર-નકશો?), north arrow, protectorate, null hypothesis, quadrat, clinometer and Spearman's rank.

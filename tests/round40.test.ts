@@ -166,3 +166,69 @@ describe('round 40: the last five English chapters (D-248)', () => {
     expect(has('ge-1517-c16', /made-up/i)).toBeGreaterThanOrEqual(3);
   });
 });
+
+const R40_TR = [
+  'ma-911-c16', 'ma-1214-c16', 'ma-1517-c16',
+  'sc-911-c16', 'sc-1214-c16', 'sc-1517-c16',
+  'hi-911-c15', 'hi-1214-c15', 'hi-1517-c15',
+  'ge-911-c15', 'ge-1214-c15', 'ge-1517-c15',
+];
+type TrLesson = { title: string; practice: { question: string; options: string[] }[]; pages: { board?: string[]; text: string; check?: { question: string } }[] };
+type TrFull = { lessons?: TrLesson[]; test?: unknown[] };
+const enChapter = (id: string) => read<CourseBook>(`content/course/${keyOf(id)}.json`).chapters.find((c) => c.id === id)!;
+
+describe('round 40: twelve chapters in full in Hindi and Gujarati (D-249)', () => {
+  it('have every lesson and the chapter test in both languages, the same shape as the English', () => {
+    for (const lang of ['hi', 'gu'])
+      for (const id of R40_TR) {
+        const en = enChapter(id);
+        const tr = trChapter(lang, id) as TrFull;
+        expect(tr.lessons?.length, `${lang} ${id}`).toBe(en.lessons!.length);
+        expect(tr.test?.length, `${lang} ${id}`).toBe(en.test!.length);
+        tr.lessons!.forEach((l, i) => {
+          expect(l.practice.length, `${lang} ${id} l${i + 1}`).toBe(en.lessons![i].practice.length);
+          l.practice.forEach((p, j) => expect(p.options.length, `${lang} ${id} l${i + 1} p${j}`).toBe(en.lessons![i].practice[j].options.length));
+        });
+      }
+  });
+  it('split the Sun line over two board lines on the star-life page, in all three languages (science 15-17 chapter 16)', () => {
+    const en = enChapter('sc-1517-c16').lessons![3].pages[3].board!;
+    expect(en.length).toBe(7);
+    expect(en[6]).toBe('and never through a lens or in a mirror');
+    for (const lang of ['hi', 'gu']) {
+      const b = (trChapter(lang, 'sc-1517-c16') as TrFull).lessons![3].pages[3].board!;
+      expect(b.length, lang).toBe(7);
+    }
+    expect((trChapter('hi', 'sc-1517-c16') as TrFull).lessons![3].pages[3].board![6]).toMatch(/लेंस/);
+    expect((trChapter('gu', 'sc-1517-c16') as TrFull).lessons![3].pages[3].board![6]).toMatch(/લેન્સ/);
+  });
+  it('ask what nuclear fission is with the English words, glossed once on the page (D-206)', () => {
+    for (const lang of ['hi', 'gu']) {
+      const l4 = (trChapter(lang, 'sc-1517-c16') as TrFull).lessons![3];
+      expect(l4.practice[0].question, lang).toMatch(/nuclear fission/);
+      expect(l4.pages.some((p) => /\(nuclear fission\)/.test(p.text)), lang).toBe(true);
+    }
+  });
+  it('ask what bushfire and investigation mean with the English word (D-206)', () => {
+    for (const lang of ['hi', 'gu']) {
+      expect(texts((trChapter(lang, 'ge-911-c15') as TrFull).lessons![2].practice).join(' '), lang).toMatch(/bushfire/);
+      expect(texts((trChapter(lang, 'hi-1517-c15') as TrFull).lessons![0].practice).join(' '), lang).toMatch(/investigation/);
+    }
+  });
+  it('give the flash-flood question only kinds of flood as options (geography 9-11 chapter 15)', () => {
+    expect(enChapter('ge-911-c15').lessons![1].practice[1].options).toEqual(['A flash flood', 'A river flood', 'A coastal flood']);
+    expect((trChapter('hi', 'ge-911-c15') as TrFull).lessons![1].practice[1].options).toEqual(['आकस्मिक बाढ़', 'नदी की बाढ़', 'तटीय बाढ़']);
+    for (const o of (trChapter('gu', 'ge-911-c15') as TrFull).lessons![1].practice[1].options) expect(o).not.toMatch(/દુષ્કાળ|ડેલ્ટા/);
+  });
+  it('mend the English slips the translators found', () => {
+    const h = enChapter('hi-1214-c15');
+    expect(h.lessons![1].pages[2].check!.explain).toMatch(/but shown on the 1960 map/);
+    expect(h.lessons![4].practice[3].explain).toMatch(/a little more than three times/);
+    expect(JSON.stringify(enChapter('ge-1517-c15'))).toMatch(/1\.6 million in 2001, 2\.0 million in 2011 and 2\.3 million in 2021/);
+    expect((enChapter('sc-911-c16').lessons![1] as unknown as { tutor: { steps: string[] } }).tutor.steps[5]).toMatch(/five boxes/);
+  });
+  it('write one Hindi word for permission in history 12-14 chapter 15, and tens of thousands never as thousands and thousands in Gujarati', () => {
+    expect(JSON.stringify(trChapter('hi', 'hi-1214-c15'))).not.toMatch(/इजाज़त/);
+    for (const id of R40_TR) expect(JSON.stringify(trChapter('gu', id)), id).not.toMatch(/હજારો ને હજારો/);
+  });
+});
