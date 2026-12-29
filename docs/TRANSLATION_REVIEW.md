@@ -1620,3 +1620,45 @@ Please check, as a reviewer (Gujarati):
       transverse and longitudinal, ionising, early medieval, chronicle, militarism, no man's land, home front,
       armistice, thematic study, pace of change, food miles, fair trade, ice core, mitigation and adaptation,
       relief, regional inequality, remittance).
+
+### Round 39: chapter 15 of maths and science 9-17 and chapter 14 of history and geography 9-17, and the contents of the twelve new chapters
+
+Round 39 translated two sets into both languages:
+
+- chapter 15 of the maths and science books for ages 9 to 17, and chapter 14 of the history and geography books for ages 9 to 17 (12 chapters per language, D-244);
+- the contents of the twelve new English chapters: maths and science 9-17 chapter 16, and history and geography 9-17 chapter 15 (D-243).
+
+One helper drafted each file and another rechecked it, working every question again (notes in `docs/research/course-checks/notes-r39-*.md`). Every recheck found 0 wrong answers. Done:
+
+- [x] The round 38 leftovers (D-242):
+  - one ramp word per chapter;
+  - the Hindi unit options with the full name and the symbol;
+  - kJ after a number in Hindi;
+  - the Gujarati table column કૉલમ of geography 15-17 chapter 13;
+  - Hindi Ade अदे;
+  - मानव विकास रिपोर्ट 2025 in full for ages 12-14;
+  - the spirit medium धार्मिक अगुआ;
+  - the Gujarati plotting compass પ્લોટિંગ હોકાયંત્ર.
+- [x] A question whose own word showed its answer now asks through the English word, with the term glossed once in the text (D-206). These are waxing and waning, medieval, armistice, conscientious objector, barter, interdependence, relief, census, urbanisation, remittance and interglacial.
+- [x] Rus is रुस / રુસ, written apart from Russia. A quoted barbarian is 'असभ्य' / 'અસભ્ય' (barbarian), and there is never a bare बर्बर / બર્બર.
+- [x] House words: Hindi column कॉलम and liquid तरल; Gujarati column સ્તંભ and billion અબજ; Gujarati pseudocode and trace table as in the algorithms module.
+- [x] English slips mended in all three languages:
+  - the new Moon (science 9-11 chapter 15);
+  - 0 points (maths 15-17 chapter 15);
+  - Justinian and Theodora, and three views of the same past (history 9-11 chapter 14);
+  - the continents question (geography 9-11 chapter 14).
+
+Please check, as a reviewer (Hindi):
+
+- [ ] maths: सप्रतिबंध प्रायिकता with दिया होने पर for |; प्रतिदर्श समष्टि; बराबर संभव; निशान for a suit (पान, ईंट, चिड़ी, हुकुम); डाली / रास्ता on a tree diagram; ओवरलैप (the contents of maths 12-14 chapter 15 say एक-दूसरे पर चढ़ना).
+- [ ] science: अमावस्या / पूर्णिमा; हँसिया चाँद; गिबस; शुक्ल पक्ष / कृष्ण पक्ष for waxing / waning; अयनांत, विषुव; तरंगाग्र, क्रांतिक कोण, पूर्ण आंतरिक परावर्तन; प्रकाशीय तंतु (NCERT may write प्रकाशिक तंतु); अवश्रव्य ध्वनि; दूरबीन / टेलीस्कोप; दसियों लाख for millions.
+- [ ] history: अंतरात्मा के आधार पर इनकार करने वाले (conscientious objectors); कैरियर (बोझ ढोने वाले), or भारवाहक?; डोमिनियन glossed two ways in 12-14 and 15-17; था / थे for Mustafa Kemal in 12-14; रुस for Rus; 'असभ्य' for the quoted barbarian; मूल: / उद्देश्य: as source labels; छपाई के कारीगर.
+- [ ] geography: वस्तु-विनिमय (barter); उच्चावच (relief, now asked through the English word: the earlier books ask in Hindi); जनगणना, शहरीकरण, धन-प्रेषण asked through the English word, while earlier books ask जनगणना क्या है?; प्रवाल विरंजन; अंतर-हिमनदीय काल; करोड़ों for tens of millions; the rice label with यूएई; years placed after their figures to keep the number order.
+
+Please check, as a reviewer (Gujarati):
+
+- [ ] maths: ♥ લાલ for hearts (with ♠ કાળી, ♦ ચોકટ, ♣ ફલ્લી); પૉઇન્ટ; કૉલમ for a table column in maths 12-14 chapter 15, where the house word is સ્તંભ.
+- [ ] science: શુક્લ પક્ષ / કૃષ્ણ પક્ષ next to વધતો / ઘટતો ચંદ્ર; અડધાથી વધુ ચંદ્ર (gibbous); અયનાંત, વિષુવદિન; ઉલુગબેગ here and ઉલૂગ બેગ in history; સંઘનન / વિઘનન; સંગત / લંબગત; તરંગઅગ્ર; ક્રાંતિકોણ; ઇકોલોકેશન; ગિગાહર્ટ્ઝ; વિસ્થાપન (displacement) and સ્થાનાંતર (transfer); the names ઇનેસ, લિન, મૅક્સવેલ, હર્શલ, રૉન્ટજન, પૉલ વિલાર્ડ.
+- [ ] history: કૅરિયરો; શાહી યુદ્ધ સંગ્રહાલયો and the other institutions translated (the Hindi transliterates them); about 50 new place names of the First World War (ઇપ્રે, સૉમ, પાશેનડેલ); 'અસભ્ય' for the quoted barbarian; મૂળ / હેતુ as source labels; કેટલાય મિલિયન / કરોડો.
+- [ ] geography: સાટા પદ્ધતિ (barter); મુંદ્રા; કુદરતી વાયુ / વાયુ for gas; ભૂપૃષ્ઠ (relief); હિમનદીય કાળ / આંતરહિમનદીય કાળ; છેલ્લો હિમનદીય મહત્તમ; પરવાળાંનું વિરંજન; ડેન્ડ્રોક્રોનોલૉજી; બોયા; the name રવિ (also the sun); રાતવાસો કરનારા મુલાકાતીઓ; ટકા-બિંદુ; years placed in brackets after their figures.
+- [ ] contents of the new chapters 16 and 15 (both languages): the new key words. These include even chance, trial, biased, pseudocode, trace table, converge, truth table, weathering, plate, isotope, half-life, light year, first peoples, memorial, investigation, research log, utility, plagiarism, risk, evacuate, watershed, perennial river, rain shadow and recovery (Hindi बहाली).
