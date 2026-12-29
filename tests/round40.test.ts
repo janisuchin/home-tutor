@@ -83,3 +83,86 @@ describe('round 40: the round 39 leftovers (D-246)', () => {
         }
   });
 });
+
+const chapter = (id: string) => read<CourseBook>(`content/course/${keyOf(id)}.json`).chapters.find((c) => c.id === id)!;
+/** The last five chapters written in English, in round 40: chapter 16 of history 9-14 and of geography 9-17. */
+const R40_ENGLISH = ['hi-911-c16', 'hi-1214-c16', 'ge-911-c16', 'ge-1214-c16', 'ge-1517-c16'];
+const has = (id: string, re: RegExp) => texts(chapter(id)).filter((s) => re.test(s)).length;
+type Act = { steps: string[]; materials: string[]; safety: string };
+const activities = (id: string) => chapter(id).lessons!.flatMap((l) => (l.activity ? [{ id: l.id, ...(l.activity as Act) }] : []));
+const SUN_LINE = /[Nn]ever look at the Sun, not even through dark glasses, sunglasses, binoculars, a telescope, a camera or a phone, and never through a lens or in a mirror/;
+
+describe('round 40: the last five English chapters (D-248)', () => {
+  it('complete the English class book: every chapter of all 20 books is written', () => {
+    let n = 0;
+    for (const k of bookKeys())
+      for (const c of read<CourseBook>(`content/course/${k}.json`).chapters) {
+        n++;
+        expect(c.lessons?.length, c.id).toBeGreaterThan(0);
+      }
+    expect(n).toBe(280);
+  });
+  it('are written, their plan is their lesson titles, each has a chapter test and every key word a meaning', () => {
+    for (const id of R40_ENGLISH) {
+      const c = chapter(id);
+      expect(c.lessons!.length, id).toBeGreaterThanOrEqual(4);
+      expect(c.lessons!.map((l) => l.title), id).toEqual(c.plan);
+      expect(c.test!.length, id).toBeGreaterThanOrEqual(8);
+      for (const w of c.words) expect(w.meaning.trim(), `${id} ${w.word}`).not.toBe('');
+    }
+  });
+  it('have their contents in Hindi and Gujarati, every key word with its meaning', () => {
+    for (const lang of ['hi', 'gu'])
+      for (const id of R40_ENGLISH) {
+        const c = chapter(id);
+        const t = trChapter(lang, id) as { plan?: string[]; learn?: string[]; words?: { word: string; meaning: string }[] };
+        expect(t.plan?.length, `${lang} ${id}`).toBe(c.plan!.length);
+        expect(t.learn?.length, `${lang} ${id}`).toBe(c.learn.length);
+        expect(t.words?.length, `${lang} ${id}`).toBe(c.words.length);
+        for (const w of t.words!) expect(w.meaning?.trim(), `${lang} ${id} ${w.word}`).toBeTruthy();
+      }
+    expect(JSON.stringify(trChapter('hi', 'hi-1214-c16'))).not.toMatch(/पहले लोगों/);
+  });
+  it('keep health out', () => {
+    for (const id of R40_ENGLISH)
+      for (const s of texts(chapter(id)))
+        if (!/\b(Do not|do not|Avoid|avoid|never|Never|no)\b/.test(s))
+          expect(s, id).not.toMatch(/symptom|vaccin|\bcure\b|nutrition|puberty|\bdiet\b|illness|disease|cancer|medicine|body temperature|fever|pandemic/i);
+  });
+  it('work for any country, rank no one and name no living ruler (history 9-14 chapter 16, the Your country chapters)', () => {
+    for (const id of ['hi-911-c16', 'hi-1214-c16']) {
+      expect((chapter(id) as { country?: boolean }).country, id).toBe(true);
+      expect(has(id, /stop at any time|can stop/i), id).toBeGreaterThanOrEqual(1);
+      expect(has(id, /Qasimi|Ruler of Sharjah/), id).toBe(0);
+      expect(has(id, /\b(is|are) (a )?backward\b|third world|(best|greatest|worst) (country|nation|people) in the world/i), id).toBe(0);
+    }
+    // the greatest appears only to be mended, never as the book's own claim
+    expect(has('hi-911-c16', /never rank people/i)).toBeGreaterThanOrEqual(1);
+    expect(has('hi-911-c16', /1869/)).toBeGreaterThanOrEqual(1);
+    expect(has('hi-1214-c16', /1600/)).toBeGreaterThanOrEqual(1);
+    expect(has('hi-1214-c16', /1971/)).toBeGreaterThanOrEqual(1);
+  });
+  it('keep fieldwork near home with the grown-up, never near water, roads, rail or edges, asking people only with permission (geography 9-17 chapter 16)', () => {
+    for (const id of ['ge-911-c16', 'ge-1214-c16', 'ge-1517-c16']) {
+      expect(has(id, /grown-up/i), id).toBeGreaterThanOrEqual(10);
+      expect(has(id, /permission|consent/i), id).toBeGreaterThanOrEqual(2);
+      for (const a of activities(id)) {
+        expect(a.safety.trim(), a.id).not.toBe('');
+        expect([...a.steps, ...a.materials].join(' '), a.id).not.toMatch(/\b(wade|paddle|stand in|step into|walk into) (the |a )?(river|stream|water|sea)\b|\bon the road\b|railway line|cliff edge/i);
+      }
+    }
+    expect(has('ge-1517-c16', /no river or other water is ever visited/i)).toBeGreaterThanOrEqual(1);
+    expect(has('ge-911-c16', /photos? of places/i)).toBeGreaterThanOrEqual(1);
+  });
+  it('give the whole Sun line on the outdoor walk, the window sky-watch and the clinometer slope (geography 9-11 and 15-17 chapter 16)', () => {
+    for (const lid of ['ge-911-c16-l2', 'ge-911-c16-l3', 'ge-1517-c16-l2']) {
+      const a = activities(lid.slice(0, -3)).find((x) => x.id === lid)!;
+      expect(a.safety, lid).toMatch(SUN_LINE);
+    }
+  });
+  it('work Spearman’s rank with made-up data and keep the published critical values (geography 15-17 chapter 16)', () => {
+    expect(has('ge-1517-c16', /Spearman/)).toBeGreaterThanOrEqual(5);
+    expect(has('ge-1517-c16', /0\.83|0\.89/)).toBeGreaterThanOrEqual(1);
+    expect(has('ge-1517-c16', /made-up/i)).toBeGreaterThanOrEqual(3);
+  });
+});
