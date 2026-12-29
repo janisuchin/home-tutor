@@ -43,9 +43,14 @@ test('a Hindi family reads the maths class book in Hindi: contents, a chapter an
   await expectNoSeriousA11y(page);
 });
 
-test('a Gujarati family sees a planned science chapter with its plan in Gujarati', async ({ page }) => {
-  const gu = read('content/i18n/course/gu-science-9-11.json');
-  const en = read('content/course/science-9-11.json');
+test('a Gujarati family sees a planned chapter with its plan in Gujarati', async ({ page }) => {
+  // Round 39 completed the science 9-11 book (D-245): the planned chapter is taken from the first 9-11 book that
+  // still has one, and the test skips once every 9-11 book is written.
+  const key = ['science-9-11', 'geography-9-11', 'history-9-11'].find((k) =>
+    read(`content/course/${k}.json`).chapters.some((c: { lessons?: unknown[] }) => !c.lessons?.length));
+  test.skip(!key, 'every 9-11 book is written');
+  const gu = read(`content/i18n/course/gu-${key}.json`);
+  const en = read(`content/course/${key}.json`);
   const planned = en.chapters.filter((c: { lessons?: unknown[] }) => !c.lessons?.length).pop();
   const tr = gu.chapters[planned.id];
   await seed(page, { children: [{ name: 'Ira', birth: '2016-05' }] });
