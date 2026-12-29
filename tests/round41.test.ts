@@ -78,4 +78,13 @@ describe('round 41: one spelling per book (D-250)', () => {
               expect(t, `${lang} ${id}: ${e}`).toMatch(lang === 'hi' ? /कच्च[ाेी] नक्श|sketch map/i : /કાચ[ોાી] નકશ|sketch map/i);
             }
   });
+  it('ask what a protectorate is with the English word in history 12-14 chapters 13 and 16, in Hindi and Gujarati (D-206)', () => {
+    for (const lang of ['hi', 'gu'])
+      for (const id of ['hi-1214-c13', 'hi-1214-c16']) {
+        const ps = pairs(lang, 'history-12-14')[id] ?? [];
+        const asks = ps.filter(([e]) => /^What is a protectorate\?/i.test(e));
+        if (id === 'hi-1214-c13') expect(asks.length, `${lang} ${id}`).toBeGreaterThan(0);
+        for (const [e, t] of asks) expect(t, `${lang} ${id}: ${e}`).toMatch(/protectorate/);
+      }
+  });
 });
