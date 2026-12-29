@@ -2,6 +2,7 @@ import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { expect, test, type Page } from '@playwright/test';
 import { enterPin, expectNoSeriousA11y, noHorizontalScroll, seed, tid } from './helpers';
+import { splitBook } from '../scripts/course-split';
 
 // Round 23 (owner asks): the school look from 11 (D-165) and the class books (D-166). No test here
 // signs up (seeded device state only).
@@ -99,14 +100,25 @@ test('the maths class book: contents, a chapter, a lesson that teaches page by p
   await page.waitForFunction(() => (JSON.parse(localStorage.getItem('home-tutor:v1') ?? '{}')?.events ?? []).some((e: { itemId?: string; type: string }) => e.itemId === 'ma-911-c01-test' && e.type === 'check'));
 });
 
+test.describe('a planned chapter', () => {
+  // page.route cannot see requests the service worker answers.
+  test.use({ serviceWorkers: 'block' });
 test('a planned chapter shows its plan and the steps that already teach it; another band opens from the chips', async ({ page }) => {
+  // The first chapter still planned is taken from the book file, so the test keeps working as more chapters are
+  // written (round 27 wrote chapter 5, which this test used to open). Round 40 wrote the last chapter (D-247): when
+  // every chapter is written, the served contents have their last chapter cut back to its plan, as a planned one.
+  const history = JSON.parse(readFileSync(join(__dirname, '..', 'content', 'course', 'history-9-11.json'), 'utf8'));
+  let planned = history.chapters.find((c: { lessons?: unknown[] }) => !c.lessons?.length)?.id as string | undefined;
+  if (!planned) {
+    const { contents } = splitBook(history);
+    const last = contents.chapters[contents.chapters.length - 1] as { id: string; outline?: unknown };
+    delete last.outline;
+    planned = last.id;
+    await page.route('**/content/course/history-9-11.json', (r) => r.fulfill({ contentType: 'application/json', body: JSON.stringify(contents) }));
+  }
   await seed(page, { children: [{ name: 'Asha', birth: '2016-05' }] });
   await page.goto('/learn/child-0/book/history');
   await expect(tid(page, 'course-contents')).toBeVisible();
-  // Chapter 1 is written; the first chapter still planned is taken from the book file, so the test keeps working as
-  // more chapters are written (round 27 wrote chapter 5, which this test used to open).
-  const history = JSON.parse(readFileSync(join(__dirname, '..', 'content', 'course', 'history-9-11.json'), 'utf8'));
-  const planned = history.chapters.find((c: { lessons?: unknown[] }) => !c.lessons?.length).id as string;
   await tid(page, `chapter-${planned}`).click();
   await expect(tid(page, 'course-chapter')).toBeVisible();
   await expect(tid(page, 'chapter-planned')).toBeVisible();
@@ -114,6 +126,7 @@ test('a planned chapter shows its plan and the steps that already teach it; anot
   await expect(tid(page, 'chapter-sc-1214-c01')).toBeVisible();
   await page.goto('/learn/child-0/book/science');
   await expect(tid(page, 'chapter-sc-911-c01')).toBeVisible();
+});
 });
 
 for (const v of [

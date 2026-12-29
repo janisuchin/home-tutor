@@ -6,7 +6,7 @@ import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { expect, test, type Page } from '@playwright/test';
 import { enterPin, expectNoSeriousA11y, noHorizontalScroll, seed, tid } from './helpers';
-import { splitBookText } from '../scripts/course-split';
+import { splitBook, splitBookText } from '../scripts/course-split';
 
 const read = (f: string) => JSON.parse(readFileSync(join(__dirname, '..', f), 'utf8'));
 
@@ -43,15 +43,24 @@ test('a Hindi family reads the maths class book in Hindi: contents, a chapter an
   await expectNoSeriousA11y(page);
 });
 
+test.describe('a planned chapter in Gujarati', () => {
+  // page.route cannot see requests the service worker answers.
+  test.use({ serviceWorkers: 'block' });
 test('a Gujarati family sees a planned chapter with its plan in Gujarati', async ({ page }) => {
   // Round 39 completed the science 9-11 book (D-245): the planned chapter is taken from the first 9-11 book that
-  // still has one, and the test skips once every 9-11 book is written.
+  // still has one. Round 40 completed every book (D-247): then the served English contents of history 9-11 have
+  // their last chapter cut back to its plan, as a planned one (the service worker is blocked for this test).
   const key = ['science-9-11', 'geography-9-11', 'history-9-11'].find((k) =>
-    read(`content/course/${k}.json`).chapters.some((c: { lessons?: unknown[] }) => !c.lessons?.length));
-  test.skip(!key, 'every 9-11 book is written');
+    read(`content/course/${k}.json`).chapters.some((c: { lessons?: unknown[] }) => !c.lessons?.length)) ?? 'history-9-11';
   const gu = read(`content/i18n/course/gu-${key}.json`);
   const en = read(`content/course/${key}.json`);
-  const planned = en.chapters.filter((c: { lessons?: unknown[] }) => !c.lessons?.length).pop();
+  let planned = en.chapters.filter((c: { lessons?: unknown[] }) => !c.lessons?.length).pop();
+  if (!planned) {
+    const { contents } = splitBook(en);
+    planned = contents.chapters[contents.chapters.length - 1];
+    delete planned.outline;
+    await page.route(`**/content/course/${key}.json`, (r) => r.fulfill({ contentType: 'application/json', body: JSON.stringify(contents) }));
+  }
   const tr = gu.chapters[planned.id];
   await seed(page, { children: [{ name: 'Ira', birth: '2016-05' }] });
   await chooseLanguage(page, 'gu');
@@ -60,6 +69,7 @@ test('a Gujarati family sees a planned chapter with its plan in Gujarati', async
   await expect(tid(page, 'chapter-planned')).toContainText(tr.plan[0]);
   await expect(tid(page, 'chapter-words')).toContainText(tr.words[0].word);
   await expectNoSeriousA11y(page);
+});
 });
 
 test.describe('with the translation files replaced', () => {
