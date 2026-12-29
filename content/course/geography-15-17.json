@@ -23757,13 +23757,13 @@
       "id": "ge-1517-c16",
       "n": 16,
       "title": "Fieldwork enquiry: from question to evaluation",
-      "bigIdea": "A full enquiry links a question to theory, collects reliable physical and human data, and ends with an evidence-based conclusion and an honest evaluation.",
+      "bigIdea": "A full enquiry links a question to a geographical idea, collects reliable physical and human data with fair sampling and a risk assessment, processes and tests the data, and ends with an evidence-based conclusion and an honest evaluation of how far the methods and the sample limit it.",
       "learn": [
-        "Write a hypothesis linked to a geographical idea",
-        "Plan sampling, equipment and a risk assessment",
-        "Collect primary physical and human data",
-        "Process and present data and link the results to theory",
-        "Write an evidence-based conclusion and evaluate the methods and reliability"
+        "Turn a geographical idea, such as the Bradshaw model or distance decay, into a question, a hypothesis and a null hypothesis",
+        "Plan random, systematic and stratified sampling, the sample size, the equipment (flow meter, quadrat, clinometer) and a risk assessment",
+        "Collect and process primary physical and human data: channel measurements and discharge, percentage cover, slope angles, an environmental quality survey, pedestrian counts and a questionnaire with consent",
+        "Present fieldwork data and test a relationship with Spearman's rank correlation, worked by hand and checked",
+        "Write an evidence-based conclusion linked to theory, and evaluate accuracy, reliability, the effect of sampling and the ethics of the enquiry"
       ],
       "plan": [
         "From question to hypothesis",
@@ -23775,39 +23775,59 @@
       "words": [
         {
           "word": "hypothesis",
-          "meaning": ""
+          "meaning": "a testable statement, based on a geographical idea, that predicts a pattern or a relationship"
+        },
+        {
+          "word": "null hypothesis",
+          "meaning": "a statement that there is no relationship or difference, which a statistical test checks"
         },
         {
           "word": "risk assessment",
-          "meaning": ""
-        },
-        {
-          "word": "systematic sampling",
-          "meaning": ""
+          "meaning": "a table of each hazard, the risk it brings (who could be hurt and how likely) and how the risk is reduced"
         },
         {
           "word": "random sampling",
-          "meaning": ""
+          "meaning": "choosing sites or people so that each one has the same chance of being chosen, for example with random numbers"
+        },
+        {
+          "word": "systematic sampling",
+          "meaning": "choosing sites or people at regular intervals, such as every 1 km along a river or every tenth person who passes"
+        },
+        {
+          "word": "stratified sampling",
+          "meaning": "splitting a place or a group into parts and sampling each part in proportion to its size"
         },
         {
           "word": "flow meter",
-          "meaning": ""
+          "meaning": "an instrument with a small propeller on a rod that measures how fast water flows, usually in metres per second"
+        },
+        {
+          "word": "discharge",
+          "meaning": "the volume of water flowing past a point in a river each second: cross-sectional area × velocity, in cubic metres per second"
         },
         {
           "word": "quadrat",
-          "meaning": ""
+          "meaning": "a square frame, often 0.5 m or 1 m across, laid on the ground to sample plants or ground cover in a fixed area"
         },
         {
           "word": "clinometer",
-          "meaning": ""
+          "meaning": "an instrument that measures the angle of a slope in degrees"
+        },
+        {
+          "word": "environmental quality survey",
+          "meaning": "a survey that scores features of a place, such as litter, noise and green space, on the same scale at every site"
+        },
+        {
+          "word": "Spearman's rank correlation",
+          "meaning": "a test that ranks two sets of data and gives a number from −1 to +1 showing how strong and in which direction a relationship is"
         },
         {
           "word": "reliability",
-          "meaning": ""
+          "meaning": "how far the same method would give similar results if the enquiry were done again"
         },
         {
           "word": "accuracy",
-          "meaning": ""
+          "meaning": "how close a measurement is to the true value"
         }
       ],
       "boards": [
@@ -23835,8 +23855,1711 @@
         "gf-fieldwork-plan",
         "gf-fieldwork-present"
       ],
-      "hardPart": "Students often write a conclusion that repeats results without answering the hypothesis or judging how reliable the data were.",
-      "teachTip": "Measure a stream or a street at five points with simple home-made tools, then write the conclusion and evaluation using the headings: answer, evidence, limits, next time."
+      "hardPart": "Students often write a conclusion that repeats the results without answering the hypothesis, linking it to theory or judging how reliable the data were and how far the sample limits the answer. The river data in this chapter is made up: no river is entered or visited to measure it.",
+      "teachTip": "Use the four headings answer, evidence, limits, next time for every conclusion. For practice, measure safe stand-ins with home-made tools: the slope of a garden path with a protractor clinometer and the plant cover of a lawn with a string-and-stick quadrat, always with your grown-up, then use the made-up river data for the river work.",
+      "lessons": [
+        {
+          "id": "ge-1517-c16-l1",
+          "title": "From question to hypothesis",
+          "minutes": 50,
+          "goal": "By the end you can describe the stages of a fieldwork enquiry and how GCSE, IGCSE and A level courses assess them, choose a geographical idea to test, and turn it into a focused question, a hypothesis and a null hypothesis with clear variables.",
+          "hook": "Does a river really get wider, deeper and faster as it flows towards the sea, as the textbook model says? Do fewer people walk the streets the further you go from the centre of a town? Geography is full of ideas like these, and fieldwork is how geographers test them against real places. A good enquiry does not just collect numbers: it starts from an idea, predicts what the data should show, and then checks honestly whether the place behaves as the idea expects. In chapter 15 you built the data skills. In this chapter you use them in a full enquiry, from the first question to the final evaluation. Today you learn how to turn an idea into a hypothesis that data can test.",
+          "warmUp": {
+            "question": "From chapter 15: what is the difference between primary and secondary data?",
+            "options": [
+              "Primary data you collect yourself; secondary data was collected by someone else",
+              "Primary data is always more accurate than secondary data",
+              "Primary data is about people; secondary data is about rivers"
+            ],
+            "answer": 0,
+            "explain": "Primary data comes from your own counts, measurements and surveys; secondary data, such as a census, comes from someone else, with its source and year. Either can be more or less reliable."
+          },
+          "pages": [
+            {
+              "heading": "The stages of an enquiry, and how they are assessed",
+              "text": "Every fieldwork enquiry follows the same stages, which you met in chapter 16 of the 12-14 book: a suitable question; selecting, measuring and recording data; processing and presenting it; analysing and explaining it; reaching a conclusion; and evaluating the whole enquiry. At this level the stages are linked more tightly to geographical ideas, and the data is tested more carefully. Courses assess them in different ways. The England GCSE subject content asks for fieldwork in at least two contrasting environments, using both physical and human geography, and students answer exam questions on their own enquiries and on unseen fieldwork data. Cambridge IGCSE Geography 0460 tests the same skills in its Paper 4, Geographical Investigations (some schools take a coursework component instead), with questions on the methods, equipment, results and evaluation of investigations. The England A level that many students take next has an independent investigation, the non-examined assessment (NEA), written up as a report of about 3,000 to 4,000 words. Check your own course's specification for its exact rules: the skills in this chapter fit all of them.",
+              "board": [
+                "STAGES: question → select, measure, record → process and present → analyse and explain → conclude → evaluate",
+                "England GCSE: fieldwork in at least 2 CONTRASTING environments, PHYSICAL and HUMAN · exam questions on it",
+                "Cambridge IGCSE 0460: Paper 4, Geographical Investigations · methods, equipment, results, evaluation",
+                "England A level: independent investigation, the NEA · a report of about 3,000 to 4,000 words",
+                "check YOUR course's specification for its exact rules"
+              ],
+              "check": {
+                "question": "Which stage of an enquiry comes straight after processing and presenting the data?",
+                "options": [
+                  "Analysing and explaining it",
+                  "Choosing the question",
+                  "Measuring and recording it"
+                ],
+                "answer": 0,
+                "explain": "The order is question; select, measure and record; process and present; analyse and explain; conclude; evaluate."
+              }
+            },
+            {
+              "heading": "Starting from a geographical idea",
+              "text": "A strong enquiry tests an idea from geography, often a model or a theory. Two ideas are used widely in school fieldwork. In physical geography, the Bradshaw model describes how a river changes downstream, from its source towards its mouth: the channel width, the depth, the mean velocity and the discharge (the volume of water flowing each second) all increase, while the gradient of the channel bed and the size of the stones carried decrease. You met this model in chapter 6. In human geography, the idea of distance decay says that activity falls with distance from a central point. In a town, the busiest spot, with the most pedestrians and the highest land values, is usually near the centre of the central business district (CBD), and pedestrian numbers fall away along the streets leading out from it. Ideas like these give an enquiry a reason: you are not only describing one place, you are checking whether a general idea holds there, and explaining why if it does not.",
+              "board": [
+                "test an IDEA: a model or a theory",
+                "BRADSHAW MODEL (downstream): width ↑ · depth ↑ · mean velocity ↑ · discharge ↑ · gradient ↓ · stone size ↓",
+                "DISCHARGE = volume of water flowing past a point each second",
+                "DISTANCE DECAY: activity falls with distance from a central point",
+                "town: busiest spot near the centre of the CBD → pedestrian numbers fall along the streets leading out",
+                "the reason for the enquiry: does the IDEA hold in THIS place? if not, WHY not?"
+              ],
+              "check": {
+                "question": "According to the Bradshaw model, what happens to channel width downstream?",
+                "options": [
+                  "It increases",
+                  "It decreases",
+                  "It stays the same"
+                ],
+                "answer": 0,
+                "explain": "In the Bradshaw model, width, depth, mean velocity and discharge all increase downstream, while gradient and stone size decrease."
+              }
+            },
+            {
+              "heading": "A hypothesis and a null hypothesis",
+              "text": "A hypothesis is a testable statement, based on an idea, that predicts a pattern or a relationship. It names two variables and the direction of the link. The independent variable is the one that changes along the transect, such as distance downstream or distance from the town centre. The dependent variable is the one expected to respond, such as channel width or the pedestrian count. From the Bradshaw model: 'Channel width increases with distance downstream.' From distance decay: 'Pedestrian counts decrease with distance from the centre of the town.' A statistical test, such as Spearman's rank in lesson 4, actually checks a null hypothesis: a statement that there is no relationship. 'There is no relationship between channel width and distance downstream.' If the test shows a relationship strong enough that it is unlikely to be chance, you reject the null hypothesis, and the evidence supports your hypothesis. If not, you accept the null hypothesis for this data. A hypothesis is never proved by one enquiry; it is supported or not supported by the evidence.",
+              "board": [
+                "HYPOTHESIS: a testable statement from an idea · names 2 VARIABLES and the DIRECTION",
+                "INDEPENDENT variable: changes along the transect (distance downstream, distance from the centre)",
+                "DEPENDENT variable: expected to respond (channel width, pedestrian count)",
+                "H1: 'Channel width INCREASES with distance downstream.'",
+                "H2: 'Pedestrian counts DECREASE with distance from the centre of the town.'",
+                "NULL HYPOTHESIS: 'There is NO relationship between ...' → the test checks this",
+                "strong result, unlikely to be chance → REJECT the null → evidence SUPPORTS H · never 'proved'"
+              ],
+              "check": {
+                "question": "Which is the null hypothesis for 'Pedestrian counts decrease with distance from the centre of the town'?",
+                "options": [
+                  "There is no relationship between pedestrian counts and distance from the centre of the town",
+                  "Pedestrian counts increase with distance from the centre of the town",
+                  "The centre of the town has the most shops"
+                ],
+                "answer": 0,
+                "explain": "A null hypothesis says there is no relationship. The opposite direction is a different hypothesis, not a null one."
+              }
+            },
+            {
+              "heading": "Two contrasting environments, planned safely",
+              "text": "This chapter follows two example enquiries with made-up data, one physical and one human, so that you can practise every stage. The physical enquiry tests the Bradshaw model on a made-up stream, the Kestrel Brook, at eight sites 1 km apart. Rivers are dangerous: water can be deeper and faster than it looks, banks can collapse, and levels can rise quickly after rain. In this book a river is never entered or visited to measure it. The Kestrel Brook data is a made-up data set of the kind a trained team would collect, and you can also use published river data from a national water agency, with its source and year. The human enquiry, by Priya and Juma with their grown-up, tests distance decay in a made-up town. They take readings at six sites, 100 m apart, along a transect that follows a pedestrian street and a footpath leading out from the main square. They count people and score the environment from the pavement and the path, and they ask questions only with their grown-up and each person's consent. If you carry out your own human enquiry, choose a similar transect near home with your grown-up, away from roads, water, rail lines and edges.",
+              "board": [
+                "TWO EXAMPLE ENQUIRIES, made-up data: one PHYSICAL, one HUMAN",
+                "PHYSICAL: Bradshaw model on the made-up KESTREL BROOK · 8 sites, 1 km apart",
+                "a river is NEVER entered or visited to measure it in this book: deep, fast, collapsing banks, rising water",
+                "use the made-up data set, or PUBLISHED data from a national water agency (source and year)",
+                "HUMAN: Priya and Juma, with their grown-up · distance decay · 6 sites, 100 m apart",
+                "transect along a pedestrian street and a footpath from the main square · counts, scores, questions with CONSENT"
+              ],
+              "check": {
+                "question": "How is the river data in this chapter obtained?",
+                "options": [
+                  "It is a made-up data set, or published data from a national water agency",
+                  "The student wades into a stream to measure it",
+                  "The student stands on a riverbank alone to measure it"
+                ],
+                "answer": 0,
+                "explain": "No river is entered or visited in this chapter. The river work uses made-up data or published (secondary) data with its source and year."
+              }
+            },
+            {
+              "heading": "Sub-questions and the data you will need",
+              "text": "Once the hypothesis is written, break the main question into sub-questions, and for each one list the data that would answer it. Priya and Juma's main question is: 'To what extent does distance decay explain changes along the transect from the main square?' Their sub-questions are: How do pedestrian counts change with distance from the square? How does environmental quality change? Why do people come to each part of the transect? The first is answered with pedestrian counts at each site, the second with an environmental quality survey, and the third with a short questionnaire. Secondary data adds context: a land-use map of the town, the latest census figures for the area, and older maps or photographs that show how the centre has changed. For the Kestrel Brook, the sub-questions are: How do width and depth change downstream? How do velocity and discharge change? The data is width, depth at several points across the channel and velocity at each site. Planning the data before any fieldwork keeps the enquiry focused, and the phrase 'to what extent' invites a conclusion that weighs the evidence rather than a simple yes or no.",
+              "board": [
+                "MAIN QUESTION: 'To what extent does distance decay explain changes along the transect from the main square?'",
+                "sub-question 1: pedestrian counts with distance → PEDESTRIAN COUNTS at each site",
+                "sub-question 2: environmental quality → ENVIRONMENTAL QUALITY SURVEY",
+                "sub-question 3: why people come → QUESTIONNAIRE (consent, no personal details)",
+                "SECONDARY: land-use map · census · older maps and photos",
+                "Kestrel Brook: width and depth · velocity and discharge → width, depths across, velocity",
+                "'TO WHAT EXTENT' → weigh the evidence, not just yes or no"
+              ],
+              "check": {
+                "question": "Which data answers the sub-question 'How does environmental quality change along the transect?'",
+                "options": [
+                  "An environmental quality survey at each site",
+                  "The channel width of the Kestrel Brook",
+                  "The names of people living in the town"
+                ],
+                "answer": 0,
+                "explain": "An environmental quality survey scores the same features at each site. No enquiry ever records people's names."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Turn this idea into a hypothesis and a null hypothesis, and name the variables: 'In the Bradshaw model, the mean velocity of a river increases downstream.'",
+              "steps": [
+                "Name the independent variable: distance downstream (it changes along the river).",
+                "Name the dependent variable: mean velocity (it is expected to respond).",
+                "Write the hypothesis with a direction: 'Mean velocity increases with distance downstream.'",
+                "Write the null hypothesis: 'There is no relationship between mean velocity and distance downstream.'",
+                "Check: could the data reject the null hypothesis? Yes, if the velocities rise clearly from site to site."
+              ],
+              "answer": "Hypothesis: mean velocity increases with distance downstream. Null hypothesis: there is no relationship between mean velocity and distance downstream. Independent variable: distance downstream; dependent variable: mean velocity."
+            },
+            {
+              "problem": "Mei's first question is 'Is the town centre good?' Rewrite it as a focused enquiry question linked to a geographical idea, with two sub-questions.",
+              "steps": [
+                "Find the problems: 'good' is an opinion that cannot be measured and judges a place; no idea is tested.",
+                "Choose an idea: distance decay, activity falling away from the centre of the CBD.",
+                "Choose what to measure along a safe transect: pedestrian counts and environmental quality.",
+                "Write the main question with 'to what extent', so the answer weighs the evidence.",
+                "Add one sub-question for each kind of data."
+              ],
+              "answer": "'To what extent do pedestrian counts and environmental quality change with distance from the centre of the town, as distance decay suggests?' Sub-questions: How do pedestrian counts change with distance? How does environmental quality change with distance?"
+            },
+            {
+              "problem": "Ade wants to test the Bradshaw model by measuring a stream near his home. Plan a safe way for him to do the enquiry.",
+              "steps": [
+                "Name the hazard: a stream can be deeper and faster than it looks, banks can collapse and levels can rise after rain.",
+                "Apply the rule of this book: a river is never entered or visited to measure it.",
+                "Choose safe data: the made-up Kestrel Brook data set, or published river data from a national water agency, with its source and year.",
+                "Keep the same method: the same variables (width, depth, velocity) at sites spaced along the river.",
+                "Plan a human enquiry near home with his grown-up for the fieldwork outside, along a path away from water, roads, rail lines and edges."
+              ],
+              "answer": "Ade uses the made-up or published river data for the Bradshaw test and does not visit the stream. His own outdoor fieldwork is a human enquiry along a safe path near home, with his grown-up."
+            }
+          ],
+          "together": [
+            {
+              "question": "Together, choose one geographical idea from this book that could be tested near home safely, without visiting water. Which is suitable?",
+              "options": [
+                "Distance decay: pedestrian counts fall with distance from a town centre, measured along a footpath with the grown-up",
+                "Channel width increases downstream, measured by wading into a local river",
+                "Coastal erosion, measured at the foot of a cliff"
+              ],
+              "answer": 0,
+              "explain": "A human transect along footpaths, with the grown-up, is safe. Rivers and cliffs are never visited for fieldwork in this book; use made-up or published data for them."
+            },
+            {
+              "question": "Rahul writes: 'Hypothesis: there is a relationship between distance and pedestrians.' How could he improve it?",
+              "options": [
+                "Give the direction and the place: 'Pedestrian counts decrease with distance from the centre of the town'",
+                "Make it shorter: 'Pedestrians and distance'",
+                "Turn it into a question: 'Are there pedestrians?'"
+              ],
+              "answer": 0,
+              "explain": "A good hypothesis names both variables, the direction of the link and the place, so the data can clearly support it or not."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What does a null hypothesis state?",
+              "options": [
+                "That there is no relationship or difference",
+                "That the hypothesis has been proved",
+                "That the data is wrong"
+              ],
+              "answer": 0,
+              "explain": "A null hypothesis says there is no relationship. A statistical test checks whether the data is strong enough to reject it."
+            },
+            {
+              "question": "In the hypothesis 'Channel width increases with distance downstream', which is the dependent variable?",
+              "options": [
+                "Channel width",
+                "Distance downstream",
+                "The name of the river"
+              ],
+              "answer": 0,
+              "explain": "Channel width is expected to respond as distance downstream changes, so it is the dependent variable."
+            },
+            {
+              "question": "According to the Bradshaw model, what happens to the size of the stones carried by a river downstream?",
+              "options": [
+                "It decreases",
+                "It increases",
+                "It stays the same"
+              ],
+              "answer": 0,
+              "explain": "Stones are worn smaller as they are carried, so their size decreases downstream, while width, depth, velocity and discharge increase."
+            },
+            {
+              "question": "What does distance decay predict for pedestrian counts along a transect leading out of a town centre?",
+              "options": [
+                "They fall with distance from the centre",
+                "They rise with distance from the centre",
+                "They are the same at every site"
+              ],
+              "answer": 0,
+              "explain": "Distance decay says activity falls with distance from a central point, so pedestrian counts are expected to fall."
+            },
+            {
+              "question": "Which wording invites a conclusion that weighs the evidence?",
+              "options": [
+                "To what extent ...?",
+                "Is it true that ...?",
+                "Does the town have ...?"
+              ],
+              "answer": 0,
+              "explain": "'To what extent' asks how far the evidence supports an idea, which leads to a balanced conclusion rather than a yes or a no."
+            },
+            {
+              "question": "Why does this book never send students to a river to measure it?",
+              "options": [
+                "Water can be deeper and faster than it looks, banks can collapse and levels can rise quickly",
+                "Rivers have no data worth collecting",
+                "River data can only be collected at night"
+              ],
+              "answer": 0,
+              "explain": "Rivers are dangerous places for fieldwork at home. The river work in this chapter uses made-up or published data instead."
+            },
+            {
+              "question": "Which course has an independent investigation called the non-examined assessment (NEA)?",
+              "options": [
+                "The England A level in geography",
+                "The England GCSE, as its only assessment",
+                "None: no course has one"
+              ],
+              "answer": 0,
+              "explain": "The England A level includes an independent investigation, the NEA. GCSE fieldwork in England is assessed through exam questions."
+            },
+            {
+              "question": "A test gives a strong relationship that is unlikely to be chance. What happens to the null hypothesis?",
+              "options": [
+                "It is rejected, so the evidence supports the hypothesis",
+                "It is proved true",
+                "It becomes the main question"
+              ],
+              "answer": 0,
+              "explain": "A strong result that is unlikely to come from chance lets you reject the null hypothesis. The hypothesis is then supported, not proved."
+            }
+          ],
+          "remember": [
+            "The stages: question; select, measure and record; process and present; analyse and explain; conclude; evaluate.",
+            "Start from an idea: the Bradshaw model (width, depth, velocity and discharge rise downstream) or distance decay (activity falls with distance from a centre).",
+            "A hypothesis names two variables and a direction; a null hypothesis says there is no relationship, and a test checks it.",
+            "A hypothesis is supported or not supported, never proved by one enquiry.",
+            "Break the main question into sub-questions and plan the data for each; 'to what extent' invites a weighed conclusion.",
+            "In this book a river is never entered or visited: use made-up or published river data, and do human fieldwork near home with your grown-up."
+          ],
+          "activity": {
+            "title": "My enquiry plan: idea, question and hypotheses",
+            "materials": [
+              "a large sheet of paper for the enquiry plan",
+              "a pencil and a ruler",
+              "a map of your local area, or a sketch map drawn with your grown-up"
+            ],
+            "steps": [
+              "Write the two example ideas at the top: the Bradshaw model and distance decay. Add one more idea you know from this book, if you like.",
+              "For the human enquiry, choose with your grown-up a safe transect near home along a footpath, a path or a pedestrian street, away from roads, water, rail lines and edges, or use Priya and Juma's made-up town.",
+              "Write the main question with 'to what extent', then two or three sub-questions.",
+              "For each sub-question, write a hypothesis with a direction, its null hypothesis, and the independent and dependent variables.",
+              "List the primary and secondary data you need for each sub-question. Keep the sheet for lesson 2."
+            ],
+            "safety": "This is a planning activity at the table. Your grown-up agrees every place before any visit, and no river or other water is ever visited for this chapter."
+          },
+          "tutor": {
+            "prepare": "Paper, a pencil, a ruler and a local map. Read the pages and examples yourself (15 minutes). If your student follows a particular course, look up its specification together on its official site: the skills here fit GCSE, IGCSE and A level, but the exact rules differ. Choose a possible human transect near home that is safe: along pedestrian streets, footpaths and park paths, away from roads, water, rail lines and edges. The river work uses only the made-up data in this chapter or published data. Answers: example 1's variables are distance downstream (independent) and mean velocity (dependent).",
+            "steps": [
+              "Ask the warm-up question and read the hook. Ask: what idea from geography would you most like to test?",
+              "Read page 1. Ask the student to put the six stages in order without looking.",
+              "Read page 2. Ask: what does each arrow in the Bradshaw model mean in words?",
+              "Read page 3 and work through example 1. Ask the student to write a null hypothesis for the distance decay hypothesis.",
+              "Read page 4 and work through example 3. Agree together that no river or water will be visited.",
+              "Read page 5 and work through example 2.",
+              "Do the together questions and the practice.",
+              "Start the enquiry plan in the activity."
+            ],
+            "mistakes": [
+              "Writing a hypothesis with no direction ('there is a relationship') or no place.",
+              "Mixing up the independent and dependent variables.",
+              "Saying that a hypothesis is proved, rather than supported or not supported.",
+              "Planning to measure a real river: in this book river data is made up or published.",
+              "Choosing an opinion question ('Is the centre good?') that judges a place and cannot be measured."
+            ],
+            "ifStuck": "Use the pattern 'As ... increases, ... increases (or decreases).' Fill in the first gap with what changes along the transect (distance) and the second with what you will measure (width, pedestrians). Then write 'There is no relationship between ... and ...' for the null hypothesis.",
+            "stretch": "Ask: the Bradshaw model predicts that the gradient of the channel bed decreases downstream while velocity increases. Why might a river flow faster downstream even though it is less steep? (Downstream the channel is wider and deeper, so a smaller share of the water touches the bed and banks and less energy is lost to friction, and there is more water: these can outweigh the gentler gradient.)"
+          }
+        },
+        {
+          "id": "ge-1517-c16-l2",
+          "title": "Planning: sampling, equipment and risk",
+          "minutes": 50,
+          "goal": "By the end you can choose point, line and area sampling with random, systematic or stratified methods, justify a sample size and the number of repeat readings, describe how a flow meter, a float, a quadrat and a clinometer are used, and write a risk assessment that names each hazard, its risk and how the risk is reduced.",
+          "hook": "Two students study the same town. One counts pedestrians at three spots she likes on one sunny afternoon; the other counts at ten sites spaced evenly along a transect, at three set times, on two different days. Their graphs may look alike, but only one can be trusted to stand for the town. Planning decides that before any data is collected: where and when to sample, how many readings to take, which equipment to use, and how to keep everyone safe. Examiners ask about each of these choices, and the evaluation in lesson 5 judges them. Today you plan the two example enquiries.",
+          "warmUp": {
+            "question": "From lesson 1: in the hypothesis 'Pedestrian counts decrease with distance from the centre of the town', which is the independent variable?",
+            "options": [
+              "Distance from the centre of the town",
+              "The pedestrian count",
+              "The weather on the day"
+            ],
+            "answer": 0,
+            "explain": "Distance changes along the transect and is chosen by the planner, so it is the independent variable. The pedestrian count is expected to respond."
+          },
+          "pages": [
+            {
+              "heading": "Sampling: methods and frameworks",
+              "text": "You met random, systematic and stratified sampling at ages 12-14. Random sampling gives every site or person the same chance of selection, for example with random numbers from a table or a calculator, and so avoids the planner's bias, though sites may bunch by chance. Systematic sampling takes readings at regular intervals, which spreads them evenly but may miss features between sites or fall into a pattern of its own. Stratified sampling splits the place or group into parts and samples each part in proportion, so that small parts are not missed. Each method can be applied in three frameworks. Point sampling uses single spots, such as random grid points on a map. Line sampling uses a transect: readings at set points along a line, such as every 1 km along a river or every 100 m along a footpath. Area sampling uses small areas, such as quadrats on a lawn. The Kestrel Brook enquiry uses systematic line sampling, with eight sites 1 km apart. Priya and Juma use systematic line sampling along their transect, and stratified sampling for the times of their questionnaire.",
+              "board": [
+                "RANDOM: same chance for every site or person · avoids bias · sites may BUNCH",
+                "SYSTEMATIC: regular intervals · even spread · may MISS features or follow a hidden pattern",
+                "STRATIFIED: parts in PROPORTION · small parts are not missed · need to know the shares",
+                "POINT (single spots) · LINE (a transect) · AREA (quadrats)",
+                "Kestrel Brook: SYSTEMATIC LINE, 8 sites, 1 km apart",
+                "Priya and Juma: SYSTEMATIC LINE, 6 sites, 100 m apart · STRATIFIED times for the questionnaire"
+              ],
+              "check": {
+                "question": "Placing quadrats at random points on a lawn is which kind of sampling?",
+                "options": [
+                  "Random area sampling",
+                  "Systematic line sampling",
+                  "Stratified point sampling"
+                ],
+                "answer": 0,
+                "explain": "A quadrat samples a small area, and random points give each spot the same chance, so it is random area sampling."
+              }
+            },
+            {
+              "heading": "Sample size, repeats and timing",
+              "text": "A larger sample is usually more reliable, because one unusual value has less effect on the result. But time, safety and equipment limit how much can be collected, so the plan must balance them and say why. Three rules help. First, take enough sites for the analysis you plan: a relationship tested with Spearman's rank needs enough pairs of values, and many school courses suggest about 10 or more, because with very few pairs even a strong result may come from chance. Second, repeat readings at each site and take the mean: three float timings or three flow meter readings at the same spot give a more reliable velocity than one. Third, control the timing: collect data at similar times and in similar conditions, and record the time, the weather and anything unusual, such as an event in the town or heavy rain the day before, which can raise a river's level for days. Before the real survey, run a pilot: a short trial of each method, which shows whether a question is unclear or a five-minute count is long enough.",
+              "board": [
+                "LARGER sample → more RELIABLE · but time, safety and equipment limit it → JUSTIFY the size",
+                "Spearman's rank: many courses suggest about 10 or more PAIRS · very few pairs → may be CHANCE",
+                "REPEAT readings at each site → take the MEAN (e.g. 3 float timings)",
+                "TIMING: similar times and conditions · record time, weather, events, recent rain",
+                "PILOT: a short trial of every method before the real survey"
+              ],
+              "check": {
+                "question": "Why take three float timings at each site rather than one?",
+                "options": [
+                  "The mean of repeated readings is more reliable than a single reading",
+                  "Because a single timing is always exactly right",
+                  "So the river has time to slow down"
+                ],
+                "answer": 0,
+                "explain": "Each timing has some error, such as reaction time. Taking the mean of several readings lowers the effect of any one error."
+              }
+            },
+            {
+              "heading": "River equipment, described",
+              "text": "River measurements are taken by trained teams, and in this chapter you only read about them and use made-up readings. Width is measured with a tape stretched across the channel from the water's edge on one bank to the water's edge on the other. Depth is measured with a metre rule at several evenly spaced points across the channel, and the mean depth is worked out. Velocity, the speed of the water, can be measured in two ways. A flow meter has a small propeller, called an impeller, on the end of a rod. The rod is held in the water with the impeller facing upstream; the flowing water turns the impeller, and the meter shows the speed in metres per second, or a count of turns that a chart converts to a speed. The float method is simpler: a floating object is timed over a measured distance, such as 10 m, and velocity = distance ÷ time. A float shows only the speed at the surface, which is usually faster than the water near the bed, so it gives a rough figure. Stone size is measured with a ruler or callipers on a sample of stones.",
+              "board": [
+                "TRAINED TEAMS measure rivers · in this chapter: DESCRIBED only, with MADE-UP readings",
+                "WIDTH: a tape from the water's edge to the water's edge",
+                "DEPTH: a metre rule at evenly spaced points across → MEAN depth",
+                "FLOW METER: an IMPELLER on a rod, facing upstream → speed in m/s (or turns → a chart)",
+                "FLOAT: time over a measured distance · VELOCITY = distance ÷ time · surface only → rough",
+                "STONE SIZE: a ruler or callipers on a sample of stones"
+              ],
+              "check": {
+                "question": "A float travels 10 m in 25 seconds. What is its velocity?",
+                "options": [
+                  "0.4 m/s",
+                  "2.5 m/s",
+                  "250 m/s"
+                ],
+                "answer": 0,
+                "explain": "Velocity = distance ÷ time = 10 ÷ 25 = 0.4 m/s. Check: 0.4 × 25 = 10 m."
+              }
+            },
+            {
+              "heading": "Quadrats, clinometers and human equipment",
+              "text": "A quadrat is a square frame laid on the ground to sample plants or ground cover in a fixed area. A common size is 0.5 m by 0.5 m, divided by string into 25 small squares, so each small square is 4% of the quadrat. Percentage cover is estimated by counting the small squares that are more than half covered by a plant and multiplying by 4. A clinometer measures the angle of a slope in degrees. One person stands at the bottom of a slope section and another at the top, or two poles marked at the same height are used; the clinometer is held at eye height or at the mark, and pointed along the line between them, and the angle is read. A simple clinometer can be made from a protractor with a weighted string hanging from its centre: when the straight edge is level the string hangs at 90°, so the slope angle is the difference between the reading and 90°. For human geography, the equipment is simpler: a recording sheet, a clipboard, a tally counter or tally marks, a watch kept by the grown-up, and the survey and questionnaire sheets.",
+              "board": [
+                "QUADRAT: square frame, often 0.5 m × 0.5 m, 25 small squares → each = 4%",
+                "PERCENTAGE COVER: squares more than half covered × 4",
+                "CLINOMETER: slope ANGLE in degrees · sight from bottom to top at the same height (eye or pole mark)",
+                "protractor clinometer: string hangs at 90° when level → SLOPE = difference between reading and 90°",
+                "HUMAN: recording sheet · clipboard · tally counter or tally marks · watch (kept by the grown-up)"
+              ],
+              "check": {
+                "question": "In a 25-square quadrat, 9 squares are more than half covered by grass. What is the percentage cover?",
+                "options": [
+                  "36%",
+                  "9%",
+                  "25%"
+                ],
+                "answer": 0,
+                "explain": "Each small square is 4% of the quadrat, so 9 × 4 = 36%."
+              }
+            },
+            {
+              "heading": "A risk assessment",
+              "text": "A risk assessment is written before any fieldwork and taken on the visit. For each hazard it records the risk, meaning who could be hurt and how likely that is, and how the risk is reduced. Write it calmly and specifically. The first and safest step is choosing safe places: in this chapter no river or other water is visited, so the river hazards (deep or fast water, slippery or collapsing banks, rising levels after rain) are removed completely by using made-up or published data. Edges, quarries, building sites and rail lines are also avoided. For Priya and Juma's transect, the hazards are: traffic where the transect meets roads, so they stay on the pedestrian street and the footpath, stand well back from any kerb, and never cross a road to take a reading; crowds and getting separated, so they stay with their grown-up and agree a plan; weather, so they wear hats, use shade and carry water on a sunny day and do not go in storms; litter, which they look at but never touch, as only the grown-up picks it up, with gloves or a litter picker; and talking to people, which happens only with the grown-up beside them and each person's consent.",
+              "board": [
+                "| HAZARD | RISK (who could be hurt, how likely) | HOW REDUCED |",
+                "rivers and water: deep or fast water, collapsing banks, rising levels | REMOVED: made-up or published data only",
+                "traffic | everyone, low if controlled | pedestrian street and footpath · well back from any kerb · never cross to read",
+                "crowds, separation | the student | stay with the grown-up · agree a plan",
+                "sun or storms | everyone | hats, shade, water · no visit in storms",
+                "litter | the student | look, never touch · only the grown-up picks up, with gloves or a litter picker",
+                "people | the people asked and the student | only with the grown-up · consent · anyone may stop"
+              ],
+              "check": {
+                "question": "How is the risk from deep or fast water reduced in this chapter's river enquiry?",
+                "options": [
+                  "It is removed: no river is visited, and the data is made up or published",
+                  "Students wear boots and wade in slowly",
+                  "Students measure only on calm days, on their own"
+                ],
+                "answer": 0,
+                "explain": "The safest way to reduce a serious hazard is to remove it. In this chapter the river data is made up or published, so nobody goes near the water."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "In a pilot, Priya and Juma counted 120 people in the morning, 150 at midday and 30 in the afternoon at the main square (example results). They plan 30 questionnaires in total, stratified by time of day. How many should they try to do at each time?",
+              "steps": [
+                "Find the total count: 120 + 150 + 30 = 300 people.",
+                "Find each share: morning 120 ÷ 300 = 40%, midday 150 ÷ 300 = 50%, afternoon 30 ÷ 300 = 10%.",
+                "Apply the shares to 30: 40% of 30 = 12, 50% of 30 = 15, 10% of 30 = 3.",
+                "Check the total: 12 + 15 + 3 = 30.",
+                "Note in the method: people who decline are not replaced by asking someone you choose; you ask the next person who passes, with the grown-up, until each time has its number or the time runs out."
+              ],
+              "answer": "12 in the morning, 15 at midday and 3 in the afternoon, so the questionnaire sample matches when people are actually there."
+            },
+            {
+              "problem": "Made-up readings for site 4 of the Kestrel Brook: a float took 19, 20 and 21 seconds to travel 10 m. A flow meter at the same site read 0.48, 0.52 and 0.50 m/s. Find the mean velocity by each method and compare them.",
+              "steps": [
+                "Float: mean time = (19 + 20 + 21) ÷ 3 = 60 ÷ 3 = 20 s.",
+                "Float velocity = 10 ÷ 20 = 0.5 m/s.",
+                "Flow meter: mean = (0.48 + 0.52 + 0.50) ÷ 3 = 1.50 ÷ 3 = 0.50 m/s.",
+                "Compare: both give 0.50 m/s here. On many days the float gives a higher figure, because the surface flows faster than the water near the bed.",
+                "Check the float the other way: 0.5 m/s × 20 s = 10 m."
+              ],
+              "answer": "Both methods give a mean velocity of 0.50 m/s at site 4 (made-up readings). The flow meter measures at a chosen depth; the float measures only the surface."
+            },
+            {
+              "problem": "Priya's first plan says: 'Hazard: traffic. Risk: high. Reduce it: be careful.' Rewrite the row so that it is specific.",
+              "steps": [
+                "Say where the hazard is: traffic on the roads that cross the transect, and at its end.",
+                "Say who could be hurt: everyone in the group.",
+                "List specific actions: stay on the pedestrian street and the footpath; stand well back from any kerb; never cross a road to take a reading; the grown-up chooses each standing spot.",
+                "Re-judge the risk with these actions: low.",
+                "Check: could someone follow this row on the day without asking what 'be careful' means? Yes."
+              ],
+              "answer": "Hazard: traffic on roads crossing or near the transect. Risk: everyone in the group; low with these controls. Reduce: stay on the pedestrian street and footpath, stand well back from any kerb, never cross a road to take a reading, and the grown-up chooses each spot."
+            }
+          ],
+          "together": [
+            {
+              "question": "Together, choose the sampling for counting plant cover on a lawn that is half in sun and half in shade. Which plan is fairest?",
+              "options": [
+                "Stratified: the same number of random quadrats in the sunny half and in the shady half",
+                "All quadrats in the sunny half, where it is pleasant to work",
+                "One quadrat in the middle of the lawn"
+              ],
+              "answer": 0,
+              "explain": "Two clear parts of equal size get equal shares of quadrats, placed randomly in each. Working only where it is pleasant is biased, and one quadrat is too small a sample."
+            },
+            {
+              "question": "Together, write one more row for your own risk assessment. Which row is written specifically?",
+              "options": [
+                "Uneven path | everyone | walk, never run; stop walking to write; the grown-up checks the route first",
+                "Uneven path | someone | take care",
+                "Uneven path | nobody | nothing to do"
+              ],
+              "answer": 0,
+              "explain": "A good row names who could be hurt and gives actions that anyone could follow on the day."
+            }
+          ],
+          "practice": [
+            {
+              "question": "Which sampling method has the weakness that features lying between its evenly spaced sites may be missed?",
+              "options": [
+                "Systematic sampling",
+                "Random sampling",
+                "Stratified sampling"
+              ],
+              "answer": 0,
+              "explain": "Systematic sampling takes readings at regular intervals, so a feature between two sites, such as a narrow section, may be missed."
+            },
+            {
+              "question": "What is a transect?",
+              "options": [
+                "A line along which readings are taken at set points",
+                "A square frame for sampling plants",
+                "An instrument for measuring slopes"
+              ],
+              "answer": 0,
+              "explain": "A transect is a line of sampling points. A quadrat is the square frame, and a clinometer measures slopes."
+            },
+            {
+              "question": "Why do many courses suggest about 10 or more pairs for a Spearman's rank test?",
+              "options": [
+                "With very few pairs, even a strong result may come from chance",
+                "The formula cannot be used with fewer than 10 pairs",
+                "Spearman's rank gives whole numbers only when there are fewer than 10 pairs"
+              ],
+              "answer": 0,
+              "explain": "The formula works with any number of pairs, but a strong result from very few pairs could easily happen by chance, so more pairs give a more reliable test."
+            },
+            {
+              "question": "A float travels 10 m in 40 seconds. What is its velocity?",
+              "options": [
+                "0.25 m/s",
+                "4 m/s",
+                "0.4 m/s"
+              ],
+              "answer": 0,
+              "explain": "Velocity = distance ÷ time = 10 ÷ 40 = 0.25 m/s."
+            },
+            {
+              "question": "How is a flow meter held in the water?",
+              "options": [
+                "With the impeller facing upstream",
+                "With the impeller facing downstream",
+                "Lying flat on the river bed"
+              ],
+              "answer": 0,
+              "explain": "The impeller faces upstream so the water flows straight into it and turns it. Trained teams take these readings; in this chapter they are described only."
+            },
+            {
+              "question": "In a 25-square quadrat, 14 squares are more than half covered by clover. What is the percentage cover?",
+              "options": [
+                "56%",
+                "14%",
+                "28%"
+              ],
+              "answer": 0,
+              "explain": "Each small square is 4%, so 14 × 4 = 56%."
+            },
+            {
+              "question": "A protractor clinometer reads 84° when sighted up a garden path. What is the slope angle?",
+              "options": [
+                "6°",
+                "84°",
+                "174°"
+              ],
+              "answer": 0,
+              "explain": "The string hangs at 90° on level ground, so the slope angle is the difference: 90° − 84° = 6°."
+            },
+            {
+              "question": "What is the best way to reduce a serious hazard, such as deep water?",
+              "options": [
+                "Remove it by choosing a method that avoids the place, such as using published data",
+                "Write 'be careful' in the risk assessment",
+                "Visit only when nobody else is there"
+              ],
+              "answer": 0,
+              "explain": "Removing the hazard is safest. In this chapter river data is made up or published, so nobody goes near water."
+            }
+          ],
+          "remember": [
+            "Random avoids bias, systematic spreads evenly, stratified includes every part in proportion; use point, line or area frameworks.",
+            "Justify the sample size; many courses suggest about 10 or more pairs for Spearman's rank; repeat readings and take the mean; run a pilot.",
+            "River equipment is described only: tape for width, metre rule for depth, a flow meter (impeller facing upstream) or a float (velocity = distance ÷ time).",
+            "Quadrat cover: squares more than half covered × 4 in a 25-square quadrat; clinometer slope = difference from 90° on a protractor clinometer.",
+            "A risk assessment names each hazard, its risk and specific ways to reduce it; removing a hazard, such as visiting no river, is safest."
+          ],
+          "activity": {
+            "title": "Make a clinometer and measure a garden path",
+            "materials": [
+              "a protractor with a small hole at the centre of its straight edge, or a paper protractor glued to card",
+              "a piece of string about 20 cm long and a small weight, such as an eraser or a metal washer",
+              "a drinking straw and sticky tape",
+              "two sticks or canes of the same length, or two people of similar eye height",
+              "a pencil and a recording sheet"
+            ],
+            "steps": [
+              "Tape the straw along the straight edge of the protractor, so you can sight along it.",
+              "Tie the string through the centre hole and tie the weight to its other end, so the string hangs freely across the scale.",
+              "Hold the protractor level on a table and check that the string hangs at 90°.",
+              "With your grown-up, stand the two sticks upright at the bottom and the top of a short, gentle garden path or playground slope. Sight along the straw from the top of the lower stick to the top of the upper stick.",
+              "Ask your grown-up to read where the string crosses the scale while you hold still. The slope angle is the difference between that reading and 90°.",
+              "Take three readings, find the mean, and write it with the place and the date."
+            ],
+            "safety": "Work only with your grown-up, on a short, gentle garden path or playground slope near home: never on or beside a road, on steps, or near an edge, a drop, water or a rail line. Stand still while you sight, and look where you walk. Never look at the Sun, not even through dark glasses, sunglasses, binoculars, a telescope, a camera or a phone, and never through a lens or in a mirror; never point the straw towards the Sun. Keep the small weight away from young children, and wear a hat and use shade on a sunny day."
+          },
+          "tutor": {
+            "prepare": "A protractor with a centre hole, string, a small weight, a straw, tape and two equal sticks. Read the pages and examples yourself (15 minutes). Choose a short, gentle garden path or playground slope with no road, steps, edge or water near it. Answers: page 3 check 0.4 m/s; page 4 check 36%; example 1 is 12, 15 and 3; example 2 is 0.50 m/s by both methods; practice 4 is 0.25 m/s; practice 6 is 56%; practice 7 is 6°.",
+            "steps": [
+              "Ask the warm-up question and read the hook. Ask: which of the two students would you trust, and why?",
+              "Read page 1. Ask the student to give one example each of point, line and area sampling.",
+              "Read page 2 and work through example 1. Ask: why match the questionnaire times to when people are there?",
+              "Read page 3 and work through example 2. Ask: why might a float read faster than a flow meter?",
+              "Read page 4. Make the clinometer from the activity together and check it reads 90° when level.",
+              "Read page 5 and work through example 3. Write the student's own risk assessment table for their transect.",
+              "Do the together questions and the practice.",
+              "Do the clinometer activity on the safe path you chose."
+            ],
+            "mistakes": [
+              "Calling any spread of sites 'random' when the student chose them: random needs random numbers.",
+              "Taking a single reading at each site instead of repeating and taking the mean.",
+              "Dividing time by distance for velocity: velocity = distance ÷ time.",
+              "Reading the protractor clinometer's figure as the slope angle, instead of the difference from 90°.",
+              "Writing vague risk rows such as 'be careful', or planning to visit a river."
+            ],
+            "ifStuck": "For sampling, use a tray of 20 coins: pick 5 with eyes shut (random), every fourth one in a row (systematic), and, if 12 are one kind and 8 another, 3 of the first kind and 2 of the second (stratified, in proportion: 60% and 40% of 5). For velocity, roll a ball 2 m across the floor and time it: 2 m in 4 s is 0.5 m/s.",
+            "stretch": "Ask: a path slopes at 6° and its two ends are 10 m apart measured horizontally, as on a map. If tan 6° is about 0.105, about how much higher is the top than the bottom? (10 × 0.105 ≈ 1.05 m, about 1 m. This uses the trigonometry from the maths book.)"
+          }
+        },
+        {
+          "id": "ge-1517-c16-l3",
+          "title": "Collecting physical and human data",
+          "minutes": 50,
+          "goal": "By the end you can process made-up river measurements into mean depth, cross-sectional area and discharge, estimate percentage cover with a quadrat, record slope angles, carry out an environmental quality survey and pedestrian counts the same way at every site, design and ask a questionnaire with consent and no personal details, and choose secondary data with its source and year.",
+          "hook": "On fieldwork, the quality of the data is decided in the moment it is written down. A depth read from the wrong side of a ripple, a count started a minute late, a question that pushes people towards one answer: each one weakens the conclusion before any graph is drawn. Good fieldworkers use the same method at every site, record everything at once, and treat the people and places they study with respect. Today you work with the Kestrel Brook's made-up river data and Priya and Juma's transect data, and you practise the safe methods at home.",
+          "warmUp": {
+            "question": "From lesson 2: a float travels 10 m in 20 seconds. What is its velocity?",
+            "options": [
+              "0.5 m/s",
+              "2 m/s",
+              "200 m/s"
+            ],
+            "answer": 0,
+            "explain": "Velocity = distance ÷ time = 10 ÷ 20 = 0.5 m/s."
+          },
+          "pages": [
+            {
+              "heading": "River channel data and discharge",
+              "text": "At each river site, a trained team measures the width, the depth at several points across the channel and the velocity. From these, three values are worked out. The mean depth is the sum of the depth readings divided by the number of readings. The cross-sectional area, the area of the water seen in a slice across the channel, is roughly width × mean depth, in square metres. The discharge is cross-sectional area × velocity, in cubic metres per second (m³/s), often called cumecs. Take made-up site 4 of the Kestrel Brook. The width is 3.1 m. Depths at five evenly spaced points across are 0.10, 0.22, 0.30, 0.26 and 0.12 m, so the mean depth is 1.00 ÷ 5 = 0.20 m. The area is 3.1 × 0.20 = 0.62 m². The mean velocity, from lesson 2, is 0.50 m/s, so the discharge is 0.62 × 0.50 = 0.31 m³/s. This simple method slightly over-estimates the area, because the depth readings are all taken away from the banks, where the water is shallowest, so the mean depth is a little too high. The board gives the full made-up data set for all eight sites.",
+              "board": [
+                "MEAN DEPTH = sum of depths ÷ number of readings · AREA ≈ width × mean depth (m²)",
+                "DISCHARGE = area × velocity (m³/s, 'cumecs')",
+                "site 4 (made-up): width 3.1 m · depths 0.10, 0.22, 0.30, 0.26, 0.12 → mean 0.20 m → area 0.62 m² → Q = 0.62 × 0.50 = 0.31 m³/s",
+                "KESTREL BROOK (made-up) · distance (km): 1, 2, 3, 4, 5, 6, 7, 8",
+                "width (m): 1.8, 2.4, 2.2, 3.1, 3.6, 3.4, 4.5, 5.0 · mean depth (m): 0.12, 0.15, 0.16, 0.20, 0.22, 0.26, 0.28, 0.32",
+                "velocity (m/s): 0.30, 0.34, 0.38, 0.50, 0.46, 0.55, 0.60, 0.64",
+                "discharge (m³/s, rounded): 0.06, 0.12, 0.13, 0.31, 0.36, 0.49, 0.76, 1.02"
+              ],
+              "check": {
+                "question": "A made-up site has a cross-sectional area of 0.8 m² and a velocity of 0.25 m/s. What is the discharge?",
+                "options": [
+                  "0.2 m³/s",
+                  "3.2 m³/s",
+                  "1.05 m³/s"
+                ],
+                "answer": 0,
+                "explain": "Discharge = area × velocity = 0.8 × 0.25 = 0.2 m³/s. Adding them, or dividing, gives a wrong figure."
+              }
+            },
+            {
+              "heading": "Plant cover and slope angles, with safe stand-ins",
+              "text": "Plant cover and slopes are measured in many physical enquiries, such as on a hillside or across a park. You can practise both safely near home with your grown-up. For plant cover, make a quadrat from four sticks and string on a lawn or on park grass: a square 0.5 m by 0.5 m, with more string dividing it into 25 small squares. Lay it at random points, chosen with random numbers, and count the squares more than half covered by grass, clover or other plants. Each square is 4%. Write each result straight away. For slopes, use the protractor clinometer from lesson 2 on a short, gentle garden path or playground slope, never a road, steps or an edge. Take three readings and use the mean. Take made-up results from one lawn that is half in sun and half in shade, with five random quadrats in each half: grass cover in the sunny half was 76, 84, 68, 80 and 72%, a mean of 76%; in the shady half it was 40, 52, 36, 48 and 44%, a mean of 44%. The difference suggests that light affects grass cover, which an enquiry could test further.",
+              "board": [
+                "QUADRAT on a LAWN or park grass (with your grown-up): sticks and string, 0.5 m × 0.5 m, 25 squares (each 4%)",
+                "RANDOM points · count squares more than half covered · write each result at once",
+                "SLOPE: protractor clinometer on a short, gentle garden path or playground slope · never a road, steps or an edge · 3 readings → mean",
+                "made-up lawn results · SUNNY half: 76, 84, 68, 80, 72% → mean 380 ÷ 5 = 76%",
+                "SHADY half: 40, 52, 36, 48, 44% → mean 220 ÷ 5 = 44%",
+                "the difference SUGGESTS light affects grass cover → test further"
+              ],
+              "check": {
+                "question": "Five quadrats give grass cover of 40, 52, 36, 48 and 44%. What is the mean?",
+                "options": [
+                  "44%",
+                  "52%",
+                  "220%"
+                ],
+                "answer": 0,
+                "explain": "The total is 40 + 52 + 36 + 48 + 44 = 220, and 220 ÷ 5 = 44%."
+              }
+            },
+            {
+              "heading": "Environmental quality and pedestrian counts",
+              "text": "Priya and Juma use an environmental quality survey with six features, each scored on a bipolar scale from −2 to +2, with a description at each end: litter (a lot, −2, to none, +2), noise (very noisy to very quiet), vehicles (many close by to none), green space (none to many trees and plants), seating and shade (none to plenty) and space to walk (very crowded to spacious). The total runs from −12 to +12. Because scores are partly opinion, both of them score every site on their own and use the mean, and they agree the descriptions in a pilot first. They score features of the surroundings only, never the people, their homes or how they live. For pedestrian counts, they stand at each site with their grown-up, on the pedestrian street or the footpath, well back from any kerb, and count everyone passing in both directions for five minutes, three times in the day at set times, and use the mean. Their made-up results for sites at 100, 200, 300, 400, 500 and 600 m from the main square: mean pedestrians 52, 40, 41, 25, 18 and 18; mean environmental quality −6, −3, −4, 0, 3 and 5.",
+              "board": [
+                "BIPOLAR SCALE −2 to +2 · 6 features: litter · noise · vehicles · green space · seating and shade · space to walk",
+                "total from −12 to +12 · two scorers ON THEIR OWN → MEAN · agree the descriptions in a PILOT",
+                "score the SURROUNDINGS only, never people, homes or how they live",
+                "PEDESTRIAN COUNTS: with the grown-up, on the pedestrian street or footpath, well back from any kerb",
+                "both directions · 5 minutes · 3 set times → MEAN",
+                "made-up results · distance (m): 100, 200, 300, 400, 500, 600",
+                "pedestrians: 52, 40, 41, 25, 18, 18 · environmental quality: −6, −3, −4, 0, 3, 5"
+              ],
+              "check": {
+                "question": "Why do Priya and Juma count pedestrians three times in the day at set times?",
+                "options": [
+                  "To make the mean count more reliable and less affected by one unusual moment",
+                  "To make the total look bigger",
+                  "Because people only walk in groups of three"
+                ],
+                "answer": 0,
+                "explain": "A single count could catch an unusually busy or quiet moment. The mean of counts at set times is more reliable."
+              }
+            },
+            {
+              "heading": "A questionnaire with consent",
+              "text": "A questionnaire tells you why people use a place and what they think of it, which counts and scores cannot. Design it first. Use mostly closed questions, with set answers, which are quick to answer and easy to count; add a rating question, such as 'How much do you agree that this street is easy to walk along? 1 strongly disagree to 5 strongly agree'; and perhaps one open question. Avoid leading questions, and test the questions in a pilot with your own family. Asking people follows firm ethical rules. Ask only with your grown-up beside you. Explain who you are and what the enquiry is for, and ask for consent; every person may decline, or stop at any time, and is thanked either way. Record no personal details: no names, addresses, phone numbers, ages, money or health, and ask nothing about anyone's home or family. Never photograph people. Keep the sheets safe and report only totals. Priya and Juma asked the next person to pass after each answer, at the stratified times from lesson 2, and recorded how many people declined, because that affects how far the answers stand for everyone.",
+              "board": [
+                "DESIGN: mostly CLOSED questions · a RATING scale (1 strongly disagree → 5 strongly agree) · 1 OPEN question",
+                "no LEADING questions · PILOT with your own family",
+                "ETHICS: only with your grown-up · explain who and why · ask for CONSENT",
+                "anyone may DECLINE or STOP · thank them either way",
+                "NO personal details: names, addresses, phone numbers, ages, money, health · nothing about home or family",
+                "never photograph people · keep sheets safe · report TOTALS only · record how many DECLINED"
+              ],
+              "check": {
+                "question": "Which question is suitable for Priya and Juma's questionnaire?",
+                "options": [
+                  "What is the main reason for your visit today? (shopping, work, leisure, passing through, other)",
+                  "How old are you, and where do you live?",
+                  "Don't you agree that the main square is far too crowded?"
+                ],
+                "answer": 0,
+                "explain": "It is a closed question about the visit, with no personal details. Ages and addresses are never asked, and the third is a leading question."
+              }
+            },
+            {
+              "heading": "Secondary data and respect for places",
+              "text": "Secondary data puts primary data in context and can stand in for data that is unsafe to collect. For rivers, national agencies publish flow records: for example, the UK's National River Flow Archive and India's Water Resources Information System (India-WRIS) give data for many river gauging stations. For towns, a census gives small-area figures, such as the number of residents, from India's census of 2011 or the census of England and Wales of 2021. Land-use maps, older maps and old photographs show how a place has changed, and online maps help to locate sites. Judge every source as you learned in chapter 15, lesson 5: who made it, when, why and how, and write its source and year under every table and graph. Look up data online only with your grown-up, using public pages without making an account or downloading anything. Respect the places too. Leave every site as you found it: do not trample plants or move stones, keep to paths, and take nothing home. Fieldwork that damages a place or upsets the people who use it is not good geography, however good the data.",
+              "board": [
+                "SECONDARY DATA: CONTEXT · and a SAFE stand-in for data that is unsafe to collect",
+                "rivers: UK National River Flow Archive · India-WRIS (Water Resources Information System) · gauging stations",
+                "towns: census small-area figures (India 2011 · England and Wales 2021) · land-use maps · older maps and photos",
+                "judge every source (chapter 15, lesson 5): who, when, why, how · SOURCE and YEAR under every table",
+                "online only with your grown-up: public pages, no account, no download",
+                "RESPECT: leave sites as found · keep to paths · do not trample or move things · take nothing"
+              ],
+              "check": {
+                "question": "Why is published river flow data useful in this chapter?",
+                "options": [
+                  "It gives real river data without anyone going near the water",
+                  "It is always more accurate than every other source",
+                  "It needs no source or year"
+                ],
+                "answer": 0,
+                "explain": "Published data lets you study a real river safely. Like every source, it still needs judging, and its source and year are always given."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Made-up site 7 of the Kestrel Brook: width 4.5 m; depths at five evenly spaced points 0.18, 0.30, 0.38, 0.34 and 0.20 m; velocity 0.60 m/s. Find the mean depth, the cross-sectional area and the discharge.",
+              "steps": [
+                "Sum the depths: 0.18 + 0.30 + 0.38 + 0.34 + 0.20 = 1.40 m.",
+                "Mean depth = 1.40 ÷ 5 = 0.28 m.",
+                "Area ≈ width × mean depth = 4.5 × 0.28 = 1.26 m².",
+                "Discharge = area × velocity = 1.26 × 0.60 = 0.756 m³/s, about 0.76 m³/s.",
+                "Check against the board: the mean depth (0.28 m) and the discharge (0.76 m³/s) match site 7 in the data set."
+              ],
+              "answer": "Mean depth 0.28 m, area 1.26 m², discharge about 0.76 m³/s (made-up data). The area is a slight over-estimate, as the method leaves out the shallow water at the banks."
+            },
+            {
+              "problem": "At the site 100 m from the main square, Priya scored litter −2, noise −2, vehicles 0, green space −2, seating and shade +2 and space to walk −1. Juma scored −1, −2, −1, −2, +1 and −2. Find each total and the mean environmental quality score for the site.",
+              "steps": [
+                "Priya's total: −2 − 2 + 0 − 2 + 2 − 1 = −5.",
+                "Juma's total: −1 − 2 − 1 − 2 + 1 − 2 = −7.",
+                "Mean = (−5 + −7) ÷ 2 = −12 ÷ 2 = −6.",
+                "Check: −6 lies halfway between −5 and −7, and matches the made-up result on the board.",
+                "Note where they disagreed, by 1 point each on litter, vehicles, seating and shade, and space to walk, for the evaluation."
+              ],
+              "answer": "Priya −5 and Juma −7, so the mean environmental quality score at 100 m is −6 on the scale from −12 to +12 (made-up results)."
+            },
+            {
+              "problem": "Using the made-up lawn results on page 2, sunny half 76, 84, 68, 80, 72% and shady half 40, 52, 36, 48, 44%, compare the two halves with the mean and the range.",
+              "steps": [
+                "Sunny mean: 380 ÷ 5 = 76%. Shady mean: 220 ÷ 5 = 44%.",
+                "Difference of the means: 76 − 44 = 32 percentage points.",
+                "Ranges: sunny 84 − 68 = 16 points; shady 52 − 36 = 16 points.",
+                "Look for overlap: the lowest sunny value (68%) is higher than the highest shady value (52%), so the two sets do not overlap.",
+                "Write it with care: the difference suggests that light affects grass cover, but feet, soil and watering could also differ between the halves."
+              ],
+              "answer": "Mean cover was 76% in sun and 44% in shade, 32 percentage points apart, with the same range (16 points) and no overlap: a clear difference, which suggests light matters, though other factors may also matter."
+            }
+          ],
+          "together": [
+            {
+              "question": "Together, make a recording sheet for one site of a human transect. Which set of headings is best?",
+              "options": [
+                "Site · distance · date · time · weather · three 5-minute counts · six bipolar scores (two scorers) · notes",
+                "Names and ages of people who passed · their photos",
+                "Just a blank page, to fill in on the day"
+              ],
+              "answer": 0,
+              "explain": "Fixed headings keep the method the same at every site and record the conditions for the evaluation. No names, ages or photos of people are ever recorded."
+            },
+            {
+              "question": "Together, plan what happens when someone declines to answer. Which plan is ethical and keeps the sample fair?",
+              "options": [
+                "Thank them, record one 'declined', and ask the next person who passes",
+                "Ask them again until they agree",
+                "Choose someone who looks friendly instead"
+              ],
+              "answer": 0,
+              "explain": "Declining is everyone's right. Recording it and asking the next person keeps the choice of people fair; choosing who looks friendly adds bias."
+            }
+          ],
+          "practice": [
+            {
+              "question": "How is the cross-sectional area of a river channel estimated in the simple method?",
+              "options": [
+                "Width × mean depth",
+                "Width + mean depth",
+                "Velocity × width"
+              ],
+              "answer": 0,
+              "explain": "Area ≈ width × mean depth, in square metres. Multiplying by velocity then gives discharge."
+            },
+            {
+              "question": "Made-up depths across a channel are 0.10, 0.20, 0.25, 0.15 and 0.05 m. What is the mean depth?",
+              "options": [
+                "0.15 m",
+                "0.75 m",
+                "0.25 m"
+              ],
+              "answer": 0,
+              "explain": "The sum is 0.75 m, and 0.75 ÷ 5 = 0.15 m."
+            },
+            {
+              "question": "In which unit is discharge given?",
+              "options": [
+                "Cubic metres per second (m³/s)",
+                "Metres per second (m/s)",
+                "Square metres (m²)"
+              ],
+              "answer": 0,
+              "explain": "Discharge is a volume of water each second, so it is in m³/s. Velocity is in m/s and area in m²."
+            },
+            {
+              "question": "Why does the simple width × mean depth method slightly over-estimate the area?",
+              "options": [
+                "Its depth readings leave out the shallowest water near each bank",
+                "It counts the river bed twice",
+                "It uses the velocity instead of the depth"
+              ],
+              "answer": 0,
+              "explain": "The depth falls to zero at each bank, but the readings are taken away from the edges, so the mean depth is a little too high for the full width."
+            },
+            {
+              "question": "On a −2 to +2 scale for six features, what is the lowest possible total?",
+              "options": [
+                "−12",
+                "−2",
+                "0"
+              ],
+              "answer": 0,
+              "explain": "Six features each scored −2 give 6 × (−2) = −12. The highest possible total is +12."
+            },
+            {
+              "question": "Which is a closed questionnaire question?",
+              "options": [
+                "How did you travel here today? (walk, bus, car, cycle, other)",
+                "What do you think of this street?",
+                "How could this place be changed?"
+              ],
+              "answer": 0,
+              "explain": "A closed question offers set answers, so the replies are easy to count. The other two are open questions."
+            },
+            {
+              "question": "What must Priya and Juma record about people who decline to answer?",
+              "options": [
+                "Only how many declined, with no details about them",
+                "Their names, so they can be asked again later",
+                "A photo, to show they were asked"
+              ],
+              "answer": 0,
+              "explain": "Recording the number who declined helps the evaluation. No personal details or photos are ever taken."
+            },
+            {
+              "question": "Which is a sound way to show respect for a fieldwork site?",
+              "options": [
+                "Keep to the paths and leave everything as you found it",
+                "Take some stones home as souvenirs",
+                "Pull up plants to count them more easily"
+              ],
+              "answer": 0,
+              "explain": "Fieldwork should leave no damage. Keep to paths, do not trample or move things, and take nothing away."
+            }
+          ],
+          "remember": [
+            "Mean depth = sum ÷ number; area ≈ width × mean depth; discharge = area × velocity, in m³/s (it slightly over-estimates the area).",
+            "Practise safely: a string-and-stick quadrat on a lawn (25 squares, each 4%) and a protractor clinometer on a gentle garden path, with your grown-up.",
+            "Environmental quality: six features on a −2 to +2 scale, two scorers on their own, the mean used; score surroundings, never people.",
+            "Pedestrian counts: the same place and length at every site, both directions, repeated at set times, from the path or well back from the kerb.",
+            "Questionnaires: closed and rating questions, a pilot, consent, the right to decline or stop, no personal details or photos of people, totals only.",
+            "Secondary data gives context and safe river data; judge it and give its source and year; leave every site as you found it."
+          ],
+          "activity": {
+            "title": "A string-and-stick quadrat on a lawn",
+            "materials": [
+              "four sticks or short garden canes with blunt ends, and about 6 m of string",
+              "a tape measure or a ruler",
+              "slips of paper numbered 1 to 20 in a bag, for random points",
+              "a recording sheet, a clipboard and a pencil",
+              "gardening gloves"
+            ],
+            "steps": [
+              "With your grown-up, choose a lawn or a patch of park grass away from roads, water and edges, and check it first for broken glass, animal mess and stinging plants.",
+              "Your grown-up pushes the four sticks into the grass at the corners of a 0.5 m square, and you tie string round them; then add strings across, four each way, to make 25 small squares.",
+              "Number 20 points around the lawn, such as places along its edge or squares on a sketch, and draw five slips from the bag to choose where the quadrat goes.",
+              "At each point, count the small squares that are more than half covered by grass and multiply by 4 to get the percentage cover. Write it down at once.",
+              "Find the mean and the range of your five results, and, if part of the lawn is shady, repeat in that part and compare.",
+              "Take the quadrat away and leave the lawn as you found it."
+            ],
+            "safety": "Work outdoors only with your grown-up, on a lawn or park grass near home, away from roads, water, rail lines and edges. Your grown-up pushes the sticks in and pulls them out. Check the ground first for broken glass, animal mess and stinging plants, wear gloves, do not pick or eat any plants or mushrooms, leave insects and other animals alone, and wash your hands afterwards. On a sunny day wear a hat and work in the shade when you can."
+          },
+          "tutor": {
+            "prepare": "Four blunt sticks, string, a tape measure, numbered slips, a recording sheet, gloves and a hat. Read the pages and examples yourself (15 minutes). Check the lawn or park grass first for glass, animal mess and stinging plants. You push the sticks in. Answers: page 1 check 0.2 m³/s; page 2 check 44%; example 1 is 0.28 m, 1.26 m² and about 0.76 m³/s; example 2 is −6; example 3 is 76% and 44%; practice 2 is 0.15 m.",
+            "steps": [
+              "Ask the warm-up question and read the hook. Ask: what could go wrong in the moment a reading is written down?",
+              "Read page 1 and work through example 1. Ask the student to check one more site on the board (site 2: 2.4 × 0.15 × 0.34 ≈ 0.12 m³/s).",
+              "Read page 2. Make the quadrat together, ready for the activity.",
+              "Read page 3 and work through example 2. Score the room you are in together on the bipolar scale, each on your own.",
+              "Read page 4. Write three questionnaire questions together and test them on each other as a pilot.",
+              "Read page 5. Find one published data source for your own country with its year, together and without an account.",
+              "Do the together questions and the practice, then work through example 3.",
+              "Do the quadrat activity, and keep the results for lesson 4."
+            ],
+            "mistakes": [
+              "Adding width and depth, or multiplying the wrong pair, instead of area = width × mean depth and discharge = area × velocity.",
+              "Forgetting that negative scores on a bipolar scale must be added with their signs.",
+              "Counting a quadrat square that is less than half covered.",
+              "Writing leading questions or asking for personal details.",
+              "Planning to measure a real river: use the made-up or published data."
+            ],
+            "ifStuck": "For discharge, use boxes: a box of water 1 m wide and 1 m deep has an area of 1 m². If it moves 1 m every second, 1 m³ passes each second. Then halve the depth: half as much water passes. For bipolar sums, use a number line from −12 to +12 and step along it.",
+            "stretch": "Ask: the board shows discharge rising from about 0.06 m³/s at 1 km to about 1.02 m³/s at 8 km. About how many times greater is it at 8 km, and which part of the Bradshaw model explains the rise? (1.02 ÷ 0.06 ≈ 17 times, using the rounded values. Discharge increases downstream as tributaries and groundwater add water.)"
+          }
+        },
+        {
+          "id": "ge-1517-c16-l4",
+          "title": "Analysing and presenting",
+          "minutes": 55,
+          "goal": "By the end you can choose fieldwork presentations, draw a channel cross-section to scale and work out its vertical exaggeration, and carry out Spearman's rank correlation by hand, including tied ranks, checking it twice and explaining what the result and its significance mean for the null hypothesis.",
+          "hook": "The Kestrel Brook data shows width rising downstream, but not at every site: at 3 km and at 6 km the channel is a little narrower than the site before. Priya and Juma's pedestrian counts fall away from the square, but the site at 300 m is busier than the one at 200 m. Is there really a relationship, or are these just untidy numbers? A scatter graph shows the pattern, as you learned in chapter 15. Spearman's rank correlation does more: it measures how strong the relationship is with one number, so that two enquiries, or two variables, can be compared fairly. Today you present the data and test it.",
+          "warmUp": {
+            "question": "From chapter 15: a scatter graph shows the points rising from left to right, close to a straight line. How is this correlation described?",
+            "options": [
+              "A strong positive correlation",
+              "A strong negative correlation",
+              "No correlation"
+            ],
+            "answer": 0,
+            "explain": "Points rising from left to right show a positive correlation, and points close to a line show that it is strong."
+          },
+          "pages": [
+            {
+              "heading": "Presenting fieldwork data",
+              "text": "Chapter 15 showed how to choose a graph for the kind of data and the question, and how to describe it with Overall, For example, However. Fieldwork adds some presentations of its own. A channel cross-section, drawn to scale from the depth readings, shows the shape of the river at one site; drawing all eight sites in a column shows how the channel grows downstream. Line graphs or bar charts of width, depth, velocity and discharge against distance show downstream change, and a scatter graph with a line of best fit shows the relationship between two variables. For human data, a bar chart of pedestrian counts at each distance, or proportional bars drawn on a map at each site along the transect, show where the busiest places are. An environmental quality survey is often shown as a bipolar chart: the six features listed down the side, a scale from −2 to +2 across, and each site's scores joined by a line, so the sites can be compared feature by feature. Questionnaire answers suit divided bars or pie charts. Annotated photos of places and field sketches, placed round a map with arrows to their sites, link the numbers to what each place looks like.",
+              "board": [
+                "chapter 15: choose the graph for the DATA and the QUESTION · describe with Overall, For example, However",
+                "RIVER: CROSS-SECTIONS to scale at each site · width, depth, velocity, discharge against DISTANCE",
+                "SCATTER GRAPH + line of best fit for a RELATIONSHIP",
+                "HUMAN: counts against distance · PROPORTIONAL BARS on a map along the transect",
+                "BIPOLAR CHART: features down the side, −2 to +2 across, one line per site",
+                "questionnaire: DIVIDED BARS or pie charts · ANNOTATED PHOTOS of places and FIELD SKETCHES round a map"
+              ],
+              "check": {
+                "question": "Which presentation best shows whether channel width is related to distance downstream?",
+                "options": [
+                  "A scatter graph of width against distance, with a line of best fit",
+                  "A pie chart of the eight widths",
+                  "A bipolar chart of the six environmental features"
+                ],
+                "answer": 0,
+                "explain": "A scatter graph shows how two variables change together. A pie chart shows shares of a whole, and a bipolar chart shows survey scores."
+              }
+            },
+            {
+              "heading": "A channel cross-section to scale",
+              "text": "A cross-section shows the channel as if it were cut across and viewed from downstream. Take made-up site 7 of the Kestrel Brook: width 4.5 m, with depths of 0.18, 0.30, 0.38, 0.34 and 0.20 m at five points 0.75 m apart, at 0.75, 1.50, 2.25, 3.00 and 3.75 m from the left bank. The depth is 0 at each bank, at 0 m and 4.5 m. Draw a horizontal line for the water surface. Choose a horizontal scale, such as 1 cm for 0.5 m, so the width is 4.5 ÷ 0.5 = 9 cm. The depths are small, so use a larger vertical scale, such as 1 cm for 0.1 m, so the deepest point is 0.38 ÷ 0.1 = 3.8 cm below the surface line. Plot each depth below its distance and join the points to make the bed. The vertical scale is stretched compared with the horizontal one. The vertical exaggeration tells by how much: it is the real distance for 1 cm across divided by the real distance for 1 cm down, here 0.5 ÷ 0.1 = 5. Always write the vertical exaggeration on the diagram, because the channel looks five times deeper than it really is.",
+              "board": [
+                "CROSS-SECTION: the channel cut across, viewed from downstream",
+                "site 7 (made-up): width 4.5 m · depths 0.18, 0.30, 0.38, 0.34, 0.20 m at 0.75, 1.50, 2.25, 3.00, 3.75 m · 0 at each bank",
+                "horizontal: 1 cm = 0.5 m → 4.5 ÷ 0.5 = 9 cm wide",
+                "vertical: 1 cm = 0.1 m → deepest 0.38 ÷ 0.1 = 3.8 cm",
+                "VERTICAL EXAGGERATION = real distance per cm ACROSS ÷ real distance per cm DOWN = 0.5 ÷ 0.1 = 5",
+                "write the VE on the diagram: the channel looks 5 times deeper than it is"
+              ],
+              "check": {
+                "question": "A cross-section uses 1 cm for 1 m across and 1 cm for 0.2 m down. What is the vertical exaggeration?",
+                "options": [
+                  "5",
+                  "0.2",
+                  "20"
+                ],
+                "answer": 0,
+                "explain": "Vertical exaggeration = 1 ÷ 0.2 = 5. The channel looks five times deeper than it really is."
+              }
+            },
+            {
+              "heading": "Spearman's rank correlation: the method",
+              "text": "Spearman's rank correlation measures how strongly two sets of data are related, using their ranks instead of their values. It gives a number, written rs, from −1 to +1. Close to +1 means a strong positive relationship, close to −1 a strong negative one, and close to 0 little or no relationship. Many courses use it in fieldwork, and it is widely used in A level enquiries. Work in six steps. First, write the pairs of values in a table, one row per site. Second, rank the first variable: give rank 1 to the highest value, 2 to the next, and so on. Third, rank the second variable in the same way, highest first; always rank both variables in the same direction. Fourth, find d, the difference between the two ranks in each row, and check that the values of d add up to 0. Fifth, square each d and add them to get Σd², where Σ means 'the sum of'. Sixth, put Σd² and n, the number of pairs, into the formula: rs = 1 − (6 × Σd²) ÷ (n³ − n). Squaring makes every difference positive, so large differences count much more than small ones.",
+              "board": [
+                "SPEARMAN'S RANK: how strongly two sets are related, using RANKS · rs from −1 to +1",
+                "near +1 strong POSITIVE · near −1 strong NEGATIVE · near 0 little or none",
+                "1 table of pairs · 2 rank variable A (1 = highest) · 3 rank variable B the SAME WAY",
+                "4 d = rank A − rank B · CHECK Σd = 0 · 5 square each d → Σd²",
+                "6 rs = 1 − (6 × Σd²) ÷ (n³ − n) · n = number of pairs"
+              ],
+              "check": {
+                "question": "What does a Spearman's rank result of rs = −0.9 show?",
+                "options": [
+                  "A strong negative relationship: as one variable rises, the other falls",
+                  "A strong positive relationship",
+                  "No relationship at all"
+                ],
+                "answer": 0,
+                "explain": "Values close to −1 show a strong negative relationship. Close to +1 would be positive, and close to 0 would be little or none."
+              }
+            },
+            {
+              "heading": "Worked: the Kestrel Brook",
+              "text": "Test the hypothesis 'Channel width increases with distance downstream' with the made-up data: distance 1 to 8 km and width 1.8, 2.4, 2.2, 3.1, 3.6, 3.4, 4.5 and 5.0 m. Rank distance with 1 for the highest: 8 km gets rank 1, 7 km rank 2, and so on down to 1 km, rank 8. Rank width the same way: 5.0 m gets 1, 4.5 m 2, 3.6 m 3, 3.4 m 4, 3.1 m 5, 2.4 m 6, 2.2 m 7 and 1.8 m 8. Go site by site, subtracting the width rank from the distance rank: at 1 km, 8 − 8 = 0; at 2 km, 7 − 6 = 1; at 3 km, 6 − 7 = −1; and so on, as the board shows. The values of d add up to 0, as they must. Squaring and adding gives Σd² = 4. There are n = 8 pairs, so n³ − n = 512 − 8 = 504. Then rs = 1 − (6 × 4) ÷ 504 = 1 − 24 ÷ 504 = 1 − 0.048 = 0.95, to two decimal places. This is a strong positive relationship, as the Bradshaw model predicts.",
+              "board": [
+                "distance (km): 1 · 2 · 3 · 4 · 5 · 6 · 7 · 8 → ranks 8 · 7 · 6 · 5 · 4 · 3 · 2 · 1",
+                "width (m): 1.8 · 2.4 · 2.2 · 3.1 · 3.6 · 3.4 · 4.5 · 5.0 → ranks 8 · 6 · 7 · 5 · 3 · 4 · 2 · 1",
+                "d: 0 · 1 · −1 · 0 · 1 · −1 · 0 · 0 → Σd = 0 ✓",
+                "d²: 0 · 1 · 1 · 0 · 1 · 1 · 0 · 0 → Σd² = 4",
+                "n = 8 → n³ − n = 512 − 8 = 504",
+                "rs = 1 − (6 × 4) ÷ 504 = 1 − 24 ÷ 504 = 1 − 0.048 = 0.95 → STRONG POSITIVE"
+              ],
+              "check": {
+                "question": "In the worked example, why is n³ − n equal to 504?",
+                "options": [
+                  "There are 8 pairs, and 8³ − 8 = 512 − 8 = 504",
+                  "There are 504 metres of river",
+                  "It is 6 × 4 × 21, a fixed number for every test"
+                ],
+                "answer": 0,
+                "explain": "n is the number of pairs, 8 sites, so n³ − n = 8 × 8 × 8 − 8 = 504. It changes with the number of pairs."
+              }
+            },
+            {
+              "heading": "Tied ranks, checks and significance",
+              "text": "When two values are equal, each gets the mean of the ranks they would have taken. If two values tie for 5th place, they would take ranks 5 and 6, so each gets (5 + 6) ÷ 2 = 5.5, and the next value gets rank 7. With only a few ties, school courses use the same formula, which then gives a close approximation. Check every test in four ways. The values of d must add up to 0. The result must lie between −1 and +1; if it does not, a rank or a square is wrong. And its sign must match the scatter graph: points rising from left to right give a positive rs. Fourth, rank both variables the other way, 1 for the lowest: Σd² must stay the same. Last, ask whether the result could be chance. Courses that use the test compare rs with a critical value from a table, for the number of pairs and a chosen significance level, often 0.05: if there were really no relationship, a result this strong would happen by chance only 5 times in 100. If rs is further from 0 than the critical value, the null hypothesis is rejected. With few pairs, the critical value is high, so a result must be very strong to count as significant.",
+              "board": [
+                "TIES: share the ranks · two values tie for 5th → (5 + 6) ÷ 2 = 5.5 each · next value gets 7",
+                "CHECK 1: Σd = 0 · CHECK 2: −1 ≤ rs ≤ +1 · CHECK 3: sign matches the scatter graph",
+                "CHECK 4: rank the other way (1 = lowest) → every d changes sign, Σd² stays the SAME",
+                "SIGNIFICANCE: compare rs with a CRITICAL VALUE from a table, for n pairs, often at the 0.05 (5%) level",
+                "rs further from 0 than the critical value → REJECT the null hypothesis",
+                "few pairs → high critical value → the result must be very strong"
+              ],
+              "check": {
+                "question": "Three values tie for 2nd place. What rank does each get?",
+                "options": [
+                  "3",
+                  "2",
+                  "2.5"
+                ],
+                "answer": 0,
+                "explain": "Three values tying for 2nd would take ranks 2, 3 and 4, so each gets (2 + 3 + 4) ÷ 3 = 3, and the next value gets rank 5."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Test 'Pedestrian counts decrease with distance from the main square' with Priya and Juma's made-up results: distances 100, 200, 300, 400, 500 and 600 m; mean counts 52, 40, 41, 25, 18 and 18.",
+              "steps": [
+                "Rank distance, 1 for the highest: 600 m is 1, 500 m 2, 400 m 3, 300 m 4, 200 m 5, 100 m 6.",
+                "Rank the counts, 1 for the highest: 52 is 1, 41 is 2, 40 is 3, 25 is 4, and the two 18s tie for 5th, so each gets (5 + 6) ÷ 2 = 5.5.",
+                "Find d = distance rank − count rank, site by site: 100 m, 6 − 1 = 5; 200 m, 5 − 3 = 2; 300 m, 4 − 2 = 2; 400 m, 3 − 4 = −1; 500 m, 2 − 5.5 = −3.5; 600 m, 1 − 5.5 = −4.5.",
+                "Check: 5 + 2 + 2 − 1 − 3.5 − 4.5 = 0.",
+                "Square and add: 25 + 4 + 4 + 1 + 12.25 + 20.25 = 66.5.",
+                "n = 6, so n³ − n = 216 − 6 = 210. rs = 1 − (6 × 66.5) ÷ 210 = 1 − 399 ÷ 210 = 1 − 1.9 = −0.90.",
+                "Check: −0.90 lies between −1 and +1, and it is negative, as the falling counts on a scatter graph would show."
+              ],
+              "answer": "rs = −0.90: a strong negative relationship, so pedestrian counts fall with distance from the square, as distance decay predicts. With only 6 pairs, check it against your course's critical value before rejecting the null hypothesis."
+            },
+            {
+              "problem": "Check the Kestrel Brook result a second time by ranking both variables the other way, with rank 1 for the lowest value.",
+              "steps": [
+                "Distance ranks, lowest first: 1 km is 1, 2 km 2, and so on to 8 km, 8.",
+                "Width ranks, lowest first: 1.8 m is 1, 2.2 m 2, 2.4 m 3, 3.1 m 4, 3.4 m 5, 3.6 m 6, 4.5 m 7, 5.0 m 8.",
+                "d site by site: 1 km, 1 − 1 = 0; 2 km, 2 − 3 = −1; 3 km, 3 − 2 = 1; 4 km, 4 − 4 = 0; 5 km, 5 − 6 = −1; 6 km, 6 − 5 = 1; 7 km, 0; 8 km, 0.",
+                "Check: the values of d add up to 0, and each d has the opposite sign to the first working.",
+                "Σd² = 0 + 1 + 1 + 0 + 1 + 1 + 0 + 0 = 4, the same as before, so rs = 1 − 24 ÷ 504 = 0.95 again."
+              ],
+              "answer": "Ranking the other way gives Σd² = 4 and rs = 0.95 again, so the first working is confirmed."
+            },
+            {
+              "problem": "Made-up results from a ten-site transect gave Σd² = 33. Find rs and describe it.",
+              "steps": [
+                "n = 10, so n³ − n = 1,000 − 10 = 990.",
+                "6 × Σd² = 6 × 33 = 198.",
+                "198 ÷ 990 = 0.2.",
+                "rs = 1 − 0.2 = 0.8.",
+                "Check: 0.8 lies between −1 and +1; it is positive, so the scatter graph should rise from left to right."
+              ],
+              "answer": "rs = 0.80: a strong positive relationship. With 10 pairs, compare it with your course's critical value to decide whether to reject the null hypothesis."
+            }
+          ],
+          "together": [
+            {
+              "question": "Together, draw the cross-section of site 7 from page 2 on squared paper, with 1 cm for 0.5 m across and 1 cm for 0.1 m down. What must you write on it?",
+              "options": [
+                "Both scales, the vertical exaggeration (5) and the site, and that the data is made up",
+                "Nothing: the diagram explains itself",
+                "Only the title 'river'"
+              ],
+              "answer": 0,
+              "explain": "A cross-section needs its scales and its vertical exaggeration, or readers will think the channel is five times deeper than it is. Label made-up data as made up."
+            },
+            {
+              "question": "Ana's Spearman's rank working gives rs = 1.35. What should she do?",
+              "options": [
+                "Look for a mistake, because rs must lie between −1 and +1",
+                "Report a very, very strong positive relationship",
+                "Round it down to 1 and carry on"
+              ],
+              "answer": 0,
+              "explain": "No correct working gives a value outside −1 to +1. Check the ranks, each d, that Σd = 0, the squares and n³ − n."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What range of values can Spearman's rank correlation coefficient take?",
+              "options": [
+                "From −1 to +1",
+                "From 0 to 100",
+                "From 1 to the number of pairs"
+              ],
+              "answer": 0,
+              "explain": "rs runs from −1 (perfect negative) through 0 (none) to +1 (perfect positive)."
+            },
+            {
+              "question": "In Spearman's rank, what must the values of d add up to?",
+              "options": [
+                "0",
+                "n",
+                "Σd²"
+              ],
+              "answer": 0,
+              "explain": "The ranks of both variables have the same total, so their differences always add up to 0. It is a quick check on the ranking."
+            },
+            {
+              "question": "Two values tie for 7th place. What rank does each get?",
+              "options": [
+                "7.5",
+                "7",
+                "8"
+              ],
+              "answer": 0,
+              "explain": "They would take ranks 7 and 8, so each gets (7 + 8) ÷ 2 = 7.5. The next value gets rank 9."
+            },
+            {
+              "question": "Five pairs give Σd² = 2. What is rs?",
+              "options": [
+                "0.9",
+                "0.1",
+                "0.98"
+              ],
+              "answer": 0,
+              "explain": "n³ − n = 125 − 5 = 120, so rs = 1 − (6 × 2) ÷ 120 = 1 − 12 ÷ 120 = 1 − 0.1 = 0.9."
+            },
+            {
+              "question": "Five pairs are ranked in exactly opposite orders, giving Σd² = 40. What is rs?",
+              "options": [
+                "−1",
+                "0",
+                "+1"
+              ],
+              "answer": 0,
+              "explain": "rs = 1 − (6 × 40) ÷ 120 = 1 − 240 ÷ 120 = 1 − 2 = −1, a perfect negative relationship."
+            },
+            {
+              "question": "A cross-section uses 1 cm for 2 m across and 1 cm for 0.25 m down. What is the vertical exaggeration?",
+              "options": [
+                "8",
+                "0.5",
+                "2.25"
+              ],
+              "answer": 0,
+              "explain": "Vertical exaggeration = 2 ÷ 0.25 = 8. The channel looks eight times deeper than it really is."
+            },
+            {
+              "question": "Which presentation suits environmental quality scores for six features at six sites?",
+              "options": [
+                "A bipolar chart, with one line for each site across a −2 to +2 scale",
+                "A single pie chart of all the scores",
+                "A channel cross-section"
+              ],
+              "answer": 0,
+              "explain": "A bipolar chart lists the features and shows each site's scores on the −2 to +2 scale, so sites can be compared feature by feature."
+            },
+            {
+              "question": "What does a significance level of 0.05 mean?",
+              "options": [
+                "If there were no relationship, a result this strong would happen by chance only 5 times in 100",
+                "The result is 5% correct",
+                "Only 5 pairs may be used"
+              ],
+              "answer": 0,
+              "explain": "At the 0.05 level, a result beyond the critical value would come from chance alone only 5 times in 100, so the null hypothesis is rejected."
+            }
+          ],
+          "remember": [
+            "Choose presentations for the data and the question (chapter 15), plus fieldwork ones: cross-sections, scatter graphs, maps with proportional bars, bipolar charts, annotated photos.",
+            "Vertical exaggeration = real distance per cm across ÷ real distance per cm down; write it on every cross-section.",
+            "Spearman's rank: rank both variables the same way, d = difference, Σd = 0, rs = 1 − (6 × Σd²) ÷ (n³ − n).",
+            "Tied values share the mean of their ranks (5 and 6 → 5.5 each).",
+            "Check twice: Σd = 0, −1 ≤ rs ≤ +1, the sign matches the scatter graph, and ranking the other way gives the same Σd².",
+            "Compare rs with a critical value for n pairs, often at the 0.05 level, before rejecting the null hypothesis; few pairs need a very strong result."
+          ],
+          "activity": {
+            "title": "Spearman's rank by hand",
+            "materials": [
+              "Priya and Juma's made-up environmental quality results: distances 100, 200, 300, 400, 500, 600 m and mean scores −6, −3, −4, 0, 3, 5",
+              "squared paper, a ruler, a pencil and a calculator"
+            ],
+            "steps": [
+              "Draw a scatter graph of environmental quality against distance and describe the pattern you see.",
+              "Make a table with the columns distance, distance rank, score, score rank, d and d².",
+              "Rank both columns with 1 for the highest value, and work out d for each site.",
+              "Check that the values of d add up to 0, then find Σd².",
+              "Work out rs = 1 − (6 × Σd²) ÷ (n³ − n) with n = 6, and check that it lies between −1 and +1 and matches your scatter graph.",
+              "Check it a second time by ranking both columns the other way, with 1 for the lowest. (The answer is in the tutor notes.)"
+            ],
+            "safety": "This is a data activity at the table, with made-up data."
+          },
+          "tutor": {
+            "prepare": "Squared paper, a ruler, a pencil and a calculator. Read the pages and examples yourself (15 minutes), and work the activity before the lesson. Answers: page 2 check 5; page 5 check 3; example 1 rs = −0.90; example 3 rs = 0.80; practice 4 is 0.9; practice 5 is −1; practice 6 is 8. Activity: score ranks (1 = highest) 6, 4, 5, 3, 2, 1 for 100 to 600 m; distance ranks 6, 5, 4, 3, 2, 1; d = 0, 1, −1, 0, 0, 0; Σd² = 2; rs = 1 − 12 ÷ 210 = 1 − 0.057 = 0.94, a strong positive relationship.",
+            "steps": [
+              "Ask the warm-up question and read the hook. Ask: is a scatter graph enough, or do we need a number?",
+              "Read page 1. Ask the student to choose a presentation for each data set in this chapter.",
+              "Read page 2 and draw the site 7 cross-section together (the first together question).",
+              "Read page 3. Write the six steps on a card for the student to keep beside them.",
+              "Read page 4 slowly, filling in the table row by row with the student before looking at the board.",
+              "Read page 5. Then work through example 1 with the tie, and example 2 as the second check.",
+              "Do the together questions, the practice and example 3.",
+              "Do the activity, and compare the student's rs with the answer in these notes."
+            ],
+            "mistakes": [
+              "Ranking one variable from the highest and the other from the lowest, which flips the sign of rs.",
+              "Giving tied values different ranks, or forgetting to skip the next rank after a tie.",
+              "Forgetting to square d, or using n² instead of n³ − n.",
+              "Working out 1 − 6 × Σd² ÷ (n³ − n) in the wrong order: multiply and divide first, then subtract from 1.",
+              "Calling a strong rs with very few pairs 'proof': compare it with the critical value, and remember that correlation is not cause (chapter 15)."
+            ],
+            "ifStuck": "Start with three pairs only: distances 1, 2, 3 km and widths 2, 3, 4 m. Rank them, find d (all 0) and rs = 1. Then swap two widths, rank again and see how Σd² grows and rs falls. Build up to the full table.",
+            "stretch": "Ask: the simple area for site 7 was width × mean depth = 4.5 × 0.28 = 1.26 m². A more accurate method splits the cross-section into strips 0.75 m wide and treats each as a trapezium. With 0 m depth at each bank, the area is 0.75 × (0.18 + 0.30 + 0.38 + 0.34 + 0.20). What is it, and by what percentage did the simple method over-estimate? (0.75 × 1.40 = 1.05 m²; 1.26 − 1.05 = 0.21, and 0.21 ÷ 1.05 = 20%.)"
+          }
+        },
+        {
+          "id": "ge-1517-c16-l5",
+          "title": "Concluding and evaluating",
+          "minutes": 50,
+          "goal": "By the end you can write a conclusion under the headings answer, evidence, limits and next time that answers each hypothesis, uses statistics and links to theory, explain anomalies, evaluate accuracy and reliability, judge how the sampling limits the conclusion, and reflect on the ethics of the enquiry.",
+          "hook": "Examiners and readers see many enquiries that end by repeating the results: 'the river got wider and the town got quieter'. That is not a conclusion. A conclusion answers the question, backs the answer with the strongest evidence, explains the parts that do not fit, and links back to the idea that started the enquiry. Then the evaluation asks the hardest question of all: how far can anyone trust this answer, given how the data was collected? Students who answer that honestly, without claiming too much or too little, write the best enquiries. Today you finish both example enquiries, and your own.",
+          "warmUp": {
+            "question": "From lesson 4: the Kestrel Brook test gave rs = 0.95 for width against distance downstream. What does this show?",
+            "options": [
+              "A strong positive relationship: width rises with distance downstream",
+              "A strong negative relationship",
+              "No relationship"
+            ],
+            "answer": 0,
+            "explain": "A value close to +1 shows a strong positive relationship: the further downstream, the wider the channel tends to be."
+          },
+          "pages": [
+            {
+              "heading": "Answer and evidence",
+              "text": "Write the conclusion under four headings: answer, evidence, limits and next time. Under answer, state for each hypothesis whether it was supported, partly supported or not supported, and answer the main question, using 'to what extent' if the question did. Under evidence, give the strongest figures, including the statistical test, and link them to the idea you tested. For the Kestrel Brook (made-up data): width increases with distance downstream, rs = 0.95 for 8 pairs. In a standard table of critical values, the value for 8 pairs at the 0.05 level is about 0.64 or about 0.74, depending on whether the table is one-tailed or two-tailed, so 0.95 is well beyond either and the null hypothesis is rejected. Depth and discharge rose at every site, and velocity at all but one, from 0.30 to 0.64 m/s. The hypothesis is supported, and the brook behaves as the Bradshaw model predicts. For Priya and Juma's transect: rs = −0.90 for 6 pairs. With so few pairs the critical value at the 0.05 level is high, about 0.83 or about 0.89, so the result is beyond it, but not by much. Always use your own course's table. The hypothesis is supported, but less firmly.",
+              "board": [
+                "FOUR HEADINGS: ANSWER · EVIDENCE · LIMITS · NEXT TIME",
+                "ANSWER: each hypothesis supported / partly / not · answer the main question ('to what extent')",
+                "EVIDENCE: the strongest figures + the TEST + the link to the IDEA",
+                "Kestrel Brook: rs = 0.95, n = 8 · critical value (0.05) about 0.64 or 0.74 → REJECT the null · SUPPORTED",
+                "depth and discharge rise at every site · velocity at all but one (0.30 → 0.64 m/s) → as BRADSHAW predicts",
+                "transect: rs = −0.90, n = 6 · critical value (0.05) about 0.83 or 0.89 → beyond, NOT BY MUCH · supported, less firmly"
+              ],
+              "check": {
+                "question": "Why is the transect result described as 'supported, but less firmly' than the river result?",
+                "options": [
+                  "With only 6 pairs the critical value is high, and −0.90 is not far beyond it",
+                  "Because negative results are always weaker than positive ones",
+                  "Because human geography cannot be tested with statistics"
+                ],
+                "answer": 0,
+                "explain": "The sign of rs only shows the direction. With few pairs, a result must be very strong to be significant, and −0.90 for 6 pairs is not far beyond the critical value."
+              }
+            },
+            {
+              "heading": "Explaining the anomalies",
+              "text": "An anomaly is a value that does not fit the overall pattern. A strong conclusion does not hide anomalies: it explains them, or says what further data would explain them. In the Kestrel Brook data the width falls slightly at 3 km (2.2 m, after 2.4 m at 2 km) and at 6 km (3.4 m, after 3.6 m at 5 km). Look at the other measurements before guessing. At 6 km the mean depth rose from 0.22 to 0.26 m, so the cross-sectional area still grew, from 3.6 × 0.22 = 0.79 m² to 3.4 × 0.26 = 0.88 m², and discharge rose too. The channel there is narrower but deeper, which could happen where the banks are made of harder material or are held in place, for example by a bridge; a field sketch or a geology map would be needed to check. In the transect, the site at 300 m (41 people) was slightly busier than the site at 200 m (40). Priya's field notes say there is a bus stop beside it, which may bring people to that spot. Notice the careful words: could, may, would be needed to check. An explanation that has not been tested is a suggestion, not a finding.",
+              "board": [
+                "ANOMALY = a value that does not fit the pattern · EXPLAIN it, never hide it",
+                "Kestrel Brook: width dips at 3 km (2.2 after 2.4 m) and 6 km (3.4 after 3.6 m)",
+                "6 km: depth 0.22 → 0.26 m · area 3.6 × 0.22 = 0.79 → 3.4 × 0.26 = 0.88 m² · discharge still rises",
+                "narrower but DEEPER: harder banks? a bridge? → check with a field sketch or a geology map",
+                "transect: 300 m (41) > 200 m (40) · field notes: a BUS STOP beside it",
+                "careful words: COULD · MAY · WOULD BE NEEDED TO CHECK → a suggestion, not a finding"
+              ],
+              "check": {
+                "question": "At 6 km the Kestrel Brook is narrower than at 5 km. What does the other data show?",
+                "options": [
+                  "It is deeper, so the cross-sectional area and the discharge still increase",
+                  "It is shallower and slower, so the river is shrinking",
+                  "Nothing: the 6 km site should be deleted"
+                ],
+                "answer": 0,
+                "explain": "The mean depth rose from 0.22 to 0.26 m, so the area grew from about 0.79 to 0.88 m². Anomalies are explained, never deleted."
+              }
+            },
+            {
+              "heading": "Limits: accuracy and reliability",
+              "text": "Under limits, judge the data in two ways. Accuracy is how close each measurement is to the true value. Reliability is whether the same method would give similar results if the enquiry were done again. In river work, accuracy is limited by the equipment and the people using it. A float is timed by hand, so reaction time adds error to each timing, and it shows only the surface speed. Depth is hard to read in moving water, because water piles up against the upstream side of the metre rule. The water's edge is hard to judge on a gently sloping bank, which affects the width. Repeating readings and using a flow meter improve accuracy. In the human data, counts can miss people in a crowd, and the environmental quality scores are partly opinion: at the 100 m site Priya scored −5 and Juma −7. Reliability is limited by doing each enquiry on one day: a river is higher for days after heavy rain, and a town is busier on a market day. Every limit should be specific, with its likely effect on the results, not a general line such as 'there may have been errors'.",
+              "board": [
+                "ACCURACY = close to the true value · RELIABILITY = similar results if done again",
+                "float: hand timing (reaction time) · surface speed only → a FLOW METER and repeats help",
+                "depth: water piles up on the upstream side of the rule · width: the water's edge is hard to judge",
+                "human: counts miss people in crowds · scores partly opinion (Priya −5, Juma −7 at 100 m)",
+                "ONE DAY: rivers higher after rain · towns busier on market days",
+                "be SPECIFIC: the limit AND its likely effect · never just 'there may have been errors'"
+              ],
+              "check": {
+                "question": "Which is a specific evaluation point about the float method?",
+                "options": [
+                  "Hand timing adds reaction-time error, and the float measures only the faster surface water, so velocities may be too high",
+                  "There may have been some errors",
+                  "Velocity was measured at every site along the stream"
+                ],
+                "answer": 0,
+                "explain": "A good evaluation names the limit, explains it and gives its likely effect on the results."
+              }
+            },
+            {
+              "heading": "How sampling limits the conclusion",
+              "text": "The sample decides how far a conclusion can reach. Systematic sites 1 km apart may miss what happens between them, such as a narrow gorge or a wide pool, so the pattern is only as fine as the spacing. One stream, studied on one day, cannot show how all rivers behave: the conclusion holds for the Kestrel Brook in those conditions, and a wider claim needs more rivers and more seasons. The transect ran in one direction from one square, so it cannot show whether distance decay works in every direction from the centre. The questionnaire depended on who agreed to answer: if busy people declined more often, the answers lean towards people with more time. Small samples also limit the statistics: with 6 pairs, a strong rs may still be chance. Two more limits apply to every enquiry. A correlation does not prove a cause, as chapter 15 showed: more pedestrians near the square do not show that the square itself draws them, rather than the shops and bus stops around it. And a relationship can only be trusted within the range of the data: 1 to 8 km for the brook, not 20 km.",
+              "board": [
+                "SPACING: sites 1 km apart may miss a gorge or a pool between them",
+                "ONE stream, ONE day → holds for THIS place in THESE conditions · wider claim needs more rivers and seasons",
+                "ONE transect direction → distance decay in every direction?",
+                "WHO AGREED: busy people declining → answers lean to people with more time",
+                "SMALL n: 6 pairs → a strong rs may be chance",
+                "CORRELATION is not CAUSE (chapter 15) · trust a relationship only WITHIN the range (1 to 8 km, not 20 km)"
+              ],
+              "check": {
+                "question": "Why can the Kestrel Brook result not be used to predict the width 20 km downstream?",
+                "options": [
+                  "The data only covers 1 to 8 km, so a prediction far outside that range is not reliable",
+                  "Rivers never flow further than 8 km",
+                  "Spearman's rank cannot be used for rivers"
+                ],
+                "answer": 0,
+                "explain": "A relationship is only known within the range of the data. Beyond it, the river might change in ways the sample never saw."
+              }
+            },
+            {
+              "heading": "Ethics and next time",
+              "text": "An evaluation also looks back at the ethics of the enquiry. Were people asked for consent, and free to decline or stop? Were no personal details recorded and no people photographed? Were sites left as they were found? Were safety choices sensible? In this chapter, using made-up or published river data removed the danger of water completely; the cost is that the river data was not collected first-hand, and the evaluation should say so. Under next time, give improvements that answer each limit: at least about 10 sites or pairs, so the test is stronger; several transects in different directions from the centre; repeats on different days and in different seasons; a third scorer for the environmental quality survey; a flow meter instead of a float; and published gauging-station data to compare with. End with a new question that the enquiry has raised, such as: 'Does the bus stop explain the busy site at 300 m?' or 'Is the Kestrel Brook narrower where its banks are made of harder rock?' A good enquiry ends with a better question than it began with.",
+              "board": [
+                "ETHICS: consent? free to decline or stop? no personal details or photos of people? sites left as found? safe choices?",
+                "river data made up or published → danger REMOVED · cost: not first-hand → SAY SO",
+                "NEXT TIME: about 10 or more pairs · several transects · different days and seasons",
+                "a third scorer · a flow meter, not a float · compare with published gauging data",
+                "NEW QUESTION: 'Does the bus stop explain the busy site at 300 m?'"
+              ],
+              "check": {
+                "question": "Which 'next time' point answers the limit 'with only 6 pairs, a strong rs may be chance'?",
+                "options": [
+                  "Use about 10 or more sites along the transect",
+                  "Use a different colour on the scatter graph",
+                  "Leave out the anomaly to make rs stronger"
+                ],
+                "answer": 0,
+                "explain": "More pairs make the test more powerful. Removing an inconvenient value to improve a result is never allowed."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "problem": "Write the conclusion for the Kestrel Brook enquiry under the four headings, using the made-up data.",
+              "steps": [
+                "Answer: the hypothesis 'channel width increases with distance downstream' is supported, and the null hypothesis is rejected.",
+                "Evidence: rs = 0.95 for 8 pairs, well beyond the critical value at the 0.05 level; width rose from 1.8 m at 1 km to 5.0 m at 8 km; discharge rose at every site, from about 0.06 to 1.02 m³/s, as the Bradshaw model predicts.",
+                "Anomalies: width dips slightly at 3 km and 6 km; at 6 km the channel is deeper, so area and discharge still rise.",
+                "Limits: float timing by hand; depth readings in moving water; one day only; sites 1 km apart; made-up data, not first-hand.",
+                "Next time: 10 or more sites; a flow meter; repeat in another season; compare with published gauging data; check the 6 km site's banks."
+              ],
+              "answer": "Supported: rs = 0.95 (8 pairs) is strongly positive and significant at the 0.05 level, and width, depth and discharge all rise downstream as the Bradshaw model predicts, with small dips at 3 km and 6 km explained by a deeper channel. The answer holds for this stream on one day, within 1 to 8 km."
+            },
+            {
+              "problem": "To get 30 questionnaire answers, Priya and Juma asked 42 people, and 12 declined (made-up figures). Work out the share who declined and evaluate what it means.",
+              "steps": [
+                "Share who declined: 12 ÷ 42 × 100 = 28.6%, about 29%.",
+                "Check: 42 − 12 = 30 answers, which matches the plan.",
+                "Ask who might decline more often: people in a hurry, such as those going to work.",
+                "Judge the effect: the answers may lean towards people with more time, such as visitors for leisure, so 'reason for visit' results may under-count work trips.",
+                "Suggest an improvement: shorter questionnaires, and asking at the stratified times so busy times are not left out."
+              ],
+              "answer": "About 29% declined. The answers may under-represent busy people, so the evaluation should say so and suggest a shorter questionnaire asked at the stratified times."
+            },
+            {
+              "problem": "Juma writes: 'Our data proves that distance from the square causes the fall in pedestrians everywhere in the town.' Rewrite it so that it claims only what the evidence shows.",
+              "steps": [
+                "Replace 'proves' with 'supports': one enquiry never proves an idea.",
+                "Remove 'causes': a correlation does not show cause; shops and bus stops near the square may be the real reason.",
+                "Remove 'everywhere in the town': the transect ran in one direction only.",
+                "Add the evidence and its strength: rs = −0.90 for 6 pairs, not far beyond the critical value.",
+                "Add the limit: one day, six sites."
+              ],
+              "answer": "'Our data supports distance decay along this transect: pedestrian counts fell with distance from the square (rs = −0.90, 6 pairs, significant at the 0.05 level, but not by much). The shops and bus stops near the square may explain this. One transect on one day cannot show the pattern for the whole town.'"
+            }
+          ],
+          "together": [
+            {
+              "question": "Together, read the student's own conclusion (or example 1) aloud. Which question best tests whether it is a real conclusion?",
+              "options": [
+                "Does it answer each hypothesis, with evidence and a link to the idea being tested?",
+                "Is it longer than the results section?",
+                "Does it use the word 'proves'?"
+              ],
+              "answer": 0,
+              "explain": "A conclusion answers, gives evidence and links to theory. Length is no test, and 'proves' claims too much."
+            },
+            {
+              "question": "Leo says: 'The river data was made up, so our evaluation does not need to mention it.' What is a fair reply?",
+              "options": [
+                "It should mention it: made-up or published data was the safe choice, but it was not collected first-hand",
+                "He is right: made-up data has no limits",
+                "The evaluation should pretend the data was collected in a real river"
+              ],
+              "answer": 0,
+              "explain": "An honest evaluation names every limit of the data, including where it came from. Using safe data was the right choice, and saying so is part of a good evaluation."
+            }
+          ],
+          "practice": [
+            {
+              "question": "What are the four headings for the conclusion in this chapter?",
+              "options": [
+                "Answer, evidence, limits, next time",
+                "Title, method, graph, end",
+                "Aim, method, results, summary"
+              ],
+              "answer": 0,
+              "explain": "Answer the hypothesis, give the evidence, judge the limits and suggest what to do next time."
+            },
+            {
+              "question": "What should a conclusion do with an anomaly?",
+              "options": [
+                "Explain it, or say what further data would explain it",
+                "Delete it so the pattern looks cleaner",
+                "Ignore it completely"
+              ],
+              "answer": 0,
+              "explain": "Anomalies are part of the evidence. Explain them with care, using words such as may and could."
+            },
+            {
+              "question": "Which is a problem of accuracy rather than reliability?",
+              "options": [
+                "Water piling up against the metre rule makes each depth reading too high",
+                "The enquiry was done on only one day",
+                "Only one transect was studied"
+              ],
+              "answer": 0,
+              "explain": "Accuracy is about how close each reading is to the true value. One day and one transect limit how far the results would repeat, which is reliability and sampling."
+            },
+            {
+              "question": "At 5 km the Kestrel Brook is 3.6 m wide and 0.22 m deep; at 6 km it is 3.4 m wide and 0.26 m deep. What is the cross-sectional area at 6 km?",
+              "options": [
+                "About 0.88 m²",
+                "About 0.79 m²",
+                "3.66 m²"
+              ],
+              "answer": 0,
+              "explain": "Area ≈ width × mean depth = 3.4 × 0.26 = 0.884 m², about 0.88 m². The 5 km site is 3.6 × 0.22 ≈ 0.79 m²."
+            },
+            {
+              "question": "Which sentence claims only what one correlation can show?",
+              "options": [
+                "The data suggests that pedestrian counts fall with distance along this transect",
+                "The data proves that distance causes the fall everywhere",
+                "The data shows that no other factor matters"
+              ],
+              "answer": 0,
+              "explain": "A correlation from one transect supports a pattern there. It does not prove a cause or show the pattern everywhere."
+            },
+            {
+              "question": "Why can a relationship found between 1 and 8 km not be used to predict 20 km downstream?",
+              "options": [
+                "It is outside the range of the data, so the river may behave differently there",
+                "Spearman's rank only works up to 10 km",
+                "The river ends at 8 km"
+              ],
+              "answer": 0,
+              "explain": "A relationship is only known within the range of the sample. Predicting far beyond it is not reliable."
+            },
+            {
+              "question": "16 of 50 people asked declined a questionnaire. What percentage declined?",
+              "options": [
+                "32%",
+                "16%",
+                "34%"
+              ],
+              "answer": 0,
+              "explain": "16 ÷ 50 × 100 = 32%. Check: 50 − 16 = 34 people answered."
+            },
+            {
+              "question": "Which is an ethical point for the evaluation?",
+              "options": [
+                "Everyone asked gave consent, could decline or stop, and no personal details were recorded",
+                "The graphs used three colours",
+                "The float was timed three times"
+              ],
+              "answer": 0,
+              "explain": "Ethics is about how people and places were treated: consent, privacy and leaving sites as found. The other two are about presentation and method."
+            }
+          ],
+          "remember": [
+            "Conclude under four headings: answer, evidence, limits, next time.",
+            "Answer each hypothesis with the test result, its significance and the link to the idea (Bradshaw, distance decay).",
+            "Explain anomalies with careful words (may, could, would be needed to check); never hide or delete them.",
+            "Accuracy: how close readings are to the truth; reliability: whether the method would give similar results again. Be specific about each limit and its effect.",
+            "The sample limits the conclusion: the spacing, one place and one day, who agreed, small n, correlation is not cause, and only within the range of the data.",
+            "Evaluate the ethics too, and end with improvements that answer each limit and a new question."
+          ],
+          "activity": {
+            "title": "Answer, evidence, limits, next time",
+            "materials": [
+              "your enquiry plan and results, or the made-up Kestrel Brook and transect results from this chapter",
+              "your graphs and Spearman's rank working from lesson 4",
+              "paper, a ruler and a pencil"
+            ],
+            "steps": [
+              "Write the four headings: answer, evidence, limits, next time.",
+              "Under answer, write one sentence for each hypothesis: supported, partly supported or not supported, and answer the main question.",
+              "Under evidence, give the test result, its significance, the key figures and the link to the idea, and explain any anomaly with careful words.",
+              "Under limits, make a table with the columns limit, effect on the results, and type (accuracy, reliability, sampling or ethics), and write at least four rows.",
+              "Under next time, write one improvement for each limit, and a new question for another enquiry.",
+              "Read it to your grown-up and check every claim against the question: does the evidence really show this?"
+            ],
+            "safety": "This is a writing activity at the table, with your own data or the made-up data."
+          },
+          "tutor": {
+            "prepare": "All the results, graphs and Spearman's rank working from lessons 3 and 4, or the made-up data. Read the pages and examples yourself (15 minutes). If your student follows a course, find its table of critical values for Spearman's rank in the course's own materials, and check the two results against it together. Answers: page 2 areas 0.79 and 0.88 m²; example 2 is about 29%; practice 4 is about 0.88 m²; practice 7 is 32%.",
+            "steps": [
+              "Ask the warm-up question and read the hook. Ask: what is the difference between repeating results and concluding?",
+              "Read page 1 and work through example 1. Ask the student to say why the transect result is 'less firm'.",
+              "Read page 2. Work out the 5 km and 6 km areas together before reading the answer.",
+              "Read page 3. Ask the student to sort each limit into accuracy or reliability.",
+              "Read page 4 and work through example 3. Ask: what exactly does a correlation not show?",
+              "Read page 5 and work through example 2. Ask: was the safe choice for the river data the right one, and what did it cost?",
+              "Do the together questions and the practice.",
+              "Do the activity, then read the finished conclusion together using the four headings."
+            ],
+            "mistakes": [
+              "Repeating the results without answering each hypothesis or linking to the idea.",
+              "Writing 'proves' or 'causes' from one correlation, or claiming the result holds everywhere.",
+              "Hiding or deleting an anomaly instead of explaining it.",
+              "Writing vague limits ('there may have been errors') with no effect on the results.",
+              "Mixing up accuracy and reliability.",
+              "Leaving out the ethics, or the fact that the river data was made up or published."
+            ],
+            "ifStuck": "Give the four headings as sentence starters: 'Our hypothesis was ... because ...', 'The strongest evidence is ...', 'Our results were limited by ..., which means ...', 'Next time we would ..., so that ...'. Fill in one together, then let the student write the rest.",
+            "stretch": "Ask: a classmate's transect gives rs = −0.55 for 12 pairs, and yours gives −0.90 for 6 pairs. Which is stronger, and which is more likely to be significant? (Yours is stronger as a number. With 12 pairs the critical value is lower, so look both up in your course's table: a weaker result with more pairs can still be significant, and a strong one with few pairs may only just be.)"
+          }
+        }
+      ],
+      "test": [
+        {
+          "question": "Which is the null hypothesis for 'Channel depth increases with distance downstream'?",
+          "options": [
+            "There is no relationship between channel depth and distance downstream",
+            "Channel depth decreases with distance downstream",
+            "Channel depth is greatest at the source"
+          ],
+          "answer": 0,
+          "explain": "A null hypothesis states that there is no relationship. A statistical test checks whether the data is strong enough to reject it."
+        },
+        {
+          "question": "What does the idea of distance decay predict along a transect leading out of a town centre?",
+          "options": [
+            "Activity, such as pedestrian numbers, falls with distance from the centre",
+            "Activity rises with distance from the centre",
+            "Activity is the same everywhere"
+          ],
+          "answer": 0,
+          "explain": "Distance decay says activity falls with distance from a central point, such as the busiest spot in the CBD."
+        },
+        {
+          "question": "A pilot count finds 90 people in the morning, 60 at midday and 50 in the afternoon. In a stratified sample of 20 questionnaires, how many are done at midday?",
+          "options": [
+            "6",
+            "9",
+            "5"
+          ],
+          "answer": 0,
+          "explain": "The total is 90 + 60 + 50 = 200, and midday is 60 ÷ 200 = 30%. 30% of 20 = 6. The morning gets 9 and the afternoon 5, and 9 + 6 + 5 = 20."
+        },
+        {
+          "question": "How is the risk from deep or fast water handled in this chapter's river enquiry?",
+          "options": [
+            "It is removed: no river is visited, and the data is made up or published",
+            "Students wade in only up to their knees",
+            "Students measure from the bank on their own"
+          ],
+          "answer": 0,
+          "explain": "The safest way to reduce a serious hazard is to remove it. The river data here is made up or published, so nobody goes near the water."
+        },
+        {
+          "question": "Made-up readings: a channel is 2.0 m wide with a mean depth of 0.25 m, and the water flows at 0.4 m/s. What is the discharge?",
+          "options": [
+            "0.2 m³/s",
+            "2.65 m³/s",
+            "0.5 m³/s"
+          ],
+          "answer": 0,
+          "explain": "Area ≈ 2.0 × 0.25 = 0.5 m², and discharge = 0.5 × 0.4 = 0.2 m³/s."
+        },
+        {
+          "question": "In a 25-square quadrat on a lawn, 17 squares are more than half covered by grass. What is the percentage cover?",
+          "options": [
+            "68%",
+            "17%",
+            "42%"
+          ],
+          "answer": 0,
+          "explain": "Each small square is 4%, so 17 × 4 = 68%."
+        },
+        {
+          "question": "Which questionnaire plan is ethical?",
+          "options": [
+            "Ask with your grown-up beside you, explain the purpose, ask for consent, record no personal details and report totals only",
+            "Write down each person's name and age so the answers can be checked",
+            "Photograph each person who answers, as evidence"
+          ],
+          "answer": 0,
+          "explain": "Consent, the right to decline or stop, no personal details and no photos of people are the rules for every questionnaire."
+        },
+        {
+          "question": "A cross-section uses 1 cm for 0.5 m across and 1 cm for 0.05 m down. What is the vertical exaggeration?",
+          "options": [
+            "10",
+            "0.1",
+            "25"
+          ],
+          "answer": 0,
+          "explain": "Vertical exaggeration = 0.5 ÷ 0.05 = 10, so the channel looks ten times deeper than it is."
+        },
+        {
+          "question": "Six pairs give Σd² = 7. What is Spearman's rank correlation coefficient?",
+          "options": [
+            "0.8",
+            "0.2",
+            "0.97"
+          ],
+          "answer": 0,
+          "explain": "n³ − n = 216 − 6 = 210, so rs = 1 − (6 × 7) ÷ 210 = 1 − 42 ÷ 210 = 1 − 0.2 = 0.8."
+        },
+        {
+          "question": "Two values tie for 3rd place in a Spearman's rank table. What rank does each get, and what rank does the next value get?",
+          "options": [
+            "3.5 each, and the next value gets 5",
+            "3 each, and the next value gets 4",
+            "4 each, and the next value gets 5"
+          ],
+          "answer": 0,
+          "explain": "They would take ranks 3 and 4, so each gets (3 + 4) ÷ 2 = 3.5, and the next value gets rank 5."
+        },
+        {
+          "question": "Which sentence is a well-written conclusion for a transect with rs = −0.90 from 6 pairs?",
+          "options": [
+            "The data supports distance decay along this transect, but with only 6 pairs the result is not far beyond the critical value",
+            "The data proves that distance causes the fall in pedestrians everywhere",
+            "The results show some numbers went down"
+          ],
+          "answer": 0,
+          "explain": "A good conclusion answers the hypothesis, gives the strength of the evidence and its limits. 'Proves' and 'everywhere' claim too much; the last sentence answers nothing."
+        },
+        {
+          "question": "Which is a point about how sampling limits the conclusion?",
+          "options": [
+            "Sites 1 km apart may miss changes between them, and one stream on one day cannot show how all rivers behave",
+            "The graph had a clear title and a key",
+            "The velocity was timed three times at each site and averaged"
+          ],
+          "answer": 0,
+          "explain": "The spacing, the number of places and the time of the sample all limit how far a conclusion can reach."
+        }
+      ]
     }
   ]
 }
