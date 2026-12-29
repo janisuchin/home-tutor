@@ -1690,3 +1690,39 @@ Please check, as a reviewer (Gujarati):
 - [ ] history: પછાત, in quote marks, for a quoted primitive; રાજ્યચિહ્ન and રાજચિહ્ન; અભિપ્રાય for judgement; the English place-name endings in Latin letters; English sources kept in Latin letters with a Gujarati note.
 - [ ] geography: the map key સૂચિ and the north arrow ઉત્તર દિશાનું તીર; કેટલાક દસ હજાર (tens of thousands; is it too formal?); the fire danger names (અતિ ઊંચું for Extreme); the IMD colour warnings; નીલગિરિ for gum trees; NDRF; ઇમારત / મકાન; INCOIS, INGV and the Sendai Framework in Gujarati. Geography 12-17 chapter 15: ઉચ્ચપ્રદેશ asked natively, as geography 6-8 does, though ઉચ્ચ hints the answer; પ્રકારો for categories next to the data-type પ્રકાર; ત્રિજ્યાના વર્ગ (ત્રિજ્યા × ત્રિજ્યા); ભેદ for contrast; ક્વૉન્ટાઇલ; સેંકડો મિલિયન / કેટલાય મિલિયન; બહુલક (mode); વ્યવસ્થિત નમૂના પસંદગી; ત્રિકોણીય ચકાસણી (triangulation).
 - [ ] contents of the five new chapters (both languages): the new key words, among them sketch map (Gujarati કાચો નકશો or રેખાચિત્ર-નકશો?), north arrow, protectorate, null hypothesis, quadrat, clinometer and Spearman's rank.
+
+### Round 41: the five last chapters, so the whole class book reads in Hindi and Gujarati
+
+Round 41 translated chapter 16 of history 9-11 and 12-14 (the Your country chapters) and of geography 9-11,
+12-14 and 15-17 (fieldwork) in full into both languages (D-251), after the round 40 leftovers (D-250). **All
+280 chapters now read in full in English, Hindi and Gujarati** (1,226 lessons per language, about 217,000 review
+texts per language in `<lang>-class-book.csv`). One helper drafted each chapter and another rechecked it,
+working every question again (notes in `docs/research/course-checks/notes-r41-*.md`). Every recheck found 0
+wrong answers. Done:
+
+- [x] One spelling per book (D-250): Hindi science 15-17 ऐल्फ़ा, अस्थिर and जनरेटर; Hindi spring tide बृहत् ज्वार;
+  Hindi push and pull reasons धक्का कारक / खिंचाव कारक; Hindi overlap ओवरलैप all through maths 12-14; the Gujarati
+  table column સ્તંભ in every book except geography 15-17 chapter 13; the sketch map कच्चा नक्शा / કાચો નકશો.
+- [x] Asked through the English word, glossed once (D-206): north arrow, sketch map, mental map, enquiry,
+  protectorate (history 12-14 chapters 13 and 16) and null hypothesis.
+
+Please check, as a reviewer (Hindi):
+
+- [ ] history: हिमालय जैसी भूल (Gandhi's own title in the Hindi edition?); Gandhi's autobiography named by its
+  English title in Devanagari, as the English does (Hindi readers know सत्य के प्रयोग); दांडी मार्च; श्वेत / अश्वेत;
+  अछूत, दलित, पूना समझौता; राष्ट्रपिता; कल्चर्ड मोती; नाख़ुदा; ट्रूशियल with truce (युद्धविराम); अधिकार-पत्र (charter);
+  दंतकथा (legend, in the 12-14 book; किंवदंती in 9-11); अफ़लाज / फ़लज; बंगलो (bungalow) and the other loan-word options.
+- [ ] geography: क्षेत्र-चित्र (field sketch, coined); परिसर (range); कदम (pace); संकट (hazard); गहरी ढलानें for
+  drops (weaker than a sheer drop?); स्तरित नमूना; रडार ग्राफ़ with तीली; सटीक / विश्वसनीय; दूरी के साथ गिरावट
+  (distance decay, asked in Hindi); क्रांतिक मान, सार्थकता स्तर, एक-पुच्छीय / द्वि-पुच्छीय; तैरने वाली चीज़, इम्पेलर,
+  कैलिपर्स, द्विध्रुवी पैमाना, आनुपातिक दंड, मापन केंद्र, कूड़ा उठाने वाला चिमटा; 40%, 30 में से = 12 (the English digit order).
+
+Please check, as a reviewer (Gujarati):
+
+- [ ] history: હિમાલય જેવડી ભૂલ; નીચેથી જોયેલો ઇતિહાસ (history from below, coined); the pearling words ગૈસ, સૈબ,
+  નહ્હામ, તવાવીશ, મુતવ્વા; નાખુદા (Gulf) and નખોદા (Malay); દક્ષિણ રોડેશિયા; એલિઝાબેથ પ્રથમ; about લગભગ in history
+  12-14 chapters 13 to 16 against આશરે in chapters 1 to 12 (one form for the book?).
+- [ ] geography: મનનો નકશો (mental map), ક્ષેત્ર-રેખાચિત્ર (field sketch); નોંધ (annotation); દ્વિતીયક માહિતી and
+  ગૌણ સ્રોત; the number style X (Nમાંથી); ક્રાંતિક મૂલ્ય, સાર્થકતાનું સ્તર (GSEB may write સાર્થકતાની સપાટી),
+  એકપુચ્છીય / દ્વિપુચ્છીય; દ્વિધ્રુવી માપક્રમ; હાથમાં રાખવાનું ગણતરી-યંત્ર (tally counter); અજમાયશી સર્વે (pilot);
+  માપન મથક; ઊર્ધ્વ અતિશયોક્તિ (vertical exaggeration); નીચવાસ (downstream).
