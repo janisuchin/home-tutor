@@ -137,3 +137,19 @@ describe('round 42: errors-only recheck of the class book (D-253)', () => {
     has('hi', 'science-3-5', 'What is wind?', 'wind');
   });
 });
+
+describe('round 42: decade and season words found by the recheck (D-253)', () => {
+  it('writes the 2000s on their own as 2000 वाले दशक / 2000વાળા દાયકા, never as a plain decade (D-207, D-212)', () => {
+    for (const lang of ['hi', 'gu'])
+      for (const k of bookKeys())
+        for (const [id, e, t] of pairs(lang, k)) {
+          if (!/\b2000s\b/.test(e) || /\b1\d{3}s\b/.test(e)) continue;
+          expect(t, `${lang} ${k} ${id}: ${e}`).not.toMatch(lang === 'hi' ? /2000 (?:के|का) दशक/ : /2000(?:ના|નો|ની) દાયક/);
+        }
+  });
+  it('writes the Hindi dry season सूखी ऋतु, never with the weather word मौसम (D-203)', () => {
+    for (const k of bookKeys())
+      for (const [id, e, t] of pairs('hi', k))
+        if (/\bdry seasons?\b/i.test(e)) expect(t, `${k} ${id}: ${e}`).not.toMatch(/सूख[ाेी] मौसम/);
+  });
+});
