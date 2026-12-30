@@ -132,12 +132,17 @@ describe('round 42: errors-only recheck of the class book (D-253)', () => {
     expect(q?.[2]).toContain('barometer');
     expect(q?.[2]).not.toContain('वायुदाब');
   });
-  it('asks the Gujarati kitten, joey, anthem and frogspawn and the Hindi wind with the English word (D-206)', () => {
+  it('asks the Gujarati kitten, joey, anthem and frogspawn and the Hindi wind, meteorologist, democracy, ostracism, cuneiform and decipher with the English word (D-206)', () => {
     const has = (lang: string, k: string, en: string, word: string) =>
       expect(pairs(lang, k).filter(([, e]) => e === en).every(([, , t]) => t.includes(word)), `${lang} ${k}: ${en}`).toBe(true);
     has('gu', 'science-3-5', 'What is a baby kangaroo called?', 'joey');
     has('hi', 'science-3-5', 'What is wind?', 'wind');
     has('gu', 'science-6-8', 'What is frogspawn?', 'frogspawn');
+    has('hi', 'geography-9-11', 'What does a meteorologist study?', 'meteorologist');
+    has('hi', 'history-9-11', 'What does the word democracy mean?', 'democracy');
+    has('hi', 'history-9-11', 'What was ostracism?', 'ऑस्ट्रासिज़्म');
+    has('hi', 'history-9-11', "What does 'cuneiform' mean?", 'cuneiform');
+    has('hi', 'history-9-11', "What does 'decipher' mean?", 'decipher');
   });
   it('asks the chick down question without a word that only the right option repeats (D-253)', () => {
     const q = (lang: string) => pairs(lang, 'science-6-8').filter(([, e]) => e === 'What is the soft, fluffy covering of a new chick called?').map(([, , t]) => t);
@@ -159,6 +164,17 @@ describe('round 42: errors-only recheck of the class book (D-253)', () => {
     for (const [id, , t] of lines) expect(t, id).toContain('गहरे रंग की मिट्टी');
   });
 
+  it('puts the BCE to CE mark of the 3000 BCE to 1000 CE timeline three quarters of the way along, in all three languages (D-253)', () => {
+    const en = read<CourseBook>('content/course/history-9-11.json');
+    expect(JSON.stringify(en)).toContain('near the BCE to CE mark, three quarters of the way along');
+    expect(JSON.stringify(en)).not.toContain('Pompeii close together near the middle');
+    expect(JSON.stringify(en)).toContain('Write three cards for 26 January 1788');
+    const ans = (lang: string) => pairs(lang, 'history-9-11').filter(([, e]) => e.includes('three quarters of the way along')).map(([, , t]) => t);
+    for (const t of ans('hi')) expect(t).toContain('तीन-चौथाई');
+    for (const t of ans('gu')) expect(t).toContain('ત્રણ-ચતુર્થાંશ');
+    expect(ans('hi').length + ans('gu').length).toBe(2);
+  });
+
   it('calls Hindi mittens gloves without separate fingers, never fingerless gloves (D-253)', () => {
     const bad = pairs('hi', 'geography-6-8').filter(([, e, t]) => /mitten/i.test(e) && t.includes('बिना उँगलियों'));
     expect(bad).toEqual([]);
@@ -175,6 +191,14 @@ describe('round 42: decade and season words found by the recheck (D-253)', () =>
           expect(t, `${lang} ${k} ${id}: ${e}`).not.toMatch(lang === 'hi' ? /2000 (?:के|का) दशक/ : /2000(?:ના|નો|ની) દાયક/);
         }
   });
+  it('keeps the वाले / વાળા decade form for decades that end in 00 only, in every book (D-207, D-212)', () => {
+    const bad: string[] = [];
+    for (const k of bookKeys()) for (const lang of ['hi', 'gu']) for (const [id, , t] of pairs(lang, k)) {
+      for (const m of t.matchAll(/(\d+) ?(?:वाले दशक|वाला दशक|વાળ[ાોી] દાય)/g)) if (!m[1].endsWith('00')) bad.push(lang + ' ' + k + ' ' + id + ': ' + m[0]);
+    }
+    expect(bad).toEqual([]);
+  });
+
   it('writes the Hindi dry season सूखी ऋतु, never with the weather word मौसम (D-203)', () => {
     for (const k of bookKeys())
       for (const [id, e, t] of pairs('hi', k))

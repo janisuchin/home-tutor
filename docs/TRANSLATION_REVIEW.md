@@ -1726,3 +1726,52 @@ Please check, as a reviewer (Gujarati):
   ગૌણ સ્રોત; the number style X (Nમાંથી); ક્રાંતિક મૂલ્ય, સાર્થકતાનું સ્તર (GSEB may write સાર્થકતાની સપાટી),
   એકપુચ્છીય / દ્વિપુચ્છીય; દ્વિધ્રુવી માપક્રમ; હાથમાં રાખવાનું ગણતરી-યંત્ર (tally counter); અજમાયશી સર્વે (pilot);
   માપન મથક; ઊર્ધ્વ અતિશયોક્તિ (vertical exaggeration); નીચવાસ (downstream).
+
+### Round 42: one word per book, and an errors-only recheck of the 3-5, 6-8 and 9-11 books
+
+Round 42 first made one form per book (D-252): Gujarati about is આશરે in every book but history 9-11,
+mathematics 9-11 and science 3-5 (લગભગ), about 920 lines, history 12-14 and its contents included; Hindi units
+after a digit are one form per book and unit, about 1,370 lines; Gujarati real is વાસ્તવિક / ખરેખરનું, about 860
+lines. Then it rechecked the 24 oldest books, errors only (D-253): a helper worked every question, worked example and
+safety line again, the lead read and merged each finding, and the next pass ran on the fixed book until one found 0.
+Counts are real errors per pass, after rejected findings (Ling and Lena names, plural-of-respect adults):
+
+| Book | Hindi passes | Gujarati passes |
+|---|---|---|
+| mathematics 3-5 | 0 | 4, 0 |
+| science 3-5 | 2, 0 | 3, 0 |
+| history 3-5 | 5, 7, 0 | 3, 0 |
+| geography 3-5 | 0 | 23, 0 |
+| mathematics 6-8 | 0 | 1, 0 |
+| science 6-8 | 8, 1, 0 | 4, 3, 0 |
+| history 6-8 | 19, 0 | 5, 0 |
+| geography 6-8 | 3, 1, 1, 0 | 4, 0 |
+| mathematics 9-11 | 4, 1, 0 | 0 |
+| science 9-11 | 1, 0 | 1, 0 |
+| history 9-11 | 8, 1, 1, 1, 0 | 5, 2, 2, 1, 0 |
+| geography 9-11 | 4, 0 | 1, 0 |
+
+The most common kinds were safety lines whose adult was a bare बड़ा ही (fixed to कोई बड़ा ही in every book),
+key words that show their own meaning (now asked with the English word, D-206), answers given away by gender
+agreement, and a few meanings (fingerless gloves for mittens, deep soil for dark soil, a conquered ruler for a
+winning one). Two errors were in the English itself (history 9-11: the BCE to CE mark of a timeline, and three
+cards, not two), fixed in all three languages. Every kind is pinned by `tests/round42.test.ts`.
+
+Please check, as a reviewer (Hindi):
+
+- [ ] the plural of respect for the adult in safety lines (तुम्हारे बड़े करेंगे) and a bare बड़े inside a sentence
+  (सिर्फ़ बड़े के साथ): kept as style, since the rule is as strong; should every book say कोई बड़ा instead?
+- [ ] the polite आप forms (करें, रखें) in a few safety lines of science 9-11 and maths 9-11, where the book says तुम.
+- [ ] the goat's kid मेमना (science 3-5 chapter 2) against छौना (chapter 5); duckling बत्तख का चूज़ा.
+- [ ] the questions now asked with the English word: barometer, wind, meteorologist, wadi, democracy, ostracism,
+  cuneiform, decipher.
+
+Please check, as a reviewer (Gujarati):
+
+- [ ] about: the book map (આશરે, or લગભગ in history 9-11, maths 9-11 and science 3-5); lines that say about the same
+  or about right keep લગભગ.
+- [ ] the Lena of the class book is લેના (Ling is લીના); Sara written સારાહ in some chapters and સારા in others;
+  Ana આના / અના; Tomás તોમાસ / ટોમસ.
+- [ ] the questions now asked with the English word: kitten, joey, anthem, frogspawn, surplus, causeway, pilgrimage,
+  democracy, decipher; the 1800s asked as 1800વાળાં વર્ષો so that સદી does not give the answer away.
+- [ ] પિતરાઈ for every cousin in the pairs class book; કેટલાક દસ હજાર for tens of thousands (geography 9-11).
