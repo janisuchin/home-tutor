@@ -464,6 +464,9 @@ describe('round 43: the errors-only recheck of the 15-17 books (D-256)', () => {
     ['hi gu', 'history-15-17', 'hi-1517-c08', 'lessons.0.pages.4.check', /bystander/, 'lessons.0.pages.4.text'],
     ['hi gu', 'history-15-17', 'hi-1517-c12', 'lessons.2.pages.1.check', /consensus/, 'lessons.2.pages.1.text'],
     ['gu', 'geography-15-17', 'ge-1517-c05', 'lessons.1.practice.3', /buttress/, 'lessons.1.pages.4.text'],
+    ['hi gu', 'science-15-17', 'sc-1517-c07', 'lessons.3.warmUp', /eutrophication/, 'lessons.3.pages.2.text'],
+    ['hi gu', 'geography-12-14', 'ge-1214-c06', 'lessons.4.practice.0', /flash flood/i, 'lessons.4.pages.0.text'],
+    ['gu', 'geography-12-14', 'ge-1214-c06', 'lessons.3.practice.4', /storm surge/i, 'lessons.3.pages.3.text'],
   ];
   it('a question about a word that explains itself in Hindi or Gujarati asks with the English word, glossed on the page (D-206)', () => {
     for (const [langs, k, id, q, re, page] of ASKED)
@@ -471,6 +474,18 @@ describe('round 43: the errors-only recheck of the 15-17 books (D-256)', () => {
         expect(at(lang, k, id, `${q}.question`), `${lang} ${id} ${q}`).toMatch(re);
         expect(at(lang, k, id, page), `${lang} ${id} ${page}`).toMatch(re);
       }
+  });
+  it('the estates vote two against one, a sign change lies between integers, and the 1789 Assembly sat at Versailles', () => {
+    for (const p of ['lessons.2.pages.1.text', 'lessons.2.pages.1.check.options.0']) {
+      expect(at('hi', 'history-12-14', 'hi-1214-c11', p)).toMatch(/एक के मुक़ाबले दो वोटों से हरा/);
+      expect(at('gu', 'history-12-14', 'hi-1214-c11', p)).toMatch(/એક સામે બે મતે હરાવી/);
+    }
+    for (const q of ['lessons.2.pages.0.check.question', 'test.8.question']) {
+      expect(at('hi', 'mathematics-15-17', 'ma-1517-c16', q)).toMatch(/पूर्णांकों/);
+      expect(at('gu', 'mathematics-15-17', 'ma-1517-c16', q)).toMatch(/પૂર્ણાંકોની/);
+    }
+    expect(at('hi', 'history-12-14', 'hi-1214-c11', 'lessons.2.examples.0.steps.1')).toMatch(/वर्साय/);
+    expect(at('gu', 'history-12-14', 'hi-1214-c11', 'lessons.2.examples.0.steps.1')).toMatch(/વર્સાય/);
   });
   it('English facts the recheck corrected: Locke, Cromford, Gorbachev, the Caribbean, the suffrage leaflet and Bhadla', () => {
     const FACTS: [string, string, string, RegExp, RegExp, RegExp][] = [
