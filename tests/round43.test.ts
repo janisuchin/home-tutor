@@ -305,10 +305,68 @@ describe('round 43: the errors-only recheck of the 12-14 books (D-256)', () => {
       expect(at('gu', 'geography-12-14', 'ge-1214-c13', p)).toMatch(/છેક દક્ષિણ સુધી વળવું પડ્યું/);
     }
   });
+  it('pass 2: taking away -3 is adding 3, the rope model asks what stands for the current, the fittest is asked in English', () => {
+    const p = 'lessons.1.pages.1.check.explain';
+    expect(at('en', 'mathematics-12-14', 'ma-1214-c10', p)).toContain('Taking away -3 is the same as adding 3.');
+    expect(at('hi', 'mathematics-12-14', 'ma-1214-c10', p)).toContain('-3 घटाना 3 जोड़ने जैसा ही है।');
+    expect(at('gu', 'mathematics-12-14', 'ma-1214-c10', p)).toContain('-3 બાદ કરવા એ 3 ઉમેરવા બરાબર છે.');
+    expect(at('hi', 'science-12-14', 'sc-1214-c14', 'lessons.0.pages.4.check.question')).toContain('कौन-सी बात धारा की जगह है');
+    for (const lang of ['hi', 'gu']) {
+      expect(at(lang, 'science-12-14', 'sc-1214-c06', 'lessons.3.pages.1.check.question')).toContain("'the fittest'");
+      expect(at(lang, 'science-12-14', 'sc-1214-c06', 'lessons.3.pages.1.text')).toContain('survival of the fittest');
+    }
+  });
+  it('a Gujarati safety line keeps the child on paths (પગદંડી, કેડી), never on the road (રસ્તા પર જ), where the English says paths', () => {
+    let n = 0;
+    for (const k of bookKeys()) {
+      const en = read<CourseBook>(`content/course/${k}.json`);
+      const tr = read<{ chapters: Record<string, { lessons?: Lesson[] }> }>(`content/i18n/course/gu-${k}.json`).chapters;
+      for (const c of en.chapters)
+        ((c.lessons ?? []) as Lesson[]).forEach((l, i) => {
+          const e = l.activity?.safety;
+          const t = tr[c.id]?.lessons?.[i]?.activity?.safety;
+          if (!e || !t || !/\b(?:stay|walk|stand) (?:only )?on (?:the |safe )?paths?\b|\bon (?:the )?paths and pavements\b/i.test(e)) return;
+          n++;
+          expect(t, `${k} ${c.id} lesson ${i + 1}: ${e}`).not.toMatch(/રસ્તા(?:ઓ)? પર જ|રસ્તા અને ફૂટપાથ/);
+        });
+    }
+    expect(n).toBeGreaterThan(8);
+  });
+  it('history 12-14 pass 2: diffusion and the second excommunication question ask in English, the law limited forced labour, one vote for each estate', () => {
+    const h = (p: string, id: string) => at('hi', 'history-12-14', id, p);
+    expect(h('lessons.4.pages.0.check.question', 'hi-1214-c06')).toMatch(/diffusion/);
+    expect(h('lessons.4.pages.0.text', 'hi-1214-c06')).toMatch(/प्रसार \(diffusion\)/);
+    expect(h('lessons.3.warmUp.question', 'hi-1214-c03')).toMatch(/excommunication/);
+    expect(h('lessons.2.practice.6.explain', 'hi-1214-c09')).toMatch(/ज़बरन मज़दूरी करवाने को सीमित किया/);
+    expect(h('lessons.2.pages.1.check.explain', 'hi-1214-c11')).toMatch(/एक वोट होने के कारण/);
+    expect(at('gu', 'history-12-14', 'hi-1214-c16', 'lessons.4.activity.safety')).toMatch(/કેડીઓ અને ફૂટપાથ પર જ રહો/);
+  });
   it('history 12-14: the worked paragraph gives three kinds of evidence, in all three languages', () => {
     const p = 'lessons.4.examples.0.steps.3';
     expect(at('en', 'history-12-14', 'hi-1214-c15', p)).toMatch(/three kinds of evidence/);
     expect(at('hi', 'history-12-14', 'hi-1214-c15', p)).toMatch(/तीन तरह के सबूत/);
     expect(at('gu', 'history-12-14', 'hi-1214-c15', p)).toMatch(/ત્રણ પ્રકારના પુરાવા/);
+  });
+});
+
+describe('round 43: the errors-only recheck of the 15-17 books (D-256)', () => {
+  it('maths 15-17: the HCF check has one right option, and the instalment plan asks how much more than cash', () => {
+    const p = 'lessons.1.pages.1.check.question';
+    expect(at('en', 'mathematics-15-17', 'ma-1517-c16', p)).toBe('Use HCF(a, b) = HCF(b, r) once. What does HCF(91, 35) become?');
+    expect(at('hi', 'mathematics-15-17', 'ma-1517-c16', p)).toMatch(/HCF\(a, b\) = HCF\(b, r\) का एक बार इस्तेमाल करो/);
+    expect(at('gu', 'mathematics-15-17', 'ma-1517-c16', p)).toMatch(/એક વાર ઉપયોગ કરો/);
+    expect(at('hi', 'mathematics-15-17', 'ma-1517-c08', 'lessons.3.practice.5.question')).toMatch(/नक़द दाम से कितना ज़्यादा महँगा/);
+  });
+  it('a Hindi season is ऋतु in every class book: a line whose English says season never says only मौसम (D-203)', () => {
+    let n = 0;
+    for (const k of bookKeys())
+      for (const [id, e, t] of pairs('hi', k)) {
+        if (!/\bseasons?\b/i.test(e) || /weather|warms up/i.test(e)) continue;
+        n++;
+        if (/मौसम(?!ी)/.test(t)) expect(t, `${k} ${id}: ${e}`).toMatch(/ऋतु/);
+      }
+    expect(n).toBeGreaterThan(300);
+    expect(at('hi', 'mathematics-15-17', 'ma-1517-c14', 'lessons.4.practice.8.question')).toMatch(/गर्मी की एक ऋतु/);
+    expect(at('hi', 'history-12-14', 'hi-1214-c04', 'test.0.options.0')).toMatch(/हर ऋतु में/);
   });
 });
