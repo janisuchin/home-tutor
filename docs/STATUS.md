@@ -18,7 +18,16 @@ one of the 40 translated class books has now been worked again. Rounds 1 to 42 a
   (0001 to 0005 exist), **no Durable Object change** and **no app code change**: content (the class books
   and their Hindi and Gujarati files, the Hindi spelling of hot in the other Hindi files), tests and docs. Then:
   `E2E_BASE_URL=https://home-tutor.german-journey.workers.dev E2E_UNLOCKED_URL=https://home-tutor-unlocked.german-journey.workers.dev npx playwright test`.
-- **Round 42 is live on both editions** (deployed from the PC on 2026-12-30, 04:22-04:25 UTC, main 7a8c340;
+- **Round 43 is live on both editions** (deployed from the PC on 2026-12-30, 18:36-18:43 UTC, main 21a4274; no
+  migration, No migrations to apply on both; the normal edition's first deploy stopped with fetch failed and went
+  through when run again). Health (the right edition on each), a fixed chapter part (Hindi geography 12-14 chapter 6,
+  the same as the build) and the WebSocket rooms were checked on both. Live e2e from the PC with 2 workers, on a slow
+  line: **281 passed, 4 skipped and 13 failed in the first full run** (26.1 min, no retries), all 3 round 43 tests and
+  the no-leftovers check among the passes. The 13 were page loads that timed out, were reset or came too late; **all
+  13 passed when run again at once** (1.1 min). Databases after: normal edition 0 accounts (this session's
+  rate-limit rows deleted, 29 older harmless test rows remain); review edition unchanged (the owner's account, 1
+  account in all, 1 session, 34 records, 1 passkey; 10 rate-limit rows, left alone).
+- **Round 42 was live on both editions** (deployed from the PC on 2026-12-30, 04:22-04:25 UTC, main 7a8c340;
   no migration, No migrations to apply on both). Health (the right edition on each) and a fixed chapter part (the
   Hindi mittens of geography 6-8 chapter 11) were checked on both. Live e2e from the PC with 2 workers: **290
   passed, 4 skipped and 1 failed in the first full run** (13.6 min, no retries), all 3 round 42 tests and the
