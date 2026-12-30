@@ -460,6 +460,10 @@ describe('round 43: the errors-only recheck of the 15-17 books (D-256)', () => {
     ['hi gu', 'geography-15-17', 'ge-1517-c09', 'lessons.2.pages.0.check', /security of tenure/, 'lessons.2.pages.0.text'],
     ['hi gu', 'geography-15-17', 'ge-1517-c16', 'lessons.0.practice.3', /distance decay/, 'lessons.0.pages.1.text'],
     ['hi gu', 'geography-15-17', 'ge-1517-c16', 'test.1', /distance decay/, 'lessons.0.pages.1.text'],
+    ['hi gu', 'history-15-17', 'hi-1517-c04', 'lessons.1.pages.2.check', /demilitarised/, 'lessons.1.pages.2.text'],
+    ['hi gu', 'history-15-17', 'hi-1517-c08', 'lessons.0.pages.4.check', /bystander/, 'lessons.0.pages.4.text'],
+    ['hi gu', 'history-15-17', 'hi-1517-c12', 'lessons.2.pages.1.check', /consensus/, 'lessons.2.pages.1.text'],
+    ['gu', 'geography-15-17', 'ge-1517-c05', 'lessons.1.practice.3', /buttress/, 'lessons.1.pages.4.text'],
   ];
   it('a question about a word that explains itself in Hindi or Gujarati asks with the English word, glossed on the page (D-206)', () => {
     for (const [langs, k, id, q, re, page] of ASKED)
