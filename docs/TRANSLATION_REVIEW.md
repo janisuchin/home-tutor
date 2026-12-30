@@ -1775,3 +1775,54 @@ Please check, as a reviewer (Gujarati):
 - [ ] the questions now asked with the English word: kitten, joey, anthem, frogspawn, surplus, causeway, pilgrimage,
   democracy, decipher; the 1800s asked as 1800વાળાં વર્ષો so that સદી does not give the answer away.
 - [ ] પિતરાઈ for every cousin in the pairs class book; કેટલાક દસ હજાર for tens of thousands (geography 9-11).
+
+### Round 43: safety adults, one spelling per name, and an errors-only recheck of the 12-14 and 15-17 books
+
+Round 43 first settled the round 42 leftovers: one style for the adult of a Hindi safety line (D-254, about 210
+lines) and one spelling per name and word, with Hindi hot as गर्म everywhere (D-255). Then it rechecked the 16 older
+books, errors only (D-253). The first pass read the whole book; the later passes read, in full, only the chapters
+where something had changed since a helper last read them (D-256), until none was left with an error. Counts are real
+errors per pass, after rejected findings; a fault of the English is counted in the language where it was found:
+
+| Book | Hindi passes | Gujarati passes |
+|---|---|---|
+| mathematics 12-14 | 3, 1, 0 | 1, 0, 0 |
+| science 12-14 | 1, 1, 1, 0 | 3, 0, 0 |
+| history 12-14 | 9, 5, 6, 1, 0 | 10, 1, 10, 1, 0 |
+| geography 12-14 | 15, 0, 2, 0, 1, 0 | 10, 5, 5, 3, 0 |
+| mathematics 15-17 | 3, 1, 2, 0 | 1, 2, 0 |
+| science 15-17 | 3, 0, 0 | 12, 1, 0 |
+| history 15-17 | 17, 6, 0 | 15, 3, 0, 0 |
+| geography 15-17 | 22, 0 | 10, 1, 1, 1, 0 |
+
+Most were questions whose key word explains itself in Hindi or Gujarati (now asked with the English word, D-206; the
+whole list is the table ASKED in `tests/round43.test.ts`). Others: a wrong option that the translation made right
+(महानगर / મહાનગર for a megacity), a two to one vote turned round, every other part of Africa, a door-to-door safety limit
+turned round, whole numbers for integers. Errors of the English fixed in all three languages: the map scale and the
+HCF question of the maths books, the ripple tank's ten gaps, Locke's Two Treatises and William and Mary, the
+Cromford streams, Gorbachev's nearly four years, the Caribbean from the 1960s, the suffrage leaflet's title, the
+Bhadla district (Phalodi), the eight white religious leaders of the 1963 letter, the Brandt Line, and the
+National Assembly at Versailles in August 1789.
+
+Please check, as a reviewer (Hindi):
+
+- [ ] हिमरेखा is used for the snow line as well as the frost line; मंदक for moderator.
+- [ ] vulnerability is संवेदनशीलता in some chapters of geography 15-17 and असुरक्षा in others (chapters 2 to 4).
+- [ ] commemoration glossed as स्मरण समारोह (history 15-17 chapter 13): too narrow for statues and street names?
+- [ ] the questions now asked with the English word (the table ASKED).
+
+Please check, as a reviewer (Gujarati):
+
+- [ ] actual size as સાચું કદ (science 12-14 chapter 2); real roots ખરો (maths 12-14 chapter 4).
+- [ ] group and nucleus in science 15-17: સમૂહ and કેન્દ્ર in chapter 10, જૂથ and નાભિ in chapters 8 and 16.
+- [ ] convention as સંમેલન against સંધિ, range as શ્રેણી against ગાળો (history 15-17); backbone as કરોડરજ્જુ (science 12-14).
+- [ ] names spelled two ways between chapters of history 12-14 (Mainz, Worms, Speyer, Henry, Florence).
+
+Please check, as a reviewer (English):
+
+- [ ] m/s^2 written with a caret in maths 15-17 chapter 6; the Salt March is about 385 km in history 15-17 chapter 10
+  and about 390 km in chapter 13.
+- [ ] geography 15-17 chapter 16: the dips at 3 km and 6 km are both put down to a deeper channel, but the steps show
+  it only for 6 km; India's figure of the 2026 Human Development Report (chapter 10:
+  about 0.700, ranked 127th) could not be confirmed in this round.
+- [ ] history 15-17: Kate Sheppard as the writer of the Sixteen Reasons leaflet of the early 1890s (the library catalogue names no author).

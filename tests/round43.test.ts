@@ -487,6 +487,11 @@ describe('round 43: the errors-only recheck of the 15-17 books (D-256)', () => {
     expect(at('hi', 'history-12-14', 'hi-1214-c11', 'lessons.2.examples.0.steps.1')).toMatch(/वर्साय/);
     expect(at('gu', 'history-12-14', 'hi-1214-c11', 'lessons.2.examples.0.steps.1')).toMatch(/વર્સાય/);
   });
+  it('the anemometer, buttress roots and litter questions do not name their own answer', () => {
+    expect(at('hi', 'geography-12-14', 'ge-1214-c06', 'lessons.0.practice.6.options.0')).toBe('एनीमोमीटर');
+    expect(at('gu', 'geography-15-17', 'ge-1517-c05', 'test.5.options.0')).toBe('બટ્રેસ મૂળ');
+    expect(at('gu', 'geography-15-17', 'ge-1517-c05', 'lessons.1.warmUp.question')).not.toMatch(/પાંદડાં/);
+  });
   it('English facts the recheck corrected: Locke, Cromford, Gorbachev, the Caribbean, the suffrage leaflet and Bhadla', () => {
     const FACTS: [string, string, string, RegExp, RegExp, RegExp][] = [
       ['history-12-14', 'hi-1214-c11', 'lessons.0.pages.1.text', /In 1689, the same year that/, /बिठाने के ही साल/, /તે જ વર્ષે, 1689માં/],
