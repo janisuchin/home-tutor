@@ -429,4 +429,76 @@ describe('round 43: the errors-only recheck of the 15-17 books (D-256)', () => {
     expect(at('hi', 'science-15-17', 'sc-1517-c10', 'lessons.4.pages.4.check.options.2')).toBe('कार्बन के ऐनोड क्रायोलाइट में घुलकर ख़त्म हो जाते हैं');
     expect(at('hi', 'science-15-17', 'sc-1517-c01', 'lessons.0.pages.0.check.explain')).toMatch(/2 मीटर से गिराने पर गेंद ज़्यादा ऊँची उछलेगी/);
   });
+  /** [languages, book, chapter, question path, English word asked with, page text that glosses it once] (D-206). */
+  const ASKED: [string, string, string, string, RegExp, string][] = [
+    ['hi gu', 'history-15-17', 'hi-1517-c01', 'lessons.0.practice.0', /provenance/, 'lessons.0.pages.0.text'],
+    ['hi gu', 'history-15-17', 'hi-1517-c04', 'lessons.0.pages.1.check', /armistice/, 'lessons.0.pages.0.text'],
+    ['hi gu', 'history-15-17', 'hi-1517-c08', 'lessons.0.practice.0', /antisemitism/, 'lessons.0.pages.0.text'],
+    ['hi gu', 'history-15-17', 'hi-1517-c08', 'lessons.3.practice.4', /abstained/, 'lessons.3.pages.1.text'],
+    ['hi gu', 'history-15-17', 'hi-1517-c12', 'lessons.2.warmUp', /tariffs/, 'lessons.0.pages.4.text'],
+    ['hi gu', 'history-15-17', 'hi-1517-c13', 'lessons.3.practice.0', /commemoration/, 'lessons.3.pages.0.text'],
+    ['hi gu', 'history-15-17', 'hi-1517-c15', 'lessons.1.practice.4', /historiography/, 'lessons.1.pages.3.text'],
+    ['hi', 'history-12-14', 'hi-1214-c03', 'lessons.1.pages.3.check', /charter/, 'lessons.1.pages.3.text'],
+    ['hi gu', 'history-12-14', 'hi-1214-c03', 'lessons.2.practice.2', /Investiture Controversy/, 'lessons.2.pages.2.text'],
+    ['hi gu', 'history-12-14', 'hi-1214-c05', 'lessons.0.practice.5', /pandemic/, 'lessons.0.pages.4.text'],
+    ['gu', 'geography-12-14', 'ge-1214-c07', 'lessons.2.pages.1.check', /buttress roots/, 'lessons.2.pages.1.text'],
+    ['gu', 'science-15-17', 'sc-1517-c03', 'lessons.3.practice.0', /translocation/, 'lessons.3.pages.0.text'],
+    ['hi gu', 'science-15-17', 'sc-1517-c04', 'lessons.0.practice.2', /endothermic/, 'lessons.0.pages.0.text'],
+    ['hi gu', 'science-15-17', 'sc-1517-c04', 'lessons.2.practice.2', /exothermic/, 'lessons.2.pages.0.text'],
+    ['hi gu', 'science-15-17', 'sc-1517-c06', 'lessons.3.pages.0.check', /fittest/, 'lessons.3.pages.0.text'],
+    ['hi gu', 'science-15-17', 'sc-1517-c08', 'lessons.4.practice.0', /alloy/, 'lessons.4.pages.0.text'],
+    ['hi gu', 'science-12-14', 'sc-1214-c06', 'lessons.4.practice.0', /biodiversity/, 'lessons.4.pages.0.text'],
+    ['hi gu', 'science-15-17', 'sc-1517-c07', 'lessons.3.practice.0', /biodiversity/, 'lessons.3.pages.0.text'],
+    ['hi gu', 'geography-15-17', 'ge-1517-c05', 'lessons.0.practice.5', /biodiversity/, 'lessons.0.pages.3.text'],
+    ['hi gu', 'geography-15-17', 'ge-1517-c01', 'lessons.2.practice.7', /dendritic/, 'lessons.2.pages.2.text'],
+    ['hi', 'geography-15-17', 'ge-1517-c06', 'lessons.0.practice.0', /tributar/, 'lessons.0.pages.0.text'],
+    ['hi', 'geography-15-17', 'ge-1517-c06', 'test.0', /watershed/, 'lessons.0.pages.0.text'],
+    ['hi gu', 'geography-15-17', 'ge-1517-c06', 'lessons.4.practice.1', /washland/, 'lessons.4.pages.0.text'],
+    ['gu', 'geography-15-17', 'ge-1517-c06', 'lessons.2.practice.4', /flocculation/, 'lessons.2.pages.4.text'],
+    ['hi', 'geography-15-17', 'ge-1517-c07', 'lessons.3.practice.5', /pneumatophores/, 'lessons.3.pages.3.text'],
+    ['hi', 'geography-15-17', 'ge-1517-c08', 'lessons.4.pages.5.check', /remittances/, 'lessons.4.pages.5.text'],
+    ['hi gu', 'geography-15-17', 'ge-1517-c09', 'lessons.2.pages.0.check', /security of tenure/, 'lessons.2.pages.0.text'],
+    ['hi gu', 'geography-15-17', 'ge-1517-c16', 'lessons.0.practice.3', /distance decay/, 'lessons.0.pages.1.text'],
+    ['hi gu', 'geography-15-17', 'ge-1517-c16', 'test.1', /distance decay/, 'lessons.0.pages.1.text'],
+  ];
+  it('a question about a word that explains itself in Hindi or Gujarati asks with the English word, glossed on the page (D-206)', () => {
+    for (const [langs, k, id, q, re, page] of ASKED)
+      for (const lang of langs.split(' ')) {
+        expect(at(lang, k, id, `${q}.question`), `${lang} ${id} ${q}`).toMatch(re);
+        expect(at(lang, k, id, page), `${lang} ${id} ${page}`).toMatch(re);
+      }
+  });
+  it('English facts the recheck corrected: Locke, Cromford, Gorbachev, the Caribbean, the suffrage leaflet and Bhadla', () => {
+    const FACTS: [string, string, string, RegExp, RegExp, RegExp][] = [
+      ['history-12-14', 'hi-1214-c11', 'lessons.0.pages.1.text', /In 1689, the same year that/, /बिठाने के ही साल/, /તે જ વર્ષે, 1689માં/],
+      ['history-12-14', 'hi-1214-c11', 'lessons.0.examples.0.steps.1', /the same year that Parliament/, /बिठाने के ही साल/, /તે જ વર્ષે/],
+      ['history-12-14', 'hi-1214-c12', 'lessons.1.practice.2.explain', /steadily flowing streams/, /लगातार बहने वाली धाराओं/, /સતત વહેતાં ઝરણાં/],
+      ['history-15-17', 'hi-1517-c09', 'lessons.4.examples.1.steps.1', /nearly four years/, /लगभग चार साल/, /લગભગ ચાર વર્ષ/],
+      ['history-15-17', 'hi-1517-c10', 'lessons.4.pages.1.check.options.0', /from the 1960s/, /1960 के दशक से/, /1960ના દાયકાથી/],
+      ['history-15-17', 'hi-1517-c13', 'lessons.0.examples.0.problem', /and then the short-term steps/, /फिर अल्पकालिक कदमों/, /પછી ટૂંકા ગાળાનાં પગલાં/],
+      ['geography-15-17', 'ge-1517-c13', 'lessons.2.practice.1.options.0', /Phalodi district/, /फलोदी ज़िले/, /ફલોદી જિલ્લા/],
+      ['mathematics-15-17', 'ma-1517-c05', 'lessons.4.practice.3.question', /two x-values of the table/, /सारणी के किन दो x-मानों/, /કોષ્ટકની કઈ બે x-કિંમતો/],
+    ];
+    for (const [k, id, p, en, hi, gu] of FACTS) {
+      expect(at('en', k, id, p), `en ${id}`).toMatch(en);
+      expect(at('hi', k, id, p), `hi ${id}`).toMatch(hi);
+      expect(at('gu', k, id, p), `gu ${id}`).toMatch(gu);
+    }
+    expect(at('en', 'history-15-17', 'hi-1517-c11', 'lessons.0.examples.0.problem')).toMatch(/Supporting Woman's Suffrage/);
+    expect(at('en', 'science-15-17', 'sc-1517-c10', 'lessons.4.warmUp.question')).not.toMatch(/solid/);
+    expect(at('hi', 'science-15-17', 'sc-1517-c10', 'lessons.4.warmUp.question')).not.toMatch(/ठोस/);
+    expect(at('gu', 'science-15-17', 'sc-1517-c10', 'lessons.4.warmUp.question')).not.toMatch(/ઘન/);
+  });
+  it('a number never runs into the next number: a category and its wind speed read apart (geography 15-17 chapter 3)', () => {
+    for (const [, , t] of pairs('gu', 'geography-15-17')) expect(t).not.toMatch(/કેટેગરી \d \d/);
+    for (const [, , t] of pairs('hi', 'geography-15-17')) expect(t).not.toMatch(/श्रेणी \d \d/);
+  });
+  it('every other part of Africa is the rest of it in Hindi, and night after night is not overnight in Gujarati', () => {
+    for (const p of ['lessons.2.pages.1.check.explain', 'test.6.explain']) expect(at('hi', 'history-12-14', 'hi-1214-c13', p)).toMatch(/बाक़ी हर हिस्/);
+    for (const [, , t] of pairs('gu', 'history-12-14')) expect(t).not.toMatch(/રાતોરાત/);
+  });
+  it('safety: gloves go on while the soil is handled, and the child stops at the doorstep (Hindi)', () => {
+    expect(at('hi', 'geography-15-17', 'ge-1517-c12', 'lessons.4.activity.safety')).toMatch(/मिट्टी छूते समय दस्ताने पहनो/);
+    expect(at('hi', 'science-12-14', 'sc-1214-c16', 'lessons.4.activity.safety')).toMatch(/दहलीज़ तक बाहर जाओ/);
+  });
 });
