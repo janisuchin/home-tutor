@@ -132,11 +132,37 @@ describe('round 42: errors-only recheck of the class book (D-253)', () => {
     expect(q?.[2]).toContain('barometer');
     expect(q?.[2]).not.toContain('वायुदाब');
   });
-  it('asks the Gujarati kitten, joey and anthem and the Hindi wind with the English word (D-206)', () => {
+  it('asks the Gujarati kitten, joey, anthem and frogspawn and the Hindi wind with the English word (D-206)', () => {
     const has = (lang: string, k: string, en: string, word: string) =>
       expect(pairs(lang, k).filter(([, e]) => e === en).every(([, , t]) => t.includes(word)), `${lang} ${k}: ${en}`).toBe(true);
     has('gu', 'science-3-5', 'What is a baby kangaroo called?', 'joey');
     has('hi', 'science-3-5', 'What is wind?', 'wind');
+    has('gu', 'science-6-8', 'What is frogspawn?', 'frogspawn');
+  });
+  it('asks the chick down question without a word that only the right option repeats (D-253)', () => {
+    const q = (lang: string) => pairs(lang, 'science-6-8').filter(([, e]) => e === 'What is the soft, fluffy covering of a new chick called?').map(([, , t]) => t);
+    expect(q('hi').length).toBeGreaterThan(0);
+    expect(q('gu').length).toBeGreaterThan(0);
+    for (const t of q('hi')) expect(t).not.toContain('रोएँ');
+    for (const t of q('gu')) expect(t).not.toContain('નરમ');
+  });
+
+  it('keeps a Hindi bar model that is boxes longer as longer than the other bar (से), never just so many boxes long (D-253)', () => {
+    const lines = pairs('hi', 'mathematics-9-11').filter(([, e]) => /\d+ boxes longer/.test(e));
+    expect(lines.length).toBeGreaterThan(2);
+    for (const [id, e, t] of lines) expect(/पट्टी(?![^।,]*से)[^।,]*\d+ ख़ाने लंबी/.test(t), id + ': ' + t).toBe(false);
+  });
+
+  it('calls the Hindi dark soil of the mice गहरे रंग की मिट्टी, never गहरी मिट्टी, which reads as deep soil (D-253)', () => {
+    const lines = pairs('hi', 'science-9-11').filter(([, e]) => /dark soil/.test(e));
+    expect(lines.length).toBeGreaterThan(1);
+    for (const [id, , t] of lines) expect(t, id).toContain('गहरे रंग की मिट्टी');
+  });
+
+  it('calls Hindi mittens gloves without separate fingers, never fingerless gloves (D-253)', () => {
+    const bad = pairs('hi', 'geography-6-8').filter(([, e, t]) => /mitten/i.test(e) && t.includes('बिना उँगलियों'));
+    expect(bad).toEqual([]);
+    expect(pairs('hi', 'geography-6-8').some(([, e, t]) => /mitten/i.test(e) && t.includes('बिना अलग उँगलियों'))).toBe(true);
   });
 });
 
