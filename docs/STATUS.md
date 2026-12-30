@@ -19,7 +19,15 @@ two of them in the English. Rounds 1 to 41 are summarised below.
   (0001 to 0005 exist), **no Durable Object change** and **no app code change**: content (the class books
   and their Hindi and Gujarati files), tests and docs. Then:
   `E2E_BASE_URL=https://home-tutor.german-journey.workers.dev E2E_UNLOCKED_URL=https://home-tutor-unlocked.german-journey.workers.dev npx playwright test`.
-- **Round 41 is live on both editions** (deployed from the PC on 2026-12-29, 15:53-15:56 UTC, main 361b43c;
+- **Round 42 is live on both editions** (deployed from the PC on 2026-12-30, 04:22-04:25 UTC, main 7a8c340;
+  no migration, No migrations to apply on both). Health (the right edition on each) and a fixed chapter part (the
+  Hindi mittens of geography 6-8 chapter 11) were checked on both. Live e2e from the PC with 2 workers: **290
+  passed, 4 skipped and 1 failed in the first full run** (13.6 min, no retries), all 3 round 42 tests and the
+  no-leftovers check among them. The one failure was a projector layout check whose page load got a reset
+  connection (ERR_CONNECTION_RESET); run again it passed. Databases after: normal edition 0 accounts (this run's
+  9 rate-limit rows deleted, 29 older harmless test rows remain); review edition unchanged (the owner's account,
+  1 account in all, 1 session, 34 records, 1 passkey; 10 rate-limit rows, left alone).
+- **Round 41 was live on both editions** (deployed from the PC on 2026-12-29, 15:53-15:56 UTC, main 361b43c;
   no migration, No migrations to apply on both; the review upload hit one network error and went through on the
   second try). Health (the right edition on each) was checked on both. Live e2e from the PC with 2 workers:
   **277 passed, 4 skipped and 11 failed in the first full run** (26.1 min, no retries) on a slow connection: every
