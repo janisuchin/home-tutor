@@ -298,6 +298,47 @@ describe('round 43: the errors-only recheck of the 12-14 books (D-256)', () => {
     }
     expect(at('hi', 'geography-15-17', 'ge-1517-c09', 'test.4.question')).toMatch(/मेगासिटी/);
   });
+  it('geography pass 2: a megacity is મેગાસિટી in Gujarati too (મહાનગર is a city of a million), in the class book, the older lesson and the steps', () => {
+    for (const k of bookKeys().filter((b) => b.startsWith('geography-')))
+      for (const [id, e, t] of pairs('gu', k)) if (/megacit/i.test(e)) expect(t, `${k} ${id}: ${e}`).not.toMatch(/મહાનગર/);
+    expect(at('gu', 'geography-12-14', 'ge-1214-c11', 'lessons.0.practice.3.question')).toBe('મેગાસિટી (megacity) એટલે શું?');
+    expect(at('gu', 'geography-15-17', 'ge-1517-c09', 'test.4.question')).toBe('મેગાસિટી (megacity) એટલે શું?');
+    for (const lang of ['hi', 'gu']) {
+      const steps = readFileSync(join(root, `content/i18n/steps/${lang}-step-fields-geography.json`), 'utf8');
+      const teach = readFileSync(join(root, `content/i18n/steps/${lang}-step-teach-geography.json`), 'utf8');
+      const older = readFileSync(join(root, `content/i18n/lessons/${lang}-geography-1214.json`), 'utf8');
+      for (const text of [steps, teach, older]) expect(text).not.toMatch(/महानगर|મહાનગર/);
+      expect(steps).toMatch(/(?:मेगासिटी|મેગાસિટી) \(megacity\)/);
+      expect(older).toMatch(/(?:मेगासिटी|મેગાસિટી) \(megacity\)/);
+    }
+  });
+  it('geography 12-14 pass 2: a rainfall type named by its own stem, the focus of an earthquake and attrition ask with the English word (D-206)', () => {
+    const k = 'geography-12-14';
+    for (const lang of ['hi', 'gu']) {
+      // moist air forced up over mountains: the answer may not be the word for mountain rainfall
+      for (const p of ['lessons.1.practice.3', 'test.1']) {
+        expect(at(lang, k, 'ge-1214-c06', `${p}.options.0`), `${lang} ${p}`).toMatch(/\(relief rainfall\)$/);
+        expect(at(lang, k, 'ge-1214-c06', `${p}.options.1`), `${lang} ${p}`).toMatch(/\(convectional rainfall\)$/);
+        expect(at(lang, k, 'ge-1214-c06', `${p}.options.2`), `${lang} ${p}`).toMatch(/\(frontal rainfall\)$/);
+        expect(at(lang, k, 'ge-1214-c06', `${p}.explain`), `${lang} ${p}`).toMatch(/पर्वतीय वर्षा|પર્વતીય વરસાદ/);
+      }
+      expect(at(lang, k, 'ge-1214-c06', 'test.2.options.0')).toMatch(/\(convectional\)$/);
+      expect(at(lang, k, 'ge-1214-c06', 'lessons.1.together.1.options.0')).toMatch(/\(convectional\), B .*\(relief\)$/);
+      // the page that teaches each type shows its English name once
+      expect(at(lang, k, 'ge-1214-c06', 'lessons.1.pages.2.heading')).toMatch(/\(relief rainfall\)$/);
+      expect(at(lang, k, 'ge-1214-c06', 'lessons.1.pages.3.heading')).toMatch(/\(convectional rainfall\)$/);
+      expect(at(lang, k, 'ge-1214-c06', 'lessons.1.pages.4.heading')).toMatch(/\(frontal rainfall\)$/);
+      // the focus of an earthquake: उद्गम केंद्र / ઉદ્ગમ કેન્દ્ર (origin centre) is its own answer, as in the 9-11 book
+      expect(at(lang, k, 'ge-1214-c04', 'lessons.2.practice.3.question'), lang).toMatch(/focus/);
+      expect(at(lang, k, 'ge-1214-c04', 'lessons.2.practice.3.question'), lang).not.toMatch(/उद्गम|ઉદ્ગમ/);
+      expect(at(lang, k, 'ge-1214-c04', 'lessons.2.pages.4.text'), lang).toMatch(/(?:उद्गम केंद्र|ઉદ્ગમ કેન્દ્ર) \(focus\)/);
+    }
+    for (const p of ['test.7', 'lessons.2.together.0']) {
+      expect(at('gu', k, 'ge-1214-c03', `${p}.options.0`), p).toBe('ઍટ્રિશન (attrition)');
+      expect(at('gu', k, 'ge-1214-c03', `${p}.explain`), p).toMatch(/ઍટ્રિશન \(પરસ્પર ઘસારો\)માં/);
+    }
+    expect(at('gu', k, 'ge-1214-c03', 'lessons.2.pages.2.text')).toMatch(/પરસ્પર ઘસારા \(attrition\)માં/);
+  });
   it('geography 12-14: the Brandt Line bent south to put Australia and New Zealand in the North, in all three languages', () => {
     for (const p of ['lessons.2.pages.0.text', 'lessons.2.pages.0.check.explain']) {
       expect(at('en', 'geography-12-14', 'ge-1214-c13', p)).toMatch(/bend far south to put Australia and New Zealand in the (rich )?North/);
@@ -368,5 +409,24 @@ describe('round 43: the errors-only recheck of the 15-17 books (D-256)', () => {
     expect(n).toBeGreaterThan(300);
     expect(at('hi', 'mathematics-15-17', 'ma-1517-c14', 'lessons.4.practice.8.question')).toMatch(/गर्मी की एक ऋतु/);
     expect(at('hi', 'history-12-14', 'hi-1214-c04', 'test.0.options.0')).toMatch(/हर ऋतु में/);
+  });
+  it('science 15-17: ten wavelengths are ten gaps between bright lines, never ten lines (in all three languages)', () => {
+    const p = 'lessons.1.pages.3';
+    expect(at('en', 'science-15-17', 'sc-1517-c15', `${p}.check.question`)).toBe(
+      'In a ripple tank, the distance from one bright line to the tenth line after it is 12 cm. What is the wavelength?',
+    );
+    expect(at('en', 'science-15-17', 'sc-1517-c15', `${p}.text`)).not.toMatch(/across, say, 10 bright lines/);
+    expect(at('en', 'science-15-17', 'sc-1517-c15', `${p}.board.2`)).toMatch(/to the 10th line after it/);
+    expect(at('hi', 'science-15-17', 'sc-1517-c15', `${p}.check.question`)).toMatch(/उसके बाद की दसवीं रेखा तक की दूरी 12 सेमी/);
+    expect(at('hi', 'science-15-17', 'sc-1517-c15', `${p}.board.2`)).toMatch(/10वीं रेखा तक/);
+    expect(at('gu', 'science-15-17', 'sc-1517-c15', `${p}.check.question`)).toMatch(/તેના પછીની દસમી રેખા સુધીનું અંતર 12 સેમી/);
+    expect(at('gu', 'science-15-17', 'sc-1517-c15', `${p}.board.2`)).toMatch(/10મી રેખા સુધીનું/);
+    for (const lang of ['hi', 'gu'])
+      for (const part of ['text', 'board.2', 'check.question'])
+        expect(at(lang, 'science-15-17', 'sc-1517-c15', `${p}.${part}`), `${lang} ${part}`).not.toMatch(/10 (?:चमकीली )?रेखाओं के आर-पार|10 चमकीली रेखाएँ|10 (?:તેજસ્વી )?રેખાઓ/);
+  });
+  it('science 15-17 Hindi: cryolite does not dissolve the anodes away, and the ball bounces higher when dropped from 2 m', () => {
+    expect(at('hi', 'science-15-17', 'sc-1517-c10', 'lessons.4.pages.4.check.options.2')).toBe('कार्बन के ऐनोड क्रायोलाइट में घुलकर ख़त्म हो जाते हैं');
+    expect(at('hi', 'science-15-17', 'sc-1517-c01', 'lessons.0.pages.0.check.explain')).toMatch(/2 मीटर से गिराने पर गेंद ज़्यादा ऊँची उछलेगी/);
   });
 });
