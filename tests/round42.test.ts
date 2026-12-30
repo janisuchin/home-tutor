@@ -122,6 +122,8 @@ describe('round 42: errors-only recheck of the class book (D-253)', () => {
           const t = tr[c.id]?.lessons?.[i]?.activity?.safety;
           if (!l.activity?.safety || !t || !/\b(adult|grown-up)\b/i.test(l.activity.safety)) return;
           expect(t, `${k} ${c.id} lesson ${i + 1}: ${l.activity.safety}`).not.toMatch(/(?:^|[।.;:] )बड़ा (?!मुलायम|ख़ाली|खाली|व्यक्ति)/);
+          // only an adult does it: कोई बड़ा ही (the adult with you, तुम्हारे साथ वाला बड़ा, is already one person)
+          expect(t.replace(/साथ वाला बड़ा ही/g, ''), `${k} ${c.id} lesson ${i + 1}`).not.toMatch(/(?<!कोई )बड़ा ही/);
         });
     }
   });
