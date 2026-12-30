@@ -37,6 +37,100 @@ const GUJ = '\\u0A80-\\u0AFF';
 const word = (w: string, script: string) => new RegExp(`(?<![${script}])(?:${w})(?![${script}])`, 'g');
 const start = (w: string, script: string) => new RegExp(`(?<![${script}])(?:${w})`, 'g');
 
+/** One string of a chapter: English from the course file, a translation from its i18n file. */
+const at = (lang: string, k: string, id: string, path: string): string => {
+  const c =
+    lang === 'en'
+      ? read<CourseBook>(`content/course/${k}.json`).chapters.find((x) => x.id === id)
+      : read<Tr>(`content/i18n/course/${lang}-${k}.json`).chapters[id];
+  const v = path.split('.').reduce<unknown>((o, p) => (o as Record<string, unknown> | undefined)?.[p], c);
+  if (typeof v !== 'string') throw new Error(`${lang} ${k} ${id} ${path} is not a string`);
+  return v;
+};
+
+type Lesson = { activity?: { safety?: string } };
+/** Every Hindi activity safety line of every book: [book, chapter id, lesson index, English, Hindi]. */
+const safetyLines = (): [string, string, number, string, string][] => {
+  const out: [string, string, number, string, string][] = [];
+  for (const k of bookKeys()) {
+    const en = read<CourseBook>(`content/course/${k}.json`);
+    const tr = read<{ chapters: Record<string, { lessons?: Lesson[] }> }>(`content/i18n/course/hi-${k}.json`).chapters;
+    for (const c of en.chapters)
+      ((c.lessons ?? []) as Lesson[]).forEach((l, i) => {
+        const t = tr[c.id]?.lessons?.[i]?.activity?.safety;
+        if (l.activity?.safety && t) out.push([k, c.id, i, l.activity.safety, t]);
+      });
+  }
+  return out;
+};
+/** Your grown-up; the grown-up whose acquaintances may be asked is the child's own one too (D-254). */
+const YOUR = /\byour (?:grown-ups?|adults?)\b|\bpeople the grown-up knows\b/gi;
+/** The adult with a qualifier: कोई / किसी (an adult), अपने / तुम्हारे (your grown-up), वही / उसी (the same one). */
+const BARE_ADULT =
+  /(?<!(?:कोई|किसी|अपने|तुम्हारे|वही|उसी|प्रशिक्षित|स्थानीय|घर के|घर का) )बड़(?:ा|े)(?= (?:के साथ|के पास|के बिना|से पूछ|ही |देख|करे|करें|काटे|काटें|रखे|रखें|को |पर छोड़|उठा|खोल|डाल|जला|सँभाल|तैयार|चला|पकड़|मदद))/;
+/** A polite (आप) imperative or wish at the end of a clause; the subjects of other people are handled in the test. */
+const AAP = /(?:^|\s)(?:करें|रखें|धोएँ|पोंछ दें|कर लें|पहनें|लें|छुएँ|चखें|पिएँ|खाएँ|चढ़ें|झुकें|डालें|फेंकें|पकड़ें|निकालें|उठाएँ|चलाएँ|जलाएँ|तराशें|लिखें|देखें|बैठें|बचें|घुमाएँ|उतार दें)\s*$/;
+const OTHER_SUBJECT = /तुम्हारे बड़े|बड़े लोग|प्रशिक्षित|बच्चे|(?:^|\s)वे\s|लोग|कोई|सब|हम|चीज़ें|दोनों|जो /;
+
+describe('round 43: one style for the adult and the address form of a Hindi safety line (D-254)', () => {
+  it('never names the adult बड़ा व्यक्ति, बड़े व्यक्ति or वयस्क in a safety line', () => {
+    const lines = safetyLines();
+    expect(lines.length).toBeGreaterThan(800);
+    for (const [k, id, i, , t] of lines) expect(t, `${k} ${id} lesson ${i + 1}`).not.toMatch(/बड़ा व्यक्ति|बड़े व्यक्ति|वयस्क/);
+  });
+  it('says अपने बड़े / तुम्हारे बड़े for your grown-up and कोई बड़ा / किसी बड़े for any adult', () => {
+    let your = 0;
+    let any = 0;
+    for (const [k, id, i, e, t] of safetyLines()) {
+      const hasYour = (e.match(YOUR) ?? []).length > 0;
+      const other = /\b(?:adult|grown-up)s?\b/i.test(e.replace(YOUR, ''));
+      if (hasYour) {
+        your++;
+        expect(t, `${k} ${id} lesson ${i + 1}: ${e}`).toMatch(/तुम्हारे बड़े|अपने बड़े/);
+        if (!other) expect(t, `${k} ${id} lesson ${i + 1}: ${e}`).not.toMatch(/कोई बड़ा|किसी बड़े(?!-)/);
+      } else if (other) {
+        any++;
+        expect(t, `${k} ${id} lesson ${i + 1}: ${e}`).toMatch(/कोई बड़ा|किसी बड़े|बड़े लोग|प्रशिक्षित बड़|बड़ों/);
+        expect(t, `${k} ${id} lesson ${i + 1}: ${e}`).not.toMatch(/तुम्हारे बड़|अपने बड़/);
+      }
+    }
+    expect(your).toBeGreaterThan(150);
+    expect(any).toBeGreaterThan(350);
+  });
+  it('never leaves the adult a bare बड़ा / बड़े (बड़े के साथ, बड़ा काटे) in a safety line', () => {
+    for (const [k, id, i, , t] of safetyLines()) expect(t, `${k} ${id} lesson ${i + 1}`).not.toMatch(BARE_ADULT);
+  });
+  it('names the same adult again with वही / उसी, never with a second कोई बड़ा in one sentence (round 43 recheck)', () => {
+    const lines: [string, string, number, string][] = [
+      ['mathematics-6-8', 'ma-68-c14', 0, 'जिन्हें तुम्हारे बड़े जानते हैं, घर पर या उन्हीं के साथ रहकर'],
+      ['mathematics-6-8', 'ma-68-c14', 3, 'जिन्हें तुम्हारे बड़े जानते हैं, घर पर या उन्हीं के साथ रहकर'],
+      ['mathematics-9-11', 'ma-911-c10', 3, 'और वही बड़ा इस्तेमाल के तुरंत बाद परकार रख दे'],
+      ['mathematics-9-11', 'ma-911-c11', 3, 'बच्चा उसी की निगरानी में'],
+      ['science-9-11', 'sc-911-c16', 1, 'तुम्हारे अपने बगीचे या किसी गमले से'],
+      ['science-12-14', 'sc-1214-c01', 3, 'पानी वही डाले'],
+      ['science-12-14', 'sc-1214-c09', 2, 'जो वही बड़ा निकाले'],
+      ['science-12-14', 'sc-1214-c16', 0, 'तो वही बड़ा पास से देखता रहे'],
+      ['science-15-17', 'sc-1517-c16', 3, 'तो वही बड़ा पास से देखता रहे'],
+    ];
+    for (const [k, id, i, text] of lines) {
+      const t = at('hi', k, id, `lessons.${i}.activity.safety`);
+      expect(t, `${k} ${id} lesson ${i + 1}`).toContain(text);
+      for (const sentence of t.split('।')) expect(count(sentence, /कोई बड़ा|किसी बड़े(?!-)/g), `${id}: ${sentence}`).toBeLessThan(2);
+    }
+  });
+  it('speaks to the child with the तुम forms in the safety lines of the 6-17 books, unless the English speaks about the child', () => {
+    let n = 0;
+    for (const [k, id, i, e, t] of safetyLines()) {
+      if (k.endsWith('-3-5') || /\b(?:the child|your child|child's|a child|the children|older child)\b/i.test(e)) continue;
+      n++;
+      for (const sentence of t.split('।'))
+        if (!OTHER_SUBJECT.test(sentence))
+          for (const clause of sentence.split(/[;:,]/)) expect(clause, `${k} ${id} lesson ${i + 1}`).not.toMatch(AAP);
+    }
+    expect(n).toBeGreaterThan(700);
+  });
+});
+
 describe('round 43: one spelling per name and word in the class book (D-255)', () => {
   it('spells the English Tomás with its accent in every book', () => {
     for (const k of bookKeys()) expect(readFileSync(join(root, 'content', 'course', `${k}.json`), 'utf8'), k).not.toMatch(/\bTomas\b/);
@@ -106,5 +200,65 @@ describe('round 43: one spelling per name and word in the class book (D-255)', (
           expect(t, `${lang} ${k} ${id}`).not.toMatch(/હજારો ને હજારો|કેટલાક દસ હજાર|हज़ारों-हज़ार/);
         }
     expect(n).toBeGreaterThan(150);
+  });
+});
+
+const chapterText = (lang: string, k: string, id: string) => JSON.stringify(read<Tr>(`content/i18n/course/${lang}-${k}.json`).chapters[id]);
+
+describe('round 43: the errors-only recheck of the 12-14 books (D-256)', () => {
+  it('maths 12-14: the map scale explanation says why dividing is wrong, in all three languages', () => {
+    const p = 'lessons.4.practice.6.explain';
+    expect(at('en', 'mathematics-12-14', 'ma-1214-c11', p)).toMatch(/gives less than 1 km, but each 1 cm already stands for 4 km/);
+    expect(at('hi', 'mathematics-12-14', 'ma-1214-c11', p)).toMatch(/1 किमी से भी कम/);
+    expect(at('gu', 'mathematics-12-14', 'ma-1214-c11', p)).toMatch(/1 કિમીથી પણ ઓછું/);
+  });
+  it('maths 12-14: 9 out of 10 is a rate (हर 10 में से, દર 10માંથી), never a total of 10 people asked', () => {
+    expect(chapterText('hi', 'mathematics-12-14', 'ma-1214-c15')).not.toMatch(/कुल \d+ में से/);
+    expect(chapterText('gu', 'mathematics-12-14', 'ma-1214-c15')).not.toMatch(/કુલ \d+માંથી/);
+    expect(at('hi', 'mathematics-12-14', 'ma-1214-c15', 'lessons.4.practice.4.question')).toMatch(/हर 10 में से/);
+    expect(at('gu', 'mathematics-12-14', 'ma-1214-c15', 'lessons.4.practice.4.question')).toMatch(/દર 10માંથી/);
+  });
+  it('the Hindi leaf is पत्ती in every science book (playing cards and cabbage are other words)', () => {
+    for (const k of bookKeys().filter((b) => b.startsWith('science-'))) {
+      const bad = pairs('hi', k)
+        .filter(([, , t]) => !/ताश/.test(t)) // a line about a pack of playing cards (ताश) may say पत्ता for a card
+        .flatMap(([id, , t]) => (t.replace(/पत्तागोभ/g, '').match(/\S*पत्त[ाे]\S*/g) ?? []).map((w) => `${id} ${w}`));
+      expect(bad, k).toEqual([]);
+    }
+  });
+  it('science 12-14 Gujarati: people choose the parents, the wood carries an electric current, compaction is asked in English', () => {
+    expect(at('gu', 'science-12-14', 'sc-1214-c06', 'lessons.4.pages.3.check.explain')).toMatch(/લોકો માતા-પિતા પસંદ કરે છે/);
+    expect(at('gu', 'science-12-14', 'sc-1214-c08', 'lessons.1.practice.5.explain')).toMatch(/વિદ્યુતપ્રવાહ/);
+    expect(at('gu', 'science-12-14', 'sc-1214-c16', 'lessons.1.practice.4.question')).toMatch(/^compaction /);
+  });
+  it('history 12-14: a self-explaining word never asks its own question (D-206: ask with the English word)', () => {
+    const q = (lang: string, id: string, p: string) => at(lang, 'history-12-14', id, p);
+    const cases: [string, string, RegExp][] = [
+      ['hi-1214-c03', 'lessons.2.warmUp.question', /tithe/],
+      ['hi-1214-c03', 'lessons.0.practice.3.question', /tithe/],
+      ['hi-1214-c03', 'lessons.2.practice.3.question', /excommunication/],
+      ['hi-1214-c05', 'lessons.3.practice.1.question', /poll tax/],
+      ['hi-1214-c08', 'lessons.2.pages.0.check.question', /indulgence/],
+      ['hi-1214-c08', 'lessons.2.warmUp.question', /purgatory/],
+      ['hi-1214-c10', 'lessons.0.pages.0.check.question', /chattel slavery/],
+    ];
+    for (const lang of ['hi', 'gu']) for (const [id, p, re] of cases) expect(q(lang, id, p), `${lang} ${id} ${p}`).toMatch(re);
+    expect(q('hi', 'hi-1214-c03', 'lessons.2.warmUp.question')).not.toMatch(/दशमांश/);
+    expect(q('gu', 'hi-1214-c03', 'lessons.2.warmUp.question')).not.toMatch(/દશાંશ/);
+    expect(q('hi', 'hi-1214-c08', 'lessons.2.warmUp.question')).not.toMatch(/शुद्धि/);
+    expect(q('hi', 'hi-1214-c08', 'lessons.0.practice.0.question')).not.toMatch(/पुनर्/);
+    expect(q('gu', 'hi-1214-c08', 'lessons.0.practice.0.question')).not.toMatch(/પુનર/);
+    expect(q('gu', 'hi-1214-c14', 'lessons.1.pages.1.check.question')).toMatch(/communication trenches/);
+    // the English word asked is shown once on the page or in the word list
+    expect(q('hi', 'hi-1214-c03', 'lessons.2.pages.2.text')).toMatch(/excommunication/);
+    expect(q('gu', 'hi-1214-c03', 'lessons.2.pages.2.text')).toMatch(/excommunication/);
+    expect(q('hi', 'hi-1214-c10', 'lessons.0.pages.0.text')).toMatch(/chattel slavery/);
+    expect(q('gu', 'hi-1214-c14', 'lessons.1.pages.1.text')).toMatch(/communication trenches/);
+  });
+  it('history 12-14: the worked paragraph gives three kinds of evidence, in all three languages', () => {
+    const p = 'lessons.4.examples.0.steps.3';
+    expect(at('en', 'history-12-14', 'hi-1214-c15', p)).toMatch(/three kinds of evidence/);
+    expect(at('hi', 'history-12-14', 'hi-1214-c15', p)).toMatch(/तीन तरह के सबूत/);
+    expect(at('gu', 'history-12-14', 'hi-1214-c15', p)).toMatch(/ત્રણ પ્રકારના પુરાવા/);
   });
 });
