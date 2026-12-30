@@ -102,8 +102,8 @@ describe('round 43: one style for the adult and the address form of a Hindi safe
   });
   it('names the same adult again with वही / उसी, never with a second कोई बड़ा in one sentence (round 43 recheck)', () => {
     const lines: [string, string, number, string][] = [
-      ['mathematics-6-8', 'ma-68-c14', 0, 'जिन्हें तुम्हारे बड़े जानते हैं, घर पर या उन्हीं के साथ रहकर'],
-      ['mathematics-6-8', 'ma-68-c14', 3, 'जिन्हें तुम्हारे बड़े जानते हैं, घर पर या उन्हीं के साथ रहकर'],
+      ['mathematics-6-8', 'ma-68-c14', 0, 'जिन्हें तुम्हारे बड़े जानते हैं, घर पर या अपने बड़े के साथ रहकर'],
+      ['mathematics-6-8', 'ma-68-c14', 3, 'जिन्हें तुम्हारे बड़े जानते हैं, घर पर या अपने बड़े के साथ रहकर'],
       ['mathematics-9-11', 'ma-911-c10', 3, 'और वही बड़ा इस्तेमाल के तुरंत बाद परकार रख दे'],
       ['mathematics-9-11', 'ma-911-c11', 3, 'बच्चा उसी की निगरानी में'],
       ['science-9-11', 'sc-911-c16', 1, 'तुम्हारे अपने बगीचे या किसी गमले से'],
@@ -132,6 +132,18 @@ describe('round 43: one style for the adult and the address form of a Hindi safe
 });
 
 describe('round 43: one spelling per name and word in the class book (D-255)', () => {
+  it('Hindi hot is गर्म (गर्मी, गर्माहट) in the whole Hindi app, never गरम (मगरमच्छ and सगरमाथा hold the letters inside a word)', () => {
+    const files: string[] = [];
+    const list = (d: string) => {
+      for (const e of readdirSync(d, { withFileTypes: true }))
+        if (e.isDirectory()) list(join(d, e.name));
+        else if (/^hi[-.].*\.json$/.test(e.name)) files.push(join(d, e.name));
+    };
+    list(join(root, 'content', 'i18n'));
+    expect(files.length).toBeGreaterThan(60);
+    for (const p of files) expect(readFileSync(p, 'utf8').match(start('गरम', DEV)) ?? [], p).toEqual([]);
+    expect(count(readFileSync(join(root, 'content', 'i18n', 'course', 'hi-science-9-11.json'), 'utf8'), start('गर्म', DEV))).toBeGreaterThan(900);
+  });
   it('spells the English Tomás with its accent in every book', () => {
     for (const k of bookKeys()) expect(readFileSync(join(root, 'content', 'course', `${k}.json`), 'utf8'), k).not.toMatch(/\bTomas\b/);
   });
@@ -254,6 +266,44 @@ describe('round 43: the errors-only recheck of the 12-14 books (D-256)', () => {
     expect(q('gu', 'hi-1214-c03', 'lessons.2.pages.2.text')).toMatch(/excommunication/);
     expect(q('hi', 'hi-1214-c10', 'lessons.0.pages.0.text')).toMatch(/chattel slavery/);
     expect(q('gu', 'hi-1214-c14', 'lessons.1.pages.1.text')).toMatch(/communication trenches/);
+  });
+  it('geography 12-14: a question that asks what a self-explaining word means asks with the English word (D-206)', () => {
+    const g = (lang: string, id: string, p: string) => at(lang, 'geography-12-14', id, p);
+    const both: [string, string, RegExp][] = [
+      ['ge-1214-c01', 'lessons.0.practice.0.question', /contour/],
+      ['ge-1214-c02', 'lessons.2.practice.5.question', /isobars/],
+      ['ge-1214-c06', 'lessons.2.practice.0.question', /isobar/],
+      ['ge-1214-c03', 'lessons.1.practice.2.options.0', /scree/],
+      ['ge-1214-c08', 'lessons.1.practice.1.question', /abstraction/],
+    ];
+    for (const lang of ['hi', 'gu']) for (const [id, p, re] of both) expect(g(lang, id, p), `${lang} ${id} ${p}`).toMatch(re);
+    expect(g('hi', 'ge-1214-c05', 'lessons.0.practice.0.question')).toMatch(/tributary/);
+    expect(g('hi', 'ge-1214-c05', 'lessons.0.practice.7.question')).toMatch(/estuary/);
+    expect(g('hi', 'ge-1214-c11', 'lessons.2.pages.3.check.question')).toMatch(/security of tenure/);
+    expect(g('gu', 'ge-1214-c05', 'lessons.2.practice.1.options.0')).toMatch(/swash/);
+    expect(g('gu', 'ge-1214-c05', 'lessons.2.warmUp.options.0')).toMatch(/attrition/);
+    expect(g('gu', 'ge-1214-c05', 'lessons.3.pages.2.check.question')).toMatch(/striations/);
+    expect(g('gu', 'ge-1214-c08', 'lessons.1.pages.0.text')).toMatch(/abstraction/);
+    expect(g('hi', 'ge-1214-c05', 'lessons.0.pages.1.text')).toMatch(/tributary/);
+    expect(g('hi', 'ge-1214-c05', 'lessons.0.pages.1.text')).toMatch(/estuary/);
+    expect(g('gu', 'ge-1214-c05', 'lessons.2.pages.1.text')).toMatch(/attrition[\s\S]*abrasion|abrasion[\s\S]*attrition/);
+  });
+  it('geography: a megacity is मेगासिटी in Hindi (महानगर is a city of a million), the Gujarati convergent is અભિસારી and a biome is never the biosphere word', () => {
+    for (const k of bookKeys().filter((b) => b.startsWith('geography-'))) {
+      for (const [id, e, t] of pairs('hi', k)) if (/megacit/i.test(e)) expect(t, `${k} ${id}: ${e}`).not.toMatch(/महानगर/);
+      for (const [id, e, t] of pairs('gu', k)) {
+        if (/converg/i.test(e)) expect(t, `${k} ${id}: ${e}`).not.toMatch(/સંકેન્દ્રી/);
+        if (/biome/i.test(e)) expect(t, `${k} ${id}: ${e}`).not.toMatch(/જીવાવરણ/);
+      }
+    }
+    expect(at('hi', 'geography-15-17', 'ge-1517-c09', 'test.4.question')).toMatch(/मेगासिटी/);
+  });
+  it('geography 12-14: the Brandt Line bent south to put Australia and New Zealand in the North, in all three languages', () => {
+    for (const p of ['lessons.2.pages.0.text', 'lessons.2.pages.0.check.explain']) {
+      expect(at('en', 'geography-12-14', 'ge-1214-c13', p)).toMatch(/bend far south to put Australia and New Zealand in the (rich )?North/);
+      expect(at('hi', 'geography-12-14', 'ge-1214-c13', p)).toMatch(/दूर दक्षिण तक मुड़ना पड़ा/);
+      expect(at('gu', 'geography-12-14', 'ge-1214-c13', p)).toMatch(/છેક દક્ષિણ સુધી વળવું પડ્યું/);
+    }
   });
   it('history 12-14: the worked paragraph gives three kinds of evidence, in all three languages', () => {
     const p = 'lessons.4.examples.0.steps.3';
