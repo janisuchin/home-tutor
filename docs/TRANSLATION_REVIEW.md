@@ -1945,3 +1945,23 @@ Please check, as a reviewer (Hindi and Gujarati):
 - [ ] the notes of Chike and the River, Frankenstein, Pele King of Soccer, Sadako and Philippine Folk Tales.
 
 Please check, as a reviewer (English, medical): the two choking lines.
+
+### Round 47: the note for the adult of the 305 LEARN IT lessons, and the group delete
+
+Drafted by one helper per language, then read in full by a second helper (errors only): 10 findings in Hindi and 12 in Gujarati, all corrected. A third helper per language
+read every changed note and every note with a safety line again (184 of the 305) with the new screen texts: 3 findings in Hindi and 3 in Gujarati, wording only, no safety
+clause lost or weakened; corrected, and the changed words read once more by the lead. No native speaker has read them.
+
+Please check, as a reviewer (Hindi):
+
+- [ ] the safety lines of the science notes, above all button batteries, balloons, the sealed bag and the Sun.
+- [ ] चोटी को सीध में लाना for sighting; ख़ानेदार काग़ज़ for squared paper; विषय-वस्तु for theme.
+- [ ] the question before a group is deleted, and the group lines of the privacy page.
+
+Please check, as a reviewer (Gujarati):
+
+- [ ] the same safety lines; ચાલવા માટેના રસ્તા for a footpath, so that it is never the road.
+- [ ] ચિત્ર-નવલકથા for graphic novel; વિજાતીય પદો for unlike terms; ઊંચો/નીચો સૂર for high and low pitch.
+- [ ] the question before a group is deleted, and the group lines of the privacy page.
+
+Please check, as a reviewer (English): the eleven safety notes made stricter (D-272); Earth is perfectly safe in the lesson on the universe.

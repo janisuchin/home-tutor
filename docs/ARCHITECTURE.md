@@ -311,6 +311,11 @@ step timer is part of the published view (`timer.endsAt`) only while the adult s
   kind, field and device key with its line in the notice, and fails when a new one has none.
 - **Deleted records** (D-265): `src/core/sync/tombstone.ts` blanks them on the device and in the Worker. Rate-limit rows
   older than a day go with the next counted request, expired sessions with the next sign-in.
+- **Deleted groups** (round 47, D-270): a group's marker takes its assignments, attendance and class notes with it, in the Worker (`blankGroupStmt`, same
+  transaction; later additions are refused) and on every device (`withoutDeletedGroups` in `src/data/store.ts`). A day in `attendanceAt` without a list is
+  the marker of a deleted day. Markers from before round 46 are blanked when their own account syncs (`blankOldMarkers`, D-271).
+- **Adult notes and Teach together** (D-269): `adultNote` sits beside `learn` in the translated lesson files; `src/app/teach.tsx` takes the translated lesson
+  in the young framing (`inFraming`).
 - **Parent PIN:** an iterated, salted SHA-256 hash stored on the device. It is a soft lock that
   keeps children out of the parent areas on a shared device; it is not account security. The
   unlock lasts 15 minutes and is kept in memory only.

@@ -114,6 +114,8 @@ All 389 books looked up on the web on 2026-12-31: first publication year, author
 
 ## Kept although a source differs or none settles it
 
+Round 47 looked at these again, page by page: docs/research/books-r47.md. Four changed; two ancient works stay open.
+
 - aesops-fables: 1848 is only the Thomas James version. 1484 is Caxton, the first English printing; the fables are ancient. Lead to decide.
 - ajwan: Year, author and ISBN confirmed; destroyed planet confirmed; the kidnapped son and amphibious heroine not confirmed by a page I could read.
 - amazing-travels-of-ibn-battuta: a library record (seen only as a search excerpt) says originally published 2010 in Arabic; Goodreads says 2012 for the original; Groundwood English edition is 2014
@@ -156,7 +158,7 @@ All 389 books looked up on the web on 2026-12-31: first publication year, author
 | akata-witch | 2011 | yes | https://en.wikipedia.com/wiki/Akata_Witch |
 | ake | 1981 | yes | https://en.wikipedia.org/wiki/Ak%C3%A9:_The_Years_of_Childhood |
 | amal-unbound | 2018 | yes | https://publishersweekly.com/9780525632108 |
-| amazing-travels-of-ibn-battuta | 2014 | not settled | https://lrc.hnu.edu.ph/bib/126844 |
+| amazing-travels-of-ibn-battuta | 2010 | yes | https://takamtikou.bnf.fr/bibliographies/notices/monde-arabe/ibn-battouta |
 | america-is-in-the-heart | 1946 | yes | https://www.wikipedia.org/wiki/America_is_in_the_Heart |
 | an-african-nights-entertainment | 1962 | yes | https://www.wikiwand.com/en/An_African_Night's_Entertainment |
 | an-egg-is-quiet | 2006 | yes | https://shop.scholastic.com/teachers-ecommerce/face/books/an-egg-is-quiet-9780545054249.html |
@@ -198,7 +200,7 @@ All 389 books looked up on the web on 2026-12-31: first publication year, author
 | children-just-like-me | 1995 | yes | https://www.abebooks.co.uk/9780751353273/Children-Kindersley-Barnabas-Anabel-0751353272/plp |
 | chuskit-goes-to-school | 2007 | yes | https://dplopac.nvli.in/bib/21952 |
 | city-of-the-beasts | 2002 | yes | https://www.wikipedia.com/wiki/City_of_the_Beasts |
-| coding-games-in-scratch | 2016 | not settled | https://www.goodreads.com/book/show/25733628 |
+| coding-games-in-scratch | 2015 | yes | https://prbythebook.com/wp-content/uploads/2015/11/Coding-Games-in-Scratch-Press-Pack-12.2.pdf |
 | conch-bearer | 2003 | yes | https://fictiondb.com/title/the-conch-bearer~chitra-banerjee-divakaruni~133898.htm |
 | cora-cooks-pancit | 2009 | yes | https://leeandlow.com/books/2840 |
 | cosmos | 1980 | not settled | https://mitpressbookstore.mit.edu/book/9780345539434 |
@@ -286,7 +288,7 @@ All 389 books looked up on the web on 2026-12-31: first publication year, author
 | ismats-eid | 2007 | yes | https://ac.teachingbooks.net/annotations.cgi?id=70417 |
 | it-s-trevor-noah | 2019 | yes | https://www.penguinrandomhouse.com/books/575367/its-trevor-noah-born-a-crime-by-trevor-noah/9780525582168 |
 | jamelas-dress | 1999 | yes | https://discovery.roundrocktexas.gov/Record/18518 |
-| janus-silang | 2014 | not settled | https://bookcurl.com/products/janus-silang-and-the-creature-of-tabon-9780804856683 |
+| janus-silang | 2014 | yes | https://www.tuttlepublishing.com/philippines/janus-silang-and-the-creature-of-tabon-9780804856683 |
 | jataka-tales | 1912 | yes | https://gutenberg.org/ebooks/62514 |
 | jinnah-of-pakistan | 1984 | yes | https://en.wikipedia.org/wiki/Jinnah_of_Pakistan |
 | journey-to-joburg | 1985 | yes | https://www.storymuseum.org.uk/1001-stories/journey-to-joburg |
@@ -304,7 +306,7 @@ All 389 books looked up on the web on 2026-12-31: first publication year, author
 | kokoro | 1914 | yes | https://ibiblio.org/eldritch/ns/soseki.html |
 | kon-tiki | 1948 | yes | https://en.wikipedia.org/wiki/The_Kon-Tiki_Expedition |
 | letters-from-a-father | 1929 | yes | https://en.wikipedia.org/wiki/Letters_from_a_Father_to_His_Daughter |
-| line-and-circle | 2003 | not settled | https://thedogearsbookshop.com/shop/books/fiction/picture-books/line-and-circle-lakeer-aur-gola-english-hindi/?v=0b3b97fa6688 |
+| line-and-circle | 1996 | yes | https://openlibrary.org/works/OL11635793W/editions.json |
 | little-blue-and-little-yellow | 1959 | yes | https://kirkusreviews.com/book-reviews/leo-lionni/little-blue-and-little-yellow/print |
 | little-kids-first-big-book-of-animals | 2010 | yes | https://www.penguinrandomhouse.com/books/202222/national-geographic-little-kids-first-big-book-of-animals-by-catherine-d-hughes-and-national-geographic-kids/ |
 | little-kids-first-big-book-of-dinosaurs | 2011 | yes | https://search.worldcat.org/title/759899148 |
