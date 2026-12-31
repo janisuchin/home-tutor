@@ -1884,3 +1884,49 @@ Please check, as a reviewer (Gujarati):
 Please check, as a reviewer (English):
 
 - [ ] the UK population of about 68 million (the newest estimate is nearer 69); 1800 to 1899 taught as the nineteenth century.
+
+### Round 45: activities, careers, books, titles, trees, games and screen texts, an errors-only recheck
+
+Round 45 rechecked, errors only (D-261), all translated text that rounds 43 and 44 had not: about 10,400 texts, each compared
+with the English in both languages. The first pass read everything. The second read what had changed (753 texts) and, by another
+helper, every safety line of the activities once more (842 texts). The third read what the second and the book check had
+changed (48 texts) and found nothing. Findings of the first pass:
+
+| Text | Texts read | Hindi | Gujarati | English or all three |
+|---|---|---|---|---|
+| life skills, skill trees | 1,198 | 1 | 5 | 0 |
+| nature and animals | 616 | 8 | 14 | 0 |
+| physical education, languages | 982 | 0 | 6 | 0 |
+| projects, environment | 939 | 17 | 3 | 0 |
+| technology and AI, civics, small games | 1,223 | 29 | 38 | 0 |
+| arts, special interests | 978 | 31 | 11 | 1 |
+| independent learning, careers area, financial literacy | 1,030 | 4 | 18 | 0 |
+| philosophy, careers, books (first half) | 834 | 1 | 9 | 12 (4 book notes, three languages each) |
+| books (second half), titles (first half) | 873 | 0 | 9 | 0 |
+| titles (second half) | 416 | 0 | 4 | 0 |
+| screen texts | 1,307 | 16 | 8 | 1 |
+| **Pass 1 in all** | **10,396** | **107** | **125** | **14** |
+| **Pass 2, changed texts** | 753 | 2 | 1 | 0 |
+| **Pass 2, safety lines again** | 842 | 0 | 1 | 5 (2 activities) |
+| **Pass 3, changed texts** | 48 | **0** | **0** | **0** |
+
+The lead's own reading corrected about 30 more places, mostly the adult of a Hindi safety line (D-254), and all of them were
+read by the next pass. The book check on the web (D-263) corrected 22 notes and 7 publication years.
+
+Kinds of fault: Not quite in the games read as approximately; the Hindi privacy page asked for a surname (उपनाम) instead of a
+nickname; Gujarati સાચું for real; a bare बड़ा for the adult; and safety lines too weak in the English itself.
+
+Please check, as a reviewer (Hindi):
+
+- [ ] निकनेम for nickname; झाऊ चूहा for hedgehog; उकाब for eagle; पीला for the amber level of risk.
+- [ ] नकली चुनाव for a mock election (Grace for President); यौन हमले की कोशिश in the note for adults on Florante at Laura.
+- [ ] the names उरे (Ure) and सेंगी (sengi).
+
+Please check, as a reviewer (Gujarati):
+
+- [ ] શેળો for hedgehog, શિયાળ for fox; વસ્તુ લંબાવો કે ફેંકો for reach or throw.
+- [ ] નકલી ચૂંટણી for a mock election; the names ઉરે (Ure) and સેંગી (sengi).
+
+Please check, as a reviewer (English):
+
+- [ ] rice balls: within an hour, or chilled and eaten within a day.
