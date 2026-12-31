@@ -15,7 +15,14 @@ things offered to children under five carry a choking line (D-268). Rounds 1 to 
   in Git Bash with `NODE_OPTIONS=--dns-result-order=ipv4first`. Round 46 adds **no D1 migration**
   (0001 to 0005 exist) and **no Durable Object change**. Then:
   `E2E_BASE_URL=https://home-tutor.german-journey.workers.dev E2E_UNLOCKED_URL=https://home-tutor-unlocked.german-journey.workers.dev npx playwright test`.
-- **Round 46** is built and pushed; the deploy follows.
+- **Round 46 is live on both editions** (deployed from the PC on 2026-12-31, 13:24-13:34 UTC, main 2419341; no
+  migration, No migrations to apply on both). Health (the right edition on each) and the WebSocket rooms were checked
+  on both; CI green on the branch and on main. Live e2e from the PC with 2 workers: **304 passed, 4 skipped, 0 failed in
+  the first run** (16.2 min, no retries), the 4 round 46 tests and the no-leftovers check among them; the skips are
+  tests of a chapter in English that skip by design once it is translated. Databases after: normal edition 0 accounts and
+  0 rate-limit rows (the 29 older ones went by the app's own clean-up of D-265, this run's were deleted); review
+  edition: the owner's account unchanged (1 account in all, 1 session, 34 records, 1 passkey); its old counters went the
+  same way, 11 rows to 2.
 - **Round 45 was live on both editions** (deployed from the PC on 2026-12-31, 09:55-09:58 UTC, main cd67b7e; no
   migration, No migrations to apply on both). Health (the right edition on each) and the WebSocket rooms were checked
   on both; CI green on the branch and on main. Live e2e from the PC with 2 workers: **300 passed, 4 skipped, 0 failed in
