@@ -7,6 +7,7 @@ import { View } from 'react-native';
 import type { Ladder, LadderStep } from '../core/content-types';
 import type { LadderStatus, StepState } from '../core/engine/ladder';
 import { Button, Card, Notice, Pill, Row, Section, Txt } from './kit';
+import { SmallThingsNote } from './SmallThings';
 import { colors } from './theme';
 import { useT } from '../i18n';
 import { useStepFields, useStepTeach } from '../i18n/steps';
@@ -81,6 +82,7 @@ function AdultNotes({ step, fields, teach }: { step: LadderStep; fields: Pick<La
     <View style={{ gap: 4 }} testID={`teach-${step.id}`}>
       <Txt variant="label">🧑‍🏫 {t('ladder.howToTeach')}</Txt>
       <Txt variant="small">{teach}</Txt>
+      <SmallThingsNote kind={step.smallThings} />
       <Txt variant="label">💬 {t('ladder.whatToSay')}</Txt>
       {fields.say.map((x, i) => (
         <Txt key={i} variant="small">

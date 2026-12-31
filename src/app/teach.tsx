@@ -10,6 +10,7 @@ import { Platform, View } from 'react-native';
 import { QR } from '../ui/QR';
 import { router, useLocalSearchParams } from 'expo-router';
 import { Button, Card, Chip, Field, Notice, Pill, Row, SafetyBadge, Screen, Section, Txt } from '../ui/kit';
+import { SmallThingsNote } from '../ui/SmallThings';
 import { StepTimer } from '../ui/StepTimer';
 import { colors } from '../ui/theme';
 import { ParentGate } from '../ui/ParentGate';
@@ -364,10 +365,11 @@ function Teach() {
             </Card>
           ) : null}
         </Card>
-        {item.adultNote ? (
+        {item.adultNote || item.smallThings ? (
           <Card tint={colors.surfaceAlt} testID="teach-adult-note">
             <Txt variant="h3">🧑‍🏫 {t('item.forAdults')}</Txt>
-            <Txt variant="small">{item.adultNote}</Txt>
+            <SmallThingsNote kind={item.smallThings} />
+            {item.adultNote ? <Txt variant="small">{item.adultNote}</Txt> : null}
           </Card>
         ) : null}
         {item.safety ? (

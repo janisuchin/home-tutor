@@ -23,6 +23,7 @@ import {
   say,
   duration,
 } from '../../../../ui/kit';
+import { SmallThingsNote } from '../../../../ui/SmallThings';
 import { Mascot } from '../../../../ui/Mascot';
 import { areaColors, colors, space, useTheme } from '../../../../ui/theme';
 import { getLanguage, useT } from '../../../../i18n';
@@ -321,10 +322,11 @@ function Player({ item, childId, inLanguage }: { item: ContentItem; childId: str
         onPress={() => router.push(`/teach?child=${childId}&item=${item.id}`)}
       />
 
-      {item.adultNote ? (
+      {item.adultNote || item.smallThings ? (
         <Card tint={colors.surfaceAlt} testID="adult-note">
           <Txt variant="label">👪 {t('item.forAdults')}</Txt>
-          <Txt variant="small">{item.adultNote}</Txt>
+          <SmallThingsNote kind={item.smallThings} />
+          {item.adultNote ? <Txt variant="small">{item.adultNote}</Txt> : null}
         </Card>
       ) : null}
 

@@ -134,6 +134,8 @@ export interface ContentItem {
   certificationNote?: string;
   /** Short note for the supervising adult. */
   adultNote?: string;
+  /** Round 46 (D-268): offers a child under five coins, beads, beans or other small things, or whole grapes: the app shows the choking line. */
+  smallThings?: SmallThings;
   /** Curriculum milestone id from content/curriculum/spine.json (round 4, D-060). Required for core subjects. */
   milestone?: string;
   /** How the item opens (D-061): a game, a story, a puzzle, a challenge or a real object at home. */
@@ -378,6 +380,8 @@ export interface LadderStep {
   mistakes: string[];
   milestone: string;
   node: { tree: string; node: string };
+  /** Round 46 (D-268): offers a child under five coins, beads, beans or other small things, or whole grapes: the app shows the choking line. */
+  smallThings?: SmallThings;
   /** For the parent and the tutor: how to teach this step and what to say. */
   teach: string;
   say: string[];
@@ -393,6 +397,9 @@ export interface Ladder {
   note?: string;
   steps: LadderStep[];
 }
+
+/** What a young child could choke on: small things, round food such as grapes, or both. */
+export type SmallThings = 'things' | 'food' | 'both';
 
 /** One framing of a LEARN IT lesson: concrete, pictorial, abstract, then a worked example and checks. */
 export interface LearnFraming {
@@ -432,6 +439,8 @@ export interface FoundationLesson {
   homeObjects: string[];
   interests: string[];
   adultNote: string;
+  /** Round 46 (D-268): offers a child under five coins, beads, beans or other small things, or whole grapes: the app shows the choking line. */
+  smallThings?: SmallThings;
   /** Round 6: real-world context (required for 12-17 maths and science lessons, like items). */
   realWorld?: string;
   game?: { id: GameId; params?: Record<string, string | number | boolean> };
