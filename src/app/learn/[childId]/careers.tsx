@@ -18,6 +18,7 @@ import { isUnlocked } from '../../../core/edition';
 import { usePhotoData } from '../../../data/photos';
 import { photosFor } from '../../../core/photos';
 import { Photo } from '../../../ui/Photo';
+import { SmallThingsNote } from '../../../ui/SmallThings';
 
 export default function Careers() {
   const t = useT();
@@ -58,6 +59,7 @@ export default function Careers() {
                 {photoData ? photosFor(photoData.index, [c.id]).map((p) => <Photo key={p.id} photo={p} thumb maxHeight={180} />) : null}
                 <Txt variant="small">{c.description}</Txt>
                 {c.tryAtHome.length ? <Txt>🏠 {t('careers.try', { list: c.tryAtHome.slice(0, 2).join('; ') })}</Txt> : null}
+                {band === '3-5' ? <SmallThingsNote kind={c.smallThings} /> : null}
                 <Row wrap>
                   {c.subjects.slice(0, 4).map((s) => (
                     <Pill key={s} text={subjectLabel(s, chunk)} />

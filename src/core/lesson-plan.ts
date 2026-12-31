@@ -18,6 +18,12 @@ export interface LessonStep {
   game?: ContentItem['game'];
 }
 
+/** A LEARN IT lesson in one framing (D-072): its title, summary, steps, check and hook come from there. Any other item as it is. */
+export function inFraming<T extends ContentItem>(item: T, framing: 'young' | 'older'): T {
+  const f = item.learn?.[framing];
+  return f ? { ...item, title: f.title, summary: f.summary, check: f.check, steps: [f.see, f.draw, f.write], hook: item.hook ? { ...item.hook, text: f.why } : undefined } : item;
+}
+
 export function lessonSteps(item: ContentItem): LessonStep[] {
   const out: LessonStep[] = [];
   if (item.hook) out.push({ kind: 'hook', text: item.hook.text });

@@ -3,7 +3,7 @@
  * One Worker (home-tutor) keeps the API same-origin with the app: no CORS cookies, one deploy.
  */
 import { pickWinner, type SyncRecord, type RecordKind } from '../../src/core/sync/merge';
-import { blankIfDeleted } from '../../src/core/sync/tombstone';
+import { blankData, blankIfDeleted, GROUP_KINDS, groupIdOf } from '../../src/core/sync/tombstone';
 import { randomCode, randomId } from '../../src/core/crypto';
 import { DEFAULT_ITERATIONS, emailHash, hashPassword, newToken, pbkdf2, safeEqual, secretHash, tokenHash } from './auth';
 import { aiTutorStub } from './ai-tutor';
@@ -152,6 +152,45 @@ function childIdOf(r: SyncRecord): string | null {
   return null;
 }
 
+/**
+ * D-270: everything that belongs to a deleted group becomes an empty marker, also what the deleting device had not seen
+ * yet. In SQL, so that it is part of the same transaction; the shapes are those of blankData (tests/round47.test.ts).
+ * The other devices do the same when the group's marker reaches them, so the rows keep their seq.
+ */
+function blankGroupStmt(env: Env, accountId: string, g: SyncRecord): D1Stmt {
+  const mark = "'id', id, 'updatedAt', MAX(updated_at, ?1), 'deleted', json('true')";
+  return env.DB.prepare(
+    `UPDATE records SET deleted = 1, updated_at = MAX(updated_at, ?1), data = CASE kind
+       WHEN 'assignment' THEN json_object(${mark}, 'groupId', '', 'itemId', '', 'childIds', json('[]'), 'createdAt', 0)
+       WHEN 'attendance' THEN json_object(${mark}, 'groupId', ?3, 'day', substr(id, length(?3) + 2), 'childIds', json('[]'))
+       ELSE json_object(${mark}, 'day', '', 'itemId', '', 'title', '', 'rows', json('[]'), 'createdAt', 0) END
+     WHERE account_id = ?2 AND kind IN (${GROUP_KINDS.map((k) => `'${k}'`).join(', ')}) AND deleted = 0 AND json_extract(data, '$.groupId') = ?3`,
+  ).bind(g.updatedAt, accountId, g.id);
+}
+
+/**
+ * D-271: a marker stored before round 46 may still hold the old names and texts. It is blanked when the account it belongs
+ * to syncs: only rows already marked deleted, only of this account, and only while the row is still the one that was read.
+ */
+async function blankOldMarkers(env: Env, accountId: string) {
+  const rows = await env.DB.prepare(
+    "SELECT kind, id, updated_at, data FROM records WHERE account_id = ? AND kind IN ('child', 'group', 'assignment', 'classNote') AND deleted = 1",
+  )
+    .bind(accountId)
+    .all<{ kind: RecordKind; id: string; updated_at: number; data: string }>();
+  const stmts: D1Stmt[] = [];
+  for (const r of rows.results) {
+    const blank = JSON.stringify(blankData(r.kind, r.id, JSON.parse(r.data), r.updated_at));
+    if (r.data === blank || sameJson(r.data, blank)) continue;
+    stmts.push(
+      env.DB.prepare('UPDATE records SET data = ? WHERE account_id = ? AND kind = ? AND id = ? AND deleted = 1 AND updated_at = ?').bind(blank, accountId, r.kind, r.id, r.updated_at),
+    );
+  }
+  for (let i = 0; i < stmts.length; i += 50) await env.DB.batch(stmts.slice(i, i + 50));
+}
+const sorted = (s: string) => JSON.stringify(Object.entries(JSON.parse(s)).sort(([a], [b]) => (a < b ? -1 : 1)));
+const sameJson = (a: string, b: string) => sorted(a) === sorted(b);
+
 export async function sync(req: Request, env: Env, accountId: string) {
   const body = await readJson(req);
   const cursor = Number(body.cursor ?? 0);
@@ -169,8 +208,9 @@ export async function sync(req: Request, env: Env, accountId: string) {
     const incoming: SyncRecord = blankIfDeleted({ kind: r.kind, id: r.id, updatedAt: r.updatedAt, deleted: !!r.deleted, data: r.data });
     if (pickWinner(cur, incoming) === incoming) winners.push(incoming);
   }
-  // Children first, so that the events of a child brought back in the same sync are kept.
-  winners.sort((a, b) => Number(b.kind === 'child') - Number(a.kind === 'child'));
+  // Children and groups first, so that what belongs to one brought back in the same sync is kept.
+  const first = (r: SyncRecord) => Number(r.kind === 'child' || r.kind === 'group');
+  winners.sort((a, b) => first(b) - first(a));
   if (winners.length) {
     // D-114: one batch (one transaction). The seq update and every record write read the account
     // row inside the batch, so an account deleted while this sync was in flight gets no writes at all:
@@ -179,13 +219,17 @@ export async function sync(req: Request, env: Env, accountId: string) {
     const stmts: D1Stmt[] = [env.DB.prepare('UPDATE accounts SET seq = seq + ? WHERE id = ?').bind(n, accountId)];
     winners.forEach((w, i) => {
       // D-265: a device that was offline when the child was deleted cannot bring the child's progress back.
+      // D-270: nor the assignments, attendance and class notes of a deleted group.
       const child = w.kind === 'event' ? childIdOf(w) : null;
+      const group = w.deleted ? undefined : groupIdOf(w);
+      const owner = child ? ['child', child] : group ? ['group', group] : undefined;
       stmts.push(
         env.DB.prepare(
           'INSERT OR REPLACE INTO records (account_id, kind, id, child_id, updated_at, deleted, data, seq) SELECT ?, ?, ?, ?, ?, ?, ?, seq - ? FROM accounts WHERE id = ?' +
-            (child ? " AND NOT EXISTS (SELECT 1 FROM records WHERE account_id = ? AND kind = 'child' AND id = ? AND deleted = 1)" : ''),
-        ).bind(accountId, w.kind, w.id, childIdOf(w), w.updatedAt, w.deleted ? 1 : 0, JSON.stringify(w.data), n - 1 - i, accountId, ...(child ? [accountId, child] : [])),
+            (owner ? ' AND NOT EXISTS (SELECT 1 FROM records WHERE account_id = ? AND kind = ? AND id = ? AND deleted = 1)' : ''),
+        ).bind(accountId, w.kind, w.id, childIdOf(w), w.updatedAt, w.deleted ? 1 : 0, JSON.stringify(w.data), n - 1 - i, accountId, ...(owner ? [accountId, ...owner] : [])),
       );
+      if (w.kind === 'group' && w.deleted) stmts.push(blankGroupStmt(env, accountId, w));
       if (w.kind === 'child' && w.deleted) {
         // Deleting a child deletes their progress, Progress Keys and passport snapshot.
         stmts.push(env.DB.prepare("DELETE FROM records WHERE account_id = ? AND kind = 'event' AND child_id = ?").bind(accountId, w.id));
@@ -198,6 +242,7 @@ export async function sync(req: Request, env: Env, accountId: string) {
     await env.DB.batch(stmts);
     if (!(await accountLive(env, accountId))) throw new HttpError(401, 'unauthorized');
   }
+  await blankOldMarkers(env, accountId);
   const rows = await env.DB.prepare('SELECT kind, id, updated_at, deleted, data, seq FROM records WHERE account_id = ? AND seq > ? ORDER BY seq LIMIT ?')
     .bind(accountId, cursor, PAGE)
     .all<{ kind: RecordKind; id: string; updated_at: number; deleted: number; data: string; seq: number }>();

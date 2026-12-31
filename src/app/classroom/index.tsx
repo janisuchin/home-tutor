@@ -10,7 +10,7 @@ import { ParentGate } from '../../ui/ParentGate';
 import { confirmAsync } from '../../ui/confirm';
 import { colors, useTheme } from '../../ui/theme';
 import { useT } from '../../i18n';
-import { saveAssignment, saveGroup, setAttendance, useAppState } from '../../data/store';
+import { deleteGroup, saveAssignment, saveGroup, setAttendance, useAppState } from '../../data/store';
 import { useCatalog, useChildren } from '../../data/hooks';
 import { groupCompatibility } from '../../core/engine/insights';
 import { randomId } from '../../core/crypto';
@@ -150,6 +150,17 @@ function Classroom() {
             <Button testID="class-letter-open" icon="✉️" variant="ghost" label={t('classLetter.open')} onPress={() => router.push(`/classroom/letter?group=${group.id}`)} />
           </Row>
           <Txt variant="small">{t('classroom.attendanceSynced')}</Txt>
+          <Button
+            testID="group-delete"
+            icon="🗑️"
+            variant="ghost"
+            label={t('classroom.deleteGroup', { name: group.name })}
+            onPress={async () => {
+              if (!(await confirmAsync(t('classroom.deleteGroupConfirm', { name: group.name })))) return;
+              deleteGroup(group.id);
+              setSelected(groups.find((g) => g.id !== group.id)?.id);
+            }}
+          />
         </>
       ) : null}
       <Button testID="class-notes-open" icon="📝" variant="ghost" label={t('classNotes.open')} onPress={() => router.push('/classroom/notes')} />

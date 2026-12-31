@@ -242,6 +242,7 @@ describe('every delete asks first (D-266)', () => {
   const ASKS: [string, string, string][] = [
     ['src/app/classroom/notes.tsx', 'saveClassNote({ ...note, deleted: true })', 'classNotes.deleteConfirm'],
     ['src/app/classroom/index.tsx', 'saveAssignment({ ...a, deleted: true })', 'classroom.removeConfirm'],
+    ['src/app/classroom/index.tsx', 'deleteGroup(', 'classroom.deleteGroupConfirm'],
     ['src/app/parent/keys/[childId].tsx', 'api.revokeKey(', 'keys.revokeConfirm'],
     ['src/ui/LivePanel.tsx', '.end(room.code', 'live.endConfirm'],
     ['src/app/parent/child/[id].tsx', 'deleteChild(', 'parent.deleteConfirm'],
@@ -261,7 +262,7 @@ describe('every delete asks first (D-266)', () => {
     for (const l of LANGS) expect(UI[l][key]?.trim(), `${l} ${key}`).toBeTruthy();
   });
   it('no screen deletes a record without a line in the list above', () => {
-    const calls = /deleted: true|\bdelete(Child|Account|Passkey|TutorNote|OwnNote)\(|removeTutor\(|revokeKey\(|wipeDevice\(/g;
+    const calls = /deleted: true|\bdelete(Child|Group|Account|Passkey|TutorNote|OwnNote)\(|removeTutor\(|revokeKey\(|wipeDevice\(/g;
     const found = [...files('src/app'), ...files('src/ui')].flatMap((f) => [...text(f).matchAll(calls)].map(() => f));
     expect(found.sort()).toEqual(ASKS.filter((a) => a[0] !== 'src/ui/LivePanel.tsx').map((a) => a[0]).concat('src/app/account.tsx').sort());
   });

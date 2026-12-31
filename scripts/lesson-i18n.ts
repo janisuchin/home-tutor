@@ -29,7 +29,8 @@ export function lessonSkeleton(item: ContentItem): Record<string, unknown> {
       alone: x.alone.map(q),
       check: x.check.map(q),
     });
-    return { learn: { young: f(item.learn.young), older: f(item.learn.older), another: item.learn.another } };
+    // Round 47 (D-269): the note for the adult too, so that a missing one is a build error.
+    return { learn: { young: f(item.learn.young), older: f(item.learn.older), another: item.learn.another }, ...(item.adultNote ? { adultNote: item.adultNote } : {}) };
   }
   return { steps: item.steps, ...(item.hook ? { hook: { text: item.hook.text } } : {}), ...(item.check?.length ? { check: item.check.map(q) } : {}) };
 }

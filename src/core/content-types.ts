@@ -289,6 +289,8 @@ export interface Career {
   description: string;
   ageBands: AgeBand[];
   tryAtHome: string[];
+  /** Round 47 (D-268): something to try offers coins, beans or other small things: the card shows the choking line to a child under six. */
+  smallThings?: SmallThings;
   subjects: string[];
   interests: string[];
 }

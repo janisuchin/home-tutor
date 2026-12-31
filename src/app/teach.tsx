@@ -16,13 +16,15 @@ import { colors } from '../ui/theme';
 import { ParentGate } from '../ui/ParentGate';
 import { themeForChild } from '../ui/looks';
 import { useT } from '../i18n';
+import { useItemText } from '../i18n/items';
+import { useLessonText } from '../i18n/lessons';
 import { useChildren, useItem } from '../data/hooks';
 import { addEvent, saveClassNote, useAppState } from '../data/store';
 import { publicBase } from '../data/api';
 import { LiveError } from '../data/live-class';
 import { follow, lesson, newDeviceJoined, type HostLessonView, type LinkMode, type QuestionTally } from '../data/lesson';
 import { ClassSummary } from '../ui/ClassSummary';
-import { checkScore, childView, lessonSteps, summaryRows } from '../core/lesson-plan';
+import { checkScore, childView, inFraming, lessonSteps, summaryRows } from '../core/lesson-plan';
 import { makeClassNote } from '../core/class-notes';
 import { randomId } from '../core/crypto';
 import { dayKey } from '../core/screen-time';
@@ -45,9 +47,12 @@ function Teach() {
   const account = useAppState((s) => s.account);
   const family = useAppState((s) => s.family);
   const kids = useChildren();
-  const { item: raw, loading } = useItem(params.item);
+  const { item: english, loading } = useItem(params.item);
+  // Round 47 (D-269): the lesson and its note for the adult in the family's language, where they exist. The steps stay those of the young framing.
+  const raw = useLessonText(english);
+  const tx = useItemText();
   const country = learnerCountries(kids.find((k) => k.id === params.child)?.country, family?.country, family?.heritageCountry).home;
-  const item = useMemo(() => (raw ? localise(raw, country) : undefined), [raw, country]);
+  const item = useMemo(() => (raw ? localise(raw.learn ? inFraming(raw, 'young') : tx(raw), country) : undefined), [raw, tx, country]);
   const steps = useMemo(() => (item ? lessonSteps(item) : []), [item]);
 
   const [room, setRoom] = useState<{ code: string; hostKey: string }>();
@@ -179,7 +184,7 @@ function Teach() {
                 label={t('classSummary.save')}
                 onPress={() => {
                   const id = randomId();
-                  saveClassNote(makeClassNote(summaryRows(summary, steps), { id, itemId: item.id, title: `${item.emoji} ${item.title}`, day: dayKey(), groupId: noteGroup, now: Date.now() }));
+                  saveClassNote(makeClassNote(summaryRows(summary, steps), { id, itemId: item.id, title: `${item.emoji} ${item.title}`, day: dayKey(), groupId: classGroups.some((g) => g.id === noteGroup) ? noteGroup : undefined, now: Date.now() }));
                   setNoteId(id);
                 }}
               />

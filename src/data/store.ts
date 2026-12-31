@@ -277,6 +277,46 @@ export function saveGroup(g: Group) {
   update((s) => ({ ...s, groups: { ...s.groups, [g.id]: ng } }), [recordKey({ kind: 'group', id: g.id })]);
 }
 
+type GroupParts = Pick<AppState, 'groups' | 'assignments' | 'attendance' | 'classNotes'>;
+/** Round 47 (D-270): blanks the assignments and class notes of deleted groups and drops their attendance. */
+function withoutDeletedGroups<T extends GroupParts>(s: T, at?: number): T {
+  const gone = (id?: string) => !!id && !!s.groups[id]?.deleted;
+  const blank = <X extends { id: string; groupId?: string; updatedAt: number; deleted?: boolean }>(kind: string, m: Record<string, X>) =>
+    Object.fromEntries(Object.entries(m).map(([id, x]) => [id, !x.deleted && gone(x.groupId) ? (blankData(kind, id, x, at ? Math.max(at, x.updatedAt + 1) : x.updatedAt) as X) : x])) as Record<string, X>;
+  return {
+    ...s,
+    assignments: blank('assignment', s.assignments),
+    classNotes: blank('classNote', s.classNotes ?? {}),
+    attendance: Object.fromEntries(Object.entries(s.attendance).filter(([id]) => !gone(id))),
+  };
+}
+
+/** Round 47 (D-270): deletes a group with its assignments, attendance and class notes. The children and their progress stay. */
+export function deleteGroup(id: string) {
+  const g = state.groups[id];
+  if (!g || g.deleted) return;
+  const now = Math.max(Date.now(), g.updatedAt + 1);
+  const days = Object.keys(state.attendance[id] ?? {}).map((day) => attendanceId(id, day));
+  const mine = <X extends { groupId?: string; deleted?: boolean }>(kind: RecordKind, m: Record<string, X>) =>
+    Object.entries(m)
+      .filter(([, x]) => x.groupId === id && !x.deleted)
+      .map(([k]) => recordKey({ kind, id: k }));
+  const dirty = [
+    recordKey({ kind: 'group', id }),
+    ...mine('assignment', state.assignments),
+    ...mine('classNote', state.classNotes ?? {}),
+    ...days.map((d) => recordKey({ kind: 'attendance', id: d })),
+  ];
+  const sameName = Object.values(state.groups).some((x) => x.id !== id && !x.deleted && x.name === g.name);
+  update((s) => {
+    const at = { ...(s.attendanceAt ?? {}) };
+    for (const d of days) at[d] = Math.max(now, (at[d] ?? 0) + 1);
+    const next = { ...s, groups: { ...s.groups, [id]: blankData('group', id, g, now) as Group }, attendanceAt: at };
+    // A question of the classroom screen carries the group's name.
+    return { ...withoutDeletedGroups(next, now), questions: sameName ? s.questions : s.questions.filter((q) => q.by !== g.name) };
+  }, dirty);
+}
+
 export function saveAssignment(a: Assignment) {
   const now = Date.now();
   const na = a.deleted ? (blankData('assignment', a.id, a, now) as Assignment) : { ...a, updatedAt: now };
@@ -346,6 +386,11 @@ export async function wipeDevice() {
 }
 
 // ---------- sync helpers ----------
+function attendanceOf(s: AppState, id: string): string[] | undefined {
+  const [groupId, day] = splitAttendanceId(id);
+  return s.attendance[groupId]?.[day];
+}
+
 export function allRecordKeys(s: AppState): string[] {
   const keys: string[] = [];
   if (s.family) keys.push(recordKey({ kind: 'family', id: s.family.id }));
@@ -354,6 +399,8 @@ export function allRecordKeys(s: AppState): string[] {
   for (const id of Object.keys(s.groups)) keys.push(recordKey({ kind: 'group', id }));
   for (const id of Object.keys(s.assignments)) keys.push(recordKey({ kind: 'assignment', id }));
   for (const [g, days] of Object.entries(s.attendance)) for (const day of Object.keys(days)) keys.push(recordKey({ kind: 'attendance', id: attendanceId(g, day) }));
+  // D-270: a day without a list is the marker of a deleted group's attendance.
+  for (const id of Object.keys(s.attendanceAt ?? {})) if (!attendanceOf(s, id)) keys.push(recordKey({ kind: 'attendance', id }));
   for (const id of Object.keys(s.classNotes ?? {})) keys.push(recordKey({ kind: 'classNote', id }));
   return keys;
 }
@@ -383,7 +430,9 @@ export function recordFor(s: AppState, key: string): SyncRecord | undefined {
     }
     case 'attendance': {
       const [groupId, day] = splitAttendanceId(id);
-      const childIds = s.attendance[groupId]?.[day];
+      const childIds = attendanceOf(s, id);
+      const at = s.attendanceAt?.[id];
+      if (!childIds && at) return { kind, id, updatedAt: at, deleted: true, data: blankData(kind, id, undefined, at) };
       return childIds ? { kind, id, updatedAt: s.attendanceAt?.[id] ?? 1, data: { groupId, day, childIds } } : undefined;
     }
     case 'classNote': {
@@ -427,6 +476,7 @@ export function applyRemote(records: SyncRecord[]) {
         const d = r.data as { groupId: string; day: string; childIds: string[] };
         if (!d || typeof d.groupId !== 'string' || typeof d.day !== 'string' || !Array.isArray(d.childIds)) break;
         s.attendance[d.groupId] = { ...(s.attendance[d.groupId] ?? {}), [d.day]: d.childIds };
+        if (r.deleted) delete s.attendance[d.groupId][d.day];
         s.attendanceAt[r.id] = r.updatedAt;
         break;
       }
@@ -441,7 +491,8 @@ export function applyRemote(records: SyncRecord[]) {
   s.usage = kept(s.usage);
   s.plans = kept(s.plans);
   s.keys = Object.fromEntries(Object.entries(s.keys).filter(([, k]) => !deleted.has(k.childId)));
-  state = s;
+  // D-270: what another device added to a group that is deleted goes too (the server refuses or blanks it as well).
+  state = withoutDeletedGroups(s);
   scheduleSave();
   emit();
 }

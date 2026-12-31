@@ -48,7 +48,7 @@ function Cell({ children, w = 90, bold }: { children: React.ReactNode; w?: numbe
 function Report() {
   const t = useT();
   const { group: groupId, period } = useLocalSearchParams<{ group: string; period?: string }>();
-  const group = useAppState((s) => (groupId ? s.groups[groupId] : undefined));
+  const group = useAppState((s) => (groupId && !s.groups[groupId]?.deleted ? s.groups[groupId] : undefined));
   const attendance = useAppState((s) => (groupId ? s.attendance[groupId] : undefined));
   const events = useAppState((s) => s.events);
   const family = useAppState((s) => s.family);

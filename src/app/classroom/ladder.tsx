@@ -31,7 +31,7 @@ function Overview() {
   const t = useT();
   const { group: groupId, subject: raw } = useLocalSearchParams<{ group: string; subject?: string }>();
   const subject = ((CORE_SUBJECTS as readonly string[]).includes(raw ?? '') ? raw : 'mathematics') as CoreSubject;
-  const group = useAppState((s) => (groupId ? s.groups[groupId] : undefined));
+  const group = useAppState((s) => (groupId && !s.groups[groupId]?.deleted ? s.groups[groupId] : undefined));
   const events = useAppState((s) => s.events);
   const children = useChildren();
   // Round 12 (D-122): step titles in the UI language.

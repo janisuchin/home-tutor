@@ -20,11 +20,25 @@ export function blankData(kind: string, id: string, data: unknown, updatedAt: nu
       return { ...mark, day: '', itemId: '', title: '', rows: [], createdAt: 0 };
     case 'assignment':
       return { ...mark, groupId: '', itemId: '', childIds: [], createdAt: 0 };
+    case 'attendance': {
+      // The id is <group id>:<day>; who was there is gone.
+      const i = id.lastIndexOf(':');
+      return { ...mark, groupId: id.slice(0, i), day: id.slice(i + 1), childIds: [] };
+    }
     case 'group':
       return { ...mark, name: '', kind: 'small-group', childIds: [] };
     default:
       return mark;
   }
+}
+
+/** Round 47 (D-270): the kinds of record that belong to a group and go with it. Their data names the group in groupId. */
+export const GROUP_KINDS = ['assignment', 'attendance', 'classNote'] as const;
+
+/** The group a record belongs to, if it is one of those kinds. */
+export function groupIdOf(r: SyncRecord): string | undefined {
+  const g = (r.data as { groupId?: unknown } | null)?.groupId;
+  return (GROUP_KINDS as readonly string[]).includes(r.kind) && typeof g === 'string' && g ? g : undefined;
 }
 
 /** A record as it may be stored: a deleted one is blanked, any other is returned as it is. */

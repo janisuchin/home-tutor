@@ -32,7 +32,7 @@ type Panel = 'lesson' | 'poll' | 'questions' | 'live';
 function Present() {
   const t = useT();
   const { group: groupId } = useLocalSearchParams<{ group: string }>();
-  const group = useAppState((s) => (groupId ? s.groups[groupId] : undefined));
+  const group = useAppState((s) => (groupId && !s.groups[groupId]?.deleted ? s.groups[groupId] : undefined));
   const attendance = useAppState((s) => s.attendance);
   const assignmentsMap = useAppState((s) => s.assignments);
   const polls = useAppState((s) => s.polls);

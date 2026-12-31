@@ -39,7 +39,7 @@ function Letter() {
   const { group: groupId, period: periodParam } = useLocalSearchParams<{ group: string; period?: string }>();
   // Round 10 (D-111): the last 30 days or this term (?period=term).
   const [period, setPeriod] = useState<ClassLetterPeriod>(periodParam === 'term' ? 'term' : 'days30');
-  const group = useAppState((s) => (groupId ? s.groups[groupId] : undefined));
+  const group = useAppState((s) => (groupId && !s.groups[groupId]?.deleted ? s.groups[groupId] : undefined));
   const events = useAppState((s) => s.events);
   const notes = useAppState((s) => s.classNotes);
   const children = useChildren();

@@ -359,7 +359,7 @@ type Lessonish = { id: string; subject?: string; area?: string; ageBands?: reado
 /** Every chunk an item needs: its LEARN IT lesson chunk by band, or its subject's practice chunk. */
 const allChunksFor = (item: Lessonish, bands = item.ageBands) => [...chunksFor(item.id, bands), ...practiceChunkFor(item)];
 /** Round 17: what the item page loads, the chunks above and the item's activity chunk (D-142); round 20 its country lesson chunk (D-155, D-158) or the core chunk (D-159). */
-const pageChunksFor = (item: Lessonish) => [...allChunksFor(item), ...activityChunkFor(item), ...catalogLessonChunkFor(item)];
+export const pageChunksFor = (item: Lessonish) => [...allChunksFor(item), ...activityChunkFor(item), ...catalogLessonChunkFor(item)];
 
 const pending = (lang: string, item: Lessonish) => [
   ...(loaders[lang] && !loaded[lang] ? ['top'] : []),

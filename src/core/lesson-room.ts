@@ -16,7 +16,8 @@
  */
 import { cleanText, VOTER_RE, type Room, type RoomResult } from './classroom-room';
 
-export const LESSON_LIMITS = { history: 60, devices: 12, classDevices: 30, title: 120, text: 600, option: 120, options: 6, hint: 300, praise: 120, label: 40, praises: 10 };
+// Round 47 (D-269): text 600 to 1500 and option 120 to 320: the longest steps and options were cut on the child's device, 7 in English and more in Hindi and Gujarati (tests/round47.test.ts).
+export const LESSON_LIMITS = { history: 60, devices: 12, classDevices: 30, title: 120, text: 1500, option: 320, options: 6, hint: 300, praise: 120, label: 40, praises: 10 };
 const THEME_RE = /^[a-z-]{3,20}$/;
 const GAME_RE = /^[a-z-]{3,30}$/;
 

@@ -34,6 +34,7 @@ import { lessonLanguage, useLessonText, type LessonLanguage } from '../../../../
 const GameHost = React.lazy(() => import('../../../../games/GameHost').then((m) => ({ default: m.GameHost })));
 const LearnIt = React.lazy(() => import('../../../../ui/LearnIt').then((m) => ({ default: m.LearnIt })));
 import { framingFor, SECURE_SCORE } from '../../../../core/engine/ladder';
+import { inFraming } from '../../../../core/lesson-plan';
 import { useLadderStatus } from '../../../../data/ladder-hooks';
 import { coreSubjectOf } from '../../../../core/subjects';
 import { ageFromBirth } from '../../../../core/model';
@@ -62,11 +63,7 @@ export default function ItemScreen() {
   // {cur}, {curName} and {country} become the family's own currency and country (D-063).
   const tx = useItemText(); // Hindi and Gujarati titles and summaries where they exist (D-071)
   // LEARN IT lessons (D-072): age picks the young or the older framing; the step stays the same.
-  const framed = useMemo(() => {
-    if (!raw?.learn) return raw;
-    const f = raw.learn[framingFor(ageFromBirth(child.birth))];
-    return { ...raw, title: f.title, summary: f.summary, check: f.check, steps: [f.see, f.draw, f.write], hook: raw.hook ? { ...raw.hook, text: f.why } : undefined };
-  }, [raw, child.birth]);
+  const framed = useMemo(() => (raw ? inFraming(raw, framingFor(ageFromBirth(child.birth))) : undefined), [raw, child.birth]);
   const item = useMemo(() => (framed ? localise(raw?.learn ? framed : tx(framed), learnerCountries(child.country, family?.country, family?.heritageCountry).home) : undefined), [framed, raw, tx, child.country, family?.country, family?.heritageCountry]);
   if (!item)
     return (
