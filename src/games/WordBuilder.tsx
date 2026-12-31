@@ -47,8 +47,8 @@ export function makeTiles(sounds: string[], extra: string[], seed: number): stri
 
 const TEXT = {
   en: { round: 'Word {a} of {b}', goal: 'Build the word for this picture. Tap the sounds in order.', so: 'So far: {w}', empty: 'Tap the first sound.', hear: 'Hear the word', undo: 'Undo', yes: 'Yes! {parts} makes "{w}". Well read!', no: 'Not quite: you built {got}. Listen: {parts} makes "{w}". Try again!', next: 'Next word', done: 'All done!', sound: 'Sound {s}' },
-  hi: { round: 'शब्द {a} / {b}', goal: 'इस चित्र का शब्द बनाओ। आवाज़ें क्रम से टैप करो।', so: 'अब तक: {w}', empty: 'पहली आवाज़ टैप करो।', hear: 'शब्द सुनो', undo: 'वापस लो', yes: 'हाँ! {parts} से बना "{w}"। बहुत अच्छा पढ़ा!', no: 'लगभग: तुमने {got} बनाया। सुनो: {parts} से बनता है "{w}"। फिर कोशिश करो!', next: 'अगला शब्द', done: 'सब पूरा!', sound: 'आवाज़ {s}' },
-  gu: { round: 'શબ્દ {a} / {b}', goal: 'આ ચિત્રનો શબ્દ બનાવો. અવાજો ક્રમમાં ટેપ કરો.', so: 'અત્યાર સુધી: {w}', empty: 'પહેલો અવાજ ટેપ કરો.', hear: 'શબ્દ સાંભળો', undo: 'પાછું લો', yes: 'હા! {parts}થી બને "{w}". સરસ વાંચ્યું!', no: 'લગભગ: તમે {got} બનાવ્યું. સાંભળો: {parts}થી બને "{w}". ફરી પ્રયત્ન કરો!', next: 'આગળનો શબ્દ', done: 'બધું પૂરું!', sound: 'અવાજ {s}' },
+  hi: { round: 'शब्द {a} / {b}', goal: 'इस चित्र का शब्द बनाओ। आवाज़ें क्रम से टैप करो।', so: 'अब तक: {w}', empty: 'पहली आवाज़ टैप करो।', hear: 'शब्द सुनो', undo: 'वापस लो', yes: 'हाँ! {parts} से बना "{w}"। बहुत अच्छा पढ़ा!', no: 'थोड़ा चूक गए: तुमने {got} बनाया। सुनो: {parts} से बनता है "{w}"। फिर कोशिश करो!', next: 'अगला शब्द', done: 'सब पूरा!', sound: 'आवाज़ {s}' },
+  gu: { round: 'શબ્દ {a} / {b}', goal: 'આ ચિત્રનો શબ્દ બનાવો. અવાજો ક્રમમાં ટેપ કરો.', so: 'અત્યાર સુધી: {w}', empty: 'પહેલો અવાજ ટેપ કરો.', hear: 'શબ્દ સાંભળો', undo: 'પાછું લો', yes: 'હા! {parts}થી બને "{w}". સરસ વાંચ્યું!', no: 'થોડું ચૂક્યા: તમે {got} બનાવ્યું. સાંભળો: {parts}થી બને "{w}". ફરી પ્રયત્ન કરો!', next: 'આગળનો શબ્દ', done: 'બધું પૂરું!', sound: 'અવાજ {s}' },
 };
 const ROUNDS = 5;
 
