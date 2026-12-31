@@ -30,6 +30,7 @@ test('sign up, sync, share a Progress Key, revoke it, then delete the account', 
     await expect(tid(tutor, 'passport-view')).toBeVisible();
     await expect(tutor.getByText('Learning Passport: Asha').locator('visible=true')).toBeVisible();
 
+    page.once('dialog', (d) => d.accept());
     await tid(page, 'revoke-key').click();
     await expect(page.getByText('Revoked').locator('visible=true')).toBeVisible();
     await tutor.reload();

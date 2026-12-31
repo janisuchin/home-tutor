@@ -307,6 +307,10 @@ step timer is part of the published view (`timer.endsAt`) only while the adult s
   - login: 5 per account per 15 minutes and 30 per IP per hour;
   - recovery: 5 per account and 20 per IP per hour;
   - passport reads: 60 per IP per hour.
+- **Privacy notice** (round 46, D-264): `src/app/privacy.tsx`; `tests/round46.test.ts` lists every table, column, record
+  kind, field and device key with its line in the notice, and fails when a new one has none.
+- **Deleted records** (D-265): `src/core/sync/tombstone.ts` blanks them on the device and in the Worker. Rate-limit rows
+  older than a day go with the next counted request, expired sessions with the next sign-in.
 - **Parent PIN:** an iterated, salted SHA-256 hash stored on the device. It is a soft lock that
   keeps children out of the parent areas on a shared device; it is not account security. The
   unlock lasts 15 minutes and is kept in memory only.

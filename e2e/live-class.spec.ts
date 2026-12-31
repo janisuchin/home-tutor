@@ -43,6 +43,7 @@ test('@projector live class: students join with a code, vote and ask; the teache
     await tid(page, 'live-close-poll').click();
     await expect(student.getByText('Jupiter: 1').locator('visible=true')).toBeVisible({ timeout: 10_000 });
   } finally {
+    page.once('dialog', (d) => d.accept());
     await tid(page, 'live-end').click().catch(() => {});
     await ctx.close();
   }

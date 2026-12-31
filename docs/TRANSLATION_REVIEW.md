@@ -1930,3 +1930,18 @@ Please check, as a reviewer (Gujarati):
 Please check, as a reviewer (English):
 
 - [ ] rice balls: within an hour, or chilled and eaten within a day.
+
+### Round 46: the privacy notice, the delete questions, the choking lines and five book notes
+
+New text, drafted and then read by an independent helper against the English and the code (errors only). The first reader found 0 errors in the
+Gujarati, the choking lines, the magnet line and the book notes, one wrong Hindi word (न्योता for a tutor invite; the app says
+इनवाइट) and six places where the English notice was not fully true; all were corrected. A second reader read the six changed
+paragraphs again and found 3 errors (2 Hindi, 1 Gujarati), corrected as proposed.
+
+Please check, as a reviewer (Hindi and Gujarati):
+
+- [ ] the whole privacy page, above all the words for hash, passkey, marker, counter and internet address.
+- [ ] the two choking lines (small things; grapes cut lengthways into quarters) and the magnet line of science 3-5.
+- [ ] the notes of Chike and the River, Frankenstein, Pele King of Soccer, Sadako and Philippine Folk Tales.
+
+Please check, as a reviewer (English, medical): the two choking lines.

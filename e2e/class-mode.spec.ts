@@ -112,6 +112,11 @@ test('@desktop class mode: anonymous devices, live answer chart, step timer', as
     await expect(tid(page, 'class-note-q-0-1')).toHaveText('1');
     await expect(tid(page, 'class-note-view')).not.toContainText('#1');
     await expect(tid(page, 'class-note-print')).toBeVisible();
+    // Round 46: a class note asks before it is deleted; No keeps it.
+    page.once('dialog', (d) => d.dismiss());
+    await tid(page, 'class-note-delete').click();
+    await expect(tid(page, 'class-note-view')).toBeVisible();
+    page.once('dialog', (d) => d.accept());
     await tid(page, 'class-note-delete').click();
     await expect(tid(page, 'class-notes-empty')).toBeVisible();
   } finally {
