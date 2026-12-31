@@ -19,6 +19,12 @@ Rounds 1 to 43 are summarised below.
   (0001 to 0005 exist), **no Durable Object change** and **no app code change**: content (the English,
   Hindi and Gujarati lesson text), two stricter content checks in `scripts/`, tests and docs. Then:
   `E2E_BASE_URL=https://home-tutor.german-journey.workers.dev E2E_UNLOCKED_URL=https://home-tutor-unlocked.german-journey.workers.dev npx playwright test`.
+- **Round 44 is live on both editions** (deployed from the PC on 2026-12-31, 04:50-04:54 UTC, main 5ae4b7c; no
+  migration, No migrations to apply on both). Health (the right edition on each) and the WebSocket rooms were checked
+  on both. Live e2e from the PC with 2 workers: **297 passed, 4 skipped, 0 failed in the first run** (13.6 min, no
+  retries), the 3 round 44 tests and the no-leftovers check among them. Databases after: normal edition 0 accounts
+  (this run's 9 rate-limit rows deleted, 29 older harmless test rows remain); review edition unchanged (the owner's
+  account, 1 account in all, 1 session, 34 records, 1 passkey; 11 rate-limit rows, left alone).
 - **Round 43 was live on both editions** (deployed from the PC on 2026-12-30, 18:36-18:43 UTC, main 21a4274; no
   migration, No migrations to apply on both; the normal edition's first deploy stopped with fetch failed and went
   through when run again). Health (the right edition on each), a fixed chapter part (Hindi geography 12-14 chapter 6,
