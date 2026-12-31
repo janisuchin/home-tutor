@@ -1,23 +1,9 @@
 /** Client for live classroom rooms (D-059). No accounts and no names: a random id per device. */
 import { apiBase } from './api';
-import { randomBytes, toHex } from '../core/crypto';
 
-const VOTER_KEY = 'home-tutor:voter';
-let memoryVoter: string | undefined;
+import { voterId } from './voter';
 
-/** A random device id for voting (not linked to any account or person); kept on this device only. */
-export function voterId(): string {
-  try {
-    const s = globalThis.localStorage?.getItem(VOTER_KEY);
-    if (s) return s;
-    const v = toHex(randomBytes(12));
-    globalThis.localStorage?.setItem(VOTER_KEY, v);
-    return v;
-  } catch {
-    memoryVoter ??= toHex(randomBytes(12));
-    return memoryVoter;
-  }
-}
+export { voterId };
 
 export class LiveError extends Error {
   constructor(

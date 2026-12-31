@@ -7,6 +7,7 @@ import { View } from 'react-native';
 import { router } from 'expo-router';
 import { Button, Card, Chip, Choice, Field, Grid, Notice, Pill, Row, Screen, Section, Txt } from '../../ui/kit';
 import { ParentGate } from '../../ui/ParentGate';
+import { confirmAsync } from '../../ui/confirm';
 import { colors, useTheme } from '../../ui/theme';
 import { useT } from '../../i18n';
 import { saveAssignment, saveGroup, setAttendance, useAppState } from '../../data/store';
@@ -116,7 +117,7 @@ function Classroom() {
                   <Txt bold>
                     {it?.emoji} {it?.title}
                   </Txt>
-                  <Button small variant="ghost" label={t('classroom.remove')} onPress={() => saveAssignment({ ...a, deleted: true })} />
+                  <Button small variant="ghost" testID="assignment-remove" label={t('classroom.remove')} onPress={async () => { if (await confirmAsync(t('classroom.removeConfirm'))) saveAssignment({ ...a, deleted: true }); }} />
                 </Card>
               );
             })}

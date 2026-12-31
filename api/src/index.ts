@@ -3,6 +3,7 @@
  * One Worker (home-tutor) keeps the API same-origin with the app: no CORS cookies, one deploy.
  */
 import { pickWinner, type SyncRecord, type RecordKind } from '../../src/core/sync/merge';
+import { blankIfDeleted } from '../../src/core/sync/tombstone';
 import { randomCode, randomId } from '../../src/core/crypto';
 import { DEFAULT_ITERATIONS, emailHash, hashPassword, newToken, pbkdf2, safeEqual, secretHash, tokenHash } from './auth';
 import { aiTutorStub } from './ai-tutor';
@@ -14,7 +15,7 @@ import { deletePasskey, deletePasskeyStmts, listPasskeys, loginOptions, loginVer
 import { ACCOUNT_LIVE, accountLive, clientIp, err, HttpError, json, rateLimit, readJson, type D1Stmt, type Env } from './http';
 
 export type { D1Like, D1Stmt, Env } from './http';
-export { rateLimit } from './http';
+export { RATE_LIMIT_KEEP_MS, rateLimit } from './http';
 
 // Round 7 (D-094): classNote, a saved class summary (counts only), is an ordinary record: no migration.
 const SYNC_KINDS: RecordKind[] = ['family', 'child', 'event', 'group', 'assignment', 'attendance', 'classNote'];
@@ -35,6 +36,8 @@ async function requireAccount(req: Request, env: Env): Promise<string> {
 async function createSession(env: Env, accountId: string) {
   const token = newToken();
   const now = Date.now();
+  // D-265: sign-ins that ran out are not kept.
+  await env.DB.prepare('DELETE FROM sessions WHERE expires_at < ?').bind(now).run();
   // D-114: no session for an account deleted meanwhile (a sign-in racing an account delete).
   const row = await env.DB.prepare(`INSERT INTO sessions (token_hash, account_id, created_at, expires_at) SELECT ?, ?, ?, ? WHERE ${ACCOUNT_LIVE} RETURNING account_id`)
     .bind(tokenHash(token), accountId, now, now + SESSION_DAYS * 86400_000, accountId)
@@ -162,9 +165,12 @@ export async function sync(req: Request, env: Env, accountId: string) {
       .bind(accountId, r.kind, r.id)
       .first<{ updated_at: number; deleted: number; data: string }>();
     const cur: SyncRecord | undefined = row ? { kind: r.kind, id: r.id, updatedAt: row.updated_at, deleted: !!row.deleted, data: JSON.parse(row.data) } : undefined;
-    const incoming: SyncRecord = { kind: r.kind, id: r.id, updatedAt: r.updatedAt, deleted: !!r.deleted, data: r.data };
+    // D-265: nothing the family typed stays in a deleted record.
+    const incoming: SyncRecord = blankIfDeleted({ kind: r.kind, id: r.id, updatedAt: r.updatedAt, deleted: !!r.deleted, data: r.data });
     if (pickWinner(cur, incoming) === incoming) winners.push(incoming);
   }
+  // Children first, so that the events of a child brought back in the same sync are kept.
+  winners.sort((a, b) => Number(b.kind === 'child') - Number(a.kind === 'child'));
   if (winners.length) {
     // D-114: one batch (one transaction). The seq update and every record write read the account
     // row inside the batch, so an account deleted while this sync was in flight gets no writes at all:
@@ -172,10 +178,13 @@ export async function sync(req: Request, env: Env, accountId: string) {
     const n = winners.length;
     const stmts: D1Stmt[] = [env.DB.prepare('UPDATE accounts SET seq = seq + ? WHERE id = ?').bind(n, accountId)];
     winners.forEach((w, i) => {
+      // D-265: a device that was offline when the child was deleted cannot bring the child's progress back.
+      const child = w.kind === 'event' ? childIdOf(w) : null;
       stmts.push(
         env.DB.prepare(
-          'INSERT OR REPLACE INTO records (account_id, kind, id, child_id, updated_at, deleted, data, seq) SELECT ?, ?, ?, ?, ?, ?, ?, seq - ? FROM accounts WHERE id = ?',
-        ).bind(accountId, w.kind, w.id, childIdOf(w), w.updatedAt, w.deleted ? 1 : 0, JSON.stringify(w.data), n - 1 - i, accountId),
+          'INSERT OR REPLACE INTO records (account_id, kind, id, child_id, updated_at, deleted, data, seq) SELECT ?, ?, ?, ?, ?, ?, ?, seq - ? FROM accounts WHERE id = ?' +
+            (child ? " AND NOT EXISTS (SELECT 1 FROM records WHERE account_id = ? AND kind = 'child' AND id = ? AND deleted = 1)" : ''),
+        ).bind(accountId, w.kind, w.id, childIdOf(w), w.updatedAt, w.deleted ? 1 : 0, JSON.stringify(w.data), n - 1 - i, accountId, ...(child ? [accountId, child] : [])),
       );
       if (w.kind === 'child' && w.deleted) {
         // Deleting a child deletes their progress, Progress Keys and passport snapshot.

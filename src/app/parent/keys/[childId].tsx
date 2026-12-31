@@ -9,6 +9,7 @@ import { router, useLocalSearchParams } from 'expo-router';
 import { QR } from '../../../ui/QR';
 import { Button, Card, Choice, Notice, Row, Screen, Section, Txt } from '../../../ui/kit';
 import { ParentGate } from '../../../ui/ParentGate';
+import { confirmAsync } from '../../../ui/confirm';
 import { colors, space } from '../../../ui/theme';
 import { useT } from '../../../i18n';
 import { saveKey, useAppState } from '../../../data/store';
@@ -112,7 +113,7 @@ function Keys() {
                       testID="revoke-key"
                       label={t('keys.revoke')}
                       onPress={async () => {
-                        if (!account) return;
+                        if (!account || !(await confirmAsync(t('keys.revokeConfirm')))) return;
                         try {
                           await api.revokeKey(account.token, k.id);
                           saveKey({ ...k, revoked: true });

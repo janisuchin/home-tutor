@@ -8,6 +8,7 @@ import { Platform, View } from 'react-native';
 import { router, useLocalSearchParams } from 'expo-router';
 import { Button, Card, Chip, Row, Screen, Txt } from '../../ui/kit';
 import { ParentGate } from '../../ui/ParentGate';
+import { confirmAsync } from '../../ui/confirm';
 import { colors } from '../../ui/theme';
 import { useT } from '../../i18n';
 import { saveClassNote, useAppState } from '../../data/store';
@@ -133,7 +134,8 @@ function NoteView({ note, groupName }: { note: ClassNote; groupName?: string }) 
           variant="ghost"
           testID="class-note-delete"
           label={t('classNotes.delete')}
-          onPress={() => {
+          onPress={async () => {
+            if (!(await confirmAsync(t('classNotes.deleteConfirm')))) return;
             saveClassNote({ ...note, deleted: true });
             router.replace('/classroom/notes');
           }}

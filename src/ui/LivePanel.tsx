@@ -1,6 +1,7 @@
 /** Teacher's live room on the projector (D-059): join code, live poll counts and class questions. */
 import React, { useEffect, useState } from 'react';
 import { Button, Card, Field, Notice, ProgressBar, Row, Section, Txt } from './kit';
+import { confirmAsync } from './confirm';
 import { useT } from '../i18n';
 import { every, live, LiveError, type HostView } from '../data/live-class';
 import { publicBase } from '../data/api';
@@ -97,15 +98,16 @@ export function LivePanel() {
         testID="live-end"
         icon="⏹️"
         label={t('live.end')}
-        onPress={() =>
-          live
+        onPress={async () => {
+          if (!(await confirmAsync(t('live.endConfirm')))) return;
+          await live
             .end(room.code, room.hostKey)
             .then(() => {
               setRoom(undefined);
               setView(undefined);
             })
-            .catch(fail)
-        }
+            .catch(fail);
+        }}
       />
     </Section>
   );

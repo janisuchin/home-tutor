@@ -50,12 +50,16 @@ export function clientIp(req: Request): string {
   return req.headers.get('cf-connecting-ip') ?? req.headers.get('x-forwarded-for')?.split(',')[0]?.trim() ?? 'local';
 }
 
-/** Fixed-window rate limit stored in D1. Returns true when the call is allowed. */
+/** D-265: a counter holds an internet address or an email hash, so it is kept for a day at most after its window. */
+export const RATE_LIMIT_KEEP_MS = 24 * 3600_000;
+
+/** Fixed-window rate limit stored in D1. Returns true when the call is allowed. A new window also clears old counters. */
 export async function rateLimit(db: D1Like, key: string, limit: number, windowSec: number, now = Date.now()): Promise<boolean> {
   const row = await db.prepare('SELECT window_start, count FROM rate_limits WHERE key = ?').bind(key).first<{ window_start: number; count: number }>();
   const windowStart = now - (now % (windowSec * 1000));
   if (!row || row.window_start !== windowStart) {
     await db.prepare('INSERT OR REPLACE INTO rate_limits (key, window_start, count) VALUES (?, ?, 1)').bind(key, windowStart).run();
+    await db.prepare('DELETE FROM rate_limits WHERE window_start < ?').bind(now - RATE_LIMIT_KEEP_MS).run();
     return true;
   }
   if (row.count >= limit) return false;

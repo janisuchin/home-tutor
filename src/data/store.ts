@@ -15,9 +15,11 @@ import type {
 } from '../core/model';
 import type { RecordKind, SyncRecord } from '../core/sync/merge';
 import { pickWinner, recordKey } from '../core/sync/merge';
+import { blankData, blankIfDeleted } from '../core/sync/tombstone';
 import { randomId } from '../core/crypto';
 import { addUsage, type UsageDay } from '../core/screen-time';
 import { isClassNote, type ClassNote } from '../core/class-notes';
+import { forgetVoter } from './voter';
 
 export interface Poll {
   id: string;
@@ -123,7 +125,7 @@ export function isLoaded() {
 export async function loadState(): Promise<AppState> {
   try {
     const raw = await AsyncStorage.getItem(STORAGE_KEY);
-    if (raw) state = migrate({ ...emptyState(), ...JSON.parse(raw) });
+    if (raw) state = blankDeleted(migrate({ ...emptyState(), ...JSON.parse(raw) }));
   } catch {
     state = emptyState();
   }
@@ -147,6 +149,13 @@ function migrate(s: AppState): AppState {
       }
     }
   return changed ? { ...s, attendanceAt: at, sync: { ...s.sync, dirty: [...dirty] } } : s;
+}
+
+/** Round 46 (D-265): nothing the family typed stays in what they deleted, also from before that round. */
+function blankDeleted(s: AppState): AppState {
+  const blank = <T extends { id: string; updatedAt: number; deleted?: boolean }>(kind: string, m: Record<string, T> | undefined) =>
+    Object.fromEntries(Object.entries(m ?? {}).map(([id, x]) => [id, x.deleted ? (blankData(kind, id, x, x.updatedAt) as T) : x])) as Record<string, T>;
+  return { ...s, children: blank('child', s.children), groups: blank('group', s.groups), assignments: blank('assignment', s.assignments), classNotes: blank('classNote', s.classNotes) };
 }
 
 export const attendanceId = (groupId: string, day: string) => `${groupId}:${day}`;
@@ -234,13 +243,17 @@ export function deleteChild(id: string) {
   }
   update(
     (s) => {
-      const children = { ...s.children, [id]: { ...c, deleted: true, updatedAt: Date.now() } };
+      const children = { ...s.children, [id]: blankData('child', id, c, Date.now()) as Child };
+      const without = <T>(m: Record<string, T>) => Object.fromEntries(Object.entries(m).filter(([k]) => k !== id));
       return {
         ...s,
         attendance,
         attendanceAt,
         children,
         events: s.events.filter((e) => e.childId !== id),
+        usage: without(s.usage),
+        plans: without(s.plans),
+        keys: Object.fromEntries(Object.entries(s.keys).filter(([, k]) => k.childId !== id)),
         activeChildId: s.activeChildId === id ? undefined : s.activeChildId,
         sync: { ...s.sync, deletedChildren: [...(s.sync.deletedChildren ?? []), id] },
       };
@@ -265,7 +278,8 @@ export function saveGroup(g: Group) {
 }
 
 export function saveAssignment(a: Assignment) {
-  const na = { ...a, updatedAt: Date.now() };
+  const now = Date.now();
+  const na = a.deleted ? (blankData('assignment', a.id, a, now) as Assignment) : { ...a, updatedAt: now };
   update((s) => ({ ...s, assignments: { ...s.assignments, [a.id]: na } }), [recordKey({ kind: 'assignment', id: a.id })]);
 }
 
@@ -286,7 +300,8 @@ export function setAttendance(groupId: string, day: string, childIds: string[]) 
 }
 
 export function saveClassNote(n: ClassNote) {
-  const nn = { ...n, updatedAt: Math.max(Date.now(), (n.updatedAt ?? 0) + 1) };
+  const at = Math.max(Date.now(), (n.updatedAt ?? 0) + 1);
+  const nn = n.deleted ? (blankData('classNote', n.id, n, at) as ClassNote) : { ...n, updatedAt: at };
   update((s) => ({ ...s, classNotes: { ...(s.classNotes ?? {}), [n.id]: nn } }), [recordKey({ kind: 'classNote', id: n.id })]);
 }
 
@@ -326,6 +341,7 @@ export async function wipeDevice() {
   state = emptyState();
   lockParent();
   await AsyncStorage.removeItem(STORAGE_KEY);
+  forgetVoter();
   emit();
 }
 
@@ -384,7 +400,7 @@ export function applyRemote(records: SyncRecord[]) {
   const s = { ...state, children: { ...state.children }, groups: { ...state.groups }, assignments: { ...state.assignments }, attendance: { ...state.attendance }, attendanceAt: { ...(state.attendanceAt ?? {}) }, classNotes: { ...(state.classNotes ?? {}) } };
   const eventIds = new Set(s.events.map((e) => e.id));
   const newEvents: ProgressEvent[] = [];
-  for (const r of records) {
+  for (const r of records.map(blankIfDeleted)) {
     const local = recordFor(s, recordKey(r));
     const win = pickWinner(local, r);
     if (win === local) continue;
@@ -421,6 +437,10 @@ export function applyRemote(records: SyncRecord[]) {
   }
   const deleted = new Set(Object.values(s.children).filter((c) => c.deleted).map((c) => c.id));
   s.events = [...s.events, ...newEvents].filter((e) => !deleted.has(e.childId));
+  const kept = <T>(m: Record<string, T>) => Object.fromEntries(Object.entries(m).filter(([id]) => !deleted.has(id)));
+  s.usage = kept(s.usage);
+  s.plans = kept(s.plans);
+  s.keys = Object.fromEntries(Object.entries(s.keys).filter(([, k]) => !deleted.has(k.childId)));
   state = s;
   scheduleSave();
   emit();
