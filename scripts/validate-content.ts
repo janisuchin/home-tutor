@@ -308,6 +308,7 @@ export function validateAll(root: string): ValidationResult {
     const top = new Set(Object.keys(data.items ?? {}));
     const done = new Set<string>();
     for (const err of checkLessonChunks(root, lang, allById, done)) errors.push(err);
+    for (const id of done) if (top.has(id)) errors.push(`${name}: ${id} has a lesson file of its own too: keep one copy (D-257)`);
     stats[`learnit:${lang}`] = done.size;
     const missing = foundationIdsYoung(src).filter((id) => !top.has(id) && !done.has(id));
     stats[`learnitMissing:${lang}`] = missing.length;

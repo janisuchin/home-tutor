@@ -54,7 +54,10 @@ export function checkLessonTranslation(en: unknown, tr: unknown, path: string, s
   if (en && typeof en === 'object') {
     if (!tr || typeof tr !== 'object' || Array.isArray(tr)) return void errors.push(`${path}: object required`);
     for (const k of Object.keys(tr)) if (!(k in en)) errors.push(`${path}.${k}: not a translatable field`);
-    for (const [k, v] of Object.entries(en)) if (k in (tr as object)) checkLessonTranslation(v, (tr as any)[k], `${path}.${k}`, script, errors);
+    // Round 44 (D-258): a field left out was shown in English without a word; the 108 example answers of the Hindi maths and geography lessons were found that way.
+    for (const [k, v] of Object.entries(en))
+      if (k in (tr as object)) checkLessonTranslation(v, (tr as any)[k], `${path}.${k}`, script, errors);
+      else if (v !== undefined) errors.push(`${path}.${k}: missing, so the English would show`);
   }
 }
 
@@ -105,6 +108,7 @@ export function foundationIdsYoung(src: ReturnType<typeof readSources>): string[
 export function checkLessonChunks(root: string, lang: string, allById: Map<string, ContentItem>, done: Set<string>, onlyFile?: string): string[] {
   const errors: string[] = [];
   const byFile = foundationFileIds(root);
+  const seen = new Map<string, string>();
   for (const chunk of [...LESSON_CHUNKS, ...LESSON_CHUNKS_911, ...LESSON_CHUNKS_1214, ...LESSON_CHUNKS_1517]) {
     const name = `content/i18n/lessons/${lang}-${chunk}.json`;
     if (onlyFile && !name.endsWith(onlyFile)) continue;
@@ -129,6 +133,8 @@ export function checkLessonChunks(root: string, lang: string, allById: Map<strin
         continue;
       }
       const errs: string[] = [];
+      if (seen.has(id)) errs.push(`${id} is translated in ${seen.get(id)} too: keep one copy (D-257)`);
+      seen.set(id, name);
       checkLessonTranslation(lessonSkeleton(it), tr, id, LESSON_SCRIPTS[lang], errs);
       // A chunk translates the whole lesson: both framings and the other explanation.
       for (const k of ['young', 'older', 'another']) if (!(tr as any)?.learn || !(k in (tr as any).learn)) errs.push(`${id}: learn.${k} missing`);
