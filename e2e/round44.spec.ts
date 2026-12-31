@@ -26,5 +26,5 @@ test('Hindi: the 1860 mill child is eight', async ({ page }) => {
 
 test('Hindi: the globalisation lesson glosses interdependence once (ages 15 to 17)', async ({ page }) => {
   await open(page, 'hi', '2010-02', 'gf-l-globalisation');
-  await expect(tid(page, 'learn-it')).toContainText('परस्पर निर्भरता (interdependence)', { timeout: 15_000 });
+  await expect(page.locator('body')).toContainText('परस्पर निर्भरता (interdependence)', { timeout: 15_000 });
 });

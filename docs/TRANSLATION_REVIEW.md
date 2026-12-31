@@ -1826,3 +1826,61 @@ Please check, as a reviewer (English):
   it only for 6 km; India's figure of the 2026 Human Development Report (chapter 10:
   about 0.700, ranked 127th) could not be confirmed in this round.
 - [ ] history 15-17: Kate Sheppard as the writer of the Sixteen Reasons leaflet of the early 1890s (the library catalogue names no author).
+
+### Round 44: the older lesson text, an errors-only recheck of every lesson, step and practice item
+
+Round 44 rechecked, errors only (D-253, D-260), all translated lesson text outside the class book: the 305 LEARN IT lessons
+with their steps, the 487 practice items, the country history and geography items and the other core items. Before the
+first pass 32 unused second copies were removed (D-257), 108 missing Hindi answers written (D-258) and the settled words
+of the class book carried over (D-259, about 50 Hindi and 415 Gujarati places). The first pass read everything; each later
+pass read every section that had changed since a helper last read it, until none was left with an error. Counts are texts
+corrected per pass; a fault that both languages share counts in both:
+
+| Text | Hindi passes | Gujarati passes |
+|---|---|---|
+| maths lessons | 24, 2, 0 | 20, 0, 0 |
+| maths practice | 2, 0 | 4, 0 |
+| science lessons | 30, 0, 0 | 28, 4, 0 |
+| science practice | 16, 0 | 13, 0 |
+| reading lessons | 30, 2, 0, 0 | 25, 5, 4, 0 |
+| reading practice | 6, 0, 0 | 8, 0, 0 |
+| writing lessons | 19, 2, 0, 0 | 17, 0, 3, 0 |
+| writing practice | 6, 0, 1, 0 | 7, 1, 1, 0 |
+| history lessons | 26, 0, 0 | 30, 0, 0 |
+| history practice | 4, 0 | 4, 0 |
+| history, country items | 7, 0 | 8, 0 |
+| geography lessons | 28, 2, 0 | 33, 7, 0 |
+| geography practice | 10, 0 | 10, 0 |
+| geography, country items | 16, 0 | 9, 0 |
+| other core items | 1, 3, 0 | 1, 0, 0 |
+
+Between passes 2 and 3 the 105 Gujarati meanings were written that Hindi already had (an English sentence a reading or
+writing lesson works on, with its meaning after it); pass 3 of those lessons read them all. The lead's own reading
+corrected a few more lines, which the next pass read as well.
+
+Most errors were questions whose word explains itself in Hindi or Gujarati (now asked with the English word, D-206; the
+list is the table ASKED in `tests/round44.test.ts`). Others: options that told by their gloss whether they were right,
+a plural or gender only one option had, a gloss that no longer matched, and English left without a meaning. Errors of
+the English fixed in all three languages: Australia is south of the equator (the marked answer was wrong); the Paris
+Agreement was agreed, not signed, in 2015; a tally of five is four strokes and a line across; the plant in the sun is
+greener and stronger; CO2 causes climate change; the paragraph of Bleak House; a chart bar 2.5 times as tall; Lake Retba;
+three wrappings of the ice; a five-minute warm-up; T starts across the top; the question about brush; the village in
+Kenya; the one-sentence summary; the cyclones of Odisha; the mill child of 1860 is eight (the 1844 Act); Gulf cloth from
+India and timber from Africa; the Bayeux Tapestry belongs to Bayeux; an adult cuts grapes lengthways, and the bread.
+
+Please check, as a reviewer (Hindi):
+
+- [ ] आवास for habitat, दुष्प्रचार for disinformation, अनचाहा for unintended, विरोधाभास for antithesis (also paradox?).
+- [ ] पतझड़ for autumn in the seasons lesson (the word itself says leaf fall), and गर्मी beside the hottest season.
+- [ ] circle as गोला in lessons for the young and वृत्त in the older ones; range as परिसर or परास in the research lesson.
+- [ ] फ़व्वारा for a drinking fountain, सूखे मेवे for dried fruit, पत्तागोभी for lettuce; ध्वन्यात्मक शब्द for onomatopoeia.
+- [ ] करोड़ों for millions of people in the climate change lesson (15-17).
+
+Please check, as a reviewer (Gujarati):
+
+- [ ] ગુણક and અવયવી for multiple; વિરોધાભાસ for antithesis; એકાલાપ for monologue; પાનખર for autumn in the seasons lesson.
+- [ ] the wording for a prescribed burn; the 105 meanings beside the English sentences (they are for sense, not style).
+
+Please check, as a reviewer (English):
+
+- [ ] the UK population of about 68 million (the newest estimate is nearer 69); 1800 to 1899 taught as the nineteenth century.
