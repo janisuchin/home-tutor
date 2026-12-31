@@ -19,7 +19,13 @@ Hindi and Gujarati text of the app has now had this recheck. Rounds 1 to 44 are 
   (0001 to 0005 exist), **no Durable Object change** and **no change to how the app works**: content
   (activities, book notes, titles, screen texts and the words inside 15 small games), tests and docs. Then:
   `E2E_BASE_URL=https://home-tutor.german-journey.workers.dev E2E_UNLOCKED_URL=https://home-tutor-unlocked.german-journey.workers.dev npx playwright test`.
-- LIVE45
+- **Round 45 is live on both editions** (deployed from the PC on 2026-12-31, 09:55-09:58 UTC, main cd67b7e; no
+  migration, No migrations to apply on both). Health (the right edition on each) and the WebSocket rooms were checked
+  on both; CI green on the branch and on main. Live e2e from the PC with 2 workers: **300 passed, 4 skipped, 0 failed in
+  the first run** (13.5 min, no retries), the 3 round 45 tests and the no-leftovers check among them; the skips are
+  tests of a chapter in English that skip by design once it is translated. Databases after: normal edition 0 accounts
+  (this run's 10 rate-limit rows deleted, 29 older harmless test rows remain); review edition unchanged (the owner's
+  account, 1 account in all, 1 session, 34 records, 1 passkey; 11 rate-limit rows, left alone).
 - **Round 44 was live on both editions** (deployed from the PC on 2026-12-31, 04:50-04:54 UTC, main 5ae4b7c; no
   migration, No migrations to apply on both). Health (the right edition on each) and the WebSocket rooms were checked
   on both. Live e2e from the PC with 2 workers: **297 passed, 4 skipped, 0 failed in the first run** (13.6 min, no
@@ -657,7 +663,7 @@ Hindi and Gujarati text of the app has now had this recheck. Rounds 1 to 44 are 
    browser tests (maths 15-17 chapter 15 and its test; history 9-11 chapter 14's lesson goal; a Hindi family
    reads science 9-11 chapter 14; a Gujarati family takes the maths 15-17 chapter 14 test). None of them signs
    up. No app code change, no D1 migration, no Durable Object change.
-6. **Budgets.** Entry **172.5 KB gzip** (budget 185), precache **133 files, 603.6 KB gzip** (budget 800).
+6. **Budgets.** Entry **172.5 KB gzip** (budget 185), precache **133 files, 603.9 KB gzip** (budget 800).
    The books stay out of the precache: English 20 contents (the largest 21.8 KB gzip) and 263 parts (the
    largest 37.0 KB), Hindi 20 contents (the largest 26.0 KB) and 251 parts (the largest 49.9 KB),
    Gujarati 20 contents (the largest 26.0 KB) and 251 parts (the largest 49.5 KB), all within 30 KB a
