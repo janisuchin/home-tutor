@@ -48,6 +48,21 @@ test.describe('a failed download', () => {
     expect(n).toBe(3);
     await expect(page.getByTestId('content-trouble')).toHaveCount(0);
   });
+
+  test('a class book whose download stands still says so at once, not that the book is missing', async ({ page }) => {
+    await seed(page, { children: [{ name: 'Ira', birth: '2016-03' }] });
+    let hang = true;
+    await page.route('**/content/course/science-9-11.json', (r) => (hang ? undefined : r.continue()));
+    await page.goto('/learn/child-0/book/science');
+    await page.waitForTimeout(8_000);
+    await expect(page.getByTestId('content-trouble')).toHaveCount(0); // a slow download is left alone
+    await expect(tid(page, 'content-try-again')).toBeVisible({ timeout: 15_000 }); // stalled for 15 s
+    await expect(page.getByTestId('course-missing')).toHaveCount(0);
+    hang = false;
+    await tid(page, 'content-try-again').click();
+    await expect(tid(page, 'chapter-sc-911-c01')).toBeVisible({ timeout: 15_000 });
+    await expect(page.getByTestId('content-trouble')).toHaveCount(0);
+  });
 });
 
 test('Hindi and Gujarati: the things you need at home, on the item page and in Teach together', async ({ page }) => {

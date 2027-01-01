@@ -29,14 +29,14 @@ export interface CourseBookState {
 /**
  * Load a book's contents (and its translation), and for `chapterId` that chapter's part: the English
  * lessons and test and, when the translation lists the chapter as translated in full, its translated
- * lessons and test, laid into the book and the translation. Round 48 (D-273): `failed` when a part could
- * not be downloaded; what did come is shown, and the hook tries again.
+ * lessons and test, laid into the book and the translation. Round 48 (D-273): `failed` is the error
+ * when a part could not be downloaded; what did come is shown, and the hook tries again.
  */
-async function loadBook(lang: string, subject: CourseSubject, band: AgeBand, chapterId?: string): Promise<{ book?: CourseBook; text?: CourseBookText; failed: boolean }> {
-  let failed = false;
+async function loadBook(lang: string, subject: CourseSubject, band: AgeBand, chapterId?: string): Promise<{ book?: CourseBook; text?: CourseBookText; failed?: unknown }> {
+  let failed: unknown;
   const tried = <T,>(p: Promise<T>): Promise<T | undefined> =>
-    p.catch(() => {
-      failed = true;
+    p.catch((e: unknown) => {
+      failed ??= e;
       return undefined;
     });
   const translated = COURSE_TEXT_LANGS.includes(lang);
@@ -66,8 +66,10 @@ export function useCourseBook(subject: CourseSubject | undefined, band: AgeBand 
     const stop = keepTrying(
       async () => {
         const { book: b, text, failed } = await loadBook(lang, subject, band, chapterId);
-        if (live) setState({ key, book: b, text, loading: false });
-        if (failed) throw new Error('a part of the class book did not load');
+        // Nothing came at all: the page stays on Loading, with the Try again line, and does not say that there is no such book.
+        if (live) setState({ key, book: b, text, loading: !!failed && !b });
+        // The error itself, so that a download that stood still shows the line at once.
+        if (failed) throw failed;
       },
       () => {},
     );
