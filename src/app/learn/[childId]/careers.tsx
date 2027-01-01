@@ -12,6 +12,7 @@ import { getLanguage, useT } from '../../../i18n';
 import { careerText, familyLabel, subjectLabel, useCareerChunk } from '../../../i18n/careers';
 import { useChild } from '../../../data/hooks';
 import { loadCareers } from '../../../content/loader';
+import { keepTrying } from '../../../core/keep-trying';
 import type { Career } from '../../../core/content-types';
 import { ageBandFor, ageFromBirth } from '../../../core/model';
 import { isUnlocked } from '../../../core/edition';
@@ -30,7 +31,7 @@ export default function Careers() {
   const lang = getLanguage();
   const chunk = useCareerChunk(lang);
   useEffect(() => {
-    loadCareers().then(setCareers).catch(() => {});
+    return keepTrying(loadCareers, setCareers);
   }, []);
   const band = ageBandFor(ageFromBirth(child.birth));
   const families = useMemo(() => {

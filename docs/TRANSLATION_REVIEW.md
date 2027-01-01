@@ -1965,3 +1965,21 @@ Please check, as a reviewer (Gujarati):
 - [ ] the question before a group is deleted, and the group lines of the privacy page.
 
 Please check, as a reviewer (English): the eleven safety notes made stricter (D-272); Earth is perfectly safe in the lesson on the universe.
+
+### Round 48: the things you need at home (1,367 phrases in 1,051 core lessons) and the line for a failed download
+
+Drafted by one helper per language from the words of the lessons, then checked by a second helper (errors only), who read every phrase; the lessons themselves were compared by a script and read where it
+found a mismatch, not all in full. Findings: 43 in Hindi and 11 in Gujarati, all corrected, and the Gujarati of 10 more lines brought in step with the Hindi. The corrected lines and the two screen texts
+were read once more by a third helper. No native speaker has read them.
+
+Please check, as a reviewer (Hindi):
+
+- [ ] धागा and डोरी for string; चिपकने वाली पर्चियाँ for sticky notes; नापने वाला फ़ीता for a tape measure; फ़ॉइल for foil; गद्दी and तकिया for a cushion.
+- [ ] सूखे राजमा for dried beans; प्ले डो (खेलने वाला आटा); क्रोकोडाइल क्लिप; खिलौना ब्लॉक for building blocks.
+
+Please check, as a reviewer (Gujarati):
+
+- [ ] કાઉન્ટર, ટોકન, ગોટી and કૂકરી for counters (each lesson keeps its own word); થાળી for a plate; માપપટ્ટી (ટેપ) for a tape measure; ખાવાનો સોડા for baking soda.
+- [ ] નોંધ-કાર્ડ for index cards; અસેળિયો for cress; ક્રોકોડાઇલ ક્લિપ; કઠણ બાફેલું ઈંડું.
+
+Please check, as a reviewer (English): grapes and raisins in lessons for children of six and older carry no reminder to cut them.

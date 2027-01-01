@@ -36,3 +36,8 @@ else is kept.
 | analects | year | 1979 | confirmed only as the Penguin edition; the work has no single year | https://penguinrandomhouse.com/books/260950/the-analects-by-confucius-translated-with-an-introduction-by-d-c-lau | in full (publisher) | "ISBN 9780140443486 Published on Dec 20, 1979". Our ISBN 9780141906249 seen only in OL ("Penguin Books, Limited, 1979") |
 | tao-te-ching | year, isbn | 1842, 9780042990033 | still open: ancient text, no year can be right. 1842 not seen on any page opened. The ISBN is Ch'u Ta-Kao's translation, 5th ed., London, 95 p., seen only in OL | https://openlibrary.org/isbn/9780042990033.json | in full (OL) | "a new translation by Ch'u Ta-Kao ... 5th ed." |
 | aesops-fables | year | 1848 | still open: ancient text, no year can be right; the source page (Royal Collection) answered 503 | https://col.rct.uk/collection/1057911 | not read | - |
+
+## Round 48
+
+- **Line and Circle:** the ISBN is now 9781844440030. https://openlibrary.org/isbn/9781844440030.json and https://openlibrary.org/works/OL11635793W/editions.json, both read in full as catalogue records: Rakha o gola = Line and circle, edition_name Bengali/English ed., language ben, Mantra Lingua, London, 2003, Bengali translation by Kanai Datta. The entry lists en, bn and fr.
+- **Aesop's Fables, the Panchatantra, Meditations, Tao Te Ching, The Analects:** ancient works; the app no longer shows a year for them (D-277).

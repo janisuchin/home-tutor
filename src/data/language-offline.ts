@@ -101,6 +101,13 @@ export function useLanguageOffline(lang: string) {
     const id = setInterval(() => void refresh(), 1000);
     return () => clearInterval(id);
   }, [status?.saving, busy, refresh]);
+  // Round 48 (D-273): after a failed save the worker may save the rest in the background (the device is online again), so look again now and then.
+  const waiting = failed && !busy && !status?.saving && !fullySaved(status);
+  useEffect(() => {
+    if (!waiting) return;
+    const id = setInterval(() => void refresh(), 3000);
+    return () => clearInterval(id);
+  }, [waiting, refresh]);
   const saveNow = useCallback(async () => {
     setBusy(true);
     setFailed(false);
@@ -111,5 +118,5 @@ export function useLanguageOffline(lang: string) {
     setFailed(!s || s.ok === false || !fullySaved(s));
     await refresh();
   }, [lang, refresh]);
-  return { status, checked, busy: busy || !!status?.saving, failed, saveNow, refresh };
+  return { status, checked, busy: busy || !!status?.saving, failed: failed && !fullySaved(status), saveNow, refresh };
 }

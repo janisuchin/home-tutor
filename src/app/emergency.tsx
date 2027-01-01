@@ -6,6 +6,7 @@ import { colors, useTheme } from '../ui/theme';
 import { useT } from '../i18n';
 import { useAppState } from '../data/store';
 import { loadEmergencyNumbers } from '../content/loader';
+import { keepTrying } from '../core/keep-trying';
 import type { EmergencyNumber } from '../core/content-types';
 
 export default function Emergency() {
@@ -15,7 +16,7 @@ export default function Emergency() {
   const [list, setList] = useState<EmergencyNumber[]>([]);
   const [q, setQ] = useState('');
   useEffect(() => {
-    loadEmergencyNumbers().then(setList).catch(() => {});
+    return keepTrying(loadEmergencyNumbers, setList);
   }, []);
   const shown = useMemo(() => {
     const f = list.filter((e) => !q || e.country.toLowerCase().includes(q.toLowerCase()) || e.countryCode.toLowerCase() === q.toLowerCase());

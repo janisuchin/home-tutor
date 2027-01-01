@@ -14,6 +14,9 @@ import { topItems } from './top-items';
 
 const q = (c: { question: string; options: string[]; explain: string }) => ({ question: c.question, options: c.options, explain: c.explain });
 
+/** Round 48 (D-274): the things you need at home, of a LEARN IT lesson and of every other core item. */
+export const things = (item: ContentItem) => (item.homeObjects?.length ? { homeObjects: item.homeObjects } : {});
+
 /** The English translatable parts of an item, in the shape a translation must have. */
 export function lessonSkeleton(item: ContentItem): Record<string, unknown> {
   if (item.learn) {
@@ -30,9 +33,9 @@ export function lessonSkeleton(item: ContentItem): Record<string, unknown> {
       check: x.check.map(q),
     });
     // Round 47 (D-269): the note for the adult too, so that a missing one is a build error.
-    return { learn: { young: f(item.learn.young), older: f(item.learn.older), another: item.learn.another }, ...(item.adultNote ? { adultNote: item.adultNote } : {}) };
+    return { learn: { young: f(item.learn.young), older: f(item.learn.older), another: item.learn.another }, ...(item.adultNote ? { adultNote: item.adultNote } : {}), ...things(item) };
   }
-  return { steps: item.steps, ...(item.hook ? { hook: { text: item.hook.text } } : {}), ...(item.check?.length ? { check: item.check.map(q) } : {}) };
+  return { steps: item.steps, ...(item.hook ? { hook: { text: item.hook.text } } : {}), ...(item.check?.length ? { check: item.check.map(q) } : {}), ...things(item) };
 }
 
 // Round 8: algebraic terms such as 9xy or 4p are maths, not words to translate.

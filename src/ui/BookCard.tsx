@@ -30,7 +30,7 @@ export function BookCard({ book: en, children, testID }: { book: Book; children?
       <View style={{ flex: 1, gap: 4 }}>
         <Txt variant="h3">{book.title}</Txt>
         <Txt variant="small">
-          {book.author} · {book.year}
+          {book.author}{book.ancient ? '' : ` · ${book.year}`}
         </Txt>
         <Txt>{book.why}</Txt>
         <Row wrap>

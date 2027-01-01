@@ -8,6 +8,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import { getLanguage, useT } from './index';
 import { coreSubjectName } from '../core/subjects';
+import { keepTrying } from '../core/keep-trying';
 
 type File = { language: string; items: Record<string, unknown> };
 const file = (m: any) => (m.default ?? m) as File;
@@ -417,6 +418,9 @@ export function lessonLanguage(item: Lessonish, lang = getLanguage()): LessonLan
   return item.area === 'health' || item.area === 'first-aid' ? 'medical' : 'later';
 }
 
+/** Round 48 (D-276): the language an item's steps are shown in now: the UI language when they are translated, else English. */
+export const lessonTextLang = (item: Lessonish, lang = getLanguage()): 'en' | 'hi' | 'gu' => (lessonLanguage(item, lang) === 'translated' ? (lang as 'hi' | 'gu') : 'en');
+
 /**
  * Round 14 (D-131): an item's title and summary from the lesson and practice chunks already loaded
  * (a LEARN IT lesson's list title is its young framing's title, as in English), for the lists.
@@ -464,18 +468,22 @@ export function useLessonText<T extends { id: string; ageBands?: readonly string
   useEffect(() => {
     if (!need.length || !item) return;
     let live = true;
-    Promise.all([loadLessonTexts(lang), ...pageChunksFor(item).map((c) => loadLessonChunk(lang, c))])
-      .then(() => {
+    const stop = keepTrying(
+      () =>
+        Promise.all([loadLessonTexts(lang), ...pageChunksFor(item).map((c) => loadLessonChunk(lang, c))]).catch((e) => {
+          // Offline before it was cached: English meanwhile, and the page says why (D-156); round 48 (D-273): tried again by itself.
+          failedItems.add(`${lang}:${id}`);
+          if (live) setV((v) => v + 1);
+          throw e;
+        }),
+      () => {
         failedItems.delete(`${lang}:${id}`);
-        if (live) setV((v) => v + 1);
-      })
-      .catch(() => {
-        // Offline before it was cached: English meanwhile, and the page says why (D-156).
-        failedItems.add(`${lang}:${id}`);
-        if (live) setV((v) => v + 1);
-      });
+        setV((v) => v + 1);
+      },
+    );
     return () => {
       live = false;
+      stop();
     };
   }, [lang, id, need.length]);
   return useMemo(() => (item ? lessonText(item, lang) : item), [item, lang, loaded[lang], need.length]);

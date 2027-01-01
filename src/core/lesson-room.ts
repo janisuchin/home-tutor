@@ -21,6 +21,10 @@ export const LESSON_LIMITS = { history: 60, devices: 12, classDevices: 30, title
 const THEME_RE = /^[a-z-]{3,20}$/;
 const GAME_RE = /^[a-z-]{3,30}$/;
 
+/** The languages a lesson text can be in (D-276). */
+export const LESSON_TEXT_LANGS = ['en', 'hi', 'gu'] as const;
+export type LessonTextLang = (typeof LESSON_TEXT_LANGS)[number];
+
 export interface LessonView {
   title: string;
   emoji: string;
@@ -29,6 +33,8 @@ export interface LessonView {
   text: string;
   question?: { q: number; text: string; options: string[] };
   game?: { id: string; params: Record<string, string | number | boolean> };
+  /** Round 48 (D-276): the language of the text, so that the device reads it aloud with the right voice. Missing from an older app. */
+  lang?: LessonTextLang;
   paused: boolean;
   done: boolean;
   /** Round 5 (D-077): a step timer the adult chose to show on the devices (end time, ms). */
@@ -191,6 +197,7 @@ export function sanitizeView(v: any): LessonView | undefined {
     if (qt && options.length >= 2) view.question = { q: Number.isInteger(v.question.q) ? Math.max(0, Math.min(20, v.question.q)) : 0, text: qt, options };
   }
   if (v.game && typeof v.game === 'object' && typeof v.game.id === 'string' && GAME_RE.test(v.game.id)) view.game = { id: v.game.id, params: cleanParams(v.game.params) };
+  if (LESSON_TEXT_LANGS.includes(v.lang)) view.lang = v.lang;
   if (v.timer && typeof v.timer === 'object' && Number.isFinite(v.timer.endsAt) && v.timer.endsAt > 0 && v.timer.endsAt < 1e13) view.timer = { endsAt: Math.round(v.timer.endsAt) };
   return view;
 }

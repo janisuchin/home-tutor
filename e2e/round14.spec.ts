@@ -78,8 +78,11 @@ test('Save now: offline it says what is missing, online it saves the rest', asyn
   await expect(page.getByText(/Not everything could be saved|બધું સેવ થઈ શક્યું નહીં/).locator('visible=true')).toBeVisible({ timeout: 30_000 });
   expect(await savedCount(page, files)).toBe(0);
   await context.setOffline(false);
-  await tid(page, 'language-save-now').click();
+  // Back online the worker may save the rest by itself (D-152), so the button can be busy or gone: press it only if it can be pressed.
+  await tid(page, 'language-save-now').click({ timeout: 5_000 }).catch(() => {});
   await expect(tid(page, 'language-offline-saved')).toBeVisible({ timeout: 120_000 });
+  // Round 48 (D-273): the line that not everything was saved goes once everything is.
+  await expect(page.getByText(/Not everything could be saved|બધું સેવ થઈ શક્યું નહીં/).locator('visible=true')).toHaveCount(0);
   expect(await savedCount(page, files)).toBe(files.length);
   await expect(page.getByTestId('language-save-now')).toHaveCount(0);
 });

@@ -311,6 +311,8 @@ export interface Book {
   title: string;
   author: string;
   year: number;
+  /** Round 48 (D-277): a work from antiquity. `year` is then only that of one edition, and no screen shows it. */
+  ancient?: boolean;
   band: AgeBand;
   type: 'fiction' | 'non-fiction';
   genre: string;

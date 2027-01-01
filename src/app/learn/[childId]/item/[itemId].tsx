@@ -174,8 +174,8 @@ function Player({ item, childId, inLanguage }: { item: ContentItem; childId: str
         <Card testID="home-objects">
           <Txt variant="label">🏠 {t('item.homeObjects')}</Txt>
           <Row wrap>
-            {item.homeObjects.map((o) => (
-              <Pill key={o} text={o} />
+            {item.homeObjects.map((o, n) => (
+              <Pill key={n} text={o} />
             ))}
           </Row>
         </Card>

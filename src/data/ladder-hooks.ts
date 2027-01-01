@@ -6,6 +6,7 @@ import type { CoreSubject, Ladder } from '../core/content-types';
 import { ladderStatus, type LadderMeta, type LadderStatus } from '../core/engine/ladder';
 import { loadLadders } from '../content/loader';
 import { useCatalog, useChildEvents } from './hooks';
+import { keepTrying } from '../core/keep-trying';
 import { useAppState } from './store';
 import { learnerCountries, localise } from '../core/places';
 import { useTitledLadders } from '../i18n/steps';
@@ -19,12 +20,10 @@ export function useLadders(child?: Pick<Child, 'country'>): Ladder[] | undefined
   const [l, setL] = useState<Ladder[] | undefined>(cache);
   useEffect(() => {
     if (cache) return;
-    loadLadders()
-      .then((x) => {
-        cache = x;
-        setL(x);
-      })
-      .catch(() => {});
+    return keepTrying(loadLadders, (x) => {
+      cache = x;
+      setL(x);
+    });
   }, []);
   const local = useMemo(() => (l ? localise(l, country) : l), [l, country]);
   // Round 12 (D-122): step titles in the UI language.

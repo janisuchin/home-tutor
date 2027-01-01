@@ -41,7 +41,7 @@ export default function Credits() {
         <Section title={t('credits.books')}>
           {free.map((b) => (
             <Txt key={b.id} variant="small">
-              {b.title}, {b.author} ({b.year}): {b.freeRead!.source}, {b.freeRead!.licence}
+              {b.title}, {b.author}{b.ancient ? '' : ` (${b.year})`}: {b.freeRead!.source}, {b.freeRead!.licence}
             </Txt>
           ))}
         </Section>

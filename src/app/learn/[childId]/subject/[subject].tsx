@@ -16,6 +16,7 @@ import { CORE_SUBJECTS, type CoreSubject, type CurriculumSpine } from '../../../
 import { coreSubjectOf, SUBJECT_EMOJI } from '../../../../core/subjects';
 import { ageBandFor, ageFromBirth } from '../../../../core/model';
 import { loadSpine } from '../../../../content/loader';
+import { keepTrying } from '../../../../core/keep-trying';
 import { subjectTint } from '../../../../ui/Subjects';
 import { useItemText } from '../../../../i18n/items';
 import { useLadderStatus } from '../../../../data/ladder-hooks';
@@ -38,7 +39,7 @@ export default function SubjectScreen() {
   const [spine, setSpine] = useState<CurriculumSpine>();
   const [show, setShow] = useState<'all' | 'games'>('all');
   useEffect(() => {
-    loadSpine().then(setSpine).catch(() => {});
+    return keepTrying(loadSpine, setSpine);
   }, []);
   const band = ageBandFor(ageFromBirth(child.birth));
   const recs = useMemo(

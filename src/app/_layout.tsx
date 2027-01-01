@@ -16,6 +16,7 @@ import { useLookOverride } from '../ui/look-override';
 import { Mascot } from '../ui/Mascot';
 import { isUnlocked } from '../core/edition';
 import { ReviewBanner } from '../ui/ReviewBanner';
+import { ContentTrouble } from '../ui/ContentTrouble';
 import { ensureReviewFamily } from '../data/review';
 
 let started = false;
@@ -85,6 +86,7 @@ export default function RootLayout() {
     <SafeAreaProvider>
       <StatusBar style={LOOKS[lookId]?.dark ? 'light' : 'dark'} />
       {isUnlocked() ? <ReviewBanner /> : null}
+      {ready ? <ContentTrouble /> : null}
       {ready ? (
         <View key={`${lookId}:${settings?.highContrast ? 'hc' : ''}`} style={{ flex: 1, backgroundColor: colors.bg }}>
           <Stack screenOptions={{ headerShown: false, contentStyle: { backgroundColor: colors.bg }, animation: 'fade' }} />

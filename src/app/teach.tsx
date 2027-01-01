@@ -17,7 +17,7 @@ import { ParentGate } from '../ui/ParentGate';
 import { themeForChild } from '../ui/looks';
 import { useT } from '../i18n';
 import { useItemText } from '../i18n/items';
-import { useLessonText } from '../i18n/lessons';
+import { lessonTextLang, useLessonText } from '../i18n/lessons';
 import { useChildren, useItem } from '../data/hooks';
 import { addEvent, saveClassNote, useAppState } from '../data/store';
 import { publicBase } from '../data/api';
@@ -51,6 +51,7 @@ function Teach() {
   // Round 47 (D-269): the lesson and its note for the adult in the family's language, where they exist. The steps stay those of the young framing.
   const raw = useLessonText(english);
   const tx = useItemText();
+  const lang = raw ? lessonTextLang(raw) : undefined; // Round 48 (D-276): the voice a child's device reads with.
   const country = learnerCountries(kids.find((k) => k.id === params.child)?.country, family?.country, family?.heritageCountry).home;
   const item = useMemo(() => (raw ? localise(raw.learn ? inFraming(raw, 'young') : tx(raw), country) : undefined), [raw, tx, country]);
   const steps = useMemo(() => (item ? lessonSteps(item) : []), [item]);
@@ -130,9 +131,9 @@ function Teach() {
   // Publish the child view whenever the step or pause changes.
   useEffect(() => {
     if (!room || !item || !steps.length) return;
-    const v = childView(item, steps, i, { paused });
+    const v = childView(item, steps, i, { paused, lang });
     lesson.setView(room.code, room.hostKey, timer && showTimer ? { ...v, timer: { endsAt: timer } } : v).catch(() => setError(t('teach.offline')));
-  }, [room, item, steps, i, paused, timer, showTimer]);
+  }, [room, item, steps, i, paused, timer, showTimer, lang]);
 
   if (loading || !item) return <Screen back="/parent" title={t('teach.title')}>{loading ? <Txt>{t('common.loading')}</Txt> : <Notice tone="warn" text={t('teach.noItem')} />}</Screen>;
 

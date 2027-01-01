@@ -635,3 +635,5 @@ and no key exists.
 - **One word per key word (D-171).** `scripts/key-words.ts` collects every English key word of the
   ladder steps and the class book with its Hindi and Gujarati word; the validator refuses a key word
   written two ways unless each meaning is listed under `<lang>.senses` in `content/house-glossary.json`.
+- **Downloads that fail** (round 48, D-273): `src/core/keep-trying.ts` tries again (1, 3, 8, 15, then every 30 s, and when the device is online again), `src/core/fetch-json.ts` stops a download that stands still for 15 s, and `src/ui/ContentTrouble.tsx` (in the root layout) shows the line and Try again. Use `keepTrying(load, set)` in an effect for any new content file; it returns the clean-up.
+- **The language of a shared lesson** (D-276): `LessonView.lang`, whitelisted by `sanitizeView`; `lessonTextLang(item)` gives the language an item's steps are really shown in.

@@ -65,6 +65,9 @@ test('@desktop teach together: two screens, pairing, live answers, hint and conf
     await expect(tid(kid, 'lesson-step')).toBeVisible({ timeout: WAIT });
     await expect(tid(kid, 'lesson-step-count')).toContainText('Step 1 of');
     await expectNoSeriousA11y(kid);
+    // Round 48 (D-276): the real server lets the language of the text through (the quiet re-read comes within 15 seconds).
+    const seen = await kid.waitForResponse((r) => r.request().method() === 'GET' && r.url().includes(`/rooms/${code}?voter=`) && r.ok(), { timeout: WAIT });
+    expect((await seen.json()).view.lang).toBe('en');
 
     // The adult moves on; the child follows.
     await tid(page, 'teach-next').click();

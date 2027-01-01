@@ -5,6 +5,7 @@ import { ParentGate } from '../../ui/ParentGate';
 import { useT } from '../../i18n';
 import { useAppState, saveFamily, getState } from '../../data/store';
 import { loadBooks } from '../../content/loader';
+import { keepTrying } from '../../core/keep-trying';
 import { BookCard } from '../../ui/BookCard';
 import { AGE_BANDS, type AgeBand, type Book } from '../../core/content-types';
 
@@ -23,7 +24,7 @@ function Inner() {
   const [books, setBooks] = useState<Book[]>([]);
   const [band, setBand] = useState<AgeBand>('6-8');
   useEffect(() => {
-    loadBooks().then(setBooks).catch(() => {});
+    return keepTrying(loadBooks, setBooks);
   }, []);
   const list = useMemo(() => books.filter((b) => b.band === band).sort((a, b) => a.title.localeCompare(b.title)), [books, band]);
   const prefs = family?.settings.bookPrefs ?? {};

@@ -15,6 +15,7 @@ import { bookWithPart, hasFullText, isWritten } from '../core/course';
 import { getLanguage, useT } from '../i18n';
 import { COURSE_TEXT_LANGS, courseTextNotice, translateBook, type CourseBookText, type CourseTextNotice, type TranslatedBook } from '../i18n/course-text';
 import { useAppState } from './store';
+import { keepTrying } from '../core/keep-trying';
 
 export interface CourseBookState {
   book?: CourseBook;
@@ -28,21 +29,28 @@ export interface CourseBookState {
 /**
  * Load a book's contents (and its translation), and for `chapterId` that chapter's part: the English
  * lessons and test and, when the translation lists the chapter as translated in full, its translated
- * lessons and test, laid into the book and the translation.
+ * lessons and test, laid into the book and the translation. Round 48 (D-273): `failed` when a part could
+ * not be downloaded; what did come is shown, and the hook tries again.
  */
-async function loadBook(lang: string, subject: CourseSubject, band: AgeBand, chapterId?: string): Promise<{ book?: CourseBook; text?: CourseBookText }> {
+async function loadBook(lang: string, subject: CourseSubject, band: AgeBand, chapterId?: string): Promise<{ book?: CourseBook; text?: CourseBookText; failed: boolean }> {
+  let failed = false;
+  const tried = <T,>(p: Promise<T>): Promise<T | undefined> =>
+    p.catch(() => {
+      failed = true;
+      return undefined;
+    });
   const translated = COURSE_TEXT_LANGS.includes(lang);
-  const [contents, text] = await Promise.all([loadCourseBook(subject, band), translated ? loadCourseBookText(lang, subject, band) : Promise.resolve(undefined)]);
+  const [contents, text] = await Promise.all([tried(loadCourseBook(subject, band)), translated ? tried(loadCourseBookText(lang, subject, band)) : undefined]);
   const ch = chapterId ? contents?.chapters.find((c) => c.id === chapterId) : undefined;
-  if (!contents || !ch || !isWritten(ch) || hasFullText(ch)) return { book: contents, text };
+  if (!contents || !ch || !isWritten(ch) || hasFullText(ch)) return { book: contents, text, failed };
   const trCh = text?.chapters?.[ch.id];
   const [part, trPart] = await Promise.all([
-    loadCourseChapter(subject, band, ch.id),
-    trCh && 'outline' in trCh ? loadCourseChapterText(lang, subject, band, ch.id) : Promise.resolve(undefined),
+    tried(loadCourseChapter(subject, band, ch.id)),
+    trCh && 'outline' in trCh ? tried(loadCourseChapterText(lang, subject, band, ch.id)) : undefined,
   ]);
   const book = bookWithPart(contents, part);
-  if (!text || !trCh || !trPart) return { book, text };
-  return { book, text: { ...text, chapters: { ...text.chapters, [ch.id]: { ...trCh, lessons: trPart.lessons, test: trPart.test } } } };
+  if (!text || !trCh || !trPart) return { book, text, failed };
+  return { book, text: { ...text, chapters: { ...text.chapters, [ch.id]: { ...trCh, lessons: trPart.lessons, test: trPart.test } } }, failed };
 }
 
 export function useCourseBook(subject: CourseSubject | undefined, band: AgeBand | undefined, childCountry?: string, chapterId?: string): CourseBookState {
@@ -55,11 +63,17 @@ export function useCourseBook(subject: CourseSubject | undefined, band: AgeBand 
     if (!subject || !band) return;
     let live = true;
     setState({ key, loading: true });
-    loadBook(lang, subject, band, chapterId).then(({ book: b, text }) => {
-      if (live) setState({ key, book: b, text, loading: false });
-    });
+    const stop = keepTrying(
+      async () => {
+        const { book: b, text, failed } = await loadBook(lang, subject, band, chapterId);
+        if (live) setState({ key, book: b, text, loading: false });
+        if (failed) throw new Error('a part of the class book did not load');
+      },
+      () => {},
+    );
     return () => {
       live = false;
+      stop();
     };
   }, [key]);
   const home = learnerCountries(childCountry, family?.country, family?.heritageCountry).home;

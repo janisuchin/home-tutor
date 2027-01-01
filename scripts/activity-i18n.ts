@@ -47,6 +47,7 @@ export function activitySkeleton(item: ContentItem): Record<string, unknown> {
     );
   if (item.substitutions?.length) sk.substitutions = item.substitutions.map((s) => ({ instead: s.instead, use: s.use }));
   if (item.adultNote) sk.adultNote = item.adultNote;
+  if (item.homeObjects?.length) sk.homeObjects = item.homeObjects; // Round 48 (D-274)
   if (item.certificationNote) sk.certificationNote = item.certificationNote;
   if (item.check?.length) sk.check = item.check.map(q);
   if (item.simulation)

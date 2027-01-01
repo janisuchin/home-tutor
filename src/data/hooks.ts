@@ -4,22 +4,14 @@ import type { AreaPack, ContentItem, VocabPack } from '../core/content-types';
 import { loadCatalog, getCatalogSync, loadPack, loadVocab } from '../content/loader';
 import { useAppState } from './store';
 import { deriveProgress } from '../core/engine/progress';
+import { keepTrying } from '../core/keep-trying';
 import type { Child, ProgressEvent } from '../core/model';
-
-let catalogPromise: Promise<Catalog> | undefined;
 
 export function useCatalog(): Catalog | undefined {
   const [c, setC] = useState<Catalog | undefined>(getCatalogSync());
   useEffect(() => {
     if (c) return;
-    catalogPromise ??= loadCatalog();
-    let alive = true;
-    catalogPromise.then((x) => alive && setC(x)).catch(() => {
-      catalogPromise = undefined;
-    });
-    return () => {
-      alive = false;
-    };
+    return keepTrying(loadCatalog, setC); // Round 48 (D-273): a failed download is tried again by itself.
   }, [c]);
   return c;
 }
@@ -28,11 +20,7 @@ export function usePack(area: string | undefined): AreaPack | undefined {
   const [p, setP] = useState<AreaPack>();
   useEffect(() => {
     if (!area) return;
-    let alive = true;
-    loadPack(area).then((x) => alive && setP(x)).catch(() => {});
-    return () => {
-      alive = false;
-    };
+    return keepTrying(() => loadPack(area), setP);
   }, [area]);
   return p;
 }
@@ -49,11 +37,7 @@ export function useVocab(code: string | undefined): VocabPack | undefined {
   const [v, setV] = useState<VocabPack>();
   useEffect(() => {
     if (!code) return;
-    let alive = true;
-    loadVocab(code).then((x) => alive && setV(x));
-    return () => {
-      alive = false;
-    };
+    return keepTrying(() => loadVocab(code), setV);
   }, [code]);
   return v;
 }

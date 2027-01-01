@@ -15,6 +15,11 @@ import { groupCompatibility } from '../../core/engine/insights';
 import { randomId } from '../../core/crypto';
 import { dayKey } from '../../core/screen-time';
 import { LivePanel } from '../../ui/LivePanel';
+import { SmallThingsNote } from '../../ui/SmallThings';
+import { useItemText } from '../../i18n/items';
+import { lessonTextLang, useLessonText } from '../../i18n/lessons';
+import { inFraming } from '../../core/lesson-plan';
+import { learnerCountries, localise } from '../../core/places';
 
 export default function PresentScreen() {
   const t = useT();
@@ -50,7 +55,12 @@ function Present() {
   const [itemId, setItemId] = useState<string | undefined>();
   const meta = catalog?.items.find((i) => i.id === (itemId ?? choices[0]?.id));
   const pack = usePack(meta ? (meta.part ?? meta.area) : undefined);
-  const item = pack?.items.find((i) => i.id === meta?.id);
+  // Round 48 (D-275): the lesson in the family's language, in the young framing, as Teach together shows it.
+  const english = pack?.items.find((i) => i.id === meta?.id);
+  const raw = useLessonText(english);
+  const tx = useItemText();
+  const country = learnerCountries(undefined, family?.country, family?.heritageCountry).home;
+  const item = useMemo(() => (raw ? localise(raw.learn ? inFraming(raw, 'young') : tx(raw), country) : undefined), [raw, tx, country]);
   const [step, setStep] = useState(0);
   const [panel, setPanel] = useState<Panel>('lesson');
   const [pq, setPq] = useState('');
@@ -88,7 +98,7 @@ function Present() {
         <>
           <Row wrap>
             {choices.map((c) => (
-              <Button key={c.id} small variant={c.id === meta?.id ? 'secondary' : 'ghost'} label={`${c.emoji} ${c.title}`} onPress={() => { setItemId(c.id); setStep(0); setMarked(false); }} />
+              <Button key={c.id} small variant={c.id === meta?.id ? 'secondary' : 'ghost'} label={`${c.emoji} ${tx(c).title}`} onPress={() => { setItemId(c.id); setStep(0); setMarked(false); }} />
             ))}
           </Row>
           {item ? (
@@ -108,10 +118,11 @@ function Present() {
               </Txt>
               <Row>
                 <Button variant="ghost" label={`◀ ${t('common.back')}`} disabled={step === 0} onPress={() => setStep(step - 1)} />
-                <Button variant="ghost" label="🔊" accessibilityLabel={t('common.readAloud')} onPress={() => say(item.steps[step])} />
+                <Button variant="ghost" label="🔊" accessibilityLabel={t('common.readAloud')} onPress={() => say(item.steps[step], raw ? lessonTextLang(raw) : undefined)} />
                 <Button testID="present-next" style={{ flex: 1 }} label={`${t('common.next')} ▶`} disabled={step >= item.steps.length - 1} onPress={() => setStep(step + 1)} />
               </Row>
               {item.safety?.notes ? <Notice tone={item.safety.rating === 'green' ? 'info' : 'warn'} text={item.safety.notes} /> : null}
+              <SmallThingsNote kind={item.smallThings} />
               <Button
                 testID="mark-done"
                 variant="secondary"

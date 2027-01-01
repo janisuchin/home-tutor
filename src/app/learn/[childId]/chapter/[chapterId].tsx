@@ -19,6 +19,7 @@ import { useCourseBook } from '../../../../data/course';
 import { chapterProgress, countryItems, hasFullText, isWritten, lessonOutlines, parseChapterId, testIdOf } from '../../../../core/course';
 import type { LadderStep } from '../../../../core/content-types';
 import { loadLadders } from '../../../../content/loader';
+import { keepTrying } from '../../../../core/keep-trying';
 import { stepTitle } from '../../../../i18n/steps';
 import { Board, CourseLanguageNotice, Quiz, StatusPill } from '../../../../ui/Course';
 
@@ -47,12 +48,10 @@ export default function ChapterScreen() {
   );
   useEffect(() => {
     if (!chapter?.steps.length) return;
-    loadLadders()
-      .then((ls) => {
-        const all = new Map(ls.flatMap((l) => l.steps).map((s) => [s.id, s]));
-        setSteps(chapter.steps.map((id) => all.get(id)).filter((s): s is LadderStep => !!s));
-      })
-      .catch(() => {});
+    return keepTrying(loadLadders, (ls) => {
+      const all = new Map(ls.flatMap((l) => l.steps).map((s) => [s.id, s]));
+      setSteps(chapter.steps.map((id) => all.get(id)).filter((s): s is LadderStep => !!s));
+    });
   }, [chapter?.id]);
 
   const backTo = parsed ? `/learn/${childId}/book/${parsed.subject}?band=${parsed.band}` : `/learn/${childId}`;

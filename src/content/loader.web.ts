@@ -8,19 +8,34 @@ import { COURSE_BANDS, bookKey, isWritten } from '../core/course';
 import { COURSE_SUBJECTS } from '../core/content-types';
 import { COURSE_TEXT_LANGS, type CourseBookText } from '../i18n/course-text';
 import { getLanguage } from '../i18n';
+import { fetchJson } from '../core/fetch-json';
+import { PermanentError } from '../core/keep-trying';
 
 let catalog: Catalog | undefined;
 const packCache = new Map<string, AreaPack>();
 const jsonCache = new Map<string, unknown>();
+/** Downloads under way: several hooks that want one file share it. */
+const inFlight = new Map<string, Promise<unknown>>();
 
 async function getJson<T>(path: string): Promise<T> {
   if (jsonCache.has(path)) return jsonCache.get(path) as T;
-  const res = await fetch(path);
-  if (!res.ok) throw new Error(`content ${path}: ${res.status}`);
-  const data = (await res.json()) as T;
-  jsonCache.set(path, data);
-  return data;
+  let p = inFlight.get(path) as Promise<T> | undefined;
+  if (!p) {
+    p = fetchJson<T>(path)
+      .then((data) => {
+        jsonCache.set(path, data);
+        return data;
+      })
+      .finally(() => inFlight.delete(path));
+    inFlight.set(path, p);
+  }
+  return p;
 }
+/** Round 48 (D-273): undefined only for a file that is not there; any other failure is the caller's to try again. */
+const orMissing = (e: unknown): undefined => {
+  if (e instanceof PermanentError) return undefined;
+  throw e;
+};
 
 export async function loadCatalog(): Promise<Catalog> {
   if (!catalog) catalog = await getJson<Catalog>('/content/catalog.json');
@@ -42,26 +57,26 @@ export const loadEmergencyNumbers = () => getJson<EmergencyNumber[]>('/content/e
 export const loadCareers = () => getJson<Career[]>('/content/careers.json');
 export const loadBooks = () => getJson<Book[]>('/content/books.json');
 export const loadPhotos = () => getJson<Photo[]>('/content/photos.json');
-export const loadVocab = (code: string) => getJson<VocabPack>(`/content/languages/${code}.json`).catch(() => undefined);
+export const loadVocab = (code: string) => getJson<VocabPack>(`/content/languages/${code}.json`).catch(orMissing);
 /** Round 23 (D-166): one class book (subject and age band), fetched on first use and cached by the service worker. */
-export const loadCourseBook = (subject: CourseSubject, band: AgeBand) => getJson<CourseBook>(`/content/course/${bookKey(subject, band)}.json`).catch(() => undefined);
+export const loadCourseBook = (subject: CourseSubject, band: AgeBand) => getJson<CourseBook>(`/content/course/${bookKey(subject, band)}.json`).catch(orMissing);
 /**
  * Round 24 (D-170): a class book's Hindi or Gujarati text, laid over the English book; fetched when the
  * book opens in that language and cached by the service worker like the English books (never precached).
  */
 export const loadCourseBookText = (lang: string, subject: CourseSubject, band: AgeBand) =>
-  COURSE_TEXT_LANGS.includes(lang) ? getJson<CourseBookText>(`/content/course/${lang}/${bookKey(subject, band)}.json`).catch(() => undefined) : Promise.resolve(undefined);
+  COURSE_TEXT_LANGS.includes(lang) ? getJson<CourseBookText>(`/content/course/${lang}/${bookKey(subject, band)}.json`).catch(orMissing) : Promise.resolve(undefined);
 /**
  * Round 25 (D-174): the books are served split. A book's file holds its contents (an outline for each
  * written chapter); a written chapter's lessons and test are its part, fetched when the chapter or one
  * of its lessons opens and cached by the service worker like the books.
  */
 export const loadCourseChapter = (subject: CourseSubject, band: AgeBand, chapterId: string) =>
-  getJson<CourseChapterPart>(`/content/course/${bookKey(subject, band)}/${chapterId}.json`).catch(() => undefined);
+  getJson<CourseChapterPart>(`/content/course/${bookKey(subject, band)}/${chapterId}.json`).catch(orMissing);
 /** Round 25 (D-174): the Hindi or Gujarati lessons and test of a chapter translated in full. */
 export const loadCourseChapterText = (lang: string, subject: CourseSubject, band: AgeBand, chapterId: string) =>
   COURSE_TEXT_LANGS.includes(lang)
-    ? getJson<{ lessons: unknown[]; test: unknown[] }>(`/content/course/${lang}/${bookKey(subject, band)}/${chapterId}.json`).catch(() => undefined)
+    ? getJson<{ lessons: unknown[]; test: unknown[] }>(`/content/course/${lang}/${bookKey(subject, band)}/${chapterId}.json`).catch(orMissing)
     : Promise.resolve(undefined);
 
 /**

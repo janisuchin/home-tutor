@@ -14,6 +14,7 @@ import { useT } from '../../../i18n';
 import { useTreeNames } from '../../../i18n/trees';
 import { useCatalog, useChild, useChildEvents, useProgress } from '../../../data/hooks';
 import { loadBooks } from '../../../content/loader';
+import { keepTrying } from '../../../core/keep-trying';
 import { suggestBooks } from '../../../core/engine/books';
 import type { Book } from '../../../core/content-types';
 import { addEvent, saveChild, setPlan, useAppState } from '../../../data/store';
@@ -42,7 +43,7 @@ export default function ChildHome() {
   const [book, setBook] = useState('');
   const [bookList, setBookList] = useState<Book[]>([]);
   useEffect(() => {
-    loadBooks().then(setBookList).catch(() => {});
+    return keepTrying(loadBooks, setBookList);
   }, []);
   const nextBook = useMemo(() => suggestBooks(bookList, child, family, events, Date.now(), 1)[0], [bookList, child, family, events]);
 

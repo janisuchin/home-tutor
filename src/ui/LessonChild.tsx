@@ -75,7 +75,7 @@ export function LessonChild({ code, first, onEnded }: { code: string; first: Dev
                   {t('teach.stepOf', { a: view.step + 1, b: view.steps })}
                 </Txt>
               </View>
-              <SpeakButton text={[view.title, view.text, view.question?.text, ...(view.question?.options ?? [])].filter(Boolean).join('. ')} />
+              <SpeakButton language={view.lang} text={[view.title, view.text, view.question?.text, ...(view.question?.options ?? [])].filter(Boolean).join('. ')} />
             </Row>
           </Card>
           {view.paused ? <Notice text={t('lessonChild.paused')} icon="⏸" /> : null}

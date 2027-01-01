@@ -7,6 +7,7 @@ import { useT } from '../../../i18n';
 import { useChild, useChildEvents } from '../../../data/hooks';
 import { addEvent, useAppState } from '../../../data/store';
 import { loadBooks } from '../../../content/loader';
+import { keepTrying } from '../../../core/keep-trying';
 import { bookPlace, booksFor, readBookIds, suggestBooks, type BookPlace } from '../../../core/engine/books';
 import { learnerCountries } from '../../../core/places';
 import { reasonText } from '../../../ui/reasons';
@@ -22,7 +23,7 @@ export default function Books() {
   const [books, setBooks] = useState<Book[]>([]);
   const [type, setType] = useState<'all' | 'fiction' | 'non-fiction'>('all');
   useEffect(() => {
-    loadBooks().then(setBooks).catch(() => {});
+    return keepTrying(loadBooks, setBooks);
   }, []);
   const read = readBookIds(events);
   const suggested = useMemo(() => suggestBooks(books, child, family, events), [books, child, family, events]);

@@ -5,7 +5,7 @@
  */
 import type { QuestionTally } from './lesson-room';
 import type { ContentItem } from './content-types';
-import type { LessonView } from './lesson-room';
+import type { LessonTextLang, LessonView } from './lesson-room';
 
 export interface LessonStep {
   kind: 'hook' | 'step' | 'question' | 'game';
@@ -34,9 +34,10 @@ export function lessonSteps(item: ContentItem): LessonStep[] {
   return out;
 }
 
-export function childView(item: Pick<ContentItem, 'title' | 'emoji'>, steps: LessonStep[], i: number, flags: { paused?: boolean; done?: boolean } = {}): LessonView {
+export function childView(item: Pick<ContentItem, 'title' | 'emoji'>, steps: LessonStep[], i: number, flags: { paused?: boolean; done?: boolean; lang?: LessonTextLang } = {}): LessonView {
   const s = steps[Math.max(0, Math.min(steps.length - 1, i))];
   const view: LessonView = { title: item.title, emoji: item.emoji, step: i, steps: steps.length, text: s?.kind === 'question' ? '' : (s?.text ?? ''), paused: !!flags.paused, done: !!flags.done };
+  if (flags.lang) view.lang = flags.lang;
   if (s?.kind === 'question' && s.options) view.question = { q: s.q ?? 0, text: s.text, options: s.options };
   if (s?.kind === 'game' && s.game) view.game = { id: s.game.id, params: s.game.params ?? {} };
   return view;
