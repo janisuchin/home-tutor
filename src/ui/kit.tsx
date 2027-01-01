@@ -19,7 +19,8 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import { router } from 'expo-router';
 import * as Speech from 'expo-speech';
 import { colors, radius, space, useTheme } from './theme';
-import { t } from '../i18n';
+import { getLanguage, t } from '../i18n';
+import { spokenLanguage } from '../core/spoken-language';
 import type { SafetyRating } from '../core/content-types';
 
 type TxtVariant = 'display' | 'title' | 'h2' | 'h3' | 'body' | 'small' | 'label';
@@ -202,6 +203,7 @@ export function Button({
           minHeight: small ? 44 : th.touch,
           paddingHorizontal: small ? space.md : space.xl,
           opacity: disabled ? 0.5 : 1,
+          maxWidth: '100%',
         },
         pressed && styles.pressed,
         style,
@@ -216,6 +218,7 @@ export function Button({
           fontFamily: th.fontBold,
           letterSpacing: th.letterSpacing,
           textAlign: 'center',
+          flexShrink: 1, // Round 49: a long label wraps inside the button instead of running over the edge of a phone.
         }}
       >
         {label}
@@ -533,16 +536,11 @@ export function Pill({ text, fg = colors.text, bg = colors.surfaceAlt }: { text:
   );
 }
 
-let speakingLang = 'en';
-export function setSpeechLanguage(lang: string) {
-  speakingLang = lang;
-}
-
-/** Read aloud with the device text-to-speech (free, offline on most devices). */
+/** Read aloud with the device text-to-speech (free, offline on most devices), in the language of the text itself (D-278). */
 export function say(text: string, language?: string) {
   try {
     Speech.stop();
-    Speech.speak(text, { language: language ?? speakingLang, rate: 0.9 });
+    Speech.speak(text, { language: language ?? spokenLanguage(text, getLanguage()), rate: 0.9 });
   } catch {
     // no TTS on this device: silently ignore
   }

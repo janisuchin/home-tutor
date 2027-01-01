@@ -102,7 +102,7 @@ test('the projector shows the lesson in the family language', async ({ page }) =
   }
 });
 
-test('a child device reads the lesson aloud in the language of the text, and in its own when an older app sends none', async ({ page }) => {
+test('a child device reads the lesson aloud in the language of the text, also when an older app sends none', async ({ page }) => {
   await page.addInitScript(() => {
     (window as any).spoken = [];
     window.speechSynthesis.speak = (u) => void (window as any).spoken.push(u.lang);
@@ -110,11 +110,11 @@ test('a child device reads the lesson aloud in the language of the text, and in 
   let lang: string | undefined = 'gu';
   const view = () => ({ kind: 'lesson', code: 'ABC234', version: 1, joined: true, paired: true, label: 'Ira', view: { title: 'પરિપથ', emoji: '💡', step: 0, steps: 2, text: 'પરિપથ જુઓ.', paused: false, done: false, ...(lang ? { lang } : {}) } });
   await page.route('**/api/class/**', (r) => r.fulfill({ status: 200, json: r.request().method() === 'GET' ? view() : { ok: true } }));
-  for (const want of ['gu', 'en']) {
-    lang = want === 'gu' ? 'gu' : undefined;
+  for (const sent of ['gu', undefined]) {
+    lang = sent;
     await page.goto('/join?code=ABC234');
     await expect(tid(page, 'lesson-step')).toBeVisible({ timeout: 15_000 });
     await tid(page, 'lesson-child').getByRole('button', { name: 'Read aloud' }).first().click();
-    await expect.poll(() => page.evaluate(() => (window as any).spoken.at(-1))).toBe(want);
+    await expect.poll(() => page.evaluate(() => (window as any).spoken.at(-1))).toBe('gu');
   }
 });

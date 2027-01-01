@@ -451,8 +451,10 @@ export function applyRemote(records: SyncRecord[]) {
   const newEvents: ProgressEvent[] = [];
   for (const r of records.map(blankIfDeleted)) {
     const local = recordFor(s, recordKey(r));
-    const win = pickWinner(local, r);
-    if (win === local) continue;
+    // D-279: a group this device deleted stays deleted. Only a group that came back before round 49 is live on the server while
+    // the marker here is long sent (not waiting): that group is in use, so the later time decides, as it did then.
+    const inUse = r.kind === 'group' && !r.deleted && !!local?.deleted && !s.sync.dirty.includes(recordKey(r)) && r.updatedAt > local.updatedAt;
+    if (!inUse && pickWinner(local, r) === local) continue;
     switch (r.kind) {
       case 'family':
         s.family = r.data as Family;

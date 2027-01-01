@@ -1983,3 +1983,9 @@ Please check, as a reviewer (Gujarati):
 - [ ] નોંધ-કાર્ડ for index cards; અસેળિયો for cress; ક્રોકોડાઇલ ક્લિપ; કઠણ બાફેલું ઈંડું.
 
 Please check, as a reviewer (English): grapes and raisins in lessons for children of six and older carry no reminder to cut them.
+
+### Round 49: the food line and the lists of things at home
+
+- `safety.smallFood` (both languages) is new in part: whole nuts is साबुत मेवे (नट्स, जैसे मूँगफली, बादाम) and આખા નટ્સ (સીંગદાણા, બદામ જેવા), because मेवे and સૂકા મેવા alone also mean raisins; hard or chewy sweets are
+  सख़्त या चिपचिपी टॉफ़ी and કડક કે ચીકણી ટૉફી. Please check that the line is clear to a grandparent.
+- 43 lists of things at home changed (39 from the sample, the cup phone and three phrase-only ones), with their English (D-281).

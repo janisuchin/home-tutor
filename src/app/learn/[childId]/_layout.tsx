@@ -15,7 +15,6 @@ import { minutesLeft } from '../../../core/screen-time';
 import { Button, Card, Screen, Txt } from '../../../ui/kit';
 import { Mascot } from '../../../ui/Mascot';
 import { useT } from '../../../i18n';
-import { setSpeechLanguage } from '../../../ui/kit';
 
 const TICK = 30;
 
@@ -54,10 +53,6 @@ export default function ChildLayout() {
     }, TICK * 1000);
     return () => clearInterval(id);
   }, [childId]);
-
-  useEffect(() => {
-    if (child) setSpeechLanguage(child.primaryLanguage);
-  }, [child?.primaryLanguage]);
 
   if (!child) {
     return (

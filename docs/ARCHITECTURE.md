@@ -64,7 +64,7 @@ take the union of their events.
 
 Every synced thing is a `SyncRecord { kind, id, updatedAt, deleted?, data }` (`src/core/sync/merge.ts`).
 
-- **Mutable records** (`family`, `child`, `group`, `assignment`, `attendance`) merge last-writer-wins on
+- **Mutable records** (`family`, `child`, `group`, `assignment`, `attendance`) merge (a deleted group always stays deleted, D-279) last-writer-wins on
   `updatedAt`. If two writes have the same time, the deletion wins, and otherwise a stable
   comparison of the content decides, so every device ends up the same.
 - **Events** are immutable: the first write wins.

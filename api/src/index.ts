@@ -206,7 +206,13 @@ export async function sync(req: Request, env: Env, accountId: string) {
     const cur: SyncRecord | undefined = row ? { kind: r.kind, id: r.id, updatedAt: row.updated_at, deleted: !!row.deleted, data: JSON.parse(row.data) } : undefined;
     // D-265: nothing the family typed stays in a deleted record.
     const incoming: SyncRecord = blankIfDeleted({ kind: r.kind, id: r.id, updatedAt: r.updatedAt, deleted: !!r.deleted, data: r.data });
-    if (pickWinner(cur, incoming) === incoming) winners.push(incoming);
+    const win = pickWinner(cur, incoming);
+    // D-279: the marker of a deleted group is stored with a time after every edit it beat, and sent out again, so that an
+    // app from before round 49, which knows only the later time, deletes its copy too.
+    const loser = win === incoming ? cur : incoming;
+    if (r.kind === 'group' && win.deleted && loser && !loser.deleted && loser.updatedAt >= win.updatedAt)
+      winners.push(blankIfDeleted({ ...win, updatedAt: loser.updatedAt + 1 }));
+    else if (win === incoming) winners.push(incoming);
   }
   // Children and groups first, so that what belongs to one brought back in the same sync is kept.
   const first = (r: SyncRecord) => Number(r.kind === 'child' || r.kind === 'group');
@@ -222,7 +228,8 @@ export async function sync(req: Request, env: Env, accountId: string) {
       // D-270: nor the assignments, attendance and class notes of a deleted group.
       const child = w.kind === 'event' ? childIdOf(w) : null;
       const group = w.deleted ? undefined : groupIdOf(w);
-      const owner = child ? ['child', child] : group ? ['group', group] : undefined;
+      // D-279: nor a live copy of a group whose marker was stored a moment ago by another device.
+      const owner = child ? ['child', child] : group ? ['group', group] : w.kind === 'group' && !w.deleted ? ['group', w.id] : undefined;
       stmts.push(
         env.DB.prepare(
           'INSERT OR REPLACE INTO records (account_id, kind, id, child_id, updated_at, deleted, data, seq) SELECT ?, ?, ?, ?, ?, ?, ?, seq - ? FROM accounts WHERE id = ?' +

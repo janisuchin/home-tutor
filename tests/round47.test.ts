@@ -116,11 +116,11 @@ describe('the server deletes a group with what belongs to it (D-270)', () => {
     expect(JSON.stringify(out)).not.toMatch(/secret-item-g1|Moon g1|Class g1/);
     for (const id of ['c1', 'e1', 'n-loose', 'g2', 'a-g2', 'g2:2026-12-30', 'n-g2']) expect(by.get(id)?.deleted, id).toBe(false);
   });
-  it('refuses what an offline device adds to it later, and takes it once the group is back', async () => {
+  it('refuses what an offline device adds to it later, also when that device edits the group itself (D-279)', async () => {
     await sync(group('g1'), gone('g1'));
     expect((await sync(...parts('g1', 3000))).map((r) => r.id)).toEqual(['g1']);
     const back = await sync(...parts('g1', 4000), group('g1', 5000));
-    expect(back.filter((r) => !r.deleted)).toHaveLength(4);
+    expect(back.map((r) => [r.id, r.deleted])).toEqual([['g1', true]]);
   });
   it('never touches another account', async () => {
     await sync(group('g1'), ...parts('g1'));
