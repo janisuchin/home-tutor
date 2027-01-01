@@ -59,6 +59,10 @@ test('progress letter: the month view shows four weeks on one A4 page', async ({
 });
 
 test('@desktop class progress letter: last 30 days or this term, with the share-right chart, on one A4 page', async ({ page, browserName }) => {
+  // A fixed day in the middle of a term (round 48): on the first days of a term, such as 1 January, notes
+  // of two days ago rightly belong to the term before, and the test failed.
+  const now = new Date('2026-11-20T12:00:00').getTime();
+  await page.clock.setFixedTime(now);
   const group = { id: 'g1', name: 'Morning class', kind: 'classroom', childIds: ['child-0', 'child-1'], updatedAt: now };
   const note = (id: string, at: number, right: number, wrong: number, title: string) => ({
     id,
@@ -74,6 +78,7 @@ test('@desktop class progress letter: last 30 days or this term, with the share-
   // 30 days ago, only the recent one is in the 30-day letter.
   const start = new Date(`${termStart(now)}T12:00:00`).getTime();
   const termOnly = start < now - 29 * DAY;
+  expect(termOnly).toBe(true);
   await seed(page, {
     children: [
       { name: 'Asha', birth: '2016-03' },
