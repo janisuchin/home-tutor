@@ -116,10 +116,10 @@ function Present() {
               <Txt variant="display" testID="present-step">
                 {item.steps[step]}
               </Txt>
-              <Row>
+              <Row wrap>
                 <Button variant="ghost" label={`◀ ${t('common.back')}`} disabled={step === 0} onPress={() => setStep(step - 1)} />
                 <Button variant="ghost" label="🔊" accessibilityLabel={t('common.readAloud')} onPress={() => say(item.steps[step], raw ? lessonTextLang(raw) : undefined)} />
-                <Button testID="present-next" style={{ flex: 1 }} label={`${t('common.next')} ▶`} disabled={step >= item.steps.length - 1} onPress={() => setStep(step + 1)} />
+                <Button testID="present-next" style={{ flexGrow: 1 }} label={`${t('common.next')} ▶`} disabled={step >= item.steps.length - 1} onPress={() => setStep(step + 1)} />
               </Row>
               {item.safety?.notes ? <Notice tone={item.safety.rating === 'green' ? 'info' : 'warn'} text={item.safety.notes} /> : null}
               <SmallThingsNote kind={item.smallThings} />

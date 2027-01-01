@@ -79,6 +79,8 @@ test('the projector shows the lesson in the family language', async ({ page }) =
     await enterPin(page);
     await expect(tid(page, 'present-lesson')).toContainText(lesson(lang).learn.young.title, { timeout: 15_000 });
     await expect(tid(page, 'present-step')).toHaveText(lesson(lang).learn.young.see, { timeout: 15_000 });
+    // On a phone the word on the Next button stays inside the button (it was cut in Gujarati).
+    expect(await tid(page, 'present-next').evaluate((el) => el.scrollWidth <= el.clientWidth + 1)).toBe(true);
     // Another lesson of the list, with its safety line if it has one, is in the same language.
     await tid(page, 'present-next').click();
     await expect(tid(page, 'present-step')).toHaveText(SCRIPT[lang]);

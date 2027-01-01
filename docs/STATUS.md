@@ -389,7 +389,7 @@ It is not legal advice, and no lawyer has read it.
 2. **Things you need at home (D-274):** 1,367 phrases in Hindi and Gujarati for 1,051 core lessons, on the item page, in Teach together and on the projector; a missing
    one stops the build. A second helper read every phrase (43 findings in Hindi, 11 in Gujarati, all corrected), a third the corrected lines. Six English entries
    made safer or exact (spent matches, a grater with an adult, a plant an adult has pulled up).
-3. **Projector (D-275):** the lesson, its safety line and its voice in the family's language.
+3. **Projector (D-275):** the lesson, its safety line and its voice in the family's language. On a phone its Next button no longer cuts the Gujarati word.
 4. **Teach together (D-276):** the view says the language of its text; the server lets only English, Hindi and Gujarati through; an older app version still works.
 5. **Books (D-277):** five ancient works show no year; Line and Circle has the ISBN of its Bengali-English edition (docs/research/books-r47.md).
 6. **Tests:** `tests/round48.test.ts` (10) and `e2e/round48.spec.ts` (5, no sign-ups); `e2e/round14.spec.ts` no longer needs a second press.
