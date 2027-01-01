@@ -2,7 +2,7 @@
  * Home Tutor Worker: serves the PWA from static assets and the API on /api/*.
  * One Worker (home-tutor) keeps the API same-origin with the app: no CORS cookies, one deploy.
  */
-import { pickWinner, type SyncRecord, type RecordKind } from '../../src/core/sync/merge';
+import { pickWinner, STAYS_DELETED, type SyncRecord, type RecordKind } from '../../src/core/sync/merge';
 import { blankData, blankIfDeleted, GROUP_KINDS, groupIdOf } from '../../src/core/sync/tombstone';
 import { randomCode, randomId } from '../../src/core/crypto';
 import { DEFAULT_ITERATIONS, emailHash, hashPassword, newToken, pbkdf2, safeEqual, secretHash, tokenHash } from './auth';
@@ -207,10 +207,10 @@ export async function sync(req: Request, env: Env, accountId: string) {
     // D-265: nothing the family typed stays in a deleted record.
     const incoming: SyncRecord = blankIfDeleted({ kind: r.kind, id: r.id, updatedAt: r.updatedAt, deleted: !!r.deleted, data: r.data });
     const win = pickWinner(cur, incoming);
-    // D-279: the marker of a deleted group is stored with a time after every edit it beat, and sent out again, so that an
-    // app from before round 49, which knows only the later time, deletes its copy too.
+    // D-279, D-283: the marker of a deleted group or child is stored with a time after every edit it beat, and sent out
+    // again, so that an app from before round 49 or 50, which knows only the later time, deletes its copy too.
     const loser = win === incoming ? cur : incoming;
-    if (r.kind === 'group' && win.deleted && loser && !loser.deleted && loser.updatedAt >= win.updatedAt)
+    if (STAYS_DELETED.includes(r.kind) && win.deleted && loser && !loser.deleted && loser.updatedAt >= win.updatedAt)
       winners.push(blankIfDeleted({ ...win, updatedAt: loser.updatedAt + 1 }));
     else if (win === incoming) winners.push(incoming);
   }
@@ -228,8 +228,8 @@ export async function sync(req: Request, env: Env, accountId: string) {
       // D-270: nor the assignments, attendance and class notes of a deleted group.
       const child = w.kind === 'event' ? childIdOf(w) : null;
       const group = w.deleted ? undefined : groupIdOf(w);
-      // D-279: nor a live copy of a group whose marker was stored a moment ago by another device.
-      const owner = child ? ['child', child] : group ? ['group', group] : w.kind === 'group' && !w.deleted ? ['group', w.id] : undefined;
+      // D-279, D-283: nor a live copy of a group or child whose marker was stored a moment ago by another device.
+      const owner = child ? ['child', child] : group ? ['group', group] : STAYS_DELETED.includes(w.kind) && !w.deleted ? [w.kind, w.id] : undefined;
       stmts.push(
         env.DB.prepare(
           'INSERT OR REPLACE INTO records (account_id, kind, id, child_id, updated_at, deleted, data, seq) SELECT ?, ?, ?, ?, ?, ?, ?, seq - ? FROM accounts WHERE id = ?' +

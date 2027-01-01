@@ -221,13 +221,16 @@ export async function tutorSync(req: Request, env: Env, tutorAccountId: string, 
     const live = `${ACCOUNT_LIVE} AND EXISTS (SELECT 1 FROM tutor_links WHERE id = ? AND parent_account_id = ? AND tutor_account_id = ? AND removed_at IS NULL)`;
     const liveArgs = [tutorAccountId, linkId, parent, tutorAccountId];
     const stmts: D1Stmt[] = [env.DB.prepare(`UPDATE accounts SET seq = seq + ? WHERE id = ? AND ${live}`).bind(n, parent, ...liveArgs)];
-    writes.forEach((w, i) =>
+    // D-283: nor a child the parent deleted a moment ago, nor anything about them.
+    const childLive = "EXISTS (SELECT 1 FROM records WHERE account_id = ? AND kind = 'child' AND id = ? AND deleted = 0)";
+    writes.forEach((w, i) => {
+      const childId = w.kind === 'child' ? w.id : (w.data as any).childId;
       stmts.push(
         env.DB.prepare(
-          `INSERT OR REPLACE INTO records (account_id, kind, id, child_id, updated_at, deleted, data, seq) SELECT ?, ?, ?, ?, ?, 0, ?, seq - ? FROM accounts WHERE id = ? AND ${live}`,
-        ).bind(parent, w.kind, w.id, w.kind === 'child' ? w.id : (w.data as any).childId, w.updatedAt, JSON.stringify(w.data), n - 1 - i, parent, ...liveArgs),
-      ),
-    );
+          `INSERT OR REPLACE INTO records (account_id, kind, id, child_id, updated_at, deleted, data, seq) SELECT ?, ?, ?, ?, ?, 0, ?, seq - ? FROM accounts WHERE id = ? AND ${live} AND ${childLive}`,
+        ).bind(parent, w.kind, w.id, childId, w.updatedAt, JSON.stringify(w.data), n - 1 - i, parent, ...liveArgs, parent, childId),
+      );
+    });
     await env.DB.batch(stmts);
     await tutorLink(env, tutorAccountId, linkId); // 403 when the link went away meanwhile
     if (!(await accountLive(env, parent)) || !(await accountLive(env, tutorAccountId))) throw new HttpError(401, 'unauthorized');

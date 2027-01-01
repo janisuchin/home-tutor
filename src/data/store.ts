@@ -14,7 +14,7 @@ import type {
   ProgressKeyInfo,
 } from '../core/model';
 import type { RecordKind, SyncRecord } from '../core/sync/merge';
-import { pickWinner, recordKey } from '../core/sync/merge';
+import { pickWinner, recordKey, STAYS_DELETED } from '../core/sync/merge';
 import { blankData, blankIfDeleted } from '../core/sync/tombstone';
 import { randomId } from '../core/crypto';
 import { addUsage, type UsageDay } from '../core/screen-time';
@@ -226,7 +226,7 @@ export function saveChild(child: Child) {
 
 export function deleteChild(id: string) {
   const c = state.children[id];
-  if (!c) return;
+  if (!c || c.deleted) return;
   // Deleting a child also removes them from attendance (those days are re-synced).
   const touched: string[] = [];
   const attendance: AppState['attendance'] = {};
@@ -243,7 +243,7 @@ export function deleteChild(id: string) {
   }
   update(
     (s) => {
-      const children = { ...s.children, [id]: blankData('child', id, c, Date.now()) as Child };
+      const children = { ...s.children, [id]: blankData('child', id, c, Math.max(Date.now(), c.updatedAt + 1)) as Child };
       const without = <T>(m: Record<string, T>) => Object.fromEntries(Object.entries(m).filter(([k]) => k !== id));
       return {
         ...s,
@@ -451,9 +451,9 @@ export function applyRemote(records: SyncRecord[]) {
   const newEvents: ProgressEvent[] = [];
   for (const r of records.map(blankIfDeleted)) {
     const local = recordFor(s, recordKey(r));
-    // D-279: a group this device deleted stays deleted. Only a group that came back before round 49 is live on the server while
-    // the marker here is long sent (not waiting): that group is in use, so the later time decides, as it did then.
-    const inUse = r.kind === 'group' && !r.deleted && !!local?.deleted && !s.sync.dirty.includes(recordKey(r)) && r.updatedAt > local.updatedAt;
+    // D-279, D-283: a group or child this device deleted stays deleted. Only one that came back before round 49 (a child: 50) is
+    // live on the server while the marker here is long sent (not waiting): it is in use, so the later time decides, as it did then.
+    const inUse = STAYS_DELETED.includes(r.kind) && !r.deleted && !!local?.deleted && !s.sync.dirty.includes(recordKey(r)) && r.updatedAt > local.updatedAt;
     if (!inUse && pickWinner(local, r) === local) continue;
     switch (r.kind) {
       case 'family':

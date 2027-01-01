@@ -27,7 +27,7 @@ import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 
 import { join } from 'node:path';
 import type { ContentItem } from '../src/core/content-types';
 import { readSources, type Sources } from './content-source';
-import { LESSON_SCRIPTS } from './lesson-i18n';
+import { LESSON_SCRIPTS, practicalParts, things } from './lesson-i18n';
 import { checkFieldText } from './step-fields-i18n';
 
 export const ACTIVITY_LANGS = ['hi', 'gu'];
@@ -40,15 +40,7 @@ const q = (c: { question: string; options: string[]; explain: string }) => ({ qu
 export function activitySkeleton(item: ContentItem): Record<string, unknown> {
   const sk: Record<string, unknown> = { steps: item.steps };
   if (item.hook?.text) sk.hook = { text: item.hook.text };
-  if (item.safety) sk.safety = { hazards: item.safety.hazards, notes: item.safety.notes };
-  if (item.versions)
-    sk.versions = Object.fromEntries(
-      Object.entries(item.versions).map(([k, v]) => [k, { cost: v.cost, materials: v.materials, description: v.description }]),
-    );
-  if (item.substitutions?.length) sk.substitutions = item.substitutions.map((s) => ({ instead: s.instead, use: s.use }));
-  if (item.adultNote) sk.adultNote = item.adultNote;
-  if (item.homeObjects?.length) sk.homeObjects = item.homeObjects; // Round 48 (D-274)
-  if (item.certificationNote) sk.certificationNote = item.certificationNote;
+  Object.assign(sk, practicalParts(item), things(item)); // Round 48 (D-274), round 50 (D-282)
   if (item.check?.length) sk.check = item.check.map(q);
   if (item.simulation)
     sk.simulation = {
