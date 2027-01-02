@@ -201,7 +201,7 @@ describe('nothing personal stays behind (D-265)', () => {
     // The marker still has the shape an older app version checks before it deletes its own copy.
     expect(isClassNote(r.body.changes.find((c: any) => c.kind === 'classNote').data)).toBe(true);
   });
-  it('a device that was offline cannot bring back the progress of a deleted child, a restored child keeps theirs', async () => {
+  it('a device that was offline cannot bring back a deleted child or their progress (D-283)', async () => {
     const token = await signup();
     const child = (updatedAt: number, deleted = false) => ({ kind: 'child', id: 'c1', updatedAt, deleted, data: { id: 'c1', name: 'Asha' } });
     const event = (id: string) => ({ kind: 'event', id, updatedAt: 1500, data: { id, childId: 'c1', type: 'question', text: 'Why?' } });
@@ -211,8 +211,9 @@ describe('nothing personal stays behind (D-265)', () => {
     await call('POST', '/sync', { cursor: 0, changes: [child(2000, true)] }, token);
     expect((await call('POST', '/sync', { cursor: 0, changes: [event('e2')] }, token)).status).toBe(200);
     expect(await ids()).toEqual([]);
+    // Round 50 (D-283): a later edit of the profile does not bring the child back either.
     await call('POST', '/sync', { cursor: 0, changes: [event('e3'), child(3000)] }, token);
-    expect(await ids()).toEqual(['e3']);
+    expect(await ids()).toEqual([]);
   });
   it('leaves a live record as it is', () => {
     const r = { kind: 'child' as const, id: 'c1', updatedAt: 1, data: { name: 'Asha' } };

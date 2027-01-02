@@ -1989,3 +1989,18 @@ Please check, as a reviewer (English): grapes and raisins in lessons for childre
 - `safety.smallFood` (both languages) is new in part: whole nuts is साबुत मेवे (नट्स, जैसे मूँगफली, बादाम) and આખા નટ્સ (સીંગદાણા, બદામ જેવા), because मेवे and સૂકા મેવા alone also mean raisins; hard or chewy sweets are
   सख़्त या चिपचिपी टॉफ़ी and કડક કે ચીકણી ટૉફી. Please check that the line is clear to a grandparent.
 - 43 lists of things at home changed (39 from the sample, the cup phone and three phrase-only ones), with their English (D-281).
+
+### Round 50: safety lines, versions, substitutions and notes for the adult of the core practice lessons
+
+79 safety lines with their hazards, the versions and substitutions of 70 lessons and 496 notes for the adult, drafted in both languages by helpers and read in full against the English by others (Hindi 13 and Gujarati 7 findings,
+corrected); then 146 English places made exact and carried over, and read once more (13 findings, corrected). 173 lists of things at home changed with their English. No native speaker has read them.
+
+Please check, as a reviewer (Hindi):
+
+- [ ] the safety lines of the science lessons above all: सुरक्षा चश्मा for safety goggles, तुरंत आपातकालीन डॉक्टरी मदद लें, धूप का चश्मा; the adult is कोई बड़ा.
+- [ ] कद्दूकस करना for grating; आधा छोटा चम्मच for half a small spoon; the adult is addressed as आप, the child as तुम.
+
+Please check, as a reviewer (Gujarati):
+
+- [ ] the same safety lines: સલામતી ચશ્માં, તરત કટોકટીની તબીબી મદદ લો, છતાં દુખે તો તબીબી મદદ લો; the adult is મોટી વ્યક્તિ.
+- [ ] છીણવાનું કામ for grating; અડધી નાની ચમચી for half a small spoon; રાઉન્ડ કરવું for rounding.
