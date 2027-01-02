@@ -2018,3 +2018,12 @@ Please check, as a reviewer (Gujarati):
 Please check, as a reviewer (both):
 
 - [ ] the new safety sentences: the smell of gas, a burn under running water, dry beans with the youngest.
+
+### Round 52: activities without a hands-on part
+
+43 places in 33 activities outside the core subjects changed (D-289), drafted by helpers and read again by another one (one finding, corrected). No native speaker has read them.
+
+Please check, as a reviewer (both):
+
+- [ ] the new safety sentences: never looking at the Sun, links, codes and paying in a scam, somebody in trouble in the water, a new mentor.
+- [ ] लिटर पिकर या चिमटा / કચરો ઉપાડવાનું પિકર કે ચીપિયો for litter picker or tongs; पर्चियाँ / ચિઠ્ઠીઓ for paper slips.
