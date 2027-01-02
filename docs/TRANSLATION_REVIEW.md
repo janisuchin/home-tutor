@@ -2063,3 +2063,12 @@ Please check, as a reviewer (both):
 
 - [ ] अगर बच्चा अटक जाए, तो ... काम आएँगी / બાળક અટકે તો ... કામ લાગશે, for the things that only help a stuck child.
 - [ ] the names of everyday things: स्प्लिट पिन, ख़ानेदार काग़ज़, नापने वाला फ़ीता / પેપર ફાસ્ટનર, ખાનાંવાળો કાગળ, માપપટ્ટી.
+
+### Round 57: the names of the parts of a lesson in the tutor guide
+
+About 500 Hindi and 300 Gujarati guide lines now use the names on the screen (D-296). The change was made by pattern, the odd lines by hand. No native speaker has read them.
+
+Please check, as a reviewer (both):
+
+- [ ] फिर 'यह क्यों ज़रूरी है' वाला हिस्सा पढ़ें / પછી 'આ કેમ મહત્ત્વનું છે' વાળો ભાગ વાંચો: does it read naturally?
+- [ ] शुरुआत वाला सवाल / શરૂઆતનો પ્રશ્ન for the warm-up question, साथ वाले सवाल for the together questions.
