@@ -19,12 +19,13 @@ import { Board, CourseLanguageNotice, Example, TutorGuide } from '../../../../ui
 import type { CourseTextNotice } from '../../../../i18n/course-text';
 import { Practice } from '../../../../ui/Practice';
 
-type Slide = { key: string; title: string };
+/** `page` is the number of a teaching page: the tutor guide says "Read page 3" and means these, so only these are numbered (D-294). */
+type Slide = { key: string; title: string; page?: number };
 
 function slidesFor(l: CourseLesson, t: (k: string, v?: Record<string, string | number>) => string): Slide[] {
   return [
     { key: 'start', title: t('course.page.start') },
-    ...l.pages.map((p, i) => ({ key: `page-${i}`, title: p.heading })),
+    ...l.pages.map((p, i) => ({ key: `page-${i}`, title: p.heading, page: i + 1 })),
     { key: 'examples', title: t('course.page.examples') },
     { key: 'together', title: t('course.page.together') },
     { key: 'practice', title: t('course.page.practice') },
@@ -58,6 +59,7 @@ function Player({ childId, lesson, index, chapterId, chapterN, next, hasTest, la
   const firstTries = useRef(new Map<number, boolean>());
   const startedAt = useRef(Date.now());
   const slide = slides[i];
+  const where = slide.page ? `${t('course.pageOf', { a: slide.page, b: lesson.pages.length })} · ${slide.title}` : slide.title;
   const last = i === slides.length - 1;
   const right = [...firstTries.current.values()].filter(Boolean).length;
 
@@ -91,9 +93,9 @@ function Player({ childId, lesson, index, chapterId, chapterN, next, hasTest, la
         <>
           <View style={{ gap: 4 }}>
             <Txt variant="small" testID="lesson-page-count">
-              {t('course.pageOf', { a: i + 1, b: slides.length })} · {slide.title}
+              {where}
             </Txt>
-            <ProgressBar value={(i + 1) / slides.length} label={t('course.pageOf', { a: i + 1, b: slides.length })} />
+            <ProgressBar value={(i + 1) / slides.length} label={where} />
           </View>
           <View testID={`lesson-slide-${slide.key}`} style={{ gap: 12 }}>
             <SlideBody lesson={lesson} slide={slide} onPractice={(qi, ok) => !firstTries.current.has(qi) && firstTries.current.set(qi, ok)} />

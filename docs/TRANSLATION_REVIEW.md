@@ -2045,3 +2045,12 @@ Please check, as a reviewer (Hindi):
 
 - [ ] that तुम reads well for ages 15 to 17 too, and that the safety lines in the polite form (करें, रखें) beside it do not disturb.
 - [ ] यह सीखने को मिलेगा for You will learn to, and आज का लक्ष्य for Today you will.
+
+### Round 55: the tutor guides of science and maths 9 to 14
+
+The guides of 297 lessons were read beside the English in both languages (D-294), and about 110 lines in Hindi and Gujarati changed. No native speaker has read them.
+
+Please check, as a reviewer (both):
+
+- [ ] 'यह क्यों ज़रूरी है' वाला हिस्सा पढ़ें / 'આ કેમ મહત્ત્વનું છે' વાળો ભાગ વાંચો, the name of the part on the screen.
+- [ ] શબ્દસૂચિ for glossary (D-293), and कई / ઘણા before the followers of each religion.

@@ -1,8 +1,7 @@
 # Status
 
-**Round 54** (2027-01-02, **run on the owner's PC**, like rounds 12 to 53). Branch: `claude/home-tutor-round-54-pc`, fast-forwarded to `main` together with round 53. **The Hindi app speaks to the learner in one form, तुम** (D-292).
-Round 53: a lesson in Hindi or Gujarati asks for its files together (D-290), and every check question outside the class book was read in three languages (D-291). Rounds 45 to 52 are summarised below, rounds 1 to 44 in
-[STATUS_HISTORY.md](STATUS_HISTORY.md).
+**Round 55** (2027-01-02, **run on the owner's PC**, like rounds 12 to 54). Branch: `claude/home-tutor-round-55-pc`, fast-forwarded to `main`. **The tutor guide and the lesson screen count and name alike** (D-294): Read page 3 is now Page 3 on the screen, in every lesson of the class book.
+Rounds 45 to 54 are summarised below, rounds 1 to 44 in [STATUS_HISTORY.md](STATUS_HISTORY.md).
 
 ## Live links
 
@@ -90,6 +89,14 @@ Open /privacy in the app. In English, the lines that are new or changed:
   child's first name and picture, and that deleting the account clears the live database straight away.
 
 It is not legal advice, and no lawyer has read it.
+
+## Done in round 55
+
+1. **Page numbers (D-294):** the guides name a page about 4,800 times and every number was one too low on the screen. Only the teaching pages are numbered now.
+2. **The same names (D-294):** about 700 English and 70 Hindi and Gujarati guide lines said the hook; they now say Why it matters, as the screen does.
+3. **Guides of science and maths 9 to 14 read beside the English (D-294):** 297 lessons, two languages, 27 places corrected, 8 of them in the English.
+4. **Facts (D-293):** the lemon battery, the population of the United Kingdom, glossary in Gujarati, the worldviews lesson, no dash as punctuation in the activities.
+5. **Tests:** `tests/round55.test.ts` (9) and `e2e/round55.spec.ts` (1, no sign-ups).
 
 ## Done in round 54
 
