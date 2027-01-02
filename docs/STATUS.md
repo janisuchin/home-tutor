@@ -14,6 +14,9 @@ Round 53: a lesson in Hindi or Gujarati asks for its files together (D-290), and
   in Git Bash with `NODE_OPTIONS=--dns-result-order=ipv4first`. Rounds 50 to 54 add **no D1 migration**
   (0001 to 0005 exist) and **no Durable Object change**. Then:
   `E2E_BASE_URL=https://home-tutor.german-journey.workers.dev E2E_UNLOCKED_URL=https://home-tutor-unlocked.german-journey.workers.dev npx playwright test`.
+- **Rounds 53 and 54 are live on both editions** (deployed together from the PC on 2027-01-02, 09:33-09:36 UTC, main fee51be; no migration). Health and the WebSocket rooms were checked on both; CI green. Live e2e: 320 passed, 4 skipped,
+  3 failed in the full run (18.7 min, 2 workers): two sign-ups were refused by the limit of 10 an hour, because the round 52 run had ended in the same hour, and one page was still empty after 15 s. All 3 passed when run again, with no change to the code.
+  Leave an hour between two full live runs. After it the normal edition holds 0 accounts, the run's rate-limit rows were deleted, and the review edition still holds its one real account, untouched.
 - **Round 52 was live on both editions** (deployed from the PC on 2027-01-02, 08:36-08:41 UTC, main 834e61d; no migration). Health and the WebSocket rooms were checked on both; CI green. Live e2e: **321 passed, 4 skipped, 0 failed in one run** (21.8 min,
   2 workers). After it the normal edition holds 0 accounts and the review edition still holds its one real account, untouched.
 - **Rounds 50 and 51 were live on both editions** (deployed together from the PC on 2027-01-02, 06:03-06:09 UTC, main d0a9edc;
