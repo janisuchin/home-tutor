@@ -16,6 +16,11 @@ child stays deleted (D-283), the things you need at home match the lesson (D-284
   in Git Bash with `NODE_OPTIONS=--dns-result-order=ipv4first`. Rounds 50 and 51 add **no D1 migration**
   (0001 to 0005 exist) and **no Durable Object change**. Then:
   `E2E_BASE_URL=https://home-tutor.german-journey.workers.dev E2E_UNLOCKED_URL=https://home-tutor-unlocked.german-journey.workers.dev npx playwright test`.
+- **Rounds 50 and 51 are live on both editions** (deployed together from the PC on 2027-01-02, 06:03-06:09 UTC, main d0a9edc;
+  no migration). Health (the right edition on each) and the WebSocket rooms were checked on both; CI green. Live e2e: 314 passed,
+  4 skipped, 5 failed in the full run (2 workers, the PC at 100 % from other work; each waited 15-20 s for a text); all 5
+  passed when run again one at a time, with no change to the code. After it the normal edition holds 0 accounts, the run's rate-limit
+  rows were deleted, and the review edition still holds its one real account, untouched.
 - **Round 49 was live on both editions** (deployed from the PC on 2027-01-01, 20:14-20:18 UTC, main c4d41ad; no migration). Health (the right edition on each) and the WebSocket rooms were checked on both; CI
   green. Live e2e from the PC with 2 workers, while four other projects were building on it (100 % load throughout): **296 passed, 4 skipped, 20 failed in the full run** (35.8 min), nearly all Hindi or Gujarati pages
   whose text had not loaded when the wait of 15 to 30 s ended. Run again, 15 of the 20 passed; the last 5 passed one at a time. So every test passed, but not in one run. A first run had been cut off by a restart of the PC. Databases
