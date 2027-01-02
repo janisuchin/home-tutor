@@ -1,7 +1,8 @@
 # Status
 
-**Round 55** (2027-01-02, **run on the owner's PC**, like rounds 12 to 54). Branch: `claude/home-tutor-round-55-pc`, fast-forwarded to `main`. **The tutor guide and the lesson screen count and name alike** (D-294): Read page 3 is now Page 3 on the screen, in every lesson of the class book.
-Rounds 45 to 54 are summarised below, rounds 1 to 44 in [STATUS_HISTORY.md](STATUS_HISTORY.md).
+**Round 56** (2027-01-02, **run on the owner's PC**, like rounds 12 to 55). Branch: `claude/home-tutor-round-56-pc`. **What the adult is told to get ready is what the lesson uses**, in all 1,226 lessons of the class book (D-295).
+Round 55: the tutor guide and the lesson screen count and name alike (D-294): Read page 3 is now Page 3 on the screen.
+Rounds 45 to 55 are summarised below, rounds 1 to 44 in [STATUS_HISTORY.md](STATUS_HISTORY.md).
 
 ## Live links
 
@@ -89,6 +90,11 @@ Open /privacy in the app. In English, the lines that are new or changed:
   child's first name and picture, and that deleting the account clears the live database straight away.
 
 It is not legal advice, and no lawyer has read it.
+
+## Done in round 56
+
+1. **The things to get ready (D-295):** every lesson of the 20 class books read step by step beside its lists; 320 places corrected in three languages (missing, too few, in the wrong order, a size that cannot work). Read again by another helper.
+2. **Tests:** `tests/round56.test.ts` (3).
 
 ## Done in round 55
 

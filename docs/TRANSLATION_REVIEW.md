@@ -2054,3 +2054,12 @@ Please check, as a reviewer (both):
 
 - [ ] 'यह क्यों ज़रूरी है' वाला हिस्सा पढ़ें / 'આ કેમ મહત્ત્વનું છે' વાળો ભાગ વાંચો, the name of the part on the screen.
 - [ ] શબ્દસૂચિ for glossary (D-293), and कई / ઘણા before the followers of each religion.
+
+### Round 56: what to get ready
+
+About 320 lines per language in the lists and steps of the class book changed (D-295), drafted by helpers and read again by another one (3 faults, corrected). No native speaker has read them.
+
+Please check, as a reviewer (both):
+
+- [ ] अगर बच्चा अटक जाए, तो ... काम आएँगी / બાળક અટકે તો ... કામ લાગશે, for the things that only help a stuck child.
+- [ ] the names of everyday things: स्प्लिट पिन, ख़ानेदार काग़ज़, नापने वाला फ़ीता / પેપર ફાસ્ટનર, ખાનાંવાળો કાગળ, માપપટ્ટી.
