@@ -2036,3 +2036,12 @@ Please check, as a reviewer (both):
 
 - [ ] that the corrected explanations read naturally beside their question, above all in writing (first sentences, questions and exclamations).
 - [ ] Hindi questions now begin पढ़ो, as the rest of the app.
+
+### Round 54: one form of address in Hindi
+
+461 lines in 70 lessons and activities and 14 screen texts now say तुम (D-292). No native speaker has read them.
+
+Please check, as a reviewer (Hindi):
+
+- [ ] that तुम reads well for ages 15 to 17 too, and that the safety lines in the polite form (करें, रखें) beside it do not disturb.
+- [ ] यह सीखने को मिलेगा for You will learn to, and आज का लक्ष्य for Today you will.
