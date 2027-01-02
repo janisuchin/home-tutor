@@ -5,6 +5,8 @@ import { loadCatalog, getCatalogSync, loadPack, loadVocab } from '../content/loa
 import { useAppState } from './store';
 import { deriveProgress } from '../core/engine/progress';
 import { keepTrying } from '../core/keep-trying';
+import { getLanguage, useT } from '../i18n';
+import { prefetchLessonText } from '../i18n/lessons';
 import type { Child, ProgressEvent } from '../core/model';
 
 export function useCatalog(): Catalog | undefined {
@@ -28,6 +30,11 @@ export function usePack(area: string | undefined): AreaPack | undefined {
 export function useItem(itemId: string | undefined): { item?: ContentItem; loading: boolean } {
   const catalog = useCatalog();
   const meta = catalog?.items.find((i) => i.id === itemId);
+  useT(); // a new language asks for the text in that language
+  const lang = getLanguage();
+  useEffect(() => {
+    if (meta) prefetchLessonText(meta, lang); // Round 53 (D-290): beside the lesson's file, not after it.
+  }, [meta, lang]);
   const pack = usePack(meta ? (meta.part ?? meta.area) : undefined);
   const item = pack?.items.find((i) => i.id === itemId);
   return { item, loading: !catalog || (!!meta && !pack) };

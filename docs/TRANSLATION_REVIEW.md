@@ -2027,3 +2027,12 @@ Please check, as a reviewer (both):
 
 - [ ] the new safety sentences: never looking at the Sun, links, codes and paying in a scam, somebody in trouble in the water, a new mentor.
 - [ ] लिटर पिकर या चिमटा / કચરો ઉપાડવાનું પિકર કે ચીપિયો for litter picker or tongs; पर्चियाँ / ચિઠ્ઠીઓ for paper slips.
+
+### Round 53: the check questions
+
+204 texts in 75 lessons and activities changed (D-291): questions, options and explanations, drafted by helpers and read again in part by another one. No native speaker has read them.
+
+Please check, as a reviewer (both):
+
+- [ ] that the corrected explanations read naturally beside their question, above all in writing (first sentences, questions and exclamations).
+- [ ] Hindi questions now begin पढ़ो, as the rest of the app.

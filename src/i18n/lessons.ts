@@ -17,6 +17,42 @@ const loaders: Record<string, () => Promise<File>> = {
   gu: () => import('../../content/i18n/gu-lessons.json').then(file),
 };
 const loaded: Record<string, Record<string, unknown>> = {};
+/**
+ * Round 53 (D-290): the lessons whose text is in the file of the top items (content/i18n/<lang>-lessons.json, 40 KB gzip).
+ * Only their pages load it; before, every lesson waited for it. A test keeps the list equal to both files.
+ */
+export const TOP_LESSON_IDS = [
+  'ge-my-home-my-street',
+  'gf-l-compass-points',
+  'gf-l-room-map',
+  'hf-l-my-family',
+  'hf-l-past-present-future',
+  'hi-my-baby-to-now',
+  'ma-ball-flight-quadratic',
+  'ma-mixed-times-race',
+  'ma-paper-ball-scores',
+  'ma-spoon-party-count',
+  'mf-l-subtraction-difference',
+  'mf-l-what-is-a-number',
+  're-feelings-detective',
+  're-river-boat-evidence',
+  'rf-l-listen-to-sounds',
+  'rf-l-sounds-ch-sh-th-ng',
+  'sc-1517-balance-and-fuel',
+  'sc-1517-ice-insulation',
+  'sc-1517-pendulum-g',
+  'sc-35-feely-bag',
+  'sc-35-listen-walk',
+  'sc-68-ice-melt-race',
+  'sf-l-observe-with-senses',
+  'sf-l-predict',
+  'wf-l-big-marks',
+  'wf-l-capitals-straight',
+  'wr-film-opening-essay',
+  'wr-rice-tray-marks',
+  'wr-stats-analytical-essay',
+] as const;
+const TOP_LESSON_SET = new Set<string>(TOP_LESSON_IDS);
 
 /**
  * Round 6: every LEARN IT lesson of the 3-5 and 6-8 bands, one lazy chunk per language and
@@ -363,7 +399,7 @@ const allChunksFor = (item: Lessonish, bands = item.ageBands) => [...chunksFor(i
 export const pageChunksFor = (item: Lessonish) => [...allChunksFor(item), ...activityChunkFor(item), ...catalogLessonChunkFor(item)];
 
 const pending = (lang: string, item: Lessonish) => [
-  ...(loaders[lang] && !loaded[lang] ? ['top'] : []),
+  ...(loaders[lang] && !loaded[lang] && TOP_LESSON_SET.has(item.id) ? ['top'] : []),
   ...pageChunksFor(item).filter((c) => chunkLoaders[lang]?.[c] && !chunkLoaded[`${lang}:${c}`]),
 ];
 
@@ -458,6 +494,18 @@ export async function loadLessonTexts(lang: string): Promise<Record<string, unkn
   return loaded[lang];
 }
 
+/** Loads every file the item's text needs; `each` runs when one of them is in. */
+const loadPending = (lang: string, item: Lessonish, each: () => void = () => {}) =>
+  Promise.all(pending(lang, item).map((c) => (c === 'top' ? loadLessonTexts(lang) : loadLessonChunk(lang, c)).then(each)));
+
+/**
+ * Round 53 (D-290): asks for an item's text in `lang` as soon as the catalogue names the item, at the same time as the
+ * English lesson itself. A failure says nothing here: useLessonText asks again and the page tells.
+ */
+export function prefetchLessonText(item: Lessonish, lang = getLanguage()): void {
+  loadPending(lang, item).catch(() => {});
+}
+
 /** Hook: the item with its steps and check in the UI language when a translation exists. */
 export function useLessonText<T extends { id: string; ageBands?: readonly string[]; subject?: string; area?: string }>(item: T | undefined): T | undefined {
   useT();
@@ -470,7 +518,8 @@ export function useLessonText<T extends { id: string; ageBands?: readonly string
     let live = true;
     const stop = keepTrying(
       () =>
-        Promise.all([loadLessonTexts(lang), ...pageChunksFor(item).map((c) => loadLessonChunk(lang, c))]).catch((e) => {
+        // Round 53 (D-290): the text shows when its own file is in, not when the last file is.
+        loadPending(lang, item, () => live && setV((v) => v + 1)).catch((e) => {
           // Offline before it was cached: English meanwhile, and the page says why (D-156); round 48 (D-273): tried again by itself.
           failedItems.add(`${lang}:${id}`);
           if (live) setV((v) => v + 1);
@@ -485,6 +534,6 @@ export function useLessonText<T extends { id: string; ageBands?: readonly string
       live = false;
       stop();
     };
-  }, [lang, id, need.length]);
+  }, [lang, id, need.length > 0]);
   return useMemo(() => (item ? lessonText(item, lang) : item), [item, lang, loaded[lang], need.length]);
 }
