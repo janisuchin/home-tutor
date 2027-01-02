@@ -27,6 +27,7 @@ const types: Record<string, string> = {
   '.webmanifest': 'application/manifest+json',
 };
 const db = createTestDb();
+let signups = 0;
 const env = { DB: db, CLASSROOM: createClassroomNamespace(), PASSWORD_ITERATIONS: '20000', EDITION: process.env.HT_DIST === 'dist-unlocked' ? 'unlocked' : 'standard' } as any;
 
 const server = createServer(async (req, res) => {
@@ -35,7 +36,10 @@ const server = createServer(async (req, res) => {
     const chunks: Buffer[] = [];
     for await (const c of req) chunks.push(c as Buffer);
     const body = chunks.length ? Buffer.concat(chunks) : undefined;
-    const r = new Request(url, { method: req.method, headers: req.headers as any, body: body && req.method !== 'GET' ? body : undefined });
+    // A test that is tried again signs up again, and more than 10 from one address would be refused. Only this local
+    // test server lets every sign-up come from its own address; the limit itself is tested in tests/api.test.ts.
+    const from = url.pathname === '/api/auth/signup' ? { 'cf-connecting-ip': `local-signup-${(signups += 1)}` } : {};
+    const r = new Request(url, { method: req.method, headers: { ...(req.headers as any), ...from }, body: body && req.method !== 'GET' ? body : undefined });
     const out = await handleApi(r, env);
     res.writeHead(out.status, Object.fromEntries(out.headers.entries()));
     res.end(Buffer.from(await out.arrayBuffer()));

@@ -2072,3 +2072,14 @@ Please check, as a reviewer (both):
 
 - [ ] फिर 'यह क्यों ज़रूरी है' वाला हिस्सा पढ़ें / પછી 'આ કેમ મહત્ત્વનું છે' વાળો ભાગ વાંચો: does it read naturally?
 - [ ] शुरुआत वाला सवाल / શરૂઆતનો પ્રશ્ન for the warm-up question, साथ वाले सवाल for the together questions.
+
+### Rounds 58 to 60: the other tutor guides read beside the English
+
+The guides of the 929 lessons not read in round 55 (ages 3 to 8 and 15 to 17, and history and geography for ages 9 to 14) were read in full in both languages (D-297 to D-299). About 80 lines in Hindi and 80 in Gujarati changed. No native speaker has read them.
+
+Please check, as a reviewer (both):
+
+- [ ] गुनगुना पानी / હૂંફાળું પાણી for warm tap water that a person handles.
+- [ ] टेस्ट बटन / ટેસ્ટ બટન for the test button of a smoke alarm.
+- [ ] प्रकृति में (Hindi) for in the wild, and प्रकृति में विलुप्त for extinct in the wild.
+- [ ] જરથુષ્ટ્રી for Zoroastrian in Gujarati (many Parsis say જરથોસ્તી), and થેમ્સ for the Thames.

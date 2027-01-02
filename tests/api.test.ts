@@ -61,6 +61,12 @@ describe('auth', () => {
     expect(codes.slice(0, 5).every((c) => c === 401)).toBe(true);
     expect(codes[5]).toBe(429);
   });
+  it('lets one address sign up 10 times in an hour, and another address still can (D-299)', async () => {
+    const codes: number[] = [];
+    for (let i = 0; i < 11; i++) codes.push((await call('POST', '/auth/signup', { email: `family${i}@example.org`, password: PW, consent: true })).status);
+    expect(codes).toEqual([...Array(10).fill(201), 429]);
+    expect((await call('POST', '/auth/signup', { email: 'next@example.org', password: PW, consent: true }, undefined, { 'cf-connecting-ip': '10.9.9.9' })).status).toBe(201);
+  });
   it('fixed-window limiter resets in the next window', async () => {
     const t = 1_000_000_000_000;
     expect(await rateLimit(env.DB, 'k', 1, 60, t)).toBe(true);
