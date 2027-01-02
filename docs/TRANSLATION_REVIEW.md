@@ -2004,3 +2004,17 @@ Please check, as a reviewer (Gujarati):
 
 - [ ] the same safety lines: સલામતી ચશ્માં, તરત કટોકટીની તબીબી મદદ લો, છતાં દુખે તો તબીબી મદદ લો; the adult is મોટી વ્યક્તિ.
 - [ ] છીણવાનું કામ for grating; અડધી નાની ચમચી for half a small spoon; રાઉન્ડ કરવું for rounding.
+
+### Round 51: one form of address in Gujarati, and 18 safety lines
+
+About 1,660 Gujarati lines went from the તું form to the તમે form (D-286). Drafted line by line by helpers, then every kind of change read again. 18 safety lines outside the core subjects have a new sentence in both languages (D-287).
+No native speaker has read them.
+
+Please check, as a reviewer (Gujarati):
+
+- [ ] the lessons for ages 3 to 8 in the તમે form: does it sound warm enough for a small child?
+- [ ] તમે with the plural participle for one child: તમે શીખ્યા, તમે વાંચતા હો, ઊભા રહો.
+
+Please check, as a reviewer (both):
+
+- [ ] the new safety sentences: the smell of gas, a burn under running water, dry beans with the youngest.
