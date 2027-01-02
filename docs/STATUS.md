@@ -15,7 +15,10 @@ Rounds 45 to 56 are summarised below, rounds 1 to 44 in [STATUS_HISTORY.md](STAT
   in Git Bash with `NODE_OPTIONS=--dns-result-order=ipv4first`. Rounds 50 to 57 add **no D1 migration**
   (0001 to 0005 exist) and **no Durable Object change**. Then:
   `E2E_BASE_URL=https://home-tutor.german-journey.workers.dev E2E_UNLOCKED_URL=https://home-tutor-unlocked.german-journey.workers.dev npx playwright test`.
-- **Round 55 is live on both editions** (deployed from the PC on 2027-01-02, 11:59-12:03 UTC, main 0488ba8; no migration). The result of its live test, and the deploy of rounds 56 and 57, follow in the next commit.
+- **Rounds 56 and 57 are live on both editions** (deployed together from the PC on 2027-01-02, 12:20-12:26 UTC, main 7050cb9; no migration). Health and the WebSocket rooms were checked on both; CI green. Live e2e: **324 passed, 4 skipped, 0 failed in one run** (18.3 min, 2 workers).
+  After it the normal edition holds 0 accounts, the run's rate-limit rows were deleted, and the review edition still holds its one real account, untouched.
+  The sign-up limit counts by the clock hour (UTC), so start a full live run in a new hour, after the one before has ended.
+- **Round 55 was live on both editions** (deployed from the PC on 2027-01-02, 11:59-12:03 UTC, main 0488ba8; no migration). Live e2e: **324 passed, 4 skipped, 0 failed in one run** (15.6 min, 2 workers).
 - **Rounds 53 and 54 were live on both editions** (deployed together from the PC on 2027-01-02, 09:33-09:36 UTC, main fee51be; no migration). Health and the WebSocket rooms were checked on both; CI green. Live e2e: 320 passed, 4 skipped,
   3 failed in the full run (18.7 min, 2 workers): two sign-ups were refused by the limit of 10 an hour, because the round 52 run had ended in the same hour, and one page was still empty after 15 s. All 3 passed when run again, with no change to the code.
   Leave an hour between two full live runs. After it the normal edition holds 0 accounts, the run's rate-limit rows were deleted, and the review edition still holds its one real account, untouched.
